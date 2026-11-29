@@ -1,0 +1,308 @@
+[
+ {
+  "shot": "H1_05",
+  "vo": "lose their independence do not lose",
+  "file": "tiktok/sr_walk/grandma_droniak_7522902025273675022.mp4",
+  "in": 5.0,
+  "usable_s": 2.0,
+  "continuous": true,
+  "crop_hint": "full frame; back view of 90s woman in wheelchair in nursing-home dayroom",
+  "text_band": "[0.20,0.30] top caption",
+  "creator": "@grandma_droniak",
+  "url": "https://www.tiktok.com/@grandma_droniak/video/7522902025273675022",
+  "note": "Weak match: she wheels away from camera (no window/sad face). Alt: Norma sitting alone looking down, sr_chair/jessandnorma_7259495504218770714.mp4 in 1.0 (4 s, no text)."
+ },
+ {
+  "shot": "H1_07",
+  "vo": "They lose it because their",
+  "file": "tiktok/sr_walk/mstynissa_7294355885042748715.mp4",
+  "in": 27.5,
+  "usable_s": 3.0,
+  "continuous": true,
+  "crop_hint": "center; bent-over 85yo woman grabs walker handle next to bed (head out of frame)",
+  "text_band": null,
+  "creator": "@mstynissa",
+  "url": "https://www.tiktok.com/@mstynissa/video/7294355885042748715",
+  "note": "Gritty real UGC (walks bent over, back/knee pain). Not a dining chair but reads as reaching for support."
+ },
+ {
+  "shot": "H1_08",
+  "vo": "shoes caused them severe foot pain.",
+  "status": "missing",
+  "fallback": "AI/stock close-up of older woman removing shoe and rubbing heel; or COMP group if they have a podiatrist heel-rub insert",
+  "note": "4 searches (heel rub, plantar fasciitis massage, sore feet) gave only clinician/massage-therapist clips"
+ },
+ {
+  "shot": "H2_03",
+  "vo": "into an assisted living facility",
+  "file": "tiktok/sr_care/hannah_haynie_7429392039567117614.mp4",
+  "in": 7.0,
+  "usable_s": 2.5,
+  "continuous": true,
+  "crop_hint": "crop upper 60%: care-home corridor, EXIT sign, resident in wheelchair being pushed",
+  "text_band": "[0.62,0.82] big mid-low caption, needs crop/erase",
+  "creator": "@hannah_haynie",
+  "url": "https://www.tiktok.com/@hannah_haynie/video/7429392039567117614",
+  "note": "Fallback only: interior hallway, not the exterior sign shot. Exterior facility entrance still missing (use stock/AI exterior)."
+ },
+ {
+  "shot": "H2_07",
+  "vo": "thing: It started the morning",
+  "status": "missing",
+  "fallback": "AI/stock: senior woman in robe, bare foot to hardwood, grimace; nearest real alt = kileydelia mom sitting on bed edge (sr_help/kileydelia_7417905681094757662.mp4 in 60.0)",
+  "note": "No first-step-out-of-bed senior UGC found"
+ },
+ {
+  "shot": "P1_05",
+  "vo": "got so bad it trapped them in",
+  "file": "tiktok/sr_chair/jessandnorma_7259495504218770714.mp4",
+  "in": 92.0,
+  "usable_s": 3.5,
+  "continuous": true,
+  "crop_hint": "full frame; 90s woman leans forward then sinks back into riser armchair, rollator beside her",
+  "text_band": null,
+  "creator": "@jessandnorma",
+  "url": "https://www.tiktok.com/@jessandnorma/video/7259495504218770714",
+  "note": "Cut at ~91.6 and ~96.2, stay inside 92.0-95.5. No rubbing heel, but the sink-back is real."
+ },
+ {
+  "shot": "P1_06",
+  "vo": "an armchair until they could not",
+  "file": "tiktok/sr_chair/jessandnorma_7259495504218770714.mp4",
+  "in": 154.0,
+  "usable_s": 3.0,
+  "continuous": true,
+  "crop_hint": "crop lower half: frail hands gripping/resting on armrests, chair remote on lap",
+  "text_band": null,
+  "creator": "@jessandnorma",
+  "url": "https://www.tiktok.com/@jessandnorma/video/7259495504218770714",
+  "note": "No ice pack/heating pad; hands-on-armrest only. Window 153.0-160.0 is one take."
+ },
+ {
+  "shot": "P1_09",
+  "vo": "thing in your house. Not the stairs.",
+  "status": "missing",
+  "fallback": "Stock/AI home staircase with senior hand on rail",
+  "note": "Searches returned PT demos with young men and a news clip only"
+ },
+ {
+  "shot": "P1_10",
+  "vo": "Not the bathtub.",
+  "status": "missing",
+  "fallback": "Stock grab-bar insert (product B-roll is easy to film/generate)",
+  "note": "Two grab-bar product TikToks were IP blocked"
+ },
+ {
+  "shot": "P1_14",
+  "vo": "swollen feet make every single step",
+  "status": "missing",
+  "fallback": "Stock/AI close-up of edematous senior ankles",
+  "note": "Edema clips found were of a male patient or talking-head doctors"
+ },
+ {
+  "shot": "P1_19",
+  "vo": "stop visiting friends. You sit on",
+  "file": "tiktok/sr_chair/jessandnorma_7259495504218770714.mp4",
+  "in": 1.0,
+  "usable_s": 4.0,
+  "continuous": true,
+  "crop_hint": "full frame; 90s woman alone in worn armchair staring down",
+  "text_band": null,
+  "creator": "@jessandnorma",
+  "url": "https://www.tiktok.com/@jessandnorma/video/7259495504218770714",
+  "note": "Not a kitchen table, but strong lonely/still moment, no text. Alt sad: sr_walk/thejockandbelleshow_7426176247534849323.mp4 in 40.0 (looking down in car, 4 s)."
+ },
+ {
+  "shot": "P2_04",
+  "vo": "In the store, they feel like",
+  "file": "tiktok/sr_feet/themarshmallowco_7285620302334168328.mp4",
+  "in": 5.5,
+  "usable_s": 3.5,
+  "continuous": true,
+  "crop_hint": "tight crop on gloved hands squishing soft green marshmallow slabs",
+  "text_band": null,
+  "creator": "@themarshmallowco",
+  "url": "https://www.tiktok.com/@themarshmallowco/video/7285620302334168328",
+  "note": "Commercial-kitchen marshmallow squish, not a single finger press on white counter. OK as soft-foam metaphor."
+ },
+ {
+  "shot": "P2_09",
+  "vo": "paper. By lunch, that foam is",
+  "status": "missing",
+  "fallback": "Shoot or generate: sheet of paper dropping flat onto concrete",
+  "note": "No paper-fall clip found"
+ },
+ {
+  "shot": "P3_10",
+  "vo": "the laces. If you have arthritis",
+  "status": "missing",
+  "fallback": "Stock/AI arthritic hands on laces",
+  "note": "Only sponsored no-tie-lace ads with young creators"
+ },
+ {
+  "shot": "P3_13",
+  "vo": "every morning is an absolute nightmare.",
+  "file": "tiktok/sr_walk/thejockandbelleshow_7426176247534849323.mp4",
+  "in": 100.5,
+  "usable_s": 4.0,
+  "continuous": true,
+  "crop_hint": "full frame; elderly woman (car seat) presses both hands to her face/temples, exhausted",
+  "text_band": null,
+  "creator": "@thejockandbelleshow",
+  "url": "https://www.tiktok.com/@thejockandbelleshow/video/7426176247534849323",
+  "note": "Real, no text. Setting is a car seat, not a chair; crop tight to face/hands to hide belt."
+ },
+ {
+  "shot": "P4_05",
+  "vo": "they will fix their pain. These",
+  "status": "missing",
+  "fallback": "COMP group (runner-shoe clips) or AI: senior woman in sneakers rubbing arch",
+  "note": "Not found in UGC searches"
+ },
+ {
+  "shot": "P4_07",
+  "vo": "year old marathon runners moving",
+  "file": "tiktok/sr_walk/franziskaschoebel_6913557322463776002.mp4",
+  "in": 3.5,
+  "usable_s": 3.0,
+  "continuous": true,
+  "crop_hint": "full frame 720x1280; young woman sprinting on asphalt toward/past camera, slow motion",
+  "text_band": null,
+  "creator": "@franziskaschoebel",
+  "url": "https://www.tiktok.com/@franziskaschoebel/video/6913557322463776002",
+  "note": "Whole clip is one take. White running shoes, no visible logo at this size."
+ },
+ {
+  "shot": "P4_12",
+  "vo": "is like trying to balance on",
+  "status": "missing",
+  "fallback": "Stock pool-float wobble clip",
+  "note": "Search returned only discover pages, no video URLs"
+ },
+ {
+  "shot": "P4_14",
+  "vo": "your knees wobble, and you",
+  "file": "tiktok/sr_walk/lasondrahobson1_7555713227015965982.mp4",
+  "in": 0.5,
+  "usable_s": 5.0,
+  "continuous": true,
+  "crop_hint": "full frame 576x1024; 93yo woman shuffles unsteadily with rollator in nursing-home room",
+  "text_band": "[0.55,0.60] small caption 'My grandma is 93'",
+  "creator": "@lasondrahobson1",
+  "url": "https://www.tiktok.com/@lasondrahobson1/video/7555713227015965982",
+  "note": "Real and gritty. Alt: grandma_droniak walker walk sr_walk/grandma_droniak_7224181190146772267.mp4 in 0.0 (2.5 s)."
+ },
+ {
+  "shot": "P4_16",
+  "vo": "to feel steady. You are paying",
+  "file": "tiktok/sr_walk/mstynissa_7294355885042748715.mp4",
+  "in": 15.0,
+  "usable_s": 5.5,
+  "continuous": true,
+  "crop_hint": "center/lower: bent woman braces flat palm on bed edge, inching",
+  "text_band": null,
+  "creator": "@mstynissa",
+  "url": "https://www.tiktok.com/@mstynissa/video/7294355885042748715",
+  "note": "Bed edge instead of hallway wall; same steadying gesture. Low light, home bedroom."
+ },
+ {
+  "shot": "P5_06",
+  "vo": "They made your shoes too",
+  "status": "missing",
+  "fallback": "AI/stock or COMP group: foot jammed into sneaker with bulky orthotic",
+  "note": "Not found"
+ },
+ {
+  "shot": "P5_10",
+  "vo": "your feet still hurt every",
+  "file": "tiktok/sr_help/kileydelia_7417905681094757662.mp4",
+  "in": 60.0,
+  "usable_s": 3.0,
+  "continuous": true,
+  "crop_hint": "left 60%: mom (60s, dementia) sitting on edge of bed in morning, looking down",
+  "text_band": null,
+  "creator": "@kileydelia",
+  "url": "https://www.tiktok.com/@kileydelia/video/7417905681094757662",
+  "note": "No foot-holding/wince. Cut at ~65.5. Daughter visible at right; crop her out."
+ },
+ {
+  "shot": "P5_11",
+  "vo": "morning. Stop taking shoe advice",
+  "status": "missing",
+  "fallback": "AI/stock: older woman pushes away catalogs/orthotics",
+  "note": "Not found"
+ },
+ {
+  "shot": "P5_13",
+  "vo": "have never spent a single day",
+  "file": "tiktok/sr_feet/janedoesdsgn_7346959786941975840.mp4",
+  "in": 4.5,
+  "usable_s": 4.0,
+  "continuous": true,
+  "crop_hint": "overhead; hand sketching a sneaker on paper",
+  "text_band": null,
+  "creator": "@janedoesdsgn",
+  "url": "https://www.tiktok.com/@janedoesdsgn/video/7346959786941975840",
+  "note": "Hand-only (gender ambiguous), paper not tablet. Top step-caption at [0.10,0.20]."
+ },
+ {
+  "shot": "P6_26",
+  "vo": "heel never takes a hard",
+  "status": "missing",
+  "fallback": "Stock slow-mo heel strike on concrete (or COMP runner clip)",
+  "note": "Not found"
+ },
+ {
+  "shot": "P6_38",
+  "vo": "strain your lower back, or",
+  "file": "tiktok/sr_help/kileydelia_7417905681094757662.mp4",
+  "in": 38.5,
+  "usable_s": 3.5,
+  "continuous": true,
+  "crop_hint": "full frame; daughter hooks arms round stiff mom and hauls her up to sitting on bed",
+  "text_band": null,
+  "creator": "@kileydelia",
+  "url": "https://www.tiktok.com/@kileydelia/video/7417905681094757662",
+  "note": "Fallback: family-help struggle, not self-clutching back. Top caption ends at 38.0, window is clean."
+ },
+ {
+  "shot": "P7_01",
+  "vo": "Women who switch to the",
+  "file": "tiktok/sr_help/jessandnorma_7435705048052616480.mp4",
+  "in": 40.0,
+  "usable_s": 2.5,
+  "continuous": true,
+  "crop_hint": "full frame; granddaughter opens a parcel beside 90s Nan in armchair",
+  "text_band": "[0.74,0.80] small subtitle",
+  "creator": "@jessandnorma",
+  "url": "https://www.tiktok.com/@jessandnorma/video/7435705048052616480",
+  "note": "Fallback for library unboxing. Box is not ComfortWear; best covered by product library asset."
+ },
+ {
+  "shot": "P7_09",
+  "vo": "feet didn't hurt. Not hurt",
+  "status": "missing",
+  "fallback": "Library/creator UGC of a senior woman in the knit shoes",
+  "note": "No real senior-happy-shoe clip without competitor branding found"
+ },
+ {
+  "shot": "P8_09",
+  "vo": "shipping. And you take zero",
+  "file": "tiktok/sr_help/jessandnorma_7435705048052616480.mp4",
+  "in": 36.0,
+  "usable_s": 3.0,
+  "continuous": true,
+  "crop_hint": "full frame; parcel held next to smiling Nan in armchair",
+  "text_band": "[0.74,0.80] small subtitle",
+  "creator": "@jessandnorma",
+  "url": "https://www.tiktok.com/@jessandnorma/video/7435705048052616480",
+  "note": "Indoors, not a front door handover. Weak fallback."
+ },
+ {
+  "shot": "P8_13",
+  "vo": "not completely relieve your heel",
+  "status": "missing",
+  "fallback": "Stock/AI senior woman walking barefoot on lawn",
+  "note": "Barefoot-grandma lead turned out to be a hiking ad"
+ }
+]
