@@ -14,7 +14,8 @@ SR = 48000
 norm = lambda s: re.sub(r"[^a-z0-9']", "", s.lower())
 
 VO3 = HERE / "vo3"
-BODY_SECS = [f"P{i}" for i in range(1, 11)]
+CODE = P.name.upper()                                             # project dir name = ad code (com369 -> COM369)
+BODY_SECS = [r["id"] for r in json.load(open(HERE / "vo_script.json")) if not r["id"].startswith("H")]
 def timeline_audio(hook):
     """hook take + body take A (P1-P5) + body take B (P6-P10); each take is one continuous read"""
     words, off, parts, t = {}, {}, [np.zeros(int(0.15 * SR))], 0.15
@@ -192,11 +193,84 @@ def inpaint_rect(fr, b):
     fr[y0:y1, x0:x1] = (fixed * mm + reg * (1 - mm)).astype(np.uint8)
     return fr
 
+
+# ---- Skechers rule (user, 2026-11-29): blur ONLY the Skechers logos (printed word or "S" swoosh), never hide the shoe.
+# Boxes live in BASE-clip coords (1080x1920, before zoom) so the zoom then moves them with the picture.
+# Sources: (1) OCR hits whose text matches sk?ch in build/textscan2.json (auto), (2) s["logo_blur"] = {track: [[t, x0, y0, x1, y1], ...]}
+# keyframes picked from edit/logo_sheet.py contact sheets (linear interpolation between keyframes, held 0.25 s past the ends).
+LOGO_RX = re.compile(r"sk[e3]?ch|skecher|s\s?k\s?e\s?c", re.I)
+def _gray_frames(path, n, w=540, h=960):
+    raw = subprocess.run(["ffmpeg", "-v", "quiet", "-i", str(path), "-vf", f"scale={w}:{h}", "-frames:v", str(n), "-f", "rawvideo", "-pix_fmt", "gray", "-"], capture_output=True).stdout
+    g = np.frombuffer(raw, np.uint8); m = len(g) // (w * h)
+    return g[:m * w * h].reshape(m, h, w)
+
+def _lk_step(a, b, box):
+    """move box (half-res coords) from gray frame a to b by the median optical flow of corners inside it"""
+    x0, y0, x1, y1 = [int(v) for v in box]; x0, y0 = max(0, x0), max(0, y0); x1, y1 = min(a.shape[1], x1), min(a.shape[0], y1)
+    if x1 - x0 < 6 or y1 - y0 < 6: return box
+    mask = np.zeros_like(a); mask[y0:y1, x0:x1] = 255
+    p = cv2.goodFeaturesToTrack(a, 40, 0.01, 3, mask=mask)
+    if p is None or len(p) < 4: return box
+    q, st, _ = cv2.calcOpticalFlowPyrLK(a, b, p, None, winSize=(21, 21), maxLevel=3)
+    ok = st.ravel() == 1
+    if ok.sum() < 4: return box
+    dx, dy = np.median((q - p)[ok].reshape(-1, 2), axis=0)
+    return [box[0] + dx, box[1] + dy, box[2] + dx, box[3] + dy]
+
+LOGO_CACHE = P / "build" / "logo_ocr.json"
+def logo_frames(s, base):
+    """per-frame blur boxes (base coords) for this shot: {frame: [[x0,y0,x1,y1], ...]}"""
+    n = s["n"]; out = {}
+    def add(k, bx): out.setdefault(k, []).append([float(v) for v in bx])
+    seeds = s.get("logo_blur") or {}
+    g = _gray_frames(base, n) if seeds else None
+    for kf in seeds.values():                                   # manual seeds, carried by optical flow between them; a bare [t] ends the track
+        kf = sorted(kf, key=lambda r: r[0]); ks = [min(len(g) - 1, int(round(r[0] * FPS))) for r in kf]
+        for i, (k0, r) in enumerate(zip(ks, kf)):
+            if len(r) < 5: continue
+            bx = r[1:5]; hb = [v / 2 for v in bx]; add(k0, bx)
+            lo = ks[i - 1] if i else -1; hi = ks[i + 1] if i + 1 < len(ks) else len(g)
+            cur = hb
+            for k in range(k0 + 1, hi): cur = _lk_step(g[k - 1], g[k], cur); add(k, [v * 2 for v in cur])
+            if i == 0:
+                cur = hb
+                for k in range(k0 - 1, lo, -1): cur = _lk_step(g[k + 1], g[k], cur); add(k, [v * 2 for v in cur])
+    # dense OCR for the printed brand name (every 4th frame, held 4 frames either side)
+    cache = json.load(open(LOGO_CACHE)) if LOGO_CACHE.exists() else {}
+    key = Path(base).name
+    if key not in cache and (re.search(r"skech|skx", s["src"], re.I) or s.get("logo_ocr")):
+        from rapidocr_onnxruntime import RapidOCR
+        ocr = RapidOCR(); hits = []
+        for k, fr in enumerate(frames(base, n)):
+            if k % 4: continue
+            res, _ = ocr(np.ascontiguousarray(fr[:, :, ::-1]), use_cls=False)
+            for pts, txt, sc in res or []:
+                if LOGO_RX.search(txt):
+                    xs, ys = [p[0] for p in pts], [p[1] for p in pts]; hits.append([k, float(min(xs)), float(min(ys)), float(max(xs)), float(max(ys))])
+        cache[key] = hits; json.dump(cache, open(LOGO_CACHE, "w"))
+    for k, *bx in cache.get(key, []):
+        pad = 0.45 * (bx[3] - bx[1])
+        for j in range(k - 4, k + 5):
+            if 0 <= j < n: add(j, [bx[0] - pad, bx[1] - pad, bx[2] + pad, bx[3] + pad])
+    return out
+
+def blur_rect(fr, b):
+    x0, y0, x1, y1 = [int(round(v)) for v in b]; x0, y0 = max(0, x0), max(0, y0); x1, y1 = min(W, x1), min(H, y1)
+    if x1 - x0 < 4 or y1 - y0 < 4: return fr
+    reg = fr[y0:y1, x0:x1].astype(np.float32); k = max(15, (min(x1 - x0, y1 - y0) // 2) | 1)
+    sm = cv2.resize(reg, (max(1, (x1 - x0) // 14), max(1, (y1 - y0) // 14)), interpolation=cv2.INTER_AREA)   # pixelate, then smooth: logo unreadable
+    bl = cv2.GaussianBlur(cv2.resize(sm, (x1 - x0, y1 - y0), interpolation=cv2.INTER_LINEAR), (k, k), 0)
+    m = np.zeros(reg.shape[:2], np.float32); cv2.ellipse(m, (int((x1 - x0) / 2), int((y1 - y0) / 2)), (max(1, int((x1 - x0) / 2 * 0.98)), max(1, int((y1 - y0) / 2 * 0.98))), 0, 0, 360, 1.0, -1)
+    m = cv2.GaussianBlur(m, (0, 0), max(2, min(x1 - x0, y1 - y0) / 10))[..., None]
+    fr[y0:y1, x0:x1] = (bl * m + reg * (1 - m)).astype(np.uint8)
+    return fr
+
 def fx_frame(fr, s, tl):
     fx = s.get("fx", {})
     if not s.get("inp_after_zoom"):
         for b in s.get("inp_boxes", []): fr = inpaint_rect(fr, b)
     for band in fx.get("inpaint", []): fr = fxlib.inpaint_band(fr, *band)
+    for b in s.get("_logo", {}).get(int(round(tl * FPS)), []): fr = blur_rect(fr, b)
     if "zoom" in fx:
         z0, z1 = fx["zoom"]; z = z0 + (z1 - z0) * min(1, tl / max(s["n"] / FPS, 1e-3)); cx, cy = fx.get("zc", (W / 2, H / 2))
         fr = cv2.warpAffine(fr, np.float32([[z, 0, cx - z * cx], [0, z, cy - z * cy]]), (W, H), borderMode=cv2.BORDER_REFLECT)
@@ -260,6 +334,7 @@ def render(hook, only=None, preview=False, out=None):
     with ThreadPoolExecutor(3) as ex: bases = dict(zip([s["i"] for s in sel], ex.map(base_clip, sel)))
     rep = []
     for s in sel:
+        s["_logo"] = logo_frames(s, bases[s["i"]])
         r = plan_clean(s, bases[s["i"]])
         if r: rep.append(f"{s['i']:3d} {s['t0']:6.1f}s {s['sec']} {str(s.get('w'))[:22]:22s} {r}")
     (P / "build" / f"clean_{hook}.txt").write_text("\n".join(rep)); print(len(rep), "shots cleaned;", sum("BIG" in r for r in rep), "big inpaints")
@@ -272,7 +347,7 @@ def render(hook, only=None, preview=False, out=None):
     pk = np.abs(mix).max(); mix = mix / pk * 0.9 if pk > 0.9 else mix
     wav = P / "build" / f"mix_{hook}.wav"; sf.write(wav, mix.astype(np.float32), SR)
     f0, f1 = sel[0]["f0"], sel[-1]["f0"] + sel[-1]["n"]
-    out = Path(out) if out else P / "out" / f"COM369_{hook}{'_preview' if preview or only else ''}.mp4"
+    out = Path(out) if out else P / "out" / f"{CODE}_{hook}{'_preview' if preview or only else ''}.mp4"
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                             "-ss", f"{f0 / FPS:.3f}", "-t", f"{(f1 - f0) / FPS:.3f}", "-i", str(wav), "-c:v", "libx264", "-preset", "veryfast" if preview else "medium",
                             "-crf", "21" if preview else "17", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)], stdin=subprocess.PIPE)

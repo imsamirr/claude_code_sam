@@ -26,6 +26,6 @@ for i, s in enumerate(shots):
     if s.get("hook"): hd = "HOOK CARD: " + " / ".join(list(s["hook"][0]) + list(s["hook"][1]))
     rows.append(f"| {s['sb']} | {t0:.1f} | {t1 - t0:.1f} | {vo} | {desc} | {hd} |")
 med = sorted(r for r in [(shots[i + 1]['t0'] if i + 1 < len(shots) else total) - s['t0'] for i, s in enumerate(shots)])
-print(f"# COM369 {hook} cut: {len(shots)} shots, {total:.0f}s. Median shot {med[len(med)//2]:.2f}s, {sum(1 for d in med if d < 1.0) / len(med):.0%} under 1.0s.\n")
+print(f"# {E.CODE} {hook} cut: {len(shots)} shots, {total:.0f}s. Median shot {med[len(med)//2]:.2f}s, {sum(1 for d in med if d < 1.0) / len(med):.0%} under 1.0s.\n")
 print("| # | time | dur | VO covered | on screen | top headline |\n|---|---|---|---|---|---|")
 print("\n".join(rows))

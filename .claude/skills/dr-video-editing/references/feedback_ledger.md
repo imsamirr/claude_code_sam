@@ -1,0 +1,43 @@
+# Feedback ledger (every user note → the rule it became)
+
+Read this before every edit. Newest first inside each block. Format: date · quote (short) · rule · applies to.
+
+## Standing process rules
+- 2026-11-29 · "Any note I provide you, you need to take this feedback and learn from it. Update your direct response video editing skill" · After every note: fix, log here, promote general rules to house_style.md, commit. · all
+- 2026-11-29 · "I need you to make sure you can FULLY edit videos WITHOUT my permission… fully autonomously" · Never stop to ask for creative approval; decide, then report the decisions. Only stop for things that need the user's account (credentials, payments, a connector). · all
+- 2026-11-29 · "Make sure to always use Stefanbrain to analyze the brief, analyze competitor/reference video, create shot-list, do QA" · StefanBrain in steps 2 and 6 of the pipeline, every task, no exceptions. · all
+- 2026-11-29 · "Everytime the brand skechers is mentioned, you will need to blur their logo (ONLY their logo… Do NOT hide their shoes)" · references/skechers_blur.md; QA every Skechers shot frame by frame for missed logos. · all ads incl. COM429 v2
+- 2026-11-29 · Board workflow: tasks with V-Editor "Claude" in To Do are mine; finished → In Review; when dragged to Ready to Launch → upload full files to the concept's Drive folder + link in the task comments. · all
+- 2026-11-29 · Spanish translations: "keep the EXACT same video and scenes, but change the voiceover only + captions… same gender… must always sound like a real person… Keep the SAME editing" · references/spanish_translation.md
+- 2026-11-29 · Cartoon/animation/Pixar tasks: "use Kie.Ai… best quality but most cost efficient model" · references/animation_kie.md
+- 2026-11-28 · "Please make sure to use StefanBrain for everything, even QA'ing… Please continue to learn through Atria from competitors (all niches)" · Atria study of 10–20 competitor ads per angle before directing. · long-form
+- 2026-11-28 · "Make sure to watch and understand the reference video… break it down fully, understand the hooks, the root cause, story, authority figure, product, mechanism" · reference/REF_breakdown.md with those headings, every task. · all
+- 2026-11-28 · "Can you make the decisions for me?… You have my approval" · same as autonomy rule. · all
+- 2026-11-27 · "use Stefanbrain to direct the ad. So which scenes to place for the brief line" · StefanBrain shot list per VO line. · all
+- 2026-11-27 · "our ads perform best when theres UGC clips involved of the angle we are talking about. NYC means NYC organic scenes from UGC" · Source UGC of the exact place/persona/situation named in the line. · all
+- 2026-11-27 · "You can also generate scenes you need… full animation videos, or AI doctor talking" (supersedes the 2026-11-14 "no AI" note) · AI allowed when the brief doesn't forbid it; the brief's editor note wins (COM369: "no AI"). · all
+- 2026-11-14 · "source and download the tiktok clips yourself" · scripts/tt_pull.sh; never bypass YouTube bot checks. · sourcing
+
+## Edit notes (craft)
+- 2026-11-28 (COM458 v2 → COM459) · "slow down the transition of the scenes… analyze our top spending ads ($20,000+)" · Median shot 1.5–1.9 s, ≥ 1.2 s minimum, continuous takes, 4-frame dissolve; measure with scripts/pacing.py before delivery. · all
+- 2026-11-28 (COM458 v1) · "The scenes are changing too abruptly" · same as above. · all
+- 2026-11-28 (COM458 v1) · "The voiceover sounds too robotic… natural like a woman doctor talking" · ElevenLabs eleven_v3 (Sarah approved), one continuous take per body half, no TTS v2 turbo for presenters. · VO
+- 2026-11-28 (COM458 v1) · "Make sure the voiceover doesn't break in certain spots" · Never splice sentences from separate TTS calls; check midsentence gaps > 0.55 s in the alignment report. · VO
+- 2026-11-28 (COM458 v1) · "Make the hook text a bit bigger" · Hook card text ≥ 100 px red line / 78 px black (text376.hook_box auto-fits). · hooks
+- 2026-11-28 (COM458 v1) · "Show the Hokas and Onclouds in the 'WHY NYC TOURISTS TAP OUT BY 2PM' after the initial new york scene" · When a headline names products, show those products within the next 1–2 shots. · supers
+- 2026-11-15 (sciatica v2) · "use the full clips of the competitor brand scenes rather than cutting shoes out" · Never cut out/rotoscope products; use the full UGC frame. · competitor shots
+- 2026-11-15 (sciatica v2) · "The text is still really small" · Captions at COM376 size (83 px at 1080 wide) or larger. · captions
+- 2026-11-15 (sciatica v2) · "No headlines needed anywhere ('breathable' is example)" · Supers only on real beats (section titles, the quote, the offer), never feature words floating on every shot. · supers
+- 2026-11-15 (sciatica v2) · "'DON'T buy your next pair' this needs to done similar to reference" · Recreate the reference's hook treatment literally (layout, size, timing). · hooks
+- 2026-11-15 (sciatica v2) · "Follow EXACTLY how they do it. Down to the frame selection" · Match the reference's shot choice beat by beat before improvising. · all
+- 2026-11-14 (sciatica v1) · text size not like reference; editing not like reference; glitches on competitor shoes; not enough animation; VO glitchy; headlines only when necessary; use the reference's background song · Measure the reference's text size; match its edit; no masking glitches; music bed like the reference. · all
+
+## Decisions I made that the user should be able to see (not user notes)
+- 2026-11-29 (COM369) · Real TikTok doctors used faceless only; narrator face = licensed stock actress. Better fix: shoot or use own creators (Drive New Content: e.g. "Dr. Steven Gilbert"; the account's on-camera podiatrist "Dr. Sarah Adams, DPM" from COM408).
+- 2026-11-29 (COM369) · Hook card reframed to "THE WORST ADVICE I EVER GAVE MY PATIENTS:" + the quote (StefanBrain: a red "IT'S A WEIGHT PROBLEM" opener risks Meta personal-attribute policy and insults the viewer).
+
+## Open items
+- COM429 v1 shows Skechers logos unblurred (made before the rule) → patch in v2 together with the user's review notes.
+
+## Self-review log (3 lines per finished task)
+- 2026-11-29 COM369 · StefanBrain QA caught: product shown before its reveal, a Skechers in the NB section, clogs in the try-on close, nouns shifted one shot late. Next time: check "is OUR shoe on screen before the reveal line?" and "does each shot show the noun in its own VO words?" before QA. Logo marking by eye was slow; seed every 0.33 s and verify with logo_check.py first.

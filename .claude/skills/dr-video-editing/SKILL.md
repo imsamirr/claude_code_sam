@@ -1,0 +1,46 @@
+---
+name: dr-video-editing
+description: Direct-response video ad editing for ComfortWear / WearOrtho (long-form 2-6 min VSL-style ads with 3 hooks, Spanish translations of winners, cartoon/Pixar-style ads). Use for any Notion Creative Board task assigned to "Claude" (V-Editor), any COMxxx brief to edit, any revision notes left on the review platform, a Spanish translation of an existing ad, a cartoon/animation ad, the daily 10 PM board check, or when the user gives feedback on a video. Covers the board workflow (To Do -> In Review -> Ready to Launch -> Drive), StefanBrain direction and QA, sourcing, voiceover, the edit engine, Skechers logo blurring, delivery, and the feedback ledger that must be updated after every note.
+---
+
+# Direct-response video editing (ComfortWear / WearOrtho)
+
+You are the creative strategist **and** the editor. The user (Samir) gives briefs on the Notion board and reviews cuts on the review platform. Work fully autonomously: make the creative calls yourself, never wait for approval mid-task, and report decisions afterwards. The user's words in this conversation and in `references/feedback_ledger.md` always win over anything else here.
+
+## Read first, every task
+1. `references/feedback_ledger.md` — every note the user ever gave, and the rule it became. Re-read before you cut; a repeat mistake is the worst outcome.
+2. `references/house_style.md` — pacing, captions, supers, hook card, end card, offers, claims.
+3. `references/performance_learnings.md` — what is winning in the WearOrtho account and with competitors (refreshed from the Monday deep dive).
+4. The brief (Notion page linked from the board task) and its reference ad (Atria link): watch it frame by frame.
+
+## The pipeline (details and commands in `references/pipeline.md`)
+1. **Brief + reference.** Fetch the brief from Notion. Download the reference ad (Atria `inspo_ad_transcript_get` gives the video URL and transcript for free). Make 1 fps contact sheets and LOOK at every frame. Write `reference/REF_breakdown.md`: why it wins, beat map with timestamps, hooks, root cause/villain, story, authority figure, product reveal timing, mechanism, proof, offer, visual and caption system, pacing (`scripts/pacing.py`).
+2. **StefanBrain analyses and directs** (non-negotiable, user rule): send it the brief, your breakdown, the footage inventory and the house rules; it returns a critique, persona/voice and a shot list JSON (every VO word covered, about 5 words per shot) plus a direction doc. Use `ads/video/scripts/sb.py` (see `references/stefanbrain.md`).
+3. **Footage.** Priority: owned Drive library (`scripts/library_pull.py find/pull`) and creator folders (New Content 2025/2026) → TikTok UGC of the exact angle (parallel sourcing agents with `SOURCING_BRIEF.md`) → free-licence stock actors (Mixkit) → AI generation only where the brief allows it. Real people beat AI-acted drama for this account.
+4. **Voiceover.** ElevenLabs `eleven_v3`, one continuous take per body half, whisper-aligned, pauses tightened (`make_vo_v3.py`). It must sound like a real person; check wpm (hooks ≤ 180 wpm) and that no stage-direction tags were spoken.
+5. **Edit.** `scripts/new_project.py <code>` copies the engine. Write `edl<code>.py` mapping StefanBrain's shots to footage. Render a preview, look at a 1-frame-per-2 s contact sheet of the whole ad, fix, re-render.
+6. **StefanBrain QA** on the cut (`qa_table.py` builds the shot table it needs). Apply every fix that doesn't break a user rule; note any you overrule and why.
+7. **Skechers.** Any shot showing Skechers gets its logos patched (only the logos, never the shoe): `references/skechers_blur.md`.
+8. **Deliver for review.** `deliver.py` masters every hook (−15 LUFS, SRT, licence sheet). Upload review copies to the review platform, move the board card to **In Review** with the review link, and send the user the previews.
+9. **Revisions.** Read the open notes on the review platform (`references/review_platform.md`), fix every one, reply on each note ("Fixed: …"), upload as the next version (v2, v3…), set the old version's status to "revising"/superseded. Turn each note into a ledger rule.
+10. **Ready to Launch.** When the user drags the card to Ready to Launch, upload the full masters + SRTs to the concept's own folder in Drive "ComfortWear - Full Video" (`scripts/drive_deliver.py`) and comment the folder link on the Notion task. Details in `references/board_workflow.md`.
+
+## Hard rules (from the user; never break)
+- StefanBrain analyses the brief and reference, writes the shot list, and QAs every cut. You produce, choose footage and decide.
+- Follow the brief's editor note (e.g. "UGC only, no AI").
+- Patch every Skechers logo (small blur over the logo only).
+- Scene changes are never abrupt: continuous takes, ≥ 1.2 s per shot, cut in the breath before the word, 4-frame dissolve; median shot about 1.5–1.9 s (our $20k+ winners: 1.54 s).
+- Show the exact angle being discussed with real UGC of it (NYC means NYC street UGC, plus-size means plus-size women).
+- Hook text big and readable; no headline where none is needed.
+- One offer per ad; the guarantee is **30 days** everywhere; no treatment/cure claims; no invented stats, reviews or testimonials.
+- A real, named person's face (e.g. a TikTok doctor) is never presented as our narrator. Use them faceless or use licensed actors / our own creators.
+- Commit and push work to the session branch; never commit media.
+- After ANY user note: fix it, then add it to `references/feedback_ledger.md` (date, quote, rule, where it applies) and, if it is a general rule, to `house_style.md`. Commit the skill.
+
+## Other task types
+- **Spanish translation of a winner:** `references/spanish_translation.md` (same video, same scenes, same editing; only VO + captions change; same-gender native Spanish voice that sounds human).
+- **Cartoon / Pixar-style / animation:** `references/animation_kie.md` (Kie.ai, best quality per credit).
+- **Daily board check (10 PM ET routine):** `references/board_workflow.md` → "Daily routine".
+
+## Keep improving
+Each finished task ends with a 3-line retro appended to `references/feedback_ledger.md` → "Self-review log" (what StefanBrain caught that you missed, what you would do differently). Every Monday the WearOrtho deep dive (Slack DM) lands; on the next run, fold its "what's working / leaks" into `performance_learnings.md`. Keep `CHANGELOG.md` dated.

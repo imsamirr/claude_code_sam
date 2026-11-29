@@ -1,0 +1,19 @@
+# Skechers logo patching
+
+User rule (2026-11-29): "Everytime the brand skechers is mentioned, you will need to blur their logo (ONLY their logo, so like a small blurry part that covers their logos). Do NOT hide their shoes."
+
+What counts as a logo: the "S" swoosh mark on the shoe, the SKECHERS wordmark (heel, collar, insole, hang tags, boxes, shelf price labels, store signs). Product-line words (STRETCH FIT, MEMORY FOAM) are not logos. The shoe stays fully visible.
+
+## Engine support (engine4.py)
+- `blur_rect`: pixelates (÷14) then gaussian-blurs, inside a feathered ellipse, so the logo is unreadable while the shoe's shape and colour stay.
+- Boxes are in **base-clip coordinates** (1080×1920, before the engine's zoom), so the zoom carries them with the picture.
+- Two sources, merged per frame (`logo_frames`):
+  1. **Dense OCR** (automatic) for any shot whose source path contains `skech`/`skx`, or with `"logo_ocr": True`: every 4th frame is OCR'd and any text matching `sk?ch|skecher` is blurred ±4 frames. Cached in build/logo_ocr.json.
+  2. **Manual seeds** for the "S" mark and anything OCR misses: in the EDL, `LOGO = {shot_id: {track: [[t, x0, y0, x1, y1], ...]}}` (t = seconds from the shot's start). Between seeds the box follows the picture by optical flow (`_lk_step`); a bare `[t]` entry ends or starts a track (logo leaves/enters the frame).
+
+## Workflow (do it for every Skechers shot)
+1. `python edit/logo_sheet.py H1 --step=0.33 [--only P5_01,P5_04]`: sheets of each candidate shot (source mentions skechers, OCR found the word, or the VO section names Skechers) with a labelled 100 px grid.
+2. Read the logo boxes off the grid and write seeds every ~0.33 s while the shoe moves (fewer if static). Pad 20–40 px around the logo.
+3. `python edit/logo_check.py H1 P5_01 0.17`: red boxes drawn on frames every 0.17 s. Fix seeds wherever a box misses the logo; repeat until every logo is inside a box in every tile.
+4. Render, then make a 0.2 s contact sheet of the Skechers section and confirm no readable "S" or SKECHERS anywhere, including the background (store walls, boxes).
+5. Applies to every hook version and to Spanish versions. Also check non-Skechers sections for a stray Skechers (e.g. a creator wearing them).

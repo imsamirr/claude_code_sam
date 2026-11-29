@@ -24,7 +24,7 @@ def origin(src):
     return "ComfortWear Drive library", "", "", "owned"
 
 def run(h):
-    raw = OUT / f"COM369_{h}.mp4"; fin = OUT / f"COM369_{h}_final.mp4"
+    raw = OUT / f"{E.CODE}_{h}.mp4"; fin = OUT / f"{E.CODE}_{h}_final.mp4"
     import json as _j, re as _re   # two-pass loudnorm so it actually lands on -15 LUFS
     m = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(raw), "-af", "loudnorm=I=-15:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr
     L = _j.loads(_re.findall(r"\{[^{}]*\}", m)[-1])
@@ -33,13 +33,13 @@ def run(h):
                     "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(fin)], check=True)
     raw.unlink()                                  # disk is tight: keep only the loudness-normalised master
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(fin), "-vf", "scale=540:960", "-c:v", "libx264", "-crf", "24", "-preset", "veryfast",
-                    "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(OUT / f"COM369_{h}_preview540.mp4")], check=True)
+                    "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(OUT / f"{E.CODE}_{h}_preview540.mp4")], check=True)
     audio, words, off, total = E.timeline_audio(h)
     secs = [h] + E.BODY_SECS
-    with open(OUT / f"COM369_{h}.srt", "w") as f:
+    with open(OUT / f"{E.CODE}_{h}.srt", "w") as f:
         for i, c in enumerate(E.caption_chunks(words, secs), 1): f.write(f"{i}\n{ts(c['s'])} --> {ts(c['e'])}\n{c['text']}\n\n")
     shots = E.build([dict(x) for x in edl4.HOOKS[h] + edl4.BODY], words, total)
-    with open(OUT / f"COM369_{h}_asset_sources.csv", "w", newline="") as f:
+    with open(OUT / f"{E.CODE}_{h}_asset_sources.csv", "w", newline="") as f:
         w = csv.writer(f); w.writerow(["#", "start_s", "dur_s", "section", "vo_cue", "source_type", "file", "in_s", "creator", "url", "rights"])
         for s in shots:
             typ, cr, url, rights = origin(s["src"])
