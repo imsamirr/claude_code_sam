@@ -20,7 +20,7 @@ for take in ("H1", "H2", "H3", "bodyA", "bodyB"):
 
 A = "assets/"; LIB, MIS = A + "lib/", A + "misc/"
 OLGA = lambda i: f"tiktok/doc_olga/thegentlefootdoc_{i}.mp4"
-FACELESS = {"crop": (0.12, 0.42, 0.58, 0.58)}          # lower part of Olga's clinic frame: gloved hands + patient's foot, no face
+FACELESS = {"crop": (0.10, 0.54, 0.46, 0.46)}          # lower part of Olga's clinic frame: gloved hands + patient's foot; no face, name or ID badge
 MX = lambda s: f"stock/{s}.mp4"
 DOC_F = MX("doctor-working-in-her-office-6434")         # licensed stock actress, female doctor at her desk (narrator stand-in)
 JESSE_DESK, JESSE_BED = MIS + "Dr. Jesse BROLL/Examinating the women in the desk .px.mp4", MIS + "Dr. Jesse BROLL/Examinating the women in the bed .px.mp4"
@@ -48,7 +48,7 @@ OWN = {
  "P2_02": (LAR(2), 1.0, {}), "P2_03": (LIB + "NEW CLIPS 02/Female_Back and foot pain 01.MOV", 6.0, {}), "P2_04": (LAR(3), 9.5, {}),
  "P2_05": (MIS + "Nurses/Broll female in pain while sitting in a chair.px.mp4", 3.0, {}),
  "P2_06": (LIB + "NEW CLIPS 02/Female_Back Pain 01.MOV", 4.0, {}), "P2_07": (MX("woman-standing-on-bathroom-scales-24849"), 2.0, {"fx": 0.45}),
- "P2_08": (DOC_F, 12.0, {"fx": 0.52}), "P2_09": (OLGA("7155578351837629739"), 23.0, {"crop": (0.0, 0.35, 0.65, 0.65)}),
+ "P2_08": (DOC_F, 12.0, {"fx": 0.52}), "P2_09": (OLGA("7155578351837629739"), 23.0, {"crop": (0.0, 0.5, 0.5, 0.5)}),
  "P2_10": (MX("physician-checks-womans-spine-in-office-12926"), 1.0, {"fx": 0.6}), "P2_11": (MX("woman-standing-on-bathroom-scales-24849"), 9.0, {"fx": 0.45}),
  "P2_12": (LIB + "09_Lifestyle/Larissa_Mom_Sitting on couch 01.MOV", 2.0, {}), "P2_13": (OLGA("7371888124948925738"), 15.0, FACELESS),
  # P3 Hoka (UGC from sourcing; gaps -> owned)
@@ -78,7 +78,7 @@ OWN = {
  "P7_03": (LIB + "NEW CLIPS 02/OSCS_Senior_Happy with shoes 01.mov", 7.5, {}), "P7_04": (LIB + "02_Wide Toe Box/OSCS_Nurse_Wide Toe Box 01.px.mp4", 4.0, {}),
  "P7_05": (LIB + "02_Wide Toe Box/OSCS_Wide Toe Box 03.mov", 10.0, {}), "P7_06": (LIB + "03_Adaptive Stretch Fabric/Brianna_Nurse_Showing fabric 01.mov", 9.0, {}),
  "P7_07": (LIB + "01_Cushion and Arch Support/OSCS_Nurse_Arch Support 01.MOV", 8.0, {}), "P7_08": (MIS + "Others/Broll showing arch on shoe heel to toe .MOV", 3.5, {}),
- "P7_09": (LIB + "01_Cushion and Arch Support/OSCS_Arch Support 05.MOV", 6.0, {}), "P7_10": (TOP + "Broll topview walking outside.MOV", 2.0, {}),
+ "P7_09": (LIB + "01_Cushion and Arch Support/OSCS_Arch Support 05.MOV", 6.0, {}), "P7_10": (LIB + "02_Wide Toe Box/OSCS_Wide Toe Box 05.MOV", 1.0, {}),
  "P7_11": (LIB + "01_Cushion and Arch Support/OSCS_Cushion 01.MOV", 7.0, {}), "P7_12": (LIB + "NEW CLIPS 01/OSCS_Female_Buying groceries 01.mov", 1.0, {}),
  "P7_13": (LIB + "07_Montage/OSCS_Montage 11.MOV", 1.0, {}), "P7_14": (LIB + "03_Adaptive Stretch Fabric/OSCS_Fabric 01.MOV", 6.5, {}),
  "P7_15": (LIB + "05_Slip On/OSCS_Slip on 01.MOV", 2.0, {}), "P7_16": (LIB + "03_Adaptive Stretch Fabric/Larissa_Mom_Fabric 02.MOV", 1.5, {}),
@@ -127,11 +127,11 @@ SUPERS = {
  "P5_12": ("HEEL PAIN. TIRED CALVES.", "KNEE STRAIN."),
  "P6_03": ("WHAT YOUR FEET", "ACTUALLY NEED"), "P6_07": ("1. ROOM FOR", "YOUR TOES"), "P6_09": ("2. CUSHIONING", "UNDERFOOT"),
  "P6_11": ("3. FIRM ARCH", "SUPPORT"), "P6_13": ("4. AN UPPER THAT", "DOESN'T PRESS IN"),
- "P7_01": ("COMFORTWEAR", "ORTHO STRETCH"), "P7_04": ("WIDE TOE BOX", "✅"), "P7_07": ("BUILT-IN", "ARCH SUPPORT ✅"), "P7_11": ("ADAPTIVE", "CUSHIONING ✅"),
+ "P7_01": ("COMFORTWEAR", "ORTHO STRETCH"), "P7_04": ("WIDE TOE BOX ✅",), "P7_07": ("BUILT-IN", "ARCH SUPPORT ✅"), "P7_11": ("ADAPTIVE", "CUSHIONING ✅"),
  "P7_14": ("STRETCHABLE", "PREMIUM UPPER ✅"),
  "P8_04": ("DAY 3",), "P8_13": ("WEEK 1",), "P8_19": ("WEEK 2",), "P8_29": ("YOUR ENERGY.", "YOUR LIFE. BACK."),
  "P9_06": ("WHAT I WISH", "I'D SAID SOONER"), "P9_07": ('"YOU DESERVE', 'TO BE HEARD."'),
- "P10_04": ("40% OFF", "EVERYTHING"), "P10_06": ("FREE SHIPPING", "🚚"), "P10_07": ("30-DAY", "MONEY-BACK GUARANTEE"),
+ "P10_04": ("40% OFF", "EVERYTHING"), "P10_06": ("FREE SHIPPING 🚚",), "P10_07": ("30-DAY", "MONEY-BACK GUARANTEE"),
 }
 SUPER_MAX = 3.6
 # hook cards (COM376 white card: red quote, black confession) on the opening shots
@@ -172,7 +172,7 @@ def build_shots(hook):
         if sid in SUPERS: s["super"] = SUPERS[sid]
         out.append(s)
     for s in out:                                            # hook card over the hook line + "I used to dismiss patients..."
-        if s["sec"] == hook or s["sb"] in ("P1_01",):
+        if s["sec"] == hook:
             s.update(hook=HOOK_TEXT[hook], nocap=True)
     out[-1].update(hook=END_CARD, hook_y=900, nocap=True)
     return out

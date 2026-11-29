@@ -1,0 +1,162 @@
+QA pass, please. Same chat as your COM369 direction. This is the first full cut of COM369 Hook 1. The body is shared by H2 and H3.
+
+How it's built:
+- Voice: ElevenLabs "Sarah", a mature, warm female doctor voice.
+- Music: a soft solo piano bed at about -17 dB under the VO.
+- Captions: our house COM376 style, black text on white boxes, 2-4 words.
+- Top headlines: a curated set of your supers, one per beat, never two at once.
+- Hook: a white COM376 hook card with the red quote "IT'S NOT A FOOT PROBLEM. IT'S A WEIGHT PROBLEM." and black "I SAID IT TO MY PATIENTS. I WAS WRONG. 😔".
+
+Decisions I made that you should know about:
+1. NO AI footage (strategist rule). Everything is real people: our owned ComfortWear library, TikTok UGC (licensed before launch) and free-licence Mixkit stock actors.
+2. Real TikTok podiatrists (e.g. a named Florida DPM) appear FACELESS only: gloved hands on a patient's foot, a foot model, cropped below the name badge. A recognisable real doctor's face under our scripted confession would imply her endorsement.
+   - On-camera "narrator" moments use a licensed stock actress (female doctor at her desk, mixkit 6434) and other stock clinicians.
+   - Our owned male doctor ("Dr. Jesse", about 35) plays the dismissive doctor in the hook and at "You need to lose weight."
+3. Plus-size struggle UGC was scarce on TikTok, so the opener and P1-P2 lean on owned footage:
+   - a plus-size woman getting out of bed in foot pain
+   - a fuller woman with back pain
+   - "Larissa mom" (about 50) rubbing her foot
+   - plus TikTok: a 54-year-old plus-size woman on a scale, and a plus-size woman labouring through a step test.
+4. I did NOT build fake "verified review" cards with invented quotes. P8 uses our real 5-star-review screen-recording instead.
+5. Dropped supers that overclaim or aren't in the VO: "spurs", "limited time", "choose your width", "100% risk-free trial".
+6. Missing footage: P3_11 and P3_13 (an ankle roll on a curb). The previous Hoka shot holds there.
+
+# COM369 H1 cut: 127 shots, 254s. Median shot 1.73s, 0% under 1.0s.
+
+| # | time | dur | VO covered | on screen | top headline |
+|---|---|---|---|---|---|
+| H1_01 | 0.0 | 2.4 | You don't have a foot problem, darling... | OWNED LIBRARY: Broll overweight lady going to bed and getting up in foot pain | HOOK CARD: "IT'S NOT A FOOT PROBLEM. / IT'S A WEIGHT PROBLEM." / I SAID IT TO MY PATIENTS. / I WAS WRONG. 😔 |
+| H1_02 | 2.4 | 1.7 | it's a weight problem. | OWNED LIBRARY: Examinating the women in the desk  | HOOK CARD: "IT'S NOT A FOOT PROBLEM. / IT'S A WEIGHT PROBLEM." / I SAID IT TO MY PATIENTS. / I WAS WRONG. 😔 |
+| P1_01 | 4.1 | 1.5 | I used to dismiss patients with | STOCK ACTOR: doctor-working-in-her-office-6434 | I OWE MY PATIENTS / AN APOLOGY 😔 |
+| P1_02 | 5.6 | 1.9 | lines like that. And I owe | UGC: thegentlefootdoc_7056738016395758895 (faceless crop: hands/foot only) - Dr. Olga Garcia Luepschen DPM, female podiatrist ~55-60, real Florida clinic, white coat. Direct eye contact,  | I OWE MY PATIENTS / AN APOLOGY 😔 |
+| P1_03 | 7.5 | 2.8 | them a massive apology. The ones who came to my | STOCK ACTOR: doctor-working-in-her-office-6434 | I OWE MY PATIENTS / AN APOLOGY 😔 |
+| P1_05 | 10.3 | 1.6 | office with aching feet. | OWNED LIBRARY: Female_Getting up from bed | ACHING FEET. / SORE KNEES. |
+| P1_06 | 11.9 | 3.0 | Sore knees. A back that hurt after a simple trip to the | OWNED LIBRARY: Larissa_Mom_Foot pain 01 | ACHING FEET. / SORE KNEES. |
+| P1_08 | 14.9 | 1.9 | grocery store. And heard the same | OWNED LIBRARY: Female_Back pain 02 | ACHING FEET. / SORE KNEES. |
+| P1_09 | 16.7 | 2.2 | answer: "You need to lose weight." | OWNED LIBRARY: Examinating the women in the desk  | "YOU NEED TO / LOSE WEIGHT." |
+| P1_10 | 18.9 | 2.9 | I should have looked further. Because when I made their weight the | OWNED LIBRARY: Broll overweight lady going to bed and getting up in pain | "YOU NEED TO / LOSE WEIGHT." |
+| P1_12 | 21.8 | 2.3 | whole conversation, I missed a question | STOCK ACTOR: doctor-talking-with-a-sick-man-5959 | "YOU NEED TO / LOSE WEIGHT." |
+| P1_13 | 24.1 | 1.6 | that deserved an answer: "What | OWNED LIBRARY: Examinating the women in the bed  | THE QUESTION / I NEVER ASKED |
+| P1_14 | 25.7 | 1.5 | are you wearing on your feet?" | OWNED LIBRARY: Senior_Unhappy with old shoe 01 | "WHAT ARE YOU WEARING / ON YOUR FEET?" 👟 |
+| P2_01 | 27.3 | 1.7 | You're told to walk more. | UGC: over50weightloss2022_7132500199158631722 - Cuts at 8.77s and 12.5s, so the window 9.0-12.4 is clean. Her face is not in this window; 0-8.7 is her talking | "JUST WALK MORE" |
+| P2_02 | 29.0 | 1.8 | But walking is what hurts. | OWNED LIBRARY: Larissa_Mom_Foot pain 02 | BUT WALKING / IS WHAT HURTS |
+| P2_03 | 30.8 | 1.7 | So you push through. Cut | OWNED LIBRARY: Female_Back and foot pain 01 | BUT WALKING / IS WHAT HURTS |
+| P2_04 | 32.5 | 1.6 | the walk short. Find somewhere | OWNED LIBRARY: Larissa_Mom_Foot pain 03 | BUT WALKING / IS WHAT HURTS |
+| P2_05 | 34.1 | 2.9 | to sit. And eventually, you start thinking your body is | OWNED LIBRARY: Broll female in pain while sitting in a chair | LOOKING FOR / A PLACE TO SIT |
+| P2_07 | 37.0 | 1.7 | the problem. Weight can contribute | STOCK ACTOR: woman-standing-on-bathroom-scales-24849 | LOOKING FOR / A PLACE TO SIT |
+| P2_08 | 38.7 | 1.7 | to pain. But that doesn't | STOCK ACTOR: doctor-working-in-her-office-6434 | WEIGHT IS NOT / THE WHOLE STORY |
+| P2_09 | 40.4 | 4.2 | mean it explains everything. And it certainly doesn't mean you have to reach a number on | UGC: thegentlefootdoc_7155578351837629739 (faceless crop: hands/foot only) - Dr. Olga Garcia Luepschen DPM, female podiatrist ~55-60, real Florida clinic, white coat. Points to bones of a | WEIGHT IS NOT / THE WHOLE STORY |
+| P2_12 | 44.6 | 1.4 | the scale before your comfort | OWNED LIBRARY: Larissa_Mom_Sitting on couch 01 | WEIGHT IS NOT / THE WHOLE STORY |
+| P2_13 | 46.0 | 2.2 | deserves attention. Here's the part I should have | UGC: thegentlefootdoc_7371888124948925738 (faceless crop: hands/foot only) - Dr. Olga Garcia Luepschen DPM, female podiatrist ~55-60, real Florida clinic, white coat. Hands clasped, stead | YOUR COMFORT / MATTERS NOW ❤️ |
+| P3_02 | 48.2 | 2.7 | paid more attention to: The shoes. | OWNED LIBRARY: BROLL showing expensive runners in the closet going unused | WHAT I OVERLOOKED: / THE SHOES |
+| P3_03 | 50.9 | 1.6 | A shoe can look comfortable and | UGC: caroline_so_fine_7490322266648268078 - Plush trendy maximalist look. Alt: ../com458/tiktok/hoka/shoptoday_7591977597106490638.mp4 in 38.5 usable 2.5  | WHAT I OVERLOOKED: / THE SHOES |
+| P3_04 | 52.5 | 1.3 | still be the wrong fit for | UGC: barefootshoeguide_7515486466978434350 - Not a plus-size foot bulging in a sneaker (2 searches, nothing usable); insole-overflow is the closest literal | WHAT I OVERLOOKED: / THE SHOES |
+| P3_05 | 53.8 | 1.7 | your feet. Take Hoka. You | UGC: psaprockyxoxo11_7518821487051148574 - Same take 16.0-23.5 includes opening the HOKA box (17.0). Alt: ../com458/tiktok/hoka/krista_detulio_7259436047 | #1 HOKA |
+| P3_06 | 55.5 | 1.9 | see that thick sole and think, | UGC: krista_detulio_7259436047388445995 - Fingers on the thick foam, not a measuring pinch. No stack-height pinch take found. | #1 HOKA |
+| P3_07 | 57.4 | 3.0 | "Finally. Enough cushioning." But if the | UGC: raechelmariephoto_7339875170321976606 - Stepping-in, no heel bounce. For the bounce: ../com458/tiktok/hoka/shoptoday_7591977597106490638.mp4 in 46.5 u | #1 HOKA |
+| P3_08 | 60.4 | 1.7 | pair you're wearing feels too bulky | UGC: shoptoday_7591977597106490638 - Edited TODAY-show piece but this window is one plain take. Alt: ../com429/tiktok/hoka429/run.ant.run_722106976 | BULKY & UNSTEADY / WHEN YOU TURN |
+| P3_09 | 62.1 | 2.2 | or unsteady when you turn, more | UGC: shoptoday_7591977597106490638 - Edited TODAY-show piece but this window is one plain take. Alt: ../com429/tiktok/hoka429/run.ant.run_722106976 | BULKY & UNSTEADY / WHEN YOU TURN |
+| P3_10 | 64.4 | 3.6 | foam isn't answering what you need. It might cause more trouble if | UGC: flamingo_foot_7203553343057448238 - Doctor is ~30, not 50-60, so crop to hands/coat. Same take 10.0-31.0: she presses the midsole 10.5-20.0 (alt w | BULKY & UNSTEADY / WHEN YOU TURN |
+| P3_12 | 67.9 | 4.3 | your steps don't feel steady on the ground, increasing the risk of a twisted ankle. | UGC: lipedemama_7647263027103862029 - Weak fit: she is posing and swaying, not stumbling, but grabbing the rail reads as 'unsteady'. A jump cut sits | BULKY & UNSTEADY / WHEN YOU TURN |
+| P4_01 | 72.2 | 1.7 | Then there's New Balance. They | UGC: minahuynhartis_7382291783213944106 - Home try-on, not a store mirror. Alt: tiktok/comp_nb/dyllanmoximxo_7221742234025168170.mp4 in 40.5 usable 3.5  | #2 NEW BALANCE |
+| P4_02 | 73.9 | 2.4 | have wider-than-average styles, which might | UGC: paulthepodiatrist_7701355007144152342 - No real 2E/4E box-label take found (2 searches). Alt same file in 41.1 usable 3.3: top-down wide NB insole ('A | #2 NEW BALANCE |
+| P4_03 | 76.3 | 1.4 | seem like a solution. | UGC: minahuynhartis_7382291783213944106 - Home try-on, not a store mirror. Alt: tiktok/comp_nb/dyllanmoximxo_7221742234025168170.mp4 in 40.5 usable 3.5  | #2 NEW BALANCE |
+| P4_04 | 77.7 | 1.9 | But many styles lack structural arch | UGC: podiatristelliott_7371305474840382728 - It is a maroon Skechers, not an NB, so crop it tight. No NB bend-in-half take found (2 searches). NB alt: ../c | WIDE... BUT LACKS / ARCH SUPPORT |
+| P4_05 | 79.6 | 2.6 | support, which means your feet have to work harder to | OWNED LIBRARY: Broll nurse furiously taking off the insole of a non-CW shoes.  | WIDE... BUT LACKS / ARCH SUPPORT |
+| P4_07 | 82.1 | 1.6 | support your body weight. This | OWNED LIBRARY: Female_Back and foot pain 01 | WIDE... BUT LACKS / ARCH SUPPORT |
+| P4_08 | 83.7 | 2.2 | can cause overpronation over time, | UGC: runnersworldmag_7379233433735679278 - Treadmill, not concrete. Alt: tiktok/comp_pron/anatomiabiegania_7343868134157241633.mp4 in 39.0 usable 3.0 (he | OVERPRONATION: / ARCHES ROLL INWARD |
+| P4_09 | 86.0 | 1.6 | so your foot arches flatten | UGC: scarletto504_7547658466374995255 - The most literal arch-flattening take. Cut at 2.33. Alt: tiktok/comp_pron/squatuniversity_7184178207749344554. | OVERPRONATION: / ARCHES ROLL INWARD |
+| P4_10 | 87.6 | 1.4 | and roll too far inward | UGC: anatomiabiegania_7343868134157241633 - The inward roll is subtle; no knees-knocking walk take found (3 searches). Alt: tiktok/comp_hoka/paulthepodiat | OVERPRONATION: / ARCHES ROLL INWARD |
+| P4_11 | 89.0 | 2.9 | with every step, straining the muscles and tendons. | OWNED LIBRARY: Larissa_Mom_Foot pain 01 | OVERPRONATION: / ARCHES ROLL INWARD |
+| P5_01 | 91.9 | 2.7 | Skechers is another brand that I see a lot of | UGC: lr_podiatry_7499918196691012886 - Hands only, no smiling customer (none found). Alt: same file in 86.0 usable 2.5 (pink Skechers bent and squeez | #3 SKECHERS |
+| P5_03 | 94.6 | 1.8 | people pick. They are affordable | UGC: lr_podiatry_7499918196691012886 - Hands only, no smiling customer (none found). Alt: same file in 86.0 usable 2.5 (pink Skechers bent and squeez | #3 SKECHERS |
+| P5_04 | 96.4 | 1.3 | and have a memory foam | UGC: lr_podiatry_7499918196691012886 - Hands only, no smiling customer (none found). Alt: same file in 86.0 usable 2.5 (pink Skechers bent and squeez | MEMORY FOAM / FEELS GREAT... AT FIRST |
+| P5_05 | 97.7 | 1.5 | sole, which seems like a | UGC: lr_podiatry_7499918196691012886 - Hands only, no smiling customer (none found). Alt: same file in 86.0 usable 2.5 (pink Skechers bent and squeez | MEMORY FOAM / FEELS GREAT... AT FIRST |
+| P5_06 | 99.2 | 2.3 | great option. But that marshmallow-like | UGC: lr_podiatry_7499918196691012886 - Hands only, no smiling customer (none found). Alt: same file in 86.0 usable 2.5 (pink Skechers bent and squeez | MEMORY FOAM / FEELS GREAT... AT FIRST |
+| P5_07 | 101.6 | 1.4 | foam tends to wear down | UGC: shoe.workshop_7273056369773792517 - Closest 'stiff as cardboard' beat, but not tapped on a table (no such take found). Cut at ~43.7. | MEMORY FOAM / FEELS GREAT... AT FIRST |
+| P5_08 | 103.0 | 1.5 | quickly, and it ends up | OWNED LIBRARY: OSCS_Comparison 01 | MEMORY FOAM / FEELS GREAT... AT FIRST |
+| P5_09 | 104.5 | 1.5 | packing down into a thin, | UGC: runnersworldmag_7434527808124243231 - No finger-pinch-of-flat-insole take found. Alt: tiktok/comp_skx/shoe.workshop_7273056369773792517.mp4 in 39.2  | PACKS DOWN / THIN & HARD 📉 |
+| P5_10 | 106.0 | 2.7 | dense, hardened layer. Once flattened, | UGC: shoe.workshop_7273056369773792517 - Closest 'stiff as cardboard' beat, but not tapped on a table (no such take found). Cut at ~43.7. | PACKS DOWN / THIN & HARD 📉 |
+| P5_11 | 108.7 | 2.9 | all shock absorption is lost, which can lead to heel | UGC: runnersworldmag_7379233433735679278 - Treadmill, not concrete. Alt: tiktok/comp_pron/anatomiabiegania_7343868134157241633.mp4 in 39.0 usable 3.0 (he | SHOCK ABSORPTION / LOST |
+| P5_13 | 111.6 | 2.1 | pain, fatigue in your calves, | OWNED LIBRARY: Larissa_Mom_Foot pain 01 | HEEL PAIN. TIRED CALVES. / KNEE STRAIN. |
+| P5_14 | 113.7 | 3.1 | and even strain on your knees. So instead of starting with a | OWNED LIBRARY: Broll female in pain while sitting in a chair | HEEL PAIN. TIRED CALVES. / KNEE STRAIN. |
+| P6_02 | 116.8 | 1.5 | brand name, let's start with | OWNED LIBRARY: Broll Throwing Away BadShoes | HEEL PAIN. TIRED CALVES. / KNEE STRAIN. |
+| P6_03 | 118.3 | 1.4 | what your feet need. When | STOCK ACTOR: doctor-writing-on-a-medical-record-17469 | WHAT YOUR FEET / ACTUALLY NEED |
+| P6_04 | 119.7 | 1.6 | you're carrying more weight, there's | OWNED LIBRARY: Broll overweight lady going to bed and getting up in pain | WHAT YOUR FEET / ACTUALLY NEED |
+| P6_05 | 121.3 | 1.4 | more load on your feet. | OWNED LIBRARY: Broll topview outdoor walk w_ CW shoes on | WHAT YOUR FEET / ACTUALLY NEED |
+| P6_06 | 122.7 | 1.2 | That makes the details worth | STOCK ACTOR: doctor-writes-patient-records-48385 | WHAT YOUR FEET / ACTUALLY NEED |
+| P6_07 | 123.9 | 2.7 | looking at. You need room across the front, so your | OWNED LIBRARY: OSCS_Wide Toe Box 02 | 1. ROOM FOR / YOUR TOES |
+| P6_09 | 126.7 | 2.3 | toes aren't squeezed. Cushioning underfoot, | OWNED LIBRARY: OSCS_Cushion 01 | 2. CUSHIONING / UNDERFOOT |
+| P6_10 | 128.9 | 1.2 | to soften the feeling of | OWNED LIBRARY: Broll topview walking inside the house in CW shoes  | 2. CUSHIONING / UNDERFOOT |
+| P6_11 | 130.2 | 2.2 | each step. Firm, protective support | OWNED LIBRARY: OSCS_Arch Support 04 | 3. FIRM ARCH / SUPPORT |
+| P6_12 | 132.4 | 1.4 | through the arch. And an | OWNED LIBRARY: Broll showing arch on shoe heel to toe  | 3. FIRM ARCH / SUPPORT |
+| P6_13 | 133.8 | 1.3 | upper that accommodates your foot | OWNED LIBRARY: OSCS_Fabric 02 | 4. AN UPPER THAT / DOESN'T PRESS IN |
+| P6_14 | 135.1 | 1.7 | comfortably, rather than pressing into | OWNED LIBRARY: OSCS_Slip on 02 | 4. AN UPPER THAT / DOESN'T PRESS IN |
+| P6_15 | 136.8 | 1.6 | it. Those are the features | UGC: thegentlefootdoc_7056738016395758895 (faceless crop: hands/foot only) - Dr. Olga Garcia Luepschen DPM, female podiatrist ~55-60, real Florida clinic, white coat. Direct eye contact,  | 4. AN UPPER THAT / DOESN'T PRESS IN |
+| P6_16 | 138.4 | 1.5 | I want you to look for. | STOCK ACTOR: doctor-working-in-her-office-6434 | 4. AN UPPER THAT / DOESN'T PRESS IN |
+| P7_01 | 139.9 | 1.8 | And that brings me to ComfortWear. | OWNED LIBRARY: Larissa_Mom_Holding shoes 02 | COMFORTWEAR / ORTHO STRETCH |
+| P7_02 | 141.7 | 1.9 | Their Ortho Stretch model solves | OWNED LIBRARY: Larissa_Mom_Showing 3 OSCS | COMFORTWEAR / ORTHO STRETCH |
+| P7_03 | 143.6 | 2.0 | all of these problems at once. | OWNED LIBRARY: OSCS_Senior_Happy with shoes 01 | COMFORTWEAR / ORTHO STRETCH |
+| P7_04 | 145.6 | 1.5 | The wide toe box finally | OWNED LIBRARY: OSCS_Nurse_Wide Toe Box 01 | WIDE TOE BOX ✅ |
+| P7_05 | 147.1 | 1.2 | gives your toes room to | OWNED LIBRARY: OSCS_Wide Toe Box 03 | WIDE TOE BOX ✅ |
+| P7_06 | 148.3 | 1.8 | breathe and splay naturally. The | OWNED LIBRARY: Brianna_Nurse_Showing fabric 01 | WIDE TOE BOX ✅ |
+| P7_07 | 150.1 | 1.4 | built-in arch support adds a | OWNED LIBRARY: OSCS_Nurse_Arch Support 01 | BUILT-IN / ARCH SUPPORT ✅ |
+| P7_08 | 151.6 | 1.8 | resilient foundation beneath your feet | OWNED LIBRARY: Broll showing arch on shoe heel to toe  | BUILT-IN / ARCH SUPPORT ✅ |
+| P7_09 | 153.4 | 2.1 | that doesn't collapse under load, | OWNED LIBRARY: OSCS_Arch Support 05 | BUILT-IN / ARCH SUPPORT ✅ |
+| P7_10 | 155.5 | 2.9 | preventing overpronation. The adaptive cushioning | OWNED LIBRARY: OSCS_Wide Toe Box 05 | BUILT-IN / ARCH SUPPORT ✅ |
+| P7_11 | 158.4 | 1.6 | helps make everyday steps feel | OWNED LIBRARY: OSCS_Cushion 01 | ADAPTIVE / CUSHIONING ✅ |
+| P7_12 | 160.0 | 1.5 | softer on hard tile or | OWNED LIBRARY: OSCS_Female_Buying groceries 01 | ADAPTIVE / CUSHIONING ✅ |
+| P7_13 | 161.4 | 2.2 | asphalt. And the stretchable, premium | OWNED LIBRARY: OSCS_Montage 11 | ADAPTIVE / CUSHIONING ✅ |
+| P7_14 | 163.7 | 2.3 | upper completely accommodates your foot's | OWNED LIBRARY: OSCS_Fabric 01 | STRETCHABLE / PREMIUM UPPER ✅ |
+| P7_15 | 165.9 | 2.1 | unique shape without friction or | OWNED LIBRARY: OSCS_Slip on 01 | STRETCHABLE / PREMIUM UPPER ✅ |
+| P7_16 | 168.1 | 2.2 | digging into your skin. When you finally give your | OWNED LIBRARY: Larissa_Mom_Fabric 02 | STRETCHABLE / PREMIUM UPPER ✅ |
+| P8_02 | 170.3 | 1.6 | body the right foundation, | OWNED LIBRARY: OSCS_Female_Slip on 05 | STRETCHABLE / PREMIUM UPPER ✅ |
+| P8_03 | 171.9 | 1.2 | the timeline of how your body | OWNED LIBRARY: OSCS_Montage 01 | STRETCHABLE / PREMIUM UPPER ✅ |
+| P8_04 | 173.1 | 2.6 | recovers is remarkable. By day | OWNED LIBRARY: OSCS_Montage 05 | DAY 3 |
+| P8_05 | 175.7 | 1.5 | three of wearing them, that | OWNED LIBRARY: Larissa_Mom_Foot pain 01 | DAY 3 |
+| P8_06 | 177.2 | 3.1 | deep, throbbing ache you usually feel in your heels right | OWNED LIBRARY: OSCS_Senior_Happy wearing new shoes 01 | DAY 3 |
+| P8_08 | 180.3 | 1.3 | after waking up starts to | OWNED LIBRARY: 5 star reviews | DAY 3 |
+| P8_09 | 181.6 | 1.7 | quiet down. Your feet stop | OWNED LIBRARY: OSCS_Montage 06 | DAY 3 |
+| P8_10 | 183.4 | 1.4 | burning by the afternoon because | OWNED LIBRARY: OSCS_Montage 07 | DAY 3 |
+| P8_11 | 184.8 | 1.4 | the muscles aren't working overtime | OWNED LIBRARY: OSCS_Nurse_Arch Support 02 | DAY 3 |
+| P8_12 | 186.2 | 1.5 | just to keep you upright. | UGC: caseygracie_7711426502344150302 - Cuts at 10.7s and 13.97s, so the window 10.8-13.8 is clean. She is talking, but the shot is wide, so mouth mov | DAY 3 |
+| P8_13 | 187.7 | 1.7 | After one week, the benefits | OWNED LIBRARY: OSCS_Montage 12 | WEEK 1 |
+| P8_14 | 189.4 | 3.0 | travel up your kinetic chain. Because your ankles are no | OWNED LIBRARY: OSCS_Walking downstairs 01 | WEEK 1 |
+| P8_16 | 192.5 | 2.0 | longer rolling inward, your knees | OWNED LIBRARY: Broll topview walking outside then hop | WEEK 1 |
+| P8_17 | 194.4 | 1.9 | stop taking a pounding, and | OWNED LIBRARY: OSCS_Walking dpstairs 01 | WEEK 1 |
+| P8_18 | 196.3 | 1.3 | that tightness in your calves | OWNED LIBRARY: OSCS_Senior_Jogging in place | WEEK 1 |
+| P8_19 | 197.6 | 1.7 | begins to fade. By week | OWNED LIBRARY: OSCS_Montage 02 | WEEK 2 |
+| P8_20 | 199.2 | 3.8 | two, you'll realize something incredible: you're standing at the kitchen | OWNED LIBRARY: Larissa_Mom_Washing dishes | WEEK 2 |
+| P8_22 | 203.0 | 1.7 | counter making dinner, or walking | OWNED LIBRARY: Larissa_Mom_Washing dishes | WEEK 2 |
+| P8_23 | 204.7 | 2.6 | through the grocery store, and you haven't looked for a | OWNED LIBRARY: OSCS_Female_Buying groceries 02 | WEEK 2 |
+| P8_25 | 207.3 | 1.6 | place to sit once. Your | OWNED LIBRARY: 5 star reviews | WEEK 2 |
+| P8_26 | 208.9 | 2.7 | lower back isn't locked up. You aren't cutting your day | OWNED LIBRARY: Broll while walking in the grocery with the CW shoes ON | WEEK 2 |
+| P8_28 | 211.7 | 1.6 | short. You simply get your | OWNED LIBRARY: OSCS_Senior_Walking with dog 01 | WEEK 2 |
+| P8_29 | 213.2 | 3.1 | energy, and your life, back. The goal isn't to train | OWNED LIBRARY: OSCS_Senior_Happy wearing new shoes 01 | YOUR ENERGY. / YOUR LIFE. BACK. |
+| P9_02 | 216.4 | 2.5 | for a marathon. It's to find a pair that fits | UGC: thegentlefootdoc_7034195595355016494 (faceless crop: hands/foot only) - Dr. Olga Garcia Luepschen DPM, female podiatrist ~55-60, real Florida clinic, white coat. Gloved hand extends  | YOUR ENERGY. / YOUR LIFE. BACK. |
+| P9_04 | 218.9 | 1.4 | your feet and makes those | OWNED LIBRARY: OSCS_Montage 10 | YOUR ENERGY. / YOUR LIFE. BACK. |
+| P9_05 | 220.3 | 3.1 | everyday moments more comfortable. So here's what I wish I'd | OWNED LIBRARY: Larissa_Mom_Washing dishes | YOUR ENERGY. / YOUR LIFE. BACK. |
+| P9_07 | 223.4 | 1.8 | said sooner: "You deserve to | STOCK ACTOR: doctor-measuring-the-blood-pressure-of-a-patient-28149 | "YOU DESERVE / TO BE HEARD." |
+| P9_08 | 225.1 | 1.4 | be heard. And we should | UGC: thegentlefootdoc_7034195595355016494 (faceless crop: hands/foot only) - Dr. Olga Garcia Luepschen DPM, female podiatrist ~55-60, real Florida clinic, white coat. Gloved hand extends  | "YOU DESERVE / TO BE HEARD." |
+| P9_09 | 226.5 | 1.4 | look at the whole picture." | STOCK ACTOR: physician-checks-womans-spine-in-office-12926 | "YOU DESERVE / TO BE HEARD." |
+| P9_10 | 227.9 | 1.9 | Including what's under your feet. | OWNED LIBRARY: OSCS_Montage 08 | "YOU DESERVE / TO BE HEARD." |
+| P10_01 | 229.8 | 1.2 | Before you buy another pair | OWNED LIBRARY: BROLL showing expensive runners in the closet going unused | "YOU DESERVE / TO BE HEARD." |
+| P10_02 | 231.0 | 2.6 | based on a trendy logo, take a closer look at | OWNED LIBRARY: Broll Throwing Away BadShoes | "YOU DESERVE / TO BE HEARD." |
+| P10_04 | 233.7 | 1.9 | ComfortWear. Right now they're running | OWNED LIBRARY: 40_ off on website | 40% OFF / EVERYTHING |
+| P10_05 | 235.5 | 1.9 | a sale and everything's 40% | OWNED LIBRARY: Broll upto 40% off sign | 40% OFF / EVERYTHING |
+| P10_06 | 237.4 | 1.8 | off, with free shipping. Plus, | OWNED LIBRARY: 40_ off on website | FREE SHIPPING 🚚 |
+| P10_07 | 239.2 | 1.5 | you get a 30-day money-back | OWNED LIBRARY: Larissa_Mom_Holding shoes 06 | 30-DAY / MONEY-BACK GUARANTEE |
+| P10_08 | 240.8 | 1.2 | guarantee to try them on | OWNED LIBRARY: Larissa_Mom_Holding shoes 05 | 30-DAY / MONEY-BACK GUARANTEE |
+| P10_09 | 242.0 | 1.5 | at home, walk around your | UGC: caseygracie_7702300555871309086 - First cut at 4.63s. 0-0.8 is a little dance, so start at 1.0. The shoes are clogs, not the product. | 30-DAY / MONEY-BACK GUARANTEE |
+| P10_10 | 243.5 | 1.4 | living room, and see how | OWNED LIBRARY: OSCS_Montage 04 | 30-DAY / MONEY-BACK GUARANTEE |
+| P10_11 | 244.9 | 2.5 | they feel risk-free. Click below, | OWNED LIBRARY: Broll topview walking inside the house in CW shoes  | 30-DAY / MONEY-BACK GUARANTEE |
+| P10_12 | 247.3 | 1.3 | explore the fit and features, | OWNED LIBRARY: 40_ off on website | 30-DAY / MONEY-BACK GUARANTEE |
+| P10_13 | 248.7 | 5.3 | and find your next everyday pair. | OWNED LIBRARY: OSCS_Montage 08 | HOOK CARD: 40% OFF + FREE SHIPPING / 30-DAY MONEY-BACK GUARANTEE / TAP BELOW 👇 |
+
+
+What I need:
+1. A ranked list of the issues that will hurt hook rate, hold rate or conversion, plus any compliance risks.
+2. For each issue, the exact fix: which shot, and what to show instead from footage types we have (owned library, the TikTok UGC above, stock actors), or a headline or card change.
+3. Is the hook strong enough in the first 3 s for plus-size women 45-75? If not, give a better hook-card wording and a better first shot from what's listed.
+4. Any pacing problems: shots that hold too long, or abrupt runs.
+Be concrete. I'll implement exactly what you say.

@@ -238,6 +238,8 @@ def render(hook, only=None, preview=False, out=None):
     for sec, a, b, lines in edl4.SECTIONS:
         st = words[sec][wi(words, sec, a)]["s"] - 0.05; en = words[sec][wi(words, sec, b)]["s"] - 0.05 if b is not None else st + edl4.SUPER_MAX
         heads.append((st, min(en, st + edl4.SUPER_MAX), lines))
+    heads.sort(key=lambda h: h[0])
+    heads = [(a, min(b, n[0] - 0.02) if n else b, l) for (a, b, l), n in zip(heads, heads[1:] + [None])]   # never two supers at once
     chunks = [c for c in caption_chunks(words, [hook] + BODY_SECS)]
     sel = [s for s in shots if only is None or s["sec"] in only]
     with ThreadPoolExecutor(3) as ex: bases = dict(zip([s["i"] for s in sel], ex.map(base_clip, sel)))
