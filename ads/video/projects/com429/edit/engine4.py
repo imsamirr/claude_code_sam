@@ -246,7 +246,7 @@ def render(hook, only=None, preview=False, out=None):
     import edl4
     audio, words, off, total = timeline_audio(hook)
     shots = build([dict(x) for x in edl4.HOOKS[hook] + edl4.BODY], words, total)
-    heads = [(words[sec][wi(words, sec, a)]["s"], words[sec][wi(words, sec, b)]["s"], lines) for sec, a, b, lines in edl4.SECTIONS]
+    heads = [(words[sec][wi(words, sec, a)]["s"], words[sec][wi(words, sec, b)]["s"], lines) for sec, a, b, lines in edl4.SECTIONS if sec in words]
     chunks = [c for sec in [hook] + [f"P{i}" for i in range(1, 10)] for c in T9.chunks(words[sec])]
     sel = [s for s in shots if only is None or s["sec"] in only]
     with ThreadPoolExecutor(3) as ex: bases = dict(zip([s["i"] for s in sel], ex.map(base_clip, sel)))
