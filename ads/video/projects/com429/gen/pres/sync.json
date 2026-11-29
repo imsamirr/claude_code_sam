@@ -1,0 +1,138 @@
+{
+ "H1_01": {
+  "sec": "H1",
+  "phrase": "If you want to avoid assisted living,",
+  "word": 0,
+  "vo_start": 0.0,
+  "vo_end": 1.619,
+  "stretch": 0.68
+ },
+ "H3_01": {
+  "sec": "H3",
+  "phrase": "If you want to avoid assisted living,",
+  "word": 0,
+  "vo_start": 0.0,
+  "vo_end": 1.467,
+  "stretch": 0.616
+ },
+ "H2_01": {
+  "sec": "H2",
+  "phrase": "We asked 500 women over 65",
+  "word": 0,
+  "vo_start": 0.0,
+  "vo_end": 2.019,
+  "stretch": 0.795
+ },
+ "P1_01": {
+  "sec": "P1",
+  "phrase": "And here is the heartbreaking truth:",
+  "word": 0,
+  "vo_start": 0.0,
+  "vo_end": 1.676,
+  "stretch": 0.762
+ },
+ "P1_11": {
+  "sec": "P1",
+  "phrase": "The shoes you put on your feet",
+  "word": 63,
+  "vo_start": 18.362,
+  "vo_end": 19.486,
+  "stretch": 0.6
+ },
+ "P1_25": {
+  "sec": "P1",
+  "phrase": "Let me show you the four shoes",
+  "word": 153,
+  "vo_start": 45.905,
+  "vo_end": 47.238,
+  "stretch": 0.6
+ },
+ "P2_02": {
+  "sec": "P2",
+  "phrase": "These cost around 65 dollars,",
+  "word": 6,
+  "vo_start": 55.01,
+  "vo_end": 56.686,
+  "stretch": 0.776
+ },
+ "P2_06": {
+  "sec": "P2",
+  "phrase": "foam has zero support. The moment",
+  "word": 30,
+  "vo_start": 62.971,
+  "vo_end": 65.238,
+  "stretch": 1.4
+ },
+ "P3_01": {
+  "sec": "P3",
+  "phrase": "Number two: New Balance. These are",
+  "word": 0,
+  "vo_start": 82.857,
+  "vo_end": 84.895,
+  "stretch": 0.98
+ },
+ "P3_09": {
+  "sec": "P3",
+  "phrase": "And do not get me started on the laces.",
+  "word": 47,
+  "vo_start": 98.838,
+  "vo_end": 100.819,
+  "stretch": 1.065
+ },
+ "P4_01": {
+  "sec": "P4",
+  "phrase": "Number three: 180 dollar thick cushion shoes",
+  "word": 0,
+  "vo_start": 108.0,
+  "vo_end": 110.99,
+  "stretch": 1.045
+ },
+ "P5_01": {
+  "sec": "P5",
+  "phrase": "And number four: those 300 dollar",
+  "word": 0,
+  "vo_start": 141.162,
+  "vo_end": 143.029,
+  "stretch": 0.618
+ },
+ "P5_18": {
+  "sec": "P5",
+  "phrase": "Your mobility left because your shoes failed your feet.",
+  "word": 90,
+  "vo_start": 168.705,
+  "vo_end": 171.219,
+  "stretch": 0.702
+ },
+ "P6_01": {
+  "sec": "P6",
+  "phrase": "This is the Ortho Stretch Cushion Shoe",
+  "word": 0,
+  "vo_start": 0.0,
+  "vo_end": 1.905,
+  "stretch": 0.756
+ },
+ "P7_16": {
+  "sec": "P7",
+  "phrase": "One 74 year old grandmother wrote to us",
+  "word": 79,
+  "vo_start": 123.114,
+  "vo_end": 125.286,
+  "stretch": 0.817
+ },
+ "P8_06": {
+  "sec": "P8",
+  "phrase": "But right now, for our Black Friday Sale,",
+  "word": 29,
+  "vo_start": 143.19,
+  "vo_end": 145.229,
+  "stretch": 0.75
+ },
+ "P9_01": {
+  "sec": "P9",
+  "phrase": "This is not just about a pair of shoes.",
+  "word": 0,
+  "vo_start": 165.038,
+  "vo_end": 166.848,
+  "stretch": 0.691
+ }
+}

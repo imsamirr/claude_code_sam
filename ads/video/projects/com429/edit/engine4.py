@@ -1,4 +1,4 @@
-"""COM459 edit engine (from COM458): hook variant + shared body, COM376 text system, Laura VO, 1080x1920@30.
+"""COM429 edit engine (from COM459/COM458): hook variant + shared body, COM376 text system, Laura VO, 1080x1920@30.
     python edit/engine4.py H1 [--preview] [--only P1-P3] [--out file]
 Shot lists live in edl4.py (HOOKS[h] and BODY), each shot: dict(sec, w=word index/prefix, src, ss, fx, text overlays...)."""
 import argparse, hashlib, json, math, re, subprocess, sys
@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np, cv2, soundfile as sf
 HERE = Path(__file__).resolve().parent; P = HERE.parent
 sys.path.insert(0, str(HERE)); sys.path.insert(0, str(P.parent / "sciatica_v1" / "edit"))
-import text376 as T, fxlib
+import text376 as T, text429 as T9, fxlib
 FPS, W, H = 30, 1080, 1920
 BUILD = P / "build" / "shots"; BUILD.mkdir(parents=True, exist_ok=True)
 SR = 48000
@@ -16,9 +16,9 @@ norm = lambda s: re.sub(r"[^a-z0-9']", "", s.lower())
 VO3 = HERE / "vo3"
 def timeline_audio(hook, gap=0.12):
     """v3 read: hook take + ONE continuous body take (P1-P7 never re-joined, so the read can't break between sections)"""
-    if (VO3 / "body_final.wav").exists():
+    if (VO3 / "bodyA_final.wav").exists():
         words, off, parts, t = {}, {}, [np.zeros(int(0.15 * SR))], 0.15
-        for take, g in ((hook, 0.32), ("body", 0.0)):
+        for take, g in ((hook, 0.32), ("bodyA", 0.22), ("bodyB", 0.0)):
             a, sr = sf.read(VO3 / f"{take}_final.wav"); a = a if a.ndim == 1 else a.mean(1)
             j = json.load(open(VO3 / f"{take}_final.json"))
             for sec, ws in j["sections"].items(): off[sec] = t + ws[0]["s"]; words[sec] = [{**w, "s": w["s"] + t, "e": w["e"] + t} for w in ws]
@@ -115,7 +115,7 @@ def clean_inpoint(s, src):
 def base_clip(s):
     fx = s.get("fx", {}); src = resolve(s["src"])
     s["ss"] = clean_inpoint(s, src)
-    key = hashlib.md5(json.dumps([src, s.get("ss", 0), s["n"], {k: fx.get(k) for k in ("fx", "fy", "z", "speed", "bw", "hflip", "crop", "rev", "blur")}], sort_keys=True).encode()).hexdigest()[:12]
+    key = hashlib.md5(json.dumps([src, s.get("ss", 0), s["n"], {k: fx.get(k) for k in ("fx", "fy", "z", "speed", "bw", "hflip", "crop", "rev", "blur", "dim")}], sort_keys=True).encode()).hexdigest()[:12]
     out = BUILD / f"{key}.mp4"
     if out.exists(): return out
     ch = []
@@ -127,6 +127,7 @@ def base_clip(s):
            f"crop={W}:{H}:(iw-{W})*{fx.get('fx',0.5)}:(ih-{H})*{fx.get('fy',0.5)}"]
     if fx.get("bw"): ch.append("hue=s=0")
     if fx.get("blur"): ch.append(f"gblur=sigma={fx['blur']}")
+    if fx.get("dim"): ch.append(f"eq=brightness={-fx['dim']}:saturation=0.75")
     ch += ["tpad=stop_mode=clone:stop_duration=30", "format=yuv420p"]
     dur = s["n"] / FPS / fx.get("speed", 1.0) + 1.0
     pre = ["-ss", str(s.get("ss", 0)), "-t", f"{dur + (0 if not fx.get('rev') else 0):.2f}"]
@@ -220,11 +221,11 @@ def fx_frame(fr, s, tl):
     return np.clip(f, 0, 255).astype(np.uint8)
 
 def overlays(fr, s, tl, gt, sec_heads):
-    if s.get("hook"):
-        a = T.hook_box(*s["hook"]); fxlib.blit(fr, a, W / 2, s.get("hook_y", 980), 1.0)
-    if s.get("doctor") and tl > 0.15: fxlib.blit(fr, T.doctor_label(), 380, 1030, 1.0)
+    if s.get("card"):
+        fxlib.blit(fr, T9.super_(tuple(s["card"]), size=s.get("card_size", 92), box=True), W / 2, s.get("card_y", 900), 0.85 + 0.15 * fxlib.ease(min(1, tl / 0.25)))
+        return
     for st, en, lines in sec_heads:
-        if st <= gt < en: fxlib.blit(fr, T.section(lines), W / 2, 470, 1.0)
+        if st <= gt < en: fxlib.blit(fr, T9.super_(tuple(lines)), W / 2, 330, 1.0)
     for g in s.get("stickers", []):
         if tl >= g.get("t0", 0): fxlib.blit(fr, g["img"], g.get("x", W / 2), g.get("y", 900), g.get("sc", 1.0) * (0.8 + 0.2 * fxlib.ease((tl - g.get("t0", 0)) / 0.15)))
 
@@ -246,7 +247,7 @@ def render(hook, only=None, preview=False, out=None):
     audio, words, off, total = timeline_audio(hook)
     shots = build([dict(x) for x in edl4.HOOKS[hook] + edl4.BODY], words, total)
     heads = [(words[sec][wi(words, sec, a)]["s"], words[sec][wi(words, sec, b)]["s"], lines) for sec, a, b, lines in edl4.SECTIONS]
-    chunks = [c for c in caption_chunks(words, [hook] + [f"P{i}" for i in range(1, 8)])]
+    chunks = [c for sec in [hook] + [f"P{i}" for i in range(1, 10)] for c in T9.chunks(words[sec])]
     sel = [s for s in shots if only is None or s["sec"] in only]
     with ThreadPoolExecutor(3) as ex: bases = dict(zip([s["i"] for s in sel], ex.map(base_clip, sel)))
     rep = []
@@ -263,7 +264,7 @@ def render(hook, only=None, preview=False, out=None):
     pk = np.abs(mix).max(); mix = mix / pk * 0.9 if pk > 0.9 else mix
     wav = P / "build" / f"mix_{hook}.wav"; sf.write(wav, mix.astype(np.float32), SR)
     f0, f1 = sel[0]["f0"], sel[-1]["f0"] + sel[-1]["n"]
-    out = Path(out) if out else P / "out" / f"COM459_{hook}{'_preview' if preview or only else ''}.mp4"
+    out = Path(out) if out else P / "out" / f"COM429_{hook}{'_preview' if preview or only else ''}.mp4"
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                             "-ss", f"{f0 / FPS:.3f}", "-t", f"{(f1 - f0) / FPS:.3f}", "-i", str(wav), "-c:v", "libx264", "-preset", "veryfast" if preview else "medium",
                             "-crf", "21" if preview else "17", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)], stdin=subprocess.PIPE)
@@ -278,7 +279,7 @@ def render(hook, only=None, preview=False, out=None):
             overlays(fr, s, tl, gt, heads)
             if not s.get("nocap"):
                 for c in chunks:
-                    if c["s"] - 0.02 <= gt < c["e"]: fxlib.blit(fr, T.caption(c["text"]), W / 2, s.get("cap_y", 1320)); break
+                    if c["s"] - 0.02 <= gt < c["e"]: fxlib.blit(fr, T9.caption(c["text"]), W / 2, s.get("cap_y", T9.CAP_Y)); break
             enc.stdin.write(np.ascontiguousarray(fr).tobytes())
     enc.stdin.close(); enc.wait(); print("wrote", out, f"{(f1 - f0) / FPS:.1f}s", len(sel), "shots")
     return shots
