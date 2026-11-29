@@ -1,0 +1,15 @@
+sea_S1a kie error nano-banana-pro: {'code': 402, 'msg': 'Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue.', 'data': None}
+sea_S1b kie error nano-banana-pro: {'code': 402, 'msg': 'Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue.', 'data': None}
+sea_S6 kie error nano-banana-pro: {'code': 402, 'msg': 'Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue.', 'data': None}
+sea_S3 kie error nano-banana-pro: {'code': 402, 'msg': 'Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue.', 'data': None}
+sea_S2 kie error nano-banana-pro: {'code': 402, 'msg': 'Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue.', 'data': None}
+sea_S1a kie error nano-banana-pro: {'code': 402, 'msg': 'Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue.', 'data': None}
+sea_S1b kie error nano-banana-pro: {'code': 402, 'msg': 'Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue.', 'data': None}
+sea_S3 kie error nano-banana-pro: {'code': 402, 'msg': 'Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue.', 'data': None}
+sea_S2 kie error nano-banana-pro: {'code': 402, 'msg': 'Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue.', 'data': None}
+sea_S6 kie error nano-banana-pro: {'code': 402, 'msg': 'Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue.', 'data': None}
+sea_S1a kie error nano-banana-pro: {'code': 402, 'msg': 'Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue.', 'data': None}
+sea_S6 kie error nano-banana-pro: {'code': 402, 'msg': 'Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue.', 'data': None}
+sea_S1b kie error nano-banana-pro: {'code': 402, 'msg': 'Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue.', 'data': None}
+sea_S3 kie error nano-banana-pro: {'code': 402, 'msg': 'Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue.', 'data': None}
+sea_S2 kie error nano-banana-pro: {'code': 402, 'msg': 'Credits insufficient : Your current balance isn’t enough to run this request. Please top up to continue.', 'data': None}

@@ -103,3 +103,9 @@ festive flat lays (T11). `gift_render.py`: gift_strap (from the store photo, ass
 Retra isn't running Black Friday. StefanBrain rewrote all 47 Black Friday lines (on-image + Meta text) for the Holiday
 Sale; angle/persona labels and file names updated (O1/O4-O7 now `*_holiday-sale-offer_*`, 66 `*_klik-holiday-sale-sale_*`).
 Rebuilt: 52, 66, 67, 77, G1, G4, N1, O1, O4, O5, O6, O7. Still open: older statics show $165 / 40% (store: $200 / 50%).
+
+## Southeast Asia: not handing strangers your phone (S1-S6), 2026-11-29
+StefanBrain copy (`copy_sea.json`, v2 after S5 privacy-guarantee fix); framed on the traveller's own discomfort, never on
+locals. Layouts: `sea.py` (reuses holiday.py templates + T12 two-photo split); scenes: `sea_render.py`.
+Built: S4 (phone vs Retra), S5 (packing list). PENDING: S1 (split), S2 (iOS alert, Bangkok temple), S3 (text bubbles,
+Hoi An), S6 (hero, Thai beach) - Kie balance hit 0 (402). After a top-up: `python3 sea_render.py && python3 sea.py`.

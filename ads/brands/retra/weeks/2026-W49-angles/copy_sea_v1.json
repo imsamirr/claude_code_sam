@@ -1,0 +1,203 @@
+{
+ "source": "StefanBrain v1, chat chat_e2881d64bb4e43c687b42831eb31dff3",
+ "concepts": [
+  {
+   "id": "S1",
+   "angle": "Southeast Asia solo travel",
+   "persona": "Solo backpackers and independent travellers",
+   "funnel": "TOF",
+   "template": "T12",
+   "format": "T12",
+   "scene": "Split image at Bali rice terraces: on the left, an unlocked smartphone being hesitantly handed over; on the right, a cream Retra camera with its wrist strap handed to a smiling traveller.",
+   "slots": [
+    {
+     "name": "headline",
+     "text": "Never hand over your unlocked phone again."
+    },
+    {
+     "name": "left_label",
+     "text": "Your $1,500 unlocked phone"
+    },
+    {
+     "name": "right_label",
+     "text": "Your $99 Retra camera"
+    },
+    {
+     "name": "sub",
+     "text": "No passwords, banking apps, or personal data. Just point and shoot."
+    }
+   ],
+   "primary_text": "Standing solo at Bali rice terraces or a Bangkok temple, you just want a photo of yourself. But handing a stranger your unlocked phone means handing over banking apps, passwords, and boarding passes. Retra gives you classic point-and-shoot simplicity on a $99 camera with zero personal data. Up to 500 photos per charge in four film-look filters. $99 during our Holiday Sale (was $200).",
+   "meta_headline": "Travel photos without unlocked phones"
+  },
+  {
+   "id": "S2",
+   "angle": "Phone privacy while travelling",
+   "persona": "Island hoppers and vacationers",
+   "funnel": "TOF",
+   "template": "T5",
+   "format": "T5",
+   "scene": "A warm golden-hour scene before a Bangkok temple, showing a traveller smiling as a friendly bystander holds up a Sol yellow Retra to take their photo.",
+   "slots": [
+    {
+     "name": "alert_title",
+     "text": "Hand Over Phone?"
+    },
+    {
+     "name": "alert_body",
+     "text": "This device contains banking apps, passwords, flight tickets, and personal photos."
+    },
+    {
+     "name": "button_left",
+     "text": "Cancel"
+    },
+    {
+     "name": "button_right",
+     "text": "Hand Retra"
+    }
+   ],
+   "primary_text": "Wanting a photo in front of Wat Arun usually means handing someone your $1,500 phone with your entire digital life unlocked. Retra is the screen-free digital camera with nothing personal on it. No apps, no accounts, and no screens. Anyone can press the shutter button. Rechargeable with up to 500 photos per charge and four built-in filters. Now $99 for our Holiday Sale (compare at $200).",
+   "meta_headline": "Keep personal data in your pocket"
+  },
+  {
+   "id": "S3",
+   "angle": "Southeast Asia travel candids",
+   "persona": "Friends sharing travel advice",
+   "funnel": "MOF",
+   "template": "T7",
+   "format": "T7",
+   "scene": "A vibrant lantern-lit street in Hoi An at twilight, with a traveller holding a Pine green Retra while chatting with friends.",
+   "slots": [
+    {
+     "name": "bubble_1",
+     "text": "Who took that amazing photo of you in Hoi An?"
+    },
+    {
+     "name": "bubble_2",
+     "text": "A traveller nearby! I handed them my Retra."
+    },
+    {
+     "name": "bubble_3",
+     "text": "So much better than handing over your unlocked phone."
+    }
+   ],
+   "primary_text": "Travelling through Vietnam or Thailand, you want great photos of yourself without the awkwardness of handing strangers your unlocked phone. Retra is a $99 screen-free digital camera built for pure photography. There are no logins, no banking apps, and no personal data. Just four built-in film-look filters and USB-C export. Now $99 for our Holiday Sale. Buy 2, Get 1 Free includes a free strap.",
+   "meta_headline": "The travel camera with zero apps"
+  },
+  {
+   "id": "S4",
+   "angle": "Handing over your phone vs Retra",
+   "persona": "Backpackers and Southeast Asia adventurers",
+   "funnel": "MOF",
+   "template": "T10",
+   "format": "T10",
+   "scene": "Clean comparison layout on white pairing a smartphone checklist against Retra features.",
+   "slots": [
+    {
+     "name": "headline",
+     "text": "What you hand someone for a photo."
+    },
+    {
+     "name": "left_title",
+     "text": "Your Phone"
+    },
+    {
+     "name": "right_title",
+     "text": "Retra"
+    },
+    {
+     "name": "left_1",
+     "text": "Unlocked banking and private messages"
+    },
+    {
+     "name": "left_2",
+     "text": "Stored passwords and boarding passes"
+    },
+    {
+     "name": "left_3",
+     "text": "Costs $1,500 to replace"
+    },
+    {
+     "name": "right_1",
+     "text": "Zero apps, accounts, or logins"
+    },
+    {
+     "name": "right_2",
+     "text": "Simple point-and-shoot button"
+    },
+    {
+     "name": "right_3",
+     "text": "Only $99 during Holiday Sale"
+    }
+   ],
+   "primary_text": "When you ask someone to take your picture at a Bali waterfall, handing over an unlocked smartphone means handing over your whole life. Retra is the simple, screen-free alternative. No screen to unlock, no passwords, and zero personal data stored. Just four timeless film filters and up to 500 photos per charge. On sale for $99 (compare at $200). Buy 2, Get 1 Free includes a free woven strap.",
+   "meta_headline": "Hand over a camera, not your life"
+  },
+  {
+   "id": "S5",
+   "angle": "Travel checklist / digital peace of mind",
+   "persona": "Mindful travellers and itinerary planners",
+   "funnel": "TOF",
+   "template": "T6",
+   "format": "T6",
+   "scene": "Clean notes-app checklist layout on white detailing Southeast Asia travel essentials.",
+   "slots": [
+    {
+     "name": "title",
+     "text": "Packing for Southeast Asia"
+    },
+    {
+     "name": "item_1",
+     "text": "x Unlocking phone for strangers"
+    },
+    {
+     "name": "item_2",
+     "text": "x Worrying about open apps"
+    },
+    {
+     "name": "item_3",
+     "text": "v Keep phone zipped in bag"
+    },
+    {
+     "name": "item_4",
+     "text": "v Hand over simple $99 camera"
+    },
+    {
+     "name": "item_5",
+     "text": "v Get film-look travel memories"
+    },
+    {
+     "name": "sub",
+     "text": "No apps, accounts, or passwords. Now $99 for our Holiday Sale."
+    }
+   ],
+   "primary_text": "Asking fellow travellers for a picture should feel easy, not stressful. Leaving your phone safely zipped away means your banking apps, tickets, and private messages stay completely private. Retra gives you four vintage film filters in a rechargeable, screen-free camera anyone can shoot with one button. Up to 500 photos per charge. Get Retra for $99 during our Holiday Sale (was $200).",
+   "meta_headline": "The stress-free travel camera"
+  },
+  {
+   "id": "S6",
+   "angle": "Holiday Sale travel bundle offer",
+   "persona": "Travellers planning winter trips to Southeast Asia",
+   "funnel": "BOF",
+   "template": "T1",
+   "format": "T1",
+   "scene": "An idyllic turquoise island beach in Thailand, showing a traveller smiling warmly as a fellow traveller hands back a Chalk White Retra camera.",
+   "slots": [
+    {
+     "name": "headline",
+     "text": "The $99 camera made for travel candids."
+    },
+    {
+     "name": "sub",
+     "text": "No apps, no passwords, and zero screens. Holiday Sale: $99 plus bundle gifts."
+    },
+    {
+     "name": "cta",
+     "text": "Shop Holiday Sale"
+    }
+   ],
+   "primary_text": "Keep your $1,500 phone safely packed away while capturing your entire trip. Retra is the screen-free digital camera with zero accounts, passwords, or personal data. Hand it to anyone on the beach to capture memories in four built-in film-look filters. Up to 500 photos per charge and USB-C export. Now $99 (compare at $200, 50% off). Buy 2, Get 1 Free includes a free Woven Camera Strap.",
+   "meta_headline": "Holiday Sale: $99 Retra + gifts"
+  }
+ ]
+}
