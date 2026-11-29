@@ -4,7 +4,7 @@
 file_paths = [that file]) and write the ads/<AD-ID> row with ArtifactData (see the dr-video-editing skill, review_platform.md)."""
 import subprocess, sys, os
 from pathlib import Path
-src, ad = sys.argv[1], sys.argv[2]
+src, ad = os.path.abspath(sys.argv[1]), sys.argv[2]
 out = Path(__file__).resolve().parents[1] / "review" / "media" / f"{ad}.mp4"; out.parent.mkdir(parents=True, exist_ok=True)
 d = float(subprocess.run(["ffprobe", "-v", "quiet", "-show_entries", "format=duration", "-of", "csv=p=0", src], capture_output=True, text=True).stdout)
 vb = int(13.2 * 8 * 1024 / d - 56)

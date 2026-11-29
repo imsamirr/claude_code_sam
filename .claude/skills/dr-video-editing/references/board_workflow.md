@@ -30,7 +30,9 @@ If local masters are gone (fresh container), re-render them from the committed E
 ## Notion comment template (In Review)
 "Ready for review: <review link>. Hooks: H1 … / H2 … / H3 …. Length m:ss. Decisions: … Needs before launch: creator licences (list in out/<CODE>_H1_asset_sources.csv), claims to confirm: …"
 
-## Daily routine (10 PM America/New_York, fresh session)
+## Daily routine (fresh session every day at 9:58 PM America/New_York)
+Scheduled task "Daily video edit board check (Claude)", id trig_01EJf69bvUdzf7p9QavcaR2i. It needs the Notion, Google-Drive, Atria-MCP and Slack connectors attached (added by the user in claude.ai's scheduled-task settings; a session can't attach them). If a run starts without Notion tools, say so at the top of the report and stop after reading the review platform notes.
+The environment's setup script installs faster-whisper, rapidocr, OpenCV, soundfile and yt-dlp.
 1. Clone/checkout the repo branch that holds this skill (see CLAUDE context of the routine prompt) and read SKILL.md + the ledger.
 2. Query the board (above). Read the review platform `notes` collection for every ad (ArtifactData list).
 3. Act on each card per the Stage table, oldest due date first: revisions before new edits, Ready to Launch uploads first of all (they block the media buyer).
