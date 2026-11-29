@@ -112,7 +112,23 @@ OWN = {
  "P10_10": (LIB + "07_Montage/OSCS_Montage 04.MOV", 0.3, {}), "P10_11": (TOP + "Broll topview walking inside the house in CW shoes .MOV", 2.0, {}),
  "P10_12": (MIS + "40_ off on website.MOV", 8.0, {"keep_text": True}), "P10_13": (LIB + "07_Montage/OSCS_Montage 08.MOV", 2.5, {}),
 }
-SOURCED_OK = {"P2_01", "P8_12", "P9_01", "P10_09"} | {s for s in SRC if s.startswith(("P3_", "P4_", "P5_"))}   # TikTok windows we use
+# StefanBrain QA v1 fixes (literal B-roll, no product before the reveal, no Skechers in the NB section, hold the doctor on the apology)
+OWN.update({
+ "H1_01": (JESSE_DESK, 31.0, {"fx": 0.33}), "H1_02": (PLUS_FOOT, 19.3, {}),           # H1 opens on the consultation (StefanBrain); H2/H3 open on her
+ "P1_06": (LIB + "NEW CLIPS 02/Female_Back pain 02.MOV", 3.0, {}),
+ "P1_08": (LIB + "NEW CLIPS 01/OSCS_Female_Buying groceries 02.mov", 1.5, {"crop": (0.0, 0.0, 0.72, 0.72)}),
+ "P1_10": (LIB + "NEW CLIPS 02/Female_Back Pain 01.MOV", 9.0, {}), "P1_12": (JESSE_DESK, 200.0, {"fx": 0.33}),
+ "P2_06": (MX("woman-sitting-on-the-couch-with-lower-back-pain-47607"), 3.0, {"fx": 0.35}),
+ "P3_11": ("tiktok/comp_hoka/paulthepodiatrist_7579989488890383638.mp4", 0.0, {}),
+ "P3_12": (LIB + "NEW CLIPS 02/Senior_Foot Pain 02.mov", 4.0, {"fx": 0.6}),
+ "P4_04": ("../com429/tiktok/newbalance/paulthepodiatrist_7701355007144152342.mp4", 41.1, {}),
+ "P5_03": (DOC_F, 15.0, {"fx": 0.52}), "P5_06": (LIB + "NEW CLIPS 02/Senior_Unhappy with old shoe 01.mov", 13.0, {}),
+ "P6_04": (PLUS_FOOT, 23.0, {}), "P6_05": (LIB + "NEW CLIPS 02/Female_Back and foot pain 01.MOV", 2.0, {}),
+ "P8_05": (LIB + "05_Slip On/OSCS_Female_Slip on 05.px.mp4", 12.0, {}), "P8_20": (LIB + "NEW CLIPS 02/OSCS_Senior_Happy with shoes 01.mov", 2.5, {}),
+ "P10_09": (TOP + "Broll topview walking inside the house in CW shoes .MOV", 0.5, {}), "P10_11": (LIB + "07_Montage/OSCS_Montage 09.MOV", 1.0, {}),
+})
+SKIP = {"P1_02", "P1_03", "P9_07", "P9_08", "P1_07"}     # hold the stock doctor through the apology and "You deserve to be heard"
+SOURCED_OK = {"P2_01", "P8_12", "P9_01"} | {s for s in SRC if s.startswith(("P3_", "P4_", "P5_"))}   # TikTok windows we use
 SRC_FX = {"P2_01": {"crop": (0.0, 0.2, 0.8, 0.8)}, "P9_01": {"crop": (0.1, 0.2, 0.8, 0.8)}, "P8_12": {"crop": (0.1, 0.15, 0.85, 0.85)}}
 
 # top-third headline supers (COM376 section style): curated from StefanBrain's list, claim-safe, ~1 per beat
@@ -135,9 +151,9 @@ SUPERS = {
 }
 SUPER_MAX = 3.6
 # hook cards (COM376 white card: red quote, black confession) on the opening shots
-HOOK_TEXT = {"H1": (('"IT\'S NOT A FOOT PROBLEM.', 'IT\'S A WEIGHT PROBLEM."'), ("I SAID IT TO MY PATIENTS.", "I WAS WRONG. 😔")),
-             "H2": (('"COME BACK WHEN YOU', 'LOSE 30 POUNDS."'), ("I SAID IT TO MY PATIENTS.", "I WAS WRONG. 😔")),
-             "H3": (('"YOUR KNEES ARE DOING', 'THE WORK OF TWO PEOPLE."'), ("I SAID IT TO MY PATIENTS.", "I WAS WRONG. 😔"))}
+HOOK_TEXT = {"H1": (("THE WORST ADVICE I EVER", "GAVE MY PATIENTS:"), ('"YOU DON\'T HAVE A FOOT PROBLEM,', 'DARLING... IT\'S A WEIGHT PROBLEM."')),
+             "H2": (("THE WORST ADVICE I EVER", "GAVE MY PATIENTS:"), ('"COME BACK AND SEE ME', 'WHEN YOU LOSE 30 POUNDS."')),
+             "H3": (("THE WORST ADVICE I EVER", "GAVE MY PATIENTS:"), ('"AT THIS WEIGHT, YOUR KNEES ARE', 'DOING THE WORK OF TWO PEOPLE."'))}
 END_CARD = (("40% OFF + FREE SHIPPING",), ("30-DAY MONEY-BACK GUARANTEE", "TAP BELOW 👇"))
 
 def anchor(sec, phrase, cur):
@@ -160,6 +176,8 @@ def build_shots(hook):
     for sb in SB:
         sid, sec = sb["shot"], sb["sec"]
         if sec.startswith("H") and sec != hook: continue
+        if sid in SKIP:
+            cur[sec] = anchor(sec, sb["vo"], cur.get(sec, 0))[0] + 1; continue
         i, w = anchor(sec, sb["vo"], cur.get(sec, 0)); cur[sec] = i + 1
         s = {"sec": sec, "w": 0 if i == 0 else w, "sb": sid}
         if sid in OWN:
@@ -174,7 +192,7 @@ def build_shots(hook):
     for s in out:                                            # hook card over the hook line + "I used to dismiss patients..."
         if s["sec"] == hook:
             s.update(hook=HOOK_TEXT[hook], nocap=True)
-    out[-1].update(hook=END_CARD, hook_y=900, nocap=True)
+    out[-1].update(hook=END_CARD, hook_y=900, nocap=True, stickers=[{"img": "ARROW", "x": 540, "y": 1330, "t0": 0.4, "sc": 1.0}])
     return out
 
 def sections():

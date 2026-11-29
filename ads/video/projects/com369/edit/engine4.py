@@ -215,7 +215,22 @@ def overlays(fr, s, tl, gt, sec_heads):
     for st, en, lines in sec_heads:
         if st <= gt < en: fxlib.blit(fr, T.section(lines), W / 2, 470, 1.0)
     for g in s.get("stickers", []):
-        if tl >= g.get("t0", 0): fxlib.blit(fr, g["img"], g.get("x", W / 2), g.get("y", 900), g.get("sc", 1.0) * (0.8 + 0.2 * fxlib.ease((tl - g.get("t0", 0)) / 0.15)))
+        if tl < g.get("t0", 0): continue
+        if g["img"] == "ARROW":      # pulsing red CTA arrow
+            fxlib.blit(fr, arrow(), g.get("x", W / 2), g.get("y", 900) + 14 * math.sin(2 * math.pi * 1.6 * tl), 1.0); continue
+        fxlib.blit(fr, g["img"], g.get("x", W / 2), g.get("y", 900), g.get("sc", 1.0) * (0.8 + 0.2 * fxlib.ease((tl - g.get("t0", 0)) / 0.15)))
+
+_ARROW = None
+def arrow():
+    global _ARROW
+    if _ARROW is None:
+        from PIL import Image, ImageDraw, ImageFilter
+        im = Image.new("RGBA", (220, 260), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        pts = [(80, 10), (140, 10), (140, 130), (200, 130), (110, 245), (20, 130), (80, 130)]
+        sh = Image.new("RGBA", im.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).polygon([(x + 4, y + 6) for x, y in pts], fill=(0, 0, 0, 140))
+        im = Image.alpha_composite(sh.filter(ImageFilter.GaussianBlur(5)), im); d = ImageDraw.Draw(im)
+        d.polygon(pts, fill=(232, 20, 30, 255), outline=(255, 255, 255, 255), width=6); _ARROW = np.asarray(im, np.float32)
+    return _ARROW
 
 def caption_chunks(words, secs):
     """COM376 rhythm: 2-5 words per caption, break at punctuation, max 2 lines"""
