@@ -221,6 +221,7 @@ def fx_frame(fr, s, tl):
     return np.clip(f, 0, 255).astype(np.uint8)
 
 def overlays(fr, s, tl, gt, sec_heads):
+    if s.get("note"): fxlib.blit(fr, T9.note(s["note"]), W / 2, 1835, 1.0)
     if s.get("card"):
         fxlib.blit(fr, T9.super_(tuple(s["card"]), size=s.get("card_size", 92), box=True), W / 2, s.get("card_y", 900), 0.85 + 0.15 * fxlib.ease(min(1, tl / 0.25)))
         return
@@ -267,7 +268,7 @@ def render(hook, only=None, preview=False, out=None):
     out = Path(out) if out else P / "out" / f"COM429_{hook}{'_preview' if preview or only else ''}.mp4"
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                             "-ss", f"{f0 / FPS:.3f}", "-t", f"{(f1 - f0) / FPS:.3f}", "-i", str(wav), "-c:v", "libx264", "-preset", "veryfast" if preview else "medium",
-                            "-crf", "21" if preview else "17", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)], stdin=subprocess.PIPE)
+                            "-crf", "21" if preview else "19", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)], stdin=subprocess.PIPE)
     prev = None
     for s in sel:
         for k, fr in enumerate(frames(bases[s["i"]], s["n"])):

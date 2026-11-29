@@ -40,7 +40,10 @@ FALLBACK = {   # sourcing / presenter gaps -> AI scene, library or competitor al
  "P5_02": AI("SCENE_13", 0.2), "P4_06": AI("ANIM_06", 2.5), "P5_03": AI("ANIM_07", 1.0), "P5_16": AI("SCENE_29", 1.0),
  "P6_19": AI("ANIM_10", 0.5), "P6_30": AI("ANIM_11", 0.5), "P6_40": AI("SCENE_14", 0.5), "P8_17": AI("SCENE_15", 2.0),
  "P6_01": (L("lib/07_Montage/Larissa_Mom_Showing 3 OSCS.MOV"), 1.0), "P7_16": AI("SCENE_19", 1.5), "P9_01": AI("SCENE_24", 0.2),
- "P8_06": AI("SCENE_21", 0.5), "P5_13": AI("SCENE_03", 3.0), "P2_10": AI("ANIM_03", 1.5),
+ "P8_06": AI("SCENE_21", 0.5), "P9_12": (L("misc/Others/Broll topview of the shoes.MOV"), 4.0), "H1_05": ("tiktok/sr_chair/jessandnorma_7259495504218770714.mp4", 1.0),
+ "P6_26": (L("lib/09_Lifestyle/OSCS_Wearing Shoes 01.mov"), 4.0), "P7_09": AI("SCENE_21", 1.2), "P4_12": AI("SCENE_10", 2.8),
+ "P8_01": AI("SCENE_13", 1.0), "P8_03": ("../com458/tiktok/hoka/runningshoesworld_7483517265959390487.mp4", 3.0),
+ "P8_12": (L("lib/01_Cushion and Arch Support/OSCS_Nurse_Arch Support 01.MOV"), 8.0), "P5_13": AI("SCENE_03", 3.0), "P2_10": AI("ANIM_03", 1.5),
  "P3_02": ("tiktok/newbalance/paulthepodiatrist_7701355007144152342.mp4", 37.0), "P3_04": ("tiktok/newbalance/paulthepodiatrist_7701355007144152342.mp4", 31.0), "P3_08": AI("ANIM_05", 2.5), "P6_08": AI("ANIM_08", 0.3), "P6_18": AI("ANIM_10", 2.0),
  "P6_29": AI("ANIM_11", 2.0), "P6_36": AI("SCENE_25", 0.3), "P6_45": AI("ANIM_12", 0.3),
 }
@@ -59,14 +62,14 @@ CARDS = {
  "P5_17": (("YOUR MOBILITY DID NOT", "LEAVE BECAUSE", "YOU *GOT OLD*"), AI("SCENE_29", 2.5)),
  "P7_07": (('"THEIR FEET', "*DIDN'T HURT*.", 'NOT HURT LESS.', "DIDN'T HURT.\""), AI("SCENE_07", 0.2)),
  "P7_10": (("*WEEK 2*:", "NO MORE GRIPPING", "THE COUNTER ✨"), AI("SCENE_21", 2.0)),
- "P8_01": (("CUSTOM ORTHOTICS", "*$300* ❌"), AI("SCENE_13", 1.0)),
- "P8_03": (("CUSHION RUNNERS", "*$180* ❌"), AI("SCENE_10", 3.0)),
+ # "P8_01": (("CUSTOM ORTHOTICS", "*$300* ❌"), AI("SCENE_13", 1.0)),
+ # "P8_03": (("CUSHION RUNNERS", "*$180* ❌"), AI("SCENE_10", 3.0)),
  "P8_04": (("COMFORTWEAR", "*A FRACTION* OF THAT ✅"), AI("SCENE_14", 2.0)),
  "P8_07": (("*BLACK FRIDAY*", "SITEWIDE SALE"), AI("SCENE_16", 1.0)),
  "P8_08": (("*60% OFF*", "+ FREE SHIPPING"), AI("SCENE_16", 2.5)),
  "P8_10": (("*30-DAY*", "MONEY-BACK", "GUARANTEE 🛡️"), AI("SCENE_20", 0.5)),
- "P8_12": (("FULL REFUND", "WITHIN *30 DAYS*"), AI("SCENE_20", 2.5)),
- "P8_16": (("*100% REFUND*", "NO QUESTIONS ASKED"), AI("SCENE_26", 1.0)),
+ # "P8_12": (("FULL REFUND", "WITHIN *30 DAYS*"), AI("SCENE_20", 2.5)),
+ "P8_16": (("*30-DAY* MONEY-BACK", "GUARANTEE 🛡️"), AI("SCENE_26", 1.0)),
  "P9_13": (("CLAIM *60% OFF*", "BLACK FRIDAY 👟"), AI("SCENE_15", 1.0)),
  "P9_14": (("*60% OFF* + FREE SHIPPING", "30-DAY MONEY-BACK GUARANTEE", "ENDS DEC 5"), AI("SCENE_24", 2.0)),
 }
@@ -77,15 +80,16 @@ SUPERS = {   # section: [(from words, lines)], each held until the next one / se
  "P1": [(0, ("IT STARTS WITH", "*SEVERE FOOT PAIN*")), ("When plantar fasciitis", ("THE *CHAIR TRAP* ⚠️",)),
         ("Let me show", ("*4 SHOES* MAKING", "FOOT PAIN WORSE ⬇️"))],
  "P2": [(0, ("#1: SKECHERS MEMORY FOAM", "*(~$65)*")), ("But memory foam", ("COMPRESSES *FLAT* ❌",))],
- "P3": [(0, ("#2: HEAVY WALKING SHOES", "*(~$130)*")), ("Look at this", ("CRUSHES *BUNIONS* ❌",)), ("And do not", None)],
+ "P3": [(0, ("#2: HEAVY WALKING SHOES", "*(~$130)*")), ("Look at this", ("CRUSHES *BUNIONS* ❌",)), ("And do not", ("TIGHT *LACES* +", "ARTHRITIC HANDS ❌"))],
  "P4": [(0, ("#3: MAX-CUSHION RUNNERS", "*(~$180)*")), ("That sole is", ("WALKING ON", "*WOBBLY STILTS* ❌"))],
- "P5": [(0, ("$300 CUSTOM ORTHOTICS", "IN A *DRAWER* ❌")), ("Stop taking", None),
+ "P5": [(0, ("$300 CUSTOM ORTHOTICS", "IN A *DRAWER* ❌")), ("Stop taking", ("IT IS NOT", "YOUR *AGE* ✨")),
         ("Your mobility left", ("IT IS NOT YOUR AGE.", "IT IS YOUR *SHOES*."))],
  "P6": [(0, ("ORTHO STRETCH", "*CUSHION SHOE* 👟")), ("First: the", ("1. ANATOMICAL", "*ARCH SUPPORT*")),
         ("Second: the", ("2. *ROCKER* CUSHIONING",)), ("Third: the", ("3. ROOMY *TOE BOX*",)),
         ("Fourth: the", ("4. *HANDS-FREE* NO-TIE LACES",)), ("And fifth:", ("5. *ANTI-SLIP* GRIP",))],
- "P7": [("One 74", ("WALKING UNASSISTED", "DOWN THE *STEPS* ✨"))],
- "P8": [("But right now,", ("*BLACK FRIDAY*: 60% OFF", "ENDS DEC 5")), ("And you take", ("*30-DAY* MONEY-BACK", "GUARANTEE"))],
+ "P7": [(0, ("THE *FIRST MORNING*", "IN ORTHO STRETCH ✨")), ("By week two,", ("*WEEK 2*:", "NO MORE GRIPPING COUNTERS")),
+        ("One 74", ("WALKING UNASSISTED", "DOWN THE *STEPS* ✨"))],
+ "P8": [(0, ("WHAT YOU'VE *ALREADY* PAID",)), ("But right now,", ("*BLACK FRIDAY*: 60% OFF", "ENDS DEC 5")), ("And you take", ("*30-DAY* MONEY-BACK", "GUARANTEE"))],
  "P9": [(0, ("KEEP YOUR", "*INDEPENDENCE* 👟")), ("Click the link", ("CLICK BELOW:", "*60% OFF* THROUGH DEC 5"))],
 }
 
@@ -125,15 +129,32 @@ def shot_for(sb, cur):
     s.update(src=f, ss=ss)
     return s, i
 
+OPEN = {"H1": ("H1_01", "assisted living,"), "H3": ("H3_01", "assisted living,")}
 def build_shots(hook):
     out, cur = [], {}
+    if hook in OPEN:
+        sid, ph = OPEN[hook]; k = anchor(hook, ph, 0); ws = WORDS[hook]; sy = SYNC[sid]
+        out.append({"sec": hook, "sb": hook + "_00", "w": 0, "src": "gen/ai/SCENE_01.mp4", "ss": 0.2, "keep": True, "fx": {"zoom": (1.0, 1.08)}})
+        out.append({"sec": hook, "sb": sid, "w": wref(hook, k), "src": f"gen/pres/{sid}.mp4", "ss": round(ws[k]["s"] - sy["vo_start"] + 0.12 - 0.06, 3),
+                    "keep": True, "fx": {"zoom": (1.0, 1.03)}})
+        cur[hook] = k + 1
     for sb in SB:
         sec = sb["shot"].split("_")[0]
         if sec.startswith("H") and sec != hook: continue
+        if hook in OPEN and sb["shot"] == OPEN[hook][0]: continue
         s, i = shot_for(sb, cur.get(sec, 0))
         if out and out[-1]["sec"] == sec and i < cur.get(sec, 0): continue        # never go backwards in the VO
         cur[sec] = i + 1; s["w"] = wref(sec, i) if i else 0; out.append(s)
+    k = len(WORDS["P9"]) - 2
+    out.append({"sec": "P9", "sb": "P9_15", "w": wref("P9", k), "dt": 0.9, "src": "gen/ai/SCENE_15.mp4", "ss": 0.6, "keep": True, "fx": {"zoom": (1.04, 1.1)}})
+    for s_ in out:
+        if s_["sb"] in NOTES: s_["note"] = NOTES[s_["sb"]]
     return out
+
+NOTES = {"H2_06": "*Survey figure to be verified before launch", "H3_04": "*Statistic to be verified before launch",
+         "P7_16": "*Customer story dramatized. Individual results may vary.", "P7_17": "*Dramatization. Individual results may vary.",
+         "P7_18": "*Dramatization. Individual results may vary.", "P7_19": "*Dramatization. Individual results may vary.",
+         "P7_20": "*Dramatization. Individual results may vary.", "P7_07": "*Individual results may vary."}
 
 def sections():
     out = []

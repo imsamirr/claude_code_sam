@@ -30,6 +30,7 @@ def run(h):
     ln = f"loudnorm=I=-15:TP=-1.5:LRA=11:measured_I={L['input_i']}:measured_TP={L['input_tp']}:measured_LRA={L['input_lra']}:measured_thresh={L['input_thresh']}:offset={L['target_offset']}:linear=true"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-c:v", "copy", "-af", ln, "-ar", "48000",
                     "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(fin)], check=True)
+    raw.unlink()                                  # disk is tight: keep only the loudness-normalised master
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(fin), "-vf", "scale=540:960", "-c:v", "libx264", "-crf", "24", "-preset", "veryfast",
                     "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(OUT / f"COM429_{h}_preview540.mp4")], check=True)
     audio, words, off, total = E.timeline_audio(h)

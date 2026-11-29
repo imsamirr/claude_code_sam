@@ -99,3 +99,10 @@ def chunks(words, max_words=3):
             out.append({"s": cur[0]["s"], "e": cur[-1]["e"], "text": re.sub(r"[.,;:]$", "", txt)}); cur = []
     for a, b in zip(out, out[1:]): a["e"] = b["s"] if b["s"] - a["e"] < 0.5 else a["e"] + 0.15
     return out
+
+@lru_cache(maxsize=64)
+def note(text, size=30):
+    f = F(size); w = int(_D.textlength(text, font=f)) + 30; H = size + 22
+    im = Image.new("RGBA", (w, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle((0, 0, w - 1, H - 1), 10, fill=(0, 0, 0, 120)); d.text((15, 6), text, font=f, fill=(255, 255, 255, 230))
+    return np.asarray(im, np.float32)
