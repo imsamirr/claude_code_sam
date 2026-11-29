@@ -1,0 +1,146 @@
+New brief: COM369 for ComfortWear (orthopedic women's shoe, Ortho Stretch model). Audience: women 45-75, this ad = plus-size / overweight women. Same team as COM429/COM459 - you direct, I edit.
+
+EDITOR NOTE FROM THE STRATEGIST (hard rules): "Create this ad just using UGC/real-life people B-roll, NO AI. Search for 50-60 year old doctors in their offices and plus-sized women. Prioritize showing overweight women struggling in the opener."
+
+House style (from our $20k+ winners): median shot ~1.5-1.9 s, ~5 VO words per shot, min shot 1.2 s, continuous takes (no jump cuts inside a shot), literal B-roll for every noun, soft dissolves ~10-20%. Captions: white bold uppercase 1-3 words, one keyword highlighted. Top-third 'supers' (headline text) on key beats. No invented stats or testimonials.
+
+=== REFERENCE BREAKDOWN (I watched it frame by frame) ===
+# Reference breakdown: "I owe every patient an apology" (dentist, Denture Dome by Ploise; Atria m994577819689767)
+
+- **Format:** 2:50, 9:16, 720p.
+- **Footage:** almost all real-people UGC and stock B-roll, with one short AI/3D biofilm stretch (60–74 s).
+- **Pacing:** 93 shots, median shot 1.67 s, 27% of shots under 1 s, 22% soft (dissolve) transitions.
+- **Voice:** one calm, confessional female clinician VO carries the whole ad.
+
+## 1. Why it works
+1. **The authority figure turns on her own profession.** "I owe every patient I've ever had an apology."
+   - A professional admitting fault is the strongest trust device in direct response. It lowers the "I'm being sold to" guard, because the speaker is criticising herself first.
+2. **The mistake is one sentence the viewer has heard for years:** "Just brush them and soak them in tablets. You'll be fine."
+   - The viewer instantly recognises it ("you've been following it for years… why wouldn't you? Your dentist told you, the box tells you, everyone tells you").
+   - So the viewer is blameless, and the advice is the villain.
+3. **There's a villain with a motive:** the tablet companies earn "$2 billion a year… they have every reason to make sure you never find out". That moves the blame from the patient to an industry.
+4. **The mechanism is visual:** microscope footage of "thousands of tiny holes and cracks invisible to the human eye" → AI biofilm → bloodstream → hospital-bed UGC (strokes, heart problems, pneumonia). The stakes escalate from gross to fatal.
+5. **Absolution before the product:** "Not from doing anything wrong… a cleaning routine that was never designed to reach what's actually there."
+6. **The objection is pre-empted:** "You're thinking: another product being sold on the internet. If I were in your shoes I'd think the exact same thing."
+7. **Proof stack:**
+   - named patient testimonials (UGC faces, names on screen, review-card overlays)
+   - "over 40,000 users" callout
+   - an observable first-use result ("the water turns cloudy… that's everything your tablets left behind")
+   - a timeline ("after three weeks your gums feel better")
+8. **Risk reversal and identity close:** 90-day full refund. "If you wear dentures you deserve to feel like… thousands whose lives have been changed. Click below." A red down-arrow points at the CTA.
+
+## 2. Beat map (from the 1 fps sheets)
+| Time | Beat | VO (gist) | Visuals |
+|---|---|---|---|
+| 0–3 s | **Hook: confession** | "I owe every patient I've ever had an apology" | 50s blonde dentist at her desk in a bright modern office. Over-the-shoulder with a patient. |
+| 3–7 s | Twist | "Not for what I did to their teeth… but for what I told them to do after" | UGC: a woman getting dentures fitted (blue gloves). Tablet fizzing in a bowl. |
+| 7–12 s | Credential + stakes | "I'm a dentist… in my career I made a mistake that put thousands of my patients' health at risk" | Different woman in a white suit walking in. Dentist at desk. Two UGC denture wearers. |
+| 13–18 s | Set-up for the line | "Not with a procedure or diagnosis, but with one sentence I said at every single appointment" | Dental chair. Doctor–patient consultation stock (3 s continuous). |
+| 19–24 s | **The sentence** | "Just brush them and soak them in tablets. You'll be fine" | Brushing a denture, a denture soaking, influencer UGC putting dentures in. |
+| 24–36 s | Universal advice | "You've been following it for years, decades… your dentist told you, the box of Polident tells you, everyone tells you" | Elderly hands brushing. Dental surgery. Polident box directions. UGC woman with a tablet. |
+| 36–48 s | **Villain** | "Most of us know… the company makes $2 billion a year… they knew… they have every reason to make sure you never find out" | Factory lines of tablets. Fizzing glass. Dentures on a tray. |
+| 48–60 s | **Mechanism proof** | "Tablets can't clean deep enough… thousands of tiny holes and cracks invisible to the human eye" | Microscope screen (a real man with a digital scope), close-ups of a stained denture. |
+| 60–75 s | Mechanism escalation | "Invisible bacteria called biofilm get into, multiply… it passes right through your gum tissue into your bloodstream" | AI 3D biofilm/bacteria and blood cells: the only AI in the ad. |
+| 75–82 s | **Fear payoff** | "Chronic inflammation, the kind linked to strokes, heart problems, even pneumonia" | Real hospital-bed selfie UGC, ambulance stretcher, man walking. |
+| 82–89 s | Absolution | "Not from doing anything wrong, but a cleaning routine never designed to reach what's there" | Old woman at dinner. Brushing at the sink. |
+| 89–95 s | Turn | "Knowing what these companies were doing… I needed to help my patients… and I did" | Factory. A woman grimacing at dentures (gross-out UGC). |
+| 95–98 s | **Product** | "Because I found the Denture Dome by Ploise" | Product unboxing on a desk. |
+| 98–106 s | Objection | "You're thinking: another product being sold on the internet… I'd think the exact same thing" | Tired woman on a couch. Woman with a laptop on the floor. The device's timer counting. |
+| 106–132 s | **Testimonials** | "I started telling my patients… they came back. 'I've had two minor strokes… nobody ever said anything about this…'" Named: Dave Carpenter, Mary Swaila | Clinic UGC. Back to the dentist at her desk with a **review card pinned top-right**. Unboxing, a man fitting dentures, cloudy water. |
+| 133–138 s | Social proof | "Those are just two of the over 40,000 Denture Dome users" | Product with tablets box. **Blue highlight box caption**. |
+| 138–155 s | **First-use + timeline** | "The first time you use it the water turns cloudy with particles floating: that's everything your tablets left behind. After three weeks your gums feel better… like the day you got them" | Cloudy water close-ups. Happy UGC smiles. A giant "OVER 40,000 PEOPLE" kinetic card over split faces. |
+| 156–162 s | Risk reversal | "Try it and see the difference… full refund 90 days" | UGC woman holding the box. Dentures in the device. |
+| 162–170 s | Identity close + CTA | "If you wear dentures, you deserve to feel like… thousands whose lives have been changed… the Denture Dome below" | UGC faces smiling. Product with a red ↓ arrow. |
+
+## 3. The elements
+- **Hooks:**
+  - First-person confession by a professional plus an apology. The open loop is "for WHAT?"
+  - Second beat: "not for what I did… but what I told them".
+  - Third: "one sentence I said at every single appointment", which makes the viewer wait for the sentence.
+- **Root cause:**
+  - The standard advice is incomplete. Brush + tablets can't reach the micro-cracks where biofilm lives.
+  - It is not the patient's fault. The routine was never designed for it.
+- **Story:** a redemption arc: mistake → realisation → searched for a fix → found it → patients came back better.
+- **Authority figure:**
+  - A mature female dentist (50s) in a premium modern office, with one patient over the shoulder.
+  - Several different actresses "play" the dentist. Continuity comes from the voice, not the face.
+  - She is rarely on screen after the hook. Proof B-roll carries the middle.
+- **Product:**
+  - Revealed at 95 s (56% in), only after the problem is fully established.
+  - Framed as "what I found for my patients", never as "buy".
+- **Mechanism:** micro-cracks + biofilm (visible under a microscope) versus a device that physically reaches them. It is proven by an observable first-use sign (cloudy water).
+- **Visual rules:**
+  1. Literal B-roll for every noun.
+  2. Real people over polish.
+  3. The gross-out and fear shots are real (hospital selfies).
+  4. Review cards top-right during testimonials.
+  5. Kinetic stat card for the big number.
+  6. Red arrow at the CTA.
+- **Captions:**
+  - White heavy *italic* condensed uppercase with a black stroke and shadow, 2–3 words.
+  - Around 80% of frame height, no colour highlights.
+  - Stats in a blue box.
+
+## 4. How COM369 maps it to our brief (overweight angle, Ortho Stretch)
+| Reference device | COM369 version |
+|---|---|
+| "I owe every patient an apology" | The hooks quote the dismissive line itself ("You don't have a foot problem, darling… it's a weight problem" / "Come back when you lose 30 pounds" / "your knees are doing the work of two people"), then the doctor admits "I used to dismiss patients with lines like that… I owe them a massive apology". |
+| The one sentence at every appointment | "You need to lose weight." The same immediate recognition: every plus-size viewer has heard it. |
+| Absolution ("not from doing anything wrong") | "You start thinking your body is the problem… Weight can contribute, but it doesn't explain everything… you don't have to reach a number on the scale before your comfort deserves attention." |
+| The question nobody asked | "What are you wearing on your feet?", our root-cause pivot. |
+| Villain with mechanism | Brand teardown with one physical mechanism each: Hoka (bulky, unstable → twisted ankle), New Balance (wide but no structural arch → overpronation), Skechers (memory foam packs flat → heel/calf/knee strain). |
+| Microscope proof | Literal demos: Hoka wobble/rolled ankle, foot rolling inward (overpronation), thumb pressing flattened memory foam, worn-out insoles. |
+| Product reveal at ~55% | "That brings me to ComfortWear": the Ortho Stretch, with 4 features mapped one-to-one onto the 4 needs (toe room, arch, cushioning, stretch upper). |
+| Timeline proof | Day 3 heels quiet → week 1 knees and calves → week 2 standing at the counter cooking, grocery store without looking for a seat. |
+| Identity close | "You deserve to be heard. And we should look at the whole picture… including what's under your feet." |
+| Risk reversal | 40% off, free shipping, 30-day money-back guarantee ("walk around your living room"). |
+
+**Visual brief (editor note): UGC and real people only, no AI.**
+- 50–60-year-old doctors in their offices.
+- Plus-size women (45–70) **struggling in the opener**: out of breath on stairs, rubbing sore feet or knees after a walk, sitting down mid-errand, getting up off the couch with a groan, stepping on the scale at the doctor's.
+- **The doctor speaks in quotes (the hook), so the hook shot is a doctor-to-patient consultation**, cut to the struggling woman. This mirrors the reference's "over-the-shoulder patient" frame.
+- Brand clips: real Hoka/New Balance/Skechers UGC. Product: ComfortWear library footage of the Ortho Stretch.
+- Proof devices to borrow without inventing claims:
+  - real ComfortWear review cards (only if we have real reviews in the library)
+  - the 30-day guarantee badge
+  - the red ↓ arrow at the CTA
+- **No invented stats.** The reference's "40,000 users" has no counterpart in the brief, so we don't add one.
+
+
+=== OUR VO SCRIPT (from the brief, locked; 3 hooks share the body) ===
+[H1] You don't have a foot problem, darling... it's a weight problem.
+[H2] Come back and see me when you lose 30 pounds.
+[H3] At this weight, your knees are doing the work of two people.
+[P1] I used to dismiss patients with lines like that. And I owe them a massive apology. The ones who came to my office with aching feet. Sore knees. A back that hurt after a simple trip to the grocery store. And heard the same answer: "You need to lose weight." I should have looked further. Because when I made their weight the whole conversation, I missed a question that deserved an answer: "What are you wearing on your feet?"
+[P2] You're told to walk more. But walking is what hurts. So you push through. Cut the walk short. Find somewhere to sit. And eventually, you start thinking your body is the problem. Weight can contribute to pain. But that doesn't mean it explains everything. And it certainly doesn't mean you have to reach a number on the scale before your comfort deserves attention.
+[P3] Here's the part I should have paid more attention to: The shoes. A shoe can look comfortable and still be the wrong fit for your feet. Take Hoka. You see that thick sole and think, "Finally. Enough cushioning." But if the pair you're wearing feels too bulky or unsteady when you turn, more foam isn't answering what you need. It might cause more trouble if your steps don't feel steady on the ground, increasing the risk of a twisted ankle.
+[P4] Then there's New Balance. They have wider-than-average styles, which might seem like a solution. But many styles lack structural arch support, which means your feet have to work harder to support your body weight. This can cause overpronation over time, so your foot arches flatten and roll too far inward with every step, straining the muscles and tendons.
+[P5] Skechers is another brand that I see a lot of people pick. They are affordable and have a memory foam sole, which seems like a great option. But that marshmallow-like foam tends to wear down quickly, and it ends up packing down into a thin, dense, hardened layer. Once flattened, all shock absorption is lost, which can lead to heel pain, fatigue in your calves, and even strain on your knees.
+[P6] So instead of starting with a brand name, let's start with what your feet need. When you're carrying more weight, there's more load on your feet. That makes the details worth looking at. You need room across the front, so your toes aren't squeezed. Cushioning underfoot, to soften the feeling of each step. Firm, protective support through the arch. And an upper that accommodates your foot comfortably, rather than pressing into it. Those are the features I want you to look for.
+[P7] And that brings me to ComfortWear. Their Ortho Stretch model solves all of these problems at once. The wide toe box finally gives your toes room to breathe and splay naturally. The built-in arch support adds a resilient foundation beneath your feet that doesn't collapse under load, preventing overpronation. The adaptive cushioning helps make everyday steps feel softer on hard tile or asphalt. And the stretchable, premium upper completely accommodates your foot's unique shape without friction or digging into your skin.
+[P8] When you finally give your body the right foundation, the timeline of how your body recovers is remarkable. By day three of wearing them, that deep, throbbing ache you usually feel in your heels right after waking up starts to quiet down. Your feet stop burning by the afternoon because the muscles aren't working overtime just to keep you upright. After one week, the benefits travel up your kinetic chain. Because your ankles are no longer rolling inward, your knees stop taking a pounding, and that tightness in your calves begins to fade. By week two, you'll realize something incredible: you're standing at the kitchen counter making dinner, or walking through the grocery store, and you haven't looked for a place to sit once. Your lower back isn't locked up. You aren't cutting your day short. You simply get your energy, and your life, back.
+[P9] The goal isn't to train for a marathon. It's to find a pair that fits your feet and makes those everyday moments more comfortable. So here's what I wish I'd said sooner: "You deserve to be heard. And we should look at the whole picture." Including what's under your feet.
+[P10] Before you buy another pair based on a trendy logo, take a closer look at ComfortWear. Right now they're running a sale and everything's 40% off, with free shipping. Plus, you get a 30-day money-back guarantee to try them on at home, walk around your living room, and see how they feel risk-free. Click below, explore the fit and features, and find your next everyday pair.
+
+=== FOOTAGE WE HAVE ===
+OWNED LIBRARY (licensed, real people, use freely) - refer by the short key:
+DOC_EXAM_BED  = 'Dr. Jesse' (male ~35, white coat, glasses, bright modern clinic w/ city window) examining a blonde woman on exam bed, horizontal 16:9, 290 s
+DOC_DESK      = same doctor at desk consulting the same woman, horizontal, 238 s
+DOC_SMILE     = same doctor arms crossed smiling to camera in clinic, 14 s
+PLUS_BED_FOOT = plus-size woman (~35-40, curly hair, black tee/shorts) getting out of bed in foot pain, vertical
+PLUS_BED_PAIN = same woman getting out of bed in pain, vertical
+LIB pain: 'Senior_Foot Pain', 'Female_Back and foot pain', 'Female_Getting up from bed', 'Larissa_Mom_Foot pain 01-03' (mom ~55 rubbing feet), 'Broll in pain and massaging foot' (senior), 'Broll going upstairs slowly' (senior), 'Broll female going down in stairs in pain', 'Broll female in pain while sitting in a chair'
+LIB product (ComfortWear Ortho Stretch, real women wearing): Arch Support (insole press, nurse demo), Cushion 01, Wide Toe Box 01-06 (incl. nurse demo), Adaptive Stretch Fabric 01-02 (hand stretching knit upper), Slip On (hands-free), Slip Resistant, Montage 01-12 (lifestyle), Larissa_Mom_Holding shoes 01-07, 'Larissa_Mom_Showing 3 OSCS', 'OSCS_Comparison 01-02' (CW vs other shoe), 'OSCS_Female_Buying groceries 01-02' (woman in CW walking grocery store), 'Larissa_Mom_Washing dishes' (kitchen in CW), 'Broll while walking in the grocery with the CW shoes ON', topview walking clips, 'OSCS_Senior_Happy wearing new shoes', 'Senior_Unhappy with old shoe', 'Broll Throwing Away BadShoes', 'BROLL showing expensive runners in the closet going unused', 'Broll nurse furiously taking off the insole of a non-CW shoes', 'Broll running over a non-CW shoes', 'Broll showing arch on shoe heel to toe', '5 star reviews' (phone scrolling real CW reviews), '40_ off on website' / 'Broll upto 40% off sign', 'CTA animation'
+ALREADY DOWNLOADED UGC from earlier ads: Hoka unboxing/wearing/wobble clips (com458/hoka), New Balance clips incl. a podiatrist talking about NB (com429/newbalance), Skechers memory-foam squish/flattened insole clips (com429), overpronation foot-roll clips? (unknown - assume need)
+FREE-LICENCE STOCK available (Mixkit, real actors, mostly horizontal & younger): doctor-talking-with-a-sick-man, female-doctor-in-white-coat-in-her-office-talking, therapist-in-his-office-talking-to-camera, doctor-writing-prescription, doctor-measuring-blood-pressure, physician-checks-womans-spine, woman-standing-on-bathroom-scales, overweight-woman-chooses-apple-over-cheeseburger, plus-sized-woman-posing-confidently-in-front-of-a-mirror, woman-sitting-on-couch-with-lower-back-pain
+EVERYTHING ELSE = real TikTok UGC that we download (we license creators before launch).
+
+WHAT I NEED FROM YOU (be decisive, I will execute exactly):
+1. Critique: what in the reference makes it win that our script/visual plan must keep, and 3-5 concrete edit-level moves to make COM369 beat it (we can't change the VO words, but we can choose visuals, supers, on-screen text cards, review overlays, pacing, sound design).
+2. Doctor persona + voice: the VO is a doctor speaking in first person. Pick gender/age/specialty vibe and the voice character (we use ElevenLabs). Note our only owned doctor footage is a ~35 y/o male; the strategist wants 50-60 y/o doctors on screen (the reference used several different actors as the 'same' dentist). Decide how we show the doctor (how often, what framing).
+3. Hooks: for H1, H2, H3 give an exact shot list for the first ~8 seconds (opener must show overweight women struggling; the hook line is the doctor's dismissive quote) + the super text for each hook.
+4. Shot list for the WHOLE body, P1-P10: write it to a file outputs/COM369_shots.json as a JSON list of objects:
+ {"shot":"P1_01","sec":"P1","vo":"<exact VO words this shot covers, contiguous, in order>","visual":"<what we see, literal>","source":"LIB:<key or clip name> | TT:<tiktok search query> | MIX:<mixkit slug>","must":"<the one thing that must be visible>","super":"<top-third headline or empty>","card":"<full-screen text card or empty>"}
+ Hooks too (H1_01.., H2_01.., H3_01..). Every VO word must be covered exactly once per section, in order. Aim ~5 words per shot.
+5. Also outputs/COM369_direction.md with the critique, persona, supers list, sound design and pacing notes.
+Answer in chat with the summary + the file names.

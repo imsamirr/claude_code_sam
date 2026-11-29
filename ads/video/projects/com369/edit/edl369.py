@@ -1,0 +1,193 @@
+"""COM369 "I owe every patient an apology" (overweight angle). One EDL shot per StefanBrain shot (edit/sb_shots.json),
+anchored on the first VO words it covers. Footage rule (strategist): real people only, NO AI.
+Sources: owned ComfortWear library (../sciatica_v1/assets), TikTok UGC (edit/sourcing_{DOC,PLUS,COMP}.json, licence before launch),
+Mixkit free-licence stock actors (stock/). Real, named doctors from TikTok appear only FACELESS (hands / exam / foot model):
+our VO is a scripted confession, so a recognisable real doctor's face under it would read as her endorsement.
+Pacing: research/scene_pacing_top_ads.md (~5 VO words per shot, continuous takes, min 1.2 s)."""
+import json, re
+from pathlib import Path
+E = Path(__file__).resolve().parent; P = E.parent
+MUSIC_DB = -17.0           # soft piano bed under a confession: quieter than COM376's -13 dB
+norm = lambda x: re.sub(r"[^a-z0-9']", "", x.lower())
+SB = json.load(open(E / "sb_shots.json"))
+SRC = {}
+for g in ("DOC", "PLUS", "COMP"):
+    for x in json.load(open(E / f"sourcing_{g}.json")):
+        if x.get("file"): SRC[x["shot"]] = (x["file"], float(x.get("in") or 0))
+WORDS = {}
+for take in ("H1", "H2", "H3", "bodyA", "bodyB"):
+    for sec, ws in json.load(open(E / "vo3" / f"{take}_final.json"))["sections"].items(): WORDS[sec] = ws
+
+A = "assets/"; LIB, MIS = A + "lib/", A + "misc/"
+OLGA = lambda i: f"tiktok/doc_olga/thegentlefootdoc_{i}.mp4"
+FACELESS = {"crop": (0.12, 0.42, 0.58, 0.58)}          # lower part of Olga's clinic frame: gloved hands + patient's foot, no face
+MX = lambda s: f"stock/{s}.mp4"
+DOC_F = MX("doctor-working-in-her-office-6434")         # licensed stock actress, female doctor at her desk (narrator stand-in)
+JESSE_DESK, JESSE_BED = MIS + "Dr. Jesse BROLL/Examinating the women in the desk .px.mp4", MIS + "Dr. Jesse BROLL/Examinating the women in the bed .px.mp4"
+PLUS_FOOT = MIS + "Retail Workers/Broll overweight lady going to bed and getting up in foot pain.MOV"
+PLUS_PAIN = MIS + "Retail Workers/Broll overweight lady going to bed and getting up in pain.MOV"
+LIP1, LIP2, LIP3 = "tiktok/plus_lipedema/lipedemama_7645451758545816846.mp4", "tiktok/plus_lipedema/lipedemama_7645414127619296526.mp4", "tiktok/plus_lipedema/lipedemama_7647263027103862029.mp4"
+SCALE = "tiktok/plus_walk/over50weightloss2022_7132484582443814190.mp4"
+LAR = lambda n: LIB + f"06_Pain Points/Larissa_Mom_Foot pain 0{n}" + (".px.mp4" if n == 1 else ".MOV")
+TOP = MIS + "Retail Workers/"
+CAPTOP = {"crop": (0.0, 0.0, 0.7, 0.7)}                 # keep the top 70 %: creator captions sit low in the frame
+# shot -> (src, in-point, extra fx).  Everything StefanBrain assigned to the library / stock, plus re-assignments.
+OWN = {
+ # hooks: plus-size women struggling first (strategist), then the dismissive doctor
+ "H1_01": (PLUS_FOOT, 19.3, {}), "H1_02": (JESSE_DESK, 31.0, {"fx": 0.33}),
+ "H2_01": (SCALE, 7.4, {"crop": (0.0, 0.25, 0.75, 0.75)}), "H2_02": (MX("doctor-writing-prescription-17540"), 3.0, {}),
+ "H3_01": (LIP1, 37.0, CAPTOP), "H3_02": (JESSE_BED, 62.0, {"fx": 0.68}),
+ # P1 confession + symptoms
+ "P1_01": (DOC_F, 1.0, {"fx": 0.52}), "P1_02": (OLGA("7056738016395758895"), 2.0, FACELESS), "P1_03": (DOC_F, 8.0, {"fx": 0.52, "z": 1.25}),
+ "P1_04": (LAR(3), 4.0, {}), "P1_05": (LIB + "NEW CLIPS 02/Female_Getting up from bed.MOV", 17.5, {}),
+ "P1_06": (LAR(1), 2.0, {}), "P1_07": (LIP1, 41.0, CAPTOP), "P1_08": (LIB + "NEW CLIPS 02/Female_Back pain 02.MOV", 3.0, {}),
+ "P1_09": (JESSE_DESK, 120.0, {"fx": 0.33}), "P1_10": (PLUS_PAIN, 17.5, {}), "P1_11": (MX("doctor-writing-a-prescription-17475"), 2.0, {}),
+ "P1_12": (MX("doctor-talking-with-a-sick-man-5959"), 3.0, {"fx": 0.38}), "P1_13": (JESSE_BED, 150.0, {"fx": 0.68}),
+ "P1_14": (LIB + "NEW CLIPS 02/Senior_Unhappy with old shoe 01.mov", 3.0, {}),
+ # P2 absolution
+ "P2_02": (LAR(2), 1.0, {}), "P2_03": (LIB + "NEW CLIPS 02/Female_Back and foot pain 01.MOV", 6.0, {}), "P2_04": (LAR(3), 9.5, {}),
+ "P2_05": (MIS + "Nurses/Broll female in pain while sitting in a chair.px.mp4", 3.0, {}),
+ "P2_06": (LIB + "NEW CLIPS 02/Female_Back Pain 01.MOV", 4.0, {}), "P2_07": (MX("woman-standing-on-bathroom-scales-24849"), 2.0, {"fx": 0.45}),
+ "P2_08": (DOC_F, 12.0, {"fx": 0.52}), "P2_09": (OLGA("7155578351837629739"), 23.0, {"crop": (0.0, 0.35, 0.65, 0.65)}),
+ "P2_10": (MX("physician-checks-womans-spine-in-office-12926"), 1.0, {"fx": 0.6}), "P2_11": (MX("woman-standing-on-bathroom-scales-24849"), 9.0, {"fx": 0.45}),
+ "P2_12": (LIB + "09_Lifestyle/Larissa_Mom_Sitting on couch 01.MOV", 2.0, {}), "P2_13": (OLGA("7371888124948925738"), 15.0, FACELESS),
+ # P3 Hoka (UGC from sourcing; gaps -> owned)
+ "P3_01": (OLGA("7034195595355016494"), 11.5, FACELESS), "P3_02": (MIS + "BROLL showing expensive runners in the closet going unused.MOV", 0.3, {}),
+ "P3_09": ("../com458/tiktok/hoka/shoptoday_7591977597106490638.mp4", 46.5, {}), "P3_14": (LIB + "NEW CLIPS 02/Senior_Unhappy with old shoe 01.mov", 10.0, {}),
+ "P3_10": ("tiktok/comp_hoka/flamingo_foot_7203553343057448238.mp4", 23.0, {"crop": (0.15, 0.35, 0.65, 0.65)}),
+ "P3_12": (LIP3, 1.5, CAPTOP),
+ # P4 New Balance
+ "P4_05": (MIS + "Nurses/Broll nurse furiously taking off the insole of a non-CW shoes. .MOV", 5.0, {}), "P4_06": (PLUS_PAIN, 21.5, {}),
+ "P4_07": (LIB + "NEW CLIPS 02/Female_Back and foot pain 01.MOV", 15.0, {}), "P4_11": (LAR(1), 10.0, {}),
+ "P4_12": (LIB + "NEW CLIPS 02/Female_Back and foot pain 01.MOV", 20.0, {}),
+ # P5 Skechers
+ "P5_02": (OLGA("7057854486777204014"), 2.0, FACELESS), "P5_08": (LIB + "NEW CLIPS 02/OSCS_Comparison 01.px.mp4", 2.0, {}),
+ "P5_12": (LIB + "NEW CLIPS 02/Senior_Foot Pain 01.mov", 3.0, {}), "P5_13": (LAR(1), 15.0, {}),
+ "P5_14": (MIS + "Nurses/Broll female in pain while sitting in a chair.px.mp4", 30.0, {}),
+ # P6 what feet need
+ "P6_01": (OLGA("7057854486777204014"), 12.0, FACELESS), "P6_02": (MIS + "Seniors/Broll Throwing Away BadShoes.mov", 0.6, {}),
+ "P6_03": (MX("doctor-writing-on-a-medical-record-17469"), 3.0, {}), "P6_04": (PLUS_PAIN, 7.0, {}),
+ "P6_05": (TOP + "Broll topview outdoor walk w_ CW shoes on.MOV", 1.0, {}), "P6_06": (MX("doctor-writes-patient-records-48385"), 2.0, {}),
+ "P6_07": (LIB + "02_Wide Toe Box/OSCS_Wide Toe Box 02.mov", 6.0, {}), "P6_08": (LIB + "NEW CLIPS 02/OSCS_Comparison 02.MOV", 0.2, {}),
+ "P6_09": (LIB + "01_Cushion and Arch Support/OSCS_Cushion 01.MOV", 1.0, {}), "P6_10": (TOP + "Broll topview walking inside the house in CW shoes .MOV", 0.5, {}),
+ "P6_11": (LIB + "01_Cushion and Arch Support/OSCS_Arch Support 04.MOV", 1.0, {}), "P6_12": (MIS + "Others/Broll showing arch on shoe heel to toe .MOV", 1.0, {}),
+ "P6_13": (LIB + "03_Adaptive Stretch Fabric/OSCS_Fabric 02.MOV", 1.0, {}), "P6_14": (LIB + "05_Slip On/OSCS_Slip on 02.MOV", 3.0, {}),
+ "P6_15": (OLGA("7056738016395758895"), 82.5, FACELESS), "P6_16": (DOC_F, 5.0, {"fx": 0.52, "z": 1.15}),
+ # P7 ComfortWear Ortho Stretch
+ "P7_01": (LIB + "07_Montage/Larissa_Mom_Holding shoes 02.MOV", 1.0, {}), "P7_02": (LIB + "07_Montage/Larissa_Mom_Showing 3 OSCS.MOV", 0.5, {}),
+ "P7_03": (LIB + "NEW CLIPS 02/OSCS_Senior_Happy with shoes 01.mov", 7.5, {}), "P7_04": (LIB + "02_Wide Toe Box/OSCS_Nurse_Wide Toe Box 01.px.mp4", 4.0, {}),
+ "P7_05": (LIB + "02_Wide Toe Box/OSCS_Wide Toe Box 03.mov", 10.0, {}), "P7_06": (LIB + "03_Adaptive Stretch Fabric/Brianna_Nurse_Showing fabric 01.mov", 9.0, {}),
+ "P7_07": (LIB + "01_Cushion and Arch Support/OSCS_Nurse_Arch Support 01.MOV", 8.0, {}), "P7_08": (MIS + "Others/Broll showing arch on shoe heel to toe .MOV", 3.5, {}),
+ "P7_09": (LIB + "01_Cushion and Arch Support/OSCS_Arch Support 05.MOV", 6.0, {}), "P7_10": (TOP + "Broll topview walking outside.MOV", 2.0, {}),
+ "P7_11": (LIB + "01_Cushion and Arch Support/OSCS_Cushion 01.MOV", 7.0, {}), "P7_12": (LIB + "NEW CLIPS 01/OSCS_Female_Buying groceries 01.mov", 1.0, {}),
+ "P7_13": (LIB + "07_Montage/OSCS_Montage 11.MOV", 1.0, {}), "P7_14": (LIB + "03_Adaptive Stretch Fabric/OSCS_Fabric 01.MOV", 6.5, {}),
+ "P7_15": (LIB + "05_Slip On/OSCS_Slip on 01.MOV", 2.0, {}), "P7_16": (LIB + "03_Adaptive Stretch Fabric/Larissa_Mom_Fabric 02.MOV", 1.5, {}),
+ # P8 timeline
+ "P8_01": (OLGA("7034195595355016494"), 0.5, FACELESS), "P8_02": (LIB + "05_Slip On/OSCS_Female_Slip on 05.px.mp4", 5.0, {}),
+ "P8_03": (LIB + "07_Montage/OSCS_Montage 01.mov", 0.5, {}), "P8_04": (LIB + "07_Montage/OSCS_Montage 05.MOV", 1.0, {}),
+ "P8_05": (LAR(1), 6.0, {}), "P8_06": (LIB + "NEW CLIPS 02/OSCS_Senior_Happy wearing new shoes 01.mov", 3.0, {}),
+ "P8_07": (MIS + "Others/Broll showing arch on shoe heel to toe .MOV", 5.0, {}), "P8_08": (MIS + "5 star reviews.px.mp4", 3.0, {"keep_text": True}),
+ "P8_09": (LIB + "07_Montage/OSCS_Montage 06.MOV", 12.0, {}), "P8_10": (LIB + "07_Montage/OSCS_Montage 07.MOV", 0.5, {}),
+ "P8_11": (LIB + "01_Cushion and Arch Support/OSCS_Nurse_Arch Support 02.mov", 2.0, {}), "P8_13": (LIB + "07_Montage/OSCS_Montage 12.MOV", 0.5, {}),
+ "P8_14": (LIB + "NEW CLIPS 02/OSCS_Walking downstairs 01.mov", 0.4, {}), "P8_15": (LIB + "NEW CLIPS 02/OSCS_Comparison 01.px.mp4", 7.0, {}),
+ "P8_16": (TOP + "Broll topview walking outside then hop.MOV", 0.4, {}), "P8_17": (LIB + "NEW CLIPS 02/OSCS_Walking dpstairs 01.MOV", 1.0, {}),
+ "P8_18": (LIB + "NEW CLIPS 02/OSCS_Senior_Jogging in place.mov", 2.0, {"fx": 0.45}), "P8_19": (LIB + "07_Montage/OSCS_Montage 02.mov", 1.0, {}),
+ "P8_20": (LIB + "09_Lifestyle/Larissa_Mom_Washing dishes.px.mp4", 2.0, {}), "P8_21": (LIB + "09_Lifestyle/Larissa_Mom_Washing dishes.px.mp4", 9.0, {}),
+ "P8_22": (LIB + "09_Lifestyle/Larissa_Mom_Washing dishes.px.mp4", 14.0, {}), "P8_23": (LIB + "NEW CLIPS 01/OSCS_Female_Buying groceries 02.mov", 0.5, {}),
+ "P8_24": (MIS + "Nurses/Broll while walking in the grocery with the CW shoes ON.mov", 1.0, {}), "P8_25": (MIS + "5 star reviews.px.mp4", 19.0, {"keep_text": True}),
+ "P8_26": (MIS + "Nurses/Broll while walking in the grocery with the CW shoes ON.mov", 4.0, {}),
+ "P8_27": (LIB + "NEW CLIPS 02/OSCS_Senior_Walking with dog 02.px.mp4", 3.0, {}), "P8_28": (LIB + "NEW CLIPS 02/OSCS_Senior_Walking with dog 01.px.mp4", 2.0, {}),
+ "P8_29": (LIB + "NEW CLIPS 02/OSCS_Senior_Happy wearing new shoes 01.mov", 12.0, {}),
+ # P9 identity close
+ "P9_02": (OLGA("7034195595355016494"), 18.0, FACELESS), "P9_03": (LIB + "05_Slip On/OSCS_Slip on 01.MOV", 14.0, {}),
+ "P9_04": (LIB + "07_Montage/OSCS_Montage 10.MOV", 3.0, {}), "P9_05": (LIB + "09_Lifestyle/Larissa_Mom_Washing dishes.px.mp4", 18.0, {}),
+ "P9_06": (DOC_F, 14.0, {"fx": 0.52, "z": 1.25}), "P9_07": (MX("doctor-measuring-the-blood-pressure-of-a-patient-28149"), 13.0, {"fx": 0.55}),
+ "P9_08": (OLGA("7034195595355016494"), 9.0, FACELESS), "P9_09": (MX("physician-checks-womans-spine-in-office-12926"), 3.5, {"fx": 0.6}),
+ "P9_10": (LIB + "07_Montage/OSCS_Montage 08.MOV", 1.0, {}),
+ # P10 offer
+ "P10_01": (MIS + "BROLL showing expensive runners in the closet going unused.MOV", 2.0, {}), "P10_02": (MIS + "Seniors/Broll Throwing Away BadShoes.mov", 4.0, {}),
+ "P10_03": (LIB + "07_Montage/Larissa_Mom_Showing 3 OSCS.MOV", 3.0, {}), "P10_04": (MIS + "40_ off on website.MOV", 1.0, {"keep_text": True}),
+ "P10_05": (MIS + "Broll upto 40% off sign.MOV", 1.0, {"keep_text": True}), "P10_06": (MIS + "40_ off on website.MOV", 5.0, {"keep_text": True}),
+ "P10_07": (LIB + "07_Montage/Larissa_Mom_Holding shoes 06.MOV", 5.0, {}), "P10_08": (LIB + "07_Montage/Larissa_Mom_Holding shoes 05.MOV", 6.0, {}),
+ "P10_10": (LIB + "07_Montage/OSCS_Montage 04.MOV", 0.3, {}), "P10_11": (TOP + "Broll topview walking inside the house in CW shoes .MOV", 2.0, {}),
+ "P10_12": (MIS + "40_ off on website.MOV", 8.0, {"keep_text": True}), "P10_13": (LIB + "07_Montage/OSCS_Montage 08.MOV", 2.5, {}),
+}
+SOURCED_OK = {"P2_01", "P8_12", "P9_01", "P10_09"} | {s for s in SRC if s.startswith(("P3_", "P4_", "P5_"))}   # TikTok windows we use
+SRC_FX = {"P2_01": {"crop": (0.0, 0.2, 0.8, 0.8)}, "P9_01": {"crop": (0.1, 0.2, 0.8, 0.8)}, "P8_12": {"crop": (0.1, 0.15, 0.85, 0.85)}}
+
+# top-third headline supers (COM376 section style): curated from StefanBrain's list, claim-safe, ~1 per beat
+SUPERS = {
+ "P1_01": ("I OWE MY PATIENTS", "AN APOLOGY 😔"), "P1_05": ("ACHING FEET.", "SORE KNEES."), "P1_09": ('"YOU NEED TO', 'LOSE WEIGHT."'),
+ "P1_13": ("THE QUESTION", "I NEVER ASKED"), "P1_14": ('"WHAT ARE YOU WEARING', 'ON YOUR FEET?" 👟'),
+ "P2_01": ('"JUST WALK MORE"',), "P2_02": ("BUT WALKING", "IS WHAT HURTS"), "P2_05": ("LOOKING FOR", "A PLACE TO SIT"),
+ "P2_08": ("WEIGHT IS NOT", "THE WHOLE STORY"), "P2_13": ("YOUR COMFORT", "MATTERS NOW ❤️"),
+ "P3_02": ("WHAT I OVERLOOKED:", "THE SHOES"), "P3_05": ("#1 HOKA",), "P3_08": ("BULKY & UNSTEADY", "WHEN YOU TURN"), "P3_13": ("TWISTED ANKLE", "RISK ⚠️"),
+ "P4_01": ("#2 NEW BALANCE",), "P4_04": ("WIDE... BUT LACKS", "ARCH SUPPORT"), "P4_08": ("OVERPRONATION:", "ARCHES ROLL INWARD"), "P4_12": ("STRAINED MUSCLES", "& TENDONS"),
+ "P5_01": ("#3 SKECHERS",), "P5_04": ("MEMORY FOAM", "FEELS GREAT... AT FIRST"), "P5_09": ("PACKS DOWN", "THIN & HARD 📉"), "P5_11": ("SHOCK ABSORPTION", "LOST"),
+ "P5_12": ("HEEL PAIN. TIRED CALVES.", "KNEE STRAIN."),
+ "P6_03": ("WHAT YOUR FEET", "ACTUALLY NEED"), "P6_07": ("1. ROOM FOR", "YOUR TOES"), "P6_09": ("2. CUSHIONING", "UNDERFOOT"),
+ "P6_11": ("3. FIRM ARCH", "SUPPORT"), "P6_13": ("4. AN UPPER THAT", "DOESN'T PRESS IN"),
+ "P7_01": ("COMFORTWEAR", "ORTHO STRETCH"), "P7_04": ("WIDE TOE BOX", "✅"), "P7_07": ("BUILT-IN", "ARCH SUPPORT ✅"), "P7_11": ("ADAPTIVE", "CUSHIONING ✅"),
+ "P7_14": ("STRETCHABLE", "PREMIUM UPPER ✅"),
+ "P8_04": ("DAY 3",), "P8_13": ("WEEK 1",), "P8_19": ("WEEK 2",), "P8_29": ("YOUR ENERGY.", "YOUR LIFE. BACK."),
+ "P9_06": ("WHAT I WISH", "I'D SAID SOONER"), "P9_07": ('"YOU DESERVE', 'TO BE HEARD."'),
+ "P10_04": ("40% OFF", "EVERYTHING"), "P10_06": ("FREE SHIPPING", "🚚"), "P10_07": ("30-DAY", "MONEY-BACK GUARANTEE"),
+}
+SUPER_MAX = 3.6
+# hook cards (COM376 white card: red quote, black confession) on the opening shots
+HOOK_TEXT = {"H1": (('"IT\'S NOT A FOOT PROBLEM.', 'IT\'S A WEIGHT PROBLEM."'), ("I SAID IT TO MY PATIENTS.", "I WAS WRONG. 😔")),
+             "H2": (('"COME BACK WHEN YOU', 'LOSE 30 POUNDS."'), ("I SAID IT TO MY PATIENTS.", "I WAS WRONG. 😔")),
+             "H3": (('"YOUR KNEES ARE DOING', 'THE WORK OF TWO PEOPLE."'), ("I SAID IT TO MY PATIENTS.", "I WAS WRONG. 😔"))}
+END_CARD = (("40% OFF + FREE SHIPPING",), ("30-DAY MONEY-BACK GUARANTEE", "TAP BELOW 👇"))
+
+def anchor(sec, phrase, cur):
+    ws = WORDS[sec]; toks = [t for t in (norm(t) for t in phrase.split()) if t][:3]
+    for i in range(cur, len(ws) - len(toks) + 1):
+        if [norm(w["w"]) for w in ws[i:i + len(toks)]] == toks:
+            n = sum(1 for k in range(i) if [norm(w["w"]) for w in ws[k:k + len(toks)]] == toks) + 1
+            return i, (" ".join(w["w"] for w in ws[i:i + len(toks)]) + (f"#{n}" if n > 1 else ""))
+    raise KeyError(f"{sec}: {phrase} after {cur}")
+
+def fxs(extra):
+    fx = {"zoom": (1.04, 1.09)}
+    if "fx" in extra: fx["fx"] = extra["fx"]
+    if "crop" in extra: fx["crop"] = extra["crop"]
+    if "z" in extra: fx["zoom"] = (extra["z"], extra["z"] + 0.05)
+    return fx
+
+def build_shots(hook):
+    out, cur = [], {}
+    for sb in SB:
+        sid, sec = sb["shot"], sb["sec"]
+        if sec.startswith("H") and sec != hook: continue
+        i, w = anchor(sec, sb["vo"], cur.get(sec, 0)); cur[sec] = i + 1
+        s = {"sec": sec, "w": 0 if i == 0 else w, "sb": sid}
+        if sid in OWN:
+            f, ss, ex = OWN[sid]; s.update(src=f, ss=ss, fx=fxs(ex))
+            if ex.get("keep_text"): s["keep_text"] = True
+        elif sid in SRC and sid in SOURCED_OK:
+            f, ss = SRC[sid]; s.update(src=f, ss=ss, fx=fxs(SRC_FX.get(sid, {})))
+        else:
+            continue                                         # no footage: previous shot holds (also slows the pace)
+        if sid in SUPERS: s["super"] = SUPERS[sid]
+        out.append(s)
+    for s in out:                                            # hook card over the hook line + "I used to dismiss patients..."
+        if s["sec"] == hook or s["sb"] in ("P1_01",):
+            s.update(hook=HOOK_TEXT[hook], nocap=True)
+    out[-1].update(hook=END_CARD, hook_y=900, nocap=True)
+    return out
+
+def sections():
+    """(sec, from word, until word, lines) for each super; held until the next super, max SUPER_MAX s (engine caps)"""
+    sh = build_shots("H1"); sup = [s for s in sh if s.get("super") and s["sec"].startswith("P")]
+    out = []
+    for a, b in zip(sup, sup[1:] + [None]):
+        end = b["w"] if b and b["sec"] == a["sec"] else None
+        out.append((a["sec"], a["w"], end, a["super"]))
+    return out
+
+if __name__ == "__main__":
+    for h in ("H1", "H2", "H3"):
+        sh = build_shots(h); print(h, len(sh), "shots")
+    used = {s["sb"] for s in build_shots("H1")}
+    print("dropped:", [x["shot"] for x in SB if x["sec"].startswith("P") and x["shot"] not in used])
