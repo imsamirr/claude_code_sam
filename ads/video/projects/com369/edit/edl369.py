@@ -127,6 +127,8 @@ OWN.update({
  "P8_05": (LIB + "05_Slip On/OSCS_Female_Slip on 05.px.mp4", 12.0, {}), "P8_20": (LIB + "NEW CLIPS 02/OSCS_Senior_Happy with shoes 01.mov", 2.5, {}),
  "P10_09": (TOP + "Broll topview walking inside the house in CW shoes .MOV", 0.5, {}), "P10_11": (LIB + "07_Montage/OSCS_Montage 09.MOV", 1.0, {}),
 })
+KEEP = {"P8_21"}
+OWN["P4_10"] = ("tiktok/comp_pron/anatomiabiegania_7343868134157241633.mp4", 12.2, {"crop": (0.15, 0.3, 0.7, 0.7)})
 SKIP = {"P1_02", "P1_03", "P9_07", "P9_08", "P1_07"}     # hold the stock doctor through the apology and "You deserve to be heard"
 SOURCED_OK = {"P2_01", "P8_12", "P9_01"} | {s for s in SRC if s.startswith(("P3_", "P4_", "P5_"))}   # TikTok windows we use
 SRC_FX = {"P2_01": {"crop": (0.0, 0.2, 0.8, 0.8)}, "P9_01": {"crop": (0.1, 0.2, 0.8, 0.8)}, "P8_12": {"crop": (0.1, 0.15, 0.85, 0.85)}}
@@ -188,6 +190,7 @@ def build_shots(hook):
         else:
             continue                                         # no footage: previous shot holds (also slows the pace)
         if sid in SUPERS: s["super"] = SUPERS[sid]
+        if sid in KEEP: s["keep"] = True
         out.append(s)
     for s in out:                                            # hook card over the hook line + "I used to dismiss patients..."
         if s["sec"] == hook:
