@@ -40,7 +40,8 @@ FALLBACK = {   # sourcing / presenter gaps -> AI scene, library or competitor al
  "P5_02": AI("SCENE_13", 0.2), "P4_06": AI("ANIM_06", 2.5), "P5_03": AI("ANIM_07", 1.0), "P5_16": AI("SCENE_29", 1.0),
  "P6_19": AI("ANIM_10", 0.5), "P6_30": AI("ANIM_11", 0.5), "P6_40": AI("SCENE_14", 0.5), "P8_17": AI("SCENE_15", 2.0),
  "P6_01": (L("lib/07_Montage/Larissa_Mom_Showing 3 OSCS.MOV"), 1.0), "P7_16": AI("SCENE_19", 1.5), "P9_01": AI("SCENE_24", 0.2),
- "P8_06": AI("SCENE_21", 0.5), "P3_08": AI("ANIM_05", 2.5), "P6_08": AI("ANIM_08", 0.3), "P6_18": AI("ANIM_10", 2.0),
+ "P8_06": AI("SCENE_21", 0.5), "P5_13": AI("SCENE_03", 3.0), "P2_10": AI("ANIM_03", 1.5),
+ "P3_02": ("tiktok/newbalance/paulthepodiatrist_7701355007144152342.mp4", 37.0), "P3_04": ("tiktok/newbalance/paulthepodiatrist_7701355007144152342.mp4", 31.0), "P3_08": AI("ANIM_05", 2.5), "P6_08": AI("ANIM_08", 0.3), "P6_18": AI("ANIM_10", 2.0),
  "P6_29": AI("ANIM_11", 2.0), "P6_36": AI("SCENE_25", 0.3), "P6_45": AI("ANIM_12", 0.3),
 }
 # text cards (on a blurred, dimmed related clip): shot -> (lines, background)

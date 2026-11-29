@@ -61,9 +61,14 @@ def super_(lines, size=70, maxw=1000, box=False):
     from text376 import emoji, split_emoji
     parsed = []
     for l in lines:
-        l, e = split_emoji(l); toks = [(t.strip("*"), t.startswith("*")) for t in l.split()]
+        l, e = split_emoji(l); toks, on = [], False
+        for t in l.split():
+            st = t.startswith("*"); en = t.rstrip(".,?!:;\"'…").endswith("*") or ("*" in t[1:])
+            if st: on = True
+            toks.append((t.replace("*", ""), on))
+            if en and (st or on): on = False
         parsed.append((toks, e))
-    def lw(toks, e, f): return sum(_D.textlength(t.upper(), font=f) for t, _ in toks) + _D.textlength(" ", font=f) * (len(toks) - 1) + (f.size * 1.1 if e else 0)
+    def lw(toks, e, f): return sum(_D.textlength(t.upper(), font=f) for t, _ in toks) + _D.textlength(" ", font=f) * (len(toks) - 1) + (emoji(e, int(f.size * 0.95)).width + 22 if e else 0)
     while max(lw(t, e, F(size)) for t, e in parsed) > maxw and size > 40: size -= 2
     f = F(size); sp = _D.textlength(" ", font=f); lh = int(size * 1.18)
     W = int(max(lw(t, e, f) for t, e in parsed)) + 60; H = lh * len(parsed) + 40
