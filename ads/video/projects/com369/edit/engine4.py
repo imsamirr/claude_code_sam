@@ -321,7 +321,7 @@ def caption_chunks(words, secs):
     for a, b in zip(out, out[1:]):                       # display form of the approved claim (user note: write "500,000+")
         if b["text"].startswith("500,000") and re.search(r"\bover$", a["text"]): a["text"] = a["text"][:-4].strip()
     for c in out:
-        c["text"] = re.sub(r"(?:\bover )?500,000(?!\+)", "500,000+", c["text"])
+        c["text"] = re.sub(r"(?i)(?:\bover )?500,000(?!\+)", "500,000+", c["text"])
     out = [c for c in out if c["text"]]
     for a, b in zip(out, out[1:]): a["e"] = b["s"] if b["s"] - a["e"] < 0.6 else a["e"] + 0.2
     return out

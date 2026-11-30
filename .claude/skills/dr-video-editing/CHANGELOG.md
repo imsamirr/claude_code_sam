@@ -11,3 +11,4 @@
 
 ## 2026-11-30 — animation cost target
 - User asked for animation under $5 per task. Tested four cheaper video models on COM471 keyframes; recipe (under 1,000 credits per ad) and test results are in `references/animation_kie.md`, item 7 of the v2 method. `kie.py` now runs any Kie market video model.
+- COM429 v2 rebuilt on the current engine (ported from COM369): real senior footage, one use per clip, no AI presenter, no text cards, top text only for the four competitor names and five numbered features. Ledger entry added with the lessons (library first, `textscan.py` before render, disk check).
