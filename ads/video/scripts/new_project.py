@@ -18,4 +18,4 @@ HOOKS = {{h: [s for s in build_shots(h) if s["sec"] == h] for h in ("H1", "H2", 
 BODY = [s for s in build_shots("H1") if not s["sec"].startswith("H")]
 SECTIONS = sections()
 ''') if not (new / "edit" / "edl4.py").exists() else None
-print("created", new, "- next: vo_script.json, make_vo_v3.py voice/TAKES, edl" + code[3:] + ".py (copy the structure of", P / src / "edit" / ("edl" + src[3:] + ".py") + ")")
+print("created", new, "- next: vo_script.json, make_vo_v3.py voice/TAKES, edl" + code[3:] + ".py (copy the structure of", str(P / src / "edit" / ("edl" + src[3:] + ".py")) + ")")

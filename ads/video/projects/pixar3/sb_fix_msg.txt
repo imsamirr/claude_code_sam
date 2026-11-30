@@ -1,0 +1,15 @@
+Rule check on the 3 briefs before we record VO (please send back corrected final copy; I won't edit your lines myself):
+
+1. Meta personal-attribute / health assertions about the VIEWER. Our rule: never tell the viewer what her body feels or is. These lines need reframing (character's story, "if", or third person):
+   - Body of all 3: "That is why your heels feel like fire before lunch / before your shift is even half over / while your family is just getting started."
+   - COM472 H2: "...are the exact reason your heels feel like broken glass by hour six."
+   - Also check "every uneven stone drives straight into your heel bone", "your heel bone smashes straight down", "your plantar tendon stretches" (second person + body part). The story character (Margaret / Evelyn / Clara) can feel it.
+2. Absolute product promises we can't back: "an anatomical arch support that never collapses", "absorbing the pounding before it ever reaches your joints", "with zero pinching", "with zero pressure points or friction". Keep it strong but not absolute.
+3. Approved claim is "500,000+ customers"; COM472 says "five hundred thousand hardworking women" and COM473 "five hundred thousand women". Use customers (or "500,000+ customers, most of them women" only if your research files say so).
+4. Rocker sole is confirmed (keep it). Stretch-knit upper is confirmed.
+5. Samir wants the three to feel distinct: COM471 and COM473 have the identical product paragraph. Fine to keep the mechanism, but tune each to its world if it helps.
+
+Please return the final H1/H2/H3 VO + hook cards and the final body VO for each ad (only the copy, the scene tables can stay as in the production file), and write it to outputs/PIXAR_FINAL_COPY_COM471-473.md.
+
+6. Budget update from Samir: "Make sure it is still high quality, similar to the reference" (the Pixar pimple-patch ad: every shot moves, hard cuts ~1.6 s). So change the production mix: ~10 ANIMATED clips per ad (8 s each, Veo Lite) instead of 6 + stills. Stage each 8 s clip so it can be cut into 2-3 shots (2-3 actions or a camera move that reveals new framing), and list which shots come out of which clip. Stills only where motion adds nothing. Real footage stays for the second half. Please update the production tables in outputs/PIXAR_PRODUCTION_COM471-473.md accordingly (clip id, the 2-3 shots it feeds with their VO words, keyframe prompt, motion prompt).
+7. Don't put Disney IP in generated frames for COM473 (mouse ears, Mickey balloons, the castle silhouette): the character sheet now uses a coral headband + straw sun visor and a plain red star balloon; the park is a generic fairy-tale theme park. Naming Disney as the destination in VO/cards is fine (our account runs Disney-angle ads); just no Disney characters, ears or castle in the pictures.

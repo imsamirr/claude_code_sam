@@ -1,0 +1,66 @@
+{
+ "_uploads": {
+  "gen/cs471.png": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/cs471.png"
+ },
+ "cs471": {
+  "task": "89594905aae6a12491fb49dd99a9d1c8",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film character model sheet, appealing stylized proportions, soft subsurface skin shading, expressive eyes, clean neutral light-gray studio background, soft 3-point lighting. No text, no labels, no logos, no watermarks. Character: Margaret, 61-year-old woman, petite-medium build, graceful warm grandmotherly look, silver-streaked soft blonde bob ending above the jawline, hazel eyes, laugh lines, rosy cheeks. Outfit: olive washed-linen short-sleeve button-down shirt, cream cotton travel trousers, tan woven leather crossbody camera bag, chunky oversized pastel-pink generic foam running sneakers (no logos). Layout: full-body front view, three-quarter view, side view, and a row of four head close-ups: radiant joy, wincing pain, holding back tears, relieved smile. Also on the right: her husband David, 63, tall, slight dad-bod, silver hair, wire glasses, sky-blue polo, khaki shorts, camera around neck, full-body front view.",
+  "state": "success",
+  "t": 1796012223.2632716,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_d9094469fbe91a9f7f0a90607dd41b6a.png",
+  "credits": 18.0
+ },
+ "cs472": {
+  "task": "37ee0562a80d8f53bfe4baa5eb1e5167",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film character model sheet, appealing stylized proportions, soft subsurface skin shading, expressive eyes, clean neutral light-gray studio background, soft 3-point lighting. No text, no labels, no logos, no watermarks. Character: Evelyn, 53-year-old veteran nurse, medium frame, kind but focused, dark brunette hair with subtle gray strands in a neat low bun, warm brown eyes with light fatigue circles. Outfit: navy-blue scrub top and navy cargo scrub pants, stethoscope around neck, blank hospital ID badge clip, puffy pastel generic running sneakers (no logos). Layout: full-body front view, three-quarter view, side view, and a row of four head close-ups: focused calm, wincing pain, exhausted eyes closed, relieved proud smile. Also on the right: a 27-year-old nurse in teal scrubs with a ponytail, full-body front view.",
+  "state": "success",
+  "t": 1796012225.2960918,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_64b19e91a85db44f6d77c65ddd55f48b.png",
+  "credits": 18.0
+ },
+ "cs473": {
+  "task": "259fe642ffc46e56ca5750328fd469ab",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film character model sheet, appealing stylized proportions, soft subsurface skin shading, expressive eyes, clean neutral light-gray studio background, soft 3-point lighting. No text, no labels, no logos, no watermarks. Character: Clara, 49-year-old plus-size curvy mom (size 18-20), warm maternal presence, soft rounded jawline, dimples, warm green eyes, shoulder-length bouncy auburn curls with a simple coral headband and a straw sun visor. Outfit: coral-pink cotton t-shirt with a small tropical flower print, relaxed cropped denim capris, a canvas tote bag, puffy pastel-pink generic marshmallow sneakers (no logos). Drawn with dignity and charm, never as a joke. Layout: full-body front view, three-quarter view, side view, and a row of four head close-ups: joyful laugh, wincing pain, smiling through tears, relieved happy. Also on the right: her daughter Mia, 10, braided brown pigtails, bright yellow sundress, holding a plain red star-shaped balloon, full-body front view.",
+  "state": "success",
+  "t": 1796012227.1975284,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_d311712ad03829f7574683eac2a1a452.png",
+  "credits": 18.0
+ },
+ "_spend": [
+  {
+   "jobs": "gen/jobs_sheets.json",
+   "before": 9335.49,
+   "after": 9251.49,
+   "used": 84.0,
+   "at": "2026-11-30 04:17:49"
+  },
+  {
+   "jobs": "gen/jobs_ab.json",
+   "before": 9241.49,
+   "after": 9181.49,
+   "used": 60.0,
+   "at": "2026-11-30 04:18:42"
+  }
+ ],
+ "ab_nb2": {
+  "task": "4e002ac1a9d802178bacaab4c2801657",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, 9:16 vertical. Margaret (the woman from the reference character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag, pastel-pink chunky sneakers) sits on ancient weathered Roman marble steps, clutching her heel, tears in her eyes, wincing. Thirty paces behind her, out of focus, her husband David (sky-blue polo, khaki shorts) walks away taking photos among tourists. Warm Mediterranean late-morning sunlight, umbrella pines, ochre facades, cinematic shallow depth of field, 85mm lens, rim light on her hair. No text, no logos.",
+  "state": "success",
+  "t": 1796012290.610432,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_018095151d4b723967e1065b4b463e34.png",
+  "credits": 12.0
+ },
+ "ab_pro": {
+  "task": "f97a6ecd9091fd4a9e1b9077da4e0ec5",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, 9:16 vertical. Margaret (the woman from the reference character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag, pastel-pink chunky sneakers) sits on ancient weathered Roman marble steps, clutching her heel, tears in her eyes, wincing. Thirty paces behind her, out of focus, her husband David (sky-blue polo, khaki shorts) walks away taking photos among tourists. Warm Mediterranean late-morning sunlight, umbrella pines, ochre facades, cinematic shallow depth of field, 85mm lens, rim light on her hair. No text, no logos.",
+  "state": "success",
+  "t": 1796012292.663851,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_7056f519eb4d6394dd145441b6e37859.png",
+  "credits": 18.0
+ }
+}

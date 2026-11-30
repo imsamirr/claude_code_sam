@@ -38,7 +38,7 @@ def create(model, inp):
 def status(tid):
     d = requests.get(f"{API}/jobs/recordInfo", params={"taskId": tid}, headers=H, timeout=60).json().get("data") or {}
     st = d.get("state")
-    if st == "success": return "success", json.loads(d["resultJson"])["resultUrls"]
+    if st == "success": return "success", (json.loads(d["resultJson"])["resultUrls"], d.get("creditsConsumed"))
     if st == "fail": return "fail", d.get("failMsg") or d.get("failCode")
     return st or "waiting", None
 
@@ -66,11 +66,11 @@ def run_jobs(jf, outdir, only=None, force=False):
             pending.append(j); continue  # resume polling
         if j["kind"] == "image":
             inp = {"prompt": j["prompt"], "image_input": [pub(r) for r in j.get("refs", [])], "aspect_ratio": j.get("aspect", "9:16"),
-                   "resolution": j.get("res", "2K"), "output_format": "png"}
-            tid = create(j.get("model", "nano-banana-pro"), inp)
+                   "resolution": j.get("res", "1K"), "output_format": "png"}
+            tid = create(j.get("model", "nano-banana-2"), inp)
         else:
             first = pub(j["first"]) if j.get("first") else None
-            inp = {"model": j.get("model", "veo3_fast"), "prompt": j["prompt"], "aspect_ratio": "9:16",
+            inp = {"model": j.get("model", "veo3_lite"), "prompt": j["prompt"], "aspect_ratio": "9:16",
                    "duration": j.get("duration", 8), "resolution": j.get("resolution", "720p")}
             if first:
                 inp["image_urls"] = [first] + ([pub(j["last"])] if j.get("last") else [])
@@ -84,7 +84,7 @@ def run_jobs(jf, outdir, only=None, force=False):
         for j in pending:
             e = log[j["id"]]; st, res = status(e["task"])
             if st == "success":
-                url = res[0]; e.update(state="success", url=url)
+                url = res[0][0]; e.update(state="success", url=url, credits=res[1])
                 data = requests.get(url, timeout=300).content
                 open(f"{outdir}/{j['id']}.{ext(j)}", "wb").write(data); print("done", j["id"], len(data), flush=True)
             elif st == "fail":
@@ -92,6 +92,8 @@ def run_jobs(jf, outdir, only=None, force=False):
             else: left.append(j)
             save()
         pending = left
+    tot = sum(v.get("credits") or 0 for k, v in log.items() if not k.startswith("_"))
+    print("project credits (sum of creditsConsumed, all jobs in this outdir):", tot, flush=True)
     b1 = balance(); log.setdefault("_spend", []).append({"jobs": jf, "before": b0, "after": b1, "used": round(b0 - b1, 2), "at": time.strftime("%F %T")}); save()
     print("balance", b1, "used", round(b0 - b1, 2), "still pending", [j["id"] for j in pending], flush=True)
 

@@ -5,3 +5,4 @@
 - fix: Budget cut from ~4,800 credits to ~1,000 for 3 ads: Nano Banana 2 keyframes (8 cr) instead of Pro (18), one Pro character sheet per ad, 6 Veo 3.1 Lite hero clips (30 cr) per ad instead of ~18 Veo Fast (60 cr); every other shot = still keyframe animated in the engine (push-in / parallax / shake) or real library footage (Hybrid Bridge).
 - rule: Animation budget per ad ≈ 350 credits (~$1.75). Defaults: Nano Banana 2 for keyframes, Veo 3.1 Lite for motion, max ~6 generated clips per ad; Pro/Fast/Kling only for a specific shot that failed on the cheap model. Check keyframes on a contact sheet before animating. Quote the cost before spending more than ~$2 per ad.
 - scope: all animation/AI generation
+- follow-up quote: "Make sure it is still highquality however. Similar to the reference I sent you to study" → budget raised to ~450 cr/ad so every shot moves (8 s Lite clips cut into 2-3 shots each); stills only fill gaps.

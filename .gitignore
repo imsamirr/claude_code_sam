@@ -54,3 +54,7 @@ ads/video/projects/*/edit/vo3/old/
 ads/video/projects/*/edit/sb_*_result.json
 ads/video/review/media/
 ads/video/research/animation/src/
+ads/video/projects/pixar3/gen/*.png
+ads/video/projects/com47*/gen/*.png
+ads/video/projects/com47*/gen/*.mp4
+ads/video/projects/com47*/build/
