@@ -43,3 +43,25 @@ Not worth it on Kie: Seedance 2.x (3–10× the price per second), Kling 4.0 (pr
 5. Edit in the engine like any project (gen/ clips are exempt from the continuous-take check); the VO, captions, supers, end card and QA are the same.
 6. Log credits per scene in the project README; report the total.
 - Note from the account: AI-illustrated explainers (COM405/COM406) revealed the product late and underperformed. Show our real shoe (library product shots) early, even inside a cartoon.
+
+## Pilot results: COM471-473 (2026-11-30): what worked, and how to repeat it
+- **Cost:** 3 ads × 3 hooks for ~1,200 Kie credits (~$6). Breakdown: 3 character sheets on Nano Banana Pro (18 cr each); 31 keyframes on Nano Banana 2 1K (8 each) plus 3 re-rolls; 28 Veo 3.1 Lite 8 s clips (30 each); Suno V4_5 music bed (`POST /api/v1/generate`, `instrumental: true`, 2 tracks).
+  - Log cost per task from `recordInfo.creditsConsumed`. `scripts/kie.py` records it; the account balance is shared and drops with other routines.
+- **Share across ads:** the cross-section clips (foam pancaking, heel bone, tendon, weight test, arch + rocker) and the claim stills (doctor, podiatrist, HSA card, guarantee seal) served all three ads. Only persona/world shots are per ad, about 8 clips each.
+- **One 8 s clip feeds 2–3 cuts:** stage each prompt with 2–3 actions or camera moves in the same set. Veo cannot cut to another location inside one clip.
+- **Quality checks:**
+  - Contact-sheet every keyframe, and every clip at 0.5/2.5/4.5/7 s, before editing.
+  - Veo can morph late in a clip (V_heel turned into a skeleton after 4 s): use only the clean window; `pixar3/lint.py` checks it.
+  - Veo refused one clip for "third-party content" (a too-branded theme park). Rewrite the motion prompt neutrally and retry; failed tasks cost nothing.
+- **IP:** no Disney ears, characters or castle in generated frames. One keyframe produced a Cinderella-like castle and was re-rolled.
+- **VO:** eleven_v3 Sarah reads long bodies at ~145 wpm even at speed 1.12. Apply pitch-preserving `atempo` to reach ~185 wpm and divide the word times by the same factor (pixar3 notes; slow copies kept as *_final_slow).
+- **Edit:** `projects/pixar3/pixar_edl.py` is the shared builder.
+  - Anchors must be ≥ 1.3 s apart (about 5 VO words at 185 wpm), or the engine drops them and stretches the previous shot. The builder prunes them itself, favouring earlier anchors.
+  - It pulls a gen shot's in-point back so the shot ends inside its 8 s clip.
+- **StefanBrain QA rules (from its review of the cuts):**
+  - Hooks run in strict story order: happy, stumble, collapse, tears. Never open on tears, cut back to happy, then return to tears.
+  - Keep the metaphor character on screen for its own words (heel bone during the heel line, tendon during the tendon line).
+  - The Hybrid Bridge is one-way: once real product footage starts, don't cut back to animation until the festive close.
+  - Never show OUR shoe while the VO condemns "standard footwear".
+  - Real footage in the back half matches the ad's persona (no young mom in the 61-year-old traveller's ad).
+- **Library gotchas:** `misc/orthostretch.2.mp4` is a green-screen clip (don't use it raw). `misc/Ortho shoe 3D VFX full animation revised final.mp4`: 0–12 s is a competitor slipper x-ray, 14–18 s a woman walking in our purple shoe, 20–26 s an x-ray of our shoe's arch.

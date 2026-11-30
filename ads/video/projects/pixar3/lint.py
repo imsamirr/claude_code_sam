@@ -14,4 +14,5 @@ for hook in ("H1", "H2", "H3"):
         if hook != "H1" and not s["sec"].startswith("H"): continue
         d = s["n"] / 30
         if s["src"].startswith("gen/V") and s.get("ss", 0) + d > 7.9: print(hook, "OVERRUN", s["sec"], s["w"], s["src"], f"ss {s.get('ss',0)} + {d:.1f}s")
+        if s["src"] == "gen/V_heel.mp4" and s.get("ss", 0) + d > 3.9: print(hook, "HEEL MORPH", s["sec"], s["w"], f"ss {s.get('ss',0)} + {d:.1f}s")
         if d > 3.6 and not s.get("hook"): print(hook, "LONG", s["sec"], s["w"], f"{d:.1f}s")
