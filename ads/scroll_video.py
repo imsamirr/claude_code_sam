@@ -31,6 +31,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ADS = Path(__file__).resolve().parent
 FONT = ADS / "assets" / "fonts" / "Montserrat.ttf"
+SERIF_FONT = Path(os.environ.get("SCROLL_SERIF_FONT", "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf"))
 KIE = "https://api.kie.ai/api/v1"
 W, H, FPS = 1080, 1920, 60   # full-HD vertical; 60fps so the text can move exactly 1px per frame
 START_Y = 0.60      # the hook's top sits here at t=0 (fraction of H), like the examples
@@ -263,11 +264,15 @@ def paragraphs(script):
     return [re.sub(r"\s+", " ", p).strip() for p in re.split(r"\n\s*\n", script.strip()) if p.strip()]
 
 
-def layout(paras, color):
-    font = ImageFont.truetype(str(FONT), round(46 * W / 720))
-    font.set_variation_by_name("ExtraBold")
+def layout(paras, color, ink=False):
     k = W / 720
-    maxw, lh, gap, stroke = int(W * 0.86), round(56 * k), round(34 * k), round(5 * k)
+    if ink and SERIF_FONT.exists():
+        # "paper skin" (market study 2026-11-30): dark serif ink, no outline, over a typewriter/notebook still
+        font = ImageFont.truetype(str(SERIF_FONT), round(40 * k))
+    else:
+        font = ImageFont.truetype(str(FONT), round(46 * W / 720))
+        font.set_variation_by_name("ExtraBold")
+    maxw, lh, gap, stroke = int(W * 0.86), round(56 * k), round(34 * k), (0 if ink else round(5 * k))
     probe = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
     blocks = []
     for p in paras:
@@ -438,8 +443,9 @@ def build(spec, out_root, only=None, music=None):
     if not clips and not spec.get("background_image"):
         raise RuntimeError("no background clips")
     # 3. text layer
-    color = {"yellow": (255, 236, 64), "white": (255, 255, 255)}.get(spec.get("text_color", "white"))
-    img, tops, text_h = layout(paras, color)
+    tc = spec.get("text_color", "white")
+    color = {"yellow": (255, 236, 64), "white": (255, 255, 255), "ink": (34, 30, 28)}.get(tc)
+    img, tops, text_h = layout(paras, color, ink=(tc == "ink"))
     img.save(d / "text.png")
     if music_only:
         yexpr, total = integer_scroll(tops[0], text_h)

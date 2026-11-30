@@ -151,3 +151,29 @@ Source: `research/competitors/cuurt_longform_2026-11-24.md`. Use the mechanics, 
 5. **Kill the cheap copy:** a narrator who first bought a $40 "memory foam" shoe ("same foam that packs flat by lunch") before the three checks.
 
 For all of these: brand at about 70–75% as the survivor of three hand-checks, a stacked P.S. ("check every shoe against the test, including ours"), and a social-repair payoff.
+
+## From market study 2026-11-30
+Source: `market_study_2026-11-30.md` (51 ads, 38 pages; Atria re-checks of 84 rows).
+
+**Offers:**
+- Black Friday through Dec 5: 60% off, OR buy 2 pairs and get 2 free gifts. Never combined.
+- Christmas Sale Dec 6–31: 60% off plus 2 free gifts when you buy 2 pairs.
+
+StefanBrain writes every word. Each idea names its angle, how it traces to the hero mechanism (CREATIVE_LEARNINGS D: foam collapses by afternoon → arch that holds, rocker, roomy toe box) and the reference whose structure it models.
+
+| ID | Format | Angle | Trace to the hero mechanism | Reference modelled (run evidence) |
+|---|---|---|---|---|
+| MS17 | static | "Told it's just age / part of the job" | The quoted post describes the afternoon collapse in her own words | Radiancy forum-post open m3073270856155189 (249–261 d). Use a real, verified review or post from VOC. |
+| MS18 | static | Women's foot pain dismissed (the double standard) | The dismissal hides the real cause, the collapsing foam | Radiancy m9858021457621468 (325 d). No medical-system attack. |
+| MS19 | scroll video | Same as the best LF15–24 body | Unchanged body | Kathy Miller typewriter scrolls m28568188379470484 / m2141614603393713 (50–51 d). Paper skin, music only, 1 vs 2 px/frame. |
+| MS20 | static | Balance and independence: the "barefoot believer" reversal | Keeps the toe room and the walking; at 60+ the arch needs structure that holds, plus a rocker | Tiffany Mccomb m2864079457300175; same page's grounding reversal (124–126 d). No brand names, no fall statistics. |
+| MS21 | static + any P.S. | "Every shoe quits by afternoon" | The thumb-in-the-heel test proves the foam collapse to the reader herself | SelenePets touch-test m1064678959754606 (77 d) |
+| MS22 | 5 statics, one week | Nurse / teacher / Europe / grandkids / plus-size | One verbatim back half; a different device per front half (ledger clue, anomaly nurse, pedicurist, inherited feet, too-late + proxy) | Niptic (5 devices, ranks 1–3/39); SmoothSpine body port (232–254 d) |
+| MS23 | 2–3 min VO video, ≤600-char caption | Nurse at hour 12, or traveler on day 2 | "Fine at breakfast, different at hour 8" → arch, rocker, toe box | HIKE m2113133805898508 (164 d); BWS m1298639168874132 (220 d) |
+| MS24 | static short cut | Same as each new LF concept | Same | Orthora/BWS 5.4k m4924210697806221 (alive at 18 d, best rank 18/239). Brand late. |
+| MS25 | static, Christmas | Christmas on her feet with the grandkids | She finishes the day standing because the arch didn't flatten | Avera talisman + witness chorus m2602475580229952; WOODRANGER seeded gift m1766923974399694. A second pair bought for her sister mid-story justifies the "buy 2" offer. |
+
+**Notes for the 12-03 batch (LF25–LF34):**
+- **LF32 (2 a.m., holding the wall)** shares its scene with 3 advertisers this week (Sculptara, SmoothSpine, Hike). Give it a different physical detail.
+- **LF34 (long cut):** in footwear nothing over ~12k has survived past 3 weeks this month. Keep it as a test cell and pair it with an MS24 short cut.
+- **Drop these tropes:** "whatever you're doing, keep doing it"; the brand written on the back of a receipt; a woman doctor "about my age".

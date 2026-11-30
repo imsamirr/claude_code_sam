@@ -74,3 +74,48 @@ Evidence: `ads/brands/comfortwear/research/learning/market_study_2026-11-23.md` 
 **Mirrored:** playbook changes into `ads/research/long-form-copy/PLAYBOOK.md`. Rebuilt `ads/research/long-form-copy/longform-ads-skill.zip`.
 - Playbook: added the Cuurt November-wave case study (witness-buyer narrator, behavior-first mystery, evidence device as results log, free at-home test, 3 hand-checks, kill the cheap copy, mirror story). Backlog: 5 test ideas for Comfort Wear.
 - Witness format added to SKILL.md §2.3, with LF15 (Prague step counter) as the model; the 2026-11-26 batch has been reworked to 7 witness concepts plus 3 first-person controls.
+
+## 2026-11-30: third weekly market study
+Evidence: `ads/brands/comfortwear/research/learning/market_study_2026-11-30.md`. 51 new ads from 38 pages are in `hook_loop_bank.csv`, and all 84 rows from 11-16, 11-19 and 11-23 were re-checked. The Meta Ad Library returned 403, so the study is Atria only.
+
+**SKILL.md**
+- **Non-negotiable 4:** read Atria's `last_seen_date`, not `status`, and judge the body, not the ad id. At least 8 "dead" ids had the same body alive at #1–2 on a sibling id. This also corrected several 11-26 "active" readings.
+- **Non-negotiable 11:** more re-use levers with long-run proof:
+  - a same-day length grid (Healyn: 15, 25 and 28.5k × 3 openers, all 68–71 days)
+  - a new video skin over the same caption (Kathy Miller: a static ran 59 days, then a typewriter scroll 50+ days)
+  - porting the body to a new condition (SmoothSpine, 232–254 days)
+  - relaunching on a new ad id before killing a concept
+- **§2.3 length:** footwear caveat. No footwear long copy over ~12k has survived past 3 weeks this month (Sculptara's 9–21k batch died in ≤7 days; Cuurt's 7.5k story at 18 days). Orthora's 1.8–7k stories are alive at 18 days. Each concept now gets a 2–5k short cut; the 15–20k cut stays a test.
+
+**playbook.md** (mirrored into `ads/research/long-form-copy/PLAYBOOK.md`)
+- **§1 prophesied timeline:** downgraded. Elvera died at 3 days and the urologist at 0. The proven form is a line-1 prediction (Nuflos, 154 days).
+- **§2, hooks 25–30:**
+  - 25, gender double standard (Radiancy, 246–325 days)
+  - 26, quoted forum post, real and verified posts only (Radiancy, 249–261 days)
+  - 27, prediction to the reader (Nuflos, 154 days)
+  - 28, industry defiance (SmoothSpine, 232–254 days)
+  - 29, conditional ritual callout (3 advertisers; launches)
+  - 30, same-blood comparison (HIKE; launch)
+  - Also: the investor anti-sell (60 days vs the founder version's 32), a "retire these" trope list, and Healyn's length grid added under hook iteration.
+- **§3, open loops 18–22:** ledger with a planted clue, anomaly messenger, relapse as proof, too-late narrator + proxy, and the self-test refrain (SelenePets, 77 days).
+- **§5:** 11-30 bridges: seed-the-gift purchase, witness chorus, planted object as the analogy, one analogy per failed fix, guilt-release closer, keep-your-current-treatment de-risk. Measured position is 55–71%. "Never named" is a proven pattern for article-LP funnels (109–254 days).
+- **§9:** length evidence on both sides (Healyn's long cuts equal its short cut; Sculptara's long bodies lose in footwear), plus the ad-id survival bands, with the body-vs-id caveat.
+- **§10:**
+  - **Rule 8 sharpened:** industry defiance can last (254 days); telling people to stop care is what burns.
+  - **Rule 12:** footwear's long runners are short (Stepprs 488 days, Orthora 223, BWS 220, HIKE 164), and Hike's statics ran 42–45 days.
+  - **Rule 15:** Orthora's stories alive at 18 days.
+  - **New rules 16–19:** judge bodies and last-seen dates; re-skin and port; footwear video says "support causes falls", so add a belief-split beat; this week's fast deaths.
+- **§11:** the Niptic pattern (one block, one device per front half, plus objection cards that ran 134–153 days).
+- **§13:** compliance additions (copper and grounding claims, fall statistics, "orthopedic expertise", medication percentages, fake *Shark Tank*, profession-switching persona pages).
+
+**scroll_videos.md**
+- **New 11-30 section:**
+  - Four long runners: Estella 120 days; Ageless at 2.8 words/s, 112 days; Kathy Miller's typewriter scrolls, 50–51 days.
+  - **Paper skins** are the fresh variant with proof.
+  - Full voice-over is an exception to watch (North Ridge), not a rule change.
+  - Re-skin, don't rewrite.
+  - The 2–3-minute voice-over plus short-caption lane is footwear's longest-running video shape (HIKE 164 days, BWS 220).
+- **Withdrawn:** the 11-23 square 1:1 tip. Its only example died at 5 days.
+
+**scroll_video.py** (ads/ and skill scripts/)
+- New `"text_color": "ink"` for paper skins: dark serif (DejaVu Serif, or env `SCROLL_SERIF_FONT`) with no outline. Checked by rendering a text layer. White and yellow are unchanged.

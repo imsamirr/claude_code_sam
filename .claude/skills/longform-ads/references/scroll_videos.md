@@ -53,9 +53,39 @@ Source: `ads/brands/comfortwear/research/learning/market_study_2026-11-23.md`. F
 
 **What this changes:**
 1. **The Mode B pace band is 2.5–4.5 words a second.** The only long-run proof is still at 4–4.3 (Estella, Naturva). The slow pair is 4–6 days old. Test both ends on one body: `--px-per-frame 1` (about 2.5) against `--px-per-frame 2` (about 4).
-2. **Square 1:1 is a live scroll format for feed placements.** `scroll_video.py` renders 1080×1920 only. For a 1:1 test, center-crop the finished file with `ffmpeg -i in.mp4 -vf "crop=1080:1080" -c:a copy out_1x1.mp4`. Then check that the hook is inside the crop at second 0: the 9:16 render starts the hook in the lower half, which a center crop can cut off. If it does, re-render with the hook starting higher.
+2. **Square 1:1 is a live scroll format for feed placements.** *(Withdrawn 2026-11-30: its only example, Susan Miller m1662443618619314, died at 5 days, and the slow Ageless cut m1543429487624419 at 3. Keep 9:16.)* `scroll_video.py` renders 1080×1920 only. For a 1:1 test, center-crop the finished file with `ffmpeg -i in.mp4 -vf "crop=1080:1080" -c:a copy out_1x1.mp4`. Then check that the hook is inside the crop at second 0: the 9:16 render starts the hook in the lower half, which a center crop can cut off. If it does, re-render with the hook starting higher.
 3. **Mode C, "chapter one":** a voice-over reads the opening 20–25% of a proven LF body, up to its master loop, over a calm on-topic clip. The video ends on an explicit "the rest is in the caption", and the primary text carries the full story. It is cheaper than a full voiced scroll (about 600 words of ElevenLabs), so it fits the 5k-credit cap. Evidence so far is one advertiser's duplicates at days 1–5, so treat it as a test.
 4. **Unchanged:** music-only for Mode B, the full story as the primary text, and a calm on-topic still. Every scroll in the table follows these.
+
+## Market study 2026-11-30: four long runners, paper skins, and a voice-over exception
+
+Source: `ads/brands/comfortwear/research/learning/market_study_2026-11-30.md`. Frames were checked with ffmpeg; music vs voice was checked with faster-whisper.
+
+| Ad | Run data | Background / text | Audio | Pace | Length |
+|---|---|---|---|---|---|
+| Estella "wasn't gout" m3736136016541332 | **#1 of 864 at 120 days** | ingredient still; white sans, dark shadow | music only | ~4.0 words/s | 469 s / 11.0k |
+| Ageless Beauty "bare-faced" m1915651649406456 | **112 days**, best rank 13/1,068; relaunched unchanged 11-23 | looping AI clip of the narrator's world; white sans | music | **~2.8** | 594 s / 9.0k |
+| Kathy Miller m28568188379470484 | **51 days, rank 2/66** | **typewriter: paper feeding out of the machine; black book serif**, short centered lines | music only | ~4.0 | 413 s / 9.5k |
+| Kathy Miller m2141614603393713 | **50 days, rank 3–4/66** | typewriter; black monospace | music | ~4.3 | 900 s / 22.7k |
+| North Ridge (Auniva) m1128182903359169 | 5 days, rank 3/1,229, up 81 places | still of the narrator outdoors; white bold sans, ~60 words on screen | **full voice-over reading the 21k body** | 2.9 | 1,282 s |
+| Receding Gums m2730788924022066 / Mucus Free Reset m1089390710782215 / Radiancy m4121138841523949 | 3 days (launches) | ruled notebook + handwriting font / green chalkboard + chalk / typewriter | music | ~2.8–3.6 | 607–1,046 s |
+| Dead: Susan Miller square m1662443618619314, Ageless 11-19 cut m1543429487624419, Naturva m1130129209949753 | 5, 3 and 22 days | n/a | n/a | n/a | n/a |
+
+**What this changes:**
+1. **Mode B has long-run proof from three advertisers now** (120, 112 and 50–51 days), at both ends of the pace band. Keep **2.5–4.5 words/s** and keep **9:16**; the square test lost its only example.
+2. **Paper skins are the fresh variant with proof.** A typewriter page, ruled notebook paper or a chalkboard *is* the background, with dark ink text that matches it. It reads as a letter or diary, not a caption.
+   - Proof: Kathy Miller's two typewriter scrolls at 50–51 days, ranks 2–4. Three more advertisers launched paper skins this week.
+   - Footwear has none.
+   - Render with `"text_color": "ink"` plus a `background_image_prompt` such as "top-down photo of a sheet of typewriter paper in an old typewriter, warm daylight" or "ruled notebook page on a wooden table".
+   - A nurse's story fits notebook paper (a shift log). A traveler's fits a typewriter page or a letter.
+   - **QA:** the page must stay light enough for dark text at -0.06 brightness, and no typed words may be visible in the generated image.
+3. **Plain still + white text is crowding in health.** Estella launched 15–20 scrolls on one still on 11-27, and Auniva runs it across 5+ pages. It still works (Estella 120 days), but when a test needs a fresh look, use a paper skin rather than a new photo.
+4. **Mode B+V, full voice-over: an exception to watch, not a rule change.** North Ridge reads the whole 21k body aloud at ~2.9 words/s and is climbing. Music-only stays the default. A voiced Mode B is allowed for a confession or doctor-character narrator, within the ElevenLabs cap, so keep that body ≤9–10k chars.
+5. **Re-skin rather than re-write.** Kathy Miller's 22.6k body ran 59 days as a static, then 50+ days as a scroll. Its newest video is an AI drama of a *different* character over the same caption. A proven LF body can carry several video skins with the caption unchanged.
+6. **The inverse lane: a long voice-over video + a short caption.**
+   - Footwear's longest video runners are 2–3-minute voice-over stories with captions under 900 chars: HIKE m2113133805898508 (139 s / 569 chars, 164 days), BWS m1298639168874132 (137 s / 899 chars, 220 days).
+   - Outside footwear: Metabolae (4–6 min / 437 chars, 64–73 days) and SmoothSpine (75–160 days).
+   - This is the Mode A shape (a written-for-video script, a short caption) at 2–3 minutes. Keep one such control beside the scroll cells.
 
 ## Pipeline: `ads/scroll_video.py`
 
@@ -75,7 +105,7 @@ python ads/scroll_video.py --brand <brand> --spec <variations.json> --music <bed
 | `background` | Veo prompt for the narrator's world |
 | `caption`, `headline`, `landing_page` | The ad's caption, headline and landing page |
 | `offer_swaps`, `alt_hooks` | Dated offer replacements and alternate openings |
-| `text_color` | Optional: white or yellow |
+| `text_color` | Optional: white or yellow (outlined Montserrat), or **ink** (dark serif, no outline) for a paper-skin background. Added 2026-11-30: pair `ink` with a `background_image_prompt` of a typewriter page, ruled notebook paper or a letter. Override the font with env `SCROLL_SERIF_FONT`. |
 
 - **Spec fields:** `background_image` holds the photo prompt; ComfortWear's `background_image_prompt` is mapped to it. `"audio": "music"` or `"voice"`. ComfortWear's `"voiceover": true` maps to `"audio": "voice"`, and a spec with no `audio` field is **music-only** (voice is opt-in). `--no-voice` forces music-only. `el_voice_id`, or `el_voice` (a name: Rachel, Matilda, Aria, Jessica, Laura, Brian), picks the voice. The default comes from the narrator's age and gender.
 ### Still-image backgrounds, music-only and voice specs (both brands, shared script merged 2026-11-12)
