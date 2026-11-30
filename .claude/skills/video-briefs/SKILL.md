@@ -92,6 +92,35 @@ Batches: send all asks in one message (parallel), save `chats.json` (page id, re
 run) in the batch folder, then start `scripts/waitfetch.sh` in the background. Use `sbfetch.py` instead
 of `get_job_result` so full briefs and artifact URLs don't flood the conversation.
 
+## 3b. Account learnings to apply (weekly WearOrtho deep dives, Nov 16–30; details and numbers in
+`research/wearortho_deepdive_learnings.md`, refresh it from each new Monday report)
+
+Pass the relevant ones to StefanBrain as facts and check drafts against them:
+1. **Name the audience in line one** (plus-size + Disney, 60+ + Europe, nurse + 12-hour shift). Anonymous
+   hooks get thumbstops but not sales (Kyro369v2: 62% hook rate, 0.79 ROAS).
+2. **Podiatrist/doctor on screen by 0:03** (at latest ~0:16 after an identity hook), over real audience
+   footage. Removing the expert killed COM374 (1.70 → 0.73). Say "podiatrist-recommended" out loud.
+3. **Reveal ComfortWear early** (~0:15–0:45). Most top videos name it at 1:16–2:31 when 2–9% are left;
+   early reveals double p50 retention (COM225 at 0:32, COM367 in frame 1). If the reference reveals late,
+   keep its structure but flag the reveal timing in the editor notes, or ask for an answer-first cut.
+4. **Prove the mechanism on camera:** thumb press into flattened foam vs our arch, hour 1 vs hour 10, or one
+   shoe each on the same person for a shift. No current video does it yet.
+5. **One offer per ad**, the same in voiceover, text, headline and end card, **30 days everywhere** (the
+   30/45 split is the #1 objection). Give a non-discount reason to buy now (FSA deadline Dec 31, gifting,
+   trip date); COM408's FSA angle has the account's highest AOV.
+6. **Real people, real footage.** AI-acted drama and storybooks lost ~$3k at 0–1.2 ROAS. Animation is fine
+   for explainers Samir asks for, but flag it as a test.
+7. **Nurse creative every batch** (carried Nov 23–29 at 1.51–1.85). **Plus-size Disney/60+ winners break at
+   2–3x spend:** iterate proven scripts with a fresh situation/season rather than only writing new ones.
+8. **Landing page must match the avatar** (Disney, nurse, HSA, 60+, Europe, gift pages; never "this
+   summer"). Note the intended page in the Strategist's Note.
+9. **Formats against fatigue:** real-actor relationship drama, talking product, comedy parody, song ads
+   (no focus brand runs one), silent 6–10s loops. Avoid more BOGO-founder or "last chance" clones.
+10. **Proof on screen** only from real sources: star rating, customer count and named reviews must be
+    confirmed by Samir before use; never "500,000 nurses/women". Our $60 price only when Samir asks for it.
+11. Keep the iterated winner's **core emotion** (bench vs fireworks; $530 regret; betrayed by the
+    recommended shoe; FSA money vanishing).
+
 ## 4. Review checklist (StefanBrain reliably slips on these)
 
 Send substantive fixes back in the same chat ("keep everything else as is, return the full revised
