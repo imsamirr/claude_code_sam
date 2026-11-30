@@ -1,0 +1,17 @@
+balance 4819.49
+submitted V_h1b 15090236623516684edbb19f75d6d04c
+submitted V_b4b f27d0be451165c45c31953897fdeee91
+submitted V_b5b 85392caa974a4e759e14a6e0452e4925
+submitted V_b6a c5c6c40e7d36e2f3280bb608779cc586
+submitted V_b6b 0d31183385e80d5ea90e511c9c9bf94a
+submitted V_b7b 283b38e63f261da0bba78dc22f841246
+submitted V_b10c 26faffa2dc9a68c93c2c58f35428a25b
+done V_h1b 8256852
+done V_b5b 4949777
+done V_b6b 4585106
+done V_b10c 5601325
+done V_b4b 6347825
+FAIL V_b7b Internal Error, Please try again later.
+FAIL V_b6a Internal Error, Please try again later.
+project credits (sum of creditsConsumed, all jobs in this outdir): 529.0
+balance 3582.49 used 1237.0 still pending []

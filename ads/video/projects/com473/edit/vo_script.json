@@ -1,60 +1,62 @@
 [
  {
   "id": "H1",
-  "text": "This plus-size mom spent eleven months planning her family's dream vacation, only to end up trapped on a park bench by noon.",
-  "card_red": "TRAPPED ON THE BENCH",
-  "card_black": "WHY CLOUD SNEAKERS FAIL PLUS-SIZE WALKERS AT DISNEY"
+  "text": "Outside the ride line, my ten-year-old daughter whispered, 'It's okay, Mommy. You can wait on the bench like last time.'",
+  "label": "DISNEY TRIP COMING UP? WATCH THIS"
  },
  {
   "id": "H2",
-  "text": "Running shoe brands will not admit this, but ultra-soft cloud foam was never engineered to carry a curvy woman across twenty thousand steps.",
-  "card_red": "THE CLOUD FOAM SCAM",
-  "card_black": "Why marshmallow shoes collapse under real body weight."
+  "text": "If you've got Disney on the calendar, listen before your child gently says, 'You can wait on the bench, Mommy.'",
+  "label": "FEET HURTING THROUGH VACATION? WATCH THIS"
  },
  {
   "id": "H3",
-  "text": "There is nothing more heartbreaking than telling your kids to go on the rides without you because your walking shoes gave out four miles in.",
-  "card_red": "'GO WITHOUT ME, SWEETIE'",
-  "card_black": "The walking shoe mistake keeping moms on the sidelines."
+  "text": "Back at the hotel, I cried scrolling Disney photos with zero pictures of me after Mia said to wait on benches.",
+  "label": "THINK SNEAKERS CAN HANDLE THEME PARKS?"
  },
  {
   "id": "P1",
-  "text": "Theme park asphalt is brutal. And when a family is logging twenty thousand steps across the park, trendy marshmallow sneakers actually work against the body."
+  "beat": 2,
+  "text": "Mia was trying to be sweet, but that sentence crushed me. I'd spent eleven months planning this Disney vacation for her, saving every spare dollar."
  },
  {
   "id": "P2",
-  "text": "Those pillowy running shoes feel heavenly straight out of the box. But they are engineered for lightweight runners, not full-day family vacations. Under continuous adult body weight, soft foam pancakes flat before lunch."
+  "beat": 3,
+  "text": "But by noon on day one, miles of baking theme park asphalt took their toll. My marshmallow sneakers flattened under my body weight, my heels felt like fire, and my swollen toes were trapped."
  },
  {
   "id": "P3",
-  "text": "Once that cushion collapses, the shoe provides zero structural support. The heel bone smashes straight into hard asphalt with every step, and the plantar tendon stretches like an over-pulled rubber band. That is why Clara's heels felt like fire while her family was just getting started."
+  "beat": 4,
+  "text": "Everyone always told me to lose weight or buy more cushion. So I bought the squishiest cloud shoes I could find, convinced more pillow meant less pain."
  },
  {
   "id": "P4",
-  "text": "The answer is not squishy foam that quits by noon. Curvy walkers need real structural support that holds its ground."
+  "beat": 5,
+  "text": "That night at the hotel, I scrolled through our vacation camera roll while soaking my feet. I wasn't in a single picture. I'd spent half the day on benches."
  },
  {
   "id": "P5",
-  "text": "This is ComfortWear Ortho."
+  "beat": 6,
+  "text": "The next morning I called my sister Denise, who's also plus-size and walks theme parks from open to close. She laughed: \"Soft isn't support, Clara. Cloud shoes were built for lightweight runners.\" She showed me her ComfortWear Ortho shoes: firm arch support engineered to hold its shape under real adult weight, a wide toe box, and a seamless stretch-knit upper that gently relaxes over swollen afternoon feet."
  },
  {
   "id": "P6",
-  "text": "Built with robust anatomical arch support engineered to hold its shape under full body weight all day long, keeping arches elevated over miles of hot asphalt. Underneath, the rocker sole rolls each stride forward smoothly, cushioning the pounding before it stresses tired knees and joints."
+  "beat": 7,
+  "text": "I ordered a pair before our next family trip. They're podiatrist and doctor-recommended, trusted by over 500,000 customers, with a thirty-day money-back guarantee."
  },
  {
   "id": "P7",
-  "text": "And the seamless stretch-knit upper gently expands over bunions and swollen afternoon feet, easing pressure without pinching."
+  "beat": 8,
+  "text": "Neighborhood test walks felt effortless. When we returned to Orlando, our family walked from rope drop straight through the fireworks over twenty thousand steps."
  },
  {
   "id": "P8",
-  "text": "Doctor-recommended, podiatrist-recommended, and trusted by over five hundred thousand customers. They are even HSA and FSA eligible."
+  "beat": 9,
+  "text": "Back at the hotel, Mia smiled at my phone: \"Mommy, you're in all the pictures this time.\""
  },
  {
   "id": "P9",
-  "text": "Right now, our Black Friday Sale is live: get sixty percent off sitewide, plus free shipping until December fifth. Every pair is backed by our thirty-day money-back guarantee. If you do not love walking in them, send them back for a full refund."
- },
- {
-  "id": "P10",
-  "text": "Tap the link below to claim sixty percent off before the sale ends."
+  "beat": 10,
+  "text": "It took me years to realize my body was never the problem. Putting all my weight on soft foam that flattens out was. If you've got a theme park trip on the calendar, don't make my mistake. ComfortWear is running their Holiday Sale: sixty percent off sitewide plus free shipping, backed by a thirty-day money-back guarantee. Tap below to try yours risk-free."
  }
 ]

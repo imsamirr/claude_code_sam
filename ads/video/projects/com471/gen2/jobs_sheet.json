@@ -1,0 +1,14 @@
+[
+ {
+  "id": "cs471_ruth",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "aspect": "16:9",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film character model sheet, appealing stylized proportions, soft subsurface skin shading, clean neutral light-gray studio background. No text, no labels, no logos. Character: Ruth, a sprightly 72-year-old woman, short white pixie haircut, bright blue eyes, laugh lines, upright energetic posture, bright coral windbreaker, navy capri pants, small tan backpack, wearing purple knit slip-on walking sneakers with thick white curved soles. Layout: full-body front view, three-quarter view, side view, and three head close-ups: knowing smile, laughing, kind concern. Same art style as the reference sheet.",
+  "refs": [
+   "../../pixar3/gen/cs471.png",
+   "../../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ }
+]

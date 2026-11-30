@@ -1,0 +1,585 @@
+{
+ "_uploads": {
+  "../../pixar3/gen/cs472.png": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/cs472.png",
+  "../../../../brands/comfortwear/reference/shoe_black_white.png": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/shoe_black_white.png",
+  "../gen2/cs472_cast.png": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/cs472_cast.png",
+  "./K_b5a.png|6185139|1796062892": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796062892_K_b5a.png",
+  "./K_b6b.png|6777839|1796062866": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796062866_K_b6b.png",
+  "./K_b7a.png|6909938|1796062870": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796062870_K_b7a.png",
+  "./K_b7b.png|6484286|1796062873": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796062873_K_b7b.png",
+  "./K_b9b.png|6432449|1796063160": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796063160_K_b9b.png"
+ },
+ "cs472_cast": {
+  "task": "82ed823d07b7ebf4d223181fb79c2ebd",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film character model sheet, appealing stylized proportions, clean neutral light-gray studio background. No text, no labels, no logos. Three characters, each full-body front view plus one head close-up, same art style as the reference sheet: (1) the charge nurse: woman of 45, short auburn hair, burgundy scrubs, clipboard, brisk and stern; (2) Dolores: 64-year-old nurse, silver bob, pink floral scrub top and navy scrub pants, warm crinkled eyes, upright and lively, wearing black knit slip-on sneakers with thick white soles; (3) a female doctor in a white coat, 50, dark skin, short curly hair, kind smile.",
+  "state": "success",
+  "t": 1796062737.6663523,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_d542f4466a51bed6a356b4c668da0a75.png",
+  "credits": 18.0
+ },
+ "_spend": [
+  {
+   "jobs": "jobs_sheet.json",
+   "before": 4867.49,
+   "after": 4574.49,
+   "used": 293.0,
+   "at": "2026-11-30 18:19:43"
+  },
+  {
+   "jobs": "jobs_kf.json",
+   "before": 4574.49,
+   "after": 3818.49,
+   "used": 756.0,
+   "at": "2026-11-30 18:22:34"
+  },
+  {
+   "jobs": "jobs_kf.json",
+   "before": 3818.49,
+   "after": 3715.49,
+   "used": 103.0,
+   "at": "2026-11-30 18:24:36"
+  },
+  {
+   "jobs": "jobs_kf.json",
+   "before": 3715.49,
+   "after": 3589.49,
+   "used": 126.0,
+   "at": "2026-11-30 18:26:30"
+  },
+  {
+   "jobs": "jobs_vid.json",
+   "before": 3582.49,
+   "after": 1552.49,
+   "used": 2030.0,
+   "at": "2026-11-30 18:39:14"
+  },
+  {
+   "jobs": "jobs_vid.json",
+   "before": 1505.49,
+   "after": 1260.49,
+   "used": 245.0,
+   "at": "2026-11-30 18:47:17"
+  }
+ ],
+ "K_h1a": {
+  "task": "79bc3a3a87ffe4967bc165304ace802c",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Wide hospital ICU corridor: a red emergency light flashes above an open patient-room door, nurses rush toward it; in the foreground Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope) starts toward the room with a visible limp, in puffy pastel running sneakers.",
+  "state": "success",
+  "t": 1796062785.6220932,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_b156fc8502f047f45150b352daf5c89f.png",
+  "credits": 12.0
+ },
+ "K_h1b": {
+  "task": "0a27b5bdd5c2f36c2bf08f8fe4b50024",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. ICU corridor with a red emergency light glowing on the wall. In the foreground on the left, the charge nurse (from the character sheet: woman of 45, short auburn hair, burgundy scrubs, clipboard, brisk and stern) stands with her free hand raised palm-out in a clear stop gesture toward Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope), who has stopped mid-step facing her, shoulders dropping, face falling. Behind them Maria (from the character sheet: 27-year-old nurse, ponytail, teal scrubs) runs toward the open patient room.",
+  "state": "success",
+  "t": 1796063124.7597728,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_0cc8e0ee3a1fd17bb3e54b78f5b0bb0f.png",
+  "credits": 12.0
+ },
+ "K_h2": {
+  "task": "a13430478c5ab2375b28f97b15b3b820",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Wide busy nurses' station on a long shift, a round wall clock above, monitors glowing: Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope) stands at the counter mid-shift, one hand pressed to her lower back, shifting her weight off one foot, tired; other nurses hurry around her.",
+  "state": "success",
+  "t": 1796062789.7154062,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_9c7c5bc1e33bce487f32ecbdeea335f2.png",
+  "credits": 12.0
+ },
+ "K_h3": {
+  "task": "94f091e0d3f9f0a04819c9562d7a7f79",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Night, a concrete hospital parking garage, wide: a single small car under a ceiling light, interior light on; inside, Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope) in navy scrubs sits in the driver's seat crying over her phone. Rows of empty spaces.",
+  "state": "success",
+  "t": 1796062791.6514022,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_38e1d1c56571034d27b77a38dde1e293.png",
+  "credits": 12.0
+ },
+ "K_b2a": {
+  "task": "591691bfb8d0414b953958b48ca4c10b",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. ICU corridor: Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope) stands alone and still in the middle of the hallway, seen from the side, as the patient-room door swings shut in front of her; red light reflecting on the floor; her shoulders drop.",
+  "state": "success",
+  "t": 1796062793.5807989,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_62f6c0fa451f36fcaf7ed47bc37ed330.png",
+  "credits": 12.0
+ },
+ "K_b2b": {
+  "task": "329f2a4f3faf31bbe6783507fcdb5cdc",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Flashback in warm golden light: a younger Evelyn in her thirties (same face, all-dark hair in a bun, navy scrubs) sprinting first through swinging ICU double doors, two colleagues running behind her, heroic and fast.",
+  "state": "success",
+  "t": 1796062795.6110632,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_a01743e1cdd6bcb3cc7aa0805607f724.png",
+  "credits": 12.0
+ },
+ "K_b3a": {
+  "task": "8a22e37fa9fd432f2e61f076303bd26b",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Hospital supply room, shelves of boxes: Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope) hides behind a shelf, leaning on the wall with one foot lifted off the floor, eyes squeezed shut in pain, a hand over her mouth so nobody hears.",
+  "state": "success",
+  "t": 1796062797.3591802,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_664d636d7b2e1eb78f45a6a0c4e7a468.png",
+  "credits": 12.0
+ },
+ "K_b3b": {
+  "task": "bdffd2a7d11214d6a79fef8763bdf87c",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Stylized 3D side-view cutaway of ONE single foot (one foot only, seen from the side, toes pointing right) in a soft running shoe standing on a thin shiny vinyl floor tile over a thick grey concrete slab: the foam under the heel is squashed thin, the heel bone glows red with shock lines rising, the concrete is massive and hard below. The foot large in the upper two-thirds, dark hospital-floor background.",
+  "state": "success",
+  "t": 1796062799.2959378,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_f36c854cf6e1737f1858782fa0b909b3.png",
+  "credits": 12.0
+ },
+ "K_b3c": {
+  "task": "18ae693d933054ba8955105fb344924e",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Close-up at floor level in a hospital break room: Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope)'s swollen foot bulging against the tight upper of a pastel running sneaker, laces straining, ankle puffy; navy scrub hem above. The shoe is in the upper half of the frame.",
+  "state": "success",
+  "t": 1796062801.0919747,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_73a936f769659ead6ee6992c4f0b06ef.png",
+  "credits": 12.0
+ },
+ "K_b3d": {
+  "task": "2df99db0bba23e3f3aa8ece085f3ebdb",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Night, inside a car driving through a rainy city: low angle from the footwell showing Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope)'s bare foot on the pedal, her sneakers lying on the passenger-side floor; streetlights sweep across.",
+  "state": "success",
+  "t": 1796062803.0426164,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_9ed964ba6d5aa9119c1098bed460251d.png",
+  "credits": 12.0
+ },
+ "K_b4a": {
+  "task": "76164e6f142203a13c7ffb19515fba58",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Hospital break room: three nurses in different coloured scrubs at a table each proudly hold something up toward Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope): one a heavy stiff black nursing clog with a thick wooden-looking sole (no logo), one a chunky maximal-cushion running shoe with an exaggerated extra-thick soft white foam midsole (pastel colours, no logo), one a pair of orthotic insoles and compression socks. Evelyn listens with a tired half-smile.",
+  "state": "success",
+  "t": 1796062804.983216,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_05db51473fb79655b293f5af27f4e0fd.png",
+  "credits": 12.0
+ },
+ "K_b4b": {
+  "task": "95ffc7ba0bf0b888a801d42ce0e569fd",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Inside an open staff locker: a messy pile of worn-out shoes: a heavy stiff black nursing clog with a thick wooden-looking sole (no logo), two a chunky maximal-cushion running shoe with an exaggerated extra-thick soft white foam midsole (pastel colours, no logo) whose thick foam is visibly crushed flat on the heel side, loose insoles and rolled compression socks. Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope)'s hand tosses one more flattened running shoe onto the pile.",
+  "state": "success",
+  "t": 1796062806.9592154,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_284ecaa3d6a9d19c2de32f74b569a97a.png",
+  "credits": 12.0
+ },
+ "K_b5a": {
+  "task": "d0bbbf46154748cf6bfc2b860e1fda6f",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Night, inside the parked car in the garage: Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope) in the driver's seat lit by the phone, tears on her cheeks, typing with her thumbs; steering wheel and dashboard glow. Her face in the upper half of the frame.",
+  "state": "success",
+  "t": 1796062808.875904,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_34fc3f21330947cd104905a6363fa7f0.png",
+  "credits": 12.0
+ },
+ "K_b6a": {
+  "task": "610a68c3fdc06cf00c3ab1b109981f13",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Hospital locker room: Dolores (from the character sheet: 64-year-old nurse, silver bob, pink floral scrub top, warm crinkled eyes, upright and lively) walks in carrying a cardboard box of her belongings with a small potted plant and a goodbye balloon tied to it, and notices Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope) sitting on the bench with her head in her hands.",
+  "state": "success",
+  "t": 1796062810.8809934,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_2a3079613cf7fa6bf810fee9a4636bbb.png",
+  "credits": 12.0
+ },
+ "K_b6b": {
+  "task": "3c1d11eb51c72d19136023ac9585eed4",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Locker room bench: Dolores (from the character sheet: 64-year-old nurse, silver bob, pink floral scrub top, warm crinkled eyes, upright and lively) has slipped off one shoe and hands it to Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope), who takes it in both hands and looks at it closely. The shoe is the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style. Dolores points at it with a knowing smile.",
+  "state": "success",
+  "t": 1796062812.8641684,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_fad3e9b04025dce5abd4b796d99a9eee.png",
+  "credits": 12.0
+ },
+ "K_b6c": {
+  "task": "c16e73ac1080207593c2c35142eac629",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Side-by-side comparison on a locker-room bench, two hands pressing down from above: on the left a chunky maximal-cushion running shoe with an exaggerated extra-thick soft white foam midsole (pastel colours, no logo) folding and squashing flat like a marshmallow under the hand; on the right the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style keeping its shape firmly under the other hand. Clear, simple, both shoes in the upper two-thirds.",
+  "state": "success",
+  "t": 1796062814.9086916,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_0103dd9f2266c438e083c2b71504883e.png",
+  "credits": 12.0
+ },
+ "K_b6d": {
+  "task": "b09f8835b85695d0fcc0d10550a21a62",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Stylized 3D side-view cutaway of ONE single foot (one foot only, seen from the side, toes pointing right) inside the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style standing still on a hospital vinyl floor: a firm teal arch-support layer under the arch holds its curve, the arch is lifted and calm blue, the heel rests on cushioning with no shock lines. The foot large in the upper two-thirds.",
+  "state": "success",
+  "t": 1796062817.1974669,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_fe0c569415d1bb4d54feb6678ed41484.png",
+  "credits": 12.0
+ },
+ "K_b6e": {
+  "task": "488205ab20ba96f85cbebedc57381d12",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Macro close-up of the front of the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style on a slightly swollen foot: the black stretch-knit upper gently expanding around the foot, slightly see-through like an x-ray so relaxed toes with room are visible inside. Hospital floor below.",
+  "state": "success",
+  "t": 1796062819.0157619,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_8bd5a2ae1b793b7697fe1a6bf897475f.png",
+  "credits": 12.0
+ },
+ "K_b7a": {
+  "task": "6e9572ed328d771f9e95a589cf2a7897",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Break-room couch: Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope) holds her phone in one hand and a plain teal health-savings card in the other; on the phone screen a clean checkout page showing the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style (no text). She is smiling for the first time.",
+  "state": "success",
+  "t": 1796062820.949564,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_13b67d112f862d824c9173f98d124990.png",
+  "credits": 12.0
+ },
+ "K_b7b": {
+  "task": "a08a6296897abf7cba220e24c8ed78a8",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Hospital hallway: a female doctor in a white coat and a male podiatrist in teal scrubs holding a foot model both give a thumbs-up toward a pair of the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style that the doctor holds up.",
+  "state": "success",
+  "t": 1796062822.8979194,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_8bbd46e129343d40a38729224ab68419.png",
+  "credits": 12.0
+ },
+ "K_b7c": {
+  "task": "23b9093db79d06032f29fdfc6c0a9fa4",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Wide joyful shot of a huge hospital atrium filled to the balconies with smiling nurses and women in scrubs of every colour, every one wearing the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style, waving up at the camera.",
+  "state": "success",
+  "t": 1796062824.9416091,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_3577aba0e1324d06b385eef853e2a64b.png",
+  "credits": 12.0
+ },
+ "K_b8a": {
+  "task": "a5aa003e8605de10a008bed16c1436de",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Morning light through hospital windows: Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope) strides down the corridor pushing a medication cart, upright and smiling, wearing the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style; full body in the upper two-thirds.",
+  "state": "success",
+  "t": 1796062826.761017,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_252533dc6a6d6061ea9ccf5014ace98f.png",
+  "credits": 12.0
+ },
+ "K_b8b": {
+  "task": "2e32aa9c7a6afd61b7f4a192aba2ea73",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Late at night at the nurses' station, dark windows, wall clock: a young nurse slumps exhausted against the counter while Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope), wearing the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style, walks past briskly with a chart, still energetic.",
+  "state": "success",
+  "t": 1796062828.682276,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_ac26f62be8a4a48477651baa21582748.png",
+  "credits": 12.0
+ },
+ "K_b8c": {
+  "task": "9a3ee72a4e325546705a4a025df56aa3",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Night, hospital parking garage: Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope) walks upright and easy straight toward her car, bag on her shoulder, twirling her keys, wearing the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style; no limp. Low angle that keeps her whole body in the upper two-thirds.",
+  "state": "success",
+  "t": 1796062830.7020717,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_7caff810d0ea01eeabef6384dd8e40bd.png",
+  "credits": 12.0
+ },
+ "K_b9a": {
+  "task": "055a861388ee8531a62669dc78a8efd6",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. ICU corridor, red emergency light flashing above a room door: Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope), wearing the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style, runs first through the doorway, well ahead of two other nurses.",
+  "state": "success",
+  "t": 1796063009.8906686,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_87d57ac2a2b5ccefdbd318098aee72f5.png",
+  "credits": 12.0
+ },
+ "K_b9b": {
+  "task": "59a3d4c42ea7f4cf062a8768126e1b25",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Medium shot at the nurses' station: the charge nurse (from the character sheet: woman of 45, short auburn hair, burgundy scrubs, clipboard, brisk and stern) gives Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope) a small impressed nod and the hint of a smile; Evelyn, slightly out of breath, smiles back proudly. Evelyn wears the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style (black, clearly visible on her feet).",
+  "state": "success",
+  "t": 1796063126.6918437,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_65a29077c151ca2174568d879371e07f.png",
+  "credits": 12.0
+ },
+ "K_b9c": {
+  "task": "05b5e55a790e483457f9acdbff97a680",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Evening at home on a sofa, warm lamp: over-the-shoulder close-up of a phone in Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope)'s hand; on the screen a simple white document page icon with a big red trash-can button under it (no text, no face); her thumb is about to press the button. The phone in the upper half of the frame.",
+  "state": "success",
+  "t": 1796063128.600902,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_8f6d73b4984ec56540b4aada2d02da38.png",
+  "credits": 12.0
+ },
+ "K_b10a": {
+  "task": "2223d59dad41b9847cb8a3918d937b8f",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope) stands in a hospital corridor decorated with holiday garlands and warm lights, facing the camera and speaking warmly to the viewer. In one raised hand she dangles ONE worn-out pastel pink-and-mint chunky running shoe whose thick foam sole is crushed flat. On her feet she wears the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style. Only one shoe in her hand.",
+  "state": "success",
+  "t": 1796063130.649504,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_ff54ce92fbc01521b9ef1be683daead2.png",
+  "credits": 12.0
+ },
+ "K_b10b": {
+  "task": "1f06b17bb0d34bf2306615115562d955",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Hero product shot: an open gift box with a red ribbon on the nurses' station counter, inside it a pair of the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style; holiday garland, warm string lights and soft bokeh; a stethoscope beside the box. The box in the upper half of the frame, clean space below.",
+  "state": "success",
+  "t": 1796062840.7999182,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_d517a7dfdbe9fc2ffb4548a0688d2fc4.png",
+  "credits": 12.0
+ },
+ "V_h1a": {
+  "task": "5b130b2e72f34014b46a4256d7942149",
+  "kind": "video",
+  "prompt": "The red light pulses; two nurses run past; Evelyn hurries after them, limping, one hand on the wall rail. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only.",
+  "state": "success",
+  "t": 1796063369.4151556,
+  "url": "https://tempfile.aiquickdraw.com/v/96be45bc1a195a690de04f96cf33d395_0_1796063525.mp4",
+  "credits": 35.0
+ },
+ "V_h1b": {
+  "task": "86c841d1580f4c9bd5764927906b26cc",
+  "kind": "video",
+  "prompt": "The charge nurse shakes her head at Evelyn and waves Maria through; Maria sprints past; Evelyn stops, mouth slightly open, and lowers her eyes. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only.",
+  "state": "success",
+  "t": 1796063371.4496186,
+  "url": "https://tempfile.aiquickdraw.com/v/1ccbd3e5b038be628a5b48b9152f0040_0_1796063519.mp4",
+  "credits": 35.0
+ },
+ "V_h2": {
+  "task": "95f7462a4a05608a5506cb896cec0b5d",
+  "kind": "video",
+  "prompt": "Nurses hurry past in both directions; Evelyn shifts from foot to foot, rubs her back and glances up at the clock. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only.",
+  "state": "success",
+  "t": 1796063373.3726785,
+  "url": "https://tempfile.aiquickdraw.com/v/7365da591e9629fdb63d4f54840676fd_0_1796063491.mp4",
+  "credits": 35.0
+ },
+ "V_h3": {
+  "task": "5cdd3cbd5cfcfbae62d17f75d9f0d27f",
+  "kind": "video",
+  "prompt": "Slow push-in toward the windshield; she wipes her eyes with the back of her hand and looks at the phone. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only.",
+  "state": "success",
+  "t": 1796063375.3475552,
+  "url": "https://tempfile.aiquickdraw.com/v/9c0e401740fe47b3b6406d1215bc492c_0_1796063484.mp4",
+  "credits": 35.0
+ },
+ "V_b2a": {
+  "task": "7158d1fd63baffa77f85e17a1330d687",
+  "kind": "video",
+  "prompt": "The door closes; the red light keeps pulsing; Evelyn slowly lowers her hand and looks at her feet. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only.",
+  "state": "success",
+  "t": 1796063377.2929285,
+  "url": "https://tempfile.aiquickdraw.com/v/7c1aaa2961b82180f52c15fbb6f17cd6_0_1796063488.mp4",
+  "credits": 35.0
+ },
+ "V_b2b": {
+  "task": "77b9170ff0448d5ec3444f9b1ac1e731",
+  "kind": "video",
+  "prompt": "She bursts through the doors at a run, focused and quick, the colleagues following; the doors swing behind them. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only.",
+  "state": "success",
+  "t": 1796063379.250157,
+  "url": "https://tempfile.aiquickdraw.com/v/6242bb690b07194eb1961fa40963693a_0_1796063487.mp4",
+  "credits": 35.0
+ },
+ "V_b3a": {
+  "task": "7bf91c56cc6de98ff1cbcdb134957168",
+  "kind": "video",
+  "prompt": "She lifts her sore foot, rolls the ankle and winces silently, then quickly straightens up as a shadow passes the door. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only.",
+  "state": "success",
+  "t": 1796063381.0184004,
+  "url": "https://tempfile.aiquickdraw.com/v/86e9481dc792b61bec546187a081b898_0_1796063482.mp4",
+  "credits": 35.0
+ },
+ "V_b3b": {
+  "task": "d6e9939e7d27b669bc52af863881a44e",
+  "kind": "video",
+  "prompt": "The foot shifts its weight down: the foam squashes flatter and red shock lines rise from the concrete into the heel; slow push-in. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only.",
+  "state": "success",
+  "t": 1796063383.100741,
+  "url": "https://tempfile.aiquickdraw.com/v/afb402f839dc7eca8be27145fa530361_0_1796063506.mp4",
+  "credits": 35.0
+ },
+ "V_b3c": {
+  "task": "818b7a2bbc2dda33c6c72be90b058a29",
+  "kind": "video",
+  "prompt": "The swollen foot presses against the tight shoe, the laces strain and creak; she loosens them with a sigh and the foot bulges out. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only.",
+  "state": "success",
+  "t": 1796063385.139322,
+  "url": "https://tempfile.aiquickdraw.com/v/67eafaadc43a2ac0d17b95c346b2063f_0_1796063495.mp4",
+  "credits": 35.0
+ },
+ "V_b3d": {
+  "task": "6fb63ec8e5f5bd9682e7d56a20008644",
+  "kind": "video",
+  "prompt": "Streetlights pass rhythmically; her bare foot presses the pedal gently; the empty sneakers slide a little on the floor. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only.",
+  "state": "success",
+  "t": 1796063387.0755944,
+  "url": "https://tempfile.aiquickdraw.com/v/4191f4e39b1d64274bd6800ccf23e681_0_1796063507.mp4",
+  "credits": 35.0
+ },
+ "V_b4a": {
+  "task": "1beeac9465f568b9cbcb052b404b4609",
+  "kind": "video",
+  "prompt": "Each nurse lifts her item in turn, nodding confidently; Evelyn nods politely and takes the chunky running shoe. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only.",
+  "state": "success",
+  "t": 1796063389.107265,
+  "url": "https://tempfile.aiquickdraw.com/v/4cc3489265b8abf72bd68263b17eca8f_0_1796063509.mp4",
+  "credits": 35.0
+ },
+ "V_b4b": {
+  "task": "3711c00fbdb12af0f45b75f40ad0d894",
+  "kind": "video",
+  "prompt": "The flattened running shoe lands on the pile and its squashed heel foam wobbles limply; the locker door swings. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only.",
+  "state": "success",
+  "t": 1796063391.06794,
+  "url": "https://tempfile.aiquickdraw.com/v/940d37d8750c9f6029577df7630f71fc_0_1796063508.mp4",
+  "credits": 35.0
+ },
+ "V_b5a": {
+  "task": "dc90617ec1aa82c18af224cd02a3628c",
+  "kind": "video",
+  "prompt": "A woman sits in a parked car at night looking down at her phone, thinking; soft dashboard light; she slowly lowers the phone and looks ahead; gentle push-in. Pixar-style 3D animation, keep characters and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text.",
+  "state": "submitted",
+  "t": 1796064524.5072148
+ },
+ "V_b6a": {
+  "task": "0aa970efeaa0536d04406df63724cf54",
+  "kind": "video",
+  "prompt": "Dolores stops, sets the box down and sits beside Evelyn, putting a hand on her shoulder; the balloon bobs. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only.",
+  "state": "success",
+  "t": 1796063394.8482955,
+  "url": "https://tempfile.aiquickdraw.com/v/6aa5124f466c3abe42bf10738c0af303_0_1796063527.mp4",
+  "credits": 35.0
+ },
+ "V_b6b": {
+  "task": "2d2ef5fba9d03335836a453ad3e841ed",
+  "kind": "video",
+  "prompt": "Two nurses sit on a locker-room bench; the nurse in navy examines a black sneaker in her hands, turning it over, while the older nurse in pink watches kindly; gentle camera push-in. Pixar-style 3D animation, keep characters and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text.",
+  "state": "success",
+  "t": 1796064526.5075557,
+  "url": "https://tempfile.aiquickdraw.com/v/b5d66bddd0417e84bf543aee7d920b51_0_1796064658.mp4",
+  "credits": 35.0
+ },
+ "V_b6c": {
+  "task": "af084b48b84a06133379f55048f1f826",
+  "kind": "video",
+  "prompt": "Both hands press down at the same time: the left chunky shoe collapses and folds flat, the right black shoe holds its shape; the hands lift and the left one stays squashed. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only.",
+  "state": "success",
+  "t": 1796063398.5812275,
+  "url": "https://tempfile.aiquickdraw.com/v/6a358472b1677bbec332e5aac3cb3d60_0_1796063510.mp4",
+  "credits": 35.0
+ },
+ "V_b6d": {
+  "task": "878ad53a6ff7bce287b3235aa7d3634d",
+  "kind": "video",
+  "prompt": "Weight settles onto the foot and the teal arch support holds without bending; a calm blue glow spreads along the arch; slow push-in. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only.",
+  "state": "success",
+  "t": 1796063400.6192315,
+  "url": "https://tempfile.aiquickdraw.com/v/bdb05362e58a351ab7e14eb11e82fca0_0_1796063516.mp4",
+  "credits": 35.0
+ },
+ "V_b6e": {
+  "task": "8df9a798754979e7e13003eeacdc6ee4",
+  "kind": "video",
+  "prompt": "The knit upper stretches softly as the foot swells a little and relaxes; the toes spread and wiggle with room. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only.",
+  "state": "success",
+  "t": 1796063402.5618012,
+  "url": "https://tempfile.aiquickdraw.com/v/8e15f75ec97fde8b1cc975e3a83195ec_0_1796063510.mp4",
+  "credits": 35.0
+ },
+ "V_b7a": {
+  "task": "50e7283f2584330e1eb8c9286de0a059",
+  "kind": "video",
+  "prompt": "She looks from the card to the phone and taps the screen with her thumb; a green checkmark with a little confetti burst pops above the phone. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient room sound only, no speech, no voices, no music.",
+  "state": "success",
+  "t": 1796064284.3943574,
+  "url": "https://tempfile.aiquickdraw.com/v/e4f3475b52ce234b21f06c01602d1a5d_0_1796064419.mp4",
+  "credits": 35.0
+ },
+ "V_b7b": {
+  "task": "e400fdeae102f5bf0bfac1ccc844337f",
+  "kind": "video",
+  "prompt": "The doctor slowly turns the shoe to show its side profile while the podiatrist keeps his thumb up and smiles. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient room sound only, no speech, no voices, no music.",
+  "state": "success",
+  "t": 1796064288.3633578,
+  "url": "https://tempfile.aiquickdraw.com/v/e2339eeb3088f24e2538f3729deac958_0_1796064402.mp4",
+  "credits": 35.0
+ },
+ "V_b7c": {
+  "task": "42017fc2b09ef37b0529f6ef173c0164",
+  "kind": "video",
+  "prompt": "The crowd waves and cheers, a few lift a foot to show their shoes; the camera rises past the balconies. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only.",
+  "state": "success",
+  "t": 1796063408.6461844,
+  "url": "https://tempfile.aiquickdraw.com/v/19dac29c9f6adf9e52c3ca7613673b93_0_1796063529.mp4",
+  "credits": 35.0
+ },
+ "V_b8a": {
+  "task": "80738636c31210127a6e04e8ac2dccc2",
+  "kind": "video",
+  "prompt": "She walks briskly with real heel-to-toe steps pushing the cart, greets someone with a nod; the camera tracks backward. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only.",
+  "state": "success",
+  "t": 1796063410.670136,
+  "url": "https://tempfile.aiquickdraw.com/v/57ebbe7c73cc634930a2268d14a5c84a_0_1796063533.mp4",
+  "credits": 35.0
+ },
+ "V_b8b": {
+  "task": "d308304fdfcaa18f471983db85344457",
+  "kind": "video",
+  "prompt": "The young nurse leans heavily on the counter and yawns; Evelyn walks past at an easy pace and gives her an encouraging pat. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only.",
+  "state": "success",
+  "t": 1796063412.5780478,
+  "url": "https://tempfile.aiquickdraw.com/v/3e27a5540385f24905c65932b1d927c3_0_1796063529.mp4",
+  "credits": 35.0
+ },
+ "V_b8c": {
+  "task": "b44e85a0d227de96bd728641f35e0577",
+  "kind": "video",
+  "prompt": "She walks to the car with a steady, even stride, twirls the keys and unlocks the car with a little bounce. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only.",
+  "state": "success",
+  "t": 1796063414.631967,
+  "url": "https://tempfile.aiquickdraw.com/v/02230eb8c53f9b451882e57e92862c8d_0_1796063523.mp4",
+  "credits": 35.0
+ },
+ "V_b9a": {
+  "task": "fcb6b2f28dfb1b53a0bdb19165563bad",
+  "kind": "video",
+  "prompt": "Evelyn sprints and reaches the door first, pushing it open; the others follow behind her. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only.",
+  "state": "success",
+  "t": 1796063416.6516254,
+  "url": "https://tempfile.aiquickdraw.com/v/aff4d97e44ae3d3beadb4c8a7eaa0439_0_1796063568.mp4",
+  "credits": 35.0
+ },
+ "V_b9b": {
+  "task": "d7ad53148fcccd771f90057929195e67",
+  "kind": "video",
+  "prompt": "The charge nurse raises her eyebrows and nods slowly with respect; Evelyn straightens up and smiles proudly. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient room sound only, no speech, no voices, no music.",
+  "state": "success",
+  "t": 1796064292.497185,
+  "url": "https://tempfile.aiquickdraw.com/v/f3e7d3ac484e4c810caf664668857b11_0_1796064432.mp4",
+  "credits": 35.0
+ },
+ "V_b9c": {
+  "task": "fdeab205ba7f2b9ed72a15eaf10fd620",
+  "kind": "video",
+  "prompt": "Her thumb presses the trash-can button, the draft crumples into a little paper ball and vanishes; she exhales and smiles. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only.",
+  "state": "success",
+  "t": 1796063420.6708298,
+  "url": "https://tempfile.aiquickdraw.com/v/0d8f4b51105e2ad57298fae48f5a7c87_0_1796063543.mp4",
+  "credits": 35.0
+ },
+ "V_b10a": {
+  "task": "b2335b73cacbee63ccea7bdb165c4d6e",
+  "kind": "video",
+  "prompt": "She talks to the camera, shakes her head at the crushed running shoe and drops it into a bin, then points down at her black shoes and smiles. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only.",
+  "state": "success",
+  "t": 1796063422.7476077,
+  "url": "https://tempfile.aiquickdraw.com/v/e92d32fc1942ed78a5f94db19ed5009d_0_1796063539.mp4",
+  "credits": 35.0
+ },
+ "V_b10b": {
+  "task": "fc75b361f10f9bf49eee865b04bf0261",
+  "kind": "video",
+  "prompt": "The ribbon slides open and the lid lifts; the shoes catch a warm sparkle; slow push-in. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only.",
+  "state": "success",
+  "t": 1796063424.6724546,
+  "url": "https://tempfile.aiquickdraw.com/v/cfd64b15b390ba30a5a4ba9a7d943871_0_1796063534.mp4",
+  "credits": 35.0
+ }
+}

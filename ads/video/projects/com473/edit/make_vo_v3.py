@@ -5,7 +5,7 @@ Out: vo3/<take>.wav (48k mono) + vo3/<take>.json {"sections": {sec: [{w,s,e}]}, 
 import json, os, re, difflib, subprocess, sys
 import numpy as np, requests
 from faster_whisper import WhisperModel
-VOICE = "EXAVITQu4vr4xnSDxMaL"   # Sarah: mature, reassuring (approved on COM458 as natural woman doctor)
+VOICE = "cgSgspJ2msm6clMCkdW9"   # Jessica (warm, expressive American): Clara, 49
 SPEED = float(os.environ.get("VO_SPEED", "1.0"))
 os.makedirs("vo3", exist_ok=True)
 wm = WhisperModel("small.en", device="cpu", compute_type="int8")
@@ -16,7 +16,7 @@ def say(t):
     for a, b in TAGS.items(): t = t.replace(a, b)
     return t
 SCRIPT = {r["id"]: r["text"] for r in json.load(open("vo_script.json"))}
-TAKES = {"bodyA": [f"P{i}" for i in range(1, 6)], "bodyB": [f"P{i}" for i in range(6, 11)], "H1": ["H1"], "H2": ["H2"], "H3": ["H3"]}
+TAKES = {"bodyA": [f"P{i}" for i in range(1, 6)], "bodyB": [f"P{i}" for i in range(6, 10)], "H1": ["H1"], "H2": ["H2"], "H3": ["H3"]}
 
 def tts(text, out):
     r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE}", headers={"xi-api-key": os.environ["ElevenLabKey"]},

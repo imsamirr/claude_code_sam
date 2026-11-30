@@ -1,0 +1,254 @@
+[
+ {
+  "id": "V_h1a",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_h1a",
+  "prompt": "She limps two slow steps and stops, wincing; David walks back toward her; tourists stream past; slow push-in. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_h1b",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_h1b",
+  "prompt": "David speaks softly and gives a small apologetic smile; Margaret's face falls and she looks down at her feet, blinking back tears; slow push-in on her face. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_h2",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_h2",
+  "prompt": "The couple walk toward camera smiling and pointing at the sights, suitcase wheels bumping over the cobblestones; gentle backward tracking camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_h3",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_h3",
+  "prompt": "She wipes a tear, scrolls her phone with her thumb and her shoulders shake once; curtains move gently; slow push-in. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b2a",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b2a",
+  "prompt": "David turns once and waves, then walks on with the group; Margaret lifts a hand halfway and lowers it, then looks down; slow pull-back. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b2b",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b2b",
+  "prompt": "She drops in a few coins, pats the jar proudly, then she and David lean over the brochure together and she points at the picture, dreaming; warm light. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b3a",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b3a",
+  "prompt": "She picks up the thick-foam shoe and squeezes its soft sole happily, then holds up the pod-soled shoe beside it and nods, and places both into the suitcase. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b4a",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b4a",
+  "prompt": "The shoe takes two real walking steps, heel then toe; on each step the hollow cloud pods squash completely flat against the stones and the ankle wobbles. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b4b",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b4b",
+  "prompt": "The foot presses down in a step: the foam flattens further, a red shockwave pulses from the stone up into the heel bone, and the sagging arch throbs orange; slow push-in. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b4c",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b4c",
+  "prompt": "The little flames on her heels flicker and flare; she blows on her heel and fans it with her hand, wincing; the flattened sneakers lie beside her. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b5a",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b5a",
+  "prompt": "She shifts her feet in the ice and winces, then looks back at her phone and her face slowly sinks. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b5b",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b5b",
+  "prompt": "Her thumb swipes to another photo of David alone at the fountain, then another; a teardrop lands on the screen. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b6a",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b6a",
+  "prompt": "Ruth walks briskly past with a spring in her step; Margaret watches, then leans forward and asks her a question, pointing at Ruth's feet. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b6b",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b6b",
+  "prompt": "Ruth points at the squashed sneakers and wags a finger; Margaret lifts one flattened shoe and its sole flops, limp. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b6c",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b6c",
+  "prompt": "Ruth turns her foot left and right to show the shoe, then plants it firmly on the stone floor and rocks from heel to toe. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b6d",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b6d",
+  "prompt": "The foot presses down in a step and the teal arch support holds its shape without flattening; a soft blue ripple spreads and fades; the heel stays calm; slow push-in. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b6e",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b6e",
+  "prompt": "The toes wiggle freely inside the roomy front; a finger presses the knit over the bunion and the fabric stretches softly and springs back. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b7a",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b7a",
+  "prompt": "She scrolls, smiles and clicks decisively; a small confetti burst pops from the screen. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b7b",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b7b",
+  "prompt": "The doctor slowly turns the shoe to show its side profile while the podiatrist keeps his thumb up and smiles; quiet clinic room tone. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b7c",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b7c",
+  "prompt": "The crowd waves and cheers, some lift a foot to show their shoes; the camera rises to reveal the crowd stretching far away. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b8a",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b8a",
+  "prompt": "She walks briskly with real heel-to-toe steps, arms swinging, breathing easily; then the camera lowers to her feet stepping firmly. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b8b",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b8b",
+  "prompt": "They climb the cobbled street together, Margaret a step ahead and smiling back at David; pigeons scatter. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b8c",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b8c",
+  "prompt": "The shoe takes three real walking steps, heel strike then toe-off, planted and stable on the uneven stones; the sole keeps its shape. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b9a",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b9a",
+  "prompt": "David puffs and points pleadingly at the caf\u00e9; Margaret laughs, pats his back and tugs him along by the hand. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b9b",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b9b",
+  "prompt": "They squeeze together and grin, the phone flashes; the picture slides aside to show more photos, Margaret smiling next to David in every one. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b10a",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b10a",
+  "prompt": "She talks to the camera, shakes her head at the old pink sneaker and drops the pink sneaker into the bin, then lifts one foot to show the purple shoe she is wearing and smiles. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b10b",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b10b",
+  "prompt": "She strolls toward camera with real, easy steps, looking at the lights; snowflakes drift. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b10c",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b10c",
+  "prompt": "The ribbon falls open and the lid lifts; the shoes catch a warm sparkle of light; slow push-in. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ }
+]

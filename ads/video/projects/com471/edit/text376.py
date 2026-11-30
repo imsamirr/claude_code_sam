@@ -44,7 +44,9 @@ def wrap(text, f, tr, maxw):
 
 @lru_cache(maxsize=2048)
 def caption(text):
-    c = CAP; f = F(c["size"]); lines = wrap(text, f, c["track"], c["maxw"])
+    c = CAP; size = c["size"]; f = F(size); lines = wrap(text, f, c["track"], c["maxw"])
+    while max(tl(l, f, c["track"]) for l in lines) + 2 * c["padx"] > 0.80 * 1080 and size > 54:      # never wider than ~80 % of the frame
+        size -= 3; f = F(size); lines = wrap(text, f, c["track"], c["maxw"])
     asc, desc = f.getmetrics(); lh = asc + desc - 6; pitch = lh + 2 * c["pady"] - 4
     ws = [tl(l, f, c["track"]) for l in lines]; W = int(max(ws) + 2 * c["padx"]) + 6; H = pitch * (len(lines) - 1) + lh + 2 * c["pady"] + 6
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
@@ -53,6 +55,17 @@ def caption(text):
         d.rounded_rectangle((x0, y0, x0 + w + 2 * c["padx"], y0 + lh + 2 * c["pady"]), c["rad"], fill=(255, 255, 255, 255))
     for i, (l, w) in enumerate(zip(lines, ws)):
         td(d, (W - w) / 2, 3 + i * pitch + c["pady"] - 3, l, f, (0, 0, 0), c["track"])
+    return np.asarray(im, np.float32)
+
+@lru_cache(maxsize=64)
+def label(text, size=44, maxw=640):
+    """small hook label (user 2026-11-30: hook text small, never over the scene, 0-3 s only): one compact white card, black bold caps, <= 60 % of the frame width"""
+    f = F(size); tr = -1.2; lines = wrap(text.upper(), f, tr, maxw)
+    ws = [tl(l, f, tr) for l in lines]; lh = f.getmetrics()[0] + f.getmetrics()[1] - 2; W = int(max(ws)) + 44; H = lh * len(lines) + 26
+    im = Image.new("RGBA", (W + 8, H + 8), (0, 0, 0, 0)); sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((6, 8, W + 6, H + 8), 16, fill=(0, 0, 0, 90)); im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(4))); d = ImageDraw.Draw(im)
+    d.rounded_rectangle((4, 4, W + 4, H + 4), 16, fill=(255, 255, 255, 255))
+    for i, (l, w) in enumerate(zip(lines, ws)): td(d, 4 + (W - w) / 2, 4 + 12 + i * lh, l, f, (0, 0, 0), tr)
     return np.asarray(im, np.float32)
 
 @lru_cache(maxsize=64)

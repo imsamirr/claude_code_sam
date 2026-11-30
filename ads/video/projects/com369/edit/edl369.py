@@ -129,28 +129,28 @@ OWN.update({
 })
 KEEP = {"P8_21"}
 OWN["P4_10"] = ("tiktok/comp_pron/anatomiabiegania_7343868134157241633.mp4", 12.2, {"crop": (0.15, 0.3, 0.7, 0.7)})
-SKIP = {"P1_02", "P1_03", "P9_07", "P9_08", "P1_07"}     # hold the stock doctor through the apology and "You deserve to be heard"
+SKIP = {"P1_02", "P1_03", "P9_07", "P9_08", "P1_07", "P2_07"}     # v2: P2_07 (scale) flashed by too fast (review note 0:37)     # hold the stock doctor through the apology and "You deserve to be heard"
 SOURCED_OK = {"P2_01", "P8_12", "P9_01"} | {s for s in SRC if s.startswith(("P3_", "P4_", "P5_"))}   # TikTok windows we use
 SRC_FX = {"P2_01": {"crop": (0.0, 0.2, 0.8, 0.8)}, "P9_01": {"crop": (0.1, 0.2, 0.8, 0.8)}, "P8_12": {"crop": (0.1, 0.15, 0.85, 0.85)}}
 
 # top-third headline supers (COM376 section style): curated from StefanBrain's list, claim-safe, ~1 per beat
-SUPERS = {
- "P1_01": ("I OWE MY PATIENTS", "AN APOLOGY 😔"), "P1_05": ("ACHING FEET.", "SORE KNEES."), "P1_09": ('"YOU NEED TO', 'LOSE WEIGHT."'),
- "P1_13": ("THE QUESTION", "I NEVER ASKED"), "P1_14": ('"WHAT ARE YOU WEARING', 'ON YOUR FEET?" 👟'),
- "P2_01": ('"JUST WALK MORE"',), "P2_02": ("BUT WALKING", "IS WHAT HURTS"), "P2_05": ("LOOKING FOR", "A PLACE TO SIT"),
- "P2_08": ("WEIGHT IS NOT", "THE WHOLE STORY"), "P2_13": ("YOUR COMFORT", "MATTERS NOW ❤️"),
- "P3_02": ("WHAT I OVERLOOKED:", "THE SHOES"), "P3_05": ("#1 HOKA",), "P3_08": ("BULKY & UNSTEADY", "WHEN YOU TURN"), "P3_13": ("TWISTED ANKLE", "RISK ⚠️"),
- "P4_01": ("#2 NEW BALANCE",), "P4_04": ("WIDE... BUT LACKS", "ARCH SUPPORT"), "P4_08": ("OVERPRONATION:", "ARCHES ROLL INWARD"), "P4_12": ("STRAINED MUSCLES", "& TENDONS"),
- "P5_01": ("#3 SKECHERS",), "P5_04": ("MEMORY FOAM", "FEELS GREAT... AT FIRST"), "P5_09": ("PACKS DOWN", "THIN & HARD 📉"), "P5_11": ("SHOCK ABSORPTION", "LOST"),
- "P5_12": ("HEEL PAIN. TIRED CALVES.", "KNEE STRAIN."),
- "P6_03": ("WHAT YOUR FEET", "ACTUALLY NEED"), "P6_07": ("1. ROOM FOR", "YOUR TOES"), "P6_09": ("2. CUSHIONING", "UNDERFOOT"),
- "P6_11": ("3. FIRM ARCH", "SUPPORT"), "P6_13": ("4. AN UPPER THAT", "DOESN'T PRESS IN"),
- "P7_01": ("COMFORTWEAR", "ORTHO STRETCH"), "P7_04": ("WIDE TOE BOX ✅",), "P7_07": ("BUILT-IN", "ARCH SUPPORT ✅"), "P7_11": ("ADAPTIVE", "CUSHIONING ✅"),
- "P7_14": ("STRETCHABLE", "PREMIUM UPPER ✅"),
- "P8_04": ("DAY 3",), "P8_13": ("WEEK 1",), "P8_19": ("WEEK 2",), "P8_29": ("YOUR ENERGY.", "YOUR LIFE. BACK."),
- "P9_06": ("WHAT I WISH", "I'D SAID SOONER"), "P9_07": ('"YOU DESERVE', 'TO BE HEARD."'),
- "P10_04": ("40% OFF", "EVERYTHING"), "P10_06": ("FREE SHIPPING 🚚",), "P10_07": ("30-DAY", "MONEY-BACK GUARANTEE"),
+SUPERS = {   # user rule 2026-11-30: top text ONLY for competitor brand names and the numbered feature list; everything else lives in the subtitle
+ "P3_05": ("#1 HOKA",), "P4_01": ("#2 NEW BALANCE",), "P5_01": ("#3 SKECHERS",),
+ "P6_07": ("1. ROOM FOR", "YOUR TOES"), "P6_09": ("2. CUSHIONING", "UNDERFOOT"), "P6_11": ("3. FIRM ARCH", "SUPPORT"), "P6_13": ("4. AN UPPER THAT", "DOESN'T PRESS IN"),
 }
+
+# ---- review round 1 (2026-11-30, notes on COM369-H1-v1 / H3-v1)
+STAIRS = MIS + "Nurses/Broll female going down in stairs in pain.MOV"
+PRON = "tiktok/comp_pron/anatomiabiegania_7343868134157241633.mp4"
+OWN.update({
+ "H3_01": (STAIRS, 4.0, {}),                                                   # "Hook scene needs to improve": plus-size woman struggling down the stairs (knees), then the doctor
+ "P4_04": ("../com429/tiktok/newbalance/paulthepodiatrist_7701355007144152342.mp4", 41.3, {"crop": (0.2, 0.43, 0.6, 0.57)}),   # 1:18 creator's "WIDER FOOT" label cropped out
+ "P4_11": (PRON, 15.0, {"crop": (0.15, 0.3, 0.7, 0.7)}),                       # 1:29 "continue to show that the foot is rolling inward"
+ # 1:40-1:50 "show skechers foam insole completely flatten" (no real clip found on TikTok: generated, photoreal). z/fy lift the insoles above the subtitle.
+ "P5_06": ("gen/V_insole_cmp.mp4", 0.3, {"z": 1.12, "fy": 1.0}), "P5_07": ("gen/V_insole_cmp.mp4", 2.6, {"z": 1.12, "fy": 1.0}), "P5_08": ("gen/V_insole_cmp.mp4", 4.8, {"z": 1.12, "fy": 1.0}),
+ "P5_09": ("gen/V_insole_pinch.mp4", 0.3, {"z": 1.12, "fy": 1.0}), "P5_10": ("gen/V_insole_pinch.mp4", 2.5, {"z": 1.12, "fy": 1.0}), "P5_11": ("gen/V_insole_pinch.mp4", 5.4, {"z": 1.12, "fy": 1.0}),
+})
+for k in ("P5_06", "P5_07", "P5_08", "P5_09", "P5_10", "P5_11"): SRC.pop(k, None)
 
 # Skechers logos to blur (user rule 2026-11-29: patch ONLY the logo, never hide the shoe). Seeds in base-clip coords
 # [t, x0, y0, x1, y1], read off edit/logo_sheet.py sheets; the engine tracks them by optical flow between seeds,
@@ -189,6 +189,7 @@ def fxs(extra):
     fx = {"zoom": (1.04, 1.09)}
     if "fx" in extra: fx["fx"] = extra["fx"]
     if "crop" in extra: fx["crop"] = extra["crop"]
+    if "fy" in extra: fx["fy"] = extra["fy"]
     if "z" in extra: fx["zoom"] = (extra["z"], extra["z"] + 0.05)
     return fx
 
@@ -212,9 +213,7 @@ def build_shots(hook):
         if sid in KEEP: s["keep"] = True
         if sid in LOGO: s["logo_blur"] = LOGO[sid]
         out.append(s)
-    for s in out:                                            # hook card over the hook line + "I used to dismiss patients..."
-        if s["sec"] == hook:
-            s.update(hook=HOOK_TEXT[hook], nocap=True)
+    # v2: no hook card (the reference has none; user: "you are hiding the important scene with a massive hook caption"); subtitles carry the quote
     out[-1].update(hook=END_CARD, hook_y=900, nocap=True, stickers=[{"img": "ARROW", "x": 540, "y": 1330, "t0": 0.4, "sc": 1.0}])
     return out
 

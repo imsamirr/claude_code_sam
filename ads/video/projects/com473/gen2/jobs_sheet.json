@@ -1,0 +1,14 @@
+[
+ {
+  "id": "cs473_cast",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "aspect": "16:9",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film character model sheet, appealing stylized proportions, clean neutral light-gray studio background. No text, no labels, no logos. Two characters, each full-body front view, three-quarter view and one head close-up, same art style as the reference sheet: (1) Tom: 50-year-old dad, tall, sandy hair, green polo, cargo shorts, baseball cap, gentle smile; (2) Denise: Clara's older sister with a clear family resemblance to the woman on the reference sheet (same fair skin, freckles and auburn-brown curls, cut short), a 52-year-old plus-size woman drawn with warmth and dignity, bright yellow top, white capris, big confident laugh, wearing light-grey knit slip-on sneakers with thick white soles.",
+  "refs": [
+   "../../pixar3/gen/cs473.png",
+   "../../../../brands/comfortwear/reference/shoe_grey_pink.png"
+  ]
+ }
+]

@@ -1,0 +1,307 @@
+[
+ {
+  "id": "K_h1a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Wide hospital ICU corridor: a red emergency light flashes above an open patient-room door, nurses rush toward it; in the foreground Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope) starts toward the room with a visible limp, in puffy pastel running sneakers.",
+  "refs": [
+   "../../pixar3/gen/cs472.png",
+   "../gen2/cs472_cast.png"
+  ]
+ },
+ {
+  "id": "K_h1b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. ICU corridor with a red emergency light glowing on the wall. In the foreground on the left, the charge nurse (from the character sheet: woman of 45, short auburn hair, burgundy scrubs, clipboard, brisk and stern) stands with her free hand raised palm-out in a clear stop gesture toward Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope), who has stopped mid-step facing her, shoulders dropping, face falling. Behind them Maria (from the character sheet: 27-year-old nurse, ponytail, teal scrubs) runs toward the open patient room.",
+  "refs": [
+   "../../pixar3/gen/cs472.png",
+   "../gen2/cs472_cast.png"
+  ]
+ },
+ {
+  "id": "K_h2",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Wide busy nurses' station on a long shift, a round wall clock above, monitors glowing: Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope) stands at the counter mid-shift, one hand pressed to her lower back, shifting her weight off one foot, tired; other nurses hurry around her.",
+  "refs": [
+   "../../pixar3/gen/cs472.png"
+  ]
+ },
+ {
+  "id": "K_h3",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Night, a concrete hospital parking garage, wide: a single small car under a ceiling light, interior light on; inside, Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope) in navy scrubs sits in the driver's seat crying over her phone. Rows of empty spaces.",
+  "refs": [
+   "../../pixar3/gen/cs472.png"
+  ]
+ },
+ {
+  "id": "K_b2a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. ICU corridor: Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope) stands alone and still in the middle of the hallway, seen from the side, as the patient-room door swings shut in front of her; red light reflecting on the floor; her shoulders drop.",
+  "refs": [
+   "../../pixar3/gen/cs472.png"
+  ]
+ },
+ {
+  "id": "K_b2b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Flashback in warm golden light: a younger Evelyn in her thirties (same face, all-dark hair in a bun, navy scrubs) sprinting first through swinging ICU double doors, two colleagues running behind her, heroic and fast.",
+  "refs": [
+   "../../pixar3/gen/cs472.png"
+  ]
+ },
+ {
+  "id": "K_b3a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Hospital supply room, shelves of boxes: Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope) hides behind a shelf, leaning on the wall with one foot lifted off the floor, eyes squeezed shut in pain, a hand over her mouth so nobody hears.",
+  "refs": [
+   "../../pixar3/gen/cs472.png"
+  ]
+ },
+ {
+  "id": "K_b3b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Stylized 3D side-view cutaway of ONE single foot (one foot only, seen from the side, toes pointing right) in a soft running shoe standing on a thin shiny vinyl floor tile over a thick grey concrete slab: the foam under the heel is squashed thin, the heel bone glows red with shock lines rising, the concrete is massive and hard below. The foot large in the upper two-thirds, dark hospital-floor background.",
+  "refs": []
+ },
+ {
+  "id": "K_b3c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Close-up at floor level in a hospital break room: Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope)'s swollen foot bulging against the tight upper of a pastel running sneaker, laces straining, ankle puffy; navy scrub hem above. The shoe is in the upper half of the frame.",
+  "refs": [
+   "../../pixar3/gen/cs472.png"
+  ]
+ },
+ {
+  "id": "K_b3d",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Night, inside a car driving through a rainy city: low angle from the footwell showing Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope)'s bare foot on the pedal, her sneakers lying on the passenger-side floor; streetlights sweep across.",
+  "refs": [
+   "../../pixar3/gen/cs472.png"
+  ]
+ },
+ {
+  "id": "K_b4a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Hospital break room: three nurses in different coloured scrubs at a table each proudly hold something up toward Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope): one a heavy stiff black nursing clog with a thick wooden-looking sole (no logo), one a chunky maximal-cushion running shoe with an exaggerated extra-thick soft white foam midsole (pastel colours, no logo), one a pair of orthotic insoles and compression socks. Evelyn listens with a tired half-smile.",
+  "refs": [
+   "../../pixar3/gen/cs472.png",
+   "../gen2/cs472_cast.png"
+  ]
+ },
+ {
+  "id": "K_b4b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Inside an open staff locker: a messy pile of worn-out shoes: a heavy stiff black nursing clog with a thick wooden-looking sole (no logo), two a chunky maximal-cushion running shoe with an exaggerated extra-thick soft white foam midsole (pastel colours, no logo) whose thick foam is visibly crushed flat on the heel side, loose insoles and rolled compression socks. Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope)'s hand tosses one more flattened running shoe onto the pile.",
+  "refs": [
+   "../../pixar3/gen/cs472.png"
+  ]
+ },
+ {
+  "id": "K_b5a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Night, inside the parked car in the garage: Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope) in the driver's seat lit by the phone, tears on her cheeks, typing with her thumbs; steering wheel and dashboard glow. Her face in the upper half of the frame.",
+  "refs": [
+   "../../pixar3/gen/cs472.png"
+  ]
+ },
+ {
+  "id": "K_b6a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Hospital locker room: Dolores (from the character sheet: 64-year-old nurse, silver bob, pink floral scrub top, warm crinkled eyes, upright and lively) walks in carrying a cardboard box of her belongings with a small potted plant and a goodbye balloon tied to it, and notices Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope) sitting on the bench with her head in her hands.",
+  "refs": [
+   "../../pixar3/gen/cs472.png",
+   "../gen2/cs472_cast.png"
+  ]
+ },
+ {
+  "id": "K_b6b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Locker room bench: Dolores (from the character sheet: 64-year-old nurse, silver bob, pink floral scrub top, warm crinkled eyes, upright and lively) has slipped off one shoe and hands it to Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope), who takes it in both hands and looks at it closely. The shoe is the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style. Dolores points at it with a knowing smile.",
+  "refs": [
+   "../../pixar3/gen/cs472.png",
+   "../gen2/cs472_cast.png",
+   "../../../../brands/comfortwear/reference/shoe_black_white.png"
+  ]
+ },
+ {
+  "id": "K_b6c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Side-by-side comparison on a locker-room bench, two hands pressing down from above: on the left a chunky maximal-cushion running shoe with an exaggerated extra-thick soft white foam midsole (pastel colours, no logo) folding and squashing flat like a marshmallow under the hand; on the right the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style keeping its shape firmly under the other hand. Clear, simple, both shoes in the upper two-thirds.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_black_white.png"
+  ]
+ },
+ {
+  "id": "K_b6d",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Stylized 3D side-view cutaway of ONE single foot (one foot only, seen from the side, toes pointing right) inside the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style standing still on a hospital vinyl floor: a firm teal arch-support layer under the arch holds its curve, the arch is lifted and calm blue, the heel rests on cushioning with no shock lines. The foot large in the upper two-thirds.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_black_white.png"
+  ]
+ },
+ {
+  "id": "K_b6e",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Macro close-up of the front of the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style on a slightly swollen foot: the black stretch-knit upper gently expanding around the foot, slightly see-through like an x-ray so relaxed toes with room are visible inside. Hospital floor below.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_black_white.png"
+  ]
+ },
+ {
+  "id": "K_b7a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Break-room couch: Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope) holds her phone in one hand and a plain teal health-savings card in the other; on the phone screen a clean checkout page showing the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style (no text). She is smiling for the first time.",
+  "refs": [
+   "../../pixar3/gen/cs472.png",
+   "../../../../brands/comfortwear/reference/shoe_black_white.png"
+  ]
+ },
+ {
+  "id": "K_b7b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Hospital hallway: a female doctor in a white coat and a male podiatrist in teal scrubs holding a foot model both give a thumbs-up toward a pair of the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style that the doctor holds up.",
+  "refs": [
+   "../gen2/cs472_cast.png",
+   "../../../../brands/comfortwear/reference/shoe_black_white.png"
+  ]
+ },
+ {
+  "id": "K_b7c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Wide joyful shot of a huge hospital atrium filled to the balconies with smiling nurses and women in scrubs of every colour, every one wearing the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style, waving up at the camera.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_black_white.png"
+  ]
+ },
+ {
+  "id": "K_b8a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Morning light through hospital windows: Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope) strides down the corridor pushing a medication cart, upright and smiling, wearing the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style; full body in the upper two-thirds.",
+  "refs": [
+   "../../pixar3/gen/cs472.png",
+   "../../../../brands/comfortwear/reference/shoe_black_white.png"
+  ]
+ },
+ {
+  "id": "K_b8b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Late at night at the nurses' station, dark windows, wall clock: a young nurse slumps exhausted against the counter while Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope), wearing the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style, walks past briskly with a chart, still energetic.",
+  "refs": [
+   "../../pixar3/gen/cs472.png",
+   "../gen2/cs472_cast.png",
+   "../../../../brands/comfortwear/reference/shoe_black_white.png"
+  ]
+ },
+ {
+  "id": "K_b8c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Night, hospital parking garage: Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope) walks upright and easy straight toward her car, bag on her shoulder, twirling her keys, wearing the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style; no limp. Low angle that keeps her whole body in the upper two-thirds.",
+  "refs": [
+   "../../pixar3/gen/cs472.png",
+   "../../../../brands/comfortwear/reference/shoe_black_white.png"
+  ]
+ },
+ {
+  "id": "K_b9a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. ICU corridor, red emergency light flashing above a room door: Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope), wearing the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style, runs first through the doorway, well ahead of two other nurses.",
+  "refs": [
+   "../../pixar3/gen/cs472.png",
+   "../gen2/cs472_cast.png",
+   "../../../../brands/comfortwear/reference/shoe_black_white.png"
+  ]
+ },
+ {
+  "id": "K_b9b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Medium shot at the nurses' station: the charge nurse (from the character sheet: woman of 45, short auburn hair, burgundy scrubs, clipboard, brisk and stern) gives Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope) a small impressed nod and the hint of a smile; Evelyn, slightly out of breath, smiles back proudly. Evelyn wears the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style (black, clearly visible on her feet).",
+  "refs": [
+   "../../pixar3/gen/cs472.png",
+   "../gen2/cs472_cast.png",
+   "../../../../brands/comfortwear/reference/shoe_black_white.png"
+  ]
+ },
+ {
+  "id": "K_b9c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Evening at home on a sofa, warm lamp: over-the-shoulder close-up of a phone in Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope)'s hand; on the screen a simple white document page icon with a big red trash-can button under it (no text, no face); her thumb is about to press the button. The phone in the upper half of the frame.",
+  "refs": [
+   "../../pixar3/gen/cs472.png"
+  ]
+ },
+ {
+  "id": "K_b10a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Evelyn (from the character sheet: 53-year-old nurse, dark hair with gray strands in a low bun, navy scrubs, stethoscope) stands in a hospital corridor decorated with holiday garlands and warm lights, facing the camera and speaking warmly to the viewer. In one raised hand she dangles ONE worn-out pastel pink-and-mint chunky running shoe whose thick foam sole is crushed flat. On her feet she wears the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style. Only one shoe in her hand.",
+  "refs": [
+   "../../pixar3/gen/cs472.png",
+   "../../../../brands/comfortwear/reference/shoe_black_white.png"
+  ]
+ },
+ {
+  "id": "K_b10b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Hero product shot: an open gift box with a red ribbon on the nurses' station counter, inside it a pair of the exact shoe from the product photo reference (ComfortWear Ortho: black stretch-knit slip-on sneaker with a dotted knit pattern, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style; holiday garland, warm string lights and soft bokeh; a stethoscope beside the box. The box in the upper half of the frame, clean space below.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_black_white.png"
+  ]
+ }
+]

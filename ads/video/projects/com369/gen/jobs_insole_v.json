@@ -1,0 +1,4 @@
+[
+ {"id": "V_insole_cmp", "kind": "video", "model": "veo3_lite", "duration": 8, "resolution": "1080p", "first": "@K_insole_cmp", "prompt": "Realistic handheld smartphone video. The left hand squeezes the new fluffy grey insole and it springs back thick; then the right hand presses and bends the dark worn insole, which stays completely flat, thin and stiff like cardboard. Natural light, slight handheld movement, no text, no talking, quiet room sound."},
+ {"id": "V_insole_pinch", "kind": "video", "model": "veo3_lite", "duration": 8, "resolution": "1080p", "first": "@K_insole_pinch", "prompt": "Realistic handheld smartphone macro video. The thumb and finger pinch the worn-out insole at the heel again and again; the foam is crushed flat and does not bounce back; then the hand taps the hard flat insole on the wooden table. Natural light, slight handheld movement, no text, no talking, quiet room sound."}
+]

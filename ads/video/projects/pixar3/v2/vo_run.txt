@@ -1,0 +1,30 @@
+bodyA 63.2s 153 wpm unaligned 3 gaps []
+bodyB 52.9s 145 wpm unaligned 12 gaps [('500,000', np.float64(0.56))]
+H1 7.4s 154 wpm unaligned 1 gaps []
+H2 7.0s 179 wpm unaligned 1 gaps []
+H3 5.9s 213 wpm unaligned 0 gaps []
+bodyA tightened 14 pauses -> 56.4s
+bodyB tightened 13 pauses -> 46.6s
+H1 tightened 3 pauses -> 6.4s
+H2 tightened 2 pauses -> 6.5s
+H3 tightened 1 pauses -> 5.7s
+bodyA 63.0s 146 wpm unaligned 6 gaps [('hour-six', np.float64(0.6)), ('sixty-four', np.float64(0.56)), ('job."', np.float64(0.76))]
+bodyB 50.9s 160 wpm unaligned 10 gaps []
+H1 6.1s 206 wpm unaligned 1 gaps []
+H2 6.7s 188 wpm unaligned 1 gaps []
+H3 7.3s 164 wpm unaligned 1 gaps []
+bodyA tightened 14 pauses -> 58.7s
+bodyB tightened 7 pauses -> 47.7s
+H1 tightened 0 pauses -> 5.9s
+H2 tightened 0 pauses -> 6.4s
+H3 tightened 1 pauses -> 7.0s
+bodyA 77.5s 141 wpm unaligned 4 gaps [('runners."', np.float64(1.22))]
+bodyB 53.2s 142 wpm unaligned 13 gaps [('500,000', np.float64(0.59)), ('time."', np.float64(0.8))]
+H1 6.6s 181 wpm unaligned 2 gaps []
+H2 6.6s 182 wpm unaligned 0 gaps []
+H3 7.4s 171 wpm unaligned 0 gaps []
+bodyA tightened 19 pauses -> 68.9s
+bodyB tightened 10 pauses -> 48.1s
+H1 tightened 2 pauses -> 5.9s
+H2 tightened 2 pauses -> 5.9s
+H3 tightened 1 pauses -> 7.1s

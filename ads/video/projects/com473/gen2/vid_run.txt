@@ -1,0 +1,65 @@
+balance 3582.49
+submitted V_h1a 88e3a017b8b75f7fa6c95315f9ff869a
+submitted V_h1b 7386b3471a44cf64f25408a55c947820
+submitted V_h2 65fc60a18668f56d1f20f3ce9ba38ee5
+submitted V_h3 67f6d2466651ad5034c2da5777b0f5fc
+submitted V_b2a 901c24d1d43b80b76551877fd515d84a
+submitted V_b2b 4ad3256781966803804e3371a9bd2d6d
+submitted V_b3a 2d5e4116cc9600e1fcb0790f9b828355
+submitted V_b3b 11aaca78af78258cf39522b378a9373f
+submitted V_b3c f02e5468241b33f686b39ea8aa45d0fc
+submitted V_b3d 8a1568fd8da17e96544217e5b0fd4b83
+submitted V_b4a 259bbe7e0c62c732cc9816e61e125e67
+submitted V_b4b 9aedd9bf31de23670390464c66c6aad6
+submitted V_b5a 0323258a59373f95faf0266f8f21962c
+submitted V_b5b 5a176c5ac787f8d7b437a80007e800cd
+submitted V_b5c d07ec3763b355d88991e74f7ef517fb5
+submitted V_b6a b87971aa6ddb2e573fc38d1df4544c4a
+submitted V_b6b 1604686809940f1df8ae7bf79b5b1a48
+submitted V_b6c a38032a70bc399cd1c371ffee6b77aae
+submitted V_b6d c929dc9e1bdcbb8481b108b1c2985928
+submitted V_b6e 9538a93654366be89c1cb72282398816
+submitted V_b7a dfab0f1fef66180933772c5a1d0dd6ef
+submitted V_b7b 247502cedfcb41d9c16c0bc6ee8136f8
+submitted V_b7c 584a0c6299f3ef6d42d0983728713a6c
+submitted V_b8a 8e905d9bed1abe1b5ff25ab5f70d03bf
+submitted V_b8b 447da44cea134ba8f63a524df854479c
+submitted V_b8c 69d3e71bf235b89c637b0f19bc16eca3
+submitted V_b9a 83025d54a331b2843bdbfc9b528c586a
+submitted V_b9b d636cfd4cb43f211e03e2d46bd25d03a
+submitted V_b10a 9d90bcd3a4a2e7483b47cce6160c3502
+submitted V_b10b e6cd95bf7a65db357efc4524581cfef6
+submitted V_b10c c09c14a1bf76a0587ece204b97946d31
+FAIL V_b3a I can't generate the video you requested right now due to interests of third-party content providers. Please edit your prompt and try again.
+done V_h1b 7479589
+done V_h3 7004208
+done V_b2a 8082624
+done V_b2b 7094596
+done V_b3b 12581632
+done V_b3d 5607466
+done V_b4a 4746485
+done V_b5a 3564936
+FAIL V_b6e Internal Error, Please try again later.
+done V_h1a 11130377
+done V_b3c 6450713
+done V_b5c 5661713
+done V_b6b 5430649
+done V_b6c 4624507
+done V_b6d 7112979
+done V_b7a 9028176
+done V_b8a 11595902
+done V_b9a 5922996
+done V_b9b 6084868
+done V_b5b 5850587
+done V_b7c 20051193
+done V_b10b 16636344
+done V_b8b 9518376
+done V_b8c 11037636
+done V_b4b 7135332
+FAIL V_b10a Audio generation failed. Please try a different prompt or send feedback.
+done V_b10c 9377923
+done V_b6a 7678445
+FAIL V_b7b Audio generation failed. Please try a different prompt or send feedback.
+done V_h2 10197593
+project credits (sum of creditsConsumed, all jobs in this outdir): 1335.0
+balance 1517.49 used 2065.0 still pending []

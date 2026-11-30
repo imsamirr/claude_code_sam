@@ -38,7 +38,13 @@ def create(model, inp):
 def status(tid):
     d = requests.get(f"{API}/jobs/recordInfo", params={"taskId": tid}, headers=H, timeout=60).json().get("data") or {}
     st = d.get("state")
-    if st == "success": return "success", (json.loads(d["resultJson"])["resultUrls"], d.get("creditsConsumed"))
+    if st == "success":
+        r = json.loads(d["resultJson"])
+        if "resultUrls" not in r:                       # 1080p Veo: nested {"data": {"result_urls": [upsampled], "origin_urls": [720p]}}
+            dd = r.get("data") or {}
+            if dd.get("high_resolution_pending"): return "waiting", None
+            r = {"resultUrls": dd.get("result_urls") or dd.get("origin_urls")}
+        return "success", (r["resultUrls"], d.get("creditsConsumed"))
     if st == "fail": return "fail", d.get("failMsg") or d.get("failCode")
     return st or "waiting", None
 
@@ -46,15 +52,27 @@ def run_jobs(jf, outdir, only=None, force=False):
     os.makedirs(outdir, exist_ok=True)
     jobs = json.load(open(jf)); logf = f"{outdir}/_kie_log.json"
     log = json.load(open(logf)) if os.path.exists(logf) else {}
-    save = lambda: json.dump(log, open(logf, "w"), indent=1)
+    def save():
+        # merge-save: another kie.py run may be writing the same log; only overwrite the entries this run owns
+        cur = json.load(open(logf)) if os.path.exists(logf) else {}
+        for k in mine | {"_uploads", "_spend"}:
+            if k in log: cur[k] = {**cur.get(k, {}), **log[k]} if k == "_uploads" else log[k]
+        json.dump(cur, open(logf, "w"), indent=1)
+    mine = set()
     ext = lambda j: "png" if j["kind"] == "image" else "mp4"
     url_cache = log.setdefault("_uploads", {})
     def pub(x):
         if x.startswith("http"): return x
-        if x.startswith("@"):
-            return log[x[1:]]["url"]
-        if x not in url_cache: url_cache[x] = upload(x, "comfortwear/" + os.path.basename(os.path.abspath(outdir))); save()
-        return url_cache[x]
+        if x.startswith("@"):                        # a keyframe made earlier in this outdir: always use the file on disk (it may have been re-rolled)
+            f = next((f"{outdir}/{x[1:]}.{e}" for e in ("png", "jpg", "mp4") if os.path.exists(f"{outdir}/{x[1:]}.{e}")), None)
+            if f is None: return json.load(open(logf))[x[1:]]["url"]
+            x = f
+        key = f"{x}|{os.path.getsize(x)}|{int(os.path.getmtime(x))}"       # cache by content stamp, not just path
+        if key not in url_cache:
+            import shutil, tempfile
+            tmp = os.path.join(tempfile.mkdtemp(), f"{int(os.path.getmtime(x))}_{os.path.basename(x)}"); shutil.copy(x, tmp)
+            url_cache[key] = upload(tmp, "comfortwear/" + os.path.basename(os.path.abspath(outdir))); save()
+        return url_cache[key]
     b0 = balance(); print("balance", b0, flush=True)
     pending = []
     for j in jobs:
@@ -63,7 +81,7 @@ def run_jobs(jf, outdir, only=None, force=False):
         if os.path.exists(out) and not force: continue
         e = log.get(j["id"])
         if e and e.get("task") and not force and e.get("state") not in ("fail",) and e.get("prompt") == j["prompt"]:
-            pending.append(j); continue  # resume polling
+            mine.add(j["id"]); pending.append(j); continue  # resume polling
         if j["kind"] == "image":
             inp = {"prompt": j["prompt"], "image_input": [pub(r) for r in j.get("refs", [])], "aspect_ratio": j.get("aspect", "9:16"),
                    "resolution": j.get("res", "1K"), "output_format": "png"}
@@ -76,7 +94,7 @@ def run_jobs(jf, outdir, only=None, force=False):
                 inp["image_urls"] = [first] + ([pub(j["last"])] if j.get("last") else [])
                 inp["generation_type"] = "FIRST_AND_LAST_FRAMES_2_VIDEO"
             tid = create("veo-3-1", inp)
-        log[j["id"]] = {"task": tid, "kind": j["kind"], "prompt": j["prompt"], "state": "submitted", "t": time.time()}; save()
+        log[j["id"]] = {"task": tid, "kind": j["kind"], "prompt": j["prompt"], "state": "submitted", "t": time.time()}; mine.add(j["id"]); save()
         print("submitted", j["id"], tid, flush=True); pending.append(j); time.sleep(1.5)
     t0 = time.time()
     while pending and time.time() - t0 < 3600:

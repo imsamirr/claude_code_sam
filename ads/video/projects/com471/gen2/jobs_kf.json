@@ -1,0 +1,289 @@
+[
+ {
+  "id": "K_h1a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Wide shot in front of the Colosseum in Rome on a sunny morning, the Colosseum large and unmistakable behind. A tour group walks ahead; Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag) limps several steps behind them in chunky pastel-pink cloud sneakers, one hand reaching toward her husband David (from the character sheet: 63, silver hair, wire glasses, sky-blue polo, khaki shorts, camera around his neck), who has stopped and turned back to her with a kind, worried face.",
+  "refs": [
+   "../../pixar3/gen/cs471.png"
+  ]
+ },
+ {
+  "id": "K_h1b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Medium two-shot in front of the Colosseum arches: her husband David (from the character sheet: 63, silver hair, wire glasses, sky-blue polo, khaki shorts, camera around his neck) gently holds Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag)'s shoulder and speaks kindly to her; her smile is fading, eyes glistening. The Colosseum fills the background.",
+  "refs": [
+   "../../pixar3/gen/cs471.png"
+  ]
+ },
+ {
+  "id": "K_h2",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Wide sunny European plaza with a fountain and pastel buildings: Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag) and her husband David (from the character sheet: 63, silver hair, wire glasses, sky-blue polo, khaki shorts, camera around his neck), a couple in their sixties, walk happily toward camera pulling small suitcases, looking around in wonder; cobblestones under their feet.",
+  "refs": [
+   "../../pixar3/gen/cs471.png"
+  ]
+ },
+ {
+  "id": "K_h3",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Night, small Roman hotel room, warm lamp, window with a view of a lit church dome: Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag) sits alone on the edge of the bed in the upper part of the frame, shoulders slumped, crying quietly while looking at her phone; her pink sneakers kicked off on the floor.",
+  "refs": [
+   "../../pixar3/gen/cs471.png"
+  ]
+ },
+ {
+  "id": "K_b2a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. In front of the Colosseum: Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag) stands alone in the foreground, seen from behind and slightly to the side, watching her husband David (from the character sheet: 63, silver hair, wire glasses, sky-blue polo, khaki shorts, camera around his neck) and the tour group walk away toward the arches; she holds her crossbody strap, small and left behind.",
+  "refs": [
+   "../../pixar3/gen/cs471.png"
+  ]
+ },
+ {
+  "id": "K_b2b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Flashback, warm cozy kitchen at home: Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag) drops coins into a big glass jar full of coins and bills with a little Italian-flag ribbon tied around it; an open travel brochure with a picture of Rome and a small red toy Vespa sit beside it; her husband David (from the character sheet: 63, silver hair, wire glasses, sky-blue polo, khaki shorts, camera around his neck) smiles next to her.",
+  "refs": [
+   "../../pixar3/gen/cs471.png"
+  ]
+ },
+ {
+  "id": "K_b3a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Home bedroom: on the bed in the upper part of the frame sits an open suitcase and, side by side in the foreground, two new sneakers: a chunky maximal-cushion running shoe with an exaggerated extra-thick soft white foam midsole (pastel pink upper, no logo) and a running shoe whose sole is a row of hollow cloud-like pods with holes through them (light grey and white upper, no logo). Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag) stands behind them with her hands on her hips, proud.",
+  "refs": [
+   "../../pixar3/gen/cs471.png"
+  ]
+ },
+ {
+  "id": "K_b4a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Extreme low-angle close-up at street level on big, uneven, rounded Roman cobblestones: a foot in a running shoe whose sole is a row of hollow cloud-like pods with holes through them (light grey and white upper, no logo) stepping down, cream trouser leg above; ochre buildings blurred behind. The shoe is in the upper half of the frame.",
+  "refs": [
+   "../../pixar3/gen/cs471.png"
+  ]
+ },
+ {
+  "id": "K_b4b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Stylized 3D side-view cutaway of ONE single foot (one foot only, seen from the side, toes pointing right) inside a thick-foam sneaker standing on a rounded cobblestone: the soft foam under the heel is crushed paper-thin and flat, the stone presses up into it, the heel bone glows red with small shock lines shooting upward, and the arch of the same foot sags and glows orange. Dark street background, the foot large in the upper two-thirds.",
+  "refs": []
+ },
+ {
+  "id": "K_b4c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag) sits on the rim of a Roman fountain at noon, shoes off beside her, holding one bare foot; cartoon orange flames flicker from both of her heels like little fires. Her face shows pain. Cobblestones and the pink flattened sneakers below.",
+  "refs": [
+   "../../pixar3/gen/cs471.png"
+  ]
+ },
+ {
+  "id": "K_b5a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Night, Roman hotel room, wide: Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag) sits on the bed in a robe with both feet in a silver ice bucket on the floor, phone in her hand, lamp glow; a lit church dome through the window.",
+  "refs": [
+   "../../pixar3/gen/cs471.png"
+  ]
+ },
+ {
+  "id": "K_b5b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Over-the-shoulder close-up of a phone held in Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag)'s hand in a dim hotel room: on the screen a photo of her husband David (from the character sheet: 63, silver hair, wire glasses, sky-blue polo, khaki shorts, camera around his neck) smiling alone in front of the Trevi Fountain. The phone is in the upper half of the frame.",
+  "refs": [
+   "../../pixar3/gen/cs471.png"
+  ]
+ },
+ {
+  "id": "K_b6a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Sunny hotel breakfast terrace overlooking Roman rooftops: Ruth (from the character sheet: 72, short white pixie hair, bright coral windbreaker, navy capri pants, small backpack, purple knit slip-on sneakers with thick white soles, sprightly and upright) strides energetically past the tables with a coffee, while Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag) sits at a table with her sore feet up on a chair, looking at Ruth in amazement.",
+  "refs": [
+   "../../pixar3/gen/cs471.png",
+   "../gen2/cs471_ruth.png"
+  ]
+ },
+ {
+  "id": "K_b6b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Terrace: Ruth (from the character sheet: 72, short white pixie hair, bright coral windbreaker, navy capri pants, small backpack, purple knit slip-on sneakers with thick white soles, sprightly and upright) bends and points down at Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag)'s flattened pink cloud sneakers on the floor (their soles visibly squashed flat), shaking her head with a knowing smile; Margaret looks down at them.",
+  "refs": [
+   "../../pixar3/gen/cs471.png",
+   "../gen2/cs471_ruth.png"
+  ]
+ },
+ {
+  "id": "K_b6c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Close-up on the terrace floor: Ruth (from the character sheet: 72, short white pixie hair, bright coral windbreaker, navy capri pants, small backpack, purple knit slip-on sneakers with thick white soles, sprightly and upright) lifts her foot to show her shoe, the exact shoe from the product photo reference (ComfortWear Ortho: purple stretch-knit slip-on sneaker, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style, turned in three-quarter view, large in the upper half of the frame; her coral jacket and navy capri in soft focus.",
+  "refs": [
+   "../gen2/cs471_ruth.png",
+   "../../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ },
+ {
+  "id": "K_b6d",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Stylized 3D side-view cutaway of ONE single foot (one foot only, seen from the side, toes pointing right) inside the exact shoe from the product photo reference (ComfortWear Ortho: purple stretch-knit slip-on sneaker, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style standing on a rounded cobblestone: a firm teal arch-support layer under the arch keeps its curved shape, the arch of the foot is lifted and calm blue, the heel is cushioned and there are no shock lines. Dark street background, the foot large in the upper two-thirds.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ },
+ {
+  "id": "K_b6e",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Macro close-up of the front of the exact shoe from the product photo reference (ComfortWear Ortho: purple stretch-knit slip-on sneaker, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style on a foot: the purple stretch-knit upper is slightly see-through like an x-ray so the toes are visible inside with plenty of room, and a small bunion bump at the big-toe joint sits under soft stretched knit with a gentle glow, no pressure.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ },
+ {
+  "id": "K_b7a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Home living room: Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag) sits on the sofa with a laptop on her knees in the upper half of the frame; on the laptop screen a clean product page showing the exact shoe from the product photo reference (ComfortWear Ortho: purple stretch-knit slip-on sneaker, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style (no text). A suitcase still by the door.",
+  "refs": [
+   "../../pixar3/gen/cs471.png",
+   "../../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ },
+ {
+  "id": "K_b7b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Bright friendly clinic: a female doctor in a white coat and a male podiatrist in teal scrubs stand side by side, the doctor holding up the exact shoe from the product photo reference (ComfortWear Ortho: purple stretch-knit slip-on sneaker, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style and both giving a warm thumbs-up; a foot skeleton model on the desk.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ },
+ {
+  "id": "K_b7c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Wide joyful aerial shot of a huge crowd of smiling women of different ages filling a sunny town square to the horizon, every one of them wearing the exact shoe from the product photo reference (ComfortWear Ortho: purple stretch-knit slip-on sneaker, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style in assorted colours, waving up at the camera.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ },
+ {
+  "id": "K_b8a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Leafy suburban street in morning light: Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag) in a light jacket power-walks toward camera with a big smile, wearing the exact shoe from the product photo reference (ComfortWear Ortho: purple stretch-knit slip-on sneaker, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style; full body visible in the upper two-thirds.",
+  "refs": [
+   "../../pixar3/gen/cs471.png",
+   "../../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ },
+ {
+  "id": "K_b8b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Florence at golden hour: the red dome of the cathedral above the rooftops; Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag) (now in a navy-and-white striped top) and her husband David (from the character sheet: 63, silver hair, wire glasses, sky-blue polo, khaki shorts, camera around his neck) walk hand in hand up a cobblestone street; she wears the exact shoe from the product photo reference (ComfortWear Ortho: purple stretch-knit slip-on sneaker, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style and leads half a step ahead.",
+  "refs": [
+   "../../pixar3/gen/cs471.png",
+   "../../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ },
+ {
+  "id": "K_b8c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Low-angle close-up at street level on uneven cobblestones in warm light: a foot in the exact shoe from the product photo reference (ComfortWear Ortho: purple stretch-knit slip-on sneaker, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style stepping, cream trouser leg above; the shoe in the upper half of the frame.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ },
+ {
+  "id": "K_b9a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Florence street by a small caf\u00e9: her husband David (from the character sheet: 63, silver hair, wire glasses, sky-blue polo, khaki shorts, camera around his neck) is bent over with a hand on his knee, out of breath, pointing at the caf\u00e9 tables; Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag) (striped top, wearing the exact shoe from the product photo reference (ComfortWear Ortho: purple stretch-knit slip-on sneaker, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style) stands tall beside him laughing, hands on her hips.",
+  "refs": [
+   "../../pixar3/gen/cs471.png",
+   "../../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ },
+ {
+  "id": "K_b9b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. A phone held up at arm's length taking a selfie: on its screen Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag) and her husband David (from the character sheet: 63, silver hair, wire glasses, sky-blue polo, khaki shorts, camera around his neck) cheek to cheek, both beaming, an old stone bridge over a river behind them at sunset. The phone is in the upper half of the frame.",
+  "refs": [
+   "../../pixar3/gen/cs471.png"
+  ]
+ },
+ {
+  "id": "K_b10a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag) (navy-and-white striped top) stands in a sunny piazza facing the camera, speaking warmly to the viewer. In her raised hand she dangles ONE old pastel-PINK chunky cloud sneaker with a squashed, flattened sole (the pink shoe from her first trip, not purple). On her feet she wears the exact shoe from the product photo reference (ComfortWear Ortho: purple stretch-knit slip-on sneaker, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style. A metal bin stands beside her.",
+  "refs": [
+   "../../pixar3/gen/cs471.png",
+   "../../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ },
+ {
+  "id": "K_b10b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. A festive European shopping street decorated with holiday garlands, warm string lights and wreaths: Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag) in a winter coat and scarf walks toward camera carrying gift bags with ribbons, wearing the exact shoe from the product photo reference (ComfortWear Ortho: purple stretch-knit slip-on sneaker, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style, glowing with joy.",
+  "refs": [
+   "../../pixar3/gen/cs471.png",
+   "../../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ },
+ {
+  "id": "K_b10c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Hero product shot: an open gift box with a red ribbon on a wooden table, inside it a pair of the exact shoe from the product photo reference (ComfortWear Ortho: purple stretch-knit slip-on sneaker, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style; pine branches, warm string lights and soft bokeh around. No people, no faces, product only. The box sits in the upper half of the frame, the wooden table continuing below.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ }
+]

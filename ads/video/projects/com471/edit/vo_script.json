@@ -1,60 +1,62 @@
 [
  {
   "id": "H1",
-  "text": "This woman spent six thousand dollars on a dream trip to Italy, only to spend day three crying on the steps of the Colosseum.",
-  "card_red": "$6,000 VACATION RUINED",
-  "card_black": "The walking shoe mistake that broke her trip."
+  "text": "Outside the Colosseum, my husband David said kindly, 'Maybe wait at the hotel tomorrow, honey. I'll send you pictures.'",
+  "label": "THINK YOUR SNEAKERS CAN HANDLE EUROPE?"
  },
  {
   "id": "H2",
-  "text": "Travel blogs told women over fifty to pack thick cloud sneakers for Europe. Here is the dirty secret they never told you.",
-  "card_red": "THE EUROPE PACKING LIE",
-  "card_black": "Why cloud foam destroys feet on cobblestones."
+  "text": "If you're over fifty planning Europe, listen before your husband says, 'Maybe wait at the hotel tomorrow. I'll send you pictures.'",
+  "label": "WALKING COBBLESTONES ON VACATION? WATCH THIS"
  },
  {
   "id": "H3",
-  "text": "Nothing tests a marriage like watching your husband walk three blocks ahead of you because your walking shoes gave out in Rome.",
-  "card_red": "THE VACATION CRISIS",
-  "card_black": "When your walking shoes force you back to the hotel."
+  "text": "I spent night three in Rome crying on our hotel bed, scrolling photos David took after telling me to stay behind.",
+  "label": "FOOT PAIN RUINED MY VACATION?"
  },
  {
   "id": "P1",
-  "text": "Those ancient cobblestones look charming in photos, but under a traveler's feet, they are an unyielding hammer. And that two-hundred-dollar pair of trendy cloud sneakers Margaret packed? It was secretly making every step worse."
+  "beat": 2,
+  "text": "Hearing David say that broke my heart. I'd spent five years saving my teacher pension for Italy, dreaming of walking beside him."
  },
  {
   "id": "P2",
-  "text": "Soft memory foam and squishy running stacks feel amazing in the boutique. But after three hours of walking, soft foam collapses under continuous body weight. It pancakes down to a thin, dead wafer."
+  "beat": 3,
+  "text": "Every travel blog insisted on thick cloud sneakers, so I packed expensive pairs of Hokas and On Clouds, convinced they'd protect me."
  },
  {
   "id": "P3",
-  "text": "Once that foam bottoms out, every uneven stone drives shock straight into the heel bone, while the arch stretches like a frayed cable trying to maintain balance. That is why Margaret's heels felt like fire before lunch."
+  "beat": 4,
+  "text": "But ancient cobblestones showed no mercy. By noon, that squishy foam flattened into dead wafers. Every stone drove shock into my heel bones, leaving my arches burning like fire before lunch."
  },
  {
   "id": "P4",
-  "text": "The mistake is buying softer foam. Soft foam always flattens under pressure. Mature feet need structural support."
+  "beat": 5,
+  "text": "That night, alone on our hotel bed with an ice bucket, I scrolled through pictures of David smiling at the Trevi Fountain without me. I felt like an exhausted burden."
  },
  {
   "id": "P5",
-  "text": "This is ComfortWear Ortho."
+  "beat": 6,
+  "text": "On our last morning, I asked Ruth, seventy-two, how she easily out-walked our entire tour group. She pointed at my squashed sneakers and showed me her ComfortWear Ortho shoes: firm anatomical arch support that resists flattening under walking weight, roomy toe space, and a soft stretch-knit upper that gave her bunion plenty of room without rubbing."
  },
  {
   "id": "P6",
-  "text": "Engineered with built-in anatomical arch support designed to hold its shape all day long, providing solid stability across ancient, uneven cobblestones. Underneath, the rocker sole rolls each step forward smoothly, taking the pounding off the heel and arch with every stride."
+  "beat": 7,
+  "text": "The second we landed home, I ordered a pair. Seeing they were doctor and podiatrist-recommended, trusted by over 500,000 customers, with a thirty-day money-back guarantee, made it easy."
  },
  {
   "id": "P7",
-  "text": "And the breathable stretch-knit upper gently relaxes over bunions and swollen afternoon travel feet without pinching."
+  "beat": 8,
+  "text": "Daily neighborhood walks felt weightless. Four months later, we flew to Florence. Cobblestones again, walking over twenty thousand steps every single day across historic hills."
  },
  {
   "id": "P8",
-  "text": "Doctor-recommended, podiatrist-recommended, and trusted by over five hundred thousand customers. They are even HSA and FSA eligible."
+  "beat": 9,
+  "text": "By day five, David was the one asking if we could stop for an espresso. Best of all, I was right beside him, smiling in every single photo."
  },
  {
   "id": "P9",
-  "text": "Right now, our Black Friday Sale is live: get sixty percent off sitewide, plus free shipping until December fifth. Every pair is backed by our thirty-day money-back guarantee. If you do not love walking in them, send them back for a full refund."
- },
- {
-  "id": "P10",
-  "text": "Tap the link below to claim sixty percent off before the sale ends."
+  "beat": 10,
+  "text": "If Europe's on your calendar, don't let collapsing foam steal your trip. It's not your age; you just need real structural support. ComfortWear is running their Holiday Sale: sixty percent off sitewide plus free shipping, backed by a thirty-day money-back guarantee. Tap below to claim yours risk-free."
  }
 ]

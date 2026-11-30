@@ -1,0 +1,7 @@
+balance 3232.49
+submitted V_b6a ce276148fabd0a7cdae89d66a7578760
+submitted V_b7b c2c6e0a2b1a2ccd3f9b2df7c5c21ede7
+done V_b6a 5528802
+FAIL V_b7b Audio generation failed. Please try a different prompt or send feedback.
+project credits (sum of creditsConsumed, all jobs in this outdir): 564.0
+balance 1587.49 used 1645.0 still pending []

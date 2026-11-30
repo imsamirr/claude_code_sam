@@ -1,0 +1,11 @@
+balance 1505.49
+submitted V_b3a 8dd9898289fbc691d51d43ca8f1d8b06
+submitted V_b6e 642a99778e30105ee17fa4fac77fd1b1
+submitted V_b7b 699da30e00746f4cdda8de9313d269a7
+submitted V_b10a 7eb874e9959ad21d53c6124bec91e1ac
+done V_b7b 5701120
+done V_b10a 11269518
+done V_b3a 13107447
+done V_b6e 7954635
+project credits (sum of creditsConsumed, all jobs in this outdir): 1475.0
+balance 1190.49 used 315.0 still pending []
