@@ -125,6 +125,23 @@ Pass the relevant ones to StefanBrain as facts and check drafts against them:
 11. Keep the iterated winner's **core emotion** (bench vs fireworks; $530 regret; betrayed by the
     recommended shoe; FSA money vanishing).
 
+## 3c. Samir's editor feedback (from #cw-dp-editors and editor DMs, Oct 24–Nov 30; full notes in
+`research/video_editor_feedback.md`). Put these in every brief's "how to produce" and visuals:
+- **End card:** "60% off with 30-day money-back guarantee, HSA/FSA eligible" (holiday); HSA/FSA works as
+  a hook on nurse concepts. Guarantee is 30 days, never 45.
+- **Hook scene** "like an aggressive YouTube scene": podiatrist/doctor over real target-audience footage,
+  shoe shown early.
+- **Real footage of our shoe**, never AI-recreated b-roll (AI only for avatars or fully animated ads; check
+  every AI shoe for design flaws). B-roll = our shoe scenes + real TikTok/YouTube clips of the persona at
+  work (nurses, teachers), not creators at home; travel ads list many destination scenes by name.
+- **On-screen text** readable, never one word at a time; feature callouts fixed: ARCH SUPPORT / WIDE
+  TOE-BOX / NON-SLIP GRIP.
+- **Delivery:** 9:16 always (even from a 4:5 reference), text inside Meta's safe zone.
+- **Reference fidelity:** "EXACT same style of ad as reference, BUT with our script + shoes", the
+  reference's music; comparisons use real competitor shoes with logos blurred.
+- **Casting literal to the persona** (e.g. plus-size woman, 40s, ~250 lbs; a nurse woman, never a man).
+  Animation and AI-avatar work goes to Real; Michael is the main ComfortWear editor.
+
 ## 4. Review checklist (StefanBrain reliably slips on these)
 
 Send substantive fixes back in the same chat ("keep everything else as is, return the full revised
