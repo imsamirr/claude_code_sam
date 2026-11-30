@@ -4,6 +4,8 @@ User rule (2026-11-29): "use Kie.Ai to generate these scenes. Use the best quali
 Prices from kie.ai on 2026-11-29 (1 credit ≈ $0.005; Kie marks them beta, so re-check kie.ai/pricing before a big batch).
 
 ## Defaults
+**Budget rule (user, 2026-11-30: "We need to be more efficient with the credits"): ≈350 credits (~$1.75) per ad.** Keyframes on Nano Banana 2 (8 cr), one Nano Banana Pro character sheet per ad, at most ~6 Veo 3.1 Lite clips (30 cr) per ad; every other shot is a still keyframe moved in the engine (push-in, parallax, shake) or real library footage. Upgrade a single shot to Pro/Fast/Kling only after it failed on the cheap model. Quote the cost before going over ~$2 per ad. The table below is the price list, not the default mix.
+
 | Job | Default | Cost | Fallback (cheaper) | Upgrade (hero shots) |
 |---|---|---|---|---|
 | Character sheet / keyframes | **Nano Banana Pro** `nano-banana-pro` (up to 8 reference images) | $0.09 per image (1K/2K) | Nano Banana 2 `nano-banana-2` $0.04, Seedream 5.5 $0.018 | — |
