@@ -10,6 +10,8 @@ E = Path(__file__).resolve().parent; P = E.parent
 MUSIC_DB = -17.0           # soft piano bed under a confession: quieter than COM376's -13 dB
 norm = lambda x: re.sub(r"[^a-z0-9']", "", x.lower())
 SB = json.load(open(E / "sb_shots.json"))
+for _x in SB:                                              # v3: the offer line changed (Holiday Sale); re-anchor that shot on the new words
+    if _x["shot"] == "P10_05": _x["vo"] = "a Holiday Sale and"
 SRC = {}
 for g in ("DOC", "PLUS", "COMP"):
     for x in json.load(open(E / f"sourcing_{g}.json")):
