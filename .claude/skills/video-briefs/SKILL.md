@@ -62,9 +62,11 @@ Always include:
   tread; elastic no-tie laces + heel pull tab; 9 colorways (Black Purple, All Black, Black White, White
   Blue, Burgundy, Black Mint, Purple, Light Grey, Grey Pink). Walking/standing shoe, **not** a court shoe,
   **not** zero-drop, thin, flat or barefoot. Buyers and on-camera wearers are **women**.
-- **Offer:** one offer only. Black Friday = 60% off sitewide through Dec 5 (never stacked with
-  buy-2-get-2-gifts; Christmas offer from Dec 6). Guarantee wording exactly "30-day money-back guarantee".
-  Free shipping, checkout codes, "sold out / in stock" scarcity: unconfirmed, don't promise.
+- **Offer:** one offer only, always the current one. **Holiday sale (Samir, 2026-11-30): 60% off sitewide
+  + free shipping, from now until the end of the year (Dec 31), with the 30-day money-back guarantee**
+  (never 45 days). Notion Offer column: "Christmas Sale". (Before: Black Friday 60% off through Dec 5,
+  free shipping unconfirmed.) Never stack with buy-2-get-2-gifts. Guarantee wording exactly "30-day
+  money-back guarantee". Checkout codes and "sold out / in stock" scarcity: unconfirmed, don't promise.
 - **Claim rules:** "podiatrist-/doctor-recommended" OK (lead with it where it lifts the ad); fictional
   doctor/podiatrist characters OK (first name only). No dollar price for our shoe; no cure, healing
   timelines, "tears/degeneration", nerve-treatment claims; no "orthopedic approved"; nothing that implies
@@ -87,6 +89,8 @@ Always include:
   hook row, ≤2 key beats and the offer row (too much on-screen text is a documented loser).
 - Hooks: base them on account hook winners (see `winning_patterns_for_briefs.md` and the learnings file),
   each must hand off into the body's first line; Samir often asks for "2 general + 2 plus-sized" hooks.
+
+**Long transcripts:** upload them instead of pasting: `curl -sS -X POST https://stefanbrain.com/api/developers/v1/files -F "files=@<CODE>_ref.txt;type=text/plain"` returns an `upload_…` id (expires in 24h); pass it in `file_ids` and say in the message that the attached file is the reference transcript. Keeps transcripts out of your context.
 
 Batches: send all asks in one message (parallel), save `chats.json` (page id, reference, chat, app_url,
 run) in the batch folder, then start `scripts/waitfetch.sh` in the background. Use `sbfetch.py` instead
@@ -140,7 +144,7 @@ brief"); put small ones in the editor notes. Check for:
 - **Story honesty:** founder/Shark Tank stories, "one woman in our community", doctor characters, results
   lines are scripted; real customer lines (e.g. Emily RN's) must not be shown as attributed quotes;
   testimonials in animations are placeholders for real women's reviews.
-- **Offer:** single offer, Dec 5 end date, exact guarantee wording, nothing unconfirmed promised.
+- **Offer:** single offer, the current end date (holiday sale: Dec 31), exact guarantee wording, nothing unconfirmed promised.
 - **Wardrobe/brand risk:** no Disney cast-member look or logos; no real Shark Tank set.
 - Same character names across briefs (Sarah, Brenda) are fine but note them.
 
@@ -150,7 +154,7 @@ brief"); put small ones in the editor notes. Check for:
    language). Check `brackets: 0` and `double-escaped: 0`.
 2. Set properties (one `update_properties` per page): **Angle** (short, specific), **Creator Type**,
    **Execution Style** (UGC, UGC + Existing Footage, AI + Existing Footage, AI for animation, …),
-   **Offer** "Black Friday" (or current), **NN/IT** "Net New" unless it iterates a COM winner,
+   **Offer** "Christmas Sale" for the holiday sale (was "Black Friday"), **NN/IT** "Net New" unless it iterates a COM winner,
    **Product** "Ortho". Leave **Strategist** and **V-Editor** empty.
 3. Insert: delegate to a general-purpose subagent (keeps 40k+ chars out of context): fetch → confirm blank
    → `insert_content` verbatim with `allow_async: false` → never insert twice (fetch before any retry) →

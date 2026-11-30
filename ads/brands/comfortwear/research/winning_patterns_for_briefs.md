@@ -59,6 +59,7 @@ Layer these on top of the winning patterns above; where they conflict, our accou
 - Hook-rate reference: winners 48–65% (HJ27 65%, hold 18%); kills at 33–44%.
 
 ## Current offer + rules
-- Black Friday: **60% off sitewide** OR buy 2 pairs get 2 free gifts (never both), through Dec 5; Christmas swap from Dec 6. **"30-day money-back guarantee"** exactly.
+- **Holiday sale (Samir, 2026-11-30): 60% off sitewide + free shipping, from now until the end of the year (Dec 31), with the "30-day money-back guarantee"** exactly (never 45 days). Notion Offer column: "Christmas Sale". Never combine with buy-2-get-2-gifts.
+- (Before: Black Friday 60% off sitewide through Dec 5.)
 - Samir approved aggressive claims (Nov 18). Still keep customer quotes real; flag invented testimonials as placeholders.
 - Product truths: anatomical arch-support insole, cushioned heel, **rocker midsole**, stretch-knit upper + roomy toe box, elastic no-tie bungee laces + pull tab, slip-resistant grip, 9 colorways (no beige/cream/mauve). It is a walking/standing shoe, **not a court shoe with lateral support**.
