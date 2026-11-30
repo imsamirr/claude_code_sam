@@ -1,0 +1,651 @@
+{
+ "week": "2026-W49-hsa10",
+ "notes": "User 2026-11-30: 10 unique HSA/FSA concepts. Copy by StefanBrain.",
+ "concepts": [
+  {
+   "id": "HS_Q01",
+   "persona": "nurse",
+   "colorway": "black_purple",
+   "benchmark": "c4_E01",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HSA/FSA angle: Ortho Stretch is HSA/FSA eligible (approved claim; a real review says 'HSA accepted'). Many FSA plans are use-it-or-lose-it by Dec 31 (some have a grace period/carryover, so say 'many FSA plans'); HSA balances roll over, never say HSA expires. Do not describe the checkout mechanics (card swipe vs reimbursement) or tax-savings amounts. Holiday Sale as a small line: 60% OFF SITEWIDE + FREE GIFTS (3-pack socks + travel bag) + FREE SHIPPING; 30-day money-back guarantee; $59.95 (was $120). No invented reviews, names, balances or doctor claims.",
+   "risk": "moderate",
+   "bets": [
+    "angle: HSA/FSA eligible + FSA year-end"
+   ],
+   "angle": "nurse x Holiday Sale gifts",
+   "format": "Google search box: 'can I use my FSA on...' with 4 autocomplete suggestions about shoes/12-hour shifts, a pair below, 2-line answer caption",
+   "based_on": "User 2026-11-30: 10 unique HSA/FSA concepts",
+   "copy_slots": [
+    "search text",
+    "4 autocomplete lines",
+    "2-line answer"
+   ],
+   "reference_blocks": [
+    "Google search box: 'can I use my FSA on...' with 4 autocomplete suggestions about shoes/12-hour shifts, a pair below, 2-line answer caption"
+   ],
+   "dr_brief": {
+    "avatar": "American woman 40-60, hospital nurse on 3x12s, mom, years of heel/arch pain after shifts",
+    "language": [
+     "12s",
+     "the unit",
+     "my locker",
+     "limping to my car",
+     "hour 10",
+     "break room"
+    ],
+    "angle_habit": "wearing running shoes she bought for comfort to 12-hour shifts",
+    "dream": "nurse with energy left to cook for her kids after a 12",
+    "identification": "limping to her car after a 12; shoes felt fine at 7 AM",
+    "point_of_contact": "her shoes / the hard hospital floors (running nurse ads blame both: WA_NOT_NUR, Orthora 'by hour 6')",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Insoles help others but she's on hard tile 12 hours and her feet swell: an insole eats the toe room in a shoe that's already tapered. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: sizing up (heel slips), insoles (eat toe room), clogs (no give). Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the next $160 running shoes or insoles every few months; at 60% off less than a dollar a shift",
+    "risk_reversal": "30 days = 10+ shifts on her own feet; never 'easy returns'",
+    "gain_now": "Use FSA/HSA dollars on shoes worn every day; Holiday Sale 60% off + free gifts",
+    "lose_later": "Many FSA plans: unspent funds are lost after Dec 31",
+    "who": "a nurse friend sharing the deal",
+    "topic": "nurse x Holiday Sale (60% off + free gifts)",
+    "format": "Google search box: 'can I use my FSA on...' with 4 autocomplete suggestions about shoes/12-hour shifts, a pair below, 2-line answer caption",
+    "concept": "Google search box: 'can I use my FSA on...' with 4 autocomplete suggestions about shoes/12-hour shifts, a pair below, 2-line answer caption",
+    "visual_hook": "Google search box: 'can I use my FSA on...' with 4 autocomplete suggestions about shoes/12-hour shifts, a pair below, 2-line answer caption"
+   },
+   "copy_notes": "HSA/FSA concept. 'Many FSA plans expire Dec 31'; HSA never expires. No checkout mechanics, no tax-savings amounts, no invented balances/reviews.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_fsa"
+   ]
+  },
+  {
+   "id": "HS_Q02",
+   "persona": "active_retiree",
+   "colorway": "light_grey",
+   "benchmark": null,
+   "format_ref": false,
+   "funnel": "offer",
+   "offer": "HSA/FSA angle: Ortho Stretch is HSA/FSA eligible (approved claim; a real review says 'HSA accepted'). Many FSA plans are use-it-or-lose-it by Dec 31 (some have a grace period/carryover, so say 'many FSA plans'); HSA balances roll over, never say HSA expires. Do not describe the checkout mechanics (card swipe vs reimbursement) or tax-savings amounts. Holiday Sale as a small line: 60% OFF SITEWIDE + FREE GIFTS (3-pack socks + travel bag) + FREE SHIPPING; 30-day money-back guarantee; $59.95 (was $120). No invented reviews, names, balances or doctor claims.",
+   "risk": "moderate",
+   "bets": [
+    "angle: HSA/FSA eligible + FSA year-end"
+   ],
+   "angle": "active_retiree x Holiday Sale gifts",
+   "format": "Store-receipt ad: a long white thermal receipt on a warm surface itemizing the order (Ortho Stretch, 3-pack socks FREE, travel bag FREE, shipping FREE) with a big stamped 'HSA/FSA ELIGIBLE' and a handwritten note at the bottom",
+   "based_on": "User 2026-11-30: 10 unique HSA/FSA concepts",
+   "copy_slots": [
+    "receipt header",
+    "4-5 line items",
+    "stamp",
+    "handwritten note"
+   ],
+   "reference_blocks": [
+    "Store-receipt ad: a long white thermal receipt on a warm surface itemizing the order (Ortho Stretch, 3-pack socks FREE, travel bag FREE, shipping FREE) with a big stamped 'HSA/FSA ELIGIBLE' and a handwritten note at the bottom"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "American woman 50-70, active retiree/on her feet, heel and arch pain (plantar fasciitis-type morning heel pain), tried insoles and 'comfort' brands",
+    "language": [
+     "first steps in the morning",
+     "stabbing heel",
+     "plantar fasciitis",
+     "insoles",
+     "standing all day"
+    ],
+    "angle_habit": "buying insoles and moving them shoe to shoe",
+    "dream": "daily walks and errands without counting steps",
+    "identification": "the first steps out of bed / after sitting feel like stepping on a tack",
+    "point_of_contact": "flat, tapered sneakers + hard floors",
+    "function_mechanism": "Insoles add arch support but sit in a narrow shoe and eat toe room; she needs support, room and roll in one shoe. Never cure/treatment/instant-relief claims.",
+    "conditions": "DIY: insoles, ice bottle, stretching, $350 custom inserts (real review quote #10).",
+    "anchoring": "$59.95 vs $350 custom inserts (real review)",
+    "risk_reversal": "30 days on her own feet",
+    "who": "a woman with the same heel pain",
+    "gain_now": "Use FSA/HSA dollars on shoes worn every day; Holiday Sale 60% off + free gifts",
+    "lose_later": "Many FSA plans: unspent funds are lost after Dec 31",
+    "format": "Store-receipt ad: a long white thermal receipt on a warm surface itemizing the order (Ortho Stretch, 3-pack socks FREE, travel bag FREE, shipping FREE) with a big stamped 'HSA/FSA ELIGIBLE' and a handwritten note at the bottom",
+    "concept": "Store-receipt ad: a long white thermal receipt on a warm surface itemizing the order (Ortho Stretch, 3-pack socks FREE, travel bag FREE, shipping FREE) with a big stamped 'HSA/FSA ELIGIBLE' and a handwritten note at the bottom",
+    "visual_hook": "Store-receipt ad: a long white thermal receipt on a warm surface itemizing the order (Ortho Stretch, 3-pack socks FREE, travel bag FREE, shipping FREE) with a big stamped 'HSA/FSA ELIGIBLE' and a handwritten note at the bottom",
+    "topic": "active_retiree x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "HSA/FSA concept. 'Many FSA plans expire Dec 31'; HSA never expires. No checkout mechanics, no tax-savings amounts, no invented balances/reviews.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_fsa"
+   ]
+  },
+  {
+   "id": "HS_Q03",
+   "persona": "nurse",
+   "colorway": "black_white",
+   "benchmark": "c4_W05",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HSA/FSA angle: Ortho Stretch is HSA/FSA eligible (approved claim; a real review says 'HSA accepted'). Many FSA plans are use-it-or-lose-it by Dec 31 (some have a grace period/carryover, so say 'many FSA plans'); HSA balances roll over, never say HSA expires. Do not describe the checkout mechanics (card swipe vs reimbursement) or tax-savings amounts. Holiday Sale as a small line: 60% OFF SITEWIDE + FREE GIFTS (3-pack socks + travel bag) + FREE SHIPPING; 30-day money-back guarantee; $59.95 (was $120). No invented reviews, names, balances or doctor claims.",
+   "risk": "moderate",
+   "bets": [
+    "angle: HSA/FSA eligible + FSA year-end"
+   ],
+   "angle": "nurse x Holiday Sale gifts",
+   "format": "Yellow sticky note stuck on a home fridge next to a work schedule: handwritten reminder to use FSA money before Dec 31 on work shoes; the pair on the kitchen floor below",
+   "based_on": "User 2026-11-30: 10 unique HSA/FSA concepts",
+   "copy_slots": [
+    "sticky note (handwritten, max 12 words)",
+    "small offer line"
+   ],
+   "reference_blocks": [
+    "Yellow sticky note stuck on a home fridge next to a work schedule: handwritten reminder to use FSA money before Dec 31 on work shoes; the pair on the kitchen floor below"
+   ],
+   "dr_brief": {
+    "avatar": "American woman 40-60, hospital nurse on 3x12s, mom, years of heel/arch pain after shifts",
+    "language": [
+     "12s",
+     "the unit",
+     "my locker",
+     "limping to my car",
+     "hour 10",
+     "break room"
+    ],
+    "angle_habit": "wearing running shoes she bought for comfort to 12-hour shifts",
+    "dream": "nurse with energy left to cook for her kids after a 12",
+    "identification": "limping to her car after a 12; shoes felt fine at 7 AM",
+    "point_of_contact": "her shoes / the hard hospital floors (running nurse ads blame both: WA_NOT_NUR, Orthora 'by hour 6')",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Insoles help others but she's on hard tile 12 hours and her feet swell: an insole eats the toe room in a shoe that's already tapered. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: sizing up (heel slips), insoles (eat toe room), clogs (no give). Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the next $160 running shoes or insoles every few months; at 60% off less than a dollar a shift",
+    "risk_reversal": "30 days = 10+ shifts on her own feet; never 'easy returns'",
+    "gain_now": "Use FSA/HSA dollars on shoes worn every day; Holiday Sale 60% off + free gifts",
+    "lose_later": "Many FSA plans: unspent funds are lost after Dec 31",
+    "who": "a nurse friend sharing the deal",
+    "topic": "nurse x Holiday Sale (60% off + free gifts)",
+    "format": "Yellow sticky note stuck on a home fridge next to a work schedule: handwritten reminder to use FSA money before Dec 31 on work shoes; the pair on the kitchen floor below",
+    "concept": "Yellow sticky note stuck on a home fridge next to a work schedule: handwritten reminder to use FSA money before Dec 31 on work shoes; the pair on the kitchen floor below",
+    "visual_hook": "Yellow sticky note stuck on a home fridge next to a work schedule: handwritten reminder to use FSA money before Dec 31 on work shoes; the pair on the kitchen floor below"
+   },
+   "copy_notes": "HSA/FSA concept. 'Many FSA plans expire Dec 31'; HSA never expires. No checkout mechanics, no tax-savings amounts, no invented balances/reviews.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_fsa"
+   ]
+  },
+  {
+   "id": "HS_Q04",
+   "persona": "nurse",
+   "colorway": "navy_blue",
+   "benchmark": "i7_chat",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HSA/FSA angle: Ortho Stretch is HSA/FSA eligible (approved claim; a real review says 'HSA accepted'). Many FSA plans are use-it-or-lose-it by Dec 31 (some have a grace period/carryover, so say 'many FSA plans'); HSA balances roll over, never say HSA expires. Do not describe the checkout mechanics (card swipe vs reimbursement) or tax-savings amounts. Holiday Sale as a small line: 60% OFF SITEWIDE + FREE GIFTS (3-pack socks + travel bag) + FREE SHIPPING; 30-day money-back guarantee; $59.95 (was $120). No invented reviews, names, balances or doctor claims.",
+   "risk": "moderate",
+   "bets": [
+    "angle: HSA/FSA eligible + FSA year-end"
+   ],
+   "angle": "nurse x Holiday Sale gifts",
+   "format": "iMessage chat between two nurse coworkers: one asks if her FSA covers the shoes, the other replies and sends a photo of her pair; native screenshot",
+   "based_on": "User 2026-11-30: 10 unique HSA/FSA concepts",
+   "copy_slots": [
+    "contact name",
+    "4-5 short messages",
+    "photo caption"
+   ],
+   "reference_blocks": [
+    "iMessage chat between two nurse coworkers: one asks if her FSA covers the shoes, the other replies and sends a photo of her pair; native screenshot"
+   ],
+   "dr_brief": {
+    "avatar": "American woman 40-60, hospital nurse on 3x12s, mom, years of heel/arch pain after shifts",
+    "language": [
+     "12s",
+     "the unit",
+     "my locker",
+     "limping to my car",
+     "hour 10",
+     "break room"
+    ],
+    "angle_habit": "wearing running shoes she bought for comfort to 12-hour shifts",
+    "dream": "nurse with energy left to cook for her kids after a 12",
+    "identification": "limping to her car after a 12; shoes felt fine at 7 AM",
+    "point_of_contact": "her shoes / the hard hospital floors (running nurse ads blame both: WA_NOT_NUR, Orthora 'by hour 6')",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Insoles help others but she's on hard tile 12 hours and her feet swell: an insole eats the toe room in a shoe that's already tapered. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: sizing up (heel slips), insoles (eat toe room), clogs (no give). Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the next $160 running shoes or insoles every few months; at 60% off less than a dollar a shift",
+    "risk_reversal": "30 days = 10+ shifts on her own feet; never 'easy returns'",
+    "gain_now": "Use FSA/HSA dollars on shoes worn every day; Holiday Sale 60% off + free gifts",
+    "lose_later": "Many FSA plans: unspent funds are lost after Dec 31",
+    "who": "a nurse friend sharing the deal",
+    "topic": "nurse x Holiday Sale (60% off + free gifts)",
+    "format": "iMessage chat between two nurse coworkers: one asks if her FSA covers the shoes, the other replies and sends a photo of her pair; native screenshot",
+    "concept": "iMessage chat between two nurse coworkers: one asks if her FSA covers the shoes, the other replies and sends a photo of her pair; native screenshot",
+    "visual_hook": "iMessage chat between two nurse coworkers: one asks if her FSA covers the shoes, the other replies and sends a photo of her pair; native screenshot"
+   },
+   "copy_notes": "HSA/FSA concept. 'Many FSA plans expire Dec 31'; HSA never expires. No checkout mechanics, no tax-savings amounts, no invented balances/reviews.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_fsa"
+   ]
+  },
+  {
+   "id": "HS_Q05",
+   "persona": "gift_for_her",
+   "colorway": "grey_pink",
+   "benchmark": null,
+   "format_ref": false,
+   "funnel": "offer",
+   "offer": "HSA/FSA angle: Ortho Stretch is HSA/FSA eligible (approved claim; a real review says 'HSA accepted'). Many FSA plans are use-it-or-lose-it by Dec 31 (some have a grace period/carryover, so say 'many FSA plans'); HSA balances roll over, never say HSA expires. Do not describe the checkout mechanics (card swipe vs reimbursement) or tax-savings amounts. Holiday Sale as a small line: 60% OFF SITEWIDE + FREE GIFTS (3-pack socks + travel bag) + FREE SHIPPING; 30-day money-back guarantee; $59.95 (was $120). No invented reviews, names, balances or doctor claims.",
+   "risk": "moderate",
+   "bets": [
+    "angle: HSA/FSA eligible + FSA year-end"
+   ],
+   "angle": "gift_for_her x Holiday Sale gifts",
+   "format": "'Things your FSA can cover' checklist on a clean card: bandages, reading glasses, sunscreen, first-aid kit... and last line the shoes she's on her feet in all day, all ticked; the shoe beside the list",
+   "based_on": "User 2026-11-30: 10 unique HSA/FSA concepts",
+   "copy_slots": [
+    "title",
+    "5-6 checklist lines",
+    "small line"
+   ],
+   "reference_blocks": [
+    "'Things your FSA can cover' checklist on a clean card: bandages, reading glasses, sunscreen, first-aid kit... and last line the shoes she's on her feet in all day, all ticked; the shoe beside the list"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "American woman 35-60 buying a holiday gift for her mom/grandma (65+) who stands or walks a lot and complains about sore feet",
+    "language": [
+     "mom",
+     "her feet",
+     "she never buys herself anything",
+     "stocking",
+     "under the tree"
+    ],
+    "angle_habit": "giving slippers/socks every year",
+    "dream": "mom walking the mall / the grandkids' game comfortably",
+    "identification": "mom saying 'my feet are killing me' at every family outing",
+    "point_of_contact": "mom's old worn-out sneakers",
+    "function_mechanism": "Slippers and soft sneakers have no support; her feet swell; she needs support + room + roll in one shoe.",
+    "conditions": "Gift is easy to return/exchange: 30-day money-back guarantee, free shipping & returns.",
+    "anchoring": "$59.95 vs another sweater she won't wear",
+    "risk_reversal": "30-day money-back guarantee if they don't suit her",
+    "who": "daughter",
+    "gain_now": "Use FSA/HSA dollars on shoes worn every day; Holiday Sale 60% off + free gifts",
+    "lose_later": "Many FSA plans: unspent funds are lost after Dec 31",
+    "format": "'Things your FSA can cover' checklist on a clean card: bandages, reading glasses, sunscreen, first-aid kit... and last line the shoes she's on her feet in all day, all ticked; the shoe beside the list",
+    "concept": "'Things your FSA can cover' checklist on a clean card: bandages, reading glasses, sunscreen, first-aid kit... and last line the shoes she's on her feet in all day, all ticked; the shoe beside the list",
+    "visual_hook": "'Things your FSA can cover' checklist on a clean card: bandages, reading glasses, sunscreen, first-aid kit... and last line the shoes she's on her feet in all day, all ticked; the shoe beside the list",
+    "topic": "gift_for_her x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "HSA/FSA concept. 'Many FSA plans expire Dec 31'; HSA never expires. No checkout mechanics, no tax-savings amounts, no invented balances/reviews.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_fsa"
+   ]
+  },
+  {
+   "id": "HS_Q06",
+   "persona": "plus_size",
+   "colorway": "all_black",
+   "benchmark": null,
+   "format_ref": false,
+   "funnel": "offer",
+   "offer": "HSA/FSA angle: Ortho Stretch is HSA/FSA eligible (approved claim; a real review says 'HSA accepted'). Many FSA plans are use-it-or-lose-it by Dec 31 (some have a grace period/carryover, so say 'many FSA plans'); HSA balances roll over, never say HSA expires. Do not describe the checkout mechanics (card swipe vs reimbursement) or tax-savings amounts. Holiday Sale as a small line: 60% OFF SITEWIDE + FREE GIFTS (3-pack socks + travel bag) + FREE SHIPPING; 30-day money-back guarantee; $59.95 (was $120). No invented reviews, names, balances or doctor claims.",
+   "risk": "moderate",
+   "bets": [
+    "angle: HSA/FSA eligible + FSA year-end"
+   ],
+   "angle": "plus_size x Holiday Sale gifts",
+   "format": "Close-up: a hand holding a plain HSA/FSA debit card (no bank name) right next to the shoe on a warm cream surface; big short headline",
+   "based_on": "User 2026-11-30: 10 unique HSA/FSA concepts",
+   "copy_slots": [
+    "headline (max 6 words)",
+    "small line"
+   ],
+   "reference_blocks": [
+    "Close-up: a hand holding a plain HSA/FSA debit card (no bank name) right next to the shoe on a warm cream surface; big short headline"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "American woman 45-65, plus-size (220-280 lb), on her feet at work and on errands, sore heels and arches by afternoon, feels most shoes aren't built for her weight",
+    "language": [
+     "my weight",
+     "by the afternoon",
+     "heels pounding",
+     "shoes go flat",
+     "wide feet"
+    ],
+    "angle_habit": "buying cheap 'comfort' sneakers that flatten under her weight in weeks",
+    "dream": "walking the whole day/trip without hunting for a chair",
+    "identification": "sitting down every chance she gets because her heels throb",
+    "point_of_contact": "her shoes going flat under her weight (plus-size winners: 'I lost 50lbs+ after walking 20,000 steps', Kyro 170)",
+    "function_mechanism": "More weight compresses soft foam faster, so 'cushy' shoes go flat sooner and swollen feet get squeezed. She needs support that doesn't collapse, room that gives as feet swell, and a sole that rolls the step forward.",
+    "conditions": "DIY fixes: sizing up (heel slips), insoles (eat toe room), memory-foam slip-ons (collapse). Never promise 'fits everyone' or 'extra wide'.",
+    "anchoring": "$59.95 vs replacing flattened $40 sneakers every few months",
+    "risk_reversal": "30 days of her real days on her own feet",
+    "who": "a woman who's been there",
+    "gain_now": "Use FSA/HSA dollars on shoes worn every day; Holiday Sale 60% off + free gifts",
+    "lose_later": "Many FSA plans: unspent funds are lost after Dec 31",
+    "format": "Close-up: a hand holding a plain HSA/FSA debit card (no bank name) right next to the shoe on a warm cream surface; big short headline",
+    "concept": "Close-up: a hand holding a plain HSA/FSA debit card (no bank name) right next to the shoe on a warm cream surface; big short headline",
+    "visual_hook": "Close-up: a hand holding a plain HSA/FSA debit card (no bank name) right next to the shoe on a warm cream surface; big short headline",
+    "topic": "plus_size x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "HSA/FSA concept. 'Many FSA plans expire Dec 31'; HSA never expires. No checkout mechanics, no tax-savings amounts, no invented balances/reviews.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_fsa"
+   ]
+  },
+  {
+   "id": "HS_Q07",
+   "persona": "active_retiree",
+   "colorway": "purple",
+   "benchmark": null,
+   "format_ref": false,
+   "funnel": "offer",
+   "offer": "HSA/FSA angle: Ortho Stretch is HSA/FSA eligible (approved claim; a real review says 'HSA accepted'). Many FSA plans are use-it-or-lose-it by Dec 31 (some have a grace period/carryover, so say 'many FSA plans'); HSA balances roll over, never say HSA expires. Do not describe the checkout mechanics (card swipe vs reimbursement) or tax-savings amounts. Holiday Sale as a small line: 60% OFF SITEWIDE + FREE GIFTS (3-pack socks + travel bag) + FREE SHIPPING; 30-day money-back guarantee; $59.95 (was $120). No invented reviews, names, balances or doctor claims.",
+   "risk": "moderate",
+   "bets": [
+    "angle: HSA/FSA eligible + FSA year-end"
+   ],
+   "angle": "active_retiree x Holiday Sale gifts",
+   "format": "Side-by-side price comparison card: left 'custom inserts from the doctor' (real review: $350) vs right Ortho Stretch $59.95 + HSA/FSA eligible; check/cross rows",
+   "based_on": "User 2026-11-30: 10 unique HSA/FSA concepts",
+   "copy_slots": [
+    "headline",
+    "left column (3 short rows)",
+    "right column (3 short rows)",
+    "offer line"
+   ],
+   "reference_blocks": [
+    "Side-by-side price comparison card: left 'custom inserts from the doctor' (real review: $350) vs right Ortho Stretch $59.95 + HSA/FSA eligible; check/cross rows"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "American woman 50-70, active retiree/on her feet, heel and arch pain (plantar fasciitis-type morning heel pain), tried insoles and 'comfort' brands",
+    "language": [
+     "first steps in the morning",
+     "stabbing heel",
+     "plantar fasciitis",
+     "insoles",
+     "standing all day"
+    ],
+    "angle_habit": "buying insoles and moving them shoe to shoe",
+    "dream": "daily walks and errands without counting steps",
+    "identification": "the first steps out of bed / after sitting feel like stepping on a tack",
+    "point_of_contact": "flat, tapered sneakers + hard floors",
+    "function_mechanism": "Insoles add arch support but sit in a narrow shoe and eat toe room; she needs support, room and roll in one shoe. Never cure/treatment/instant-relief claims.",
+    "conditions": "DIY: insoles, ice bottle, stretching, $350 custom inserts (real review quote #10).",
+    "anchoring": "$59.95 vs $350 custom inserts (real review)",
+    "risk_reversal": "30 days on her own feet",
+    "who": "a woman with the same heel pain",
+    "gain_now": "Use FSA/HSA dollars on shoes worn every day; Holiday Sale 60% off + free gifts",
+    "lose_later": "Many FSA plans: unspent funds are lost after Dec 31",
+    "format": "Side-by-side price comparison card: left 'custom inserts from the doctor' (real review: $350) vs right Ortho Stretch $59.95 + HSA/FSA eligible; check/cross rows",
+    "concept": "Side-by-side price comparison card: left 'custom inserts from the doctor' (real review: $350) vs right Ortho Stretch $59.95 + HSA/FSA eligible; check/cross rows",
+    "visual_hook": "Side-by-side price comparison card: left 'custom inserts from the doctor' (real review: $350) vs right Ortho Stretch $59.95 + HSA/FSA eligible; check/cross rows",
+    "topic": "active_retiree x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "HSA/FSA concept. 'Many FSA plans expire Dec 31'; HSA never expires. No checkout mechanics, no tax-savings amounts, no invented balances/reviews.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_fsa"
+   ]
+  },
+  {
+   "id": "HS_Q08",
+   "persona": "traveler",
+   "colorway": "navy_blue",
+   "benchmark": null,
+   "format_ref": false,
+   "funnel": "offer",
+   "offer": "HSA/FSA angle: Ortho Stretch is HSA/FSA eligible (approved claim; a real review says 'HSA accepted'). Many FSA plans are use-it-or-lose-it by Dec 31 (some have a grace period/carryover, so say 'many FSA plans'); HSA balances roll over, never say HSA expires. Do not describe the checkout mechanics (card swipe vs reimbursement) or tax-savings amounts. Holiday Sale as a small line: 60% OFF SITEWIDE + FREE GIFTS (3-pack socks + travel bag) + FREE SHIPPING; 30-day money-back guarantee; $59.95 (was $120). No invented reviews, names, balances or doctor claims.",
+   "risk": "moderate",
+   "bets": [
+    "angle: HSA/FSA eligible + FSA year-end"
+   ],
+   "angle": "traveler x Holiday Sale gifts",
+   "format": "Phone lock screen at night with a generic 'Benefits' app notification reminding that FSA funds may expire Dec 31 (no amount), plus a notification from ComfortWear about the Holiday Sale; the pair beside the phone on a nightstand with a passport",
+   "based_on": "User 2026-11-30: 10 unique HSA/FSA concepts",
+   "copy_slots": [
+    "notification 1 (benefits reminder)",
+    "notification 2 (ComfortWear)",
+    "headline over the photo"
+   ],
+   "reference_blocks": [
+    "Phone lock screen at night with a generic 'Benefits' app notification reminding that FSA funds may expire Dec 31 (no amount), plus a notification from ComfortWear about the Holiday Sale; the pair beside the phone on a nightstand with a passport"
+   ],
+   "dr_brief": {
+    "avatar": "American woman 50-70, bucket-list traveler (Europe/Disney), grandmother, years of sore heels after long sightseeing days",
+    "language": [
+     "cobblestones",
+     "20,000 steps",
+     "the walking tour",
+     "day 2",
+     "packing",
+     "the trip"
+    ],
+    "angle_habit": "packing her 'comfortable sneakers' for a walking trip",
+    "dream": "traveler who does the walking tour instead of the bus",
+    "identification": "the trip of a lifetime spent on a bench by day 2",
+    "point_of_contact": "her sneakers / uneven cobblestones / long walking days (travel winners TOFV1_JW1, Kyro 293/369 trip diaries)",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Running sneakers work on flat pavement for a short jog, not 20,000 steps on uneven stone with travel-swollen feet. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: packing 3 pairs, adding insoles, buying cheap 'comfort' sneakers that go flat. Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the trip she paid thousands for and spent on a bench",
+    "risk_reversal": "30 days = test them on long walks at home before the trip",
+    "gain_now": "Use FSA/HSA dollars on shoes worn every day; Holiday Sale 60% off + free gifts",
+    "lose_later": "Many FSA plans: unspent funds are lost after Dec 31",
+    "who": "a travel friend sharing the deal",
+    "topic": "traveler x Holiday Sale (60% off + free gifts)",
+    "format": "Phone lock screen at night with a generic 'Benefits' app notification reminding that FSA funds may expire Dec 31 (no amount), plus a notification from ComfortWear about the Holiday Sale; the pair beside the phone on a nightstand with a passport",
+    "concept": "Phone lock screen at night with a generic 'Benefits' app notification reminding that FSA funds may expire Dec 31 (no amount), plus a notification from ComfortWear about the Holiday Sale; the pair beside the phone on a nightstand with a passport",
+    "visual_hook": "Phone lock screen at night with a generic 'Benefits' app notification reminding that FSA funds may expire Dec 31 (no amount), plus a notification from ComfortWear about the Holiday Sale; the pair beside the phone on a nightstand with a passport"
+   },
+   "copy_notes": "HSA/FSA concept. 'Many FSA plans expire Dec 31'; HSA never expires. No checkout mechanics, no tax-savings amounts, no invented balances/reviews.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_fsa"
+   ]
+  },
+  {
+   "id": "HS_Q09",
+   "persona": "nurse",
+   "colorway": "all_black",
+   "benchmark": null,
+   "format_ref": false,
+   "funnel": "offer",
+   "offer": "HSA/FSA angle: Ortho Stretch is HSA/FSA eligible (approved claim; a real review says 'HSA accepted'). Many FSA plans are use-it-or-lose-it by Dec 31 (some have a grace period/carryover, so say 'many FSA plans'); HSA balances roll over, never say HSA expires. Do not describe the checkout mechanics (card swipe vs reimbursement) or tax-savings amounts. Holiday Sale as a small line: 60% OFF SITEWIDE + FREE GIFTS (3-pack socks + travel bag) + FREE SHIPPING; 30-day money-back guarantee; $59.95 (was $120). No invented reviews, names, balances or doctor claims.",
+   "risk": "moderate",
+   "bets": [
+    "angle: HSA/FSA eligible + FSA year-end"
+   ],
+   "angle": "nurse x Holiday Sale gifts",
+   "format": "Hospital break-room corkboard with a printed flyer pinned among staff notices: 'Reminder' flyer about FSA deadline + ComfortWear being HSA/FSA eligible, tear-off tabs at the bottom; the shoes on the bench below",
+   "based_on": "User 2026-11-30: 10 unique HSA/FSA concepts",
+   "copy_slots": [
+    "flyer title",
+    "3 flyer lines",
+    "tear-off tab text"
+   ],
+   "reference_blocks": [
+    "Hospital break-room corkboard with a printed flyer pinned among staff notices: 'Reminder' flyer about FSA deadline + ComfortWear being HSA/FSA eligible, tear-off tabs at the bottom; the shoes on the bench below"
+   ],
+   "dr_brief": {
+    "avatar": "American woman 40-60, hospital nurse on 3x12s, mom, years of heel/arch pain after shifts",
+    "language": [
+     "12s",
+     "the unit",
+     "my locker",
+     "limping to my car",
+     "hour 10",
+     "break room"
+    ],
+    "angle_habit": "wearing running shoes she bought for comfort to 12-hour shifts",
+    "dream": "nurse with energy left to cook for her kids after a 12",
+    "identification": "limping to her car after a 12; shoes felt fine at 7 AM",
+    "point_of_contact": "her shoes / the hard hospital floors (running nurse ads blame both: WA_NOT_NUR, Orthora 'by hour 6')",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Insoles help others but she's on hard tile 12 hours and her feet swell: an insole eats the toe room in a shoe that's already tapered. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: sizing up (heel slips), insoles (eat toe room), clogs (no give). Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the next $160 running shoes or insoles every few months; at 60% off less than a dollar a shift",
+    "risk_reversal": "30 days = 10+ shifts on her own feet; never 'easy returns'",
+    "gain_now": "Use FSA/HSA dollars on shoes worn every day; Holiday Sale 60% off + free gifts",
+    "lose_later": "Many FSA plans: unspent funds are lost after Dec 31",
+    "who": "a nurse friend sharing the deal",
+    "topic": "nurse x Holiday Sale (60% off + free gifts)",
+    "format": "Hospital break-room corkboard with a printed flyer pinned among staff notices: 'Reminder' flyer about FSA deadline + ComfortWear being HSA/FSA eligible, tear-off tabs at the bottom; the shoes on the bench below",
+    "concept": "Hospital break-room corkboard with a printed flyer pinned among staff notices: 'Reminder' flyer about FSA deadline + ComfortWear being HSA/FSA eligible, tear-off tabs at the bottom; the shoes on the bench below",
+    "visual_hook": "Hospital break-room corkboard with a printed flyer pinned among staff notices: 'Reminder' flyer about FSA deadline + ComfortWear being HSA/FSA eligible, tear-off tabs at the bottom; the shoes on the bench below"
+   },
+   "copy_notes": "HSA/FSA concept. 'Many FSA plans expire Dec 31'; HSA never expires. No checkout mechanics, no tax-savings amounts, no invented balances/reviews.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_fsa"
+   ]
+  },
+  {
+   "id": "HS_Q10",
+   "persona": "active_retiree",
+   "colorway": "grey_pink",
+   "benchmark": null,
+   "format_ref": false,
+   "funnel": "offer",
+   "offer": "HSA/FSA angle: Ortho Stretch is HSA/FSA eligible (approved claim; a real review says 'HSA accepted'). Many FSA plans are use-it-or-lose-it by Dec 31 (some have a grace period/carryover, so say 'many FSA plans'); HSA balances roll over, never say HSA expires. Do not describe the checkout mechanics (card swipe vs reimbursement) or tax-savings amounts. Holiday Sale as a small line: 60% OFF SITEWIDE + FREE GIFTS (3-pack socks + travel bag) + FREE SHIPPING; 30-day money-back guarantee; $59.95 (was $120). No invented reviews, names, balances or doctor claims.",
+   "risk": "moderate",
+   "bets": [
+    "angle: HSA/FSA eligible + FSA year-end"
+   ],
+   "angle": "active_retiree x Holiday Sale gifts",
+   "format": "3-step explainer card 'How to use your HSA/FSA on comfort shoes' with 3 numbered illustrated steps (pick your pair / check out with your HSA/FSA / wear them all day) — keep step 2 generic, no checkout mechanics — and the shoe",
+   "based_on": "User 2026-11-30: 10 unique HSA/FSA concepts",
+   "copy_slots": [
+    "title",
+    "3 steps (number + 4-6 words)",
+    "offer line"
+   ],
+   "reference_blocks": [
+    "3-step explainer card 'How to use your HSA/FSA on comfort shoes' with 3 numbered illustrated steps (pick your pair / check out with your HSA/FSA / wear them all day) — keep step 2 generic, no checkout mechanics — and the shoe"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "American woman 50-70, active retiree/on her feet, heel and arch pain (plantar fasciitis-type morning heel pain), tried insoles and 'comfort' brands",
+    "language": [
+     "first steps in the morning",
+     "stabbing heel",
+     "plantar fasciitis",
+     "insoles",
+     "standing all day"
+    ],
+    "angle_habit": "buying insoles and moving them shoe to shoe",
+    "dream": "daily walks and errands without counting steps",
+    "identification": "the first steps out of bed / after sitting feel like stepping on a tack",
+    "point_of_contact": "flat, tapered sneakers + hard floors",
+    "function_mechanism": "Insoles add arch support but sit in a narrow shoe and eat toe room; she needs support, room and roll in one shoe. Never cure/treatment/instant-relief claims.",
+    "conditions": "DIY: insoles, ice bottle, stretching, $350 custom inserts (real review quote #10).",
+    "anchoring": "$59.95 vs $350 custom inserts (real review)",
+    "risk_reversal": "30 days on her own feet",
+    "who": "a woman with the same heel pain",
+    "gain_now": "Use FSA/HSA dollars on shoes worn every day; Holiday Sale 60% off + free gifts",
+    "lose_later": "Many FSA plans: unspent funds are lost after Dec 31",
+    "format": "3-step explainer card 'How to use your HSA/FSA on comfort shoes' with 3 numbered illustrated steps (pick your pair / check out with your HSA/FSA / wear them all day) — keep step 2 generic, no checkout mechanics — and the shoe",
+    "concept": "3-step explainer card 'How to use your HSA/FSA on comfort shoes' with 3 numbered illustrated steps (pick your pair / check out with your HSA/FSA / wear them all day) — keep step 2 generic, no checkout mechanics — and the shoe",
+    "visual_hook": "3-step explainer card 'How to use your HSA/FSA on comfort shoes' with 3 numbered illustrated steps (pick your pair / check out with your HSA/FSA / wear them all day) — keep step 2 generic, no checkout mechanics — and the shoe",
+    "topic": "active_retiree x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "HSA/FSA concept. 'Many FSA plans expire Dec 31'; HSA never expires. No checkout mechanics, no tax-savings amounts, no invented balances/reviews.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_fsa"
+   ]
+  }
+ ]
+}
