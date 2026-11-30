@@ -4,7 +4,7 @@
   python kie.py upload <file> <uploadPath>                      -> public URL
   python kie.py jobs <jobs.json> <outdir> [--only id1,id2] [--force]
       jobs.json: [{"id": "s01", "kind": "image", "prompt": ..., "refs": [urls or local files]},
-                  {"id": "v01", "kind": "video", "prompt": ..., "first": url|file|"@s01", "model": "veo3_fast"|"veo3_lite",
+                  {"id": "v01", "kind": "video", "prompt": ..., "first": url|file|"@s01", "model": "veo3_fast"|"veo3_lite"|"bytedance/v1-pro-fast-image-to-video",
                    "duration": 8, "resolution": "720p"}]
       Submits every job not already done (outdir/<id>.png|.mp4), polls all in parallel, downloads,
       records task ids + urls + credits in outdir/_kie_log.json (resumable: rerun to continue).
@@ -93,7 +93,14 @@ def run_jobs(jf, outdir, only=None, force=False):
             if first:
                 inp["image_urls"] = [first] + ([pub(j["last"])] if j.get("last") else [])
                 inp["generation_type"] = "FIRST_AND_LAST_FRAMES_2_VIDEO"
-            tid = create("veo-3-1", inp)
+            if "/" in j.get("model", ""):               # Kie market model (e.g. bytedance/v1-pro-fast-image-to-video): 5 or 10 s, 720p/1080p
+                if "input" in j:                         # model-specific input; "@first" is replaced by the first-frame URL
+                    inp = json.loads(json.dumps({"prompt": j["prompt"], **j["input"]}).replace('"@first"', json.dumps(first)))
+                else:
+                    inp = {"prompt": j["prompt"], "image_url": first, "resolution": j.get("resolution", "720p"), "duration": str(j.get("duration", 5))}
+                tid = create(j["model"], inp)
+            else:
+                tid = create("veo-3-1", inp)
         log[j["id"]] = {"task": tid, "kind": j["kind"], "prompt": j["prompt"], "state": "submitted", "t": time.time()}; mine.add(j["id"]); save()
         print("submitted", j["id"], tid, flush=True); pending.append(j); time.sleep(1.5)
     t0 = time.time()
