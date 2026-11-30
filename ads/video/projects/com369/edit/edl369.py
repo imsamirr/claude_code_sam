@@ -139,6 +139,9 @@ SUPERS = {   # user rule 2026-11-30: top text ONLY for competitor brand names an
  "P6_07": ("1. ROOM FOR", "YOUR TOES"), "P6_09": ("2. CUSHIONING", "UNDERFOOT"), "P6_11": ("3. FIRM ARCH", "SUPPORT"), "P6_13": ("4. AN UPPER THAT", "DOESN'T PRESS IN"),
 }
 
+# v3: offer is now the Holiday Sale (60% off): the library clips that show "40% off" on screen are replaced by product shots
+OWN.update({"P10_04": (LIB + "07_Montage/OSCS_Montage 05.MOV", 1.0, {}), "P10_05": (LIB + "07_Montage/OSCS_Montage 01.mov", 0.5, {}),
+            "P10_06": (LIB + "07_Montage/Larissa_Mom_Holding shoes 03.MOV", 1.0, {}), "P10_12": (LIB + "07_Montage/OSCS_Montage 11.MOV", 1.0, {})})
 # ---- review round 1 (2026-11-30, notes on COM369-H1-v1 / H3-v1)
 STAIRS = MIS + "Nurses/Broll female going down in stairs in pain.MOV"
 PRON = "tiktok/comp_pron/anatomiabiegania_7343868134157241633.mp4"
@@ -175,7 +178,7 @@ SUPER_MAX = 3.6
 HOOK_TEXT = {"H1": (("THE WORST ADVICE I EVER", "GAVE MY PATIENTS:"), ('"YOU DON\'T HAVE A FOOT PROBLEM,', 'DARLING... IT\'S A WEIGHT PROBLEM."')),
              "H2": (("THE WORST ADVICE I EVER", "GAVE MY PATIENTS:"), ('"COME BACK AND SEE ME', 'WHEN YOU LOSE 30 POUNDS."')),
              "H3": (("THE WORST ADVICE I EVER", "GAVE MY PATIENTS:"), ('"AT THIS WEIGHT, YOUR KNEES ARE', 'DOING THE WORK OF TWO PEOPLE."'))}
-END_CARD = (("40% OFF + FREE SHIPPING",), ("30-DAY MONEY-BACK GUARANTEE", "TAP BELOW 👇"))
+END_CARD = (("HOLIDAY SALE:", "60% OFF + FREE SHIPPING"), ("30-DAY MONEY-BACK GUARANTEE", "TAP BELOW 👇"))     # v3: StefanBrain end card for the Holiday Sale (user 2026-11-30)
 
 def anchor(sec, phrase, cur):
     ws = WORDS[sec]; toks = [t for t in (norm(t) for t in phrase.split()) if t][:3]

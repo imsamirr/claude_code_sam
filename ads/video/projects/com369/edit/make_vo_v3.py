@@ -13,7 +13,7 @@ norm = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
 TAGS = {"Come back and see me": "[slowly, dismissive] Come back and see me", "At this weight": "[slowly, condescending] At this weight", "I used to dismiss patients": "[regretful] I used to dismiss patients", "And I owe them a massive apology.": "[softly] And I owe them a massive apology.",
         "So here's what I wish I'd said sooner:": "[warmly] So here's what I wish I'd said sooner:"}
 def say(t):
-    t = t.replace("ComfortWear", "Comfort Wear").replace("Skechers", "Sketchers").replace("40%", "forty percent").replace("30 pounds", "thirty pounds").replace("30-day", "thirty-day")
+    t = t.replace("ComfortWear", "Comfort Wear").replace("Skechers", "Sketchers").replace("40%", "forty percent").replace("60%", "sixty percent").replace("30 pounds", "thirty pounds").replace("30-day", "thirty-day")
     for a, b in TAGS.items(): t = t.replace(a, b)
     return t
 SCRIPT = {r["id"]: r["text"] for r in json.load(open("vo_script.json"))}

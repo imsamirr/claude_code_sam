@@ -17,7 +17,10 @@ if cmd == "ask":
     args = {"chat": chat, "title": title, "message": open(mf).read()}
     if fids: args["file_ids"] = fids
     j = post("tools/ask_stefanbrain", {"arguments": args})
-    txt = j["content"][0]["text"]; run = txt.split("run_id: ")[1].split()[0]; print("chat", j.get("chat"), "run", run, flush=True)
+    txt = j["content"][0]["text"]
+    if "run_id: " not in txt:                      # fast turns answer inline, no job to poll
+        open(out + "_answer.md", "w").write(txt); json.dump(j, open(out + "_result.json", "w")); print("succeeded inline chat", j.get("chat")); sys.exit(0)
+    run = txt.split("run_id: ")[1].split()[0]; print("chat", j.get("chat"), "run", run, flush=True)
     t0 = time.time()
     while True:
         s = get(f"jobs/mcp_ask/{run}")
