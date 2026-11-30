@@ -1,0 +1,7 @@
+- date: 2026-11-30
+- task: all
+- source: chat
+- quote: "I need you to figure out how to do all this without asking me for permission. We're going to be making a lot of ads, so I will need you to be autonomous and my job will simply be to review."
+- fix: (1) Tool prompts: .claude/settings.json allow list widened (all connectors the editor uses, task/monitor tools, session tools); it only reaches new sessions once the PR into the default branch is merged, and the user sets the session's mode dropdown to Auto. (2) Decisions: I stop ending deliveries with "tell me if you want X". I make the call, do it, and state it in one line so the review can overrule it.
+- rule: Never hand a decision back. If a note, a brief and a standing rule disagree, the newest user instruction wins and I apply it everywhere it logically reaches (e.g. "we are doing a holiday sale now" updates every ad still in review, not only the one it was written on). Report decisions as facts ("Offer changed to the Holiday Sale"), not as questions. The only things I surface as needing the user: a credential, a payment/plan limit, merging a PR, a connector that is off.
+- scope: all

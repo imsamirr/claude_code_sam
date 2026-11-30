@@ -1,5 +1,7 @@
 {
-  "enabledMcpjsonServers": ["stefanbrain"],
+  "enabledMcpjsonServers": [
+    "stefanbrain"
+  ],
   "enableAllProjectMcpServers": true,
   "permissions": {
     "allow": [
@@ -25,7 +27,23 @@
       "mcp__stefanbrain",
       "mcp__claude-code-remote__send_message",
       "mcp__claude-code-remote__get_session",
-      "mcp__claude-code-remote__list_sessions"
+      "mcp__claude-code-remote__list_sessions",
+      "Monitor",
+      "ToolSearch",
+      "TaskCreate",
+      "TaskUpdate",
+      "TaskList",
+      "TaskGet",
+      "TaskStop",
+      "ReadNotifications",
+      "ScheduleWakeup",
+      "NotebookEdit",
+      "ArtifactComments",
+      "mcp__Slack",
+      "mcp__TripleWhale",
+      "mcp__Klaviyo",
+      "mcp__Shopify__run-analytics-query",
+      "mcp__claude-code-remote"
     ]
   }
 }
