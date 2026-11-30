@@ -1,0 +1,2 @@
+bodyB 150.1s 170 wpm unaligned 8 gaps [('picture."', np.float64(0.68))]
+bodyB tightened 33 pauses -> 137.5s
