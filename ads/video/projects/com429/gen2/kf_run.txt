@@ -1,0 +1,5 @@
+balance 985.49
+submitted K_hook fd2124e6630b5c6a4a0a998551d27c7c
+done K_hook 1568691
+project credits (sum of creditsConsumed, all jobs in this outdir): 8.0
+balance 977.49 used 8.0 still pending []

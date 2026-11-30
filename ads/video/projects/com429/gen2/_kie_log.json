@@ -1,0 +1,39 @@
+{
+ "K_hook": {
+  "task": "fd2124e6630b5c6a4a0a998551d27c7c",
+  "kind": "image",
+  "prompt": "Vertical 9:16 frame from an ordinary smartphone video, natural handheld look, slightly soft, realistic indoor light. A frail woman in her early eighties with short white hair and a floral blouse sits in a wheelchair and is pushed toward the camera by a carer in plum scrubs, down a carpeted corridor of an assisted living facility. Pale green walls, wooden handrails, ceiling spotlights, numbered doors, a bright window at the far end. The woman looks down at her hands with a sad, resigned face. Her feet rest on the footplates in soft teal slip-on shoes. Full figures visible, woman and wheelchair centred in the upper two thirds of the frame. Real-life documentary look, not staged, not glossy. No text, no captions, no logos.",
+  "state": "success",
+  "t": 1796072072.7851138,
+  "url": "https://tempfile.aiquickdraw.com/a2/fd2124e6630b5c6a4a0a998551d27c7c_1796072099639.png",
+  "credits": 8.0
+ },
+ "_uploads": {
+  "com429/gen2/K_hook.png|1568691|1796072108": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796072108_K_hook.png"
+ },
+ "_spend": [
+  {
+   "jobs": "com429/gen2/jobs_hook.json",
+   "before": 985.49,
+   "after": 977.49,
+   "used": 8.0,
+   "at": "2026-11-30 20:55:09"
+  },
+  {
+   "jobs": "com429/gen2/jobs_hook.json",
+   "before": 977.49,
+   "after": 947.49,
+   "used": 30.0,
+   "at": "2026-11-30 20:56:40"
+  }
+ ],
+ "V_hook": {
+  "task": "815ff7f25517f57c34cee8ba63ce7a24",
+  "kind": "video",
+  "prompt": "Real smartphone footage. The carer slowly pushes the wheelchair toward the camera down the corridor; the elderly woman keeps her eyes down on her hands, then looks up sadly toward the window; the handheld camera drifts backward slowly. Natural, ordinary real-life video. Quiet corridor room tone, no speech, no voices, no music.",
+  "state": "success",
+  "t": 1796072126.9564419,
+  "url": "https://tempfile.aiquickdraw.com/v/815ff7f25517f57c34cee8ba63ce7a24_0_1796072194.mp4",
+  "credits": 30.0
+ }
+}

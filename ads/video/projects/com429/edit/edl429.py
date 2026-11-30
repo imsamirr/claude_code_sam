@@ -1,173 +1,231 @@
-"""COM429 "If you want to avoid assisted living" — shot list built from StefanBrain's director package
-(edit/sb_shots.json, parsed from STEFANBRAIN_DIRECTION_COM429.md + P5 addendum). One EDL shot per StefanBrain shot,
-anchored on the first VO words it covers. Footage: AI nurse (Kling 4.0, synced to our VO: gen/pres), AI scenes/anims
-(Atria Kling 4.0 Flash: gen/ai), TikTok UGC + competitor clips (edit/sourcing_{UGC,COMP}.json), Drive library (../sciatica_v1),
-text cards (rendered in the engine on a blurred, dimmed related clip). Pacing: research/scene_pacing_top_ads.md."""
-import json, re
+"""COM429 v2 "If you want to avoid assisted living" (rebuilt after review round 1, 2026-11-30).
+Review notes: hook scene like the reference (woman in a wheelchair pushed down a care-home corridor), no top text that
+repeats the subtitle, no animation scenes, UGC first, no scene used twice, slower cuts (MIN_SHOT 1.5 s in engine4.py).
+Footage: owned ComfortWear library (../sciatica_v1/assets: 103 senior b-roll clips), TikTok UGC (licence before launch),
+a few photoreal generated scenes where no real footage exists (gen/ai, gen2). No AI presenter, no text cards.
+Top text: ONLY the four competitor names and the five numbered features. Offer once, on the end card.
+Each tuple: (anchor = first words of the VO phrase the shot starts on, source, in-point, extra)."""
+import json, re, importlib.util
 from pathlib import Path
 E = Path(__file__).resolve().parent; P = E.parent
-MUSIC_DB = -99.0                     # Hike-style: voice only, no music bed (StefanBrain: "sonic dignity")
-R376 = "reference/none"
-norm = lambda x: re.sub(r"[^a-z0-9%']", "", x.lower())
-SB = json.load(open(E / "sb_shots.json"))
+MUSIC_DB = -99.0                 # voice only, like the reference
+SUPER_MAX = 3.6
+norm = lambda x: re.sub(r"[^a-z0-9']", "", x.lower())
 WORDS = {}
 for take in ("H1", "H2", "H3", "bodyA", "bodyB"):
     for sec, ws in json.load(open(E / "vo3" / f"{take}_final.json"))["sections"].items(): WORDS[sec] = ws
-SYNC = json.load(open(P / "gen" / "pres" / "sync.json"))
-SRC = {}
-for g in ("UGC", "COMP"):
-    for x in json.load(open(E / f"sourcing_{g}.json")):
-        if x.get("file"): SRC[x["shot"]] = (x["file"], float(x.get("in") or 0))
 
-L = lambda p: "assets/" + p
-LIB = {"P6_02": (L("misc/Others/Broll topview of the shoes.MOV"), 2.0), "P6_03": (L("misc/Seniors/Broll senior walking outside with CW shoes on.mov"), 1.0),
-       "P6_11": (L("misc/Nurses/Broll nurse showing insole the shoes.MOV"), 15.0), "P6_14": (L("lib/01_Cushion and Arch Support/OSCS_Arch Support 02.mov"), 1.0),
-       "P6_22": (L("misc/sole new final.mp4"), 1.0), "P6_23": (L("lib/09_Lifestyle/OSCS_Wearing Shoes 01.mov"), 8.0),
-       "P6_31": (L("lib/02_Wide Toe Box/OSCS_Nurse_Wide Toe Box 01.MOV"), 10.0), "P6_33": (L("lib/03_Adaptive Stretch Fabric/OSCS_Fabric 01.MOV"), 1.0),
-       "P6_41": (L("lib/05_Slip On/OSCS_Nurse_Slip on 01.MOV"), 3.0), "P6_43": (L("lib/05_Slip On/Brianna_Nurse_Slip on 01.MOV"), 2.0),
-       "P6_44": (L("misc/Seniors/Broll topview walking outside in black CW shoes.MOV"), 1.0), "P6_46": (L("lib/04_Slip-resistant/OSCS_Slip Resistant 03.MOV"), 3.0),
-       "P7_01": (L("lib/07_Montage/Larissa_Mom_Holding shoes 03.MOV"), 1.0), "P8_05": (L("lib/07_Montage/Larissa_Mom_Showing 3 OSCS.MOV"), 1.0),
-       "P8_14": (L("lib/01_Cushion and Arch Support/OSCS_Nurse_Arch Support 01.MOV"), 3.0), "P6_09": (L("lib/07_Montage/Larissa_Mom_Showing 3 OSCS.MOV"), 6.0),
-       "P6_20": (L("misc/sole new final.mp4"), 4.0), "P6_35": (L("lib/03_Adaptive Stretch Fabric/OSCS_Fabric 02.MOV"), 1.0),
-       "P8_11": (L("lib/09_Lifestyle/OSCS_Wearing Shoes 01.mov"), 3.0), "P9_11": (L("misc/Others/Broll topview of the shoes.MOV"), 5.0),
-       "P6_10": (L("misc/Nurses/Broll nurse showing insole the shoes.MOV"), 12.0), "P9_12": (L("misc/website showing 40_ off and products .MOV"), 2.0)}
-AI = lambda k, ss=0.2: (f"gen/ai/{k}.mp4", ss)
-FALLBACK = {   # sourcing / presenter gaps -> AI scene, library or competitor alt
- "H1_08": AI("SCENE_07", 2.0), "H2_07": AI("SCENE_07", 0.2), "P1_09": AI("SCENE_09", 0.2), "P1_10": AI("SCENE_05", 2.0),
- "P1_14": AI("ANIM_01", 2.5), "P2_09": AI("ANIM_03", 2.5), "P3_10": AI("SCENE_11", 1.5), "P4_05": AI("SCENE_10", 2.0),
- "P4_12": AI("ANIM_06", 1.0), "P5_06": AI("SCENE_11", 3.0), "P5_11": AI("SCENE_13", 2.0), "P6_26": AI("ANIM_02", 1.0),
- "P7_09": AI("SCENE_19", 0.2), "P8_13": AI("SCENE_17", 1.0), "P4_10": ("../com458/tiktok/hoka/runningshoesworld_7483517265959390487.mp4", 13.3),
- "P5_02": AI("SCENE_13", 0.2), "P4_06": AI("ANIM_06", 2.5), "P5_03": AI("ANIM_07", 1.0), "P5_16": AI("SCENE_29", 1.0),
- "P6_19": AI("ANIM_10", 0.5), "P6_30": AI("ANIM_11", 0.5), "P6_40": AI("SCENE_14", 0.5), "P8_17": AI("SCENE_15", 2.0),
- "P6_01": (L("lib/07_Montage/Larissa_Mom_Showing 3 OSCS.MOV"), 1.0), "P7_16": AI("SCENE_19", 1.5), "P9_01": AI("SCENE_24", 0.2),
- "P8_06": AI("SCENE_21", 0.5), "P9_12": (L("misc/Others/Broll topview of the shoes.MOV"), 4.0), "H1_05": ("tiktok/sr_chair/jessandnorma_7259495504218770714.mp4", 1.0),
- "P6_26": (L("lib/09_Lifestyle/OSCS_Wearing Shoes 01.mov"), 4.0), "P7_09": AI("SCENE_21", 1.2), "P4_12": AI("SCENE_10", 2.8),
- "P8_01": AI("SCENE_13", 1.0), "P8_03": ("../com458/tiktok/hoka/runningshoesworld_7483517265959390487.mp4", 3.0),
- "P8_12": (L("lib/01_Cushion and Arch Support/OSCS_Nurse_Arch Support 01.MOV"), 8.0), "P5_13": AI("SCENE_03", 3.0), "P2_10": AI("ANIM_03", 1.5),
- "P3_02": ("tiktok/newbalance/paulthepodiatrist_7701355007144152342.mp4", 37.0), "P3_04": ("tiktok/newbalance/paulthepodiatrist_7701355007144152342.mp4", 31.0), "P3_08": AI("ANIM_05", 2.5), "P6_08": AI("ANIM_08", 0.3), "P6_18": AI("ANIM_10", 2.0),
- "P6_29": AI("ANIM_11", 2.0), "P6_36": AI("SCENE_25", 0.3), "P6_45": AI("ANIM_12", 0.3),
+A = "assets/"
+S = A + "misc/Seniors/Broll "; SN = A + "misc/Seniors/"; PP = A + "lib/06_Pain Points/"; OT = A + "misc/Others/Broll "
+N1, N2 = A + "lib/NEW CLIPS 01/", A + "lib/NEW CLIPS 02/"
+L1, L2, L3, L4, L5, L7, L9 = (A + "lib/" + d + "/" for d in ("01_Cushion and Arch Support", "02_Wide Toe Box", "03_Adaptive Stretch Fabric",
+                                                              "04_Slip-resistant", "05_Slip On", "07_Montage", "09_Lifestyle"))
+JESSE = A + "misc/Dr. Jesse BROLL/Examinating the women in the desk .px.mp4"
+AI = lambda k: f"gen/ai/{k}.mp4"
+TT = "tiktok/"; C369 = "../com369/tiktok/"; H58 = "../com458/tiktok/hoka/"
+NORMA = TT + "sr_chair/jessandnorma_7259495504218770714.mp4"
+LR = TT + "skechers/lr_podiatry_7499918196691012886.mp4"
+NB = TT + "newbalance/paulthepodiatrist_7701355007144152342.mp4"
+NBCROP = {"crop": (0.2, 0.43, 0.6, 0.57)}                       # creator's blue label sits above this window
+HOOK = "gen2/V_hook.mp4"                                         # reference-style open: woman in a wheelchair pushed down a care-home corridor
+
+# Skechers logo seeds measured for COM369 on the same clip and in-points (blur ONLY the logo)
+_sp = importlib.util.spec_from_file_location("edl369", P.parent / "com369" / "edit" / "edl369.py"); _m = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(_m)
+LOGO = {"SKX_LIFT": _m.LOGO["P5_01"], "SKX_PRESS": _m.LOGO["P5_05"]}
+
+SHOTS = {
+ "H1": [(0, HOOK, 0.3, {"keep": True, "z": 1.0}),
+        ("get rid of", S + "Throwing Away BadShoes.mov", 1.0, {}),
+        ("So many women", S + "senior in pain while sitting in a chair.mov", 1.0, {}),
+        ("do not lose", S + "senior walking in pain.mov", 2.0, {}),
+        ("They lose it", S + "senior with foot pain.mov", 1.0, {}),
+        ("that stopped them", S + "senior in pain going outside of the house.mov", 3.0, {})],
+ "H2": [(0, HOOK, 0.3, {"keep": True, "z": 1.0}),
+        ("when they first", S + "senior in pain while sitting in a couch.mov", 2.0, {}),
+        ("so many will", N1 + "Nurse talking to patient.MOV", 2.0, {}),
+        ("It started the", S + "senior just woke up and in pain.mov", 2.0, {}),
+        ("the heel pain", S + "senior massaging foot.mov", 1.0, {}),
+        ("they stopped walking", AI("SCENE_08"), 0.5, {})],
+ "H3": [(0, HOOK, 0.3, {"keep": True, "z": 1.0}),
+        ("get rid of", S + "senior throwing non-CW shoes in the trashbin.mov", 2.0, {}),
+        ("Every year, countless", AI("SCENE_23"), 0.5, {}),
+        ("are told they", N1 + "Nurse talking to patient.MOV", 2.0, {}),
+        ("not because of", S + "senior walking in pain.mov", 2.0, {}),
+        ("but because crippling", S + "senior with foot pain.mov", 1.0, {}),
+        ("trapped them in", S + "senior in pain while sitting in a chair.mov", 1.0, {})],
+ "P1": [(0, NORMA, 92.0, {}),
+        ("did not lose", TT + "sr_walk/grandma_droniak_7522902025273675022.mp4", 5.0, {"crop": (0.16, 0.32, 0.68, 0.68)}),
+        ("They lost it", S + "in pain and massaging foot.MOV", 3.0, {}),
+        ("it trapped them", AI("SCENE_03"), 0.5, {}),
+        ("until they could", TT + "sr_walk/lasondrahobson1_7555713227015965982.mp4", 0.5, {}),
+        ("Your shoes are", SN + "broll pointing to a non-CW shoes w_ a no gesture.mov", 1.0, {}),
+        ("Not the stairs.", S + "going upstairs slowly.mov", 3.0, {}),
+        ("The shoes you", S + "senior having a hard time putting on non-CW shoes and walked in pain after .px.mp4", 3.0, {}),
+        ("thinking they are", S + "senior having a hard time putting on non-CW shoes and walked in pain after .px.mp4", 16.0, {}),
+        ("When plantar fasciitis,", PP + "Pain point_Pointing foot.mov", 3.0, {}),
+        ("and swollen feet", PP + "Larissa_Mom_Standing showing heels 02.MOV", 2.0, {}),
+        ("feel like driving", S + "hammering the foot gesture .MOV", 0.2, {}),
+        ("what happens? You", S + "senior walking in pain w_ a non-CW shoes on.px.mp4", 4.0, {}),
+        ("You stop going", S + "senior walking in pain outside.mov", 0.5, {}),
+        ("You stop visiting", S + "senior in pain after putting on a non-CW shoes.mov", 8.0, {}),
+        ("You sit on", PP + "Senior_Foot pain 01.px.mp4", 3.0, {}),
+        ("And within six", S + "massaging leg frontview.mov", 0.3, {}),
+        ("and suddenly you", AI("SCENE_05"), 0.4, {}),
+        ("Let me show", S + 'senior giving "no" gesture to a non-CW shoes.mov', 2.0, {}),
+        ("and why they", S + "senior tried putting on non-CW shoes then throwing it.mov", 2.0, {})],
+ "P2": [(0, LR, 11.2, {"super": ("#1 SKECHERS",), "logo": "SKX_LIFT"}),
+        ("These cost around", S + "senior counting money.mov", 1.0, {}),
+        ("In the store,", TT + "sr_feet/themarshmallowco_7285620302334168328.mp4", 5.5, {"crop": (0.15, 0.2, 0.7, 0.7)}),
+        ("But memory foam", LR, 42.0, {"logo": "SKX_PRESS"}),
+        ("no real structural", TT + "trash/runnersworldmag_7434527808124243231.mp4", 31.4, {}),
+        ("The moment your", C369 + "comp_pron/runnersworldmag_7379233433735679278.mp4", 24.5, {}),
+        ("it compresses flat", "../com369/gen/V_insole_cmp.mp4", 0.3, {"z": 1.12, "fy": 1.0}),
+        ("By lunch, that", "../com369/gen/V_insole_pinch.mp4", 0.3, {"z": 1.12, "fy": 1.0}),
+        ("You are basically", S + "WalkingPain.mov", 2.0, {}),
+        ("without the firm", C369 + "comp_pron/scarletto504_7547658466374995255.mp4", 0.0, {}),
+        ("placing painful strain", S + "senior massaging foot w_ socks on.mov", 1.0, {}),
+        ("and by 2", AI("SCENE_04"), 0.5, {})],
+ "P3": [(0, C369 + "comp_nb/minahuynhartis_7382291783213944106.mp4", 2.2, {"super": ("#2 NEW BALANCE",)}),
+        ("These are the", NB, 31.0, NBCROP),
+        ("your doctor probably", JESSE, 3.0, {}),
+        ("Look at this", "../com458/tiktok/toebox/barefootshoeguide_7515486466978434350.mp4", 10.5, {}),
+        ("It squeezes your", PP + "Pain point_Putting rubberband on toes.px.mp4", 6.0, {}),
+        ("and pinches your", NB, 41.3, NBCROP),
+        ("And do not", C369 + "comp_nb/minahuynhartis_7382291783213944106.mp4", 14.0, {}),
+        ("If you have", AI("SCENE_11"), 0.5, {}),
+        ("bending over to", SN + "back pain lower .MOV", 2.0, {}),
+        ("is an absolute", TT + "sr_walk/thejockandbelleshow_7426176247534849323.mp4", 100.5, {})],
+ "P4": [(0, H58 + "runningshoesworld_7483517265959390487.mp4", 3.0, {"super": ("#3 HOKA",)}),
+        ("These break my", H58 + "psaprockyxoxo11_7518821487051148574.mp4", 19.5, {}),
+        ("These shoes are", TT + "sr_walk/franziskaschoebel_6913557322463776002.mp4", 2.6, {}),
+        ("That sole is", H58 + "krista_detulio_7259436047388445995.mp4", 19.3, {}),
+        ("of unstable, squishy", H58 + "caroline_so_fine_7490322266648268078.mp4", 16.0, {}),
+        ("When you are", H58 + "shoptoday_7591977597106490638.mp4", 43.3, {}),
+        ("is like trying", C369 + "comp_hoka/flamingo_foot_7203553343057448238.mp4", 23.0, {"crop": (0.2, 0.45, 0.55, 0.55)}),   # hands and shoe only: a real, named podiatrist stays faceless
+        ("Your ankles roll,", C369 + "comp_pron/anatomiabiegania_7343868134157241633.mp4", 12.2, {"crop": (0.15, 0.3, 0.7, 0.7)}),
+        ("your knees wobble,", SN + "Senior massaging knees.mov", 0.2, {}),
+        ("and you have", S + "senior w_ backpain after getting up from the couch.mov", 1.0, {}),
+        ("You are paying", N2 + "Senior_Unhappy with old shoe 01.mov", 3.0, {}),
+        ("you are walking", "../com459/tiktok/hoka/raechelmariephoto_7339875170321976606.mp4", 40.0, {})],
+ "P5": [(0, "gen2/P_orthotic.mp4", 0.2, {"super": ("#4 CUSTOM", "ORTHOTICS")}),
+        ("Your podiatrist charged", AI("SCENE_12"), 0.5, {}),
+        ("for a piece", S + "senior counting coins.mov", 1.0, {}),
+        ("You tried them", S + "senior in pain while massaging foot.mov", 3.0, {}),
+        ("They made your", S + "senior tried putting on non-CW shoes but ended throwing it.mov", 0.3, {}),
+        ("bruised your arches,", S + "senior closeup view of the foot.mov", 1.0, {}),
+        ("and now they", AI("SCENE_13"), 1.5, {}),
+        ("while your feet", S + "senior doing just woke up gesture.mov", 1.0, {}),
+        ("Stop taking shoe", TT + "sr_feet/janedoesdsgn_7346959786941975840.mp4", 4.5, {}),
+        ("that have never", S + "senior with back pain.mov", 1.0, {}),
+        ("with plantar fasciitis.", S + "senior showing foot on top of massage ball.mov", 1.0, {}),
+        ("Your mobility did", AI("SCENE_29"), 0.5, {}),
+        ("Your mobility left", S + "hammering non-CW shoes.MOV", 1.0, {})],
+ "P6": [(0, S + "senior showing 360 view of the CW shoes.px.mp4", 2.0, {}),
+        ("It was specifically", S + "senior happily showing CW shoes.mov", 1.0, {}),
+        ("for plantar fasciitis,", OT + "close up view of CW shoes.MOV", 1.0, {}),
+        ("Podiatrists and doctors", A + "misc/Dr. Jesse BROLL/Just smiling to the camera 2.px.mp4", 1.0, {}),
+        ("because it combines", L7 + "OSCS_Montage 06.MOV", 2.0, {}),
+        ("First: the Anatomical", S + "senior twisting insole.mov", 0.5, {"super": ("1. ANATOMICAL", "ARCH INSOLE")}),
+        ("Instead of letting", L1 + "OSCS_Arch Support 04.MOV", 2.0, {}),
+        ("this supportive orthotic", L1 + "Larissa_Mom_Arch Support 02.MOV", 2.0, {}),
+        ("taking painful tension", L1 + "OSCS_Nurse_Arch Support 01.MOV", 3.0, {}),
+        ("Second: the High-Rebound", L1 + "OSCS_Cushion 01.MOV", 2.0, {"super": ("2. CUSHIONING", "ROCKER MIDSOLE")}),
+        ("Memory foam flattens", N2 + "OSCS_Comparison 01.px.mp4", 2.0, {}),
+        ("This shock-absorbing cushion", L1 + "OSCS_Nurse_Arch Support 02.mov", 2.0, {}),
+        ("And notice this", OT + "showing arch on shoe heel to toe .MOV", 1.0, {}),
+        ("As you take", S + "top view of the shoes while walking.mov", 2.0, {}),
+        ("It shields your", S + "senior walking outside with close up on CW shoes.mov", 1.0, {}),
+        ("while letting your", S + "showing outsole of the shoes while being worn.mov", 1.0, {}),
+        ("Third: the Roomy", L2 + "OSCS_Wide Toe Box 01.mov", 1.0, {"super": ("3. ROOMY", "STRETCH-KNIT UPPER")}),
+        ("The front toe", L2 + "OSCS_Wide Toe Box 02.mov", 3.0, {}),
+        ("The breathable knit", L3 + "OSCS_Fabric 01.MOV", 1.0, {}),
+        ("around painful bunions", L3 + "Larissa_Mom_Fabric 01.MOV", 3.0, {}),
+        ("helping avoid uncomfortable", L3 + "OSCS_Fabric 02.MOV", 1.0, {}),
+        ("Fourth: the Hands-Free", S + "easy slip on feature of black CW shoes.px.mp4", 3.0, {"super": ("4. HANDS-FREE", "NO-TIE LACES")}),
+        ("You never have", S + "senior putting on CW shoes.mov", 1.0, {}),
+        ("or fumble with", OT + "close up view of the CW shoes' inside sole and the non-tie lace feature.px.mp4", 14.0, {}),
+        ("You just slip", L5 + "OSCS_Senior_Slip on 01.px.mp4", 4.0, {}),
+        ("and the elastic", L5 + "OSCS_Slip on 01.MOV", 4.0, {}),
+        ("so your foot", S + "senior happily walking inside the house in CW shoes.mov", 0.5, {}),
+        ("And fifth: the", L4 + "OSCS_Slip Resistant 03.MOV", 1.0, {"super": ("5. SLIP-RESISTANT", "OUTSOLE")}),
+        ("The deep rubber", OT + "showing outsole of the shoes.MOV", 1.0, {}),
+        ("grips slick bathroom", N2 + "Senior_Slip resistant 01.px.mp4", 5.0, {}),
+        ("smooth hardwood floors,", S + "senior mopping the floor in CW shoes.mov", 2.0, {}),
+        ("wet sidewalks, and", L4 + "OSCS_Slip resistant 01.px.mp4", 2.0, {}),
+        ("giving you rock-solid", S + "senior going upstairs happily in CW shoes.mov", 0.5, {})],
+ "P7": [(0, S + "senior happily receiving CW shoes.mov", 1.0, {}),
+        ("The first morning", S + "senior happily putting on CW shoes.mov", 3.0, {}),
+        ("you take that", S + "putting on black CW shoes.MOV", 4.0, {}),
+        ("and instead of", S + "senior happily showing off CW shoes while wearing them.mov", 1.0, {}),
+        ("your feet feel", L9 + "OSCS_Wearing Shoes 01.px.mp4", 8.0, {}),
+        ("For the first", S + "senior happily walking outside in CW shoes.mov", 2.0, {}),
+        ("By week two,", S + "senior washing dishes while shoes ON.mov", 2.0, {}),
+        ("when you stand", AI("SCENE_21"), 0.5, {}),
+        ("You walk out", S + "senior putting mail in the mailbox & happily going back to the house in CW shoes.mov", 1.0, {}),
+        ("without checking every", S + "senior walking towards the house wearing CW shoes.mov", 0.3, {})],
+ "P8": [(0, SN + "Broll counting money.px.mp4", 2.0, {}),
+        ("and running shoes", H58 + "runningshoesworld_7483517265959390487.mp4", 13.3, {}),
+        ("Our Comfortwear shoes", L7 + "OSCS_Montage 02.mov", 1.0, {}),
+        ("But right now,", L7 + "OSCS_Montage 05.MOV", 1.0, {}),
+        ("Comfortwear is offering", L7 + "OSCS_Montage 01.mov", 0.5, {}),
+        ("Over 500,000 women", S + "senior happily walking outside .mov", 0.5, {}),
+        ("and they are", OT + "close up view of the shoes.MOV", 1.0, {}),
+        ("Plus, you take", S + "senior giving yes gesture to a CW shoes.mov", 2.0, {}),
+        ("Every pair comes", S + "showing sides and front view of the shoes while holding it.mov", 3.0, {}),
+        ("If they do", S + "senior relaxing in the couch w_ CW shoes on.mov", 2.0, {}),
+        ("firm arch support,", L1 + "OSCS_Arch Support 05.MOV", 3.0, {}),
+        ("you get a", S + "senior happily holding CW shoes.mov", 1.0, {})],
+ "P9": [(0, L7 + "OSCS_Montage 11.MOV", 1.0, {}),
+        ("This is about", AI("SCENE_24"), 0.5, {}),
+        ("on your own", S + "senior walking at the park towards camera.mov", 2.0, {}),
+        ("enjoying your life", AI("SCENE_18"), 0.5, {}),
+        ("Or whether someone", HOOK, 4.6, {"z": 1.0}),   # callback to the opening scene
+        ("down a facility", AI("SCENE_01"), 0.5, {}),
+        ("Do not wait", S + "senior in pain massaging foot.mov", 3.0, {}),
+        ("Click the link", S + "senior happily putting on shoes while in the stairs .mov", 2.0, {}),
+        ("select your size,", L7 + "Larissa_Mom_Showing 3 OSCS.MOV", 1.0, {}),
+        ("claim your 60%", OT + "topview of the shoes.MOV", 4.0, {"end": True})],
 }
-# text cards (on a blurred, dimmed related clip): shot -> (lines, background)
-CARDS = {
- "H2_04": (('"WHEN DID YOU REALIZE YOU', 'WERE LOSING YOUR', '*INDEPENDENCE*?"'), AI("SCENE_22", 1.0)),
- "H2_06": (("*OVER 80%*", "SAID THE EXACT", "SAME THING"), AI("SCENE_22", 3.0)),
- "H3_04": (("*65%* OF WOMEN", "OVER 72 💔"), AI("SCENE_23", 1.0)),
- "P1_08": (("YOUR SHOES ARE THE", "*MOST DANGEROUS*", "THING IN YOUR HOUSE ⚠️"), AI("SCENE_04", 2.5)),
- "P1_26": (("THE *4 SHOES*", "KEEPING YOU", "TRAPPED ⬇️"), AI("SCENE_03", 2.5)),
- "P2_14": (("*2:00 PM*",), AI("SCENE_04", 3.0)),
- "P3_14": (("BENDING OVER =", "*DIZZY & PAINFUL* ❌"), AI("SCENE_11", 2.5)),
- "P4_04": (("NEARLY *$200*", "FOR ONE PAIR"), AI("SCENE_10", 0.5)),
- "P4_17": (("*$180*", "FOR WOBBLY STILTS? ❌"), AI("ANIM_06", 3.0)),
- "P5_05": (("DAY 1 ❌", "DAY 2 ❌", "DAY 3 ❌"), AI("SCENE_13", 3.0)),
- "P5_17": (("YOUR MOBILITY DID NOT", "LEAVE BECAUSE", "YOU *GOT OLD*"), AI("SCENE_29", 2.5)),
- "P7_07": (('"THEIR FEET', "*DIDN'T HURT*.", 'NOT HURT LESS.', "DIDN'T HURT.\""), AI("SCENE_07", 0.2)),
- "P7_10": (("*WEEK 2*:", "NO MORE GRIPPING", "THE COUNTER ✨"), AI("SCENE_21", 2.0)),
- # "P8_01": (("CUSTOM ORTHOTICS", "*$300* ❌"), AI("SCENE_13", 1.0)),
- # "P8_03": (("CUSHION RUNNERS", "*$180* ❌"), AI("SCENE_10", 3.0)),
- "P8_04": (("COMFORTWEAR", "*A FRACTION* OF THAT ✅"), AI("SCENE_14", 2.0)),
- "P8_07": (("*BLACK FRIDAY*", "SITEWIDE SALE"), AI("SCENE_16", 1.0)),
- "P8_08": (("*60% OFF*", "+ FREE SHIPPING"), AI("SCENE_16", 2.5)),
- "P8_10": (("*30-DAY*", "MONEY-BACK", "GUARANTEE 🛡️"), AI("SCENE_20", 0.5)),
- # "P8_12": (("FULL REFUND", "WITHIN *30 DAYS*"), AI("SCENE_20", 2.5)),
- "P8_16": (("*30-DAY* MONEY-BACK", "GUARANTEE 🛡️"), AI("SCENE_26", 1.0)),
- "P9_13": (("CLAIM *60% OFF*", "BLACK FRIDAY 👟"), AI("SCENE_15", 1.0)),
- "P9_14": (("*60% OFF* + FREE SHIPPING", "30-DAY MONEY-BACK GUARANTEE", "ENDS DEC 5"), AI("SCENE_24", 2.0)),
-}
-SUPERS = {   # section: [(from words, lines)], each held until the next one / section end
- "H1": [(0, ("IF YOU WANT TO AVOID", "*ASSISTED LIVING*... 🛑"))],
- "H2": [(0, ("WE ASKED 500 WOMEN OVER 65:", '"WHAT *STARTED* IT?"'))],
- "H3": [(0, ("*65%* OF WOMEN OVER 72 ARE TOLD", "THEY NEED ASSISTED LIVING 💔"))],
- "P1": [(0, ("IT STARTS WITH", "*SEVERE FOOT PAIN*")), ("When plantar fasciitis", ("THE *CHAIR TRAP* ⚠️",)),
-        ("Let me show", ("*4 SHOES* MAKING", "FOOT PAIN WORSE ⬇️"))],
- "P2": [(0, ("#1: SKECHERS MEMORY FOAM", "*(~$65)*")), ("But memory foam", ("COMPRESSES *FLAT* ❌",))],
- "P3": [(0, ("#2: HEAVY WALKING SHOES", "*(~$130)*")), ("Look at this", ("CRUSHES *BUNIONS* ❌",)), ("And do not", ("TIGHT *LACES* +", "ARTHRITIC HANDS ❌"))],
- "P4": [(0, ("#3: MAX-CUSHION RUNNERS", "*(~$180)*")), ("That sole is", ("WALKING ON", "*WOBBLY STILTS* ❌"))],
- "P5": [(0, ("$300 CUSTOM ORTHOTICS", "IN A *DRAWER* ❌")), ("Stop taking", ("IT IS NOT", "YOUR *AGE* ✨")),
-        ("Your mobility left", ("IT IS NOT YOUR AGE.", "IT IS YOUR *SHOES*."))],
- "P6": [(0, ("ORTHO STRETCH", "*CUSHION SHOE* 👟")), ("First: the", ("1. ANATOMICAL", "*ARCH SUPPORT*")),
-        ("Second: the", ("2. *ROCKER* CUSHIONING",)), ("Third: the", ("3. ROOMY *TOE BOX*",)),
-        ("Fourth: the", ("4. *HANDS-FREE* NO-TIE LACES",)), ("And fifth:", ("5. *ANTI-SLIP* GRIP",))],
- "P7": [(0, ("THE *FIRST MORNING*", "IN ORTHO STRETCH ✨")), ("By week two,", ("*WEEK 2*:", "NO MORE GRIPPING COUNTERS")),
-        ("One 74", ("WALKING UNASSISTED", "DOWN THE *STEPS* ✨"))],
- "P8": [(0, ("WHAT YOU'VE *ALREADY* PAID",)), ("But right now,", ("*BLACK FRIDAY*: 60% OFF", "ENDS DEC 5")), ("And you take", ("*30-DAY* MONEY-BACK", "GUARANTEE"))],
- "P9": [(0, ("KEEP YOUR", "*INDEPENDENCE* 👟")), ("Click the link", ("CLICK BELOW:", "*60% OFF* THROUGH DEC 5"))],
-}
+END_CARD = (("HOLIDAY SALE:", "60% OFF + FREE SHIPPING"), ("30-DAY MONEY-BACK GUARANTEE", "TAP BELOW 👇"))   # StefanBrain's Holiday Sale end card (same as COM369 v3)
 
 def anchor(sec, phrase, cur):
-    ws = WORDS[sec]; toks = [t for t in (norm(x) for x in phrase.split()) if t][:3]
+    ws = WORDS[sec]; toks = [t for t in (norm(t) for t in phrase.split()) if t][:3]
     for i in range(cur, len(ws) - len(toks) + 1):
-        if [norm(w["w"]) for w in ws[i:i + len(toks)]] == toks: return i
-    raise KeyError(f"{sec}: {phrase!r} after {cur}")
+        if [norm(w["w"]) for w in ws[i:i + len(toks)]] == toks:
+            n = sum(1 for k in range(i) if [norm(w["w"]) for w in ws[k:k + len(toks)]] == toks) + 1
+            return i, (" ".join(w["w"] for w in ws[i:i + len(toks)]) + (f"#{n}" if n > 1 else ""))
+    raise KeyError(f"{sec}: {phrase} after {cur}")
 
-def wref(sec, i):
-    """engine word reference for index i: 'w1 w2 w3#n' unique phrase"""
-    ws = WORDS[sec]; ph = [ws[k]["w"] for k in range(i, min(i + 3, len(ws)))]; toks = [norm(x) for x in ph]
-    n = sum(1 for k in range(i) if [norm(w["w"]) for w in ws[k:k + len(toks)]] == toks) + 1
-    return " ".join(ph) + (f"#{n}" if n > 1 else "")
-
-USE = {}
-def ai_src(ref, sid):
-    m = re.search(r"(SCENE_\d+|ANIM_\d+)", ref)
-    if not m: return None
-    k = m.group(1); k = {"SCENE_27": "ANIM_02"}.get(k, k)
-    n = USE.get(k, 0); USE[k] = n + 1
-    return (f"gen/ai/{k}.mp4", [0.2, 2.3, 1.2, 3.2][n % 4])
-
-def shot_for(sb, cur):
-    sid = sb["shot"]; sec = sid.split("_")[0]; tier = sb["tier"]
-    s = {"sec": sec, "sb": sid, "fx": {"zoom": (1.06, 1.11)}}
-    if "PRESENTER" in tier and sid in SYNC:
-        i = SYNC[sid]["word"]; s.update(src=f"gen/pres/{sid}.mp4", ss=0.0, keep=True, fx={"zoom": (1.0, 1.03)}, dt=-0.09); return s, i
-    i = anchor(sec, sb["vo"], cur)
-    if sid in CARDS:
-        lines, (src, ss) = CARDS[sid]; s.update(src=src, ss=ss, card=lines, nocap=True, fx={"zoom": (1.12, 1.16), "blur": 14, "dim": 0.22}); return s, i
-    if sid in FALLBACK and ("PRESENTER" in tier or sid not in SRC or "GRAPHIC" in tier): f, ss = FALLBACK[sid]
-    elif sid in SRC: f, ss = SRC[sid]
-    elif sid in LIB: f, ss = LIB[sid]
-    elif "AI_" in tier: f, ss = ai_src(sb["ref"], sid) or AI("SCENE_02")
-    else: f, ss = FALLBACK.get(sid, AI("SCENE_02"))
-    s.update(src=f, ss=ss)
-    return s, i
-
-OPEN = {"H1": ("H1_01", "assisted living,"), "H3": ("H3_01", "assisted living,")}
 def build_shots(hook):
-    out, cur = [], {}
-    if hook in OPEN:
-        sid, ph = OPEN[hook]; k = anchor(hook, ph, 0); ws = WORDS[hook]; sy = SYNC[sid]
-        out.append({"sec": hook, "sb": hook + "_00", "w": 0, "src": "gen/ai/SCENE_01.mp4", "ss": 0.2, "keep": True, "fx": {"zoom": (1.0, 1.08)}})
-        out.append({"sec": hook, "sb": sid, "w": wref(hook, k), "src": f"gen/pres/{sid}.mp4", "ss": round(ws[k]["s"] - sy["vo_start"] + 0.12 - 0.06, 3),
-                    "keep": True, "fx": {"zoom": (1.0, 1.03)}})
-        cur[hook] = k + 1
-    for sb in SB:
-        sec = sb["shot"].split("_")[0]
-        if sec.startswith("H") and sec != hook: continue
-        if hook in OPEN and sb["shot"] == OPEN[hook][0]: continue
-        s, i = shot_for(sb, cur.get(sec, 0))
-        if out and out[-1]["sec"] == sec and i < cur.get(sec, 0): continue        # never go backwards in the VO
-        cur[sec] = i + 1; s["w"] = wref(sec, i) if i else 0; out.append(s)
-    k = len(WORDS["P9"]) - 2
-    out.append({"sec": "P9", "sb": "P9_15", "w": wref("P9", k), "dt": 0.9, "src": "gen/ai/SCENE_15.mp4", "ss": 0.6, "keep": True, "fx": {"zoom": (1.04, 1.1)}})
-    for s_ in out:
-        if s_["sb"] in NOTES: s_["note"] = NOTES[s_["sb"]]
+    out = []
+    for sec in [hook] + [f"P{i}" for i in range(1, 10)]:
+        cur = 0
+        for k, (ph, src, ss, ex) in enumerate(SHOTS[sec]):
+            if ph == 0: i, w = 0, 0
+            else: i, w = anchor(sec, ph, cur)
+            cur = i + 1
+            fx = {"zoom": (1.04, 1.09)}
+            if "crop" in ex: fx["crop"] = ex["crop"]
+            if "z" in ex: fx["zoom"] = (ex["z"], ex["z"] + 0.04)
+            if "fy" in ex: fx["fy"] = ex["fy"]
+            s = {"sec": sec, "w": w, "sb": f"{sec}_{k + 1:02d}", "src": src, "ss": ss, "fx": fx}
+            if ex.get("keep"): s["keep"] = True
+            if ex.get("super"): s["super"] = ex["super"]
+            if ex.get("logo"): s["logo_blur"] = LOGO[ex["logo"]]
+            if ex.get("end"): s.update(hook=END_CARD, hook_y=900, nocap=True, stickers=[{"img": "ARROW", "x": 540, "y": 1330, "t0": 0.4, "sc": 1.0}])
+            out.append(s)
     return out
 
-NOTES = {"H2_06": "*Survey figure to be verified before launch", "H3_04": "*Statistic to be verified before launch",
-         "P7_16": "*Customer story dramatized. Individual results may vary.", "P7_17": "*Dramatization. Individual results may vary.",
-         "P7_18": "*Dramatization. Individual results may vary.", "P7_19": "*Dramatization. Individual results may vary.",
-         "P7_20": "*Dramatization. Individual results may vary.", "P7_07": "*Individual results may vary."}
-
 def sections():
+    sup = [s for s in build_shots("H1") if s.get("super")]
     out = []
-    for sec, items in SUPERS.items():
-        for k, (frm, lines) in enumerate(items):
-            if lines is None: continue
-            a = 0 if frm == 0 else wref(sec, anchor(sec, frm, 0))
-            b = wref(sec, anchor(sec, items[k + 1][0], 0)) if k + 1 < len(items) else wref(sec, len(WORDS[sec]) - 1)
-            out.append((sec, a, b, lines))
+    for a, b in zip(sup, sup[1:] + [None]):
+        out.append((a["sec"], a["w"], b["w"] if b and b["sec"] == a["sec"] else None, a["super"]))
     return out
 
 if __name__ == "__main__":
     import collections
     for h in ("H1", "H2", "H3"):
-        sh = build_shots(h); c = collections.Counter(s["src"].split("/")[0] + "/" + s["src"].split("/")[1] for s in sh)
-        print(h, len(sh), "shots", dict(c))
+        sh = build_shots(h); body = [s for s in sh if s["sec"].startswith("P")]
+        c = collections.Counter((s["src"], s["ss"]) for s in body); c2 = collections.Counter(s["src"] for s in body)
+        print(h, len(sh), "shots; body clips used more than once:", {k.split("/")[-1][:40]: v for k, v in c2.items() if v > 1})

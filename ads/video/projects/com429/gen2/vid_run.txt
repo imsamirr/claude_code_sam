@@ -1,0 +1,5 @@
+balance 977.49
+submitted V_hook 815ff7f25517f57c34cee8ba63ce7a24
+done V_hook 5198158
+project credits (sum of creditsConsumed, all jobs in this outdir): 38.0
+balance 947.49 used 30.0 still pending []
