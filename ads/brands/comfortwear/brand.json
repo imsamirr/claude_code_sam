@@ -253,8 +253,7 @@
     "expert": "podiatrist",
     "product_label": "ComfortWear shoe",
     "graphics_label": "medical / foot-anatomy",
-    "slack_recipients": [{"name": "Samir (DM)", "id": "U04PZNV9FV0"}],
-    "pending_recipients": "Mica: not in Slack yet",
+    "slack_recipients": [{"name": "Samir (DM)", "id": "U04PZNV9FV0"}, {"name": "Mica, creative strategist (Micaela Loiacono, DM)", "id": "U0CKK682GKY"}],
     "schedule": "Mon 7:43am America/Toronto (scheduled task 'WearOrtho weekly creative deep dive', trig_01UpF6xwkG3g2yKYVtQ4LznX)"
   },
   "program": {
