@@ -1,0 +1,1317 @@
+{
+ "week": "2026-W49-hsa-holiday",
+ "notes": "User 2026-11-30: 20 Meta statics, angles HSA/FSA + Holiday Sale (60% OFF + FREE GIFTS + FREE SHIPPING as the main component), direct-response avatar callouts, holiday colors. Copy by StefanBrain.",
+ "concepts": [
+  {
+   "id": "HH_A01",
+   "persona": "nurse",
+   "colorway": "black_purple",
+   "benchmark": "n10b_B05",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "MAIN COMPONENT OF EVERY AD: HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING. $59.95 (was $120). 30-day money-back guarantee. Code LEAKED10 = extra 10% (primary text only). HSA/FSA: Ortho Stretch is HSA/FSA eligible; many FSA plans expire Dec 31 (some have a grace period, so say 'many'); HSA balances roll over, never say HSA expires; no checkout mechanics or tax-savings amounts. Can be called our last sale of the year. No deadlines/hours-left, no stock stories.",
+   "risk": "safe",
+   "bets": [
+    "angle: HSA/FSA + Holiday Sale",
+    "format: n10b_B05"
+   ],
+   "angle": "HSA/FSA + Holiday Sale",
+   "format": "Senior's-Day-style sale poster for nurses: huge bold avatar-callout headline, red pill, red silhouette of two nurses walking, big shoe, red bottom offer bar; small 'HSA/FSA eligible' tag",
+   "based_on": "Proven ref n10b_B05 (Atria); user 2026-11-30: 20 Meta statics, angles HSA/FSA + Holiday Sale, offer is the main component, call out main avatars",
+   "copy_slots": [
+    "avatar callout headline (names who it's for)",
+    "offer lines (biggest text on the ad: 60% OFF + FREE GIFTS + FREE SHIPPING)",
+    "1-3 support lines per layout"
+   ],
+   "reference_blocks": [
+    "Senior's-Day-style sale poster for nurses: huge bold avatar-callout headline, red pill, red silhouette of two nurses walking, big shoe, red bottom offer bar; small 'HSA/FSA eligible' tag"
+   ],
+   "dr_brief": {
+    "avatar": "Hospital nurse on 12-hour shifts",
+    "language": [
+     "12s",
+     "the unit",
+     "my locker",
+     "limping to my car",
+     "hour 10",
+     "break room"
+    ],
+    "angle_habit": "wearing running shoes she bought for comfort to 12-hour shifts",
+    "dream": "nurse with energy left to cook for her kids after a 12",
+    "identification": "limping to her car after a 12; shoes felt fine at 7 AM",
+    "point_of_contact": "her shoes / the hard hospital floors (running nurse ads blame both: WA_NOT_NUR, Orthora 'by hour 6')",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Insoles help others but she's on hard tile 12 hours and her feet swell: an insole eats the toe room in a shoe that's already tapered. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: sizing up (heel slips), insoles (eat toe room), clogs (no give). Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the next $160 running shoes or insoles every few months; at 60% off less than a dollar a shift",
+    "risk_reversal": "30 days = 10+ shifts on her own feet; never 'easy returns'",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) + free shipping; HSA/FSA eligible",
+    "lose_later": "Many FSA plans: unspent funds lost after Dec 31; last sale of the year",
+    "who": "a nurse friend sharing the deal",
+    "topic": "nurse x Holiday Sale (60% off + free gifts)",
+    "format": "Senior's-Day-style sale poster for nurses: huge bold avatar-callout headline, red pill, red silhouette of two nurses walking, big shoe, red bottom offer bar; small 'HSA/FSA eligible' tag",
+    "concept": "Senior's-Day-style sale poster for nurses: huge bold avatar-callout headline, red pill, red silhouette of two nurses walking, big shoe, red bottom offer bar; small 'HSA/FSA eligible' tag",
+    "visual_hook": "Senior's-Day-style sale poster for nurses: huge bold avatar-callout headline, red pill, red silhouette of two nurses walking, big shoe, red bottom offer bar; small 'HSA/FSA eligible' tag"
+   },
+   "copy_notes": "Meta static. Persona: Hospital nurse on 12-hour shifts. Direct response: call out this avatar by name/role in the headline. The OFFER is the main component (largest text). Holiday colors (red/green/gold). No invented reviews, cure/relief/durability claims, deadlines or stock stories.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_holiday"
+   ]
+  },
+  {
+   "id": "HH_A02",
+   "persona": "cna_caregiver",
+   "colorway": "black_white",
+   "benchmark": "h25_HK5",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "MAIN COMPONENT OF EVERY AD: HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING. $59.95 (was $120). 30-day money-back guarantee. Code LEAKED10 = extra 10% (primary text only). HSA/FSA: Ortho Stretch is HSA/FSA eligible; many FSA plans expire Dec 31 (some have a grace period, so say 'many'); HSA balances roll over, never say HSA expires; no checkout mechanics or tax-savings amounts. Can be called our last sale of the year. No deadlines/hours-left, no stock stories.",
+   "risk": "moderate",
+   "bets": [
+    "angle: Holiday Sale",
+    "format: h25_HK5"
+   ],
+   "angle": "Holiday Sale",
+   "format": "'Biggest sale' header + 3 stat columns (500,000+ customers / HSA/FSA eligible / 30-day guarantee) + caregiver's hands holding the pair over red ribbon + big red offer bar",
+   "based_on": "Proven ref h25_HK5 (Atria); user 2026-11-30: 20 Meta statics, angles HSA/FSA + Holiday Sale, offer is the main component, call out main avatars",
+   "copy_slots": [
+    "avatar callout headline (names who it's for)",
+    "offer lines (biggest text on the ad: 60% OFF + FREE GIFTS + FREE SHIPPING)",
+    "1-3 support lines per layout"
+   ],
+   "reference_blocks": [
+    "'Biggest sale' header + 3 stat columns (500,000+ customers / HSA/FSA eligible / 30-day guarantee) + caregiver's hands holding the pair over red ribbon + big red offer bar"
+   ],
+   "dr_brief": {
+    "avatar": "CNA / home health aide / caregiver",
+    "language": [
+     "12s",
+     "the unit",
+     "my locker",
+     "limping to my car",
+     "hour 10",
+     "break room"
+    ],
+    "angle_habit": "wearing running shoes she bought for comfort to 12-hour shifts",
+    "dream": "nurse with energy left to cook for her kids after a 12",
+    "identification": "limping to her car after a 12; shoes felt fine at 7 AM",
+    "point_of_contact": "her shoes / the hard hospital floors (running nurse ads blame both: WA_NOT_NUR, Orthora 'by hour 6')",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Insoles help others but she's on hard tile 12 hours and her feet swell: an insole eats the toe room in a shoe that's already tapered. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: sizing up (heel slips), insoles (eat toe room), clogs (no give). Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the next $160 running shoes or insoles every few months; at 60% off less than a dollar a shift",
+    "risk_reversal": "30 days = 10+ shifts on her own feet; never 'easy returns'",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) + free shipping; HSA/FSA eligible",
+    "lose_later": "Many FSA plans: unspent funds lost after Dec 31; last sale of the year",
+    "who": "a nurse friend sharing the deal",
+    "topic": "nurse x Holiday Sale (60% off + free gifts)",
+    "format": "'Biggest sale' header + 3 stat columns (500,000+ customers / HSA/FSA eligible / 30-day guarantee) + caregiver's hands holding the pair over red ribbon + big red offer bar",
+    "concept": "'Biggest sale' header + 3 stat columns (500,000+ customers / HSA/FSA eligible / 30-day guarantee) + caregiver's hands holding the pair over red ribbon + big red offer bar",
+    "visual_hook": "'Biggest sale' header + 3 stat columns (500,000+ customers / HSA/FSA eligible / 30-day guarantee) + caregiver's hands holding the pair over red ribbon + big red offer bar"
+   },
+   "copy_notes": "Meta static. Persona: CNA / home health aide / caregiver. Direct response: call out this avatar by name/role in the headline. The OFFER is the main component (largest text). Holiday colors (red/green/gold). No invented reviews, cure/relief/durability claims, deadlines or stock stories.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_holiday"
+   ]
+  },
+  {
+   "id": "HH_A03",
+   "persona": "teacher",
+   "colorway": "navy_blue",
+   "benchmark": "h25_OW1",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "MAIN COMPONENT OF EVERY AD: HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING. $59.95 (was $120). 30-day money-back guarantee. Code LEAKED10 = extra 10% (primary text only). HSA/FSA: Ortho Stretch is HSA/FSA eligible; many FSA plans expire Dec 31 (some have a grace period, so say 'many'); HSA balances roll over, never say HSA expires; no checkout mechanics or tax-savings amounts. Can be called our last sale of the year. No deadlines/hours-left, no stock stories.",
+   "risk": "safe",
+   "bets": [
+    "angle: Holiday Sale",
+    "format: h25_OW1"
+   ],
+   "angle": "Holiday Sale",
+   "format": "our holiday-2025 retargeting winner layout: hands lacing the pair + avatar pill (teachers on their feet all day) + 3 icon circles + big red offer block",
+   "based_on": "Proven ref h25_OW1 (Atria); user 2026-11-30: 20 Meta statics, angles HSA/FSA + Holiday Sale, offer is the main component, call out main avatars",
+   "copy_slots": [
+    "avatar callout headline (names who it's for)",
+    "offer lines (biggest text on the ad: 60% OFF + FREE GIFTS + FREE SHIPPING)",
+    "1-3 support lines per layout"
+   ],
+   "reference_blocks": [
+    "our holiday-2025 retargeting winner layout: hands lacing the pair + avatar pill (teachers on their feet all day) + 3 icon circles + big red offer block"
+   ],
+   "dr_brief": {
+    "avatar": "Teacher / paraprofessional",
+    "language": [
+     "12s",
+     "the unit",
+     "my locker",
+     "limping to my car",
+     "hour 10",
+     "break room"
+    ],
+    "angle_habit": "wearing running shoes she bought for comfort to 12-hour shifts",
+    "dream": "nurse with energy left to cook for her kids after a 12",
+    "identification": "limping to her car after a 12; shoes felt fine at 7 AM",
+    "point_of_contact": "her shoes / the hard hospital floors (running nurse ads blame both: WA_NOT_NUR, Orthora 'by hour 6')",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Insoles help others but she's on hard tile 12 hours and her feet swell: an insole eats the toe room in a shoe that's already tapered. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: sizing up (heel slips), insoles (eat toe room), clogs (no give). Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the next $160 running shoes or insoles every few months; at 60% off less than a dollar a shift",
+    "risk_reversal": "30 days = 10+ shifts on her own feet; never 'easy returns'",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) + free shipping; HSA/FSA eligible",
+    "lose_later": "Many FSA plans: unspent funds lost after Dec 31; last sale of the year",
+    "who": "a nurse friend sharing the deal",
+    "topic": "nurse x Holiday Sale (60% off + free gifts)",
+    "format": "our holiday-2025 retargeting winner layout: hands lacing the pair + avatar pill (teachers on their feet all day) + 3 icon circles + big red offer block",
+    "concept": "our holiday-2025 retargeting winner layout: hands lacing the pair + avatar pill (teachers on their feet all day) + 3 icon circles + big red offer block",
+    "visual_hook": "our holiday-2025 retargeting winner layout: hands lacing the pair + avatar pill (teachers on their feet all day) + 3 icon circles + big red offer block"
+   },
+   "copy_notes": "Meta static. Persona: Teacher / paraprofessional. Direct response: call out this avatar by name/role in the headline. The OFFER is the main component (largest text). Holiday colors (red/green/gold). No invented reviews, cure/relief/durability claims, deadlines or stock stories.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_holiday"
+   ]
+  },
+  {
+   "id": "HH_A04",
+   "persona": "retail_warehouse",
+   "colorway": "black_purple",
+   "benchmark": "h25_CF1",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "MAIN COMPONENT OF EVERY AD: HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING. $59.95 (was $120). 30-day money-back guarantee. Code LEAKED10 = extra 10% (primary text only). HSA/FSA: Ortho Stretch is HSA/FSA eligible; many FSA plans expire Dec 31 (some have a grace period, so say 'many'); HSA balances roll over, never say HSA expires; no checkout mechanics or tax-savings amounts. Can be called our last sale of the year. No deadlines/hours-left, no stock stories.",
+   "risk": "moderate",
+   "bets": [
+    "angle: Holiday Sale",
+    "format: h25_CF1"
+   ],
+   "angle": "Holiday Sale",
+   "format": "huge '$59.95 / per pair' price type + diagonal lineup of 6 colors + red round 'FREE GIFTS' badge + avatar callout line for retail/restaurant workers + offer line",
+   "based_on": "Proven ref h25_CF1 (Atria); user 2026-11-30: 20 Meta statics, angles HSA/FSA + Holiday Sale, offer is the main component, call out main avatars",
+   "copy_slots": [
+    "avatar callout headline (names who it's for)",
+    "offer lines (biggest text on the ad: 60% OFF + FREE GIFTS + FREE SHIPPING)",
+    "1-3 support lines per layout"
+   ],
+   "reference_blocks": [
+    "huge '$59.95 / per pair' price type + diagonal lineup of 6 colors + red round 'FREE GIFTS' badge + avatar callout line for retail/restaurant workers + offer line"
+   ],
+   "dr_brief": {
+    "avatar": "Cashier, retail, warehouse/factory on concrete",
+    "language": [
+     "12s",
+     "the unit",
+     "my locker",
+     "limping to my car",
+     "hour 10",
+     "break room"
+    ],
+    "angle_habit": "wearing running shoes she bought for comfort to 12-hour shifts",
+    "dream": "nurse with energy left to cook for her kids after a 12",
+    "identification": "limping to her car after a 12; shoes felt fine at 7 AM",
+    "point_of_contact": "her shoes / the hard hospital floors (running nurse ads blame both: WA_NOT_NUR, Orthora 'by hour 6')",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Insoles help others but she's on hard tile 12 hours and her feet swell: an insole eats the toe room in a shoe that's already tapered. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: sizing up (heel slips), insoles (eat toe room), clogs (no give). Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the next $160 running shoes or insoles every few months; at 60% off less than a dollar a shift",
+    "risk_reversal": "30 days = 10+ shifts on her own feet; never 'easy returns'",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) + free shipping; HSA/FSA eligible",
+    "lose_later": "Many FSA plans: unspent funds lost after Dec 31; last sale of the year",
+    "who": "a nurse friend sharing the deal",
+    "topic": "nurse x Holiday Sale (60% off + free gifts)",
+    "format": "huge '$59.95 / per pair' price type + diagonal lineup of 6 colors + red round 'FREE GIFTS' badge + avatar callout line for retail/restaurant workers + offer line",
+    "concept": "huge '$59.95 / per pair' price type + diagonal lineup of 6 colors + red round 'FREE GIFTS' badge + avatar callout line for retail/restaurant workers + offer line",
+    "visual_hook": "huge '$59.95 / per pair' price type + diagonal lineup of 6 colors + red round 'FREE GIFTS' badge + avatar callout line for retail/restaurant workers + offer line"
+   },
+   "copy_notes": "Meta static. Persona: Cashier, retail, warehouse/factory on concrete. Direct response: call out this avatar by name/role in the headline. The OFFER is the main component (largest text). Holiday colors (red/green/gold). No invented reviews, cure/relief/durability claims, deadlines or stock stories.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_holiday"
+   ]
+  },
+  {
+   "id": "HH_A05",
+   "persona": "traveler",
+   "colorway": "red_burgundy",
+   "benchmark": "h25_HK1",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "MAIN COMPONENT OF EVERY AD: HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING. $59.95 (was $120). 30-day money-back guarantee. Code LEAKED10 = extra 10% (primary text only). HSA/FSA: Ortho Stretch is HSA/FSA eligible; many FSA plans expire Dec 31 (some have a grace period, so say 'many'); HSA balances roll over, never say HSA expires; no checkout mechanics or tax-savings amounts. Can be called our last sale of the year. No deadlines/hours-left, no stock stories.",
+   "risk": "moderate",
+   "bets": [
+    "angle: Holiday Sale",
+    "format: h25_HK1"
+   ],
+   "angle": "Holiday Sale",
+   "format": "red banner '60% OFF + FREE GIFTS' over top-down feet in the shoes on a theme-park holiday street (no characters/logos) + Disney-trip avatar subline + proof bar",
+   "based_on": "Proven ref h25_HK1 (Atria); user 2026-11-30: 20 Meta statics, angles HSA/FSA + Holiday Sale, offer is the main component, call out main avatars",
+   "copy_slots": [
+    "avatar callout headline (names who it's for)",
+    "offer lines (biggest text on the ad: 60% OFF + FREE GIFTS + FREE SHIPPING)",
+    "1-3 support lines per layout"
+   ],
+   "reference_blocks": [
+    "red banner '60% OFF + FREE GIFTS' over top-down feet in the shoes on a theme-park holiday street (no characters/logos) + Disney-trip avatar subline + proof bar"
+   ],
+   "dr_brief": {
+    "avatar": "Traveler (Disney, Europe, cruises, 20k-step days)",
+    "language": [
+     "cobblestones",
+     "20,000 steps",
+     "the walking tour",
+     "day 2",
+     "packing",
+     "the trip"
+    ],
+    "angle_habit": "packing her 'comfortable sneakers' for a walking trip",
+    "dream": "traveler who does the walking tour instead of the bus",
+    "identification": "the trip of a lifetime spent on a bench by day 2",
+    "point_of_contact": "her sneakers / uneven cobblestones / long walking days (travel winners TOFV1_JW1, Kyro 293/369 trip diaries)",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Running sneakers work on flat pavement for a short jog, not 20,000 steps on uneven stone with travel-swollen feet. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: packing 3 pairs, adding insoles, buying cheap 'comfort' sneakers that go flat. Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the trip she paid thousands for and spent on a bench",
+    "risk_reversal": "30 days = test them on long walks at home before the trip",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) + free shipping; HSA/FSA eligible",
+    "lose_later": "Many FSA plans: unspent funds lost after Dec 31; last sale of the year",
+    "who": "a travel friend sharing the deal",
+    "topic": "traveler x Holiday Sale (60% off + free gifts)",
+    "format": "red banner '60% OFF + FREE GIFTS' over top-down feet in the shoes on a theme-park holiday street (no characters/logos) + Disney-trip avatar subline + proof bar",
+    "concept": "red banner '60% OFF + FREE GIFTS' over top-down feet in the shoes on a theme-park holiday street (no characters/logos) + Disney-trip avatar subline + proof bar",
+    "visual_hook": "red banner '60% OFF + FREE GIFTS' over top-down feet in the shoes on a theme-park holiday street (no characters/logos) + Disney-trip avatar subline + proof bar"
+   },
+   "copy_notes": "Meta static. Persona: Traveler (Disney, Europe, cruises, 20k-step days). Direct response: call out this avatar by name/role in the headline. The OFFER is the main component (largest text). Holiday colors (red/green/gold). No invented reviews, cure/relief/durability claims, deadlines or stock stories.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_holiday"
+   ]
+  },
+  {
+   "id": "HH_A06",
+   "persona": "traveler",
+   "colorway": "navy_blue",
+   "benchmark": "d25_HKc",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "MAIN COMPONENT OF EVERY AD: HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING. $59.95 (was $120). 30-day money-back guarantee. Code LEAKED10 = extra 10% (primary text only). HSA/FSA: Ortho Stretch is HSA/FSA eligible; many FSA plans expire Dec 31 (some have a grace period, so say 'many'); HSA balances roll over, never say HSA expires; no checkout mechanics or tax-savings amounts. Can be called our last sale of the year. No deadlines/hours-left, no stock stories.",
+   "risk": "moderate",
+   "bets": [
+    "angle: Holiday Sale",
+    "format: d25_HKc"
+   ],
+   "angle": "Holiday Sale",
+   "format": "red 'HOLIDAY SALE' sticker + price pill + 5 colors cascading on blush-cream + Europe/cobblestones callout headline + red button",
+   "based_on": "Proven ref d25_HKc (Atria); user 2026-11-30: 20 Meta statics, angles HSA/FSA + Holiday Sale, offer is the main component, call out main avatars",
+   "copy_slots": [
+    "avatar callout headline (names who it's for)",
+    "offer lines (biggest text on the ad: 60% OFF + FREE GIFTS + FREE SHIPPING)",
+    "1-3 support lines per layout"
+   ],
+   "reference_blocks": [
+    "red 'HOLIDAY SALE' sticker + price pill + 5 colors cascading on blush-cream + Europe/cobblestones callout headline + red button"
+   ],
+   "dr_brief": {
+    "avatar": "Traveler (Disney, Europe, cruises, 20k-step days)",
+    "language": [
+     "cobblestones",
+     "20,000 steps",
+     "the walking tour",
+     "day 2",
+     "packing",
+     "the trip"
+    ],
+    "angle_habit": "packing her 'comfortable sneakers' for a walking trip",
+    "dream": "traveler who does the walking tour instead of the bus",
+    "identification": "the trip of a lifetime spent on a bench by day 2",
+    "point_of_contact": "her sneakers / uneven cobblestones / long walking days (travel winners TOFV1_JW1, Kyro 293/369 trip diaries)",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Running sneakers work on flat pavement for a short jog, not 20,000 steps on uneven stone with travel-swollen feet. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: packing 3 pairs, adding insoles, buying cheap 'comfort' sneakers that go flat. Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the trip she paid thousands for and spent on a bench",
+    "risk_reversal": "30 days = test them on long walks at home before the trip",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) + free shipping; HSA/FSA eligible",
+    "lose_later": "Many FSA plans: unspent funds lost after Dec 31; last sale of the year",
+    "who": "a travel friend sharing the deal",
+    "topic": "traveler x Holiday Sale (60% off + free gifts)",
+    "format": "red 'HOLIDAY SALE' sticker + price pill + 5 colors cascading on blush-cream + Europe/cobblestones callout headline + red button",
+    "concept": "red 'HOLIDAY SALE' sticker + price pill + 5 colors cascading on blush-cream + Europe/cobblestones callout headline + red button",
+    "visual_hook": "red 'HOLIDAY SALE' sticker + price pill + 5 colors cascading on blush-cream + Europe/cobblestones callout headline + red button"
+   },
+   "copy_notes": "Meta static. Persona: Traveler (Disney, Europe, cruises, 20k-step days). Direct response: call out this avatar by name/role in the headline. The OFFER is the main component (largest text). Holiday colors (red/green/gold). No invented reviews, cure/relief/durability claims, deadlines or stock stories.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_holiday"
+   ]
+  },
+  {
+   "id": "HH_A07",
+   "persona": "plus_size",
+   "colorway": "all_black",
+   "benchmark": "n10b_B16",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "MAIN COMPONENT OF EVERY AD: HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING. $59.95 (was $120). 30-day money-back guarantee. Code LEAKED10 = extra 10% (primary text only). HSA/FSA: Ortho Stretch is HSA/FSA eligible; many FSA plans expire Dec 31 (some have a grace period, so say 'many'); HSA balances roll over, never say HSA expires; no checkout mechanics or tax-savings amounts. Can be called our last sale of the year. No deadlines/hours-left, no stock stories.",
+   "risk": "safe",
+   "bets": [
+    "angle: HSA/FSA + Holiday Sale",
+    "format: n10b_B16"
+   ],
+   "angle": "HSA/FSA + Holiday Sale",
+   "format": "objection Q&A list for plus-size women (room when feet swell, laces, support) + 3 shoes + big red offer pill + HSA/FSA line",
+   "based_on": "Proven ref n10b_B16 (Atria); user 2026-11-30: 20 Meta statics, angles HSA/FSA + Holiday Sale, offer is the main component, call out main avatars",
+   "copy_slots": [
+    "avatar callout headline (names who it's for)",
+    "offer lines (biggest text on the ad: 60% OFF + FREE GIFTS + FREE SHIPPING)",
+    "1-3 support lines per layout"
+   ],
+   "reference_blocks": [
+    "objection Q&A list for plus-size women (room when feet swell, laces, support) + 3 shoes + big red offer pill + HSA/FSA line"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "Plus-size / overweight woman on her feet (work, walking, travel)",
+    "language": [
+     "my weight",
+     "by the afternoon",
+     "heels pounding",
+     "shoes go flat",
+     "wide feet"
+    ],
+    "angle_habit": "buying cheap 'comfort' sneakers that flatten under her weight in weeks",
+    "dream": "walking the whole day/trip without hunting for a chair",
+    "identification": "sitting down every chance she gets because her heels throb",
+    "point_of_contact": "her shoes going flat under her weight (plus-size winners: 'I lost 50lbs+ after walking 20,000 steps', Kyro 170)",
+    "function_mechanism": "More weight compresses soft foam faster, so 'cushy' shoes go flat sooner and swollen feet get squeezed. She needs support that doesn't collapse, room that gives as feet swell, and a sole that rolls the step forward.",
+    "conditions": "DIY fixes: sizing up (heel slips), insoles (eat toe room), memory-foam slip-ons (collapse). Never promise 'fits everyone' or 'extra wide'.",
+    "anchoring": "$59.95 vs replacing flattened $40 sneakers every few months",
+    "risk_reversal": "30 days of her real days on her own feet",
+    "who": "a woman who's been there",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) + free shipping; HSA/FSA eligible",
+    "lose_later": "Many FSA plans: unspent funds lost after Dec 31; last sale of the year",
+    "format": "objection Q&A list for plus-size women (room when feet swell, laces, support) + 3 shoes + big red offer pill + HSA/FSA line",
+    "concept": "objection Q&A list for plus-size women (room when feet swell, laces, support) + 3 shoes + big red offer pill + HSA/FSA line",
+    "visual_hook": "objection Q&A list for plus-size women (room when feet swell, laces, support) + 3 shoes + big red offer pill + HSA/FSA line",
+    "topic": "plus_size x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "Meta static. Persona: Plus-size / overweight woman on her feet (work, walking, travel). Direct response: call out this avatar by name/role in the headline. The OFFER is the main component (largest text). Holiday colors (red/green/gold). No invented reviews, cure/relief/durability claims, deadlines or stock stories.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_holiday"
+   ]
+  },
+  {
+   "id": "HH_A08",
+   "persona": "active_retiree",
+   "colorway": "light_grey",
+   "benchmark": "fsa_F04",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "MAIN COMPONENT OF EVERY AD: HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING. $59.95 (was $120). 30-day money-back guarantee. Code LEAKED10 = extra 10% (primary text only). HSA/FSA: Ortho Stretch is HSA/FSA eligible; many FSA plans expire Dec 31 (some have a grace period, so say 'many'); HSA balances roll over, never say HSA expires; no checkout mechanics or tax-savings amounts. Can be called our last sale of the year. No deadlines/hours-left, no stock stories.",
+   "risk": "moderate",
+   "bets": [
+    "angle: HSA/FSA",
+    "format: fsa_F04"
+   ],
+   "angle": "HSA/FSA",
+   "format": "serif headline for women 55+ with heel pain + round 'USE BEFORE 12/31' FSA sticker + hand holding shoe + big red offer block",
+   "based_on": "Proven ref fsa_F04 (Atria); user 2026-11-30: 20 Meta statics, angles HSA/FSA + Holiday Sale, offer is the main component, call out main avatars",
+   "copy_slots": [
+    "avatar callout headline (names who it's for)",
+    "offer lines (biggest text on the ad: 60% OFF + FREE GIFTS + FREE SHIPPING)",
+    "1-3 support lines per layout"
+   ],
+   "reference_blocks": [
+    "serif headline for women 55+ with heel pain + round 'USE BEFORE 12/31' FSA sticker + hand holding shoe + big red offer block"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "Active retiree, 65+ (walks, grandkids, errands)",
+    "language": [
+     "first steps in the morning",
+     "stabbing heel",
+     "plantar fasciitis",
+     "insoles",
+     "standing all day"
+    ],
+    "angle_habit": "buying insoles and moving them shoe to shoe",
+    "dream": "daily walks and errands without counting steps",
+    "identification": "the first steps out of bed / after sitting feel like stepping on a tack",
+    "point_of_contact": "flat, tapered sneakers + hard floors",
+    "function_mechanism": "Insoles add arch support but sit in a narrow shoe and eat toe room; she needs support, room and roll in one shoe. Never cure/treatment/instant-relief claims.",
+    "conditions": "DIY: insoles, ice bottle, stretching, $350 custom inserts (real review quote #10).",
+    "anchoring": "$59.95 vs $350 custom inserts (real review)",
+    "risk_reversal": "30 days on her own feet",
+    "who": "a woman with the same heel pain",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) + free shipping; HSA/FSA eligible",
+    "lose_later": "Many FSA plans: unspent funds lost after Dec 31; last sale of the year",
+    "format": "serif headline for women 55+ with heel pain + round 'USE BEFORE 12/31' FSA sticker + hand holding shoe + big red offer block",
+    "concept": "serif headline for women 55+ with heel pain + round 'USE BEFORE 12/31' FSA sticker + hand holding shoe + big red offer block",
+    "visual_hook": "serif headline for women 55+ with heel pain + round 'USE BEFORE 12/31' FSA sticker + hand holding shoe + big red offer block",
+    "topic": "active_retiree x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "Meta static. Persona: Active retiree, 65+ (walks, grandkids, errands). Direct response: call out this avatar by name/role in the headline. The OFFER is the main component (largest text). Holiday colors (red/green/gold). No invented reviews, cure/relief/durability claims, deadlines or stock stories.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_holiday"
+   ]
+  },
+  {
+   "id": "HH_A09",
+   "persona": "active_retiree",
+   "colorway": "red_burgundy",
+   "benchmark": "h25_OW7",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "MAIN COMPONENT OF EVERY AD: HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING. $59.95 (was $120). 30-day money-back guarantee. Code LEAKED10 = extra 10% (primary text only). HSA/FSA: Ortho Stretch is HSA/FSA eligible; many FSA plans expire Dec 31 (some have a grace period, so say 'many'); HSA balances roll over, never say HSA expires; no checkout mechanics or tax-savings amounts. Can be called our last sale of the year. No deadlines/hours-left, no stock stories.",
+   "risk": "safe",
+   "bets": [
+    "angle: Holiday Sale",
+    "format: h25_OW7"
+   ],
+   "angle": "Holiday Sale",
+   "format": "our winner layout: shoe photo + red pill headline + 3 'made for' condition icons (plantar fasciitis, bunions, swollen feet; no cure) + big red offer bar + proof line",
+   "based_on": "Proven ref h25_OW7 (Atria); user 2026-11-30: 20 Meta statics, angles HSA/FSA + Holiday Sale, offer is the main component, call out main avatars",
+   "copy_slots": [
+    "avatar callout headline (names who it's for)",
+    "offer lines (biggest text on the ad: 60% OFF + FREE GIFTS + FREE SHIPPING)",
+    "1-3 support lines per layout"
+   ],
+   "reference_blocks": [
+    "our winner layout: shoe photo + red pill headline + 3 'made for' condition icons (plantar fasciitis, bunions, swollen feet; no cure) + big red offer bar + proof line"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "Active retiree, 65+ (walks, grandkids, errands)",
+    "language": [
+     "first steps in the morning",
+     "stabbing heel",
+     "plantar fasciitis",
+     "insoles",
+     "standing all day"
+    ],
+    "angle_habit": "buying insoles and moving them shoe to shoe",
+    "dream": "daily walks and errands without counting steps",
+    "identification": "the first steps out of bed / after sitting feel like stepping on a tack",
+    "point_of_contact": "flat, tapered sneakers + hard floors",
+    "function_mechanism": "Insoles add arch support but sit in a narrow shoe and eat toe room; she needs support, room and roll in one shoe. Never cure/treatment/instant-relief claims.",
+    "conditions": "DIY: insoles, ice bottle, stretching, $350 custom inserts (real review quote #10).",
+    "anchoring": "$59.95 vs $350 custom inserts (real review)",
+    "risk_reversal": "30 days on her own feet",
+    "who": "a woman with the same heel pain",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) + free shipping; HSA/FSA eligible",
+    "lose_later": "Many FSA plans: unspent funds lost after Dec 31; last sale of the year",
+    "format": "our winner layout: shoe photo + red pill headline + 3 'made for' condition icons (plantar fasciitis, bunions, swollen feet; no cure) + big red offer bar + proof line",
+    "concept": "our winner layout: shoe photo + red pill headline + 3 'made for' condition icons (plantar fasciitis, bunions, swollen feet; no cure) + big red offer bar + proof line",
+    "visual_hook": "our winner layout: shoe photo + red pill headline + 3 'made for' condition icons (plantar fasciitis, bunions, swollen feet; no cure) + big red offer bar + proof line",
+    "topic": "active_retiree x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "Meta static. Persona: Active retiree, 65+ (walks, grandkids, errands). Direct response: call out this avatar by name/role in the headline. The OFFER is the main component (largest text). Holiday colors (red/green/gold). No invented reviews, cure/relief/durability claims, deadlines or stock stories.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_holiday"
+   ]
+  },
+  {
+   "id": "HH_A10",
+   "persona": "walker_weightloss",
+   "colorway": "purple",
+   "benchmark": "h25_CF6",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "MAIN COMPONENT OF EVERY AD: HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING. $59.95 (was $120). 30-day money-back guarantee. Code LEAKED10 = extra 10% (primary text only). HSA/FSA: Ortho Stretch is HSA/FSA eligible; many FSA plans expire Dec 31 (some have a grace period, so say 'many'); HSA balances roll over, never say HSA expires; no checkout mechanics or tax-savings amounts. Can be called our last sale of the year. No deadlines/hours-left, no stock stories.",
+   "risk": "moderate",
+   "bets": [
+    "angle: Holiday Sale",
+    "format: h25_CF6"
+   ],
+   "angle": "Holiday Sale",
+   "format": "'500,000+ customers wear this...' 2-line headline for daily walkers + shoe on a snowy park path + 3 pills + big red offer bar",
+   "based_on": "Proven ref h25_CF6 (Atria); user 2026-11-30: 20 Meta statics, angles HSA/FSA + Holiday Sale, offer is the main component, call out main avatars",
+   "copy_slots": [
+    "avatar callout headline (names who it's for)",
+    "offer lines (biggest text on the ad: 60% OFF + FREE GIFTS + FREE SHIPPING)",
+    "1-3 support lines per layout"
+   ],
+   "reference_blocks": [
+    "'500,000+ customers wear this...' 2-line headline for daily walkers + shoe on a snowy park path + 3 pills + big red offer bar"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "New walker / weight-loss journey (incl. GLP-1)",
+    "language": [
+     "first steps in the morning",
+     "stabbing heel",
+     "plantar fasciitis",
+     "insoles",
+     "standing all day"
+    ],
+    "angle_habit": "buying insoles and moving them shoe to shoe",
+    "dream": "daily walks and errands without counting steps",
+    "identification": "the first steps out of bed / after sitting feel like stepping on a tack",
+    "point_of_contact": "flat, tapered sneakers + hard floors",
+    "function_mechanism": "Insoles add arch support but sit in a narrow shoe and eat toe room; she needs support, room and roll in one shoe. Never cure/treatment/instant-relief claims.",
+    "conditions": "DIY: insoles, ice bottle, stretching, $350 custom inserts (real review quote #10).",
+    "anchoring": "$59.95 vs $350 custom inserts (real review)",
+    "risk_reversal": "30 days on her own feet",
+    "who": "a woman with the same heel pain",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) + free shipping; HSA/FSA eligible",
+    "lose_later": "Many FSA plans: unspent funds lost after Dec 31; last sale of the year",
+    "format": "'500,000+ customers wear this...' 2-line headline for daily walkers + shoe on a snowy park path + 3 pills + big red offer bar",
+    "concept": "'500,000+ customers wear this...' 2-line headline for daily walkers + shoe on a snowy park path + 3 pills + big red offer bar",
+    "visual_hook": "'500,000+ customers wear this...' 2-line headline for daily walkers + shoe on a snowy park path + 3 pills + big red offer bar",
+    "topic": "active_retiree x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "Meta static. Persona: New walker / weight-loss journey (incl. GLP-1). Direct response: call out this avatar by name/role in the headline. The OFFER is the main component (largest text). Holiday colors (red/green/gold). No invented reviews, cure/relief/durability claims, deadlines or stock stories.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_holiday"
+   ]
+  },
+  {
+   "id": "HH_A11",
+   "persona": "gift_for_her",
+   "colorway": "grey_pink",
+   "benchmark": "d25_HKa",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "MAIN COMPONENT OF EVERY AD: HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING. $59.95 (was $120). 30-day money-back guarantee. Code LEAKED10 = extra 10% (primary text only). HSA/FSA: Ortho Stretch is HSA/FSA eligible; many FSA plans expire Dec 31 (some have a grace period, so say 'many'); HSA balances roll over, never say HSA expires; no checkout mechanics or tax-savings amounts. Can be called our last sale of the year. No deadlines/hours-left, no stock stories.",
+   "risk": "moderate",
+   "bets": [
+    "angle: Holiday Sale",
+    "format: d25_HKa"
+   ],
+   "angle": "Holiday Sale",
+   "format": "'One for Mom. One for you.' gift grid (one shoe top, four below) + price pill + big red '60% OFF + FREE GIFTS' + HSA/FSA small line",
+   "based_on": "Proven ref d25_HKa (Atria); user 2026-11-30: 20 Meta statics, angles HSA/FSA + Holiday Sale, offer is the main component, call out main avatars",
+   "copy_slots": [
+    "avatar callout headline (names who it's for)",
+    "offer lines (biggest text on the ad: 60% OFF + FREE GIFTS + FREE SHIPPING)",
+    "1-3 support lines per layout"
+   ],
+   "reference_blocks": [
+    "'One for Mom. One for you.' gift grid (one shoe top, four below) + price pill + big red '60% OFF + FREE GIFTS' + HSA/FSA small line"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "Gift buyer for mom, grandma or wife",
+    "language": [
+     "mom",
+     "her feet",
+     "she never buys herself anything",
+     "stocking",
+     "under the tree"
+    ],
+    "angle_habit": "giving slippers/socks every year",
+    "dream": "mom walking the mall / the grandkids' game comfortably",
+    "identification": "mom saying 'my feet are killing me' at every family outing",
+    "point_of_contact": "mom's old worn-out sneakers",
+    "function_mechanism": "Slippers and soft sneakers have no support; her feet swell; she needs support + room + roll in one shoe.",
+    "conditions": "Gift is easy to return/exchange: 30-day money-back guarantee, free shipping & returns.",
+    "anchoring": "$59.95 vs another sweater she won't wear",
+    "risk_reversal": "30-day money-back guarantee if they don't suit her",
+    "who": "daughter",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) + free shipping; HSA/FSA eligible",
+    "lose_later": "Many FSA plans: unspent funds lost after Dec 31; last sale of the year",
+    "format": "'One for Mom. One for you.' gift grid (one shoe top, four below) + price pill + big red '60% OFF + FREE GIFTS' + HSA/FSA small line",
+    "concept": "'One for Mom. One for you.' gift grid (one shoe top, four below) + price pill + big red '60% OFF + FREE GIFTS' + HSA/FSA small line",
+    "visual_hook": "'One for Mom. One for you.' gift grid (one shoe top, four below) + price pill + big red '60% OFF + FREE GIFTS' + HSA/FSA small line",
+    "topic": "gift_for_her x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "Meta static. Persona: Gift buyer for mom, grandma or wife. Direct response: call out this avatar by name/role in the headline. The OFFER is the main component (largest text). Holiday colors (red/green/gold). No invented reviews, cure/relief/durability claims, deadlines or stock stories.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_holiday"
+   ]
+  },
+  {
+   "id": "HH_A12",
+   "persona": "nurse",
+   "colorway": "navy_blue",
+   "benchmark": "fsa_F05",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "MAIN COMPONENT OF EVERY AD: HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING. $59.95 (was $120). 30-day money-back guarantee. Code LEAKED10 = extra 10% (primary text only). HSA/FSA: Ortho Stretch is HSA/FSA eligible; many FSA plans expire Dec 31 (some have a grace period, so say 'many'); HSA balances roll over, never say HSA expires; no checkout mechanics or tax-savings amounts. Can be called our last sale of the year. No deadlines/hours-left, no stock stories.",
+   "risk": "moderate",
+   "bets": [
+    "angle: HSA/FSA",
+    "format: fsa_F05"
+   ],
+   "angle": "HSA/FSA",
+   "format": "bold headline 'Your FSA balance expires Dec 31'-style for nurses + flat lay: the pair, plain HSA/FSA card, stethoscope, holly + big red offer block",
+   "based_on": "Proven ref fsa_F05 (Atria); user 2026-11-30: 20 Meta statics, angles HSA/FSA + Holiday Sale, offer is the main component, call out main avatars",
+   "copy_slots": [
+    "avatar callout headline (names who it's for)",
+    "offer lines (biggest text on the ad: 60% OFF + FREE GIFTS + FREE SHIPPING)",
+    "1-3 support lines per layout"
+   ],
+   "reference_blocks": [
+    "bold headline 'Your FSA balance expires Dec 31'-style for nurses + flat lay: the pair, plain HSA/FSA card, stethoscope, holly + big red offer block"
+   ],
+   "dr_brief": {
+    "avatar": "Hospital nurse on 12-hour shifts",
+    "language": [
+     "12s",
+     "the unit",
+     "my locker",
+     "limping to my car",
+     "hour 10",
+     "break room"
+    ],
+    "angle_habit": "wearing running shoes she bought for comfort to 12-hour shifts",
+    "dream": "nurse with energy left to cook for her kids after a 12",
+    "identification": "limping to her car after a 12; shoes felt fine at 7 AM",
+    "point_of_contact": "her shoes / the hard hospital floors (running nurse ads blame both: WA_NOT_NUR, Orthora 'by hour 6')",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Insoles help others but she's on hard tile 12 hours and her feet swell: an insole eats the toe room in a shoe that's already tapered. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: sizing up (heel slips), insoles (eat toe room), clogs (no give). Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the next $160 running shoes or insoles every few months; at 60% off less than a dollar a shift",
+    "risk_reversal": "30 days = 10+ shifts on her own feet; never 'easy returns'",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) + free shipping; HSA/FSA eligible",
+    "lose_later": "Many FSA plans: unspent funds lost after Dec 31; last sale of the year",
+    "who": "a nurse friend sharing the deal",
+    "topic": "nurse x Holiday Sale (60% off + free gifts)",
+    "format": "bold headline 'Your FSA balance expires Dec 31'-style for nurses + flat lay: the pair, plain HSA/FSA card, stethoscope, holly + big red offer block",
+    "concept": "bold headline 'Your FSA balance expires Dec 31'-style for nurses + flat lay: the pair, plain HSA/FSA card, stethoscope, holly + big red offer block",
+    "visual_hook": "bold headline 'Your FSA balance expires Dec 31'-style for nurses + flat lay: the pair, plain HSA/FSA card, stethoscope, holly + big red offer block"
+   },
+   "copy_notes": "Meta static. Persona: Hospital nurse on 12-hour shifts. Direct response: call out this avatar by name/role in the headline. The OFFER is the main component (largest text). Holiday colors (red/green/gold). No invented reviews, cure/relief/durability claims, deadlines or stock stories.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_holiday"
+   ]
+  },
+  {
+   "id": "HH_A13",
+   "persona": "active_retiree",
+   "colorway": "light_grey",
+   "benchmark": "n10b_B12",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "MAIN COMPONENT OF EVERY AD: HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING. $59.95 (was $120). 30-day money-back guarantee. Code LEAKED10 = extra 10% (primary text only). HSA/FSA: Ortho Stretch is HSA/FSA eligible; many FSA plans expire Dec 31 (some have a grace period, so say 'many'); HSA balances roll over, never say HSA expires; no checkout mechanics or tax-savings amounts. Can be called our last sale of the year. No deadlines/hours-left, no stock stories.",
+   "risk": "safe",
+   "bets": [
+    "angle: HSA/FSA",
+    "format: n10b_B12"
+   ],
+   "angle": "HSA/FSA",
+   "format": "premium warm photo (shoes on sheepskin by a frosty window) + kicker + 2-line HSA/FSA headline + red offer bar across the bottom",
+   "based_on": "Proven ref n10b_B12 (Atria); user 2026-11-30: 20 Meta statics, angles HSA/FSA + Holiday Sale, offer is the main component, call out main avatars",
+   "copy_slots": [
+    "avatar callout headline (names who it's for)",
+    "offer lines (biggest text on the ad: 60% OFF + FREE GIFTS + FREE SHIPPING)",
+    "1-3 support lines per layout"
+   ],
+   "reference_blocks": [
+    "premium warm photo (shoes on sheepskin by a frosty window) + kicker + 2-line HSA/FSA headline + red offer bar across the bottom"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "Active retiree, 65+ (walks, grandkids, errands)",
+    "language": [
+     "first steps in the morning",
+     "stabbing heel",
+     "plantar fasciitis",
+     "insoles",
+     "standing all day"
+    ],
+    "angle_habit": "buying insoles and moving them shoe to shoe",
+    "dream": "daily walks and errands without counting steps",
+    "identification": "the first steps out of bed / after sitting feel like stepping on a tack",
+    "point_of_contact": "flat, tapered sneakers + hard floors",
+    "function_mechanism": "Insoles add arch support but sit in a narrow shoe and eat toe room; she needs support, room and roll in one shoe. Never cure/treatment/instant-relief claims.",
+    "conditions": "DIY: insoles, ice bottle, stretching, $350 custom inserts (real review quote #10).",
+    "anchoring": "$59.95 vs $350 custom inserts (real review)",
+    "risk_reversal": "30 days on her own feet",
+    "who": "a woman with the same heel pain",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) + free shipping; HSA/FSA eligible",
+    "lose_later": "Many FSA plans: unspent funds lost after Dec 31; last sale of the year",
+    "format": "premium warm photo (shoes on sheepskin by a frosty window) + kicker + 2-line HSA/FSA headline + red offer bar across the bottom",
+    "concept": "premium warm photo (shoes on sheepskin by a frosty window) + kicker + 2-line HSA/FSA headline + red offer bar across the bottom",
+    "visual_hook": "premium warm photo (shoes on sheepskin by a frosty window) + kicker + 2-line HSA/FSA headline + red offer bar across the bottom",
+    "topic": "active_retiree x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "Meta static. Persona: Active retiree, 65+ (walks, grandkids, errands). Direct response: call out this avatar by name/role in the headline. The OFFER is the main component (largest text). Holiday colors (red/green/gold). No invented reviews, cure/relief/durability claims, deadlines or stock stories.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_holiday"
+   ]
+  },
+  {
+   "id": "HH_A14",
+   "persona": "plus_size",
+   "colorway": "black_purple",
+   "benchmark": "fsa_F10",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "MAIN COMPONENT OF EVERY AD: HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING. $59.95 (was $120). 30-day money-back guarantee. Code LEAKED10 = extra 10% (primary text only). HSA/FSA: Ortho Stretch is HSA/FSA eligible; many FSA plans expire Dec 31 (some have a grace period, so say 'many'); HSA balances roll over, never say HSA expires; no checkout mechanics or tax-savings amounts. Can be called our last sale of the year. No deadlines/hours-left, no stock stories.",
+   "risk": "moderate",
+   "bets": [
+    "angle: HSA/FSA",
+    "format: fsa_F10"
+   ],
+   "angle": "HSA/FSA",
+   "format": "'Many FSA plans don't roll over'-style 2-color headline + shoe center + 4 callout pills + big red offer block",
+   "based_on": "Proven ref fsa_F10 (Atria); user 2026-11-30: 20 Meta statics, angles HSA/FSA + Holiday Sale, offer is the main component, call out main avatars",
+   "copy_slots": [
+    "avatar callout headline (names who it's for)",
+    "offer lines (biggest text on the ad: 60% OFF + FREE GIFTS + FREE SHIPPING)",
+    "1-3 support lines per layout"
+   ],
+   "reference_blocks": [
+    "'Many FSA plans don't roll over'-style 2-color headline + shoe center + 4 callout pills + big red offer block"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "Plus-size / overweight woman on her feet (work, walking, travel)",
+    "language": [
+     "my weight",
+     "by the afternoon",
+     "heels pounding",
+     "shoes go flat",
+     "wide feet"
+    ],
+    "angle_habit": "buying cheap 'comfort' sneakers that flatten under her weight in weeks",
+    "dream": "walking the whole day/trip without hunting for a chair",
+    "identification": "sitting down every chance she gets because her heels throb",
+    "point_of_contact": "her shoes going flat under her weight (plus-size winners: 'I lost 50lbs+ after walking 20,000 steps', Kyro 170)",
+    "function_mechanism": "More weight compresses soft foam faster, so 'cushy' shoes go flat sooner and swollen feet get squeezed. She needs support that doesn't collapse, room that gives as feet swell, and a sole that rolls the step forward.",
+    "conditions": "DIY fixes: sizing up (heel slips), insoles (eat toe room), memory-foam slip-ons (collapse). Never promise 'fits everyone' or 'extra wide'.",
+    "anchoring": "$59.95 vs replacing flattened $40 sneakers every few months",
+    "risk_reversal": "30 days of her real days on her own feet",
+    "who": "a woman who's been there",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) + free shipping; HSA/FSA eligible",
+    "lose_later": "Many FSA plans: unspent funds lost after Dec 31; last sale of the year",
+    "format": "'Many FSA plans don't roll over'-style 2-color headline + shoe center + 4 callout pills + big red offer block",
+    "concept": "'Many FSA plans don't roll over'-style 2-color headline + shoe center + 4 callout pills + big red offer block",
+    "visual_hook": "'Many FSA plans don't roll over'-style 2-color headline + shoe center + 4 callout pills + big red offer block",
+    "topic": "plus_size x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "Meta static. Persona: Plus-size / overweight woman on her feet (work, walking, travel). Direct response: call out this avatar by name/role in the headline. The OFFER is the main component (largest text). Holiday colors (red/green/gold). No invented reviews, cure/relief/durability claims, deadlines or stock stories.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_holiday"
+   ]
+  },
+  {
+   "id": "HH_A15",
+   "persona": "gift_for_her",
+   "colorway": "purple",
+   "benchmark": "h25_OF1",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "MAIN COMPONENT OF EVERY AD: HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING. $59.95 (was $120). 30-day money-back guarantee. Code LEAKED10 = extra 10% (primary text only). HSA/FSA: Ortho Stretch is HSA/FSA eligible; many FSA plans expire Dec 31 (some have a grace period, so say 'many'); HSA balances roll over, never say HSA expires; no checkout mechanics or tax-savings amounts. Can be called our last sale of the year. No deadlines/hours-left, no stock stories.",
+   "risk": "moderate",
+   "bets": [
+    "angle: HSA/FSA",
+    "format: h25_OF1"
+   ],
+   "angle": "HSA/FSA",
+   "format": "walking photo (mom on a snowy sidewalk past a decorated storefront) + headline about using FSA dollars before Dec 31 + red offer sticker",
+   "based_on": "Proven ref h25_OF1 (Atria); user 2026-11-30: 20 Meta statics, angles HSA/FSA + Holiday Sale, offer is the main component, call out main avatars",
+   "copy_slots": [
+    "avatar callout headline (names who it's for)",
+    "offer lines (biggest text on the ad: 60% OFF + FREE GIFTS + FREE SHIPPING)",
+    "1-3 support lines per layout"
+   ],
+   "reference_blocks": [
+    "walking photo (mom on a snowy sidewalk past a decorated storefront) + headline about using FSA dollars before Dec 31 + red offer sticker"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "Gift buyer for mom, grandma or wife",
+    "language": [
+     "mom",
+     "her feet",
+     "she never buys herself anything",
+     "stocking",
+     "under the tree"
+    ],
+    "angle_habit": "giving slippers/socks every year",
+    "dream": "mom walking the mall / the grandkids' game comfortably",
+    "identification": "mom saying 'my feet are killing me' at every family outing",
+    "point_of_contact": "mom's old worn-out sneakers",
+    "function_mechanism": "Slippers and soft sneakers have no support; her feet swell; she needs support + room + roll in one shoe.",
+    "conditions": "Gift is easy to return/exchange: 30-day money-back guarantee, free shipping & returns.",
+    "anchoring": "$59.95 vs another sweater she won't wear",
+    "risk_reversal": "30-day money-back guarantee if they don't suit her",
+    "who": "daughter",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) + free shipping; HSA/FSA eligible",
+    "lose_later": "Many FSA plans: unspent funds lost after Dec 31; last sale of the year",
+    "format": "walking photo (mom on a snowy sidewalk past a decorated storefront) + headline about using FSA dollars before Dec 31 + red offer sticker",
+    "concept": "walking photo (mom on a snowy sidewalk past a decorated storefront) + headline about using FSA dollars before Dec 31 + red offer sticker",
+    "visual_hook": "walking photo (mom on a snowy sidewalk past a decorated storefront) + headline about using FSA dollars before Dec 31 + red offer sticker",
+    "topic": "gift_for_her x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "Meta static. Persona: Gift buyer for mom, grandma or wife. Direct response: call out this avatar by name/role in the headline. The OFFER is the main component (largest text). Holiday colors (red/green/gold). No invented reviews, cure/relief/durability claims, deadlines or stock stories.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_holiday"
+   ]
+  },
+  {
+   "id": "HH_A16",
+   "persona": "cna_caregiver",
+   "colorway": "black_purple",
+   "benchmark": "fsa_F01",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "MAIN COMPONENT OF EVERY AD: HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING. $59.95 (was $120). 30-day money-back guarantee. Code LEAKED10 = extra 10% (primary text only). HSA/FSA: Ortho Stretch is HSA/FSA eligible; many FSA plans expire Dec 31 (some have a grace period, so say 'many'); HSA balances roll over, never say HSA expires; no checkout mechanics or tax-savings amounts. Can be called our last sale of the year. No deadlines/hours-left, no stock stories.",
+   "risk": "moderate",
+   "bets": [
+    "angle: HSA/FSA + Holiday Sale",
+    "format: fsa_F01"
+   ],
+   "angle": "HSA/FSA + Holiday Sale",
+   "format": "real-looking photo: two caregivers in scrubs holding a handwritten cardboard sign with the offer + FSA line; shoes visible",
+   "based_on": "Proven ref fsa_F01 (Atria); user 2026-11-30: 20 Meta statics, angles HSA/FSA + Holiday Sale, offer is the main component, call out main avatars",
+   "copy_slots": [
+    "avatar callout headline (names who it's for)",
+    "offer lines (biggest text on the ad: 60% OFF + FREE GIFTS + FREE SHIPPING)",
+    "1-3 support lines per layout"
+   ],
+   "reference_blocks": [
+    "real-looking photo: two caregivers in scrubs holding a handwritten cardboard sign with the offer + FSA line; shoes visible"
+   ],
+   "dr_brief": {
+    "avatar": "CNA / home health aide / caregiver",
+    "language": [
+     "12s",
+     "the unit",
+     "my locker",
+     "limping to my car",
+     "hour 10",
+     "break room"
+    ],
+    "angle_habit": "wearing running shoes she bought for comfort to 12-hour shifts",
+    "dream": "nurse with energy left to cook for her kids after a 12",
+    "identification": "limping to her car after a 12; shoes felt fine at 7 AM",
+    "point_of_contact": "her shoes / the hard hospital floors (running nurse ads blame both: WA_NOT_NUR, Orthora 'by hour 6')",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Insoles help others but she's on hard tile 12 hours and her feet swell: an insole eats the toe room in a shoe that's already tapered. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: sizing up (heel slips), insoles (eat toe room), clogs (no give). Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the next $160 running shoes or insoles every few months; at 60% off less than a dollar a shift",
+    "risk_reversal": "30 days = 10+ shifts on her own feet; never 'easy returns'",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) + free shipping; HSA/FSA eligible",
+    "lose_later": "Many FSA plans: unspent funds lost after Dec 31; last sale of the year",
+    "who": "a nurse friend sharing the deal",
+    "topic": "nurse x Holiday Sale (60% off + free gifts)",
+    "format": "real-looking photo: two caregivers in scrubs holding a handwritten cardboard sign with the offer + FSA line; shoes visible",
+    "concept": "real-looking photo: two caregivers in scrubs holding a handwritten cardboard sign with the offer + FSA line; shoes visible",
+    "visual_hook": "real-looking photo: two caregivers in scrubs holding a handwritten cardboard sign with the offer + FSA line; shoes visible"
+   },
+   "copy_notes": "Meta static. Persona: CNA / home health aide / caregiver. Direct response: call out this avatar by name/role in the headline. The OFFER is the main component (largest text). Holiday colors (red/green/gold). No invented reviews, cure/relief/durability claims, deadlines or stock stories.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_holiday"
+   ]
+  },
+  {
+   "id": "HH_A17",
+   "persona": "traveler",
+   "colorway": "light_grey",
+   "benchmark": "h25_CF2",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "MAIN COMPONENT OF EVERY AD: HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING. $59.95 (was $120). 30-day money-back guarantee. Code LEAKED10 = extra 10% (primary text only). HSA/FSA: Ortho Stretch is HSA/FSA eligible; many FSA plans expire Dec 31 (some have a grace period, so say 'many'); HSA balances roll over, never say HSA expires; no checkout mechanics or tax-savings amounts. Can be called our last sale of the year. No deadlines/hours-left, no stock stories.",
+   "risk": "moderate",
+   "bets": [
+    "angle: HSA/FSA + Holiday Sale",
+    "format: h25_CF2"
+   ],
+   "angle": "HSA/FSA + Holiday Sale",
+   "format": "headline over 3 shoes on cobblestones at a Christmas market + big 'HOLIDAY SALE' + coupon-style stamp 'HSA/FSA ELIGIBLE' + offer line",
+   "based_on": "Proven ref h25_CF2 (Atria); user 2026-11-30: 20 Meta statics, angles HSA/FSA + Holiday Sale, offer is the main component, call out main avatars",
+   "copy_slots": [
+    "avatar callout headline (names who it's for)",
+    "offer lines (biggest text on the ad: 60% OFF + FREE GIFTS + FREE SHIPPING)",
+    "1-3 support lines per layout"
+   ],
+   "reference_blocks": [
+    "headline over 3 shoes on cobblestones at a Christmas market + big 'HOLIDAY SALE' + coupon-style stamp 'HSA/FSA ELIGIBLE' + offer line"
+   ],
+   "dr_brief": {
+    "avatar": "Traveler (Disney, Europe, cruises, 20k-step days)",
+    "language": [
+     "cobblestones",
+     "20,000 steps",
+     "the walking tour",
+     "day 2",
+     "packing",
+     "the trip"
+    ],
+    "angle_habit": "packing her 'comfortable sneakers' for a walking trip",
+    "dream": "traveler who does the walking tour instead of the bus",
+    "identification": "the trip of a lifetime spent on a bench by day 2",
+    "point_of_contact": "her sneakers / uneven cobblestones / long walking days (travel winners TOFV1_JW1, Kyro 293/369 trip diaries)",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Running sneakers work on flat pavement for a short jog, not 20,000 steps on uneven stone with travel-swollen feet. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: packing 3 pairs, adding insoles, buying cheap 'comfort' sneakers that go flat. Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the trip she paid thousands for and spent on a bench",
+    "risk_reversal": "30 days = test them on long walks at home before the trip",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) + free shipping; HSA/FSA eligible",
+    "lose_later": "Many FSA plans: unspent funds lost after Dec 31; last sale of the year",
+    "who": "a travel friend sharing the deal",
+    "topic": "traveler x Holiday Sale (60% off + free gifts)",
+    "format": "headline over 3 shoes on cobblestones at a Christmas market + big 'HOLIDAY SALE' + coupon-style stamp 'HSA/FSA ELIGIBLE' + offer line",
+    "concept": "headline over 3 shoes on cobblestones at a Christmas market + big 'HOLIDAY SALE' + coupon-style stamp 'HSA/FSA ELIGIBLE' + offer line",
+    "visual_hook": "headline over 3 shoes on cobblestones at a Christmas market + big 'HOLIDAY SALE' + coupon-style stamp 'HSA/FSA ELIGIBLE' + offer line"
+   },
+   "copy_notes": "Meta static. Persona: Traveler (Disney, Europe, cruises, 20k-step days). Direct response: call out this avatar by name/role in the headline. The OFFER is the main component (largest text). Holiday colors (red/green/gold). No invented reviews, cure/relief/durability claims, deadlines or stock stories.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_holiday"
+   ]
+  },
+  {
+   "id": "HH_A18",
+   "persona": "nurse",
+   "colorway": "black_white",
+   "benchmark": "n10b_B10",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "MAIN COMPONENT OF EVERY AD: HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING. $59.95 (was $120). 30-day money-back guarantee. Code LEAKED10 = extra 10% (primary text only). HSA/FSA: Ortho Stretch is HSA/FSA eligible; many FSA plans expire Dec 31 (some have a grace period, so say 'many'); HSA balances roll over, never say HSA expires; no checkout mechanics or tax-savings amounts. Can be called our last sale of the year. No deadlines/hours-left, no stock stories.",
+   "risk": "safe",
+   "bets": [
+    "angle: Holiday Sale",
+    "format: n10b_B10"
+   ],
+   "angle": "Holiday Sale",
+   "format": "'We're sorry.' team note to nurses on warm beige (sorry it took this long...) with the offer as its own bold red line + gift box + pair",
+   "based_on": "Proven ref n10b_B10 (Atria); user 2026-11-30: 20 Meta statics, angles HSA/FSA + Holiday Sale, offer is the main component, call out main avatars",
+   "copy_slots": [
+    "avatar callout headline (names who it's for)",
+    "offer lines (biggest text on the ad: 60% OFF + FREE GIFTS + FREE SHIPPING)",
+    "1-3 support lines per layout"
+   ],
+   "reference_blocks": [
+    "'We're sorry.' team note to nurses on warm beige (sorry it took this long...) with the offer as its own bold red line + gift box + pair"
+   ],
+   "dr_brief": {
+    "avatar": "Hospital nurse on 12-hour shifts",
+    "language": [
+     "12s",
+     "the unit",
+     "my locker",
+     "limping to my car",
+     "hour 10",
+     "break room"
+    ],
+    "angle_habit": "wearing running shoes she bought for comfort to 12-hour shifts",
+    "dream": "nurse with energy left to cook for her kids after a 12",
+    "identification": "limping to her car after a 12; shoes felt fine at 7 AM",
+    "point_of_contact": "her shoes / the hard hospital floors (running nurse ads blame both: WA_NOT_NUR, Orthora 'by hour 6')",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Insoles help others but she's on hard tile 12 hours and her feet swell: an insole eats the toe room in a shoe that's already tapered. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: sizing up (heel slips), insoles (eat toe room), clogs (no give). Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the next $160 running shoes or insoles every few months; at 60% off less than a dollar a shift",
+    "risk_reversal": "30 days = 10+ shifts on her own feet; never 'easy returns'",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) + free shipping; HSA/FSA eligible",
+    "lose_later": "Many FSA plans: unspent funds lost after Dec 31; last sale of the year",
+    "who": "a nurse friend sharing the deal",
+    "topic": "nurse x Holiday Sale (60% off + free gifts)",
+    "format": "'We're sorry.' team note to nurses on warm beige (sorry it took this long...) with the offer as its own bold red line + gift box + pair",
+    "concept": "'We're sorry.' team note to nurses on warm beige (sorry it took this long...) with the offer as its own bold red line + gift box + pair",
+    "visual_hook": "'We're sorry.' team note to nurses on warm beige (sorry it took this long...) with the offer as its own bold red line + gift box + pair"
+   },
+   "copy_notes": "Meta static. Persona: Hospital nurse on 12-hour shifts. Direct response: call out this avatar by name/role in the headline. The OFFER is the main component (largest text). Holiday colors (red/green/gold). No invented reviews, cure/relief/durability claims, deadlines or stock stories.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_holiday"
+   ]
+  },
+  {
+   "id": "HH_A19",
+   "persona": "active_retiree",
+   "colorway": "grey_pink",
+   "benchmark": "h25_HL1",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "MAIN COMPONENT OF EVERY AD: HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING. $59.95 (was $120). 30-day money-back guarantee. Code LEAKED10 = extra 10% (primary text only). HSA/FSA: Ortho Stretch is HSA/FSA eligible; many FSA plans expire Dec 31 (some have a grace period, so say 'many'); HSA balances roll over, never say HSA expires; no checkout mechanics or tax-savings amounts. Can be called our last sale of the year. No deadlines/hours-left, no stock stories.",
+   "risk": "moderate",
+   "bets": [
+    "angle: Holiday Sale",
+    "format: h25_HL1"
+   ],
+   "angle": "Holiday Sale",
+   "format": "4 lower-leg columns wearing 4 colors on pastel backgrounds + big red '60% OFF + FREE GIFTS' + heel-pain callout + free-shipping line",
+   "based_on": "Proven ref h25_HL1 (Atria); user 2026-11-30: 20 Meta statics, angles HSA/FSA + Holiday Sale, offer is the main component, call out main avatars",
+   "copy_slots": [
+    "avatar callout headline (names who it's for)",
+    "offer lines (biggest text on the ad: 60% OFF + FREE GIFTS + FREE SHIPPING)",
+    "1-3 support lines per layout"
+   ],
+   "reference_blocks": [
+    "4 lower-leg columns wearing 4 colors on pastel backgrounds + big red '60% OFF + FREE GIFTS' + heel-pain callout + free-shipping line"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "Active retiree, 65+ (walks, grandkids, errands)",
+    "language": [
+     "first steps in the morning",
+     "stabbing heel",
+     "plantar fasciitis",
+     "insoles",
+     "standing all day"
+    ],
+    "angle_habit": "buying insoles and moving them shoe to shoe",
+    "dream": "daily walks and errands without counting steps",
+    "identification": "the first steps out of bed / after sitting feel like stepping on a tack",
+    "point_of_contact": "flat, tapered sneakers + hard floors",
+    "function_mechanism": "Insoles add arch support but sit in a narrow shoe and eat toe room; she needs support, room and roll in one shoe. Never cure/treatment/instant-relief claims.",
+    "conditions": "DIY: insoles, ice bottle, stretching, $350 custom inserts (real review quote #10).",
+    "anchoring": "$59.95 vs $350 custom inserts (real review)",
+    "risk_reversal": "30 days on her own feet",
+    "who": "a woman with the same heel pain",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) + free shipping; HSA/FSA eligible",
+    "lose_later": "Many FSA plans: unspent funds lost after Dec 31; last sale of the year",
+    "format": "4 lower-leg columns wearing 4 colors on pastel backgrounds + big red '60% OFF + FREE GIFTS' + heel-pain callout + free-shipping line",
+    "concept": "4 lower-leg columns wearing 4 colors on pastel backgrounds + big red '60% OFF + FREE GIFTS' + heel-pain callout + free-shipping line",
+    "visual_hook": "4 lower-leg columns wearing 4 colors on pastel backgrounds + big red '60% OFF + FREE GIFTS' + heel-pain callout + free-shipping line",
+    "topic": "active_retiree x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "Meta static. Persona: Active retiree, 65+ (walks, grandkids, errands). Direct response: call out this avatar by name/role in the headline. The OFFER is the main component (largest text). Holiday colors (red/green/gold). No invented reviews, cure/relief/durability claims, deadlines or stock stories.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_holiday"
+   ]
+  },
+  {
+   "id": "HH_A20",
+   "persona": "nurse",
+   "colorway": "all_black",
+   "benchmark": "c4_S07",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "MAIN COMPONENT OF EVERY AD: HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING. $59.95 (was $120). 30-day money-back guarantee. Code LEAKED10 = extra 10% (primary text only). HSA/FSA: Ortho Stretch is HSA/FSA eligible; many FSA plans expire Dec 31 (some have a grace period, so say 'many'); HSA balances roll over, never say HSA expires; no checkout mechanics or tax-savings amounts. Can be called our last sale of the year. No deadlines/hours-left, no stock stories.",
+   "risk": "moderate",
+   "bets": [
+    "angle: HSA/FSA",
+    "format: c4_S07"
+   ],
+   "angle": "HSA/FSA",
+   "format": "iPhone Notes screenshot: 'before Dec 31' to-do list (use FSA money, new shift shoes...) with red checks + shoe image + big red offer line",
+   "based_on": "Proven ref c4_S07 (Atria); user 2026-11-30: 20 Meta statics, angles HSA/FSA + Holiday Sale, offer is the main component, call out main avatars",
+   "copy_slots": [
+    "avatar callout headline (names who it's for)",
+    "offer lines (biggest text on the ad: 60% OFF + FREE GIFTS + FREE SHIPPING)",
+    "1-3 support lines per layout"
+   ],
+   "reference_blocks": [
+    "iPhone Notes screenshot: 'before Dec 31' to-do list (use FSA money, new shift shoes...) with red checks + shoe image + big red offer line"
+   ],
+   "dr_brief": {
+    "avatar": "Hospital nurse on 12-hour shifts",
+    "language": [
+     "12s",
+     "the unit",
+     "my locker",
+     "limping to my car",
+     "hour 10",
+     "break room"
+    ],
+    "angle_habit": "wearing running shoes she bought for comfort to 12-hour shifts",
+    "dream": "nurse with energy left to cook for her kids after a 12",
+    "identification": "limping to her car after a 12; shoes felt fine at 7 AM",
+    "point_of_contact": "her shoes / the hard hospital floors (running nurse ads blame both: WA_NOT_NUR, Orthora 'by hour 6')",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Insoles help others but she's on hard tile 12 hours and her feet swell: an insole eats the toe room in a shoe that's already tapered. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: sizing up (heel slips), insoles (eat toe room), clogs (no give). Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the next $160 running shoes or insoles every few months; at 60% off less than a dollar a shift",
+    "risk_reversal": "30 days = 10+ shifts on her own feet; never 'easy returns'",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) + free shipping; HSA/FSA eligible",
+    "lose_later": "Many FSA plans: unspent funds lost after Dec 31; last sale of the year",
+    "who": "a nurse friend sharing the deal",
+    "topic": "nurse x Holiday Sale (60% off + free gifts)",
+    "format": "iPhone Notes screenshot: 'before Dec 31' to-do list (use FSA money, new shift shoes...) with red checks + shoe image + big red offer line",
+    "concept": "iPhone Notes screenshot: 'before Dec 31' to-do list (use FSA money, new shift shoes...) with red checks + shoe image + big red offer line",
+    "visual_hook": "iPhone Notes screenshot: 'before Dec 31' to-do list (use FSA money, new shift shoes...) with red checks + shoe image + big red offer line"
+   },
+   "copy_notes": "Meta static. Persona: Hospital nurse on 12-hour shifts. Direct response: call out this avatar by name/role in the headline. The OFFER is the main component (largest text). Holiday colors (red/green/gold). No invented reviews, cure/relief/durability claims, deadlines or stock stories.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "hsa_holiday"
+   ]
+  }
+ ]
+}
