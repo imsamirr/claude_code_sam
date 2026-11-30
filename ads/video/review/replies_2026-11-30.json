@@ -574,5 +574,59 @@
   "t": 2.4,
   "reply": "v2 has no hook card. A small 2-line label sits at the top for the first 3 seconds only, then it's just the scene and subtitles.",
   "status": "fixed"
+ },
+ {
+  "id": "wbp2lswqdc2ir1xyjv2a",
+  "status": "fixed",
+  "reply": "no hook text; reference-style opening scene",
+  "version": "COM429 v2"
+ },
+ {
+  "id": "uh0v78v3me0evq30uzhm",
+  "status": "fixed",
+  "reply": "clip replaced; hook text gone; creator captions scanned and removed",
+  "version": "COM429 v2"
+ },
+ {
+  "id": "ag1pn5bwi0r8nc60h22z",
+  "status": "fixed",
+  "reply": "animation removed; no animations in v2",
+  "version": "COM429 v2"
+ },
+ {
+  "id": "a3opmqpq7efvb5niugma",
+  "status": "fixed",
+  "reply": "min shot 1.5 s",
+  "version": "COM429 v2"
+ },
+ {
+  "id": "t49dm1748zlcve3o5pku",
+  "status": "fixed",
+  "reply": "super removed; top text only competitor names + numbered features",
+  "version": "COM429 v2"
+ },
+ {
+  "id": "1bfx1z93r71atf7qpuq6",
+  "status": "fixed",
+  "reply": "removed; real footage",
+  "version": "COM429 v2"
+ },
+ {
+  "id": "ngaqf6i3fipmm7458l6t",
+  "status": "fixed",
+  "reply": "removed",
+  "version": "COM429 v2"
+ },
+ {
+  "id": "wdsk335lkt2z0h71o2w1",
+  "status": "fixed",
+  "reply": "scene replaced with literal footage",
+  "version": "COM429 v2"
+ },
+ {
+  "id": "0tnpepo7749pk15sz2m7",
+  "status": "fixed",
+  "reply": "each clip once (5 long clips twice at different moments)",
+  "version": "COM429 v2"
  }
 ]
