@@ -1,0 +1,294 @@
+{
+ "source": "StefanBrain v2 (R1 popularity, C3 night-vision fixes), chat chat_e2881d64bb4e43c687b42831eb31dff3",
+ "concepts": [
+  {
+   "id": "E1",
+   "angle": "Europe travels",
+   "persona": "European vacationers and city explorers",
+   "funnel": "TOF",
+   "template": "T12",
+   "format": "T12",
+   "scene": "Split image before the Colosseum: on the left, a tourist looking down at an unlocked phone; on the right, a traveller smiling with a Sol yellow Retra on their wrist.",
+   "slots": [
+    {
+     "name": "headline",
+     "text": "See Europe, not your phone screen."
+    },
+    {
+     "name": "left_label",
+     "text": "The smartphone way"
+    },
+    {
+     "name": "right_label",
+     "text": "The Retra way"
+    },
+    {
+     "name": "sub",
+     "text": "No screens, no apps, and four vintage film filters. Now $99 for Holiday Sale."
+    }
+   ],
+   "primary_text": "Exploring cobblestone streets in Rome or Paris should not mean living through a five-inch phone screen. Retra lets you capture your European journey in classic point-and-shoot style. Four built-in film-look filters, up to 500 photos per charge, and simple USB-C export. Zero screens to pull you out of the moment. Now $99 for our Holiday Sale (compare at $200).",
+   "meta_headline": "See Europe without phone distractions"
+  },
+  {
+   "id": "E2",
+   "angle": "Europe travels",
+   "persona": "Couples and city-break travellers",
+   "funnel": "TOF",
+   "template": "T5",
+   "format": "T5",
+   "scene": "A couple standing along an Amsterdam canal at golden hour, smiling as a bystander takes their photo with a Brown Retra.",
+   "slots": [
+    {
+     "name": "alert_title",
+     "text": "Look Up?"
+    },
+    {
+     "name": "alert_body",
+     "text": "You have looked at Europe through a phone screen all morning."
+    },
+    {
+     "name": "button_left",
+     "text": "Keep Scrolling"
+    },
+    {
+     "name": "button_right",
+     "text": "Use Retra"
+    }
+   ],
+   "primary_text": "Walking along the Seine or through Amsterdam canals, it is easy to spend the whole afternoon critiquing selfies on a screen. Retra replaces the distraction with presence. Point, shoot, and see your film-look photos when you plug into your laptop back home. Up to 500 photos per charge. On sale for $99 during our Holiday Sale (was $200). Buy 2, Get 1 Free.",
+   "meta_headline": "Look up from your travel screen"
+  },
+  {
+   "id": "E3",
+   "angle": "Europe travels",
+   "persona": "Solo travellers and cultural tourists",
+   "funnel": "BOF",
+   "template": "T1",
+   "format": "T1",
+   "scene": "A traveller sitting at a sunlit Parisian sidewalk cafe with a Midnight black Retra resting beside a coffee cup.",
+   "slots": [
+    {
+     "name": "headline",
+     "text": "The screen-free camera built for European travels."
+    },
+    {
+     "name": "sub",
+     "text": "Capture cobblestone streets in four film-look filters. Rechargeable with USB-C export. Now $99."
+    },
+    {
+     "name": "cta",
+     "text": "Shop Holiday Sale"
+    }
+   ],
+   "primary_text": "The perfect travel companion for European getaways. Retra is completely screen-free, keeping you focused on the sights instead of incoming notifications. Four built-in film-look filters give your travel photos timeless character. Rechargeable via USB-C with up to 500 photos per charge. Now $99 (compare at $200, 50% off). Buy 2, Get 1 Free includes a free Woven Camera Strap.",
+   "meta_headline": "Holiday Sale: $99 Retra + gifts"
+  },
+  {
+   "id": "Y1",
+   "angle": "Gift for nostalgic teen",
+   "persona": "Parents and relatives shopping for teens",
+   "funnel": "TOF",
+   "template": "T4",
+   "format": "T4",
+   "scene": "A neatly wrapped holiday gift box in dark green paper, showing a handwritten kraft gift tag beside a Blossom pink Retra camera.",
+   "slots": [
+    {
+     "name": "headline",
+     "text": "The holiday gift every nostalgic teen wants."
+    },
+    {
+     "name": "tag_to",
+     "text": "To our favourite teen"
+    },
+    {
+     "name": "tag_message",
+     "text": "Real memories without the screen distraction. Love, Mom and Dad"
+    },
+    {
+     "name": "sub",
+     "text": "Four built-in film-look filters and zero screens. Now $99 for Holiday Sale."
+    }
+   ],
+   "primary_text": "Teens love the authentic aesthetic of vintage film photos, but disposable cameras mean expensive lab fees. Retra gives them four built-in film-look filters in a permanent, rechargeable digital camera. No screens, no social media feeds, and no apps. Photos save to the included memory card for USB-C transfer. Marked down from $200 to $99 for our Holiday Sale.",
+   "meta_headline": "The holiday gift nostalgic teens want"
+  },
+  {
+   "id": "Y2",
+   "angle": "Gift for nostalgic teen",
+   "persona": "Parents coordinating holiday gift ideas",
+   "funnel": "MOF",
+   "template": "T7",
+   "format": "T7",
+   "scene": "A teenage girl smiling in a cozy bedroom holding a Sol yellow Retra camera while examining her wall of printed photos.",
+   "slots": [
+    {
+     "name": "bubble_1",
+     "text": "Did you find a holiday gift for your daughter?"
+    },
+    {
+     "name": "bubble_2",
+     "text": "Got her a Retra. Screen-free with vintage film filters."
+    },
+    {
+     "name": "bubble_3",
+     "text": "She loves the film vibe, such a great gift."
+    }
+   ],
+   "primary_text": "Finding a holiday gift for teens that does not add another screen to their life feels almost impossible. Retra is the screen-free digital camera that lets them capture candid moments in four film-look filters. USB-C export makes moving photos to a laptop simple. Compare at $200, now $99 during our Holiday Sale. Buy 2, Get 1 Free includes a free Woven Camera Strap.",
+   "meta_headline": "The screen-free gift teens love"
+  },
+  {
+   "id": "Y3",
+   "angle": "Gift for nostalgic teen",
+   "persona": "Holiday gift shoppers / Relatives",
+   "funnel": "BOF",
+   "template": "T2",
+   "format": "T2",
+   "scene": "",
+   "slots": [
+    {
+     "name": "kicker",
+     "text": "Holiday Gift Guide"
+    },
+    {
+     "name": "headline",
+     "text": "The screen-free gift for nostalgic teens."
+    },
+    {
+     "name": "list_1",
+     "text": "Four built-in film-look filters"
+    },
+    {
+     "name": "list_2",
+     "text": "Zero screens, social feeds, or apps"
+    },
+    {
+     "name": "list_3",
+     "text": "Memory card and cable included"
+    },
+    {
+     "name": "cta",
+     "text": "Shop $99 Deal"
+    }
+   ],
+   "primary_text": "Give the teen in your life creative freedom without another glowing screen. Retra combines disposable camera charm with reusable digital convenience. Four built-in film-look filters, up to 500 photos per charge, and included memory card and wrist strap. Marked down from $200 to $99 for our Holiday Sale (50% off). Buy 2, Get 1 Free includes a free Woven Camera Strap ($29 value).",
+   "meta_headline": "Holiday Sale: $99 Retra + gifts"
+  },
+  {
+   "id": "C1",
+   "angle": "Camping trip",
+   "persona": "Campers and outdoor enthusiasts",
+   "funnel": "TOF",
+   "template": "T1",
+   "format": "T1",
+   "scene": "A warm evening campfire scene beside a quiet lake, with a Green Forest Retra camera resting on a wooden picnic table.",
+   "slots": [
+    {
+     "name": "headline",
+     "text": "Unplug at the campsite without missing memories."
+    },
+    {
+     "name": "sub",
+     "text": "Up to 500 photos per charge and zero screens. Now $99 for Holiday Sale."
+    },
+    {
+     "name": "cta",
+     "text": "Shop Holiday Sale"
+    }
+   ],
+   "primary_text": "Camping is about getting away from digital noise, but using your phone as a camera pulls you right back into notifications and unread messages. Retra lets you capture campfire moments without breaking the stillness. Four built-in film-look filters, up to 500 photos per charge, and USB-C export. On sale for $99 during our Holiday Sale (compare at $200). Buy 2, Get 1 Free.",
+   "meta_headline": "Unplug at the campsite with Retra"
+  },
+  {
+   "id": "C2",
+   "angle": "Camping trip",
+   "persona": "Outdoor adventurers and gear planners",
+   "funnel": "TOF",
+   "template": "T6",
+   "format": "T6",
+   "scene": "Clean notes-app checklist layout on white detailing camping gear essentials.",
+   "slots": [
+    {
+     "name": "title",
+     "text": "Weekend Camping Checklist"
+    },
+    {
+     "name": "item_1",
+     "text": "v Warm sleeping bag"
+    },
+    {
+     "name": "item_2",
+     "text": "v Portable camp stove"
+    },
+    {
+     "name": "item_3",
+     "text": "x Looking at phone notifications"
+    },
+    {
+     "name": "item_4",
+     "text": "x Staring into glowing screens"
+    },
+    {
+     "name": "item_5",
+     "text": "v Retra camera for candids"
+    },
+    {
+     "name": "sub",
+     "text": "Rechargeable, screen-free, and up to 500 photos per charge. Now $99."
+    }
+   ],
+   "primary_text": "Leave the screen distractions at home. When you pack Retra for the backcountry, you get point-and-shoot simplicity with zero apps, Wi-Fi, or pairing menus. It holds up to 500 photos per charge with four built-in film-look filters and an included wrist strap. Review your outdoor candids back home via USB-C. Compare at $200, now $99 for our Holiday Sale. Buy 2, Get 1 Free.",
+   "meta_headline": "Camp screen-free this weekend"
+  },
+  {
+   "id": "C3",
+   "angle": "Camping trip",
+   "persona": "Hikers, campers, and nature photographers",
+   "funnel": "MOF",
+   "template": "T10",
+   "format": "T10",
+   "scene": "Clean two-column comparison layout on white contrasting outdoor tech.",
+   "slots": [
+    {
+     "name": "headline",
+     "text": "Taking photos in the great outdoors."
+    },
+    {
+     "name": "left_title",
+     "text": "Your Phone"
+    },
+    {
+     "name": "right_title",
+     "text": "Retra"
+    },
+    {
+     "name": "left_1",
+     "text": "Distracting notifications by the fire"
+    },
+    {
+     "name": "left_2",
+     "text": "Battery drains by afternoon"
+    },
+    {
+     "name": "left_3",
+     "text": "Glowing screen breaks campfire mood"
+    },
+    {
+     "name": "right_1",
+     "text": "Zero screens, apps, or pings"
+    },
+    {
+     "name": "right_2",
+     "text": "Up to 500 photos"
+    },
+    {
+     "name": "right_3",
+     "text": "Rechargeable with USB-C export"
+    }
+   ],
+   "primary_text": "Taking pictures around the campfire should not mean breaking the mood with a glowing smartphone screen. Retra has no screens, no Wi-Fi, and no bluetooth. Just point and shoot in four built-in film-look filters. Rechargeable battery takes up to 500 photos per charge, with USB-C export back home. On sale for $99 during our Holiday Sale (was $200). Buy 2, Get 1 Free.",
+   "meta_headline": "The camera built for the campfire"
+  }
+ ]
+}

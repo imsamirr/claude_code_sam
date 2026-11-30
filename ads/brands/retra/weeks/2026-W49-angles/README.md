@@ -109,3 +109,9 @@ StefanBrain copy (`copy_sea.json`, v2 after S5 privacy-guarantee fix); framed on
 locals. Layouts: `sea.py` (reuses holiday.py templates + T12 two-photo split); scenes: `sea_render.py`.
 Built: S4 (phone vs Retra), S5 (packing list). PENDING: S1 (split), S2 (iOS alert, Bangkok temple), S3 (text bubbles,
 Hoi An), S6 (hero, Thai beach) - Kie balance hit 0 (402). After a top-up: `python3 sea_render.py && python3 sea.py`.
+
+## Remakes (R1-R5) + Europe / nostalgic teen / camping (E, Y, C), 2026-11-30
+R1-R5 remake Sam's KLIK x4 and Camp Snap references in Retra's look (`remake.py`, copy `copy_remake.json`; R2 reuses the
+k66 ribbon stack, R5 `remake_render.py`). E1-E3, Y1-Y3, C1-C3: StefanBrain angles (`copy_angles.json`, v2 after R1
+popularity and C3 night-vision fixes); `angles.py` / `angles_render.py`. S1-S3, S6 (Southeast Asia) finished after the
+Kie top-up. Sheet: `output/_sheet_remakes_angles_4x5.jpg`.

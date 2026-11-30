@@ -1,0 +1,186 @@
+{
+ "source": "StefanBrain v1, chat chat_e2881d64bb4e43c687b42831eb31dff3",
+ "concepts": [
+  {
+   "id": "R1",
+   "angle": "Holiday inventory update",
+   "persona": "High-intent holiday shoppers / Brand followers",
+   "funnel": "BOF",
+   "template": "R",
+   "format": "R",
+   "scene": "",
+   "slots": [
+    {
+     "name": "greeting",
+     "text": "A holiday note from our team,"
+    },
+    {
+     "name": "para_1",
+     "text": "First, thank you. Genuinely. The response to our screen-free camera has been incredible, and we are grateful for everyone choosing to be **fully present this season**."
+    },
+    {
+     "name": "para_2",
+     "text": "Quick inventory note: **stock is running low across our original six colours** (White, Midnight, Yellow, Brown, Green Forest, and Red). None are sold out yet, but remaining quantities are slim."
+    },
+    {
+     "name": "para_3",
+     "text": "Our Holiday Sale is active: **Retra is 50% off at $99** (compare at $200). Plus, buy two get one free includes a free strap, or buy three get two with gifts."
+    },
+    {
+     "name": "para_4",
+     "text": "If you had your eye on a specific shade for someone special, **now is the right time to order**."
+    },
+    {
+     "name": "link",
+     "text": "Shop Holiday Sale"
+    },
+    {
+     "name": "signoff",
+     "text": "The Retra Team"
+    }
+   ],
+   "primary_text": "A holiday note from our team: Retra is marked down from $200 to $99 (50% off). Bundle gifts are included: Buy 2 Get 1 Free comes with a free Woven Camera Strap ($29 value), and Buy 3 Get 2 Free adds a Leather Camera Bag ($79 value). Screen-free with four film-look filters and USB-C export. Bundles apply automatically at checkout. Stock is running low on original colours.",
+   "meta_headline": "Holiday update: 50% off Retra"
+  },
+  {
+   "id": "R2",
+   "angle": "Holiday Sale discount",
+   "persona": "Holiday bargain hunters / Deal seekers",
+   "funnel": "BOF",
+   "template": "R",
+   "format": "R",
+   "scene": "",
+   "slots": [
+    {
+     "name": "ticker",
+     "text": "HOLIDAY SALE DEAL"
+    },
+    {
+     "name": "top_line",
+     "text": "UP TO"
+    },
+    {
+     "name": "big_number",
+     "text": "50%"
+    },
+    {
+     "name": "big_suffix",
+     "text": "OFF"
+    },
+    {
+     "name": "under_line",
+     "text": "HOLIDAY SALE"
+    },
+    {
+     "name": "cta",
+     "text": "Shop $99 Cameras"
+    }
+   ],
+   "primary_text": "Our Holiday Sale is live: get the Retra screen-free digital camera for $99 (compare at $200, 50% off). Plus, holiday bundles include premium gifts: Buy 2 Get 1 Free includes a free Woven Camera Strap ($29 value), and Buy 3 Get 2 Free includes the strap and Leather Camera Bag ($79 gift value). Screen-free with four built-in filters. Bundles apply automatically at checkout. Low stock.",
+   "meta_headline": "Holiday Sale: 50% Off Retra"
+  },
+  {
+   "id": "R3",
+   "angle": "Phone vs Retra presence",
+   "persona": "Mindful creators and parents",
+   "funnel": "MOF",
+   "template": "R",
+   "format": "R",
+   "scene": "",
+   "slots": [
+    {
+     "name": "headline_line1",
+     "text": "Your phone takes photos."
+    },
+    {
+     "name": "headline_line2",
+     "text": "Retra takes moments."
+    },
+    {
+     "name": "italic_word",
+     "text": "moments"
+    },
+    {
+     "name": "left_1",
+     "text": "Thousands of burst shots"
+    },
+    {
+     "name": "left_2",
+     "text": "Buried in camera rolls"
+    },
+    {
+     "name": "left_3",
+     "text": "Looked at only once"
+    },
+    {
+     "name": "left_4",
+     "text": "Taken while checking feeds"
+    },
+    {
+     "name": "right_1",
+     "text": "Up to 500 per charge"
+    },
+    {
+     "name": "right_2",
+     "text": "Rediscovered days later"
+    },
+    {
+     "name": "right_3",
+     "text": "Four vintage film looks"
+    },
+    {
+     "name": "right_4",
+     "text": "Taken while fully present"
+    },
+    {
+     "name": "footer",
+     "text": "$99. Screen-free. Retra."
+    }
+   ],
+   "primary_text": "Smartphones store thousands of burst photos you scroll past and forget. Retra is designed for memories that actually matter. With zero screens and four built-in film-look filters, you point, shoot, and stay completely in the moment. Rechargeable USB-C battery with up to 500 photos per charge. Rediscover your candids later. Marked down to $99 from $200 for our Holiday Sale.",
+   "meta_headline": "Retra captures real moments"
+  },
+  {
+   "id": "R4",
+   "angle": "First camera for kids and teens",
+   "persona": "Parents seeking screen-free gifts",
+   "funnel": "TOF",
+   "template": "R",
+   "format": "R",
+   "scene": "",
+   "slots": [
+    {
+     "name": "headline",
+     "text": "Their first camera. Before their first phone."
+    },
+    {
+     "name": "pill",
+     "text": "50% off plus free bundle gifts"
+    }
+   ],
+   "primary_text": "Give them the joy of photography without opening the door to social media feeds and endless screen time. Retra has no apps, no Wi-Fi, and no internet access. Just point, shoot, and capture memories in four built-in film-look filters. Up to 500 photos per charge and simple USB-C export. Now $99 for our Holiday Sale (compare at $200, 50% savings). Buy 2, Get 1 Free.",
+   "meta_headline": "Their first screen-free camera"
+  },
+  {
+   "id": "R5",
+   "angle": "Nostalgic holiday gifting",
+   "persona": "Retro aesthetics lovers / Gift shoppers",
+   "funnel": "TOF",
+   "template": "R",
+   "format": "R",
+   "scene": "Two retro Retra cameras tied with a satin ribbon bow against a moody gradient holiday backdrop.",
+   "slots": [
+    {
+     "name": "headline",
+     "text": "Classic film look for Christmas."
+    },
+    {
+     "name": "sub",
+     "text": "Screen-free, rechargeable, and now $99."
+    }
+   ],
+   "primary_text": "Give a holiday gift that combines vintage film aesthetic with modern rechargeable convenience. Retra has zero screens, point-and-shoot simplicity, and four built-in film-look filters (Vintage, Black & White, Natural, Film). Up to 500 photos per charge and USB-C transfer. On sale for $99 during our Holiday Sale (was $200). Buy 2, Get 1 Free includes a free Woven Camera Strap.",
+   "meta_headline": "Classic film looks for Christmas"
+  }
+ ]
+}

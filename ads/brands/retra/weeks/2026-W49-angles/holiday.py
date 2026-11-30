@@ -51,6 +51,7 @@ def colour(cid):
 
 
 # ---------------------------------------------------------------- T1 hero photo
+BUBBLES_LOW = {"Y2"}  # camera sits low in the photo: bubbles go below it, no wordmark
 CTA_TOP = {"G1"}  # camera sits low in these photos: CTA goes under the sub instead of over the lens
 
 
@@ -229,11 +230,18 @@ def t6(c):
 # ---------------------------------------------------------------- T7 text bubbles over a flash photo
 def t7(c):
     img = full(c, (0.5, 0.45))
-    scrim_bottom(img, 1040, 160)
-    y = bubble(img, S(c, "bubble_1"), 1120, False, IM_GREY, (20, 20, 22)) + 20
-    y = bubble(img, S(c, "bubble_2"), y, True, IM_BLUE, WHITE) + 14
-    y = bubble(img, S(c, "bubble_3"), y, True, IM_BLUE, WHITE) + 14
-    wordmark(img, 1560, WHITE, 52)
+    low = c in BUBBLES_LOW
+    scrim_bottom(img, 1200 if low else 1040, 160)
+    if low:  # camera sits low: the whole chat goes above her face, slightly smaller
+        y = bubble(img, S(c, "bubble_1"), 330, False, IM_GREY, (20, 20, 22), 640, 32) + 12
+        y = bubble(img, S(c, "bubble_2"), y, True, IM_BLUE, WHITE, 640, 32) + 10
+        bubble(img, S(c, "bubble_3"), y, True, IM_BLUE, WHITE, 640, 32)
+    else:
+        y = bubble(img, S(c, "bubble_1"), 1120, False, IM_GREY, (20, 20, 22)) + 20
+        y = bubble(img, S(c, "bubble_2"), y, True, IM_BLUE, WHITE) + 14
+        y = bubble(img, S(c, "bubble_3"), y, True, IM_BLUE, WHITE) + 14
+    if not low:
+        wordmark(img, 1560, WHITE, 52)
     return img
 
 
