@@ -14,6 +14,13 @@ Built 2026-11-19 from: `stefanbrain_kb/ad_account_digest.md`, `winning_briefs.md
    - Run a "make them weirder" pass on hooks, and get one single-sentence open-loop hook.
    - Yapper scripts use spoken voice and one of the three reveal setups.
    - Keep the full StefanBrain project and briefs (no "lean project").
+7. **Follow the reference's own voice (Samir, 2026-11-24 → 26).** When a task has a reference, the script keeps the reference's voice, structure, rhythm and length, sentence for sentence where he asks ("follow the same way they wrote their script after the product is introduced"). Our winner template is layered in only where it fits. Specific feedback:
+   - "The guide is talking more conversation-like": react live, act out the guest, short verdicts ("good shoes, not my favorite"), one plain product line, no lectures.
+   - "Keep it short and simple like the reference script": short sentences, contractions throughout, cut feature dumps.
+   - In-scene headlines on the hook, ≤2 key beats and the offer only.
+8. **Hooks from account winners.** When Samir asks for hooks, base each on a named account winner (COM284 survey / "over 200lbs, the wrong shoes will ruin your trip", Kyro 373 "worst travel advice", Kyro 99 "why I'll never wear running shoes…", Kyro 170 "my doctor said… because of my weight", 203 UGC "I regret not buying them sooner", Kyro 154/172 "three things…"), give each an in-scene headline, and make it hand off into the body's first line.
+9. **Survey brand facts (2026-11-25).** Customers' current brands: Skechers 323, Hoka 281, Brooks 129, New Balance 84, Orthofeet 45, Crocs 42; On Cloud only 28. Travel customers: Skechers, Hoka, Brooks, New Balance, Vionic. Prefer these names in teardowns. Orthofeet wearers were less happy with us than average (79% rated our comfort 1–2 vs 63% across the whole sheet, which skews negative) and some thought we were Orthofeet: if named, keep it soft and never imply a link.
+10. **Don't carry over the reference's unverifiable bits:** customer counts ("300,000+", "2.4 million"), stats ("85% of nurses", "10x more likely"), "sold out in hours", free shipping, healing timelines, barefoot/zero-drop mechanisms. Flag them in the editor notes instead.
 
 ## The patterns that won (with evidence)
 

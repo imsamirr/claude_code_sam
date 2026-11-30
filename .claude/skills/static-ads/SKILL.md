@@ -115,6 +115,17 @@ prompt), and this skill.
 - **Net-new runs**: `atria_pull.py inspo`, and refresh `competitors` + the playbook when the brand has
   one (new long-running formats only).
 - If Atria returns 401, `ATRIA_API_KEY` isn't set: say so and use existing data. Never look for keys.
+- **Atria MCP (when used instead of `atria_pull.py`)**: tools were renamed in Nov 2026 (`inspo_ad_get`,
+  `inspo_ad_transcript_get`, `inspo_ad_search`, `analytics_*`; load with ToolSearch). Past the plan's MCP
+  allowance **every call costs 1 workspace credit** (`_atria.billing` in the result): batch lookups,
+  reuse earlier pulls, and tell the user the credit count plus that a plan upgrade includes more calls.
+  The ad account for Comfort Wear is "WearOrtho" (not "WearOrtho V2", which has no spend).
+- **Comfort Wear account learnings** (weekly deep dive + Atria): read
+  `ads/brands/comfortwear/research/wearortho_deepdive_learnings.md` and
+  `research/winning_patterns_for_briefs.md` before writing concepts. Survey facts worth using in statics:
+  customers' current brands are Skechers > Hoka > Brooks > New Balance > Orthofeet (On Cloud is rare), so
+  name those in teardown/comparison statics; don't imply any link to Orthofeet; never show unsourced stats
+  ("85% of nurses", "10x more likely") or competitors' customer counts as ours.
 
 ## 2. Write the batch
 

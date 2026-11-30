@@ -1,0 +1,151 @@
+---
+name: video-briefs
+description: Write ComfortWear (or any brand's) video ad scripts/briefs from Notion Creative Strategy Tracker tasks or a reference ad, with StefanBrain writing every word. Covers reading the task + its Atria reference (comment on the page), getting the transcript cheaply, briefing StefanBrain, the review checklist that catches what it gets wrong, the Notion page format, filling the tracker columns, and the WearOrtho ad-account and Atria learnings. Use for "work on these briefs", "write the script for these Notion tasks", "write this script for ComfortWear" + an Atria link, "give me 3 hooks", "how can we apply this angle", "adapt this reference", or any ComfortWear script/hook request.
+---
+
+# Video briefs (ComfortWear first; reusable for other brands)
+
+**The one hard rule (Samir, 2026-11-18): every word of copy goes through StefanBrain.** You find the
+references, pull the data, brief StefanBrain, review its draft and send fixes back in the same chat.
+You never write or rewrite copy yourself, not even "small" wording fixes: either send them back to
+StefanBrain or list them for the editor in the page's yellow notes box. No `[ ]` brackets in any copy.
+
+Read first, every time:
+- `ads/brands/comfortwear/research/winning_patterns_for_briefs.md`: what wins in the account, the brief rules.
+- `ads/brands/comfortwear/research/wearortho_deepdive_learnings.md`: the weekly account-review learnings.
+- `ads/creative_playbook/CREATIVE_LEARNINGS.md`: Stefan Georgi + Jamil Rashid; hero mechanism (section D).
+  Do **not** use the "lean StefanBrain project" approach.
+
+Scripts in `scripts/` (run Python with `-I`):
+
+| Script | What it does |
+|---|---|
+| `transcribe.py <mp4\|wav> <out.txt>` | Free local transcript (faster-whisper small.en, int8). No Atria credits. |
+| `frame_sheet.py <frames_dir> <step_s> <out.jpg>` | Contact sheet of ffmpeg-extracted frames, with timestamps. |
+| `sbfetch.py <run_id> <out.md\|->` | Status/answer/brief of a StefanBrain run via REST, without pasting it into context. |
+| `waitfetch.sh <dir> <CODE> <run> ...` | Run in the background: waits for runs, saves `<CODE>_brief.md`. |
+| `build_notion.py <dir> <notes.json>` | Notion-ready files with the yellow editor-notes callout, `$` escaped once. |
+
+## 1. Read the task
+
+- Notion task pages live in the **Creative Strategy Tracker** (`collection://34b23caf-f444-8135-a7cf-000bf1574806`)
+  under ComfortWear Hub → Creative Tracker → Scripts 2026. Fetch with `include_discussions: true`: the
+  **reference ad is in a page comment** (an `app.tryatria.com/ad/<id>` link). The page title is the ad
+  code (COM4xx); the **Concept** property is Samir's idea. Check the body is blank before writing.
+- No reference? Build on the proven skeleton the concept names (e.g. "We asked 500…" → COM284).
+- Same reference as an earlier task? Say so, reuse that transcript, and ask whether he wants a new take.
+
+## 2. Get the reference transcript (cheapest first)
+
+1. Already on disk? Check the scratchpad / earlier batch folders before calling Atria.
+2. `inspo_ad_transcript_get` (Atria MCP; tool names were renamed in Nov 2026, use ToolSearch). It returns
+   the transcript **and** `video_url`, so you rarely need `inspo_ad_get` too.
+3. No transcript yet → curl the `video_url` and run `scripts/transcribe.py`. Never pay for
+   `inspo_ad_transcript_generate` when a local transcript works.
+- **Billing:** past the plan's MCP allowance, **every Atria MCP call costs 1 workspace credit** (the
+  `_atria.billing` block says so). Tell the user how many credits each batch used and that upgrading the
+  Atria plan includes more MCP calls. Make Atria calls one at a time when rate limits bite.
+- YouTube downloads are bot-blocked here; X/Twitter videos work with yt-dlp. Third-party transcripts
+  (masterclasses etc.) stay in the scratchpad, not the repo.
+
+## 3. Brief StefanBrain
+
+`ask_stefanbrain` with `project: proj_59a994cdb82b45a4b43afb8ba51c357a`, `session: notion-COMxxx` (one
+session per task; follow-ups go to the returned `chat` id). Send the user's words, the full reference
+transcript, and facts StefanBrain can't see. Don't add frameworks or sample copy the user didn't ask for.
+Always include:
+- **Samir's standing direction:** follow the reference's **own voice, structure and length** (not our usual
+  winner template), short and simple, spoken with contractions. When the reference is a conversational
+  guide, keep it conversational (react, act out the guest, short verdicts, one plain product line).
+- **Product facts:** Ortho Stretch Cushion Shoe; podiatrist-recommended anatomical arch-support insole
+  that holds its shape all day; cushioned **rocker** midsole; wide **stretch-knit** toe box; slip-resistant
+  tread; elastic no-tie laces + heel pull tab; 9 colorways (Black Purple, All Black, Black White, White
+  Blue, Burgundy, Black Mint, Purple, Light Grey, Grey Pink). Walking/standing shoe, **not** a court shoe,
+  **not** zero-drop, thin, flat or barefoot. Buyers and on-camera wearers are **women**.
+- **Offer:** one offer only. Black Friday = 60% off sitewide through Dec 5 (never stacked with
+  buy-2-get-2-gifts; Christmas offer from Dec 6). Guarantee wording exactly "30-day money-back guarantee".
+  Free shipping, checkout codes, "sold out / in stock" scarcity: unconfirmed, don't promise.
+- **Claim rules:** "podiatrist-/doctor-recommended" OK (lead with it where it lifts the ad); fictional
+  doctor/podiatrist characters OK (first name only). No dollar price for our shoe; no cure, healing
+  timelines, "tears/degeneration", nerve-treatment claims; no "orthopedic approved"; nothing that implies
+  hands-free ("slip in without bending"); no "no questions asked / no hassle" (refund complaints).
+  Competitors' numbers ("300,000 people", "2.4 million") and invented stats ("85% of nurses", "10x more
+  likely") are not ours: unsourced stats get flagged, never presented as fact.
+- **Hero mechanism** (CREATIVE_LEARNINGS section D): soft foam compresses under body weight within hours →
+  arch collapses → heel and plantar fascia take every step; our arch support holds its shape, the rocker
+  takes the pounding, the stretch-knit toe box gives as feet swell. When a reference argues the opposite
+  (barefoot, "feel the floor", zero-drop), keep its **format** and swap in this mechanism.
+- **Data the survey/account gives** (only aggregates, never raw rows): brands customers wear most are
+  Skechers (323), Hoka (281), Brooks (129), New Balance (84), then Orthofeet (45), Crocs; On Cloud is rare
+  (28). 1,804 nurses (502 with plantar fasciitis), 251 Morton's neuroma, ~390 flat-feet mentions.
+  **Orthofeet:** its wearers rated us lower than average (79% gave comfort 1–2 vs 63% sheet-wide; the sheet
+  skews to unhappy buyers) and some thought we *were* Orthofeet;
+  if Samir names it, keep it to the reference's soft question framing and never imply a link.
+- **Format:** Strategist's Note (reference link, angle, how to produce: casting, setting), 3 hooks each
+  with an **in-scene headline**, then a two-column **Script | Visual** table with short visuals. **No
+  timestamp column**, no compliance checklists, no audio-timing sections. In-scene headlines only on the
+  hook row, ≤2 key beats and the offer row (too much on-screen text is a documented loser).
+- Hooks: base them on account hook winners (see `winning_patterns_for_briefs.md` and the learnings file),
+  each must hand off into the body's first line; Samir often asks for "2 general + 2 plus-sized" hooks.
+
+Batches: send all asks in one message (parallel), save `chats.json` (page id, reference, chat, app_url,
+run) in the batch folder, then start `scripts/waitfetch.sh` in the background. Use `sbfetch.py` instead
+of `get_job_result` so full briefs and artifact URLs don't flood the conversation.
+
+## 4. Review checklist (StefanBrain reliably slips on these)
+
+Send substantive fixes back in the same chat ("keep everything else as is, return the full revised
+brief"); put small ones in the editor notes. Check for:
+- **Drift from the reference:** extra beats, feature dumps, lecture-mode explanations, longer than the
+  reference, the survey/open loop set up in the hook but never paid off.
+- **Hands-free wording** ("slide right in without bending down", "step in", "tongue tab") → "no laces to
+  tie, just pull the heel tab".
+- **Missing contractions** ("you are", "do not") and awkward ones ("there're", "shoes that're").
+- **Medical overreach:** "tears/tearing", "completely off your plantar fascia", "stops the nerve pinching",
+  "relief" in headlines, healing timelines, balance/fall-prevention promises.
+- **Leaked brief words:** "exact 30-day…", "4-way stretch" (it's "stretch-knit"), internal survey data said
+  on air ("our travel customers name…").
+- **Unverifiable specifics:** competitor materials ("rigid leather"), "narrower than On Cloud", inflated
+  competitor prices (check: Asics pickleball ≈ $90–160, Hoka ≈ $165, On Cloud ≈ $180, Brooks ≈ $140,
+  Skechers ≈ $90), placeholder stats/quotes/citations, "Voted…" awards.
+- **Story honesty:** founder/Shark Tank stories, "one woman in our community", doctor characters, results
+  lines are scripted; real customer lines (e.g. Emily RN's) must not be shown as attributed quotes;
+  testimonials in animations are placeholders for real women's reviews.
+- **Offer:** single offer, Dec 5 end date, exact guarantee wording, nothing unconfirmed promised.
+- **Wardrobe/brand risk:** no Disney cast-member look or logos; no real Shark Tank set.
+- Same character names across briefs (Sarah, Brenda) are fine but note them.
+
+## 5. Notion page + columns
+
+1. Build: `python3 -I scripts/build_notion.py <batch_dir> notes.json` (notes = the review flags, plain
+   language). Check `brackets: 0` and `double-escaped: 0`.
+2. Set properties (one `update_properties` per page): **Angle** (short, specific), **Creator Type**,
+   **Execution Style** (UGC, UGC + Existing Footage, AI + Existing Footage, AI for animation, …),
+   **Offer** "Black Friday" (or current), **NN/IT** "Net New" unless it iterates a COM winner,
+   **Product** "Ortho". Leave **Strategist** and **V-Editor** empty.
+3. Insert: delegate to a general-purpose subagent (keeps 40k+ chars out of context): fetch → confirm blank
+   → `insert_content` verbatim with `allow_async: false` → never insert twice (fetch before any retry) →
+   re-fetch and verify callout first, table present, last row present. Notion stores `**bold**` as `<b>`,
+   merges double-space line breaks into `<br />` and autolinks domains: expected, not errors.
+4. Notion markdown: `$` must be `\$` (else inline math); `<br />` inside table cells; `\|` for a pipe in a
+   cell; callout children indented with a tab.
+5. Commit the batch folder (`ads/brands/comfortwear/scripts/stefanbrain/notion_briefs_<date>/`: briefs,
+   `notion/`, `chats.json`) and push. The stop hook asks for commit+push whenever files are untracked.
+
+## 6. Report to the user
+
+Per task: link, concept, how it's built (one line). The columns set. The decisions only they can make
+(fictional stories, unsourced stats, unconfirmed offer elements, placeholders). StefanBrain chat links
+(or where `chats.json` is). Atria credits used. Keep it short; the briefs are in Notion.
+
+## One-off requests
+
+- "Write this script for ComfortWear" + Atria link: check whether a task already used that reference;
+  deliver the spoken script in chat (hooks first, then the script as plain paragraphs), save the brief in
+  the repo, Notion untouched unless asked.
+- "Give me N hooks": ask StefanBrain with the account hook winners and the body's first line; return each
+  hook with its in-scene headline and the winner it's modeled on; recommend one; flag script lines
+  that break the rules (unsourced stats, offer elements, claims).
+- "How can we apply this angle": transcript first, then StefanBrain for adaptations + outline + hooks;
+  add your own analysis of what makes the reference work (hook device, open loop, villain, structure) and
+  what we can't borrow (mechanisms our shoe can't claim).
