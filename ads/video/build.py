@@ -403,6 +403,42 @@ def render_arrow(cap, out_png):
     return full.height, sh.width
 
 
+def render_badge(cap, out_png):
+    """Round sticker badge (Mariah Lukashewich with Archies m3381708055350141: a beige circle with
+    "BLACK FRIDAY SALE" in three small white all-caps lines, pinned top-right for the whole video).
+    For us: an approved claim seal ("HSA/FSA ELIGIBLE", "PODIATRIST RECOMMENDED"), never an offer.
+    cap: text (\n for line breaks, else wrapped), color (fill, default "#CDB79E"), fg (text, white),
+    diameter (px, default 190), size (default 30), weight, font, rotate (degrees, default 0),
+    x (centre 0..1, default 0.84). Place with the caption's `y`; set "avoid_faces": false."""
+    from PIL import ImageFilter
+    D = int(cap.get("diameter", 190))
+    size = int(cap.get("size", 30))
+    ts = Typesetter(size, cap.get("weight", "Bold"), cap.get("font", "inter"))
+    text = cap["text"].upper() if cap.get("upper", True) else cap["text"]
+    lines = ts.wrap(text, int(D * 0.72))
+    while size > 14 and (max(ts.width(l) for l in lines) > D * 0.72 or
+                         sum(ts.font.getmetrics()) * len(lines) > D * 0.62):
+        size -= 1   # shrink until every line sits inside the circle (long words like RECOMMENDED)
+        ts = Typesetter(size, cap.get("weight", "Bold"), cap.get("font", "inter"))
+        lines = ts.wrap(text, int(D * 0.72))
+    a, d = ts.font.getmetrics(); lh = int((a + d) * 0.98)
+    img = Image.new("RGBA", (D, D), (0, 0, 0, 0))
+    ImageDraw.Draw(img).ellipse([0, 0, D - 1, D - 1], fill=cap.get("color", "#CDB79E"))
+    y = (D - lh * len(lines)) / 2
+    for ln in lines:
+        ts.draw_line(img, (D - ts.width(ln)) / 2, y, ln, cap.get("fg", "white"))
+        y += lh
+    if cap.get("rotate"):
+        img = img.rotate(float(cap["rotate"]), resample=Image.BICUBIC, expand=True)
+    sh = Image.new("RGBA", (img.width + 24, img.height + 24), (0, 0, 0, 0))
+    al = Image.new("RGBA", img.size, (0, 0, 0, 0)); al.putalpha(img.split()[3].point(lambda v: int(v * 0.35)))
+    sh.alpha_composite(al, (12, 16)); sh = sh.filter(ImageFilter.GaussianBlur(6)); sh.alpha_composite(img, (12, 12))
+    full = Image.new("RGBA", (W, sh.height), (0, 0, 0, 0))
+    full.alpha_composite(sh, (max(0, min(W - sh.width, int(float(cap.get("x", 0.84)) * W - sh.width / 2))), 0))
+    full.save(out_png)
+    return full.height, sh.width
+
+
 def render_caption(cap, out_png):
     """Caption styles (see playbook "Caption styles"):
     box    white rounded box per line, black text (TikTok Classic box; EllaOla, Hug Sleep Pod)
@@ -415,6 +451,7 @@ def render_caption(cap, out_png):
     ig_question  Instagram Story "Ask me a question" sticker (text = question, label, header colour)
     reply_bubble TikTok "Reply to @name's comment" sticker (text = comment, name = handle)
     arrow  red pointer arrow at the shoe (render_arrow; direction, color, length, thickness, x; text unused)
+    badge  round sticker seal (render_badge; text, color, fg, diameter, size, rotate, x; Archies circle)
     banner offer bar with stacked lines (render_banner; Primals-style Black Friday banner)
     Options: font (inter|classic|helvetica|serif|condensed), weight, size, width, align, x (centre 0..1,
     e.g. 0.27 for a narrow column left of the subject, Hug Sleep Pod), lower / upper (force case),
@@ -429,6 +466,8 @@ def render_caption(cap, out_png):
         return render_reply_bubble(cap, out_png)
     if style == "arrow":
         return render_arrow(cap, out_png)
+    if style == "badge":
+        return render_badge(cap, out_png)
     size = int(cap.get("size", 52))
     no_bg = style in ("shadow", "classic", "outline")
     if no_bg and not cap.get("keep_size"):

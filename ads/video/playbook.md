@@ -27,7 +27,7 @@ The approved look (set A) is a **phone video that a real woman would post to her
 
 ---
 
-## 2. Format library (40 formats)
+## 2. Format library (44 formats)
 
 Each entry gives the template, real references (advertiser, Atria id, days running, length), a shot recipe and an example Comfort Wear caption. **The example captions only show each format's shape: every caption that ships is written by StefanBrain (user rule, 2026-11-18 / 11-19), and StefanBrain can pick the concepts too.** Days running are as of 2026-11-13. "Doctor-recommended" and "podiatrist-recommended" are approved since 2026-11-18; all Comfort Wear lines still avoid review counts or stars, and cure or treatment language.
 
@@ -311,6 +311,41 @@ Each entry gives the template, real references (advertiser, Atria id, days runni
 - **Why it works:** the proof is physical and silent. The viewer "feels" softness, and the copy names it.
 - **Comfort Wear build (all real footage):** squeeze the sole, bend the shoe in half, press the arch and let it spring back, stretch the knit, slip a foot in. Susan "Squeezing sole", "Bending showing shoe and sole", "Pulling out insole"; Heather arch insole. Hard cuts, about 1.5 s per press, 12-16 s, satisfying close sound or a soft bed. Text only as a small brand/product label (`box`, small) or none; StefanBrain writes the primary text.
 
+### F41. "Gentle Reminder:" two-box reveal over feet-only walking (candidate, 2026-11-30)
+- **Example:** Archies `m28967561239609265` (launched 2026-11-22, 11.7 s, **rising: rank #89 of ~1,190, up 102 places in 14 d**, US). Brand ad, music only, no face in any frame.
+  - Shot 1 (0-5 s): rear low shot of her legs walking a sunny sidewalk in the flip flops. Two stacked TikTok-classic white boxes, upper third: a short bold label box "Gentle Reminder:" and, after a gap, a paragraph box "The reason your feet ache every afternoon has nothing to do with how much you walked…".
+  - Shot 2 (5-11.7 s): front shot from the knees down, standing still in front of a flower hedge, shoes centre frame; one box: "It's what you're walking in". Small logo from 6 s.
+  - Meta copy: "Think your sore feet are just part of getting older? They might actually be missing proper arch support."
+- **Why it works:** a myth-correction in two beats. The first box withholds the answer, the second shot shows it on her feet, and the feet carry both shots (show-the-shoe rule).
+- **Comfort Wear build:** 2 clips, 10-12 s. Clip 1: a `walking;on_foot` rear or low shot (Heather curb/sidewalk `1ulTY8MbkHcYMdK4b_BoDg0R5pxyK4GoZ`, outside walk `11B1parR2UxYx-XryWz1hp0iGnnkIwEEl`). Clip 2: a static `on_foot;shoes_visible` front shot (Heather standing in the red pair `1tbFk-kBlpZb8kUbeUVerTmyIeDPlBHhC`).
+  - Captions: label `{"style": "box", "weight": "Bold", "size": 46, "y": 0.20, "clips": [0]}`; paragraph `{"style": "box", "size": 44, "width": 0.8, "y": 0.28, "clips": [0]}`; reveal `{"style": "box", "size": 46, "y": 0.30, "clip": 1}`.
+  - Personas: Active Senior ("getting older" myth, the reference's own angle), Tired Nurse (hour-10 ache), Plus-Size Disney walker. StefanBrain writes the label, the myth line and the reveal; the reveal stays a payoff, never a cure claim.
+
+### F42. "N pairs of ___ is not enough for me…" seated collection haul (candidate, blocked on footage, 2026-11-30)
+- **Examples (Archies creator partner ads, both rising in their first week):**
+  - Mariah Lukashewich with Archies `m3381708055350141` (28.9 s, US, **rank #43, up 112 in 14 d**): she sits cross-legged on a tiled floor behind 11 pairs laid out in two rows, talking to camera. Title in heavy cream-yellow Helvetica "11 Pairs of Archies", a white serif subline types on under it ("is not enough for me…"), then centred one-to-three-word VO subtitles. B-roll in between: walking with the pram, errands, all pairs fanned on tiles, pressing the arch, on-feet POV, walking with her toddler. A round beige "BLACK FRIDAY SALE" badge sits top-right after 4 s.
+  - Monique Alyce UGC with Archies `m3671118863052176` (26.6 s, AU, **rank #26, up 173 in 14 d**): same build, on a sofa behind a coffee table with 5 pairs in a row ("five pairs in, and I still reach for my Archies every single day"); a vertical beige "BLACK FRIDAY SALE" side tab on the right edge.
+- **Why it works:** the row of pairs is the proof (repeat buying) and the product fills the lower half of every talking frame.
+- **Comfort Wear build:** we run it without VO as a script caption (§8): title + typed subline on the seated shot, then 4-6 one-line beats over b-roll, back to the row at the end.
+  - Title `{"style": "shadow", "font": "helvetica", "size": 84, "accent": "#FFF3A0"}` with the whole line in `*…*`; subline `{"style": "serif", "font": "serif", "size": 60}`, typed on with two timed captions (partial, then full at 0.6 s).
+  - Optional `"style": "badge"` (new) top-right with an approved claim, never an offer.
+  - **Footage gap:** we have no creator seated behind 4-6 Comfort Wear pairs. Add it to the multi-pair shoot request (F34/F39): "sit on the floor or sofa behind every pair you own, talk to camera 20 s, then the row from above".
+  - Personas: Tired Nurse ("4 pairs, one for every shift"), Active Senior. StefanBrain writes the title and beats; the pair count must be the creator's real count.
+
+### F43. "Are you ___?" coping-posture labels, then the fix (candidate, 2026-11-30)
+- **Example:** Mellow Sleep `m1831673834738076` (launched 2026-11-28, 17.4 s, entered at rank #199 of ~20,100). One handheld shot of a bed: "Are you hypermobile?" stays on top while she acts out sleep positions, each named in a small serif label ("the pretzel", "the flamingo", "Dino hands"). Then the pillow drops in: "This will help Mellow Body Align+", then one feature line per pose ("Big hook between the legs", "Small hook under the neck", "Spine fully aligned"). It closes with "Literally game changer…" and a hand pressing the pillow.
+- **Why it works:** the audience laughs at its own coping habits before the product shows up. It's the humour lane (NurseTok, §11) with a product payoff.
+- **Comfort Wear build:** 12-16 s, 3 problem poses + 2-3 fix shots.
+  - Problem poses (named by StefanBrain): shoes kicked off under the nurses' station, the one-foot "flamingo" lean at the counter, rubbing a heel at the gate. We have `nurse;pain;massage` (`10uShHAyOWQo6vKfStK6OL0pw1GJ70FUd`), `rubbing_heel` (`1UePRzoB9LebqqQ8tfs9G_i6cMZsvBH6P`), `taking_off` (`1w1Co3vhSMQ7fK7aH-Vv1PCqxX3Z7Pme2`).
+  - Fix shots in our shoes: `on_foot` walking and the toe-box press (`1UC8gAyKvYUs6f1Q054uBnS4Cnsl1KZo_`); payoff on her feet.
+  - Captions: header `{"style": "serif", "font": "serif", "weight": "Bold", "size": 60, "y": 0.20}` across the pose clips; pose labels `{"style": "serif", "font": "serif", "size": 54, "y": 0.30, "clip": i}`.
+  - Personas: Tired Nurse ("Are you a 12-hour nurse?"), Teacher. No pain-cure wording; the fix line is a feel/payoff line.
+
+### F44. "Beware of ___ 🚨" warning pill, product held to camera (candidate, 2026-11-30)
+- **Example:** cole_schwartzz with Hollow `m1131496639653948` (partner ad, 28.2 s, **rising: rank #106 of ~1,500, up 212 in 14 d**). A creator at a desk holds the sock pack to the lens; a white rounded pill with a 🚨 at each end reads "Beware of Alpaca Socks" for the first 3 s. Then he unpacks them, stretches them and reads the box, talking the whole time. An orange arrow-tag "BUY 2 GET 2 FREE" comes in at 22 s (offer: not for us).
+- **Why it works:** a mock warning stops the scroll, and the "danger" turns out to be that you won't go back.
+- **Comfort Wear build (no VO):** 8-12 s. Shot 1: a shoe held to camera (`1UC8gAyKvYUs6f1Q054uBnS4Cnsl1KZo_`) with the pill `{"style": "box", "weight": "Bold", "size": 46, "text": "🚨 … 🚨", "y": 0.24}`. Then 2-3 script beats (§8) in `classic` 72 over the knit stretch, slip-on and walking. StefanBrain writes the warning and the beats, e.g. the "you'll never go back to ___" turn.
+
 **Length variants for any format:** a 2 to 6 s single-shot loop (Shop Sunny Tails 6.5 s / 397 d; Mama Bear Oasis `m1381490440616057` 2.6 s / 83 d; Coco & Eve `m2097321387574561` 1 s / 31 d). Volume measured "long text stacked over a 6-second clip" at a median 27x in careers and "more text than the clip lets you read" at 9x in wellness, so dense story captions (F3, F13) can run on very short loops.
 
 ### Other references reviewed (for variety)
@@ -503,6 +538,13 @@ it's new; drop it when results say so.
 | W48 | "✅ Feature" white pill beside the product held to camera | Archies `m2395709061258306` ("✅ Arch Support") | `"style": "box", "text": "✅ …", "size": 46, "weight": "Bold", "x": 0.4, "y": 0.22` |
 | W48 (built) | Red pointer arrow dropping in over the shoe | Thepickleballchiropractor × Cuurt `m2995570030794162` — F37 | `"style": "arrow"` (new in build.py 2026-11-24): `direction` down/up/left/right, `color` `#E3242B`, `length` 150, `thickness` 30, `x`, `y`; set `"avoid_faces": false` + `"delay"` |
 | W48 (seen, not built yet) | Type-on title ("DOCTOR _" → "DOCTOR OF CHIROPRACTIC") | same Cuurt ad | fake with 2 timed captions (partial, then full); a real per-letter `typewriter` option would need frame-timed PNGs in the render loop |
+| W49 (Nov 30, watchlist) | Two stacked white boxes: a short bold label box ("Gentle Reminder:"), a gap, then a paragraph box | Archies `m28967561239609265` (rising) — F41 | two `box` captions: label `"weight": "Bold", "size": 46`, paragraph `"size": 44, "width": 0.8` about 0.08 lower |
+| W49 (built) | Round beige badge sticker, 3 short all-caps lines, pinned top-right | Mariah Lukashewich × Archies `m3381708055350141` — F42 | `"style": "badge"` (new 2026-11-30): `text`, `color` (default `#CDB79E`), `fg`, `diameter` 190, `size` 30 (auto-shrinks to fit), `rotate`, `x` 0.84; `"avoid_faces": false`. Approved claims only ("HSA/FSA eligible", "podiatrist recommended"), never an offer |
+| W49 | Heavy cream-yellow Helvetica title + white serif subline that types on | same Archies ad — F42 | title `"style": "shadow", "font": "helvetica", "size": 84, "accent": "#FFF3A0"`, line in `*…*`; subline `"style": "serif", "size": 60`, two timed captions for the type-on |
+| W49 | Bold serif with soft shadow, one line per beat (question → answer) | twinsoncourt × Cuurt `m2276984062871954` (rising, up 197) | `"style": "serif", "font": "serif", "weight": "Bold", "size": 60` |
+| W49 | 🚨 warning pill: white rounded box with the emoji at both ends | cole_schwartzz × Hollow `m1131496639653948` — F44 | `"style": "box", "weight": "Bold", "size": 46`, emoji in the text |
+| W49 (seen, not built yet) | Karaoke subtitles: small white bold words, the key word in a hot-pink rounded box | jonathanpatterson × Peak `m1746384913104551` (rising, up 322) | needs a `highlight_bg` option for `*…*` words in render_caption (box behind the accented run); until then, `*…*` in accent colour |
+| W49 (seen, offer-only) | Vertical side tab on the right edge (beige, rotated all-caps "BLACK FRIDAY SALE"); diagonal corner "SALE" sash | Monique Alyce × Archies `m3671118863052176`; Archies `m2021490688499354` | offer stickers: not for our captions (§1) |
 
 ## 8. Script captions (user, Nov 14)
 
@@ -568,6 +610,7 @@ the user's picks. Mark promising ones "candidate" and say so in the summary.
 | Mellow Sleep (user, 2026-11-25) | `m583724811498012` | ~19,000 ads. Meme text over one slow product orbit (F39), caption-less touch demos (F40), TikTok-Shop creator posts ("the price is so good rn!!") |
 | Mason Gear (added 2026-11-24) | `m721808621025419` | Work socks for 12-hour shifts on concrete (our nurse/on-feet audience); creator partner ads, 7 s single-caption, ~1,300 ads |
 | Peak Footwear (added 2026-11-24) | `m214832425046409` | Wide-toe-box comfort shoes/boots via creator partners ("Lizzie's Picks", "fltofucita"); product in every frame, sole-flex and lining proof shots, ~770 ads |
+| Viasox (added 2026-11-30) | `m805189916549928` | Compression/diabetic socks for tired, swollen feet; ~14,300 ads run through dozens of persona creator pages (older women, nurses); belief-flip UGC with the product on feet in every frame |
 
 ### Watchlist log
 
@@ -617,6 +660,26 @@ the user's picks. Mark promising ones "candidate" and say so in the summary.
   - "$49 for Premium Pillow Comfort" price-anchor cuts (180 d).
 - New this week: TikTok-Shop creator posts as ads, hashtags in the copy ("cold cloud sheets for all my bedrooms 🌨️ the price is so good rn!!", "Crazy Deal!! #tiktokshopcreatorpicks").
 - For us: F39 needs a multi-pair display clip. F40 can be built now from Susan's and Heather's touch clips.
+
+**2026-11-30 (weekly run, Monday routine): all six brands + 1 look-alike**
+- **Archies** (275 short videos launched since Nov 16; most are tiered Black Friday cuts, and "ENDS TONIGHT" versions went live Nov 29):
+  - **Creator collection hauls are what's scaling.** Monique Alyce `m3671118863052176` (26.6 s, rank #26, up 173 in 14 d) and Mariah Lukashewich `m3381708055350141` (28.9 s, #43, up 112): a creator sits behind every pair she owns, then on-feet b-roll → **F42 candidate** (blocked on a multi-pair clip).
+  - **"Gentle Reminder:" myth reveal** `m28967561239609265` (11.7 s, #89, up 102): two shots, feet only, two-box text → **F41 candidate**, buildable now.
+  - Pregnancy creator `m2021490688499354` (15.6 s, up 217): white-box hook "The only jandals I'll wear while pregnant…", VO subtitles, a phone screen recording of the colour grid, and a closing three-pair fan with "Shop Archies Black Friday Sale on NOW🙌". Same F36 bones with a new persona.
+  - Stickers this week: a round beige badge, a vertical side tab and a corner "SALE" sash, all offer carriers. We built the badge (`"style": "badge"`) for approved claims only.
+  - Music: soft acoustic/lo-fi under the VO; the "Gentle Reminder" cut is a light acoustic bed.
+- **Cuurt:** the chiropractor partner cuts are still the top climbers (`m1449357470113360`, 18 s, #126, up 258) → F37 holds. New: twinsoncourt `m2276984062871954` (12 s, #153, up 197), a top-down POV of two pairs on a court with bold serif lines "What's better than one pair of new shoes? / Two pairs of new shoes!! / Black Friday Bogo". It's an offer riddle, so it's the F38 family and not for us unless the user runs a 2-pair offer.
+- **Hollow:** its leader is a brand Hunt Socks cut `m1260688726412899` (9.9 s, #33 on day 1). It runs "Sorry to all the hunters who bought… they're literally half price now" over a green-screen reaction face of a TV character. That's the F38 deal family plus a real actor's likeness: **don't copy it.** The creator unboxing `m1131496639653948` (28 s, #106, up 212) opens on a 🚨 "Beware of Alpaca Socks" pill → **F44 candidate**. Its freezer-warehouse "10+ hours a day" copy line is the same on-your-feet-all-shift angle as ours.
+- **Mason Gear:** new "12-hour shift on concrete" copy across 6-8 s single-caption cuts. `m996467679689786` (7.7 s, #80, rising) is the F38 "Anyone else grabbing a boatload… pocket change today??" line over a dashcam shot → socks on feet. Nothing new in format; the concrete-floor shift copy keeps validating the Tired Nurse angle.
+- **Mellow Sleep:** no rising short videos in the filter this week. New launches are TikTok-Shop creator posts; the most useful is `m1831673834738076` (17 s, #199 on day 1), "Are you hypermobile?" with named sleep positions → **F43 candidate**.
+- **Peak Footwear:** jonathanpatterson `m1746384913104551` (25 s, partner ad, 27 d, #127, **up 322 in 14 d**). He sits on a barn floor with both boot soles pushed into a wide lens: "Barefoot boots or barefoot shoes?" Karaoke subtitles carry one hot-pink keyword box; he flexes the sole and shows the fur lining. The sole-to-lens opener is a strong product-first hook, but we'd need that shot (creator shoot: low wide lens, soles toward camera). Brand cut `m1450972536516326` (6 s, up 216) is the F38 "Anyone else grabbing… crazy sale today?" line over a selfie → shoe in hand.
+- **Look-alike added: Viasox** (`m805189916549928`, ~14,300 ads; tracked in Atria, added to `brand.json`). Creator page "Mary Evans" `m2125479641506763` (16.4 s, rising, #5 of that page's 36): a belief flip for tired, swollen feet in small white subtitles ("I used to think compression socks had to be uncomfortable to work. / Turns out they don't! / So if your feet are always tired and swollen, just try these!"), with the product on feet in every frame, an unboxing of many pairs and a site screen recording. It's the closest match to our swollen-feet Active Senior and diabetic readers. Its "Buy 1, Get 1 Free today" yellow line is an offer (not for us).
+- **Look-alike seen, not added: Clog Studios** (`m546139718586724`). `m2274702553318210` (25 s, 24 d, #11 of ~270): one continuous POV take on a sunny deck, the clog taken off and turned over in hand (footbed, buckle, cork edge, tread, thumb pressed into the footbed). It's a good one-take cousin of F40, but the brand is small (444 page likes), UK-led and offer-captioned.
+- **Comfort Wear builds to try next batch (StefanBrain writes every word; persona named in each brief):**
+  1. F41 "Gentle Reminder" (Active Senior): Heather sidewalk walk → standing in the red pair; two-box label + reveal.
+  2. F43 coping-posture labels (Tired Nurse): our nurse pain/massage/taking-off clips → Comfort Wear on-feet fix; serif labels.
+  3. F44 🚨 warning pill (Plus-Size Disney walker or Teacher): shoe held to camera → stretch → slip-on → walk.
+  4. Footage requests: (a) creator seated behind 4-6 pairs (F42 + F34 + F39), (b) low wide-lens soles-to-camera opener (Peak style).
 
 ## 11. Weekly refresh — 2026-11-26 (W48 batch run)
 
