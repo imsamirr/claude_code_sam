@@ -11,6 +11,8 @@ print("status:", d.get("status"))
 if out == "-":
     o = d.get("output"); print(o if isinstance(o, str) else json.dumps(o)[:4000]); sys.exit(0)
 arts = [a for a in (d.get("artifacts") or []) if a.get("path", "").startswith("outputs/") and a.get("path", "").endswith(".md")]
+top = [a for a in arts if a["path"].count("/") == 1]  # prefer outputs/<brief>.md over outputs/analysis/... files
+arts = top or arts
 if not arts:
     o = d.get("output")
     if isinstance(o, str) and o.strip():
