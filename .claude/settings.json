@@ -1,4 +1,31 @@
 {
   "enabledMcpjsonServers": ["stefanbrain"],
-  "enableAllProjectMcpServers": true
+  "enableAllProjectMcpServers": true,
+  "permissions": {
+    "allow": [
+      "Bash",
+      "Edit",
+      "Write",
+      "Read",
+      "Glob",
+      "Grep",
+      "WebFetch",
+      "WebSearch",
+      "Agent",
+      "Skill",
+      "Artifact",
+      "ArtifactData",
+      "SendUserFile",
+      "mcp__Notion",
+      "mcp__Atria_MCP",
+      "mcp__Google_Drive",
+      "mcp__Slack__slack_read_channel",
+      "mcp__Slack__slack_read_thread",
+      "mcp__Slack__slack_search_public_and_private",
+      "mcp__stefanbrain",
+      "mcp__claude-code-remote__send_message",
+      "mcp__claude-code-remote__get_session",
+      "mcp__claude-code-remote__list_sessions"
+    ]
+  }
 }

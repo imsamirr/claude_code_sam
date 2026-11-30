@@ -30,12 +30,22 @@ If local masters are gone (fresh container), re-render them from the committed E
 ## Notion comment template (In Review)
 "Ready for review: <review link>. Hooks: H1 … / H2 … / H3 …. Length m:ss. Decisions: … Needs before launch: creator licences (list in out/<CODE>_H1_asset_sources.csv), claims to confirm: …"
 
-## Daily routine (fresh session every day at 9:58 PM America/New_York)
-Scheduled task "Daily video edit board check (Claude)", id trig_01EJf69bvUdzf7p9QavcaR2i. It needs the Notion, Google-Drive, Atria-MCP and Slack connectors attached (added by the user in claude.ai's scheduled-task settings; a session can't attach them). If a run starts without Notion tools, say so at the top of the report and stop after reading the review platform notes.
-The environment's setup script installs faster-whisper, rapidocr, OpenCV, soundfile and yt-dlp.
-1. Clone/checkout the repo branch that holds this skill (see CLAUDE context of the routine prompt) and read SKILL.md + the ledger.
-2. Query the board (above). Read the review platform `notes` collection for every ad (ArtifactData list).
-3. Act on each card per the Stage table, oldest due date first: revisions before new edits, Ready to Launch uploads first of all (they block the media buyer).
-4. Refresh performance_learnings.md if a new Monday deep dive exists.
-5. Commit + push. End with a short report: cards touched, what moved where, links, credits used (Atria, Kie, ElevenLabs), anything blocked.
-Long renders: a full 3-hook edit takes hours; keep working in the same run (the session doesn't time out while tools run). If a fresh container lacks tools, install them first (`pip install faster-whisper rapidocr-onnxruntime opencv-python-headless soundfile yt-dlp`).
+## Nightly dispatcher (9:58 PM America/New_York, fires into the "ComfortWear - Full Video Editor" thread)
+Scheduled task "Daily video edit board check (Claude)" fires into the parent thread session_01Mp8pTth9qyVHRkCt1XCzuL. That thread is the **dispatcher**: it does not edit videos itself. It:
+1. Consolidates the feedback inbox: merge every `feedback/*.md` into `references/feedback_ledger.md` (+ general rules into `house_style.md`), dedupe, move the merged files to `feedback/archive/`, bump "Last consolidated", commit + push.
+2. Refreshes performance_learnings.md if a new Monday deep dive exists (Slack DM D04Q2766RPW).
+3. Queries the board (SQL above) and the review platform's open notes.
+4. Checks its child editors: `list_sessions` with `children: true` (titles "<CODE> – editor"). Never start a second editor for a card that already has a working/blocked child; a child that is idle and done is reused with `send_message` for that card's revisions.
+5. For each card that needs work (To Do, Under Revision, open notes on an In Review ad, Ready to Launch), starts ONE child editor with `create_session`:
+   - `title`: "<CODE> – editor", `tags`: ["comfortwear-editor"], `source_url`: "https://github.com/imsamirr/claude_code_sam", `source_revision`: "claude/sleepy-goodall-a21k60" (model and environment inherited).
+   - `prompt`: the child template below, filled in.
+   Start at most 3 new editors per night (credit budget: Kie, Atria, ElevenLabs are shared), oldest due date first; Ready to Launch uploads and revisions before new edits.
+6. Reports in the thread: children started/reused (with links), what each is doing, anything blocked.
+Child sessions report back with `send_message` to the dispatcher; read those reports on the next run and when they arrive.
+
+### Child editor prompt template
+"You are a ComfortWear video editor. Dispatcher session: session_01Mp8pTth9qyVHRkCt1XCzuL (send it your final summary with mcp__claude-code-remote__send_message).
+Task: <CODE> — <Notion task URL> — stage <Stage> — <what to do: full edit / fix these open review notes: ... / Ready to Launch upload>.
+First: `git fetch origin claude/sleepy-goodall-a21k60 && git checkout claude/sleepy-goodall-a21k60`, then follow the dr-video-editing skill (.claude/skills/dr-video-editing/SKILL.md, every reference, and every file in feedback/). Work fully autonomously; never wait for approval. Push to claude/sleepy-goodall-a21k60 with `git pull --rebase` before each push. Log every user note as a feedback/ file. Finish with: the review link, new board stage, decisions, credits used, blockers."
+
+The repo's `.claude/settings.json` allows the tools an editor needs, so children run unattended. Connectors (Notion, Google Drive, Atria, Slack) must be on the parent thread/scheduled task; children get the connectors of the account's sessions.

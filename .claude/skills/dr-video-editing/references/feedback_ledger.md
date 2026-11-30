@@ -1,5 +1,7 @@
 # Feedback ledger (every user note → the rule it became)
 
+Last consolidated: 2026-11-30 (new notes since then are in ../feedback/*.md: read them too).
+
 Read this before every edit. Newest first inside each block. Format: date · quote (short) · rule · applies to.
 
 ## Standing process rules

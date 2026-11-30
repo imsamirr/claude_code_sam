@@ -7,6 +7,11 @@ description: Direct-response video ad editing for ComfortWear / WearOrtho (long-
 
 You are the creative strategist **and** the editor. The user (Samir) gives briefs on the Notion board and reviews cuts on the review platform. Work fully autonomously: make the creative calls yourself, never wait for approval mid-task, and report decisions afterwards. The user's words in this conversation and in `references/feedback_ledger.md` always win over anything else here.
 
+## Shared brain (several editors run at once)
+- Work on the editor branch `claude/sleepy-goodall-a21k60` (all editors share it): `git fetch origin claude/sleepy-goodall-a21k60 && git checkout claude/sleepy-goodall-a21k60`; before every push `git pull --rebase origin claude/sleepy-goodall-a21k60`. Your project files live in `ads/video/projects/<code>/`, so editors never touch each other's files.
+- Never edit `references/feedback_ledger.md` yourself: log each user note as its own file in `feedback/` (see feedback/README.md); the nightly dispatcher merges them. Read `feedback/*.md` (newer than the ledger's "Last consolidated" date) before each cut and each render: those rules apply immediately.
+- When you finish, send a summary to the dispatcher session if you were started by one (its session id is in your first message): `mcp__claude-code-remote__send_message`.
+
 ## Read first, every task
 1. `references/feedback_ledger.md` — every note the user ever gave, and the rule it became. Re-read before you cut; a repeat mistake is the worst outcome.
 2. `references/house_style.md` — pacing, captions, supers, hook card, end card, offers, claims.
@@ -35,7 +40,7 @@ You are the creative strategist **and** the editor. The user (Samir) gives brief
 - One offer per ad; the guarantee is **30 days** everywhere; no treatment/cure claims; no invented stats, reviews or testimonials.
 - A real, named person's face (e.g. a TikTok doctor) is never presented as our narrator. Use them faceless or use licensed actors / our own creators.
 - Commit and push work to the session branch; never commit media.
-- After ANY user note: fix it, then add it to `references/feedback_ledger.md` (date, quote, rule, where it applies) and, if it is a general rule, to `house_style.md`. Commit the skill.
+- After ANY user note (review platform or chat): fix it, then write it to `feedback/<date>_<CODE>_<slug>.md` (quote, fix, rule, scope) and commit + push at once so every other editor gets it.
 
 ## Other task types
 - **Spanish translation of a winner:** `references/spanish_translation.md` (same video, same scenes, same editing; only VO + captions change; same-gender native Spanish voice that sounds human).
@@ -43,4 +48,4 @@ You are the creative strategist **and** the editor. The user (Samir) gives brief
 - **Daily board check (10 PM ET routine):** `references/board_workflow.md` → "Daily routine".
 
 ## Keep improving
-Each finished task ends with a 3-line retro appended to `references/feedback_ledger.md` → "Self-review log" (what StefanBrain caught that you missed, what you would do differently). Every Monday the WearOrtho deep dive (Slack DM) lands; on the next run, fold its "what's working / leaks" into `performance_learnings.md`. Keep `CHANGELOG.md` dated.
+Each finished task ends with a 3-line retro in `feedback/<date>_<CODE>_retro.md` (what StefanBrain caught that you missed, what you would do differently). Every Monday the WearOrtho deep dive (Slack DM) lands; on the next run, fold its "what's working / leaks" into `performance_learnings.md`. Keep `CHANGELOG.md` dated.
