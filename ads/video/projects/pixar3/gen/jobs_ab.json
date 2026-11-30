@@ -1,0 +1,21 @@
+[
+ {
+  "id": "ab_nb2",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "prompt": "Pixar-quality 3D animated feature film still, 9:16 vertical. Margaret (the woman from the reference character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag, pastel-pink chunky sneakers) sits on ancient weathered Roman marble steps, clutching her heel, tears in her eyes, wincing. Thirty paces behind her, out of focus, her husband David (sky-blue polo, khaki shorts) walks away taking photos among tourists. Warm Mediterranean late-morning sunlight, umbrella pines, ochre facades, cinematic shallow depth of field, 85mm lens, rim light on her hair. No text, no logos.",
+  "refs": [
+   "gen/cs471.png"
+  ]
+ },
+ {
+  "id": "ab_pro",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, 9:16 vertical. Margaret (the woman from the reference character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag, pastel-pink chunky sneakers) sits on ancient weathered Roman marble steps, clutching her heel, tears in her eyes, wincing. Thirty paces behind her, out of focus, her husband David (sky-blue polo, khaki shorts) walks away taking photos among tourists. Warm Mediterranean late-morning sunlight, umbrella pines, ochre facades, cinematic shallow depth of field, 85mm lens, rim light on her hair. No text, no logos.",
+  "refs": [
+   "gen/cs471.png"
+  ]
+ }
+]

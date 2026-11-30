@@ -1,0 +1,321 @@
+[
+ {
+  "id": "K_h1a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Wide sunny theme park: the entrance arch of a roller-coaster queue with bunting, a wooden bench beside it, families lining up; Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) walks slowly and stiffly toward the line in puffy pastel-pink marshmallow sneakers with an extra-thick soft foam sole (no logo), holding hands with her daughter Mia (from the character sheet: 10, brown braided pigtails, yellow sundress); her husband Tom (from the character sheet: 50, tall, sandy hair, green polo, cargo shorts, baseball cap) a step ahead.",
+  "refs": [
+   "../../pixar3/gen/cs473.png",
+   "../gen2/cs473_cast.png"
+  ]
+ },
+ {
+  "id": "K_h1b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Medium close shot by the bench: her daughter Mia (from the character sheet: 10, brown braided pigtails, yellow sundress) holds her mother's hand in both of hers and looks up kindly, whispering; Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) bends slightly toward her with a smile that is freezing on her face. The bench is visible behind them.",
+  "refs": [
+   "../../pixar3/gen/cs473.png"
+  ]
+ },
+ {
+  "id": "K_h2",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Early morning at a colourful theme-park entrance gate with turnstiles, flags and a crowd of excited families: Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris), her daughter Mia (from the character sheet: 10, brown braided pigtails, yellow sundress) and her husband Tom (from the character sheet: 50, tall, sandy hair, green polo, cargo shorts, baseball cap) arrive in the middle of the crowd, Mia jumping with excitement, Clara beaming.",
+  "refs": [
+   "../../pixar3/gen/cs473.png",
+   "../gen2/cs473_cast.png"
+  ]
+ },
+ {
+  "id": "K_h3",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Night, a family hotel room with two beds and a soft lamp: her daughter Mia (from the character sheet: 10, brown braided pigtails, yellow sundress) asleep in the far bed; Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) sits on the edge of the near bed in pajamas in the upper part of the frame, crying quietly as she scrolls her phone.",
+  "refs": [
+   "../../pixar3/gen/cs473.png"
+  ]
+ },
+ {
+  "id": "K_b2a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) sits alone on the wooden bench by the queue entrance holding everyone's bags and a red star balloon, forcing a brave smile and waving as her daughter Mia (from the character sheet: 10, brown braided pigtails, yellow sundress) and her husband Tom (from the character sheet: 50, tall, sandy hair, green polo, cargo shorts, baseball cap) walk away into the queue, waving back.",
+  "refs": [
+   "../../pixar3/gen/cs473.png",
+   "../gen2/cs473_cast.png"
+  ]
+ },
+ {
+  "id": "K_b2b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Flashback, kitchen table late at night under a warm lamp: Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) in a robe with a thick trip-planning binder, brochures of rides, a calculator and a glass jar of coins and bills; on the fridge behind her a child's crayon drawing of a family at a theme park.",
+  "refs": [
+   "../../pixar3/gen/cs473.png"
+  ]
+ },
+ {
+  "id": "K_b3a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Blazing midday sun over a wide theme-park walkway of dark asphalt with visible heat shimmer: Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) trudges through the crowd, wiping her forehead, shoulders heavy, in puffy pastel-pink marshmallow sneakers with an extra-thick soft foam sole (no logo).",
+  "refs": [
+   "../../pixar3/gen/cs473.png"
+  ]
+ },
+ {
+  "id": "K_b3b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. One single continuous picture: extreme low-angle close-up at ground level on hot dark asphalt, a foot in puffy pastel-pink marshmallow sneakers with an extra-thick soft foam sole (no logo) pressing down mid-step so the thick soft sole is squashed flat and bulging at the sides, denim capri hem above, heat shimmer, blurred colourful park crowd far behind. The shoe sits in the upper half of the frame, asphalt continuing to the bottom edge.",
+  "refs": [
+   "../../pixar3/gen/cs473.png"
+  ]
+ },
+ {
+  "id": "K_b3c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Stylized 3D side-view cutaway of ONE single foot (one foot only, seen from the side, toes pointing right) inside a puffy thick-foam sneaker on hot dark asphalt: the foam under the heel is crushed flat like a pancake, small cartoon flames flicker under the heel bone, which glows red. The foot large in the upper two-thirds, warm dark background.",
+  "refs": []
+ },
+ {
+  "id": "K_b3d",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Stylized 3D top-view x-ray of ONE single foot inside a narrow pointed sneaker outline: the swollen toes are squeezed tightly together, red and throbbing, pressing against the narrow walls of the shoe. Clear and simple, the foot large in the upper two-thirds, warm dark background.",
+  "refs": []
+ },
+ {
+  "id": "K_b4a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Bathroom at home: Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) in a t-shirt and leggings stands looking down at a bathroom scale on the floor, then at her puffy pastel-pink marshmallow sneakers with an extra-thick soft foam sole (no logo) beside it, with a sad, tired face; soft morning light.",
+  "refs": [
+   "../../pixar3/gen/cs473.png"
+  ]
+ },
+ {
+  "id": "K_b4b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Bright shoe store with a wall of chunky cloud-foam running shoes: a cheerful salesman piles ever-thicker puffy sneakers into Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris)'s arms; she squeezes the thickest sole with a hopeful face.",
+  "refs": [
+   "../../pixar3/gen/cs473.png"
+  ]
+ },
+ {
+  "id": "K_b5a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Hotel bathroom at night: Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) sits on the edge of the bathtub with both feet soaking in the water, phone in her hand, tired; puffy pastel-pink marshmallow sneakers with an extra-thick soft foam sole (no logo) flattened on the floor mat.",
+  "refs": [
+   "../../pixar3/gen/cs473.png"
+  ]
+ },
+ {
+  "id": "K_b5b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Close-up of a phone screen held in a hand: a camera-roll grid of nine vacation photos, all of her daughter Mia (from the character sheet: 10, brown braided pigtails, yellow sundress) and her husband Tom (from the character sheet: 50, tall, sandy hair, green polo, cargo shorts, baseball cap) on rides and laughing; Clara is in none of them. The phone in the upper half of the frame.",
+  "refs": [
+   "../../pixar3/gen/cs473.png",
+   "../gen2/cs473_cast.png"
+  ]
+ },
+ {
+  "id": "K_b5c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Memory: Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) alone on a park bench surrounded by backpacks and a red star balloon tied to the armrest, watching a roller coaster full of cheering people pass overhead in the background.",
+  "refs": [
+   "../../pixar3/gen/cs473.png"
+  ]
+ },
+ {
+  "id": "K_b6a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Morning on a hotel balcony: Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) holds up her phone on a video call; on the phone screen her sister Denise (from the character sheet: 52, plus-size, fair skin and freckles like Clara, short auburn-brown curly hair, bright yellow top, white capris, big confident laugh) laughing warmly. Palm trees behind.",
+  "refs": [
+   "../../pixar3/gen/cs473.png",
+   "../gen2/cs473_cast.png"
+  ]
+ },
+ {
+  "id": "K_b6b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. her sister Denise (from the character sheet: 52, plus-size, fair skin and freckles like Clara, short auburn-brown curly hair, bright yellow top, white capris, big confident laugh) at a theme-park entrance on another day, standing confidently with one foot forward to show her shoe: the exact shoe from the product photo reference (ComfortWear Ortho: light-grey stretch-knit slip-on sneaker with pink dotted knit pattern and pink lining, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style. Full body in the upper two-thirds, bright morning.",
+  "refs": [
+   "../gen2/cs473_cast.png",
+   "../../../../brands/comfortwear/reference/shoe_grey_pink.png"
+  ]
+ },
+ {
+  "id": "K_b6c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Simple side-by-side test on a workbench: two identical puffy thick-foam sneakers. On the left one stands a tiny lightweight toy runner figure and the foam stays thick; on the right one rests a heavy iron weight and the foam is crushed flat like a pancake. Clear, both shoes in the upper two-thirds.",
+  "refs": []
+ },
+ {
+  "id": "K_b6d",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Stylized 3D side-view cutaway of ONE single foot (one foot only, seen from the side, toes pointing right) inside the exact shoe from the product photo reference (ComfortWear Ortho: light-grey stretch-knit slip-on sneaker with pink dotted knit pattern and pink lining, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style on dark asphalt: a firm teal arch-support layer holds its curved shape under the arch, the arch is lifted and calm blue, the heel is cushioned, no flames. The foot large in the upper two-thirds.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_grey_pink.png"
+  ]
+ },
+ {
+  "id": "K_b6e",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Stylized 3D top-view x-ray of ONE single foot inside the wide rounded front of the exact shoe from the product photo reference (ComfortWear Ortho: light-grey stretch-knit slip-on sneaker with pink dotted knit pattern and pink lining, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style: the toes lie relaxed with space around each one, calm blue. Next to it in the same frame, a hand gently stretching the soft grey knit upper over the top of a slightly swollen foot.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_grey_pink.png"
+  ]
+ },
+ {
+  "id": "K_b7a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Living room at home: Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) on the sofa with a tablet showing a clean product page with the exact shoe from the product photo reference (ComfortWear Ortho: light-grey stretch-knit slip-on sneaker with pink dotted knit pattern and pink lining, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style (no text); her daughter Mia (from the character sheet: 10, brown braided pigtails, yellow sundress) peeks over the back of the sofa.",
+  "refs": [
+   "../../pixar3/gen/cs473.png",
+   "../../../../brands/comfortwear/reference/shoe_grey_pink.png"
+  ]
+ },
+ {
+  "id": "K_b7b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Friendly clinic: a male podiatrist in teal scrubs beside a foot skeleton model and a female doctor in a white coat both give a thumbs-up, the podiatrist holding up the exact shoe from the product photo reference (ComfortWear Ortho: light-grey stretch-knit slip-on sneaker with pink dotted knit pattern and pink lining, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_grey_pink.png"
+  ]
+ },
+ {
+  "id": "K_b7c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Wide joyful shot of a sunny park lawn filled to the horizon with smiling women of every size and age, each wearing the exact shoe from the product photo reference (ComfortWear Ortho: light-grey stretch-knit slip-on sneaker with pink dotted knit pattern and pink lining, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style in assorted colours, waving up at the camera.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_grey_pink.png"
+  ]
+ },
+ {
+  "id": "K_b8a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Suburban sidewalk in evening light: Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) in leggings and a t-shirt walks briskly wearing the exact shoe from the product photo reference (ComfortWear Ortho: light-grey stretch-knit slip-on sneaker with pink dotted knit pattern and pink lining, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style, her daughter Mia (from the character sheet: 10, brown braided pigtails, yellow sundress) riding a scooter beside her, both laughing.",
+  "refs": [
+   "../../pixar3/gen/cs473.png",
+   "../../../../brands/comfortwear/reference/shoe_grey_pink.png"
+  ]
+ },
+ {
+  "id": "K_b8b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Dawn at a colourful theme-park entrance with open iron gates, flags and a ferris wheel behind (no castle, no towers): Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) (teal polo, white capris, wearing the exact shoe from the product photo reference (ComfortWear Ortho: light-grey stretch-knit slip-on sneaker with pink dotted knit pattern and pink lining, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style) leads the family through the gates at a jog, holding her daughter Mia (from the character sheet: 10, brown braided pigtails, yellow sundress)'s hand; her husband Tom (from the character sheet: 50, tall, sandy hair, green polo, cargo shorts, baseball cap) hurrying behind. One continuous picture, pavement continuing to the bottom edge.",
+  "refs": [
+   "../../pixar3/gen/cs473.png",
+   "../gen2/cs473_cast.png",
+   "../../../../brands/comfortwear/reference/shoe_grey_pink.png"
+  ]
+ },
+ {
+  "id": "K_b8c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Night in the theme park, colourful fireworks bursting over a carousel and ferris wheel: Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) (teal polo, wearing the exact shoe from the product photo reference (ComfortWear Ortho: light-grey stretch-knit slip-on sneaker with pink dotted knit pattern and pink lining, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style) stands in the crowd with her daughter Mia (from the character sheet: 10, brown braided pigtails, yellow sundress) on her hip pointing at the sky, her husband Tom (from the character sheet: 50, tall, sandy hair, green polo, cargo shorts, baseball cap) beside them; nobody is sitting.",
+  "refs": [
+   "../../pixar3/gen/cs473.png",
+   "../gen2/cs473_cast.png",
+   "../../../../brands/comfortwear/reference/shoe_grey_pink.png"
+  ]
+ },
+ {
+  "id": "K_b9a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Night in the hotel bed: her daughter Mia (from the character sheet: 10, brown braided pigtails, yellow sundress) in pajamas cuddles next to Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris), both looking at the phone Clara holds; Mia points at the screen with a huge smile.",
+  "refs": [
+   "../../pixar3/gen/cs473.png"
+  ]
+ },
+ {
+  "id": "K_b9b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Close-up of a phone screen held in a hand: a camera-roll grid of nine vacation photos and Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) is in every single one, laughing on rides with her daughter Mia (from the character sheet: 10, brown braided pigtails, yellow sundress), hugging her husband Tom (from the character sheet: 50, tall, sandy hair, green polo, cargo shorts, baseball cap), posing by the carousel. The phone in the upper half of the frame.",
+  "refs": [
+   "../../pixar3/gen/cs473.png",
+   "../gen2/cs473_cast.png"
+  ]
+ },
+ {
+  "id": "K_b10a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) (teal polo, white capris) stands in the theme park at golden hour facing the camera and speaking warmly to the viewer. In one raised hand she dangles ONE flattened pastel-pink marshmallow sneaker whose thick sole is crushed flat. On her feet she wears the exact shoe from the product photo reference (ComfortWear Ortho: light-grey stretch-knit slip-on sneaker with pink dotted knit pattern and pink lining, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style (grey with pink, clearly visible). A carousel behind, no castle.",
+  "refs": [
+   "../../pixar3/gen/cs473.png",
+   "../../../../brands/comfortwear/reference/shoe_grey_pink.png"
+  ]
+ },
+ {
+  "id": "K_b10b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. A theme-park main street decorated for the holidays with garlands, wreaths and warm string lights at dusk: Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) and her daughter Mia (from the character sheet: 10, brown braided pigtails, yellow sundress) walk away from camera hand in hand, Clara wearing the exact shoe from the product photo reference (ComfortWear Ortho: light-grey stretch-knit slip-on sneaker with pink dotted knit pattern and pink lining, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style, swinging their arms.",
+  "refs": [
+   "../../pixar3/gen/cs473.png",
+   "../../../../brands/comfortwear/reference/shoe_grey_pink.png"
+  ]
+ },
+ {
+  "id": "K_b10c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters drawn with warmth and dignity, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks, no castle, no famous characters. Hero product shot: an open gift box with a red ribbon on a park bench, inside it a pair of the exact shoe from the product photo reference (ComfortWear Ortho: light-grey stretch-knit slip-on sneaker with pink dotted knit pattern and pink lining, bungee toggle laces, thick white curved sole with a wavy side profile), kept faithful in shape and colour, rendered in the same 3D style; holiday garland, warm string lights and soft bokeh behind. The box in the upper half of the frame, clean space below.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_grey_pink.png"
+  ]
+ }
+]

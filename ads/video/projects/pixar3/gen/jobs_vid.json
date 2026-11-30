@@ -1,0 +1,254 @@
+[
+ {
+  "id": "V_foam",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_foam",
+  "prompt": "The foot presses down slowly and heavily; the cute yellow foam bubbles under it start smiling, then sweat and groan, then get crushed flat into a thin dead yellow pancake with red stress lines; slow push-in. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ },
+ {
+  "id": "V_heel",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_heel",
+  "prompt": "The worried heel-bone character jolts down again and again onto the hard stone through the crushed foam; each impact sends bright red shockwave rings outward and makes him shiver; camera pushes in close on his strained face. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ },
+ {
+  "id": "V_perry",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_perry",
+  "prompt": "The pink braided tendon character stretches tighter and tighter, sweating and groaning, glowing hotter red; the camera tracks along his fibers as small electric-orange tension sparks snap along him. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ },
+ {
+  "id": "V_weight",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_weight",
+  "prompt": "The heavy iron weight drops and smashes the marshmallow cushion completely flat; then the camera whip-pans right to the teal arch-keystone character, the same weight lands on top of it and it holds firm without bending and smiles proudly. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ },
+ {
+  "id": "V_rocker",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_rocker",
+  "prompt": "The foot presses down and the teal arch-keystone support holds the arch up confidently; then the shoe rolls smoothly forward from heel to toe on its curved white rocker sole, leaving soft blue motion trails; slow side tracking camera. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ },
+ {
+  "id": "V471_h1",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@ab_nb2",
+  "prompt": "She clutches her heel and her face crumples, tears rolling down; in the background her husband keeps walking away taking photos; slow push-in on her face. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ },
+ {
+  "id": "V471_h2",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K471_h2",
+  "prompt": "She happily holds up the pink sneakers, squeezes the soft sole, winks, then tucks them into the open suitcase with excitement; gentle camera arc. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ },
+ {
+  "id": "V471_h3",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K471_h3",
+  "prompt": "Camera follows behind her as she limps slowly on the cobblestones; her husband ahead keeps walking and disappears around the corner; she stops and sighs. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ },
+ {
+  "id": "V471_c01",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K471_c01",
+  "prompt": "She walks happily toward camera on the cobblestones, then her foot lands on an uneven stone, her ankle wobbles and she winces sharply and slows down, reaching for the wall beside her; camera tracks backward then drops lower. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ },
+ {
+  "id": "V471_c02",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K471_c02",
+  "prompt": "She limps painfully up toward the steps, then sinks down to sit on a step, pulls her foot up and rubs her heel in despair while tourists pass. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ },
+ {
+  "id": "V471_c03",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K471_c03",
+  "prompt": "Close-up: she presses her thumb deep into the squishy pink sole and it sinks in softly, she laughs delightedly; then the camera pulls back to show the bright boutique. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ },
+ {
+  "id": "V471_c08",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K471_c08",
+  "prompt": "The shoe floats gently and slowly rotates 180 degrees in the golden sunbeam, catching sparkling highlights on the knit; dust motes drift. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ },
+ {
+  "id": "V471_c10",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K471_c10",
+  "prompt": "The couple walk briskly and happily arm-in-arm toward camera through the festive piazza, laughing; then the camera tilts down to her feet striding easily over the cobblestones. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ },
+ {
+  "id": "V472_h1",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K472_h1",
+  "prompt": "She leans on the desk, squeezes her eyes shut in pain and shifts her weight off one foot; the younger nurse behind glances over with concern; slow push-in. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ },
+ {
+  "id": "V472_c02",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K472_c02",
+  "prompt": "She angrily kicks off the heavy clog, the second one falls to the floor, then she leans forward exhausted, holding her bare arch with both hands and shaking her head. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ },
+ {
+  "id": "V472_h3",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K472_h3",
+  "prompt": "Rain streams down the windshield; she sits barefoot with eyes closed, lets out a long tired breath and rests her head back on the seat; slow push-in. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ },
+ {
+  "id": "V472_c01",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K472_c01",
+  "prompt": "She walks briskly toward camera reading her chart, then her heel lands hard on the shiny floor, she winces, slows down and steadies herself against the wall; camera tracks backward then lowers to her feet. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ },
+ {
+  "id": "V472_c03",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K472_c03",
+  "prompt": "She smiles cheerfully as she finishes tying the laces of her pastel sneakers, pats them and stands up ready for her shift; soft morning light. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ },
+ {
+  "id": "V472_c08",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K472_c08",
+  "prompt": "The shoe floats gently above the plinth and slowly rotates 180 degrees, catching crisp highlights; soft bokeh of the hospital behind. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ },
+ {
+  "id": "V472_c10",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K472_c10",
+  "prompt": "She walks briskly and smiles warmly down the festive corridor toward camera, nodding to someone; then the camera tilts down to her feet striding easily. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ },
+ {
+  "id": "V473_h1",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K473_h1",
+  "prompt": "The woman on the bench looks down at her sore bare foot, her lip trembles and her eyes fill with tears; people walk by in the soft background; slow gentle push-in on her face. Pixar-style 3D animation, keep the character exactly as in the first frame, no on-screen text, no one talks; ambient sound only."
+ },
+ {
+  "id": "V473_h2",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K473_h2",
+  "prompt": "Slow-motion: the foot steps down hard and the puffy pink sole squashes completely flat on the asphalt, wobbling; then the next step lands heavily. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ },
+ {
+  "id": "V473_h3",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K473_h3",
+  "prompt": "She smiles bravely and waves her daughter toward the ride; the girl runs off happily with her balloon; then Clara's smile fades and she slumps, holding her heel. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ },
+ {
+  "id": "V473_c01",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K473_c01",
+  "prompt": "She walks happily toward camera checking the map, then her heel strikes the hot asphalt, she winces and slows, reaching for a planter beside her; camera tracks backward then lowers. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ },
+ {
+  "id": "V473_c02",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K473_c02",
+  "prompt": "She sinks onto the stone wall, pulls off the squashed pink sneaker and rubs her arch with a pained sigh while the carousel turns behind. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ },
+ {
+  "id": "V473_c03",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K473_c03",
+  "prompt": "Close-up: she presses her thumb deep into the squishy pink sole, it sinks softly, she giggles with delight and hugs the shoe. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ },
+ {
+  "id": "V473_c08",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K473_c08",
+  "prompt": "The shoe floats and slowly rotates 180 degrees above the pedestal as confetti drifts down and the ferris wheel turns softly behind. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ },
+ {
+  "id": "V473_c10",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K473_c10",
+  "prompt": "Mother and daughter walk joyfully hand in hand toward camera down the sunset promenade, laughing; then the camera tilts down to Clara's feet striding easily. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only."
+ }
+]

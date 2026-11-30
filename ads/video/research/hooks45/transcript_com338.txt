@@ -1,0 +1,115 @@
+[   0.0] Sarah? Sarah, are you okay? I'm fine. Just help me get up. I've got four patients waiting
+[   7.2] in ICU. No, you need to be seen by a doctor. No, no, I'm okay. They need me in 12. It's
+[  12.2] just my feet. I'll be fine.
+[  15.3] I could tell when a patient was hurting before they said a word. With myself, I kept saying
+[  22.0] the same thing.
+[  27.2] Just get through the shift.
+[  29.8] Hey, reservation's at eight.
+[  32.9] Can we just order something?
+[  35.7] Again?
+[  39.0] Please. My feet are killing me.
+[  41.8] Dinner tonight. The market last weekend. That walk you wanted to take?
+[  47.0] You think I don't want to go?
+[  50.0] I don't know anymore. We don't do anything.
+[  53.3] I've been on my feet 12 hours for four days in a row, Mark. I barely sat down to eat.
+[  58.9] I know.
+[  59.9] Then why are you making me feel guilty?
+[  62.8] I miss you, and I hate watching you come home like this. We haven't done anything in years.
+[  72.5] I'm depressed and unhappy.
+[  75.6] I don't know what to do. My feet are always in pain. I'm struggling. I feel like quitting,
+[  81.1] but we need the money.
+[  84.2] Lizzie won't be able to go to her favorite school if I quit.
+[  88.4] When was the last time you had your feet looked at?
+[  92.8] This is just what every nurse goes through. Everyone in my station complains about their
+[  97.2] feet.
+[ 100.0] You're holding onto the wall to get to our bathroom. Are they also doing that?
+[ 105.7] No.
+[ 106.7] Let me book you with the podiatry clinic in Charleston. I heard they've got a great
+[ 111.1] team.
+[ 112.1] Sure. Thanks.
+[ 113.7] So what's going on, Sarah? Tell me what happens toward the end of a shift. Where are you feeling
+[ 120.5] this pain?
+[ 121.8] This heel area hurts a lot. Feels like it's ripped at times. My toe also swells up a lot.
+[ 128.5] I start looking for somewhere to lean by hour eight. By hour 12, I'm barely standing.
+[ 134.6] Then I get home, and the only thing I want to do is sit on the couch.
+[ 139.7] And how long have you been working around that?
+[ 141.6] Five years.
+[ 142.6] Everyone stopped asking me to do things. It's taking a big toll on our marriage. I'm getting
+[ 149.1] anxious just thinking about work.
+[ 151.8] I'm glad you came in. We need to address the pain, and part of that conversation is
+[ 156.8] what you're wearing all day. I see you've got the hokas on.
+[ 161.7] I bought these because they felt comfortable at the store. It's only been two months
+[ 166.8] since I've had these, but they haven't made any changes to my pain.
+[ 171.7] I wore Skechers and Crocs before this. They felt even worse.
+[ 177.6] I can see the problem already. Hokas are cushiony, but the cushion is doing you a disservice.
+[ 184.3] You see, too much cushioning forces your feet to change the way they walk. It's called
+[ 189.3] overpronation.
+[ 190.3] Now, your feet are already in a bad position, and on top of that, your toes are rubbing
+[ 195.7] against the narrow toe box that these shoes have.
+[ 198.6] You can see how these shoes are triangle-shaped. Now, let's look at your feet, not triangle-shaped,
+[ 204.3] much wider.
+[ 205.3] What do they feel like halfway through your shift?
+[ 208.6] Like I'm counting the minutes until I can take them off.
+[ 212.9] That's the part we need to pay attention to.
+[ 215.9] For long shifts, I look at room for the toes, support under the arch, cushioning, weight,
+[ 222.3] and how securely the shoe fits.
+[ 224.4] So what do I do?
+[ 226.1] I've tried the shoe all the nurses are talking about. Hokas, Skechers, Crocs, On Clouds,
+[ 233.1] they still don't help. These cost me a fortune, and we're already behind on rent.
+[ 242.5] Our clinic received a batch of these a few months ago. They were designed by a team of
+[ 246.3] podiatrists and retired nurses.
+[ 249.5] The owner's an old friend, so he's been sending me a few boxes every month.
+[ 253.7] All the nurses I have seen lately have been bringing these back home. No complaints so
+[ 258.4] far.
+[ 259.4] Let's look at the fit and features. Look at the front.
+[ 263.1] It's wide and looks stretchy.
+[ 265.5] These give your toes room without pressing against them.
+[ 269.0] That's where minds start feeling tight.
+[ 272.6] Underneath you've got solid arch support and a supportive outsole that helps with those
+[ 275.8] long stretches of standing and walking.
+[ 277.9] They're also removable in case you want to replace them with your own.
+[ 282.2] They're lighter than I expected.
+[ 284.4] And the upper is breathable, so it lets heat escape.
+[ 288.5] That matters when you're in the same shoes all day.
+[ 291.2] There's also a slip resistant outsole for traction.
+[ 295.5] You still need to follow your hospital's footwear requirements.
+[ 298.9] Can I try them?
+[ 300.1] Absolutely.
+[ 301.1] Walk around. Tell me where you feel pressure.
+[ 303.7] These are nice. My toes aren't pushed together.
+[ 306.5] My feet feel supported.
+[ 308.1] Good. We'll check the rest of the fit too.
+[ 311.2] The insole and upper of the shoes mold to the shape of your feet.
+[ 315.8] So if your feet expands, these shoes also expand.
+[ 319.6] Shoes are one part of the plan.
+[ 321.2] I also want you to follow these exercises and stretches.
+[ 324.7] How much are these?
+[ 326.2] I can't afford another pair right now.
+[ 329.1] Only $60 right now since they're on sale for the holidays.
+[ 332.7] You get 30 days to try them out.
+[ 335.8] They have a great return system in case you're not happy with them.
+[ 346.1] Hey honey, I'm home.
+[ 348.9] How are you feeling babe?
+[ 351.0] Actually want to go out?
+[ 355.0] Tonight?
+[ 356.0] Nothing fancy.
+[ 357.7] Somewhere we can walk.
+[ 359.3] Yeah, I'd like that.
+[ 362.2] These shoes have really made a difference.
+[ 364.5] I haven't had any swelling or heel pain.
+[ 368.6] It's been a few weeks.
+[ 370.1] I don't want to speak too soon, but I'm really happy you book the podiatrist for me.
+[ 376.7] Thanks a lot.
+[ 378.1] I'm really happy to hear that.
+[ 380.8] And if you're up for it, maybe tonight we can finally have fun.
+[ 385.3] You bet.
+[ 386.3] I'd got so used to saying, maybe on my day off, then spending my day off recovering.
+[ 392.6] I wanted dinner with my husband, a walk after work, a reason to put something besides scrubs
+[ 398.2] on.
+[ 399.2] If you're a nurse who gets home and starts calculating whether you can face one more
+[ 403.0] trip across the room, pay attention to that.
+[ 406.2] Get persistent pain checked and take a proper look at the shoes carrying you through your
+[ 410.7] shifts.
+[ 411.9] These comfort wear shoes have truly changed my life.
+[ 415.4] The usual place?
+[ 417.8] Let's go a little farther.

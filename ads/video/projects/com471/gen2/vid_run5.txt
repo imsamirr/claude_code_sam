@@ -1,0 +1,5 @@
+balance 1540.49
+submitted V_b10a 9addd51355b9f7bf9b9a39be5e037c1a
+done V_b10a 6958550
+project credits (sum of creditsConsumed, all jobs in this outdir): 634.0
+balance 1225.49 used 315.0 still pending []

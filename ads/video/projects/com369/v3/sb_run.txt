@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/user/claude_code_sam/ads/video/scripts/sb.py", line 20, in <module>
+    txt = j["content"][0]["text"]; run = txt.split("run_id: ")[1].split()[0]; print("chat", j.get("chat"), "run", run, flush=True)
+                                         ~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range

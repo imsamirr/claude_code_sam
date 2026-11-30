@@ -1,0 +1,250 @@
+<title>WearOrtho Edit Review</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: an editing-bay review desk. Left rail = ads in review; centre = player + timeline with note pins; right = timecoded notes. Stacks on phones. */
+:root{
+  --bg:#f4f5f2; --panel:#ffffff; --ink:#1b1e1c; --muted:#646a66; --line:#dfe2dc;
+  --accent:#e05a1f; --accent-ink:#ffffff; --pin:#e05a1f; --ok:#2f7d4f; --ok-bg:#e3f1e8; --warn-bg:#fdebdf;
+  --claude:#5b4bb3; --claude-bg:#ecebf8; --chip:#eef0ec; --video:#0e100f;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121413; --panel:#1b1e1c; --ink:#eceee9; --muted:#9aa09b; --line:#2c302d;
+  --accent:#f0773e; --accent-ink:#141210; --pin:#f0773e; --ok:#6cc48f; --ok-bg:#1d3326; --warn-bg:#3a2417;
+  --claude:#a99cf2; --claude-bg:#26223d; --chip:#252926; --video:#000; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121413; --panel:#1b1e1c; --ink:#eceee9; --muted:#9aa09b; --line:#2c302d;
+  --accent:#f0773e; --accent-ink:#141210; --pin:#f0773e; --ok:#6cc48f; --ok-bg:#1d3326; --warn-bg:#3a2417;
+  --claude:#a99cf2; --claude-bg:#26223d; --chip:#252926; --video:#000; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.45}
+.wrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:18px 40px;max-width:1500px;margin:0 auto}
+header{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin-bottom:16px}
+h1{font-size:20px;margin:0;letter-spacing:-.01em;text-wrap:balance}
+.sub{color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:250px minmax(0,1fr) 360px;gap:16px;align-items:start}
+@media (max-width:1100px){.grid{grid-template-columns:220px minmax(0,1fr)}.notes{grid-column:1/-1}}
+@media (max-width:720px){.grid{grid-template-columns:1fr}}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;min-width:0}
+.rail{padding:8px}
+.rail h2,.notes h2{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:10px 8px 6px;font-weight:600}
+.ad{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;text-align:left;background:none;border:0;border-radius:7px;padding:8px;color:var(--ink);font:inherit;cursor:pointer}
+.ad:hover{background:var(--chip)}
+.ad[aria-current="true"]{background:var(--chip);box-shadow:inset 3px 0 0 var(--accent)}
+.ad .code{font-family:var(--mono);font-size:13px;font-weight:600}
+.ad .t{font-size:12px;color:var(--muted);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:150px}
+.count{font-family:var(--mono);font-size:11px;padding:2px 7px;border-radius:999px;background:var(--warn-bg);color:var(--accent);white-space:nowrap}
+.count.zero{background:var(--ok-bg);color:var(--ok)}
+.stage{padding:12px;display:flex;flex-direction:column;gap:10px}
+.stage-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 12px;align-items:baseline}
+.stage-head h3{margin:0;font-size:17px}
+.stage-head a{color:var(--muted);font-size:13px}
+.player{background:var(--video);border-radius:8px;display:flex;justify-content:center}
+video{display:block;max-width:100%;max-height:70vh;aspect-ratio:9/16;background:var(--video);border-radius:8px}
+.timeline{position:relative;height:28px;border-radius:6px;background:var(--chip);cursor:pointer}
+.timeline .played{position:absolute;inset:0 auto 0 0;background:color-mix(in srgb,var(--accent) 22%,transparent);border-radius:6px;pointer-events:none}
+.pin{position:absolute;top:3px;width:4px;height:22px;margin-left:-2px;border-radius:2px;background:var(--pin);border:0;padding:0;cursor:pointer}
+.pin.done{background:var(--ok);opacity:.7}
+.tc{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.compose{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;align-items:start}
+.stamp{font-family:var(--mono);font-size:14px;font-weight:600;background:var(--accent);color:var(--accent-ink);border:0;border-radius:6px;padding:9px 10px;cursor:pointer}
+textarea{width:100%;min-height:64px;resize:vertical;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px}
+textarea:focus,button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.hint{font-size:12px;color:var(--muted)}
+.btn{font:inherit;font-weight:600;font-size:14px;border-radius:7px;padding:8px 14px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn:disabled{opacity:.5;cursor:default}
+.notes{padding:8px 12px 12px}
+.filters{display:flex;gap:6px;margin:4px 0 8px}
+.filters button{font:inherit;font-size:12px;border:1px solid var(--line);background:none;color:var(--muted);border-radius:999px;padding:3px 10px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.note{border-top:1px solid var(--line);padding:10px 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px}
+.note .when{font-family:var(--mono);font-size:13px;font-weight:600;color:var(--accent);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.note.done .when{color:var(--ok)}
+.note .body{white-space:pre-wrap;overflow-wrap:anywhere}
+.note .meta{grid-column:2;font-size:12px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
+.state{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;padding:1px 7px;border-radius:4px;background:var(--warn-bg);color:var(--accent)}
+.state.fixed{background:var(--claude-bg);color:var(--claude)}
+.state.done{background:var(--ok-bg);color:var(--ok)}
+.reply{grid-column:2;background:var(--claude-bg);border-radius:7px;padding:7px 9px;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}
+.reply b{color:var(--claude)}
+.link{font:inherit;font-size:12px;background:none;border:0;padding:0;color:var(--muted);text-decoration:underline;cursor:pointer}
+.empty{color:var(--muted);font-size:14px;padding:18px 8px}
+.banner{font-size:13px;color:var(--muted);padding:8px 10px;border:1px dashed var(--line);border-radius:8px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>WearOrtho Edit Review</h1>
+    <span class="sub">Pause on the frame, write what to change. Every note is pinned to its timecode, and Claude works through the open ones.</span>
+  </header>
+  <div id="status" class="banner" hidden></div>
+  <div class="grid">
+    <nav class="panel rail" aria-label="Ads">
+      <div id="adlist"><p class="empty">Loading ads…</p></div>
+    </nav>
+    <main class="panel stage">
+      <div class="stage-head"><h3 id="adtitle">No ad selected</h3><span id="adlinks"></span></div>
+      <div class="player"><video id="video" controls playsinline preload="metadata"></video></div>
+      <div class="timeline" id="timeline" aria-label="Timeline with note pins"><div class="played" id="played"></div></div>
+      <div class="compose">
+        <button class="stamp tc" id="stamp" title="Use the current playhead time">0:00.0</button>
+        <textarea id="notetext" placeholder="What should change at this moment? e.g. 'Shot doesn't match the line, show her rubbing her heel instead'"></textarea>
+      </div>
+      <div class="row">
+        <span class="hint">Typing pauses the video and locks the timecode. Press Ctrl/⌘ + Enter to add.</span>
+        <button class="btn primary" id="add" disabled>Add note</button>
+      </div>
+    </main>
+    <aside class="panel notes" aria-label="Notes">
+      <h2>Notes</h2>
+      <div class="filters" role="group" aria-label="Filter notes">
+        <button data-f="open" aria-pressed="true">Open</button>
+        <button data-f="all" aria-pressed="false">All</button>
+        <button data-f="done" aria-pressed="false">Done</button>
+      </div>
+      <div id="notelist"><p class="empty">Pick an ad to see its notes.</p></div>
+    </aside>
+  </div>
+</div>
+
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const video = $("video"), list = $("adlist"), notelist = $("notelist");
+  let db = null, user = null, me = null, ads = [], allNotes = [], notes = [], cur = null, filter = "open", lockedT = null;
+  const fmt = (t) => { t = Math.max(0, t || 0); const m = Math.floor(t / 60), s = t - m * 60; return m + ":" + (s < 10 ? "0" : "") + s.toFixed(1); };
+  const esc = (s) => String(s ?? "");
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const status = (msg) => { const b = $("status"); b.hidden = !msg; b.textContent = msg || ""; };
+  const safeUrl = (u) => (typeof u === "string" && (u.startsWith("https://") || u.startsWith("/_blob/"))) ? u : null;
+
+  function renderAds() {
+    list.textContent = "";
+    if (!ads.length) { list.append(el("p", "empty", "No ads uploaded yet. Claude adds each new cut here when it moves to In Review.")); return; }
+    const groups = [["in_review", "In review"], ["revising", "Claude is revising"], ["approved", "Approved"]];
+    for (const [key, label] of groups) {
+      const items = ads.filter(a => (a.status || "in_review") === key);
+      if (!items.length) continue;
+      list.append(el("h2", null, label));
+      for (const a of items) {
+        const b = el("button", "ad"); b.type = "button"; b.setAttribute("aria-current", String(cur && cur.id === a.id));
+        const left = el("span"); left.append(el("span", "code", a.code || a.id)); left.append(el("span", "t", a.title || ""));
+        const open = allNotes.filter(n => n.ad === a.id && n.status !== "done").length;
+        b.append(left, el("span", "count" + (open ? "" : " zero"), open ? open + " open" : "clear"));
+        b.onclick = () => { location.hash = a.id; };
+        list.append(b);
+      }
+    }
+  }
+
+  function selectFromHash() {
+    const id = decodeURIComponent((location.hash || "").slice(1));
+    const a = ads.find(x => x.id === id) || ads.find(x => (x.status || "in_review") === "in_review") || ads[0];
+    if (!a) return;
+    if (!cur || cur.id !== a.id) openAd(a);
+    renderAds();
+  }
+
+  function openAd(a) {
+    cur = a; lockedT = null;
+    $("adtitle").textContent = (a.code || a.id) + (a.title ? " · " + a.title : "");
+    const links = $("adlinks"); links.textContent = "";
+    const n = safeUrl(a.notion_url); if (n) { const l = el("a", null, "Notion task"); l.href = n; l.target = "_blank"; l.rel = "noopener"; links.append(l); }
+    const src = safeUrl(a.video_url) || (a.video_asset_id ? "/_blob/" + a.video_asset_id : null);
+    if (src) video.src = src; else video.removeAttribute("src");
+    notes = allNotes.filter(n => n.ad === a.id); renderNotes();
+  }
+
+  function renderPins() {
+    const tl = $("timeline"); tl.querySelectorAll(".pin").forEach(p => p.remove());
+    const d = video.duration; if (!d || !isFinite(d)) return;
+    for (const n of notes) {
+      const p = el("button", "pin" + (n.status === "done" ? " done" : "")); p.type = "button";
+      p.style.left = (100 * Math.min(1, n.t / d)) + "%"; p.title = fmt(n.t) + "  " + (n.text || "").slice(0, 80);
+      p.onclick = (ev) => { ev.stopPropagation(); seek(n.t); };
+      tl.append(p);
+    }
+  }
+
+  async function renderNotes() {
+    renderPins();
+    notelist.textContent = "";
+    if (!cur) { notelist.append(el("p", "empty", "Pick an ad to see its notes.")); return; }
+    const shown = notes.filter(n => filter === "all" || (filter === "done" ? n.status === "done" : n.status !== "done")).sort((a, b) => a.t - b.t);
+    if (!shown.length) { notelist.append(el("p", "empty", filter === "open" ? "No open notes on this cut. Pause the video and add one." : "Nothing here yet.")); return; }
+    let names = {};
+    try { const ids = [...new Set(shown.map(n => n.author).filter(Boolean))]; if (user && ids.length) names = await user.profiles(ids); } catch (e) {}
+    for (const n of shown) {
+      const row = el("div", "note" + (n.status === "done" ? " done" : ""));
+      const w = el("button", "when", fmt(n.t)); w.type = "button"; w.onclick = () => seek(n.t);
+      row.append(w, el("div", "body", n.text || ""));
+      const meta = el("div", "meta");
+      const st = n.status === "done" ? ["done", "Done"] : n.status === "fixed" ? ["fixed", "Fixed by Claude, check it"] : ["", "Open"];
+      meta.append(el("span", "state " + st[0], st[1]));
+      meta.append(el("span", null, ((names[n.author] && names[n.author].name) || "Someone") + (n.created ? " · " + new Date(n.created).toLocaleDateString() : "")));
+      const toggle = el("button", "link", n.status === "done" ? "Reopen" : "Mark done"); toggle.type = "button";
+      toggle.onclick = () => write(db.doc("notes/" + n.id).update({ status: n.status === "done" ? "open" : "done" }));
+      meta.append(toggle);
+      if (me && n.author === me) { const del = el("button", "link", "Delete"); del.type = "button"; del.onclick = () => write(db.doc("notes/" + n.id).delete()); meta.append(del); }
+      row.append(meta);
+      if (n.reply) { const r = el("div", "reply"); const b = el("b", null, "Claude: "); r.append(b, document.createTextNode(esc(n.reply))); row.append(r); }
+      notelist.append(row);
+    }
+  }
+
+  async function write(p) { try { await p; } catch (e) { status(e && e.code === "invalid_argument" ? "You can view notes but not change them with your access level." : "That change didn't save. Try again in a moment."); } }
+  function seek(t) { video.currentTime = t; video.pause(); lockedT = null; tick(); }
+  function tick() {
+    const t = lockedT ?? video.currentTime;
+    $("stamp").textContent = fmt(t);
+    const d = video.duration; $("played").style.width = (d && isFinite(d) ? 100 * video.currentTime / d : 0) + "%";
+  }
+  video.addEventListener("timeupdate", tick); video.addEventListener("seeked", tick);
+  video.addEventListener("loadedmetadata", () => { renderPins(); tick(); });
+  $("timeline").addEventListener("click", (e) => { const r = e.currentTarget.getBoundingClientRect(); if (video.duration) seek(video.duration * (e.clientX - r.left) / r.width); });
+  $("stamp").onclick = () => { lockedT = video.currentTime; video.pause(); tick(); $("notetext").focus(); };
+  const ta = $("notetext");
+  ta.addEventListener("focus", () => { if (lockedT == null) { lockedT = video.currentTime; } video.pause(); tick(); });
+  ta.addEventListener("input", () => { $("add").disabled = !ta.value.trim() || !db || !cur; });
+  ta.addEventListener("keydown", (e) => { if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) { e.preventDefault(); $("add").click(); } });
+  $("add").onclick = async () => {
+    const text = ta.value.trim(); if (!text || !db || !cur) return;
+    const t = Math.round(((lockedT ?? video.currentTime) || 0) * 10) / 10;
+    $("add").disabled = true;
+    try {
+      await db.collection("notes").add({ ad: cur.id, t, text, status: "open", author: me, created: new Date().toISOString(), reply: "" });
+      ta.value = ""; lockedT = null; tick(); status("");
+    } catch (e) { status(e && e.code === "invalid_argument" ? "Your access level can read notes but not add them." : "The note didn't save. Try again in a moment."); }
+    $("add").disabled = !ta.value.trim();
+  };
+  document.querySelectorAll(".filters button").forEach(b => b.onclick = () => {
+    filter = b.dataset.f; document.querySelectorAll(".filters button").forEach(x => x.setAttribute("aria-pressed", String(x === b))); renderNotes();
+  });
+  window.addEventListener("hashchange", selectFromHash);
+
+  (async () => {
+    const timer = setTimeout(() => status("Can't reach the review data yet. It will appear when the connection returns."), 10000);
+    try {
+      db = await window.claude?.use("db");
+      user = await window.claude?.use("user");
+      me = user ? await user.id() : null;
+    } catch (e) {}
+    if (!db) { clearTimeout(timer); list.textContent = ""; list.append(el("p", "empty", "Open this page in Claude while signed in to see the ads and notes.")); return; }
+    db.collection("ads").onSnapshot(s => {
+      if (!s.metadata.fromCache) { clearTimeout(timer); status(""); }
+      ads = s.docs.map(d => ({ id: d.id, ...d.data() })).sort((a, b) => String(b.added || "").localeCompare(String(a.added || "")));
+      renderAds(); selectFromHash();
+    }, e => { clearTimeout(timer); status("The ad list can't be loaded (" + e.code + ")."); });
+    db.collection("notes").onSnapshot(s => {
+      allNotes = s.docs.map(d => ({ id: d.id, ...d.data() }));
+      notes = cur ? allNotes.filter(n => n.ad === cur.id) : [];
+      renderAds(); renderNotes();
+    }, e => status("Notes can't be loaded right now (" + e.code + ")."));
+  })();
+})();
+</script>

@@ -1,0 +1,44 @@
+QA please (you wrote the copy and production tables in this chat). Watch the three H1 cuts (public links, ~94 s each, 1080x1920 previews):
+- COM471 Europe: https://tempfile.redpandaai.co/kieai/12239740/comfortwear/pixar3v2/COM471_H1_preview.mp4
+- COM472 Nurse: https://tempfile.redpandaai.co/kieai/12239740/comfortwear/pixar3v2/COM472_H1_preview.mp4
+- COM473 Plus-size theme park: https://tempfile.redpandaai.co/kieai/12239740/comfortwear/pixar3v2/COM473_H1_preview.mp4
+The attached file qa_tables.md lists every shot of each H1 (time, duration, VO words, what is on screen, super), the H2/H3 hook shots (the body after each hook is identical to H1), and the hook cards + end card.
+Format: VO = Sarah (ElevenLabs v3) at ~185 wpm, house captions (2-4 words), supers top-third, hook card mid-frame during the hook, end card + pulsing arrow, light marimba bed.
+
+What I need, per ad:
+1. Shots where the picture contradicts or misses its VO words (wrong noun/emotion, product at the wrong moment, a shoe that is not ours where ours should be).
+2. Compliance: claims in VO + on screen (approved: doctor-recommended, podiatrist-recommended, 30-day money-back guarantee, 500,000+ customers, HSA/FSA eligible; offer 60% off sitewide + free shipping, ends Dec 5), Meta personal-attribute risk, Disney IP (no Disney characters/ears/castle in frames).
+3. Hooks: is each H1/H2/H3 opener + card strong enough? Swap anything?
+4. Supers/cards: cut or change anything (the text is yours; give exact new text).
+5. Overall: does it hit the quality bar of the Pixar pimple-patch reference (every shot moving, clear metaphors, emotional arc)? Top 3 improvements.
+Answer as a numbered fix list: ad, hook/shot #, problem, exact fix. For a new visual, pick from what exists: the generated clips below (8 s each, any in-point), 4 claim stills (doctor, podiatrist, HSA card, guarantee seal), or our real footage (product close-ups, women/nurses walking in our shoes, fabric stretch, 3D x-ray render of our shoe, 5-star review screen). Ask for a new generation only if critical.
+
+Generated clips:
+- V_foam: The foot presses down slowly and heavily; the cute yellow foam bubbles under it start smiling, then sweat and groan, then get crushed flat into a thin
+- V_heel: The worried heel-bone character jolts down again and again onto the hard stone through the crushed foam; each impact sends bright red shockwave rings 
+- V_perry: The pink braided tendon character stretches tighter and tighter, sweating and groaning, glowing hotter red; the camera tracks along his fibers as smal
+- V_weight: The heavy iron weight drops and smashes the marshmallow cushion completely flat; then the camera whip-pans right to the teal arch-keystone character, 
+- V_rocker: The foot presses down and the teal arch-keystone support holds the arch up confidently; then the shoe rolls smoothly forward from heel to toe on its c
+- V471_h1: She clutches her heel and her face crumples, tears rolling down; in the background her husband keeps walking away taking photos; slow push-in on her f
+- V471_h2: She happily holds up the pink sneakers, squeezes the soft sole, winks, then tucks them into the open suitcase with excitement; gentle camera arc.
+- V471_h3: Camera follows behind her as she limps slowly on the cobblestones; her husband ahead keeps walking and disappears around the corner; she stops and sig
+- V471_c01: She walks happily toward camera on the cobblestones, then her foot lands on an uneven stone, her ankle wobbles and she winces sharply and slows down, 
+- V471_c02: She limps painfully up toward the steps, then sinks down to sit on a step, pulls her foot up and rubs her heel in despair while tourists pass.
+- V471_c03: Close-up: she presses her thumb deep into the squishy pink sole and it sinks in softly, she laughs delightedly; then the camera pulls back to show the
+- V471_c08: The shoe floats gently and slowly rotates 180 degrees in the golden sunbeam, catching sparkling highlights on the knit; dust motes drift.
+- V471_c10: The couple walk briskly and happily arm-in-arm toward camera through the festive piazza, laughing; then the camera tilts down to her feet striding eas
+- V472_h1: She leans on the desk, squeezes her eyes shut in pain and shifts her weight off one foot; the younger nurse behind glances over with concern; slow pus
+- V472_c02: She angrily kicks off the heavy clog, the second one falls to the floor, then she leans forward exhausted, holding her bare arch with both hands and s
+- V472_h3: Rain streams down the windshield; she sits barefoot with eyes closed, lets out a long tired breath and rests her head back on the seat; slow push-in.
+- V472_c01: She walks briskly toward camera reading her chart, then her heel lands hard on the shiny floor, she winces, slows down and steadies herself against th
+- V472_c03: She smiles cheerfully as she finishes tying the laces of her pastel sneakers, pats them and stands up ready for her shift; soft morning light.
+- V472_c08: The shoe floats gently above the plinth and slowly rotates 180 degrees, catching crisp highlights; soft bokeh of the hospital behind.
+- V472_c10: She walks briskly and smiles warmly down the festive corridor toward camera, nodding to someone; then the camera tilts down to her feet striding easil
+- V473_h1: The woman on the bench looks down at her sore bare foot, her lip trembles and her eyes fill with tears; people walk by in the soft background; slow ge
+- V473_h2: Slow-motion: the foot steps down hard and the puffy pink sole squashes completely flat on the asphalt, wobbling; then the next step lands heavily.
+- V473_h3: She smiles bravely and waves her daughter toward the ride; the girl runs off happily with her balloon; then Clara's smile fades and she slumps, holdin
+- V473_c01: She walks happily toward camera checking the map, then her heel strikes the hot asphalt, she winces and slows, reaching for a planter beside her; came
+- V473_c02: She sinks onto the stone wall, pulls off the squashed pink sneaker and rubs her arch with a pained sigh while the carousel turns behind.
+- V473_c03: Close-up: she presses her thumb deep into the squishy pink sole, it sinks softly, she giggles with delight and hugs the shoe.
+- V473_c08: The shoe floats and slowly rotates 180 degrees above the pedestal as confetti drifts down and the ferris wheel turns softly behind.
+- V473_c10: Mother and daughter walk joyfully hand in hand toward camera down the sunset promenade, laughing; then the camera tilts down to Clara's feet striding 

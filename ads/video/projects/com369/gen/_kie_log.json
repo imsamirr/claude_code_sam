@@ -1,0 +1,55 @@
+{
+ "_uploads": {},
+ "K_insole_cmp": {
+  "task": "5fc2a86ac2b9050715da766a5fef4797",
+  "kind": "image",
+  "prompt": "Photorealistic vertical smartphone photo, natural window light, shallow depth of field. A woman's hands hold two removable shoe insoles side by side over a wooden table: on the left a brand-new thick, fluffy light-grey memory-foam insole, visibly plump; on the right the same insole after months of wear, crushed completely flat and thin like cardboard, dark heel and forefoot pressure marks, creased. A plain light-grey knit walking sneaker with no logo lies on the table behind, out of focus. No text, no logos, no brand marks. Looks like real user-generated content, slight handheld feel.",
+  "state": "success",
+  "t": 1796061361.6383967,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_b6e8a29721203382a6a0dd7823230124.png",
+  "credits": 18.0
+ },
+ "K_insole_pinch": {
+  "task": "17bdeb3f0fd7cad6bd6c2625b5f19389",
+  "kind": "image",
+  "prompt": "Photorealistic vertical smartphone macro photo, natural window light. Close-up side view of a woman's thumb and forefinger pinching the heel area of a worn-out light-grey memory-foam shoe insole: the foam is crushed paper-thin and hard, with a dark flattened heel imprint; the fingers almost touch through it. Wooden table and a plain light-grey knit sneaker with no logo blurred behind. No text, no logos. Looks like real user-generated content.",
+  "state": "success",
+  "t": 1796061363.6490145,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_1173233840ed2bcca2814e1fe341aee0.png",
+  "credits": 18.0
+ },
+ "_spend": [
+  {
+   "jobs": "gen/jobs_insole.json",
+   "before": 6146.49,
+   "after": 6110.49,
+   "used": 36.0,
+   "at": "2026-11-30 17:56:42"
+  },
+  {
+   "jobs": "gen/jobs_insole_v.json",
+   "before": 6040.49,
+   "after": 6040.49,
+   "used": 0.0,
+   "at": "2026-11-30 18:09:15"
+  }
+ ],
+ "V_insole_cmp": {
+  "task": "35251921a2a4a4d5a31093a040f48741",
+  "kind": "video",
+  "prompt": "Realistic handheld smartphone video. The left hand squeezes the new fluffy grey insole and it springs back thick; then the right hand presses and bends the dark worn insole, which stays completely flat, thin and stiff like cardboard. Natural light, slight handheld movement, no text, no talking, quiet room sound.",
+  "state": "success",
+  "t": 1796061415.979041,
+  "url": "https://tempfile.aiquickdraw.com/v/0d3fb9ec029fa3ad19f1798fb56b441f_0_1796061552.mp4",
+  "credits": 35.0
+ },
+ "V_insole_pinch": {
+  "task": "ea8c5f8550767fd5d615079760a123a8",
+  "kind": "video",
+  "prompt": "Realistic handheld smartphone macro video. The thumb and finger pinch the worn-out insole at the heel again and again; the foam is crushed flat and does not bounce back; then the hand taps the hard flat insole on the wooden table. Natural light, slight handheld movement, no text, no talking, quiet room sound.",
+  "state": "success",
+  "t": 1796061418.0225775,
+  "url": "https://tempfile.aiquickdraw.com/v/c821cff1cf933ea4c00f842a0d87ebc1_0_1796061538.mp4",
+  "credits": 35.0
+ }
+}

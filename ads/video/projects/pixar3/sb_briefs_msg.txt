@@ -1,0 +1,24 @@
+Using the Pixar DR playbook you wrote in this chat, please write 3 complete Pixar-style 3D animated video ad briefs for ComfortWear Ortho shoes. Samir (the brand owner) asked for these specifically.
+
+USER REQUIREMENTS (from Samir, verbatim intent):
+- Three concepts: (1) Europe Travel, (2) Nurse, (3) Plus-Sized woman at Disney.
+- "Make them emotional and aggressive hooks and copy. Similar to a controversial/drama style ad." He wants drama: stakes, a villain, twists, conflict, a moment that makes people comment.
+- These are a capability test: he wants to see what we can create in animation, so make each one distinct.
+
+FACTS YOU CAN'T SEE:
+- Ad codes: COM471 Europe Travel, COM472 Nurse, COM473 Plus-Sized Disney. Product: ComfortWear Ortho (orthopedic shoe, women 45-75).
+- Offer (current, use in every CTA): Black Friday Sale, 60% OFF SITEWIDE + free shipping, ends December 5th. 30-day money-back guarantee.
+- Approved claims ONLY: doctor-recommended, podiatrist-recommended, 30-day money-back guarantee, 500,000+ customers, HSA/FSA eligible. Doctor/podiatrist characters are allowed (fictional, unnamed or obviously fictional).
+- Never: "orthopedic approved", cure/treatment claims, instant relief, extra-wide / fits-everyone promises, shipping speed, invented stats/studies/percentages, invented reviews or star counts presented as real, named real doctors.
+- Meta policy: never assert the viewer's personal attributes ("you're overweight", "your feet hurt"). For the plus-size concept, the character can be plus-size in the story; the hook can call out "plus-size women" but not tell the viewer what she is.
+- Production: Pixar-quality 3D, 9:16, generated as stills (Nano Banana Pro) then animated as 4-8 s clips (Veo 3.1). Each generated clip gives ~1-2 cuts. Budget ~18 generated clips per ad, so about 25-32 shots per ad total including reused clips. Apply your Hybrid Bridge Rule: at ~50% the 3D shoe becomes real product footage, and we cut in real women walking in the shoes (from our library). Don't put readable text, brand logos or competitor logos inside generated frames (we add captions/supers in the edit). Competitor brands can be named in VO if you want, but the generated shoes must be generic.
+- VO: one female narrator voice (ElevenLabs v3), ~185-195 wpm. Length: 60-75 s body + hook.
+- Name the persona each brief is written for (from your avatar_personas research).
+
+DELIVERABLE PER CONCEPT (please follow this structure exactly so I can produce from it):
+1. Persona, angle, villain, the twist.
+2. Three hooks H1/H2/H3: each = VO line(s) (first 3-5 s) + on-screen hook card text (2 lines max, first line is the red callout) + the opening shot description. The three hooks share one body.
+3. Body VO script (one continuous read), with the CTA.
+4. Scene list, numbered, ~25-32 shots: for each shot give: the exact VO words it covers, shot type (GEN = generated / REAL = our library footage / REUSE of shot N), a keyframe image prompt (full, self-contained, describes characters by their style-bible names and look), a motion prompt for the clip (camera + action, 1-2 sentences), and any super (top headline) text if that beat needs one.
+5. Style bible for the concept: each character (age, body, hair, face, outfit, palette, expressions), each set, palette, lens/lighting, and a negative prompt.
+Write the 3 briefs to an output file (e.g. outputs/PIXAR_BRIEFS_COM471-473.md) and give me the summary in chat.

@@ -1,0 +1,57 @@
+balance 8799.49
+submitted V_heel 64398f9e62872eb846ae2460183691ef
+submitted V_perry 49953129c90a0676de6c11a6485d4522
+submitted V_weight 326e02a4aa2dd2466ad3f189858cf5a8
+submitted V_rocker b050be18b3c9197749a5bc3e8e5e0f4c
+submitted V471_h1 3597c9f488f34aa7279d3a864f09a191
+submitted V471_h2 e2ea5bcbcddc0c51dc66cbbea1bc71bf
+submitted V471_h3 f7709be035886c74411e4c55be196547
+submitted V471_c01 99695789f67081730add9760532e9142
+submitted V471_c02 1b20f4f2d8539b2089753e3fb02041cf
+submitted V471_c03 b497153cb209b5cfdf321fc943df08dd
+submitted V471_c08 f190e3e9bbbee55627d1639ec1c58a31
+submitted V471_c10 52a18a0fd788f28bb8f64312e888c4df
+submitted V472_h1 cc0c29ee9eb45c2498025be6694fb4b7
+submitted V472_c02 da95c2e08fdce60ae330dbdc9e249cb5
+submitted V472_h3 0e21cefcaf5d67920ce2e3d94349a6e6
+submitted V472_c01 a30d63066d7e4f5a7ea0e0a7e46e6b98
+submitted V472_c03 0e19ee39dcd99c51f1472b4d191987e1
+submitted V472_c08 672cce034b143a2b0f4fb6acf3fdeedf
+submitted V472_c10 024ad932dad781d1d58eb0bd2ab98ad7
+submitted V473_h1 ad551f26e5b86537db37f3dd788106ae
+submitted V473_h2 9d5b123168a553c781674af75b713c9d
+submitted V473_h3 b993ea74695c85d163bee1a46039a443
+submitted V473_c01 de11637cdd1a6fcd98550fbb4793405e
+submitted V473_c02 40337d9d274bd4ef63892ddd4917f8a1
+submitted V473_c03 80722a7c8801d2418abe8a5ca4a51443
+submitted V473_c08 c10b6eec233d541bc6ea455ed4ca7522
+submitted V473_c10 4c20fce1d04f120179d63aebf64341bf
+done V_perry 3925146
+done V_heel 3522334
+done V_weight 2291629
+done V_rocker 2684900
+done V471_h1 3493609
+done V471_h2 2128989
+done V471_c01 3283828
+done V471_c02 3344268
+done V471_c03 2418861
+done V472_h1 1967763
+done V472_c01 1991824
+done V471_h3 3114721
+done V471_c08 2465623
+done V471_c10 5547170
+done V472_c02 2304300
+done V472_h3 3186255
+done V472_c03 1913082
+done V472_c08 2721272
+done V472_c10 3017871
+done V473_c01 4064205
+done V473_c02 3050495
+done V473_c08 4384632
+FAIL V473_h1 I can't generate the video you requested right now due to interests of third-party content providers. Please edit your prompt and try again.
+done V473_c03 2943562
+done V473_h2 5799637
+done V473_c10 4698596
+done V473_h3 2919646
+project credits (sum of creditsConsumed, all jobs in this outdir): 1142.0
+balance 7997.49 used 802.0 still pending []

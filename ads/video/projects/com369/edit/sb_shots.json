@@ -1,0 +1,1572 @@
+[
+ {
+  "shot": "H1_01",
+  "sec": "H1",
+  "vo": "You don't have a foot problem, darling...",
+  "visual": "Plus-size woman (50s) struggling to step down from clinic exam bed, wincing in acute foot pain as bare heel strikes hard linoleum.",
+  "source": "LIB:PLUS_BED_FOOT",
+  "must": "Plus-size woman wincing visibly as bare foot hits clinic floor.",
+  "super": "NOT A FOOT PROBLEM...",
+  "card": ""
+ },
+ {
+  "shot": "H1_02",
+  "sec": "H1",
+  "vo": "it's a weight problem.",
+  "visual": "Over-the-shoulder shot of male doctor in white coat looking down at clipboard chart, speaking dismissively without eye contact.",
+  "source": "LIB:DOC_DESK",
+  "must": "Doctor in white coat looking down at clipboard without eye contact.",
+  "super": "...IT'S A WEIGHT PROBLEM",
+  "card": ""
+ },
+ {
+  "shot": "H2_01",
+  "sec": "H2",
+  "vo": "Come back and see me",
+  "visual": "Plus-size woman (50s) standing on mechanical clinic scale, looking down nervously as the nurse slides the balance weight.",
+  "source": "MIX:woman-standing-on-bathroom-scales",
+  "must": "Overweight woman's feet on mechanical balance beam scale.",
+  "super": "COME BACK AND SEE ME...",
+  "card": ""
+ },
+ {
+  "shot": "H2_02",
+  "sec": "H2",
+  "vo": "when you lose 30 pounds.",
+  "visual": "Doctor at clinic desk crossing arms, shaking head dismissively, and writing briskly on prescription pad.",
+  "source": "MIX:doctor-writing-prescription",
+  "must": "Doctor making dismissive hand gesture across consultation desk.",
+  "super": "...WHEN YOU LOSE 30 LBS",
+  "card": ""
+ },
+ {
+  "shot": "H3_01",
+  "sec": "H3",
+  "vo": "At this weight, your knees are",
+  "visual": "Plus-size woman (55) pulling herself up stairs by the handrail, wincing and clutching both hands to aching knee.",
+  "source": "LIB:Broll going upstairs slowly",
+  "must": "Woman grimacing while clutching aching knee on staircase.",
+  "super": "YOUR KNEES ARE DOING...",
+  "card": ""
+ },
+ {
+  "shot": "H3_02",
+  "sec": "H3",
+  "vo": "doing the work of two people.",
+  "visual": "Doctor in consultation office pointing condescendingly at an x-ray joint diagram while patient looks down disheartened.",
+  "source": "LIB:DOC_EXAM_BED",
+  "must": "Doctor pointing at joint diagram while patient sits dejectedly.",
+  "super": "...THE WORK OF TWO PEOPLE",
+  "card": ""
+ },
+ {
+  "shot": "P1_01",
+  "sec": "P1",
+  "vo": "I used to dismiss patients with",
+  "visual": "Mature female doctor in clinic office sitting at desk, looking directly at camera with somber, confessional expression.",
+  "source": "MIX:female-doctor-in-white-coat-in-her-office-talking",
+  "must": "Mature female doctor looking directly at camera with somber confessional expression.",
+  "super": "I OWE MY PATIENTS AN APOLOGY",
+  "card": ""
+ },
+ {
+  "shot": "P1_02",
+  "sec": "P1",
+  "vo": "lines like that. And I owe",
+  "visual": "Doctor at clinic desk looking down at patient medical records, shaking head slowly with genuine regret.",
+  "source": "TT:mature female doctor looking at medical chart regret",
+  "must": "Doctor shaking head slowly with regret while looking down.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P1_03",
+  "sec": "P1",
+  "vo": "them a massive apology.",
+  "visual": "Female doctor taking off reading glasses and looking up into camera with deep sincerity.",
+  "source": "TT:female doctor taking off glasses tired clinic",
+  "must": "Doctor taking off glasses and looking up with sincere expression.",
+  "super": "A MASSIVE APOLOGY",
+  "card": ""
+ },
+ {
+  "shot": "P1_04",
+  "sec": "P1",
+  "vo": "The ones who came to my",
+  "visual": "Plus-size woman (50s) walking slowly into clinic exam room with visible limp, hand on door frame.",
+  "source": "TT:plus size woman limping down clinic hallway",
+  "must": "Plus-size woman limping slowly into clinic room.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P1_05",
+  "sec": "P1",
+  "vo": "office with aching feet.",
+  "visual": "Close-up of plus-size woman's bare swollen foot on exam paper, wincing as she rubs heel.",
+  "source": "LIB:PLUS_BED_FOOT",
+  "must": "Hands rubbing red, swollen heel on clinic exam table.",
+  "super": "ACHING FEET",
+  "card": ""
+ },
+ {
+  "shot": "P1_06",
+  "sec": "P1",
+  "vo": "Sore knees. A back that hurt",
+  "visual": "Senior woman sitting down heavily on sofa, clutching both hands to aching knee then wincing at lower back.",
+  "source": "LIB:Larissa_Mom_Foot pain 01-03",
+  "must": "Woman gripping sore knee and grimacing from lower back pain.",
+  "super": "SORE KNEES & BACK PAIN",
+  "card": ""
+ },
+ {
+  "shot": "P1_07",
+  "sec": "P1",
+  "vo": "after a simple trip to the",
+  "visual": "Overweight woman pushing metal grocery cart in store aisle, visibly leaning her upper body over the handle to unload her spine.",
+  "source": "TT:exhausted woman pushing grocery cart leaning aisle",
+  "must": "Woman leaning heavy body weight over grocery cart handle.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P1_08",
+  "sec": "P1",
+  "vo": "grocery store. And heard the same",
+  "visual": "Woman in parking lot trying to lift a grocery bag into car trunk, pausing and grimacing with hand on lower back.",
+  "source": "TT:woman putting groceries in car trunk back pain",
+  "must": "Woman pausing in grocery trunk loading to grab aching lower back.",
+  "super": "JUST A GROCERY TRIP",
+  "card": ""
+ },
+ {
+  "shot": "P1_09",
+  "sec": "P1",
+  "vo": "answer: \"You need to lose weight.\"",
+  "visual": "Male doctor in clinic (Dr. Jesse) speaking sternly while pointing pen at clipboard chart, detached from patient.",
+  "source": "LIB:DOC_DESK",
+  "must": "Doctor coldly gesturing with pen at medical chart.",
+  "super": "\"YOU NEED TO LOSE WEIGHT\"",
+  "card": ""
+ },
+ {
+  "shot": "P1_10",
+  "sec": "P1",
+  "vo": "I should have looked further. Because",
+  "visual": "Patient sitting on exam table looking down at floor with slumped shoulders and crushed, humiliated posture.",
+  "source": "LIB:PLUS_BED_PAIN",
+  "must": "Overweight woman with slumped shoulders and downcast eyes.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P1_11",
+  "sec": "P1",
+  "vo": "when I made their weight the",
+  "visual": "Close-up of doctor's pen tapping repeatedly on 'BMI / WEIGHT' line on paper intake form.",
+  "source": "MIX:doctor-writing-prescription",
+  "must": "Doctor's pen tapping on weight / BMI line on clipboard form.",
+  "super": "MAKING WEIGHT THE WHOLE STORY",
+  "card": ""
+ },
+ {
+  "shot": "P1_12",
+  "sec": "P1",
+  "vo": "whole conversation, I missed a question",
+  "visual": "Mature female doctor leaning forward at clinic desk, looking into camera with earnest, troubled expression.",
+  "source": "MIX:female-doctor-in-white-coat-in-her-office-talking",
+  "must": "Female doctor leaning forward earnestly toward camera.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P1_13",
+  "sec": "P1",
+  "vo": "that deserved an answer: \"What",
+  "visual": "Doctor's hand decisively sliding the weight chart away and pointing down toward the patient's feet.",
+  "source": "LIB:DOC_EXAM_BED",
+  "must": "Hand pushing medical chart aside and gesturing down.",
+  "super": "THE MISSED QUESTION",
+  "card": ""
+ },
+ {
+  "shot": "P1_14",
+  "sec": "P1",
+  "vo": "are you wearing on your feet?\"",
+  "visual": "Downward shot of patient's worn-out, crushed-sole walking shoes on clinic floor.",
+  "source": "LIB:Senior_Unhappy with old shoe",
+  "must": "Close-up of beaten-up, collapsed everyday walking shoes on linoleum floor.",
+  "super": "\"WHAT ARE YOU WEARING ON YOUR FEET?\"",
+  "card": ""
+ },
+ {
+  "shot": "P2_01",
+  "sec": "P2",
+  "vo": "You're told to walk more.",
+  "visual": "Plus-size woman in workout tee standing outside on pavement, looking anxiously down at fitness tracker watch.",
+  "source": "TT:plus size woman checking smart watch walking workout",
+  "must": "Overweight woman checking fitness watch hesitantly on sidewalk.",
+  "super": "\"JUST WALK MORE\"",
+  "card": ""
+ },
+ {
+  "shot": "P2_02",
+  "sec": "P2",
+  "vo": "But walking is what hurts.",
+  "visual": "Close-up of heavy woman's feet taking slow, strained strides on hard sidewalk, wincing at each footfall.",
+  "source": "LIB:topview walking clips",
+  "must": "Strained, heavy footsteps on hard concrete pavement.",
+  "super": "WALKING IS WHAT HURTS",
+  "card": ""
+ },
+ {
+  "shot": "P2_03",
+  "sec": "P2",
+  "vo": "So you push through. Cut",
+  "visual": "Woman walking on suburban road, jaw clenched, grimacing through knee and heel agony.",
+  "source": "TT:overweight woman walking in pain grimacing street",
+  "must": "Woman grimacing with clenched jaw as she tries to walk through pain.",
+  "super": "PUSHING THROUGH",
+  "card": ""
+ },
+ {
+  "shot": "P2_04",
+  "sec": "P2",
+  "vo": "the walk short. Find somewhere",
+  "visual": "Woman stopping abruptly on sidewalk, holding lower back and scanning park for a bench.",
+  "source": "TT:tired woman stopping on walk looking for bench",
+  "must": "Woman abruptly stopping mid-walk, looking around desperately for a seat.",
+  "super": "CUTTING IT SHORT",
+  "card": ""
+ },
+ {
+  "shot": "P2_05",
+  "sec": "P2",
+  "vo": "to sit. And eventually, you",
+  "visual": "Woman collapsing heavily onto a park bench or bus stop seat, sighing with head in hands.",
+  "source": "LIB:Broll female in pain while sitting in a chair",
+  "must": "Heavy woman slumping onto bench in complete exhaustion.",
+  "super": "LOOKING FOR A PLACE TO SIT",
+  "card": ""
+ },
+ {
+  "shot": "P2_06",
+  "sec": "P2",
+  "vo": "start thinking your body is",
+  "visual": "Woman sitting alone on sofa in dim room, looking down at her body and legs with sadness.",
+  "source": "MIX:woman-sitting-on-couch-with-lower-back-pain",
+  "must": "Woman looking down at herself with disheartened, defeated expression.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P2_07",
+  "sec": "P2",
+  "vo": "the problem. Weight can contribute",
+  "visual": "Woman stepping onto home bathroom scale, looking down at high number on digital display.",
+  "source": "MIX:woman-standing-on-bathroom-scales",
+  "must": "Feet on bathroom scale with digital weight readout.",
+  "super": "BLAMING YOUR BODY",
+  "card": ""
+ },
+ {
+  "shot": "P2_08",
+  "sec": "P2",
+  "vo": "to pain. But that doesn't",
+  "visual": "Mature female doctor sitting at desk, shaking head firmly and speaking with compassionate authority.",
+  "source": "MIX:female-doctor-in-white-coat-in-her-office-talking",
+  "must": "Female doctor shaking head in disagreement, eyes fixed on viewer.",
+  "super": "WEIGHT IS NOT THE WHOLE STORY",
+  "card": ""
+ },
+ {
+  "shot": "P2_09",
+  "sec": "P2",
+  "vo": "mean it explains everything. And",
+  "visual": "Doctor holding a 3D anatomical foot model at desk, pointing to the structural arch and heel bones.",
+  "source": "TT:podiatrist explaining foot model arch anatomy",
+  "must": "Doctor demonstrating arch and bone structure on anatomical foot model.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P2_10",
+  "sec": "P2",
+  "vo": "it certainly doesn't mean you",
+  "visual": "Over-the-shoulder shot of doctor gently holding patient's hand or speaking directly across desk.",
+  "source": "MIX:physician-checks-womans-spine",
+  "must": "Doctor leaning in with reassuring, supportive demeanor.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P2_11",
+  "sec": "P2",
+  "vo": "have to reach a number on",
+  "visual": "Close-up of a digital bathroom scale being slid under a bathroom vanity, out of sight.",
+  "source": "TT:sliding bathroom scale away under vanity",
+  "must": "Foot kicking bathroom scale away under cabinet.",
+  "super": "FORGET THE NUMBER ON THE SCALE",
+  "card": ""
+ },
+ {
+  "shot": "P2_12",
+  "sec": "P2",
+  "vo": "the scale before your comfort",
+  "visual": "Plus-size woman (50s) smiling softly as she relaxes in an armchair with her feet resting up comfortably.",
+  "source": "MIX:plus-sized-woman-posing-confidently-in-front-of-a-mirror",
+  "must": "Woman exhaling with relief and gentle smile in living room.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P2_13",
+  "sec": "P2",
+  "vo": "deserves attention.",
+  "visual": "Female doctor looking directly into camera with steady, affirming gaze, nodding reassuringly.",
+  "source": "MIX:female-doctor-in-white-coat-in-her-office-talking",
+  "must": "Female doctor nodding with affirming, validating expression.",
+  "super": "YOUR COMFORT MATTERS NOW",
+  "card": ""
+ },
+ {
+  "shot": "P3_01",
+  "sec": "P3",
+  "vo": "Here's the part I should have",
+  "visual": "Mature female doctor leaning across her desk, tapping finger on the table for emphasis.",
+  "source": "MIX:female-doctor-in-white-coat-in-her-office-talking",
+  "must": "Doctor leaning in intently toward camera.",
+  "super": "WHAT I OVERLOOKED",
+  "card": ""
+ },
+ {
+  "shot": "P3_02",
+  "sec": "P3",
+  "vo": "paid more attention to: The shoes.",
+  "visual": "Montage cut: closet floor packed with various expensive brand-name sneakers lying around.",
+  "source": "LIB:BROLL showing expensive runners in the closet going unused",
+  "must": "Closet floor with multiple pairs of brand-name running shoes.",
+  "super": "THE WRONG SHOES",
+  "card": ""
+ },
+ {
+  "shot": "P3_03",
+  "sec": "P3",
+  "vo": "A shoe can look comfortable and",
+  "visual": "Hands holding a plush-looking trendy running shoe, bending it and inspecting thick outsole.",
+  "source": "UGC:com458/hoka",
+  "must": "Hands turning over a trendy maximalist sneaker.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P3_04",
+  "sec": "P3",
+  "vo": "still be the wrong fit for",
+  "visual": "Close-up of foot spilling over the sides of a tight, narrow athletic shoe.",
+  "source": "TT:wide foot overflowing narrow sneaker sides",
+  "must": "Plus-size foot bulging over the upper of an athletic sneaker.",
+  "super": "LOOKS COMFY \u2260 RIGHT FIT",
+  "card": ""
+ },
+ {
+  "shot": "P3_05",
+  "sec": "P3",
+  "vo": "your feet. Take Hoka. You",
+  "visual": "Woman unboxing bright Hoka Bondi / Clifton shoe with thick rocker sole from box.",
+  "source": "UGC:com458/hoka",
+  "must": "Hoka shoe with prominent thick oversized foam sole clearly visible.",
+  "super": "BRAND #1: HOKA",
+  "card": ""
+ },
+ {
+  "shot": "P3_06",
+  "sec": "P3",
+  "vo": "see that thick sole and think,",
+  "visual": "Close-up of fingers measuring the huge 2-inch thick foam stack height of a Hoka shoe.",
+  "source": "UGC:com458/hoka",
+  "must": "Fingers pinching thick maximalist foam midsole.",
+  "super": "MASSIVE FOAM SOLE",
+  "card": ""
+ },
+ {
+  "shot": "P3_07",
+  "sec": "P3",
+  "vo": "\"Finally. Enough cushioning.\" But if the",
+  "visual": "Woman stepping into Hoka sneaker on carpet, bouncing on heel expecting plush comfort.",
+  "source": "TT:trying on hoka shoes bouncing heel cushioning",
+  "must": "Woman putting on Hoka and bouncing on heel.",
+  "super": "\"FINALLY, ENOUGH CUSHIONING?\"",
+  "card": ""
+ },
+ {
+  "shot": "P3_08",
+  "sec": "P3",
+  "vo": "pair you're wearing feels too bulky",
+  "visual": "Overhead tracking shot of woman walking in Hokas, feet looking clumsy and clunky with wide footprint.",
+  "source": "UGC:com458/hoka",
+  "must": "Clunky, oversized shoe silhouette looking clumsy during stride.",
+  "super": "TOO BULKY & OVERSIZED",
+  "card": ""
+ },
+ {
+  "shot": "P3_09",
+  "sec": "P3",
+  "vo": "or unsteady when you turn, more",
+  "visual": "Slow-motion side shot of woman turning a corner on asphalt, ankle visibly wobbling on top of tall foam.",
+  "source": "UGC:com458/hoka",
+  "must": "Visible lateral ankle wobble on high foam stack when pivoting.",
+  "super": "UNSTEADY WHEN TURNING",
+  "card": ""
+ },
+ {
+  "shot": "P3_10",
+  "sec": "P3",
+  "vo": "foam isn't answering what you need.",
+  "visual": "Podiatrist / doctor in office holding Hoka shoe, twisting and compressing the tall foam with hands.",
+  "source": "TT:podiatrist demonstrating hoka stack height instability",
+  "must": "Doctor demonstrating lateral squish and high center of gravity on thick shoe.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P3_11",
+  "sec": "P3",
+  "vo": "It might cause more trouble if",
+  "visual": "Close-up of foot stepping on an uneven sidewalk crack, shoe tilting dangerously sideways.",
+  "source": "TT:stepping on curb crack ankle wobbling high sole",
+  "must": "Shoe catching sidewalk crack and tilting abruptly.",
+  "super": "UNEVEN GROUND HAZARD",
+  "card": ""
+ },
+ {
+  "shot": "P3_12",
+  "sec": "P3",
+  "vo": "your steps don't feel steady on",
+  "visual": "Woman halting her step on gravel path, reaching for railing or fence to regain balance.",
+  "source": "TT:woman losing balance stepping off curb elderly",
+  "must": "Woman grabbing fence to catch balance after unsteady foot placement.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P3_13",
+  "sec": "P3",
+  "vo": "the ground, increasing the risk of",
+  "visual": "Slow-motion close-up of ankle rolling sharply outward over tall foam edge during footstrike.",
+  "source": "UGC:com458/hoka",
+  "must": "Slow-motion ankle roll outward over thick foam edge.",
+  "super": "ANKLE ROLL RISK",
+  "card": ""
+ },
+ {
+  "shot": "P3_14",
+  "sec": "P3",
+  "vo": "a twisted ankle.",
+  "visual": "Woman sitting on park curb holding twisted ankle, grimacing with shoe partially kicked off.",
+  "source": "LIB:Senior_Unhappy with old shoe",
+  "must": "Woman holding clutching ankle in pain sitting on curb.",
+  "super": "TWISTED ANKLES",
+  "card": ""
+ },
+ {
+  "shot": "P4_01",
+  "sec": "P4",
+  "vo": "Then there's New Balance. They",
+  "visual": "Hands pulling a classic grey New Balance sneaker (574 / 990 style) out of box onto table.",
+  "source": "UGC:com429/newbalance",
+  "must": "Classic New Balance 'N' logo sneaker clearly visible.",
+  "super": "BRAND #2: NEW BALANCE",
+  "card": ""
+ },
+ {
+  "shot": "P4_02",
+  "sec": "P4",
+  "vo": "have wider-than-average styles, which might",
+  "visual": "Shoe store shelf showing New Balance 'Wide / 2E' tag on box, customer inspecting width.",
+  "source": "UGC:com429/newbalance",
+  "must": "Wide width sizing label on shoe box or insole.",
+  "super": "WIDE STYLES PROMISE",
+  "card": ""
+ },
+ {
+  "shot": "P4_03",
+  "sec": "P4",
+  "vo": "seem like a solution. But",
+  "visual": "Plus-size woman trying on New Balance shoe, smiling initially at the extra toe width.",
+  "source": "TT:trying on new balance wide sneakers store mirror",
+  "must": "Woman looking down at wide shoes on foot in store mirror.",
+  "super": "SEEMS LIKE A FIX...",
+  "card": ""
+ },
+ {
+  "shot": "P4_04",
+  "sec": "P4",
+  "vo": "many styles lack structural arch",
+  "visual": "Podiatrist / clinician bending a New Balance shoe completely in half, showing zero shank resistance under arch.",
+  "source": "UGC:com429/newbalance",
+  "must": "Shoe folding in half easily under hand pressure with no rigid arch shank.",
+  "super": "NO STRUCTURAL ARCH",
+  "card": ""
+ },
+ {
+  "shot": "P4_05",
+  "sec": "P4",
+  "vo": "support, which means your feet",
+  "visual": "Hand removing factory insole from New Balance shoe, showing paper-thin flat foam with no arch contour.",
+  "source": "LIB:Broll nurse furiously taking off the insole of a non-CW shoes",
+  "must": "Paper-thin, completely flat factory insole pulled from sneaker.",
+  "super": "FLAT FACTORY INSOLES",
+  "card": ""
+ },
+ {
+  "shot": "P4_06",
+  "sec": "P4",
+  "vo": "have to work harder to",
+  "visual": "Close-up of bare plus-size foot bearing weight on floor, tendons on top of foot straining visibly.",
+  "source": "LIB:PLUS_BED_FOOT",
+  "must": "Foot tendons straining under body weight on floor.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P4_07",
+  "sec": "P4",
+  "vo": "support your body weight. This",
+  "visual": "Rear-angle walking shot: woman's heels striking ground with heavy downward load.",
+  "source": "LIB:topview walking clips",
+  "must": "Heavy downward load on heel strike from rear view.",
+  "super": "CARRYING FULL BODY LOAD",
+  "card": ""
+ },
+ {
+  "shot": "P4_08",
+  "sec": "P4",
+  "vo": "can cause overpronation over time,",
+  "visual": "Rear view close-up of ankle collapsing sharply inward (overpronation) during gait on treadmill/hallway.",
+  "source": "UGC:com429/overpronation",
+  "must": "Clear inward collapse of the ankle joint and Achilles tendon line.",
+  "super": "OVERPRONATION (ANKLE COLLAPSE)",
+  "card": ""
+ },
+ {
+  "shot": "P4_09",
+  "sec": "P4",
+  "vo": "so your foot arches flatten",
+  "visual": "Slow-motion side profile: arch of the foot pancaking completely flat against the shoe insole upon impact.",
+  "source": "TT:flat feet arch collapsing under pressure slow motion",
+  "must": "Arch flattening down to 180 degrees under weight.",
+  "super": "ARCHES FLATTEN",
+  "card": ""
+ },
+ {
+  "shot": "P4_10",
+  "sec": "P4",
+  "vo": "and roll too far inward",
+  "visual": "Front-angle tracking shot: knees and ankles knocking inward with every stride.",
+  "source": "TT:inward rolling feet gait analysis knees knocking",
+  "must": "Ankles and feet rolling inward on each step.",
+  "super": "ROLLING INWARD",
+  "card": ""
+ },
+ {
+  "shot": "P4_11",
+  "sec": "P4",
+  "vo": "with every step, straining the",
+  "visual": "Woman sitting on bed rubbing her tight, inflamed Achilles tendon and inner ankle.",
+  "source": "LIB:Larissa_Mom_Foot pain 01-03",
+  "must": "Fingers pinching tight Achilles and inner ankle tendon.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P4_12",
+  "sec": "P4",
+  "vo": "muscles and tendons.",
+  "visual": "Close-up of woman's hands massaging throbbing calf muscle with painful grimace on face.",
+  "source": "LIB:Female_Back and foot pain",
+  "must": "Hands digging into strained, tight calf muscle.",
+  "super": "STRAINING MUSCLES & TENDONS",
+  "card": ""
+ },
+ {
+  "shot": "P5_01",
+  "sec": "P5",
+  "vo": "Skechers is another brand that",
+  "visual": "Hands picking up a pair of Skechers slip-on sneakers from store display rack.",
+  "source": "UGC:com429/skechers",
+  "must": "Skechers shoe with recognizable 'S' logo clearly visible.",
+  "super": "BRAND #3: SKECHERS",
+  "card": ""
+ },
+ {
+  "shot": "P5_02",
+  "sec": "P5",
+  "vo": "I see a lot of",
+  "visual": "Doctor in consultation office nodding and talking, holding up two fingers to count common mistakes.",
+  "source": "MIX:female-doctor-in-white-coat-in-her-office-talking",
+  "must": "Doctor in clinic white coat speaking directly to camera.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P5_03",
+  "sec": "P5",
+  "vo": "people pick. They are affordable",
+  "visual": "Price tag on Skechers sneaker showing affordable $49 / $59 price tag in retail store.",
+  "source": "UGC:com429/skechers",
+  "must": "Affordable retail price tag on sneaker box.",
+  "super": "AFFORDABLE & POPULAR",
+  "card": ""
+ },
+ {
+  "shot": "P5_04",
+  "sec": "P5",
+  "vo": "and have a memory foam",
+  "visual": "Close-up of insole stamped with 'Air-Cooled Memory Foam' logo in metallic lettering.",
+  "source": "UGC:com429/skechers",
+  "must": "'Memory Foam' label stamped on shoe insole.",
+  "super": "MEMORY FOAM PROMISE",
+  "card": ""
+ },
+ {
+  "shot": "P5_05",
+  "sec": "P5",
+  "vo": "sole, which seems like a",
+  "visual": "Thumb pressing down into soft, squishy memory foam inside a brand-new shoe, sinking in easily.",
+  "source": "UGC:com429/skechers",
+  "must": "Thumb pressing deep into marshmallow-soft new memory foam.",
+  "super": "FEELS SOFT IN STORE...",
+  "card": ""
+ },
+ {
+  "shot": "P5_06",
+  "sec": "P5",
+  "vo": "great option. But that marshmallow-like",
+  "visual": "Customer smiling in shoe store aisle, feeling the plush softness with her hand.",
+  "source": "TT:trying on skechers walking store feeling squishy foam",
+  "must": "Customer pressing inside of shoe and nodding approvingly.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P5_07",
+  "sec": "P5",
+  "vo": "foam tends to wear down",
+  "visual": "Cut to an older, heavily worn Skechers insole removed from a shoe, visibly creased and compressed.",
+  "source": "UGC:com429/skechers",
+  "must": "Worn-out, discolored, crushed memory foam insole.",
+  "super": "WEARS DOWN FAST",
+  "card": ""
+ },
+ {
+  "shot": "P5_08",
+  "sec": "P5",
+  "vo": "quickly, and it ends up",
+  "visual": "Macro close-up comparing thickness: brand new fluffy insole side-by-side with paper-thin crushed insole.",
+  "source": "LIB:OSCS_Comparison 01-02",
+  "must": "Side-by-side comparison of thick new foam vs. completely pancaked used foam.",
+  "super": "PACKS DOWN FLAT",
+  "card": ""
+ },
+ {
+  "shot": "P5_09",
+  "sec": "P5",
+  "vo": "packing down into a thin,",
+  "visual": "Fingers trying to pinch the worn-out insole: thumb and forefinger meet with almost zero cushion left.",
+  "source": "UGC:com429/skechers",
+  "must": "Fingers pinching flattened insole showing paper-thin density.",
+  "super": "THIN & HARDENED",
+  "card": ""
+ },
+ {
+  "shot": "P5_10",
+  "sec": "P5",
+  "vo": "dense, hardened layer. Once flattened,",
+  "visual": "Tapping the hardened flattened insole against a wooden table, making a sharp, solid knocking sound.",
+  "source": "TT:tapping flattened rock hard memory foam insole table",
+  "must": "Insole behaving like stiff cardboard when tapped against hard surface.",
+  "super": "ZERO CUSHION REMAINING",
+  "card": ""
+ },
+ {
+  "shot": "P5_11",
+  "sec": "P5",
+  "vo": "all shock absorption is lost,",
+  "visual": "Slow-motion heel strike on concrete: shockwave visibly vibrating up woman's ankle and leg on impact.",
+  "source": "TT:heel strike impact shockwave walking concrete slow mo",
+  "must": "Hard jarring heel strike directly against pavement.",
+  "super": "SHOCK ABSORPTION LOST",
+  "card": ""
+ },
+ {
+  "shot": "P5_12",
+  "sec": "P5",
+  "vo": "which can lead to heel",
+  "visual": "Woman wincing in pain as she gets out of bed, grabbing her heel in agony on bare floor.",
+  "source": "LIB:Senior_Foot Pain",
+  "must": "Woman clutching painful heel right after waking up.",
+  "super": "HEEL PAIN & SPURS",
+  "card": ""
+ },
+ {
+  "shot": "P5_13",
+  "sec": "P5",
+  "vo": "pain, fatigue in your calves,",
+  "visual": "Woman sitting on edge of bed massaging rock-hard, knotted calf muscles with both hands.",
+  "source": "LIB:Larissa_Mom_Foot pain 01-03",
+  "must": "Hands firmly working tight knots in calf muscles.",
+  "super": "CALF FATIGUE",
+  "card": ""
+ },
+ {
+  "shot": "P5_14",
+  "sec": "P5",
+  "vo": "and even strain on your knees.",
+  "visual": "Woman standing up from chair, groaning and placing both hands squarely over aching knee caps.",
+  "source": "LIB:Broll female in pain while sitting in a chair",
+  "must": "Woman grimacing while clutching both knee caps upon standing.",
+  "super": "KNEE STRAIN",
+  "card": ""
+ },
+ {
+  "shot": "P6_01",
+  "sec": "P6",
+  "vo": "So instead of starting with a",
+  "visual": "Female doctor in clinic sitting at desk, shaking head and making sweeping 'wipe the slate clean' hand gesture.",
+  "source": "MIX:female-doctor-in-white-coat-in-her-office-talking",
+  "must": "Doctor making dismissive hand wave across desk.",
+  "super": "STOP CHASING BRAND NAMES",
+  "card": ""
+ },
+ {
+  "shot": "P6_02",
+  "sec": "P6",
+  "vo": "brand name, let's start with",
+  "visual": "B-roll cut of brand logos on shoe boxes being pushed off screen.",
+  "source": "LIB:Broll Throwing Away BadShoes",
+  "must": "Brand-name sneakers pushed out of frame.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P6_03",
+  "sec": "P6",
+  "vo": "what your feet need. When",
+  "visual": "Doctor pointing to four bullet points on a dry-erase board in her clinic office.",
+  "source": "TT:podiatrist writing foot checklist on clinic whiteboard",
+  "must": "Doctor writing checklist points on white board.",
+  "super": "WHAT YOUR FEET ACTUALLY NEED",
+  "card": ""
+ },
+ {
+  "shot": "P6_04",
+  "sec": "P6",
+  "vo": "you're carrying more weight, there's",
+  "visual": "Full-body shot of plus-size woman (50s) walking across a living room floor in socks, showing natural body load.",
+  "source": "LIB:PLUS_BED_PAIN",
+  "must": "Overweight woman walking across room with natural body weight.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P6_05",
+  "sec": "P6",
+  "vo": "more load on your feet.",
+  "visual": "Close-up of bare foot pressing into plush carpet, toes and ball spreading under body weight.",
+  "source": "LIB:topview walking clips",
+  "must": "Bare foot pressing down firmly bearing full load.",
+  "super": "INCREASED LOAD UNDERFOOT",
+  "card": ""
+ },
+ {
+  "shot": "P6_06",
+  "sec": "P6",
+  "vo": "That makes the details worth",
+  "visual": "Doctor holding a flexible tape measure against the width and arch of an orthopedic shoe.",
+  "source": "TT:podiatrist measuring shoe width with measuring tape",
+  "must": "Tape measure showing generous width across forefoot.",
+  "super": "DETAILS THAT MATTER",
+  "card": ""
+ },
+ {
+  "shot": "P6_07",
+  "sec": "P6",
+  "vo": "looking at. You need room",
+  "visual": "Top-down view of toes spreading out freely inside a wide, anatomically shaped footwear outline.",
+  "source": "LIB:Wide Toe Box 01-06",
+  "must": "Toes clearly splaying outward with generous room.",
+  "super": "#1: WIDE TOE ROOM",
+  "card": ""
+ },
+ {
+  "shot": "P6_08",
+  "sec": "P6",
+  "vo": "across the front, so your",
+  "visual": "Hands comparing a pointy narrow sneaker toe box side-by-side with a wide rounded ergonomic toe box.",
+  "source": "LIB:OSCS_Comparison 01-02",
+  "must": "Side-by-side: narrow cramped shoe vs. wide natural toe box.",
+  "super": "NO SQUEEZED TOES",
+  "card": ""
+ },
+ {
+  "shot": "P6_09",
+  "sec": "P6",
+  "vo": "toes aren't squeezed. Cushioning underfoot,",
+  "visual": "Finger pressing into thick, responsive orthopedic insole, bouncing right back instantly.",
+  "source": "LIB:Cushion 01",
+  "must": "Responsive insole foam bouncing back immediately upon release.",
+  "super": "#2: RESPONSIVE CUSHIONING",
+  "card": ""
+ },
+ {
+  "shot": "P6_10",
+  "sec": "P6",
+  "vo": "to soften the feeling of",
+  "visual": "Foot stepping down smoothly on hard ceramic tile, showing soft compression without bottoming out.",
+  "source": "LIB:topview walking clips",
+  "must": "Smooth foot strike on hard tile with visible shock absorption.",
+  "super": "SOFTENS EVERY STEP",
+  "card": ""
+ },
+ {
+  "shot": "P6_11",
+  "sec": "P6",
+  "vo": "each step. Firm, protective support",
+  "visual": "Hands holding an orthopedic insole, thumb pressing up against the rigid contoured arch shank from below.",
+  "source": "LIB:Arch Support",
+  "must": "Thumb pressing arch from below, showing zero sag or collapse.",
+  "super": "#3: STRUCTURAL ARCH SUPPORT",
+  "card": ""
+ },
+ {
+  "shot": "P6_12",
+  "sec": "P6",
+  "vo": "through the arch. And an",
+  "visual": "Side profile of foot resting perfectly supported in an anatomical arch cradle.",
+  "source": "LIB:Broll showing arch on shoe heel to toe",
+  "must": "Clean gap-free contact along the entire length of the arch.",
+  "super": "TOTAL ARCH CRADLE",
+  "card": ""
+ },
+ {
+  "shot": "P6_13",
+  "sec": "P6",
+  "vo": "upper that accommodates your foot",
+  "visual": "Two hands stretching the elastic breathable knit upper of a shoe laterally, showing massive stretch.",
+  "source": "LIB:Adaptive Stretch Fabric 01-02",
+  "must": "Two hands stretching shoe upper fabric wide apart easily.",
+  "super": "#4: ADAPTIVE STRETCH UPPER",
+  "card": ""
+ },
+ {
+  "shot": "P6_14",
+  "sec": "P6",
+  "vo": "comfortably, rather than pressing into",
+  "visual": "Foot sliding effortlessly into stretch knit collar without laces digging into bunions or high instep.",
+  "source": "LIB:Slip On",
+  "must": "Foot sliding smoothly into stretch shoe with zero pinch points.",
+  "super": "NO PINCHING OR DIGGING",
+  "card": ""
+ },
+ {
+  "shot": "P6_15",
+  "sec": "P6",
+  "vo": "it. Those are the features",
+  "visual": "Doctor holding shoe up to camera, pointing out all four zones (toe box, upper, arch, sole).",
+  "source": "MIX:female-doctor-in-white-coat-in-her-office-talking",
+  "must": "Doctor holding up shoe and pointing to key zones.",
+  "super": "THE 4 ESSENTIAL FEATURES",
+  "card": ""
+ },
+ {
+  "shot": "P6_16",
+  "sec": "P6",
+  "vo": "I want you to look for.",
+  "visual": "Doctor nodding with direct, confident eye contact.",
+  "source": "MIX:female-doctor-in-white-coat-in-her-office-talking",
+  "must": "Doctor nodding affirmatively directly into camera lens.",
+  "super": "LOOK FOR THESE 4",
+  "card": ""
+ },
+ {
+  "shot": "P7_01",
+  "sec": "P7",
+  "vo": "And that brings me to ComfortWear.",
+  "visual": "Hero unboxing: female hands opening a sleek ComfortWear box, lifting out pair of Ortho Stretch shoes.",
+  "source": "LIB:Larissa_Mom_Holding shoes 01-07",
+  "must": "ComfortWear Ortho Stretch shoes lifted out of retail box.",
+  "super": "MEET COMFORTWEAR",
+  "card": ""
+ },
+ {
+  "shot": "P7_02",
+  "sec": "P7",
+  "vo": "Their Ortho Stretch model solves",
+  "visual": "Full 360-degree turntable rotation of the ComfortWear Ortho Stretch shoe on clean clinic desk.",
+  "source": "LIB:Larissa_Mom_Showing 3 OSCS",
+  "must": "Clean, crisp 360 rotation of the Ortho Stretch shoe.",
+  "super": "THE ORTHO STRETCH",
+  "card": ""
+ },
+ {
+  "shot": "P7_03",
+  "sec": "P7",
+  "vo": "all of these problems at once.",
+  "visual": "Mature woman (55) holding both shoes up proudly with a bright, genuine smile.",
+  "source": "LIB:OSCS_Senior_Happy wearing new shoes",
+  "must": "Woman smiling warmly holding pair of Ortho Stretch shoes.",
+  "super": "ALL 4 PROBLEMS SOLVED",
+  "card": ""
+ },
+ {
+  "shot": "P7_04",
+  "sec": "P7",
+  "vo": "The wide toe box finally",
+  "visual": "Nurse in scrubs demonstrating the wide toe box on Ortho Stretch, spreading fingers across the front.",
+  "source": "LIB:Wide Toe Box 01-06",
+  "must": "Nurse demonstrating wide, rounded anatomical toe box.",
+  "super": "ANATOMICAL WIDE TOE BOX",
+  "card": ""
+ },
+ {
+  "shot": "P7_05",
+  "sec": "P7",
+  "vo": "gives your toes room to",
+  "visual": "Top-down view of plus-size woman's foot inside shoe, toes splaying freely with zero overlap.",
+  "source": "LIB:Wide Toe Box 01-06",
+  "must": "Toes visibly relaxing and splaying inside generous toe box.",
+  "super": "ROOM TO SPLAY NATURALLY",
+  "card": ""
+ },
+ {
+  "shot": "P7_06",
+  "sec": "P7",
+  "vo": "breathe and splay naturally. The",
+  "visual": "Close-up of breathable perforated knit texture across forefoot allowing airflow.",
+  "source": "LIB:Adaptive Stretch Fabric 01-02",
+  "must": "Breathable knit mesh detail across forefoot.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P7_07",
+  "sec": "P7",
+  "vo": "built-in arch support adds a",
+  "visual": "Nurse in scrubs pressing insole arch firmly, showing resilient structural rebound under heavy pressure.",
+  "source": "LIB:Arch Support",
+  "must": "Nurse pressing down hard on built-in arch contour.",
+  "super": "BUILT-IN ARCH SUPPORT",
+  "card": ""
+ },
+ {
+  "shot": "P7_08",
+  "sec": "P7",
+  "vo": "resilient foundation beneath your feet",
+  "visual": "Side cutaway / macro angle of the multi-layer orthotic sole construction supporting the medial arch.",
+  "source": "LIB:Broll showing arch on shoe heel to toe",
+  "must": "Clear profile of firm ergonomic arch contour underfoot.",
+  "super": "RESILIENT FOUNDATION",
+  "card": ""
+ },
+ {
+  "shot": "P7_09",
+  "sec": "P7",
+  "vo": "that doesn't collapse under load,",
+  "visual": "Heavy downward weight applied to shoe on table, arch remains rigid and perfectly supported.",
+  "source": "LIB:Arch Support",
+  "must": "Arch maintaining shape under direct heavy downward force.",
+  "super": "DOES NOT COLLAPSE UNDER LOAD",
+  "card": ""
+ },
+ {
+  "shot": "P7_10",
+  "sec": "P7",
+  "vo": "preventing overpronation. The adaptive cushioning",
+  "visual": "Rear walking angle: ankle stays completely vertical and aligned with calf during entire stride in Ortho Stretch.",
+  "source": "LIB:topview walking clips",
+  "must": "Straight vertical ankle alignment with zero inward roll.",
+  "super": "PREVENTS OVERPRONATION",
+  "card": ""
+ },
+ {
+  "shot": "P7_11",
+  "sec": "P7",
+  "vo": "helps make everyday steps feel",
+  "visual": "Slow-motion heel strike in Ortho Stretch: honeycomb/cushion outsole absorbing impact smoothly.",
+  "source": "LIB:Cushion 01",
+  "must": "Outsole cushioning visibly absorbing heel strike shock.",
+  "super": "ADAPTIVE SHOCK ABSORPTION",
+  "card": ""
+ },
+ {
+  "shot": "P7_12",
+  "sec": "P7",
+  "vo": "softer on hard tile or",
+  "visual": "Woman walking gracefully across shiny supermarket hard tile floor in Ortho Stretch shoes.",
+  "source": "LIB:OSCS_Female_Buying groceries 01-02",
+  "must": "Confident walking strides across reflective hard supermarket tile.",
+  "super": "SOFT ON HARD TILE",
+  "card": ""
+ },
+ {
+  "shot": "P7_13",
+  "sec": "P7",
+  "vo": "asphalt. And the stretchable, premium",
+  "visual": "Woman walking on outdoor asphalt road with smooth, springy bounce in her step.",
+  "source": "LIB:Montage 01-12",
+  "must": "Comfortable, springy steps on outdoor asphalt pavement.",
+  "super": "SOFT ON ASPHALT",
+  "card": ""
+ },
+ {
+  "shot": "P7_14",
+  "sec": "P7",
+  "vo": "upper completely accommodates your foot's",
+  "visual": "Two hands stretching the upper fabric side-to-side, showing four-way elastic flexibility.",
+  "source": "LIB:Adaptive Stretch Fabric 01-02",
+  "must": "Two hands demonstrating 4-way elastic stretch of upper knit.",
+  "super": "STRETCHABLE PREMIUM UPPER",
+  "card": ""
+ },
+ {
+  "shot": "P7_15",
+  "sec": "P7",
+  "vo": "unique shape without friction or",
+  "visual": "Woman with bunions / wide feet slipping foot in; knit upper gently wraps contour with zero red marks.",
+  "source": "LIB:Slip On",
+  "must": "Knit upper conforming seamlessly over wide foot with no bulging.",
+  "super": "CONFORMS TO YOUR SHAPE",
+  "card": ""
+ },
+ {
+  "shot": "P7_16",
+  "sec": "P7",
+  "vo": "digging into your skin.",
+  "visual": "Close-up of padded collar around ankle showing zero chafing, soft seamless fabric against skin.",
+  "source": "LIB:Adaptive Stretch Fabric 01-02",
+  "must": "Seamless, soft ankle collar resting gently against skin.",
+  "super": "ZERO PINCHING OR FRICTION",
+  "card": ""
+ },
+ {
+  "shot": "P8_01",
+  "sec": "P8",
+  "vo": "When you finally give your",
+  "visual": "Female doctor in clinic smiling warmly and gesturing with both hands outward.",
+  "source": "MIX:female-doctor-in-white-coat-in-her-office-talking",
+  "must": "Doctor smiling warmly with affirming hand gestures.",
+  "super": "THE RIGHT FOUNDATION",
+  "card": ""
+ },
+ {
+  "shot": "P8_02",
+  "sec": "P8",
+  "vo": "body the right foundation, the",
+  "visual": "Close-up of woman's feet stepping smoothly into pair of black Ortho Stretch slip-ons.",
+  "source": "LIB:Slip On",
+  "must": "Feet sliding effortlessly into Ortho Stretch shoes.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P8_03",
+  "sec": "P8",
+  "vo": "timeline of how your body",
+  "visual": "Full-screen graphic timeline banner appears: 'THE RECOVERY TIMELINE' over smiling woman.",
+  "source": "LIB:Montage 01-12",
+  "must": "Woman standing tall with visible comfort.",
+  "super": "THE RECOVERY TIMELINE",
+  "card": "TIMELINE: DAY 3 \u2192 WEEK 1 \u2192 WEEK 2"
+ },
+ {
+  "shot": "P8_04",
+  "sec": "P8",
+  "vo": "recovers is remarkable. By day",
+  "visual": "Kinetic text card overlay top-left: 'DAY 3: MORNING RELIEF'.",
+  "source": "LIB:Montage 01-12",
+  "must": "Bright, uplifting morning light in bedroom.",
+  "super": "DAY 3: MORNING RELIEF",
+  "card": ""
+ },
+ {
+  "shot": "P8_05",
+  "sec": "P8",
+  "vo": "three of wearing them, that",
+  "visual": "Woman (50s) swinging legs out of bed in the morning, placing feet down without flinching.",
+  "source": "TT:woman stepping out of bed pain free morning",
+  "must": "Feet touching bedroom floor smoothly without wincing.",
+  "super": "NO MORNING HEEL SHOCK",
+  "card": ""
+ },
+ {
+  "shot": "P8_06",
+  "sec": "P8",
+  "vo": "deep, throbbing ache you usually",
+  "visual": "Woman standing up from bed immediately and taking confident first morning steps across carpet.",
+  "source": "TT:happy woman walking out of bedroom morning energetic",
+  "must": "Woman walking forward smoothly right after standing up.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P8_07",
+  "sec": "P8",
+  "vo": "feel in your heels right",
+  "visual": "Macro shot of woman's heels resting comfortably in the deep cupped heel seat of the Ortho Stretch.",
+  "source": "LIB:Broll showing arch on shoe heel to toe",
+  "must": "Deep contoured heel cup cushioning the heel.",
+  "super": "DEEP HEEL CRADLE",
+  "card": ""
+ },
+ {
+  "shot": "P8_08",
+  "sec": "P8",
+  "vo": "after waking up starts to",
+  "visual": "Verified customer review overlay top-right: '5 Stars - My first morning steps used to make me cry. Now I just get up and walk!'",
+  "source": "LIB:5 star reviews",
+  "must": "5-star customer review card overlay visible top-right.",
+  "super": "HEEL PAIN QUIETS DOWN",
+  "card": ""
+ },
+ {
+  "shot": "P8_09",
+  "sec": "P8",
+  "vo": "quiet down. Your feet stop",
+  "visual": "Woman walking down wooden staircase at home comfortably without clutching handrail in fear.",
+  "source": "LIB:Montage 01-12",
+  "must": "Woman walking down stairs naturally and smoothly.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P8_10",
+  "sec": "P8",
+  "vo": "burning by the afternoon because",
+  "visual": "Sunlight streaming through living room window at 3 PM; woman walking across hardwood floor in Ortho Stretch.",
+  "source": "LIB:Montage 01-12",
+  "must": "Woman active at home in afternoon with no fatigue.",
+  "super": "NO AFTERNOON BURNING",
+  "card": ""
+ },
+ {
+  "shot": "P8_11",
+  "sec": "P8",
+  "vo": "the muscles aren't working overtime",
+  "visual": "Slow-motion side angle: arch and plantar fascia resting fully supported on the anatomical footbed.",
+  "source": "LIB:Arch Support",
+  "must": "Continuous anatomical support keeping arch muscles relaxed.",
+  "super": "MUSCLES STOP WORKING OVERTIME",
+  "card": ""
+ },
+ {
+  "shot": "P8_12",
+  "sec": "P8",
+  "vo": "just to keep you upright.",
+  "visual": "Plus-size woman standing upright comfortably, shoulders relaxed, smiling.",
+  "source": "MIX:plus-sized-woman-posing-confidently-in-front-of-a-mirror",
+  "must": "Woman standing relaxed with tall, easy posture.",
+  "super": "NATURAL UPRIGHT POSTURE",
+  "card": ""
+ },
+ {
+  "shot": "P8_13",
+  "sec": "P8",
+  "vo": "After one week, the benefits",
+  "visual": "Kinetic text card overlay top-left: 'WEEK 1: THE KINETIC CHAIN'.",
+  "source": "LIB:Montage 01-12",
+  "must": "Text badge indicating Week 1 milestone.",
+  "super": "WEEK 1: THE KINETIC CHAIN",
+  "card": ""
+ },
+ {
+  "shot": "P8_14",
+  "sec": "P8",
+  "vo": "travel up your kinetic chain.",
+  "visual": "Upward camera pan from shoes on pavement -> straight ankles -> stable knees -> relaxed hips.",
+  "source": "TT:camera tilt up from orthotic shoes to knees to hips",
+  "must": "Continuous camera tilt up from feet to knees to hips showing clean alignment.",
+  "super": "FEET \u2192 ANKLES \u2192 KNEES \u2192 BACK",
+  "card": ""
+ },
+ {
+  "shot": "P8_15",
+  "sec": "P8",
+  "vo": "Because your ankles are no",
+  "visual": "Rear walking comparison: side-by-side video clip. Left: old shoes collapsing inward. Right: Ortho Stretch perfectly upright.",
+  "source": "LIB:OSCS_Comparison 01-02",
+  "must": "Side-by-side comparison of ankle stability.",
+  "super": "ANKLES NO LONGER ROLL",
+  "card": ""
+ },
+ {
+  "shot": "P8_16",
+  "sec": "P8",
+  "vo": "longer rolling inward, your knees",
+  "visual": "Close-up of woman's knees stepping forward in straight, natural tracking motion without knocking.",
+  "source": "LIB:topview walking clips",
+  "must": "Clean, straight knee tracking during walking stride.",
+  "super": "PROPER JOINT ALIGNMENT",
+  "card": ""
+ },
+ {
+  "shot": "P8_17",
+  "sec": "P8",
+  "vo": "stop taking a pounding, and",
+  "visual": "Woman (55) walking outdoors in park, hands swinging freely, knees bending smoothly with no grimace.",
+  "source": "LIB:Montage 01-12",
+  "must": "Effortless knee flexion during outdoor walking.",
+  "super": "KNEES STOP TAKING A POUNDING",
+  "card": ""
+ },
+ {
+  "shot": "P8_18",
+  "sec": "P8",
+  "vo": "that tightness in your calves",
+  "visual": "Woman stretching her leg forward gently, calf muscles long and relaxed.",
+  "source": "TT:mature woman stretching calf leg easily park bench",
+  "must": "Calf muscle relaxed and flexible.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P8_19",
+  "sec": "P8",
+  "vo": "begins to fade. By week",
+  "visual": "Kinetic text card overlay top-left: 'WEEK 2: YOUR LIFE BACK'.",
+  "source": "LIB:Montage 01-12",
+  "must": "Text badge for Week 2 milestone.",
+  "super": "WEEK 2: YOUR LIFE BACK",
+  "card": ""
+ },
+ {
+  "shot": "P8_20",
+  "sec": "P8",
+  "vo": "two, you'll realize something incredible:",
+  "visual": "Woman smiling in sunlit kitchen, turning around with a bowl in hand, humming to herself.",
+  "source": "LIB:Larissa_Mom_Washing dishes",
+  "must": "Woman smiling happily while moving around bright kitchen.",
+  "super": "SOMETHING INCREDIBLE HAPPENS",
+  "card": ""
+ },
+ {
+  "shot": "P8_21",
+  "sec": "P8",
+  "vo": "you're standing at the kitchen",
+  "visual": "Wide shot: woman standing comfortably at kitchen counter chopping vegetables on cutting board.",
+  "source": "LIB:Larissa_Mom_Washing dishes",
+  "must": "Woman standing flat-footed at kitchen counter chopping food.",
+  "super": "COOKING WITHOUT SITTING",
+  "card": ""
+ },
+ {
+  "shot": "P8_22",
+  "sec": "P8",
+  "vo": "counter making dinner, or walking",
+  "visual": "Close-up of her feet in black Ortho Stretch shoes resting comfortably on hard kitchen linoleum.",
+  "source": "LIB:Larissa_Mom_Washing dishes",
+  "must": "Ortho Stretch shoes on hard kitchen floor while cooking.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P8_23",
+  "sec": "P8",
+  "vo": "through the grocery store, and",
+  "visual": "Woman pushing shopping cart down grocery store cereal aisle with brisk, confident pace.",
+  "source": "LIB:OSCS_Female_Buying groceries 01-02",
+  "must": "Woman walking briskly pushing supermarket cart.",
+  "super": "FULL GROCERY RUNS",
+  "card": ""
+ },
+ {
+  "shot": "P8_24",
+  "sec": "P8",
+  "vo": "you haven't looked for a",
+  "visual": "Camera tracks with woman passing right by a store rest bench without even looking at it.",
+  "source": "LIB:Broll while walking in the grocery with the CW shoes ON",
+  "must": "Woman walking past bench without pausing or looking for a seat.",
+  "super": "NEVER LOOKING FOR A SEAT",
+  "card": ""
+ },
+ {
+  "shot": "P8_25",
+  "sec": "P8",
+  "vo": "place to sit once. Your",
+  "visual": "Customer review overlay top-right: '5 Stars - Did my entire Costco run without having to sit down once!'",
+  "source": "LIB:5 star reviews",
+  "must": "Real customer quote review card pinned top-right.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P8_26",
+  "sec": "P8",
+  "vo": "lower back isn't locked up.",
+  "visual": "Woman lifting a gallon of milk or watermelon effortlessly from cart to checkout belt.",
+  "source": "LIB:OSCS_Female_Buying groceries 01-02",
+  "must": "Woman bending and lifting grocery item with free, unlocked lower back.",
+  "super": "LOWER BACK UNLOCKED",
+  "card": ""
+ },
+ {
+  "shot": "P8_27",
+  "sec": "P8",
+  "vo": "You aren't cutting your day",
+  "visual": "Woman laughing with family member or friend in store parking lot loading car with ease.",
+  "source": "LIB:Montage 01-12",
+  "must": "Woman smiling and relaxed in parking lot loading trunk.",
+  "super": "NO CUTTING DAYS SHORT",
+  "card": ""
+ },
+ {
+  "shot": "P8_28",
+  "sec": "P8",
+  "vo": "short. You simply get your",
+  "visual": "Plus-size woman walking hand-in-hand with grandchild or dog in suburban park.",
+  "source": "LIB:Montage 01-12",
+  "must": "Joyful walking outdoors with dog or family.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P8_29",
+  "sec": "P8",
+  "vo": "energy, and your life, back.",
+  "visual": "Medium close-up of woman turning to camera, beaming with radiant, genuine happiness and gratitude.",
+  "source": "LIB:OSCS_Senior_Happy wearing new shoes",
+  "must": "Radiant, genuine smile of pure relief and happiness to camera.",
+  "super": "GET YOUR LIFE BACK",
+  "card": ""
+ },
+ {
+  "shot": "P9_01",
+  "sec": "P9",
+  "vo": "The goal isn't to train",
+  "visual": "B-roll of young athletes sprinting in marathon gear, deliberately contrasting with our viewer's reality.",
+  "source": "TT:marathon runners elite athletes sprinting road",
+  "must": "Fast-paced extreme marathon running footage.",
+  "super": "NOT FOR MARATHONS",
+  "card": ""
+ },
+ {
+  "shot": "P9_02",
+  "sec": "P9",
+  "vo": "for a marathon. It's to",
+  "visual": "Female doctor at desk shaking head gently, smiling with reassuring warmth.",
+  "source": "MIX:female-doctor-in-white-coat-in-her-office-talking",
+  "must": "Doctor smiling gently and shaking head.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P9_03",
+  "sec": "P9",
+  "vo": "find a pair that fits",
+  "visual": "Close-up of woman comfortably slipping on her ComfortWear shoes at front entryway.",
+  "source": "LIB:Slip On",
+  "must": "Effortless hands-free slip-on entry into Ortho Stretch.",
+  "super": "A PAIR THAT ACTUALLY FITS",
+  "card": ""
+ },
+ {
+  "shot": "P9_04",
+  "sec": "P9",
+  "vo": "your feet and makes those",
+  "visual": "Plus-size woman walking down garden path smelling flowers, moving easily and peacefully.",
+  "source": "LIB:Montage 01-12",
+  "must": "Peaceful, comfortable outdoor garden walk.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P9_05",
+  "sec": "P9",
+  "vo": "everyday moments more comfortable. So",
+  "visual": "Woman enjoying a warm cup of coffee standing by her kitchen window without shifting her feet.",
+  "source": "LIB:Larissa_Mom_Washing dishes",
+  "must": "Woman standing completely at ease enjoying coffee.",
+  "super": "EVERYDAY MOMENTS IN COMFORT",
+  "card": ""
+ },
+ {
+  "shot": "P9_06",
+  "sec": "P9",
+  "vo": "here's what I wish I'd",
+  "visual": "Doctor in clinic looking directly into camera with intense, personal empathy.",
+  "source": "MIX:female-doctor-in-white-coat-in-her-office-talking",
+  "must": "Tight, intimate framing on doctor looking directly into lens.",
+  "super": "WHAT I SHOULD HAVE SAID",
+  "card": ""
+ },
+ {
+  "shot": "P9_07",
+  "sec": "P9",
+  "vo": "said sooner: \"You deserve to",
+  "visual": "Continuous take: doctor leaning slightly closer to camera, speaking with maternal sincerity.",
+  "source": "MIX:female-doctor-in-white-coat-in-her-office-talking",
+  "must": "Doctor holding steady eye contact with warm, compassionate eyes.",
+  "super": "\"YOU DESERVE TO BE HEARD\"",
+  "card": ""
+ },
+ {
+  "shot": "P9_08",
+  "sec": "P9",
+  "vo": "be heard. And we should",
+  "visual": "Doctor's open hand reaching forward in gesture of validation and care.",
+  "source": "MIX:female-doctor-in-white-coat-in-her-office-talking",
+  "must": "Doctor's hand gesturing with warmth across desk.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P9_09",
+  "sec": "P9",
+  "vo": "look at the whole picture.\"",
+  "visual": "Over-the-shoulder shot of doctor and plus-size patient smiling together in clinic consultation.",
+  "source": "MIX:physician-checks-womans-spine",
+  "must": "Patient and doctor sharing a warm, collaborative moment.",
+  "super": "\"LOOK AT THE WHOLE PICTURE\"",
+  "card": ""
+ },
+ {
+  "shot": "P9_10",
+  "sec": "P9",
+  "vo": "Including what's under your feet.",
+  "visual": "Downward pan to ComfortWear Ortho Stretch shoes resting perfectly balanced on the floor.",
+  "source": "LIB:Larissa_Mom_Showing 3 OSCS",
+  "must": "Clean, grounded shot of Ortho Stretch shoes on the floor.",
+  "super": "WHAT'S UNDER YOUR FEET",
+  "card": ""
+ },
+ {
+  "shot": "P10_01",
+  "sec": "P10",
+  "vo": "Before you buy another pair",
+  "visual": "Montage shot: flashy store wall displaying expensive $180+ designer running shoes.",
+  "source": "LIB:BROLL showing expensive runners in the closet going unused",
+  "must": "Wall of expensive athletic shoes in retail store.",
+  "super": "STOP BUYING TRENDY LOGOS",
+  "card": ""
+ },
+ {
+  "shot": "P10_02",
+  "sec": "P10",
+  "vo": "based on a trendy logo,",
+  "visual": "Hands tossing an overpriced, rigid brand-name shoe onto closet floor.",
+  "source": "LIB:Broll Throwing Away BadShoes",
+  "must": "Overpriced shoe dropped or tossed aside into closet.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P10_03",
+  "sec": "P10",
+  "vo": "take a closer look at",
+  "visual": "Clean hero pedestal shot of ComfortWear Ortho Stretch in slate grey and black.",
+  "source": "LIB:Larissa_Mom_Showing 3 OSCS",
+  "must": "Clean hero shot of Ortho Stretch shoes side by side.",
+  "super": "LOOK AT COMFORTWEAR",
+  "card": ""
+ },
+ {
+  "shot": "P10_04",
+  "sec": "P10",
+  "vo": "ComfortWear. Right now they're running",
+  "visual": "Website screen recording on smartphone showing ComfortWear official homepage banner.",
+  "source": "LIB:40_ off on website",
+  "must": "Official website page on phone screen.",
+  "super": "LIMITED TIME OFFER",
+  "card": ""
+ },
+ {
+  "shot": "P10_05",
+  "sec": "P10",
+  "vo": "a sale and everything's 40%",
+  "visual": "Vibrant sale badge overlay: '40% OFF STOREWIDE' with countdown or sale banner.",
+  "source": "LIB:Broll upto 40% off sign",
+  "must": "Bold '40% OFF' promotion badge clearly readable.",
+  "super": "40% OFF STOREWIDE",
+  "card": "SPECIAL SALE: 40% OFF EVERYTHING"
+ },
+ {
+  "shot": "P10_06",
+  "sec": "P10",
+  "vo": "off, with free shipping. Plus,",
+  "visual": "Graphic badge popping up: 'FREE SHIPPING' with green checkmark next to shoe box.",
+  "source": "LIB:40_ off on website",
+  "must": "'FREE SHIPPING' badge graphic on screen.",
+  "super": "FREE SHIPPING INCLUDED",
+  "card": ""
+ },
+ {
+  "shot": "P10_07",
+  "sec": "P10",
+  "vo": "you get a 30-day money-back",
+  "visual": "Gold / blue seal animation: '30-DAY 100% MONEY-BACK GUARANTEE'.",
+  "source": "LIB:CTA animation",
+  "must": "30-day money-back guarantee badge clearly displayed.",
+  "super": "30-DAY MONEY-BACK GUARANTEE",
+  "card": ""
+ },
+ {
+  "shot": "P10_08",
+  "sec": "P10",
+  "vo": "guarantee to try them on",
+  "visual": "Woman at home opening delivery box in living room, pulling out new shoes excitedly.",
+  "source": "LIB:Larissa_Mom_Holding shoes 01-07",
+  "must": "Customer opening package in living room with delight.",
+  "super": "TRY THEM AT HOME",
+  "card": ""
+ },
+ {
+  "shot": "P10_09",
+  "sec": "P10",
+  "vo": "at home, walk around your",
+  "visual": "Woman walking on plush living room rug in Ortho Stretch shoes, smiling and taking long strides.",
+  "source": "TT:woman walking living room carpet testing shoes",
+  "must": "Woman walking comfortably across living room rug.",
+  "super": "WALK AROUND YOUR LIVING ROOM",
+  "card": ""
+ },
+ {
+  "shot": "P10_10",
+  "sec": "P10",
+  "vo": "living room, and see how",
+  "visual": "Side view: woman stepping onto kitchen hardwood, bouncing lightly on her heels with total comfort.",
+  "source": "LIB:Montage 01-12",
+  "must": "Light, pain-free heel bounces on hardwood floor.",
+  "super": "",
+  "card": ""
+ },
+ {
+  "shot": "P10_11",
+  "sec": "P10",
+  "vo": "they feel risk-free. Click below,",
+  "visual": "Animated prominent red down-arrow (\u2193) pulsing over 'SHOP 40% OFF SALE' button at bottom of screen.",
+  "source": "LIB:CTA animation",
+  "must": "Pulsing red down-arrow pointing to CTA button.",
+  "super": "100% RISK-FREE TRIAL",
+  "card": ""
+ },
+ {
+  "shot": "P10_12",
+  "sec": "P10",
+  "vo": "explore the fit and features,",
+  "visual": "Screen scroll on phone showing size selector (Wide and Extra Wide options) and color variations.",
+  "source": "LIB:40_ off on website",
+  "must": "Size and width selector options visible on phone screen.",
+  "super": "CHOOSE YOUR SIZE & WIDTH",
+  "card": ""
+ },
+ {
+  "shot": "P10_13",
+  "sec": "P10",
+  "vo": "and find your next everyday pair.",
+  "visual": "Final hero card: Ortho Stretch shoes in 3 colors, 40% OFF badge, 30-Day Guarantee seal, pulsing red arrow pointing to CTA button.",
+  "source": "LIB:CTA animation",
+  "must": "Product lineup with 40% OFF badge, 30-Day Guarantee, and prominent downward arrow to CTA button.",
+  "super": "FIND YOUR EVERYDAY PAIR",
+  "card": "CLAIM 40% OFF + FREE SHIPPING BELOW"
+ }
+]

@@ -1,0 +1,14 @@
+balance 6110.49
+submitted V_insole_cmp 35251921a2a4a4d5a31093a040f48741
+submitted V_insole_pinch ea8c5f8550767fd5d615079760a123a8
+Traceback (most recent call last):
+  File "/home/user/claude_code_sam/ads/video/projects/com369/../../scripts/kie.py", line 107, in <module>
+    run_jobs(a[0], a[1], only, force)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/claude_code_sam/ads/video/projects/com369/../../scripts/kie.py", line 85, in run_jobs
+    e = log[j["id"]]; st, res = status(e["task"])
+                                ~~~~~~^^^^^^^^^^^
+  File "/home/user/claude_code_sam/ads/video/projects/com369/../../scripts/kie.py", line 41, in status
+    if st == "success": return "success", (json.loads(d["resultJson"])["resultUrls"], d.get("creditsConsumed"))
+                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+KeyError: 'resultUrls'

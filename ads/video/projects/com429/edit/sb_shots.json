@@ -1,0 +1,1535 @@
+[
+{
+"shot": "H1_01",
+"vo": "If you want to avoid assisted living,",
+"visual": "Nurse Sarah seated at desk in slate grey scrubs, looking directly into the camera lens with serious, urgent maternal gravity; leans in slightly.",
+"tier": "PRESENTER",
+"ref": "`PRES_01` / Full Prompt: Subject: 52-year-old female nurse in slate grey scrubs. Setting: Warm clinical office. Action: Leans in with direct, sober eye contact. Camera: 9:16 vertical, eye-level medium close-up, static. Lighting: Soft morning daylight, professional."
+},
+{
+"shot": "H1_02",
+"vo": "get rid of your Skechers",
+"visual": "A hand drops a pair of well-worn grey Skechers slip-on shoes into a domestic stainless steel trash can.",
+"tier": "COMPETITOR",
+"ref": "TikTok Query: `throwing out old running shoes trash` OR `skechers shoes worn out trash bin`"
+},
+{
+"shot": "H1_03",
+"vo": "and Hokas right now.",
+"visual": "Pair of bright maximalist Hoka Bondi thick-sole sneakers being shoved aggressively off a wooden bench out of frame.",
+"tier": "COMPETITOR",
+"ref": "TikTok Query: `hoka bondi sneakers closet` OR `kicking shoes away floor frustration`"
+},
+{
+"shot": "H1_04",
+"vo": "Half the women over 65 who",
+"visual": "Two adult children (brother and sister in 40s) sitting at a kitchen island late at night reviewing brochures for senior care facilities, whispering.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_06` (Adult children whispering over care home papers). Camera: 9:16, medium shot rack focus from brochure to worried faces."
+},
+{
+"shot": "H1_05",
+"vo": "lose their independence do not lose",
+"visual": "Elderly woman sitting alone in a wheelchair near a large window, looking down at her motionless feet with sadness.",
+"tier": "UGC",
+"ref": "TikTok Query: `elderly woman alone sad wheelchair window` OR `senior living resident looking out window`"
+},
+{
+"shot": "H1_06",
+"vo": "it because of old age.",
+"visual": "3D medical x-ray of human foot: bones are completely intact and strong, but the thick band beneath the arch glows intense pulsing crimson red.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_01` (3D Plantar Fascia Inflammation & Micro-Tears). Camera: 9:16 vertical, dynamic 3D zoom into heel bone."
+},
+{
+"shot": "H1_07",
+"vo": "They lose it because their",
+"visual": "Senior woman standing up from a dining chair, grimacing in severe pain, hobbling and reaching desperately for the chair back for support.",
+"tier": "UGC",
+"ref": "TikTok Query: `senior woman limping dining chair pain` OR `elderly woman struggling to walk home`"
+},
+{
+"shot": "H1_08",
+"vo": "shoes caused them severe foot pain.",
+"visual": "Extreme close-up of an older woman's foot: she pulls off an unsupportive shoe and winces as she rubs her red, inflamed heel and arch.",
+"tier": "UGC",
+"ref": "TikTok Query: `rubbing painful heel swollen feet woman` OR `plantar fasciitis heel pain massage`"
+},
+{
+"shot": "H2_01",
+"vo": "We asked 500 women over 65",
+"visual": "Nurse Sarah seated at desk holding a clinical clipboard, looks up from the notes directly into the camera lens with serious investigative demeanor.",
+"tier": "PRESENTER",
+"ref": "`PRES_02` / Full Prompt: Subject: Female nurse 50s. Setting: Clinical desk. Action: Looking up from medical clipboard to lens with serious inquiry. Camera: 9:16 vertical, medium shot. Lighting: High-key clean documentary light."
+},
+{
+"shot": "H2_02",
+"vo": "who were terrified of being put",
+"visual": "Three mature women (65-75) in a community center room looking grave and concerned, nodding in agreement about mobility fears.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_22` (Group of Concerned Mature Women). Camera: 9:16 vertical, slow pan across solemn senior faces."
+},
+{
+"shot": "H2_03",
+"vo": "into an assisted living facility",
+"visual": "Exterior shot of a commercial assisted living facility entrance with a landscaped driveway and official sign (\"Golden Meadows Senior Living\").",
+"tier": "UGC",
+"ref": "TikTok Query: `assisted living facility entrance exterior` OR `senior nursing home sign building`"
+},
+{
+"shot": "H2_04",
+"vo": "one simple question: When did you",
+"visual": "On-screen motion graphic card: clean documentary text on textured slate background: *\"When did you realize you were losing your independence?\"*",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, charcoal slate background, bold white serif text in quotation marks with subtle amber glow box."
+},
+{
+"shot": "H2_05",
+"vo": "realize you were losing your independence?",
+"visual": "73-year-old mother walking down domestic hallway, leaning heavily on her 45-year-old daughter's arm, shuffling with fear.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_05` (Daughter Supporting Mother to Bathroom). Camera: 9:16, tracking backward at eye level."
+},
+{
+"shot": "H2_06",
+"vo": "Over 80% said the exact same",
+"visual": "High-impact statistical shock graphic: **OVER 80%** in giant bold orange numerals (120pt), with subtitle: *\"Reported the exact same turning point\"*.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, dark textured vignette, bold kinetic counter animation ticking up from 0% to 80%, orange (#FF6A00) numbers."
+},
+{
+"shot": "H2_07",
+"vo": "thing: It started the morning",
+"visual": "Senior woman in morning robe placing bare foot on hardwood floor, clutching her foot and grimacing in agony.",
+"tier": "UGC",
+"ref": "TikTok Query: `morning foot pain senior woman bed` OR `first step out of bed heel pain`"
+},
+{
+"shot": "H2_08",
+"vo": "the heel pain got so bad",
+"visual": "Over-the-shoulder POV shot looking from a front doorway down a daunting, cracked 40-foot concrete driveway.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_08` (Hesitation at Distant Curbside Mailbox). Camera: 9:16, high angle looking down driveway."
+},
+{
+"shot": "H2_09",
+"vo": "they stopped walking to the mailbox.",
+"visual": "Lonely metal curbside mailbox standing at the end of the asphalt driveway, completely out of reach.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_08` (B-roll focus on curbside mailbox). Camera: 9:16, low angle telephoto shot of isolated mailbox."
+},
+{
+"shot": "H3_01",
+"vo": "If you want to avoid assisted living,",
+"visual": "Nurse Sarah looking straight into camera, slight grave head shake, hands resting calmly on desk, deeply concerned maternal expression.",
+"tier": "PRESENTER",
+"ref": "`PRES_03` / Full Prompt: Subject: Female nurse in navy scrubs. Setting: Clinical consultation desk. Action: Direct address, grave head shake, serious warning posture. Camera: 9:16, medium close-up. Lighting: Soft morning daylight."
+},
+{
+"shot": "H3_02",
+"vo": "get rid of your Hokas and Brooks",
+"visual": "Close-up of bulky maximalist running sneakers (Hoka and Brooks styles) sitting on a closet floor, showing tall squishy soles.",
+"tier": "COMPETITOR",
+"ref": "TikTok Query: `hoka running shoes collection review` OR `brooks ghost running shoe review squish`"
+},
+{
+"shot": "H3_03",
+"vo": "right now. Every year,",
+"visual": "Empty wheelchair in foreground rolling slowly down a sterile, cold nursing home corridor with fluorescent strip lights.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_01` (Institutional Care Facility Hallway). Camera: 9:16, smooth forward tracking push-in."
+},
+{
+"shot": "H3_04",
+"vo": "65% of women over 72",
+"visual": "Motion design stat shock card: **65% OF WOMEN OVER 72** in large white bold font over a desaturated background of an institutional facility.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, bold red outline box, large white numbers, heart icon breaking."
+},
+{
+"shot": "H3_05",
+"vo": "are told they can no longer",
+"visual": "Depressing nursing home dining hall with institutional beige walls; elderly residents sitting quietly at utility tables waiting for food trays.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_23` (Institutional Dining Hall). Camera: 9:16, slow dolly shot emphasizing loss of individuality."
+},
+{
+"shot": "H3_06",
+"vo": "live alone in their own homes.",
+"visual": "Adult son and daughter sitting at kitchen island late at night reviewing nursing home admission paperwork, heads in hands.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_06` (Adult Children Whispering Over Papers). Camera: 9:16, medium shot with rack focus to documents."
+},
+{
+"shot": "P1_01",
+"vo": "And here is the heartbreaking truth:",
+"visual": "Nurse Sarah leans forward on desk, resting on elbows with clasped hands, speaking directly into the lens with deep, quiet empathy.",
+"tier": "PRESENTER",
+"ref": "`PRES_04` / Full Prompt: Subject: 52-year-old nurse in slate scrubs. Setting: Clinical desk. Action: Leaning forward on elbows, clasped hands, confessional tone. Camera: 9:16 vertical, medium close-up. Lighting: Soft morning daylight."
+},
+{
+"shot": "P1_02",
+"vo": "half of those women did not lose",
+"visual": "72-year-old woman sitting on a fabric sofa looking at a framed family photograph, looking heartbroken.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_03` (The Chair Trap - Solitary Confinement). Camera: 9:16 vertical, static locked medium shot."
+},
+{
+"shot": "P1_03",
+"vo": "their independence because of their age.",
+"visual": "Woman tries to stand; hands tremble on wooden armrests as her face winces in sharp pain from her feet.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_02` (The Painful Stand & Armrest Grimace). Camera: 9:16 vertical, medium close-up, slight low angle."
+},
+{
+"shot": "P1_04",
+"vo": "They lost it because their foot pain",
+"visual": "3D medical x-ray of human foot skeleton: the plantar fascia band along the sole flashes intense crimson red with micro-spikes.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_01` (3D Plantar Fascia Inflammation & Micro-Tears). Camera: 9:16 vertical, dynamic 3D zoom into heel insertion."
+},
+{
+"shot": "P1_05",
+"vo": "got so bad it trapped them in",
+"visual": "Senior woman in living room slowly sinks back down into an overstuffed armchair, rubbing her heel in defeat.",
+"tier": "UGC",
+"ref": "TikTok Query: `elderly woman struggling to stand armchair pain` OR `senior woman sitting back down sad`"
+},
+{
+"shot": "P1_06",
+"vo": "an armchair until they could not",
+"visual": "Close-up of senior woman's hands resting dejectedly on the armrest, clutching a heating pad or ice pack.",
+"tier": "UGC",
+"ref": "TikTok Query: `ice pack on feet heel pain senior` OR `senior resting foot heating pad`"
+},
+{
+"shot": "P1_07",
+"vo": "walk across their own kitchen without help.",
+"visual": "Senior woman standing at modern kitchen counter, white-knuckling the granite edge with both hands to avoid putting full weight on feet.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_04` (White-Knuckling the Kitchen Counter). Camera: 9:16, tracking shot from feet on hard floor to tense knuckles."
+},
+{
+"shot": "P1_08",
+"vo": "Your shoes are the single most dangerous",
+"visual": "Motion graphic banner over dark background: **YOUR SHOES ARE THE SINGLE MOST DANGEROUS THING IN YOUR HOUSE** with amber hazard borders.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, heavy black plate, bold yellow and white typography, pulsing hazard border."
+},
+{
+"shot": "P1_09",
+"vo": "thing in your house. Not the stairs.",
+"visual": "Senior woman standing at the top of a domestic carpeted staircase, holding the wooden handrail securely with one hand.",
+"tier": "UGC",
+"ref": "TikTok Query: `senior woman holding handrail stairs carefully` OR `elderly person walking down stairs safe`"
+},
+{
+"shot": "P1_10",
+"vo": "Not the bathtub.",
+"visual": "Modern residential bathroom showing a sturdy metal grab bar bolted into the tiled shower wall, clean and secure.",
+"tier": "UGC",
+"ref": "TikTok Query: `shower grab bar senior safety home` OR `bathroom safety rails elderly`"
+},
+{
+"shot": "P1_11",
+"vo": "The shoes you put on your feet",
+"visual": "Nurse Sarah looks directly into camera with open palms, gesturing with compassionate understanding: \"The shoes you put on your feet...\"",
+"tier": "PRESENTER",
+"ref": "`PRES_05` / Full Prompt: Subject: Nurse Sarah in scrubs. Setting: Clinical desk. Action: Open palm gesture to lens, gentle head tilt, releasing guilt. Camera: 9:16, medium shot. Lighting: High-key natural light."
+},
+{
+"shot": "P1_12",
+"vo": "every morning thinking they are helping you.",
+"visual": "Senior woman in bedroom in morning robe slipping her foot into a flat, flimsy slip-on shoe, expecting comfort.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_07` (Morning Bedside Stabs on Hardwood). Camera: 9:16, floor-level close-up of foot slipping into shoe."
+},
+{
+"shot": "P1_13",
+"vo": "When plantar fasciitis, heel spurs, and",
+"visual": "3D medical visualization: glowing anatomical foot skeleton highlighting the heel spur bone protrusion beneath the calcaneus.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_01` (Plantar Fascia & Heel Spur 3D Focus). Camera: 9:16, macro orbital rotation around heel spur."
+},
+{
+"shot": "P1_14",
+"vo": "swollen feet make every single step",
+"visual": "Close-up of swollen, edematous feet with ankle fluid retention resting on a carpeted floor.",
+"tier": "UGC",
+"ref": "TikTok Query: `swollen ankles senior feet edema` OR `swollen feet elderly woman shoes tight`"
+},
+{
+"shot": "P1_15",
+"vo": "feel like driving a hot nail",
+"visual": "Visceral 3D animation: a glowing red-hot iron nail manifests beneath a translucent heel bone and drives directly upward into the heel center.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_02` (The Hot Nail in the Heel). Camera: 9:16 vertical, slow-motion macro lateral profile of heel strike."
+},
+{
+"shot": "P1_16",
+"vo": "into your heel, what happens?",
+"visual": "Volumetric sparks and red shockwave rings erupt from the heel bone as the glowing hot nail impacts the bone.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_02` (Sparks and shockwave impact cutaway). Camera: 9:16 vertical, macro cutaway."
+},
+{
+"shot": "P1_17",
+"vo": "You stop walking. You stop going",
+"visual": "Senior woman standing at her domestic front door with coat in hand, hesitating, looking at her shoes, turning around and taking coat off.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_03` (B-roll: turning back from doorway in sadness). Camera: 9:16 vertical, eye level medium shot."
+},
+{
+"shot": "P1_18",
+"vo": "out into the garden. You",
+"visual": "Over-the-shoulder shot through a living room window looking out at a vibrant backyard flower garden, lonely and untended.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_17` (Garden through window). Camera: 9:16, rack focus from window glass to blooming garden."
+},
+{
+"shot": "P1_19",
+"vo": "stop visiting friends. You sit on",
+"visual": "Elderly woman sitting alone at a small kitchen table with a cold cup of tea, staring at the empty chairs.",
+"tier": "UGC",
+"ref": "TikTok Query: `elderly woman alone kitchen table tea sad` OR `lonely senior woman home`"
+},
+{
+"shot": "P1_20",
+"vo": "the sofa for ten hours a day.",
+"visual": "Dramatic wide shot of senior woman seated on a living room sofa with a throw blanket; clock on the wall visibly ticks forward.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_03` (The Chair Trap wide shot). Camera: 9:16, locked static camera emphasizing sedentary entrapment."
+},
+{
+"shot": "P1_21",
+"vo": "And within six months, your leg muscles weaken,",
+"visual": "3D anatomical diagram of senior female lower limbs: quadriceps and calf muscle fibers visibly thin and lose density over a 6-month simulation.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_13` (Sedentary Muscle Atrophy & Balance Degradation). Camera: 9:16 vertical, medium shot zooming out."
+},
+{
+"shot": "P1_22",
+"vo": "your balance gets worse, and suddenly",
+"visual": "Center-of-gravity balance rings around the hips and knees shift from stable green to flickering amber and red hazard lines.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_13` (Balance vectors destabilizing). Camera: 9:16 vertical, vector overlay."
+},
+{
+"shot": "P1_23",
+"vo": "you need your daughter to hold your",
+"visual": "45-year-old daughter supporting her 73-year-old mother by the forearm as the mother shuffles gingerly down a domestic hallway.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_05` (Daughter Supporting Mother to Bathroom). Camera: 9:16, tracking backward ahead of them."
+},
+{
+"shot": "P1_24",
+"vo": "arm just to make it to the bathroom.",
+"visual": "Mother clutching bathroom doorframe for balance, daughter gently guiding her in, looking at her mother with deep worry.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_05` (Bathroom arrival B-roll). Camera: 9:16, medium shot from inside bathroom."
+},
+{
+"shot": "P1_25",
+"vo": "Let me show you the four shoes",
+"visual": "Nurse Sarah seated at desk reaches down beside her chair and brings up the first competitor shoe to chest height.",
+"tier": "PRESENTER",
+"ref": "`PRES_06` / Full Prompt: Subject: Nurse Sarah. Setting: Clinical desk. Action: Bringing up competitor shoe, transitioning to teacher mode. Camera: 9:16, medium close-up. Lighting: High-key clinical light."
+},
+{
+"shot": "P1_26",
+"vo": "that are keeping you trapped in that",
+"visual": "Motion graphic split-screen: 4 competitor shoe silhouettes in dark grey boxes with bold red question marks.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, 4-panel grid showing outlines of (1) Foam slip-on, (2) Bulky trainer, (3) Max runner, (4) Insole."
+},
+{
+"shot": "P1_27",
+"vo": "chair, and why they are secretly",
+"visual": "Senior woman trapped in an armchair looking at her own feet in worn sneakers with frustration and anger.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_02` (Looking down at shoes in frustration). Camera: 9:16, over-the-shoulder POV shot."
+},
+{
+"shot": "P1_28",
+"vo": "making your foot pain worse.",
+"visual": "3D foot model with intense red pain waves shooting upward from the heel into the Achilles tendon and calf.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_01` (Upward pain wave propagation). Camera: 9:16 vertical, orbital slow-motion."
+},
+{
+"shot": "P2_01",
+"vo": "Number one: Skechers memory foam slip-ons.",
+"visual": "Clean studio packshot of a grey/black Skechers Go Walk / Memory Foam slip-on shoe rotating on a white pedestal with price tag callout: `~$65`.",
+"tier": "COMPETITOR",
+"ref": "TikTok Query: `skechers memory foam slip on shoe review` OR `skechers go walk slip in unboxing`"
+},
+{
+"shot": "P2_02",
+"vo": "These cost around 65 dollars,",
+"visual": "Nurse Sarah holds a grey Skechers memory foam slip-on at chest height, nodding with an empathetic, understanding smile.",
+"tier": "PRESENTER",
+"ref": "`PRES_07` / Full Prompt: Subject: Nurse Sarah in scrubs. Setting: Clinical desk. Action: Holding Skechers shoe, nodding with total empathy. Camera: 9:16, medium close-up. Lighting: Soft morning daylight."
+},
+{
+"shot": "P2_03",
+"vo": "and I know why you bought them.",
+"visual": "Senior woman in a retail shoe store trying on the soft slip-on, pressing her foot down and smiling pleasantly at the soft squishy feel.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_10` (Senior in Shoe Store Testing Soles). Camera: 9:16 vertical, medium shot."
+},
+{
+"shot": "P2_04",
+"vo": "In the store, they feel like",
+"visual": "Close-up of a human finger pressing down into a fresh, fluffy, plush marshmallow resting on a white countertop.",
+"tier": "UGC",
+"ref": "TikTok Query: `squishing soft marshmallow slow motion macro` OR `pressing marshmallow foam texture`"
+},
+{
+"shot": "P2_05",
+"vo": "walking on soft marshmallows. But memory",
+"visual": "Hand pressing down into the memory foam insole of a Skechers shoe; the foam indents deeply with zero resistance.",
+"tier": "COMPETITOR",
+"ref": "TikTok Query: `pressing memory foam shoe insole finger test` OR `skechers memory foam squish test`"
+},
+{
+"shot": "P2_06",
+"vo": "foam has zero support. The moment",
+"visual": "Nurse Sarah presses her thumb with significant force straight down into the heel foam of the shoe, demonstrating total lack of pushback.",
+"tier": "PRESENTER",
+"ref": "`PRES_08` / Full Prompt: Subject: Nurse Sarah. Setting: Clinical desk. Action: Forcefully pressing thumb into foam sole to show structural collapse. Camera: 9:16, tight close-up on hands and shoe. Lighting: Clean studio light."
+},
+{
+"shot": "P2_07",
+"vo": "your full body weight presses down",
+"visual": "3D cross-section animation: 1.5-inch thick plush memory foam compressed under 150 lbs of downward force, bubbles rupturing instantly.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_03` (Memory Foam Flattening to Paper). Camera: 9:16 vertical, precision lateral cutaway view."
+},
+{
+"shot": "P2_08",
+"vo": "on it, it compresses flat as",
+"visual": "Calipers close in on the compressed foam in the 3D model, reading `2mm - Zero Structural Support`.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_03` (Caliper measurement graphic). Camera: 9:16, digital overlay."
+},
+{
+"shot": "P2_09",
+"vo": "paper. By lunch, that foam is",
+"visual": "A thin sheet of white paper fluttering onto a hard concrete workshop floor, flat and lifeless.",
+"tier": "UGC",
+"ref": "TikTok Query: `sheet of paper falling flat floor` OR `cardboard flat sole worn shoe`"
+},
+{
+"shot": "P2_10",
+"vo": "completely dead. You are basically walking",
+"visual": "Macro cutaway of a worn Skechers sole cut in half with a utility knife, showing crushed, lifeless, non-rebounding dense rubber.",
+"tier": "COMPETITOR",
+"ref": "TikTok Query: `cutting shoe in half memory foam flat` OR `cross section worn out sneaker sole`"
+},
+{
+"shot": "P2_11",
+"vo": "on hard rubber with zero arch",
+"visual": "3D human foot skeleton stepping directly down onto hard, unyielding grey rubber with no anatomical contour beneath the arch.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_04` (Arch Collapse & Biomechanical Breakdown). Camera: 9:16, lateral cutaway view."
+},
+{
+"shot": "P2_12",
+"vo": "support. Your arch collapses, your plantar",
+"visual": "3D animation: the medial arch collapses completely flat under weight; ankle rolls inward with high pronation stress.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_04` (Arch collapsing downward under weight). Camera: 9:16 vertical, rotating 3/4 front view."
+},
+{
+"shot": "P2_13",
+"vo": "fascia stretches and tears, and by",
+"visual": "Plantar fascia band beneath the collapsed arch glows hot crimson, with microscopic red fracture lines shooting along the tissue.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_01` (Plantar fascia micro-tearing). Camera: 9:16 vertical, extreme macro zoom."
+},
+{
+"shot": "P2_14",
+"vo": "2 PM you are gripping the",
+"visual": "Wall clock in a domestic kitchen rapidly spinning from 9:00 AM to 2:00 PM; lighting shifts from morning to harsh afternoon.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, domestic kitchen clock with time-lapse shadow sweep and **2:00 PM** time stamp card."
+},
+{
+"shot": "P2_15",
+"vo": "kitchen counter just to stand.",
+"visual": "Senior woman in kitchen wearing the flat slip-ons, leaning forward with white knuckles gripping the granite counter, face grimacing.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_04` (White-Knuckling the Kitchen Counter). Camera: 9:16, low angle tracking up from flat shoes to strained face."
+},
+{
+"shot": "P2_16",
+"vo": "just to stand.",
+"visual": "Close-up of her knuckles turning pale white from gripping the counter edge, legs trembling slightly.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_04` (Knuckle close-up). Camera: 9:16, macro lens on strained hands."
+},
+{
+"shot": "P3_01",
+"vo": "Number two: New Balance. These are",
+"visual": "Nurse Sarah holds up a bulky white/navy leather New Balance 608/990 style walking shoe, turning it sideways to inspect its heavy profile.",
+"tier": "PRESENTER",
+"ref": "`PRES_09` / Full Prompt: Subject: Nurse Sarah. Setting: Clinical desk. Action: Holding bulky New Balance trainer, clinical skepticism. Camera: 9:16, medium close-up. Lighting: Soft morning daylight."
+},
+{
+"shot": "P3_02",
+"vo": "the bulky 130 dollar trainers your",
+"visual": "Studio packshot of a heavy, rigid leather walking sneaker on a digital scale reading `18.4 oz` with price tag callout: `~$130`.",
+"tier": "COMPETITOR",
+"ref": "TikTok Query: `new balance 608 unboxing review bulky` OR `weighing heavy dad shoes scale`"
+},
+{
+"shot": "P3_03",
+"vo": "doctor probably told you to buy",
+"visual": "Female doctor in a white lab coat showing a bulky orthopedic shoe to a senior patient ten years ago in an older examination room.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_12` (Medical Doctor Consultation on Feet). Camera: 9:16, medium cinematic shot."
+},
+{
+"shot": "P3_04",
+"vo": "ten years ago. Look at this",
+"visual": "Top-down view of the New Balance shoe, highlighting the rigid leather structure and stiff sidewalls.",
+"tier": "COMPETITOR",
+"ref": "TikTok Query: `top down view new balance walking sneaker toe box` OR `bulky sneakers stiff leather`"
+},
+{
+"shot": "P3_05",
+"vo": "front toe box. It tapers like",
+"visual": "Top-down 3D x-ray overlay on the shoe: yellow geometric overlay drawing an acute triangle over the front toe box.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_05` (Triangular Toe Box Crushing Bunions). Camera: 9:16, direct top-down vertical x-ray."
+},
+{
+"shot": "P3_06",
+"vo": "a triangle. It squeezes your toes",
+"visual": "3D x-ray view inside the shoe: the triangular toe box clamps the five toes tightly together, forcing them into unnatural overlap.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_05` (Toes squeezed together into triangle). Camera: 9:16 vertical, top-down perspective."
+},
+{
+"shot": "P3_07",
+"vo": "together, rubs directly against your bunions,",
+"visual": "3D animation: big toe joint forced sharply inward, causing an inflamed crimson bunion bulb to flare with hot pulsing red friction waves.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_05` (Bunion friction hotspot flare). Camera: 9:16 vertical, orbital close-up on big toe joint."
+},
+{
+"shot": "P3_08",
+"vo": "and cuts off the circulation. And",
+"visual": "Thermal imaging simulation of the squeezed toes: colors shift from healthy yellow/green to cold blue/purple, indicating restricted blood flow.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, foot thermal heat map overlay shifting from warm green (circulation OK) to dark purple (circulation cut off)."
+},
+{
+"shot": "P3_09",
+"vo": "do not get me started on",
+"visual": "Nurse Sarah holds the New Balance shoe, pulling at the long, tangled, dirty shoelaces with a look of genuine frustration.",
+"tier": "PRESENTER",
+"ref": "`PRES_10` / Full Prompt: Subject: Nurse Sarah. Setting: Clinical desk. Action: Pulling at tangled shoelaces with stiff fingers, frustrated expression. Camera: 9:16, medium close-up. Lighting: High-key clean light."
+},
+{
+"shot": "P3_10",
+"vo": "the laces. If you have arthritis",
+"visual": "Senior woman with swollen, arthritic finger joints struggling to grip and pull tight shoelaces on a bulky shoe.",
+"tier": "UGC",
+"ref": "TikTok Query: `arthritic hands tying shoes elderly` OR `arthritis fingers struggling with laces`"
+},
+{
+"shot": "P3_11",
+"vo": "in your hands or a bad hip,",
+"visual": "72-year-old woman bending over awkwardly from a bedroom chair, grimacing in pain as her lower back and stiff hip seize up.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_11` (Painful Bending to Tie Laces). Camera: 9:16 vertical, tight medium profile showing lumbar strain."
+},
+{
+"shot": "P3_12",
+"vo": "bending over to tie tight laces",
+"visual": "Extreme close-up of trembling, arthritic fingers trying to tie a double knot, slipping off the lace repeatedly in frustration.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_11` (Arthritic hands fumbling laces close-up). Camera: 9:16, macro shot of fumbling fingers."
+},
+{
+"shot": "P3_13",
+"vo": "every morning is an absolute nightmare.",
+"visual": "Senior woman sits back up in chair, breathing heavily, rubbing her throbbing lower back and temple with dizziness and exhaustion.",
+"tier": "UGC",
+"ref": "TikTok Query: `elderly woman dizzy sitting up after bending` OR `back pain senior woman morning chair`"
+},
+{
+"shot": "P3_14",
+"vo": "nightmare.",
+"visual": "Motion graphic text card: **BENDING OVER = DIZZY & PAINFUL ❌** in bold red alert typography on dark charcoal background.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, dark textured plate with red alert badge, bold white text, warning icon."
+},
+{
+"shot": "P4_01",
+"vo": "Number three: 180 dollar thick cushion",
+"visual": "Nurse Sarah holds a colourful maximalist running sneaker (Hoka Bondi style) in one hand, placing her other hand over her heart with genuine empathy.",
+"tier": "PRESENTER",
+"ref": "`PRES_11` / Full Prompt: Subject: Nurse Sarah in scrubs. Setting: Clinical desk. Action: Holding max-cushion runner, hand on heart, empathetic sadness. Camera: 9:16, medium close-up. Lighting: Soft morning daylight."
+},
+{
+"shot": "P4_02",
+"vo": "shoes like Hoka Bondi. These",
+"visual": "Studio turntable packshot of a light blue/orange Hoka Bondi 8 sneaker rotating slowly with on-screen price callout: `~$180`.",
+"tier": "COMPETITOR",
+"ref": "TikTok Query: `hoka bondi 8 running shoe review thick sole` OR `hoka bondi unboxing maximalist cushion`"
+},
+{
+"shot": "P4_03",
+"vo": "break my heart because women",
+"visual": "68-year-old grandmother in a sneaker store looking down at her newly purchased max-cushion runners with hopeful anticipation.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_10` (Senior in Shoe Store Testing Soles). Camera: 9:16 vertical, medium close-up."
+},
+{
+"shot": "P4_04",
+"vo": "spend nearly two hundred dollars hoping",
+"visual": "High-impact motion graphic of an e-commerce checkout receipt: **TOTAL: $194.38** with a pulsing red circle around the total.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, digital receipt graphic with price animation, subtle drop shadow."
+},
+{
+"shot": "P4_05",
+"vo": "they will fix their pain. These",
+"visual": "Senior woman sitting on a bedroom bench, wearing the expensive runners, gently massaging her throbbing arch and heel with a defeated sigh.",
+"tier": "UGC",
+"ref": "TikTok Query: `senior woman foot pain in running shoes` OR `plantar fasciitis pain in expensive sneakers`"
+},
+{
+"shot": "P4_06",
+"vo": "shoes are built for 25",
+"visual": "Nurse Sarah holds a clear acrylic 6-inch ruler directly against the tall 2-inch midsole of the shoe, showing the extreme stack height.",
+"tier": "PRESENTER",
+"ref": "`PRES_12` / Full Prompt: Subject: Nurse Sarah. Setting: Clinical desk. Action: Holding clear ruler against 2-inch midsole, demonstrating height. Camera: 9:16, close-up on hands and ruler. Lighting: Clean studio light."
+},
+{
+"shot": "P4_07",
+"vo": "year old marathon runners moving",
+"visual": "24-year-old female marathon athlete sprinting dynamically forward down an outdoor asphalt track at high speed with forward momentum.",
+"tier": "UGC",
+"ref": "TikTok Query: `marathon runner sprinting track high speed` OR `young female athlete running form`"
+},
+{
+"shot": "P4_08",
+"vo": "forward at high speed. That sole",
+"visual": "3D biomechanical animation of an athletic foot running at high forward velocity: momentum carries the foot forward before ankle wobble occurs.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_06` (Dynamic athletic run simulation). Camera: 9:16, profile tracking shot."
+},
+{
+"shot": "P4_09",
+"vo": "is nearly two inches of unstable,",
+"visual": "3D model zooms into the 2-inch thick platform of squishy foam beneath the heel, showing loose foam cell walls shifting under compression.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_06` (Unstable foam cell compression). Camera: 9:16 vertical, macro cutaway."
+},
+{
+"shot": "P4_10",
+"vo": "squishy foam. When you are",
+"visual": "Close-up of two fingers pressing deeply into the squishy sidewall foam of a Hoka shoe, compressing it completely with zero lateral firmness.",
+"tier": "COMPETITOR",
+"ref": "TikTok Query: `hoka sole squish test close up slow motion` OR `pressing squishy foam running shoe`"
+},
+{
+"shot": "P4_11",
+"vo": "over 65, walking on that",
+"visual": "70-year-old woman taking slow, hesitant walking steps across a smooth domestic floor, watching her feet with intense anxiety.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_02` (Hesitant slow steps). Camera: 9:16, low floor-level tracking shot."
+},
+{
+"shot": "P4_12",
+"vo": "is like trying to balance on",
+"visual": "Close-up of a person trying to stand upright on a brightly coloured inflatable pool raft floating on swimming pool water, wobbling unstably.",
+"tier": "UGC",
+"ref": "TikTok Query: `balancing on pool float water wobbling` OR `standing on inflatable raft balance fail`"
+},
+{
+"shot": "P4_13",
+"vo": "a pool float. Your ankles roll,",
+"visual": "3D biomechanical animation: as a senior heel strikes the 2-inch squishy platform, the ankle rolls 18 degrees inward/outward with severe lateral instability.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_06` (Max-Cushion Wobbly Stilts / Pool Float). Camera: 9:16 vertical, rear-view biomechanical tracking shot."
+},
+{
+"shot": "P4_14",
+"vo": "your knees wobble, and you",
+"visual": "UGC footage of an elderly woman's knees visibly trembling and shaking as she tries to walk across a hardwood living room floor.",
+"tier": "UGC",
+"ref": "TikTok Query: `elderly woman trembling legs walking` OR `senior knee wobble unsteady walking`"
+},
+{
+"shot": "P4_15",
+"vo": "have to grip furniture just",
+"visual": "Senior woman reaching out with a frightened expression, grabbing the back of an upholstered armchair to stop herself from swaying.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_04` (Gripping furniture for stability). Camera: 9:16 vertical, medium shot."
+},
+{
+"shot": "P4_16",
+"vo": "to feel steady. You are paying",
+"visual": "Elderly woman clutching a hallway wall with her flat palm, inching forward cautiously step by step.",
+"tier": "UGC",
+"ref": "TikTok Query: `senior touching wall walking balance` OR `elderly person unsteady hallway balance`"
+},
+{
+"shot": "P4_17",
+"vo": "180 dollars to feel like you",
+"visual": "High-impact price strike-through graphic: **$180 FOR WOBBLY STILTS? ❌** with bold red warning outline.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, dark charcoal background, $180 text crossed out with red slash, large yellow warning icon."
+},
+{
+"shot": "P4_18",
+"vo": "are walking on wobbly stilts.",
+"visual": "3D animation: foot placed atop two tall, spindly wooden stilts that wobble dangerously on a slick tile surface.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_06` (Stilts balance visual metaphor). Camera: 9:16 vertical, dramatic low angle."
+},
+{
+"shot": "P5_01",
+"vo": "And number four: those 300 dollar",
+"visual": "Nurse Sarah holds a pair of rigid, custom-molded white/blue plastic medical orthotic insoles directly in front of the lens.",
+"tier": "PRESENTER",
+"ref": "`PRES_13` / Full Prompt: Subject: 52-year-old female nurse in slate scrubs. Setting: Clinical consultation desk. Action: Holding rigid plastic orthotics in front of lens, exposing medical failure. Camera: 9:16 vertical, medium close-up. Lighting: High-key clean clinical daylight."
+},
+{
+"shot": "P5_02",
+"vo": "custom hard orthotics. Your podiatrist",
+"visual": "Studio turntable packshot of rigid, medical-grade custom plastic orthotics on a white pedestal with price callout: `~$300.00`.",
+"tier": "COMPETITOR",
+"ref": "TikTok Query: `custom orthotics unboxing podiatrist review` OR `hard plastic insoles rigid orthotics`"
+},
+{
+"shot": "P5_03",
+"vo": "charged you hundreds of dollars",
+"visual": "Nurse Sarah forcefully taps the rock-hard plastic arch with her fingernails (crisp, audible plastic tap sound design).",
+"tier": "PRESENTER",
+"ref": "`PRES_14` / Full Prompt: Subject: Nurse Sarah. Setting: Clinical desk. Action: Tapping hard plastic arch with fingernails, demonstrating uncompromising rigidity. Camera: 9:16, close-up on hands and insole. Lighting: Clean studio light."
+},
+{
+"shot": "P5_04",
+"vo": "for a piece of rock-hard plastic.",
+"visual": "3D cross-section animation: human foot stepping down onto the rigid, completely inflexible plastic arch plate; no shock absorption occurs.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_07` (Rigid $300 Plastic Orthotic Bruising Arch). Camera: 9:16 vertical, lateral side cutaway view."
+},
+{
+"shot": "P5_05",
+"vo": "You tried them for three days.",
+"visual": "Graphic animation of a 3-day desk calendar card: **DAY 1 ❌**, **DAY 2 ❌**, **DAY 3 ❌** marked with heavy red cross marks.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, minimal desk calendar graphic with red marker animations scratching across the three days."
+},
+{
+"shot": "P5_06",
+"vo": "They made your shoes too",
+"visual": "Close-up of a senior woman struggling to jam her foot into an everyday sneaker that has been crammed full by the bulky plastic orthotic.",
+"tier": "UGC",
+"ref": "TikTok Query: `shoes too tight with orthotics struggle` OR `shoe insole crowding foot tight`"
+},
+{
+"shot": "P5_07",
+"vo": "tight, bruised your arches, and",
+"visual": "3D cutaway showing the unyielding plastic arch pushing violently upward into the tender plantar fascia, creating deep purple compression bruise highlights.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_07` (Bruised arch compression highlights). Camera: 9:16 vertical, macro cutaway."
+},
+{
+"shot": "P5_08",
+"vo": "now they are sitting in the",
+"visual": "72-year-old woman tossing the plastic orthotics into a dark bedroom shoe closet with an expression of disappointment and waste.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_13` (Neglected $300 Custom Orthotics in Closet). Camera: 9:16, slow cinematic push-in."
+},
+{
+"shot": "P5_09",
+"vo": "bottom of your bedroom closet while",
+"visual": "Macro shot of the expensive plastic orthotics lying discarded, dusty, and forgotten in the bottom corner of a closet next to old shoeboxes.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_13` (Discarded in shadows close-up). Camera: 9:16, floor-level macro push-in."
+},
+{
+"shot": "P5_10",
+"vo": "your feet still hurt every",
+"visual": "Senior woman sitting on the edge of her bed in the morning, holding her bare foot and wincing in pain.",
+"tier": "UGC",
+"ref": "TikTok Query: `morning heel pain bed senior woman` OR `touching sore foot after waking up elderly`"
+},
+{
+"shot": "P5_11",
+"vo": "morning. Stop taking shoe advice",
+"visual": "Elderly woman sitting at a table with shoe catalogs and orthotics, pushing them away with a frustrated wave of her hand.",
+"tier": "UGC",
+"ref": "TikTok Query: `frustrated elderly woman pushing paper away` OR `giving up on foot pain treatments senior`"
+},
+{
+"shot": "P5_12",
+"vo": "from big brand sneaker companies that",
+"visual": "Fast montage of massive corporate sneaker flagship stores with neon lights and high-speed commercial advertisements.",
+"tier": "COMPETITOR",
+"ref": "TikTok Query: `sneaker store wall display running shoes` OR `athletic sneaker store commercial wall`"
+},
+{
+"shot": "P5_13",
+"vo": "have never spent a single day",
+"visual": "Young, stylish 25-year-old male footwear designer sitting in a trendy tech office sketching futuristic running shoes on a digital tablet.",
+"tier": "UGC",
+"ref": "TikTok Query: `sneaker designer sketching ipad studio` OR `young footwear designer cad software`"
+},
+{
+"shot": "P5_14",
+"vo": "in a 70 year old",
+"visual": "72-year-old grandmother sitting quietly on her sofa with a warm cup of tea, looking wistfully toward her garden.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_03` (The Chair Trap - Solitary Confinement). Camera: 9:16 vertical, medium shot."
+},
+{
+"shot": "P5_15",
+"vo": "body with plantar fasciitis. Your",
+"visual": "3D anatomical model: human foot glowing with intense crimson inflammation along the plantar fascia ligament.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_01` (3D Plantar Fascia Inflammation & Micro-Tears). Camera: 9:16 vertical, dynamic 3D zoom."
+},
+{
+"shot": "P5_16",
+"vo": "mobility did not leave because you",
+"visual": "Nurse Sarah sets down the orthotic, looks directly into the lens with profound maternal conviction, speaking slowly and deliberately.",
+"tier": "PRESENTER",
+"ref": "`PRES_15` / Full Prompt: Subject: Nurse Sarah in scrubs. Setting: Clinical desk. Action: Direct address, open hands, profound moral conviction, releasing guilt. Camera: 9:16, medium close-up. Lighting: Warm flattering daylight."
+},
+{
+"shot": "P5_17",
+"vo": "got old. Your mobility left because",
+"visual": "Full-screen gold-bordered statement card: **YOUR MOBILITY DID NOT LEAVE BECAUSE YOU GOT OLD.** in bold, warm, reassuring typography.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, deep slate background, warm gold ornamental border, large white serif font with gold accent words."
+},
+{
+"shot": "P5_18",
+"vo": "your shoes failed your feet.",
+"visual": "Nurse Sarah delivers the final line with a warm, affirming nod, accompanied by the lower-third super: **YOUR SHOES FAILED YOUR FEET.**",
+"tier": "PRESENTER / GRAPHIC",
+"ref": "`PRES_15` continuation / Lower-third super in glowing gold lettering (`#FFB800`)."
+},
+{
+"shot": "P6_01",
+"vo": "This is the Ortho Stretch",
+"visual": "Nurse Sarah holds the ComfortWear Ortho Stretch shoe at chest level, smiling warmly with quiet professional pride.",
+"tier": "PRESENTER",
+"ref": "`PRES_16` / Full Prompt: Subject: Nurse Sarah in scrubs. Setting: Clinical desk. Action: Holding ComfortWear shoe gracefully, proud warm smile. Camera: 9:16, medium close-up. Lighting: Flattering soft morning light."
+},
+{
+"shot": "P6_02",
+"vo": "Cushion Shoe from Comfortwear. It was",
+"visual": "Hero studio packshot: the ComfortWear knit slip-on shoe rotating on a clean reflective surface, showcasing its sleek lines and orange/black outsole.",
+"tier": "LIBRARY",
+"ref": "Library Asset Hint: `Hero rotating packshot of Ortho Stretch Cushion Shoe 9:16`"
+},
+{
+"shot": "P6_03",
+"vo": "specifically engineered for women on",
+"visual": "A mature woman (68) walking outdoors along a sunny paved garden path, wearing the ComfortWear shoes with an effortless stride.",
+"tier": "LIBRARY",
+"ref": "Library Asset Hint: `Senior woman walking outside in ComfortWear shoes full body`"
+},
+{
+"shot": "P6_04",
+"vo": "their feet who need maximum relief",
+"visual": "Senior woman standing comfortably in her kitchen preparing fresh vegetables, standing balanced and relaxed with zero fatigue.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_21` (Relaxed Posture Cooking at Stove). Camera: 9:16 vertical, medium shot."
+},
+{
+"shot": "P6_05",
+"vo": "from plantar fasciitis, heel spurs,",
+"visual": "3D foot skeleton: glowing red plantar fascia and heel spur bone transition into a soothing, cool emerald green relief glow.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_01` (Plantar Fascia & Heel Spur Relief Glow). Camera: 9:16 vertical, macro orbital view."
+},
+{
+"shot": "P6_06",
+"vo": "bunions, and arthritis. Podiatrists and doctors",
+"visual": "3D exploded view: the shoe floats in mid-air and deconstructs smoothly into its 5 distinct therapeutic layers.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_08` (5-Point Comfort System Exploded Deconstruction). Camera: 9:16 vertical, 360-degree helical orbit."
+},
+{
+"shot": "P6_07",
+"vo": "recommend this shoe for older",
+"visual": "Female doctor in a white coat consulting warmly with a senior female patient, pointing to an anatomical foot diagram.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_12` (Medical Doctor Consultation on Feet). Camera: 9:16, medium cinematic dolly shot."
+},
+{
+"shot": "P6_08",
+"vo": "women because it combines five critical",
+"visual": "Motion graphic breakdown card: numbered badges **1, 2, 3, 4, 5** highlighting the 5 key features of the Ortho Stretch system.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, emerald green and slate accents, vertical 5-step numbered stack animation."
+},
+{
+"shot": "P6_09",
+"vo": "elements that no running shoe",
+"visual": "Quick split comparison: competitors (bulky trainer and squishy runner) displayed on left with grey tint; ComfortWear shoe highlighted in full color on right.",
+"tier": "COMPETITOR / LIBRARY",
+"ref": "Split Screen: Left side blurred competitor sneakers; right side vibrant ComfortWear hero packshot."
+},
+{
+"shot": "P6_10",
+"vo": "or cheap slip-on has. First: the",
+"visual": "Nurse Sarah slides the anatomical insole out of the shoe, turning it to display the contoured arch bridge and deep heel cup.",
+"tier": "PRESENTER",
+"ref": "`PRES_17` / Full Prompt: Subject: Nurse Sarah. Setting: Clinical desk. Action: Pulling insole out of shoe, tracing contour with finger. Camera: 9:16, close-up on hands and insole. Lighting: Clean studio light."
+},
+{
+"shot": "P6_11",
+"vo": "Anatomical Arch Insole with a",
+"visual": "Macro studio shot of the ComfortWear insole: camera tracks along the pronounced medial arch bridge, highlighting its high-density foam structure.",
+"tier": "LIBRARY",
+"ref": "Library Asset Hint: `Insole pull-out showing anatomical arch cradle macro`"
+},
+{
+"shot": "P6_12",
+"vo": "deep heel cradle. Instead of letting",
+"visual": "3D cutaway animation: a human foot steps down into the deep anatomical heel cup; the cradle walls hug the heel bone securely.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_09` (Anatomical Arch Cradle Relieving Plantar Fascia). Camera: 9:16 vertical, lateral cutaway view."
+},
+{
+"shot": "P6_13",
+"vo": "your arch collapse like memory",
+"visual": "Split-screen 3D animation: Left shows memory foam collapsing flat (red alert); Right shows ComfortWear arch bridge holding firm (green check).",
+"tier": "AI_ANIM",
+"ref": "`ANIM_03` vs `ANIM_09` split screen comparison. Camera: 9:16 vertical split."
+},
+{
+"shot": "P6_14",
+"vo": "foam does, this medical-grade insole holds",
+"visual": "Macro studio footage of the insole being bent by hand, showing high rigidity and resilient structural memory in the arch core.",
+"tier": "LIBRARY",
+"ref": "Library Asset Hint: `Insole arch flex and pushback test hands`"
+},
+{
+"shot": "P6_15",
+"vo": "your arch high and locks",
+"visual": "3D animation: the anatomical arch bridge supports the medial arch high off the ground plane, preventing any downward collapse.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_09` (Arch supported high in 3D space). Camera: 9:16 vertical, macro tracking shot."
+},
+{
+"shot": "P6_16",
+"vo": "your heel in place, completely taking",
+"visual": "3D animation: deep heel cradle firmly encases the calcaneus bone, preventing any inward or outward rolling of the ankle joint.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_09` (Heel lock mechanism). Camera: 9:16 vertical, rear-angle 3D view."
+},
+{
+"shot": "P6_17",
+"vo": "the tension off your inflamed",
+"visual": "Microscopic 3D view of the plantar fascia ligament fibers: tight, overstretched red fibers instantly relax and shorten into slack, pain-free green fibers.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_09` (Ligament tension release micro-animation). Camera: 9:16 vertical, macro zoom."
+},
+{
+"shot": "P6_18",
+"vo": "plantar fascia band. Second: the High-Rebound",
+"visual": "Motion graphic badge: **2. HIGH-REBOUND CUSHIONING ROCKER MIDSOLE** in bold green and white typography.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, top-third feature badge with animated checkmark and subtle glowing outline."
+},
+{
+"shot": "P6_19",
+"vo": "Cushioning Rocker Midsole. Memory foam",
+"visual": "Nurse Sarah holds the shoe horizontally, rocking it smoothly heel-to-toe across the flat wooden surface of her desk.",
+"tier": "PRESENTER",
+"ref": "`PRES_18` / Full Prompt: Subject: Nurse Sarah. Setting: Clinical desk. Action: Rocking shoe heel-to-toe across desk surface, showing roll motion. Camera: 9:16, medium close-up. Lighting: Soft daylight."
+},
+{
+"shot": "P6_20",
+"vo": "flattens out in two hours. This",
+"visual": "Cutaway cross-section of cheap flattened memory foam next to the resilient, dense ComfortWear high-rebound midsole.",
+"tier": "COMPETITOR / LIBRARY",
+"ref": "Side-by-side comparison: dead grey compressed foam vs thick, bouncy ComfortWear sole."
+},
+{
+"shot": "P6_21",
+"vo": "shock-absorbing cushion lasts over twelve",
+"visual": "3D engineering animation: downward impact force meter displays 95% shock absorption upon heel strike.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_10` (Rocker Midsole 12-Hour Rebound & Roll Simulation). Camera: 9:16 vertical, lateral profile."
+},
+{
+"shot": "P6_22",
+"vo": "hours without compressing. And notice this",
+"visual": "Digital 3D animation from ComfortWear library: cellular structure of the rebound midsole compressing and instantly snapping back 100%.",
+"tier": "LIBRARY",
+"ref": "Library Asset Hint: `3D sole animation showing high-rebound cell structure`"
+},
+{
+"shot": "P6_23",
+"vo": "gentle rocker shape. As you",
+"visual": "Macro side-profile view of the shoe resting on a flat white surface, highlighting the subtle upward curve at the heel and toe.",
+"tier": "LIBRARY",
+"ref": "Library Asset Hint: `Side profile macro showing curved rocker sole bottom`"
+},
+{
+"shot": "P6_24",
+"vo": "take a step, it smoothly rolls",
+"visual": "3D biomechanical animation: as weight transfers forward, the curved rocker sole smoothly rolls the foot forward like a wheel.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_10` (Smooth forward roll simulation). Camera: 9:16 vertical, slow-motion profile tracking shot."
+},
+{
+"shot": "P6_25",
+"vo": "your foot forward. Your stiff",
+"visual": "Glowing green motion trail tracks the smooth forward roll of the foot, showing effortless forward momentum.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_10` (Green momentum vector roll). Camera: 9:16 vertical, profile view."
+},
+{
+"shot": "P6_26",
+"vo": "heel never takes a hard",
+"visual": "UGC clip of a person stepping down heavily in a flat shoe on hard outdoor concrete, showing jarring impact shock.",
+"tier": "UGC",
+"ref": "TikTok Query: `hard heel strike concrete walking slow motion` OR `foot landing hard floor jarring`"
+},
+{
+"shot": "P6_27",
+"vo": "jarring strike on concrete, and your",
+"visual": "3D animation: ComfortWear rocker sole absorbing the initial heel contact, completely buffering and dissipating the impact shockwave.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_10` (Shockwave dissipation cutaway). Camera: 9:16 vertical, macro cutaway."
+},
+{
+"shot": "P6_28",
+"vo": "arthritic toes do not have",
+"visual": "Close-up of arthritic senior toes inside the shoe: the toes remain flat and relaxed, moving smoothly without having to bend or flex upward.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_10` (Toes remaining flat without bending). Camera: 9:16 vertical, transparent x-ray view."
+},
+{
+"shot": "P6_29",
+"vo": "to bend. Third: the Roomy Stretch-Knit",
+"visual": "Motion graphic badge: **3. ROOMY STRETCH-KNIT UPPER** in bold green and white typography.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, top-third feature badge with animated checkmark."
+},
+{
+"shot": "P6_30",
+"vo": "Upper. The front toe box",
+"visual": "Nurse Sarah inserts her hand deep inside the toe box of the shoe, spreading her fingers outward to demonstrate the extreme elasticity of the knit.",
+"tier": "PRESENTER",
+"ref": "`PRES_19` / Full Prompt: Subject: Nurse Sarah. Setting: Clinical desk. Action: Hand inside toe box, spreading fingers to show knit expanding. Camera: 9:16, close-up on hands and shoe. Lighting: Clean studio light."
+},
+{
+"shot": "P6_31",
+"vo": "gives your toes plenty of room",
+"visual": "Studio demonstration from library: two hands stretching the knit upper laterally, showing soft, elastic, pressure-free expansion.",
+"tier": "LIBRARY",
+"ref": "Library Asset Hint: `Stretch-knit toe box expanding over hand demo`"
+},
+{
+"shot": "P6_32",
+"vo": "to spread out naturally. The",
+"visual": "3D x-ray top-down animation: five toes splay out comfortably inside the wide toe box, completely unconstrained.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_11` (Roomy Stretch-Knit Upper Bunion Expansion). Camera: 9:16 vertical, top-down perspective."
+},
+{
+"shot": "P6_33",
+"vo": "breathable knit fabric gently expands around",
+"visual": "Macro shot of the breathable textured knit mesh fabric flexing smoothly over a rounded form with zero tension points.",
+"tier": "LIBRARY",
+"ref": "Library Asset Hint: `Macro shot of breathable knit mesh fabric expanding`"
+},
+{
+"shot": "P6_34",
+"vo": "painful bunions and swollen ankles.",
+"visual": "3D animation: elastic knit fabric expands 15mm outward around an inflamed bunion and swollen ankle bone with zero pressure or seam friction.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_11` (Knit expanding over bunion joint). Camera: 9:16 vertical, orbital 3/4 view."
+},
+{
+"shot": "P6_35",
+"vo": "Zero friction, zero pressure points. Fourth:",
+"visual": "High-contrast callout badge: **ZERO FRICTION / ZERO PRESSURE POINTS ✨** in glowing gold and white lettering.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, central callout badge with clean gold border."
+},
+{
+"shot": "P6_36",
+"vo": "the Hands-Free No-Tie Bungee Laces.",
+"visual": "Motion graphic badge: **4. HANDS-FREE NO-TIE BUNGEE LACES** in bold green and white typography.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, top-third feature badge with animated checkmark."
+},
+{
+"shot": "P6_37",
+"vo": "You never have to bend over,",
+"visual": "Senior woman (70s) standing completely upright in her domestic hallway, preparing to put on her shoes without bending at the waist.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_14` (Effortless Slip-On Entry at Front Door). Camera: 9:16 vertical, full-length profile shot."
+},
+{
+"shot": "P6_38",
+"vo": "strain your lower back, or",
+"visual": "UGC clip of an elderly woman clutching her lower back in severe pain while struggling to reach her feet from a sofa.",
+"tier": "UGC",
+"ref": "TikTok Query: `senior woman lower back pain bending over` OR `elderly person back spasm chair`"
+},
+{
+"shot": "P6_39",
+"vo": "fumble with knots with stiff, arthritic",
+"visual": "72-year-old woman with stiff arthritic hands fumbling clumsily with thin tangled shoelaces on an old pair of sneakers.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_11` (Painful Bending to Tie Laces). Camera: 9:16, tight close-up on hands."
+},
+{
+"shot": "P6_40",
+"vo": "fingers. You just slip your",
+"visual": "Nurse Sarah demonstrates the effortless entry: she slips a foot into the shoe while seated, sliding in with zero hand assistance.",
+"tier": "PRESENTER",
+"ref": "`PRES_20` / Full Prompt: Subject: Nurse Sarah. Setting: Clinical desk. Action: Tapping rear pull-tab and pulling bungee lace with one finger. Camera: 9:16, close-up on shoe. Lighting: Studio light."
+},
+{
+"shot": "P6_41",
+"vo": "foot right in using the rear",
+"visual": "Library footage: senior woman's foot sliding smoothly and effortlessly into the ComfortWear shoe using the reinforced nylon rear pull-tab.",
+"tier": "LIBRARY",
+"ref": "Library Asset Hint: `Nurse or woman slipping foot into shoe using rear pull-tab`"
+},
+{
+"shot": "P6_42",
+"vo": "pull-tab, and the elastic bungee",
+"visual": "Macro close-up: elderly arthritic hands gently pulling the bungee lace; cord stretches smoothly and effortlessly.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_25` (Arthritic Hands Touching Bungee Cord). Camera: 9:16 vertical, macro close-up."
+},
+{
+"shot": "P6_43",
+"vo": "cord locks your heel snugly into",
+"visual": "Library footage: elastic bungee cord automatically contracts snugly across the instep, securing the upper around the foot.",
+"tier": "LIBRARY",
+"ref": "Library Asset Hint: `Bungee cord contracting snugly over instep demo`"
+},
+{
+"shot": "P6_44",
+"vo": "place so it never slips.",
+"visual": "Close-up of heel walking: the heel cup fits snugly against the sock; zero heel slippage or lift during the stride.",
+"tier": "LIBRARY",
+"ref": "Library Asset Hint: `Close up walking showing zero heel slippage inside shoe`"
+},
+{
+"shot": "P6_45",
+"vo": "And fifth: the Medical-Grade Slip-Resistant Outsole.",
+"visual": "Motion graphic badge: **5. MEDICAL-GRADE SLIP-RESISTANT OUTSOLE** in bold green and white typography.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, top-third feature badge with animated checkmark."
+},
+{
+"shot": "P6_46",
+"vo": "The deep rubber tread grips",
+"visual": "Library footage: extreme macro shot of the high-traction orange and black rubber tread blocks and grooved sipes.",
+"tier": "LIBRARY",
+"ref": "Library Asset Hint: `Outsole orange and black rubber tread macro`"
+},
+{
+"shot": "P6_47",
+"vo": "slick bathroom tile, smooth hardwood floors,",
+"visual": "Senior woman in ComfortWear shoes taking confident, surefooted steps across glossy, polished bathroom floor tiles.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_20` (Confident Walking on Slick Bathroom Tile). Camera: 9:16 vertical, floor-level tracking shot."
+},
+{
+"shot": "P6_48",
+"vo": "wet sidewalks, and front porch",
+"visual": "3D macro simulation: rubber tread blocks channeling water through micro-sipes, creating a vacuum suction seal against the slick floor.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_12` (Slip-Resistant Outsole Suction Tread Micro-Traction). Camera: 9:16 vertical, macro cutaway."
+},
+{
+"shot": "P6_49",
+"vo": "steps like suction cups, giving you",
+"visual": "Senior woman steps firmly into a shallow puddle on an outdoor sidewalk; water channels away cleanly and the shoe grips firmly with zero slip.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_26` (Outdoor Sidewalk Traction in Wet Weather). Camera: 9:16 vertical, slow-motion (60fps) tracking shot."
+},
+{
+"shot": "P6_50",
+"vo": "rock-solid confidence on every surface.",
+"visual": "Senior woman steps and turns 90 degrees confidently on uneven outdoor flagstone pavers with absolute stability and poise.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_30` (Rapid Pivot and Balance on Stepping Stones). Camera: 9:16 vertical, tight foot-level tracking shot."
+},
+{
+"shot": "P7_01",
+"vo": "Women who switch to the",
+"visual": "69-year-old woman sitting at her sunlit kitchen table unboxing her new pair of ComfortWear shoes, smiling with anticipation.",
+"tier": "LIBRARY / UGC",
+"ref": "Library Asset Hint: `Senior woman unboxing ComfortWear shoes at domestic table`"
+},
+{
+"shot": "P7_02",
+"vo": "Ortho Stretch tell us the exact",
+"visual": "Senior woman effortlessly slides her foot into the dark knit shoe by her front entryway, standing up smoothly without hesitation.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_14` (Effortless Slip-On Entry at Front Door). Camera: 9:16 vertical, floor-level tracking shot."
+},
+{
+"shot": "P7_03",
+"vo": "same thing. The first morning",
+"visual": "Cozy master bedroom in early morning light: alarm clock reads 6:45 AM; soft sunlight streams through linen curtains.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_07` (Morning Bedroom B-roll). Camera: 9:16 vertical, slow atmospheric pan across bedroom."
+},
+{
+"shot": "P7_04",
+"vo": "you slip them on, you take",
+"visual": "Close-up of foot slipping into the shoe at the bedside, elastic bungee expanding gently and locking heel snugly.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_14` (Bedside slip-on close-up). Camera: 9:16, low angle."
+},
+{
+"shot": "P7_05",
+"vo": "that first step out of",
+"visual": "Split-screen vertical comparison: Left shows bare heel flinching on hardwood; Right shows ComfortWear shoe stepping down softly and securely.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_27` (Barefoot Morning Agony vs. Shoe Relief Split-Screen). Camera: 9:16 split-screen framing."
+},
+{
+"shot": "P7_06",
+"vo": "bed onto cold hardwood floors,",
+"visual": "Extreme close-up of the shoe outsole contacting polished dark oak hardwood floors with zero sound or jarring impact.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_07` (Hardwood floor contact macro). Camera: 9:16 vertical, macro floor angle."
+},
+{
+"shot": "P7_07",
+"vo": "and that brutal, stabbing heel pain",
+"visual": "On-screen customer quote graphic card on dark slate background: *\"Their feet didn't hurt. Not hurt less. Didn't hurt.\"*",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, charcoal slate box with warm amber quotation marks, clean serif typography."
+},
+{
+"shot": "P7_08",
+"vo": "simply is not there. Their",
+"visual": "Senior woman standing fully upright in her sunlit bedroom, looking down at her feet with a stunned, breathless expression of pure relief.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_21` (Expression of profound relief). Camera: 9:16, medium close-up."
+},
+{
+"shot": "P7_09",
+"vo": "feet didn't hurt. Not hurt",
+"visual": "Real senior woman on TikTok laughing with joy, pointing at her feet in knit walking shoes, tapping her heels firmly on the floor.",
+"tier": "UGC",
+"ref": "TikTok Query: `senior woman showing shoes feet don't hurt review` OR `happy elderly woman walking pain free`"
+},
+{
+"shot": "P7_10",
+"vo": "less. Didn't hurt. By week two,",
+"visual": "Graphic milestone card: **WEEK 2: REGAINING CONFIDENCE ✨** with calendar page flipping animation.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, minimal calendar flip animation, gold milestone badge."
+},
+{
+"shot": "P7_11",
+"vo": "you stop reaching for countertops",
+"visual": "Senior woman in her kitchen standing by the granite island; her hands hover 6 inches above the counter, relaxed, not needing support.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_04` (Hands hovering above counter without gripping). Camera: 9:16, medium shot."
+},
+{
+"shot": "P7_12",
+"vo": "when you stand up to make",
+"visual": "Same woman steps smoothly from the island to the refrigerator with a relaxed, upright posture, smiling naturally.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_21` (Relaxed Posture Cooking at Stove). Camera: 9:16 vertical, tracking shot."
+},
+{
+"shot": "P7_13",
+"vo": "lunch. You walk out to",
+"visual": "Senior woman opens her front door with keys in hand, stepping out into the bright morning sunshine without checking her feet.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_16` (Stepping out front door). Camera: 9:16, eye level tracking shot."
+},
+{
+"shot": "P7_14",
+"vo": "the mailbox without checking every",
+"visual": "Full-length profile shot of the senior woman walking at a brisk, steady pace down her long asphalt driveway toward the street.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_16` (Confident Stroll to the Mailbox). Camera: 9:16, profile tracking shot."
+},
+{
+"shot": "P7_15",
+"vo": "crack in the pavement. One 74",
+"visual": "Woman reaches the curbside mailbox, pulls down the metal door, pulls out letters with a radiant smile, walking without looking down.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_16` (Mailbox retrieval B-roll). Camera: 9:16, medium shot."
+},
+{
+"shot": "P7_16",
+"vo": "year old grandmother wrote to",
+"visual": "Nurse Sarah holds a handwritten printed customer letter, looking up at the camera with moist, deeply emotional eyes.",
+"tier": "PRESENTER",
+"ref": "`PRES_21` / Full Prompt: Subject: Nurse Sarah. Setting: Clinical desk. Action: Holding customer letter, deeply emotional eyes, warm smile. Camera: 9:16, medium close-up. Lighting: Soft morning daylight."
+},
+{
+"shot": "P7_17",
+"vo": "us and said: I walked",
+"visual": "74-year-old grandmother standing at the top of her front porch steps, looking down at the three concrete steps with quiet confidence.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_15` (Triumph on Front Porch Steps Unassisted). Camera: 9:16, high-angle wide medium shot."
+},
+{
+"shot": "P7_18",
+"vo": "down my front porch steps without",
+"visual": "She takes her first step down the brick/concrete porch steps; her feet land planted and secure on each tread.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_15` (Stepping down porch steps). Camera: 9:16, smooth backward tracking shot."
+},
+{
+"shot": "P7_19",
+"vo": "holding the handrail for the",
+"visual": "Tight shot of the black wrought-iron handrail: her hand is completely off the rail, swinging naturally and freely at her side.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_15` (Handrail untouched close-up). Camera: 9:16, macro tracking shot."
+},
+{
+"shot": "P7_20",
+"vo": "first time in three years, and",
+"visual": "Beautiful cinematic close-up of the 74-year-old grandmother's face: a single tear of joy rolls down her smiling, weathered cheek.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_19` (Emotional Tear of Joy Close-Up). Camera: 9:16 vertical, tight close-up, 85mm portrait lens."
+},
+{
+"shot": "P7_21",
+"vo": "I cried like a baby.",
+"visual": "Grandmother reaches the bottom of the steps on the garden path, looking up into the golden morning sunshine, laughing with pure liberation.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_15` (Reaching bottom of steps beaming). Camera: 9:16, low-angle heroic medium shot."
+},
+{
+"shot": "P8_01",
+"vo": "Custom plastic orthotics can easily",
+"visual": "Split-screen cost card: Left side shows rigid plastic orthotics with large red price tag: **$300.00**.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, 3-tier price comparison card with red and grey competitor badges."
+},
+{
+"shot": "P8_02",
+"vo": "cost you 300 dollars, and running",
+"visual": "Discarded custom plastic orthotics lying uselessly in the dark bottom of a bedroom shoe closet.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_13` (Neglected $300 Custom Orthotics in Closet). Camera: 9:16, floor-level push-in."
+},
+{
+"shot": "P8_03",
+"vo": "shoes like Hoka run up",
+"visual": "Split-screen cost card: Middle tier adds Hoka Bondi maximalist sneaker with red price tag: **$180.00**.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: Price card updating to show $180 competitor benchmark."
+},
+{
+"shot": "P8_04",
+"vo": "to 180 dollars. Our Comfortwear shoes",
+"visual": "Split-screen cost card: Right tier displays ComfortWear Ortho Stretch shoe highlighted in bright emerald green border.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: Hero product tier in vibrant green with glowing outline."
+},
+{
+"shot": "P8_05",
+"vo": "normally retail for a fraction",
+"visual": "Premium studio packshot of ComfortWear shoes on reflective white surface, rotating with metallic logo shine.",
+"tier": "LIBRARY",
+"ref": "Library Asset Hint: `Hero rotating packshot of Ortho Stretch Cushion Shoe 9:16`"
+},
+{
+"shot": "P8_06",
+"vo": "of that. But right now, for",
+"visual": "Nurse Sarah looks directly into camera with genuine excitement, holding up the ComfortWear shoe beside her.",
+"tier": "PRESENTER",
+"ref": "`PRES_22` / Full Prompt: Subject: Nurse Sarah. Setting: Clinical desk. Action: Holding shoe, direct address, smiling with genuine excitement. Camera: 9:16, medium close-up. Lighting: Bright daylight."
+},
+{
+"shot": "P8_07",
+"vo": "our Black Friday Sale, Comfortwear",
+"visual": "Bold, high-energy Black Friday motion graphic banner: **BLACK FRIDAY EXCLUSIVE / SITEWIDE EVENT** with metallic gold borders.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, black slate background, liquid gold typography, pulsing sale banner."
+},
+{
+"shot": "P8_08",
+"vo": "is offering 60% off with free",
+"visual": "Giant animated discount callout: **60% OFF** in massive bold orange/gold lettering with **FREE SHIPPING** badge.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, kinetic scale-in animation: 60% OFF in 140pt font, green free shipping badge."
+},
+{
+"shot": "P8_09",
+"vo": "shipping. And you take zero",
+"visual": "A clean white delivery box with green tape being handed directly to a smiling senior woman at her front door.",
+"tier": "UGC",
+"ref": "TikTok Query: `senior woman receiving package front door delivery` OR `unboxing package front porch elderly`"
+},
+{
+"shot": "P8_10",
+"vo": "risk trying them. Every pair comes",
+"visual": "Motion graphic badge: **30-DAY WEAR-AND-TEST GUARANTEE 🛡️** featuring a polished gold shield icon.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, 3D rotating gold shield with security checkmark and guarantee copy."
+},
+{
+"shot": "P8_11",
+"vo": "backed by our ironclad 30",
+"visual": "Nurse Sarah looks into camera, holding up three fingers, nodding with absolute reassuring confidence.",
+"tier": "PRESENTER",
+"ref": "`PRES_23` / Full Prompt: Subject: Nurse Sarah. Setting: Clinical desk. Action: Holding up 3 fingers for 30 days, reassuring nod. Camera: 9:16, medium close-up. Lighting: High-key light."
+},
+{
+"shot": "P8_12",
+"vo": "day money-back guarantee. If they do",
+"visual": "Macro shot of the 30-Day Guarantee seal stamped cleanly onto screen with audible heavy mechanical stamp sound effect.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: Circular gold stamp graphic overlay slamming onto screen."
+},
+{
+"shot": "P8_13",
+"vo": "not completely relieve your heel",
+"visual": "Senior woman walking joyfully barefoot across lush green lawn, holding her ComfortWear shoes in hand, smiling.",
+"tier": "UGC",
+"ref": "TikTok Query: `senior woman walking happily lawn barefoot` OR `happy grandmother outdoors healthy`"
+},
+{
+"shot": "P8_14",
+"vo": "pain, support your arches, and give",
+"visual": "Macro shot of the Anatomical Insole arch bridge contour flexing gently under thumb pressure, demonstrating resilient support.",
+"tier": "LIBRARY",
+"ref": "Library Asset Hint: `Insole arch flex and pushback test hands`"
+},
+{
+"shot": "P8_15",
+"vo": "you back your walking confidence,",
+"visual": "74-year-old grandmother walking steadily down her front porch steps without holding the handrail, beaming with triumph.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_15` (Triumph on Front Porch Steps Unassisted). Camera: 9:16, tracking backward."
+},
+{
+"shot": "P8_16",
+"vo": "you get a full refund within",
+"visual": "Text card: **100% FULL REFUND / NO HASSLE / KEEP OR RETURN** in clean white and gold lettering on charcoal slate.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, clean guarantee summary card with green checkmarks."
+},
+{
+"shot": "P8_17",
+"vo": "30 days. No questions asked.",
+"visual": "Nurse Sarah delivers the final guarantee reassurance with a calm, affirmative smile and direct eye contact into the lens.",
+"tier": "PRESENTER",
+"ref": "`PRES_23` continuation / Medium close-up, confident affirmative nod."
+},
+{
+"shot": "P9_01",
+"vo": "This is not just about a",
+"visual": "Nurse Sarah leans forward over her desk, looking directly into the lens with quiet, intense, urgent maternal sincerity.",
+"tier": "PRESENTER",
+"ref": "`PRES_24` / Full Prompt: Subject: Nurse Sarah. Setting: Clinical desk. Action: Leaning in close, serious maternal passion, direct eye contact. Camera: 9:16, tight medium close-up. Lighting: Soft morning daylight."
+},
+{
+"shot": "P9_02",
+"vo": "pair of shoes. This is",
+"visual": "A pristine pair of ComfortWear Ortho Stretch shoes resting by the front door on polished hardwood, keys on the foyer table.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_24` (Shoes resting by front door). Camera: 9:16, floor-level cinematic still life."
+},
+{
+"shot": "P9_03",
+"vo": "about whether you stay in your",
+"visual": "71-year-old matriarch standing proudly at her full-length bedroom mirror, standing tall with dignity and self-reliance.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_29` (Standing Tall at the Mirror). Camera: 9:16 vertical, medium shot."
+},
+{
+"shot": "P9_04",
+"vo": "own home, on your own",
+"visual": "Senior woman tending vibrant rose bushes in her backyard garden, standing up smoothly and smiling at her private home.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_17` (Active in the Garden). Camera: 9:16 vertical, gentle handheld drift."
+},
+{
+"shot": "P9_05",
+"vo": "two feet, enjoying your life and",
+"visual": "Joyful grandmother picking up her 6-year-old granddaughter in a warm embrace in a sunlit living room, spinning gently.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_18` (Playing with Granddaughter in Living Room). Camera: 9:16, slow circular rotation."
+},
+{
+"shot": "P9_06",
+"vo": "your family. Or whether someone",
+"visual": "Cold, desaturated transition: two adult children in kitchen late at night looking overwhelmed by senior care facility documents.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_06` (Adult Children Whispering Over Papers). Camera: 9:16, rack focus to paperwork."
+},
+{
+"shot": "P9_07",
+"vo": "else is pushing you in a",
+"visual": "3D posture comparison: slumped, frail skeletal posture on left vs. upright, dignified, aligned posture on right.",
+"tier": "AI_ANIM",
+"ref": "`ANIM_14` (Skeletal Alignment: Slumped vs. Upright Tripod Posture). Camera: 9:16, side-by-side comparison."
+},
+{
+"shot": "P9_08",
+"vo": "wheelchair down a facility hallway you",
+"visual": "Slow, ominous forward tracking shot pushing down a cold, sterile assisted living facility corridor with an empty wheelchair in the foreground.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_01` (Institutional Care Facility Hallway - Bookend). Camera: 9:16, smooth forward push-in."
+},
+{
+"shot": "P9_09",
+"vo": "did not choose. Do not",
+"visual": "Bleak institutional care dining hall: residents sitting silently waiting for scheduled meal trays.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_23` (Institutional Dining Hall). Camera: 9:16, slow dolly shot."
+},
+{
+"shot": "P9_10",
+"vo": "wait until your feet force the",
+"visual": "Senior woman sitting on armchair looking down at her feet with deep worry, suddenly looking up with determination.",
+"tier": "AI_SCENE",
+"ref": "`SCENE_02` (Turning concern into determination). Camera: 9:16, medium close-up."
+},
+{
+"shot": "P9_11",
+"vo": "decision for you. Click the",
+"visual": "Nurse Sarah smiles warmly and points gently downward toward the bottom screen CTA button, nodding encouragingly.",
+"tier": "PRESENTER",
+"ref": "`PRES_25` / Full Prompt: Subject: Nurse Sarah. Setting: Clinical desk. Action: Pointing downward toward link, warm encouraging nod. Camera: 9:16, medium close-up. Lighting: High-key warm daylight."
+},
+{
+"shot": "P9_12",
+"vo": "link below right now, select your",
+"visual": "Dynamic motion graphic: interactive shoe size selector card showing sizes 5 through 11 Wide, finger tapping size 8.5 Wide.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, mobile UI mockup of ComfortWear product page with size buttons and **60% OFF APPLIED** badge."
+},
+{
+"shot": "P9_13",
+"vo": "size, and claim your 60%",
+"visual": "Pulsing CTA button graphic: **CLAIM 60% BLACK FRIDAY DISCOUNT 👟** with glowing orange outline and animated downward arrows.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: High-contrast amber button (`#FF6A00`) with white bold text and subtle pulse animation."
+},
+{
+"shot": "P9_14",
+"vo": "Black Friday discount while inventory lasts.",
+"visual": "Final Black Friday End Card: hero product display, 60% Off badge, Free Shipping, 30-Day Guarantee, and countdown urgency indicator: *\"Sale Ends Dec 5th - Limited Holiday Inventory\"*.",
+"tier": "GRAPHIC",
+"ref": "Graphic Spec: 1080x1920, premium Black Friday holiday slate, gold ribbon, dual product packshots, trust badges."
+}
+]

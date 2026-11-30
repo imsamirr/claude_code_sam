@@ -1,0 +1,30 @@
+bodyA 52.4s 143 wpm unaligned 2 gaps []
+bodyB 54.2s 144 wpm unaligned 15 gaps []
+H1 7.8s 184 wpm unaligned 4 gaps []
+H2 7.4s 178 wpm unaligned 1 gaps []
+H3 6.6s 200 wpm unaligned 0 gaps []
+bodyA tightened 11 pauses -> 48.3s
+bodyB tightened 5 pauses -> 51.0s
+H1 tightened 0 pauses -> 7.5s
+H2 tightened 0 pauses -> 7.1s
+H3 tightened 0 pauses -> 6.3s
+bodyA 51.9s 148 wpm unaligned 4 gaps []
+bodyB 57.2s 143 wpm unaligned 15 gaps []
+H1 7.0s 145 wpm unaligned 1 gaps []
+H2 8.7s 180 wpm unaligned 0 gaps []
+H3 7.7s 203 wpm unaligned 1 gaps []
+bodyA tightened 8 pauses -> 48.0s
+bodyB tightened 7 pauses -> 53.4s
+H1 tightened 0 pauses -> 6.8s
+H2 tightened 0 pauses -> 8.3s
+H3 tightened 0 pauses -> 7.4s
+bodyA 52.4s 147 wpm unaligned 4 gaps []
+bodyB 56.9s 142 wpm unaligned 14 gaps []
+H1 7.7s 172 wpm unaligned 2 gaps []
+H2 8.2s 169 wpm unaligned 3 gaps []
+H3 7.4s 202 wpm unaligned 0 gaps []
+bodyA tightened 8 pauses -> 49.0s
+bodyB tightened 7 pauses -> 53.5s
+H1 tightened 0 pauses -> 7.4s
+H2 tightened 0 pauses -> 7.9s
+H3 tightened 0 pauses -> 7.1s

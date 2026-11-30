@@ -1,0 +1,45 @@
+balance 5686.49
+submitted V_h1a 1c32f970b38dff94eb820f576e8e526e
+submitted V_h2 cc462d50b569b7456eb051492989f0c3
+submitted V_h3 68fc79fa6640f92ebf955c92f87b8562
+submitted V_b2a 6838365c49a55fcd0564ce213ac5462f
+submitted V_b2b dfead3d6cae5ca7184512da2a486f5de
+submitted V_b3a e9c13b3e4360face2b6a23bb6d378123
+submitted V_b4a 8a04d9e1fbc056c40ab71e0ba1c12e45
+submitted V_b4c 171941d11c25402e65fd34f1450be5dd
+submitted V_b5a 99a134bf9dbc092421db9aea2b2e59c4
+submitted V_b6c c22f02e67e502ee0af80e0858a5822bb
+submitted V_b6d 01b50d266f6f2fcc9d840bc7f9a21307
+submitted V_b6e 8c87af9a857546232a91cab0f3e4f43a
+submitted V_b7a 27c686657f043c7778b5e8f5dd5a9a33
+submitted V_b7c e70288aec3510972125c2b00fd27dd23
+submitted V_b8a 53e422afe00d28bc90fea8b0cf58db75
+submitted V_b8b a681a5acc2079cd124978173671cbd5b
+submitted V_b8c a72304f5c685e74fa358085d0cfd02d1
+submitted V_b9a 84e15be84d7484f8da960506da7fd128
+submitted V_b9b 34c11678f77d7786ac26014cb7af283f
+submitted V_b10a 667ce5829c0e4598cb65af683c8d0873
+submitted V_b10b 10c42366dcf81cda951a7a8c02596a25
+done V_h2 10068230
+done V_b2a 8036988
+done V_b4a 6512256
+done V_b4c 7148867
+done V_b2b 7434316
+done V_b3a 6837095
+done V_b6c 7035176
+done V_b6d 6704510
+done V_b6e 4198135
+done V_b7c 20196905
+done V_b8a 8275031
+done V_b8c 8121086
+done V_b9a 7065882
+done V_b9b 7424021
+done V_b10a 5051074
+done V_h1a 7703199
+done V_h3 7749216
+done V_b8b 9388671
+done V_b7a 7160681
+done V_b10b 15873963
+done V_b5a 4592532
+project credits (sum of creditsConsumed, all jobs in this outdir): 1089.0
+balance 3715.49 used 1971.0 still pending []

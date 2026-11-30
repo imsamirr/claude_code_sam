@@ -1,0 +1,271 @@
+{
+ "SCENE_01": {
+  "title": "Institutional Care Facility Hallway (The Wheelchair Reality)",
+  "prompt": "Subject: Empty wheelchair in foreground, slightly blurred, looking down a long, sterile corridor of an assisted living facility. Setting: Cold commercial nursing home hallway, polished institutional linoleum, fluorescent overhead strip lighting, handrails along walls, closed numbered doors. Action: Slow, ominous forward tracking shot pushing smoothly down the empty hallway toward a distant nurse station. Camera: 9:16 vertical, eye-level, smooth motorized gimbal push-in, 35mm lens, shallow depth of field. Lighting: Flat, cold greenish-white fluorescent lighting, sterile atmosphere, clinical desaturation. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": []
+ },
+ "SCENE_02": {
+  "title": "The Painful Stand & Armrest Grimace",
+  "prompt": "The older woman is the woman in reference image 1 (same face, silver-grey bob, oatmeal cardigan). Subject: 70-year-old grandmother with soft grey hair, wearing a cozy knit cardigan and floral blouse. Setting: Modest suburban living room, upholstered armchair. Action: She attempts to stand up from the armchair; her hands grip the wooden armrests with trembling white knuckles; her face winces in sharp pain as weight hits her feet. Camera: 9:16 vertical, medium close-up, slight low angle capturing facial strain and white-knuckled grip, slow push-in. Lighting: Soft natural morning window light from the side, warm domestic shadows. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": [
+   "grandma"
+  ]
+ },
+ "SCENE_03": {
+  "title": "The Chair Trap (Solitary Confinement on Sofa)",
+  "prompt": "The older woman is the woman in reference image 1 (same face, silver-grey bob, oatmeal cardigan). Subject: 72-year-old woman sitting completely motionless on a fabric sofa, staring wistfully out a window. Setting: Quiet living room, a knitted blanket over her knees, television off, clock on wall ticking. Action: She sits isolated, rubbing her aching heel through a thick sock, looking outside at her sunny garden with a look of defeated sadness. Camera: 9:16 vertical, wide medium shot, static locked camera emphasizing immobility and loneliness. Lighting: Melancholy afternoon light streaming through window blinds, dust motes in air, muted tones. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": [
+   "grandma"
+  ]
+ },
+ "SCENE_04": {
+  "title": "White-Knuckling the Kitchen Counter",
+  "prompt": "The older woman is the woman in reference image 1 (same face, silver-grey bob, oatmeal cardigan). Subject: Senior woman (late 60s) in casual domestic clothes, barefoot or in thin flat slip-ons. Setting: Modern residential kitchen, polished granite countertop and hardwood floor. Action: Standing at the kitchen counter making tea, she suddenly flinches from heel pain and grips the edge of the granite counter with both hands to take weight off her feet. Camera: 9:16 vertical, low angle tracking shot starting at feet on hard floor and panning up to her tense hands gripping the counter. Lighting: Bright, clean domestic morning light, high contrast on strained knuckles. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": [
+   "grandma"
+  ]
+ },
+ "SCENE_05": {
+  "title": "Daughter Supporting Mother to Bathroom",
+  "prompt": "The adult daughter is the woman in reference image 2. The older woman is the woman in reference image 1 (same face, silver-grey bob, oatmeal cardigan). Subject: 45-year-old adult daughter and her 73-year-old mother walking slowly together. Setting: Domestic residential hallway with wood flooring. Action: The daughter carefully and lovingly holds her mother's forearm and waist, supporting her weight as the mother shuffles gingerly toward the bathroom door. Camera: 9:16 vertical, medium shot tracking backward ahead of them at eye level. Lighting: Warm domestic hallway sconce lighting, gentle and emotionally poignant. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": [
+   "grandma",
+   "daughter"
+  ]
+ },
+ "SCENE_06": {
+  "title": "Adult Children Whispering Over Papers (The Conversation)",
+  "prompt": "The adult daughter is the woman in reference image 1. Subject: Adult brother and sister in their late 40s, looking deeply stressed and concerned. Setting: Kitchen island at night, warm recessed kitchen spotlights. Action: They lean close together over the counter, quietly reviewing brochures for assisted living facilities and financial documents, talking in hushed, worried whispers. Camera: 9:16 vertical, medium shot, slight handheld documentary drift, rack focus from the brochure text (\"Senior Living\") to their troubled faces. Lighting: Intimate, moody nighttime interior lighting, warm tungsten practicals. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": [
+   "daughter"
+  ]
+ },
+ "SCENE_07": {
+  "title": "Morning Bedside Stabs on Cold Hardwood",
+  "prompt": "The older woman is the woman in reference image 1 (same face, silver-grey bob, oatmeal cardigan). Subject: Senior woman (70s) sitting on the edge of a queen bed in morning pajamas. Setting: Traditional cozy bedroom, dark polished hardwood floor. Action: She swings her bare feet over the mattress edge and places her heels onto the cold wood floor; the instant her heel touches down, she gasps and recoils her toes in sharp agony. Camera: 9:16 vertical, extreme close-up of bare wrinkled feet touching hardwood, camera tilted at floor level. Lighting: Cool blue early dawn light spilling through curtains, high contrast. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": [
+   "grandma"
+  ]
+ },
+ "SCENE_08": {
+  "title": "Hesitation at the Distant Curbside Mailbox",
+  "prompt": "The older woman is the woman in reference image 1 (same face, silver-grey bob, oatmeal cardigan). Subject: 71-year-old woman standing at the top of her concrete driveway holding a light sweater. Setting: Suburban front yard, a 40-foot paved driveway leading down to a curbside metal mailbox. Action: She looks down the long driveway with visible dread, looking at cracks in the asphalt, hesitating to take the first step, pulling her sweater tight. Camera: 9:16 vertical, over-the-shoulder POV shot looking from behind her down the daunting driveway. Lighting: Bright, harsh midday sun, clear shadows emphasizing pavement cracks. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": [
+   "grandma"
+  ]
+ },
+ "SCENE_09": {
+  "title": "Fear of the Front Porch Steps",
+  "prompt": "The older woman is the woman in reference image 1 (same face, silver-grey bob, oatmeal cardigan). Subject: Senior woman standing inside her open front doorway looking down. Setting: Front porch with three steep brick/concrete steps down to a garden walkway. Action: She reaches out a trembling hand toward the cold iron handrail, staring down at the steps with extreme caution and fear of stumbling. Camera: 9:16 vertical, high-angle POV shot looking down past her trembling hand at the concrete steps below. Lighting: Natural daylight, slightly overcast, realistic documentary texture. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": [
+   "grandma"
+  ]
+ },
+ "SCENE_10": {
+  "title": "Senior in Shoe Store Testing Squishy Soles",
+  "prompt": "The older woman is the woman in reference image 1 (same face, silver-grey bob, oatmeal cardigan). Subject: 68-year-old woman sitting on a low shoe-store bench, young store clerk kneeling nearby. Setting: Commercial retail shoe store with displays of brightly coloured sneakers. Action: The woman stands up in a pair of ultra-cushioned shoes, pressing down with a brief smile that turns uncertain as she wobbles slightly. Camera: 9:16 vertical, medium full shot, eye level, steady camera. Lighting: Bright commercial fluorescent retail lighting, clean commercial reflections. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": [
+   "grandma"
+  ]
+ },
+ "SCENE_11": {
+  "title": "Painful Bending to Tie Laces",
+  "prompt": "The older woman is the woman in reference image 1 (same face, silver-grey bob, oatmeal cardigan). Subject: 72-year-old woman with stiff arthritic hands trying to tie shoes. Setting: Bedroom armchair with morning light. Action: She bends over awkwardly from the waist, grimacing in pain as her lower back strains; her stiff, swollen fingers fumble clumsily with tangled shoelaces on a bulky sneaker. Camera: 9:16 vertical, tight medium shot focusing on her fumbling arthritic fingers and pained facial profile. Lighting: Soft directional window light, documentary realism. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": [
+   "grandma"
+  ]
+ },
+ "SCENE_12": {
+  "title": "Medical Doctor Consultation on Feet",
+  "prompt": "Subject: Friendly female doctor or podiatrist in white lab coat and stethoscope with senior female patient. Setting: Bright, modern outpatient examination room. Action: Doctor gently examines the bottom of the patient's foot, pointing to the heel and arch, explaining the condition with professional concern. Camera: 9:16 vertical, medium shot, slight cinematic dolly move. Lighting: High-key, clean medical examination lighting, soft diffuse shadows. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": []
+ },
+ "SCENE_13": {
+  "title": "Neglected $300 Custom Orthotics in Closet",
+  "prompt": "Subject: Pair of custom-molded rigid white/blue plastic shoe orthotics lying abandoned. Setting: Bottom corner of a dimly lit bedroom closet floor among dusty shoeboxes. Action: Slow cinematic push-in toward the hard plastic orthotics lying discarded and forgotten in the shadows. Camera: 9:16 vertical, low floor-level angle, dramatic slow creep-in. Lighting: Dim closet interior illuminated by a single warm beam of light from the cracked closet door. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": []
+ },
+ "SCENE_14": {
+  "title": "Effortless Slip-On Entry at Front Door",
+  "prompt": "The older woman is the woman in reference image 1 (same face, silver-grey bob, oatmeal cardigan). Subject: Senior woman (70s) standing upright in her entryway in comfortable casual slacks. Setting: Sunlit domestic foyer, hardwood floor near a coat rack. Action: Without bending over, she slides her foot effortlessly straight into the dark knit ComfortWear shoe; the heel tab guides the foot smoothly and bungee cord snaps snugly into place. Camera: 9:16 vertical, low floor-level angle tracking the smooth foot insertion in real time. Lighting: Warm morning sunshine flooding across the floorboards. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": [
+   "grandma"
+  ]
+ },
+ "SCENE_15": {
+  "title": "Triumph on the Front Porch Steps Unassisted",
+  "prompt": "The older woman is the woman in reference image 1 (same face, silver-grey bob, oatmeal cardigan). Subject: 74-year-old grandmother with soft curls, dressed in a lovely pastel sweater and slacks. Setting: Suburban front porch with brick steps leading down to a blooming front garden. Action: She walks down all three porch steps smoothly and steadily without touching the metal handrail; her hands swing naturally at her sides; she reaches the bottom and beams with joy. Camera: 9:16 vertical, wide medium shot tracking backward smoothly ahead of her as she descends. Lighting: Gorgeous golden-hour morning sunlight, warm lens flare, celebratory atmosphere. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": [
+   "grandma"
+  ]
+ },
+ "SCENE_16": {
+  "title": "Confident Stroll to the Mailbox",
+  "prompt": "The older woman is the woman in reference image 1 (same face, silver-grey bob, oatmeal cardigan). Subject: Senior woman in ComfortWear shoes walking down a long asphalt driveway. Setting: Quiet suburban street, green manicured lawns, bright blue sky. Action: She walks with a brisk, steady, confident stride straight to her curbside mailbox, opens the metal door, pulls out letters with a bright smile. Camera: 9:16 vertical, full-length profile tracking shot moving parallel with her walking pace. Lighting: Crisp, beautiful morning sunlight, rich outdoor colors. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": [
+   "grandma"
+  ]
+ },
+ "SCENE_17": {
+  "title": "Active in the Garden (Reclaimed Mobility)",
+  "prompt": "The older woman is the woman in reference image 1 (same face, silver-grey bob, oatmeal cardigan). Subject: 70-year-old woman kneeling comfortably on a soft garden pad and standing up with ease. Setting: Vibrant backyard vegetable and flower garden, raised garden beds. Action: She trims a rose bush, stands up smoothly on her ComfortWear shoes without using her hands on her knees, and smiles happily at her garden. Camera: 9:16 vertical, medium shot, gentle handheld cinematic drift. Lighting: Warm natural garden daylight, dappled leaves, rich greens. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": [
+   "grandma"
+  ]
+ },
+ "SCENE_18": {
+  "title": "Playing with Granddaughter in Living Room",
+  "prompt": "The adult daughter is the woman in reference image 2. The older woman is the woman in reference image 1 (same face, silver-grey bob, oatmeal cardigan). Subject: Joyful grandmother (70) and her 6-year-old granddaughter. Setting: Bright, cheerful living room with colorful rugs and family photos. Action: The grandmother easily bends down and picks up her laughing granddaughter in a warm hug, spinning gently on her feet with total balance and stability. Camera: 9:16 vertical, medium full shot, slow circular camera rotation. Lighting: Warm, glowing golden interior sunlight, uplifting emotional tone. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": [
+   "grandma",
+   "daughter"
+  ]
+ },
+ "SCENE_19": {
+  "title": "Emotional Tear of Joy Close-Up",
+  "prompt": "The older woman is the woman in reference image 1 (same face, silver-grey bob, oatmeal cardigan). Subject: 74-year-old woman's weathered, beautiful face, soft grey hair, compassionate eyes. Setting: Softly blurred domestic background with sunny window. Action: A single tear rolls gently down her smiling cheek; she takes a deep breath of relief and smiles with deep gratitude. Camera: 9:16 vertical, tight cinematic close-up, 85mm portrait lens, buttery bokeh. Lighting: Soft flattering Rembrandt window lighting, catchlight in eyes. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": [
+   "grandma"
+  ]
+ },
+ "SCENE_20": {
+  "title": "Confident Walking on Slick Bathroom Tile",
+  "prompt": "The older woman is the woman in reference image 1 (same face, silver-grey bob, oatmeal cardigan). Subject: Senior woman walking across shiny, wet-look ceramic bathroom tile. Setting: Modern spacious bathroom with glossy floor tiles. Action: Her feet in ComfortWear shoes take confident, firm steps across the slick surface with zero slipping or hesitation. Camera: 9:16 vertical, tight tracking shot at floor level following the shoes as they grip the glossy tile. Lighting: Bright, clean bathroom lighting with crisp tile highlights. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": [
+   "grandma"
+  ]
+ },
+ "SCENE_21": {
+  "title": "Relaxed Posture Cooking at the Stove",
+  "prompt": "The older woman is the woman in reference image 1 (same face, silver-grey bob, oatmeal cardigan). Subject: 68-year-old woman happily preparing a meal in her kitchen. Setting: Modern family kitchen, warm wood cabinetry. Action: She stands comfortably at the stove stirring a saucepan, weight distributed evenly on both feet, smiling and humming, no leaning on counters. Camera: 9:16 vertical, medium shot, smooth slow push-in. Lighting: Warm domestic kitchen lighting, inviting homely warmth. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": [
+   "grandma"
+  ]
+ },
+ "SCENE_22": {
+  "title": "Group of Concerned Mature Women (The Survey)",
+  "prompt": "Subject: Three mature women aged 65 to 75 sitting together in a comfortable discussion room. Setting: Community library or wellness center meeting room. Action: They listen intently and nod in sober agreement, expressing shared concern about maintaining their personal independence. Camera: 9:16 vertical, medium group shot panning slowly across their thoughtful, serious faces. Lighting: Soft diffuse commercial interior lighting, documentary style. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": []
+ },
+ "SCENE_23": {
+  "title": "Institutional Dining Hall (The Unwanted Future)",
+  "prompt": "Subject: Elderly residents sitting silently at utilitarian laminate tables in an institutional facility. Setting: Large, impersonal nursing home dining hall, trays with pureed food, institutional beige walls. Action: A food cart is pushed past by an orderly in scrubs; residents sit waiting passively for their meal schedule. Camera: 9:16 vertical, wide slow dolly shot capturing the institutional monotony and lack of individuality. Lighting: Bleak, flat commercial lighting, desaturated color palette. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": []
+ },
+ "SCENE_24": {
+  "title": "Reclaiming Independence at the Front Doorway",
+  "prompt": "The older woman is the woman in reference image 1 (same face, silver-grey bob, oatmeal cardigan). Subject: 72-year-old matriarch standing proudly in the doorway of her own home. Setting: Beautiful suburban home front porch, American flag or garden wreath in background. Action: She stands tall, keys in hand, stepping out onto the porch with head held high, looking out into the neighborhood with complete self-assurance. Camera: 9:16 vertical, heroic low-angle medium shot, slow dramatic push-in. Lighting: Gorgeous golden morning sun illuminating her from the front, inspiring mood. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": [
+   "grandma"
+  ]
+ },
+ "SCENE_25": {
+  "title": "Arthritic Hands Touching Bungee Cord",
+  "prompt": "Subject: Elderly hands with visible knuckle arthritis and age spots. Setting: Clean wooden surface. Action: Finger easily hooks under the elastic bungee lace of the shoe, lifting it with zero resistance, letting it snap back snugly into place. Camera: 9:16 vertical, macro close-up of elastic bungee and pull-tab. Lighting: Soft studio light emphasizing texture of knit fabric and cord. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": []
+ },
+ "SCENE_26": {
+  "title": "Outdoor Sidewalk Traction in Wet Weather",
+  "prompt": "The older woman is the woman in reference image 1 (same face, silver-grey bob, oatmeal cardigan). Subject: Senior woman's feet walking through shallow water puddles on a concrete sidewalk. Setting: Suburban sidewalk after a fresh rain. Action: The ComfortWear outsole steps firmly into a shallow puddle, water dispenses through tread grooves, shoe grips instantly without hydroplaning. Camera: 9:16 vertical, low floor-level slow-motion (60fps) tracking shot. Lighting: Crisp overcast daylight, realistic water splashes and reflections. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": [
+   "grandma"
+  ]
+ },
+ "SCENE_27": {
+  "title": "Barefoot Morning Agony vs. Shoe Relief Split-Screen",
+  "prompt": "Subject: Senior feet comparison: bare feet grimacing vs. feet cushioned in ComfortWear shoes. Setting: Split-screen vertical comparison over hardwood floor. Action: Left side: bare heel hits hardwood, toes curl in pain. Right side: shoe steps softly onto floor, foot rolls forward effortlessly. Camera: 9:16 vertical split-screen framing, synchronized step motion. Lighting: Balanced studio lighting across both sides. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": []
+ },
+ "SCENE_28": {
+  "title": "Relieved Adult Daughter Smiling at Mother",
+  "prompt": "The adult daughter is the woman in reference image 2. The older woman is the woman in reference image 1 (same face, silver-grey bob, oatmeal cardigan). Subject: 45-year-old daughter watching her mother walk unassisted across the yard. Setting: Sunny suburban backyard patio. Action: Daughter leans against the patio railing holding a coffee mug, watching her mother walk, smiling with profound relief and love. Camera: 9:16 vertical, medium close-up, warm emotional focus. Lighting: Sunny morning glow, soft natural warmth. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": [
+   "grandma",
+   "daughter"
+  ]
+ },
+ "SCENE_29": {
+  "title": "Standing Tall at the Mirror (Identity Reclaimed)",
+  "prompt": "The older woman is the woman in reference image 1 (same face, silver-grey bob, oatmeal cardigan). Subject: 71-year-old woman looking at her full reflection in a bedroom mirror. Setting: Well-decorated master bedroom. Action: She adjusts her jacket, stands up straight with perfect posture, smiles at her reflection with dignity, turns and walks smoothly out of frame. Camera: 9:16 vertical, medium shot capturing both her and her reflection. Lighting: Warm interior bedroom lighting, flattering tones. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": [
+   "grandma"
+  ]
+ },
+ "SCENE_30": {
+  "title": "Rapid Pivot and Balance on Garden Stepping Stones",
+  "prompt": "The older woman is the woman in reference image 1 (same face, silver-grey bob, oatmeal cardigan). Subject: Senior woman's feet in ComfortWear shoes navigating uneven slate flagstones. Setting: Backyard garden stone pathway. Action: She turns 90 degrees on one foot to look at a bird feeder, foot remains completely planted and stable without ankle wobble. Camera: 9:16 vertical, tight foot-level tracking shot. Lighting: Natural outdoor sunlight, rich stone textures. Style: photorealistic, natural documentary realism, authentic lived-in home, no text, no logos.",
+  "ref": [
+   "grandma"
+  ]
+ },
+ "ANIM_01": {
+  "title": "3D Plantar Fascia Inflammation & Micro-Tears",
+  "prompt": "Subject: Photorealistic 3D anatomical model of human foot skeleton and soft tissue. Setting: Dark medical studio background with deep slate-blue gradient. Action: The thick ligament band (plantar fascia) beneath the arch glows intense pulsing crimson red; camera zooms into the calcaneus insertion point showing microscopic fiber tears and sharp inflamed spikes. Camera: 9:16 vertical, dynamic 3D orbiting camera zooming into heel bone. Lighting: High-contrast medical rendering, glowing red volumetric lights on inflamed tissue, cool white bone highlights. Style: photorealistic medical 3D anatomical render, premium health-ad look, no text, no labels, no logos.",
+  "ref": []
+ },
+ "ANIM_02": {
+  "title": "The Hot Nail in the Heel (Visceral Metaphor)",
+  "prompt": "Subject: Stylized 3D visualization: anatomical translucent heel bone (calcaneus) coming down onto hard concrete. Setting: Dark void with industrial concrete slab. Action: As the translucent heel strikes the concrete floor, a glowing red-hot steel iron nail manifests beneath the bone and drives directly upward into the heel center with a shockwave of red pain rings. Camera: 9:16 vertical, extreme slow-motion macro lateral profile of heel strike. Lighting: Dramatic volumetric sparks, incandescent glowing red-orange metal against dark concrete. Style: photorealistic medical 3D anatomical render, premium health-ad look, no text, no labels, no logos.",
+  "ref": []
+ },
+ "ANIM_03": {
+  "title": "Memory Foam Flattening to Paper (Skechers Failure)",
+  "prompt": "Subject: 3D cross-section of a memory foam shoe midsole under downward anatomical pressure. Setting: Neutral studio grey background with precision measurement grid. Action: Fresh, fluffy marshmallow-like memory foam (1.5 inches thick) is compressed under 150 lbs of downward bodyweight; within simulated seconds, the bubbles burst and the foam collapses completely into a dead, flat 2mm strip of rubber. Camera: 9:16 vertical, precision lateral cross-section view with digital caliper overlay showing \"2mm - Support: 0%\". Lighting: Bright studio rim lighting, clinical cross-sectional clarity. Style: photorealistic medical 3D anatomical render, premium health-ad look, no text, no labels, no logos.",
+  "ref": []
+ },
+ "ANIM_04": {
+  "title": "Arch Collapse & Biomechanical Breakdown",
+  "prompt": "Subject: 3D human foot skeleton showing the medial longitudinal arch. Setting: Dark clinical blue background with digital biomechanical grid. Action: As downward force is applied, the unbacked arch collapses flat onto the ground plane; ankle rolls inward (pronation), tibial bone rotates, and red stress arrows shoot up the leg. Camera: 9:16 vertical, slow rotating 3/4 front view tracking the inward arch collapse. Lighting: Clean surgical blue and white lighting with red glowing stress vectors. Style: photorealistic medical 3D anatomical render, premium health-ad look, no text, no labels, no logos.",
+  "ref": []
+ },
+ "ANIM_05": {
+  "title": "Triangular Toe Box Crushing Bunions (New Balance Failure)",
+  "prompt": "Subject: Top-down 3D x-ray view of human foot skeleton inside a tapered shoe outline. Setting: Translucent shoe upper on dark background. Action: The narrow, triangular front toe box squeezes the five metatarsal bones together like a clamp; the big toe joint is forced sharply inward, causing an inflamed crimson bunion bulb to flare with pulsing red pain signals. Camera: 9:16 vertical, direct top-down vertical x-ray perspective. Lighting: Crisp x-ray cyan bone glow with intense hot red warning glow at the bunion joint. Style: photorealistic medical 3D anatomical render, premium health-ad look, no text, no labels, no logos.",
+  "ref": []
+ },
+ "ANIM_06": {
+  "title": "Max-Cushion Wobbly Stilts / Pool Float (Hoka Bondi Failure)",
+  "prompt": "Subject: 3D biomechanical model of a foot balancing atop a tall 2-inch squishy foam platform. Setting: Dark studio with water-ripple floor texture simulating a floating pool raft. Action: As the heel strikes the thick unstable foam, the heel sinks unevenly; the ankle joint rolls violently 18 degrees laterally back and forth; blue balance vectors break and scatter, showing loss of stability. Camera: 9:16 vertical, rear-view biomechanical tracking shot following ankle tilt. Lighting: High-contrast studio lighting, amber caution warning arrows highlighting the severe ankle rollover. Style: photorealistic medical 3D anatomical render, premium health-ad look, no text, no labels, no logos.",
+  "ref": []
+ },
+ "ANIM_07": {
+  "title": "Rigid $300 Plastic Orthotic Bruising Arch",
+  "prompt": "Subject: 3D cross-section of a human foot stepping onto an inflexible, rock-hard plastic orthotic insole. Setting: Clean white and grey engineering studio background. Action: The foot steps down; the rock-hard unyielding plastic arch does not adapt; it drives directly upward into the sensitive arch tissues like a block of concrete, creating deep purple/red compression bruise highlights. Camera: 9:16 vertical, lateral side cutaway view. Lighting: Sharp edge lighting highlighting the rigid plastic surface and pressure hotspots. Style: photorealistic medical 3D anatomical render, premium health-ad look, no text, no labels, no logos.",
+  "ref": []
+ },
+ "ANIM_08": {
+  "title": "5-Point Comfort System Exploded Deconstruction",
+  "prompt": "Subject: Complete 3D CAD model of the ComfortWear Ortho Stretch Cushion Shoe. Setting: Sleek dark gradient studio with subtle neon green technical gridlines. Action: The shoe floats in mid-air and smoothly deconstructs into 5 floating floating layers: (1) Anatomical Insole, (2) Rocker Cushion Midsole, (3) Stretch-Knit Upper, (4) Bungee Cord Lacing, (5) Slip-Resistant Outsole. Floating glowing labels identify each component. Camera: 9:16 vertical, slow dramatic 360-degree helical orbiting camera move. Lighting: Premium product studio lighting, soft glowing emerald green accent halos. Style: photorealistic medical 3D anatomical render, premium health-ad look, no text, no labels, no logos.",
+  "ref": []
+ },
+ "ANIM_09": {
+  "title": "Anatomical Arch Cradle Relieving Plantar Fascia",
+  "prompt": "Subject: 3D translucent foot stepping down onto the ComfortWear Anatomical Insole. Setting: Dark slate-blue medical environment. Action: The deep ergonomic heel cup locks the calcaneus bone firmly in place; the raised anatomical arch bridge supports the medial foot; glowing red plantar fascia tension instantly dissipates into a serene emerald green wave of relief. Camera: 9:16 vertical, close-up lateral cutaway zooming directly into the supported arch. Lighting: Soothing emerald green volumetric glow replacing harsh red tension lines. Style: photorealistic medical 3D anatomical render, premium health-ad look, no text, no labels, no logos.",
+  "ref": []
+ },
+ "ANIM_10": {
+  "title": "Rocker Midsole 12-Hour Rebound & Roll Simulation",
+  "prompt": "Subject: 3D biomechanical animation of foot walking in the ComfortWear Rocker Sole. Setting: Engineering test environment with shockwave force graphs. Action: As heel touches down, the high-rebound cushion absorbs 95% of impact shock (force gauge drops to green); the curved rocker bottom smoothly rolls the foot forward onto the forefoot without requiring arthritic toes to bend at all. Camera: 9:16 vertical, lateral profile slow-motion tracking shot. Lighting: Clean engineering lighting with digital green energy-return vectors rolling forward. Style: photorealistic medical 3D anatomical render, premium health-ad look, no text, no labels, no logos.",
+  "ref": []
+ },
+ "ANIM_11": {
+  "title": "Roomy Stretch-Knit Upper Bunion Expansion",
+  "prompt": "Subject: 3D top-down and 3/4 view of a bunion-prone foot inside the ComfortWear knit toe box. Setting: Studio grey background with fiber micro-zoom. Action: The foot enters; the five toes splay outward comfortably into the wide toe box; the breathable elastic knit fibers effortlessly expand 15mm around a prominent bunion with zero friction, eliminating all red pressure points. Camera: 9:16 vertical, smooth transition from exterior knit texture to internal x-ray view. Lighting: Soft studio rim lighting with zero hot spots on bunion. Style: photorealistic medical 3D anatomical render, premium health-ad look, no text, no labels, no logos.",
+  "ref": []
+ },
+ "ANIM_12": {
+  "title": "Slip-Resistant Outsole Suction Tread Micro-Traction",
+  "prompt": "Subject: 3D macro simulation of ComfortWear rubber tread contacting slick wet tile. Setting: Microscopic surface view of glossy floor tile coated with a micro-thin water film. Action: Deep rubber tire-grade tread blocks channel water outward through specialized sipes; the micro-textured rubber lugs create a vacuum seal suction effect against the tile, preventing any lateral slip. Camera: 9:16 vertical, extreme macro cutaway view at ground level. Lighting: High-contrast dramatic rim lighting highlighting water dispersal and solid grip. Style: photorealistic medical 3D anatomical render, premium health-ad look, no text, no labels, no logos.",
+  "ref": []
+ },
+ "ANIM_13": {
+  "title": "Sedentary Muscle Atrophy & Balance Degradation",
+  "prompt": "Subject: 3D anatomical diagram of a senior female lower body (pelvis, legs, feet). Setting: Dark clinical backdrop with calendar timeline overlay (\"Month 1 to Month 6\"). Action: During prolonged sedentary sitting in an armchair, the quadriceps, hamstring, and calf muscle fibers visibly thin and lose muscle mass; balance stability rings around the hips turn from green to unstable amber and red. Camera: 9:16 vertical, medium shot zooming out to show full posture breakdown. Lighting: Medical illustration lighting, transitioning from healthy white to sickly faded amber. Style: photorealistic medical 3D anatomical render, premium health-ad look, no text, no labels, no logos.",
+  "ref": []
+ },
+ "ANIM_14": {
+  "title": "Skeletal Alignment: Slumped vs. Upright Tripod Posture",
+  "prompt": "Subject: Side-by-side 3D skeletal posture comparison of a 70-year-old woman. Setting: Clean split-screen medical grid. Action: Brand compliance must archive the original customer review, email, or letter from this 74-year-old grandmother. Include an on-screen lower disclaimer: *Real customer review. Individual results may vary. Camera: 9:16 vertical, full-length side profile comparison. Lighting: Crisp diagnostic white and green lighting. Style: photorealistic medical 3D anatomical render, premium health-ad look, no text, no labels, no logos.",
+  "ref": []
+ }
+}

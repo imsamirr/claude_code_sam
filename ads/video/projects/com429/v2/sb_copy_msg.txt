@@ -1,0 +1,12 @@
+COM429 ("If you want to avoid assisted living", Ortho Stretch, women 65+): Samir reviewed v1 and I'm rebuilding the edit. Before I re-record the voiceover I need a copy revision from you. The current script is attached (current_script.md). Please return the full revised script in the same sections (H1, H2, H3, P1-P9), changing only what these points require:
+
+1. Offer changed (Samir: "We are doing a holiday sale now"): Holiday Sale, 60% off sitewide + free shipping, 30-day money-back guarantee. Remove every mention of Black Friday and any deadline (P8, P9).
+2. Claims that break our rules and must be reworded (approved claims are only: doctor-recommended, podiatrist-recommended, 30-day money-back guarantee, 500,000+ customers, HSA/FSA eligible; never cure/treatment claims, instant relief or absolute promises):
+   - P6: "need maximum relief from plantar fasciitis, heel spurs, bunions, and arthritis"
+   - P7: "that brutal, stabbing heel pain simply is not there. Their feet didn't hurt. Not hurt less. Didn't hurt."
+   - P8: "If they do not completely relieve your heel pain, support your arches, and give you back your walking confidence"
+   - P2: "memory foam has zero support" (absolute)
+   - any similar line you spot.
+3. Statistics presented as facts that we cannot source: H1 "Half the women over 65...", H2 "We asked 500 women over 65... Over 80% said", H3 "65% of women over 72 are told...". If these come from a source in your research files, tell me the source. If not, please reframe the hooks so they keep the same fear (losing independence because of foot pain) without an invented number.
+4. Keep everything else (structure, the four shoe types, the five features, the closing choice) as it is. Keep it speakable for a calm older female voice.
+Write it to outputs/COM429_V2_SCRIPT.md and paste it in chat.

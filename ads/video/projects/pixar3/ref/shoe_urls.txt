@@ -1,0 +1,4 @@
+"grey_pink": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/pixar3/shoe_grey_pink.png",
+"black_white": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/pixar3/shoe_black_white.png",
+"navy_blue": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/pixar3/shoe_navy_blue.png",
+"purple": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/pixar3/shoe_purple.png",

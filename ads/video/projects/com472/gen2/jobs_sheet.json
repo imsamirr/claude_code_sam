@@ -1,0 +1,14 @@
+[
+ {
+  "id": "cs472_cast",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "aspect": "16:9",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film character model sheet, appealing stylized proportions, clean neutral light-gray studio background. No text, no labels, no logos. Three characters, each full-body front view plus one head close-up, same art style as the reference sheet: (1) the charge nurse: woman of 45, short auburn hair, burgundy scrubs, clipboard, brisk and stern; (2) Dolores: 64-year-old nurse, silver bob, pink floral scrub top and navy scrub pants, warm crinkled eyes, upright and lively, wearing black knit slip-on sneakers with thick white soles; (3) a female doctor in a white coat, 50, dark skin, short curly hair, kind smile.",
+  "refs": [
+   "../../pixar3/gen/cs472.png",
+   "../../../../brands/comfortwear/reference/shoe_black_white.png"
+  ]
+ }
+]

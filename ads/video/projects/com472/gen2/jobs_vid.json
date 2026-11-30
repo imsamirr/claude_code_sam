@@ -1,0 +1,263 @@
+[
+ {
+  "id": "V_h1a",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_h1a",
+  "prompt": "The red light pulses; two nurses run past; Evelyn hurries after them, limping, one hand on the wall rail. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_h1b",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_h1b",
+  "prompt": "The charge nurse shakes her head at Evelyn and waves Maria through; Maria sprints past; Evelyn stops, mouth slightly open, and lowers her eyes. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_h2",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_h2",
+  "prompt": "Nurses hurry past in both directions; Evelyn shifts from foot to foot, rubs her back and glances up at the clock. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_h3",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_h3",
+  "prompt": "Slow push-in toward the windshield; she wipes her eyes with the back of her hand and looks at the phone. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b2a",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b2a",
+  "prompt": "The door closes; the red light keeps pulsing; Evelyn slowly lowers her hand and looks at her feet. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b2b",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b2b",
+  "prompt": "She bursts through the doors at a run, focused and quick, the colleagues following; the doors swing behind them. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b3a",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b3a",
+  "prompt": "She lifts her sore foot, rolls the ankle and winces silently, then quickly straightens up as a shadow passes the door. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b3b",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b3b",
+  "prompt": "The foot shifts its weight down: the foam squashes flatter and red shock lines rise from the concrete into the heel; slow push-in. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b3c",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b3c",
+  "prompt": "The swollen foot presses against the tight shoe, the laces strain and creak; she loosens them with a sigh and the foot bulges out. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b3d",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b3d",
+  "prompt": "Streetlights pass rhythmically; her bare foot presses the pedal gently; the empty sneakers slide a little on the floor. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b4a",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b4a",
+  "prompt": "Each nurse lifts her item in turn, nodding confidently; Evelyn nods politely and takes the chunky running shoe. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b4b",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b4b",
+  "prompt": "The flattened running shoe lands on the pile and its squashed heel foam wobbles limply; the locker door swings. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b5a",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b5a",
+  "prompt": "A woman sits in a parked car at night looking down at her phone, thinking; soft dashboard light; she slowly lowers the phone and looks ahead; gentle push-in. Pixar-style 3D animation, keep characters and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text."
+ },
+ {
+  "id": "V_b6a",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b6a",
+  "prompt": "Dolores stops, sets the box down and sits beside Evelyn, putting a hand on her shoulder; the balloon bobs. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b6b",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b6b",
+  "prompt": "Two nurses sit on a locker-room bench; the nurse in navy examines a black sneaker in her hands, turning it over, while the older nurse in pink watches kindly; gentle camera push-in. Pixar-style 3D animation, keep characters and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text."
+ },
+ {
+  "id": "V_b6c",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b6c",
+  "prompt": "Both hands press down at the same time: the left chunky shoe collapses and folds flat, the right black shoe holds its shape; the hands lift and the left one stays squashed. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b6d",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b6d",
+  "prompt": "Weight settles onto the foot and the teal arch support holds without bending; a calm blue glow spreads along the arch; slow push-in. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b6e",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b6e",
+  "prompt": "The knit upper stretches softly as the foot swells a little and relaxes; the toes spread and wiggle with room. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b7a",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b7a",
+  "prompt": "She looks from the card to the phone and taps the screen with her thumb; a green checkmark with a little confetti burst pops above the phone. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient room sound only, no speech, no voices, no music."
+ },
+ {
+  "id": "V_b7b",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b7b",
+  "prompt": "The doctor slowly turns the shoe to show its side profile while the podiatrist keeps his thumb up and smiles. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient room sound only, no speech, no voices, no music."
+ },
+ {
+  "id": "V_b7c",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b7c",
+  "prompt": "The crowd waves and cheers, a few lift a foot to show their shoes; the camera rises past the balconies. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b8a",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b8a",
+  "prompt": "She walks briskly with real heel-to-toe steps pushing the cart, greets someone with a nod; the camera tracks backward. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b8b",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b8b",
+  "prompt": "The young nurse leans heavily on the counter and yawns; Evelyn walks past at an easy pace and gives her an encouraging pat. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b8c",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b8c",
+  "prompt": "She walks to the car with a steady, even stride, twirls the keys and unlocks the car with a little bounce. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b9a",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b9a",
+  "prompt": "Evelyn sprints and reaches the door first, pushing it open; the others follow behind her. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b9b",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b9b",
+  "prompt": "The charge nurse raises her eyebrows and nods slowly with respect; Evelyn straightens up and smiles proudly. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient room sound only, no speech, no voices, no music."
+ },
+ {
+  "id": "V_b9c",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b9c",
+  "prompt": "Her thumb presses the trash-can button, the draft crumples into a little paper ball and vanishes; she exhales and smiles. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b10a",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b10a",
+  "prompt": "She talks to the camera, shakes her head at the crushed running shoe and drops it into a bin, then points down at her black shoes and smiles. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ },
+ {
+  "id": "V_b10b",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "first": "@K_b10b",
+  "prompt": "The ribbon slides open and the lid lifts; the shoes catch a warm sparkle; slow push-in. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, ambient sound only."
+ }
+]

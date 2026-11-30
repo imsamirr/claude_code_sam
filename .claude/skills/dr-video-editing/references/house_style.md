@@ -1,0 +1,65 @@
+# House style (WearOrtho long-form video ads)
+
+Sources: our $20k+ spenders (ads/video/research/breakdowns/wearortho_W01-W26.md, scene_pacing_top_ads.md), COM376 (the caption system), user notes (feedback_ledger.md).
+
+## Format
+- 1080×1920, 30 fps, 9:16. Long-form story ads: 90 s – 6 min (our winners: median ~140 s; recent briefs 4–6 min).
+- Three hook versions (H1–H3) share one body. Each hook = its own VO take; the body is one or two continuous takes.
+- Master: H.264 CRF 17–19, AAC 192k, two-pass loudnorm to −15 LUFS / −1.5 dBTP (deliver.py). Also a 540p preview and an SRT.
+
+## Pacing (user: "slow down the transition of the scenes")
+- About 5 VO words per shot. Median shot 1.5–1.9 s, no shot under 1.2 s unless it's a deliberate burst. Measure with `scripts/pacing.py`.
+- Every shot is one continuous take of the source (engine `clean_inpoint` + `segments`): never a creator's jump cut inside a shot.
+- The cut lands in the pause before the word, with a 4-frame dissolve.
+- Hold longer (3 s+) on emotional beats: the confession, "you deserve to be heard", the payoff.
+
+## Captions (COM376 system, `text376.py`)
+- Black bold text in white rounded boxes, 2–4 words, at y ≈ 1320 (moved over a cleaned band when a source had burned-in text). 83 px at 1080 wide or larger.
+- Captions follow the VO word timings exactly; no captions over the hook card or the end card.
+- Burned-in creator captions are removed: OCR scan (`textscan.py`), then crop-zoom ≤ 1.5× or inpaint.
+
+## Hook text (user, 2026-11-30: "you are hiding the important scene with a massive hook caption… the user is watching the video, not reading")
+- The hook SCENE is the hook. Hook text is small and never covers the subject; it is on screen from 0:00 to 0:03 only, then scene + normal subtitles.
+- Its look (position, size, box or no box) is copied from the task's reference video, not from a house template. No reference → a compact 2-line label in the top safe area, ≤ 60 % of the frame width.
+- Never show the same words as hook text and as subtitle at once. While hook text is up, no subtitle (or use the subtitle only).
+- Never open with a red line that asserts a negative personal attribute about the viewer (Meta personal-attribute policy).
+- Read references/hook_learnings.md (our 45 %+ hook-rate ads) before designing a hook.
+
+## Top text / supers (user, 2026-11-30: "You keep adding features/captions at the top of the video that's repetitive to the subtitle")
+- Allowed ONLY for: (a) a numbered feature list ("1. ARCH SUPPORT", "2. WIDE TOE-BOX") and (b) a competitor brand name when the VO names it ("#1 HOKA"). Then show that product within the next 1–2 shots.
+- Everything else stays in the subtitle: claims, guarantee, offer, quotes, section titles, "meet ComfortWear". No exceptions without a note asking for it.
+- Never two at once; an emoji goes at the end of a line with a space before it.
+
+## Subtitles vs picture (user, 2026-11-30)
+- The subtitle never covers the main element. Keep the caption where it is and reframe the shot (shift/scale the picture up, `fy`/`z`) so the action sits above the caption band; generated shots are composed with the subject in the upper two-thirds.
+- A caption wider than ~80 % of the frame is shrunk (long words like "podiatrist-recommended").
+
+## Story rules that win (see performance_learnings.md)
+- Show OUR shoe early when possible (winners reveal by 0:15–0:36; late reveals at 1:30–2:30 leak). In story VSLs where the brief places the reveal late, never show our shoe before the reveal line.
+- Real people over AI drama. Expert on camera (podiatrist, nurse) helps.
+- Literal B-roll: every shot shows the noun in its own VO words (grocery store → a grocery store, not back pain). A named competitor type shows that shoe's recognisable design; a named place shows the place (the Colosseum line shows the Colosseum).
+- If a shot needs explaining, replace it: anatomy reads as ONE foot from the side, comparisons show both shoes side by side, walking shows real steps.
+- Animation/mechanism inserts are a winning pattern in our account: plan them in every long-form edit (user, 2026-11-30).
+- No recognisable shot twice in one ad; drop any shot that can't hold ~1.5 s.
+- Payoff shots show OUR shoes on her feet (not clogs, not a competitor).
+- Competitor teardown: the brand named in the VO is the brand on screen (never a Skechers in the New Balance section).
+
+## Aggressive DR (user, 2026-11-24 and 2026-11-30: "as aggressive as possible", "be an aggressive direct response video editor")
+- Hit hard: name the villain (brands, "the shoes in your closet"), fear of loss (independence, the Disney trip, the grandkids), hard reframes, blunt teardowns, urgency (deadline offers, FSA Dec 31), dramatized stories and Pixar dramas with twists.
+- Lead with every claim we can back: doctor-recommended, podiatrist-recommended, 30-day money-back guarantee, 500,000+ customers. Experts on camera recommend the shoe outright.
+- The hard edge: a fact presented as real must be real. No invented stats/studies/percentages, no fake reviews or named "customers" presented as real, no "cures/treats" claims. Dramatized or fictional characters are fine when it's clearly a story. Meta rejects asserting the viewer's personal attributes ("you're overweight"), so frame it as "if you're plus-size…" or a character's story.
+
+## Offer, claims, compliance
+- One offer per ad. Guarantee = 30 days everywhere (never 45). Free shipping where the brief says so.
+- Current sitewide offer (user, 2026-11-30): "HOLIDAY SALE 60% OFF + FREE SHIPPING" / "Get 60% OFF Sitewide + Free Shipping". No "Black Friday", no end date. Write "500,000+".
+- No treatment or cure claims ("zero pain", "plantar fasciitis doesn't get better"), no invented rankings ("#1 recommended"), no invented stats, no invented reviews. "Doctor-recommended" / "podiatrist-recommended" are approved claims.
+- Real reviews only: use the library's "5 star reviews" screen recording or real review screenshots.
+- Skechers logos patched in every frame (skechers_blur.md).
+- Real, named people's faces never presented as our narrator. TikTok creator clips need a licence before launch (asset_sources.csv lists them).
+
+## End card
+- Last shot: our shoes with the offer card (offer from the brief / current offer above, no end date unless the brief gives one) and the pulsing red arrow, held ~3 s. The end card is the one place the offer appears as on-screen text.
+- Library "CTA animation.mp4" shows "45 days" and an old offer: do not use.
+
+## Music
+- Voice-led ads: a quiet bed under the VO (−17 dB vs VO RMS for confessional pieces, −13 dB for energetic ones). Atria `ad_maker_video_ad_media_music_generate` (instrumental) works; ElevenLabs music is not enabled on our key.

@@ -1,0 +1,61 @@
+balance 3582.49
+submitted V_h1a 5b130b2e72f34014b46a4256d7942149
+submitted V_h1b 86c841d1580f4c9bd5764927906b26cc
+submitted V_h2 95f7462a4a05608a5506cb896cec0b5d
+submitted V_h3 5cdd3cbd5cfcfbae62d17f75d9f0d27f
+submitted V_b2a 7158d1fd63baffa77f85e17a1330d687
+submitted V_b2b 77b9170ff0448d5ec3444f9b1ac1e731
+submitted V_b3a 7bf91c56cc6de98ff1cbcdb134957168
+submitted V_b3b d6e9939e7d27b669bc52af863881a44e
+submitted V_b3c 818b7a2bbc2dda33c6c72be90b058a29
+submitted V_b3d 6fb63ec8e5f5bd9682e7d56a20008644
+submitted V_b4a 1beeac9465f568b9cbcb052b404b4609
+submitted V_b4b 3711c00fbdb12af0f45b75f40ad0d894
+submitted V_b5a c89b5f19b047095e443be007698fb008
+submitted V_b6a 0aa970efeaa0536d04406df63724cf54
+submitted V_b6b 34891b169ab0b59a60ace7297ab6aad9
+submitted V_b6c af084b48b84a06133379f55048f1f826
+submitted V_b6d 878ad53a6ff7bce287b3235aa7d3634d
+submitted V_b6e 8df9a798754979e7e13003eeacdc6ee4
+submitted V_b7a 53118e33fe77e9c6789db9e27dc13ff1
+submitted V_b7b 870f597baf2a3c3ceebc4e9757959790
+submitted V_b7c 42017fc2b09ef37b0529f6ef173c0164
+submitted V_b8a 80738636c31210127a6e04e8ac2dccc2
+submitted V_b8b d308304fdfcaa18f471983db85344457
+submitted V_b8c b44e85a0d227de96bd728641f35e0577
+submitted V_b9a fcb6b2f28dfb1b53a0bdb19165563bad
+submitted V_b9b efc99f3ba0f9cd21660ada18b4a6382e
+submitted V_b9c fdeab205ba7f2b9ed72a15eaf10fd620
+submitted V_b10a b2335b73cacbee63ccea7bdb165c4d6e
+submitted V_b10b fc75b361f10f9bf49eee865b04bf0261
+done V_h2 7200329
+done V_h3 5487141
+done V_b2a 3254566
+done V_b2b 7059701
+done V_b3a 4130341
+done V_b3c 7856874
+done V_b3b 7187430
+done V_b3d 7008544
+done V_b4a 6280524
+done V_b4b 6233014
+done V_b6c 6163262
+done V_b6d 4898832
+done V_b6e 5502459
+done V_b8b 5388983
+done V_b8c 5016070
+done V_h1a 7303054
+done V_h1b 5199438
+FAIL V_b5a This prompt might violate our policies about generating harmful content. Please try a different prompt or send feedback.
+done V_b6a 6701384
+FAIL V_b6b Audio generation failed. Please try a different prompt or send feedback.
+done V_b7c 16380800
+done V_b8a 5982066
+done V_b9c 4631560
+done V_b10a 5299154
+done V_b10b 5985830
+FAIL V_b7b Audio generation failed. Please try a different prompt or send feedback.
+done V_b9a 7328656
+FAIL V_b9b Audio generation failed. Please try a different prompt or send feedback.
+FAIL V_b7a Internal Error, Please try again later.
+project credits (sum of creditsConsumed, all jobs in this outdir): 1206.0
+balance 1552.49 used 2030.0 still pending []

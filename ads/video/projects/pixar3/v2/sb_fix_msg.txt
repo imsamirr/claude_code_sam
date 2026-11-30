@@ -1,0 +1,12 @@
+These stories are what Samir asked for. A few lines break our rules or will read stiff in the voiceover; please send back the corrected full copy (same format, same beats, same file name):
+
+1. Absolute / treatment-style claims (not allowed, even in a character's mouth):
+   - COM471 beat 6: "a soft stretch-knit upper that never pinched her bunion".
+   - COM472 beat 8: "there was zero heel burning" and "without a single ache"; beat 4 "Nothing lasted past lunch" is fine.
+   - COM471 beat 8 "felt weightless" and COM473 beat 8 "felt effortless" are fine.
+   Keep the trial beats strong, told as what changed in her day (she kept up, she wasn't limping to the car, she wasn't looking for a chair), not as pain being gone.
+2. Contractions: this is read aloud by a woman telling her own story. "I will send you pictures", "It is okay, Mommy", "cannot keep up", "do not let", "It is not your age" sound robotic in TTS. Please use natural spoken contractions throughout.
+3. COM473: generated frames can't show the Disney castle, so please don't place the opening line "near the castle" (use the park / the ride line / the bench). Saying "Disney" is fine.
+4. COM473 beat 10: I asked for the lesson to come through Clara rather than telling the viewer about her own body ("your body is not the problem"). Please reframe (e.g. what Clara learned about herself).
+5. Labels: our winning on-screen labels are audience call-outs that tell the scroller it's for her, e.g. "DISNEY TRIP COMING UP? WATCH THIS FIRST." / "FOOT PAIN THROUGH YOUR DISNEY TRIP" / "THINK YOUR SNEAKERS CAN HANDLE 20,000 STEPS IN EUROPE?". The current ones ("Day 3 Rome heartbreak", "Break room clogs failed me") read like chapter titles. Please rewrite the 9 labels in that call-out spirit (max 7 words, still not repeating the spoken line).
+6. H3 in each ad is almost the same sentence as H1. Please make H3 open on the LOW POINT scene instead (COM471: alone on the hotel bed scrolling his photos; COM472: in the car in the parking garage typing the transfer request; COM473: the camera roll with no pictures of her), max 22 words, flowing into beat 2 or straight into the story.
