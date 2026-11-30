@@ -3,6 +3,15 @@
 User rule (2026-11-29): "use Kie.Ai to generate these scenes. Use the best quality but most cost efficient model."
 Prices from kie.ai on 2026-11-29 (1 credit ≈ $0.005; Kie marks them beta, so re-check kie.ai/pricing before a big batch).
 
+## Rules from the first review (user, 2026-11-30) — these override anything below
+- **100 % cartoon.** A Pixar ad has no live footage at all: product, claims, offer and walking shots are generated in the same style (the Hybrid Bridge is retired). Our shoe still matches the real product: pass the product photo as a reference in every keyframe that shows it.
+- **Emotional story first**: one character, stakes, a turn, a payoff. Mechanism scenes sit inside the story.
+- **Nothing shared between concepts**: every ad gets its own scenes in its own world, including mechanism, product and close.
+- **1080p** for every clip.
+- **Literal, readable shots**: cartoon versions of the named competitor shoes (thick-foam runners: Hoka / On Cloud silhouettes without logos), the named place, "heels on fire", a single foot in side view for anatomy, side-by-side comparisons.
+- **Hook text small, gone by 0:03; no top supers** except numbered features / competitor names (house_style.md).
+- Budget follows from these: ~25–30 unique clips per ad. Quote the cost in the report; don't save by reusing scenes.
+
 ## Defaults
 **Budget rule (user, 2026-11-30: "We need to be more efficient with the credits" + "Make sure it is still high quality… similar to the reference"): ≈450 credits (~$2.25) per ad, at reference quality.** Everything moves like the reference (no slideshow of stills): stage each 8 s Veo 3.1 Lite clip (30 cr) with 2–3 actions/angles and cut it into 2–3 shots (median ~1.6 s), ~10 clips per ad; real library footage carries the second half (Hybrid Bridge). One Nano Banana Pro character sheet per ad; keyframes on Nano Banana 2 (8 cr) if a side-by-side test on one scene matches Pro, else Pro. Contact-sheet every keyframe before animating. Upgrade a single shot to Veo Fast/Kling only after it failed on Lite. Quote the cost before going over ~$2.50 per ad. The table below is the price list, not the default mix.
 

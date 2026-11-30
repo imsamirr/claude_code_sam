@@ -18,21 +18,29 @@ Sources: our $20k+ spenders (ads/video/research/breakdowns/wearortho_W01-W26.md,
 - Captions follow the VO word timings exactly; no captions over the hook card or the end card.
 - Burned-in creator captions are removed: OCR scan (`textscan.py`), then crop-zoom ≤ 1.5× or inpaint.
 
-## Hook card
-- White rounded card mid-frame: first line(s) red caps, rest black caps (`text376.hook_box`), on screen for the hook's first 3–5 s.
-- Frame it as a quote, confession or callout. Never open with a red line that asserts a negative personal attribute about the viewer ("IT'S A WEIGHT PROBLEM"): Meta personal-attribute policy, and it insults her before the turn.
-- Name the audience in line one ("plus-size", "over 60", "nurses").
+## Hook text (user, 2026-11-30: "you are hiding the important scene with a massive hook caption… the user is watching the video, not reading")
+- The hook SCENE is the hook. Hook text is small and never covers the subject; it is on screen from 0:00 to 0:03 only, then scene + normal subtitles.
+- Its look (position, size, box or no box) is copied from the task's reference video, not from a house template. No reference → a compact 2-line label in the top safe area, ≤ 60 % of the frame width.
+- Never show the same words as hook text and as subtitle at once. While hook text is up, no subtitle (or use the subtitle only).
+- Never open with a red line that asserts a negative personal attribute about the viewer (Meta personal-attribute policy).
+- Read references/hook_learnings.md (our 45 %+ hook-rate ads) before designing a hook.
 
-## Supers (top-third headlines, `text376.section`)
-- One per beat, never two at once (engine truncates overlaps), max ~3.6 s.
-- Only real beats: section titles (#1 HOKA), the quote, the 4 needs, timeline steps (DAY 3 / WEEK 1 / WEEK 2), the offer. No feature word floating on every shot.
-- An emoji goes at the end of a line with a space before it (a line that is only an emoji renders as a box).
-- When a super names products, show those products within the next 1–2 shots.
+## Top text / supers (user, 2026-11-30: "You keep adding features/captions at the top of the video that's repetitive to the subtitle")
+- Allowed ONLY for: (a) a numbered feature list ("1. ARCH SUPPORT", "2. WIDE TOE-BOX") and (b) a competitor brand name when the VO names it ("#1 HOKA"). Then show that product within the next 1–2 shots.
+- Everything else stays in the subtitle: claims, guarantee, offer, quotes, section titles, "meet ComfortWear". No exceptions without a note asking for it.
+- Never two at once; an emoji goes at the end of a line with a space before it.
+
+## Subtitles vs picture (user, 2026-11-30)
+- The subtitle never covers the main element. Keep the caption where it is and reframe the shot (shift/scale the picture up, `fy`/`z`) so the action sits above the caption band; generated shots are composed with the subject in the upper two-thirds.
+- A caption wider than ~80 % of the frame is shrunk (long words like "podiatrist-recommended").
 
 ## Story rules that win (see performance_learnings.md)
 - Show OUR shoe early when possible (winners reveal by 0:15–0:36; late reveals at 1:30–2:30 leak). In story VSLs where the brief places the reveal late, never show our shoe before the reveal line.
 - Real people over AI drama. Expert on camera (podiatrist, nurse) helps.
-- Literal B-roll: every shot shows the noun in its own VO words (grocery store → a grocery store, not back pain).
+- Literal B-roll: every shot shows the noun in its own VO words (grocery store → a grocery store, not back pain). A named competitor type shows that shoe's recognisable design; a named place shows the place (the Colosseum line shows the Colosseum).
+- If a shot needs explaining, replace it: anatomy reads as ONE foot from the side, comparisons show both shoes side by side, walking shows real steps.
+- Animation/mechanism inserts are a winning pattern in our account: plan them in every long-form edit (user, 2026-11-30).
+- No recognisable shot twice in one ad; drop any shot that can't hold ~1.5 s.
 - Payoff shots show OUR shoes on her feet (not clogs, not a competitor).
 - Competitor teardown: the brand named in the VO is the brand on screen (never a Skechers in the New Balance section).
 
@@ -43,13 +51,14 @@ Sources: our $20k+ spenders (ads/video/research/breakdowns/wearortho_W01-W26.md,
 
 ## Offer, claims, compliance
 - One offer per ad. Guarantee = 30 days everywhere (never 45). Free shipping where the brief says so.
+- Current sitewide offer (user, 2026-11-30): "HOLIDAY SALE 60% OFF + FREE SHIPPING" / "Get 60% OFF Sitewide + Free Shipping". No "Black Friday", no end date. Write "500,000+".
 - No treatment or cure claims ("zero pain", "plantar fasciitis doesn't get better"), no invented rankings ("#1 recommended"), no invented stats, no invented reviews. "Doctor-recommended" / "podiatrist-recommended" are approved claims.
 - Real reviews only: use the library's "5 star reviews" screen recording or real review screenshots.
 - Skechers logos patched in every frame (skechers_blur.md).
 - Real, named people's faces never presented as our narrator. TikTok creator clips need a licence before launch (asset_sources.csv lists them).
 
 ## End card
-- Last shot: our shoes (pairs on a rug) with a white hook_box card "40% OFF + FREE SHIPPING / 30-DAY MONEY-BACK GUARANTEE / TAP BELOW 👇" (offer from the brief) and the pulsing red arrow sticker, held ~3 s.
+- Last shot: our shoes with the offer card (offer from the brief / current offer above, no end date unless the brief gives one) and the pulsing red arrow, held ~3 s. The end card is the one place the offer appears as on-screen text.
 - Library "CTA animation.mp4" shows "45 days" and an old offer: do not use.
 
 ## Music

@@ -5,6 +5,7 @@ Last consolidated: 2026-11-30 (new notes since then are in ../feedback/*.md: rea
 Read this before every edit. Newest first inside each block. Format: date · quote (short) · rule · applies to.
 
 ## Standing process rules
+- 2026-11-30 · First review round (72 notes): see ../feedback/2026-11-30_ALL_review-round-1.md for the 15 rules (hook text small + 0:03, no redundant top text, subtitles never cover the subject, Pixar = 100 % Pixar + emotional story + unique scenes + 1080p, literal readable shots, Holiday Sale offer, learn from 45 %+ hooks). · all
 - 2026-11-30 · "You can follow his unethical copy push. I want you to be an aggressive direct response video editor" · Aggressive by default (house_style.md "Aggressive DR"): villains, fear of loss, urgency, dramatized stories, every backed claim up front. Still no fabricated stats/reviews/cure claims presented as real (deceptive and gets ads disapproved). · all
 - 2026-11-30 · "When you read the weekly ad account analysis, I also want you to be learning from our winners, competitor winners, and you go view our competitors editing to become better" · Weekly self-study: watch our top winners + 3–5 competitor winners frame by frame, log their editing in editing_library.md, promote proven techniques into house_style.md. · all
 - 2026-11-29 · "Any note I provide you, you need to take this feedback and learn from it. Update your direct response video editing skill" · After every note: fix, log here, promote general rules to house_style.md, commit. · all
