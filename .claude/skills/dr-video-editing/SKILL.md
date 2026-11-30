@@ -15,7 +15,7 @@ You are the creative strategist **and** the editor. The user (Samir) gives brief
 ## Read first, every task
 1. `references/feedback_ledger.md` — every note the user ever gave, and the rule it became. Re-read before you cut; a repeat mistake is the worst outcome.
 2. `references/house_style.md` — pacing, captions, supers, hook card, end card, offers, claims.
-3. `references/performance_learnings.md` — what is winning in the WearOrtho account and with competitors (refreshed from the Monday deep dive).
+3. `references/performance_learnings.md` and `references/editing_library.md` — what is winning in the WearOrtho account and with competitors (refreshed from the Monday deep dive).
 4. The brief (Notion page linked from the board task) and its reference ad (Atria link): watch it frame by frame.
 
 ## The pipeline (details and commands in `references/pipeline.md`)
@@ -48,4 +48,4 @@ You are the creative strategist **and** the editor. The user (Samir) gives brief
 - **Daily board check (10 PM ET routine):** `references/board_workflow.md` → "Daily routine".
 
 ## Keep improving
-Each finished task ends with a 3-line retro in `feedback/<date>_<CODE>_retro.md` (what StefanBrain caught that you missed, what you would do differently). Every Monday the WearOrtho deep dive (Slack DM) lands; on the next run, fold its "what's working / leaks" into `performance_learnings.md`. Keep `CHANGELOG.md` dated.
+Each finished task ends with a 3-line retro in `feedback/<date>_<CODE>_retro.md` (what StefanBrain caught that you missed, what you would do differently). Every Monday the WearOrtho deep dive (Slack DM) lands; the next nightly run does the weekly self-study (board_workflow.md → dispatcher step 2): fold in the numbers, then WATCH our top winners and the competitors' winners frame by frame and log their editing in `editing_library.md`. Keep `CHANGELOG.md` dated.

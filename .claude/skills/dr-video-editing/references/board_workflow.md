@@ -33,7 +33,12 @@ If local masters are gone (fresh container), re-render them from the committed E
 ## Nightly dispatcher (9:58 PM America/New_York, fires into the "ComfortWear - Full Video Editor" thread)
 Scheduled task "Daily video edit board check (Claude)" fires into the parent thread session_01Mp8pTth9qyVHRkCt1XCzuL. That thread is the **dispatcher**: it does not edit videos itself. It:
 1. Consolidates the feedback inbox: merge every `feedback/*.md` into `references/feedback_ledger.md` (+ general rules into `house_style.md`), dedupe, move the merged files to `feedback/archive/`, bump "Last consolidated", commit + push.
-2. Refreshes performance_learnings.md if a new Monday deep dive exists (Slack DM D04Q2766RPW).
+2. Weekly self-study (on the first run after a new Monday deep dive in the Slack DM D04Q2766RPW; user rule 2026-11-30: "learn from our winners, competitor winners, and view our competitors' editing to become better"):
+   - Fold the deep dive's numbers, winners, faders and leaks into performance_learnings.md.
+   - **Watch our winners:** the top 3 videos by spend/ROAS in the report (Atria analytics_ad_get → video URL → 1 fps + 2 fps hook sheets, scripts/pacing.py, transcript). Note hook, reveal time, B-roll types, captions, transitions and pace.
+   - **Watch competitor winners:** 3–5 ads the report flags as rising or top-5 for the focus brands (inspo_ad_get → mp4 → same sheets). Note their editing, not just their angle: shot length, transitions, caption style, how they show the product, how they handle a demo or the expert.
+   - Write a dated entry in references/editing_library.md (what's new, with Atria links, and "how we'd build it" in engine terms). Promote anything that is clearly better than our house style into house_style.md, citing the evidence.
+   - Budget: ~25 Atria calls per week (each costs a credit); transcripts first (free).
 3. Queries the board (SQL above) and the review platform's open notes.
 4. Checks its child editors: `list_sessions` with `children: true` (titles "<CODE> – editor"). Never start a second editor for a card that already has a working/blocked child; a child that is idle and done is reused with `send_message` for that card's revisions.
 5. For each card that needs work (To Do, Under Revision, open notes on an In Review ad, Ready to Launch), starts ONE child editor with `create_session`:

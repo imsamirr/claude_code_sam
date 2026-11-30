@@ -36,6 +36,11 @@ Sources: our $20k+ spenders (ads/video/research/breakdowns/wearortho_W01-W26.md,
 - Payoff shots show OUR shoes on her feet (not clogs, not a competitor).
 - Competitor teardown: the brand named in the VO is the brand on screen (never a Skechers in the New Balance section).
 
+## Aggressive DR (user, 2026-11-24 and 2026-11-30: "as aggressive as possible", "be an aggressive direct response video editor")
+- Hit hard: name the villain (brands, "the shoes in your closet"), fear of loss (independence, the Disney trip, the grandkids), hard reframes, blunt teardowns, urgency (deadline offers, FSA Dec 31), dramatized stories and Pixar dramas with twists.
+- Lead with every claim we can back: doctor-recommended, podiatrist-recommended, 30-day money-back guarantee, 500,000+ customers. Experts on camera recommend the shoe outright.
+- The hard edge: a fact presented as real must be real. No invented stats/studies/percentages, no fake reviews or named "customers" presented as real, no "cures/treats" claims. Dramatized or fictional characters are fine when it's clearly a story. Meta rejects asserting the viewer's personal attributes ("you're overweight"), so frame it as "if you're plus-size…" or a character's story.
+
 ## Offer, claims, compliance
 - One offer per ad. Guarantee = 30 days everywhere (never 45). Free shipping where the brief says so.
 - No treatment or cure claims ("zero pain", "plantar fasciitis doesn't get better"), no invented rankings ("#1 recommended"), no invented stats, no invented reviews. "Doctor-recommended" / "podiatrist-recommended" are approved claims.

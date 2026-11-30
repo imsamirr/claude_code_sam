@@ -20,6 +20,16 @@ Not worth it on Kie: Seedance 2.x (3–10× the price per second), Kling 4.0 (pr
 - Image inputs must be public URLs: upload local files to a temp host first (e.g. redpanda tempfile, used before), or use Atria media URLs.
 - **Balance first:** `curl -s -H "Authorization: Bearer $KIE_AI" https://api.kie.ai/api/v1/chat/credit`. The key is shared with other routines that drain it (it fell from 1,560 to 102 in Nov 2026). If it's too low, say so at the top of the report and fall back to Atria (Kling 4.0 Flash ~52 credits per 5 s clip; Nano Banana image 3–6 credits) rather than stopping.
 
+## Two proven formats (studied 2026-11-30, ads/video/research/animation/)
+- **A. Pixar mechanism explainer** (BREAKDOWN_elias_pimple_cartoon.md; "$47K in 6 days"):
+  - ~80 s, female VO at ~190 wpm over a quiet bed; small white uppercase captions mid-frame; hard cuts, median 1.6 s.
+  - Beats: callout + failure hook → reframe ("isn't X, it's Y") → why every fix fails (one cross-section set, swap the treatment) → the cycle → the mistake → new mechanism + product → how it works → proof → identity close.
+  - The enemy is a cute character with emotions inside a cross-section. Literal visual metaphors for every line (a carousel for "keeps it going"). One consistent hero character in 3 outfits.
+- **B. Pixar emotional drama / "singing ad"** (BREAKDOWN_elias_youtube_ai_drama_tutorial.md; creator claims €200k+/month):
+  - 2–3 min story with twists; the product is the resolution; music-led (Suno song), sometimes no VO.
+  - The creator's own fixes: add subtitles, faster pacing, more B-roll.
+- Both: build a style bible first, "tweak with your eyes" until the frames look right (prompts are only guidance), and show our real shoe (it must look exactly like the product). Go aggressive on story, stakes and villains (see house_style.md "Aggressive DR"); fictional characters are fine because they are clearly a story; never present invented stats, studies or reviews as real.
+
 ## Workflow
 1. StefanBrain: script + scene list from the brief/reference (as for live action), plus a **style bible**: character descriptions, palette, lens, lighting, 3D/2D look.
 2. Character sheets with Nano Banana Pro (front/side/expressions) → approve them yourself against the style bible (consistency first).

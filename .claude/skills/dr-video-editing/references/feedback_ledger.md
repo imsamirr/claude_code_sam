@@ -5,6 +5,8 @@ Last consolidated: 2026-11-30 (new notes since then are in ../feedback/*.md: rea
 Read this before every edit. Newest first inside each block. Format: date · quote (short) · rule · applies to.
 
 ## Standing process rules
+- 2026-11-30 · "You can follow his unethical copy push. I want you to be an aggressive direct response video editor" · Aggressive by default (house_style.md "Aggressive DR"): villains, fear of loss, urgency, dramatized stories, every backed claim up front. Still no fabricated stats/reviews/cure claims presented as real (deceptive and gets ads disapproved). · all
+- 2026-11-30 · "When you read the weekly ad account analysis, I also want you to be learning from our winners, competitor winners, and you go view our competitors editing to become better" · Weekly self-study: watch our top winners + 3–5 competitor winners frame by frame, log their editing in editing_library.md, promote proven techniques into house_style.md. · all
 - 2026-11-29 · "Any note I provide you, you need to take this feedback and learn from it. Update your direct response video editing skill" · After every note: fix, log here, promote general rules to house_style.md, commit. · all
 - 2026-11-29 · "I need you to make sure you can FULLY edit videos WITHOUT my permission… fully autonomously" · Never stop to ask for creative approval; decide, then report the decisions. Only stop for things that need the user's account (credentials, payments, a connector). · all
 - 2026-11-29 · "Make sure to always use Stefanbrain to analyze the brief, analyze competitor/reference video, create shot-list, do QA" · StefanBrain in steps 2 and 6 of the pipeline, every task, no exceptions. · all
