@@ -30,6 +30,9 @@ Not worth it on Kie: Seedance 2.x (3–10× the price per second), Kling 4.0 (pr
   - The creator's own fixes: add subtitles, faster pacing, more B-roll.
 - Both: build a style bible first, "tweak with your eyes" until the frames look right (prompts are only guidance), and show our real shoe (it must look exactly like the product). Go aggressive on story, stakes and villains (see house_style.md "Aggressive DR"); fictional characters are fine because they are clearly a story; never present invented stats, studies or reviews as real.
 
+## Playbook
+`pixar_playbook.md` (StefanBrain): the 9-beat blueprint with % timings for 60/75/90 s, character archetypes (sufferer / villain / hero), the visual-metaphor law, the Hybrid Bridge Rule (morph the 3D shoe into real product footage at ~50% and cut in real women walking), the audio and caption specs, 3 ComfortWear concepts, a 75 s shot-by-shot master script ("The Theme Park Collapse") and its style bible with generation prompts.
+
 ## Workflow
 1. StefanBrain: script + scene list from the brief/reference (as for live action), plus a **style bible**: character descriptions, palette, lens, lighting, 3D/2D look.
 2. Character sheets with Nano Banana Pro (front/side/expressions) → approve them yourself against the style bible (consistency first).
