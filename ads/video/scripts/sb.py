@@ -1,4 +1,4 @@
-"""StefanBrain helper.  ask:  python sb.py ask <new|chat_id> "<title>" <message_file> <out_prefix>
+"""StefanBrain helper.  ask:  python sb.py ask <new|chat_id> "<title>" <message_file> <out_prefix> [files to stage...]  (message <= 32,000 chars; long content goes in staged files)
    (polls until done, writes <out_prefix>_answer.md and <out_prefix>_result.json, prints chat id + output files)
    read: python sb.py read <chat_id>:outputs/<file> <out_file>"""
 import json, sys, time, requests
@@ -7,8 +7,16 @@ def post(path, body): r = requests.post(f"{B}/{path}", headers=H, json=body, tim
 def get(path): r = requests.get(f"{B}/{path}", headers=H, timeout=120); r.raise_for_status(); return r.json()
 cmd = sys.argv[1]
 if cmd == "ask":
-    chat, title, mf, out = sys.argv[2:6]
-    j = post("tools/ask_stefanbrain", {"arguments": {"chat": chat, "title": title, "message": open(mf).read()}})
+    chat, title, mf, out = sys.argv[2:6]; files = sys.argv[6:]     # optional local files to stage (text/pdf/images; not audio/video)
+    import mimetypes, os
+    fids = []
+    for f in files:                                                   # REST callers stage via POST /files (multipart field "files"), free
+        ct = mimetypes.guess_type(f)[0] or "text/plain"
+        r = requests.post(f"{B}/files", headers={"Authorization": H["Authorization"]}, files={"files": (os.path.basename(f), open(f, "rb"), ct)}, timeout=300)
+        r.raise_for_status(); fid = r.json()["files"][0]["id"]; fids.append(fid); print("staged", f, fid, flush=True)
+    args = {"chat": chat, "title": title, "message": open(mf).read()}
+    if fids: args["file_ids"] = fids
+    j = post("tools/ask_stefanbrain", {"arguments": args})
     txt = j["content"][0]["text"]; run = txt.split("run_id: ")[1].split()[0]; print("chat", j.get("chat"), "run", run, flush=True)
     t0 = time.time()
     while True:

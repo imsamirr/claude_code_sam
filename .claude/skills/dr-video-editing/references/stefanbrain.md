@@ -13,3 +13,7 @@ Helper: `ads/video/scripts/sb.py`
 2. **QA request** (same chat): the cut table from `edit/qa_table.py H1` (shot, time, dur, VO covered, what's on screen, headline), your decisions (what you changed vs. its plan and why), and ask for a ranked issue list with exact fixes, a hook verdict for the first 3 s, and pacing problems. Apply its fixes unless they break a user rule (e.g. invented review cards, real doctors' faces); say which you overruled.
 - Its claims are not facts: drop invented stats or reviews it proposes.
 - Use it the same way for Spanish (translation alignment and meaning QA) and animation (style bible, scene list).
+
+## Limits and attachments (learned 2026-11-30)
+- `ask_stefanbrain` messages max **32,000 characters**. Put long material (QA tables, transcripts, briefs) in a file: REST callers upload free with `POST /api/developers/v1/files` (multipart field name `files`), then pass the returned ids in `file_ids`. `scripts/sb.py ask <chat> "<title>" <msg> <prefix> file1 file2…` does this. (Calling the `stage_file` tool over REST is refused.)
+- StefanBrain can **watch video** from a public URL put in the message. For QA, upload the H1 preview with `scripts/kie.py upload <mp4>` (temp public URL) and include the link next to the shot table, so the review is of the real cut, not only the table.
