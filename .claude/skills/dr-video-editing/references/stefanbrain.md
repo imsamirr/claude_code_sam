@@ -1,5 +1,7 @@
 # StefanBrain (analysis, shot lists, QA)
 
+> **Role (user, 2026-11-30):** StefanBrain writes the copy only (hooks, VO, on-screen words) and checks claims. Claude studies the reference, directs the scenes and QAs the cut. Sections below about asking StefanBrain for shot lists or visual QA are historical.
+
 API key is a network secret on this environment (the proxy injects it); send `Authorization: Bearer stefan_sk_dummy`.
 Helper: `ads/video/scripts/sb.py`
 - `python ads/video/scripts/sb.py ask new "<title>" <message.txt> <out_prefix>`: new chat; polls until done (5–15 min), writes `<out_prefix>_answer.md` + `_result.json` and prints the chat id and output files.

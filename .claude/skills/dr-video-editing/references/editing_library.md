@@ -10,3 +10,7 @@ Newest first. Each entry: date · ad (Atria/source link) · what's new in the ed
 - Our $20k+ winners W01–W26: ads/video/research/breakdowns/wearortho_W*.md
 - Competitors: ads/video/research/breakdowns/competitors_*.md (Hike, Orthora, Stepprs, Xstance, Viasox, Everstride, KittySpout, BioRoot)
 - Pacing rules: ads/video/research/scene_pacing_top_ads.md
+
+
+## 2026-11-30 — Our own 45 %+ hooks and the COM296 drama format
+See hook_learnings.md (12 hooks watched; clips in ads/video/research/hooks45/). Biggest change to how I build: hook = 3 quick wide shots of persona + place with a small or no label; drama ads = one world, first-person story, scenes every 3–4 s.

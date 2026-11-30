@@ -1,0 +1,41 @@
+# Hook learnings: our own ads with 45 %+ hook rate
+
+User rule (2026-11-30): "go through Atria and understand which hooks have performed well for us historically (45%+). How is the messaging presented in the hook, and what style of scene is used. Please learn this as it is very important."
+Source: Atria analytics, WearOrtho account (id a829d015648d481fb70eb471556cdb77), 2026-08-31 → 2026-11-29, top 50 ads by spend with `thumbstop_ratio`; first 9 s of 12 ads watched at 2 fps + transcribed (ads/video/research/hooks45/: clips, frame strips, transcripts_first9s.tsv, full COM296/COM338 transcripts). Refresh in the weekly self-study (re-run the list, add new 45 %+ ads here).
+
+## The ads (hook rate, 92-day spend)
+| Ad | Hook | Spend | First words | First 3 s on screen |
+|---|---|---|---|---|
+| Kyro369v2 hook2 (travel) | 59 % | $70k | "We tested four of the most popular travel shoes to see which one actually survives a full day of sightseeing." | Real UGC: crowded European street at night, people with suitcases → Sagrada Família stairs. Small 3-line white box, top third: "THINK YOUR SNEAKERS CAN HANDLE 20,000 STEPS IN EUROPE? WE TESTED 4 SHOES" |
+| COM284 H1 (plus-size Disney) | 61 % | $13k | "We asked 500 plus-size women who've been to Disney one simple question." | Real plus-size women in mouse ears walking toward camera at the park; podiatrist picture-in-picture bottom-left with name tag; small 3-line text at the very top (red key words) |
+| COM320 H1 / COM211 H2 (travel) | 56 % | $19.7k | "If you're traveling to Disney, you need to see this." | Disney World entrance sign → castle → Epcot → Magic Kingdom, a new place every ~1.5 s; doctor PiP; 2-line caption only |
+| Jack TravelRetiree H1 | 63 % | $4k | "If you're over 50 and you've got Disney on the calendar, this one's for you." | Real crowd at the park gate → retired couple selfie; tiny 2-line navy label mid-frame "DISNEY TRIP COMING UP? WATCH THIS FIRST." + tiny subtitles |
+| Jack Overweight ParkDay H2 | 52 % | $17.7k | "If you're heavier than your feet would prefer, and Disney World's around the corner…" | Selfie of a plus-size woman walking outside → plus-size woman at the park; small 2-line navy label "FOOT PAIN THROUGH YOUR DISNEY TRIP" |
+| COM295 H2 (plus-size Europe) | 64 % | $0.9k | "Nobody tells women over 200 pounds that most of the comfortable travel shoes they're buying were never designed for…" | Plus-size woman bending over shoes at airport security → plus-size woman showing her sneaker at home; 3-line text upper third |
+| COM374 H2 (cruise) | 56 % | $5.6k | "If you're going on the Royal Caribbean cruise, you need to bring the right shoes. Watch this." | Aerial of the cruise ship → hands packing our shoes in a suitcase; small text box LOW in frame with a red "WATCH THIS" tag |
+| COM336 (Europe test) | 55 % | $7k | "Testing expensive travel shoes on cobblestones revealed something nobody talks about." | Group of older women looking at their shoes on cobblestones → café with Eiffel Tower → unboxing a competitor shoe. NO hook text at all, subtitles only |
+| Aubrey 807 H3 (nurse UGC) | 53 % | $24k | "$180 for Hokas, $200 for Danskos, $150 for Brooks, all sitting in my closet…" | Nurse in scrubs talking to camera, finger pointing; a small price list builds beside her face ($180 Hokas / $200 Danskos / $150 Brooks / $530 TOTAL); tiny 2-line label above her head |
+| COM296 nurse drama (AI) | 50 % | $2.8k | "I was walking by my station and overheard my coworkers tell the new girl, 'Don't be like Sarah.'" | Wide shot: nurse walking down the hospital hallway → the two coworkers gossiping. NO hook text, subtitles only |
+| COM338 husband/nurse drama (AI) | 52 % | $2.4k | "Sarah? Sarah, are you okay?" "I'm fine. Just help me get up. I've got four patients waiting." | A nurse collapsed on the floor, colleague rushing over (dialogue, no narrator) |
+| LOW: COM408 H1 (HSA) | 32 % | $4.2k | "If you've got HSA or FSA money to use, this is a smarter way to use it." | One static frame for 6 s: website screenshot + talking head + headline + big subtitle stacked on top of each other |
+| LOW: Kyro390 nurse page H5 | 33 % | $13k | (not watched) | |
+
+## What the 45 %+ hooks have in common
+1. **The scene does the work.** A wide, real-looking shot of the exact persona in the exact place (plus-size women at Disney, a crowd at the park gate, a European street, the cruise ship, a nurse in a hospital hallway). You know who it's for in the first frame. Never a product shot, a graphic or a talking head on a busy background.
+2. **Hook text is small or absent.** When there is text it is 2–3 short lines in a compact box (≈ 6–9 % of the frame height), placed in the top third or just above the subject, never over a face or the action. COM336 and both drama ads have none. Nothing like the big mid-frame card I used.
+3. **Text and voice say different things.** The text is a label for the scroll-stopper ("DISNEY TRIP COMING UP? WATCH THIS FIRST."); the voice starts the pitch. They are never the same sentence at the same time. Subtitles, when present, are tiny.
+4. **Voice opener = audience call-out + a reason to watch**: "If you're [who] and [situation], you need to see this" / "We tested 4…" / "We asked 500 plus-size women…" / "Nobody tells women over 200 pounds that…". Drama ads open inside the story with a line that stings ("Don't be like Sarah.").
+5. **2–3 scene changes in the first 5 s** (one every 1.5–2.5 s), each one another view of the place or persona. The weak hook holds one cluttered frame for 6 s.
+6. **Authority, when used, is a small picture-in-picture** (podiatrist bottom-left with a name tag), not the main picture.
+7. **Numbers on screen are concrete and build up** ($180 + $200 + $150 = $530 total), shown beside the speaker, not over her.
+
+## The drama format that works for us (COM296, 3:45, AI-generated; the model for cartoon "drama" ads)
+- First person, one voice, one consistent world for the whole ad (same hallway, same 3 characters). No hook card, no top text; 2-line subtitles mid-low.
+- Beats: overheard insult ("Don't be like Sarah") → it hurt because it was true (hiding the pain for months, concrete symptoms) → low point (tells her manager she may quit after 17 years) → the internet's advice already failed (Hokas, Skechers, compression socks, insoles) → the mentor (Linda, 59, still moving) → "You're still buying running shoes" → she shows the shoe on her own feet (toe room, pulls the stretch upper, support underneath) → "judge them after a few back-to-back 12s" → trial told by hours (hour 2, hour 8, five days) → social proof inside the story (the coworker notices; "I'm staying") → lesson to the viewer ("it's not age, it's not your feet, it's the expensive shoes with no support") → soft CTA with the 30-day guarantee → designed offer end card.
+- Picture: a new scene every 3–4 s, each literally what the line says (parking lot at night, the manager's desk, laptop with floating comment bubbles "Buy Hokas", crouching to show the toe box). Product appears at ~1:50 (half-way), on feet, in the story's world.
+- COM338 is the dialogue version (collapse at work → fight with her husband about never going out → podiatrist visit → the shoe → the walk they finally take), 7 min, 52 % hook.
+
+## Rules I take from this
+- Design the hook as a 3-shot scene sequence of persona + place first; add text only if the reference has it, small, top third, ≤ 3 s (user rule), with different words from the voice.
+- For any "drama" brief (live or cartoon): first-person story with a sting in line one, a mentor, a trial told in time steps, and a redemption beat. Scenes every 3–4 s, literal.
+- Ask StefanBrain for the words in this shape; the scene list is mine.

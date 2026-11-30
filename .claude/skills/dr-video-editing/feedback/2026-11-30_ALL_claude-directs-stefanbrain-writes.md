@@ -1,0 +1,7 @@
+- date: 2026-11-30
+- task: all
+- source: chat
+- quote: "I want CLAUDE to watch the reference videos attached, do learnings, and also direct the scenes. Stefanbrain will write the copy."
+- fix: Role split changed. Claude: watches the reference frame by frame, writes the learnings, designs the hook treatment, directs every scene (shot list, keyframe/motion prompts, sourcing), edits and does the visual QA. StefanBrain: writes and revises the words only (hooks, VO script, any on-screen text) and checks copy/claims.
+- rule: Supersedes the 2026-11-27/28/29 rules that had StefanBrain analyse the reference, write the shot list and QA the cut. Brief StefanBrain with the facts and the story beats I need words for; never ask it for shot lists, production tables or visual QA. Its Pixar playbook stays as background reading, not as direction (its Hybrid Bridge is retired).
+- scope: all video tasks
