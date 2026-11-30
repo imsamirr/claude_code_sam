@@ -1,0 +1,243 @@
+[
+ {
+  "id": "K_foam",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Inside a sleek dark slate anatomical cross-section stage with faint cyan grid lines and a focused top-down spotlight. Cute Pixar character design, glossy materials. Side cutaway of a stylized cartoon foot inside a generic sneaker pressing down onto a thick plush pastel-yellow foam midsole made of cute round bubble characters with sleepy smiling faces; the bubbles are starting to squash and sweat.",
+  "refs": []
+ },
+ {
+  "id": "K_heel",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Inside a sleek dark slate anatomical cross-section stage with faint cyan grid lines and a focused top-down spotlight. Cute Pixar character design, glossy materials. Side cutaway of a translucent stylized foot standing on hard gray stone through a crushed thin yellow foam layer. At the back of the foot, the heel bone is a cute ivory rounded-block character (a smooth kidney-shaped calcaneus, NOT a tooth) with big worried cartoon eyes and clenched teeth, bracing as red impact rings ripple out from the stone below it.",
+  "refs": []
+ },
+ {
+  "id": "K_perry",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Inside a sleek dark slate anatomical cross-section stage with faint cyan grid lines and a focused top-down spotlight. Cute Pixar character design, glossy materials. Perry the Plantar Cable, a braided pink tendon rope character with cartoon eyes, stretched horizontally taut under a translucent stylized foot arch between heel and toes, sweating, glowing hot red-orange at the middle, gritting his teeth.",
+  "refs": []
+ },
+ {
+  "id": "K_weight",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Inside a sleek dark slate anatomical cross-section stage with faint cyan grid lines and a focused top-down spotlight. Cute Pixar character design, glossy materials. Two test pedestals side by side in a sleek lab: on the left a giant squishy pastel marshmallow cushion with a heavy black iron weight hanging just above it; on the right, slightly out of frame, a sturdy translucent teal architectural arch keystone character with a confident smile.",
+  "refs": []
+ },
+ {
+  "id": "K_rocker",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Inside a sleek dark slate anatomical cross-section stage with faint cyan grid lines and a focused top-down spotlight. Cute Pixar character design, glossy materials. Side cutaway of a stylized foot inside a walking shoe: under the arch a sturdy translucent teal arch-keystone support character with a confident smile holds the arch up, and below it a thick curved white rocker sole; blue motion trails hint at a forward roll. Warm, heroic lighting.",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ },
+ {
+  "id": "S_doc",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Friendly female physician in her 50s in a white lab coat with a stethoscope, warm smile, holding a walking shoe (the exact shoe from the product photo reference: a knit slip-on walking sneaker with stretch-knit upper, bungee toggle laces, thick white curved rocker sole, kept faithful in shape and colour, rendered in the same 3D style) and pointing at its arch, in a bright modern clinic.",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_black_white.png"
+  ]
+ },
+ {
+  "id": "S_pod",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Friendly male podiatrist in his 50s in teal scrubs at a clinic desk with a foot skeleton model, smiling and giving a confident thumbs-up next to a walking shoe (the exact shoe from the product photo reference: a knit slip-on walking sneaker with stretch-knit upper, bungee toggle laces, thick white curved rocker sole, kept faithful in shape and colour, rendered in the same 3D style).",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_grey_pink.png"
+  ]
+ },
+ {
+  "id": "S_hsa",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Clean bright studio tabletop: a blank teal health savings debit card (no text) leaning against a closed white shoe box, a soft glowing green checkmark hologram floating above, warm product lighting.",
+  "refs": []
+ },
+ {
+  "id": "S_guar",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Clean bright studio: a glossy emerald-green rosette seal with polished gold trim (no text) floating beside a walking shoe (the exact shoe from the product photo reference: a knit slip-on walking sneaker with stretch-knit upper, bungee toggle laces, thick white curved rocker sole, kept faithful in shape and colour, rendered in the same 3D style), soft specular flare.",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ },
+ {
+  "id": "K471_h2",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Bright cozy bedroom, morning: Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag) happily packing an open suitcase, holding up a pair of chunky oversized pastel-pink foam running sneakers with excited travel energy, passport and Italy guidebook (no readable text) on the bed.",
+  "refs": [
+   "gen/cs471.png"
+  ]
+ },
+ {
+  "id": "K471_h3",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Over-the-shoulder view from behind Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag) limping on uneven Roman cobblestones in pastel-pink chunky sneakers, while her husband David (from the sheet: silver hair, glasses, sky-blue polo, khaki shorts, camera) walks far ahead up the narrow ochre street and turns a corner. Warm Mediterranean sun, flower boxes, green shutters.",
+  "refs": [
+   "gen/cs471.png"
+  ]
+ },
+ {
+  "id": "K471_c01",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag) walking happily on sunlit uneven Roman cobblestones in pastel-pink chunky sneakers, holding a guidebook, ochre buildings with green shutters, tourists blurred behind, 35mm.",
+  "refs": [
+   "gen/cs471.png"
+  ]
+ },
+ {
+  "id": "K471_c02",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag) limping painfully toward ancient weathered marble steps, one hand on her heel, tourists walking ahead, umbrella pines, late-morning sun.",
+  "refs": [
+   "gen/cs471.png"
+  ]
+ },
+ {
+  "id": "K471_c03",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Flashback inside a bright cheerful shoe boutique: close-up of Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag) smiling as she presses her thumb deep into the ultra-squishy pastel-pink foam sole of a chunky sneaker.",
+  "refs": [
+   "gen/cs471.png"
+  ]
+ },
+ {
+  "id": "K471_c08",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. A single walking shoe (the exact shoe from the product photo reference: a knit slip-on walking sneaker with stretch-knit upper, bungee toggle laces, thick white curved rocker sole, kept faithful in shape and colour, rendered in the same 3D style) floating above an ancient Roman marble plinth in a sunlit piazza, golden sunbeam, dust motes, heroic product lighting.",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ },
+ {
+  "id": "K471_c10",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Golden hour in a Roman piazza with festive string lights: Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag), now in a navy-and-white striped top, walks briskly arm-in-arm with her husband David (from the sheet: silver hair, glasses, sky-blue polo, khaki shorts, camera), both laughing; she wears the exact shoe from the product photo reference: a knit slip-on walking sneaker with stretch-knit upper, bungee toggle laces, thick white curved rocker sole, kept faithful in shape and colour, rendered in the same 3D style.",
+  "refs": [
+   "gen/cs471.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ },
+ {
+  "id": "K472_h1",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Evelyn (from the character sheet: 53, dark hair with gray strands in a low bun, navy scrubs, stethoscope) leaning heavily on a curved hospital nurses' station desk at 3 PM, eyes squeezed shut, wincing in pain, shifting weight off one foot; glossy vinyl floor, fluorescent lights, monitors, a younger nurse in teal scrubs glancing over in the background.",
+  "refs": [
+   "gen/cs472.png"
+  ]
+ },
+ {
+  "id": "K472_c02",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Hospital staff locker room with gray lockers and a wooden bench: Evelyn (from the character sheet: 53, dark hair with gray strands in a low bun, navy scrubs, stethoscope) sitting on the bench, furiously kicking off a pair of heavy clunky black clogs, exhausted frustrated face.",
+  "refs": [
+   "gen/cs472.png"
+  ]
+ },
+ {
+  "id": "K472_h3",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Night, inside a car parked in a concrete hospital parking garage, rain on the windshield, amber dashboard glow: Evelyn (from the character sheet: 53, dark hair with gray strands in a low bun, navy scrubs, stethoscope) in navy scrubs sits barefoot in the driver's seat, eyes closed in exhausted relief, her pastel sneakers tossed on the passenger floor.",
+  "refs": [
+   "gen/cs472.png"
+  ]
+ },
+ {
+  "id": "K472_c01",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Evelyn (from the character sheet: 53, dark hair with gray strands in a low bun, navy scrubs, stethoscope) walking briskly down a clean hospital corridor checking a patient chart (no readable text), wearing puffy pastel generic running sneakers, glossy off-white vinyl floor reflecting fluorescent lights, teal accent walls.",
+  "refs": [
+   "gen/cs472.png"
+  ]
+ },
+ {
+  "id": "K472_c03",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Early morning 6:45 AM in a hospital locker room, soft dawn light: Evelyn (from the character sheet: 53, dark hair with gray strands in a low bun, navy scrubs, stethoscope) smiling cheerfully as she ties the laces of fresh puffy pastel cloud running sneakers on a bench.",
+  "refs": [
+   "gen/cs472.png"
+  ]
+ },
+ {
+  "id": "K472_c08",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. A single walking shoe (the exact shoe from the product photo reference: a knit slip-on walking sneaker with stretch-knit upper, bungee toggle laces, thick white curved rocker sole, kept faithful in shape and colour, rendered in the same 3D style) floating above a clean white clinical plinth in a bright modern hospital atrium, cool teal accent light and warm key light, heroic product lighting.",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_black_white.png"
+  ]
+ },
+ {
+  "id": "K472_c10",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Evelyn (from the character sheet: 53, dark hair with gray strands in a low bun, navy scrubs, stethoscope) walking briskly and smiling warmly down a hospital corridor decorated with festive holiday garlands, clipboard in hand, wearing the exact shoe from the product photo reference: a knit slip-on walking sneaker with stretch-knit upper, bungee toggle laces, thick white curved rocker sole, kept faithful in shape and colour, rendered in the same 3D style.",
+  "refs": [
+   "gen/cs472.png",
+   "../../../brands/comfortwear/reference/shoe_black_white.png"
+  ]
+ },
+ {
+  "id": "K473_h1",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) sitting alone on a wooden park bench under blazing sunshine in a whimsical fairy-tale theme park (pastel Victorian storefronts, a colourful carousel and a ferris wheel in the distance, no castle, no famous characters), holding her bare foot, fighting back tears, pastel-pink chunky sneaker on the ground, crowds of families streaming past.",
+  "refs": [
+   "gen/cs473.png"
+  ]
+ },
+ {
+  "id": "K473_h2",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Extreme low-angle close-up at ground level on hot theme-park asphalt: Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris)'s foot in a puffy pastel-pink marshmallow sneaker stepping down, the soft sole squashing flat; blurred colourful park and crowds behind.",
+  "refs": [
+   "gen/cs473.png"
+  ]
+ },
+ {
+  "id": "K473_h3",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) smiling through tears, waving her daughter Mia (10, brown braided pigtails, yellow sundress, plain red star balloon) toward a colourful ride queue entrance with bunting, while Clara sits on a stone planter wall holding her aching heel; whimsical fairy-tale theme park, no famous characters.",
+  "refs": [
+   "gen/cs473.png"
+  ]
+ },
+ {
+  "id": "K473_c01",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) walking happily down a sunlit whimsical theme-park street with pastel Victorian storefronts, checking a paper park map (no readable text), wearing puffy pastel-pink sneakers, families around.",
+  "refs": [
+   "gen/cs473.png"
+  ]
+ },
+ {
+  "id": "K473_c02",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) slumped on a shaded curved stone planter wall under a big oak tree, unlacing her squashed pastel-pink sneaker, pained face; carousel softly blurred behind.",
+  "refs": [
+   "gen/cs473.png"
+  ]
+ },
+ {
+  "id": "K473_c03",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Flashback in a sunny cozy living room: Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) sitting on the sofa smiling happily as she presses her thumb deep into the ultra-squishy sole of a new pastel-pink marshmallow sneaker, shoe box on the coffee table.",
+  "refs": [
+   "gen/cs473.png"
+  ]
+ },
+ {
+  "id": "K473_c08",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. A single walking shoe (the exact shoe from the product photo reference: a knit slip-on walking sneaker with stretch-knit upper, bungee toggle laces, thick white curved rocker sole, kept faithful in shape and colour, rendered in the same 3D style) floating above a simple pastel pedestal in a sunny theme-park plaza with bunting and a softly blurred ferris wheel behind, confetti, warm golden light, heroic product lighting. No castle, no characters, no people in focus.",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_grey_pink.png"
+  ]
+ },
+ {
+  "id": "K473_c10",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Sunset golden hour on a whimsical theme-park promenade: Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris), now in a teal polo and white capris, walks joyfully arm-in-arm with her daughter Mia (10, brown braided pigtails, yellow sundress, plain red star balloon), both laughing; Clara wears the exact shoe from the product photo reference: a knit slip-on walking sneaker with stretch-knit upper, bungee toggle laces, thick white curved rocker sole, kept faithful in shape and colour, rendered in the same 3D style.",
+  "refs": [
+   "gen/cs473.png",
+   "../../../brands/comfortwear/reference/shoe_grey_pink.png"
+  ]
+ }
+]

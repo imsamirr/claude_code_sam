@@ -1,6 +1,11 @@
 {
  "_uploads": {
-  "gen/cs471.png": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/cs471.png"
+  "gen/cs471.png": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/cs471.png",
+  "../../../brands/comfortwear/reference/shoe_purple.png": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/shoe_purple.png",
+  "../../../brands/comfortwear/reference/shoe_black_white.png": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/shoe_black_white.png",
+  "../../../brands/comfortwear/reference/shoe_grey_pink.png": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/shoe_grey_pink.png",
+  "gen/cs472.png": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/cs472.png",
+  "gen/cs473.png": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/cs473.png"
  },
  "cs471": {
   "task": "89594905aae6a12491fb49dd99a9d1c8",
@@ -43,6 +48,41 @@
    "after": 9181.49,
    "used": 60.0,
    "at": "2026-11-30 04:18:42"
+  },
+  {
+   "jobs": "gen/jobs_kf.json",
+   "before": 9121.49,
+   "after": 8863.49,
+   "used": 258.0,
+   "at": "2026-11-30 04:27:59"
+  },
+  {
+   "jobs": "gen/jobs_kf.json",
+   "before": 8863.49,
+   "after": 8839.49,
+   "used": 24.0,
+   "at": "2026-11-30 04:29:24"
+  },
+  {
+   "jobs": "gen/jobs_vid.json",
+   "before": 8839.49,
+   "after": 8799.49,
+   "used": 40.0,
+   "at": "2026-11-30 04:30:56"
+  },
+  {
+   "jobs": "gen/jobs_vid.json",
+   "before": 8799.49,
+   "after": 7997.49,
+   "used": 802.0,
+   "at": "2026-11-30 04:36:10"
+  },
+  {
+   "jobs": "gen/jobs_vid.json",
+   "before": 7997.49,
+   "after": 7967.49,
+   "used": 30.0,
+   "at": "2026-11-30 04:37:29"
   }
  ],
  "ab_nb2": {
@@ -62,5 +102,536 @@
   "t": 1796012292.663851,
   "url": "https://tempfile.aiquickdraw.com/workers/images/image_7056f519eb4d6394dd145441b6e37859.png",
   "credits": 18.0
+ },
+ "K_foam": {
+  "task": "5a2ce3457bc096de5cbc91fb7b410009",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Inside a sleek dark slate anatomical cross-section stage with faint cyan grid lines and a focused top-down spotlight. Cute Pixar character design, glossy materials. Side cutaway of a stylized cartoon foot inside a generic sneaker pressing down onto a thick plush pastel-yellow foam midsole made of cute round bubble characters with sleepy smiling faces; the bubbles are starting to squash and sweat.",
+  "state": "success",
+  "t": 1796012717.4997108,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_0712abe41d24bf56c7d9bb42dea81f67.png",
+  "credits": 8.0
+ },
+ "K_heel": {
+  "task": "c45d09c6ad448333e8f02780813acc14",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Inside a sleek dark slate anatomical cross-section stage with faint cyan grid lines and a focused top-down spotlight. Cute Pixar character design, glossy materials. Side cutaway of a translucent stylized foot standing on hard gray stone through a crushed thin yellow foam layer. At the back of the foot, the heel bone is a cute ivory rounded-block character (a smooth kidney-shaped calcaneus, NOT a tooth) with big worried cartoon eyes and clenched teeth, bracing as red impact rings ripple out from the stone below it.",
+  "state": "success",
+  "t": 1796012911.7872794,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_2c2d736508a2e5c4c4d28f893032483b.png",
+  "credits": 8.0
+ },
+ "K_perry": {
+  "task": "3dc369b732cec8393c5e0e3b56526fda",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Inside a sleek dark slate anatomical cross-section stage with faint cyan grid lines and a focused top-down spotlight. Cute Pixar character design, glossy materials. Perry the Plantar Cable, a braided pink tendon rope character with cartoon eyes, stretched horizontally taut under a translucent stylized foot arch between heel and toes, sweating, glowing hot red-orange at the middle, gritting his teeth.",
+  "state": "success",
+  "t": 1796012721.5396004,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_cc414e57e612ed72863975ca99ce3247.png",
+  "credits": 8.0
+ },
+ "K_weight": {
+  "task": "a69b1aebf3f847d5ef2005345a6e9e1e",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Inside a sleek dark slate anatomical cross-section stage with faint cyan grid lines and a focused top-down spotlight. Cute Pixar character design, glossy materials. Two test pedestals side by side in a sleek lab: on the left a giant squishy pastel marshmallow cushion with a heavy black iron weight hanging just above it; on the right, slightly out of frame, a sturdy translucent teal architectural arch keystone character with a confident smile.",
+  "state": "success",
+  "t": 1796012723.5222979,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_3a8cd5caaf4060f963d5c18aed18d9ac.png",
+  "credits": 8.0
+ },
+ "K_rocker": {
+  "task": "04dee9d64fe7e58ca9b74558364543b7",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Inside a sleek dark slate anatomical cross-section stage with faint cyan grid lines and a focused top-down spotlight. Cute Pixar character design, glossy materials. Side cutaway of a stylized foot inside a walking shoe: under the arch a sturdy translucent teal arch-keystone support character with a confident smile holds the arch up, and below it a thick curved white rocker sole; blue motion trails hint at a forward roll. Warm, heroic lighting.",
+  "state": "success",
+  "t": 1796012726.609112,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_5c5d7bcb3a19925254681019e9c9de24.png",
+  "credits": 8.0
+ },
+ "S_doc": {
+  "task": "ece3a57bcbb641c10521b4da39e76a75",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Friendly female physician in her 50s in a white lab coat with a stethoscope, warm smile, holding a walking shoe (the exact shoe from the product photo reference: a knit slip-on walking sneaker with stretch-knit upper, bungee toggle laces, thick white curved rocker sole, kept faithful in shape and colour, rendered in the same 3D style) and pointing at its arch, in a bright modern clinic.",
+  "state": "success",
+  "t": 1796012729.4890313,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_14dcd718ea76b38af81d55dbcd6aa861.png",
+  "credits": 8.0
+ },
+ "S_pod": {
+  "task": "5f50b5e23e2c10e1f0450b038cc1bc02",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Friendly male podiatrist in his 50s in teal scrubs at a clinic desk with a foot skeleton model, smiling and giving a confident thumbs-up next to a walking shoe (the exact shoe from the product photo reference: a knit slip-on walking sneaker with stretch-knit upper, bungee toggle laces, thick white curved rocker sole, kept faithful in shape and colour, rendered in the same 3D style).",
+  "state": "success",
+  "t": 1796012732.5558252,
+  "url": "https://tempfile.aiquickdraw.com/a2/5f50b5e23e2c10e1f0450b038cc1bc02_1796012784281.png",
+  "credits": 8.0
+ },
+ "S_hsa": {
+  "task": "1bc8fb8d3d314fe19994c561e5e4bce6",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Clean bright studio tabletop: a blank teal health savings debit card (no text) leaning against a closed white shoe box, a soft glowing green checkmark hologram floating above, warm product lighting.",
+  "state": "success",
+  "t": 1796012734.624795,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_810d1f51b895ec9721d023312d72c26a.png",
+  "credits": 8.0
+ },
+ "S_guar": {
+  "task": "8da18beb3db93247f24d36674683a5a2",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Clean bright studio: a glossy emerald-green rosette seal with polished gold trim (no text) floating beside a walking shoe (the exact shoe from the product photo reference: a knit slip-on walking sneaker with stretch-knit upper, bungee toggle laces, thick white curved rocker sole, kept faithful in shape and colour, rendered in the same 3D style), soft specular flare.",
+  "state": "success",
+  "t": 1796012736.6511278,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_a480f85fbecdc90f46434a5e02e89d87.png",
+  "credits": 8.0
+ },
+ "K471_h2": {
+  "task": "b7fe3fc99f50d7aac56be7d56e6f87e6",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Bright cozy bedroom, morning: Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag) happily packing an open suitcase, holding up a pair of chunky oversized pastel-pink foam running sneakers with excited travel energy, passport and Italy guidebook (no readable text) on the bed.",
+  "state": "success",
+  "t": 1796012738.6678324,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_f5039be31c32ae3489bd302d54d11759.png",
+  "credits": 8.0
+ },
+ "K471_h3": {
+  "task": "6491b740b7e9c0f146e9d6865ab7681f",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Over-the-shoulder view from behind Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag) limping on uneven Roman cobblestones in pastel-pink chunky sneakers, while her husband David (from the sheet: silver hair, glasses, sky-blue polo, khaki shorts, camera) walks far ahead up the narrow ochre street and turns a corner. Warm Mediterranean sun, flower boxes, green shutters.",
+  "state": "success",
+  "t": 1796012740.4380994,
+  "url": "https://tempfile.aiquickdraw.com/a2/6491b740b7e9c0f146e9d6865ab7681f_1796012757660.png",
+  "credits": 8.0
+ },
+ "K471_c01": {
+  "task": "9b301b8012f22b103ec2ff32b798c704",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag) walking happily on sunlit uneven Roman cobblestones in pastel-pink chunky sneakers, holding a guidebook, ochre buildings with green shutters, tourists blurred behind, 35mm.",
+  "state": "success",
+  "t": 1796012742.429232,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_ea3109d145428f377dcdf1fdf02cfa98.png",
+  "credits": 8.0
+ },
+ "K471_c02": {
+  "task": "0eb6b2ec477df07e73e6746dd1b10fbb",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag) limping painfully toward ancient weathered marble steps, one hand on her heel, tourists walking ahead, umbrella pines, late-morning sun.",
+  "state": "success",
+  "t": 1796012744.427274,
+  "url": "https://tempfile.aiquickdraw.com/a2/0eb6b2ec477df07e73e6746dd1b10fbb_1796012762762.png",
+  "credits": 8.0
+ },
+ "K471_c03": {
+  "task": "d107fad00eea1beb94d9f5d03f22ce42",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Flashback inside a bright cheerful shoe boutique: close-up of Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag) smiling as she presses her thumb deep into the ultra-squishy pastel-pink foam sole of a chunky sneaker.",
+  "state": "success",
+  "t": 1796012746.4194326,
+  "url": "https://tempfile.aiquickdraw.com/a2/d107fad00eea1beb94d9f5d03f22ce42_1796012764086.png",
+  "credits": 8.0
+ },
+ "K471_c08": {
+  "task": "76f3637d450b150a221c90e90fde8e9a",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. A single walking shoe (the exact shoe from the product photo reference: a knit slip-on walking sneaker with stretch-knit upper, bungee toggle laces, thick white curved rocker sole, kept faithful in shape and colour, rendered in the same 3D style) floating above an ancient Roman marble plinth in a sunlit piazza, golden sunbeam, dust motes, heroic product lighting.",
+  "state": "success",
+  "t": 1796012748.4759018,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_418180035684ee4fb69682899c9e0c3b.png",
+  "credits": 8.0
+ },
+ "K471_c10": {
+  "task": "c320afe64bb20924b2378d3f9b84a131",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Golden hour in a Roman piazza with festive string lights: Margaret (from the character sheet: 61, silver-streaked blonde bob, olive linen shirt, cream trousers, tan crossbody bag), now in a navy-and-white striped top, walks briskly arm-in-arm with her husband David (from the sheet: silver hair, glasses, sky-blue polo, khaki shorts, camera), both laughing; she wears the exact shoe from the product photo reference: a knit slip-on walking sneaker with stretch-knit upper, bungee toggle laces, thick white curved rocker sole, kept faithful in shape and colour, rendered in the same 3D style.",
+  "state": "success",
+  "t": 1796012750.253125,
+  "url": "https://tempfile.aiquickdraw.com/a2/c320afe64bb20924b2378d3f9b84a131_1796012807352.png",
+  "credits": 8.0
+ },
+ "K472_h1": {
+  "task": "535332514e012a3858edefe685122f6f",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Evelyn (from the character sheet: 53, dark hair with gray strands in a low bun, navy scrubs, stethoscope) leaning heavily on a curved hospital nurses' station desk at 3 PM, eyes squeezed shut, wincing in pain, shifting weight off one foot; glossy vinyl floor, fluorescent lights, monitors, a younger nurse in teal scrubs glancing over in the background.",
+  "state": "success",
+  "t": 1796012753.4890752,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_f40604726d3cec6c14356b6d51aaf4f2.png",
+  "credits": 8.0
+ },
+ "K472_c02": {
+  "task": "dffd648c101baf6d9875e91036b63819",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Hospital staff locker room with gray lockers and a wooden bench: Evelyn (from the character sheet: 53, dark hair with gray strands in a low bun, navy scrubs, stethoscope) sitting on the bench, furiously kicking off a pair of heavy clunky black clogs, exhausted frustrated face.",
+  "state": "success",
+  "t": 1796012755.4771893,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_0a2de020f0d714468f1d850eea3c8902.png",
+  "credits": 8.0
+ },
+ "K472_h3": {
+  "task": "71ca8648c5f385396390034ca56126de",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Night, inside a car parked in a concrete hospital parking garage, rain on the windshield, amber dashboard glow: Evelyn (from the character sheet: 53, dark hair with gray strands in a low bun, navy scrubs, stethoscope) in navy scrubs sits barefoot in the driver's seat, eyes closed in exhausted relief, her pastel sneakers tossed on the passenger floor.",
+  "state": "success",
+  "t": 1796012757.4995232,
+  "url": "https://tempfile.aiquickdraw.com/a2/71ca8648c5f385396390034ca56126de_1796012801125.png",
+  "credits": 8.0
+ },
+ "K472_c01": {
+  "task": "aef616dc4c43bb2207cef9b996232f45",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Evelyn (from the character sheet: 53, dark hair with gray strands in a low bun, navy scrubs, stethoscope) walking briskly down a clean hospital corridor checking a patient chart (no readable text), wearing puffy pastel generic running sneakers, glossy off-white vinyl floor reflecting fluorescent lights, teal accent walls.",
+  "state": "success",
+  "t": 1796012759.3402438,
+  "url": "https://tempfile.aiquickdraw.com/a2/aef616dc4c43bb2207cef9b996232f45_1796012832722.png",
+  "credits": 8.0
+ },
+ "K472_c03": {
+  "task": "1f71f5364314fe1a6ff1ae57e5d0d61f",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Early morning 6:45 AM in a hospital locker room, soft dawn light: Evelyn (from the character sheet: 53, dark hair with gray strands in a low bun, navy scrubs, stethoscope) smiling cheerfully as she ties the laces of fresh puffy pastel cloud running sneakers on a bench.",
+  "state": "success",
+  "t": 1796012761.1186588,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_551f2a0c8e767a2f325fbd337623ef08.png",
+  "credits": 8.0
+ },
+ "K472_c08": {
+  "task": "1d44ba13def371bb7afd5fdf04af86ca",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. A single walking shoe (the exact shoe from the product photo reference: a knit slip-on walking sneaker with stretch-knit upper, bungee toggle laces, thick white curved rocker sole, kept faithful in shape and colour, rendered in the same 3D style) floating above a clean white clinical plinth in a bright modern hospital atrium, cool teal accent light and warm key light, heroic product lighting.",
+  "state": "success",
+  "t": 1796012763.3753629,
+  "url": "https://tempfile.aiquickdraw.com/a2/1d44ba13def371bb7afd5fdf04af86ca_1796012833657.png",
+  "credits": 8.0
+ },
+ "K472_c10": {
+  "task": "1e1562081b8b1846741a476fa77ad45d",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Evelyn (from the character sheet: 53, dark hair with gray strands in a low bun, navy scrubs, stethoscope) walking briskly and smiling warmly down a hospital corridor decorated with festive holiday garlands, clipboard in hand, wearing the exact shoe from the product photo reference: a knit slip-on walking sneaker with stretch-knit upper, bungee toggle laces, thick white curved rocker sole, kept faithful in shape and colour, rendered in the same 3D style.",
+  "state": "success",
+  "t": 1796012765.2504745,
+  "url": "https://tempfile.aiquickdraw.com/a2/1e1562081b8b1846741a476fa77ad45d_1796012781511.png",
+  "credits": 8.0
+ },
+ "K473_h1": {
+  "task": "6a1167395edf5a77dd734ac12a6cb47f",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) sitting alone on a wooden park bench under blazing sunshine in a whimsical fairy-tale theme park (pastel Victorian storefronts, a colourful carousel and a ferris wheel in the distance, no castle, no famous characters), holding her bare foot, fighting back tears, pastel-pink chunky sneaker on the ground, crowds of families streaming past.",
+  "state": "success",
+  "t": 1796012913.8038619,
+  "url": "https://tempfile.aiquickdraw.com/a2/6a1167395edf5a77dd734ac12a6cb47f_1796012950716.png",
+  "credits": 8.0
+ },
+ "K473_h2": {
+  "task": "3e137e161bae9f8d7b7611bbe91a2964",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Extreme low-angle close-up at ground level on hot theme-park asphalt: Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris)'s foot in a puffy pastel-pink marshmallow sneaker stepping down, the soft sole squashing flat; blurred colourful park and crowds behind.",
+  "state": "success",
+  "t": 1796012771.1085324,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_a4c5bc5cf7e5e48d895779d6e1f6c91a.png",
+  "credits": 8.0
+ },
+ "K473_h3": {
+  "task": "dcea6b2719f982a26e3ac79c96ca5d08",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) smiling through tears, waving her daughter Mia (10, brown braided pigtails, yellow sundress, plain red star balloon) toward a colourful ride queue entrance with bunting, while Clara sits on a stone planter wall holding her aching heel; whimsical fairy-tale theme park, no famous characters.",
+  "state": "success",
+  "t": 1796012773.1105688,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_5ce7a28be1bd5d6c01becaefcb9a90fe.png",
+  "credits": 8.0
+ },
+ "K473_c01": {
+  "task": "b0089c657ea05c66b94615a98de3b77d",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) walking happily down a sunlit whimsical theme-park street with pastel Victorian storefronts, checking a paper park map (no readable text), wearing puffy pastel-pink sneakers, families around.",
+  "state": "success",
+  "t": 1796012775.173508,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_f11a1d8a46af4ebedc944b63c30ff6ba.png",
+  "credits": 8.0
+ },
+ "K473_c02": {
+  "task": "fcda018a827332d7ad2ee75222b7faa8",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) slumped on a shaded curved stone planter wall under a big oak tree, unlacing her squashed pastel-pink sneaker, pained face; carousel softly blurred behind.",
+  "state": "success",
+  "t": 1796012777.2013826,
+  "url": "https://tempfile.aiquickdraw.com/a2/fcda018a827332d7ad2ee75222b7faa8_1796012794056.png",
+  "credits": 8.0
+ },
+ "K473_c03": {
+  "task": "236da127e17beb6f7625eec813ec3e20",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Flashback in a sunny cozy living room: Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris) sitting on the sofa smiling happily as she presses her thumb deep into the ultra-squishy sole of a new pastel-pink marshmallow sneaker, shoe box on the coffee table.",
+  "state": "success",
+  "t": 1796012779.2219148,
+  "url": "https://tempfile.aiquickdraw.com/a2/236da127e17beb6f7625eec813ec3e20_1796012796262.png",
+  "credits": 8.0
+ },
+ "K473_c08": {
+  "task": "3132112eb710948bc74ecbd10cba67c2",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. A single walking shoe (the exact shoe from the product photo reference: a knit slip-on walking sneaker with stretch-knit upper, bungee toggle laces, thick white curved rocker sole, kept faithful in shape and colour, rendered in the same 3D style) floating above a simple pastel pedestal in a sunny theme-park plaza with bunting and a softly blurred ferris wheel behind, confetti, warm golden light, heroic product lighting. No castle, no characters, no people in focus.",
+  "state": "success",
+  "t": 1796012915.738684,
+  "url": "https://tempfile.aiquickdraw.com/a2/3132112eb710948bc74ecbd10cba67c2_1796012953911.png",
+  "credits": 8.0
+ },
+ "K473_c10": {
+  "task": "e2d2bf35e503cc57e2dc1cec7b123ed2",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16 composition, appealing stylized characters, soft subsurface shading, cinematic lighting with rim light, shallow depth of field. No text, no letters, no logos, no watermarks anywhere. Sunset golden hour on a whimsical theme-park promenade: Clara (from the character sheet: 49, plus-size curvy mom, auburn curls, coral headband and straw sun visor, coral floral t-shirt, denim capris), now in a teal polo and white capris, walks joyfully arm-in-arm with her daughter Mia (10, brown braided pigtails, yellow sundress, plain red star balloon), both laughing; Clara wears the exact shoe from the product photo reference: a knit slip-on walking sneaker with stretch-knit upper, bungee toggle laces, thick white curved rocker sole, kept faithful in shape and colour, rendered in the same 3D style.",
+  "state": "success",
+  "t": 1796012783.1284435,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_bb5656f426bf74a75c402e313b5dd0c0.png",
+  "credits": 8.0
+ },
+ "V_foam": {
+  "task": "c7ff4003452183c3213790e6bffa3172",
+  "kind": "video",
+  "prompt": "The foot presses down slowly and heavily; the cute yellow foam bubbles under it start smiling, then sweat and groan, then get crushed flat into a thin dead yellow pancake with red stress lines; slow push-in. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796012994.710514,
+  "url": "https://tempfile.aiquickdraw.com/v/c7ff4003452183c3213790e6bffa3172_0_1796013051.mp4",
+  "credits": 30.0
+ },
+ "V_heel": {
+  "task": "64398f9e62872eb846ae2460183691ef",
+  "kind": "video",
+  "prompt": "The worried heel-bone character jolts down again and again onto the hard stone through the crushed foam; each impact sends bright red shockwave rings outward and makes him shiver; camera pushes in close on his strained face. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013066.6684165,
+  "url": "https://tempfile.aiquickdraw.com/v/64398f9e62872eb846ae2460183691ef_0_1796013128.mp4",
+  "credits": 30.0
+ },
+ "V_perry": {
+  "task": "49953129c90a0676de6c11a6485d4522",
+  "kind": "video",
+  "prompt": "The pink braided tendon character stretches tighter and tighter, sweating and groaning, glowing hotter red; the camera tracks along his fibers as small electric-orange tension sparks snap along him. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013068.4932115,
+  "url": "https://tempfile.aiquickdraw.com/v/49953129c90a0676de6c11a6485d4522_0_1796013126.mp4",
+  "credits": 30.0
+ },
+ "V_weight": {
+  "task": "326e02a4aa2dd2466ad3f189858cf5a8",
+  "kind": "video",
+  "prompt": "The heavy iron weight drops and smashes the marshmallow cushion completely flat; then the camera whip-pans right to the teal arch-keystone character, the same weight lands on top of it and it holds firm without bending and smiles proudly. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013070.40524,
+  "url": "https://tempfile.aiquickdraw.com/v/326e02a4aa2dd2466ad3f189858cf5a8_0_1796013137.mp4",
+  "credits": 30.0
+ },
+ "V_rocker": {
+  "task": "b050be18b3c9197749a5bc3e8e5e0f4c",
+  "kind": "video",
+  "prompt": "The foot presses down and the teal arch-keystone support holds the arch up confidently; then the shoe rolls smoothly forward from heel to toe on its curved white rocker sole, leaving soft blue motion trails; slow side tracking camera. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013072.4313803,
+  "url": "https://tempfile.aiquickdraw.com/v/b050be18b3c9197749a5bc3e8e5e0f4c_0_1796013140.mp4",
+  "credits": 30.0
+ },
+ "V471_h1": {
+  "task": "3597c9f488f34aa7279d3a864f09a191",
+  "kind": "video",
+  "prompt": "She clutches her heel and her face crumples, tears rolling down; in the background her husband keeps walking away taking photos; slow push-in on her face. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013074.4654484,
+  "url": "https://tempfile.aiquickdraw.com/v/3597c9f488f34aa7279d3a864f09a191_0_1796013137.mp4",
+  "credits": 30.0
+ },
+ "V471_h2": {
+  "task": "e2ea5bcbcddc0c51dc66cbbea1bc71bf",
+  "kind": "video",
+  "prompt": "She happily holds up the pink sneakers, squeezes the soft sole, winks, then tucks them into the open suitcase with excitement; gentle camera arc. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013076.3888588,
+  "url": "https://tempfile.aiquickdraw.com/v/e2ea5bcbcddc0c51dc66cbbea1bc71bf_0_1796013144.mp4",
+  "credits": 30.0
+ },
+ "V471_h3": {
+  "task": "f7709be035886c74411e4c55be196547",
+  "kind": "video",
+  "prompt": "Camera follows behind her as she limps slowly on the cobblestones; her husband ahead keeps walking and disappears around the corner; she stops and sighs. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013078.330772,
+  "url": "https://tempfile.aiquickdraw.com/v/f7709be035886c74411e4c55be196547_0_1796013159.mp4",
+  "credits": 30.0
+ },
+ "V471_c01": {
+  "task": "99695789f67081730add9760532e9142",
+  "kind": "video",
+  "prompt": "She walks happily toward camera on the cobblestones, then her foot lands on an uneven stone, her ankle wobbles and she winces sharply and slows down, reaching for the wall beside her; camera tracks backward then drops lower. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013080.239007,
+  "url": "https://tempfile.aiquickdraw.com/v/99695789f67081730add9760532e9142_0_1796013148.mp4",
+  "credits": 30.0
+ },
+ "V471_c02": {
+  "task": "1b20f4f2d8539b2089753e3fb02041cf",
+  "kind": "video",
+  "prompt": "She limps painfully up toward the steps, then sinks down to sit on a step, pulls her foot up and rubs her heel in despair while tourists pass. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013082.260015,
+  "url": "https://tempfile.aiquickdraw.com/v/1b20f4f2d8539b2089753e3fb02041cf_0_1796013147.mp4",
+  "credits": 30.0
+ },
+ "V471_c03": {
+  "task": "b497153cb209b5cfdf321fc943df08dd",
+  "kind": "video",
+  "prompt": "Close-up: she presses her thumb deep into the squishy pink sole and it sinks in softly, she laughs delightedly; then the camera pulls back to show the bright boutique. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013084.1806266,
+  "url": "https://tempfile.aiquickdraw.com/v/b497153cb209b5cfdf321fc943df08dd_0_1796013151.mp4",
+  "credits": 30.0
+ },
+ "V471_c08": {
+  "task": "f190e3e9bbbee55627d1639ec1c58a31",
+  "kind": "video",
+  "prompt": "The shoe floats gently and slowly rotates 180 degrees in the golden sunbeam, catching sparkling highlights on the knit; dust motes drift. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013086.071323,
+  "url": "https://tempfile.aiquickdraw.com/v/f190e3e9bbbee55627d1639ec1c58a31_0_1796013163.mp4",
+  "credits": 30.0
+ },
+ "V471_c10": {
+  "task": "52a18a0fd788f28bb8f64312e888c4df",
+  "kind": "video",
+  "prompt": "The couple walk briskly and happily arm-in-arm toward camera through the festive piazza, laughing; then the camera tilts down to her feet striding easily over the cobblestones. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013088.0832477,
+  "url": "https://tempfile.aiquickdraw.com/v/52a18a0fd788f28bb8f64312e888c4df_0_1796013171.mp4",
+  "credits": 30.0
+ },
+ "V472_h1": {
+  "task": "cc0c29ee9eb45c2498025be6694fb4b7",
+  "kind": "video",
+  "prompt": "She leans on the desk, squeezes her eyes shut in pain and shifts her weight off one foot; the younger nurse behind glances over with concern; slow push-in. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013089.911329,
+  "url": "https://tempfile.aiquickdraw.com/v/cc0c29ee9eb45c2498025be6694fb4b7_0_1796013157.mp4",
+  "credits": 30.0
+ },
+ "V472_c02": {
+  "task": "da95c2e08fdce60ae330dbdc9e249cb5",
+  "kind": "video",
+  "prompt": "She angrily kicks off the heavy clog, the second one falls to the floor, then she leans forward exhausted, holding her bare arch with both hands and shaking her head. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013091.984427,
+  "url": "https://tempfile.aiquickdraw.com/v/da95c2e08fdce60ae330dbdc9e249cb5_0_1796013166.mp4",
+  "credits": 30.0
+ },
+ "V472_h3": {
+  "task": "0e21cefcaf5d67920ce2e3d94349a6e6",
+  "kind": "video",
+  "prompt": "Rain streams down the windshield; she sits barefoot with eyes closed, lets out a long tired breath and rests her head back on the seat; slow push-in. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013093.9502916,
+  "url": "https://tempfile.aiquickdraw.com/v/0e21cefcaf5d67920ce2e3d94349a6e6_0_1796013174.mp4",
+  "credits": 30.0
+ },
+ "V472_c01": {
+  "task": "a30d63066d7e4f5a7ea0e0a7e46e6b98",
+  "kind": "video",
+  "prompt": "She walks briskly toward camera reading her chart, then her heel lands hard on the shiny floor, she winces, slows down and steadies herself against the wall; camera tracks backward then lowers to her feet. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013095.8296387,
+  "url": "https://tempfile.aiquickdraw.com/v/a30d63066d7e4f5a7ea0e0a7e46e6b98_0_1796013157.mp4",
+  "credits": 30.0
+ },
+ "V472_c03": {
+  "task": "0e19ee39dcd99c51f1472b4d191987e1",
+  "kind": "video",
+  "prompt": "She smiles cheerfully as she finishes tying the laces of her pastel sneakers, pats them and stands up ready for her shift; soft morning light. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013097.752445,
+  "url": "https://tempfile.aiquickdraw.com/v/0e19ee39dcd99c51f1472b4d191987e1_0_1796013160.mp4",
+  "credits": 30.0
+ },
+ "V472_c08": {
+  "task": "672cce034b143a2b0f4fb6acf3fdeedf",
+  "kind": "video",
+  "prompt": "The shoe floats gently above the plinth and slowly rotates 180 degrees, catching crisp highlights; soft bokeh of the hospital behind. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013099.7031393,
+  "url": "https://tempfile.aiquickdraw.com/v/672cce034b143a2b0f4fb6acf3fdeedf_0_1796013165.mp4",
+  "credits": 30.0
+ },
+ "V472_c10": {
+  "task": "024ad932dad781d1d58eb0bd2ab98ad7",
+  "kind": "video",
+  "prompt": "She walks briskly and smiles warmly down the festive corridor toward camera, nodding to someone; then the camera tilts down to her feet striding easily. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013101.6889918,
+  "url": "https://tempfile.aiquickdraw.com/v/024ad932dad781d1d58eb0bd2ab98ad7_0_1796013167.mp4",
+  "credits": 30.0
+ },
+ "V473_h1": {
+  "task": "ff473f5534cc4b9cd5fafe862cd894e2",
+  "kind": "video",
+  "prompt": "The woman on the bench looks down at her sore bare foot, her lip trembles and her eyes fill with tears; people walk by in the soft background; slow gentle push-in on her face. Pixar-style 3D animation, keep the character exactly as in the first frame, no on-screen text, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013379.243735,
+  "url": "https://tempfile.aiquickdraw.com/v/ff473f5534cc4b9cd5fafe862cd894e2_0_1796013446.mp4",
+  "credits": 30.0
+ },
+ "V473_h2": {
+  "task": "9d5b123168a553c781674af75b713c9d",
+  "kind": "video",
+  "prompt": "Slow-motion: the foot steps down hard and the puffy pink sole squashes completely flat on the asphalt, wobbling; then the next step lands heavily. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013105.763711,
+  "url": "https://tempfile.aiquickdraw.com/v/9d5b123168a553c781674af75b713c9d_0_1796013213.mp4",
+  "credits": 30.0
+ },
+ "V473_h3": {
+  "task": "b993ea74695c85d163bee1a46039a443",
+  "kind": "video",
+  "prompt": "She smiles bravely and waves her daughter toward the ride; the girl runs off happily with her balloon; then Clara's smile fades and she slumps, holding her heel. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013107.7940788,
+  "url": "https://tempfile.aiquickdraw.com/v/b993ea74695c85d163bee1a46039a443_0_1796013364.mp4",
+  "credits": 30.0
+ },
+ "V473_c01": {
+  "task": "de11637cdd1a6fcd98550fbb4793405e",
+  "kind": "video",
+  "prompt": "She walks happily toward camera checking the map, then her heel strikes the hot asphalt, she winces and slows, reaching for a planter beside her; camera tracks backward then lowers. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013109.8119435,
+  "url": "https://tempfile.aiquickdraw.com/v/de11637cdd1a6fcd98550fbb4793405e_0_1796013179.mp4",
+  "credits": 30.0
+ },
+ "V473_c02": {
+  "task": "40337d9d274bd4ef63892ddd4917f8a1",
+  "kind": "video",
+  "prompt": "She sinks onto the stone wall, pulls off the squashed pink sneaker and rubs her arch with a pained sigh while the carousel turns behind. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013111.776728,
+  "url": "https://tempfile.aiquickdraw.com/v/40337d9d274bd4ef63892ddd4917f8a1_0_1796013177.mp4",
+  "credits": 30.0
+ },
+ "V473_c03": {
+  "task": "80722a7c8801d2418abe8a5ca4a51443",
+  "kind": "video",
+  "prompt": "Close-up: she presses her thumb deep into the squishy pink sole, it sinks softly, she giggles with delight and hugs the shoe. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013113.6297743,
+  "url": "https://tempfile.aiquickdraw.com/v/80722a7c8801d2418abe8a5ca4a51443_0_1796013184.mp4",
+  "credits": 30.0
+ },
+ "V473_c08": {
+  "task": "c10b6eec233d541bc6ea455ed4ca7522",
+  "kind": "video",
+  "prompt": "The shoe floats and slowly rotates 180 degrees above the pedestal as confetti drifts down and the ferris wheel turns softly behind. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013115.5860605,
+  "url": "https://tempfile.aiquickdraw.com/v/c10b6eec233d541bc6ea455ed4ca7522_0_1796013176.mp4",
+  "credits": 30.0
+ },
+ "V473_c10": {
+  "task": "4c20fce1d04f120179d63aebf64341bf",
+  "kind": "video",
+  "prompt": "Mother and daughter walk joyfully hand in hand toward camera down the sunset promenade, laughing; then the camera tilts down to Clara's feet striding easily. Pixar-style 3D animation, keep the characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, no one talks; ambient sound only.",
+  "state": "success",
+  "t": 1796013117.6212492,
+  "url": "https://tempfile.aiquickdraw.com/v/4c20fce1d04f120179d63aebf64341bf_0_1796013217.mp4",
+  "credits": 30.0
  }
 }

@@ -1,0 +1,5 @@
+balance 8839.49
+submitted V_foam c7ff4003452183c3213790e6bffa3172
+done V_foam 1861540
+project credits (sum of creditsConsumed, all jobs in this outdir): 362.0
+balance 8799.49 used 40.0 still pending []

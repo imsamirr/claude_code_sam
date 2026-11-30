@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/home/user/claude_code_sam/ads/video/scripts/sb.py", line 11, in <module>
+    j = post("tools/ask_stefanbrain", {"arguments": {"chat": chat, "title": title, "message": open(mf).read()}})
+  File "/home/user/claude_code_sam/ads/video/scripts/sb.py", line 6, in post
+    def post(path, body): r = requests.post(f"{B}/{path}", headers=H, json=body, timeout=300); r.raise_for_status(); return r.json()
+                                                                                               ~~~~~~~~~~~~~~~~~~^^
+  File "/root/.local/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://stefanbrain.com/api/developers/v1/tools/ask_stefanbrain

@@ -1,4 +1,4 @@
-"""Natural doctor VO (v2 of the read): ElevenLabs eleven_v3, voice Sarah (mature, reassuring).
+"""Pixar explainer narrator VO (female, ~190 wpm): ElevenLabs eleven_v3, voice Sarah (mature, reassuring).
 The whole body P1-P7 is ONE take (no joins inside the body); each hook is its own take.
     python make_vo_v3.py body H1 H2 H3
 Out: vo3/<take>.wav (48k mono) + vo3/<take>.json {"sections": {sec: [{w,s,e}]}, "dur": ..}"""
@@ -10,8 +10,7 @@ SPEED = float(os.environ.get("VO_SPEED", "1.0"))
 os.makedirs("vo3", exist_ok=True)
 wm = WhisperModel("small.en", device="cpu", compute_type="int8")
 norm = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
-TAGS = {"Come back and see me": "[slowly, dismissive] Come back and see me", "At this weight": "[slowly, condescending] At this weight", "I used to dismiss patients": "[regretful] I used to dismiss patients", "And I owe them a massive apology.": "[softly] And I owe them a massive apology.",
-        "So here's what I wish I'd said sooner:": "[warmly] So here's what I wish I'd said sooner:"}
+TAGS = {}
 def say(t):
     t = t.replace("ComfortWear", "Comfort Wear").replace("Skechers", "Sketchers").replace("40%", "forty percent").replace("30 pounds", "thirty pounds").replace("30-day", "thirty-day")
     for a, b in TAGS.items(): t = t.replace(a, b)
