@@ -222,6 +222,8 @@ def fx_frame(fr, s, tl):
 def overlays(fr, s, tl, gt, sec_heads):
     if s.get("hook"):
         a = T.hook_box(*s["hook"]); fxlib.blit(fr, a, W / 2, s.get("hook_y", 980), 1.0)
+    if s.get("label") and gt < s.get("label_until", 3.0):          # small hook label, top safe area, first 3 s only
+        fxlib.blit(fr, T.label(s["label"]), W / 2, s.get("label_y", 330), 1.0, min(1.0, (s.get("label_until", 3.0) - gt) / 0.2))
     if s.get("doctor") and tl > 0.15: fxlib.blit(fr, T.doctor_label(), 380, 1030, 1.0)
     for st, en, lines in sec_heads:
         if st <= gt < en: fxlib.blit(fr, T.section(lines), W / 2, 470, 1.0)

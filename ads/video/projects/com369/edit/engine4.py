@@ -318,6 +318,11 @@ def caption_chunks(words, secs):
             p = w["w"][-1] in ".,?!:;"; nxt = ws[i + 1]["w"] if i + 1 < len(ws) else None
             if p or nxt is None or len(cur) >= 4 or (len(cur) >= 3 and len(T.wrap(txt + " " + nxt, T.F(T.CAP["size"]), T.CAP["track"], T.CAP["maxw"])) > 2):
                 out.append({"s": cur[0]["s"], "e": cur[-1]["e"], "text": re.sub(r"[.,;:]$", "", txt)}); cur = []
+    for a, b in zip(out, out[1:]):                       # display form of the approved claim (user note: write "500,000+")
+        if b["text"].startswith("500,000") and re.search(r"\bover$", a["text"]): a["text"] = a["text"][:-4].strip()
+    for c in out:
+        c["text"] = re.sub(r"(?:\bover )?500,000(?!\+)", "500,000+", c["text"])
+    out = [c for c in out if c["text"]]
     for a, b in zip(out, out[1:]): a["e"] = b["s"] if b["s"] - a["e"] < 0.6 else a["e"] + 0.2
     return out
 

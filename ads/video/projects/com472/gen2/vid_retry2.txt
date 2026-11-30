@@ -2,3 +2,6 @@ balance 1260.49
 submitted V_b5a dc90617ec1aa82c18af224cd02a3628c
 submitted V_b6b 2d2ef5fba9d03335836a453ad3e841ed
 done V_b6b 7848200
+FAIL V_b5a This prompt might violate our policies about generating harmful content. Please try a different prompt or send feedback.
+project credits (sum of creditsConsumed, all jobs in this outdir): 1346.0
+balance 1225.49 used 35.0 still pending []
