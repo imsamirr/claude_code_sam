@@ -69,13 +69,13 @@ SHOTS = {
  "H1": [(0, NICHOS, 66.5, {"keep": True, "keep_text": True}),
         ("are the worst", TOM, 31.3, {"keep": True}),
         ("for New York", LONELY, 66.15, {"keep": True, "sp": 0.9}),        # the Empire State Building from the street
-        ("I know that'll", PSA, 7.2, {}),
-        ("but it is", NICHOS, 19.0, {"keep_text": True}),
+        ("I know that'll", PSA, 7.2, {"crop": (0.1, 0.36, 0.8, 0.64)}),     # a new HOKA box in a buyer's hands (was the AI doctor); her face stays out so she is not read as our narrator
+        ("but it is", NICHOS, 19.3, {"keep_text": True}),                    # the Hoka logo on both soles: the brand
         ("It is the", RSW, 18.0, {"keep": True})],
  "H2": [(0, PSA, 20.0, {"keep": True}),                                    # new Hokas coming out of the box
-        ("on Hokas or", OT + "packing shoe.MOV", 0.2, {"keep": True}),
-        ("specifically for your", PACK2, 45.15, {"sp": 0.6}),
-        ("do not put", OT + "packing shoe.MOV", 2.85, {"keep": True, "sp": 0.95}),
+        ("on Hokas or", NICHOS, 64.0, {"keep": True, "keep_text": True}),   # a Hoka in one hand, an On in the other
+        ("specifically for your", OT + "packing shoe.MOV", 0.2, {}),         # zipping the bag for the trip
+        ("do not put", PACK2, 32.9, {"keep": True, "sp": 0.8}),             # still folding things for the bag
         ("Those plush gym", RSW, 20.26, {"sp": 0.7}),
         ("forty minutes on", JAMIES, 23.4, {}),                            # treadmill
         ("not 20,000 steps", NATIVE, 2.3, {"sp": 0.9}),
@@ -96,7 +96,7 @@ SHOTS = {
         ("standing in lines", BAGEL, 0.02, {"sp": 0.7}),                  # the line outside the bagel shop
         ("and doing it", SHAYLA, 59.5, {"sp": 0.8}),                      # still going, two friends mid-walk
         ("nine, sometimes ten", SHAYLA, 73.6, {}),
-        ("Three things people", PACK2, 32.9, {}),
+        ("Three things people", KATE, 8.4, {}),                             # out the door, coffee in hand, not thinking about shoes
         ("already in the", KATE, 46.35, {"sp": 0.9})],                              # already in the city: the crowd at the Bull
  "P2": [(0, ALEX, 3.75, {"sp": 0.7, "super": ("#1 - SOFT FOAM", "PACKS FLAT")}),
         ("and those bouncy", SQUAT, 14.9, {"crop": SQ}),                    # the On pods, close
@@ -139,7 +139,7 @@ SHOTS = {
         ("on freezing streets.", RTL, 37.0, {})],
  "P4": [(0, TOEBOX, 9.6, {"super": ("#3 - NARROW TOE BOX", "& BLISTERS")}),
         ("and it does", SQUAT, 39.0, {"crop": (0.0, 0.0, 0.62, 0.5)}),
-        ("On Clouds are", VALLEY, 31.1, {}),
+        ("On Clouds are", CCH, 1.98, {"sp": 0.82, "keep_text": True}),     # lacing an On Cloudsurfer down tight
         ("and Hokas taper", TOM, 2.75, {"sp": 0.72}),                      # the Hoka toe from above, being laced
         ("If they squeeze", TOEBOX, 32.5, {}),                             # toes squeezed together
         ("before you have", HOTEL, 0.0, {}),                               # the hotel room, morning
@@ -181,7 +181,7 @@ SHOTS = {
  "P7": [(0, L7 + "Larissa_Mom_Showing 3 OSCS.MOV", 0.8, {}),               # the range
         ("Comfortwear is 60%", L7 + "OSCS_Montage 01.mov", 0.5, {}),
         ("sitewide with free", A + "lib/10_Miscellaneous/OSCS_Package Delivery.mp4", 1.85, {}),  # the box at the door
-        ("and they are", A + "misc/Dr. Jesse BROLL/Just smiling to the camera 2.MP4", 2.0, {}),   # the brand's own doctor creator
+        ("and they are", A + "misc/Dr. Jesse BROLL/Just smiling to the camera 2.MP4", 2.0, {"fx": 0.38}),   # the brand's own doctor creator (framed so the book spines behind him are off screen)
         ("You get thirty", N1 + "OSCS_Female_Receiving CW shoes.MOV", 0.2, {}),
         ("with a full", L7 + "Larissa_Mom_Holding shoes 03.MOV", 0.2, {}),
         ("Put them through", L8 + "OSCS_Female_Walking outdoor.MOV", 14.0, {}),
