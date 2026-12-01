@@ -66,22 +66,22 @@ HOOK_TEXT = {"H1": (("HOKAS &", "ON CLOUDS"), ("ARE THE WORST SHOES", "FOR NEW Y
 END_CARD = (("HOLIDAY SALE", "60% OFF + FREE SHIPPING"), ("30-DAY MONEY-BACK GUARANTEE", "TAP BELOW TO SHOP 👟"))   # StefanBrain, 2026-12-01
 
 SHOTS = {
- "H1": [(0, NICHOS, 66.5, {"keep": True}),
-        ("are the worst", ALEX, 9.02, {"keep": True}),
+ "H1": [(0, NICHOS, 66.5, {"keep": True, "keep_text": True}),
+        ("are the worst", TOM, 31.3, {"keep": True}),
         ("for New York", LONELY, 66.15, {"keep": True, "sp": 0.9}),        # the Empire State Building from the street
         ("I know that'll", PSA, 7.2, {}),
-        ("but it is", KRISTA, 6.55, {}),                                   # the HOKA box: the brand
+        ("but it is", NICHOS, 19.0, {"keep_text": True}),
         ("It is the", RSW, 18.0, {"keep": True})],
  "H2": [(0, PSA, 20.0, {"keep": True}),                                    # new Hokas coming out of the box
-        ("on Hokas or", PACK1, 5.1, {"keep": True}),
+        ("on Hokas or", OT + "packing shoe.MOV", 0.2, {"keep": True}),
         ("specifically for your", PACK2, 45.15, {"sp": 0.6}),
-        ("do not put", PACK1, 8.1, {"keep": True}),
-        ("Those plush gym", ALEX, 9.02, {}),                               # a thick-soled Hoka rocking on its heel (was the AI doctor)
+        ("do not put", OT + "packing shoe.MOV", 2.85, {"keep": True, "sp": 0.95}),
+        ("Those plush gym", RSW, 20.26, {"sp": 0.7}),
         ("forty minutes on", JAMIES, 23.4, {}),                            # treadmill
-        ("not 20,000 steps", NATIVE, 2.05, {"sp": 0.9}),
-        ("unforgiving city concrete.", NATIVE, 4.62, {"sp": 0.9})],                 # feet on a Manhattan crosswalk
+        ("not 20,000 steps", NATIVE, 2.3, {"sp": 0.9}),
+        ("unforgiving city concrete.", NATIVE, 4.65, {"sp": 0.9})],
  "H3": [(0, KATE, 48.15, {"keep": True}),                                  # a crowd of visitors on the crossing
-        ("wearing Hokas or", NICHOS, 62.0, {"keep": True}),                # a Hoka and an On, right after the New York opener (v1 note)
+        ("wearing Hokas or", NICHOS, 64.0, {"keep": True, "keep_text": True}),
         ("around two in", SHAYLA, 50.35, {"sp": 0.92}),                    # midday sun on the towers
         ("They'll be either", SPRAY, 0.98, {"crop": (0.13, 0.26, 0.74, 0.74)}),
         ("or paying 40", CAB, 65.45, {}),                                  # back seat of a yellow cab, the meter
@@ -90,7 +90,7 @@ SHOTS = {
         ("not for someone", KATE, 51.6, {}),                               # sightseeing: the Statue of Liberty from the water's edge
         ("When you are", SNOWDAY, 7.75, {"sp": 0.9}),                      # a Manhattan avenue
         ("you are not", GCT, 10.3, {}),                                    # Grand Central
-        ("You are pounding", TOM, 31.3, {"sp": 0.9}),
+        ("You are pounding", LONELY, 26.85, {"sp": 0.6}),
         ("climbing three flights", SUB_KB, 105.0, {}),                     # up the subway stairs
         ("navigating cracked pavement", SHAYLA, 7.02, {"sp": 0.75}),        # cracked sidewalk under her sneakers
         ("standing in lines", BAGEL, 0.02, {"sp": 0.7}),                  # the line outside the bagel shop
@@ -98,7 +98,7 @@ SHOTS = {
         ("nine, sometimes ten", SHAYLA, 73.6, {}),
         ("Three things people", PACK2, 32.9, {}),
         ("already in the", KATE, 46.35, {"sp": 0.9})],                              # already in the city: the crowd at the Bull
- "P2": [(0, KRISTA, 19.32, {"sp": 0.8, "super": ("#1 - SOFT FOAM", "PACKS FLAT")}),   # a new Hoka in the hand, all foam
+ "P2": [(0, ALEX, 3.75, {"sp": 0.7, "super": ("#1 - SOFT FOAM", "PACKS FLAT")}),
         ("and those bouncy", SQUAT, 14.9, {"crop": SQ}),                    # the On pods, close
         ("With Hokas, that", SHOPT, 35.4, {}),
         ("is made to", SHOPT, 75.75, {"sp": 0.85}),                         # running in Hokas
@@ -139,7 +139,7 @@ SHOTS = {
         ("on freezing streets.", RTL, 37.0, {})],
  "P4": [(0, TOEBOX, 9.6, {"super": ("#3 - NARROW TOE BOX", "& BLISTERS")}),
         ("and it does", SQUAT, 39.0, {"crop": (0.0, 0.0, 0.62, 0.5)}),
-        ("On Clouds are", VALLEY, 7.7, {}),
+        ("On Clouds are", VALLEY, 31.1, {}),
         ("and Hokas taper", TOM, 2.75, {"sp": 0.72}),                      # the Hoka toe from above, being laced
         ("If they squeeze", TOEBOX, 32.5, {}),                             # toes squeezed together
         ("before you have", HOTEL, 0.0, {}),                               # the hotel room, morning
