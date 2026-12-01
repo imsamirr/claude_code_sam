@@ -40,7 +40,8 @@ if __name__ == "__main__":
     with ThreadPoolExecutor(3) as ex: paths = list(ex.map(E.base_clip, shots))
     for s, p in zip(shots, paths):
         if p.name in db: continue
-        db[p.name] = scan(p, s["n"])
+        db[p.name] = scan(p, s["n"]); done = sum(1 for _ in db)
+        if done % 8 == 0: json.dump(db, open(OUT, "w"))          # save as we go: a stopped scan keeps its work
         if db[p.name]: print(s["sec"], s.get("w"), s["src"].split("/")[-1][:40], [b[4][:25] for b in db[p.name]][:4], flush=True)
     json.dump(db, open(OUT, "w"))
     print("scanned", len(db), "with text:", sum(1 for v in db.values() if v))

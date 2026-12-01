@@ -7,7 +7,8 @@ What changed against v1 (same structure, same NYC UGC):
 - No AI presenter. The four lip-synced doctor shots are real footage of the thing the line names.
 - Every shot shows the noun in its own words (v1 mismatches replaced: step counter that read 8,934 under "20,000 steps",
   a deli counter under "concrete standing", a Dumbo postcard under "shifts your balance", a hotel bed under "squeeze your toes").
-- No scene twice. A long walking vlog may give two different places, never the same scene.
+- No b-roll scene twice (user rule 2026-12-01). `python edit/edl458.py` lists every clip that gives more than one shot: each of
+  those is a different place or a different action from a long vlog or review, never the same scene again.
 - Offer: Holiday Sale, 60% off sitewide + free shipping, 30-day money-back guarantee (StefanBrain copy). No price, no date.
   The COM376 "40% off" stickers, the 40%-off website clip and the COM376 end card are gone; the offer text is on the end card only.
 - Hook card on screen 0:00-0:03 only, no subtitle under it.
@@ -15,7 +16,7 @@ Each tuple: (anchor = first words of the VO phrase the shot starts on, source, i
 import json, re
 from pathlib import Path
 E = Path(__file__).resolve().parent; P = E.parent
-MUSIC_DB = -16.0                  # quieter than v1 (-13): the read needs room
+MUSIC_DB = -14.0                  # bed generated to the COM376 reference profile (107.7 BPM shuffle, D-flat family), see edit/music_profile.py
 SUPER_MAX = 3.6
 DISSOLVE = 0                      # one transition style: clean cut
 HOOK_UNTIL = 3.0
@@ -35,7 +36,8 @@ KRISTA = T + "hoka/krista_detulio_7259436047388445995.mp4"; SHOPT = T + "hoka/sh
 ALEX = T + "hoka/alexfilitti_7450848268331928854.mp4"; JAMIES = T + "hoka/jamies.running_7421826772121013537.mp4"
 # On
 CCH = T + "oncloud/cchungy__7214168808423050538.mp4"; TFF = T + "oncloud/thatfitfriend_7483260646092475694.mp4"
-VALLEY = T + "oncloud/thevalley.ph_7484547053314395399.mp4"; SQUAT = T + "oncloud/squatuniversity_7538274138738167070.mp4"
+VALLEY = T + "oncloud/thevalley.ph_7484547053314395399.mp4"; SQUAT = T + "oncloud/squatuniversity_7538274138738167070.mp4"   # a real, named expert: top of the frame only, his face inset is never shown
+SQ = (0.0, 0.0, 1.0, 0.56)
 TOEBOX = T + "toebox/barefootshoeguide_7515486466978434350.mp4"
 # New York
 SHAYLA = T + "nyc_walk/shayla.quinn_7429698760479051054.mp4"; KATE = T + "nyc_walk/katekozuch_7290558973634268458.mp4"
@@ -70,11 +72,11 @@ SHOTS = {
         ("I know that'll", PSA, 8.0, {}),                                  # a happy Hoka buyer with the box (was the AI doctor)
         ("but it is", KRISTA, 6.55, {}),                                   # the HOKA box: the brand
         ("It is the", RSW, 4.6, {"keep": True})],                          # the tall foam stack from behind: the design
- "H2": [(0, KRISTA, 19.35, {"keep": True}),                                # a new Hoka coming out of the box
+ "H2": [(0, PSA, 20.0, {"keep": True}),                                    # new Hokas coming out of the box
         ("on Hokas or", PACK2, 37.25, {"keep": True}),                     # packing for the trip
         ("specifically for your", PACK2, 43.4, {}),                        # the bag filling up
         ("do not put", PACK2, 58.2, {"rev": True, "keep": True}),          # taking things back out of the suitcase (reverse)
-        ("Those plush gym", TFF, 3.0, {"crop": (0.16, 0.0, 0.68, 0.68)}),  # On Clouds on his feet in the gym (was the AI doctor)
+        ("Those plush gym", ALEX, 9.02, {}),                               # a thick-soled Hoka rocking on its heel (was the AI doctor)
         ("forty minutes on", JAMIES, 23.4, {}),                            # treadmill
         ("not 20,000 steps", TOM, 31.3, {}),                               # Hokas on city concrete
         ("unforgiving city concrete.", NATIVE, 4.62, {"sp": 0.9})],                 # feet on a Manhattan crosswalk
@@ -83,7 +85,7 @@ SHOTS = {
         ("around two in", SHAYLA, 50.35, {"sp": 0.92}),                    # midday sun on the towers
         ("They'll be either", SPRAY, 0.3, {"crop": (0.13, 0.26, 0.74, 0.74)}),   # cooling spray on a sore foot, hotel floor
         ("or paying 40", CAB, 65.45, {}),                                  # back seat of a yellow cab, the meter
-        ("because their feet", HEMALI, 19.0, {})],                         # rubbing a blistered toe
+        ("because their feet", A + "lib/06_Pain Points/Female_Foot pain 02.MOV", 0.3, {})],   # rubbing a sore foot
  "P1": [(0, TOM, 18.85, {"sp": 0.93}),                                     # a runner in Hokas
         ("not for someone", KATE, 51.6, {}),                               # sightseeing: the Statue of Liberty from the water's edge
         ("When you are", SNOWDAY, 7.75, {"sp": 0.9}),                      # a Manhattan avenue
@@ -96,11 +98,11 @@ SHOTS = {
         ("nine, sometimes ten", LONELY, 50.42, {"sp": 0.78}),              # sitting down, worn out
         ("Three things people", PACK2, 32.2, {}),                          # what you decide while packing (was the AI doctor)
         ("already in the", KATE, 46.35, {"sp": 0.9})],                              # already in the city: the crowd at the Bull
- "P2": [(0, RSW, 18.02, {"sp": 0.8, "super": ("#1 - SOFT FOAM", "PACKS FLAT")}),   # Hoka foam close up
-        ("and those bouncy", TFF, 67.5, {"crop": (0.16, 0.0, 0.68, 0.68)}),  # On pods flexing in his hands
+ "P2": [(0, KRISTA, 19.32, {"sp": 0.8, "super": ("#1 - SOFT FOAM", "PACKS FLAT")}),   # a new Hoka in the hand, all foam
+        ("and those bouncy", SQUAT, 14.9, {"crop": SQ}),                    # the On pods, close
         ("With Hokas, that", SHOPT, 38.7, {}),                             # Hoka Clifton, the thick midsole
         ("is made to", SHOPT, 75.75, {"sp": 0.85}),                         # running in Hokas
-        ("But New York", NATIVE, 2.05, {"sp": 0.9}),                       # walking the blocks
+        ("But New York", KATE, 14.14, {"sp": 0.75}),                         # block after block of row houses
         ("standing in line", BAGEL, 4.8, {}),                              # the bagel counter
         ("waiting on a", SUB_SLOW, 21.5, {}),                              # waiting on the platform
         ("and standing through", MET, 21.0, {}),                           # the Met
@@ -117,17 +119,17 @@ SHOTS = {
         ("walking across cracked", KATE, 26.5, {"sp": 0.9}),                       # feet on the sidewalk
         ("stepping off icy", SLUSH, 2.0, {"crop": (0.12, 0.3, 0.7, 0.7)}), # slush puddle at the curb
         ("and hurrying down", SUB_KB, 131.5, {}),                          # subway stairs
-        ("You want to", CAB, 42.0, {}),                                    # a steady walk down a Midtown street
+        ("You want to", GCT, 4.9, {}),                                     # step after step, from above
         ("With Hokas, that", RSW, 9.2, {}),                                # the tall stack on foot
         ("shifts your balance,", RSW, 14.82, {"sp": 0.78}),                # heel-to-toe on that stack
         ("wobble over frozen", NBC, 8.5, {}),                              # unsteady feet in the slush, Times Square
         ("and putting extra", SN + "Broll massaging leg back view.mov", 1.0, {}),   # strain: calves and ankles
         ("on your knees", SN + "Senior massaging knees.mov", 0.3, {}),     # knees
-        ("Plus, all that", SHOPT, 47.7, {"sp": 0.85}),                     # lifting those thick soles
+        ("Plus, all that", KRISTA, 23.5, {}),                               # lifting those thick soles
         ("over twenty thousand", LONELY, 91.15, {}),                        # the step counter at the end of the day
-        ("And with On", TFF, 87.5, {"crop": (0.16, 0.0, 0.68, 0.68)}),     # the pod outsole
+        ("And with On", NICHOS, 46.0, {}),                                 # the pod outsole, turned to the camera
         ("turn into literal", SLIP, 0.5, {}),                              # slipping on an icy sidewalk
-        ("the second winter", RTL, 46.4, {}),                              # snow on the sidewalk
+        ("the second winter", T + "nyc_winter/michaelrapaport_7601933146485034253.mp4", 30.0, {"crop": (0.0, 0.22, 0.78, 0.78)}),   # grey slush piled on the street
         ("or freezing rain", RAIN, 3.4, {}),                               # rain on the street at night
         ("polished station tile", SUB_FLOOD, 6.0, {"crop": (0.2, 0.0, 0.6, 0.6)}),   # water on the platform tile
         ("metal subway grates.", GRATE, 3.0, {}),                          # walking over the grates
@@ -136,12 +138,12 @@ SHOTS = {
         ("not an unstable", SLIP, 14.5, {}),                               # slipping on icy steps
         ("on freezing streets.", RTL, 20.55, {"sp": 0.88})],               # a frozen street corner
  "P4": [(0, TOEBOX, 10.0, {"super": ("#3 - NARROW TOE BOX", "& BLISTERS")}),   # foot wider than the insole
-        ("and it does", TFF, 14.5, {"crop": (0.16, 0.0, 0.68, 0.68)}),     # pressing the upper: no give
+        ("and it does", SQUAT, 39.0, {"crop": SQ, "fx": 0.3}),             # a finger on the On toe box: no give
         ("On Clouds are", VALLEY, 6.6, {}),                                # lacing an On tight
-        ("and Hokas taper", KRISTA, 23.5, {}),                             # the Hoka toe shape from above
+        ("and Hokas taper", TOM, 2.75, {"sp": 0.72}),                      # the Hoka toe from above, being laced
         ("If they squeeze", TOEBOX, 32.5, {}),                             # toes squeezed together
         ("before you have", HOTEL, 0.0, {}),                               # the hotel room, morning
-        ("that is not", VALLEY, 34.0, {}),                                 # tugging the laces: not a promising start
+        ("that is not", HOTEL, 3.15, {}),                                  # still in the room
         ("After hours of", SHAYLA, 1.7, {"keep_text": True, "sp": 0.75}), # the walk tracker: 15.69 miles of Manhattan
         ("eight to ten", LONELY, 55.7, {}),                                # between the towers
         ("your feet naturally", "gen/anim_toes.mp4", 0.3, {"z": 1.0}),     # 3D: toes swell inside the shoe
@@ -167,7 +169,8 @@ SHOTS = {
         ("paired with a", L4 + "OSCS_Nurse_Slip Resistant 01.MOV", 8.0, {}),
         ("for added traction", N1 + "Nurse_Stepping on wet ground.MOV", 0.3, {}),      # our shoe on wet pavement
         ("subway stairs, and", N2 + "OSCS_Walking downstairs 01.mov", 0.3, {})],        # our shoe going down outdoor steps
- "P6": [(0, T + "nyc_subway/justkingkev_7560843798507457806.mp4", 22.0, {}),   # back in the room while it is still light
+ "P6": [(0, SUB_SLOW, 24.32, {"sp": 0.85}),                                # done for the day, hands on her head on the platform
+        ("person cutting the", KATE, 3.55, {}),                               # heading down into the subway while it is still light
         ("sitting on a", KATE, 41.95, {"sp": 0.78}),                        # SoHo, everyone on the move
         ("everyone else explore,", SHAYLA, 39.42, {"sp": 0.78}),            # everyone else out exploring
         ("or tapping out", CAB, 59.5, {}),                                 # getting into the cab
