@@ -95,3 +95,18 @@ green-to-orange gradient + hand-drawn arrows 607d; Brooke Burke neon lime 107d; 
 interior (Atria template dining room with giant red word behind the subject), family 13 printed paper (Papabear Naturals cream torn-paper
 poster 369d), family 3 fall (GO Flooring maple-leaf border with swatch tiles 6d), family 12 studio (Ridge light grey with black bottom bar
 template).
+
+## 2026-12-01 Atria MCP backgrounds (W49-tue)
+Source: Atria MCP `inspo_ad_search` x8 (rising 45d Health / Apparel / Beauty; proven 60d+; holiday + seasonal since 2026-11-10; post-it/UGC/meme/interface since 2026-11-01; women-targeted rising) + `inspo_template_search` x3. 203 candidates in `research/data/atria_mcp_w49tue.csv`, 27 picks saved as `reference/benchmarks/rv1201_*.jpg`, sheets `sheets/atria_mcp_w49tue_1..3.jpg`. New families:
+
+| # | Family | Atria evidence (2026-12-01) | Our use | Shoe colors that work |
+|---|---|---|---|---|
+| 24 | Home entryway bench (mirror, small tree, candle) with a tabletop chalkboard | Grönanda winter boots 12d | four colorways lined up, the chalkboard carries the offer (T49_20) | any (light bench and wall) |
+| 25 | Overhead kitchen table with handwritten price notes | Dr. Sarah Clarke copper bottles 8d; Primal Remedies before/after notes 13d | ring of generic sneakers with price notes, ours in the middle (T49_03) | red, turquoise, purple (pale wood) |
+| 26 | Wood-framed chalkboard above a pale shelf | Sproutly chalk diagram 181d | chalk mechanism lesson, shoe on the light ledge (T49_08) | light grey, white-soled colors |
+| 27 | Candid counter/desk scene with a red-marker circle | Southern Ready Families 1d | hotel desk the night before a park day, note on the shoes (T49_09) | any on light wood |
+| 28 | Scrapbook paper with taped snapshots | Hims template | two vacation snapshots, last trip vs this trip (T49_02) | navy, red |
+| 29 | Hand-carried pair over a seasonal street | Patara 16d | pair held over wet Christmas-market cobblestones (T49_10) | red, turquoise (bright against grey stone) |
+| 30 | Pastel gift-box studio with a kraft gift tag | Juicy Couture 20d rising | self-gift tag on the shoes (T49_19) | dark colors on pale blue |
+
+W49-tue batch count: plain studio 3 (T49_06, T49_16, T49_18), seasonal 5 (T49_10, T49_11, T49_17, T49_19, T49_20), no family over 4.

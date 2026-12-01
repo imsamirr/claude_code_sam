@@ -1,11 +1,11 @@
 # Comfort Wear ad account digest
 
-Built 2026-11-27 from our Meta ad account (Atria pulls in research/data). Currency CAD. Spend shows what scaled; ROAS is Meta-reported. Note: ROAS is unreliable Feb–Dec 2025 (tracking break): rank older ads by spend.
+Built 2026-12-01 from our Meta ad account (Atria pulls in research/data). Currency CAD. Spend shows what scaled; ROAS is Meta-reported. Note: ROAS is unreliable Feb–Dec 2025 (tracking break): rank older ads by spend.
 
 ## Top spenders, last 7 days (1)
 
 ### INT_07.03.26_General Foot Pain Page_COM55_TOFv5_AR20 - Senior - 929 Iteration 2_Iteration_Ever green_AI+ExistingFootage_Iteration_Expert - Doctor_Louella_Julieta_IT4_v1
-VIDEO · prospecting · ACTIVE · spend 5,660 · ROAS 1.12 · purchases 69.0
+VIDEO · prospecting · ACTIVE · spend 5,308 · ROAS 1.07 · purchases 62.0
 
 **Headline:** 2026's Best Shoes For Foot Pain Relief
 
@@ -31,10 +31,29 @@ Give them the comfort they deserve.
 
 Tap ‘Shop Now’ to check these
 
-## New winners, launched in the last 7 days (4)
+## New winners, launched in the last 7 days (1)
 
-### RTGv1_P3 | COM284_HO1
-VIDEO · retargeting · ACTIVE · spend 618 · ROAS 3.1 · purchases 18.0
+### COM320_HO1 (avatar)
+VIDEO · prospecting · ACTIVE · spend 859 · ROAS 2.53 · purchases 19.0
+
+**Headline:** 2026's Favorite Shoes For Traveling
+
+**Primary text:** Shoes made for long flights, traveling, and walking 50,000+ steps.
+
+✈️ All-Day Comfort: Travel comfortably without sore feet.
+
+🦶 Superior Arch Support: Keeps your feet energized and supported
+
+🌬️ Breathable & Lightweight: Stay fresh and comfortable from take-off to landing.
+
+Travel smart. Travel comfortably.
+
+Get your pair with 40% OFF today, tap 'Shop Now'.
+
+## Current winners, last 30 days (spend $300+, ROAS 1.8+) (16)
+
+### TOFV1_KW1 | COM284_HO1
+VIDEO · prospecting · ACTIVE · spend 10,554 · ROAS 1.88 · purchases 199.0
 
 **Headline:** 2026's Favorite Shoes For Plus-Sized Traveling
 
@@ -57,8 +76,191 @@ What customers are saying:
 
 “My regular sneakers
 
+### RTGv1_B6 | 203_Iteration_UGC_OrthoStretch_H1 V1 - Copy
+VIDEO · retargeting · ACTIVE · spend 4,322 · ROAS 3.52 · purchases 147.0
+
+**Headline:** Orthopedic Shoes | 40% OFF
+
+**Primary text:** "I'm a nurse with plantar fasciitis. I've worn popular shoes which always ended up hurting my feet after 3 12s in a row.
+
+I switched to ComfortWear 2 years ago, and they are by far the most comfortable. I have worn them up to 4 12s in a row at the ER with zero pain.
+
+I rotate between 2 pairs. I have one in the Black Purple and the White Blue color. They're also slip-resistant which is a necessity for us. Love them and so affordable if you're living on nurse wages." - Emily, RN.
+
+Shop Now!
+
+### RTGv1_H3 | Ortho-Stretch-Cushion-Shoe-#753_2.jpg
+IMAGE · retargeting · ACTIVE · spend 3,835 · ROAS 3.4 · purchases 129.0
+
+**Headline:** 40% OFF TODAY + FREE Shipping!
+
+**Primary text:** We have the most comfortable & supportive shoes at 40% OFF + FREE shipping!
+
+👟 Fits Wide & Narrow Feet
+🦶 Relieves Plantar Fasciitis, Bunions, Neuropathy Pain
+👩‍⚕️ Podiatrist-Recommended Shoes
+⭐ 120,000 5-star reviews
+✅ Free shipping & returns
+
+Get yours now, tap 'Shop Now'!
+
+### RTGv1_C3 | 661_Real_Static_Ortho_Stretch_Shoe_ObjectionHandling_CustomerReviews_1
+IMAGE · retargeting · ACTIVE · spend 2,282 · ROAS 3.4 · purchases 69.0
+
+**Headline:** 500,000+ Happy Customers
+
+**Primary text:** Could over 500,000+ customers ALL be wrong?
+
+👟 Designed For Regular & Wide Feet
+🦶 Relieves Plantar Fasciitis, Bunions, Neuropathy Pain
+💪 Ultra Supportive Shoes
+☁️ Cloud-Like Comfort
+🏡 Free Shipping & Returns
+
+Tap 'Show Now' to switch to shoes podiatrists recommend.
+
+### RTGv1_B3 | Kyro_293_3_V2
+VIDEO · retargeting · ACTIVE · spend 2,373 · ROAS 3.2 · purchases 72.0
+
+**Headline:** Podiatrist Recommended
+
+**Primary text:** "I'm a nurse with plantar fasciitis. I've worn popular shoes which always ended up hurting my feet after 3 12s in a row.
+
+I switched to ComfortWear 2 years ago, and they are by far the most comfortable. I have worn them up to 4 12s in a row at the ER with zero pain.
+
+I rotate between 2 pairs. I have one in the Black Purple and the White Blue color. They're also slip-resistant which is a necessity for us. Love them and so affordable if you're living on nurse wages." - Emily, RN.
+
+Shop Now!
+
+### RTGv1_I6 | Warning-task_Warehouse
+IMAGE · retargeting · ACTIVE · spend 1,518 · ROAS 3.98 · purchases 59.0
+
+**Headline:** 48 HOURS LEFT - 40% OFF
+
+**Primary text:** We have the most comfortable & supportive shoes at 40% OFF!
+
+👟 Fits Wide & Narrow Feet
+🦶 Relieves Plantar Fasciitis, Bunions, Neuropathy Pain
+👩‍⚕️ Podiatrist-Recommended Shoes
+⭐ 120,000 5-star reviews
+✅ Free shipping & returns
+
+Get yours now, tap 'Shop now'.
+
+### RTGv1_O1 | Ortho Stretch
+IMAGE · retargeting · ADSET_PAUSED · spend 1,506 · ROAS 2.75 · purchases 42.0
+
+**Headline:** {{product.name}}
+
+**Primary text:** 🎊 40% OFF Sitewide. Shop Now! 🎊
+
+### RTGv1_P3 | COM284_HO1
+VIDEO · retargeting · ACTIVE · spend 1,107 · ROAS 3.74 · purchases 37.0
+
+**Headline:** 2026's Favorite Shoes For Plus-Sized Traveling
+
+**Primary text:** A Disney day can mean miles of walking, hours standing in lines, and very little time off your feet. Your regular “comfortable sneakers” might feel fine at breakfast but hour 8 can be a very different story.
+
+That's why 500,000+ customers trust ComfortWear.
+
+👣 Wide toe box gives your toes room instead of squeezing them together
+🦶 Supportive cushioning for hours of walking and standing
+☀️ Roomier, breathable fit when your feet start feeling swollen after a long day
+⭐ Rated 4.9 stars by 500,000+ customers
+🛡️ Try them risk-free for 30 days
+
+Feel the difference or send them back.
+
+What customers are saying:
+
+“I bought these for a trip where I knew we’d be walking all day. Even after hours on my feet, I was surprised by how comfortable they still felt.”
+~ Karen L. (⭐⭐⭐⭐⭐)
+
+“My regular sneakers
+
+### RTGv1_R7 | General Black Friday | COM325
+VIDEO · retargeting · ACTIVE · spend 1,067 · ROAS 3.23 · purchases 28.0
+
+**Headline:** 🎊 BLACK FRIDAY SALE 🎊
+
+**Primary text:** 🎊 BLACK FRIDAY SALE 🎊
+60% OFF + FREE GIFTS
+
+👟 Fits Wide & Narrow Feet
+🦶 Relieves Plantar Fasciitis, Bunions, Neuropathy Pain
+👩‍⚕️ Specialists Recommend
+⭐ 120,000 5-star reviews 
+
+Could over 500,000+ happy customers ALL be wrong? 
+
+"I'm a nurse with plantar fasciitis. I've worn popular shoes which always ended up hurting my feet after 3 12s in a row. 
+
+I switched to ComfortWear 2 years ago, and they are by far the most comfortable. I have worn them up to 4 12s in a row at the ER with zero pain. 
+
+I rotate between 2 pairs. I have one in the Black Purple and the White Blue color. They're also slip-resistant which is a necessity for us. Love them and so affordable if you're living on nurse wages." - Emily, RN.
+
+Tap 'Shop now' for our biggest sale before we're sold out!
+
+### RTGv1_B5 | Kyro_296_2_V3 - Copy updated
+VIDEO · retargeting · ACTIVE · spend 459 · ROAS 5.27 · purchases 18.0
+
+**Headline:** Orthopedic Shoes | 40% OFF
+
+**Primary text:** "I'm a nurse with plantar fasciitis. I've worn popular shoes which always ended up hurting my feet after 3 12s in a row.
+
+I switched to ComfortWear 2 years ago, and they are by far the most comfortable. I have worn them up to 4 12s in a row at the ER with zero pain.
+
+I rotate between 2 pairs. I have one in the Black Purple and the White Blue color. They're also slip-resistant which is a necessity for us. Love them and so affordable if you're living on nurse wages." - Emily, RN.
+
+Shop Now!
+
+### COM320_HO1 (avatar)
+VIDEO · prospecting · ACTIVE · spend 859 · ROAS 2.53 · purchases 19.0
+
+**Headline:** 2026's Favorite Shoes For Traveling
+
+**Primary text:** Shoes made for long flights, traveling, and walking 50,000+ steps.
+
+✈️ All-Day Comfort: Travel comfortably without sore feet.
+
+🦶 Superior Arch Support: Keeps your feet energized and supported
+
+🌬️ Breathable & Lightweight: Stay fresh and comfortable from take-off to landing.
+
+Travel smart. Travel comfortably.
+
+Get your pair with 40% OFF today, tap 'Shop Now'.
+
+### RTGv1_C1 |  528__Static_Ortho_Stretch_Shoe_ObjectionHandling_1_1.jpg
+IMAGE · retargeting · ACTIVE · spend 435 · ROAS 4.59 · purchases 18.0
+
+**Headline:** Trusted By Nurses
+
+**Primary text:** "I'm a nurse with plantar fasciitis. I've worn popular shoes which always ended up hurting my feet after 3 12s in a row.
+
+I switched to ComfortWear 2 years ago, and they are by far the most comfortable. I have worn them up to 4 12s in a row at the ER with zero pain.
+
+I rotate between 2 pairs. I have one in the Black Purple and the White Blue color. They're also slip-resistant which is a necessity for us. Love them and so affordable if you're living on nurse wages." - Emily, RN.
+
+Shop Now!
+
+### RTGv1_I19 | SellingOut4Days
+IMAGE · retargeting · ACTIVE · spend 598 · ROAS 2.95 · purchases 17.0
+
+**Headline:** SELLING OUT - 4 DAYS LEFT!
+
+**Primary text:** We have the most comfortable & supportive shoes at 40% OFF!
+
+👟 Fits Wide & Narrow Feet
+🦶 Relieves Plantar Fasciitis, Bunions, Neuropathy Pain
+👩‍⚕️ Podiatrist-Recommended Shoes
+⭐ 120,000 5-star reviews
+✅ Free shipping & returns
+
+Get yours now, tap 'Shop now'.
+
 ### RTGv1_P6 | COM336
-VIDEO · retargeting · ACTIVE · spend 293 · ROAS 5.3 · purchases 13.0
+VIDEO · retargeting · ACTIVE · spend 505 · ROAS 3.24 · purchases 14.0
 
 **Headline:** 2026's Favorite Shoes For Traveling
 
@@ -75,7 +277,7 @@ Travel smart. Travel comfortably.
 Get your pair with 40% OFF today, tap 'Shop Now'.
 
 ### RTGv1_P4 | INT_07.03.26_General Foot Pain Page_COM55_TOFv5_AR20 - Senior - 929 Iteration 2_Iteration_Ever green_AI+ExistingFootage_Iteration_Expert - Doctor_Louella_Julieta_IT4_v1
-VIDEO · retargeting · ACTIVE · spend 269 · ROAS 2.32 · purchases 6.0
+VIDEO · retargeting · ACTIVE · spend 419 · ROAS 3.13 · purchases 13.0
 
 **Headline:** 2026's Best Shoes For Foot Pain Relief
 
@@ -101,234 +303,8 @@ Give them the comfort they deserve.
 
 Tap ‘Shop Now’ to check these
 
-### RTGv1_P2 | COM320_HO1 (avatar) – Copy
-VIDEO · retargeting · ACTIVE · spend 218 · ROAS 2.36 · purchases 6.0
-
-**Headline:** 2026's Favorite Shoes For Traveling
-
-**Primary text:** Shoes made for long flights, traveling, and walking 50,000+ steps.
-
-✈️ All-Day Comfort: Travel comfortably without sore feet.
-
-🦶 Superior Arch Support: Keeps your feet energized and supported
-
-🌬️ Breathable & Lightweight: Stay fresh and comfortable from take-off to landing.
-
-Travel smart. Travel comfortably.
-
-Get your pair with 40% OFF today, tap 'Shop Now'.
-
-## Current winners, last 30 days (spend $300+, ROAS 1.8+) (14)
-
-### TOFV1_KW1 | COM284_HO1
-VIDEO · prospecting · ACTIVE · spend 8,519 · ROAS 2.09 · purchases 176.0
-
-**Headline:** 2026's Favorite Shoes For Plus-Sized Traveling
-
-**Primary text:** A Disney day can mean miles of walking, hours standing in lines, and very little time off your feet. Your regular “comfortable sneakers” might feel fine at breakfast but hour 8 can be a very different story.
-
-That's why 500,000+ customers trust ComfortWear.
-
-👣 Wide toe box gives your toes room instead of squeezing them together
-🦶 Supportive cushioning for hours of walking and standing
-☀️ Roomier, breathable fit when your feet start feeling swollen after a long day
-⭐ Rated 4.9 stars by 500,000+ customers
-🛡️ Try them risk-free for 30 days
-
-Feel the difference or send them back.
-
-What customers are saying:
-
-“I bought these for a trip where I knew we’d be walking all day. Even after hours on my feet, I was surprised by how comfortable they still felt.”
-~ Karen L. (⭐⭐⭐⭐⭐)
-
-“My regular sneakers
-
-### RTGv1_B6 | 203_Iteration_UGC_OrthoStretch_H1 V1 - Copy
-VIDEO · retargeting · ACTIVE · spend 4,192 · ROAS 3.37 · purchases 135.0
-
-**Headline:** Orthopedic Shoes | 40% OFF
-
-**Primary text:** "I'm a nurse with plantar fasciitis. I've worn popular shoes which always ended up hurting my feet after 3 12s in a row.
-
-I switched to ComfortWear 2 years ago, and they are by far the most comfortable. I have worn them up to 4 12s in a row at the ER with zero pain.
-
-I rotate between 2 pairs. I have one in the Black Purple and the White Blue color. They're also slip-resistant which is a necessity for us. Love them and so affordable if you're living on nurse wages." - Emily, RN.
-
-Shop Now!
-
-### RTGv1_H3 | Ortho-Stretch-Cushion-Shoe-#753_2.jpg
-IMAGE · retargeting · ACTIVE · spend 3,441 · ROAS 2.62 · purchases 93.0
-
-**Headline:** 40% OFF TODAY + FREE Shipping!
-
-**Primary text:** We have the most comfortable & supportive shoes at 40% OFF + FREE shipping!
-
-👟 Fits Wide & Narrow Feet
-🦶 Relieves Plantar Fasciitis, Bunions, Neuropathy Pain
-👩‍⚕️ Podiatrist-Recommended Shoes
-⭐ 120,000 5-star reviews
-✅ Free shipping & returns
-
-Get yours now, tap 'Shop Now'!
-
-### RTGv1_C3 | 661_Real_Static_Ortho_Stretch_Shoe_ObjectionHandling_CustomerReviews_1
-IMAGE · retargeting · ACTIVE · spend 2,237 · ROAS 3.63 · purchases 70.0
-
-**Headline:** 500,000+ Happy Customers
-
-**Primary text:** Could over 500,000+ customers ALL be wrong?
-
-👟 Designed For Regular & Wide Feet
-🦶 Relieves Plantar Fasciitis, Bunions, Neuropathy Pain
-💪 Ultra Supportive Shoes
-☁️ Cloud-Like Comfort
-🏡 Free Shipping & Returns
-
-Tap 'Show Now' to switch to shoes podiatrists recommend.
-
-### RTGv1_B3 | Kyro_293_3_V2
-VIDEO · retargeting · ACTIVE · spend 2,425 · ROAS 3.23 · purchases 76.0
-
-**Headline:** Podiatrist Recommended
-
-**Primary text:** "I'm a nurse with plantar fasciitis. I've worn popular shoes which always ended up hurting my feet after 3 12s in a row.
-
-I switched to ComfortWear 2 years ago, and they are by far the most comfortable. I have worn them up to 4 12s in a row at the ER with zero pain.
-
-I rotate between 2 pairs. I have one in the Black Purple and the White Blue color. They're also slip-resistant which is a necessity for us. Love them and so affordable if you're living on nurse wages." - Emily, RN.
-
-Shop Now!
-
-### RTGv1_I6 | Warning-task_Warehouse
-IMAGE · retargeting · ACTIVE · spend 1,443 · ROAS 4.0 · purchases 57.0
-
-**Headline:** 48 HOURS LEFT - 40% OFF
-
-**Primary text:** We have the most comfortable & supportive shoes at 40% OFF!
-
-👟 Fits Wide & Narrow Feet
-🦶 Relieves Plantar Fasciitis, Bunions, Neuropathy Pain
-👩‍⚕️ Podiatrist-Recommended Shoes
-⭐ 120,000 5-star reviews
-✅ Free shipping & returns
-
-Get yours now, tap 'Shop now'.
-
-### RTGv1_O1 | Ortho Stretch
-IMAGE · retargeting · ADSET_PAUSED · spend 1,501 · ROAS 2.88 · purchases 45.0
-
-**Headline:** {{product.name}}
-
-**Primary text:** 🎊 40% OFF Sitewide. Shop Now! 🎊
-
-### RTGv1_R7 | General Black Friday | COM325
-VIDEO · retargeting · ACTIVE · spend 779 · ROAS 3.23 · purchases 20.0
-
-**Headline:** 🎊 BLACK FRIDAY SALE 🎊
-
-**Primary text:** 🎊 BLACK FRIDAY SALE 🎊
-60% OFF + FREE GIFTS
-
-👟 Fits Wide & Narrow Feet
-🦶 Relieves Plantar Fasciitis, Bunions, Neuropathy Pain
-👩‍⚕️ Specialists Recommend
-⭐ 120,000 5-star reviews 
-
-Could over 500,000+ happy customers ALL be wrong? 
-
-"I'm a nurse with plantar fasciitis. I've worn popular shoes which always ended up hurting my feet after 3 12s in a row. 
-
-I switched to ComfortWear 2 years ago, and they are by far the most comfortable. I have worn them up to 4 12s in a row at the ER with zero pain. 
-
-I rotate between 2 pairs. I have one in the Black Purple and the White Blue color. They're also slip-resistant which is a necessity for us. Love them and so affordable if you're living on nurse wages." - Emily, RN.
-
-Tap 'Shop now' for our biggest sale before we're sold out!
-
-### RTGv1_P3 | COM284_HO1
-VIDEO · retargeting · ACTIVE · spend 684 · ROAS 3.62 · purchases 22.0
-
-**Headline:** 2026's Favorite Shoes For Plus-Sized Traveling
-
-**Primary text:** A Disney day can mean miles of walking, hours standing in lines, and very little time off your feet. Your regular “comfortable sneakers” might feel fine at breakfast but hour 8 can be a very different story.
-
-That's why 500,000+ customers trust ComfortWear.
-
-👣 Wide toe box gives your toes room instead of squeezing them together
-🦶 Supportive cushioning for hours of walking and standing
-☀️ Roomier, breathable fit when your feet start feeling swollen after a long day
-⭐ Rated 4.9 stars by 500,000+ customers
-🛡️ Try them risk-free for 30 days
-
-Feel the difference or send them back.
-
-What customers are saying:
-
-“I bought these for a trip where I knew we’d be walking all day. Even after hours on my feet, I was surprised by how comfortable they still felt.”
-~ Karen L. (⭐⭐⭐⭐⭐)
-
-“My regular sneakers
-
-### RTGv1_C1 |  528__Static_Ortho_Stretch_Shoe_ObjectionHandling_1_1.jpg
-IMAGE · retargeting · ACTIVE · spend 461 · ROAS 5.19 · purchases 22.0
-
-**Headline:** Trusted By Nurses
-
-**Primary text:** "I'm a nurse with plantar fasciitis. I've worn popular shoes which always ended up hurting my feet after 3 12s in a row.
-
-I switched to ComfortWear 2 years ago, and they are by far the most comfortable. I have worn them up to 4 12s in a row at the ER with zero pain.
-
-I rotate between 2 pairs. I have one in the Black Purple and the White Blue color. They're also slip-resistant which is a necessity for us. Love them and so affordable if you're living on nurse wages." - Emily, RN.
-
-Shop Now!
-
-### RTGv1_B5 | Kyro_296_2_V3 - Copy updated
-VIDEO · retargeting · ACTIVE · spend 403 · ROAS 5.71 · purchases 17.0
-
-**Headline:** Orthopedic Shoes | 40% OFF
-
-**Primary text:** "I'm a nurse with plantar fasciitis. I've worn popular shoes which always ended up hurting my feet after 3 12s in a row.
-
-I switched to ComfortWear 2 years ago, and they are by far the most comfortable. I have worn them up to 4 12s in a row at the ER with zero pain.
-
-I rotate between 2 pairs. I have one in the Black Purple and the White Blue color. They're also slip-resistant which is a necessity for us. Love them and so affordable if you're living on nurse wages." - Emily, RN.
-
-Shop Now!
-
-### RTGv1_I19 | SellingOut4Days
-IMAGE · retargeting · ACTIVE · spend 632 · ROAS 3.15 · purchases 20.0
-
-**Headline:** SELLING OUT - 4 DAYS LEFT!
-
-**Primary text:** We have the most comfortable & supportive shoes at 40% OFF!
-
-👟 Fits Wide & Narrow Feet
-🦶 Relieves Plantar Fasciitis, Bunions, Neuropathy Pain
-👩‍⚕️ Podiatrist-Recommended Shoes
-⭐ 120,000 5-star reviews
-✅ Free shipping & returns
-
-Get yours now, tap 'Shop now'.
-
-### RTGv1_P6 | COM336
-VIDEO · retargeting · ACTIVE · spend 329 · ROAS 4.72 · purchases 13.0
-
-**Headline:** 2026's Favorite Shoes For Traveling
-
-**Primary text:** Shoes made for long flights, traveling, and walking 50,000+ steps.
-
-✈️ All-Day Comfort: Travel comfortably without sore feet.
-
-🦶 Superior Arch Support: Keeps your feet energized and supported
-
-🌬️ Breathable & Lightweight: Stay fresh and comfortable from take-off to landing.
-
-Travel smart. Travel comfortably.
-
-Get your pair with 40% OFF today, tap 'Shop Now'.
-
 ### TOFv1_HF5 | INT_07.03.26_Teacher Page_COM51_Teachers Iteration_Teachers_No Offer_AI+ExistingFootage_Net New_Teachers and Nurses__Julieta_H1
-VIDEO · prospecting · ACTIVE · spend 496 · ROAS 1.96 · purchases 10.0
+VIDEO · prospecting · ACTIVE · spend 523 · ROAS 1.85 · purchases 10.0
 
 **Headline:** Expert-Recommended
 
@@ -345,33 +321,10 @@ ComfortWear's ""More Than"" Shoe delivers features such as premium arch support 
 
 Try our footwear today risk-free for 45 days!
 
-## Rising: launched in the last 30 days and already winning (3)
-
-### RTGv1_R7 | General Black Friday | COM325
-VIDEO · retargeting · ACTIVE · spend 779 · ROAS 3.23 · purchases 20.0
-
-**Headline:** 🎊 BLACK FRIDAY SALE 🎊
-
-**Primary text:** 🎊 BLACK FRIDAY SALE 🎊
-60% OFF + FREE GIFTS
-
-👟 Fits Wide & Narrow Feet
-🦶 Relieves Plantar Fasciitis, Bunions, Neuropathy Pain
-👩‍⚕️ Specialists Recommend
-⭐ 120,000 5-star reviews 
-
-Could over 500,000+ happy customers ALL be wrong? 
-
-"I'm a nurse with plantar fasciitis. I've worn popular shoes which always ended up hurting my feet after 3 12s in a row. 
-
-I switched to ComfortWear 2 years ago, and they are by far the most comfortable. I have worn them up to 4 12s in a row at the ER with zero pain. 
-
-I rotate between 2 pairs. I have one in the Black Purple and the White Blue color. They're also slip-resistant which is a necessity for us. Love them and so affordable if you're living on nurse wages." - Emily, RN.
-
-Tap 'Shop now' for our biggest sale before we're sold out!
+## Rising: launched in the last 30 days and already winning (5)
 
 ### RTGv1_P3 | COM284_HO1
-VIDEO · retargeting · ACTIVE · spend 684 · ROAS 3.62 · purchases 22.0
+VIDEO · retargeting · ACTIVE · spend 1,107 · ROAS 3.74 · purchases 37.0
 
 **Headline:** 2026's Favorite Shoes For Plus-Sized Traveling
 
@@ -394,8 +347,31 @@ What customers are saying:
 
 “My regular sneakers
 
-### RTGv1_P6 | COM336
-VIDEO · retargeting · ACTIVE · spend 329 · ROAS 4.72 · purchases 13.0
+### RTGv1_R7 | General Black Friday | COM325
+VIDEO · retargeting · ACTIVE · spend 1,067 · ROAS 3.23 · purchases 28.0
+
+**Headline:** 🎊 BLACK FRIDAY SALE 🎊
+
+**Primary text:** 🎊 BLACK FRIDAY SALE 🎊
+60% OFF + FREE GIFTS
+
+👟 Fits Wide & Narrow Feet
+🦶 Relieves Plantar Fasciitis, Bunions, Neuropathy Pain
+👩‍⚕️ Specialists Recommend
+⭐ 120,000 5-star reviews 
+
+Could over 500,000+ happy customers ALL be wrong? 
+
+"I'm a nurse with plantar fasciitis. I've worn popular shoes which always ended up hurting my feet after 3 12s in a row. 
+
+I switched to ComfortWear 2 years ago, and they are by far the most comfortable. I have worn them up to 4 12s in a row at the ER with zero pain. 
+
+I rotate between 2 pairs. I have one in the Black Purple and the White Blue color. They're also slip-resistant which is a necessity for us. Love them and so affordable if you're living on nurse wages." - Emily, RN.
+
+Tap 'Shop now' for our biggest sale before we're sold out!
+
+### COM320_HO1 (avatar)
+VIDEO · prospecting · ACTIVE · spend 859 · ROAS 2.53 · purchases 19.0
 
 **Headline:** 2026's Favorite Shoes For Traveling
 
@@ -410,6 +386,50 @@ VIDEO · retargeting · ACTIVE · spend 329 · ROAS 4.72 · purchases 13.0
 Travel smart. Travel comfortably.
 
 Get your pair with 40% OFF today, tap 'Shop Now'.
+
+### RTGv1_P6 | COM336
+VIDEO · retargeting · ACTIVE · spend 505 · ROAS 3.24 · purchases 14.0
+
+**Headline:** 2026's Favorite Shoes For Traveling
+
+**Primary text:** Shoes made for long flights, traveling, and walking 50,000+ steps.
+
+✈️ All-Day Comfort: Travel comfortably without sore feet.
+
+🦶 Superior Arch Support: Keeps your feet energized and supported
+
+🌬️ Breathable & Lightweight: Stay fresh and comfortable from take-off to landing.
+
+Travel smart. Travel comfortably.
+
+Get your pair with 40% OFF today, tap 'Shop Now'.
+
+### RTGv1_P4 | INT_07.03.26_General Foot Pain Page_COM55_TOFv5_AR20 - Senior - 929 Iteration 2_Iteration_Ever green_AI+ExistingFootage_Iteration_Expert - Doctor_Louella_Julieta_IT4_v1
+VIDEO · retargeting · ACTIVE · spend 419 · ROAS 3.13 · purchases 13.0
+
+**Headline:** 2026's Best Shoes For Foot Pain Relief
+
+**Primary text:** 👣 All-day comfort that actually lasts
+🦶 Supportive cushioning that helps reduce foot fatigue
+🚶 Designed for people who spend hours on their feet
+⭐ Rated 4.9 stars by 500,000+ customers
+🛡️ Try them risk-free for 30 days
+
+Feel the difference or send them back.
+
+“I used to deal with foot pain every evening after work. Since wearing these, my feet feel noticeably better by the end of the day.”
+~ Daniella R. (⭐⭐⭐⭐⭐)
+
+“I walk a lot during the day and most shoes leave my feet sore. These are supportive and comfortable even after hours of walking.”
+~ Karen L. (⭐⭐⭐⭐⭐)
+
+“My feet used to ache constantly, especially when standing for long periods. These made everyday movement much easier.”
+~ Patricia M. (⭐⭐⭐⭐⭐)
+
+Your feet do the work.
+Give them the comfort they deserve.
+
+Tap ‘Shop Now’ to check these
 
 ## Lifetime winning statics ($5k+ spend since 2024, unique copy, top 18)
 
@@ -1084,6 +1104,38 @@ I switched to ComfortWear 2 years ago, and they are by far the most comfortable.
 I rotate between 2 pairs. I have one in the Black Purple and the White Blue color. They're also slip-resistant which is a necessity for us. Love them and so affordable if you're living on nurse wages." - Emily, RN.
 
 Shop Now!
+
+(target week 2026-W50)
+### TOFv3_J8 | Nurse | 627_Kashif_Spanish_Ortho_Stretch_Shoe_Tested5ShoesWinner Hook 1
+VIDEO · PAUSED · spend 6,179 · ROAS 0.0 · purchases 0.0
+
+**Headline:** Recomendada por expertos
+
+**Primary text:** El 73% del personal sanitario experimenta dolor de pies. ComfortWear lo cambia todo.
+
+✅ Mejor soporte del arco para la fascia plantar
+✅ Amortiguación para los talones
+✅ Puntera ancha para pies anchos
+✅Calzado n.° 1 recomendado por podólogos
+✅ Envío y devoluciones GRATIS
+
+Compra ahora!
+
+(target week 2026-W50)
+### RTGv1_C3 | 661_Real_Static_Ortho_Stretch_Shoe_ObjectionHandling_CustomerReviews_1
+IMAGE · ACTIVE · spend 5,015 · ROAS 0.07 · purchases 4.0
+
+**Headline:** 500,000+ Happy Customers
+
+**Primary text:** Could over 500,000+ customers ALL be wrong?
+
+👟 Designed For Regular & Wide Feet
+🦶 Relieves Plantar Fasciitis, Bunions, Neuropathy Pain
+💪 Ultra Supportive Shoes
+☁️ Cloud-Like Comfort
+🏡 Free Shipping & Returns
+
+Tap 'Show Now' to switch to shoes podiatrists recommend.
 
 ## Statics that failed (paused at under $200 spend)
 
