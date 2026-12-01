@@ -17,9 +17,9 @@ VO3 = HERE / "vo3"
 CODE = P.name.upper()                                             # project dir name = ad code (com369 -> COM369)
 BODY_SECS = [r["id"] for r in json.load(open(HERE / "vo_script.json")) if not r["id"].startswith("H")]
 def timeline_audio(hook):
-    """hook take + body take A (P1-P5) + body take B (P6-P10); each take is one continuous read"""
+    """hook take + body takes A (P1-P5), B (P6-P8), C (P9-P10); each take is one continuous read"""
     words, off, parts, t = {}, {}, [np.zeros(int(0.15 * SR))], 0.15
-    for take, g in ((hook, 0.38), ("bodyA", 0.30), ("bodyB", 0.0)):
+    for take, g in ((hook, 0.38), ("bodyA", 0.30), ("bodyB", 0.30), ("bodyC", 0.0)):
         a, sr = sf.read(VO3 / f"{take}_final.wav"); a = a if a.ndim == 1 else a.mean(1)
         j = json.load(open(VO3 / f"{take}_final.json"))
         for sec, ws in j["sections"].items(): off[sec] = t + ws[0]["s"]; words[sec] = [{**w, "s": w["s"] + t, "e": w["e"] + t} for w in ws]
@@ -38,7 +38,7 @@ def wi(words, sec, w):
             if k == nth: return i
     raise KeyError(f"{sec}: {w}")
 
-MIN_SHOT, DISSOLVE = 1.2, 4          # feedback: cuts felt abrupt -> no flash shots, cut inside the breath, 4-frame soft cut
+MIN_SHOT, DISSOLVE = 1.5, 4          # feedback: cuts felt abrupt -> no flash shots, cut inside the breath, 4-frame soft cut
 def build(shots, words, total):
     out = []
     for s in shots:

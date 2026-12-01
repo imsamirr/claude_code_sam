@@ -98,3 +98,14 @@
   - the 30-day guarantee badge
   - the red ↓ arrow at the CTA
 - **No invented stats.** The reference's "40,000 users" has no counterpart in the brief, so we don't add one.
+
+## 5. Audio: what the reference's "music" is (measured 2026-12-01 for review round 2)
+User note on v3: "Background music needs to change asap. You need to make it Very SIMILAR to the reference video I provide you."
+Method: reference pulled again from Atria (m994577819689767), Demucs `htdemucs --two-stems=vocals`, then librosa on the two stems.
+- **The reference has no music bed. It is voice only.**
+  - The `no_vocals` stem sits at -53.8 dB RMS, flat within 0.2 dB across all seventeen 10-second windows (the voice is at -16.3 dB when speaking): 37 dB under the voice.
+  - No tonal content: the chroma is flat across all 12 pitch classes (0.55-0.72), the long-term spectrum peaks are below 200 Hz (rumble and voice bleed), and the spectrogram shows no harmonic lines and no beat grid.
+  - In the pauses between sentences the full mix drops to between -47 and -72 dB (digital silence), which a music bed would fill.
+  - The only non-voice sound is one click at 2:48 (-38.8 dB) on the CTA.
+- Loudness: -14.1 LUFS integrated, loudness range 2.3 LU (a tightly levelled voice).
+- So "very similar to the reference" = no bed at all. v3's soft piano at -17 dB was the mismatch. v4: `MUSIC_DB = -99`, no `build/music.wav`, voice mastered to -15 LUFS. No music was generated (0 credits).

@@ -11,13 +11,15 @@ os.makedirs("vo3", exist_ok=True)
 wm = WhisperModel("small.en", device="cpu", compute_type="int8")
 norm = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
 TAGS = {"Come back and see me": "[slowly, dismissive] Come back and see me", "At this weight": "[slowly, condescending] At this weight", "I used to dismiss patients": "[regretful] I used to dismiss patients", "And I owe them a massive apology.": "[softly] And I owe them a massive apology.",
-        "So here's what I wish I'd said sooner:": "[warmly] So here's what I wish I'd said sooner:"}
+        "So here is what I wish I had told my patients years ago:": "[warmly] So here is what I wish I had told my patients years ago:",
+        "Now, you might be thinking:": "[knowing, lightly] Now, you might be thinking:", "Stop letting the wrong shoes": "[firmly] Stop letting the wrong shoes"}
 def say(t):
-    t = t.replace("ComfortWear", "Comfort Wear").replace("Skechers", "Sketchers").replace("40%", "forty percent").replace("60%", "sixty percent").replace("30 pounds", "thirty pounds").replace("30-day", "thirty-day")
+    t = t.replace("ComfortWear", "Comfort Wear").replace("Skechers", "Sketchers").replace("500,000", "five hundred thousand").replace("60%", "sixty percent").replace("30 pounds", "thirty pounds").replace("30-day", "thirty-day")
     for a, b in TAGS.items(): t = t.replace(a, b)
     return t
 SCRIPT = {r["id"]: r["text"] for r in json.load(open("vo_script.json"))}
-TAKES = {"bodyA": [f"P{i}" for i in range(1, 6)], "bodyB": [f"P{i}" for i in range(6, 11)], "H1": ["H1"], "H2": ["H2"], "H3": ["H3"]}
+TAKES = {"bodyA": [f"P{i}" for i in range(1, 6)], "bodyB": ["P6", "P7", "P8"], "bodyC": ["P9", "P10"],   # v4: three body takes (the new close made P6-P10 too long for one request)
+         "H1": ["H1"], "H2": ["H2"], "H3": ["H3"]}
 
 def tts(text, out):
     r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE}", headers={"xi-api-key": os.environ["ElevenLabKey"]},
