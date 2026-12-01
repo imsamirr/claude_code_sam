@@ -2,6 +2,29 @@
 
 Every concept from weeks/*/concepts.json, newest first: headline, angle, source and the user's verdict where logged. Don't reuse these headlines; learn from the rejection reasons.
 
+## 2026-W49-tue (20)
+
+- T49_01_den_tested_seven_shelf · switcher · 'We tested 7 ultrasonic cleaners: 6 leave live bacteria' · angle: Seven ultrasonic cleaners lined up on her bathroom shelf: she bought her way through them and one test settled it · copy: stefanbrain
+- T49_02_den_tablets_vs_ultrasonic_columns · denture_wearer · 'Tablets Leave Bacteria In Pores: Ultrasonic Cleaner Clears The Film' · angle: Side-by-side columns: what the nightly tablet soak does vs what one ultrasonic cycle does to the film in the pores · copy: stefanbrain
+- T49_03_den_tagged_drawer · switcher · 'Every method left bacteria until this ultrasonic cleaner' · angle: Ray empties the drawer onto the bathroom counter and tags everything he tried by what it left behind · copy: stefanbrain
+- T49_04_den_note_on_the_brush · denture_wearer · 'We are done. You left yellow film and bacteria behind.' · angle: A break-up note stuck on the old denture brush: she has met something that reaches the film · copy: stefanbrain
+- T49_05_den_highlighted_page · denture_wearer · 'If you wear dentures, this paragraph explains why yellow bacteria stay.' · angle: The page she wishes someone had handed her: one highlighted paragraph about what lives on a soaked denture · copy: stefanbrain
+- T49_06_den_half_and_half_macro · denture_caregiver · 'Left Half Kept Yellow Stains: Right Half Ultrasonic Cleaned' · angle: One denture, two halves: the half that kept being soaked and the half after daily cycles · copy: stefanbrain
+- T49_07_den_is_it_clean_card · denture_wearer · 'Still seeing yellow stains?' · angle: The mirror self-check nobody gave her: three signs the denture she was told is clean isn't · copy: stefanbrain
+- T49_08_den_was_180_price · denture_wearer · 'Eliminates Bacteria And Yellow Stains' · angle: The Pod Denture Bundle at its store compare-at: was $180, now $99.95 with both gifts · copy: stefanbrain
+- T49_09_den_gift_idea_note · denture_caregiver · "Ultrasonic Cleaner For Dad's Yellow Dentures" · angle: The gift for the parent who would never ask for it: a short note to the adult child · copy: stefanbrain
+- T49_10_den_dentist_quote · switcher · 'Or clear yellow bacteria with an ultrasonic cleaner.' · angle: Ray's two pieces of paper: the dentist's $2,400 replacement quote, or the one-time cleaner · copy: stefanbrain
+- T49_11_ng_blaming_the_wrong_thing · night_guard · "You've been blaming coffee stains." · angle: She blamed age and coffee for the yellow guard; it's biofilm in the scratches her toothpaste made · copy: stefanbrain
+- T49_12_ng_bought_for_kept_for · night_guard · 'Bought it for yellow stains.' · angle: Bought it for the yellow, kept it for the morning taste: the honest night-guard result · copy: stefanbrain
+- T49_13_ng_three_questions · night_guard · 'All three: living bacteria nesting in micro-scratches.' · angle: Three questions about the same film (rough? cloudy? yellow at the edges?) and the 6-of-7 finding as the answer · copy: stefanbrain
+- T49_14_ng_story_question · switcher · 'Why is this ultrasonic cleaner better for yellow bacteria film?' · angle: A follower's question in a story: what makes this ultrasonic cleaner different from the other pods? Three typed answers · copy: stefanbrain
+- T49_15_ng_no_tablets_required_offer · night_guard · '40% OFF Ultrasonic Cleaner: Clears Yellow Bacteria Film' · angle: No tablets required, ever: the flat 40% offer for night-guard wearers · copy: stefanbrain
+- T49_16_ret_future_self · retainer · 'Still wearing this at 70 without yellow bacteria film.' · angle: The retainer she'll still be wearing at 70: the scratches she brushes in today are where the film lives tomorrow · copy: stefanbrain
+- T49_17_al_recommended_panel · aligner · 'Dentist-Recommended Ultrasonic Cleaner: Clears Aligner White Film' · angle: What 'clinical-grade at home' means for aligners: five checkable facts next to the tray with the white film · copy: stefanbrain
+- T49_18_ret_two_halves · retainer · 'BACTERIA FILM / CLEAR AGAIN' · angle: The same Hawley retainer on both sides of the line: rinsed, and after one cycle · copy: stefanbrain
+- T49_19_ret_circle_forty · retainer · 'Clears Milky Retainer Film' · angle: A calm, plain offer for retainer wearers: flat 40%, two gifts, 120 days to decide · copy: stefanbrain
+- T49_20_al_notes_app_offer · aligner · 'Got this ultrasonic cleaner at 40% off. Clears aligner bacteria and white film. Free case and bag included.' · angle: The note she typed to herself: what's in the box at 40% off, and why the trays stop smelling · copy: stefanbrain
+
 ## 2026-W49-fri (40)
 
 - W49_01_den_tablets_didnt_reach · switcher · "My tablets didn't reach the yellow bacteria" · angle: First-person: the tablets never reached what was turning the denture yellow (biofilm in the micro-scratches) · copy: stefanbrain
