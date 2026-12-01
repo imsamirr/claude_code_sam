@@ -2225,6 +2225,26 @@
     "rv1127_blurb_header_band_gift_on_blue": {
       "file": "reference/benchmarks/rv1127_blurb_header_band_gift_on_blue.jpg",
       "use_for": "W49-fri LAYOUT ref (Blurb Books (gifts), 8d, seasonal rising, Atria 2026-11-27): cream_header_band_ribbon_gift_on_deep_blue. Recreate the layout only; never their brand, words, claims or product."
+    },
+    "u6_apology": {
+      "file": "reference/benchmarks/u6_apology.jpg",
+      "use_for": "USER-SENT FORMAT ref 2026-12-01 (Hike): '⚠ A PUBLIC APOLOGY FROM [BRAND]' red headline with warning icon, cream background, ~170-word black confession-style letter (we didn't tell you the truth... the 'lie' is the old discount), product at the bottom. Recreate the layout only; never their brand, product, claims (no 'sold out', 'we lied', 'ends in 24 hours', 'today only', 'migraine-free', 'most viral')."
+    },
+    "u6_founder": {
+      "file": "reference/benchmarks/u6_founder.jpg",
+      "use_for": "USER-SENT FORMAT ref 2026-12-01 (KLIK): minimalist founder note on off-white: small brand wordmark, 'Hi everyone,' short paragraphs with bold key phrases (offer + free gift), underlined 'Shop now', handwritten first-name signature, small product photo bottom right. Recreate the layout only; never their brand, product, claims (no 'sold out', 'we lied', 'ends in 24 hours', 'today only', 'migraine-free', 'most viral')."
+    },
+    "u6_news": {
+      "file": "reference/benchmarks/u6_news.jpg",
+      "use_for": "USER-SENT FORMAT ref 2026-12-01 (Mellow): native article header: brand wordmark | LATEST NEWS, big black serif news headline (experts now recommending this $X product to [audience]), one-line dek, large black-and-white documentary photo of a person holding the product. Recreate the layout only; never their brand, product, claims (no 'sold out', 'we lied', 'ends in 24 hours', 'today only', 'migraine-free', 'most viral')."
+    },
+    "u6_benefits": {
+      "file": "reference/benchmarks/u6_benefits.jpg",
+      "use_for": "USER-SENT FORMAT ref 2026-12-01 (Mellow): 'NEW' tag + product name kicker, big purple sans headline, two line-icon benefits with short labels, product stack + packaging with hand-drawn arrow, full-width purple bottom bar with offer + arrow. Recreate the layout only; never their brand, product, claims (no 'sold out', 'we lied', 'ends in 24 hours', 'today only', 'migraine-free', 'most viral')."
+    },
+    "u6_pills": {
+      "file": "reference/benchmarks/u6_pills.jpg",
+      "use_for": "USER-SENT FORMAT ref 2026-12-01 (Mellow): purple starry gradient top, white wordmark, huge white 2-line headline, product floating on a white cloud, 4 rounded outline callout pills around it, purple bottom offer bar with arrow. Recreate the layout only; never their brand, product, claims (no 'sold out', 'we lied', 'ends in 24 hours', 'today only', 'migraine-free', 'most viral')."
     }
   },
   "benchmarks_note": "User 2026-10-13: 'the quality is not good, use these statics as references; you should know the benchmark'. Every concept sets 'benchmark' to the closest key; generate.py attaches that image as a style/quality reference.",
