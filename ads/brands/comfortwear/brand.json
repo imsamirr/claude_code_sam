@@ -237,15 +237,28 @@
       "Exceptions: plus-size x cruise COM374 ~1.18 (ran Disney copy + summer page); nurse drama skits COM296/COM362 0.83-0.92 (great hook/hold, no sales); neuropathy-only 0.63-0.73"
     ],
     "winning_skeleton": "Expert composited over real occasion footage in first 3s; competitor teardown with prices; why-it-fails mechanism; hour-by-hour pain; payoff shot; product by ~0:40; proof block; offer. Landing page, headline and ad text must match the stack.",
-    "real_features_for_mechanisms": ["stretch-knit upper that gives as feet swell", "built-in structured arch (nothing to pack down)", "wide toe box", "rocker sole", "lug outsole grip", "elastic bungee laces + pull tab (no tying, no bending)", "$59.95 vs $130-180 athletic shoes"],
-    "in_test_2026-11": ["plus-size x NYC travel", "church women x foot pain"]
+    "real_features_for_mechanisms": [
+      "stretch-knit upper that gives as feet swell",
+      "built-in structured arch (nothing to pack down)",
+      "wide toe box",
+      "rocker sole",
+      "lug outsole grip",
+      "elastic bungee laces + pull tab (no tying, no bending)",
+      "$59.95 vs $130-180 athletic shoes"
+    ],
+    "in_test_2026-11": [
+      "plus-size x NYC travel",
+      "church women x foot pain"
+    ]
   },
   "video_deep_dive": {
     "atria_account_id": "a829d015648d481fb70eb471556cdb77",
     "meta_ad_account_id": "act_471512623576169",
     "currency": "CAD",
     "timezone": "America/Toronto",
-    "ignore_accounts": ["WearOrtho V2 (no spend)"],
+    "ignore_accounts": [
+      "WearOrtho V2 (no spend)"
+    ],
     "top_spend_min": 5000,
     "new_launch_min_spend": 100,
     "new_launch_min_roas": 1.6,
@@ -253,8 +266,33 @@
     "expert": "podiatrist",
     "product_label": "ComfortWear shoe",
     "graphics_label": "medical / foot-anatomy",
-    "slack_recipients": [{"name": "Samir (DM)", "id": "U04PZNV9FV0"}, {"name": "Mica, creative strategist (Micaela Loiacono, DM)", "id": "U0CKK682GKY"}],
-    "schedule": "Mon 7:43am America/Toronto (scheduled task 'WearOrtho weekly creative deep dive', trig_01UpF6xwkG3g2yKYVtQ4LznX)"
+    "slack_recipients": [
+      {
+        "name": "Samir (DM)",
+        "id": "U04PZNV9FV0"
+      },
+      {
+        "name": "Mica, creative strategist (Micaela Loiacono, DM)",
+        "id": "U0CKK682GKY"
+      }
+    ],
+    "schedule": "Mon 7:43am America/Toronto (scheduled task 'WearOrtho weekly creative deep dive', trig_01UpF6xwkG3g2yKYVtQ4LznX)",
+    "weekly_board": {
+      "added": "2026-12-01",
+      "parent_board": "WearOrtho Weekly Picks",
+      "parent_board_id": "a87fc72d-ca22-4a44-901c-805c237a50a0",
+      "sub_board_name": "Week of YYYY-MM-DD",
+      "tag": "wo-weekly",
+      "picks_per_week": "10-15 (>=4 saved-from/competitor brands, >=4 in-niche, >=3 out-of-niche)",
+      "taste_note": "Atria note preferences/wearortho-saved-ad-taste.md",
+      "competitor_angle_log": "Atria note research/wearortho-competitor-angles.md",
+      "publisher_pages": {
+        "Pain Relief Journal": "m806592715881039 (Orthora)",
+        "Your Health Journal": "m104155625600453 (HIKE)",
+        "Healthcare Heroes": "m609586245565943 (ComfoFeet)"
+      },
+      "public_link": "not approved; board path + per-ad Atria links only"
+    }
   },
   "program": {
     "schedule": "Tue + Fri 5:50am America/New_York (routine 'Comfort Wear weekly statics', trig_01UPZqhi5EjEjs2g3yMjMd2F)",
