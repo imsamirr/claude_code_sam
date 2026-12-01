@@ -1,18 +1,26 @@
-"""Natural doctor VO (v2 of the read): ElevenLabs eleven_v3, voice Sarah (mature, reassuring).
-The whole body P1-P7 is ONE take (no joins inside the body); each hook is its own take.
-    python make_vo_v3.py body H1 H2 H3
-Out: vo3/<take>.wav (48k mono) + vo3/<take>.json {"sections": {sec: [{w,s,e}]}, "dur": ..}"""
+"""COM459 v2 read (2026-12-01): ElevenLabs eleven_v3, voice Sarah, speed 1.0, NO tempo push.
+Review note on the sister ad (COM458): "robotic, fast, very little room to breathe, not much change in emphasis between
+the problem, the solution and the offer". So: three hook takes + bodyA (P1-P4 = the problem) + bodyB (P5-P7 = solution + offer),
+each one continuous take; pauses inside a sentence are only trimmed above 0.55 s, sentence ends keep up to 0.75 s,
+and the breaks between sections keep up to 1.0 s.
+    python make_vo_v3.py H1 H2 H3 bodyA bodyB
+Out: vo3/<take>_final.wav (48k mono) + vo3/<take>_final.json {"sections": {sec: [{w,s,e}]}, "dur": ..}"""
 import json, os, re, difflib, subprocess, sys
 import numpy as np, requests
 from faster_whisper import WhisperModel
-VOICE = "EXAVITQu4vr4xnSDxMaL"   # Sarah
-SPEED = 1.08                      # natural ~170 wpm (old read was 200 wpm and flat)
+VOICE = "EXAVITQu4vr4xnSDxMaL"   # Sarah: mature, reassuring (approved on COM458 as the natural woman doctor)
+SPEED = float(os.environ.get("VO_SPEED", "1.0"))
 os.makedirs("vo3", exist_ok=True)
 wm = WhisperModel("small.en", device="cpu", compute_type="int8")
 norm = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
-say = lambda t: t.replace("Comfortwear", "Comfort Wear").replace("20,000", "twenty thousand").replace("40 dollars", "forty dollars")
+TAGS = {"That is why Comfort Wear built": "[warmly] That is why Comfort Wear built", "Right now, for the Holiday Sale": "[brightly] Right now, for the Holiday Sale",
+        "Because you flew all the way": "[slowly, with feeling] Because you flew all the way", "You do not want to be the person": "[softly] You do not want to be the person"}
+def say(t):
+    t = t.replace("$160", "one-hundred-sixty-dollar")
+    for a, b in TAGS.items(): t = t.replace(a, b)
+    return t
 SCRIPT = {r["id"]: r["text"] for r in json.load(open("vo_script.json"))}
-TAKES = {"body": [f"P{i}" for i in range(1, 8)], "H1": ["H1"], "H2": ["H2"], "H3": ["H3"]}
+TAKES = {"bodyA": ["P1", "P2", "P3", "P4"], "bodyB": ["P5", "P6", "P7"], "H1": ["H1"], "H2": ["H2"], "H3": ["H3"]}
 
 def tts(text, out):
     r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE}", headers={"xi-api-key": os.environ["ElevenLabKey"]},
@@ -28,6 +36,7 @@ for take in sys.argv[1:] or list(TAKES):
     a = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768; dur = len(a) / 16000
     segs, _ = wm.transcribe(a, word_timestamps=True, language="en")
     ww = [(w.word.strip(), w.start, w.end) for s in segs for w in s.words]
+    open(f"vo3/{take}_heard.txt", "w").write(" ".join(w[0] for w in ww))
     words = [(sec, w) for sec in secs for w in SCRIPT[sec].split()]; times = [None] * len(words)
     sm = difflib.SequenceMatcher(a=[norm(w) for _, w in words], b=[norm(w[0]) for w in ww], autojunk=False)
     for b in sm.get_matching_blocks():
@@ -40,22 +49,21 @@ for take in sys.argv[1:] or list(TAKES):
             times[i] = (p, p + max(0.1, (n - p) / 2))
     out = {s: [] for s in secs}
     for (sec, w), (s, e) in zip(words, times): out[sec].append({"w": w, "s": round(s, 3), "e": round(e, 3)})
-    # break check: long silences inside a sentence = a glitch/stall in the read
     gaps = [(words[i][1], round(times[i + 1][0] - times[i][1], 2)) for i in range(len(words) - 1)
             if times[i + 1][0] - times[i][1] > 0.55 and not re.search(r"[.,?!:;]$", words[i][1])]
     json.dump({"take": take, "dur": round(dur, 3), "sections": out, "unaligned": miss, "midsentence_gaps": gaps}, open(f"vo3/{take}.json", "w"))
     print(take, f"{dur:.1f}s", round(len(words) / dur * 60), "wpm", "unaligned", miss, "gaps", gaps, flush=True)
 
-# ---- tighten: cap pauses at MAXGAP (cut only true silence, 20 ms fades) and lift tempo slightly; rewrite word times
-MAXGAP, TEMPO = 0.42, 1.05
+# ---- tidy pauses only (no tempo change): trim true silence above the cap for that kind of pause, 20 ms fades; rewrite word times
+GAP_IN, GAP_SENT, GAP_SEC = 0.55, 0.75, 1.0
 import soundfile as sf
 def tighten(take):
     j = json.load(open(f"vo3/{take}.json")); a, sr = sf.read(f"vo3/{take}.wav")
-    ws = [w for s in j["sections"].values() for w in s]; cuts = []
-    for x, y in zip(ws, ws[1:]):
-        g = y["s"] - x["e"]
-        if g > MAXGAP:
-            c0, c1 = x["e"] + 0.5 * MAXGAP, y["s"] - 0.5 * MAXGAP
+    ws = [(sec, w) for sec, s in j["sections"].items() for w in s]; cuts = []
+    for (sx, x), (sy, y) in zip(ws, ws[1:]):
+        g = y["s"] - x["e"]; cap = GAP_SEC if sx != sy else GAP_SENT if re.search(r"[.?!]$", x["w"]) else GAP_IN
+        if g > cap:
+            c0, c1 = x["e"] + 0.5 * cap, y["s"] - 0.5 * cap
             seg = a[int(c0 * sr):int(c1 * sr)]
             if len(seg) and np.sqrt(np.mean(seg ** 2)) < 0.01: cuts.append((c0, c1))
     keep, t, f = [], 0.0, int(0.02 * sr)
@@ -63,12 +71,13 @@ def tighten(take):
         p = a[int(t * sr):int(c0 * sr)].copy()
         if len(p) > 2 * f: p[:f] *= np.linspace(0, 1, f); p[-f:] *= np.linspace(1, 0, f)
         keep.append(p); t = c1
-    b = np.concatenate(keep); sf.write(f"vo3/{take}_cut.wav", b, sr)
-    def remap(x):
-        return x - sum(min(c1, max(x, c0)) - c0 for c0, c1 in cuts)
-    subprocess.run(["ffmpeg", "-v", "quiet", "-y", "-i", f"vo3/{take}_cut.wav", "-af", f"atempo={TEMPO}", "-ar", "48000", "-ac", "1", f"vo3/{take}_final.wav"], check=True)
+    b = np.concatenate(keep); sf.write(f"vo3/{take}_final.wav", b, sr)
+    remap = lambda x: x - sum(min(c1, max(x, c0)) - c0 for c0, c1 in cuts)
     for s in j["sections"].values():
-        for w in s: w["s"], w["e"] = round(remap(w["s"]) / TEMPO, 3), round(remap(w["e"]) / TEMPO, 3)
-    j["dur"] = round(len(b) / sr / TEMPO, 3); j["cuts"] = len(cuts)
-    json.dump(j, open(f"vo3/{take}_final.json", "w")); print(take, "tightened", len(cuts), "pauses ->", f"{j['dur']:.1f}s")
+        for w in s: w["s"], w["e"] = round(remap(w["s"]), 3), round(remap(w["e"]), 3)
+    j["dur"] = round(len(b) / sr, 3); j["cuts"] = len(cuts)
+    json.dump(j, open(f"vo3/{take}_final.json", "w"))
+    n = sum(len(s) for s in j["sections"].values())
+    print(take, "pauses trimmed", len(cuts), "->", f"{j['dur']:.1f}s", round(n / j["dur"] * 60), "wpm",
+          {sec: round(len(s) / (s[-1]["e"] - s[0]["s"]) * 60) for sec, s in j["sections"].items()})
 for take in sys.argv[1:] or list(TAKES): tighten(take)

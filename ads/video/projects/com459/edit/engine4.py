@@ -1,4 +1,4 @@
-"""COM459 edit engine (from COM458): hook variant + shared body, COM376 text system, Laura VO, 1080x1920@30.
+"""COM459 v2 edit engine (the current engine, ported back from COM429 v2 / COM369): hook variant + shared body, COM376 text system, Laura VO, 1080x1920@30.
     python edit/engine4.py H1 [--preview] [--only P1-P3] [--out file]
 Shot lists live in edl4.py (HOOKS[h] and BODY), each shot: dict(sec, w=word index/prefix, src, ss, fx, text overlays...)."""
 import argparse, hashlib, json, math, re, subprocess, sys
@@ -14,28 +14,18 @@ SR = 48000
 norm = lambda s: re.sub(r"[^a-z0-9']", "", s.lower())
 
 VO3 = HERE / "vo3"
-def timeline_audio(hook, gap=0.12):
-    """v3 read: hook take + ONE continuous body take (P1-P7 never re-joined, so the read can't break between sections)"""
-    if (VO3 / "body_final.wav").exists():
-        words, off, parts, t = {}, {}, [np.zeros(int(0.15 * SR))], 0.15
-        for take, g in ((hook, 0.32), ("body", 0.0)):
-            a, sr = sf.read(VO3 / f"{take}_final.wav"); a = a if a.ndim == 1 else a.mean(1)
-            j = json.load(open(VO3 / f"{take}_final.json"))
-            for sec, ws in j["sections"].items(): off[sec] = t + ws[0]["s"]; words[sec] = [{**w, "s": w["s"] + t, "e": w["e"] + t} for w in ws]
-            parts += [a, np.zeros(int(g * SR))]; t += len(a) / SR + g
-        parts.append(np.zeros(int(3.0 * SR)))
-        return np.concatenate(parts), words, off, t + 2.4
-    secs = [hook] + [f"P{i}" for i in range(1, 8)]
-    words, off, chunks, t = {}, {}, [], 0.15
-    chunks.append(np.zeros(int(0.15 * SR)))
-    for s in secs:
-        a, sr = sf.read(HERE / "vo" / f"{s}.wav"); a = a if a.ndim == 1 else a.mean(1)
-        j = json.load(open(HERE / "vo" / f"{s}.json"))
-        off[s] = t; words[s] = [{**w, "s": w["s"] + t, "e": w["e"] + t} for w in j["words"]]
-        g = 0.3 if s == hook else 0.14
-        chunks += [a, np.zeros(int(g * SR))]; t += len(a) / SR + g
-    chunks.append(np.zeros(int(3.0 * SR)))
-    return np.concatenate(chunks), words, off, t + 2.4          # end card holds ~3 s like COM376
+CODE = P.name.upper()                                             # project dir name = ad code (com369 -> COM369)
+BODY_SECS = [r["id"] for r in json.load(open(HERE / "vo_script.json")) if not r["id"].startswith("H")]
+def timeline_audio(hook):
+    """hook take + body take A (P1-P5) + body take B (P6-P10); each take is one continuous read"""
+    words, off, parts, t = {}, {}, [np.zeros(int(0.15 * SR))], 0.15
+    for take, g in ((hook, 0.45), ("bodyA", 0.85), ("bodyB", 0.0)):   # a breath after the hook; a real pause between the problem and the solution
+        a, sr = sf.read(VO3 / f"{take}_final.wav"); a = a if a.ndim == 1 else a.mean(1)
+        j = json.load(open(VO3 / f"{take}_final.json"))
+        for sec, ws in j["sections"].items(): off[sec] = t + ws[0]["s"]; words[sec] = [{**w, "s": w["s"] + t, "e": w["e"] + t} for w in ws]
+        parts += [a, np.zeros(int(g * SR))]; t += len(a) / SR + g
+    parts.append(np.zeros(int(4.0 * SR)))
+    return np.concatenate(parts), words, off, t + 3.0          # end card holds ~3 s
 
 def wi(words, sec, w):
     if isinstance(w, int): return w
@@ -48,7 +38,7 @@ def wi(words, sec, w):
             if k == nth: return i
     raise KeyError(f"{sec}: {w}")
 
-MIN_SHOT, DISSOLVE = 1.2, 4          # feedback: cuts felt abrupt -> no flash shots, cut inside the breath, 4-frame soft cut
+MIN_SHOT, DISSOLVE = 1.5, 4          # feedback: cuts felt abrupt -> no flash shots, cut inside the breath, 4-frame soft cut
 def build(shots, words, total):
     out = []
     for s in shots:
@@ -203,11 +193,84 @@ def inpaint_rect(fr, b):
     fr[y0:y1, x0:x1] = (fixed * mm + reg * (1 - mm)).astype(np.uint8)
     return fr
 
+
+# ---- Skechers rule (user, 2026-11-29): blur ONLY the Skechers logos (printed word or "S" swoosh), never hide the shoe.
+# Boxes live in BASE-clip coords (1080x1920, before zoom) so the zoom then moves them with the picture.
+# Sources: (1) OCR hits whose text matches sk?ch in build/textscan2.json (auto), (2) s["logo_blur"] = {track: [[t, x0, y0, x1, y1], ...]}
+# keyframes picked from edit/logo_sheet.py contact sheets (linear interpolation between keyframes, held 0.25 s past the ends).
+LOGO_RX = re.compile(r"sk[e3]?ch|skecher|s\s?k\s?e\s?c", re.I)
+def _gray_frames(path, n, w=540, h=960):
+    raw = subprocess.run(["ffmpeg", "-v", "quiet", "-i", str(path), "-vf", f"scale={w}:{h}", "-frames:v", str(n), "-f", "rawvideo", "-pix_fmt", "gray", "-"], capture_output=True).stdout
+    g = np.frombuffer(raw, np.uint8); m = len(g) // (w * h)
+    return g[:m * w * h].reshape(m, h, w)
+
+def _lk_step(a, b, box):
+    """move box (half-res coords) from gray frame a to b by the median optical flow of corners inside it"""
+    x0, y0, x1, y1 = [int(v) for v in box]; x0, y0 = max(0, x0), max(0, y0); x1, y1 = min(a.shape[1], x1), min(a.shape[0], y1)
+    if x1 - x0 < 6 or y1 - y0 < 6: return box
+    mask = np.zeros_like(a); mask[y0:y1, x0:x1] = 255
+    p = cv2.goodFeaturesToTrack(a, 40, 0.01, 3, mask=mask)
+    if p is None or len(p) < 4: return box
+    q, st, _ = cv2.calcOpticalFlowPyrLK(a, b, p, None, winSize=(21, 21), maxLevel=3)
+    ok = st.ravel() == 1
+    if ok.sum() < 4: return box
+    dx, dy = np.median((q - p)[ok].reshape(-1, 2), axis=0)
+    return [box[0] + dx, box[1] + dy, box[2] + dx, box[3] + dy]
+
+LOGO_CACHE = P / "build" / "logo_ocr.json"
+def logo_frames(s, base):
+    """per-frame blur boxes (base coords) for this shot: {frame: [[x0,y0,x1,y1], ...]}"""
+    n = s["n"]; out = {}
+    def add(k, bx): out.setdefault(k, []).append([float(v) for v in bx])
+    seeds = s.get("logo_blur") or {}
+    g = _gray_frames(base, n) if seeds else None
+    for kf in seeds.values():                                   # manual seeds, carried by optical flow between them; a bare [t] ends the track
+        kf = sorted(kf, key=lambda r: r[0]); ks = [min(len(g) - 1, int(round(r[0] * FPS))) for r in kf]
+        for i, (k0, r) in enumerate(zip(ks, kf)):
+            if len(r) < 5: continue
+            bx = r[1:5]; hb = [v / 2 for v in bx]; add(k0, bx)
+            lo = ks[i - 1] if i else -1; hi = ks[i + 1] if i + 1 < len(ks) else len(g)
+            cur = hb
+            for k in range(k0 + 1, hi): cur = _lk_step(g[k - 1], g[k], cur); add(k, [v * 2 for v in cur])
+            if i == 0:
+                cur = hb
+                for k in range(k0 - 1, lo, -1): cur = _lk_step(g[k + 1], g[k], cur); add(k, [v * 2 for v in cur])
+    # dense OCR for the printed brand name (every 4th frame, held 4 frames either side)
+    cache = json.load(open(LOGO_CACHE)) if LOGO_CACHE.exists() else {}
+    key = Path(base).name
+    if key not in cache and (re.search(r"skech|skx", s["src"], re.I) or s.get("logo_ocr")):
+        from rapidocr_onnxruntime import RapidOCR
+        ocr = RapidOCR(); hits = []
+        for k, fr in enumerate(frames(base, n)):
+            if k % 4: continue
+            res, _ = ocr(np.ascontiguousarray(fr[:, :, ::-1]), use_cls=False)
+            for pts, txt, sc in res or []:
+                if LOGO_RX.search(txt):
+                    xs, ys = [p[0] for p in pts], [p[1] for p in pts]; hits.append([k, float(min(xs)), float(min(ys)), float(max(xs)), float(max(ys))])
+        cache[key] = hits; json.dump(cache, open(LOGO_CACHE, "w"))
+    for k, *bx in cache.get(key, []):
+        pad = 0.45 * (bx[3] - bx[1])
+        for j in range(k - 4, k + 5):
+            if 0 <= j < n: add(j, [bx[0] - pad, bx[1] - pad, bx[2] + pad, bx[3] + pad])
+    return out
+
+def blur_rect(fr, b):
+    x0, y0, x1, y1 = [int(round(v)) for v in b]; x0, y0 = max(0, x0), max(0, y0); x1, y1 = min(W, x1), min(H, y1)
+    if x1 - x0 < 4 or y1 - y0 < 4: return fr
+    reg = fr[y0:y1, x0:x1].astype(np.float32); k = max(15, (min(x1 - x0, y1 - y0) // 2) | 1)
+    sm = cv2.resize(reg, (max(1, (x1 - x0) // 14), max(1, (y1 - y0) // 14)), interpolation=cv2.INTER_AREA)   # pixelate, then smooth: logo unreadable
+    bl = cv2.GaussianBlur(cv2.resize(sm, (x1 - x0, y1 - y0), interpolation=cv2.INTER_LINEAR), (k, k), 0)
+    m = np.zeros(reg.shape[:2], np.float32); cv2.ellipse(m, (int((x1 - x0) / 2), int((y1 - y0) / 2)), (max(1, int((x1 - x0) / 2 * 0.98)), max(1, int((y1 - y0) / 2 * 0.98))), 0, 0, 360, 1.0, -1)
+    m = cv2.GaussianBlur(m, (0, 0), max(2, min(x1 - x0, y1 - y0) / 10))[..., None]
+    fr[y0:y1, x0:x1] = (bl * m + reg * (1 - m)).astype(np.uint8)
+    return fr
+
 def fx_frame(fr, s, tl):
     fx = s.get("fx", {})
     if not s.get("inp_after_zoom"):
         for b in s.get("inp_boxes", []): fr = inpaint_rect(fr, b)
     for band in fx.get("inpaint", []): fr = fxlib.inpaint_band(fr, *band)
+    for b in s.get("_logo", {}).get(int(round(tl * FPS)), []): fr = blur_rect(fr, b)
     if "zoom" in fx:
         z0, z1 = fx["zoom"]; z = z0 + (z1 - z0) * min(1, tl / max(s["n"] / FPS, 1e-3)); cx, cy = fx.get("zc", (W / 2, H / 2))
         fr = cv2.warpAffine(fr, np.float32([[z, 0, cx - z * cx], [0, z, cy - z * cy]]), (W, H), borderMode=cv2.BORDER_REFLECT)
@@ -228,7 +291,22 @@ def overlays(fr, s, tl, gt, sec_heads):
     for st, en, lines in sec_heads:
         if st <= gt < en: fxlib.blit(fr, T.section(lines), W / 2, 470, 1.0)
     for g in s.get("stickers", []):
-        if tl >= g.get("t0", 0): fxlib.blit(fr, g["img"], g.get("x", W / 2), g.get("y", 900), g.get("sc", 1.0) * (0.8 + 0.2 * fxlib.ease((tl - g.get("t0", 0)) / 0.15)))
+        if tl < g.get("t0", 0): continue
+        if g["img"] == "ARROW":      # pulsing red CTA arrow
+            fxlib.blit(fr, arrow(), g.get("x", W / 2), g.get("y", 900) + 14 * math.sin(2 * math.pi * 1.6 * tl), 1.0); continue
+        fxlib.blit(fr, g["img"], g.get("x", W / 2), g.get("y", 900), g.get("sc", 1.0) * (0.8 + 0.2 * fxlib.ease((tl - g.get("t0", 0)) / 0.15)))
+
+_ARROW = None
+def arrow():
+    global _ARROW
+    if _ARROW is None:
+        from PIL import Image, ImageDraw, ImageFilter
+        im = Image.new("RGBA", (220, 260), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        pts = [(80, 10), (140, 10), (140, 130), (200, 130), (110, 245), (20, 130), (80, 130)]
+        sh = Image.new("RGBA", im.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).polygon([(x + 4, y + 6) for x, y in pts], fill=(0, 0, 0, 140))
+        im = Image.alpha_composite(sh.filter(ImageFilter.GaussianBlur(5)), im); d = ImageDraw.Draw(im)
+        d.polygon(pts, fill=(232, 20, 30, 255), outline=(255, 255, 255, 255), width=6); _ARROW = np.asarray(im, np.float32)
+    return _ARROW
 
 def caption_chunks(words, secs):
     """COM376 rhythm: 2-5 words per caption, break at punctuation, max 2 lines"""
@@ -240,6 +318,11 @@ def caption_chunks(words, secs):
             p = w["w"][-1] in ".,?!:;"; nxt = ws[i + 1]["w"] if i + 1 < len(ws) else None
             if p or nxt is None or len(cur) >= 4 or (len(cur) >= 3 and len(T.wrap(txt + " " + nxt, T.F(T.CAP["size"]), T.CAP["track"], T.CAP["maxw"])) > 2):
                 out.append({"s": cur[0]["s"], "e": cur[-1]["e"], "text": re.sub(r"[.,;:]$", "", txt)}); cur = []
+    for a, b in zip(out, out[1:]):                       # display form of the approved claim (user note: write "500,000+")
+        if b["text"].startswith("500,000") and re.search(r"\bover$", a["text"]): a["text"] = a["text"][:-4].strip()
+    for c in out:
+        c["text"] = re.sub(r"(?i)(?:\bover )?500,000(?!\+)", "500,000+", c["text"])
+    out = [c for c in out if c["text"]]
     for a, b in zip(out, out[1:]): a["e"] = b["s"] if b["s"] - a["e"] < 0.6 else a["e"] + 0.2
     return out
 
@@ -247,12 +330,18 @@ def render(hook, only=None, preview=False, out=None):
     import edl4
     audio, words, off, total = timeline_audio(hook)
     shots = build([dict(x) for x in edl4.HOOKS[hook] + edl4.BODY], words, total)
-    heads = [(words[sec][wi(words, sec, a)]["s"], words[sec][wi(words, sec, b)]["s"], lines) for sec, a, b, lines in edl4.SECTIONS]
-    chunks = [c for c in caption_chunks(words, [hook] + [f"P{i}" for i in range(1, 8)])]
+    heads = []
+    for sec, a, b, lines in edl4.SECTIONS:
+        st = words[sec][wi(words, sec, a)]["s"] - 0.05; en = words[sec][wi(words, sec, b)]["s"] - 0.05 if b is not None else st + edl4.SUPER_MAX
+        heads.append((st, min(en, st + edl4.SUPER_MAX), lines))
+    heads.sort(key=lambda h: h[0])
+    heads = [(a, min(b, n[0] - 0.02) if n else b, l) for (a, b, l), n in zip(heads, heads[1:] + [None])]   # never two supers at once
+    chunks = [c for c in caption_chunks(words, [hook] + BODY_SECS)]
     sel = [s for s in shots if only is None or s["sec"] in only]
     with ThreadPoolExecutor(3) as ex: bases = dict(zip([s["i"] for s in sel], ex.map(base_clip, sel)))
     rep = []
     for s in sel:
+        s["_logo"] = logo_frames(s, bases[s["i"]])
         r = plan_clean(s, bases[s["i"]])
         if r: rep.append(f"{s['i']:3d} {s['t0']:6.1f}s {s['sec']} {str(s.get('w'))[:22]:22s} {r}")
     (P / "build" / f"clean_{hook}.txt").write_text("\n".join(rep)); print(len(rep), "shots cleaned;", sum("BIG" in r for r in rep), "big inpaints")
@@ -265,7 +354,7 @@ def render(hook, only=None, preview=False, out=None):
     pk = np.abs(mix).max(); mix = mix / pk * 0.9 if pk > 0.9 else mix
     wav = P / "build" / f"mix_{hook}.wav"; sf.write(wav, mix.astype(np.float32), SR)
     f0, f1 = sel[0]["f0"], sel[-1]["f0"] + sel[-1]["n"]
-    out = Path(out) if out else P / "out" / f"COM459_{hook}{'_preview' if preview or only else ''}.mp4"
+    out = Path(out) if out else P / "out" / f"{CODE}_{hook}{'_preview' if preview or only else ''}.mp4"
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                             "-ss", f"{f0 / FPS:.3f}", "-t", f"{(f1 - f0) / FPS:.3f}", "-i", str(wav), "-c:v", "libx264", "-preset", "veryfast" if preview else "medium",
                             "-crf", "21" if preview else "17", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)], stdin=subprocess.PIPE)
@@ -278,7 +367,7 @@ def render(hook, only=None, preview=False, out=None):
                 al = (k + 1) / (DISSOLVE + 1); fr = (prev.astype(np.float32) * (1 - al) + fr.astype(np.float32) * al).astype(np.uint8)
             if k == s["n"] - 1: prev = fr.copy()
             overlays(fr, s, tl, gt, heads)
-            if not s.get("nocap"):
+            if not s.get("nocap") and not (s.get("lnocap") and gt < s.get("label_until", 3.0)):
                 for c in chunks:
                     if c["s"] - 0.02 <= gt < c["e"]: fxlib.blit(fr, T.caption(c["text"]), W / 2, s.get("cap_y", 1320)); break
             enc.stdin.write(np.ascontiguousarray(fr).tobytes())

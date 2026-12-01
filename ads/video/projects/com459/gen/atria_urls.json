@@ -1,0 +1,8 @@
+{
+ "_note": "Atria project 22d464a7-e8cc-4602-8d1e-ded899a1a1f4 media (free to re-download). gen/anim_toes.mp4 = toes, gen/anim_foam.mp4 = foam, build/music.wav = music looped (ffmpeg -stream_loop 2, 48k mono).",
+ "gen/anim_toes.mp4": "https://cdn.tryatria.com/agent_files/dad30a2526484d27b6527a895e4f8561/ef6b55dfd3f542cdbe50171400e9b689/generate_video_media_ec023857cfba.mp4",
+ "gen/anim_foam.mp4": "https://cdn.tryatria.com/agent_files/dad30a2526484d27b6527a895e4f8561/8810803197ff4c06941faa89edc49487/generate_video_media_362ee590a15e.mp4",
+ "build/music.wav (source mp3)": "https://cdn.tryatria.com/agent_files/dad30a2526484d27b6527a895e4f8561/c91bce441ed94eafb9647ecafb126c2b/generate_music_operation_0b5ac0f1337d.mp3",
+ "reference/COM376_HO1.mp4 (Drive file id)": "1BYMaqJNbfg-ahMqZaH8t3tdFIDGht1gT",
+ "v1 masters (Drive folder id)": "1kjL467CMVVOps1mdL-7yH-9ihRTnshRn"
+}
