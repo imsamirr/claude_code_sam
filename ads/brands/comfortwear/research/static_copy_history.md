@@ -2,6 +2,78 @@
 
 Every concept from weeks/*/concepts.json, newest first: headline, angle, source and the user's verdict where logged. Don't reuse these headlines; learn from the rejection reasons.
 
+## 2026-W49-tue (20)
+
+- T49_01_four_panel_park_day_plus · plus_size · '9pm: Still standing' · angle: Plus-size park day told as a 4-photo story. Angle: plus-size park day. Mechanism link: more body weight packs soft sneaker foam flat faster, so by early afternoon the arch is gone and the heel takes every step; our arch holds. Core emotion: 'I'm not the one slowing everyone down.' One pain: heels by afternoon. · copy: stefanbrain
+- T49_02_taped_snapshots_cruise_port · plus_size · 'Last trip / This trip' · angle: Plus-size traveler: two vacation snapshots, last trip vs this trip. Angle: plus-size travel day (cruise port / walking tour). Mechanism link: soft foam flattens under her weight by the second stop, heel takes the cobblestones; arch support that holds its shape keeps her on the tour. Core emotion: 'I'm not the one slowing everyone down.' One pain: heel pain by afternoon. · copy: stefanbrain
+- T49_03_ring_price_notes_senior · active_retiree · 'My $685 sneaker graveyard, ranked' · angle: Senior foot pain: the shoe-rating video as one overhead photo. Angle: 60+ everyday walker with heel pain who keeps buying pricier sneakers. Mechanism link: every pair in the ring is soft foam that compresses under her weight within weeks; the cheapest pair in the photo is the one whose arch holds. Core emotion: vindication ('it was never my age, I was sold the wrong shoes'). One pain: heel pain. · copy: stefanbrain
+- T49_04_color_block_header_er_nurse · nurse · 'WALKING TO MY CAR' · angle: ER nurse, plantar fasciitis, 3-4 twelves in a row. Angle: nurse hour 8 / third 12 in a row. Mechanism link: running-shoe foam is flat by the third shift so the heel takes the tile; arch support that holds its shape gets her through the fourth. Core emotion: relief + pride (still standing on shift 4). One pain: plantar fasciitis / heel. · copy: stefanbrain
+- T49_05_audience_split_icons_nurse_offer · nurse · 'Nurses: Limping at hour 8?' · angle: Nurse on concrete floors for 12 hours. Angle: nurse hour 8 (cramped toes and aching heels). Mechanism link: foam packed flat by hour 8 so the heel takes the concrete; built-in arch support and cushioned heel hold through the code. Core emotion: 'no more limping to my car' (dignity at the end of shift). One pain: heel pain by hour 8. · copy: stefanbrain
+- T49_06_numbered_colorway_column_sale · comfort_only · '60% OFF SITEWIDE' · angle: Sale static for the best-seller colors. Angle: everyday comfort / pick your color. Mechanism link: every color has the same arch support that holds its shape and the rocker sole, so the only decision left is the color. Core emotion: permission to treat herself (easy yes). One pain: none named; this is the 'no pain, just comfort' offer slot. · copy: stefanbrain
+- T49_07_question_photo_card_seal_cna · cna_caregiver · 'Still limping to your car after a 12-hour shift on hard floors?' · angle: Caregiver / CNA on hard floors all shift, social proof. Angle: aide on her feet 10-12 hours. Mechanism link: flat foam means the heel takes the hard floor every step; 500,000+ customers switched to an arch that holds its shape. Core emotion: 'I'm not the only one, and I'm not being dramatic' (belonging + proof). One pain: limping / heel at end of shift. · copy: stefanbrain
+- T49_08_chalkboard_heel_sketch_pf · retail_warehouse · "Why the heel stab won't stop" · angle: Plantar fasciitis explained on a chalkboard (podiatrist-recommended). Angle: heel stab / plantar fasciitis for women on concrete all day. Mechanism link: THIS is the hero mechanism drawn out: foam goes flat -> arch drops -> heel and plantar fascia take every step; a shoe whose arch holds its shape. Core emotion: 'finally someone explained why nothing I tried worked' (relief of understanding). One pain: plantar fasciitis. · copy: stefanbrain
+- T49_09_red_circle_hotel_note_trip · traveler · 'Leave your gym sneakers here. Wear these tomorrow instead. Trust me. - Sis' · angle: Park trip, the night before: a note left on the shoes. Angle: Disney / theme-park travel day. Mechanism link: the 'comfy' running shoes she packed are built for 40-minute runs and go flat by hour 4 of standing in lines; the pair with the note has an arch that holds. Core emotion: being looked after by someone who has been there (and the fear of ruining the trip everyone paid for). One pain: feet giving out by hour 4 in lines. · copy: stefanbrain
+- T49_10_hand_carried_pair_market_sale · traveler · 'BUILT FOR COBBLESTONES' · angle: Europe trip, cobblestones. Angle: Europe / Christmas-market travel days on cobblestones. Mechanism link: big-brand soft foam 'feels great in the store but flattens by hour 4 on cobblestones'; a reinforced arch that holds its shape and grip for wet stone. Core emotion: confidence ('I can do the walking tour, not the bus'). One pain: feet beaten up by hour 4-5 on cobblestones. · copy: stefanbrain
+- T49_11_finish_cooking_question_kitchen · active_retiree · "CAN'T STAND AT THE COUNTER TO FINISH BAKING?" · angle: Rival answer (Hike 'Can't stand long enough to finish cooking?'). Angle: 60+ woman hosting / holiday cooking on kitchen tile. Mechanism link: house slippers and old sneakers are flat foam, so her heels take the tile for three hours at the counter; arch support that holds its shape and a cushioned rocker sole. Core emotion: 'I still host; nobody takes the apron from me' (independence, pride). One pain: heel pain standing at the counter. · copy: stefanbrain
+- T49_12_notebook_them_vs_us_nurse · nurse · 'Stop burning $180 on dead sneakers.' · angle: Rival answer (Stepprs notebook comparison). Angle: nurse hour 2 vs hour 12. Mechanism link: running shoes = soft foam that is flat by hour 8, so the heel takes the tile; ours = arch support that holds its shape at hour 12. Core emotion: 'I did the math and I'm done wasting money' (smart, in control). One pain: heels by hour 8. · copy: stefanbrain
+- T49_13_word_doc_break_room_flyer · nurse · 'ATTENTION NURSES: WORK SHOE SALE!' · angle: Rival answer (Hike WordArt flyer): a homemade break-room flyer. Angle: nurses telling nurses (unit word of mouth). Mechanism link: the flyer's one fact is the hero mechanism: the arch does not go flat by hour 8. Core emotion: generosity/insider tip ('tell the night shift'). One pain: none led (offer slot); arch going flat by hour 8 as the reason. · copy: stefanbrain
+- T49_14_thirty_day_shift_timeline_server · restaurant · 'TEST THEM THROUGH 15 REAL SHIFTS' · angle: Rival answer + guarantee-as-headline gap: the 30-day money-back guarantee told as a timeline counted in shifts. Angle: server / line cook on doubles. Mechanism link: the timeline tests the one thing that matters: is the arch still holding its shape on the second double, when soft foam has already packed flat? Core emotion: 'I can't afford to be wrong about shoes again' turned into safety (risk removed). One pain: feet wrecked after a double. · copy: stefanbrain
+- T49_15_new_shape_not_size_trip · traveler · 'SIZING UP FOR YOUR TRIP? YOU NEED A NEW SHAPE.' · angle: Angle gap: bunions / toe box as myth vs fix. Angle: travel days when feet swell (sizing up for the trip). Mechanism link: on a 20,000-step day feet swell about half a size; a bigger narrow shoe still squeezes the bunion while the foam under it goes flat; a stretch-knit upper and wide toe box give room as feet swell, on an arch that holds. Core emotion: 'I wasn't wrong, the shoe shape was' (vindication). One pain: bunion pressure by afternoon. · copy: stefanbrain
+- T49_16_notification_podiatrist_fsa_nurse · nurse · 'Benefits: FSA dollars for your 12s?' · angle: Angle gap: podiatrist + HSA/FSA lead. Angle: nurse with FSA dollars left in December. Mechanism link: put the FSA money toward the shoe she stands in 12 hours: built-in arch support that 'doesn't go flat like foam by the afternoon'. Core emotion: smart use of money she would otherwise lose (prudence + self-care). One pain: none led (HSA/FSA slot); arch going flat by afternoon as the reason. · copy: stefanbrain
+- T49_17_not_another_candle_gift_mom · gift_for_her · "Don't get your mom another candle." · angle: Gift buyer (adult daughter) choosing mom's gift. Angle: holiday gift for mom who is on her feet hosting. Mechanism link: mom's soft slippers and sneakers are flat foam by the time dinner is served, so her heels take the kitchen tile; a gift whose arch holds its shape. Core emotion: 'a gift that shows I actually noticed' (guilt turned into care). One pain: mom's sore feet after a day of hosting (tile). · copy: stefanbrain
+- T49_18_pastel_legs_up_comfort · comfort_only · 'Still Uncrushed' · angle: No diagnosis, just wants comfort all day. Angle: everyday comfort (errands, standing, walking). Mechanism link: comfort that is still there at 5 PM because the arch support holds its shape instead of going flat like soft foam. Core emotion: lightness ('I forgot I had shoes on'). One pain: none named (the 22% 'no pain, only comfort' segment). · copy: stefanbrain
+- T49_19_to_me_gift_tag_nurse_sale · nurse · 'To: Me / From: Me / For: 12s' · angle: Nurse self-gift after working the holidays. Angle: nurse 12-hour holiday shifts. Mechanism link: she spends the season on tile in foam that is flat by hour 8; the gift to herself is an arch that holds its shape through the shift. Core emotion: 'I take care of everyone; this one is for me' (earned self-reward). One pain: aching feet after holiday 12s. · copy: stefanbrain
+- T49_20_entryway_bench_chalkboard_plus · plus_size · 'PLUS-SIZE FEET' · angle: Plus-size woman, everyday walking and work. Angle: plus-size (more weight crushes foam faster). Mechanism link: under more body weight ordinary sneaker foam packs flat in weeks; these are built with an arch that holds its shape. Core emotion: 'finally something made with my body in mind' (being seen). One pain: arches aching under her weight by afternoon. · copy: stefanbrain
+
+## 2026-W49-insp-set6 (10)
+
+- U6_P01 · nurse · 'A Public Apology to Hospital Nurses from ComfortWear' · angle: nurse x Holiday Sale gifts · copy: stefanbrain
+- U6_P02 · traveler · 'A Public Apology to Travelers from ComfortWear' · angle: traveler x Holiday Sale gifts · copy: stefanbrain
+- U6_P03 · nurse · 'Hi everyone,' · angle: nurse x Holiday Sale gifts · copy: stefanbrain
+- U6_P04 · traveler · 'Hi everyone,' · angle: traveler x Holiday Sale gifts · copy: stefanbrain
+- U6_P05 · nurse · 'Podiatrists Recommend This $59.95 Shoe To Nurses On 12-Hour Shifts' · angle: nurse x Holiday Sale gifts · copy: stefanbrain
+- U6_P06 · traveler · 'The $59.95 Shoe Travelers Pack For 20,000 Steps On Cobblestones' · angle: traveler x Holiday Sale gifts · copy: stefanbrain
+- U6_P07 · nurse · 'Built For 12-Hour Shifts' · angle: nurse x Holiday Sale gifts · copy: stefanbrain
+- U6_P08 · traveler · 'Built For 20,000 Steps' · angle: traveler x Holiday Sale gifts · copy: stefanbrain
+- U6_P09 · nurse · '12-Hour Shifts?\nMeet Cloud Comfort.' · angle: nurse x Holiday Sale gifts · copy: stefanbrain
+- U6_P10 · traveler · '20,000 Steps A Day?\nMeet Cloud Comfort.' · angle: traveler x Holiday Sale gifts · copy: stefanbrain
+
+## 2026-W49-hsa10 (10)
+
+- HS_Q01 · nurse · 'can I use my FSA on...' · angle: nurse x Holiday Sale gifts · copy: stefanbrain
+- HS_Q02 · active_retiree · 'HSA/FSA ELIGIBLE' · angle: active_retiree x Holiday Sale gifts · copy: stefanbrain
+- HS_Q03 · nurse · 'Use FSA money before Dec 31 on work shoes!' · angle: nurse x Holiday Sale gifts · copy: stefanbrain
+- HS_Q04 · nurse · 'Can we use our FSA on those work shoes?' · angle: nurse x Holiday Sale gifts · copy: stefanbrain
+- HS_Q05 · gift_for_her · 'Your FSA Covers:' · angle: gift_for_her x Holiday Sale gifts · copy: stefanbrain
+- HS_Q06 · plus_size · 'Yes, Your FSA Covers These' · angle: plus_size x Holiday Sale gifts · copy: stefanbrain
+- HS_Q07 · active_retiree · '$350 vs $59.95' · angle: active_retiree x Holiday Sale gifts · copy: stefanbrain
+- HS_Q08 · traveler · "Don't Lose Your FSA" · angle: traveler x Holiday Sale gifts · copy: stefanbrain
+- HS_Q09 · nurse · 'FSA Deadline Reminder' · angle: nurse x Holiday Sale gifts · copy: stefanbrain
+- HS_Q10 · active_retiree · 'How to Use Your HSA/FSA on Comfort Shoes' · angle: active_retiree x Holiday Sale gifts · copy: stefanbrain
+
+## 2026-W49-hsa-holiday (20)
+
+- HH_A01 · nurse · 'ATTENTION NURSES' · angle: HSA/FSA + Holiday Sale · copy: stefanbrain
+- HH_A02 · cna_caregiver · 'CNAs & CAREGIVERS' · angle: Holiday Sale · copy: stefanbrain
+- HH_A03 · teacher · 'FOR TEACHERS' · angle: Holiday Sale · copy: stefanbrain
+- HH_A04 · retail_warehouse · 'RETAIL & WAREHOUSE WORKERS' · angle: Holiday Sale · copy: stefanbrain
+- HH_A05 · traveler · 'Walking Disney This Holiday?' · angle: Holiday Sale · copy: stefanbrain
+- HH_A06 · traveler · "Walking Europe's Cobblestones?" · angle: Holiday Sale · copy: stefanbrain
+- HH_A07 · plus_size · 'For Plus-Size Women:' · angle: HSA/FSA + Holiday Sale · copy: stefanbrain
+- HH_A08 · active_retiree · 'Women 55+ With Heel Pain:' · angle: HSA/FSA · copy: stefanbrain
+- HH_A09 · active_retiree · 'FOR ACTIVE WOMEN OVER 65' · angle: Holiday Sale · copy: stefanbrain
+- HH_A10 · walker_weightloss · 'MADE FOR DAILY WALKERS' · angle: Holiday Sale · copy: stefanbrain
+- HH_A11 · gift_for_her · 'ONE FOR MOM. ONE FOR YOU.' · angle: Holiday Sale · copy: stefanbrain
+- HH_A12 · nurse · 'NURSES: MANY FSA PLANS EXPIRE DEC 31' · angle: HSA/FSA · copy: stefanbrain
+- HH_A13 · active_retiree · 'HSA/FSA Eligible: Comfort for Retirees' · angle: HSA/FSA · copy: stefanbrain
+- HH_A14 · plus_size · "Plus-Size: Many FSA Plans Don't Roll Over" · angle: HSA/FSA · copy: stefanbrain
+- HH_A15 · gift_for_her · 'Give Mom Comfort This Holiday' · angle: HSA/FSA · copy: stefanbrain
+- HH_A16 · cna_caregiver · 'Caregivers: Spend Expiring FSA Dollars' · angle: HSA/FSA + Holiday Sale · copy: stefanbrain
+- HH_A17 · traveler · 'Calling All Travelers:' · angle: HSA/FSA + Holiday Sale · copy: stefanbrain
+- HH_A18 · nurse · "Nurses: We're Sorry It Took This Long." · angle: Holiday Sale · copy: stefanbrain
+- HH_A19 · active_retiree · 'Women Over 60:' · angle: Holiday Sale · copy: stefanbrain
+- HH_A20 · nurse · 'Nurses: Before Dec 31' · angle: HSA/FSA · copy: stefanbrain
+
 ## 2026-W49-fri (40)
 
 - W49_01_dryerase_break_room · nurse · 'Hour 8: sneakers packed flat.' · angle: Nurse PF heel pain at hour 8 -> foam collapses by afternoon, arch that holds (mechanism); emotion: dread of the walk to the car · copy: stefanbrain
