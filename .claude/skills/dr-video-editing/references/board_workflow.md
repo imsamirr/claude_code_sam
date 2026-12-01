@@ -28,7 +28,7 @@ WHERE "V-Editor" = 'Claude' AND "Stage" IN ('To Do', 'Under Revision', 'Ready to
 If local masters are gone (fresh container), re-render them from the committed EDL (`engine4.py <H> && deliver.py <H>`). The footage comes back with `library_pull.py`, the TikTok sources with `tt_pull.sh` from tiktok/sources.tsv, and gen/ clips from their Atria/Kie URLs (gen/*_urls.json).
 
 ## Notion comment template (In Review)
-"Ready for review: <review link>. Hooks: H1 … / H2 … / H3 …. Length m:ss. Decisions: … Needs before launch: creator licences (list in out/<CODE>_H1_asset_sources.csv), claims to confirm: …"
+"Ready for review: <review link> (the platform plays a small compressed preview; the master is 1080x1920 and goes to Drive at Ready to Launch). Hooks: H1 … / H2 … / H3 …. Length m:ss. Decisions: … Needs before launch: creator licences (list in out/<CODE>_H1_asset_sources.csv), claims to confirm: …"
 
 ## Nightly dispatcher (9:58 PM America/New_York, fires into the "ComfortWear - Full Video Editor" thread)
 Scheduled task "Daily video edit board check (Claude)" fires into the parent thread session_01Mp8pTth9qyVHRkCt1XCzuL. That thread is the **dispatcher**: it does not edit videos itself. It:

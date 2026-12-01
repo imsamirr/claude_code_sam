@@ -1,0 +1,7 @@
+- date: 2026-12-01
+- task: COM429 (v2 reviewed: "All good")
+- source: chat
+- quote: "All good, but I realized majority of the clips used were internal asset clips. Moving forward, you have my full permission to use tiktok/youtube content if needed" + "Can you upload into the google drive folder with the upscaled version"
+- fix: COM429 v2 masters (1080x1920) and SRTs uploaded to the Drive folder "COM429 - If you want to avoid assisted living"; ads marked approved on the platform.
+- rule: Creator content from TikTok and YouTube is approved as a footage source whenever it shows the line better than the owned library. Do not default to the library because it is easy: COM429 v2 was 89 library shots of 129. Mix real creator UGC in for authenticity (pain, competitor shoes, real settings), keep the owned library for our product. Keep listing every creator clip in the asset sheet. Interpretation (mine): the user accepts the use of these clips, so stop raising licences as a launch blocker in every delivery; one line in the asset sheet is enough. Still never bypass a platform's bot checks to download.
+- scope: all video tasks
