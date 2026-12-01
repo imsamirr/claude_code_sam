@@ -2245,6 +2245,86 @@
     "u6_pills": {
       "file": "reference/benchmarks/u6_pills.jpg",
       "use_for": "USER-SENT FORMAT ref 2026-12-01 (Mellow): purple starry gradient top, white wordmark, huge white 2-line headline, product floating on a white cloud, 4 rounded outline callout pills around it, purple bottom offer bar with arrow. Recreate the layout only; never their brand, product, claims (no 'sold out', 'we lied', 'ends in 24 hours', 'today only', 'migraine-free', 'most viral')."
+    },
+    "rv1201_w_four_panel_story": {
+      "file": "reference/benchmarks/rv1201_w_four_panel_story.jpg",
+      "use_for": "W49-tue LAYOUT ref (Bumpy Cuddles (bedding), 40d, wellness growth rank 32 (+51), Atria 2026-12-01): four_panel_photo_story_small_label_tags. Recreate the layout only; never their brand, words, claims or product."
+    },
+    "rv1201_taped_polaroids": {
+      "file": "reference/benchmarks/rv1201_taped_polaroids.jpg",
+      "use_for": "W49-tue LAYOUT ref (Atria template (Hims, men's health), template, proven reference set, Atria 2026-12-01): taped_snapshot_pair_tape_labels_dash_captions_button. Recreate the layout only; never their brand, words, claims or product."
+    },
+    "rv1201_ring_price_notes": {
+      "file": "reference/benchmarks/rv1201_ring_price_notes.jpg",
+      "use_for": "W49-tue LAYOUT ref (Dr. Sarah Clarke (copper bottle), 8d, Atria MCP UGC/post-it search, Atria 2026-12-01): overhead_ring_of_rivals_price_sticky_notes_hero_center. Recreate the layout only; never their brand, words, claims or product."
+    },
+    "rv1201_w_color_block_header": {
+      "file": "reference/benchmarks/rv1201_w_color_block_header.jpg",
+      "use_for": "W49-tue LAYOUT ref (Onecompress (knee sleeve), 13d, wellness growth rank 20 (+96), Atria 2026-12-01): color_block_header_giant_caps_small_twist_line_photo_button. Recreate the layout only; never their brand, words, claims or product."
+    },
+    "rv1201_w_audience_split_icons": {
+      "file": "reference/benchmarks/rv1201_w_audience_split_icons.jpg",
+      "use_for": "W49-tue LAYOUT ref (Cuurt (pickleball shoes), 18d, wellness growth rank 8 (+172), Atria 2026-12-01): audience_question_headline_two_photo_split_icon_trio_pill. Recreate the layout only; never their brand, words, claims or product."
+    },
+    "rv1201_w_numbered_colorway_column": {
+      "file": "reference/benchmarks/rv1201_w_numbered_colorway_column.jpg",
+      "use_for": "W49-tue LAYOUT ref (VIVAIA (women's flats), 10-12d, wellness growth rank 1 and 2 (+381 / +319), Atria 2026-12-01): numbered_circles_handwritten_color_names_curved_arrows_product_column. Recreate the layout only; never their brand, words, claims or product."
+    },
+    "rv1201_w_question_photo_seal": {
+      "file": "reference/benchmarks/rv1201_w_question_photo_seal.jpg",
+      "use_for": "W49-tue LAYOUT ref (OrthoFlexx (insoles), 32d, wellness growth rank 16 (+128), Atria 2026-12-01): question_headline_top_photo_card_round_seal_caption_strip. Recreate the layout only; never their brand, words, claims or product."
+    },
+    "rv1201_chalkboard_diagram": {
+      "file": "reference/benchmarks/rv1201_chalkboard_diagram.jpg",
+      "use_for": "W49-tue LAYOUT ref (Sproutly (reflux supplement), 181d, proven (Atria MCP 60d+), Atria 2026-12-01): chalkboard_anatomy_sketch_dash_list_arrow_cta. Recreate the layout only; never their brand, words, claims or product."
+    },
+    "rv1201_red_circle_story": {
+      "file": "reference/benchmarks/rv1201_red_circle_story.jpg",
+      "use_for": "W49-tue LAYOUT ref (Southern Ready Families (prep product), 1d, Atria MCP UGC/post-it search (new), Atria 2026-12-01): candid_story_scene_red_marker_circle_note_on_object. Recreate the layout only; never their brand, words, claims or product."
+    },
+    "rv1201_hand_carry_pair": {
+      "file": "reference/benchmarks/rv1201_hand_carry_pair.jpg",
+      "use_for": "W49-tue LAYOUT ref (Patara Shoes (leather slip-ons), 16d, Atria MCP seasonal search, Atria 2026-12-01): hand_carried_pair_giant_serif_top_condensed_offer_bottom. Recreate the layout only; never their brand, words, claims or product."
+    },
+    "rv1201_r_hike_cant_finish_cooking": {
+      "file": "reference/benchmarks/rv1201_r_hike_cant_finish_cooking.jpg",
+      "use_for": "W49-tue LAYOUT ref (HIKE Footwear (core competitor), 0d active, new since 11-27, Atria 2026-12-01): moment_question_headline_product_check_grid_kitchen_scene. Recreate the layout only; never their brand, words, claims or product."
+    },
+    "rv1201_r_stepprs_notebook_compare": {
+      "file": "reference/benchmarks/rv1201_r_stepprs_notebook_compare.jpg",
+      "use_for": "W49-tue LAYOUT ref (Stepprs (core competitor), 0d active, 4 variants live, new since 11-27, Atria 2026-12-01): handwritten_notebook_page_them_vs_us_red_circled_labels. Recreate the layout only; never their brand, words, claims or product."
+    },
+    "rv1201_r_hike_word_doc_wordart": {
+      "file": "reference/benchmarks/rv1201_r_hike_word_doc_wordart.jpg",
+      "use_for": "W49-tue LAYOUT ref (HIKE Footwear (core competitor), 7d active, new since 11-27, Atria 2026-12-01): word_processor_window_wordart_flyer_tilted_product_speech_bubble. Recreate the layout only; never their brand, words, claims or product."
+    },
+    "rv1201_r_hike_30_day_program_timeline": {
+      "file": "reference/benchmarks/rv1201_r_hike_30_day_program_timeline.jpg",
+      "use_for": "W49-tue LAYOUT ref (HIKE Footwear (core competitor), 1d active, new since 11-27, Atria 2026-12-01): day_by_day_guarantee_timeline_rows_product_right_footer_band. Recreate the layout only; never their brand, words, claims or product."
+    },
+    "rv1201_g_orthofit_new_shape_not_size": {
+      "file": "reference/benchmarks/rv1201_g_orthofit_new_shape_not_size.jpg",
+      "use_for": "W49-tue LAYOUT ref (OrthoFit Store (angle rival), 112d active, angle-gap ref, Atria 2026-12-01): myth_vs_fix_two_stacked_diagram_cards_topdown_shoe_right. Recreate the layout only; never their brand, words, claims or product."
+    },
+    "rv1201_g_wearstand_notification_20000_steps": {
+      "file": "reference/benchmarks/rv1201_g_wearstand_notification_20000_steps.jpg",
+      "use_for": "W49-tue LAYOUT ref (WearStand (angle rival), 0d active, new since 11-27, angle-gap ref, Atria 2026-12-01): single_ios_message_banner_question_over_crossed_legs_studio. Recreate the layout only; never their brand, words, claims or product."
+    },
+    "rv1201_w_another_candle": {
+      "file": "reference/benchmarks/rv1201_w_another_candle.jpg",
+      "use_for": "W49-tue LAYOUT ref (Vsock (compression socks), 12d, wellness growth rank 5 (+215), Atria 2026-12-01): rejected_generic_gift_object_ribbon_headline_product_front_caption_pill. Recreate the layout only; never their brand, words, claims or product."
+    },
+    "rv1201_w_pastel_legs_callout": {
+      "file": "reference/benchmarks/rv1201_w_pastel_legs_callout.jpg",
+      "use_for": "W49-tue LAYOUT ref (Feetures (running socks), 10d, wellness growth rank 14 (+144), Atria 2026-12-01): pastel_field_two_word_gradient_headline_legs_in_air_single_callout. Recreate the layout only; never their brand, words, claims or product."
+    },
+    "rv1201_to_me_gift_tag": {
+      "file": "reference/benchmarks/rv1201_to_me_gift_tag.jpg",
+      "use_for": "W49-tue LAYOUT ref (Juicy Couture (handbags), 20d, rising (Atria MCP rising, Apparel), Atria 2026-12-01): kraft_gift_tag_message_ribboned_product_pastel_boxes. Recreate the layout only; never their brand, words, claims or product."
+    },
+    "rv1201_bench_chalkboard": {
+      "file": "reference/benchmarks/rv1201_bench_chalkboard.jpg",
+      "use_for": "W49-tue LAYOUT ref (Grönanda (barefoot winter boots), 12d, seasonal (Atria MCP seasonal search), Atria 2026-12-01): entryway_bench_colorway_lineup_tabletop_chalkboard_checks. Recreate the layout only; never their brand, words, claims or product."
     }
   },
   "benchmarks_note": "User 2026-10-13: 'the quality is not good, use these statics as references; you should know the benchmark'. Every concept sets 'benchmark' to the closest key; generate.py attaches that image as a style/quality reference.",

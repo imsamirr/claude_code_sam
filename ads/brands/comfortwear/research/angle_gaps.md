@@ -225,3 +225,44 @@ Verdicts this run:
 - **Winter / cold / wet: GAP, rising** (197 ads, 114 new; Footstr 85, OrthoFit 35 vs our 20). Tested: W49_32 (home health aide on a wet porch, ref OrthoFit winter boot), plus winter scenes W49_21/35/36. Approved "slip-resistant grip" only, never fall prevention.
 - Guarantee headline (677 vs 30): still open; W49_23 and W49_30 carry a guarantee line. Next run candidate.
 - Fall / balance (520), scarcity (227), BOGO (421): skip (fall-prevention claims, no confirmed stock facts, BOGO is not our offer). No reason-why/scarcity/counterfeit concept this batch, so nothing needs confirmation.
+
+## 2026-12-01: 2,291 ads from 17 brands (Hike 97, Stepprs 157, Footstr 156, Orthofeet 149, Kuru 128, Vionic 147, OrthoFit 165, Snibbs 109, Clove 81, WearStand 157, Bright 19, Musabela 152, Armadilo 105, Konjoun 194, Stryde 187, Foamr 124, Viasox 164; 564 new since 11-27). Fresh wide pull (11:09 UTC). Keyword tags on title+body; weight = days running x (1.5 if active). "Ours" = all weeks/*/concepts.json headlines+angles (1,094 concepts, 70 files). The keyword map is not stored in the repo, so it was rebuilt this run and calibrated on the 11-27 file (most rows within 5% of the 11-27 table; guarantee, hands-free and neuropathy match less tightly); the number in brackets is 11-27 re-tagged with the same map, so compare against that, not the 11-27 table. "Pushing it" groups creator ads under the brand. New rows this run: cozy / indoor, cooking / kitchen at home.
+
+| Angle | Ads | Weight | Pushing it (ads) | New since 11-27 | Ours |
+|---|---|---|---|---|---|
+| Nurse / 12h shifts | 398 (416) | 33,252 | Stryde 93, Snibbs 86, Musabela 62, Stepprs 60 | 61 | 347 |
+| Plantar fasciitis / heel | 225 (227) | 26,356 | Kuru 117, Stepprs 54, Foamr 32, Footstr 12 | 65 | 90 |
+| Knee / hip / back | 432 (442) | 22,680 | Stryde 182, WearStand 76, Konjoun 71, Footstr 41 | 126 | 40 |
+| Guarantee headline | 752 (754) | 40,566 | Konjoun 143, Stepprs 113, Snibbs 109, Stryde 97 | 202 | 30 |
+| Morning first steps | 92 (98) | 21,687 | Stepprs 58, Hike 12, Konjoun 9, Kuru 5 | 14 | 17 |
+| Fall / balance | 494 (523) | 23,047 | Snibbs 109, Stryde 99, Konjoun 52, Armadilo 46 | 88 | 89 |
+| BOGO / buy N | 434 (434) | 23,446 | Stryde 186, Musabela 60, Viasox 53, Konjoun 41 | 106 | 19 |
+| Bunions / toe box | 364 (364) | 9,614 | Musabela 149, OrthoFit 121, Hike 39, Armadilo 29 | 94 | 30 |
+| Doctor / podiatrist | 284 (270) | 10,240 | Musabela 84, WearStand 77, Footstr 35, Konjoun 32 | 76 | 7 |
+| Scarcity / sold out | 175 (169) | 12,192 | Stepprs 79, Konjoun 40, WearStand 13, Footstr 12 | 74 | 7 |
+| Age call-out 60+ | 70 (87) | 2,869 | OrthoFit 30, Armadilo 22, Konjoun 12, Hike 6 | 13 | 53 |
+| Hands-free | 36 (43) | 828 | Hike 12, OrthoFit 9, Snibbs 7, Armadilo 4 | 7 | 5 |
+| Swelling | 122 (152) | 1,470 | Viasox 101, OrthoFit 9, Armadilo 6, Hike 3 | 23 | 55 |
+| HSA/FSA | 86 (80) | 2,372 | WearStand 83, Kuru 3 | 55 | 46 |
+| Holiday gifting | 28 (30) | 722 | Footstr 16, Hike 4, Viasox 4, Bright 1 | 5 | 24 |
+| Winter / cold / wet | 154 (175) | 2,168 | Footstr 65, OrthoFit 33, Bright 14, Konjoun 14 | 69 | 20 |
+| Heavier / plus-size | 3 (5) | 35 | Musabela 2, Hike 1 | 1 | 115 |
+| Neuropathy | 116 (111) | 2,146 | Footstr 65, Viasox 32, Konjoun 7, Stepprs 3 | 52 | 13 |
+| Grandkids | 3 (8) | 240 | OrthoFit 3 | 0 | 10 |
+| Walking group / club | 13 (17) | 200 | Hike 10, OrthoFit 3 | 2 | 5 |
+| Shopping cart / independence | 20 (26) | 1,128 | Konjoun 12, Hike 4, OrthoFit 3, Musabela 1 | 9 | 15 |
+| Travel | 42 (32) | 788 | OrthoFit 19, Vionic 12, WearStand 5, Viasox 3 | 17 | 272 |
+| Teacher | 2 (2) | 30 | Footstr 1, WearStand 1 | 0 | 24 |
+| Cozy / indoor / house shoe (new row) | 15 | 737 | Konjoun 12, Footstr 1, Hike 1, Vionic 1 | 11 | 1 |
+| Cooking / kitchen at home (new row) | 21 | 682 | Konjoun 7, Footstr 6, Snibbs 4, WearStand 4 | 2 | 10 |
+
+Verdicts this run:
+- **Guarantee as the headline: GAP, the largest by weight** (752 ads, weight 40,566, 202 new; Konjoun 143, Stepprs 113, Snibbs 109, Stryde 97 vs our 30, and ours carry it as a line, not the lead). Ref `rv1201_g_stryde_or_its_free_guarantee.jpg` (Stryde "Cut knee pain by 50% or it's FREE", 208d active). Ours must be the 30-day money-back guarantee as written; no "or it's free", no pain-reduction percentage. Tested: T49_14 (server, 30-day wear test timeline, guarantee is the headline)
+- **Bunions / toe box: GAP** (364 ads, 94 new; Musabela 149, OrthoFit 121, Hike 39 vs our 30). Ref `rv1201_g_orthofit_new_shape_not_size.jpg` (OrthoFit "You don't need a new size. You need a new shape.", 112d active, myth-vs-shape diagram). Approved wording: wide toe box, stretch knit; never extra-wide / fits everyone, no bunion correction. Tested: T49_15 (traveler who sizes up before trips; wide toe box + stretch knit only)
+- **Doctor / podiatrist lead (+ HSA/FSA): GAP, still** (284 ads, 76 new vs our 7; WearStand launched "Podiatrist-approved. HSA/FSA eligible." again at 0d, and 55 of its 86 HSA/FSA ads are new). Ref `rv1201_g_wearstand_notification_20000_steps.jpg` (iMessage banner "20,000 steps a day?"). Ours: podiatrist-recommended (not "approved"), HSA/FSA eligible, no named doctor. Tested: T49_16 (nurse, FSA reminder banner + podiatrist-recommended, HSA/FSA chips)
+- **Cozy season / indoor shoe: rising, small** (15 ads, 11 new, mostly Konjoun; Hike's new "Cozy-season indoor shoes" static carries the words on the image, so the keyword count understates it). GAP candidate through the core-competitor ref `rv1201_r_hike_cozy_season_indoor.jpg`. Tested: not this batch (next-run candidate)
+- **Cooking / standing in the kitchen at home:** 21 ads by keyword (mostly work kitchens), but Hike's new on-image "Can't stand long enough to finish cooking?" (0d) is the home version and fits holiday cooking. GAP candidate, ref `rv1201_r_hike_cant_finish_cooking.jpg`. Tested: T49_11 (holiday cooking on kitchen tile, also the Hike answer)
+- Knee / hip / back (432 vs 40), winter / cold / wet (154 vs 20): still gaps by count, both tested in W49-fri (W49_30, W49_32); repeat only with a new format. Morning first steps (92 vs 17, 14 new) and hands-free (36 vs 5, 7 new): open but not rising; next-run candidates.
+- Skip: fall / balance (494; fall-prevention claim risk, Hike and Snibbs lead it), BOGO / buy N (434; not our offer), scarcity / sold out (175, Stepprs up to 79; needs a true stock fact), neuropathy (116; medical claim risk), reason-why / counterfeit (needs a true fact). No concept this run needs confirmation unless the main session picks one of these.
+- We lead and do not need more: nurse (347), travel (272), plus-size (115 vs 3 rival ads by keyword), age 60+ (53), swelling (55, stretch-knit wording only).
+- No reason-why, scarcity or counterfeit concept this batch, so nothing needs confirmation.
