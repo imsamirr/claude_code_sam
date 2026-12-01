@@ -1,0 +1,13 @@
+*Daily Tracking Update — 2026-12-01*
+
+*In Transit:* 273 orders
+*Newly Delivered:* 132 orders   ·   *Avg Delivery Time:* 9.9 days
+
+*Needs attention*
+:rotating_light: In Transit > 10 days: *57* orders
+:warning: Stuck in Customs: *6* orders
+Returned to sender: *2* orders
+Fulfilled But Not Shipped: *8* orders (label created, no carrier movement)
+No Tracking Numbers: *72* open orders
+
+:arrow_down: Full per-order lists in the CSV attached in this thread.
