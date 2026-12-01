@@ -54,18 +54,20 @@ SHOTS = {
  "H1": [(0, RAE, 5.0, {"keep": True}),                                                     # a white Hoka lifted next to the Japan suitcase
         ("you can pack", T + "jp_travel/lifeofjazz___7501236044692540694.mp4", 3.0, {}),   # Shibuya crossing
         ("I know that'll", KK, 35.5, {}),                                                  # a fan holding up her On Clouds (was the AI doctor)
-        ("but it is", NIC, 18.2, {})],                                                     # both shoes held up, soles to camera: "the design"
+        ("but it is", NIC, 20.5, {}),
+        ("It is the", KRI, 19.4, {})],                                                     # the Hoka itself: "the design",                                                     # both shoes held up, soles to camera: "the design"
  "H2": [(0, RAE, 14.0, {"keep": True}),                                                    # row of white sneakers by the suitcase
         ("for Japan because", T + "jp_travel/lifeofjazz___7501236044692540694.mp4", 3.0, {}),
         ("the best walking", KK, 35.5, {}),
         ("take them out", RAE, 31.5, {})],                                                 # hand lifts the Hoka away from the suitcase (was the AI doctor)
  "H3": [(0, T + "jp_travel/theglobaladventurist_7488853366542568746.mp4", 3.6, {"keep": True}),   # Haneda arrivals
         ("before flying to", RAE, 14.0, {}),
-        ("$160 running shoes", KRI, 2.9, {}),                                              # Hoka unboxing
+        ("$160 running shoes", KRI, 6.6, {}),                                              # Hoka unboxing
+        ("like Hokas or", NIC, 63.0, {}),
         ("You think you", KK, 35.5, {}),                                                   # (was the AI doctor)
         ("but you're setting", C8 + "nyc_pain/lifeonthewknd_7103879472721743150.mp4", 0.3, {})],  # sore foot being sprayed
- "P1": [(0, SHT, 47.8, {"keep": True}),                                                             # the Hokas on her feet
-        ("forward for forty", C8 + "nyc_run/velljko_7269622580766854446.mp4", 9.2, {"crop": (0.12, 0.36, 0.64, 0.64)}),     # runner heading out
+ "P1": [(0, ALX, 9.0, {"keep": True}),                                                    # a Hoka on foot, heel view
+        ("forward for forty", C8 + "nyc_run/velljko_7269622580766854446.mp4", 9.2, {"crop": (0.2, 0.46, 0.54, 0.54)}),     # runner heading out
         ("not for someone", T + "jp_kyoto/kayg.fit_7498855915282615582.mp4", 0.0, {}),     # walker under the torii
         ("steps across Japan.", T + "jp_train/ciramissa_7369605178770689288.mp4", 0.0, {}),  # Shinkansen arriving
         ("When you are", T + "jp_travel/dylannmahoney_7460633481379450130.mp4", 10.0, {}),  # Tokyo: Shibuya scramble
@@ -101,7 +103,7 @@ SHOTS = {
         ("surfaces get wet,", LBT, 10.2, {}),
         ("and covered in", KAA, 38.0, {}),                                                 # slush-covered sidewalk
         ("The massive soles", RSW, 15.5, {"crop": RSWC}),
-        ("make your feet", ALX, 9.0, {}),
+        ("make your feet", RAE, 43.0, {}),                                                # the thick Hoka sole held up
         ("wobbling over every", JIN, 3.0, {}),                                             # traveller lurching down the station stairs
         ("and putting strain", NU + "female going down in stairs in pain.MOV", 1.0, {}),   # (was the AI doctor)
         ("And the smooth,", TFF, 20.5, {}),
@@ -155,7 +157,7 @@ SHOTS = {
  "P7": [(0, L7 + "OSCS_Montage 02.mov", 1.0, {"keep": True}),                                    # the offer starts on the product
         ("sixty percent off", L7 + "OSCS_Montage 01.mov", 0.5, {}),
         ("plus free shipping.", OT + "picking up packed CW shoes outdoor.mp4", 5.0, {}),   # the delivered package
-        ("They are podiatrist-recommended,", A + "misc/Dr. Jesse BROLL/Just smiling to the camera 2.MP4", 1.0, {"crop": (0.0, 0.1, 0.7, 0.7)}),   # our own doctor b-roll, no name shown
+        ("They are podiatrist-recommended,", A + "misc/Dr. Jesse BROLL/Just smiling to the camera 2.MP4", 1.0, {"hx": 0.38}),   # our own doctor b-roll, no name shown
         ("and every pair", OT + "opening comfortwear shoebox.MOV", 4.0, {}),               # the Comfort Wear bag in the box
         ("thirty-day money-back guarantee.", L9 + "Larissa_Mom_Wearing shoes 01.MOV", 3.0, {}),
         ("Order a pair", OT + "female traveller putting on shoes.MOV", 1.0, {}),
@@ -188,6 +190,7 @@ def build_shots(hook):
             if "crop" in ex: fx["crop"] = ex["crop"]
             if "z" in ex: fx["zoom"] = (ex["z"], ex["z"] + 0.04)
             if "fy" in ex: fx["zc"] = (540, 1920 * ex["fy"])
+            if "hx" in ex: fx["fx"] = ex["hx"]                      # horizontal window on a 16:9 source (keeps a book title on the shelf out of frame)
             s = {"sec": sec, "w": w, "sb": f"{sec}_{k + 1:02d}", "src": src, "ss": ss, "fx": fx}
             if ex.get("keep"): s["keep"] = True
             if ex.get("super"): s["super"] = ex["super"]

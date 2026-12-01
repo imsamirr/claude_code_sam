@@ -77,3 +77,9 @@ ads/video/projects/com429/edit/vo3_v1/*.mp3
 ads/video/projects/com429/edit/vo3_v1/*.wav
 ads/video/projects/*/v1ref/
 ads/video/projects/*/edit/vo3/**/*.mp3
+
+# COM459 working media (v1 master from Drive, Atria downloads, alternate VO takes)
+ads/video/projects/*/v1/
+ads/video/projects/*/gen/atria/
+ads/video/projects/*/edit/vo3/take1/
+ads/video/projects/*/edit/vo3/*_heard.txt
