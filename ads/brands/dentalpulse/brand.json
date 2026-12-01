@@ -1585,6 +1585,86 @@
   "rv_w49_glass_panel_sale": {
    "file": "reference/benchmarks/rv_ref_w49_ret_glass_panel_sale.jpg",
    "use_for": "LAYOUT reference only (Sonic Dental 'Bis zu 30% sparen' (rivals pull 2026-11-27, 162d, top 18.4%): deep purple background, a frosted glass panel with a big two-line sale headline and a white button inside it, two products below, brand at the bottom). Recreate its structure for a DentalPULSE ad; never copy its words, product or brand."
+  },
+  "rv_ref_t49_tested_five_lineup": {
+   "file": "reference/benchmarks/rv_ref_t49_tested_five_lineup.jpg",
+   "use_for": "LAYOUT reference only (Honest Prepper Reviews 'We Tested 5 Emergency Water Filters — Only 1 Act' (inspiration pull 2026-12-01, water flosser query, 28d, top 10.2%): loud 2-line caps headline on dark bars (white line + red highlighted line) over a row of the tested products standing side by side outdoors; we move it to a bathroom shelf). Recreate its structure for a DentalPULSE ad; never copy its words, product or brand."
+  },
+  "rv_ref_t49_two_column_fixes_why": {
+   "file": "reference/benchmarks/rv_ref_t49_two_column_fixes_why.jpg",
+   "use_for": "LAYOUT reference only (Voraya 'Buy 2 Get 1 Free Ends Soon!' (inspiration pull 2026-12-01, blood sugar query, 9d, top 8.3%): white page: 2-line headline (black line, then a red line), two photo columns each with a dark title pill, left column green check rows, right column red X rows). Recreate its structure for a DentalPULSE ad; never copy its words, product or brand."
+  },
+  "rv_ref_t49_price_tag_objects": {
+   "file": "reference/benchmarks/rv_ref_t49_price_tag_objects.jpg",
+   "use_for": "LAYOUT reference only (Dr. Sarah Clarke - Wellness Expert '$45 Stanley cup that grows mold. $25 plastic bot' (inspiration pull 2026-12-01, water flosser query, 8d, top 5.6%): raw top-down phone photo of several similar objects on a wooden surface, each with a small handwritten paper tag beside it; no headline, the tags are the copy). Recreate its structure for a DentalPULSE ad; never copy its words, product or brand."
+  },
+  "rv_ref_t49_sorry_note_on_object": {
+   "file": "reference/benchmarks/rv_ref_t49_sorry_note_on_object.jpg",
+   "use_for": "LAYOUT reference only (Peachy Men 'Douche Less, Bottom More' (inspiration pull 2026-12-01, retainer cleaner query, 8d, top 6.1%): raw bathroom-sink phone photo: the old product stands on the sink edge with a yellow sticky note stuck on it carrying a short handwritten break-up message; nothing else). Recreate its structure for a DentalPULSE ad; never copy its words, product or brand."
+  },
+  "rv_ref_t49_book_highlighted_paragraph": {
+   "file": "reference/benchmarks/rv_ref_t49_book_highlighted_paragraph.jpg",
+   "use_for": "LAYOUT reference only (Balmbare US 'Learn More' (inspiration pull 2026-12-01, supplement for seniors query, 31d, top 2.4%): close photo of an open paperback page on a wooden surface, one paragraph marked with a highlighter, and a white label box over the page with a 3-line bold headline). Recreate its structure for a DentalPULSE ad; never copy its words, product or brand."
+  },
+  "rv_ref_t49_macro_half_split_button": {
+   "file": "reference/benchmarks/rv_ref_t49_macro_half_split_button.jpg",
+   "use_for": "LAYOUT reference only (Icy Bear Dental 'Back in Stock. Whiter Teeth Fast.' (inspiration pull 2026-12-01, teeth whitening query, 20d, top 11.1%): pale page: 2-line bold navy headline, one small grey sub line, a big macro photo of teeth where one is stained and its neighbour clean, the product below, a rounded button at the bottom). Recreate its structure for a DentalPULSE ad; never copy its words, product or brand."
+  },
+  "rv_ref_t49_diagnosis_checklist_card": {
+   "file": "reference/benchmarks/rv_ref_t49_diagnosis_checklist_card.jpg",
+   "use_for": "LAYOUT reference only (Ventamin 'Formulated by dermatologist Dr Ingky' (inspiration pull 2026-12-01, oral care query, 42d, top 1.0%): real photo of a woman checking her face at a mirror; a white rounded card on the right with a small colored tag, a big 2-line question, three checkbox lines, then 'Plan:' with a 2-line answer; product at the bottom of the card). Recreate its structure for a DentalPULSE ad; never copy its words, product or brand."
+  },
+  "rv_ref_t49_was_price_giant_number": {
+   "file": "reference/benchmarks/rv_ref_t49_was_price_giant_number.jpg",
+   "use_for": "LAYOUT reference only (PureFlow 'Black Friday: $9.99 Per Straw' (inspiration pull 2026-12-01, water flosser query, 8d, top 0.4%): photo background with a black/red headline bar at the top, a 'Was $X' line with the old price struck through, a giant black price, a small unit line, the product standing tall on the left, five stars and 'Rated 5 Star' bottom right). Recreate its structure for a DentalPULSE ad; never copy its words, product or brand."
+  },
+  "rv_ref_t49_gift_idea_letter_black": {
+   "file": "reference/benchmarks/rv_ref_t49_gift_idea_letter_black.jpg",
+   "use_for": "LAYOUT reference only (Oralux 'Early Black Friday: 55% Off + 2 Gifts' (inspiration pull 2026-12-01, teeth whitening query, 7d, top 7.6%): black top half with a red-orange headline line between two gift icons and three short white paragraphs like a note from the brand, a script sign-off, then the product on a white block with a slanted price tag). Recreate its structure for a DentalPULSE ad; never copy its words, product or brand."
+  },
+  "rv_ref_t49_bill_or_you_could": {
+   "file": "reference/benchmarks/rv_ref_t49_bill_or_you_could.jpg",
+   "use_for": "LAYOUT reference only (Pawira 'Black Friday — 50% OFF + Free Shipping' (inspiration pull 2026-12-01, denture cleaner query, 14d, top 11.6%): black tile: a printed bill/receipt photo at the top with itemised lines and a TOTAL, one white line under it ('or you could just...'), the product in the middle, an orange offer line and a small grey terms line at the bottom). Recreate its structure for a DentalPULSE ad; never copy its words, product or brand."
+  },
+  "rv_ref_t49_blaming_x_its_y_callouts": {
+   "file": "reference/benchmarks/rv_ref_t49_blaming_x_its_y_callouts.jpg",
+   "use_for": "LAYOUT reference only (Herbal Roots Journal 'Support Your Kidneys Naturally' (inspiration pull 2026-12-01, denture cleaner query, 12d, top 14.3%): cream page: bold green 2-line headline ('You've been blaming X.' + smaller 'It's Y.'), a centered subject with three thin callout labels pointing at parts of it, products bottom right, a solid dark bar with one white line at the bottom (the reference uses a line drawing; we use a real photo)). Recreate its structure for a DentalPULSE ad; never copy its words, product or brand."
+  },
+  "rv_ref_t49_bought_for_kept_for_circle": {
+   "file": "reference/benchmarks/rv_ref_t49_bought_for_kept_for_circle.jpg",
+   "use_for": "LAYOUT reference only (Menopause And Me 'Bought This For My Belly. Kept It For My Hips.' (inspiration pull 2026-12-01, bad breath query, 10d, top 13.6%): real close photo with two stacked text boxes at the top (white box with black text, blue box with white text), a hand-drawn red circle and a red arrow on the subject, the product bottom right). Recreate its structure for a DentalPULSE ad; never copy its words, product or brand."
+  },
+  "rv_ref_t49_before_after_question_stack": {
+   "file": "reference/benchmarks/rv_ref_t49_before_after_question_stack.jpg",
+   "use_for": "LAYOUT reference only (Absolut Pet India 'Vet Approved Chews\n★★★★★ (4.95/5)' (inspiration pull 2026-12-01, teeth whitening query, 12d, top 7.1%): solid green field: two round photos on the left labelled BEFORE and AFTER, the product pouch top right, then three stacked red label bars each with a short white question and a final dark bar with the answer line). Recreate its structure for a DentalPULSE ad; never copy its words, product or brand."
+  },
+  "rv_ref_t49_story_question_typed_answers": {
+   "file": "reference/benchmarks/rv_ref_t49_story_question_typed_answers.jpg",
+   "use_for": "LAYOUT reference only (The Stack 'Pure Magnesium + Glycine for Relaxation, Recover' (inspiration pull 2026-12-01, sleep apnea snoring query, 9d, top 4.2%): phone story screenshot: story header, a white question sticker ('What makes your X better than others?'), the product on the left, and three numbered answers typed in monospace on black bars down the right). Recreate its structure for a DentalPULSE ad; never copy its words, product or brand."
+  },
+  "rv_ref_t49_no_subscription_was_now_list": {
+   "file": "reference/benchmarks/rv_ref_t49_no_subscription_was_now_list.jpg",
+   "use_for": "LAYOUT reference only (PRFCT Hydration 'BLACK FRIDAY: NOW AS LOW AS $31/BAG' (inspiration pull 2026-12-01, water flosser query, 18d, top 4.5%): warm cream page with an orange splash: a black tag bar at the top ('SALE: NO SUBSCRIPTION REQUIRED'), a 'Was $X' line and a big orange price, a bullet list of six short facts, the product on the right, one small line at the bottom). Recreate its structure for a DentalPULSE ad; never copy its words, product or brand."
+  },
+  "rv_ref_t49_future_self_curves": {
+   "file": "reference/benchmarks/rv_ref_t49_future_self_curves.jpg",
+   "use_for": "LAYOUT reference only (New Chapter 'Build it so you can keep it' (inspiration pull 2026-12-01, teeth whitening query, 12d, top 11.0%): soft lilac page with white curved shapes: a large real photo of a grey-haired woman in a curved frame, one short white sentence bottom left ('Your 70-year-old self will thank you'), the product bottom right, a small brand mark). Recreate its structure for a DentalPULSE ad; never copy its words, product or brand."
+  },
+  "rv_ref_t49_approved_box_feature_panel": {
+   "file": "reference/benchmarks/rv_ref_t49_approved_box_feature_panel.jpg",
+   "use_for": "LAYOUT reference only (Saatva 'Healthy spinal alignment in any sleep position. ' (inspiration pull 2026-12-01, sleep apnea snoring query, 14d, top 5.5%): split tile: left a real room photo with the product and a white box top-left carrying 3 lines ('APPROVED BY THE ... ASSOCIATION / FOR ...'); right a dark panel with five thin-line icons each with a short feature line). Recreate its structure for a DentalPULSE ad; never copy its words, product or brand."
+  },
+  "rv_ref_t49_zima_black_white_split": {
+   "file": "reference/benchmarks/rv_ref_t49_zima_black_white_split.jpg",
+   "use_for": "LAYOUT reference only (Zima Dental 'Award-winning. Rated 5*. FSA/HSA eligible.' (rivals pull 2026-12-01, 0d, top 15.2%): tile split vertically, black left half and white right half; a 2-line headline and a 2-line sub line centered across the split so the text changes colour at the seam (white on black, black on white); one product on each half; small brand mark at the bottom). Recreate its structure for a DentalPULSE ad; never copy its words, product or brand."
+  },
+  "rv_ref_t49_only_sale_black_circle": {
+   "file": "reference/benchmarks/rv_ref_t49_only_sale_black_circle.jpg",
+   "use_for": "LAYOUT reference only (Versed Skincare '25% OFF EVERYTHING' (inspiration pull 2026-12-01, skin care wrinkles query, 12d, top 5.9%): light grey studio tile: small spaced caps line at the top, a thin 2-3 word headline, a big solid black circle with white '25% OFF', products standing in a row along the bottom). Recreate its structure for a DentalPULSE ad; never copy its words, product or brand."
+  },
+  "rv_ref_t49_notes_app_sale_grid": {
+   "file": "reference/benchmarks/rv_ref_t49_notes_app_sale_grid.jpg",
+   "use_for": "LAYOUT reference only (Petunia Pickle Bottom 'Save Up to 50% TODAY!!' (inspiration pull 2026-12-01, supplement for seniors query, 20d, top 1.5%): iPhone Notes app screenshot: yellow 'Notes' back link and 'Done' at the top, a short typed note in a serif-like notes font, then small product photos pasted into the note in a loose grid). Recreate its structure for a DentalPULSE ad; never copy its words, product or brand."
   }
  },
  "scale_note": "Pod 132.5x110x85 mm (store spec). Bathroom only, never handheld (user, Oct 30 second round: rejected RV_18/19/20 and palm shots).",
