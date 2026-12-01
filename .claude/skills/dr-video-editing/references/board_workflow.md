@@ -30,6 +30,15 @@ If local masters are gone (fresh container), re-render them from the committed E
 ## Notion comment template (In Review)
 "Ready for review: <review link> (the platform plays a small compressed preview; the master is 1080x1920 and goes to Drive at Ready to Launch). Hooks: H1 … / H2 … / H3 …. Length m:ss. Decisions: … Needs before launch: creator licences (list in out/<CODE>_H1_asset_sources.csv), claims to confirm: …"
 
+## Platform decisions (Approve / Send notes buttons on the review platform, user request 2026-12-01)
+Each hook is approved or sent back on its own. The page writes on `ads/<AD-ID>`: `decision: "approved" | "changes_requested"`, `decided_at`, `decided_by`, `handled: false`, and sets `status` to `approved` or `revising`. It then fires the scheduled task "Review platform decision (Claude)" (trig_01VxgwpBzjbRQKTxwxWtSxcG, no schedule, wakes the dispatcher thread) through the page's Claude Code Remote connector; if that call is not available to the viewer, the nightly run picks the decision up. Undo clears `decision` while `handled` is not true.
+- **Masters go to Drive at In Review**, not at approval: `drive_deliver.py "<CODE> - <concept> (in review)" out/<CODE>_H{1,2,3}_final.mp4 out/<CODE>_H{1,2,3}.srt`. Editors do this before they report; the container that rendered the masters does not live long.
+- **Approved hook:** write `drive_url` (the folder link) and `handled: true` on its row, and comment on the Notion task with that hook's file link (`drive_folder.py links "<folder>"`). The approved file is frozen: later notes on other hooks never change it, even notes on the shared body. Say so when a body note arrives for a sibling hook.
+- **All current hooks of a code approved:** `drive_folder.py rename "<CODE> - <concept> (in review)" "<CODE> - <concept>"`, move the card to **Ready to Launch**, comment "Full versions are uploaded: <folder link>".
+- **Send notes (`changes_requested`):** start or reuse ONE child editor for the card with that hook's open notes only; the card goes to In Progress, Revision Round +1; the new version of that hook replaces its file in the "(in review)" folder. Set `handled: true` once the editor has the notes.
+- A card with some hooks approved and others in revision stays In Review / In Progress; it reaches Ready to Launch only when every hook is approved.
+- Dragging a card to Ready to Launch by hand still works and means "all hooks approved".
+
 ## Nightly dispatcher (9:58 PM America/New_York, fires into the "ComfortWear - Full Video Editor" thread)
 Scheduled task "Daily video edit board check (Claude)" fires into the parent thread session_01Mp8pTth9qyVHRkCt1XCzuL. That thread is the **dispatcher**: it does not edit videos itself. It:
 1. Consolidates the feedback inbox: merge every `feedback/*.md` into `references/feedback_ledger.md` (+ general rules into `house_style.md`), dedupe, move the merged files to `feedback/archive/`, bump "Last consolidated", commit + push.

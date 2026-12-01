@@ -6,6 +6,8 @@ https://claude.ai/artifact/SDqfxCRYqNgyitms2iK6ss (private to the owner; page so
 - `ads/<AD-ID>` (AD-ID = `<CODE>-<HOOK>-v<N>`, e.g. `COM369-H1-v2`; letters, digits, hyphens only):
   `{code: "COM369 H1", title, version: "v2", video_asset_id, video_url: "/_blob/<id>", notion_url, status: "in_review" | "revising" | "approved" | "superseded", added: ISO time}`
   The page lists in_review, revising and approved; superseded versions are hidden from the rail.
+  Decision fields, written by the page's Approve / Approve all / Send notes for revision / Undo buttons (per hook): `decision: "approved" | "changes_requested" | ""`, `decided_at`, `decided_by`, `handled` (I set true once acted on), `drive_url` (I set it; the page then shows "Download the full-quality files"). What I do with them: board_workflow.md, "Platform decisions".
+  Approve is disabled while the hook has open notes (mark them done, or send them). The page declares `mcp` for the Claude Code Remote connector with one tool, `fire_trigger`, to wake the dispatcher; when republishing with `capabilities`, restate the full set: `{assets: {}, db: {}, user: {scopes: ["profile"]}, mcp: {servers: [{server: "Claude Code Remote", tools: ["fire_trigger"]}]}}`.
 - `notes/<auto id>`: `{ad: AD-ID, t: seconds, text, status: "open" | "fixed" | "done", author: user id, created, reply}`. The user writes notes; I write `reply` + `status: "fixed"`; the user marks "done".
 
 ## Add a cut

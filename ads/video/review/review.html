@@ -73,6 +73,10 @@ textarea:focus,button:focus-visible{outline:2px solid var(--accent);outline-offs
 .reply b{color:var(--claude)}
 .link{font:inherit;font-size:12px;background:none;border:0;padding:0;color:var(--muted);text-decoration:underline;cursor:pointer}
 .empty{color:var(--muted);font-size:14px;padding:18px 8px}
+.decide{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:10px}
+.decide-state{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;min-width:0}
+.decide-state a{color:var(--ink);font-weight:600}
+.decide-btns{display:flex;flex-wrap:wrap;gap:8px}
 .banner{font-size:13px;color:var(--muted);padding:8px 10px;border:1px dashed var(--line);border-radius:8px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -80,7 +84,7 @@ textarea:focus,button:focus-visible{outline:2px solid var(--accent);outline-offs
 <div class="wrap">
   <header>
     <h1>WearOrtho Edit Review</h1>
-    <span class="sub">Pause on the frame, write what to change. Every note is pinned to its timecode, and Claude works through the open ones.</span>
+    <span class="sub">Pause on the frame, write what to change. Every note is pinned to its timecode. Approve a hook to get its full-quality file, or send its notes for revision.</span>
   </header>
   <div id="status" class="banner" hidden></div>
   <div class="grid">
@@ -98,6 +102,15 @@ textarea:focus,button:focus-visible{outline:2px solid var(--accent);outline-offs
       <div class="row">
         <span class="hint">Typing pauses the video and locks the timecode. Press Ctrl/⌘ + Enter to add.</span>
         <button class="btn primary" id="add" disabled>Add note</button>
+      </div>
+      <div class="decide" id="decide" hidden>
+        <div class="decide-state" id="decstate"></div>
+        <div class="decide-btns">
+          <button class="btn" id="undo" type="button" hidden>Undo</button>
+          <button class="btn" id="sendnotes" type="button">Send notes for revision</button>
+          <button class="btn" id="approveall" type="button" hidden>Approve all hooks</button>
+          <button class="btn primary" id="approve" type="button">Approve this hook</button>
+        </div>
       </div>
     </main>
     <aside class="panel notes" aria-label="Notes">
@@ -140,11 +153,66 @@ textarea:focus,button:focus-visible{outline:2px solid var(--accent);outline-offs
         list.append(b);
       }
     }
+    renderDecide();
   }
+
+  // Approve / send-for-revision, one hook at a time. Each hook (H1, H2, H3) is its own row, so some can be approved while others are revised.
+  const TRIG = "trig_01VxgwpBzjbRQKTxwxWtSxcG";        // "Review platform decision (Claude)": wakes the dispatcher thread
+  const codeOf = (a) => String(a.code || a.id).split(" ")[0];
+  const openOn = (a) => allNotes.filter(n => n.ad === a.id && n.status === "open").length;
+  const live = () => cur && (ads.find(x => x.id === cur.id) || cur);
+  const siblings = (a) => ads.filter(x => codeOf(x) === codeOf(a) && (x.status || "in_review") === "in_review");
+  function renderDecide() {
+    const box = $("decide"), a = live();
+    if (!a || !db) { box.hidden = true; return; }
+    box.hidden = false;
+    const st = a.status || "in_review", open = openOn(a), sibs = siblings(a), state = $("decstate");
+    state.textContent = "";
+    if (st === "approved") {
+      state.append(el("span", "state done", "Approved"));
+      const dl = safeUrl(a.drive_url);
+      if (dl) { const l = el("a", null, "Download the full-quality files"); l.href = dl; l.target = "_blank"; l.rel = "noopener"; state.append(l); }
+      else state.append(el("span", null, "Claude uploads the 1080p file to Drive and posts the link on the Notion task."));
+    } else if (st === "revising") {
+      state.append(el("span", "state fixed", "In revision"), el("span", null, "Claude is working through this hook's open notes."));
+    } else {
+      state.append(el("span", null, open ? open + " open note" + (open > 1 ? "s" : "") + " on this hook. Send them for revision, or mark them done to approve." : "No open notes on this hook."));
+    }
+    const reviewing = st === "in_review";
+    $("approve").hidden = !reviewing; $("approve").disabled = open > 0;
+    $("sendnotes").hidden = !reviewing; $("sendnotes").disabled = open === 0;
+    $("approveall").hidden = !reviewing || sibs.length < 2; $("approveall").disabled = sibs.some(x => openOn(x) > 0);
+    $("approveall").textContent = "Approve all " + sibs.length + " hooks of " + codeOf(a);
+    $("undo").hidden = reviewing || !a.decision || a.handled === true;
+  }
+  let deciding = false;
+  async function decide(kind, targets) {
+    if (!db || deciding || !targets.length) return;
+    deciding = true; const at = new Date().toISOString();
+    const patch = kind === "undo" ? { decision: "", handled: false, status: "in_review" }
+      : { decision: kind, decided_at: at, decided_by: me, handled: false, status: kind === "approved" ? "approved" : "revising" };
+    try { for (const a of targets) await db.doc("ads/" + a.id).update(patch); }
+    catch (e) { deciding = false; status("That didn't save. Try again in a moment."); return; }
+    deciding = false;
+    if (kind === "undo") { status("Undone. The hook is back in review."); return; }
+    poke(targets.map(a => a.id).join(", ") + (kind === "approved" ? " approved" : " sent for revision"));
+  }
+  async function poke(text) {
+    let told = false;
+    try {
+      const mcp = await window.claude?.use("mcp");
+      if (mcp) { await mcp.callTool("Claude Code Remote", "fire_trigger", { trigger_id: TRIG, text }); told = true; }
+    } catch (e) {}
+    status(told ? "Saved. Claude has been told and starts on it now." : "Saved. Claude picks this up at the 10 PM check. To start it sooner, tell Claude in the chat.");
+  }
+  $("approve").onclick = () => { const a = live(); if (a) decide("approved", [a]); };
+  $("approveall").onclick = () => { const a = live(); if (a) decide("approved", siblings(a)); };
+  $("sendnotes").onclick = () => { const a = live(); if (a) decide("changes_requested", [a]); };
+  $("undo").onclick = () => { const a = live(); if (a) decide("undo", [a]); };
 
   function selectFromHash() {
     const id = decodeURIComponent((location.hash || "").slice(1));
-    const a = ads.find(x => x.id === id) || ads.find(x => (x.status || "in_review") === "in_review") || ads[0];
+    const a = ads.find(x => x.id === id) || (cur && ads.find(x => x.id === cur.id)) || ads.find(x => (x.status || "in_review") === "in_review") || ads[0];   // stay on the open ad when its status changes
     if (!a) return;
     if (!cur || cur.id !== a.id) openAd(a);
     renderAds();
