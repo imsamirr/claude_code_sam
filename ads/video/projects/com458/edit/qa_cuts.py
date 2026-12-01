@@ -34,7 +34,7 @@ for b in bounds:
     for k in range(b - 2, b + 2):
         if 0 <= k < n:
             dp, dq = np.abs(g[k] - pre).mean(), np.abs(g[k] - post).mean(); base = np.abs(pre - post).mean()
-            if base > 14 and dp > 0.35 * base and dq > 0.35 * base: flash.append((round(k / 30, 2), round(dp / base, 2), round(dq / base, 2)))
+            if base > 14 and dp > 0.6 * base and dq > 0.6 * base: flash.append((round(k / 30, 2), round(float(dp / base), 2), round(float(dq / base), 2)))
 dur = [s["n"] / 30 for s in shots]
 rep = {"file": str(f).split("/")[-1], "dur_s": round(n / 30, 1), "shots": len(shots), "median_shot_s": round(statistics.median(dur), 2), "min_shot_s": round(min(dur), 2), "max_shot_s": round(max(dur), 2),
        "under_1.5s": sum(x < 1.49 for x in dur), "picture_cuts_found": len(cuts), "cuts_inside_a_shot": [round(c / 30, 2) for c in extra],

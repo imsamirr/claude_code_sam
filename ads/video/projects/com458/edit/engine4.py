@@ -178,7 +178,7 @@ def plan_clean(s, base):
         fx["zoom"] = (z, z + 0.035); fx["zc"] = (W / 2, cy); return f"crop z{z:.2f} win {a}-{b}"
     s["inp_boxes"] += big
     yb = max(iv, key=lambda v: v[1] - v[0]); yc = (yb[0] + yb[1]) / 2
-    if 650 < yc < 1550 and "cap_y" not in s: s["cap_y"] = int(yc)          # our caption box sits over the cleaned band
+    pass                                                                  # the caption never changes height from shot to shot (review note)
     return f"INPAINT-BIG {len(big)} ({b - a}px free) cap@{s.get('cap_y')}"
 
 def inpaint_rect(fr, b):
