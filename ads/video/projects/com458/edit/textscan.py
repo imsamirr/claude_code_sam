@@ -34,7 +34,7 @@ if __name__ == "__main__":
     for h in sys.argv[1:] or ["H1", "H2", "H3"]:
         audio, words, off, total = E.timeline_audio(h)
         for s in E.build([dict(x) for x in edl4.HOOKS[h] + edl4.BODY], words, total):
-            if s["src"].startswith("gen/") or s["src"] == edl4.R376: continue
+            if s["src"].startswith("gen/"): continue
             todo[E.base_clip.__name__ + str(id(s))] = s
     shots = list(todo.values())
     with ThreadPoolExecutor(3) as ex: paths = list(ex.map(E.base_clip, shots))
