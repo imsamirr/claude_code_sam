@@ -87,7 +87,7 @@ SHOTS = {
         ("With everyday wear,", M10 + "Wearing old shoe 01.mov", 10.0, {}),
         ("packs down into", N1 + "Female_Showing thin cushion.MOV", 5.0, {}),
         ("as flat as", M10 + "Old shoe Broll 02.mov", 2.3, {}),
-        ("Once flattened, all", T29 + "trash/runnersworldmag_7434527808124243231.mp4", 32.45, {"speed": 0.62}),
+        ("Once flattened, all", N1 + "Female_Disappointed old shoes 01.MOV", 1.5, {}),
         ("Every footstrike sends", OT + "walking outside in a non-CW shoes.MOV", 0.5, {}),
         ("slamming directly into", N2 + "Female_Plantar Faciitis pain 01.MOV", 5.0, {}),
         ("flaring up deep", PP + "Pain point_Pointing foot.mov", 6.0, {}),
@@ -124,12 +124,11 @@ SHOTS = {
         ("And the stretch-knit", L3 + "OSCS_Fabric 01.MOV", 6.5, {}),
         ("gently accommodates your", L3 + "Brianna_Nurse_Showing fabric 01.mov", 9.0, {"dt": 0.7}),
         ("without friction or", L3 + "Larissa_Mom_Fabric 02.MOV", 1.5, {})],
- # (reviews: the crop drops the page banner, which shows an old offer; worn-sole take in P5 is 2.1 s long, slowed to hold its line)
+ # (reviews: the crop keeps only the review cards; the page banner above them shows an old offer; worn-sole take in P5 is 2.1 s long, slowed to hold its line)
  # P8 proof (500,000+, real reviews), then the timeline: each named body part again, now fine
  "P8": [(0, RW + "overweight female putting on CW shoes (side view).MOV", 3.5, {}),
         ("the recovery timeline", RW + "overweight lady walking outside in CW shoes.MOV", 7.5, {}),
-        ("That is why", MIS + "5 star reviews.MOV", 3.0, {"keep_text": True, "crop": (0.06, 0.11, 0.88, 0.88)}),
-        ("customers trust ComfortWear.", M10 + "OSCS_Checking Reviews 01.mov", 4.0, {"keep_text": True, "crop": (0.06, 0.11, 0.88, 0.88)}),
+        ("That is why", MIS + "5 star reviews.MOV", 3.0, {"keep_text": True, "crop": (0.16, 0.19, 0.58, 0.58)}),
         ("By day three,", SE + "Broll senior just woke up and in pain.mov", 1.0, {}),
         ("you feel in", N2 + "Female_Getting up from bed.MOV", 17.5, {}),
         ("starts to quiet", RW + "female putting on shoes w/ a relief.mov", 2.0, {}),
