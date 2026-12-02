@@ -4,7 +4,7 @@ Notion task https://app.notion.com/p/42a23caff4448185925ff2df5ec8b842 (brief htt
 
 - Format: 100% cartoon, original 1930s black-and-white rubber-hose look (Nurse Clara, Dr. Ray; no existing characters). Our shoe is drawn from the product photo (black/white colourway); the nine-colour shelf and the end card are the only colour.
 - Song: the brief's script sung word for word (Kie Suno V6, the brief's song guide as the style prompt, about 108 BPM like the reference). One body take shared by the three hooks; each hook is its own short take in the same voice (persona made from the body take).
-- Length: H1 3:54, H2 3:58, H3 3:58.
+- Length: H1 3:54, H2 3:58, H3 3:58. Review: https://claude.ai/artifact/SDqfxCRYqNgyitms2iK6ss#COM473V2-H1-v1 . Masters + SRT: https://drive.google.com/drive/folders/1jcmqLgWP5f4jZ96yssWj2kzTgibW1Vdh
 - Files: `reference/REF_breakdown.md`, `edit/scenes473song.py` (scene direction, Kie jobs), `edit/edl473song.py` (which scene on which lyric), `edit/build.py` (render), `edit/finish.py` (master), `edit/song.py` (song), `edit/COPY_NOTES.md` (copy record and StefanBrain's claims flags), `song/` (lyrics, word timings).
 - Re-render: `python edit/build.py H1 && python edit/finish.py H1` from this folder (needs gen/ and song/ media; URLs are in gen/_kie_log.json and song/*.json, Kie keeps files 14 days).
 
