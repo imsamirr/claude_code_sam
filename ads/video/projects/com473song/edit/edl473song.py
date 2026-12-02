@@ -12,7 +12,7 @@ HOOK_LEAD, HOOK_TAIL = 0.30, 0.50     # audio kept before the first / after the 
 CUT_LEAD = 0.10                       # picture cuts this long before the word
 FADE_OUT = 1.6
 CAP_SIZE, CAP_Y = 84, 1330            # captions: white, black outline (reference look), house size, y of the text baseline block
-LABEL_SIZE, LABEL_Y = 46, 150         # hook label: 2 small lines at the top, 0-3 s only
+LABEL_SIZE, LABEL_Y = 54, 150         # hook label: 2 small lines at the top, 0-3 s only
 OFFER_SIZE, OFFER_Y = 92, 230
 
 HOOK_TEXT = {
@@ -50,6 +50,7 @@ HOOK = {
         ("without that squishy shoe", ("s", "K_h1b"), {"zoom": (1.12, 1.18), "fy": 0.62})] + HX,
  "H2": [("Attention nurses!", ("s", "K_h2c"), {"zoom": (1.0, 1.06)}),
         ("Why do your squishy", ("s", "K_h2a"), {"zoom": (1.0, 1.05)}),
+        ("feel like a cloud", ("s", "K_h2a"), {"zoom": (1.3, 1.4), "fy": 0.85}),
         ("but by two in", ("s", "K_h2b"), {"zoom": (1.04, 1.0)}),
         ("your heels hit rock bottom", ("s", "K_h2b"), {"zoom": (1.14, 1.2), "fy": 0.7})] + HX,
  "H3": [("Podiatrists agree:", ("v", "h3a", 0.0, 3.9)),
@@ -68,17 +69,18 @@ BODY = [
  ("is not a 20-minute", ("v", "b2b", 4.0, 3.8)),
  ("Step two!", ("card", 2)),
  ("Back in the 60s", ("v", "b3a", 0.0, 4.6)),
- ("They were stiff and", ("v", "b3a", 5.9, 2.0)),
+ ("They were stiff and", ("v", "b3a", 5.9, 2.0), {"slow": 1.7}),
  ("When the shoe giants", ("v", "b3b", 0.0, 3.6)),
  ("not if it holds", ("v", "b3b", 3.6, 4.2)),
  ("Step three!", ("card", 3)),
  ("Here is why soft", ("v", "b4a", 0.0, 4.2)),
  ("Soft foam acts like", ("v", "b4a", 4.4, 3.4)),
  ("It feels plush in", ("s", "K_b4c"), {"zoom": (1.0, 1.07)}),
- ("But your body weight", ("v", "b4b", 0.0, 2.7)),
+ ("But your body weight", ("v", "b4b", 0.0, 2.7), {"slow": 1.5}),
  ("By hour four", ("s", "K_b5a"), {"zoom": (1.0, 1.05)}),
  ("Your arch caves in", ("s", "K_b5a"), {"zoom": (1.16, 1.22), "fy": 0.72}),
- ("your heel slams the", ("v", "b5b", 0.0, 4.8)),
+ ("your heel slams the", ("s", "K_b5c"), {"zoom": (1.0, 1.1), "fy": 0.6}),
+ ("and your plantar fascia", ("v", "b5b", 0.0, 4.8), {"slow": 1.35}),
  ("But here is the good", ("s", "K_b6n"), {"zoom": (1.0, 1.08)}),
  ("Podiatrists recommend firm", ("v", "b6a", 0.0, 3.9)),
  ("that never packs down", ("v", "b6a", 4.0, 3.8)),
@@ -89,29 +91,34 @@ BODY = [
  ("Glide through hour twelve", ("s", "K_b7c"), {"zoom": (1.0, 1.08)}),
  ("ComfortWear gives your feet", ("v", "b7a", 4.0, 3.8)),
  ("Step four!", ("card", 4)),
- ("Now look at the", ("v", "b8l", 0.0, 7.8), {"dt": -7.2, "pre": 0.2}),
+ ("Now look at the", ("v", "b7d", 0.0, 4.8), {"dt": -8.0, "slow": 1.25}),
+ ("Now look at the", ("v", "b8l", 0.0, 7.8), {"dt": -2.2, "pre": 0.1}),
  ("They taper to a", ("v", "b8a", 0.0, 4.8)),
  ("And after hours on", ("s", "K_b8b"), {"zoom": (1.0, 1.06)}),
  ("Your feet swell up", ("s", "K_b8b"), {"zoom": (1.15, 1.22), "fy": 0.35}),
- ("ComfortWear gives you a", ("v", "b9a", 0.0, 4.8), {"callout": r"WIDE TOE-BOX\N& NON-SLIP GRIP", "pre": 0.6}),
+ ("ComfortWear gives you a", ("s", "K_b9a"), {"callout": r"WIDE TOE-BOX\N& NON-SLIP GRIP", "zoom": (1.0, 1.06)}),
+ ("so all five toes", ("v", "b9a", 0.0, 4.8), {"callout": r"WIDE TOE-BOX\N& NON-SLIP GRIP", "slow": 1.2, "pre": 0.0}),
  ("It stretches gently as", ("s", "K_b9a"), {"zoom": (1.1, 1.18), "fy": 0.75}),
- ("with slip-resistant grip", ("v", "b9b", 0.0, 4.8), {"callout": r"WIDE TOE-BOX\N& NON-SLIP GRIP"}),
+ ("with slip-resistant grip", ("v", "b9b", 0.0, 2.6), {"callout": r"WIDE TOE-BOX\N& NON-SLIP GRIP", "slow": 1.4}),
+ ("and no laces to", ("v", "b9b", 2.6, 2.3), {"callout": r"WIDE TOE-BOX\N& NON-SLIP GRIP", "slow": 1.5}),
  ("Step five!", ("card", 5)),
  ("ComfortWear is doctor and", ("s", "K_b10a"), {"zoom": (1.0, 1.07)}),
  ("designed specifically for women", ("s", "K_b10c"), {"zoom": (1.0, 1.07)}),
  ("Nine stylish colorways to", ("s", "K_b10b"), {"colour": True, "zoom": (1.0, 1.08), "fy": 0.4}),
  ("Right now, get 60%", ("s", "K_b11a"), {"zoom": (1.0, 1.06), "fy": 0.2}),
- ("for our holiday sale", ("s", "K_b11c"), {"zoom": (1.0, 1.07), "fy": 0.3}),
- ("Backed by a full", ("s", "K_b11b"), {"zoom": (1.0, 1.07)}),
+ ("for our holiday sale", ("s", "K_b11c"), {"zoom": (1.0, 1.05)}),
+ ("through December 31st", ("s", "K_b11c"), {"zoom": (1.5, 1.62), "fy": 0.16, "fx": 0.05}),
+ ("Backed by a full", ("s", "K_b11b"), {"zoom": (1.25, 1.3), "fy": 1.0}),
+ ("and HSA or FSA", ("s", "K_b11b"), {"zoom": (1.42, 1.5), "fy": 0.9, "fx": 0.75}),
  ("Click the link below", ("v", "b12a", 0.0, 3.9)),
  ("and give your feet", ("v", "b12a", 4.0, 3.8)),
  ("all twelve hours!", ("s", "K_end"), {"colour": True, "zoom": (1.0, 1.04), "dt": 0.9, "nocap": True,
-                                       "offer": r"60% OFF SITEWIDE\N+ FREE SHIPPING\N{\fs52}Holiday Sale through Dec 31{\r}\N{\fs44}30-Day Money-Back Guarantee  |  HSA/FSA Eligible"}),
+                                       "offer": r"60% OFF SITEWIDE\N+ FREE SHIPPING\N{\fs58}Holiday Sale through Dec 31{\r}\N{\fs46}30-Day Money-Back Guarantee  |  HSA/FSA Eligible"}),
 ]
 # in-scene words painted onto stills (x, y on a 1000-wide frame; text; size; rotation; colour)
 INK = (25, 25, 25, 255)
 PAINT = {
  "K_b11a": [(570, 392, "60% OFF", 128, 3, INK), (575, 500, "+ FREE SHIPPING", 50, 3, INK)],
- "K_b11b": [(312, 1140, "30-DAY\nMONEY-BACK\nGUARANTEE", 33, 0, INK), (690, 1222, "HSA / FSA\nELIGIBLE", 38, 12, INK)],
- "K_b11c": [],
+ "K_b11b": [(312, 1140, "30-DAY\nMONEY-BACK\nGUARANTEE", 33, 0, INK), (684, 1206, "HSA / FSA\nELIGIBLE", 30, 12, INK)],
+ "K_b11c": [(232, 440, "DEC", 62, 4, INK), (236, 520, "31", 100, 4, INK)],
 }

@@ -58,3 +58,8 @@ One female voice over a bouncy vintage swing bed for the whole ad; lyrics are pl
 - No study, no named doctor; "1960s nurses" is a story device.
 - Original characters only (Nurse Clara, Dr. Ray); nothing Disney.
 - 100% cartoon: the brief's "real product footage" moments become our real shoe drawn into the cartoon from the product photo.
+
+## Measured audio (librosa, first 120 s)
+- Reference: about 108 BPM, one sentence every 4 to 5 s, a short instrumental breath before each "Step N".
+- Our song (Kie Suno V6, body take 1): about 103 to 108 BPM by the same measure, 217 s for the full script, "Step N" shouted before each section, an 8 s instrumental break after "Step four!".
+- The brief's song guide (genre, 108 BPM, instruments, vocal style) was used as the style prompt word for word.

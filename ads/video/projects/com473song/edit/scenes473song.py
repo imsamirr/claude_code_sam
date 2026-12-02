@@ -52,7 +52,7 @@ K2 = [  # added after the song came back at 3:40 (full script): six more scenes 
  ("b6n", [CS], "A big smiling cartoon sun with a friendly face rises over the hospital roof with bold sunbeams; in front, " + C + " throws both arms up cheering, and " + R + " tips an imaginary hat beside her."),
  ("b8l", [CS], "A hospital locker room with a row of tall metal lockers and a bench: " + C + " has just pulled open her locker door and a heap of pointed narrow running sneakers with thick foam soles tumbles out over her feet; she looks down at them, hands on her cheeks in surprise."),
  ("b10c", [CS, SHOE], "A cheerful line of four working women standing side by side seen full length, a waitress with a tray, a teacher with books, a shop clerk in an apron, and " + C + " waving; every one of them wears " + OURS + "."),
- ("b11c", [], "A hospital reception desk decorated with holly, a small Christmas tree and paper snowflakes; on the wall hangs one very large tear-off wall calendar whose big top page is completely blank white, with a ribbon bow pinned to its corner; a wrapped gift below it. The calendar page is blank."),
+ ("b11c", [], "A hospital reception desk decorated with holly, a small Christmas tree and paper snowflakes; on the wall hangs one very large tear-off wall calendar whose big top page is completely blank white, with a ribbon bow pinned to its corner; a wrapped gift below it. The calendar page is blank. An empty room: no people, no animals, no characters of any kind."),
 ]
 K += K2
 
@@ -94,8 +94,8 @@ W = [
  ("b4b", "The giant thumb presses down slowly into the soft foam sole and the foam squashes flat like a sponge; the thumb lifts and the foam stays flat."),
  ("b5b", "The heel bone slams down onto the hard floor again and again; the little bells shake and ring; jagged sparks flash along the underside of the foot from heel to toes."),
  ("b6b", "The giant thumb pushes down on the shoe again and again but the little stone-bridge arch inside stands firm and proud, flexing; the foot stays lifted on the arch."),
- ("b6c", "The legs walk in place in a smooth rolling step, the curved rocker soles rolling from heel to toe, the springs in the heels squeezing and bouncing softly."),
- ("b7b", "The feet glide and shuffle in a light swing dance step across the shiny floor, sparkles and musical notes drifting up."),
+ ("b6c", "The shoes take slow rolling steps in place on the floor, heel to toe."),
+ ("b7b", "The shoes tap and shuffle gently on the shiny floor; the sparkles twinkle."),
  ("b8a", "The vice handle turns and the pointed shoe squeezes tighter; the five little toe characters squirm and grimace, squashed together, sweat drops flying."),
  ("b9a", "The five little toe characters inside the wide knit front wiggle, stretch their arms and wave happily; the knit front stretches gently outward and relaxes."),
  ("b7d", "The row of legs dances a chorus-line kick step in perfect rhythm, kicking left then right, musical notes bouncing above."),

@@ -117,6 +117,8 @@ def render_shot(k, s, preview):
     t0, t1, spec, o, _ = s; n = round((t1 - t0) * FPS); d = n / FPS; out = B / "shots" / f"{k:03d}.mp4"
     grey = "" if o.get("colour") else ",hue=s=0"
     enc = ["-r", str(FPS), "-frames:v", str(n), "-an", "-c:v", "libx264", "-preset", "veryfast" if preview else "medium", "-crf", "20" if preview else "14", "-pix_fmt", "yuv420p", str(out)]
+    if spec[0] == "v" and not (P / "gen" / f"V_{spec[1]}.mp4").exists():      # clip not generated (yet): hold its keyframe instead
+        print("  no clip for", spec[1], "- using its keyframe", flush=True); spec = ("s", "K_" + spec[1]); o = {k: v for k, v in o.items() if k != "slow"}
     if spec[0] == "v":
         _, name, ss, avail = spec; clip = P / "gen" / f"V_{name}.mp4"; slow = o.get("slow", 1.0); use = min(avail * slow, d); extra = d - use
         pre = round(extra * o.get("pre", 0.35), 3); post = round(extra - pre + 0.2, 3)
@@ -126,9 +128,9 @@ def render_shot(k, s, preview):
     else:
         src = card(spec[1]) if spec[0] == "card" else still_src(spec[1])
         z0, z1 = (1.0, 1.0) if spec[0] == "card" else o.get("zoom", (1.0, 1.045)); amp = 0 if spec[0] == "card" else o.get("bob", 7)
-        fy = o.get("fy", 0.5)
+        fy = o.get("fy", 0.5); fx = o.get("fx", 0.5)
         vf = (f"scale={W * 2}:{H * 2}:force_original_aspect_ratio=increase:flags=lanczos,crop={W * 2}:{H * 2},"
-              f"zoompan=z='{z0}+({z1}-{z0})*on/{max(n - 1, 1)}':x='iw/2-(iw/zoom/2)':y='(ih-ih/zoom)*{fy}+{amp}*sin(2*PI*on/{FPS}*{BPS})*(zoom-0.999)*20':d=1:s={W}x{H}:fps={FPS},setsar=1{grey}")
+              f"zoompan=z='{z0}+({z1}-{z0})*on/{max(n - 1, 1)}':x='(iw-iw/zoom)*{fx}':y='(ih-ih/zoom)*{fy}+{amp}*sin(2*PI*on/{FPS}*{BPS})*(zoom-0.999)*20':d={n}:s={W}x{H}:fps={FPS},setsar=1{grey}")
         run(["ffmpeg", "-v", "error", "-y", "-i", src, "-vf", vf] + enc)
     return out
 
@@ -136,13 +138,20 @@ def caption_groups(tl, sh):
     """2-4 word groups from the lyric, broken at punctuation; hidden under step cards and the end card."""
     words = tl["words"]; groups = []; cur = []
     hide = [(s[0], s[1]) for s in sh if s[2][0] == "card" or s[3].get("nocap")]
+    WEAK = {"a", "an", "the", "on", "in", "of", "with", "to", "for", "and", "your", "that", "its", "is", "are", "our", "by", "like", "you", "not", "if", "as", "from", "it", "was", "were", "but", "so", "no", "at", "off", "plus"}
     def flush():
+        """split one clause into 2-4 word groups; a group never ends on a weak word (a, the, with...) when it can be avoided."""
         nonlocal cur
-        if cur: groups.append(cur); cur = []
+        while cur:
+            if len(cur) <= 4: groups.append(cur); cur = []; break
+            n = 4 if len(cur) != 5 else 3
+            while n > 2 and cur[n - 1][0].lower().strip(".,!?:") in WEAK: n -= 1
+            if len(cur) - n == 1: n -= 1
+            groups.append(cur[:n]); cur = cur[n:]
     for i, w in enumerate(words):
         if i == tl["nh"]: flush()
         cur.append(w)
-        if re.search(r"[.,!?:]$", w[0]) or len(cur) == 4: flush()
+        if re.search(r"[.,!?:]$", w[0]): flush()
     flush()
     g2 = []
     for g in groups:                                   # no one-word orphans unless it is a shout
@@ -200,6 +209,8 @@ if __name__ == "__main__":
         flag = "  <-- SHORT" if d < 1.2 else ("  <-- clip shorter than shot" if spec[0] == "v" and d > spec[3] * sh[k][3].get("slow", 1.0) + 1.5 else "")
         print(f"{k:3d} {t:7.2f} {d:5.2f} {str(spec):28s} {vo[:70]}{flag}")
     if "--table" in sys.argv: sys.exit()
+    if "--upto" in sys.argv:                      # test render of the first N shots
+        N = int(sys.argv[sys.argv.index("--upto") + 1]); sh = sh[:N]; tl["total"] = sh[-1][1]
     caps = caption_groups(tl, sh); ass = write_ass(h, tl, sh, caps); write_srt(h, caps); wav = audio(h, tl)
     files = [render_shot(k, s, preview) for k, s in enumerate(sh)]
     (B / f"{h}_list.txt").write_text("".join(f"file '{f.resolve()}'\n" for f in files))
