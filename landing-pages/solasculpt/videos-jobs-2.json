@@ -1,0 +1,23 @@
+[
+ {
+  "name": "an-1",
+  "image": "https://raw.githubusercontent.com/imsamirr/claude_code_sam/ef1bf98609e91381a4083f9eb422d09a249338f4/landing-pages/solasculpt/images/solasculpt-an-loose.jpg",
+  "duration": 6,
+  "prompt": "Photorealistic CGI beauty commercial, static camera. The black SOLASCULPT device glides slowly in small circles across her loose lower belly skin; the clear cup gently lifts and releases the skin while a warm red light pulses inside it and a soft red glow spreads across the skin. Smooth, slow, premium motion, no text."
+ },
+ {
+  "name": "an-2",
+  "image": "https://raw.githubusercontent.com/imsamirr/claude_code_sam/ef1bf98609e91381a4083f9eb422d09a249338f4/landing-pages/solasculpt/images/solasculpt-an-xsec.jpg",
+  "duration": 6,
+  "prompt": "Medical 3D animation, slow camera push-in. Glowing red-pink light rings pulse down from the clear cup into the skin layers; the wavy collagen and elastin fibres in the dermis light up and gradually draw tighter and more organised, while the cup gently pulses with suction. Smooth, premium scientific animation, no text."
+ },
+ {
+  "name": "an-3",
+  "image": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/ef1bf98609e91381a4083f9eb422d09a249338f4/landing-pages/solasculpt/images/solasculpt-an-loose.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/ef1bf98609e91381a4083f9eb422d09a249338f4/landing-pages/solasculpt/images/solasculpt-an-tight.jpg"
+  ],
+  "duration": 8,
+  "prompt": "Photorealistic CGI beauty commercial, static camera. Over the shot the loose lower belly skin gradually and smoothly firms up and flattens and the stretch marks fade to faint lines, while the black device glides away to the side of her body. Seamless smooth transformation, premium, no text."
+ }
+]

@@ -17,7 +17,7 @@ jobs = json.load(open(sys.argv[1])); out = sys.argv[2]; os.makedirs(out, exist_o
 for j in jobs:
     if os.path.exists(f"{out}/{j['name']}.mp4"): print('have', j['name'], flush=True); continue
     time.sleep(3)
-    b = {'model': 'veo-3-1', 'input': {'prompt': j['prompt'], 'image_urls': [j['image']], 'generation_type': 'FIRST_AND_LAST_FRAMES_2_VIDEO', 'model': j.get('tier', 'veo3_fast'), 'aspect_ratio': j.get('aspect_ratio', '16:9'), 'duration': j.get('duration', 8), 'resolution': '720p'}}
+    b = {'model': 'veo-3-1', 'input': {'prompt': j['prompt'], 'image_urls': j['image'] if isinstance(j['image'], list) else [j['image']], 'generation_type': 'FIRST_AND_LAST_FRAMES_2_VIDEO', 'model': j.get('tier', 'veo3_fast'), 'aspect_ratio': j.get('aspect_ratio', '16:9'), 'duration': j.get('duration', 8), 'resolution': '720p'}}
     r = call('POST', f'{API}/createTask', b)
     if r.get('code') != 200: print('submit failed', j['name'], r, flush=True); continue
     pend[r['data']['taskId']] = j['name']; print('submitted', j['name'], flush=True)
