@@ -1,0 +1,13 @@
+[
+ {
+  "name": "bundle-5",
+  "aspect_ratio": "1:1",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/19d7a98abbfdd04b42ce12699fb9e70a15d63109/landing-pages/solasculpt/images/solasculpt-m-kit3.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/19d7a98abbfdd04b42ce12699fb9e70a15d63109/landing-pages/solasculpt/images/solasculpt-m-gel.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/19d7a98abbfdd04b42ce12699fb9e70a15d63109/landing-pages/solasculpt/images/solasculpt-m-bag.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/19d7a98abbfdd04b42ce12699fb9e70a15d63109/landing-pages/solasculpt/images/solasculpt-warranty.png"
+  ],
+  "prompt": "Premium ecommerce bundle photo in exactly the same style, lighting and warm cream background with soft red-light glow and rays as the first reference image. EXACT COUNTS: exactly 5 ivory-and-burgundy SOLASCULPT gift boxes (box design from the first reference) arranged as a neat pyramid: 3 boxes on the bottom row and 2 boxes on top, no other boxes. In front: exactly 4 glossy black SOLASCULPT devices with clear cups standing in a row, plus the deep plum SOLASCULPT zip travel case (third reference) open with exactly 1 black device inside (5 devices in total). In the front centre, exactly 3 ivory SOLASCULPT Microcurrent Gel tubes with burgundy caps and the glowing sun design copied exactly from the second reference, including its exact label text 'MICROCURRENT GEL' and 'PRO GRADE'. A small dark plum card with a shield '1 YEAR' emblem (fourth reference). Photorealistic, tidy, premium, no other text."
+ }
+]
