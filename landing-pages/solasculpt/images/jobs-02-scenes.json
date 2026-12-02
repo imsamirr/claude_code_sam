@@ -59,7 +59,7 @@
   "refs": [
    "https://sculpiflex.com/wp-content/uploads/2026/05/image-14-1.jpg.webp"
   ],
-  "prompt": "Two mirror selfies side by side of the same woman about 44 with dark hair, holding a phone, bedroom, black t-shirt lifted and grey sweatpants before, black sports bra and black shorts after. Before: loose belly skin after weight loss. After: firmer smoother belly. Side-by-side before and after composite: two photos of the SAME woman in the SAME room, same pose and same camera height, left = before, right = after, with a thin white vertical divider. The after shows a realistic, moderate improvement: skin looks firmer and smoother, not a dramatic transformation, same body weight. No text, no labels, no arrows, no watermark. Candid real-life smartphone photo, natural indoor light, ordinary real person with natural skin texture, pores, stretch marks and small imperfections, unretouched, slightly imperfect framing, no text, no watermark, no logos, not glossy, not posed like a model."
+  "prompt": "Two mirror selfies side by side of the same woman about 44 with dark hair, holding a phone, bedroom, black t-shirt lifted and grey sweatpants before, black sports bra and black shorts after. Before: loose belly skin after weight loss. After: firmer smoother belly. Side-by-side before and after composite: two photos of the SAME woman in the SAME room, same pose and same camera height, left = before, right = after, with a thin white vertical divider. The after shows a realistic, moderate improvement: skin looks firmer and smoother, not a dramatic transformation, same body weight. No text, no labels, no arrows, no watermark. Candid real-life smartphone photo, natural indoor light, ordinary real person with natural skin texture, pores, stretch marks and small imperfections, unretouched, slightly imperfect framing, no text, no watermark, no logos, not glossy, not posed like a model. CRITICAL: it must be clearly the SAME woman in both halves: same face, same hair, same body size and weight, same room, same lighting, same phone. The only difference is the belly skin looks moderately firmer and smoother in the after. Not a weight-loss transformation."
  },
  {
   "name": "t-3",
@@ -83,7 +83,7 @@
   "refs": [
    "https://sculpiflex.com/wp-content/uploads/2026/05/image-11-1.jpg.webp"
   ],
-  "prompt": "Two mirror selfies side by side of the same red-haired woman about 34 holding a phone, bathroom, black sports bra and black leggings before, grey sports bra and dark leggings after. Before: loose postpartum belly skin. After: firmer flatter belly. Side-by-side before and after composite: two photos of the SAME woman in the SAME room, same pose and same camera height, left = before, right = after, with a thin white vertical divider. The after shows a realistic, moderate improvement: skin looks firmer and smoother, not a dramatic transformation, same body weight. No text, no labels, no arrows, no watermark. Candid real-life smartphone photo, natural indoor light, ordinary real person with natural skin texture, pores, stretch marks and small imperfections, unretouched, slightly imperfect framing, no text, no watermark, no logos, not glossy, not posed like a model."
+  "prompt": "Two mirror selfies side by side of the same red-haired woman about 34 holding a phone, bathroom, black sports bra and black leggings before, grey sports bra and dark leggings after. Before: loose postpartum belly skin. After: firmer flatter belly. Side-by-side before and after composite: two photos of the SAME woman in the SAME room, same pose and same camera height, left = before, right = after, with a thin white vertical divider. The after shows a realistic, moderate improvement: skin looks firmer and smoother, not a dramatic transformation, same body weight. No text, no labels, no arrows, no watermark. Candid real-life smartphone photo, natural indoor light, ordinary real person with natural skin texture, pores, stretch marks and small imperfections, unretouched, slightly imperfect framing, no text, no watermark, no logos, not glossy, not posed like a model. CRITICAL: it must be clearly the SAME woman in both halves: same face, same hair, same body size and weight, same room, same lighting, same phone. The only difference is the belly skin looks moderately firmer and smoother in the after. Not a weight-loss transformation."
  },
  {
   "name": "p-stomach",
@@ -160,7 +160,7 @@
   "refs": [
    "https://raw.githubusercontent.com/imsamirr/claude_code_sam/17207cadcc836f5ccf10a585cdcfcb28cf06a05a/landing-pages/solasculpt/images/solasculpt-m-device.jpg"
   ],
-  "prompt": "Close-up photo of a thumb pressing the round silver RELEASE button on the black device, held in a hand, soft cream background, the clear cup glowing red. Candid real-life smartphone photo, natural indoor light, real hand with natural skin texture, pores, stretch marks and small imperfections, unretouched, slightly imperfect framing, no text, no watermark, no logos, not glossy, not posed like a model."
+  "prompt": "Close-up photo of a hand holding the exact glossy jet-black oval handheld device from the reference image (same egg-shaped body, silver chrome trim, round silver RELEASE button ring on top, clear vacuum cup with three metal roller balls underneath glowing red), thumb pressing the round RELEASE button, soft warm cream background, candid real photo, no other text."
  },
  {
   "name": "step-4",
@@ -219,6 +219,6 @@
    "https://raw.githubusercontent.com/imsamirr/claude_code_sam/17207cadcc836f5ccf10a585cdcfcb28cf06a05a/landing-pages/solasculpt/images/solasculpt-m-device.jpg",
    "https://raw.githubusercontent.com/imsamirr/claude_code_sam/17207cadcc836f5ccf10a585cdcfcb28cf06a05a/landing-pages/solasculpt/images/solasculpt-m-kit.jpg"
   ],
-  "prompt": "Candid photo of the black SOLASCULPT device, its spare clear cup and the ivory gel tube on a bathroom counter next to a folded towel and a plant, morning light, phone photo. Candid real-life smartphone photo, natural indoor light,  unretouched, slightly imperfect framing, no text, no watermark, no logos, not glossy, not posed like a model."
+  "prompt": "Candid phone photo on a bathroom counter: the exact glossy jet-black oval handheld body device from the first reference image lying on its side next to a spare clear acrylic cup and the ivory SOLASCULPT gel tube with burgundy cap from the second reference, folded towel and a small plant, morning window light, no other text or logos."
  }
 ]
