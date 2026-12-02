@@ -191,7 +191,8 @@
    "settings": {
     "anchor": "tech",
     "image": "shopify://shop_images/solasculpt-s-tech.jpg",
-    "ratio": "1/1",
+    "video": "shopify://files/videos/solasculpt-v-anim.mp4",
+    "ratio": "16/10",
     "flip": true,
     "kicker": "THE 4-IN-1 MODALITIES",
     "heading": "Four Active Methods,",
@@ -253,6 +254,7 @@
      "type": "step",
      "settings": {
       "image": "shopify://shop_images/solasculpt-step-1.jpg",
+      "video": "shopify://files/videos/solasculpt-v-step1.mp4",
       "title": "Charge & Prep",
       "text": "Plug in your SolaSculpt using the included USB cable. Choose the small cup for face or jawline, or the large cup for arms, belly, and legs."
      }
@@ -261,6 +263,7 @@
      "type": "step",
      "settings": {
       "image": "shopify://shop_images/solasculpt-step-2.jpg",
+      "video": "shopify://files/videos/solasculpt-v-step2.mp4",
       "title": "Apply the Gel",
       "text": "Smooth a generous layer of SolaSculpt Pro Gel over the target area. The gel ensures smooth gliding and optimal microcurrent conductivity."
      }
@@ -269,6 +272,7 @@
      "type": "step",
      "settings": {
       "image": "shopify://shop_images/solasculpt-step-3.jpg",
+      "video": "shopify://files/videos/solasculpt-v-step3.mp4",
       "title": "Choose Levels",
       "text": "Power on the device and set your preferred suction and EMS strength. Start on level 1 and adjust upward as your comfort increases."
      }
@@ -277,6 +281,7 @@
      "type": "step",
      "settings": {
       "image": "shopify://shop_images/solasculpt-step-4.jpg",
+      "video": "shopify://files/videos/solasculpt-v-step4.mp4",
       "title": "Glide & Release",
       "text": "Glide slowly across your skin for 15 minutes. Press the RELEASE button anytime you want to pause or reset suction. Clean cup after use."
      }
@@ -385,7 +390,7 @@
     "heading": "Why It Works,",
     "heading_2": "Layer by Layer",
     "text": "Most solutions fail because they address only one layer. SolaSculpt combines four actions that support skin texture and tone from multiple angles.",
-    "image": "shopify://shop_images/solasculpt-m-kit2.jpg",
+    "image": "shopify://shop_images/solasculpt-m-kit3.jpg",
     "lead": "",
     "button_label": "EXPERIENCE IT NOW"
    },
@@ -425,6 +430,55 @@
     "item_3",
     "item_4"
    ]
+  },
+  "study": {
+   "type": "solasculpt-study",
+   "settings": {
+    "show": false
+   },
+   "blocks": {
+    "stat_1": {
+     "type": "stat",
+     "settings": {
+      "value": "",
+      "label": ""
+     }
+    },
+    "stat_2": {
+     "type": "stat",
+     "settings": {
+      "value": "",
+      "label": ""
+     }
+    },
+    "stat_3": {
+     "type": "stat",
+     "settings": {
+      "value": "",
+      "label": ""
+     }
+    },
+    "doc_4": {
+     "type": "doc",
+     "settings": {
+      "caption": ""
+     }
+    },
+    "doc_5": {
+     "type": "doc",
+     "settings": {
+      "caption": ""
+     }
+    }
+   },
+   "block_order": [
+    "stat_1",
+    "stat_2",
+    "stat_3",
+    "doc_4",
+    "doc_5"
+   ],
+   "disabled": true
   },
   "guarantee": {
    "type": "solasculpt-guarantee",
@@ -718,6 +772,7 @@
   "how",
   "compare",
   "science",
+  "study",
   "guarantee",
   "checklist",
   "results",

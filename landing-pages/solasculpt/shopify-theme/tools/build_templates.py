@@ -81,7 +81,7 @@ def page(product_handle):
         ("row", {"icon": "heart", "title": "Comfort in Your Own Clothes Again", "text": "Stop dreading sleeveless tops, fitted waistbands, or changing in front of your partner. A consistent 15-minute session helps you feel at home in your body again without scars, needles, or downtime."}),
     ])
     S["tech"] = section("solasculpt-feature", {
-        "anchor": "tech", "image": IMG("s-tech.jpg"), "ratio": "1/1", "flip": True, "kicker": "THE 4-IN-1 MODALITIES",
+        "anchor": "tech", "image": IMG("s-tech.jpg"), "video": "shopify://files/videos/solasculpt-v-anim.mp4", "ratio": "16/10", "flip": True, "kicker": "THE 4-IN-1 MODALITIES",
         "heading": "Four Active Methods,", "heading_2": "One Handheld Ritual",
         "text": "Instead of booking expensive appointments for separate sessions, SolaSculpt stacks four complementary technologies into a single 15-minute home routine.",
         "foot": "Working together rather than alone, they give you layered skin and contour care without appointments or needles."}, [
@@ -93,10 +93,10 @@ def page(product_handle):
     S["how"] = section("solasculpt-how", {
         "kicker": "SIMPLE DAILY ROUTINE", "heading": "Four Easy Steps,", "heading_2": "15 Minutes",
         "text": "A relaxing daily ritual you can do while watching television or unwinding."}, [
-        ("step", {"image": IMG("step-1.jpg"), "title": "Charge & Prep", "text": "Plug in your SolaSculpt using the included USB cable. Choose the small cup for face or jawline, or the large cup for arms, belly, and legs."}),
-        ("step", {"image": IMG("step-2.jpg"), "title": "Apply the Gel", "text": "Smooth a generous layer of SolaSculpt Pro Gel over the target area. The gel ensures smooth gliding and optimal microcurrent conductivity."}),
-        ("step", {"image": IMG("step-3.jpg"), "title": "Choose Levels", "text": "Power on the device and set your preferred suction and EMS strength. Start on level 1 and adjust upward as your comfort increases."}),
-        ("step", {"image": IMG("step-4.jpg"), "title": "Glide & Release", "text": "Glide slowly across your skin for 15 minutes. Press the RELEASE button anytime you want to pause or reset suction. Clean cup after use."}),
+        ("step", {"image": IMG("step-1.jpg"), "video": "shopify://files/videos/solasculpt-v-step1.mp4", "title": "Charge & Prep", "text": "Plug in your SolaSculpt using the included USB cable. Choose the small cup for face or jawline, or the large cup for arms, belly, and legs."}),
+        ("step", {"image": IMG("step-2.jpg"), "video": "shopify://files/videos/solasculpt-v-step2.mp4", "title": "Apply the Gel", "text": "Smooth a generous layer of SolaSculpt Pro Gel over the target area. The gel ensures smooth gliding and optimal microcurrent conductivity."}),
+        ("step", {"image": IMG("step-3.jpg"), "video": "shopify://files/videos/solasculpt-v-step3.mp4", "title": "Choose Levels", "text": "Power on the device and set your preferred suction and EMS strength. Start on level 1 and adjust upward as your comfort increases."}),
+        ("step", {"image": IMG("step-4.jpg"), "video": "shopify://files/videos/solasculpt-v-step4.mp4", "title": "Glide & Release", "text": "Glide slowly across your skin for 15 minutes. Press the RELEASE button anytime you want to pause or reset suction. Clean cup after use."}),
     ])
     S["compare"] = section("solasculpt-compare", {
         "kicker": "HOW WE COMPARE", "heading": "SolaSculpt,", "heading_2": "Versus Alternatives",
@@ -120,6 +120,8 @@ def page(product_handle):
         ("item", {"title": "3. Dynamic Cupping for Texture", "text": "Unlike stationary cups that leave dark circle bruises, moving suction creates continuous negative pressure. It gently lifts and manipulates the subcutaneous layer, softening the appearance of dimples and helping fluid drain for a smoother silhouette."}),
         ("item", {"title": "4. EMS Impulses for Muscle Tone", "text": "Electrical muscle stimulation sends mild microcurrent pulses into the muscle base beneath your skin. Gentle contractions help wake up inactive muscle tone around the lower abdomen, arms, and thighs, providing a firmer foundation beneath your skin."}),
     ])
+    S["study"] = section("solasculpt-study", {"show": False}, [("stat", {"value": "", "label": ""}) for _ in range(3)] + [("doc", {"caption": ""}) for _ in range(2)])
+    S["study"]["disabled"] = True
     S["guarantee"] = section("solasculpt-guarantee", {
         "badge": IMG("badge-30.png"), "heading": "Try SolaSculpt at Home,", "heading_2": "Risk-Free for 30 Days",
         "p1": "We understand skepticism. You have likely tried firming lotions that did nothing or looked into clinic procedures that cost thousands. That is why we want you to test SolaSculpt in the comfort of your own home first.",
