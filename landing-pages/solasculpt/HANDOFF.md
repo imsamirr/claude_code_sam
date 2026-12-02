@@ -97,3 +97,13 @@ Built 2026-12-02 with the `shopify-product-page` skill, starting from the Retra-
 - **Owner to-do:**
   - The warranty copy promises "Full 12-month replacement coverage against device defects or hardware failure with priority customer support". You must actually honour it, so put it in your policies.
   - The travel bag must exist physically.
+
+## 2026-12-02 (round 4): Redusculpt-inspired sections
+
+- **`solasculpt-plan`:** a drag before/after slider (`slider-before/after.jpg`, the two halves of the lower-belly placeholder) beside the 30-day guarantee.
+  - Has 3 stat rows (30 / 15 / 4, facts only), the badge and a results disclaimer.
+  - Replaces the old guarantee section in the template.
+- **`solasculpt-techmap`:** the device close-up (`m-device-tech.jpg`) with the 4 technologies arranged around it.
+  - Replaces "Why It Works" in the template. Both old sections still exist and can be re-added in the theme editor.
+- **Copy:** StefanBrain (same chat).
+- **Not copied from Redusculpt:** the "95% / consumer study of 34 women" and "4.8★ from 1,000+ customers" stats are theirs. The stat rows hold real facts until we have our own.
