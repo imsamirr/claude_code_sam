@@ -98,9 +98,9 @@
             endcase
             assign glines = glines | newline_to_br | split: '<br />'
           -%}
-          {%- capture grows -%}{%- for gl in glines -%}{%- assign gl = gl | strip -%}{%- if gl != blank -%}
-            {%- assign parts = gl | split: '|' -%}
-            {%- if parts.size > 1 -%}{%- assign gp = all_products[parts[0]] -%}{%- assign gtext = parts[1] -%}{%- else -%}{%- assign gp = nil -%}{%- assign gtext = parts[0] -%}{%- endif -%}
+          {%- capture grows -%}{%- for gl_raw in glines -%}{%- assign gline = gl_raw | strip -%}{%- if gline != blank -%}
+            {%- assign parts = gline | split: '|' -%}
+            {%- if parts.size > 1 -%}{%- assign ghandle = parts[0] | strip -%}{%- assign gp = all_products[ghandle] -%}{%- assign gtext = parts[1] -%}{%- else -%}{%- assign gp = nil -%}{%- assign gtext = parts[0] -%}{%- endif -%}
             <div class="b-gift">{%- if gp.featured_image -%}<img src="{{ gp.featured_image | image_url: width: 80 }}" alt="" width="30" height="30" loading="lazy">{%- else -%}<span aria-hidden="true">🎁</span>{%- endif -%}<span>{{ gtext }}</span></div>
           {%- endif -%}{%- endfor -%}{%- endcapture -%}
           {%- if grows != blank %}<div class="b-gifts">{{ grows }}</div>{% endif -%}
