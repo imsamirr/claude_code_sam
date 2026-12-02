@@ -1,0 +1,43 @@
+balance 100938.49
+submitted V_lace ac19c544cdaf4577cfd7f41923701880
+submitted V_work c7dcfbafef9f7b1c815cddf05a5489c6
+submitted V_fix 2d9d9943325bbabcf2540a9fd8e9b97a
+submitted V_gotic 18d9a8ba848dc758e76f2771f20a9b5c
+submitted V_burn 467a6ae06898097b126006b4ee0e6ce1
+submitted V_rambla 2a0f64cdf28ad01dcccef411e0c528cf
+submitted V_press 0e96fc7fc46bfa1ba68d2fb130d94f98
+submitted V_hide ede6c1af1807db967209d585feb66d9b
+submitted V_mirror 1d1c73a114beaa65326198e64c78379c
+submitted V_nurse 732f3b89cb6236eda76b3f24a81710ca
+submitted V_arch 8b70e3e69dac528edbae84e0bd8f0bc1
+submitted V_rocker 5351b6f691e4e0afee63009973814465
+submitted V_slide 2a6fce6ba78743ee6270fb7c4e10f990
+submitted V_guell 44573a5807fb2db3cf69765161ff49bb
+submitted V_bench c1359c59976a8229ee20da73edd87cdb
+submitted V_foam 0f1be123333c975893fc7d1c15fa8cf4
+submitted V_pound 0d3064c3eca28c3de7fa98fc18618f67
+submitted V_stride 3cb2a2364bffa0b92a25bd707b637f8f
+submitted V_tab 7d846985d6c98484e6aa515f2977d617
+submitted V_feet 222ad6cb1f599110ce01677630fec869
+done V_fix 2529911
+done V_gotic 3927453
+done V_burn 5658170
+done V_hide 2465787
+done V_mirror 1727395
+done V_rocker 3961876
+done V_slide 2297607
+done V_guell 4445463
+done V_work 4141884
+done V_arch 2191088
+done V_foam 3812251
+done V_stride 4246129
+done V_tab 1744567
+done V_feet 2881645
+done V_pound 3068605
+done V_bench 3214344
+done V_lace 2828560
+done V_press 2213893
+done V_rambla 3664650
+FAIL V_nurse Audio generation failed. Please try a different prompt or send feedback.
+project credits (sum of creditsConsumed, all jobs in this outdir): 1292.0
+balance 100234.49 used 704.0 still pending []

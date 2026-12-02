@@ -1,0 +1,5 @@
+balance 100172.49
+submitted V_nurse d53db3298415494a719861b0e35ad746
+FAIL V_nurse Audio generation failed. Please try a different prompt or send feedback.
+project credits (sum of creditsConsumed, all jobs in this outdir): 1292.0
+balance 100192.49 used -20.0 still pending []

@@ -1,0 +1,42 @@
+H3 455 words unmatched: ['Güell,', 'Gaudí', "Família's", '60%', '30', '30-day', 'HSA', 'FSA'] last word ends 226.896
+    0.45-  5.91 H3a   He is sixty-six, his own knees ache, yet he knelt upon the floor.
+    5.96- 10.77 H3b   Trying to ease the heel pain that had kept me behind the door.
+   10.79- 15.69 L01   Forty years ago, Frank got down on one knee.
+   15.75- 21.67 L02   Now he kneels each morning tying travel shoes on me.
+   21.71- 26.54 L03   I raised three kids, worked thirty years, and never asked for help.
+   26.58- 31.39 L04   If something broke, I fixed it up. I did it all myself.
+   31.40- 36.22 L05   We saved for years for Spain, but Barcelona's streets were rough.
+   36.27- 42.30 L06   By noon my heels were burning, and my feet had had enough.
+   42.36- 47.27 L07   Frank headed down La Rambla. I said, "Go without me, dear."
+   47.30- 53.58 L08   I sat back in the hotel lobby wiping off a tear.
+   53.59- 58.23 L09   The Hokas sneakers that I brought along to Spain
+   58.30- 64.64 L10   went flat in just two hours and brought back all my plantar pain.
+   64.67- 69.56 L11   The laces squeezed my swollen toes, by noon I kicked them down,
+   69.61- 74.15 L12   and hid them underneath the bed before Frank came around.
+   74.16- 78.96 L13   Then I saw him rub his knees when he thought I couldn't see.
+   79.02- 85.49 L14   He is sixty-six, his joints are stiff, and he still kneels for me.
+   85.53- 90.32 L15   I called our daughter crying, saying, "I'm ruining our stay."
+   90.39- 99.47 L16   She is an ER nurse, she told me: "Hear what podiatrists say.
+   99.50-105.31 L17   Soft foam inside thick walking shoes goes flat beneath your weight.
+  105.35-110.44 L18   Your arches collapse, and cobblestone will pound your heels till late.
+  110.50-115.16 L19   You need arch support that holds its shape all day,
+  115.20-120.53 L20   A cushioned rocker sole that rolls the pounding shock away."
+  120.55-126.31 L21   Frank pulled out ComfortWear Ortho Stretch: "I ordered these for you.
+  126.34-131.30 L22   There are no laces left to tie, just pull the heel tab through."
+  131.33-136.07 L23   The wide stretch-knit toe box gave room, my feet slid in with ease.
+  136.11-141.80 L24   I pulled the tab and stood right up, without Frank on his knees.
+  141.86-147.36 L25   "I did it, Frank!" I cried out loud. The arch support held strong.
+  147.39-152.18 L26   The rocker sole rolled every step as we walked right along.
+  152.25-157.22 L27   Next morning up at Park Güell, all day upon my feet,
+  157.29-162.86 L28   We climbed the winding Gaudí trails and never took a seat.
+  162.87-168.24 L29   Beside Sagrada Família's spires, gazing at the stone,
+  168.29-173.35 L30   With slip-resistant grip beneath, I walked it on my own.
+  173.40-178.59 L31   A tourist on a plaza bench said, "At your age, how are you on the go?"
+  178.63-183.83 L32   "ComfortWear Ortho Stretch, my dear, now you know.
+  183.84-190.35 L33   No laces to tie, just pull the tab, until the day is done."
+  190.39-196.28 L34   That night, I danced like I was young.
+  196.34-201.36 L35   Forty years ago, Frank got down on one knee.
+  201.42-207.43 L36   Now he doesn't kneel at all. He just dances with me.
+  207.45-213.06 L37   Get 60% off sitewide with free shipping during the holiday sale,
+  213.12-221.07 L38   Try them risk-free for a full 30 days with a 30-day money-back guarantee.
+  221.07-226.90 L39   HSA and FSA eligible.

@@ -1,0 +1,20 @@
+balance 103100.49
+submitted K_steps 02c42b33686cba6c5677e06505979ff3
+submitted K_oldpair 2ef361acc7ebac766aeb8d15fdee59e2
+submitted K_foam e446cea2177dc92bcf262d9ba7c249b9
+submitted K_pound 970d034dcae08ff03f792314bc48bc9c
+submitted K_walk b299c4934ddd4aa50bcc373a04cc0664
+submitted K_stride 23be1d423c537339adca3b2b0d1fadf7
+submitted K_tab 716d7ae0055eef16999d9346e6122c20
+submitted K_feet 6d2641550499682192c5f746170678b4
+submitted K_colors 74b37f443a49d03dfcefb9537cb83f21
+submitted K_h3down 895effae42356bc90b0fbb30b24438ef
+done K_oldpair 1466187
+done K_tab 1801814
+done K_pound 1018662
+done K_walk 1455483
+done K_stride 1195229
+done K_steps 1869430
+done K_foam 1522896
+done K_colors 1651913
+done K_h3down 1251914

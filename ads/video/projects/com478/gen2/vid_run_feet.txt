@@ -1,0 +1,5 @@
+balance 100470.49
+submitted V_feet 276a5a22847e9270c8d5fb0758fdb091
+FAIL V_feet Internal Error
+project credits (sum of creditsConsumed, all jobs in this outdir): 602.0
+balance 100938.49 used -468.0 still pending []
