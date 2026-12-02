@@ -73,3 +73,27 @@ Built 2026-12-02 with the `shopify-product-page` skill, starting from the Retra-
   - It only shows when "Show section" is on and a result is filled in.
   - It's for a real study of this device: results, study description, footnote and report-page images.
 - **All assets:** `solasculpt-assets.zip` (gitignored; images, full-res product PNGs, brand files, videos).
+
+## 2026-12-02 (round 3)
+
+- **Device animation** (`videos/web/solasculpt-v-anim2.mp4`, 15 s): same 3-beat structure as Sculpiflex's.
+  - Beat 1: loose belly with stretch marks and the device gliding.
+  - Beat 2: skin cross-section with red light reaching the collagen.
+  - Beat 3: the belly firms and the marks fade.
+  - It plays in the 4-in-1 panel with StefanBrain's caption "CGI illustration: simulated skin smoothing over daily use."
+  - Stills: `images/solasculpt-an-*.jpg`.
+- **Gallery** (Sculpiflex order): kit, 5 before/afters, belly photo, then 4 videos.
+  - Thigh panel video, face video, arm panel video, guarantee panel video.
+  - The panel videos are 1080², with StefanBrain's copy in `gallery-src/panels.html`.
+- **Bundle gifts:** the "Everything Included" grid is removed. Per-tier gift rows are now theme settings (Buy box → Option 1/2/3 gift rows).
+- **Cart rewards** (multi-item):
+  - $200+: 2 free gels + 1-year warranty.
+  - $300+: +1 free gel + travel bag.
+  - Tested live: tier 2 gives 2 gels + warranty; tier 3 gives 3 gels + bag + warranty.
+- **New hidden gift products:**
+  - `solasculpt-gift-bag` ("Free SolaSculpt Deluxe Travel Bag").
+  - `solasculpt-gift-warranty` ("Free 1-Year Full Coverage Warranty"; no shipping).
+  - The gift gel is renamed "Free SolaSculpt Pro Conductive Gel".
+- **Owner to-do:**
+  - The warranty copy promises "Full 12-month replacement coverage against device defects or hardware failure with priority customer support". You must actually honour it, so put it in your policies.
+  - The travel bag must exist physically.
