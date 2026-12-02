@@ -1,824 +1,464 @@
 1
-00:00:00,150 --> 00:00:00,870
-If you're planning a
+00:00:00,000 --> 00:00:01,970
+if you're planning a trip to France
 
 2
-00:00:00,870 --> 00:00:02,010
-trip to France
+00:00:01,970 --> 00:00:04,100
+make sure you bring the right shoes
 
 3
-00:00:02,010 --> 00:00:02,650
-make sure you bring
+00:00:04,100 --> 00:00:05,539
+most women pack thick
 
 4
-00:00:02,650 --> 00:00:03,570
-the right shoes
+00:00:05,539 --> 00:00:08,067
+squishy sneakers thinking they protect your feet
 
 5
-00:00:04,220 --> 00:00:05,579
-Most women pack thick
+00:00:08,067 --> 00:00:10,367
+but on hard European cobblestones
 
 6
-00:00:05,579 --> 00:00:06,880
-squishy sneakers thinking they
-
-7
-00:00:06,880 --> 00:00:08,200
-protect your feet
-
-8
-00:00:08,200 --> 00:00:09,684
-but on hard European
-
-9
-00:00:09,684 --> 00:00:10,500
-cobblestones
-
-10
-00:00:10,500 --> 00:00:11,740
+00:00:10,367 --> 00:00:11,700
 that soft foam actually
 
+7
+00:00:11,700 --> 00:00:13,600
+makes your heel pain worse
+
+8
+00:00:13,600 --> 00:00:15,767
+I moved to a small town outside of Paris
+
+9
+00:00:15,767 --> 00:00:18,700
+at 62 for a consulting contract
+
+10
+00:00:18,700 --> 00:00:20,867
+within the first week, I noticed something
+
 11
-00:00:11,740 --> 00:00:12,740
-makes your heel pain
+00:00:20,867 --> 00:00:24,100
+that honestly made me feel terrible about myself
 
 12
-00:00:12,740 --> 00:00:13,200
-worse
+00:00:24,100 --> 00:00:26,200
+every woman at the morning market
 
 13
-00:00:13,641 --> 00:00:14,401
-I moved to a
-
-14
-00:00:14,401 --> 00:00:15,521
-small town outside of
-
-15
-00:00:15,521 --> 00:00:16,881
-Paris at 62 for
-
-16
-00:00:16,881 --> 00:00:18,241
-a consulting contract
-
-17
-00:00:18,821 --> 00:00:20,081
-Within the first week
-
-18
-00:00:20,081 --> 00:00:21,141
-I noticed something that
-
-19
-00:00:21,141 --> 00:00:22,161
-honestly made me feel
-
-20
-00:00:22,161 --> 00:00:23,561
-terrible about myself
-
-21
-00:00:24,211 --> 00:00:25,171
-Every woman at the
-
-22
-00:00:25,171 --> 00:00:26,331
-morning market
-
-23
-00:00:26,331 --> 00:00:27,791
+00:00:26,200 --> 00:00:27,751
 every grandmother walking up
 
-24
-00:00:27,791 --> 00:00:29,665
+14
+00:00:27,751 --> 00:00:29,533
 those steep stone streets
 
-25
-00:00:29,665 --> 00:00:30,571
-moved like they were
+15
+00:00:29,533 --> 00:00:32,167
+moved like they were 20 years younger
 
-26
-00:00:30,571 --> 00:00:31,711
-20 years younger
-
-27
-00:00:32,271 --> 00:00:33,611
+16
+00:00:32,167 --> 00:00:34,000
 I'm not exaggerating
 
+17
+00:00:34,000 --> 00:00:37,700
+my friend Sylvie is 68
+
+18
+00:00:37,700 --> 00:00:40,467
+she climbs cobblestone hills like they're nothing
+
+19
+00:00:40,467 --> 00:00:41,971
+meanwhile, I'd been clutching the
+
+20
+00:00:41,971 --> 00:00:44,167
+railing on every stone staircase
+
+21
+00:00:44,167 --> 00:00:46,033
+limping by two in the afternoon
+
+22
+00:00:46,033 --> 00:00:49,267
+because my heels and arches felt bruised
+
+23
+00:00:49,267 --> 00:00:52,200
+I told myself it was just European genetics
+
+24
+00:00:52,200 --> 00:00:54,033
+we always say that, right?
+
+25
+00:00:54,033 --> 00:00:55,551
+but after a few weeks
+
+26
+00:00:55,551 --> 00:00:58,800
+I noticed Sylvie's routine was stupidly simple
+
+27
+00:00:58,800 --> 00:01:01,267
+one pair of shoes, that's it
+
 28
-00:00:34,111 --> 00:00:35,203
-My friend Sylvie is
+00:01:01,267 --> 00:01:03,667
+meanwhile, I'd gone through the whole cycle
 
 29
-00:00:35,203 --> 00:00:35,731
-68
-
-30
-00:00:36,542 --> 00:00:36,911
-68
-
-31
-00:00:37,831 --> 00:00:39,131
-She climbs cobblestone hills
-
-32
-00:00:39,131 --> 00:00:40,131
-like they're nothing
-
-33
-00:00:40,571 --> 00:00:41,251
-Meanwhile
-
-34
-00:00:41,251 --> 00:00:42,011
-I'd been clutching the
-
-35
-00:00:42,011 --> 00:00:43,598
-railing on every stone
-
-36
-00:00:43,598 --> 00:00:44,291
-staircase
-
-37
-00:00:44,291 --> 00:00:45,151
-limping by two in
-
-38
-00:00:45,151 --> 00:00:46,611
-the afternoon because my
-
-39
-00:00:46,611 --> 00:00:47,811
-heels and arches felt
-
-40
-00:00:47,811 --> 00:00:48,431
-bruised
-
-41
-00:00:49,331 --> 00:00:50,191
-I told myself it
-
-42
-00:00:50,191 --> 00:00:51,831
-was just European genetics
-
-43
-00:00:52,331 --> 00:00:53,271
-We always say that
-
-44
-00:00:53,271 --> 00:00:53,671
-right?
-
-45
-00:00:54,151 --> 00:00:55,131
-But after a few
-
-46
-00:00:55,131 --> 00:00:55,591
-weeks
-
-47
-00:00:55,591 --> 00:00:56,931
-I noticed Sylvie's routine
-
-48
-00:00:56,931 --> 00:00:58,371
-was stupidly simple
-
-49
-00:00:58,911 --> 00:01:00,131
-One pair of shoes
-
-50
-00:01:00,131 --> 00:01:00,831
-that's it
-
-51
-00:01:01,391 --> 00:01:01,911
-Meanwhile
-
-52
-00:01:01,911 --> 00:01:02,571
-I'd gone through the
-
-53
-00:01:02,571 --> 00:01:03,771
-whole cycle
-
-54
-00:01:03,771 --> 00:01:04,971
+00:01:03,667 --> 00:01:04,931
 cushioned Hokas that felt
 
-55
-00:01:04,971 --> 00:01:05,831
-soft for a couple
+30
+00:01:04,931 --> 00:01:06,600
+soft for a couple of weeks
 
-56
-00:01:05,831 --> 00:01:06,721
-of weeks
-
-57
-00:01:06,721 --> 00:01:08,231
+31
+00:01:06,600 --> 00:01:08,191
 then went completely flat
 
-58
-00:01:08,231 --> 00:01:09,031
-and made my heel
-
-59
-00:01:09,031 --> 00:01:10,131
-pain worse
-
-60
-00:01:10,131 --> 00:01:11,851
-$400 custom orthotics that
-
-61
-00:01:11,851 --> 00:01:12,771
-felt like walking on
-
-62
-00:01:12,771 --> 00:01:13,791
-hard plastic
-
-63
-00:01:14,671 --> 00:01:15,811
-physical therapy three times
-
-64
-00:01:15,811 --> 00:01:16,931
-a week for months
-
-65
-00:01:17,571 --> 00:01:18,551
-And every morning
-
-66
-00:01:18,551 --> 00:01:19,491
-I still dreaded putting
-
-67
-00:01:19,491 --> 00:01:20,431
-my bare feet on
-
-68
-00:01:20,431 --> 00:01:21,491
-the hardwood floor
-
-69
-00:01:22,311 --> 00:01:23,191
-One afternoon at a
-
-70
-00:01:23,191 --> 00:01:23,611
-cafe
-
-71
-00:01:23,611 --> 00:01:24,671
-I just asked her
-
-72
-00:01:25,321 --> 00:01:25,901
-'Sylvie
-
-73
-00:01:25,901 --> 00:01:26,661
-you're 68
-
-74
-00:01:27,201 --> 00:01:27,901
-You're on your feet
-
-75
-00:01:27,901 --> 00:01:28,601
-all day on these
-
-76
-00:01:28,601 --> 00:01:29,601
-hard stones and you're
-
-77
-00:01:29,601 --> 00:01:30,521
-never in pain
-
-78
-00:01:31,021 --> 00:01:32,281
-What's your secret?
-
-79
-00:01:32,281 --> 00:01:33,261
-Because I did everything
-
-80
-00:01:33,261 --> 00:01:34,241
-my doctors told me
-
-81
-00:01:34,241 --> 00:01:34,914
-to do
-
-82
-00:01:34,914 --> 00:01:35,681
-and my feet still
-
-83
-00:01:35,681 --> 00:01:37,301
-hurt.' She laughed and
-
-84
-00:01:37,301 --> 00:01:38,332
-said something I'll never
-
-85
-00:01:38,332 --> 00:01:38,881
-forget
-
-86
-00:01:39,531 --> 00:01:40,791
-'American women buy shoes
-
-87
-00:01:40,791 --> 00:01:41,791
-that feel soft in
-
-88
-00:01:41,791 --> 00:01:42,571
-the store for ten
-
-89
-00:01:42,571 --> 00:01:43,331
-minutes
-
-90
-00:01:43,331 --> 00:01:44,231
-but you forget your
-
-91
-00:01:44,231 --> 00:01:45,351
-feet need support that
-
-92
-00:01:45,351 --> 00:01:46,451
-stays firm on hard
-
-93
-00:01:46,451 --> 00:01:47,971
-ground for hours.' She
-
-94
-00:01:47,971 --> 00:01:48,671
-looked right at my
-
-95
-00:01:48,671 --> 00:01:50,031
-sneakers and said
-
-96
-00:01:50,031 --> 00:01:50,811
-'You don't have bad
-
-97
-00:01:50,811 --> 00:01:51,711
-feet
-
-98
-00:01:51,711 --> 00:01:52,591
-You're just wearing shoes
-
-99
-00:01:52,591 --> 00:01:53,311
-that give up on
-
-100
-00:01:53,311 --> 00:01:54,091
-you by lunch.'
-
-101
-00:01:54,814 --> 00:01:55,974
-She explained that most
-
-102
-00:01:55,974 --> 00:01:56,954
-shoes are built for
-
-103
-00:01:56,954 --> 00:01:58,932
-short-term comfort with thick
-
-104
-00:01:58,932 --> 00:02:00,334
-foam and narrow toe
-
-105
-00:02:00,334 --> 00:02:00,674
-boxes
-
-106
-00:02:01,314 --> 00:02:02,214
-It feels heavenly at
-
-107
-00:02:02,214 --> 00:02:03,014
-first
-
-108
-00:02:03,014 --> 00:02:03,874
-but after two hours
-
-109
-00:02:03,874 --> 00:02:04,934
-of walking
-
-110
-00:02:04,934 --> 00:02:06,354
-that soft foam flattens
-
-111
-00:02:06,354 --> 00:02:06,914
-out
-
-112
-00:02:07,414 --> 00:02:09,094
-Your arch loses support
-
-113
-00:02:09,094 --> 00:02:10,114
-your heel smacks the
-
-114
-00:02:10,114 --> 00:02:10,794
-ground
-
-115
-00:02:10,794 --> 00:02:11,674
-and your toes get
-
-116
-00:02:11,674 --> 00:02:12,614
-crammed together
-
-117
-00:02:13,264 --> 00:02:14,344
-Then Sylvie pulled out
-
-118
-00:02:14,344 --> 00:02:15,204
-her phone and showed
-
-119
-00:02:15,204 --> 00:02:16,026
-me the pair she
-
-120
-00:02:16,026 --> 00:02:17,184
-swears by
-
-121
-00:02:17,184 --> 00:02:18,304
-the Ortho Stretch Shoe
-
-122
-00:02:18,304 --> 00:02:19,924
-by Comfort Wear
-
-123
-00:02:19,924 --> 00:02:21,864
-Instead of squishy foam
-
-124
-00:02:21,864 --> 00:02:23,054
-they have a podiatrist-recommended
-
-125
-00:02:23,808 --> 00:02:25,644
-anatomical arch insole that
-
-126
-00:02:25,644 --> 00:02:26,604
-holds its shape all
-
-127
-00:02:26,604 --> 00:02:27,804
-day under your weight
-
-128
-00:02:28,454 --> 00:02:29,114
-The front has a
-
-129
-00:02:29,114 --> 00:02:30,934
-wide stretch toe box
-
-130
-00:02:30,934 --> 00:02:31,834
-so your toes spread
-
-131
-00:02:31,834 --> 00:02:33,854
-out naturally without rubbing
-
-132
-00:02:33,854 --> 00:02:35,154
-and the slip-resistant grip
-
-133
-00:02:35,154 --> 00:02:36,174
-keeps you steady on
-
-134
-00:02:36,174 --> 00:02:37,354
-slick cobblestones
-
-135
-00:02:38,254 --> 00:02:38,954
-I ordered a pair
-
-136
-00:02:38,954 --> 00:02:40,074
-that night
-
-137
-00:02:40,074 --> 00:02:40,974
-I started wearing them
-
-138
-00:02:40,974 --> 00:02:41,874
-every day
-
-139
-00:02:42,434 --> 00:02:43,194
-After two weeks
-
-140
-00:02:43,194 --> 00:02:44,744
-my feet felt completely
-
-141
-00:02:44,744 --> 00:02:45,454
-different
-
-142
-00:02:45,454 --> 00:02:46,614
-not sore
-
-143
-00:02:46,614 --> 00:02:47,674
-not throbbing after a
-
-144
-00:02:47,674 --> 00:02:48,954
-long afternoon walking the
-
-145
-00:02:48,954 --> 00:02:49,794
-town markets
-
-146
-00:02:50,444 --> 00:02:51,584
-After a month
-
-147
-00:02:51,584 --> 00:02:52,324
-Sylvie caught up with
-
-148
-00:02:52,324 --> 00:02:52,824
-me on the way
-
-149
-00:02:52,824 --> 00:02:54,144
-to lunch and said
-
-150
-00:02:54,144 --> 00:02:55,484
-'You walk differently
-
-151
-00:02:55,484 --> 00:02:56,224
-Do your feet feel
-
-152
-00:02:56,224 --> 00:02:56,724
-better?'
-
-153
-00:02:57,324 --> 00:02:58,444
-I didn't realize how
-
-154
-00:02:58,444 --> 00:02:59,464
-much had changed until
-
-155
-00:02:59,464 --> 00:03:00,352
-I got back to
-
-156
-00:03:00,352 --> 00:03:01,707
-Boston for my grandson's
-
-157
-00:03:01,707 --> 00:03:02,044
-birthday
-
-158
-00:03:02,644 --> 00:03:03,464
-I walked into the
-
-159
-00:03:03,464 --> 00:03:04,704
-house and my daughter
-
-160
-00:03:04,704 --> 00:03:05,764
-grabbed my hand and
-
-161
-00:03:05,764 --> 00:03:06,504
-said
-
-162
-00:03:06,504 --> 00:03:07,104
-'Mom
-
-163
-00:03:07,104 --> 00:03:08,324
-what did you do?
-
-164
-00:03:08,324 --> 00:03:08,824
-Did you have foot
-
-165
-00:03:08,824 --> 00:03:10,414
-surgery in France?' My
-
-166
-00:03:10,414 --> 00:03:11,474
-sister pulled me aside
-
-167
-00:03:11,474 --> 00:03:12,314
-in the kitchen ten
-
-168
-00:03:12,314 --> 00:03:13,914
-minutes later and whispered
-
-169
-00:03:13,914 --> 00:03:14,494
-'Seriously
-
-170
-00:03:14,494 --> 00:03:15,334
+32
+00:01:08,191 --> 00:01:10,000
+and made my heel pain worse
+
+33
+00:01:10,000 --> 00:01:12,333
+$400 custom orthotics that felt like
+
+34
+00:01:12,333 --> 00:01:14,567
+walking on hard plastic
+
+35
+00:01:14,567 --> 00:01:17,467
+physical therapy three times a week for months
+
+36
+00:01:17,467 --> 00:01:19,451
+and every morning, I still dreaded putting
+
+37
+00:01:19,451 --> 00:01:22,267
+my bare feet on the hardwood floor
+
+38
+00:01:22,267 --> 00:01:25,200
+one afternoon at a cafe, I just asked her
+
+39
+00:01:25,200 --> 00:01:27,067
+Sylvie, you're 68
+
+40
+00:01:27,067 --> 00:01:28,561
+you're on your feet all day on these
+
+41
+00:01:28,561 --> 00:01:30,900
+hard stones and you're never in pain
+
+42
+00:01:30,900 --> 00:01:32,241
 what's your secret?
 
-171
-00:03:15,814 --> 00:03:16,734
-You haven't sat down
+43
+00:01:32,241 --> 00:01:34,800
+because I did everything my doctors told me to do
 
-172
-00:03:16,734 --> 00:03:17,454
-or rubbed your heels
+44
+00:01:34,800 --> 00:01:36,433
+and my feet still hurt
 
-173
-00:03:17,454 --> 00:03:19,154
-once today.' All I
+45
+00:01:36,433 --> 00:01:39,400
+she laughed and said something I'll never forget
 
-174
-00:03:19,154 --> 00:03:20,134
-did was stop spending
+46
+00:01:39,400 --> 00:01:41,171
+American women buy shoes that feel
 
-175
-00:03:20,134 --> 00:03:21,454
+47
+00:01:41,171 --> 00:01:43,200
+soft in the store for ten minutes
+
+48
+00:01:43,200 --> 00:01:45,311
+but you forget your feet need support that
+
+49
+00:01:45,311 --> 00:01:47,767
+stays firm on hard ground for hours
+
+50
+00:01:47,767 --> 00:01:49,900
+she looked right at my sneakers and said
+
+51
+00:01:49,900 --> 00:01:51,671
+you don't have bad feet
+
+52
+00:01:51,671 --> 00:01:52,791
+you're just wearing shoes that
+
+53
+00:01:52,791 --> 00:01:54,767
+give up on you by lunch
+
+54
+00:01:54,767 --> 00:01:56,654
+she explained that most shoes are built
+
+55
+00:01:56,654 --> 00:01:59,200
+for short-term comfort with thick foam
+
+56
+00:01:59,200 --> 00:02:01,200
+and narrow toe boxes
+
+57
+00:02:01,200 --> 00:02:02,900
+it feels heavenly at first
+
+58
+00:02:02,900 --> 00:02:04,894
+but after two hours of walking
+
+59
+00:02:04,894 --> 00:02:07,300
+that soft foam flattens out
+
+60
+00:02:07,300 --> 00:02:09,054
+your arch loses support
+
+61
+00:02:09,054 --> 00:02:10,667
+your heel smacks the ground
+
+62
+00:02:10,667 --> 00:02:13,133
+and your toes get crammed together
+
+63
+00:02:13,133 --> 00:02:14,984
+then Sylvie pulled out her phone and
+
+64
+00:02:14,984 --> 00:02:17,067
+showed me the pair she swears by
+
+65
+00:02:17,067 --> 00:02:19,800
+the Ortho Stretch Shoe by Comfort Wear
+
+66
+00:02:19,800 --> 00:02:21,824
+instead of squishy foam
+
+67
+00:02:21,824 --> 00:02:23,768
+they have a podiatrist-recommended
+
+68
+00:02:23,768 --> 00:02:25,333
+anatomical arch insole
+
+69
+00:02:25,333 --> 00:02:28,333
+that holds its shape all day under your weight
+
+70
+00:02:28,333 --> 00:02:31,214
+the front has a wide stretch toe box so your
+
+71
+00:02:31,214 --> 00:02:33,733
+toes spread out naturally without rubbing
+
+72
+00:02:33,733 --> 00:02:35,374
+and the slip-resistant grip keeps
+
+73
+00:02:35,374 --> 00:02:38,200
+you steady on slick cobblestones
+
+74
+00:02:38,200 --> 00:02:39,967
+I ordered a pair that night
+
+75
+00:02:39,967 --> 00:02:42,300
+I started wearing them every day
+
+76
+00:02:42,300 --> 00:02:43,634
+after two weeks, my feet
+
+77
+00:02:43,634 --> 00:02:45,333
+felt completely different
+
+78
+00:02:45,333 --> 00:02:47,967
+not sore, not throbbing after a long
+
+79
+00:02:47,967 --> 00:02:50,333
+afternoon walking the town markets
+
+80
+00:02:50,333 --> 00:02:51,544
+after a month
+
+81
+00:02:51,544 --> 00:02:52,564
+Sylvie caught up with me on
+
+82
+00:02:52,564 --> 00:02:54,033
+the way to lunch and said
+
+83
+00:02:54,033 --> 00:02:55,444
+you walk differently
+
+84
+00:02:55,444 --> 00:02:57,267
+do your feet feel better?
+
+85
+00:02:57,267 --> 00:02:58,744
+I didn't realize how much had
+
+86
+00:02:58,744 --> 00:03:00,433
+changed until I got back to Boston
+
+87
+00:03:00,433 --> 00:03:02,533
+for my grandson's birthday
+
+88
+00:03:02,533 --> 00:03:04,424
+I walked into the house and my
+
+89
+00:03:04,424 --> 00:03:06,400
+daughter grabbed my hand and said
+
+90
+00:03:06,400 --> 00:03:08,284
+Mom, what did you do?
+
+91
+00:03:08,284 --> 00:03:10,100
+did you have foot surgery in France?
+
+92
+00:03:10,100 --> 00:03:11,994
+my sister pulled me aside in the kitchen
+
+93
+00:03:11,994 --> 00:03:13,800
+ten minutes later and whispered
+
+94
+00:03:13,800 --> 00:03:15,774
+seriously, what's your secret?
+
+95
+00:03:15,774 --> 00:03:17,014
+you haven't sat down or rubbed
+
+96
+00:03:17,014 --> 00:03:18,567
+your heels once today
+
+97
+00:03:18,567 --> 00:03:20,094
+all I did was stop spending
+
+98
+00:03:20,094 --> 00:03:21,433
 money on expensive shoes
 
-176
-00:03:21,454 --> 00:03:22,714
-with big cushion and
+99
+00:03:21,433 --> 00:03:24,800
+with big cushion and narrow toe boxes
 
-177
-00:03:22,714 --> 00:03:23,954
-narrow toe boxes
+100
+00:03:24,800 --> 00:03:26,974
+500,000+ women are currently
 
-178
-00:03:24,854 --> 00:03:26,734
-500,000+ women are
+101
+00:03:26,974 --> 00:03:29,000
+wearing Comfort Wear shoes
 
-179
-00:03:26,734 --> 00:03:28,054
-currently wearing Comfort Wear
+102
+00:03:29,000 --> 00:03:30,933
+they're podiatrist-recommended
 
-180
-00:03:28,054 --> 00:03:28,674
-shoes
+103
+00:03:30,933 --> 00:03:32,414
+built for feet that have gone through
 
-181
-00:03:29,135 --> 00:03:30,609
-They're podiatrist-recommended
+104
+00:03:32,414 --> 00:03:34,967
+years of stress from unsupportive shoes
 
-182
-00:03:31,054 --> 00:03:31,914
-built for feet that
+105
+00:03:34,967 --> 00:03:37,867
+and they're HSA and FSA eligible
 
-183
-00:03:31,914 --> 00:03:32,814
-have gone through years
+106
+00:03:37,867 --> 00:03:39,747
+so you can use your pre-tax health
 
-184
-00:03:32,814 --> 00:03:34,314
-of stress from unsupportive
+107
+00:03:39,747 --> 00:03:42,200
+savings before the year ends
 
-185
-00:03:34,314 --> 00:03:35,074
-shoes
+108
+00:03:42,200 --> 00:03:43,774
+right now, Comfort Wear is
 
-186
-00:03:35,074 --> 00:03:36,704
-and they're HSA and
+109
+00:03:43,774 --> 00:03:45,433
+running their Holiday Sale
 
-187
-00:03:36,704 --> 00:03:37,994
-FSA eligible
+110
+00:03:45,433 --> 00:03:48,000
+60% off sitewide plus free shipping
 
-188
-00:03:37,994 --> 00:03:38,714
-so you can use
+111
+00:03:48,000 --> 00:03:49,667
+through the link below
 
-189
-00:03:38,714 --> 00:03:40,354
-your pre-tax health savings
+112
+00:03:49,667 --> 00:03:51,294
+best of all, they come with a
 
-190
-00:03:40,354 --> 00:03:41,474
-before the year ends
-
-191
-00:03:42,254 --> 00:03:43,064
-Right now
-
-192
-00:03:43,064 --> 00:03:44,034
-Comfort Wear is running
-
-193
-00:03:44,034 --> 00:03:45,554
-their Holiday Sale
-
-194
-00:03:45,554 --> 00:03:47,476
-60% off sitewide plus
-
-195
-00:03:47,476 --> 00:03:48,434
-free shipping through the
-
-196
-00:03:48,434 --> 00:03:49,154
-link below
-
-197
-00:03:49,774 --> 00:03:50,614
-Best of all
-
-198
-00:03:50,614 --> 00:03:51,334
-they come with a
-
-199
-00:03:51,334 --> 00:03:53,114
+113
+00:03:51,294 --> 00:03:53,567
 30-day money-back guarantee
 
-200
-00:03:53,674 --> 00:03:54,394
-If they don't suit
+114
+00:03:53,567 --> 00:03:56,167
+if they don't suit you, send them back
 
-201
-00:03:54,394 --> 00:03:54,974
-you
+115
+00:03:56,167 --> 00:03:57,501
+tap the link below to get
 
-202
-00:03:54,974 --> 00:03:55,814
-send them back
-
-203
-00:03:56,274 --> 00:03:57,054
-Tap the link below
-
-204
-00:03:57,054 --> 00:03:58,334
-to get 60% off
-
-205
-00:03:58,334 --> 00:03:59,554
-and free shipping before
-
-206
-00:03:59,554 --> 00:04:00,814
-the Holiday Sale ends
+116
+00:03:57,501 --> 00:03:59,333
+60% off and free shipping
 

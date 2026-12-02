@@ -52,7 +52,12 @@
   "./K_p8a.png|1797850|1796182447": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182447_K_p8a.png",
   "./K_p8b.png|1533946|1796182448": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182448_K_p8b.png",
   "./K_p8c.png|1663670|1796182450": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182450_K_p8c.png",
-  "./K_p8e.png|1731346|1796182451": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182451_K_p8e.png"
+  "./K_p8e.png|1731346|1796182451": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182451_K_p8e.png",
+  "./K_p4m.png|1200258|1796214953": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796214953_K_p4m.png",
+  "./K_p4i2.png|1367623|1796214927": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796214927_K_p4i2.png",
+  "./K_h1c3.png|1311011|1796215121": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796215121_K_h1c3.png",
+  "./K_p4m3.png|972636|1796215864": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796215864_K_p4m3.png",
+  "./K_p4c2.png|1402295|1796215913": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796215913_K_p4c2.png"
  },
  "cs469_anne": {
   "task": "4d2b454ac7d2f181ffccb41ad63322e2",
@@ -133,6 +138,55 @@
    "after": 99915.49,
    "used": 30.0,
    "at": "2026-12-02 04:21:26"
+  },
+  {
+   "jobs": "jobs_kf.json",
+   "before": 96717.49,
+   "after": 96701.49,
+   "used": 16.0,
+   "at": "2026-12-02 12:35:53"
+  },
+  {
+   "jobs": "jobs_vid.json",
+   "before": 96701.49,
+   "after": 96611.49,
+   "used": 90.0,
+   "at": "2026-12-02 12:37:54"
+  },
+  {
+   "jobs": "jobs_kf.json",
+   "before": 96611.49,
+   "after": 96603.49,
+   "used": 8.0,
+   "at": "2026-12-02 12:38:41"
+  },
+  {
+   "jobs": "jobs_vid.json",
+   "before": 96603.49,
+   "after": 96573.49,
+   "used": 30.0,
+   "at": "2026-12-02 12:39:53"
+  },
+  {
+   "jobs": "jobs_vid.json",
+   "before": 96573.49,
+   "after": 96543.49,
+   "used": 30.0,
+   "at": "2026-12-02 12:41:17"
+  },
+  {
+   "jobs": "jobs_kf.json",
+   "before": 96543.49,
+   "after": 96523.49,
+   "used": 20.0,
+   "at": "2026-12-02 12:51:54"
+  },
+  {
+   "jobs": "jobs_vid.json",
+   "before": 96523.49,
+   "after": 96433.49,
+   "used": 90.0,
+   "at": "2026-12-02 12:54:30"
   }
  ],
  "cs469_sylvie": {
@@ -1121,6 +1175,131 @@
   "state": "success",
   "t": 1796185208.2387474,
   "url": "https://tempfile.aiquickdraw.com/v/8bc58dd83044ac6cb22a393d6e6e8928_0_1796185278.mp4",
+  "credits": 30.0
+ },
+ "K_p4m": {
+  "task": "5a74c08e2a3c2fe7bb6e6867ae5ebaaa",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Friendly 3D medical-animation product view on a soft warm cream studio background: the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style floats in the upper part of the frame seen from the side, and directly below it floats its removable insole seen from the side: a thick contoured insole with a clearly raised, sculpted arch zone that glows teal, and a deep cushioned heel cup. Small soft upward arrows under the arch. No people, no hands.",
+  "state": "success",
+  "t": 1796214896.5851908,
+  "url": "https://tempfile.aiquickdraw.com/a2/5a74c08e2a3c2fe7bb6e6867ae5ebaaa_1796214944072.png",
+  "credits": 8.0
+ },
+ "K_p4i2": {
+  "task": "5dc461eaf23b1510b3b4870f94317658",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Friendly 3D medical-animation side-view cutaway of ONE single foot (one foot only, seen from the side, toes pointing right) inside the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style, standing flat and level on a flat stone slab. The shoe is complete and closed (toe covered), drawn slightly transparent so the foot bones are visible inside. The sole sits level on the ground and the heel is NOT raised: heel and forefoot rest at almost the same height, the lower leg is upright and balanced, not tipping forward. A firm teal contoured insole follows the arch and fills the space under it; a calm blue glow under the arch. Soft blurred French street behind, the foot large in the upper two-thirds.",
+  "state": "success",
+  "t": 1796214898.5568519,
+  "url": "https://tempfile.aiquickdraw.com/a2/5dc461eaf23b1510b3b4870f94317658_1796214923908.png",
+  "credits": 8.0
+ },
+ "V_h1c2": {
+  "task": "6503acb7f119b287e271713cbb09bc63",
+  "kind": "video",
+  "prompt": "She walks steadily away from the camera toward the glass doors with easy, even steps, the suitcase rolling beside her. The other travellers in the background keep walking at a calm, steady pace and every one of them stays visible the whole time: nobody appears, disappears or fades. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "fail",
+  "t": 1796214975.935117,
+  "err": "Request blocked: The input content was flagged by safety filters for involving minors."
+ },
+ "V_p2a2": {
+  "task": "b8cf5f88b6ba5dc67503f90c91bca0df",
+  "kind": "video",
+  "prompt": "First she watches the elderly couple and gives a small resigned shrug to herself. Then she turns to the camera with a wry raised eyebrow and an open palm. The elderly couple in the background keeps strolling slowly across the square and stays clearly visible the whole time: they never disappear or fade. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796214977.8546324,
+  "url": "https://tempfile.aiquickdraw.com/v/b8cf5f88b6ba5dc67503f90c91bca0df_0_1796215040.mp4",
+  "credits": 30.0
+ },
+ "V_p4m": {
+  "task": "e1b950a453a2970076499f80f55ec311",
+  "kind": "video",
+  "prompt": "First the insole slides down out of the shoe and turns slowly to show its raised arch from the side, the teal arch zone glowing. Then a translucent glass-like foot lowers onto the insole and presses down twice: the raised teal arch keeps its full shape under the weight and pushes back, small arrows pulsing upward under the arch. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796214982.0003169,
+  "url": "https://tempfile.aiquickdraw.com/v/e1b950a453a2970076499f80f55ec311_0_1796215047.mp4",
+  "credits": 30.0
+ },
+ "V_p4i2": {
+  "task": "204707cde5812271a3c35172973d552f",
+  "kind": "video",
+  "prompt": "The body weight presses gently down on the foot twice; the teal arch support under the arch keeps its curved shape each time and a soft blue ripple spreads along it. The foot stays level, upright and balanced the whole time. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796214985.9312885,
+  "url": "https://tempfile.aiquickdraw.com/v/204707cde5812271a3c35172973d552f_0_1796215060.mp4",
+  "credits": 30.0
+ },
+ "K_h1c3": {
+  "task": "9d1948db7de4b554fd7ad9fbcf1c5ba5",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Bright, calm airport arrivals hall seen from behind: Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) walks away from the camera toward glass sliding doors pulling a small suitcase, seen from the back, full body in the upper two-thirds; she wears the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style. Only three adult travellers are in the far background, standing still by the windows; no children. Plain signs with arrows only, no words.",
+  "state": "success",
+  "t": 1796215085.5391371,
+  "url": "https://tempfile.aiquickdraw.com/a2/9d1948db7de4b554fd7ad9fbcf1c5ba5_1796215112812.png",
+  "credits": 8.0
+ },
+ "V_h1c3": {
+  "task": "8b20c85dc8fbe364f8c8e3ef6b525469",
+  "kind": "video",
+  "prompt": "She walks steadily away from the camera toward the glass doors with easy, even steps, the suitcase rolling beside her; the doors slide open. The three adults in the far background stand still and stay visible the whole time. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796215124.0022163,
+  "url": "https://tempfile.aiquickdraw.com/v/8b20c85dc8fbe364f8c8e3ef6b525469_0_1796215189.mp4",
+  "credits": 30.0
+ },
+ "V_p4m2": {
+  "task": "d366f892c2c945a1943afb9abaafb6e3",
+  "kind": "video",
+  "prompt": "The shoe hovers gently in place. Below it the insole turns slowly a quarter turn and back so its raised arch is seen from the side; a soft pulse of teal light travels along the raised arch again and again and the small arrows under the arch pulse upward. Nothing else enters the picture: no foot, no hands, no people. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796215207.6759472,
+  "url": "https://tempfile.aiquickdraw.com/v/d366f892c2c945a1943afb9abaafb6e3_0_1796215269.mp4",
+  "credits": 30.0
+ },
+ "K_p4c2": {
+  "task": "d8691a9aabad43caeaf4c891ddde55d3",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Friendly 3D medical-animation side-view cutaway of ONE single foot (one foot only, seen from the side, toes pointing right) inside a chunky running sneaker with an extra-thick sole, standing on rounded cobblestones. The shoe is complete and in one piece, drawn slightly transparent; the thick foam layer of its sole is coloured pale yellow and is tall and plump. The whole shoe sits in the upper 45% of the frame; below it only cobblestones. Soft blurred French village street behind.",
+  "state": "success",
+  "t": 1796215865.3454638,
+  "url": "https://tempfile.aiquickdraw.com/a2/d8691a9aabad43caeaf4c891ddde55d3_1796215910020.png",
+  "credits": 8.0
+ },
+ "K_p2b3": {
+  "task": "5810a3613ce3f3b9bd82b1025ac75e89",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Stylized Pixar-style 3D animated film look (not a photograph). Close-up, at eye level, of one shelf of a long and otherwise completely EMPTY wooden shoe rack in the entry hall of an old French house: exactly ONE single pair of low slip-on knit sneakers with thick curved soles stands in the middle of the shelf, large, filling the upper-middle third of the frame (the shape of the shoe in the product photo reference), seen ONLY as a pure dark backlit silhouette against a very bright sunlit open doorway behind: no colours, no pattern and no logo visible on the shoes. Warm dust motes in the light. No people. No other shoes anywhere.",
+  "state": "success",
+  "t": 1796215867.3228815,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_b5b2a3b37c942dd1bf89b9e334399bc5.png",
+  "credits": 12.0
+ },
+ "V_p4m3": {
+  "task": "7769fe47b5081bb347e465855f99ddbd",
+  "kind": "video",
+  "prompt": "The shoe hovers gently in place. Below it the insole turns slowly a quarter turn and back so its raised arch is seen from the side; a soft pulse of teal light travels along the raised arch again and again and the small arrows under the arch pulse upward. Nothing else enters the picture: no foot, no hands, no people. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796215916.713842,
+  "url": "https://tempfile.aiquickdraw.com/v/7769fe47b5081bb347e465855f99ddbd_0_1796216035.mp4",
+  "credits": 30.0
+ },
+ "V_p4c2": {
+  "task": "6df34e80519d9bdc5afbfd4727928aaf",
+  "kind": "video",
+  "prompt": "The foot stays in place inside the shoe and presses down again and again like slow steps on the spot; with each press the pale-yellow foam layer of the sole is squashed thinner, until it is flat and thin. The shoe stays in one piece the whole time: nothing separates, lifts off or floats. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796215919.9664378,
+  "url": "https://tempfile.aiquickdraw.com/v/6df34e80519d9bdc5afbfd4727928aaf_0_1796216005.mp4",
+  "credits": 30.0
+ },
+ "V_p4f2": {
+  "task": "65506eac33e7352d65092f6b1a1d11af",
+  "kind": "video",
+  "prompt": "Sylvie holds the phone up steadily toward Anne and taps its screen once with a proud smile. Anne leans a little closer and studies the shoe on the screen, intrigued. Anne keeps her round glasses on her nose the whole time; Sylvie wears no glasses at any time. Nobody else moves in. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796215921.9552996,
+  "url": "https://tempfile.aiquickdraw.com/v/65506eac33e7352d65092f6b1a1d11af_0_1796216060.mp4",
   "credits": 30.0
  }
 }

@@ -420,6 +420,87 @@
   }
  },
  {
+  "id": "V_h1c2",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_h1c",
+  "prompt": "She walks steadily away from the camera toward the glass doors with easy, even steps, the suitcase rolling beside her. The other travellers in the background keep walking at a calm, steady pace and every one of them stays visible the whole time: nobody appears, disappears or fades. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_h1c3",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_h1c3",
+  "prompt": "She walks steadily away from the camera toward the glass doors with easy, even steps, the suitcase rolling beside her; the doors slide open. The three adults in the far background stand still and stay visible the whole time. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_p2a2",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p2a",
+  "prompt": "First she watches the elderly couple and gives a small resigned shrug to herself. Then she turns to the camera with a wry raised eyebrow and an open palm. The elderly couple in the background keeps strolling slowly across the square and stays clearly visible the whole time: they never disappear or fade. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_p4m",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p4m",
+  "prompt": "First the insole slides down out of the shoe and turns slowly to show its raised arch from the side, the teal arch zone glowing. Then a translucent glass-like foot lowers onto the insole and presses down twice: the raised teal arch keeps its full shape under the weight and pushes back, small arrows pulsing upward under the arch. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_p4m2",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p4m",
+  "prompt": "The shoe hovers gently in place. Below it the insole turns slowly a quarter turn and back so its raised arch is seen from the side; a soft pulse of teal light travels along the raised arch again and again and the small arrows under the arch pulse upward. Nothing else enters the picture: no foot, no hands, no people. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_p4m3",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p4m3",
+  "prompt": "The shoe hovers gently in place. Below it the insole turns slowly a quarter turn and back so its raised arch is seen from the side; a soft pulse of teal light travels along the raised arch again and again and the small arrows under the arch pulse upward. Nothing else enters the picture: no foot, no hands, no people. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_p4c2",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p4c2",
+  "prompt": "The foot stays in place inside the shoe and presses down again and again like slow steps on the spot; with each press the pale-yellow foam layer of the sole is squashed thinner, until it is flat and thin. The shoe stays in one piece the whole time: nothing separates, lifts off or floats. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_p4f2",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p4f",
+  "prompt": "Sylvie holds the phone up steadily toward Anne and taps its screen once with a proud smile. Anne leans a little closer and studies the shoe on the screen, intrigued. Anne keeps her round glasses on her nose the whole time; Sylvie wears no glasses at any time. Nobody else moves in. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_p4i2",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p4i2",
+  "prompt": "The body weight presses gently down on the foot twice; the teal arch support under the arch keeps its curved shape each time and a soft blue ripple spreads along it. The foot stays level, upright and balanced the whole time. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
   "id": "V_p5a",
   "kind": "video",
   "model": "wan/2-6-flash-image-to-video",

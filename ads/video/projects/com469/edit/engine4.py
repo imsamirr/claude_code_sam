@@ -337,7 +337,8 @@ def render(hook, only=None, preview=False, out=None):
         heads.append((st, min(en, st + edl4.SUPER_MAX), lines))
     heads.sort(key=lambda h: h[0])
     heads = [(a, min(b, n[0] - 0.02) if n else b, l) for (a, b, l), n in zip(heads, heads[1:] + [None])]   # never two supers at once
-    chunks = [c for c in caption_chunks(words, [hook] + BODY_SECS)]
+    import capref
+    chunks = capref.plan(shots, words, hook, wi)                     # reference-style captions: one clause per caption, inside its own shot
     sel = [s for s in shots if only is None or s["sec"] in only]
     with ThreadPoolExecutor(3) as ex: bases = dict(zip([s["i"] for s in sel], ex.map(base_clip, sel)))
     rep = []
@@ -370,7 +371,7 @@ def render(hook, only=None, preview=False, out=None):
             overlays(fr, s, tl, gt, heads)
             if not s.get("nocap") and not (s.get("hook") and gt < s.get("hook_until", 1e9)):
                 for c in chunks:
-                    if c["s"] - 0.02 <= gt < c["e"]: fxlib.blit(fr, T.caption(c["text"]), W / 2, s.get("cap_y", 1320)); break
+                    if c["s"] - 0.001 <= gt < c["e"]: fxlib.blit(fr, capref.caption(c["text"], c["boxed"]), W / 2, capref.Y_HOOK if c["boxed"] else capref.Y_BODY); break
             enc.stdin.write(np.ascontiguousarray(fr).tobytes())
     enc.stdin.close(); enc.wait(); print("wrote", out, f"{(f1 - f0) / FPS:.1f}s", len(sel), "shots")
     return shots

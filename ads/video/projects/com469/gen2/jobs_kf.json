@@ -372,6 +372,55 @@
   ]
  },
  {
+  "id": "K_h1c3",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Bright, calm airport arrivals hall seen from behind: Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) walks away from the camera toward glass sliding doors pulling a small suitcase, seen from the back, full body in the upper two-thirds; she wears the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style. Only three adult travellers are in the far background, standing still by the windows; no children. Plain signs with arrows only, no words.",
+  "refs": [
+   "cs469_anne.png",
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p4m",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Friendly 3D medical-animation product view on a soft warm cream studio background: the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style floats in the upper part of the frame seen from the side, and directly below it floats its removable insole seen from the side: a thick contoured insole with a clearly raised, sculpted arch zone that glows teal, and a deep cushioned heel cup. Small soft upward arrows under the arch. No people, no hands.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p4c2",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Friendly 3D medical-animation side-view cutaway of ONE single foot (one foot only, seen from the side, toes pointing right) inside a chunky running sneaker with an extra-thick sole, standing on rounded cobblestones. The shoe is complete and in one piece, drawn slightly transparent; the thick foam layer of its sole is coloured pale yellow and is tall and plump. The whole shoe sits in the upper 45% of the frame; below it only cobblestones. Soft blurred French village street behind.",
+  "refs": []
+ },
+ {
+  "id": "K_p2b3",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Stylized Pixar-style 3D animated film look (not a photograph). Close-up, at eye level, of one shelf of a long and otherwise completely EMPTY wooden shoe rack in the entry hall of an old French house: exactly ONE single pair of low slip-on knit sneakers with thick curved soles stands in the middle of the shelf, large, filling the upper-middle third of the frame (the shape of the shoe in the product photo reference), seen ONLY as a pure dark backlit silhouette against a very bright sunlit open doorway behind: no colours, no pattern and no logo visible on the shoes. Warm dust motes in the light. No people. No other shoes anywhere.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p4i2",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Friendly 3D medical-animation side-view cutaway of ONE single foot (one foot only, seen from the side, toes pointing right) inside the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style, standing flat and level on a flat stone slab. The shoe is complete and closed (toe covered), drawn slightly transparent so the foot bones are visible inside. The sole sits level on the ground and the heel is NOT raised: heel and forefoot rest at almost the same height, the lower leg is upright and balanced, not tipping forward. A firm teal contoured insole follows the arch and fills the space under it; a calm blue glow under the arch. Soft blurred French street behind, the foot large in the upper two-thirds.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
   "id": "K_p5a",
   "kind": "image",
   "model": "nano-banana-2",

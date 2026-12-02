@@ -64,7 +64,7 @@ Spoken, with a 6-second designed card (badge + two shoe colours + small tick), t
 122 detected shots in 246 s, median 2.0 s; 34 % of the cuts stay inside the same scene (coverage of one location). Hard cuts only. About 5–6 words per picture. Our cut: one clean cut style, minimum 1.5 s, median target 1.8–2.2 s to keep the relaxed read the brief asks for.
 
 ## Music
-The side channel (L−R, which cancels the centred voice) has pitched, rhythmic content through the whole ad: tempo candidates 123 / 117.5 BPM (half-time feel 60), key family A minor / C major, energy concentrated at 120 Hz–2 kHz, almost nothing under 120 Hz (no bass or kick), about 1.6 onsets per second. That profile is a light plucked acoustic bed (guitar or mandolin, Mediterranean feel) sitting far under the voice; it never drops out and has no build at the offer. Our bed is generated to that description (acoustic plucked, about 120 BPM, A minor / C major, no drums, no bass) with a French café colour (nylon guitar and a touch of accordion), and checked with `edit/music_profile.py` against these numbers.
+See "Sound" in the frame-by-frame study below. (The first version of this section read the music from the stereo side channel; that channel is 34 dB under the centre and is mostly noise, so its tempo and key figures were not reliable.)
 
 ## Learnings I am applying
 1. Open on the place and the person, no headline. Three pictures in the first 7 s, one per clause (France, the trip home, the family).
@@ -75,3 +75,38 @@ The side channel (L−R, which cancels the centred voice) has pitched, rhythmic 
 6. The trial is told in time steps with the shoe on her feet.
 7. The payoff returns to the family scene promised in the hook.
 8. Offer on the end card only; a true reason to buy now from StefanBrain.
+
+## Frame-by-frame study (2026-12-02, after the v1 review; sheets at 2.5 and 5 fps in build/refd_*.jpg, cut list from a 30 fps frame-difference pass)
+
+### Cuts and transitions
+- 99 scene changes in 246 s; every one is a hard cut. There is no dissolve, wipe, zoom transition or flash anywhere. Median shot 2.4 s; the only shots under 1 s are the finger moving along the three rival shoes (0:94-0:98) and the label animation on the last card.
+- What makes the cuts feel smooth is where they land: on the first word of a clause, with the caption changing on the same frame. One clause, one picture. Nothing on screen (caption or action) runs across a cut.
+- Scenes are covered like a film. The café conversation uses five set-ups of the same table (wide two-shot, tighter two-shot, close two-shot on "Marco, you're 68", reverse on Marco laughing, the phone). The story returns to a place with a new angle instead of holding one framing, so a long passage in one location still changes picture every 2-3 s.
+- The first frame of a shot already has the action under way (walking, turning, reaching). No shot starts on a frozen pose and none ends on a drifting camera.
+- Camera: fixed, or a slow push of a few percent. No whip, no handheld shake.
+- Lists get one picture per item, in order: "cushioned Hokas" (holding the thick shoe on the bed) → "custom orthotics" (the podiatrist's desk and card reader) → "physical therapy" (balance pad) → "holding on to the wall every morning" (barefoot in the hallway).
+- Cut-aways inside dialogue: "because I did everything the doctor told me to do, and my feet still hurt" leaves the café for the bedroom with the old shoes, then returns to the café for "he laughed".
+
+### Captions
+- Font: TikTok Sans semibold (the app's classic caption). About 38 px at 720 wide: one line is about 3.7 % of the frame height. Two lines at most, 3-7 words, centre-aligned at about 56 % of the height (over the chest, never over a face).
+- 0:00-0:07 (the hook): black text on white rounded boxes, one box per line, at about 52 %. From the first body line on: white text with a soft dark shadow, no box.
+- Sentence case as an auto-caption writes it ("my colleague Marco is 68", "68?"); no bold words, no colour words, no emoji, no caps.
+- A caption stays up for its whole clause (1.2-3.5 s). When one picture carries two clauses the caption changes once inside the shot, on the word. A repeated beat ("68?") is a caption on a change of gesture, not a flash.
+- In-picture labels are part of the scene, not captions: wooden signs "THICK MIDSOLE / RAISED HEEL / NARROW TOE BOX" beside the rival shoes, "EXTRA ROOMY TOE BOX" printed across the sole, a red X on the rival shoe, green dots under heel and toe.
+
+### Product and mechanism passage (1:51-2:48)
+- Phone → shoe on the café table (hand on it for "flat", "wide in the front") → crowd of wearers → clean packshot on a stone step for the name.
+- Then one animated mechanism picture per feature clause, 2-3.5 s each: side cutaway of the foot in the shoe with level markers; the rival shoe in grey with a red X; walking skeleton legs; top view with a dotted outline of the toes; the toes spreading on the sole; hands flexing the sole; muscles glowing inside the walking foot. Between two diagrams the narrator walks the street once ("that's where your balance actually lives"), so it never becomes a lecture.
+- Each diagram shows ONE idea, moves a little (a pulse, a flex, a step) and stands upright and level.
+
+### Offer (3:51-4:06)
+- Narrator on the porch holding the shoes → a designed card (badge with the percentage, both colours on plinths, a tick) held 6 s while the caption walks through the three offer clauses → packing the box for "send them back" → shoes in hands → "LINK BELOW" animating in letter by letter over two pairs on plinths.
+
+### Sound
+- One male narrator, American, calm and even, about 155 words a minute, with clear pauses at full stops. I cannot hear accents; this is from the transcript and the pause pattern. Ours: an American woman of the same register.
+- Music (re-measured 2026-12-02 in the pauses between words, because the bed is mono and the earlier voice-cancelling trick mostly measured noise): a quiet, warm bed with real low end (most of its energy under 500 Hz), about 25 dB under the loud parts of the voice and about 18 dB under its average level. It runs from the first frame to the last. Its level per 20 s moves within 5 dB (a little louder in the first minute and in the last 20 s, quietest around 2:40-3:00); there is no build at the reveal, no drop at the offer, no stings and no sound effects on cuts. Only 1.6 s of the ad is music with no voice, too little to read tempo, key or instruments reliably, and I cannot listen to it: the instrument choice in our bed (plucked acoustic guitar) is my reading of the Italian setting, not a measurement. v1 high-passed our bed on the strength of the wrong measurement; v2 restores its low end and sets it 18 dB under the voice.
+
+### What v1 got wrong against this
+- Captions were more than twice the size, boxed for the whole ad, 2-4 words at a time, and changed 2-3 times inside a shot and across cuts.
+- Some shots used the drifting last second of a generated clip, and two had background people popping out.
+- The feature passage had a hand-held insole where the reference has an animated mechanism picture.

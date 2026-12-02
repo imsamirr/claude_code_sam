@@ -38,7 +38,9 @@ def run(h):
     audio, words, off, total = E.timeline_audio(h)
     secs = [h] + E.BODY_SECS
     with open(OUT / f"{E.CODE}_{h}.srt", "w") as f:
-        for i, c in enumerate(E.caption_chunks(words, secs), 1): f.write(f"{i}\n{ts(c['s'])} --> {ts(c['e'])}\n{c['text']}\n\n")
+        import capref
+        shots = E.build([dict(x) for x in edl4.HOOKS[h] + edl4.BODY], words, total)
+        for i, c in enumerate(capref.plan(shots, words, h, E.wi), 1): f.write(f"{i}\n{ts(c['s'])} --> {ts(c['e'])}\n{c['text']}\n\n")
     shots = E.build([dict(x) for x in edl4.HOOKS[h] + edl4.BODY], words, total)
     with open(OUT / f"{E.CODE}_{h}_asset_sources.csv", "w", newline="") as f:
         w = csv.writer(f); w.writerow(["#", "start_s", "dur_s", "section", "vo_cue", "source_type", "file", "in_s", "creator", "url", "rights"])
