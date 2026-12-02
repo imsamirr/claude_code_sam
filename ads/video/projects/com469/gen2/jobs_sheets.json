@@ -1,0 +1,34 @@
+[
+ {
+  "id": "cs469_anne",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "aspect": "16:9",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film character model sheet, appealing stylized proportions, soft subsurface skin shading, expressive eyes, clean neutral light-gray studio background, soft 3-point lighting. No text, no labels, no logos, no watermarks. Character: Anne, a warm, relatable 62-year-old American woman, medium build, soft silver-grey chin-length bob, round tortoiseshell glasses, hazel eyes, laugh lines, rosy cheeks. Outfit: navy cardigan over a cream blouse, beige ankle trousers, tan leather crossbody bag, chunky maximal-cushion running sneakers with an exaggerated extra-thick soft white foam sole (light grey and peach upper, no logo). Layout: full-body front view, three-quarter view, side view, and a row of four head close-ups: warm smile, wincing in pain, wry raised eyebrow, delighted laugh.",
+  "refs": []
+ },
+ {
+  "id": "cs469_sylvie",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "aspect": "16:9",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film character model sheet, appealing stylized proportions, soft subsurface skin shading, clean neutral light-gray studio background. No text, no labels, no logos. Same art style as the reference sheet. Character: Sylvie, a slim, upright, elegant 68-year-old French woman, white hair in a neat low chignon, bright grey-blue eyes, laugh lines, red-and-white striped Breton top, small red neck scarf, navy wide trousers, wicker market basket on her arm, wearing the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style. Layout: full-body front view, three-quarter view, side view walking briskly, and three head close-ups: knowing smile, head-back laugh, kind concern.",
+  "refs": [
+   "cs469_anne.png",
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "cs469_family",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "aspect": "16:9",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film character model sheet, appealing stylized proportions, soft subsurface skin shading, clean neutral light-gray studio background. No text, no labels, no logos. Same art style as the reference sheet. Three characters standing side by side, full-body front views, each with one head close-up above: Emily, a 35-year-old American woman with an auburn ponytail, forest-green sweater and jeans, astonished happy expression; Carol, a 60-year-old American woman with short curly blonde hair, lilac cardigan, pearl necklace, curious smile; Ben, a 6-year-old boy with messy brown hair, striped t-shirt and a paper party hat, big grin.",
+  "refs": [
+   "cs469_anne.png"
+  ]
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "id": "V_p4c",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p4c",
+  "prompt": "The foot takes slow steps in place and with every step the pale-yellow foam under it is squashed thinner and thinner until it is paper-thin and flat. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_p4h",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p4h",
+  "prompt": "The thumb presses hard on the raised arch of the insole and the arch keeps its shape and pushes back; the hand turns the insole to show its contoured side profile. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_p4j",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p4j",
+  "prompt": "The toes inside the roomy front spread apart and wiggle freely; then a finger presses the knit at the side of the big toe and the soft fabric stretches and springs back. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_p4l",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p4l",
+  "prompt": "The shoe takes three steady walking steps across the wet cobblestones, heel then toe, without slipping; small splashes of rain. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_p5a",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p5a",
+  "prompt": "Her thumb taps a button under the shoe on the screen and a small burst of confetti pops on the screen. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_p5b",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p5b",
+  "prompt": "One foot slides easily into the shoe, then the other; she steps out of the door onto the cobblestones and walks off. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_p5d",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p5d",
+  "prompt": "She strolls along the market stalls with easy, light steps, seen from behind, and stops to pick up a peach. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_p7c",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p7c",
+  "prompt": "The hand lifts the teal card and taps it against the edge of the laptop; a small green check mark pops up on the screen. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_p8b",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p8b",
+  "prompt": "The hands untie the red ribbon, lift the lid of the parcel and fold back the tissue paper to reveal the navy shoes. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_p8e",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p8e",
+  "prompt": "The two friends walk up the cobbled hill arm in arm with light, easy steps, seen from behind; Sylvie's basket swings. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ }
+]

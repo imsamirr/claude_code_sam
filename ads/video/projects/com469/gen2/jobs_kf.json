@@ -1,0 +1,568 @@
+[
+ {
+  "id": "K_h1a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. High view from the small iron balcony of a stone house over a small French town of pale limestone houses with pastel-blue wooden shutters, grey slate roofs, a church steeple and cobblestone streets, rolling green fields beyond, morning sun. Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) stands at the balcony rail in the upper half of the frame holding a coffee cup, red geraniums in pots, a cobbled lane with tiny market awnings far below.",
+  "refs": [
+   "cs469_anne.png"
+  ]
+ },
+ {
+  "id": "K_h1c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Bright airport arrivals hall seen from behind: Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) walks away from the camera toward glass sliding doors pulling a small suitcase, seen from the back, full body; she wears the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style. Other travellers blurred.",
+  "refs": [
+   "cs469_anne.png",
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_h1b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Entry hall of a cosy American family home, front door open behind, a suitcase on the floor, a few balloons. Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) has just come in and wears the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style. Her daughter emily (from the family sheet: 35, auburn ponytail, forest-green sweater, jeans) stands in front of her holding both her hands, looking down at Anne's feet in astonishment.",
+  "refs": [
+   "cs469_anne.png",
+   "cs469_family.png",
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_h2a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. A steep cobblestone lane in a small French town of pale limestone houses with pastel-blue wooden shutters, grey slate roofs, a church steeple and cobblestone streets on a sunny day. Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) walks up the lane toward the camera pulling a suitcase, looking around delighted; she wears chunky maximal-cushion running sneakers with an exaggerated extra-thick soft white foam sole (light grey and peach upper, no logo). The big rounded cobblestones fill the lower part of the frame.",
+  "refs": [
+   "cs469_anne.png"
+  ]
+ },
+ {
+  "id": "K_h2c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Close-up on the stone steps of a village fountain in a French town: a woman's lower legs in beige ankle trousers, one of her chunky maximal-cushion running sneakers with an exaggerated extra-thick soft white foam sole (light grey and peach upper, no logo) pulled off and lying on the cobblestones; her hands hold her bare foot and rub the heel, and the heel glows an angry red. Her face is out of frame.",
+  "refs": [
+   "cs469_anne.png"
+  ]
+ },
+ {
+  "id": "K_h3a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. A bright American bedroom: an open suitcase on the bed with a striped shirt, a small Eiffel Tower souvenir and a beret beside it. Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) stands at the bed in the upper half of the frame holding one of two pairs of chunky maximal-cushion running sneakers with an exaggerated extra-thick soft white foam sole (light grey and peach upper, no logo); the second pair, a classic mesh running shoe with a thick heel (blue and white, no logo), sits on the bed.",
+  "refs": [
+   "cs469_anne.png"
+  ]
+ },
+ {
+  "id": "K_p1a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. The little main square of a small French town of pale limestone houses with pastel-blue wooden shutters, grey slate roofs, a church steeple and cobblestone streets, plane trees and a fountain. Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) arrives pulling a suitcase toward a narrow stone house with a pastel-blue door, a laptop bag on her shoulder, a key in her hand; she wears chunky maximal-cushion running sneakers with an exaggerated extra-thick soft white foam sole (light grey and peach upper, no logo).",
+  "refs": [
+   "cs469_anne.png"
+  ]
+ },
+ {
+  "id": "K_p1b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Morning on the square of a small French town of pale limestone houses with pastel-blue wooden shutters, grey slate roofs, a church steeple and cobblestone streets: Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) stands by the fountain holding a paper bag with a baguette, watching people go by; elderly local women with baskets pass in soft focus. She wears chunky maximal-cushion running sneakers with an exaggerated extra-thick soft white foam sole (light grey and peach upper, no logo).",
+  "refs": [
+   "cs469_anne.png"
+  ]
+ },
+ {
+  "id": "K_p1c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. A lively morning street market in a small French town of pale limestone houses with pastel-blue wooden shutters, grey slate roofs, a church steeple and cobblestone streets: striped awnings, crates of vegetables and oranges, flowers. Three French women in their late sixties and seventies with wicker baskets stride briskly along the stalls with upright posture, chatting; they wear plain leather flat shoes.",
+  "refs": []
+ },
+ {
+  "id": "K_p1d",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. A very steep cobblestone lane with stone steps in a small French town of pale limestone houses with pastel-blue wooden shutters, grey slate roofs, a church steeple and cobblestone streets: a white-haired French grandmother of about 75 in a floral dress and a grey cardigan, a grocery bag in each hand, marches steadily uphill with a straight back; she wears plain brown leather flats. Further down the lane a young male tourist with a backpack is bent over, out of breath.",
+  "refs": []
+ },
+ {
+  "id": "K_p1e",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Medium shot from the waist up, halfway up a steep cobblestone hill street in a small French town of pale limestone houses with pastel-blue wooden shutters, grey slate roofs, a church steeple and cobblestone streets, houses with pastel-blue shutters on both sides rising behind her: Sylvie (from the character sheet: slim, upright 68-year-old French woman, white hair in a neat low chignon, red-and-white striped Breton top, small red neck scarf, navy wide trousers, wicker market basket) is turned toward the camera with a bright, friendly smile, one hand raised in a wave. The bottom edge of the picture is at her waist: her legs, feet and shoes are NOT in the picture.",
+  "refs": [
+   "cs469_sylvie.png"
+  ]
+ },
+ {
+  "id": "K_p1f",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. A long outdoor stone staircase between old houses in a small French town of pale limestone houses with pastel-blue wooden shutters, grey slate roofs, a church steeple and cobblestone streets with a black iron handrail. Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) comes down it sideways, gripping the handrail with both hands, wincing; she wears chunky maximal-cushion running sneakers with an exaggerated extra-thick soft white foam sole (light grey and peach upper, no logo). A church clock tower rises behind.",
+  "refs": [
+   "cs469_anne.png"
+  ]
+ },
+ {
+  "id": "K_p1g",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Close-up on a village bench: a woman's bare foot rests on her knee, the sole toward the camera, her two hands cradling it; the heel and the arch of the foot glow dark purple-red like bruises. A chunky foam sneaker lies on the bench beside her. Her face is out of frame; beige trousers.",
+  "refs": []
+ },
+ {
+  "id": "K_p2b2",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Stylized Pixar-style 3D animated film look (not a photograph). Close-up in the entry hall of an old French house, the front door open to very bright warm sunlight behind: a long, otherwise completely EMPTY wooden shoe rack with exactly ONE single pair of low slip-on knit sneakers with thick curved soles standing on it (the shape of the shoe in the product photo reference), seen ONLY as a pure dark backlit silhouette against the bright doorway: no colours, no pattern and no logo visible on the shoes. A wicker basket hangs on a hook above. No people. No other shoes anywhere in the picture.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p2a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. A wooden bench under a plane tree on the square of a small French town of pale limestone houses with pastel-blue wooden shutters, grey slate roofs, a church steeple and cobblestone streets: Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) sits with her chin on her hand, watching two elderly local couples stroll past in the background. She wears chunky maximal-cushion running sneakers with an exaggerated extra-thick soft white foam sole (light grey and peach upper, no logo).",
+  "refs": [
+   "cs469_anne.png"
+  ]
+ },
+ {
+  "id": "K_p2b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. The tidy entry hall of an old French house, the front door open to bright sunlight: a long wooden shoe rack stands completely empty except for ONE single pair of sneakers, seen only as a dark backlit silhouette against the bright doorway. Sylvie (from the character sheet: slim, upright 68-year-old French woman, white hair in a neat low chignon, red-and-white striped Breton top, small red neck scarf, navy wide trousers, wicker market basket) stands beside the door tying her red scarf. Sylvie is framed from the knees up: her feet and shoes are NOT in the picture.",
+  "refs": [
+   "cs469_sylvie.png"
+  ]
+ },
+ {
+  "id": "K_p2c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. A small rented bedroom in a French house: Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) sits on the edge of the bed with her head in her hand, and the wooden floor in front of her is covered with a messy pile: five pairs of chunky foam running sneakers, open shoe boxes, loose insoles, a stretch band, an ice pack and long crumpled receipts.",
+  "refs": [
+   "cs469_anne.png"
+  ]
+ },
+ {
+  "id": "K_p2d",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Close-up of a woman's hands holding a brand-new chunky maximal-cushion running sneaker (light grey and peach, no logo) over a bed: her thumb presses deep into the extra-thick, plump white foam sole, which looks soft as a marshmallow.",
+  "refs": []
+ },
+ {
+  "id": "K_p2e",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Close-up at ground level on cobblestones: a worn-out chunky running sneaker (light grey and peach, no logo) whose thick white foam sole is now crushed flat, creased and wrinkled like a pancake; a woman's hand presses the heel of the sole with a thumb.",
+  "refs": []
+ },
+ {
+  "id": "K_p2f",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. A podiatrist's office with a foot skeleton model on the desk: a male podiatrist in a white coat hands Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) a pair of hard, glossy, translucent-blue rigid plastic orthotic insoles; a card payment terminal sits on the desk between them. Anne looks doubtful.",
+  "refs": [
+   "cs469_anne.png"
+  ]
+ },
+ {
+  "id": "K_p2g",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. A physical therapy room seen from behind and low: a woman in beige trousers and grey socks does calf raises on a blue foam balance pad, holding a wooden rail with one hand; coloured stretch bands hang on the wall; a therapist's hands in teal sleeves steady her ankle. No faces in the picture.",
+  "refs": []
+ },
+ {
+  "id": "K_p2h",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Early morning in a bedroom, low angle at floor level: two bare feet hang down from the edge of a bed just above a hardwood floor, toes curled, hesitating; the heels glow a faint red. Soft dawn light, a rumpled blanket above.",
+  "refs": []
+ },
+ {
+  "id": "K_p3a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. A caf\u00e9 terrace on the square of a small French town of pale limestone houses with pastel-blue wooden shutters, grey slate roofs, a church steeple and cobblestone streets: Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) and Sylvie (from the character sheet: slim, upright 68-year-old French woman, white hair in a neat low chignon, red-and-white striped Breton top, small red neck scarf, navy wide trousers, wicker market basket) sit across a small round marble table with two coffees, a long white tablecloth hides the table legs and everything under the table. Afternoon sun, wicker chairs, the fountain behind.",
+  "refs": [
+   "cs469_anne.png",
+   "cs469_sylvie.png"
+  ]
+ },
+ {
+  "id": "K_p3b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Caf\u00e9 terrace in a small French town of pale limestone houses with pastel-blue wooden shutters, grey slate roofs, a church steeple and cobblestone streets, over-the-shoulder shot from behind Sylvie's white chignon and striped shoulder: Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) sits across the small table facing us, mid-question, baffled.",
+  "refs": [
+   "cs469_anne.png",
+   "cs469_sylvie.png"
+  ]
+ },
+ {
+  "id": "K_p3c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Under a caf\u00e9 table on cobblestones, low angle: a woman's feet in chunky maximal-cushion running sneakers with an exaggerated extra-thick soft white foam sole (light grey and peach upper, no logo) and beige trousers; she has slipped one heel out of its shoe and the bare heel glows red. A white tablecloth hangs down behind and hides everything else. No other feet in the picture.",
+  "refs": []
+ },
+ {
+  "id": "K_p3d",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Close-up of Sylvie (from the character sheet: slim, upright 68-year-old French woman, white hair in a neat low chignon, red-and-white striped Breton top, small red neck scarf, navy wide trousers, wicker market basket) at the caf\u00e9 table in a small French town of pale limestone houses with pastel-blue wooden shutters, grey slate roofs, a church steeple and cobblestone streets, coffee cup in front of her, the square in soft focus behind; she is framed from the chest up, laughing warmly.",
+  "refs": [
+   "cs469_sylvie.png"
+  ]
+ },
+ {
+  "id": "K_p3e",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Flashback, a bright American shoe store with walls of sneakers: Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) stands on the carpet trying on brand-new chunky maximal-cushion running sneakers with an exaggerated extra-thick soft white foam sole (light grey and peach upper, no logo), an open shoe box and tissue paper beside her, a young salesman kneeling nearby.",
+  "refs": [
+   "cs469_anne.png"
+  ]
+ },
+ {
+  "id": "K_p3f",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Caf\u00e9 terrace in a small French town of pale limestone houses with pastel-blue wooden shutters, grey slate roofs, a church steeple and cobblestone streets: a small round table covered by a long white tablecloth that reaches all the way down to the cobblestones. On the left Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) sits full body in a wicker chair, her feet in chunky maximal-cushion running sneakers with an exaggerated extra-thick soft white foam sole (light grey and peach upper, no logo) clearly visible on the cobblestones. On the right, behind the table, Sylvie (from the character sheet: slim, upright 68-year-old French woman, white hair in a neat low chignon, red-and-white striped Breton top, small red neck scarf, navy wide trousers, wicker market basket) leans over the table and points down at Anne's chunky sneakers with a knowing smile; only Sylvie's upper body is visible above the table, her legs, feet and shoes are completely hidden behind the long tablecloth.",
+  "refs": [
+   "cs469_anne.png",
+   "cs469_sylvie.png"
+  ]
+ },
+ {
+  "id": "K_p4a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Side view on a stone windowsill: one chunky maximal-cushion running sneaker (light grey and peach, no logo) with an exaggerated extra-thick, jelly-soft white foam sole; a woman's finger pokes the side of the foam.",
+  "refs": []
+ },
+ {
+  "id": "K_p4b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Top-down diagram-like shot on a wooden caf\u00e9 table: a bare foot outline with naturally spread toes drawn in chalk, and lying on top of it a sneaker with a narrow, pointed front (grey, no logo) that is clearly narrower than the toes of the outline; the toes of the chalk foot stick out on both sides of the narrow shoe front. No people, no hands, no faces: only the table top, the chalk drawing and the shoe.",
+  "refs": []
+ },
+ {
+  "id": "K_p4c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Stylized 3D side-view cutaway of ONE single foot (one foot only, seen from the side, toes pointing right) inside a thick-foam sneaker walking on rounded cobblestones: the thick soft foam under the foot is drawn in pale yellow and is being crushed thinner. Soft blurred village street behind, the foot large in the upper two-thirds.",
+  "refs": []
+ },
+ {
+  "id": "K_p4d",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Stylized 3D side-view cutaway of ONE single foot (one foot only, seen from the side, toes pointing right) inside a sneaker whose foam sole is crushed completely flat, standing on a cobblestone: the arch of the foot sags down and glows orange, and the heel bone glows red with small shock lines shooting upward from the stone. Dark blurred street behind, the foot large in the upper two-thirds.",
+  "refs": []
+ },
+ {
+  "id": "K_p4e",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Top-down x-ray style view of ONE single foot inside a narrow pointed sneaker (grey, slightly transparent): the five toes are crammed tightly together into the pointed front, overlapping, and the big-toe joint glows red where it presses against the side of the shoe. Plain warm background.",
+  "refs": []
+ },
+ {
+  "id": "K_p4f",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Caf\u00e9 terrace in a small French town of pale limestone houses with pastel-blue wooden shutters, grey slate roofs, a church steeple and cobblestone streets: Sylvie (from the character sheet: slim, upright 68-year-old French woman, white hair in a neat low chignon, red-and-white striped Breton top, small red neck scarf, navy wide trousers, wicker market basket) holds her phone up toward Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) across the small table; the phone screen, large and clear in the upper half of the frame, shows a clean photo of the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style on a white background (no text). Anne leans in to look.",
+  "refs": [
+   "cs469_anne.png",
+   "cs469_sylvie.png",
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p4g",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Hero product shot: a pair of the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style standing on a small round marble caf\u00e9 table in warm afternoon sun, one shoe in side profile and one in three-quarter view, two coffee cups pushed aside, a blurred French village square behind. No people. The shoes sit in the upper half of the frame.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p4h",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Close-up of an older woman's hands over a caf\u00e9 table holding the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style in one hand and, in the other, its removable insole: a thick contoured insole with a clearly raised, sculpted arch. Her thumb presses on the raised arch.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p4i",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Stylized 3D side-view cutaway of ONE single foot (one foot only, seen from the side, toes pointing right) inside the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style standing on a rounded cobblestone: a firm teal arch-support layer under the arch keeps its curved shape, the arch of the foot is lifted and glows calm blue, the heel is cushioned and there are no shock lines. Soft blurred village street behind, the foot large in the upper two-thirds.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p4j",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Top-down close-up of a foot wearing the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style on a cobblestone: the navy stretch-knit front is slightly see-through like an x-ray so all five toes are visible inside, spread wide apart with room on both sides.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p4l",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Rainy evening in a French town, low angle at street level: wet, shiny cobblestones reflecting warm lamp light; a foot in the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style steps down firmly, beige trouser leg above, raindrops splashing. The shoe is in the upper half of the frame.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p5a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Night, a dim cosy bedroom lit by a lamp, over-the-shoulder close-up from behind Anne (her silver-grey chin-length bob is visible at the edge of the frame, her face is not) of a phone held in her hands (navy cardigan sleeves): the screen shows a clean product page with a photo of the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style (no text). The phone is in the upper half of the frame.",
+  "refs": [
+   "cs469_anne.png",
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p5b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Morning at the pastel-blue front door of a stone house in a French town, low angle on the doormat: a woman's feet in beige trousers slipping into a pair of the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style; cobblestones beyond the doorstep.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p5c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. The same long outdoor stone staircase with a black iron handrail in a small French town of pale limestone houses with pastel-blue wooden shutters, grey slate roofs, a church steeple and cobblestone streets, church clock tower behind: Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) walks down the middle of the steps without touching the rail, a baguette under one arm and a basket in her other hand, smiling; she wears the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style.",
+  "refs": [
+   "cs469_anne.png",
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p5d",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Late afternoon golden light at the street market in a French town, seen from behind: Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) strolls away from the camera along the stalls with a full basket, seen from the back, full body; she wears the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style. Striped awnings, crates of fruit.",
+  "refs": [
+   "cs469_anne.png",
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p5e",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. A sunny cobblestone lane in a small French town of pale limestone houses with pastel-blue wooden shutters, grey slate roofs, a church steeple and cobblestone streets at midday: Sylvie (from the character sheet: slim, upright 68-year-old French woman, white hair in a neat low chignon, red-and-white striped Breton top, small red neck scarf, navy wide trousers, wicker market basket) has just caught up with Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) and holds her arm; both women are full body in the frame and both wear the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style. Sylvie looks at how Anne walks, delighted.",
+  "refs": [
+   "cs469_anne.png",
+   "cs469_sylvie.png",
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p6a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. A New England house with a porch on a leafy Boston street, balloons tied to the porch rail. Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) walks up the garden path toward the porch pulling a suitcase and carrying a wrapped gift, seen from the side; she wears the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style. Her grandson ben (from the family sheet: 6, messy brown hair, striped t-shirt, paper party hat) stands in the open front door.",
+  "refs": [
+   "cs469_anne.png",
+   "cs469_family.png",
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p6b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. A living room decorated for a child's birthday, streamers and a cake on the table in the background. Her daughter emily (from the family sheet: 35, auburn ponytail, forest-green sweater, jeans) grabs the hand of Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) with both of hers and stares at her, astonished; Anne wears the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style. Both full body, the two women in the upper two-thirds.",
+  "refs": [
+   "cs469_anne.png",
+   "cs469_family.png",
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p6c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. A family kitchen during a party, a tray of cupcakes on the counter, the fridge covered with children's drawings. Her sister carol (from the family sheet: 60, short curly blonde hair, lilac cardigan, pearl necklace) has pulled Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) aside by the elbow and leans in close, whispering behind her hand; Anne stands holding a plate, wearing the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style.",
+  "refs": [
+   "cs469_anne.png",
+   "cs469_family.png",
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p6d",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. A hallway closet in an American home with the door open: the closet is stuffed with chunky foam running sneakers and shoe boxes with price tags hanging from them. Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) stands in front of it with a cardboard box at her feet, wearing the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style.",
+  "refs": [
+   "cs469_anne.png",
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p7a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Wide joyful high-angle shot of a huge crowd of smiling women of different ages filling the square and streets of a sunny French town all the way to the horizon, every one of them wearing the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style in assorted colours, waving up at the camera.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p7b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. A bright, friendly podiatry clinic with a foot skeleton model on the desk: a female podiatrist in a white coat sits facing a mature woman patient whose bare foot rests on a padded stool; the podiatrist holds up the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style in one hand and gives a warm thumbs-up with the other.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p7c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Close-up on a desk: a woman's hand holds a plain teal payment card with a white medical cross on it (no text) next to a laptop whose screen shows a photo of the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style (no text).",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p7d",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. A cosy desk in winter light: a white piggy bank with a red medical cross on its side wearing a tiny Santa hat, next to an hourglass whose sand has almost run out; pine twigs, warm string lights and soft snow at the window behind. No text.",
+  "refs": []
+ },
+ {
+  "id": "K_p8a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Dusk on a shopping street in a small French town of pale limestone houses with pastel-blue wooden shutters, grey slate roofs, a church steeple and cobblestone streets decorated for the holidays with garlands, wreaths and warm string lights, light snow falling. Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) in a camel winter coat and a red scarf walks toward the camera carrying gift bags with ribbons, wearing the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style, glowing with joy.",
+  "refs": [
+   "cs469_anne.png",
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p8b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. A doorstep with a holiday wreath on a pastel-blue door: a cardboard parcel tied with a red ribbon sits on the doormat in light snow; a woman's hands in a camel coat lift the lid and inside lies a pair of the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style in tissue paper.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p8c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. A cosy living room with a decorated Christmas tree: Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) stands on the rug trying on the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style, an open shoe box with tissue paper on the sofa beside her.",
+  "refs": [
+   "cs469_anne.png",
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p8e",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Golden sunset on a steep cobblestone hill street in a French town with pastel-blue shutters, seen from behind: Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) and Sylvie (from the character sheet: slim, upright 68-year-old French woman, white hair in a neat low chignon, red-and-white striped Breton top, small red neck scarf, navy wide trousers, wicker market basket) walk away from the camera up the hill arm in arm, seen from the back, full body, both wearing the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style.",
+  "refs": [
+   "cs469_anne.png",
+   "cs469_sylvie.png",
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p8d",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Hero product shot for an end card: an open gift box with a red ribbon on a wooden table, inside it a pair of the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style; pine branches, warm string lights and soft bokeh around. No people. The top third of the frame is calm, dark, softly blurred background; the box and shoes sit in the lower two-thirds.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ }
+]
