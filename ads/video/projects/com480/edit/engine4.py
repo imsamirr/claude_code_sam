@@ -311,6 +311,11 @@ def arrow():
     return _ARROW
 
 CAP_Y = 1290          # reference: caption centred at about 67 % of the frame height
+CUTS = []
+def set_cuts(hook):
+    """cut times of this hook's shot list: captions are chunked so that a cut falls inside a caption, not on its edge (study rule 10)."""
+    import edl4
+    audio, words, off, total = timeline_audio(hook); CUTS[:] = [s["t0"] for s in build([dict(x) for x in edl4.shots(hook)], words, total)][1:]
 def caption_chunks(words, secs):
     """Captions like the reference (True Nutra sung cartoon): 1-4 sung words in small white capitals, changing on the word."""
     out = []
@@ -322,6 +327,8 @@ def caption_chunks(words, secs):
             endp = w["w"].rstrip('"”’\'')[-1:] in ".,?!:;"
             if (endp and len(cur) >= 2) or len(cur) >= 4 or len(txt) >= 17 or left == 0:
                 if left == 1 and not endp and len(cur) <= 3: continue
+                nxt = ws[i + 1]["s"] if left else None
+                if nxt is not None and len(cur) <= 4 and len(txt) < 24 and any(abs(c - nxt) < 0.12 for c in CUTS): continue      # the next word starts a new shot: keep it in this caption
                 out.append({"s": cur[0]["s"], "e": cur[-1]["e"], "text": txt}); cur = []
         if cur: out.append({"s": cur[0]["s"], "e": cur[-1]["e"], "text": " ".join(x["w"] for x in cur)})
     for a, b in zip(out, out[1:]): a["e"] = b["s"] if b["s"] - a["e"] < 1.2 else a["e"] + 0.4
@@ -339,7 +346,7 @@ def render(hook, only=None, preview=False, out=None):
         heads.append((st, min(en, st + edl4.SUPER_MAX), lines))
     heads.sort(key=lambda h: h[0])
     heads = [(a, min(b, n[0] - 0.02) if n else b, l) for (a, b, l), n in zip(heads, heads[1:] + [None])]   # never two supers at once
-    chunks = [c for c in caption_chunks(words, secs_for(hook))]
+    set_cuts(hook); chunks = [c for c in caption_chunks(words, secs_for(hook))]
     sel = [s for s in shots if only is None or s["sec"] in only]
     with ThreadPoolExecutor(3) as ex: bases = dict(zip([s["i"] for s in sel], ex.map(base_clip, sel)))
     rep = []

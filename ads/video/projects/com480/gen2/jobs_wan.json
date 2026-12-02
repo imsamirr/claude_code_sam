@@ -1,0 +1,18 @@
+[
+ {
+  "id": "W_r_feet",
+  "kind": "video",
+  "model": "wan/2-6-flash-image-to-video",
+  "first": "@K_r_feet",
+  "prompt": "The purple shoes step forward and one lands by accident on the toe of a white canvas sneaker; the sneaker hops back; then both pairs of feet find the beat and step side to side together in a happy dance. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, body shapes, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "duration": "5",
+   "resolution": "720p",
+   "audio": false,
+   "multi_shots": false
+  }
+ }
+]

@@ -17,7 +17,7 @@ def origin(src):
         stem = Path(src).stem; c, u = SRC.get(stem, ("?", "?"))
         note = " | real doctor: faceless use only" if "doc_olga" in src or "flamingo_foot" in src else ""
         return "TikTok UGC", "@" + c, u, "NEEDS CREATOR LICENCE before launch" + note
-    if src.startswith("gen/"): return "AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite / Wan 2.6 Flash; song: Suno via Kie)", "", "", "owned"
+    if src.startswith("gen/"): return "AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie)", "", "", "owned"
     if src.startswith("stock/"): return "Mixkit stock (free licence)", "", "https://mixkit.co/free-stock-video/" + Path(src).stem + "/", "Mixkit Stock Video Free License"
     return "ComfortWear Drive library", "", "", "owned"
 
@@ -33,7 +33,7 @@ def run(h):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(fin), "-vf", "scale=540:960", "-c:v", "libx264", "-crf", "24", "-preset", "veryfast",
                     "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(OUT / f"{E.CODE}_{h}_preview540.mp4")], check=True)
     audio, words, off, total = E.timeline_audio(h)
-    secs = E.secs_for(h)
+    secs = E.secs_for(h); E.set_cuts(h)
     with open(OUT / f"{E.CODE}_{h}.srt", "w") as f:
         for i, c in enumerate(E.caption_chunks(words, secs), 1): f.write(f"{i}\n{ts(c['s'])} --> {ts(c['e'])}\n{c['text']}\n\n")
     shots = E.build([dict(x) for x in edl4.shots(h)], words, total)
