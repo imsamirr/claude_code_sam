@@ -1,0 +1,194 @@
+<meta charset="utf-8">
+<title>Sculpt Competitor Ad Library</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: sticky filter bar over a dense, sortable card grid; each card is one creative (variants merged). */
+:root{
+  --bg:#f5f7f7; --surface:#ffffff; --ink:#142022; --muted:#5b6a6c; --line:#dce3e4;
+  --accent:#0d6e6a; --accent-ink:#ffffff; --accent-soft:#dcefed;
+  --live:#1a7f37; --live-soft:#dcf3e2; --chip:#eef2f2; --frame:#18181b;
+  --display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body:"Instrument Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --mono:"JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f1516; --surface:#162022; --ink:#e4ecec; --muted:#93a4a6; --line:#26393b;
+  --accent:#4fc1b9; --accent-ink:#06201e; --accent-soft:#173836;
+  --live:#5bd17a; --live-soft:#173322; --chip:#1d2a2c; --frame:#0a0a0b; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1516; --surface:#162022; --ink:#e4ecec; --muted:#93a4a6; --line:#26393b;
+  --accent:#4fc1b9; --accent-ink:#06201e; --accent-soft:#173836;
+  --live:#5bd17a; --live-soft:#173322; --chip:#1d2a2c; --frame:#0a0a0b; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:14px;line-height:1.45}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
+.wrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));max-width:1440px;margin:0 auto}
+header.top{padding-block:28px 18px}
+h1{font-family:var(--display);font-size:clamp(26px,4vw,38px);line-height:1.05;margin:0 0 8px;text-wrap:balance;letter-spacing:-.01em}
+.lede{color:var(--muted);max-width:70ch;margin:0}
+.lede b{color:var(--ink);font-weight:600}
+.brands{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.brand{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 12px;font:500 13px var(--body);cursor:pointer;display:flex;gap:8px;align-items:baseline}
+.brand span{font-family:var(--mono);font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.brand[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.brand[aria-pressed="true"] span{color:var(--accent-ink);opacity:.85}
+.bar{position:static;z-index:5;background:var(--surface);border-block:1px solid var(--line)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end;padding-block:10px}
+.f{display:flex;flex-direction:column;gap:3px;min-width:0}
+.f label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
+input,select{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:7px 9px;min-width:0}
+#q{width:min(280px,100%)}
+#mindays{width:80px;font-family:var(--mono)}
+.seg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{font:500 13px var(--body);background:var(--bg);color:var(--ink);border:0;padding:7px 11px;cursor:pointer;border-right:1px solid var(--line)}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed="true"]{background:var(--accent-soft);color:var(--ink);font-weight:600}
+input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.count{margin-left:auto;font-family:var(--mono);font-size:12px;color:var(--muted);align-self:center}
+main{padding-block:18px 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.thumb{position:relative;aspect-ratio:3/4;background-color:var(--frame);background-repeat:no-repeat;max-width:100%;display:block}
+.badges{position:absolute;left:8px;right:8px;top:8px;display:flex;gap:6px;flex-wrap:wrap}
+.b{font:600 11px var(--mono);padding:3px 7px;border-radius:6px;background:rgba(10,12,12,.78);color:#fff;letter-spacing:.02em}
+.b.live{background:var(--live);color:#fff}
+.days{position:absolute;left:8px;bottom:8px;font:600 13px var(--mono);background:var(--surface);color:var(--ink);padding:4px 8px;border-radius:6px;font-variant-numeric:tabular-nums}
+.play{position:absolute;right:8px;bottom:8px;font:600 12px var(--body);background:var(--accent);color:var(--accent-ink);padding:5px 9px;border-radius:6px;text-decoration:none}
+.body{padding:12px 12px 10px;display:flex;flex-direction:column;gap:6px;flex:1;min-width:0}
+.who{font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:8px}
+.who b{color:var(--ink);font-weight:600}
+.ttl{font-weight:600;font-size:14px;line-height:1.3;overflow-wrap:anywhere}
+.copy{color:var(--muted);font-size:13px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;white-space:pre-line;overflow-wrap:anywhere}
+details{font-size:13px}
+details summary{cursor:pointer;color:var(--accent);font-weight:500}
+details .full{white-space:pre-line;margin-top:6px;max-height:280px;overflow:auto;overflow-wrap:anywhere;padding-right:4px}
+.meta{font-family:var(--mono);font-size:11px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 10px;font-variant-numeric:tabular-nums}
+.links{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 12px}
+.links a,.links button{font:500 12px var(--body);color:var(--ink);background:var(--chip);border:1px solid var(--line);border-radius:6px;padding:5px 8px;text-decoration:none;cursor:pointer}
+.links a:hover,.links button:hover{border-color:var(--accent)}
+.idtxt{font-family:var(--mono);font-size:11px;color:var(--muted);padding:0 12px 12px;user-select:all;overflow-wrap:anywhere}
+.more{display:flex;justify-content:center;margin-top:22px}
+.more button{font:600 14px var(--body);background:var(--accent);color:var(--accent-ink);border:0;border-radius:8px;padding:10px 18px;cursor:pointer}
+.empty,.loading{color:var(--muted);padding:40px 0;text-align:center}
+.note{color:var(--muted);font-size:12.5px;max-width:80ch;margin-top:14px}
+@media (max-width:520px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.links{padding:0 8px 10px}.body{padding:10px 8px}#q{width:100%}.f.search{flex-basis:100%}.count{margin-left:0}}
+@media (min-width:760px){.bar{position:sticky;top:env(safe-area-inset-top,0px)}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+
+<header class="top"><div class="wrap">
+  <h1>Sculpt Competitor Ad Library</h1>
+  <p class="lede">Every Meta ad from <b>15 competitors' pages</b> that ran <b>15 days or longer</b>, pulled from Atria on 2 Dec 2026. Each card is one creative: copies of the same image or video are merged, and the card shows the longest run. INIA, Lifepro and Revomadic also sell face devices, vibration plates and walking pads; those ads are hidden until you pick <b>Everything they sell</b>.</p>
+  <div class="brands" id="brands"></div>
+  <p class="note">Atria has no public web link per ad, so each card gives the Atria ad ID (paste it into Atria search), the Meta Ad Library page, and Atria's stored preview image and video file.</p>
+</div></header>
+
+<div class="bar"><div class="wrap">
+  <div class="f search"><label for="q">Search copy</label><input id="q" type="search" placeholder="loose skin, Ozempic, cellulite…"></div>
+  <div class="f"><label for="comp">Competitor</label><select id="comp"><option value="">All competitors</option></select></div>
+  <div class="f"><label id="fmtl">Format</label><div class="seg" id="fmt" role="group" aria-labelledby="fmtl">
+    <button data-v="" aria-pressed="true">All</button><button data-v="Static" aria-pressed="false">Static</button><button data-v="Video" aria-pressed="false">Video</button></div></div>
+  <div class="f"><label for="status">Status</label><select id="status"><option value="">Active + ended</option><option value="1">Active now</option><option value="0">Ended</option></select></div>
+  <div class="f"><label for="scope">Products shown</label><select id="scope"><option value="1">Body &amp; skin devices</option><option value="">Everything they sell</option></select></div>
+  <div class="f"><label for="prod">Product</label><select id="prod"><option value="">All products</option></select></div>
+  <div class="f"><label for="mindays">Min days</label><input id="mindays" type="number" min="15" step="5" value="15"></div>
+  <div class="f"><label for="sort">Sort</label><select id="sort"><option value="days">Longest running</option><option value="new">Newest first seen</option><option value="ads">Most ads using it</option></select></div>
+  <div class="count" id="count" aria-live="polite">Loading…</div>
+</div></div>
+
+<main><div class="wrap">
+  <div class="grid" id="grid"></div>
+  <div class="loading" id="loading">Loading ads… <span id="prog"></span></div>
+  <div class="more" id="morewrap" hidden><button id="more" type="button">Show 60 more</button></div>
+</div></main>
+
+<script>
+const PAGE=60, COLS=10;
+let ALL=[], VIEW=[], shown=0, spriteRows={};
+const $=id=>document.getElementById(id);
+const st={q:"",comp:"",fmt:"",status:"",prod:"",min:15,sort:"days",scope:"1"};
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmtDate=d=>d?new Date(d+"T00:00:00Z").toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric",timeZone:"UTC"}):"";
+async function load(){
+  const r=await fetch("ads.json"); const reader=r.body.getReader(); let got=0, chunks=[];
+  for(;;){const {done,value}=await reader.read(); if(done)break; chunks.push(value); got+=value.length; $("prog").textContent=(got/1048576).toFixed(1)+" MB";}
+  const txt=new TextDecoder().decode(await new Blob(chunks).arrayBuffer());
+  ALL=JSON.parse(txt);
+  ALL.forEach(a=>{a._s=(a.title+" "+a.body+" "+a.link+" "+(a.themes||[]).join(" ")).toLowerCase(); const s=a.sp?a.sp[0]:-1; spriteRows[s]=Math.max(spriteRows[s]||0,Math.floor(a.sp[1]/COLS)+1);});
+  $("loading").hidden=true; buildFilters(); apply();
+}
+function buildFilters(){
+  const by={}; ALL.forEach(a=>{if(a.rel===1)by[a.competitor]=(by[a.competitor]||0)+1});
+  const names=Object.keys(by).sort((a,b)=>by[b]-by[a]);
+  $("brands").innerHTML=names.map(n=>`<button class="brand" type="button" data-n="${esc(n)}" aria-pressed="false">${esc(n)} <span>${by[n].toLocaleString()}</span></button>`).join("");
+  $("comp").innerHTML='<option value="">All competitors</option>'+names.map(n=>`<option>${esc(n)}</option>`).join("");
+  const prods=[...new Set(ALL.map(a=>a.product).filter(Boolean))].sort();
+  $("prod").innerHTML='<option value="">All products</option>'+prods.map(p=>`<option>${esc(p)}</option>`).join("");
+  $("prod").parentElement.hidden=!prods.length;
+  $("brands").onclick=e=>{const b=e.target.closest(".brand"); if(!b)return; st.comp=st.comp===b.dataset.n?"":b.dataset.n; $("comp").value=st.comp; apply();};
+}
+function apply(){
+  const q=st.q.trim().toLowerCase();
+  VIEW=ALL.filter(a=>(!st.comp||a.competitor===st.comp)&&(!st.fmt||a.format===st.fmt)&&(st.status===""||String(+a.active)===st.status)&&(!st.prod||a.product===st.prod)&&(!st.scope||a.rel===1)&&a.days>=st.min&&(!q||a._s.includes(q)));
+  const k={days:(a,b)=>b.days-a.days,new:(a,b)=>(b.start||"").localeCompare(a.start||""),ads:(a,b)=>b.n_ads-a.n_ads||b.days-a.days}[st.sort];
+  VIEW.sort(k);
+  document.querySelectorAll(".brand").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.n===st.comp)));
+  const nAds=VIEW.reduce((s,a)=>s+a.n_ads,0);
+  $("count").textContent=`${VIEW.length.toLocaleString()} creatives · ${nAds.toLocaleString()} ads`;
+  $("grid").innerHTML=""; shown=0; more();
+  if(!VIEW.length) $("grid").innerHTML='<div class="empty">No ads match these filters. Lower the minimum days or clear the search.</div>';
+}
+function thumbStyle(a){
+  if(!a.sp) return "";
+  const [s,i]=a.sp, rows=spriteRows[s]||1, c=i%COLS, r=Math.floor(i/COLS);
+  const px=c/(COLS-1)*100, py=rows>1?r/(rows-1)*100:0;
+  return `background-image:url(sprites/s${String(s).padStart(3,"0")}.jpg);background-size:${COLS*100}% ${rows*100}%;background-position:${px}% ${py}%`;
+}
+function card(a){
+  const vid=a.format==="Video";
+  return `<article class="card">
+  <a class="thumb" href="${esc(a.preview)}" target="_blank" rel="noopener" style="${thumbStyle(a)}" aria-label="Open preview image">
+    <div class="badges"><span class="b">${a.format}${vid&&a.dur?" · "+a.dur+"s":""}</span>${a.active?'<span class="b live">ACTIVE</span>':""}${a.n_ads>1?`<span class="b">${a.n_ads} ads</span>`:""}</div>
+    <span class="days">${a.days} days</span>
+  </a>
+  <div class="body">
+    <div class="who"><b>${esc(a.competitor)}</b><span>${esc(a.product||"")}</span></div>
+    ${a.title?`<div class="ttl">${esc(a.title)}</div>`:""}
+    ${a.body?`<div class="copy">${esc(a.body)}</div>`:""}
+    ${a.body&&a.body.length>220?`<details><summary>Full copy</summary><div class="full">${esc(a.body)}</div></details>`:""}
+    <div class="meta"><span>${fmtDate(a.start)} → ${fmtDate(a.end)}</span><span>${esc(a.page)}</span>${a.copies>1?`<span>${a.copies} copy variants</span>`:""}</div>
+  </div>
+  <div class="links">
+    <a href="${esc(a.meta)}" target="_blank" rel="noopener">Meta Ad Library ↗</a>
+    ${vid&&a.video?`<a href="${esc(a.video)}" target="_blank" rel="noopener">Play video ↗</a>`:`<a href="${esc(a.preview)}" target="_blank" rel="noopener">Full image ↗</a>`}
+    ${a.link?`<a href="${esc(a.link)}" target="_blank" rel="noopener">Landing page ↗</a>`:""}
+    <button type="button" data-copy="${esc(a.id)}">Copy Atria ID</button>
+  </div>
+  <div class="idtxt">Atria ID ${esc(a.id)}</div>
+</article>`;
+}
+function more(){
+  const slice=VIEW.slice(shown,shown+PAGE); shown+=slice.length;
+  $("grid").insertAdjacentHTML("beforeend",slice.map(card).join(""));
+  $("morewrap").hidden=shown>=VIEW.length;
+  $("more").textContent=`Show ${Math.min(PAGE,VIEW.length-shown)} more (${(VIEW.length-shown).toLocaleString()} left)`;
+}
+$("more").onclick=more;
+$("grid").addEventListener("click",async e=>{
+  const b=e.target.closest("button[data-copy]"); if(!b)return;
+  try{await navigator.clipboard.writeText(b.dataset.copy); b.textContent="Copied";}
+  catch{const t=b.parentElement.nextElementSibling; const r=document.createRange(); r.selectNodeContents(t); const s=getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent="Selected";}
+  setTimeout(()=>b.textContent="Copy Atria ID",1500);
+});
+let qt; $("q").oninput=e=>{clearTimeout(qt); qt=setTimeout(()=>{st.q=e.target.value; apply();},200)};
+$("comp").onchange=e=>{st.comp=e.target.value; apply()};
+$("status").onchange=e=>{st.status=e.target.value; apply()};
+$("scope").onchange=e=>{st.scope=e.target.value; apply()};
+$("prod").onchange=e=>{st.prod=e.target.value; apply()};
+$("sort").onchange=e=>{st.sort=e.target.value; apply()};
+$("mindays").onchange=e=>{st.min=Math.max(15,+e.target.value||15); e.target.value=st.min; apply()};
+$("fmt").onclick=e=>{const b=e.target.closest("button"); if(!b)return; st.fmt=b.dataset.v; [...$("fmt").children].forEach(x=>x.setAttribute("aria-pressed",String(x===b))); apply()};
+load().catch(()=>{$("loading").textContent="The ad list didn't load. Reload the page to try again."});
+</script>
