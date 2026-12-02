@@ -42,54 +42,66 @@ BODY_TEXT = (
  "Click the link below right now, choose your favorite color, and give your feet the support that lasts all twelve hours!"
 )
 
-HX = [("Explained like you", ("v", "hx", 0.0, 7.8))]
+HX = [("Explained like you", ("v", "hx", 0.0, 3.9)), ("are five!", ("v", "hx", 4.0, 3.8), {"z": 1.5, "fx": 0.8, "fy": 0.42})]
+# Hooks (study 2026-12-02): frame 1 = the problem happening, first cut by 3.3 s, each cut changes size or subject, an insert of the thing the line names.
 HOOK = {
- "H1": [("If you are a nurse", ("v", "h1a", 0.0, 4.0)),
-        ("with heels on fire", ("v", "h1a", 4.6, 3.2)),
-        ("why did nurses in", ("v", "h1b", 0.0, 3.9)),
-        ("without that squishy shoe", ("v", "h1b", 4.0, 3.8))] + HX,
- "H2": [("Attention nurses!", ("v", "h2c", 0.0, 7.8)),
-        ("Why do your squishy", ("v", "h2a", 0.0, 3.9)),
-        ("feel like a cloud", ("v", "h2a", 4.0, 3.8)),
-        ("but by two in", ("v", "h2b", 0.0, 3.9)),
-        ("your heels hit rock bottom", ("v", "h2b", 4.0, 3.8))] + HX,
- "H3": [("Podiatrists agree:", ("v", "h3a", 0.0, 3.9)),
-        ("was never meant for", ("v", "h3a", 4.0, 3.8)),
-        ("Here is why nurses", ("v", "h3b", 0.0, 4.4)),
-        ("for doctor-recommended comfort", ("v", "h3b", 4.5, 3.3))] + HX,
+ "H1": [("If you are a nurse", ("v", "h1a", 0.0, 2.6)),                                              # master: Clara hobbling, heels on fire
+        ("on a 12-hour shift", ("v", "h1a", 2.6, 1.6), {"z": 1.5, "fy": 0.22}),                      # her face
+        ("with heels on fire", ("v", "h1c", 0.0, 7.8)),                                              # insert: the burning heels
+        ("why did nurses in", ("v", "h1b", 0.0, 3.9)),                                               # master: the 1960s nurse
+        ("walk for miles", ("v", "h1d", 0.0, 7.8)),                                                  # insert: her sturdy lace-ups
+        ("without that squishy shoe", ("v", "h1b", 4.0, 3.8), {"z": 1.4, "fy": 0.25})] + HX,
+ "H2": [("Attention nurses!", ("v", "h2c", 0.0, 7.8)),                                               # master: the bell, nurses snap to attention
+        ("Why do your squishy", ("v", "h2d", 0.0, 7.8)),                                             # insert: squishy sneakers on clouds
+        ("feel like a cloud", ("v", "h2a", 0.0, 3.9)),                                               # master: Clara floating at 7
+        ("at seven in the", ("v", "h2a", 4.0, 3.8), {"z": 1.45, "fx": 0.62, "fy": 0.08}),            # her face and the clock
+        ("but by two in", ("v", "h2b", 0.0, 3.9)),                                                   # master: the drop at 2
+        ("your heels hit rock bottom", ("v", "h2e", 0.0, 7.8))] + HX,                                # insert: heels hit the tile
+ "H3": [("Podiatrists agree:", ("v", "h3a", 0.0, 3.9)),                                              # master: Dr. Ray and the track shoe
+        ("your heavy nursing shift", ("v", "h3c", 0.0, 7.8)),                                        # Clara rushing across the ward
+        ("was never meant for", ("v", "h3d", 0.0, 7.8)),                                             # insert: the spiked track shoe
+        ("track shoes!", ("v", "h3a", 4.0, 2.0), {"z": 1.3, "fx": 0.6, "fy": 0.7, "dt": -0.5}),             # he drops it in the bin
+        ("Here is why nurses", ("v", "h3b", 0.0, 4.4)),                                              # master: nurses binning foam sneakers
+        ("are ditching soft foam", ("v", "h3b", 2.0, 2.4), {"z": 1.5, "fx": 0.08, "fy": 0.6}),       # the bin
+        ("for doctor-recommended comfort", ("v", "h3a", 6.0, 1.9), {"z": 1.45, "fx": 0.3, "fy": 0.2})] + HX,   # Dr. Ray approves
 }
 BODY = [
  ("Step one!", ("card", 1)),
  ("Back in the 1970s", ("v", "b1a", 0.0, 3.9)),
- ("The jogging boom arrived", ("v", "b1a", 4.0, 3.8)),
+ ("The jogging boom arrived", ("v", "b1a", 4.0, 3.8), {"z": 1.35, "fy": 0.5}),
  ("were suddenly under every", ("s", "K_b1c"), {"zoom": (1.0, 1.08)}),
- ("Foam soles were cheap", ("v", "b1b", 0.0, 4.8)),
- ("so within 20 years", ("v", "b2a", 0.0, 7.8)),
+ ("Foam soles were cheap", ("v", "b1b", 0.0, 2.4)),
+ ("and soft to the", ("v", "b1b", 2.4, 2.4), {"z": 1.4, "fy": 0.65}),
+ ("so within 20 years", ("v", "b2a", 0.0, 3.9)),
+ ("almost every working woman", ("v", "b2a", 4.0, 3.8), {"z": 1.5, "fy": 0.82}),
  ("But a 12-hour hospital", ("v", "b2b", 0.0, 3.9)),
- ("is not a 20-minute", ("v", "b2b", 4.0, 3.8)),
+ ("is not a 20-minute", ("v", "b2b", 4.0, 3.8), {"z": 1.4, "fy": 0.62}),
  ("Step two!", ("card", 2)),
  ("Back in the 60s", ("v", "b3a", 0.0, 4.6)),
- ("They were stiff and", ("v", "b3a", 5.9, 2.0), {"slow": 1.7}),
+ ("They were stiff and", ("v", "b3a", 5.9, 2.0), {"slow": 1.7, "z": 1.5, "fx": 0.55, "fy": 0.85}),
  ("When the shoe giants", ("v", "b3b", 0.0, 3.6)),
- ("not if it holds", ("v", "b3b", 3.6, 4.2)),
+ ("not if it holds", ("v", "b3b", 3.6, 4.2), {"z": 1.4, "fy": 0.5}),
  ("Step three!", ("card", 3)),
  ("Here is why soft", ("v", "b4a", 0.0, 4.2)),
- ("Soft foam acts like", ("v", "b4a", 4.4, 3.4)),
- ("It feels plush in", ("v", "b4c", 0.0, 7.8)),
+ ("Soft foam acts like", ("v", "b4a", 4.4, 3.4), {"z": 1.4, "fx": 0.75, "fy": 0.35}),
+ ("It feels plush in", ("v", "b4c", 0.0, 3.9)),
+ ("because you feel nothing", ("v", "b4c", 4.0, 3.8), {"z": 1.5, "fx": 0.65, "fy": 0.78}),
  ("But your body weight", ("v", "b4b", 0.0, 2.7), {"slow": 1.5}),
  ("By hour four", ("s", "K_b5a"), {"zoom": (1.0, 1.05)}),
  ("Your arch caves in", ("s", "K_b5a"), {"zoom": (1.16, 1.22), "fy": 0.72}),
  ("your heel slams the", ("s", "K_b5c"), {"zoom": (1.0, 1.1), "fy": 0.6}),
- ("and your plantar fascia", ("v", "b5b", 0.0, 4.8), {"slow": 1.35}),
+ ("and your plantar fascia", ("v", "b5b", 0.0, 2.4), {"slow": 1.35}),
+ ("takes every single jolt", ("v", "b5b", 2.4, 2.4), {"slow": 1.5, "z": 1.4, "fx": 0.4, "fy": 0.3}),
  ("But here is the good", ("v", "b6n", 0.0, 7.8)),
  ("Podiatrists recommend firm", ("v", "b6a", 0.0, 3.9)),
- ("that never packs down", ("v", "b6a", 4.0, 3.8)),
+ ("that never packs down", ("v", "b6a", 4.0, 3.8), {"z": 1.5, "fx": 0.18, "fy": 0.45}),
  ("ComfortWear's built-in arch", ("v", "b6b", 0.0, 4.8), {"callout": r"ARCH SUPPORT\NTHAT HOLDS ITS SHAPE"}),
  ("while the cushioned rocker", ("v", "b6c", 0.0, 4.8)),
  ("No more flattened foam", ("v", "b7a", 0.0, 3.9)),
  ("Support that holds its", ("v", "b7b", 0.0, 4.8)),
- ("Glide through hour twelve", ("v", "b7c", 0.0, 6.4)),
- ("ComfortWear gives your feet", ("v", "b7a", 4.0, 3.8)),
+ ("Glide through hour twelve", ("v", "b7c", 0.0, 3.0)),
+ ("like you just began", ("v", "b7c", 3.0, 3.4), {"z": 1.4, "fy": 0.75}),
+ ("ComfortWear gives your feet", ("v", "b7a", 4.0, 3.8), {"z": 1.35, "fx": 0.3, "fy": 0.6}),
  ("Step four!", ("card", 4)),
  ("Now look at the", ("v", "b7d", 0.0, 4.8), {"dt": -8.0, "slow": 1.25}),
  ("Now look at the", ("v", "b8l", 0.0, 7.8), {"dt": -2.2, "pre": 0.1}),
@@ -103,7 +115,8 @@ BODY = [
  ("and no laces to", ("v", "b9b", 2.6, 2.3), {"callout": r"WIDE TOE-BOX\N& NON-SLIP GRIP", "slow": 1.5}),
  ("Step five!", ("card", 5)),
  ("ComfortWear is doctor and", ("s", "K_b10a"), {"zoom": (1.0, 1.07)}),
- ("designed specifically for women", ("v", "b10c", 0.0, 7.8)),
+ ("designed specifically for women", ("v", "b10c", 0.0, 3.9)),
+ ("on their feet all", ("v", "b10c", 4.0, 3.8), {"z": 1.5, "fy": 0.92}),
  ("Nine stylish colorways to", ("s", "K_b10b"), {"colour": True, "zoom": (1.0, 1.08), "fy": 0.4}),
  ("Right now, get 60%", ("s", "K_b11a"), {"zoom": (1.0, 1.06), "fy": 0.2}),
  ("for our holiday sale", ("s", "K_b11c"), {"zoom": (1.0, 1.05)}),
@@ -111,7 +124,7 @@ BODY = [
  ("Backed by a full", ("s", "K_b11b"), {"zoom": (1.5, 1.58), "fy": 1.0, "fx": 0.15}),
  ("and HSA or FSA", ("s", "K_b11b"), {"zoom": (1.5, 1.58), "fy": 1.0, "fx": 0.9}),
  ("Click the link below", ("v", "b12a", 0.0, 3.9)),
- ("and give your feet", ("v", "b12a", 4.0, 3.8)),
+ ("and give your feet", ("v", "b12a", 4.0, 3.8), {"z": 1.35, "fy": 0.75}),
  ("all twelve hours!", ("s", "K_end"), {"colour": True, "zoom": (1.0, 1.04), "dt": 0.9, "nocap": True,
                                        "offer": r"60% OFF SITEWIDE\N+ FREE SHIPPING\N{\fs58}Holiday Sale through Dec 31{\r}\N{\fs46}30-Day Money-Back Guarantee  |  HSA/FSA Eligible"}),
 ]

@@ -121,3 +121,26 @@ vj = [{"id": "V_" + i, "kind": "video", "model": "veo3_lite", "duration": 8, "re
 vj += [{"id": "V_" + i, "kind": "video", "model": "wan/2-6-flash-image-to-video", "first": "@K_" + i, "prompt": p + VS.replace(" quiet ambient sound only, no speech, no voices.", ""),
         "input": {"image_urls": ["@first"], "duration": "5", "resolution": "720p", "audio": False, "multi_shots": False}} for i, p in W]
 json.dump(vj, open("gen/jobs_vid.json", "w"), indent=1); print(len(vj), "clips")
+
+# Hook coverage (study 2026-12-02, animation_kie.md "Hook scene and transitions": 2-3 set-ups in the first 5 s, first cut by 3.3 s, every cut changes size or subject, inserts of the named thing).
+SAME = "Same scene, same room, same light and same outfits as the reference image; the camera is now close on "
+K4 = [
+ ("h1c", ["gen/K_h1a.png"], SAME + "the nurse's two feet and ankles on the checkered corridor floor, seen low from the side: puffy pale marshmallow foam sneakers squashed flat, bright little cartoon flames burning on both heels, smoke wisps. Only the feet and lower legs are in frame."),
+ ("h1d", ["gen/K_h1b.png"], SAME + "the 1960s nurse's two feet striding along the corridor floor, seen low from the side: sturdy white leather lace-up oxford work shoes with a firm low heel, solid and neat, mid-step, the dotted footprint trail behind. Only the feet and lower legs are in frame."),
+ ("h2d", ["gen/K_h2a.png"], SAME + "the nurse's two feet floating just above the tile floor: puffy pale marshmallow foam sneakers resting on two small fluffy clouds, little sparkles. Only the feet and lower legs are in frame."),
+ ("h2e", ["gen/K_h2b.png"], SAME + "the nurse's two feet on the hard tile floor: the foam sneakers squashed completely flat, heels slamming down with jagged impact stars, the two little clouds lying popped and deflated beside them. Only the feet and lower legs are in frame. ONE single picture filling the whole frame, drawn once: no second panel, no repeated copy of the feet below, plain tile floor in the lower half."),
+ ("h3c", [CS], "A busy hospital ward with a row of beds and a wall clock: " + C + " rushes across the ward carrying a heavy stack of charts and a tray, leaning forward, sweat drops flying, wearing " + FOAM + "; motion lines behind her."),
+ ("h3d", ["gen/K_h3a.png"], SAME + "the doctor's hand holding the spiked track running shoe up by its laces, the shoe dangling and swinging, metal spikes on its sole clearly visible, the little running-track trophy behind it. Only the hand and the shoe are in frame."),
+]
+jobs = [{"id": "K_" + i, "kind": "image", "model": "nano-banana-2", "res": "1K", "prompt": STYLE + p, "refs": refs} for i, refs, p in K4]
+json.dump(json.load(open("gen/jobs_kf.json")) + jobs, open("gen/jobs_kf.json", "w"), indent=1); print(len(jobs), "hook coverage keyframes added")
+F4 = [
+ ("h1c", "The two feet shuffle painfully in place, the flames on the heels flicker and flare, the squashed foam soles wobble. Locked-off camera, no camera movement."),
+ ("h1d", "The two sturdy lace-up shoes stride briskly in place with firm, even steps, heel to toe. Locked-off camera, no camera movement."),
+ ("h2d", "The two feet bob gently up and down on the little clouds, the clouds puff softly. Locked-off camera, no camera movement."),
+ ("h2e", "The heels thump down onto the tile again and again, impact stars flashing, the flat sneakers squashing. Locked-off camera, no camera movement."),
+ ("h3c", "The nurse hurries across the ward in place, legs spinning, the stack of charts wobbling, sweat drops flying; the clock hands turn. Locked-off camera, no camera movement."),
+ ("h3d", "The spiked track shoe swings slowly from side to side on its laces like a pendulum. Locked-off camera, no camera movement."),
+]
+vj = json.load(open("gen/jobs_vid.json")) + [{"id": "V_" + i, "kind": "video", "model": "veo3_lite", "duration": 8, "resolution": "720p", "first": "@K_" + i, "prompt": p + VS} for i, p in F4]
+json.dump(vj, open("gen/jobs_vid.json", "w"), indent=1)

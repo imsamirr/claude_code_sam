@@ -67,7 +67,10 @@ def shots(h, tl):
         for a in part:
             phrase, spec = a[0], a[1]; o = a[2] if len(a) > 2 else {}
             i = find(words, phrase, cur); cur = i
-            t = 0.0 if not out else words[i][1] - E.CUT_LEAD + o.get("dt", 0)
+            # cut inside the phrase (study 2026-12-02, rule 10): the picture changes on the second word, so the caption runs across the cut.
+            # Step cards and the shot after a card cut on the first word, so "Step N!" sits exactly on its card.
+            inside = spec[0] != "card" and out and out[-1][2][0] != "card" and "dt" not in o and i + 1 < len(words)
+            t = 0.0 if not out else (words[i + 1][1] - 0.03 if inside else words[i][1] - E.CUT_LEAD + o.get("dt", 0))
             out.append([t, None, spec, o, i])
     for k in range(len(out) - 1): out[k][1] = out[k + 1][0]
     out[-1][1] = tl["total"]
@@ -127,6 +130,9 @@ def render_shot(k, s, preview):
         pre = round(extra * o.get("pre", 0.35), 3); post = round(extra - pre + 0.2, 3)
         vf = (f"setpts={slow}*PTS,fps={FPS},trim=duration={use:.3f},setpts=PTS-STARTPTS,tpad=start_mode=clone:start_duration={pre}:stop_mode=clone:stop_duration={post},"
               f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setsar=1{grey}")
+        if o.get("z"):                               # punch-in: a cut inside one scene changes shot size (z = zoom, fx/fy = where to look)
+            z = o["z"]; zw, zh = int(W * z / 2) * 2, int(H * z / 2) * 2
+            vf += f",scale={zw}:{zh}:flags=lanczos,crop={W}:{H}:{int((zw - W) * o.get('fx', 0.5))}:{int((zh - H) * o.get('fy', 0.4))}"
         run(["ffmpeg", "-v", "error", "-y", "-ss", f"{ss:.3f}", "-i", str(clip), "-vf", vf] + enc)
     else:
         src = card(spec[1]) if spec[0] == "card" else still_src(spec[1])
