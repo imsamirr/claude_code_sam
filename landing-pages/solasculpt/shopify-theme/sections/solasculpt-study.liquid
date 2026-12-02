@@ -1,0 +1,64 @@
+{%- comment -%}
+  Lab results section (layout like Sculpiflex's "Tested. Measured."). Shows only when "Show section" is on AND at least one
+  result is filled in. Fill it only from a real study of THIS device that you hold the report for; the document images
+  should be pages of that report. Nothing here is pre-filled.
+{%- endcomment -%}
+{%- liquid
+  assign has_stat = false
+  for block in section.blocks
+    if block.type == 'stat' and block.settings.value != blank
+      assign has_stat = true
+    endif
+  endfor
+-%}
+{%- if section.settings.show and has_stat -%}
+<section class="sec" id="study" aria-labelledby="st-{{ section.id }}">
+  <div class="wrap">
+    <div class="study">
+      <div>
+        {%- if section.settings.kicker != blank %}<p class="kicker">{{ section.settings.kicker }}</p>{% endif -%}
+        <h2 id="st-{{ section.id }}">{{ section.settings.heading }} <span class="hl">{{ section.settings.heading_2 }}</span></h2>
+        {%- if section.settings.text != blank %}<p class="para">{{ section.settings.text }}</p>{% endif -%}
+        <div class="study__stats">
+          {%- for block in section.blocks -%}{%- if block.type == 'stat' and block.settings.value != blank -%}
+            <div {{ block.shopify_attributes }}><b>{{ block.settings.value }}</b><span>{{ block.settings.label }}</span></div>
+          {%- endif -%}{%- endfor -%}
+        </div>
+        {%- if section.settings.footnote != blank %}<p class="study__foot">{{ section.settings.footnote }}</p>{% endif -%}
+      </div>
+      <div class="study__docs">
+        {%- if section.settings.docs_heading != blank %}<h3>{{ section.settings.docs_heading }}</h3>{% endif -%}
+        <div class="study__grid">
+          {%- for block in section.blocks -%}{%- if block.type == 'doc' and block.settings.image -%}
+            <figure class="study__doc" {{ block.shopify_attributes }}>
+              <a href="{{ block.settings.image | image_url: width: 2000 }}" target="_blank" rel="noopener"><img src="{{ block.settings.image | image_url: width: 700 }}" alt="{{ block.settings.caption | escape }}" width="700" height="700" loading="lazy"></a>
+              {%- if block.settings.caption != blank %}<figcaption>{{ block.settings.caption }}</figcaption>{% endif -%}
+            </figure>
+          {%- endif -%}{%- endfor -%}
+        </div>
+        {%- if section.settings.docs_note != blank %}<p class="study__note">{{ section.settings.docs_note }}</p>{% endif -%}
+      </div>
+    </div>
+  </div>
+</section>
+{%- endif -%}
+{% schema %}
+{
+  "name": "SolaSculpt lab results",
+  "settings": [
+    { "type": "checkbox", "id": "show", "label": "Show section", "default": false, "info": "Only for a real study of this device. The section stays hidden until a result is filled in." },
+    { "type": "text", "id": "kicker", "label": "Kicker (e.g. who ran the study)" },
+    { "type": "text", "id": "heading", "label": "Heading" },
+    { "type": "text", "id": "heading_2", "label": "Heading (highlighted part)" },
+    { "type": "textarea", "id": "text", "label": "Study description (who, how many, how long, how measured)" },
+    { "type": "textarea", "id": "footnote", "label": "Footnote (significance, dates, 'individual results vary')" },
+    { "type": "text", "id": "docs_heading", "label": "Documents heading" },
+    { "type": "text", "id": "docs_note", "label": "Documents note (e.g. report number, available on request)" }
+  ],
+  "blocks": [
+    { "type": "stat", "name": "Result", "limit": 4, "settings": [ { "type": "text", "id": "value", "label": "Value (e.g. +10%)" }, { "type": "text", "id": "label", "label": "Label" } ] },
+    { "type": "doc", "name": "Report page", "limit": 4, "settings": [ { "type": "image_picker", "id": "image", "label": "Image of the report page" }, { "type": "text", "id": "caption", "label": "Caption" } ] }
+  ],
+  "presets": [ { "name": "SolaSculpt lab results" } ]
+}
+{% endschema %}

@@ -53,6 +53,8 @@
       cur = (i + thumbs.length) % thumbs.length;
       var t = thumbs[cur];
       stage.src = t.dataset.full; stage.srcset = t.dataset.srcset || ''; stage.alt = t.dataset.alt || '';
+      var vid = box.querySelector('.stage-video');
+      if (vid) { if (t.dataset.video) { if (vid.getAttribute('src') !== t.dataset.video) vid.src = t.dataset.video; vid.hidden = false; var pr = vid.play(); if (pr && pr.catch) pr.catch(function () {}); } else { vid.pause(); vid.hidden = true; } }
       thumbs.forEach(function (x) { x.removeAttribute('aria-current'); });
       t.setAttribute('aria-current', 'true');
     }

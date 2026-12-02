@@ -114,7 +114,7 @@ def page(product_handle):
     S["science"] = section("solasculpt-science", {
         "kicker": "THE SCIENCE OF RECOVERY", "heading": "Why It Works,", "heading_2": "Layer by Layer",
         "text": "Most solutions fail because they address only one layer. SolaSculpt combines four actions that support skin texture and tone from multiple angles.",
-        "image": IMG("m-kit2.jpg"), "lead": "", "button_label": "EXPERIENCE IT NOW"}, [
+        "image": IMG("m-kit3.jpg"), "lead": "", "button_label": "EXPERIENCE IT NOW"}, [
         ("item", {"title": "1. Red Light for Collagen Support", "text": "Red light penetrates into the dermis where skin fibroblasts live. Over weeks of daily use, light exposure supports skin collagen and texture, helping crepey folds and the look of stretch marks appear softer, smoother, and more resilient."}),
         ("item", {"title": "2. Gentle Heat for Circulation", "text": "Areas with loose skin or persistent fat deposits often have sluggish blood flow and feel cool to the touch. Soothing thermal warmth widens local vessels, inviting fresh circulation and nutrients into tired tissue while making each treatment comfortable."}),
         ("item", {"title": "3. Dynamic Cupping for Texture", "text": "Unlike stationary cups that leave dark circle bruises, moving suction creates continuous negative pressure. It gently lifts and manipulates the subcutaneous layer, softening the appearance of dimples and helping fluid drain for a smoother silhouette."}),

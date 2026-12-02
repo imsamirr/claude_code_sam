@@ -7,7 +7,7 @@
     </div>
     <ol class="how">
       {%- for block in section.blocks -%}
-        <li {{ block.shopify_attributes }}><div class="art">{%- if block.settings.image -%}<img src="{{ block.settings.image | image_url: width: 300 }}" alt="{{ block.settings.image.alt | escape }}" width="132" height="132" loading="lazy">{%- endif -%}<span class="n">{{ forloop.index }}</span></div><h3>{{ block.settings.title }}</h3>{% if block.settings.text != blank %}<p>{{ block.settings.text }}</p>{% endif %}</li>
+        <li {{ block.shopify_attributes }}><div class="art">{%- if block.settings.video -%}{{ block.settings.video | video_tag: autoplay: true, loop: true, muted: true, playsinline: true, controls: false, image_size: '300x' }}{%- elsif block.settings.image -%}<img src="{{ block.settings.image | image_url: width: 300 }}" alt="{{ block.settings.image.alt | escape }}" width="132" height="132" loading="lazy">{%- endif -%}<span class="n">{{ forloop.index }}</span></div><h3>{{ block.settings.title }}</h3>{% if block.settings.text != blank %}<p>{{ block.settings.text }}</p>{% endif %}</li>
       {%- endfor -%}
     </ol>
   </div>
@@ -21,7 +21,7 @@
     { "type": "text", "id": "heading_2", "label": "Heading (highlighted part)" },
     { "type": "text", "id": "text", "label": "Subheading" }
   ],
-  "blocks": [ { "type": "step", "name": "Step", "settings": [ { "type": "image_picker", "id": "image", "label": "Photo" }, { "type": "text", "id": "title", "label": "Title" }, { "type": "textarea", "id": "text", "label": "Text" } ] } ],
+  "blocks": [ { "type": "step", "name": "Step", "settings": [ { "type": "image_picker", "id": "image", "label": "Photo" }, { "type": "video", "id": "video", "label": "Video (plays instead of the photo)" }, { "type": "text", "id": "title", "label": "Title" }, { "type": "textarea", "id": "text", "label": "Text" } ] } ],
   "presets": [ { "name": "SolaSculpt how to use" } ]
 }
 {% endschema %}

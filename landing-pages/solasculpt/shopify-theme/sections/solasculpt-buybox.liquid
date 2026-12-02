@@ -15,11 +15,15 @@
       {%- if hero -%}
         <img src="{{ hero | image_url: width: 1200 }}" srcset="{{ hero | image_url: width: 700 }} 700w, {{ hero | image_url: width: 1000 }} 1000w, {{ hero | image_url: width: 1400 }} 1400w" sizes="(max-width: 960px) 100vw, 52vw" alt="{{ hero.alt | escape }}" width="1400" height="1400" fetchpriority="high">
       {%- endif -%}
+      <video class="stage-video" muted loop playsinline preload="none" hidden></video>
       <div class="ctl"><button type="button" data-prev aria-label="Previous image"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg></button><button type="button" data-next aria-label="Next image"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg></button></div>
     </div>
     <div class="thumbs" role="group" aria-label="Product images">
       {%- for m in p.media -%}{%- if m.media_type == 'image' -%}
         <button type="button"{% if m.id == hero.id %} aria-current="true"{% endif %} data-full="{{ m | image_url: width: 1200 }}" data-srcset="{{ m | image_url: width: 700 }} 700w, {{ m | image_url: width: 1000 }} 1000w, {{ m | image_url: width: 1400 }} 1400w" data-alt="{{ m.alt | escape }}"><img src="{{ m | image_url: width: 160 }}" alt="{{ m.alt | escape }}" width="160" height="160" loading="lazy"></button>
+      {%- elsif m.media_type == 'video' -%}
+        {%- assign vsrc = m.sources | where: 'format', 'mp4' | sort: 'height' | last -%}
+        <button type="button" class="is-video" data-video="{{ vsrc.url }}" data-full="{{ m.preview_image | image_url: width: 1200 }}" data-alt="{{ m.alt | escape }}"><img src="{{ m.preview_image | image_url: width: 160 }}" alt="{{ m.alt | escape }}" width="160" height="160" loading="lazy"><span class="play" aria-hidden="true">▶</span></button>
       {%- endif -%}{%- endfor -%}
     </div>
   </div>
