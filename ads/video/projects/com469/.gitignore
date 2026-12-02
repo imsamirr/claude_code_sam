@@ -1,0 +1,8 @@
+# media and build products stay out of git (masters are in Drive, generated clips are re-downloadable from gen2/_kie_log.json)
+gen2/*.png
+gen2/*.txt
+gen/
+build/
+reference/sheets/
+edit/vo3/*.wav
+edit/vo3/*.mp3
