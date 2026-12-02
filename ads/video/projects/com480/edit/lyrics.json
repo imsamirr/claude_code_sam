@@ -1,0 +1,310 @@
+{
+ "title": "One More Dance",
+ "model": "V4_5",
+ "style": "Southern Black gospel-soul storytelling ballad, mid-tempo retro soul groove, 100 BPM, Hammond B3 organ, upright piano, warm electric bass, acoustic drums, rhythmic gospel handclaps on the choruses, deeply emotive gritty Southern gospel-soul female lead vocal in her forties, conversational speech-singing on the story verses with clear diction, building to rich powerful melodic resonance on the choruses and the final verses, joyful and triumphant ending, vocal starts immediately, no pause between lines",
+ "negative": "long instrumental intro, instrumental breaks, guitar solo, autotune, pop polish, synth, trap, rap, male lead vocal, spoken word intro",
+ "writer": "Brief script (strategist, Notion COM480), sung verbatim (user rule 2026-12-02: song ads sing the brief's script as written). Persona: overweight / plus-size woman kept from moving by foot pain.",
+ "hooks": {
+  "H1": []
+ },
+ "body": [
+  {
+   "id": "L01",
+   "text": "My baby girl said, “Mama, why you sittin’ in that chair?",
+   "section": "[Verse 1]"
+  },
+  {
+   "id": "L02",
+   "text": "We’re walking round the park. I want you there.”"
+  },
+  {
+   "id": "L03",
+   "text": "I waved from my seat like I liked the view."
+  },
+  {
+   "id": "L04",
+   "text": "My husband pulled a chair up. Somehow he knew."
+  },
+  {
+   "id": "L05",
+   "text": "He took my hand. I leaned into his side."
+  },
+  {
+   "id": "L06",
+   "text": "He let me have my minute while I cried."
+  },
+  {
+   "id": "L07",
+   "text": "“Y’all go on ahead, baby. I’ll sit right here.”",
+   "section": "[Chorus]"
+  },
+  {
+   "id": "L08",
+   "text": "She blew me a kiss till the path curved clear."
+  },
+  {
+   "id": "L09",
+   "text": "Six weeks till the cookout. I wanted one dance."
+  },
+  {
+   "id": "L10",
+   "text": "Next time she asked me, I wanted that chance."
+  },
+  {
+   "id": "L11",
+   "text": "Bought me a pair of Hokas with a thick foam sole.",
+   "section": "[Verse 2]"
+  },
+  {
+   "id": "L12",
+   "text": "Set my clock for six. Two blocks was my goal."
+  },
+  {
+   "id": "L13",
+   "text": "Halfway down the second, that old heel pain came back."
+  },
+  {
+   "id": "L14",
+   "text": "I leaned on every fence post on the long walk back."
+  },
+  {
+   "id": "L15",
+   "text": "Sat on the edge of the tub, shoes still tied,"
+  },
+  {
+   "id": "L16",
+   "text": "Cold cloth on my heel, and Lord, how I cried."
+  },
+  {
+   "id": "L17",
+   "text": "I could hear my girl asking, “Mama, you coming too?”"
+  },
+  {
+   "id": "L18",
+   "text": "What good was that alarm if I couldn’t make it through?"
+  },
+  {
+   "id": "L19",
+   "text": "My cousin flew from Atlanta on a Friday night,",
+   "section": "[Verse 3]"
+  },
+  {
+   "id": "L20",
+   "text": "Two bags up my front steps like she’d packed ’em light."
+  },
+  {
+   "id": "L21",
+   "text": "Last time she came, we sat and soaked our feet."
+  },
+  {
+   "id": "L22",
+   "text": "Now she grabbed my suitcase handle, kept right on beat."
+  },
+  {
+   "id": "L23",
+   "text": "She saw those Hokas by the kitchen door."
+  },
+  {
+   "id": "L24",
+   "text": "“Sis, how far’d you get before your heels got sore?”"
+  },
+  {
+   "id": "L25",
+   "text": "“Two blocks,” I told her. She pulled up a chair."
+  },
+  {
+   "id": "L26",
+   "text": "“Come sit beside me, girl. Lemme show you my pair.”"
+  },
+  {
+   "id": "L27",
+   "text": "She pressed her thumb in my shoe. “See how deep that goes?",
+   "section": "[Verse 4]"
+  },
+  {
+   "id": "L28",
+   "text": "Now tell me how that feels by the time you’re home.”"
+  },
+  {
+   "id": "L29",
+   "text": "I said, “Soft when I start, sore when I stop."
+  },
+  {
+   "id": "L30",
+   "text": "And by noon my toes press up against the top.”"
+  },
+  {
+   "id": "L31",
+   "text": "She said, “I’ve got curves too, sis. Here’s what I wear."
+  },
+  {
+   "id": "L32",
+   "text": "Slip these on, baby.” Then she handed me her pair."
+  },
+  {
+   "id": "L33",
+   "text": "“ComfortWear Ortho Stretch. Stand up. Take your time."
+  },
+  {
+   "id": "L34",
+   "text": "Feel that arch? That’s what I love in mine."
+  },
+  {
+   "id": "L35",
+   "text": "Cushion at the heel, a little roll through the stride,"
+  },
+  {
+   "id": "L36",
+   "text": "Stretch across the toes when your feet swell wide."
+  },
+  {
+   "id": "L37",
+   "text": "And see that tread?” She tipped one on its side."
+  },
+  {
+   "id": "L38",
+   "text": "“That’s for my kitchen when the floor ain’t dry.”"
+  },
+  {
+   "id": "L39",
+   "text": "Week one, same alarm, same crack in the street.",
+   "section": "[Verse 5]"
+  },
+  {
+   "id": "L40",
+   "text": "I reached that second block and looked down at my feet."
+  },
+  {
+   "id": "L41",
+   "text": "Four blocks Monday. By Friday, six."
+  },
+  {
+   "id": "L42",
+   "text": "Came home hungry, made my eggs and grits."
+  },
+  {
+   "id": "L43",
+   "text": "Week two, took the long way home instead."
+  },
+  {
+   "id": "L44",
+   "text": "My man at the window, still dressed for bed,"
+  },
+  {
+   "id": "L45",
+   "text": "Set down his coffee, came out in one shoe,"
+  },
+  {
+   "id": "L46",
+   "text": "Yelling, “Go on, girl! Look at you!”"
+  },
+  {
+   "id": "L47",
+   "text": "Week three, Sunday dinner, twelve plates to fill,",
+   "section": "[Verse 6]"
+  },
+  {
+   "id": "L48",
+   "text": "Greens on the stove, pot roast on the grill."
+  },
+  {
+   "id": "L49",
+   "text": "My girl brought my chair like she’d done before."
+  },
+  {
+   "id": "L50",
+   "text": "“Baby, grab the mac and cheese. There’s room for one more.”"
+  },
+  {
+   "id": "L51",
+   "text": "Week four, my husband took my hand at the park."
+  },
+  {
+   "id": "L52",
+   "text": "Three miles of talking till it nearly got dark."
+  },
+  {
+   "id": "L53",
+   "text": "By that old oak tree, he gave my hand a squeeze."
+  },
+  {
+   "id": "L54",
+   "text": "“Been a while since we took our time like this, Louise.”"
+  },
+  {
+   "id": "L55",
+   "text": "Week six, same park, smoke sweet in the air,",
+   "section": "[Verse 7]"
+  },
+  {
+   "id": "L56",
+   "text": "Same little patch of shade, same folding chair."
+  },
+  {
+   "id": "L57",
+   "text": "Then my baby girl came running ’cross the lawn."
+  },
+  {
+   "id": "L58",
+   "text": "“Mama, come quick! They’re putting our song on!”"
+  },
+  {
+   "id": "L59",
+   "text": "I used to say, “Go on, baby. I’ll sit right here.”"
+  },
+  {
+   "id": "L60",
+   "text": "This time I took her hand. “Which foot first, my dear?”"
+  },
+  {
+   "id": "L61",
+   "text": "She laughed. “Left, Mama!” I stepped on her shoe."
+  },
+  {
+   "id": "L62",
+   "text": "By the second chorus, she was following my moves."
+  },
+  {
+   "id": "L63",
+   "text": "My husband held our plates and hollered from the line,"
+  },
+  {
+   "id": "L64",
+   "text": "“Save a dance for me when y’all get time!”"
+  },
+  {
+   "id": "L65",
+   "text": "Two songs later, she said, “Mama, one more?”",
+   "section": "[Final Chorus]"
+  },
+  {
+   "id": "L66",
+   "text": "“Baby, pick a good one. That’s what I came for.”"
+  },
+  {
+   "id": "L67",
+   "text": "If you’ve waved from that chair when you wanted to dance,"
+  },
+  {
+   "id": "L68",
+   "text": "Tap below and give my ComfortWears a chance."
+  },
+  {
+   "id": "L69",
+   "text": "Room for your toes and support for your feet,"
+  },
+  {
+   "id": "L70",
+   "text": "Cushion at your heels when you step to the beat."
+  },
+  {
+   "id": "L71",
+   "text": "Sixty percent off sitewide this holiday."
+  },
+  {
+   "id": "L72",
+   "text": "Pick your pair below. Free shipping today."
+  }
+ ],
+ "sing": {}
+}

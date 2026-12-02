@@ -1,0 +1,833 @@
+[
+ {
+  "id": "K_p_master",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Wide shot in a leafy neighbourhood park on a sunny afternoon: a pale gravel walking path that curves away to the left between lawns, a big old oak tree casting a patch of shade, picnic tables far behind. On the right, in the shade of the oak, Louise (from her character sheet, outfit one: a plus-size Black woman in her mid-forties with a full round figure, wide hips and soft round arms (exactly the same full plus-size body as on her character sheet), shoulder-length natural coily black hair held back by a mustard-yellow headband, a loose dusty-blue long T-shirt, charcoal-grey leggings, and on her feet white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo)) sits heavily in a green folding camp chair, one heel lifted off the ground as if it hurts, forcing a smile. On the left, her 15-year-old daughter (from the family sheet: slim, long box braids in a high ponytail with yellow beads, sunflower-yellow T-shirt, light denim shorts, white canvas sneakers) stands tugging her mother's hand with both hands, leaning back toward the path, pleading. Far behind them on the curving path, a family group of relatives walks away from the camera. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "gen2/cs_fam.png"
+  ]
+ },
+ {
+  "id": "K_p_girl",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same park, same light, same outfits as the reference park picture; the camera is now close on the daughter. Close-up of her 15-year-old daughter (from the family sheet: slim, long box braids in a high ponytail with yellow beads, sunflower-yellow T-shirt, light denim shorts, white canvas sneakers) standing on the left of the frame, eyebrows raised, pleading, one arm stretched out toward the camera as she holds her mother's hand (the mother's hand and dusty-blue sleeve enter from the right edge). The curving gravel path with relatives walking away is soft-focus behind her. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_fam.png",
+   "@K_p_master"
+  ]
+ },
+ {
+  "id": "K_p_feet",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same park and light as the reference park picture; low insert shot at grass level. Close on a seated plus-size woman's lower legs in charcoal-grey leggings and her feet in white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo) under a green folding camp chair: one foot flat, the other heel lifted off the grass, and her hand reaching down to rub that sore heel. The thick foam under the standing foot is squashed flat. No face in frame. The shoes are in the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "@K_p_master"
+  ]
+ },
+ {
+  "id": "K_p_lou",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same park, same light, same outfits as the reference park picture; the camera is now close on the mother. Medium close-up of Louise (from her character sheet, outfit one: a plus-size Black woman in her mid-forties with a full round figure, wide hips and soft round arms (exactly the same full plus-size body as on her character sheet), shoulder-length natural coily black hair held back by a mustard-yellow headband, a loose dusty-blue long T-shirt, charcoal-grey leggings, and on her feet white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo)) sitting in the green folding camp chair on the right of the frame, one hand raised in a little wave toward the left, a brave forced smile, sad eyes. Oak shade on her, sunny lawn behind. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "@K_p_master"
+  ]
+ },
+ {
+  "id": "K_p_family",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Wide shot in a leafy neighbourhood park on a sunny afternoon: a pale gravel walking path that curves away to the left between lawns, a big old oak tree casting a patch of shade, picnic tables far behind, seen from behind a green folding camp chair's armrest in the near foreground at the right edge. On the curving gravel path, a cheerful family group of five relatives of different ages (a grandmother in a lilac dress, an uncle in a white shirt, two small boys in red and blue T-shirts; nobody wears green and nobody wears purple shoes), led by a 15-year-old girl in a sunflower-yellow T-shirt with long box braids in a high ponytail, walks away from the camera around the park, laughing. Their backs are to the camera. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_fam.png"
+  ]
+ },
+ {
+  "id": "K_p_husb",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same park, same light, same outfits as the reference park picture. Medium two-shot: Louise (from her character sheet, outfit one: a plus-size Black woman in her mid-forties with a full round figure, wide hips and soft round arms (exactly the same full plus-size body as on her character sheet), shoulder-length natural coily black hair held back by a mustard-yellow headband, a loose dusty-blue long T-shirt, charcoal-grey leggings, and on her feet white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo)) sits in the green folding camp chair in the centre, looking down; on the right, her husband (from the family sheet: around fifty, broad with a soft belly, bald head, short salt-and-pepper beard, rectangular glasses, teal polo shirt, khaki trousers, brown loafers) is setting down a second folding camp chair right beside hers, looking at her with quiet understanding. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "gen2/cs_fam.png",
+   "@K_p_master"
+  ]
+ },
+ {
+  "id": "K_p_hands",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same park and light as the reference picture; insert close-up on the armrests of two green folding camp chairs side by side: a man's large brown hand with a gold wedding band (teal polo sleeve) holding a plus-size woman's hand (dusty-blue sleeve), fingers laced. No faces. The hands are in the upper half of the frame, grass below. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "gen2/cs_fam.png",
+   "@K_p_husb"
+  ]
+ },
+ {
+  "id": "K_p_cry",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same park, same light, same outfits as the reference picture; the camera is now close. Close-up of Louise (plus-size, round face, coily hair with a mustard-yellow headband, dusty-blue T-shirt) with her head leaning on her husband's shoulder (teal polo, his bearded chin and glasses just in frame at the top right), eyes closed, a single tear on her cheek. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "gen2/cs_fam.png",
+   "@K_p_husb"
+  ]
+ },
+ {
+  "id": "K_p_kiss",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. In a leafy neighbourhood park on a sunny afternoon: a pale gravel walking path that curves away to the left between lawns, a big old oak tree casting a patch of shade, picnic tables far behind: on the curving gravel path in the middle distance, her 15-year-old daughter (from the family sheet: slim, long box braids in a high ponytail with yellow beads, sunflower-yellow T-shirt, light denim shorts, white canvas sneakers) has turned back toward the camera and blows a big kiss with one hand, walking backwards; a family group of relatives (a grandmother in a lilac dress, an uncle in a white shirt, two small boys; nobody wears green) walks ahead of her around the curve of the path, away from the camera. A green folding chair's armrest in the near foreground at the right edge. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_fam.png"
+  ]
+ },
+ {
+  "id": "K_p_cal",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Close-up of a wall calendar page (only the grid of day squares with small numerals is visible, no month name, no title, no words) hanging on a butter-yellow kitchen wall: a hand with a red marker has just drawn a bold red circle around one date square six rows down, and that square holds a small hand-drawn doodle of a barbecue grill and a balloon. A magnet shaped like an oak leaf holds the page. The calendar grid is simple with small numerals. The circled square is in the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": []
+ },
+ {
+  "id": "K_v2_box",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. A bedroom at night with a warm bedside lamp: Louise at home (the same woman from her character sheet: a plus-size Black woman in her mid-forties with a full round figure, wide hips and soft round arms (exactly the same full plus-size body as on her character sheet), shoulder-length natural coily black hair held back by a mustard-yellow headband, wearing a loose dusty-blue long T-shirt and charcoal-grey leggings) sits on the edge of her bed with an open shoebox on her lap, lifting out a brand-new pair of white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo), looking at them with real hope. Her face and the shoes are in the upper two-thirds. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png"
+  ]
+ },
+ {
+  "id": "K_v2_foam",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Extreme close-up product-style insert on a bedspread under warm lamplight: one of the white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo) seen in side profile, a woman's thumb and fingers squeezing its extra-thick white foam midsole so the foam squashes in like a marshmallow. Only the hand and the shoe are in the picture: no face, no head, no other person. The shoe fills the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": []
+ },
+ {
+  "id": "K_v2_clock",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Close-up of a small round retro alarm clock with two bells on a bedside table in a dark bedroom just before dawn, its hands showing exactly six o'clock, the bells mid-ring with little motion lines; beside it on the floor below, a pair of white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo) waits. Blue pre-dawn light from the window. The clock is in the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": []
+ },
+ {
+  "id": "K_v2_street",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Full-body shot on a quiet suburban sidewalk at dawn: pale concrete paving slabs with one long crack, white picket fences with square posts along small front lawns, soft pink-blue early light, street lamps still on: Louise (from her character sheet, outfit one: a plus-size Black woman in her mid-forties with a full round figure, wide hips and soft round arms (exactly the same full plus-size body as on her character sheet), shoulder-length natural coily black hair held back by a mustard-yellow headband, a loose dusty-blue long T-shirt, charcoal-grey leggings, and on her feet white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo)) walks toward the camera along the sidewalk with determined pumping arms and a hopeful face. Her whole body and both shoes are visible in the upper two-thirds. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png"
+  ]
+ },
+ {
+  "id": "K_v2_heel",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same street and dawn light as the reference street picture; extreme low-angle insert at sidewalk level, side view. The heel of a foot in one of the white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo) lands on the concrete slab next to the long crack: the thick foam under the heel is squashed completely flat, and a soft red glow pulses around the heel. Charcoal-grey legging above. No face. The shoe is in the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "@K_v2_street"
+  ]
+ },
+ {
+  "id": "K_v2_fence",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same street, same dawn light, same outfit as the reference street picture; side-on wide shot. Louise (from her character sheet, outfit one: a plus-size Black woman in her mid-forties with a full round figure, wide hips and soft round arms (exactly the same full plus-size body as on her character sheet), shoulder-length natural coily black hair held back by a mustard-yellow headband, a loose dusty-blue long T-shirt, charcoal-grey leggings, and on her feet white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo)) leans with one hand on a white picket fence post, the other hand on her hip, hobbling homeward from right to left with her sore heel barely touching the ground, face tight with pain. The row of fence posts runs across the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "@K_v2_street"
+  ]
+ },
+ {
+  "id": "K_v2_tub",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. In a small home bathroom at dawn with pale-green tiles, a white bathtub, a folded towel, soft grey window light: Louise (from her character sheet, outfit one: a plus-size Black woman in her mid-forties with a full round figure, wide hips and soft round arms (exactly the same full plus-size body as on her character sheet), shoulder-length natural coily black hair held back by a mustard-yellow headband, a loose dusty-blue long T-shirt, charcoal-grey leggings, and on her feet white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo)) sits on the edge of the bathtub with her white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo) still tied on her feet, bent forward, pressing a folded wet white washcloth against the back of one heel just above the shoe, her shoulders slumped. Full figure in the upper two-thirds. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png"
+  ]
+ },
+ {
+  "id": "K_v2_cloth",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same bathroom and light as the reference bathroom picture; insert close-up at floor level. A woman's hand presses a folded wet white washcloth against the back of her heel just above the collar of one of the white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo), whose laces are still tied in a bow; a drop of water runs down onto the pale-green floor tiles; the white bathtub edge behind. No face. The heel is in the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "@K_v2_tub"
+  ]
+ },
+ {
+  "id": "K_v2_face",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same bathroom, same light, same outfit as the reference bathroom picture; the camera is now close. Close-up of Louise (plus-size, round face, coily hair with a mustard-yellow headband, dusty-blue T-shirt) sitting on the tub edge, tears on both cheeks, eyes squeezed shut, one hand at her forehead. Pale-green tiles behind. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "@K_v2_tub"
+  ]
+ },
+ {
+  "id": "K_v2_door",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. A home hallway seen from inside a dim bathroom through a half-open door: warm hallway light spills in, and in the doorway stands a 15-year-old girl in a sunflower-yellow T-shirt with long box braids in a high ponytail, one hand on the door frame, peeking in with a hopeful, worried face. Pale-green bathroom tiles in the dark foreground. Her face is in the upper third. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_fam.png"
+  ]
+ },
+ {
+  "id": "K_v2_alarm",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Close-up on the rim of a white bathtub in a pale-green tiled bathroom at dawn: a small round retro alarm clock with two bells lies tipped on its side, silent, its hands at six, next to a crumpled wet washcloth. Grey window light. The clock is in the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": []
+ },
+ {
+  "id": "K_c_plane",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Night sky over a glowing city skyline: a passenger jet with lit windows banking low on its landing approach, a big full moon behind it, runway lights twinkling below. The plane is in the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": []
+ },
+ {
+  "id": "K_c_arrive",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. A suburban house's front porch at night under a warm porch light, seen from the front path: her cousin (from the family sheet: a stylish plus-size woman in her mid-forties with a curvy full figure, long thin goddess braids to her waist with gold cuffs, large gold hoop earrings, an emerald-green wide-leg jumpsuit with a gold belt, and on her feet the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style) bounds up the wooden front steps carrying a large travel bag in each hand as if they weigh nothing, grinning up at the door. Her whole body and both purple shoes are clearly visible; the steps fill the lower part of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_fam.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ },
+ {
+  "id": "K_c_steps",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same porch and night light as the reference porch picture; low insert shot at step level. Two feet in a pair of the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style spring up wooden porch steps, one foot pushing off its toes and the other landing on the next step; emerald-green wide trouser hems above; the bottom of a travel bag at the top edge. No face. The shoes are in the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "@K_c_arrive"
+  ]
+ },
+ {
+  "id": "K_c_soak",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. A memory picture in soft faded sepia tones: two plus-size women, cousins, sit side by side on a floral sofa, each with her bare feet soaking in a plastic basin of steaming water, both leaning back exhausted with their eyes closed, slippers and worn sneakers on the rug. On the left the cousin with long thin braids to her waist; on the right Louise with coily hair and a headband. Old lamp, family photos on the wall. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "gen2/cs_fam.png"
+  ]
+ },
+ {
+  "id": "K_c_suit",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. A home hallway with a staircase at night, warm lamps: on the left, her cousin (from the family sheet: a stylish plus-size woman in her mid-forties with a curvy full figure, long thin goddess braids to her waist with gold cuffs, large gold hoop earrings, an emerald-green wide-leg jumpsuit with a gold belt, and on her feet the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style) has grabbed the handle of a big rolling suitcase and strides ahead up the hallway with a spring in her step, looking back over her shoulder with a wink. On the right behind her, Louise at home (the same woman from her character sheet: a plus-size Black woman in her mid-forties with a full round figure, wide hips and soft round arms (exactly the same full plus-size body as on her character sheet), shoulder-length natural coily black hair held back by a mustard-yellow headband, wearing a loose dusty-blue long T-shirt and charcoal-grey leggings) in house slippers stands by the open front door, mouth open in surprise. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "gen2/cs_fam.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ },
+ {
+  "id": "K_c_hokas",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. In a warm family kitchen with butter-yellow walls, white cabinets, a round wooden table with wooden chairs, a back door with a doormat, a pendant lamp, evening lamplight: insert close-up on the doormat by the kitchen back door, where a pair of white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo) sits abandoned, the thick foam at the heels visibly crushed down and creased, laces loose. Warm lamplight, wooden floor. The shoes are in the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": []
+ },
+ {
+  "id": "K_c_table",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Two-shot in a warm family kitchen with butter-yellow walls, white cabinets, a round wooden table with wooden chairs, a back door with a doormat, a pendant lamp, evening lamplight. On the left, her cousin (from the family sheet: a stylish plus-size woman in her mid-forties with a curvy full figure, long thin goddess braids to her waist with gold cuffs, large gold hoop earrings, an emerald-green wide-leg jumpsuit with a gold belt, and on her feet the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style) sits on a wooden chair turned toward her cousin, leaning forward, lively. On the right, Louise at home (the same woman from her character sheet: a plus-size Black woman in her mid-forties with a full round figure, wide hips and soft round arms (exactly the same full plus-size body as on her character sheet), shoulder-length natural coily black hair held back by a mustard-yellow headband, wearing a loose dusty-blue long T-shirt and charcoal-grey leggings) in house slippers sits on a wooden chair, shoulders low, listening. On the floor between them stands the pair of white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo). Both women are seen full-figure in the upper two-thirds. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "gen2/cs_fam.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ },
+ {
+  "id": "K_c_ask",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same kitchen, same light, same outfits as the reference kitchen picture; the camera is now close on the cousin. Medium close-up of the cousin (long thin goddess braids with gold cuffs, gold hoop earrings, emerald-green jumpsuit) standing on the left of the frame by the back door, one hand on her hip, the other pointing down at the floor, one eyebrow raised in a knowing, teasing look toward the right. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_fam.png",
+   "@K_c_table"
+  ]
+ },
+ {
+  "id": "K_c_two",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same kitchen and light as the reference kitchen picture; the camera is now close on Louise. Close-up of Louise (plus-size, round face, coily hair with a mustard-yellow headband, dusty-blue T-shirt) on the right of the frame, sheepish and embarrassed, holding up two fingers, eyes looking away to the left. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "@K_c_table"
+  ]
+ },
+ {
+  "id": "K_s_thumb",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same kitchen and light as the reference kitchen picture; extreme close-up insert. A woman's hand with emerald-green nails and a gold bracelet holds one of the white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo) and presses her thumb down into the insole at the heel: the thumb sinks deep into the soft foam. An emerald-green sleeve at the edge; the wooden kitchen table below. No faces. The shoe is in the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "@K_c_table"
+  ]
+ },
+ {
+  "id": "K_s_cousin",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same kitchen, same light, same outfits as the reference kitchen picture; the camera is now close on the cousin. Medium close-up of the cousin (long thin goddess braids with gold cuffs, gold hoop earrings, emerald-green jumpsuit) sitting on the left of the frame, holding up one of the white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo) in one hand at shoulder height, looking toward the right with a patient, questioning face. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_fam.png",
+   "@K_c_table"
+  ]
+ },
+ {
+  "id": "K_s_lou",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same kitchen, same light as the reference kitchen picture; the camera is now close on Louise. Medium close-up of Louise (plus-size, round face, coily hair with a mustard-yellow headband, dusty-blue T-shirt) sitting on the right of the frame at the wooden table, explaining with both hands, an honest tired face, looking toward the left. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "@K_c_table"
+  ]
+ },
+ {
+  "id": "K_s_toes",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Extreme close-up insert under warm kitchen lamplight on a wooden floor: the front of a foot inside one of the white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo), seen from above and slightly to the side, the toes visibly pressing up against the tight upper so the fabric bulges with five small bumps, the foot slightly swollen at the ankle. Charcoal-grey legging above. No face. The shoe is in the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": []
+ },
+ {
+  "id": "K_s_curves",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same kitchen, same light, same outfits as the reference kitchen picture. Medium full shot of her cousin (from the family sheet: a stylish plus-size woman in her mid-forties with a curvy full figure, long thin goddess braids to her waist with gold cuffs, large gold hoop earrings, an emerald-green wide-leg jumpsuit with a gold belt, and on her feet the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style) standing on the left of the frame by the wooden table, one hand on her curvy hip, proud and playful, a big tote bag on the chair beside her. Her purple shoes are visible on her feet. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_fam.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "@K_c_table"
+  ]
+ },
+ {
+  "id": "K_s_hand",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same kitchen and light as the reference kitchen picture; close-up insert over the wooden table. Two hands with emerald-green nails and a gold bracelet (emerald sleeve, from the left) place a pair of the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style into the open hands of a plus-size woman (dusty-blue sleeve, from the right). Both shoes are clearly visible in three-quarter view. No faces. The shoes are in the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "@K_c_table"
+  ]
+ },
+ {
+  "id": "K_s_slip",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same kitchen and light as the reference kitchen picture; low close-up at floor level, side view. A plus-size woman's bare, slightly swollen foot is halfway into one of the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style, her two hands holding the stretchy purple knit collar open; the second purple shoe waits beside it on the wooden floor; the old chunky white foam sneakers lie pushed away in the blurred background. Charcoal-grey legging. No face. The shoe is in the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "@K_c_table"
+  ]
+ },
+ {
+  "id": "K_s_stand",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same kitchen, same light as the reference kitchen picture. Full-body two-shot: on the right, Louise (plus-size, coily hair with a mustard-yellow headband, dusty-blue long T-shirt, charcoal-grey leggings) is rising from her wooden chair wearing the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style on both feet, hands out for balance, looking down at her feet in surprise; on the left, the cousin in the emerald-green jumpsuit sits and holds one of her hands to steady her, smiling up. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "gen2/cs_fam.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "@K_c_table"
+  ]
+ },
+ {
+  "id": "K_f_arch",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same kitchen and light as the reference picture; low side-view insert at floor level. One foot standing in the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style, exact side profile, on the wooden floor; a finger with an emerald-green nail points at the middle of the shoe where the sole rises to support the arch. Charcoal-grey legging above. No face. The shoe fills the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "@K_s_stand"
+  ]
+ },
+ {
+  "id": "K_f_heel",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same kitchen and light as the reference picture; low side-view insert at floor level. Two feet in a pair of the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style stand on the wooden kitchen floor in exact side profile, one foot slightly ahead, heel just touching down. Charcoal-grey leggings above. No face. The shoes are in the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "@K_s_stand"
+  ]
+ },
+ {
+  "id": "K_f_toes",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same kitchen and light as the reference picture; top-down insert. Looking straight down at two feet in a pair of the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style on the wooden floor, the stretchy purple knit relaxed and roomy over the toes, the toes spread comfortably under the knit. Charcoal-grey legging hems at the top. No face. The shoes are in the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "@K_s_stand"
+  ]
+ },
+ {
+  "id": "K_f_tread",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same kitchen and light as the reference kitchen picture; close-up insert. A hand with emerald-green nails and a gold bracelet tips one of the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style onto its side over the wooden table to show the underside: a light-grey rubber outsole with a deep zig-zag grip tread. The purple knit upper is still visible. No face. The shoe is in the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "@K_c_table"
+  ]
+ },
+ {
+  "id": "K_f_wet",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Low close-up at floor level in a warm butter-yellow kitchen: one foot in the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style planted firmly, side view, on shiny wet floor tiles with a small puddle and water droplets, a mop and bucket blurred behind. The grip of the sole on the wet tile is clear. No face. The shoe is in the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ },
+ {
+  "id": "K_w1_crack",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same street and dawn light as the reference street picture; low insert at sidewalk level, side view. A foot in the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style steps confidently over the long crack in the concrete slab, mid-stride, the other foot behind pushing off its toes. Dark indigo leggings above. No face. The shoes are in the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "@K_v2_street"
+  ]
+ },
+ {
+  "id": "K_w1_look",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same street, same dawn light as the reference street picture. Full-body shot: Louise (from her character sheet, outfit two: a plus-size Black woman in her mid-forties with a full round figure, wide hips and soft round arms (exactly the same full plus-size body as on her character sheet), shoulder-length natural coily black hair held back by a mustard-yellow headband, a coral-orange wrap top, dark indigo ankle-length leggings, and on her feet the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style) has stopped on the sidewalk at a street corner beside a white picket fence post, looking down at her own feet with a puzzled, hopeful face. Her whole body and both purple shoes are visible in the upper two-thirds. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "@K_v2_street"
+  ]
+ },
+ {
+  "id": "K_w1_blocks",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same street as the reference street picture, now in warm golden sunrise light. Side-on tracking shot: Louise (from her character sheet, outfit two: a plus-size Black woman in her mid-forties with a full round figure, wide hips and soft round arms (exactly the same full plus-size body as on her character sheet), shoulder-length natural coily black hair held back by a mustard-yellow headband, a coral-orange wrap top, dark indigo ankle-length leggings, and on her feet the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style) walks briskly from left to right along the sidewalk past the white picket fence posts, arms swinging, head up, smiling. Her whole body and both purple shoes are visible. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "@K_v2_street"
+  ]
+ },
+ {
+  "id": "K_w1_eggs",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. In a warm butter-yellow family kitchen in bright morning sun: Louise (from her character sheet, outfit two: a plus-size Black woman in her mid-forties with a full round figure, wide hips and soft round arms (exactly the same full plus-size body as on her character sheet), shoulder-length natural coily black hair held back by a mustard-yellow headband, a coral-orange wrap top, dark indigo ankle-length leggings, and on her feet the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style), with a small towel over one shoulder and a happy glow, stands at the table holding a plate of scrambled eggs and creamy grits with a pat of butter, about to sit down, steam rising from the plate. Her face and the plate are in the upper two-thirds. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ },
+ {
+  "id": "K_w2_long",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. A long tree-lined suburban avenue at sunrise with tall maples and long golden shadows, a gentle hill ahead: seen from behind, Louise (from her character sheet, outfit two: a plus-size Black woman in her mid-forties with a full round figure, wide hips and soft round arms (exactly the same full plus-size body as on her character sheet), shoulder-length natural coily black hair held back by a mustard-yellow headband, a coral-orange wrap top, dark indigo ankle-length leggings, and on her feet the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style) walks away from the camera up the avenue with a strong easy stride, small in the frame, the purple shoes visible. A street corner with her usual turn is behind her on the left. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ },
+ {
+  "id": "K_w2_man",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. The front window of a suburban house seen from the garden in early morning light: behind the glass stands her husband (from the family sheet: around fifty, broad with a soft belly, bald head, short salt-and-pepper beard, rectangular glasses) in striped pyjamas, holding a coffee mug, staring out with wide astonished eyes and his mouth open. He is in the upper half of the frame; flower bed below the window. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_fam.png"
+  ]
+ },
+ {
+  "id": "K_w2_shoe",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. The front porch and lawn of the same suburban house in early morning light: the husband (bald head, salt-and-pepper beard, rectangular glasses, striped pyjamas) has burst out of the front door onto the lawn wearing only ONE brown loafer, the other foot in just a sock, both fists raised high in the air, cheering toward the right with a huge grin. Full body in the upper two-thirds. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_fam.png",
+   "@K_w2_man"
+  ]
+ },
+ {
+  "id": "K_w2_feet",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same lawn and morning light as the reference picture; low insert at grass level. A man's two feet below striped pyjama trousers on dewy grass: one foot in a brown loafer, the other in only a grey sock, mid-hop. No face. The feet are in the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "@K_w2_shoe"
+  ]
+ },
+ {
+  "id": "K_w2_lou",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. A suburban sidewalk in golden morning sun in front of a house with a lawn: Louise (from her character sheet, outfit two: a plus-size Black woman in her mid-forties with a full round figure, wide hips and soft round arms (exactly the same full plus-size body as on her character sheet), shoulder-length natural coily black hair held back by a mustard-yellow headband, a coral-orange wrap top, dark indigo ankle-length leggings, and on her feet the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style) strides from left to right, laughing out loud with her head thrown back and one arm raised in a wave toward the left. Full body with both purple shoes visible in the upper two-thirds. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ },
+ {
+  "id": "K_d_cook",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. A warm butter-yellow family kitchen on Sunday afternoon, full of steam and sunlight: Louise (from her character sheet, outfit two: a plus-size Black woman in her mid-forties with a full round figure, wide hips and soft round arms (exactly the same full plus-size body as on her character sheet), shoulder-length natural coily black hair held back by a mustard-yellow headband, a coral-orange wrap top, dark indigo ankle-length leggings, and on her feet the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style) with an apron over her coral top stands at the stove stirring a big pot of collard greens, on her feet, lively and smiling; behind her a long dining table is being set with a stack of plates. Her whole body and both purple shoes are visible in the upper two-thirds. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ },
+ {
+  "id": "K_d_plates",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. A long family dining table in a warm butter-yellow dining room on Sunday afternoon, seen from one end: twelve white plates laid in two neat rows with folded napkins and glasses, a vase of sunflowers in the middle, sunlight through lace curtains. The chairs are all empty: no people anywhere in the picture. The table runs up through the upper two-thirds of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": []
+ },
+ {
+  "id": "K_d_food",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Close-up food insert in a warm butter-yellow kitchen: a big steaming pot of dark-green collard greens on the stove with a wooden spoon, and beside it a golden-brown pot roast with carrots on a cast-iron grill pan, steam curling up in the sunlight. The food is in the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": []
+ },
+ {
+  "id": "K_d_chair",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same kitchen, same Sunday light, same outfits as the reference picture. Two-shot: on the left, her 15-year-old daughter (from the family sheet: slim, long box braids in a high ponytail with yellow beads, sunflower-yellow T-shirt, light denim shorts, white canvas sneakers) carries a wooden kitchen chair toward her mother, offering it kindly; on the right, Louise (from her character sheet, outfit two: a plus-size Black woman in her mid-forties with a full round figure, wide hips and soft round arms (exactly the same full plus-size body as on her character sheet), shoulder-length natural coily black hair held back by a mustard-yellow headband, a coral-orange wrap top, dark indigo ankle-length leggings, and on her feet the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style) in an apron, standing tall on her feet by the counter, holds a big golden baked dish of macaroni and cheese in oven mitts and smiles at the girl. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "gen2/cs_fam.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "@K_d_cook"
+  ]
+ },
+ {
+  "id": "K_d_mac",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same kitchen and light as the reference picture; close-up food insert. A big oval baked dish of golden bubbling macaroni and cheese with a crisp browned top, held in two oven mitts, steam rising. The dish is in the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "@K_d_chair"
+  ]
+ },
+ {
+  "id": "K_k_walk",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. The leafy neighbourhood park with its pale gravel path at golden hour, long warm shadows: Louise (from her character sheet, outfit two: a plus-size Black woman in her mid-forties with a full round figure, wide hips and soft round arms (exactly the same full plus-size body as on her character sheet), shoulder-length natural coily black hair held back by a mustard-yellow headband, a coral-orange wrap top, dark indigo ankle-length leggings, and on her feet the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style) on the left and her husband (from the family sheet: around fifty, broad with a soft belly, bald head, short salt-and-pepper beard, rectangular glasses, teal polo shirt, khaki trousers, brown loafers) on the right walk toward the camera side by side, hand in hand, talking and laughing. Both full bodies and her purple shoes are visible in the upper two-thirds. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "gen2/cs_fam.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ },
+ {
+  "id": "K_k_hands",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same park and golden-hour light as the reference picture; close-up insert from behind at hip height. A man's hand (teal polo sleeve, gold wedding band) and a plus-size woman's hand (coral sleeve) clasped and swinging gently between them as they walk away along the gravel path. No faces. The hands are in the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "gen2/cs_fam.png",
+   "@K_k_walk"
+  ]
+ },
+ {
+  "id": "K_k_far",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Very wide shot of a neighbourhood park at dusk, the sky deep orange fading to violet with the first stars: two small figures, a plus-size woman in a coral top and a broad bald man in a teal shirt, walk hand in hand away along a long curving gravel path between dark trees, park lamps just coming on. The figures are small, in the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": []
+ },
+ {
+  "id": "K_k_oak",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. The same park at dusk under the big old oak tree, warm park-lamp light and violet sky. Medium two-shot: Louise (from her character sheet, outfit two: a plus-size Black woman in her mid-forties with a full round figure, wide hips and soft round arms (exactly the same full plus-size body as on her character sheet), shoulder-length natural coily black hair held back by a mustard-yellow headband, a coral-orange wrap top, dark indigo ankle-length leggings, and on her feet the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style) on the left and her husband (from the family sheet: around fifty, broad with a soft belly, bald head, short salt-and-pepper beard, rectangular glasses, teal polo shirt, khaki trousers, brown loafers) on the right stand facing each other, holding both hands; he looks at her with tender, proud eyes; she smiles up at him. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "gen2/cs_fam.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "@K_k_walk"
+  ]
+ },
+ {
+  "id": "K_k_lou",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same park, dusk light and outfits as the reference picture; the camera is now close on Louise. Close-up of Louise (plus-size, round face, coily hair with a mustard-yellow headband, coral-orange wrap top) on the left of the frame, looking up to the right with glistening happy eyes and a soft, moved smile; warm lamp glow on her cheek, his teal shoulder at the right edge. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "@K_k_oak"
+  ]
+ },
+ {
+  "id": "K_r_wide",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Wide establishing shot of the same leafy neighbourhood park at golden hour during a family reunion cookout: a smoking barrel grill, picnic tables with checked cloths, paper lanterns and bunting strung from the big old oak tree, relatives of all ages. Sweet blue smoke drifts from the grill across the golden light; relatives dance on the lawn on the left around a speaker; on the right, in the patch of shade under the oak, stands one green folding camp chair with a plus-size woman in a coral top sitting in it, seen small from a distance. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "gen2/cs_fam.png"
+  ]
+ },
+ {
+  "id": "K_r_smoke",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Close-up insert at a park cookout at golden hour: racks of glazed ribs and corn on the cob on a smoking barrel grill, sweet blue smoke curling up through shafts of sunlight, tongs resting on the side; bunting and paper lanterns blurred behind. The grill is in the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": []
+ },
+ {
+  "id": "K_r_chair",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same park cookout, same golden light as the reference cookout picture. Medium full shot: Louise (from her character sheet, outfit two: a plus-size Black woman in her mid-forties with a full round figure, wide hips and soft round arms (exactly the same full plus-size body as on her character sheet), shoulder-length natural coily black hair held back by a mustard-yellow headband, a coral-orange wrap top, dark indigo ankle-length leggings, and on her feet the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style) sits in the green folding camp chair in the patch of oak shade on the right of the frame, relaxed, smiling as she watches the party off to the left, one purple shoe tapping. Her whole body and both purple shoes are visible in the upper two-thirds. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "@K_r_wide"
+  ]
+ },
+ {
+  "id": "K_r_run",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same park cookout, same golden light as the reference cookout picture. her 15-year-old daughter (from the family sheet: slim, long box braids in a high ponytail with yellow beads, sunflower-yellow T-shirt, light denim shorts, white canvas sneakers) runs across the lawn toward the camera from the left, mid-stride, beaming with excitement, one arm waving high; dancing relatives, the speaker and paper lanterns behind her. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_fam.png",
+   "@K_r_wide"
+  ]
+ },
+ {
+  "id": "K_r_speaker",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same park cookout and golden light as the reference cookout picture; insert close-up. A big portable party speaker on a picnic table with a phone plugged into it, colourful floating musical notes drifting up from it, relatives' hands clapping in the blurred background, paper lanterns above. The speaker is in the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "@K_r_wide"
+  ]
+ },
+ {
+  "id": "K_r_take",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same park cookout, same golden light, same outfits as the reference picture. Two-shot by the green folding camp chair in the oak shade: on the left, her 15-year-old daughter (from the family sheet: slim, long box braids in a high ponytail with yellow beads, sunflower-yellow T-shirt, light denim shorts, white canvas sneakers) holds out her open hand; on the right, Louise (from her character sheet, outfit two: a plus-size Black woman in her mid-forties with a full round figure, wide hips and soft round arms (exactly the same full plus-size body as on her character sheet), shoulder-length natural coily black hair held back by a mustard-yellow headband, a coral-orange wrap top, dark indigo ankle-length leggings, and on her feet the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style) is taking that hand and rising out of the folding chair in one easy motion, laughing. Full bodies in the upper two-thirds, the purple shoes visible. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "gen2/cs_fam.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "@K_r_chair"
+  ]
+ },
+ {
+  "id": "K_r_feet",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same park cookout and golden light as the reference cookout picture; low close-up at grass level. Two pairs of feet facing each other on the lawn: on the right a woman's feet in a pair of the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style with dark indigo leggings; on the left a girl's feet in white canvas sneakers with bare shins. The right purple shoe is stepping forward. No faces. The shoes are in the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "@K_r_wide"
+  ]
+ },
+ {
+  "id": "K_r_laugh",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same park cookout, same golden light as the reference cookout picture; the camera is now close on the daughter. Close-up of the 15-year-old daughter (long box braids in a high ponytail with yellow beads, sunflower-yellow T-shirt) on the left of the frame, laughing out loud with her eyes squeezed shut, holding her mother's hands (coral sleeves entering from the right). Paper lanterns and dancing relatives blurred behind. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_fam.png",
+   "@K_r_wide"
+  ]
+ },
+ {
+  "id": "K_r_dance",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same park cookout, same golden light, same outfits as the reference cookout picture. Medium wide shot on the lawn: Louise (from her character sheet, outfit two: a plus-size Black woman in her mid-forties with a full round figure, wide hips and soft round arms (exactly the same full plus-size body as on her character sheet), shoulder-length natural coily black hair held back by a mustard-yellow headband, a coral-orange wrap top, dark indigo ankle-length leggings, and on her feet the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style) on the right dances confidently with both arms up and a huge joyful smile, leading; her 15-year-old daughter (from the family sheet: slim, long box braids in a high ponytail with yellow beads, sunflower-yellow T-shirt, light denim shorts, white canvas sneakers) on the left dances facing her, copying her move; relatives clap in a loose circle behind them under the paper lanterns. Full bodies in the upper two-thirds, the purple shoes visible on the grass. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "gen2/cs_fam.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "@K_r_wide"
+  ]
+ },
+ {
+  "id": "K_r_husb",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same park cookout, same golden light as the reference cookout picture. Medium shot of her husband (from the family sheet: around fifty, broad with a soft belly, bald head, short salt-and-pepper beard, rectangular glasses, teal polo shirt, khaki trousers, brown loafers) standing in the food line by the smoking barrel grill, holding a loaded paper plate in each hand, leaning out of the line toward the left with a big loving grin, calling out. Relatives in the line behind him. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_fam.png",
+   "@K_r_wide"
+  ]
+ },
+ {
+  "id": "K_r_more",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same park cookout, golden light and outfits as the reference picture; the camera is now close on the daughter. Close-up of the 15-year-old daughter (long box braids in a high ponytail with yellow beads, sunflower-yellow T-shirt) on the left of the frame, out of breath, cheeks flushed, grinning and holding up one finger, asking for one more. Paper lanterns blurred behind. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_fam.png",
+   "@K_r_dance"
+  ]
+ },
+ {
+  "id": "K_r_lou",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same park cookout, golden light and outfits as the reference picture; the camera is now close on Louise. Medium close-up of Louise (plus-size, round face, coily hair with a mustard-yellow headband, coral-orange wrap top) on the right of the frame, glowing and a little breathless from dancing, laughing warmly toward the left; paper lanterns, bunting and the oak behind her. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "@K_r_dance"
+  ]
+ },
+ {
+  "id": "K_r_empty",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same park cookout and golden light as the reference picture. The green folding camp chair stands EMPTY in the patch of shade under the big old oak, a paper cup left on its armrest; far behind it, out of focus, relatives dance on the sunny lawn under paper lanterns. The chair is in the upper two-thirds of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "@K_r_chair"
+  ]
+ },
+ {
+  "id": "K_cta_tap",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same park cookout, golden light and outfit as the reference picture. Medium shot of Louise (plus-size, round face, coily hair with a mustard-yellow headband, coral-orange wrap top) facing the camera with a proud warm smile, holding up one of the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style in both hands at chest height in clear side view so the whole shoe is visible; paper lanterns and bunting behind. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "gen2/cs_lou.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "@K_r_dance"
+  ]
+ },
+ {
+  "id": "K_cta_toes",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same park cookout and golden light as the reference cookout picture; product close-up. A pair of the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style standing on the checked cloth of a picnic table in three-quarter view, one shoe slightly in front of the other, golden rim light, paper lanterns and sweet smoke blurred behind. The shoes fill the upper half of the frame. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "@K_r_wide"
+  ]
+ },
+ {
+  "id": "K_cta_gift",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Festive holiday product shot: a pair of the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile, a light-grey outsole), kept faithful in shape and colour, rendered in the same 3D style sitting in an open white gift box lined with tissue paper, a wide red satin ribbon untied around the box, on a wooden table with pine sprigs, red berries and small gold baubles; warm golden Christmas string lights in soft bokeh behind. The shoes sit in the LOWER half of the frame; the upper half is only soft warm bokeh lights. A blank cream gift tag with no writing. Every person, hand, arm, leg and foot in the picture has deep brown skin (a Black family).",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ }
+]

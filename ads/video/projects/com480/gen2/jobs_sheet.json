@@ -1,0 +1,24 @@
+[
+ {
+  "id": "cs_lou",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "aspect": "16:9",
+  "res": "2K",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_purple.png"
+  ],
+  "prompt": "Pixar-quality 3D animated feature film character model sheet, ORIGINAL characters, appealing stylized proportions, soft subsurface skin shading, clean neutral light-gray studio background. No text, no labels, no logos. ONE character shown in two outfits: Louise, a warm, expressive plus-size Black woman in her mid-forties, about 250 pounds with a full round figure, wide hips and soft round arms, deep brown skin, a round face with dimples and warm brown eyes, shoulder-length natural coily black hair held back by a mustard-yellow headband, small gold stud earrings. LEFT HALF, outfit one: a loose dusty-blue long T-shirt, charcoal-grey leggings, and on her feet white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole (no logo); shown as a full-body front view, a full-body side view, and two head close-ups (a brave forced smile with sad eyes; crying). RIGHT HALF, outfit two: a coral-orange wrap top, dark indigo ankle-length leggings, and on her feet the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile); shown as a full-body front view, a full-body side view, and two head close-ups (a big joyful laugh; a proud confident smile). Exactly the same face, hair, headband and the same full plus-size body in both outfits."
+ },
+ {
+  "id": "cs_fam",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "aspect": "16:9",
+  "res": "2K",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_purple.png"
+  ],
+  "prompt": "Pixar-quality 3D animated feature film character model sheet, ORIGINAL characters, appealing stylized proportions, soft subsurface skin shading, clean neutral light-gray studio background. No text, no labels, no logos. THREE characters side by side, each as a full-body front view with one head close-up above it, all in the same art style and scale. LEFT: a 15-year-old Black girl, slim, bright expressive eyes, long box braids tied in a high ponytail with a few yellow beads, a sunflower-yellow T-shirt, light denim shorts, white canvas sneakers; head close-up: pleading, hopeful. MIDDLE: her father, a loving Black man around fifty, broad-shouldered with a soft belly, a clean bald head, a short salt-and-pepper beard, rectangular glasses, a teal polo shirt, khaki trousers, brown loafers; head close-up: a tender knowing smile. RIGHT: a stylish, energetic plus-size Black woman in her mid-forties with a curvy full figure, medium-brown skin, long thin goddess braids down to her waist with small gold cuffs, large gold hoop earrings, an emerald-green wide-leg jumpsuit with a gold belt, and on her feet the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, purple elastic bungee laces with a round toggle, a white square-dot pattern on the side, a thick white curved rocker midsole with a wavy side profile); head close-up: a confident playful raised eyebrow."
+ }
+]

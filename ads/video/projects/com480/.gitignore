@@ -1,0 +1,14 @@
+# media stays out of git (skill rule: never commit media); the chosen song takes are in Drive inside the masters
+song/*.mp3
+song/*.wav
+reference/sheets/
+gen2/*.png
+gen2/*.mp4
+gen2/rej/
+gen/
+build/
+out/*.mp4
+reference/*.mp4
+reference/*.wav
+gen2/_kie_log.json
+gen2/*_run*.txt
