@@ -29,6 +29,7 @@ def main():
         body = {'model': 'nano-banana-pro', 'input': {
             'prompt': j['prompt'], 'image_input': j.get('refs', []),
             'aspect_ratio': j.get('aspect_ratio', '1:1'), 'resolution': j.get('resolution', '2K'), 'output_format': 'png'}}
+        time.sleep(2)  # Kie rate-limits fast submits (429)
         r = call('POST', f'{API}/createTask', body)
         if r.get('code') != 200:
             print('submit failed', j['name'], r, flush=True)

@@ -1,0 +1,224 @@
+[
+ {
+  "name": "ba-belly-selfie",
+  "aspect_ratio": "3:4",
+  "refs": [
+   "https://sculpiflex.com/wp-content/uploads/2026/04/hf_20260427_134133_5bc8117a-4d86-438d-8042-5bed13aae74e-e1777411932110.jpg.webp"
+  ],
+  "prompt": "Mirror selfie, woman about 42, holding a phone, wearing a beige crop sports top and beige shorts, in a bedroom. Before: soft loose crepey skin on the lower belly after weight loss, slight overhang. After: lower belly visibly flatter and firmer. Side-by-side before and after composite: two photos of the SAME woman in the SAME room, same pose and same camera height, left = before, right = after, with a thin white vertical divider. The after shows a realistic, moderate improvement: skin looks firmer and smoother, not a dramatic transformation, same body weight. No text, no labels, no arrows, no watermark. Candid real-life smartphone photo, natural indoor light, ordinary real person with natural skin texture, pores, stretch marks and small imperfections, unretouched, slightly imperfect framing, no text, no watermark, no logos, not glossy, not posed like a model."
+ },
+ {
+  "name": "ba-postpartum",
+  "aspect_ratio": "1:1",
+  "refs": [
+   "https://sculpiflex.com/wp-content/uploads/2026/04/hf_20260414_053242_eb75ec3a-8f7f-4c75-9c53-f2d8728853f4.jpg.webp"
+  ],
+  "prompt": "Woman about 36, mum, in a home bathroom. Before: lifting her grey t-shirt to show soft loose postpartum belly skin with stretch marks, jeans. After: same woman in a black sports bra and jeans, belly skin firmer and smoother, stretch marks softer. Side-by-side before and after composite: two photos of the SAME woman in the SAME room, same pose and same camera height, left = before, right = after, with a thin white vertical divider. The after shows a realistic, moderate improvement: skin looks firmer and smoother, not a dramatic transformation, same body weight. No text, no labels, no arrows, no watermark. Candid real-life smartphone photo, natural indoor light, ordinary real person with natural skin texture, pores, stretch marks and small imperfections, unretouched, slightly imperfect framing, no text, no watermark, no logos, not glossy, not posed like a model."
+ },
+ {
+  "name": "ba-cellulite",
+  "aspect_ratio": "1:1",
+  "refs": [
+   "https://sculpiflex.com/wp-content/uploads/2026/04/10.BA-Cellulite.jpg.webp"
+  ],
+  "prompt": "Back view of the legs and back of the thighs of a woman about 45 wearing loose black athletic shorts, standing in a bright hallway, only legs from the hips down visible. Before: visible dimpled cellulite and loose skin on the back of the thighs. After: smoother, firmer looking thighs, cellulite softer. Side-by-side before and after composite: two photos of the SAME woman in the SAME room, same pose and same camera height, left = before, right = after, with a thin white vertical divider. The after shows a realistic, moderate improvement: skin looks firmer and smoother, not a dramatic transformation, same body weight. No text, no labels, no arrows, no watermark. Candid real-life smartphone photo, natural indoor light, ordinary real person with natural skin texture, pores, stretch marks and small imperfections, unretouched, slightly imperfect framing, no text, no watermark, no logos, not glossy, not posed like a model."
+ },
+ {
+  "name": "ba-arms",
+  "aspect_ratio": "1:1",
+  "refs": [
+   "https://sculpiflex.com/wp-content/uploads/2025/12/hf_20260227_151906_7ab3a844-ca8f-4c48-8985-89e8f2d05022-e1772905978210.jpg.webp"
+  ],
+  "prompt": "Close-up of the upper arm of a woman about 55 raising her arm sideways, wearing a white t-shirt, in a living room. Before: loose sagging crepey skin hanging under the upper arm. After: same arm, the skin under the arm looks tighter and smoother. Side-by-side before and after composite: two photos of the SAME woman in the SAME room, same pose and same camera height, left = before, right = after, with a thin white vertical divider. The after shows a realistic, moderate improvement: skin looks firmer and smoother, not a dramatic transformation, same body weight. No text, no labels, no arrows, no watermark. Candid real-life smartphone photo, natural indoor light, ordinary real person with natural skin texture, pores, stretch marks and small imperfections, unretouched, slightly imperfect framing, no text, no watermark, no logos, not glossy, not posed like a model."
+ },
+ {
+  "name": "ba-knees",
+  "aspect_ratio": "1:1",
+  "refs": [
+   "https://sculpiflex.com/wp-content/uploads/2026/05/92cdb4b46e5d6b040d8775b978956682.jpg.webp"
+  ],
+  "prompt": "Front view of the legs of a woman about 50 from the upper thigh to the shins, standing on a wooden floor wearing loose denim shorts. Before: loose crepey skin above the knees and on the inner thighs. After: knees and inner thighs look smoother and firmer. Side-by-side before and after composite: two photos of the SAME woman in the SAME room, same pose and same camera height, left = before, right = after, with a thin white vertical divider. The after shows a realistic, moderate improvement: skin looks firmer and smoother, not a dramatic transformation, same body weight. No text, no labels, no arrows, no watermark. Candid real-life smartphone photo, natural indoor light, ordinary real person with natural skin texture, pores, stretch marks and small imperfections, unretouched, slightly imperfect framing, no text, no watermark, no logos, not glossy, not posed like a model."
+ },
+ {
+  "name": "ba-man-belly",
+  "aspect_ratio": "3:4",
+  "refs": [],
+  "prompt": "Mirror selfie of a man about 45 after major weight loss, shirtless, wearing grey sweatpants, in a plain bathroom. Before: loose deflated skin on the lower belly and sides. After: the same belly looks firmer and tighter. Side-by-side before and after composite: two photos of the SAME man in the SAME room, same pose and same camera height, left = before, right = after, with a thin white vertical divider. The after shows a realistic, moderate improvement: skin looks firmer and smoother, not a dramatic transformation, same body weight. No text, no labels, no arrows, no watermark. Candid real-life smartphone photo, natural indoor light, ordinary real person with natural skin texture, pores, stretch marks and small imperfections, unretouched, slightly imperfect framing, no text, no watermark, no logos, not glossy, not posed like a model."
+ },
+ {
+  "name": "t-1",
+  "aspect_ratio": "3:4",
+  "refs": [
+   "https://sculpiflex.com/wp-content/uploads/2026/05/image-10-1.jpg.webp"
+  ],
+  "prompt": "Two mirror selfies side by side of the same woman about 38 holding a phone, bathroom, wearing a white crop top and pink sweatpants before, black crop top after. Before: soft loose belly skin. After: flatter firmer belly. Side-by-side before and after composite: two photos of the SAME woman in the SAME room, same pose and same camera height, left = before, right = after, with a thin white vertical divider. The after shows a realistic, moderate improvement: skin looks firmer and smoother, not a dramatic transformation, same body weight. No text, no labels, no arrows, no watermark. Candid real-life smartphone photo, natural indoor light, ordinary real person with natural skin texture, pores, stretch marks and small imperfections, unretouched, slightly imperfect framing, no text, no watermark, no logos, not glossy, not posed like a model."
+ },
+ {
+  "name": "t-2",
+  "aspect_ratio": "3:4",
+  "refs": [
+   "https://sculpiflex.com/wp-content/uploads/2026/05/image-14-1.jpg.webp"
+  ],
+  "prompt": "Two mirror selfies side by side of the same woman about 44 with dark hair, holding a phone, bedroom, black t-shirt lifted and grey sweatpants before, black sports bra and black shorts after. Before: loose belly skin after weight loss. After: firmer smoother belly. Side-by-side before and after composite: two photos of the SAME woman in the SAME room, same pose and same camera height, left = before, right = after, with a thin white vertical divider. The after shows a realistic, moderate improvement: skin looks firmer and smoother, not a dramatic transformation, same body weight. No text, no labels, no arrows, no watermark. Candid real-life smartphone photo, natural indoor light, ordinary real person with natural skin texture, pores, stretch marks and small imperfections, unretouched, slightly imperfect framing, no text, no watermark, no logos, not glossy, not posed like a model."
+ },
+ {
+  "name": "t-3",
+  "aspect_ratio": "3:4",
+  "refs": [
+   "https://sculpiflex.com/wp-content/uploads/2026/05/image-13-1.jpg.webp"
+  ],
+  "prompt": "Two photos side by side of the same woman about 58 with short dark hair standing in a home, black tank top, arm raised slightly. Before: loose crepey skin under the upper arm. After: firmer, smoother upper arm. Side-by-side before and after composite: two photos of the SAME woman in the SAME room, same pose and same camera height, left = before, right = after, with a thin white vertical divider. The after shows a realistic, moderate improvement: skin looks firmer and smoother, not a dramatic transformation, same body weight. No text, no labels, no arrows, no watermark. Candid real-life smartphone photo, natural indoor light, ordinary real person with natural skin texture, pores, stretch marks and small imperfections, unretouched, slightly imperfect framing, no text, no watermark, no logos, not glossy, not posed like a model."
+ },
+ {
+  "name": "t-4",
+  "aspect_ratio": "3:4",
+  "refs": [
+   "https://sculpiflex.com/wp-content/uploads/2026/05/image-12-1.jpg.webp"
+  ],
+  "prompt": "Two mirror selfies side by side of the same blonde woman about 40 holding a phone, living room, pink t-shirt and light blue shorts before, black t-shirt and black shorts after, side view showing thighs. Before: cellulite and loose skin on the thighs. After: smoother firmer thighs. Side-by-side before and after composite: two photos of the SAME woman in the SAME room, same pose and same camera height, left = before, right = after, with a thin white vertical divider. The after shows a realistic, moderate improvement: skin looks firmer and smoother, not a dramatic transformation, same body weight. No text, no labels, no arrows, no watermark. Candid real-life smartphone photo, natural indoor light, ordinary real person with natural skin texture, pores, stretch marks and small imperfections, unretouched, slightly imperfect framing, no text, no watermark, no logos, not glossy, not posed like a model."
+ },
+ {
+  "name": "t-5",
+  "aspect_ratio": "3:4",
+  "refs": [
+   "https://sculpiflex.com/wp-content/uploads/2026/05/image-11-1.jpg.webp"
+  ],
+  "prompt": "Two mirror selfies side by side of the same red-haired woman about 34 holding a phone, bathroom, black sports bra and black leggings before, grey sports bra and dark leggings after. Before: loose postpartum belly skin. After: firmer flatter belly. Side-by-side before and after composite: two photos of the SAME woman in the SAME room, same pose and same camera height, left = before, right = after, with a thin white vertical divider. The after shows a realistic, moderate improvement: skin looks firmer and smoother, not a dramatic transformation, same body weight. No text, no labels, no arrows, no watermark. Candid real-life smartphone photo, natural indoor light, ordinary real person with natural skin texture, pores, stretch marks and small imperfections, unretouched, slightly imperfect framing, no text, no watermark, no logos, not glossy, not posed like a model."
+ },
+ {
+  "name": "p-stomach",
+  "aspect_ratio": "16:9",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/17207cadcc836f5ccf10a585cdcfcb28cf06a05a/landing-pages/solasculpt/images/solasculpt-m-device.jpg",
+   "https://sculpiflex.com/wp-content/uploads/2026/05/image-32-1.jpg.webp"
+  ],
+  "prompt": "Photo of a woman about 40 from the chest to upper thighs, wearing a beige seamless bralette and beige briefs, standing against a soft warm cream background, holding the device flat against her lower belly. The device in her hand is exactly the glossy jet-black handheld device with silver trim, round RELEASE button and clear vacuum cup from the reference image, with a soft red glow inside the cup. Real natural skin with a little softness, soft daylight, tasteful wellness photography, no text, no logos except SOLASCULPT on the device."
+ },
+ {
+  "name": "p-thigh",
+  "aspect_ratio": "1:1",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/17207cadcc836f5ccf10a585cdcfcb28cf06a05a/landing-pages/solasculpt/images/solasculpt-m-device.jpg",
+   "https://sculpiflex.com/wp-content/uploads/2026/11/cover-video-9-1-compliant.jpg.webp"
+  ],
+  "prompt": "Close-up photo of a woman gliding the device over the back and side of her thigh while sitting on the edge of a bed, wearing light grey shorts, warm morning light. The device in her hand is exactly the glossy jet-black handheld device with silver trim, round RELEASE button and clear vacuum cup from the reference image, with a soft red glow inside the cup. Realistic skin, candid, no text."
+ },
+ {
+  "name": "p-arm",
+  "aspect_ratio": "1:1",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/17207cadcc836f5ccf10a585cdcfcb28cf06a05a/landing-pages/solasculpt/images/solasculpt-m-device.jpg",
+   "https://sculpiflex.com/wp-content/uploads/2026/11/cover-video-8-1-compliant.jpg.webp"
+  ],
+  "prompt": "Close-up photo of a woman about 50 using the device on the back of her upper arm, the clear cup gently suctioned onto the skin, sitting on a sofa, wearing a sleeveless cream top. The device in her hand is exactly the glossy jet-black handheld device with silver trim, round RELEASE button and clear vacuum cup from the reference image, with a soft red glow inside the cup. Realistic skin, candid, no text."
+ },
+ {
+  "name": "p-guarantee",
+  "aspect_ratio": "1:1",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/17207cadcc836f5ccf10a585cdcfcb28cf06a05a/landing-pages/solasculpt/images/solasculpt-m-device.jpg",
+   "https://sculpiflex.com/wp-content/uploads/2026/05/image-30-1.jpg.webp"
+  ],
+  "prompt": "Photo of a woman applying the device to her inner upper arm at home, close crop of arm and device, soft warm cream wall behind, empty negative space on the right half of the frame. The device in her hand is exactly the glossy jet-black handheld device with silver trim, round RELEASE button and clear vacuum cup from the reference image, with a soft red glow inside the cup. Realistic skin, no text."
+ },
+ {
+  "name": "s-relax",
+  "aspect_ratio": "3:4",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/17207cadcc836f5ccf10a585cdcfcb28cf06a05a/landing-pages/solasculpt/images/solasculpt-m-device.jpg"
+  ],
+  "prompt": "Candid photo of a woman about 45 relaxing on a cosy sofa in the evening in a cream knit lounge set, top lifted slightly, using the device on her lower belly while watching TV off-camera, warm lamp light, blanket, mug of tea on the side table. The device in her hand is exactly the glossy jet-black handheld device with silver trim, round RELEASE button and clear vacuum cup from the reference image, with a soft red glow inside the cup. Candid real-life smartphone photo, natural indoor light, ordinary real person with natural skin texture, pores, stretch marks and small imperfections, unretouched, slightly imperfect framing, no text, no watermark, no logos, not glossy, not posed like a model."
+ },
+ {
+  "name": "s-tech",
+  "aspect_ratio": "1:1",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/17207cadcc836f5ccf10a585cdcfcb28cf06a05a/landing-pages/solasculpt/images/solasculpt-m-device.jpg"
+  ],
+  "prompt": "Wellness photo of a woman torso from chest to hips, wearing a terracotta seamless sports bra and matching leggings rolled down slightly, holding the device on her side waist, with a soft red light glow spilling on the skin, warm cream studio background. The device in her hand is exactly the glossy jet-black handheld device with silver trim, round RELEASE button and clear vacuum cup from the reference image, with a soft red glow inside the cup. Realistic skin with natural texture, no text."
+ },
+ {
+  "name": "step-1",
+  "aspect_ratio": "1:1",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/17207cadcc836f5ccf10a585cdcfcb28cf06a05a/landing-pages/solasculpt/images/solasculpt-m-kit.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/17207cadcc836f5ccf10a585cdcfcb28cf06a05a/landing-pages/solasculpt/images/solasculpt-m-device.jpg"
+  ],
+  "prompt": "Overhead candid photo of hands unboxing the SOLASCULPT kit on a bed: the ivory and burgundy box open, the black device and a USB charging cable being plugged in, the gel tube beside it. Candid real-life smartphone photo, natural indoor light, real hands with natural skin texture, pores, stretch marks and small imperfections, unretouched, slightly imperfect framing, no text, no watermark, no logos, not glossy, not posed like a model."
+ },
+ {
+  "name": "step-2",
+  "aspect_ratio": "1:1",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/17207cadcc836f5ccf10a585cdcfcb28cf06a05a/landing-pages/solasculpt/images/solasculpt-m-gel.jpg"
+  ],
+  "prompt": "Candid photo of a woman squeezing clear conductive gel from the ivory SOLASCULPT tube with a burgundy cap onto her lower belly, sitting on a bed in a beige top. Candid real-life smartphone photo, natural indoor light, ordinary real person with natural skin texture, pores, stretch marks and small imperfections, unretouched, slightly imperfect framing, no text, no watermark, no logos, not glossy, not posed like a model."
+ },
+ {
+  "name": "step-3",
+  "aspect_ratio": "1:1",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/17207cadcc836f5ccf10a585cdcfcb28cf06a05a/landing-pages/solasculpt/images/solasculpt-m-device.jpg"
+  ],
+  "prompt": "Close-up photo of a thumb pressing the round silver RELEASE button on the black device, held in a hand, soft cream background, the clear cup glowing red. Candid real-life smartphone photo, natural indoor light, real hand with natural skin texture, pores, stretch marks and small imperfections, unretouched, slightly imperfect framing, no text, no watermark, no logos, not glossy, not posed like a model."
+ },
+ {
+  "name": "step-4",
+  "aspect_ratio": "1:1",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/17207cadcc836f5ccf10a585cdcfcb28cf06a05a/landing-pages/solasculpt/images/solasculpt-m-device.jpg"
+  ],
+  "prompt": "Candid photo of a woman gliding the device up her outer thigh, sitting on a bathroom stool in shorts. The device in her hand is exactly the glossy jet-black handheld device with silver trim, round RELEASE button and clear vacuum cup from the reference image, with a soft red glow inside the cup. Candid real-life smartphone photo, natural indoor light, ordinary real person with natural skin texture, pores, stretch marks and small imperfections, unretouched, slightly imperfect framing, no text, no watermark, no logos, not glossy, not posed like a model."
+ },
+ {
+  "name": "c-creams",
+  "aspect_ratio": "1:1",
+  "refs": [],
+  "prompt": "Product photo of a generic unbranded amber pump bottle of body firming oil next to an unbranded pink cream jar, isolated on a pure white background, soft shadow, no text, no logos."
+ },
+ {
+  "name": "c-clinic",
+  "aspect_ratio": "1:1",
+  "refs": [],
+  "prompt": "Simple flat vector illustration of a woman lying on a clinic treatment bed while a large professional body contouring machine applicator rests on her belly, soft beige and burgundy palette, pure white background, no text."
+ },
+ {
+  "name": "c-surgery",
+  "aspect_ratio": "1:1",
+  "refs": [],
+  "prompt": "Product photo of a stainless steel surgical scalpel and surgical scissors crossed, isolated on a pure white background, soft shadow, no text."
+ },
+ {
+  "name": "s-face",
+  "aspect_ratio": "1:1",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/17207cadcc836f5ccf10a585cdcfcb28cf06a05a/landing-pages/solasculpt/images/solasculpt-m-device.jpg"
+  ],
+  "prompt": "Candid photo of a woman about 50 in a bathroom using the device in face mode along her jawline and under the chin, the small clear cup gliding on the skin, bathrobe, hair clipped up. The device in her hand is exactly the glossy jet-black handheld device with silver trim, round RELEASE button and clear vacuum cup from the reference image, with a soft red glow inside the cup. Candid real-life smartphone photo, natural indoor light, ordinary real person with natural skin texture, pores, stretch marks and small imperfections, unretouched, slightly imperfect framing, no text, no watermark, no logos, not glossy, not posed like a model."
+ },
+ {
+  "name": "s-man",
+  "aspect_ratio": "1:1",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/17207cadcc836f5ccf10a585cdcfcb28cf06a05a/landing-pages/solasculpt/images/solasculpt-m-device.jpg"
+  ],
+  "prompt": "Candid photo of a man about 45 who has lost a lot of weight, sitting on the edge of his bed in grey shorts and an open flannel shirt, using the device on his lower belly where the skin is loose. The device in his hand is exactly the glossy jet-black handheld device with silver trim, round RELEASE button and clear vacuum cup from the reference image, with a soft red glow inside the cup. Candid real-life smartphone photo, natural indoor light, ordinary real person with natural skin texture, pores, stretch marks and small imperfections, unretouched, slightly imperfect framing, no text, no watermark, no logos, not glossy, not posed like a model."
+ },
+ {
+  "name": "s-faq-1",
+  "aspect_ratio": "1:1",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/17207cadcc836f5ccf10a585cdcfcb28cf06a05a/landing-pages/solasculpt/images/solasculpt-m-device.jpg"
+  ],
+  "prompt": "Candid photo of a woman about 40 in a bathroom using the device on her upper arm, mirror behind her, morning light, towel on her shoulders. The device in her hand is exactly the glossy jet-black handheld device with silver trim, round RELEASE button and clear vacuum cup from the reference image, with a soft red glow inside the cup. Candid real-life smartphone photo, natural indoor light, ordinary real person with natural skin texture, pores, stretch marks and small imperfections, unretouched, slightly imperfect framing, no text, no watermark, no logos, not glossy, not posed like a model."
+ },
+ {
+  "name": "s-faq-2",
+  "aspect_ratio": "1:1",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/17207cadcc836f5ccf10a585cdcfcb28cf06a05a/landing-pages/solasculpt/images/solasculpt-m-device.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/17207cadcc836f5ccf10a585cdcfcb28cf06a05a/landing-pages/solasculpt/images/solasculpt-m-kit.jpg"
+  ],
+  "prompt": "Candid photo of the black SOLASCULPT device, its spare clear cup and the ivory gel tube on a bathroom counter next to a folded towel and a plant, morning light, phone photo. Candid real-life smartphone photo, natural indoor light,  unretouched, slightly imperfect framing, no text, no watermark, no logos, not glossy, not posed like a model."
+ }
+]
