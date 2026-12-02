@@ -317,7 +317,7 @@ def caption_chunks(words, secs):
         if len(p) <= 7: return [p]
         mid = len(p) / 2; best = None
         for k in range(3, len(p) - 2):
-            sc = abs(k - mid) - (2.5 if p[k - 1]["w"].rstrip('"”')[-1] in ".,?!:;" else 1.0 if norm(p[k]["w"]) in JOIN else 0) + (3 if norm(p[k - 1]["w"]) in {"the", "a", "an", "in", "of", "my", "our", "his", "full", "thick", "that"} else 0)
+            sc = abs(k - mid) - (2.5 if p[k - 1]["w"].rstrip('"”')[-1] in ".,?!:;" else 1.0 if norm(p[k]["w"]) in JOIN else 0) + (3 if norm(p[k - 1]["w"]) in {"the", "a", "an", "in", "of", "my", "our", "his", "full", "thick", "that", "30", "60%", "and"} else 0)
             if best is None or sc < best[0]: best = (sc, k)
         return split(p[:best[1]]) + split(p[best[1]:])
     for sec in secs:
