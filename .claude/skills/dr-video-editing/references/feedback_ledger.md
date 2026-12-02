@@ -5,6 +5,7 @@ Last consolidated: 2026-12-02 (new notes since then are in ../feedback/*.md: rea
 Read this before every edit. Newest first inside each block. Format: date · quote (short) · rule · applies to.
 
 ## Standing process rules
+- 2026-12-02 · "Can you exceed the credit limit by an extra 1,000 credit if it will improve the quality significantly (for all CARTOON ads)" · Cartoon ads: target 1,000 Kie credits, ceiling 2,000 when the extra clearly improves quality; report what the extra bought · all cartoon ads.
 - 2026-12-01 · COM369 v3 review ("Overall, good" + 6 notes) · Music matched to the task's reference video, not chosen by mood; no clip twice; no filler shots (audit the shot list line by line); a reason to buy now (true urgency, words from StefanBrain); a named pain is shown on that body part at that moment; the platform plays a compressed preview and the 1080p master goes to Drive · all tasks. (Full note: ../feedback/archive/2026-12-01_COM369_review-round-2.md)
 - 2026-12-01 · "you have my full permission to use tiktok/youtube content if needed" (COM429 approved) · Creator content is an approved source wherever it shows the line better than the owned library; keep listing clips in the asset sheet · all tasks. (../feedback/archive/2026-12-01_COM429_approved-creator-content.md)
 - 2026-12-01 · User request: Approve button on the review platform, per hook · board_workflow.md "Platform decisions": masters to Drive at In Review, approved hooks frozen, card to Ready to Launch when every hook is approved · all tasks.
