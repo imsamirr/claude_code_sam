@@ -46,9 +46,6 @@ def page(product_handle):
         ("bullet", {"text": "Helps skin look firmer and softens the look of stretch marks across belly, arms, and thighs."}),
         ("bullet", {"text": "Gentle moving suction with instant release button: comfortable, needle-free, no downtime."}),
     ] + [("accordion", {"title": q, "use_description": False, "content": f"<p>{E(a)}</p>"}) for q, a in MINI] + [
-        ("gift", {"image": IMG("m-gel.jpg"), "label": "Pro Conductive Gel 80g", "tag": ""}),
-        ("gift", {"image": IMG("m-device.jpg"), "label": "Dual Contour Cup Heads", "tag": ""}),
-        ("gift", {"image": IMG("badge-30.png"), "label": "30-Day Risk-Free Trial", "tag": ""}),
     ]
     buy = {
         "product": product_handle or "", "rating_text": "",
@@ -57,7 +54,10 @@ def page(product_handle):
         "save_pill": "SAVE $260 OFF",
         "show_bundle_picker": True, "bundle_heading": "Choose Your Bundle:",
         "b1_title": "1x SolaSculpt Kit", "single_note": "", "b2_title": "Buy 2, Get 1 Free", "b2_badge": "MOST POPULAR",
-        "b3_title": "Buy 3, Get 2 Free", "b3_badge": "BEST VALUE", "gift_line": "Includes Pro Gel tube with every kit",
+        "b3_title": "Buy 3, Get 2 Free", "b3_badge": "BEST VALUE",
+        "b1_gifts": "solasculpt-pro-conductive-gel|Includes 1x Pro Gel tube (80g)",
+        "b2_gifts": "solasculpt-gift-gel|+2 FREE Extra Pro Gel Tubes\nsolasculpt-gift-warranty|+ FREE 1-Year Extended Warranty",
+        "b3_gifts": "solasculpt-gift-gel|+3 FREE Extra Pro Gel Tubes\nsolasculpt-gift-bag|+ FREE Deluxe Travel Bag\nsolasculpt-gift-warranty|+ FREE 1-Year Extended Warranty",
         "default_option": "1", "lowstock_text": "",
         "atc_label": "CLAIM YOUR KIT", "added_label": "Kit added to cart!",
         "offer_note": "One-time purchase: never an auto-ship trap.",
@@ -66,7 +66,7 @@ def page(product_handle):
         "guarantee_text": "Try it at home for 30 days. If you are not satisfied, return your kit for a full refund.",
         "warn_title": "Beware of Cheap Imitations",
         "warn_text": "Only official kits include dual cup sizes, the release button, and SolaSculpt Pro Gel.",
-        "gifts_heading": "Everything Included in Your Kit",
+        
         "sticky_show": True, "sticky_sub": "SolaSculpt Kit: Save $260", "sticky_label": "CLAIM OFFER",
     }
     S = {}
@@ -81,7 +81,7 @@ def page(product_handle):
         ("row", {"icon": "heart", "title": "Comfort in Your Own Clothes Again", "text": "Stop dreading sleeveless tops, fitted waistbands, or changing in front of your partner. A consistent 15-minute session helps you feel at home in your body again without scars, needles, or downtime."}),
     ])
     S["tech"] = section("solasculpt-feature", {
-        "anchor": "tech", "image": IMG("s-tech.jpg"), "video": "shopify://files/videos/solasculpt-v-anim.mp4", "ratio": "16/10", "flip": True, "kicker": "THE 4-IN-1 MODALITIES",
+        "anchor": "tech", "image": IMG("s-tech.jpg"), "video": "shopify://files/videos/solasculpt-v-anim2.mp4", "caption": "CGI illustration: simulated skin smoothing over daily use.", "ratio": "16/10", "flip": True, "kicker": "THE 4-IN-1 MODALITIES",
         "heading": "Four Active Methods,", "heading_2": "One Handheld Ritual",
         "text": "Instead of booking expensive appointments for separate sessions, SolaSculpt stacks four complementary technologies into a single 15-minute home routine.",
         "foot": "Working together rather than alone, they give you layered skin and contour care without appointments or needles."}, [

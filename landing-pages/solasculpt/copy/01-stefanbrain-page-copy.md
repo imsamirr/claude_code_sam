@@ -92,8 +92,16 @@
 - **Tier Badges (Tiers 2 & 3, <= 14 chars each):**
   - Tier 2 Badge: MOST POPULAR *(Count: 12 / 14)*
   - Tier 3 Badge: BEST VALUE *(Count: 10 / 14)*
-- **Gift Line Under Tiers:** Includes Pro Gel tube with every kit
-  - *Constraint: <= 40 | Count: 36*
+- **Tier Gift Lines (shown under each tier, <= 34 chars per row):**
+  - **Tier 1 (1x Kit):**
+    - Row 1: Includes 1x Pro Gel tube (80g) *(Constraint: <= 34 | Count: 30)*
+  - **Tier 2 (Buy 2, Get 1 Free):**
+    - Row 1: +2 FREE Extra Pro Gel Tubes *(Constraint: <= 34 | Count: 27)*
+    - Row 2: + FREE 1-Year Extended Warranty *(Constraint: <= 34 | Count: 31)*
+  - **Tier 3 (Buy 3, Get 2 Free):**
+    - Row 1: +3 FREE Extra Pro Gel Tubes *(Constraint: <= 34 | Count: 27)*
+    - Row 2: + FREE Deluxe Travel Bag *(Constraint: <= 34 | Count: 24)*
+    - Row 3: + FREE 1-Year Extended Warranty *(Constraint: <= 34 | Count: 31)*
 - **Add to Cart (ATC) Button:** CLAIM YOUR KIT
   - *Constraint: <= 20 | Count: 14*
 - **Added Message:** Kit added to cart!
@@ -120,11 +128,7 @@
     - *Constraint: <= 45 | Count: 30*
   - **A3:** Use Body Mode on your lower belly, upper arms, thighs, hips, buttocks, and around knees. Switch to Face Mode with the smaller cup to gently treat the jawline and under the chin. Two interchangeable cup sizes let you comfortably target both large muscle areas and smaller contours.
     - *Constraint: <= 320 | Count: 280*
-- **Free Gifts Grid:**
-  - Heading: Everything Included in Your Kit *(Constraint: <= 36 | Count: 31)*
-  - Tile 1 (Gel): Pro Conductive Gel 80g *(Constraint: <= 24 | Count: 22)*
-  - Tile 2 (Cup): Dual Contour Cup Heads *(Constraint: <= 24 | Count: 22)*
-  - Tile 3 (Guarantee): 30-Day Risk-Free Trial *(Constraint: <= 24 | Count: 22)*
+*(Note: 'Everything Included in Your Kit' grid removed per owner instruction)*
 - **Sticky Add-to-Cart Bar:**
   - Sticky Bar Text: SolaSculpt Kit: Save $260 *(Constraint: <= 30 | Count: 25)*
   - Sticky Bar Button: CLAIM OFFER *(Constraint: <= 16 | Count: 11)*
@@ -179,6 +183,8 @@
   - **Row 4 (EMS & Microcurrent):**
     - Title: EMS & Microcurrent *(Constraint: <= 28 | Count: 18)*
     - Text: Mild electrical impulses gently contract underlying muscles and stimulate sluggish areas. Delivers a toned, refreshed feeling while boosting the glide of your conductive gel. *(Constraint: <= 190 | Count: 175)*
+- **Device Animation Caption (under CGI simulation):** CGI illustration: simulated skin smoothing over daily use.
+  - *Constraint: <= 60 | Count: 58*
 - **Closing System Summary Line:** Working together rather than alone, they give you layered skin and contour care without appointments or needles.
   - *Constraint: <= 120 | Count: 113*
 
@@ -398,9 +404,19 @@
 - **Empty Cart State:** Your cart is currently empty.
   - *Constraint: <= 40 | Count: 29*
 - **Dynamic Tier Reward Messages (<= 60 chars each):**
-  - Before Reward 1 ($200 threshold): Add [amount] more to unlock a FREE extra Pro Gel tube! *(Count: 53 / 60)*
-  - Between Reward 1 & 2 ($300 threshold): Tier 1 unlocked! Add [amount] more for a 2nd FREE Pro Gel! *(Count: 58 / 60)*
-  - After Both Rewards Unlocked: Congratulations! You unlocked 2 FREE Pro Gel tubes! *(Count: 51 / 60)*
+  - Before Reward 1 ($200 threshold): Add [amount] more for 2 FREE Gels + 1-Year Warranty! *(Count: 52 / 60)*
+  - Between Reward 1 & 2 ($300 threshold): Add [amount] more to unlock Travel Bag + 3rd Free Gel! *(Count: 54 / 60)*
+  - After Both Rewards Unlocked: All Gifts Unlocked: 3 FREE Gels, Travel Bag & Warranty! *(Count: 55 / 60)*
+- **Gift Products (Automatic Cart Additions):**
+  - **Free Gel:**
+    - Title: Free SolaSculpt Pro Conductive Gel *(Constraint: <= 40 | Count: 34)*
+    - Description: Conductive formula that ensures smooth glide, optimal microcurrent delivery, and zero skin dragging. *(Constraint: <= 120 | Count: 100)*
+  - **Free Travel Bag:**
+    - Title: Free SolaSculpt Deluxe Travel Bag *(Constraint: <= 40 | Count: 33)*
+    - Description: Custom padded case designed to protect your SolaSculpt device, contour cups, and charger at home or on the go. *(Constraint: <= 120 | Count: 110)*
+  - **Free 1-Year Extended Warranty:**
+    - Title: Free 1-Year Full Coverage Warranty *(Constraint: <= 40 | Count: 34)*
+    - Description: Full 12-month replacement coverage against device defects or hardware failure with priority customer support. *(Constraint: <= 120 | Count: 109)*
 - **Gift Tag:** FREE GIFT
   - *Constraint: <= 10 | Count: 9*
 - **Cross-Sell / Upsell Heading:** Complete Your Routine
@@ -465,3 +481,39 @@
   - **Callout 4:**
     - Name: EMS Toning *(Constraint: <= 14 | Count: 10)*
     - Line: Contracts and stimulates muscles *(Constraint: <= 40 | Count: 32)*
+
+---
+
+### Gallery Video Panels (Side-by-Side with 4-Second Clips)
+
+#### 1. Thigh Clip Video Panel
+- **Kicker:** TARGET: THIGHS & HIPS *(Constraint: <= 28 | Count: 21)*
+- **Headline:** Target Cellulite Dimples & Stretch Marks *(Constraint: <= 46 | Count: 40)*
+- **5 Icon Labels (<= 26 chars each):**
+  - Icon 1: Cellulite & Dimpled Skin *(Count: 24)*
+  - Icon 2: Stretch Mark Appearance *(Count: 23)*
+  - Icon 3: Crepey Thigh Texture *(Count: 20)*
+  - Icon 4: Sluggish Circulation *(Count: 20)*
+  - Icon 5: Underlying Muscle Tone *(Count: 22)*
+
+#### 2. Arm Clip Video Panel
+- **Kicker:** TARGET: UPPER ARMS *(Constraint: <= 28 | Count: 18)*
+- **Headline:** 4 Actions for Firmer-Looking Arms *(Constraint: <= 40 | Count: 33)*
+- **4 Modality Rows (Name <= 16 chars, Line <= 48 chars):**
+  - **Row 1:**
+    - Name: Red Light *(Constraint: <= 16 | Count: 9)*
+    - Line: Supports skin quality and natural collagen. *(Constraint: <= 48 | Count: 43)*
+  - **Row 2:**
+    - Name: Gentle Warmth *(Constraint: <= 16 | Count: 13)*
+    - Line: Warms stagnant tissue and boosts local flow. *(Constraint: <= 48 | Count: 44)*
+  - **Row 3:**
+    - Name: Moving Cupping *(Constraint: <= 16 | Count: 14)*
+    - Line: Smooths the look of soft folds and loose skin. *(Constraint: <= 48 | Count: 46)*
+  - **Row 4:**
+    - Name: EMS Pulses *(Constraint: <= 16 | Count: 10)*
+    - Line: Stimulates and tones tricep muscle underneath. *(Constraint: <= 48 | Count: 46)*
+
+#### 3. Belly Clip Video Panel (Risk-Free Trial)
+- **Headline:** Try It on Your Belly for 30 Days *(Constraint: <= 36 | Count: 32)*
+- **Paragraph 1:** Use SolaSculpt 15 minutes daily on your lower abdomen. Experience the soothing heat, active cupping, and red light working together on soft skin. *(Constraint: <= 150 | Count: 145)*
+- **Paragraph 2:** If you do not love how your skin looks and feels after daily use, return your kit within 30 days for a prompt refund. Zero hassle, zero risk. *(Constraint: <= 150 | Count: 141)*

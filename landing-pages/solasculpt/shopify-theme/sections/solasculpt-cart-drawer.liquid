@@ -1,12 +1,16 @@
 {%- comment -%}
-  SolaSculpt slide-out cart: title + count pill, rewards bar (free gel tubes), line items with compare-at prices, upsell carousel, total with savings pill.
+  SolaSculpt slide-out cart: title + count pill, rewards bar (free gels, warranty, travel bag), line items with compare-at prices, upsell carousel, total with savings pill.
   Rendered by Shopify and re-fetched with the Section Rendering API (/?sections=solasculpt-cart-drawer) after every cart change.
 {%- endcomment -%}
 {%- liquid
-  assign r1 = section.settings.reward_1_product | default: all_products['solasculpt-gift-gel']
-  assign r2 = section.settings.reward_2_product | default: all_products['solasculpt-gift-gel']
-  assign a1 = all_products['solasculpt-pro-conductive-gel'].selected_or_first_available_variant.id | default: 0
-  assign a2 = all_products['solasculpt-pro-conductive-gel'].selected_or_first_available_variant.id | default: 0
+  assign g_gel = all_products[section.settings.gift_gel_handle]
+  assign g_x1 = all_products[section.settings.reward_1_extra]
+  assign g_x2 = all_products[section.settings.reward_2_extra]
+  assign v_gel = g_gel.selected_or_first_available_variant.id | default: 0
+  assign v_x1 = g_x1.selected_or_first_available_variant.id | default: 0
+  assign v_x2 = g_x2.selected_or_first_available_variant.id | default: 0
+  assign r1 = g_gel
+  assign r2 = g_x2 | default: g_gel
   assign t1 = section.settings.reward_1_threshold | times: 100
   assign t2 = section.settings.reward_2_threshold | times: 100
 
@@ -31,7 +35,7 @@
   endif
 -%}
 <div class="cart-drawer" id="cart-drawer" hidden role="dialog" aria-modal="true" aria-labelledby="cart-h"
-  data-rewards="{% if section.settings.show_rewards %}[{&quot;key&quot;:&quot;r1&quot;,&quot;threshold&quot;:{{ t1 }},&quot;variant&quot;:{{ r1.selected_or_first_available_variant.id | default: 0 }},&quot;alt&quot;:{{ a1 }}},{&quot;key&quot;:&quot;r2&quot;,&quot;threshold&quot;:{{ t2 }},&quot;variant&quot;:{{ r2.selected_or_first_available_variant.id | default: 0 }},&quot;alt&quot;:{{ a2 }}}]{% else %}[]{% endif %}">
+  data-rewards="{% if section.settings.show_rewards %}[{&quot;key&quot;:&quot;r1&quot;,&quot;threshold&quot;:{{ t1 }},&quot;items&quot;:[{&quot;variant&quot;:{{ v_gel }},&quot;qty&quot;:{{ section.settings.reward_1_gel_qty | default: 0 }}},{&quot;variant&quot;:{{ v_x1 }},&quot;qty&quot;:1}]},{&quot;key&quot;:&quot;r2&quot;,&quot;threshold&quot;:{{ t2 }},&quot;items&quot;:[{&quot;variant&quot;:{{ v_gel }},&quot;qty&quot;:{{ section.settings.reward_2_gel_qty | default: 0 }}},{&quot;variant&quot;:{{ v_x2 }},&quot;qty&quot;:1}]}]{% else %}[]{% endif %}">
   <button type="button" class="scrim" data-close-cart aria-label="Close cart" tabindex="-1"></button>
   <div class="panel-c" data-cart-inner data-count="{{ cart.item_count }}">
     <div class="c-head">
@@ -173,16 +177,19 @@
     { "type": "text", "id": "empty", "label": "Empty message", "default": "Your cart is currently empty." },
     { "type": "text", "id": "remove_label", "label": "Remove button (screen readers)", "default": "Remove" },
     { "type": "header", "content": "Rewards bar" },
-    { "type": "checkbox", "id": "show_rewards", "label": "Show rewards bar and add the free gifts", "default": true, "info": "The free gel tubes are hidden $0 products added by the cart at each spend level." },
+    { "type": "checkbox", "id": "show_rewards", "label": "Show rewards bar and add the free gifts", "default": true, "info": "The gifts are hidden $0 products the cart adds at each spend level." },
     { "type": "number", "id": "reward_1_threshold", "label": "Reward 1: spend (dollars)", "default": 200 },
-    { "type": "product", "id": "reward_1_product", "label": "Reward 1: free product", "info": "Empty uses the hidden product \"Free Gift: SolaSculpt Pro Gel\"." },
+    { "type": "number", "id": "reward_1_gel_qty", "label": "Reward 1: free gel tubes", "default": 2 },
+    { "type": "text", "id": "reward_1_extra", "label": "Reward 1: extra free product (handle)", "default": "solasculpt-gift-warranty" },
     { "type": "number", "id": "reward_2_threshold", "label": "Reward 2: spend (dollars)", "default": 300 },
-    { "type": "product", "id": "reward_2_product", "label": "Reward 2: free product", "info": "Empty uses the hidden product \"Free Gift: SolaSculpt Pro Gel\"." },
-    { "type": "text", "id": "msg_1", "label": "Message before reward 1", "default": "Add [amount] more to unlock a <strong>FREE extra Pro Gel tube!</strong>", "info": "[amount] is filled in automatically. Wrap words in <strong></strong> to bold them." },
-    { "type": "text", "id": "msg_2", "label": "Message after reward 1", "default": "Tier 1 unlocked! Add [amount] more for a <strong>2nd FREE Pro Gel!</strong>" },
-    { "type": "text", "id": "msg_3", "label": "Message after reward 2", "default": "Congratulations! You unlocked <strong>2 FREE Pro Gel tubes!</strong>" },
-    { "type": "text", "id": "label_1", "label": "Reward 1 label", "default": "Free Gel" },
-    { "type": "text", "id": "label_2", "label": "Reward 2 label", "default": "2nd Free Gel" },
+    { "type": "number", "id": "reward_2_gel_qty", "label": "Reward 2: more free gel tubes", "default": 1 },
+    { "type": "text", "id": "reward_2_extra", "label": "Reward 2: extra free product (handle)", "default": "solasculpt-gift-bag" },
+    { "type": "text", "id": "gift_gel_handle", "label": "Free gel product (handle)", "default": "solasculpt-gift-gel" },
+    { "type": "text", "id": "msg_1", "label": "Message before reward 1", "default": "Add [amount] more for <strong>2 FREE Gels + 1-Year Warranty!</strong>", "info": "[amount] is filled in automatically. Wrap words in <strong></strong> to bold them." },
+    { "type": "text", "id": "msg_2", "label": "Message after reward 1", "default": "Add [amount] more to unlock <strong>Travel Bag + 3rd Free Gel!</strong>" },
+    { "type": "text", "id": "msg_3", "label": "Message after reward 2", "default": "<strong>All Gifts Unlocked:</strong> 3 FREE Gels, Travel Bag & Warranty!" },
+    { "type": "text", "id": "label_1", "label": "Reward 1 label", "default": "2 Free Gels + Warranty" },
+    { "type": "text", "id": "label_2", "label": "Reward 2 label", "default": "Travel Bag + Gel" },
     { "type": "text", "id": "gift_tag", "label": "Free gift tag", "default": "FREE GIFT" },
     { "type": "header", "content": "Upsells" },
     { "type": "checkbox", "id": "show_upsells", "label": "Show upsell carousel", "default": true },

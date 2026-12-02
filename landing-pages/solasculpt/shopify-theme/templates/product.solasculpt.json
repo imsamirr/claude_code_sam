@@ -17,7 +17,9 @@
     "b2_badge": "MOST POPULAR",
     "b3_title": "Buy 3, Get 2 Free",
     "b3_badge": "BEST VALUE",
-    "gift_line": "Includes Pro Gel tube with every kit",
+    "b1_gifts": "solasculpt-pro-conductive-gel|Includes 1x Pro Gel tube (80g)",
+    "b2_gifts": "solasculpt-gift-gel|+2 FREE Extra Pro Gel Tubes\nsolasculpt-gift-warranty|+ FREE 1-Year Extended Warranty",
+    "b3_gifts": "solasculpt-gift-gel|+3 FREE Extra Pro Gel Tubes\nsolasculpt-gift-bag|+ FREE Deluxe Travel Bag\nsolasculpt-gift-warranty|+ FREE 1-Year Extended Warranty",
     "default_option": "1",
     "lowstock_text": "",
     "atc_label": "CLAIM YOUR KIT",
@@ -28,7 +30,6 @@
     "guarantee_text": "Try it at home for 30 days. If you are not satisfied, return your kit for a full refund.",
     "warn_title": "Beware of Cheap Imitations",
     "warn_text": "Only official kits include dual cup sizes, the release button, and SolaSculpt Pro Gel.",
-    "gifts_heading": "Everything Included in Your Kit",
     "sticky_show": true,
     "sticky_sub": "SolaSculpt Kit: Save $260",
     "sticky_label": "CLAIM OFFER"
@@ -99,30 +100,6 @@
       "use_description": false,
       "content": "<p>Use Body Mode on your lower belly, upper arms, thighs, hips, buttocks, and around knees. Switch to Face Mode with the smaller cup to gently treat the jawline and under the chin. Two interchangeable cup sizes let you comfortably target both large muscle areas and smaller contours.</p>"
      }
-    },
-    "gift_11": {
-     "type": "gift",
-     "settings": {
-      "image": "shopify://shop_images/solasculpt-m-gel.jpg",
-      "label": "Pro Conductive Gel 80g",
-      "tag": ""
-     }
-    },
-    "gift_12": {
-     "type": "gift",
-     "settings": {
-      "image": "shopify://shop_images/solasculpt-m-device.jpg",
-      "label": "Dual Contour Cup Heads",
-      "tag": ""
-     }
-    },
-    "gift_13": {
-     "type": "gift",
-     "settings": {
-      "image": "shopify://shop_images/solasculpt-badge-30.png",
-      "label": "30-Day Risk-Free Trial",
-      "tag": ""
-     }
     }
    },
    "block_order": [
@@ -135,10 +112,7 @@
     "bullet_7",
     "accordion_8",
     "accordion_9",
-    "accordion_10",
-    "gift_11",
-    "gift_12",
-    "gift_13"
+    "accordion_10"
    ]
   },
   "benefits": {
@@ -191,7 +165,8 @@
    "settings": {
     "anchor": "tech",
     "image": "shopify://shop_images/solasculpt-s-tech.jpg",
-    "video": "shopify://files/videos/solasculpt-v-anim.mp4",
+    "video": "shopify://files/videos/solasculpt-v-anim2.mp4",
+    "caption": "CGI illustration: simulated skin smoothing over daily use.",
     "ratio": "16/10",
     "flip": true,
     "kicker": "THE 4-IN-1 MODALITIES",

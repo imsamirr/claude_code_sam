@@ -3,6 +3,7 @@
   <div class="wrap feat{% if section.settings.flip %} flip{% endif %}">
     <div class="feat__media" style="--ar:{{ section.settings.ratio }}">
       {%- if section.settings.video -%}{{ section.settings.video | video_tag: autoplay: true, loop: true, muted: true, playsinline: true, controls: false, image_size: '1100x', class: 'feat__video' }}{%- elsif section.settings.image -%}<img src="{{ section.settings.image | image_url: width: 1100 }}" srcset="{{ section.settings.image | image_url: width: 600 }} 600w, {{ section.settings.image | image_url: width: 1100 }} 1100w" sizes="(max-width: 960px) 100vw, 50vw" alt="{{ section.settings.image.alt | escape }}" width="1100" height="1100" loading="lazy">{%- endif -%}
+      {%- if section.settings.caption != blank %}<p class="feat__cap">{{ section.settings.caption }}</p>{% endif -%}
     </div>
     <div>
       {%- if section.settings.kicker != blank %}<p class="kicker">{{ section.settings.kicker }}</p>{% endif -%}
@@ -35,6 +36,7 @@
     { "type": "text", "id": "anchor", "label": "Anchor id (for menu links)" },
     { "type": "image_picker", "id": "image", "label": "Photo" },
     { "type": "video", "id": "video", "label": "Video (plays instead of the photo)" },
+    { "type": "text", "id": "caption", "label": "Caption under the photo or video" },
     { "type": "select", "id": "ratio", "label": "Photo shape", "default": "4/5", "options": [ { "value": "4/5", "label": "Portrait" }, { "value": "1/1", "label": "Square" }, { "value": "16/10", "label": "Landscape" } ] },
     { "type": "checkbox", "id": "flip", "label": "Photo on the right", "default": false },
     { "type": "text", "id": "kicker", "label": "Kicker" },

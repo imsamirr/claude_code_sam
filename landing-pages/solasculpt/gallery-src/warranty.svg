@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+ <rect width="400" height="400" rx="60" fill="#2B0E18"/>
+ <path d="M200 70 L300 110 V200 C300 270 255 315 200 335 C145 315 100 270 100 200 V110 Z" fill="none" stroke="#FF8C6E" stroke-width="14" stroke-linejoin="round"/>
+ <text x="200" y="215" text-anchor="middle" font-family="Poppins,Arial" font-weight="700" font-size="96" fill="#fff">1</text>
+ <text x="200" y="262" text-anchor="middle" font-family="Poppins,Arial" font-weight="600" font-size="30" fill="#FF8C6E" letter-spacing="6">YEAR</text>
+</svg>

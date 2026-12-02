@@ -102,16 +102,23 @@
     cart.items.forEach(function (it) { if (!(it.properties && it.properties._reward)) spent += it.final_line_price; });
     var jobs = [];
     rewards.forEach(function (r) {
-      if (!r.variant) return;
+      var want = spent >= r.threshold;
+      var items = (r.items || (r.variant ? [{ variant: r.variant, qty: 1 }] : [])).filter(function (x) { return x.variant && x.qty > 0; });
       var mine = cart.items.filter(function (it) { return it.properties && it.properties._reward === r.key; });
-      var keep = mine.filter(function (it) { return it.variant_id === r.variant; })[0];
-      /* the same gift already added free by another app (e.g. a Kaching bundle gift) covers this reward */
-      var other = cart.items.some(function (it) { var pr = it.properties || {}; return !pr._reward && it.final_line_price === 0 && (it.variant_id === r.variant || it.variant_id === r.alt); });
-      var want = spent >= r.threshold && !other;
-      if (want && !keep) jobs.push(function () { return post('/cart/add.js', { items: [{ id: r.variant, quantity: 1, properties: { _reward: r.key } }] }); });
+      items.forEach(function (x) {
+        var lines = mine.filter(function (it) { return it.variant_id === x.variant; });
+        var target = want ? x.qty : 0;
+        if (!lines.length) {
+          if (target > 0) jobs.push(function () { return post('/cart/add.js', { items: [{ id: x.variant, quantity: target, properties: { _reward: r.key } }] }); });
+          return;
+        }
+        lines.forEach(function (it, i) {
+          var q = i === 0 ? target : 0;
+          if (it.quantity !== q) jobs.push(function () { return post('/cart/change.js', { id: it.key, quantity: q }); });
+        });
+      });
       mine.forEach(function (it) {
-        if (!want || it !== keep) jobs.push(function () { return post('/cart/change.js', { id: it.key, quantity: 0 }); });
-        else if (it.quantity !== 1) jobs.push(function () { return post('/cart/change.js', { id: it.key, quantity: 1 }); });
+        if (!items.some(function (x) { return x.variant === it.variant_id; })) jobs.push(function () { return post('/cart/change.js', { id: it.key, quantity: 0 }); });
       });
     });
     if (!jobs.length) return Promise.resolve(cart);
