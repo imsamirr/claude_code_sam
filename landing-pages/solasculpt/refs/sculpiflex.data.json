@@ -1,0 +1,896 @@
+{
+ "imgs": [
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2024/03/cover_png.png.webp",
+   "alt": "Sculpiflex logo",
+   "w": 400,
+   "h": 80
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/11/sculpiflex-full-kit-4-in-1.webp",
+   "alt": "Sculpiflex Full Kit",
+   "w": 1254,
+   "h": 1254
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/11/badge-30-day-money-back-guarantee.webp",
+   "alt": "30-day money-back guarantee",
+   "w": 240,
+   "h": 240
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/11/badge-third-party-lab-tested.webp",
+   "alt": "Third-party lab tested",
+   "w": 240,
+   "h": 240
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/04/hf_20260427_134133_5bc8117a-4d86-438d-8042-5bed13aae74e-e1777411932110.jpg.webp",
+   "alt": "Before and after",
+   "w": 768,
+   "h": 1124
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/04/hf_20260414_053242_eb75ec3a-8f7f-4c75-9c53-f2d8728853f4.jpg.webp",
+   "alt": "Before and after",
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/04/10.BA-Cellulite.jpg.webp",
+   "alt": "Before and after",
+   "w": 1080,
+   "h": 1080
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2025/12/hf_20260227_151906_7ab3a844-ca8f-4c48-8985-89e8f2d05022-e1772905978210.jpg.webp",
+   "alt": "Before and after",
+   "w": 1536,
+   "h": 1537
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/05/92cdb4b46e5d6b040d8775b978956682.jpg.webp",
+   "alt": "Before and after",
+   "w": 735,
+   "h": 614
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/11/sculpiflex-full-kit-4-in-1.webp",
+   "alt": "Sculpiflex Full Kit",
+   "w": 1254,
+   "h": 1254
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/05/image-32-1.jpg.webp",
+   "alt": "Sculpiflex device on a woman's stomach",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/11/cover-video-9-1-compliant.jpg.webp",
+   "alt": "Sculpiflex device used on the thigh, with its benefits listed",
+   "w": 720,
+   "h": 720
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/11/cover-sgs-results-video.jpg.webp",
+   "alt": "Sculpiflex device on the stomach next to survey results",
+   "w": 720,
+   "h": 720
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/11/cover-video-8-1-compliant.jpg.webp",
+   "alt": "Sculpiflex device on the arm, with its technologies listed",
+   "w": 720,
+   "h": 720
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/05/image-30-1.jpg.webp",
+   "alt": "Sculpiflex 30-day money-back guarantee",
+   "w": 720,
+   "h": 720
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/04/hf_20260427_134133_5bc8117a-4d86-438d-8042-5bed13aae74e-e1777411932110.jpg.webp",
+   "alt": "Before and after",
+   "w": 768,
+   "h": 1124
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/04/hf_20260414_053242_eb75ec3a-8f7f-4c75-9c53-f2d8728853f4.jpg.webp",
+   "alt": "Before and after",
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/04/10.BA-Cellulite.jpg.webp",
+   "alt": "Before and after",
+   "w": 1080,
+   "h": 1080
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2025/12/hf_20260227_151906_7ab3a844-ca8f-4c48-8985-89e8f2d05022-e1772905978210.jpg.webp",
+   "alt": "Before and after",
+   "w": 1536,
+   "h": 1537
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/05/92cdb4b46e5d6b040d8775b978956682.jpg.webp",
+   "alt": "Before and after",
+   "w": 735,
+   "h": 614
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2023/09/trustpilot-4.5-stars.png.webp",
+   "alt": "4.6 out of 5 stars",
+   "w": 350,
+   "h": 70
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/05/ChatGPT-Image-26-mag-2026-22_58_27-1.png.webp",
+   "alt": "30-day money-back guarantee",
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/11/press-logo-forbes-asia-pacific.webp",
+   "alt": "Forbes Asia Pacific",
+   "w": 269,
+   "h": 72
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/11/press-logo-cosmopolitan.webp",
+   "alt": "Cosmopolitan",
+   "w": 429,
+   "h": 72
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/11/press-logo-elle.webp",
+   "alt": "Elle",
+   "w": 179,
+   "h": 72
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2025/03/VOGUE_LOGO.svg_1_1.webp",
+   "alt": "Vogue",
+   "w": 221,
+   "h": 59
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/10/Screenshot-2026-10-31-at-18.25.13-1.jpg.webp",
+   "alt": "How Sculpiflex works",
+   "w": 796,
+   "h": 982
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/05/image-10-1.jpg.webp",
+   "alt": "Lauren — video testimonial",
+   "w": 720,
+   "h": 960
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/05/image-14-1.jpg.webp",
+   "alt": "Karen — video testimonial",
+   "w": 720,
+   "h": 960
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/05/image-13-1.jpg.webp",
+   "alt": "Patricia — video testimonial",
+   "w": 720,
+   "h": 960
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/05/image-12-1.jpg.webp",
+   "alt": "Nicole — video testimonial",
+   "w": 720,
+   "h": 960
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/05/image-11-1.jpg.webp",
+   "alt": "Emily — video testimonial",
+   "w": 720,
+   "h": 960
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2023/09/trustpilot-4.5-stars.png.webp",
+   "alt": "4.6 out of 5 stars",
+   "w": 350,
+   "h": 70
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/10/Dispositivo-Sculpiflex-bianco-con-coppetta-trasparente-1-1.png.webp",
+   "alt": "Sculpiflex device with clear cupping attachment",
+   "w": 300,
+   "h": 300
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2025/03/creams-and-oils-alternative.png.webp",
+   "alt": "Anti-cellulite massage oil and cream jar",
+   "w": 200,
+   "h": 186
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/05/ChatGPT-Image-25-mag-2026-21_55_49-1-1.png.webp",
+   "alt": "Illustration of a body sculpting device on the waist",
+   "w": 300,
+   "h": 300
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2025/03/Senza-titolo-1.png.webp",
+   "alt": "Surgical scalpel and scissors",
+   "w": 250,
+   "h": 250
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/11/sculpiflex-sgs-results-stats.webp",
+   "alt": "Sculpiflex Full Kit with SGS results after 8 weeks: 100% had fewer belly wrinkles, 89% had more elastic skin, 83% had firmer skin",
+   "w": 1400,
+   "h": 1050
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/11/sculpiflex-sgs-results-8-weeks-1.webp",
+   "alt": "How Sculpiflex was evaluated by SGS: 35 women aged 30–45, 8 weeks of at-home use, instrumental measurements",
+   "w": 1200,
+   "h": 1200
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/11/sculpiflex-sgs-results-8-weeks-2.webp",
+   "alt": "Sculpiflex results measured by SGS after 8 weeks: skin elasticity +10.88%, firmness improved 13.09%, belly wrinkle count −38.51%",
+   "w": 1200,
+   "h": 1200
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/05/ChatGPT-Image-26-mag-2026-22_58_27-1.png.webp",
+   "alt": "Sculpiflex 30-day money-back guarantee",
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/05/image-15-1.jpg.webp",
+   "alt": "Sculpiflex FAQ video: Does this actually work?",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/05/image-16-1.jpg.webp",
+   "alt": "Sculpiflex FAQ video: Does it tighten loose skin, or melt belly fat?",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/05/image-17-1.jpg.webp",
+   "alt": "Sculpiflex FAQ video: Where on my body can I use it?",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/05/image-18-1.jpg.webp",
+   "alt": "Sculpiflex FAQ video: Does it hurt? Will it bruise me?",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/05/image-19-1.jpg.webp",
+   "alt": "Sculpiflex FAQ video: Is it safe? Who shouldn't use it?",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/05/image-20-1.jpg.webp",
+   "alt": "Sculpiflex FAQ video: How long until I see results?",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2023/09/trustpilot-4.5-stars.png.webp",
+   "alt": "4.6 out of 5 stars",
+   "w": 350,
+   "h": 70
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2026/10/Dispositivo-Sculpiflex-bianco-con-coppetta-trasparente-1-1.png.webp",
+   "alt": "Sculpiflex",
+   "w": 300,
+   "h": 300
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2024/03/cover_png.png.webp",
+   "alt": "Sculpiflex logo",
+   "w": 349,
+   "h": 69
+  },
+  {
+   "src": "https://sculpiflex.com/wp-content/uploads/2025/03/trustbadges_3-1.webp",
+   "alt": "Norton Secured and Google Trusted Store badges",
+   "w": 175,
+   "h": 39
+  }
+ ],
+ "vids": [
+  "https://sculpiflex.com/wp-content/uploads/2026/10/Sculpiflex-animation-1_1.mp4",
+  "https://sculpiflex.com/wp-content/uploads/2026/10/Sculpiflex-animation-1_1.mp4",
+  "https://sculpiflex.com/wp-content/uploads/2026/11/video-for-landing-page-9-1-compliant.mp4",
+  "https://sculpiflex.com/wp-content/uploads/2026/11/video-for-landing-page-9-1-compliant.mp4",
+  "https://sculpiflex.com/wp-content/uploads/2026/11/sculpiflex-real-results-sgs.mp4",
+  "https://sculpiflex.com/wp-content/uploads/2026/11/sculpiflex-real-results-sgs.mp4",
+  "https://sculpiflex.com/wp-content/uploads/2026/11/video-for-landing-page-8-1-compliant.mp4",
+  "https://sculpiflex.com/wp-content/uploads/2026/11/video-for-landing-page-8-1-compliant.mp4",
+  "https://sculpiflex.com/wp-content/uploads/2026/10/video-for-landing-page-9-1-1.mp4",
+  "https://sculpiflex.com/wp-content/uploads/2026/10/video-for-landing-page-9-1-1.mp4",
+  "https://sculpiflex.com/wp-content/uploads/2026/10/Sculpiflex-animation-1_1.mp4",
+  "https://sculpiflex.com/wp-content/uploads/2026/10/Sculpiflex-animation-1_1.mp4",
+  "https://sculpiflex.com/wp-content/uploads/2026/10/how-to-use-00-4-1-1.mp4",
+  "https://sculpiflex.com/wp-content/uploads/2026/10/how-to-use-00-4-1-1.mp4",
+  "https://sculpiflex.com/wp-content/uploads/2026/10/how-to-use-3-1.mp4",
+  "https://sculpiflex.com/wp-content/uploads/2026/10/how-to-use-3-1.mp4",
+  "https://sculpiflex.com/wp-content/uploads/2026/10/how-to-use-2-1-1.mp4",
+  "https://sculpiflex.com/wp-content/uploads/2026/10/how-to-use-2-1-1.mp4",
+  "https://sculpiflex.com/wp-content/uploads/2026/10/how-to-use-00-3-1.mp4",
+  "https://sculpiflex.com/wp-content/uploads/2026/10/how-to-use-00-3-1.mp4"
+ ],
+ "fonts": [
+  "\"Hanken Grotesk\"",
+  "eicons",
+  "Anton",
+  "Montserrat"
+ ],
+ "colors": [
+  [
+   "rgb(29, 42, 38)",
+   736
+  ],
+  [
+   "rgb(23, 23, 23)",
+   196
+  ],
+  [
+   "rgb(92, 106, 101)",
+   191
+  ],
+  [
+   "rgb(51, 51, 51)",
+   148
+  ],
+  [
+   "rgb(255, 255, 255)",
+   121
+  ],
+  [
+   "rgb(52, 48, 42)",
+   103
+  ],
+  [
+   "rgb(36, 39, 45)",
+   69
+  ],
+  [
+   "rgb(204, 51, 102)",
+   63
+  ],
+  [
+   "rgb(46, 66, 71)",
+   44
+  ],
+  [
+   "rgba(0, 0, 0, 0)",
+   38
+  ],
+  [
+   "rgb(46, 59, 54)",
+   35
+  ],
+  [
+   "rgb(47, 66, 72)",
+   28
+  ]
+ ],
+ "bgs": [
+  [
+   "rgba(0, 0, 0, 0)",
+   1570
+  ],
+  [
+   "rgb(241, 244, 242)",
+   58
+  ],
+  [
+   "rgb(255, 255, 255)",
+   46
+  ],
+  [
+   "rgb(240, 240, 240)",
+   35
+  ],
+  [
+   "rgb(237, 241, 239)",
+   28
+  ],
+  [
+   "rgb(253, 238, 194)",
+   21
+  ],
+  [
+   "rgb(214, 243, 221)",
+   20
+  ],
+  [
+   "rgb(251, 224, 205)",
+   16
+  ],
+  [
+   "rgb(251, 217, 232)",
+   15
+  ],
+  [
+   "rgb(247, 247, 247)",
+   14
+  ],
+  [
+   "rgba(0, 0, 0, 0.55)",
+   13
+  ],
+  [
+   "rgba(0, 0, 0, 0.42)",
+   13
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H1",
+   "text": "SCULPIFLEX™ 2.0 – THE ORIGINAL 4-IN-1",
+   "font": "Anton, Impact, \"Arial Narrow\", sans-serif",
+   "size": "35px",
+   "weight": "400",
+   "color": "rgb(29, 42, 38)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "H2",
+   "text": "THE BODY YOU STOPPED BELIEVING WAS POSSIBLE",
+   "font": "Anton, Impact, \"Arial Narrow\", sans-serif",
+   "size": "44px",
+   "weight": "400",
+   "color": "rgb(255, 255, 255)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "H2",
+   "text": "",
+   "font": "Anton, Impact, \"Arial Narrow\", sans-serif",
+   "size": "48px",
+   "weight": "400",
+   "color": "rgb(29, 42, 38)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "H2",
+   "text": "100,000+ PEOPLE HAVE ALREADY CHOSEN SCULPIFLEX",
+   "font": "Anton, Impact, \"Arial Narrow\", sans-serif",
+   "size": "48px",
+   "weight": "400",
+   "color": "rgb(29, 42, 38)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "600",
+   "color": "rgb(29, 42, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H2",
+   "text": "FOUR PRO-GRADE TECHNOLOGIES, ONE DEVICE",
+   "font": "Anton, Impact, \"Arial Narrow\", sans-serif",
+   "size": "44px",
+   "weight": "400",
+   "color": "rgb(255, 255, 255)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "H2",
+   "text": "HOW TO USE IT, IN 4 STEPS",
+   "font": "Anton, Impact, \"Arial Narrow\", sans-serif",
+   "size": "48px",
+   "weight": "400",
+   "color": "rgb(29, 42, 38)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "H3",
+   "text": "UNBOX & CHARGE",
+   "font": "Anton, Impact, \"Arial Narrow\", sans-serif",
+   "size": "20px",
+   "weight": "400",
+   "color": "rgb(29, 42, 38)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "H3",
+   "text": "APPLY THE GEL",
+   "font": "Anton, Impact, \"Arial Narrow\", sans-serif",
+   "size": "20px",
+   "weight": "400",
+   "color": "rgb(29, 42, 38)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "H3",
+   "text": "SET YOUR LEVELS",
+   "font": "Anton, Impact, \"Arial Narrow\", sans-serif",
+   "size": "20px",
+   "weight": "400",
+   "color": "rgb(29, 42, 38)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "H3",
+   "text": "GLIDE & TREAT",
+   "font": "Anton, Impact, \"Arial Narrow\", sans-serif",
+   "size": "20px",
+   "weight": "400",
+   "color": "rgb(29, 42, 38)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "H2",
+   "text": "HOW ARE WE DIFFERENT?",
+   "font": "Anton, Impact, \"Arial Narrow\", sans-serif",
+   "size": "48px",
+   "weight": "400",
+   "color": "rgb(29, 42, 38)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "H2",
+   "text": "WHY IT REALLY WORKS",
+   "font": "Anton, Impact, \"Arial Narrow\", sans-serif",
+   "size": "48px",
+   "weight": "400",
+   "color": "rgb(29, 42, 38)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "H2",
+   "text": "TESTED. MEASURED.",
+   "font": "Anton, Impact, \"Arial Narrow\", sans-serif",
+   "size": "40px",
+   "weight": "400",
+   "color": "rgb(29, 42, 38)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "H2",
+   "text": "OUR PROMISE: 30-DAY MONEY-BACK GUARANTEE",
+   "font": "Anton, Impact, \"Arial Narrow\", sans-serif",
+   "size": "42px",
+   "weight": "400",
+   "color": "rgb(29, 42, 38)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "H2",
+   "text": "TRY SCULPIFLEX SO YOU CAN…",
+   "font": "Anton, Impact, \"Arial Narrow\", sans-serif",
+   "size": "48px",
+   "weight": "400",
+   "color": "rgb(29, 42, 38)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "H2",
+   "text": "GOT QUESTIONS?\nWE'VE GOT ANSWERS",
+   "font": "Anton, Impact, \"Arial Narrow\", sans-serif",
+   "size": "48px",
+   "weight": "400",
+   "color": "rgb(29, 42, 38)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "H2",
+   "text": "SEE WHY 100,000+ PEOPLE TRUST SCULPIFLEX",
+   "font": "Anton, Impact, \"Arial Narrow\", sans-serif",
+   "size": "56px",
+   "weight": "400",
+   "color": "rgb(29, 42, 38)",
+   "tt": "uppercase"
+  }
+ ],
+ "btns": [
+  {
+   "text": "Close Pro-Grade Creams\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t",
+   "bg": "rgba(0, 0, 0, 0)",
+   "bgi": "none",
+   "color": "rgb(46, 66, 71)",
+   "radius": "3px",
+   "font": "\"Hanken Grotesk\"",
+   "size": "16px",
+   "weight": "400"
+  },
+  {
+   "text": "0\nCart",
+   "bg": "rgba(0, 0, 0, 0)",
+   "bgi": "none",
+   "color": "rgb(105, 114, 125)",
+   "radius": "0px",
+   "font": "\"Hanken Grotesk\"",
+   "size": "15px",
+   "weight": "400"
+  },
+  {
+   "text": "‹",
+   "bg": "rgb(46, 65, 71)",
+   "bgi": "none",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50%",
+   "font": "\"Hanken Grotesk\"",
+   "size": "18px",
+   "weight": "400"
+  },
+  {
+   "text": "›",
+   "bg": "rgb(46, 65, 71)",
+   "bgi": "none",
+   "color": "rgb(255, 255, 255)",
+   "radius": "50%",
+   "font": "\"Hanken Grotesk\"",
+   "size": "18px",
+   "weight": "400"
+  }
+ ]
+}
