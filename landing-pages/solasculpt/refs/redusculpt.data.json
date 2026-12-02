@@ -1,0 +1,1101 @@
+{
+ "imgs": [
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/redu-main-green-cleanse-tea.webp?v=1792408521&width=180",
+   "alt": "Green Cleanse Tea",
+   "w": 180,
+   "h": 180
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/redu-main-retinol-toner.webp?v=1792408330&width=180",
+   "alt": "Retinol Toner",
+   "w": 180,
+   "h": 180
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/redu-main-sleep-slim-tea.webp?v=1792408682&width=180",
+   "alt": "Sleep Slim Tea",
+   "w": 180,
+   "h": 180
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/redu-main-sculpt-gel.webp?v=1792095397&width=180",
+   "alt": "Sculpt Gel",
+   "w": 180,
+   "h": 180
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/cosmopolitan.svg?v=1788545289&width=460",
+   "alt": "Cosmopolitan",
+   "w": 176,
+   "h": 35
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/vanity-fair.svg?v=1788545319&width=460",
+   "alt": "Vanity Fair",
+   "w": 176,
+   "h": 35
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/new-york-weekly.svg?v=1788545357&width=460",
+   "alt": "New York Weekly",
+   "w": 229,
+   "h": 35
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/marie-claire.svg?v=1788545371&width=460",
+   "alt": "Marie Claire",
+   "w": 154,
+   "h": 35
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/cosmopolitan.svg?v=1788545289&width=460",
+   "alt": "",
+   "w": 176,
+   "h": 35
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/vanity-fair.svg?v=1788545319&width=460",
+   "alt": "",
+   "w": 176,
+   "h": 35
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/new-york-weekly.svg?v=1788545357&width=460",
+   "alt": "",
+   "w": 229,
+   "h": 35
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/marie-claire.svg?v=1788545371&width=460",
+   "alt": "",
+   "w": 154,
+   "h": 35
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/c-bna-abdomen-jimena-p.webp?v=1788748869&width=400",
+   "alt": "Jimena P.",
+   "w": 312,
+   "h": 312
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/c-bna-abdomen-melissa-r-2.webp?v=1790039091&width=400",
+   "alt": "Melissa R.",
+   "w": 312,
+   "h": 208
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/device-redu-sculpt.webp?v=1788663469&width=800",
+   "alt": "Redu Sculpt device",
+   "w": 622,
+   "h": 1025
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/sb-model.webp?v=1788742338&width=800",
+   "alt": "Redu Sculpt in use",
+   "w": 648,
+   "h": 674
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/sb-icon-1-sculpts.svg?v=1788742295&width=76",
+   "alt": "",
+   "w": 1440,
+   "h": 1440
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/sb-icon-2-tightens.svg?v=1788742301&width=76",
+   "alt": "",
+   "w": 1440,
+   "h": 1440
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/sb-icon-3-firms.svg?v=1788742308&width=76",
+   "alt": "",
+   "w": 1440,
+   "h": 1440
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/sb-icon-4-stretch.svg?v=1788742316&width=76",
+   "alt": "",
+   "w": 1440,
+   "h": 1440
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/sb-icon-5-cellulite.svg?v=1788742323&width=76",
+   "alt": "",
+   "w": 1440,
+   "h": 1440
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/sb-icon-6-rejuvenates.svg?v=1788742330&width=76",
+   "alt": "",
+   "w": 1440,
+   "h": 1440
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/product-grid-redu-sculpt.webp?v=1788972782&width=450",
+   "alt": "Redu Sculpt device with Vitamin C oil",
+   "w": 360,
+   "h": 360
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/product-grid-vibro-sculpt-pro.webp?v=1788972810&width=450",
+   "alt": "Vibro Sculpt Pro device with Vitamin C oil",
+   "w": 360,
+   "h": 360
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/product-grid-vibro-sculpt.webp?v=1788972821&width=450",
+   "alt": "Vibro Sculpt device with Vitamin C oil",
+   "w": 360,
+   "h": 360
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/product-grid-illu-face.webp?v=1788972833&width=450",
+   "alt": "illu Face device with Hydro Gel",
+   "w": 360,
+   "h": 360
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-redu-sculpt_400x.webp?v=1788869859",
+   "alt": "Redu Sculpt™",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-vibro-sculpt-pro-figma_400x.webp?v=1790004772",
+   "alt": "Pro Sculpt Starter Kit",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-illu-figma_400x.webp?v=1790004787",
+   "alt": "illu Neuro Tapping",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-redu-sculpt_400x.webp?v=1788869859",
+   "alt": "Redu Sculpt™",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-vibro-sculpt-pro-figma_400x.webp?v=1790004772",
+   "alt": "Pro Sculpt Starter Kit",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-illu-figma_400x.webp?v=1790004787",
+   "alt": "illu Neuro Tapping",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-redu-sculpt_400x.webp?v=1788869859",
+   "alt": "Redu Sculpt™",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-vibro-sculpt-pro-figma_400x.webp?v=1790004772",
+   "alt": "Pro Sculpt Starter Kit",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-illu-figma_400x.webp?v=1790004787",
+   "alt": "illu Neuro Tapping",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-redu-sculpt_400x.webp?v=1788869859",
+   "alt": "Redu Sculpt™",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-vibro-sculpt-pro-figma_400x.webp?v=1790004772",
+   "alt": "Pro Sculpt Starter Kit",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-illu-figma_400x.webp?v=1790004787",
+   "alt": "illu Neuro Tapping",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-redu-sculpt_400x.webp?v=1788869859",
+   "alt": "Redu Sculpt™",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-vibro-sculpt-pro-figma_400x.webp?v=1790004772",
+   "alt": "Pro Sculpt Starter Kit",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-illu-figma_400x.webp?v=1790004787",
+   "alt": "illu Neuro Tapping",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-redu-sculpt_400x.webp?v=1788869859",
+   "alt": "Redu Sculpt™",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-vibro-sculpt-pro-figma_400x.webp?v=1790004772",
+   "alt": "Pro Sculpt Starter Kit",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-illu-figma_400x.webp?v=1790004787",
+   "alt": "illu Neuro Tapping",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-redu-sculpt_400x.webp?v=1788869859",
+   "alt": "Redu Sculpt™",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-vibro-sculpt-pro-figma_400x.webp?v=1790004772",
+   "alt": "Pro Sculpt Starter Kit",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-illu-figma_400x.webp?v=1790004787",
+   "alt": "illu Neuro Tapping",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-redu-sculpt_400x.webp?v=1788869859",
+   "alt": "Redu Sculpt™",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-vibro-sculpt-pro-figma_400x.webp?v=1790004772",
+   "alt": "Pro Sculpt Starter Kit",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-illu-figma_400x.webp?v=1790004787",
+   "alt": "illu Neuro Tapping",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-redu-sculpt_400x.webp?v=1788869859",
+   "alt": "Redu Sculpt™",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-vibro-sculpt-pro-figma_400x.webp?v=1790004772",
+   "alt": "Pro Sculpt Starter Kit",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-illu-figma_400x.webp?v=1790004787",
+   "alt": "illu Neuro Tapping",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-redu-sculpt_400x.webp?v=1788869859",
+   "alt": "Redu Sculpt™",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-vibro-sculpt-pro-figma_400x.webp?v=1790004772",
+   "alt": "Pro Sculpt Starter Kit",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-illu-figma_400x.webp?v=1790004787",
+   "alt": "illu Neuro Tapping",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-redu-sculpt_400x.webp?v=1788869859",
+   "alt": "Redu Sculpt™",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-vibro-sculpt-pro-figma_400x.webp?v=1790004772",
+   "alt": "Pro Sculpt Starter Kit",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-illu-figma_400x.webp?v=1790004787",
+   "alt": "illu Neuro Tapping",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-redu-sculpt_400x.webp?v=1788869859",
+   "alt": "Redu Sculpt™",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-vibro-sculpt-pro-figma_400x.webp?v=1790004772",
+   "alt": "Pro Sculpt Starter Kit",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/video-chip-illu-figma_400x.webp?v=1790004787",
+   "alt": "illu Neuro Tapping",
+   "w": 400,
+   "h": 387
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/confidence-before.webp?v=1788789580&width=800",
+   "alt": "Side profile before starting the 90-day plan",
+   "w": 691,
+   "h": 825
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/confidence-after.webp?v=1788789599&width=800",
+   "alt": "Side profile after the 90-day plan",
+   "w": 691,
+   "h": 825
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/body-system-01-device.webp?v=1788782406&width=1200",
+   "alt": "Woman using the Redu Sculpt device on her abdomen",
+   "w": 892,
+   "h": 826
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/body-system-02-nutrition.webp?v=1788782427&width=1200",
+   "alt": "Woman eating a fresh salad surrounded by vegetables",
+   "w": 892,
+   "h": 892
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/Content.webp?v=1789138504&width=1200",
+   "alt": "Ritual",
+   "w": 892,
+   "h": 826
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/body-system-04-training.webp?v=1788782453&width=1200",
+   "alt": "Woman following a tablet workout while another does a squat",
+   "w": 892,
+   "h": 826
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/body-system-05-tracking.webp?v=1788782467&width=1200",
+   "alt": "Woman stretching in a side angle pose at home",
+   "w": 892,
+   "h": 892
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/carousel-dev-1-redu-sculpt.webp?v=1788784744&width=260",
+   "alt": "Redu Sculpt device with Vitamin C oil",
+   "w": 252,
+   "h": 252
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/carousel-dev-2-pro-sculpt-starter-kit.webp?v=1788784757&width=260",
+   "alt": "Pro Sculpt Starter Kit with Vitamin C oil",
+   "w": 252,
+   "h": 252
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/carousel-dev-3-vibro-sculpt.webp?v=1788784770&width=260",
+   "alt": "Vibro Sculpt device with Vitamin C oil",
+   "w": 252,
+   "h": 252
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/carousel-dev-4-illu.webp?v=1788784785&width=260",
+   "alt": "illu Neuro Tapping device with Hydro Gel",
+   "w": 252,
+   "h": 252
+  },
+  {
+   "src": "https://redusculpt.com/cdn/shop/files/final-cta-product.webp?v=1788774111&width=500",
+   "alt": "Woman using the Redu Sculpt device",
+   "w": 500,
+   "h": 493
+  }
+ ],
+ "vids": [
+  "https://redusculpt.com/cdn/shop/videos/c/vp/533e2b941855467b96553f8b72634085/533e2b941855467b96553f8b72634085.HD-1080p-7.2Mbps-94520601.mp4?v=0",
+  "https://redusculpt.com/cdn/shop/videos/c/vp/533e2b941855467b96553f8b72634085/533e2b941855467b96553f8b72634085.HD-1080p-7.2Mbps-94520601.mp4?v=0",
+  "https://redusculpt.com/cdn/shop/videos/c/vp/7561642fb0e240e58209e5ec24008412/7561642fb0e240e58209e5ec24008412.HD-1080p-2.5Mbps-89234242.mp4?v=0",
+  "https://redusculpt.com/cdn/shop/videos/c/vp/be3091394ce847e2ae35e39a83e44fa9/be3091394ce847e2ae35e39a83e44fa9.HD-1080p-4.8Mbps-89234703.mp4?v=0",
+  "https://redusculpt.com/cdn/shop/videos/c/vp/d72e59303b504790a16c56e4175b4245/d72e59303b504790a16c56e4175b4245.HD-1080p-2.5Mbps-63157112.mp4?v=0",
+  "https://redusculpt.com/cdn/shop/videos/c/vp/1bc03968d25b473ea43c0081e8ab3fe5/1bc03968d25b473ea43c0081e8ab3fe5.HD-1080p-2.5Mbps-89234243.mp4?v=0",
+  "https://redusculpt.com/cdn/shop/videos/c/vp/2c865ebca6124611b85c5a9ca340befb/2c865ebca6124611b85c5a9ca340befb.HD-1080p-3.3Mbps-89234701.mp4?v=0",
+  "https://redusculpt.com/cdn/shop/videos/c/vp/5c74af8e3ff84ad0a1a42d53a50a52ee/5c74af8e3ff84ad0a1a42d53a50a52ee.HD-1080p-3.3Mbps-63157236.mp4?v=0",
+  "https://redusculpt.com/cdn/shop/videos/c/vp/23b7ab5bdfde472dae5fb02dff339a53/23b7ab5bdfde472dae5fb02dff339a53.HD-1080p-2.5Mbps-89234240.mp4?v=0"
+ ],
+ "fonts": [
+  "filson-pro",
+  "\"Outfit RD\"",
+  "Outfit",
+  "Inter",
+  "\"Outfit BFCM\""
+ ],
+ "colors": [
+  [
+   "rgb(51, 51, 51)",
+   726
+  ],
+  [
+   "rgb(24, 24, 24)",
+   306
+  ],
+  [
+   "rgb(0, 0, 0)",
+   123
+  ],
+  [
+   "rgb(255, 255, 255)",
+   110
+  ],
+  [
+   "rgb(34, 34, 34)",
+   107
+  ],
+  [
+   "rgb(72, 95, 199)",
+   99
+  ],
+  [
+   "rgb(249, 246, 246)",
+   52
+  ],
+  [
+   "rgb(176, 176, 176)",
+   36
+  ],
+  [
+   "rgb(178, 34, 63)",
+   34
+  ],
+  [
+   "rgb(102, 102, 102)",
+   32
+  ],
+  [
+   "rgb(52, 37, 38)",
+   32
+  ],
+  [
+   "rgb(68, 68, 68)",
+   30
+  ]
+ ],
+ "bgs": [
+  [
+   "rgba(0, 0, 0, 0)",
+   1465
+  ],
+  [
+   "rgb(249, 246, 246)",
+   53
+  ],
+  [
+   "rgb(178, 34, 63)",
+   47
+  ],
+  [
+   "rgb(255, 255, 255)",
+   41
+  ],
+  [
+   "rgb(68, 68, 68)",
+   36
+  ],
+  [
+   "rgba(255, 255, 255, 0.1)",
+   36
+  ],
+  [
+   "rgb(254, 234, 232)",
+   21
+  ],
+  [
+   "rgb(204, 204, 204)",
+   19
+  ],
+  [
+   "rgb(244, 248, 251)",
+   18
+  ],
+  [
+   "rgb(255, 96, 95)",
+   9
+  ],
+  [
+   "rgb(245, 241, 235)",
+   8
+  ],
+  [
+   "rgba(255, 255, 255, 0.87)",
+   5
+  ]
+ ],
+ "heads": [
+  {
+   "tag": "H2",
+   "text": "Your Cart",
+   "font": "filson-pro, -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", sans-serif, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell",
+   "size": "24px",
+   "weight": "700",
+   "color": "rgb(51, 51, 51)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "Your cart is empty!",
+   "font": "filson-pro, -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", sans-serif, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell",
+   "size": "18px",
+   "weight": "400",
+   "color": "rgb(51, 51, 51)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "ADD FOR FASTER RESULTS",
+   "font": "filson-pro, -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", sans-serif, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell",
+   "size": "19px",
+   "weight": "700",
+   "color": "rgb(51, 51, 51)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "Subtotal (0 items)",
+   "font": "filson-pro, -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", sans-serif, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell",
+   "size": "16px",
+   "weight": "400",
+   "color": "rgb(51, 51, 51)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "H2",
+   "text": "",
+   "font": "Outfit, sans-serif",
+   "size": "22px",
+   "weight": "600",
+   "color": "rgb(52, 37, 38)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "",
+   "font": "Outfit, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "color": "rgb(148, 23, 55)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "H1",
+   "text": "20%\noff\neverything",
+   "font": "\"Outfit BFCM\", \"Outfit RD\", filson-pro, sans-serif",
+   "size": "16px",
+   "weight": "200",
+   "color": "rgb(34, 34, 34)",
+   "tt": "none"
+  },
+  {
+   "tag": "H2",
+   "text": "FEATURED IN",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "color": "rgb(245, 241, 235)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "H2",
+   "text": "Before And After. Their Words, Not Ours.",
+   "font": "filson-pro, sans-serif",
+   "size": "37.44px",
+   "weight": "400",
+   "color": "rgb(0, 0, 0)",
+   "tt": "capitalize"
+  },
+  {
+   "tag": "H2",
+   "text": "The Technology Behind The Results",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "41px",
+   "weight": "400",
+   "color": "rgb(24, 24, 24)",
+   "tt": "capitalize"
+  },
+  {
+   "tag": "H3",
+   "text": "Vacuum Therapy",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "20px",
+   "weight": "700",
+   "color": "rgb(0, 0, 0)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "Red Light Therapy",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "20px",
+   "weight": "700",
+   "color": "rgb(0, 0, 0)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "Sculpting Therapy",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "20px",
+   "weight": "700",
+   "color": "rgb(0, 0, 0)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "Vibro-Waves",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "20px",
+   "weight": "700",
+   "color": "rgb(0, 0, 0)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "Linear Waves",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "20px",
+   "weight": "700",
+   "color": "rgb(0, 0, 0)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "Oscillating Waves",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "20px",
+   "weight": "700",
+   "color": "rgb(0, 0, 0)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "VibroBuff™ Waves",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "20px",
+   "weight": "700",
+   "color": "rgb(0, 0, 0)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "Micro-Vibration Waves",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "20px",
+   "weight": "700",
+   "color": "rgb(0, 0, 0)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "Micro-Compression Waves",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "20px",
+   "weight": "700",
+   "color": "rgb(0, 0, 0)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "Neuro Tapping Therapy",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "20px",
+   "weight": "700",
+   "color": "rgb(0, 0, 0)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "Red Light Therapy",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "20px",
+   "weight": "700",
+   "color": "rgb(0, 0, 0)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "Blue Light Therapy",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "20px",
+   "weight": "700",
+   "color": "rgb(0, 0, 0)",
+   "tt": "none"
+  },
+  {
+   "tag": "H2",
+   "text": "Four Devices. One Goal:\nThe Trouble Spot Workouts Can't Reach.",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "41px",
+   "weight": "400",
+   "color": "rgb(35, 34, 35)",
+   "tt": "capitalize"
+  },
+  {
+   "tag": "H3",
+   "text": "What It Does",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "23px",
+   "weight": "400",
+   "color": "rgb(35, 34, 35)",
+   "tt": "capitalize"
+  },
+  {
+   "tag": "H3",
+   "text": "What Real Women Saw",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "23px",
+   "weight": "400",
+   "color": "rgb(249, 246, 246)",
+   "tt": "capitalize"
+  },
+  {
+   "tag": "H3",
+   "text": "What it does",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "23px",
+   "weight": "400",
+   "color": "rgb(35, 34, 35)",
+   "tt": "capitalize"
+  },
+  {
+   "tag": "H3",
+   "text": "What real women saw",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "23px",
+   "weight": "400",
+   "color": "rgb(249, 246, 246)",
+   "tt": "capitalize"
+  },
+  {
+   "tag": "H3",
+   "text": "What it does",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "23px",
+   "weight": "400",
+   "color": "rgb(35, 34, 35)",
+   "tt": "capitalize"
+  },
+  {
+   "tag": "H3",
+   "text": "What real women saw",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "23px",
+   "weight": "400",
+   "color": "rgb(249, 246, 246)",
+   "tt": "capitalize"
+  },
+  {
+   "tag": "H3",
+   "text": "What it does",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "23px",
+   "weight": "400",
+   "color": "rgb(35, 34, 35)",
+   "tt": "capitalize"
+  },
+  {
+   "tag": "H3",
+   "text": "What real women saw",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "23px",
+   "weight": "400",
+   "color": "rgb(249, 246, 246)",
+   "tt": "capitalize"
+  },
+  {
+   "tag": "H2",
+   "text": "Results In Every Device. Choose Yours.",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "40px",
+   "weight": "400",
+   "color": "rgb(24, 24, 24)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "Redu Sculpt™",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "24px",
+   "weight": "300",
+   "color": "rgb(0, 0, 0)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "Vibro Sculpt Pro",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "24px",
+   "weight": "300",
+   "color": "rgb(0, 0, 0)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "Vibro Sculpt",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "24px",
+   "weight": "300",
+   "color": "rgb(0, 0, 0)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "illu Face",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "24px",
+   "weight": "300",
+   "color": "rgb(0, 0, 0)",
+   "tt": "none"
+  },
+  {
+   "tag": "H2",
+   "text": "Your Transformation Could Be Next",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "41px",
+   "weight": "400",
+   "color": "rgb(0, 0, 0)",
+   "tt": "none"
+  },
+  {
+   "tag": "H2",
+   "text": "If It Doesn't Work For You, We'll Give You Your Money Back",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "34px",
+   "weight": "400",
+   "color": "rgb(24, 24, 24)",
+   "tt": "capitalize"
+  },
+  {
+   "tag": "H2",
+   "text": "Redu Sculpt Body System",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "41px",
+   "weight": "400",
+   "color": "rgb(15, 15, 17)",
+   "tt": "capitalize"
+  },
+  {
+   "tag": "H2",
+   "text": "Start Your Sculpting System",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "34px",
+   "weight": "400",
+   "color": "rgb(0, 0, 0)",
+   "tt": "capitalize"
+  },
+  {
+   "tag": "H2",
+   "text": "The Things You're Probably Wondering",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "34px",
+   "weight": "400",
+   "color": "rgb(0, 0, 0)",
+   "tt": "capitalize"
+  },
+  {
+   "tag": "H3",
+   "text": "Which device is right for me?",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "color": "rgb(51, 51, 51)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "Is this another gadget, or does it actually work?",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "color": "rgb(51, 51, 51)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "How long until I see results, and how much time does it take?",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "color": "rgb(51, 51, 51)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "Is it safe? Does it hurt?",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "color": "rgb(51, 51, 51)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "What's the point of the teas if I already have the device?",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "color": "rgb(51, 51, 51)",
+   "tt": "none"
+  },
+  {
+   "tag": "H3",
+   "text": "What if it doesn't work for me?",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "color": "rgb(51, 51, 51)",
+   "tt": "none"
+  },
+  {
+   "tag": "H2",
+   "text": "Your 90 Days Start Today",
+   "font": "\"Outfit RD\", filson-pro, sans-serif",
+   "size": "34px",
+   "weight": "400",
+   "color": "rgb(0, 0, 0)",
+   "tt": "capitalize"
+  },
+  {
+   "tag": "H2",
+   "text": "Subscribe to our newsletter",
+   "font": "Outfit, sans-serif",
+   "size": "30px",
+   "weight": "500",
+   "color": "rgb(249, 246, 246)",
+   "tt": "none"
+  }
+ ],
+ "btns": [
+  {
+   "text": "DEVICES",
+   "bg": "rgba(0, 0, 0, 0)",
+   "bgi": "none",
+   "color": "rgb(24, 24, 24)",
+   "radius": "0px",
+   "font": "Outfit, sans-serif",
+   "size": "16px",
+   "weight": "400"
+  },
+  {
+   "text": "BODY CARE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "bgi": "none",
+   "color": "rgb(24, 24, 24)",
+   "radius": "0px",
+   "font": "Outfit, sans-serif",
+   "size": "16px",
+   "weight": "400"
+  },
+  {
+   "text": "Firming Gels",
+   "bg": "rgba(0, 0, 0, 0)",
+   "bgi": "none",
+   "color": "rgb(24, 24, 24)",
+   "radius": "0px",
+   "font": "Outfit, sans-serif",
+   "size": "16px",
+   "weight": "400"
+  },
+  {
+   "text": "Oils",
+   "bg": "rgba(0, 0, 0, 0)",
+   "bgi": "none",
+   "color": "rgb(24, 24, 24)",
+   "radius": "0px",
+   "font": "Outfit, sans-serif",
+   "size": "16px",
+   "weight": "400"
+  },
+  {
+   "text": "Accessories",
+   "bg": "rgba(0, 0, 0, 0)",
+   "bgi": "none",
+   "color": "rgb(24, 24, 24)",
+   "radius": "0px",
+   "font": "Outfit, sans-serif",
+   "size": "16px",
+   "weight": "400"
+  },
+  {
+   "text": "TEAS",
+   "bg": "rgba(0, 0, 0, 0)",
+   "bgi": "none",
+   "color": "rgb(24, 24, 24)",
+   "radius": "0px",
+   "font": "Outfit, sans-serif",
+   "size": "16px",
+   "weight": "400"
+  },
+  {
+   "text": "Shop the tea",
+   "bg": "rgb(178, 34, 63)",
+   "bgi": "none",
+   "color": "rgb(250, 250, 250)",
+   "radius": "200px",
+   "font": "Outfit, sans-serif",
+   "size": "16px",
+   "weight": "400"
+  },
+  {
+   "text": "FACE CARE",
+   "bg": "rgba(0, 0, 0, 0)",
+   "bgi": "none",
+   "color": "rgb(24, 24, 24)",
+   "radius": "0px",
+   "font": "Outfit, sans-serif",
+   "size": "16px",
+   "weight": "400"
+  },
+  {
+   "text": "US",
+   "bg": "rgba(0, 0, 0, 0)",
+   "bgi": "none",
+   "color": "rgb(24, 24, 24)",
+   "radius": "0px",
+   "font": "Outfit, sans-serif",
+   "size": "16px",
+   "weight": "400"
+  }
+ ]
+}

@@ -330,3 +330,10 @@ document.querySelectorAll('[data-rs]').forEach(function (sec) {
     b.addEventListener('click', function () { var c = tr.querySelector('.rs-card'); tr.scrollBy({ left: Number(b.dataset.rsDir) * ((c ? c.getBoundingClientRect().width : 280) + 16), behavior: 'smooth' }); });
   });
 });
+
+/* Before/after drag slider */
+document.querySelectorAll('[data-ba]').forEach(function (s) {
+  var r = s.querySelector('.ba-range'); if (!r) return;
+  function set() { s.style.setProperty('--pos', r.value + '%'); }
+  r.addEventListener('input', set); set();
+});

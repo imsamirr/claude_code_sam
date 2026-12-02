@@ -111,23 +111,28 @@ def page(product_handle):
         ("row", {"label": "Convenience", "col_1": "yes|15 min a day at home", "col_2": "yes|Daily home application", "col_3": "no|Appointments and travel", "col_4": "no|Hospital stay & leave"}),
         ("row", {"label": "Cost", "col_1": "yes|$109.95 one-time", "col_2": "mid|$17 to $84/mo recurring", "col_3": "no|$1,500 to $3,000/session", "col_4": "no|$8,000 to $16,500+ fees"}),
     ])
-    S["science"] = section("solasculpt-science", {
-        "kicker": "THE SCIENCE OF RECOVERY", "heading": "Why It Works,", "heading_2": "Layer by Layer",
-        "text": "Most solutions fail because they address only one layer. SolaSculpt combines four actions that support skin texture and tone from multiple angles.",
-        "image": IMG("m-kit3.jpg"), "lead": "", "button_label": "EXPERIENCE IT NOW"}, [
-        ("item", {"title": "1. Red Light for Collagen Support", "text": "Red light penetrates into the dermis where skin fibroblasts live. Over weeks of daily use, light exposure supports skin collagen and texture, helping crepey folds and the look of stretch marks appear softer, smoother, and more resilient."}),
-        ("item", {"title": "2. Gentle Heat for Circulation", "text": "Areas with loose skin or persistent fat deposits often have sluggish blood flow and feel cool to the touch. Soothing thermal warmth widens local vessels, inviting fresh circulation and nutrients into tired tissue while making each treatment comfortable."}),
-        ("item", {"title": "3. Dynamic Cupping for Texture", "text": "Unlike stationary cups that leave dark circle bruises, moving suction creates continuous negative pressure. It gently lifts and manipulates the subcutaneous layer, softening the appearance of dimples and helping fluid drain for a smoother silhouette."}),
-        ("item", {"title": "4. EMS Impulses for Muscle Tone", "text": "Electrical muscle stimulation sends mild microcurrent pulses into the muscle base beneath your skin. Gentle contractions help wake up inactive muscle tone around the lower abdomen, arms, and thighs, providing a firmer foundation beneath your skin."}),
+    S["techmap"] = section("solasculpt-techmap", {
+        "heading": "The Technology Behind SolaSculpt",
+        "text": "Four complementary modalities work together on skin texture, circulation, and tone in one 15-minute routine.",
+        "image": IMG("m-device-tech.jpg"), "button_label": "CLAIM YOUR KIT"}, [
+        ("item", {"icon": "light", "title": "Red Light Therapy", "text": "Reaches into the dermis to support natural collagen and skin elasticity, helping crepey folds look smoother over weeks of use."}),
+        ("item", {"icon": "heat", "title": "Gentle Thermal Warmth", "text": "Warms stagnant tissue, boosts local surface blood flow, and relaxes tight muscles to keep every daily session comfortable."}),
+        ("item", {"icon": "cup", "title": "Dynamic Vacuum Cupping", "text": "Rhythmic moving suction lifts tissue, encouraging healthy fluid movement and smoothing the appearance of dimpled areas."}),
+        ("item", {"icon": "bolt", "title": "EMS & Microcurrent", "text": "Mild electrical impulses gently contract underlying muscles, delivering a toned, refreshed feeling beneath your skin."}),
     ])
     S["study"] = section("solasculpt-study", {"show": False}, [("stat", {"value": "", "label": ""}) for _ in range(3)] + [("doc", {"caption": ""}) for _ in range(2)])
     S["study"]["disabled"] = True
-    S["guarantee"] = section("solasculpt-guarantee", {
-        "badge": IMG("badge-30.png"), "heading": "Try SolaSculpt at Home,", "heading_2": "Risk-Free for 30 Days",
-        "p1": "We understand skepticism. You have likely tried firming lotions that did nothing or looked into clinic procedures that cost thousands. That is why we want you to test SolaSculpt in the comfort of your own home first.",
-        "p2": "Use your device 15 minutes a day with the included conductive gel. Feel the soothing warmth, the active moving cupping, and the gentle microcurrent pulses working together on your arms, belly, thighs, or jawline.",
-        "p3": "If you are not delighted with how your skin looks and feels after consistent daily use, send it back within 30 days of receiving it for a prompt refund. No stressful arguments, no hidden catches.",
-        "button_label": "CLAIM YOUR 30-DAY TRIAL"})
+    S["plan"] = section("solasculpt-plan", {
+        "before": IMG("slider-before.jpg"), "after": IMG("slider-after.jpg"), "badge": IMG("badge-30.png"),
+        "kicker": "THE 30-DAY CONTOUR PLAN",
+        "heading": "Give Your Skin 15 Minutes a Day, Backed by Our 30-Day Guarantee",
+        "text": "Real change comes from consistency, not overnight promises. Glide SolaSculpt over target areas for 15 minutes a day. If you do not love how your skin looks and feels, return your kit within 30 days for a prompt refund.",
+        "button_label": "START YOUR 30-DAY PLAN",
+        "disclaimer": "Images illustrate areas of focus. Results vary by person and require daily consistency. This cosmetic device does not replace surgical or medical procedures."}, [
+        ("stat", {"value": "30", "title": "Days to Try It at Home", "sub": "Full refund if you are not satisfied."}),
+        ("stat", {"value": "15", "title": "Minutes of Daily Care", "sub": "Comfortable sessions while you unwind."}),
+        ("stat", {"value": "4", "title": "Technologies in One Device", "sub": "Layered care across skin and muscle."}),
+    ])
     S["checklist"] = section("solasculpt-checklist", {
         "kicker": "FEEL LIKE YOURSELF AGAIN", "heading": "Built for Real Life,", "heading_2": "So You Can...",
         "offer": "Complete kit on sale today for $109.95. Save $260 off original retail.",

@@ -517,3 +517,47 @@
 - **Headline:** Try It on Your Belly for 30 Days *(Constraint: <= 36 | Count: 32)*
 - **Paragraph 1:** Use SolaSculpt 15 minutes daily on your lower abdomen. Experience the soothing heat, active cupping, and red light working together on soft skin. *(Constraint: <= 150 | Count: 145)*
 - **Paragraph 2:** If you do not love how your skin looks and feels after daily use, return your kit within 30 days for a prompt refund. Zero hassle, zero risk. *(Constraint: <= 150 | Count: 141)*
+
+---
+
+### ReduSculpt-Inspired Section 1: Guarantee Plan (Beside Before/After Slider)
+
+- **Kicker:** THE 30-DAY CONTOUR PLAN *(Constraint: <= 30 | Count: 23)*
+- **Headline:** Give Your Skin 15 Minutes a Day, Backed by Our 30-Day Guarantee *(Constraint: <= 70 | Count: 63)*
+- **Body Paragraph:** Real change comes from consistency, not overnight promises. Glide SolaSculpt over target areas for 15 minutes a day. If you do not love how your skin looks and feels, return your kit within 30 days for a prompt refund. *(Constraint: <= 230 | Count: 218)*
+- **3 Fact-Based Stat Rows:**
+  - **Stat Row 1 (Guarantee Days):**
+    - Value: 30 *(Constraint: <= 4 | Count: 2)*
+    - Title: Days to Try It at Home *(Constraint: <= 40 | Count: 22)*
+    - Small Line: Full refund if you are not satisfied. *(Constraint: <= 45 | Count: 37)*
+  - **Stat Row 2 (Daily Protocol):**
+    - Value: 15 *(Constraint: <= 4 | Count: 2)*
+    - Title: Minutes of Daily Care *(Constraint: <= 40 | Count: 21)*
+    - Small Line: Comfortable sessions while you unwind. *(Constraint: <= 45 | Count: 38)*
+  - **Stat Row 3 (Integrated Technologies):**
+    - Value: 4 *(Constraint: <= 4 | Count: 1)*
+    - Title: Technologies in One Device *(Constraint: <= 40 | Count: 26)*
+    - Small Line: Layered care across skin and muscle. *(Constraint: <= 45 | Count: 36)*
+- **CTA Button:** START YOUR 30-DAY PLAN *(Constraint: <= 24 | Count: 22)*
+- **Badge Text:** 30 Day Money-Back Guarantee
+
+---
+
+### ReduSculpt-Inspired Section 2: Technology Callout (Arranged Around Device Photo)
+
+- **Headline:** The Technology Behind SolaSculpt *(Constraint: <= 40 | Count: 32)*
+- **Subtitle:** Four complementary modalities work together on skin texture, circulation, and tone in one 15-minute routine. *(Constraint: <= 110 | Count: 108)*
+- **4 Technology Callout Items:**
+  - **Item 1 (Red Light):**
+    - Title: Red Light Therapy *(Constraint: <= 22 | Count: 17)*
+    - Text: Reaches into the dermis to support natural collagen and skin elasticity, helping crepey folds look smoother over weeks of use. *(Constraint: <= 130 | Count: 126)*
+  - **Item 2 (Gentle Warmth):**
+    - Title: Gentle Thermal Warmth *(Constraint: <= 22 | Count: 21)*
+    - Text: Warms stagnant tissue, boosts local surface blood flow, and relaxes tight muscles to keep every daily session comfortable. *(Constraint: <= 130 | Count: 122)*
+  - **Item 3 (Dynamic Cupping):**
+    - Title: Dynamic Vacuum Cupping *(Constraint: <= 22 | Count: 22)*
+    - Text: Rhythmic moving suction lifts tissue, encouraging healthy fluid movement and smoothing the appearance of dimpled areas. *(Constraint: <= 130 | Count: 119)*
+  - **Item 4 (EMS Microcurrent):**
+    - Title: EMS & Microcurrent *(Constraint: <= 22 | Count: 18)*
+    - Text: Mild electrical impulses gently contract underlying muscles, delivering a toned, refreshed feeling beneath your skin. *(Constraint: <= 130 | Count: 117)*
+- **CTA Button:** CLAIM YOUR KIT *(Constraint: <= 16 | Count: 14)*
