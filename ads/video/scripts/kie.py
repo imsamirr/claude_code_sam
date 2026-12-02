@@ -54,10 +54,13 @@ def run_jobs(jf, outdir, only=None, force=False):
     log = json.load(open(logf)) if os.path.exists(logf) else {}
     def save():
         # merge-save: another kie.py run may be writing the same log; only overwrite the entries this run owns
-        cur = json.load(open(logf)) if os.path.exists(logf) else {}
+        cur = {}
+        for _ in range(5):                       # another run may be mid-write: retry the read, then write atomically
+            try: cur = json.load(open(logf)) if os.path.exists(logf) else {}; break
+            except json.JSONDecodeError: time.sleep(0.3)
         for k in mine | {"_uploads", "_spend"}:
             if k in log: cur[k] = {**cur.get(k, {}), **log[k]} if k == "_uploads" else log[k]
-        json.dump(cur, open(logf, "w"), indent=1)
+        tmp = f"{logf}.{os.getpid()}.tmp"; json.dump(cur, open(tmp, "w"), indent=1); os.replace(tmp, logf)
     mine = set()
     ext = lambda j: "png" if j["kind"] == "image" else "mp4"
     url_cache = log.setdefault("_uploads", {})

@@ -1,0 +1,50 @@
+{
+ "taskId": "7fadc1fb0899d6344a6bac92ddc018e0",
+ "model": "ai-music-api/generate",
+ "state": "success",
+ "param": "{\"input\":\"{\\\"negative_tags\\\":\\\"modern pop, electronic, autotune, male vocal, rap, rock drums\\\",\\\"title\\\":\\\"Why Nurses Never Wore Foam\\\",\\\"persona_model\\\":\\\"voice_persona\\\",\\\"instrumental\\\":false,\\\"persona_id\\\":\\\"cc00948a012549570f486463d4bf9a21\\\",\\\"custom_mode\\\":true,\\\"model\\\":\\\"V6\\\",\\\"style\\\":\\\"1930s novelty cartoon swing, vintage ragtime jazz, theatrical vaudeville show tune, 108 bpm bouncy 4/4 swing shuffle, upright walking bass, bouncy stride piano, banjo and acoustic rhythm guitar on the offbeats, muted trumpet and brass stabs, playful clarinet fills, snare brushes, woodblock clacks, energetic charming 1930s vintage female vocal, crisp Broadway diction, bright retro tone, rhythmic talk-singing in swing time, playful vibrato on held notes, fast clear enunciation, old gramophone warmth\\\",\\\"lyrics\\\":\\\"[Verse, vocals start immediately, no intro]\\\\nPodiatrists agree: your heavy nursing shift was never meant for track shoes!\\\\nHere is why nurses across the country are ditching soft foam for doctor-recommended comfort.\\\\nExplained like you are five!\\\\n[End]\\\\n\\\",\\\"vocal_gender\\\":\\\"f\\\"}\",\"model\":\"ai-music-api/generate\"}",
+ "resultJson": "{\"code\":200,\"data\":[{\"audio_url\":\"https://tempfile.aiquickdraw.com/r/a85779f6-9431-44a3-a42c-dbb13906dda5.mp3\",\"createTime\":1796182664551,\"duration\":23.24,\"id\":\"a85779f6-9431-44a3-a42c-dbb13906dda5\",\"image_url\":\"https://cdn2.suno.ai/image_a85779f6-9431-44a3-a42c-dbb13906dda5.jpeg\",\"model_name\":\"chirp-hawk\",\"prompt\":\"[Verse, vocals start immediately, no intro]\\nPodiatrists agree: your heavy nursing shift was never meant for track shoes!\\nHere is why nurses across the country are ditching soft foam for doctor-recommended comfort.\\nExplained like you are five!\\n[End]\",\"stream_audio_url\":\"https://audiostream.kie.ai/stream/a85779f6-9431-44a3-a42c-dbb13906dda5.mp3\",\"tags\":\"1930s novelty cartoon swing, vintage ragtime jazz, theatrical vaudeville show tune, 108 bpm bouncy 4/4 swing shuffle, upright walking bass, bouncy stride piano, banjo and acoustic rhythm guitar on the offbeats, muted trumpet and brass stabs, playful clarinet fills, snare brushes, woodblock clacks, energetic charming 1930s vintage female vocal, crisp Broadway diction, bright retro tone, rhythmic talk-singing in swing time, playful vibrato on held notes, fast clear enunciation, old gramophone warmth\",\"title\":\"Why Nurses Never Wore Foam\"},{\"audio_url\":\"https://tempfile.aiquickdraw.com/r/1d84d54b-d8c2-4e2c-b332-e0e0430b5298.mp3\",\"createTime\":1796182664551,\"duration\":21.0,\"id\":\"1d84d54b-d8c2-4e2c-b332-e0e0430b5298\",\"image_url\":\"https://cdn2.suno.ai/image_1d84d54b-d8c2-4e2c-b332-e0e0430b5298.jpeg\",\"model_name\":\"chirp-hawk\",\"prompt\":\"[Verse, vocals start immediately, no intro]\\nPodiatrists agree: your heavy nursing shift was never meant for track shoes!\\nHere is why nurses across the country are ditching soft foam for doctor-recommended comfort.\\nExplained like you are five!\\n[End]\",\"stream_audio_url\":\"https://audiostream.kie.ai/stream/1d84d54b-d8c2-4e2c-b332-e0e0430b5298.mp3\",\"tags\":\"1930s novelty cartoon swing, vintage ragtime jazz, theatrical vaudeville show tune, 108 bpm bouncy 4/4 swing shuffle, upright walking bass, bouncy stride piano, banjo and acoustic rhythm guitar on the offbeats, muted trumpet and brass stabs, playful clarinet fills, snare brushes, woodblock clacks, energetic charming 1930s vintage female vocal, crisp Broadway diction, bright retro tone, rhythmic talk-singing in swing time, playful vibrato on held notes, fast clear enunciation, old gramophone warmth\",\"title\":\"Why Nurses Never Wore Foam\"}],\"msg\":\"success\",\"task_id\":\"7fadc1fb0899d6344a6bac92ddc018e0\"}",
+ "failCode": null,
+ "failMsg": null,
+ "costTime": 20,
+ "completeTime": 1796182664551,
+ "createTime": 1796182644173,
+ "creditsConsumed": 12.0,
+ "operationType": "ai-music-api/generate",
+ "status": "SUCCESS",
+ "type": "chirp-hawk",
+ "parentMusicId": "",
+ "paramJson": "{\"input\":\"{\\\"negative_tags\\\":\\\"modern pop, electronic, autotune, male vocal, rap, rock drums\\\",\\\"title\\\":\\\"Why Nurses Never Wore Foam\\\",\\\"persona_model\\\":\\\"voice_persona\\\",\\\"instrumental\\\":false,\\\"persona_id\\\":\\\"cc00948a012549570f486463d4bf9a21\\\",\\\"custom_mode\\\":true,\\\"model\\\":\\\"V6\\\",\\\"style\\\":\\\"1930s novelty cartoon swing, vintage ragtime jazz, theatrical vaudeville show tune, 108 bpm bouncy 4/4 swing shuffle, upright walking bass, bouncy stride piano, banjo and acoustic rhythm guitar on the offbeats, muted trumpet and brass stabs, playful clarinet fills, snare brushes, woodblock clacks, energetic charming 1930s vintage female vocal, crisp Broadway diction, bright retro tone, rhythmic talk-singing in swing time, playful vibrato on held notes, fast clear enunciation, old gramophone warmth\\\",\\\"lyrics\\\":\\\"[Verse, vocals start immediately, no intro]\\\\nPodiatrists agree: your heavy nursing shift was never meant for track shoes!\\\\nHere is why nurses across the country are ditching soft foam for doctor-recommended comfort.\\\\nExplained like you are five!\\\\n[End]\\\\n\\\",\\\"vocal_gender\\\":\\\"f\\\"}\",\"model\":\"ai-music-api/generate\"}",
+ "successFlag": 1,
+ "response": {
+  "msg": "success",
+  "code": 200,
+  "data": [
+   {
+    "duration": 23.24,
+    "stream_audio_url": "https://audiostream.kie.ai/stream/a85779f6-9431-44a3-a42c-dbb13906dda5.mp3",
+    "model_name": "chirp-hawk",
+    "createTime": 1796182664551,
+    "image_url": "https://cdn2.suno.ai/image_a85779f6-9431-44a3-a42c-dbb13906dda5.jpeg",
+    "audio_url": "https://tempfile.aiquickdraw.com/r/a85779f6-9431-44a3-a42c-dbb13906dda5.mp3",
+    "id": "a85779f6-9431-44a3-a42c-dbb13906dda5",
+    "title": "Why Nurses Never Wore Foam",
+    "prompt": "[Verse, vocals start immediately, no intro]\nPodiatrists agree: your heavy nursing shift was never meant for track shoes!\nHere is why nurses across the country are ditching soft foam for doctor-recommended comfort.\nExplained like you are five!\n[End]",
+    "tags": "1930s novelty cartoon swing, vintage ragtime jazz, theatrical vaudeville show tune, 108 bpm bouncy 4/4 swing shuffle, upright walking bass, bouncy stride piano, banjo and acoustic rhythm guitar on the offbeats, muted trumpet and brass stabs, playful clarinet fills, snare brushes, woodblock clacks, energetic charming 1930s vintage female vocal, crisp Broadway diction, bright retro tone, rhythmic talk-singing in swing time, playful vibrato on held notes, fast clear enunciation, old gramophone warmth"
+   },
+   {
+    "duration": 21.0,
+    "stream_audio_url": "https://audiostream.kie.ai/stream/1d84d54b-d8c2-4e2c-b332-e0e0430b5298.mp3",
+    "model_name": "chirp-hawk",
+    "createTime": 1796182664551,
+    "image_url": "https://cdn2.suno.ai/image_1d84d54b-d8c2-4e2c-b332-e0e0430b5298.jpeg",
+    "audio_url": "https://tempfile.aiquickdraw.com/r/1d84d54b-d8c2-4e2c-b332-e0e0430b5298.mp3",
+    "id": "1d84d54b-d8c2-4e2c-b332-e0e0430b5298",
+    "title": "Why Nurses Never Wore Foam",
+    "prompt": "[Verse, vocals start immediately, no intro]\nPodiatrists agree: your heavy nursing shift was never meant for track shoes!\nHere is why nurses across the country are ditching soft foam for doctor-recommended comfort.\nExplained like you are five!\n[End]",
+    "tags": "1930s novelty cartoon swing, vintage ragtime jazz, theatrical vaudeville show tune, 108 bpm bouncy 4/4 swing shuffle, upright walking bass, bouncy stride piano, banjo and acoustic rhythm guitar on the offbeats, muted trumpet and brass stabs, playful clarinet fills, snare brushes, woodblock clacks, energetic charming 1930s vintage female vocal, crisp Broadway diction, bright retro tone, rhythmic talk-singing in swing time, playful vibrato on held notes, fast clear enunciation, old gramophone warmth"
+   }
+  ],
+  "task_id": "7fadc1fb0899d6344a6bac92ddc018e0"
+ }
+}

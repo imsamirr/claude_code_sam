@@ -1,0 +1,8 @@
+reference/ref.wav
+reference/sheets/
+song/*.mp3
+*.mp4
+*.png
+*.jpg
+*.wav
+out/

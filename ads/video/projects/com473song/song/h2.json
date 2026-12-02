@@ -1,0 +1,50 @@
+{
+ "taskId": "47a313dea59819ae6f89969623bead3b",
+ "model": "ai-music-api/generate",
+ "state": "success",
+ "param": "{\"input\":\"{\\\"negative_tags\\\":\\\"modern pop, electronic, autotune, male vocal, rap, rock drums\\\",\\\"title\\\":\\\"Why Nurses Never Wore Foam\\\",\\\"persona_model\\\":\\\"voice_persona\\\",\\\"instrumental\\\":false,\\\"persona_id\\\":\\\"cc00948a012549570f486463d4bf9a21\\\",\\\"custom_mode\\\":true,\\\"model\\\":\\\"V6\\\",\\\"style\\\":\\\"1930s novelty cartoon swing, vintage ragtime jazz, theatrical vaudeville show tune, 108 bpm bouncy 4/4 swing shuffle, upright walking bass, bouncy stride piano, banjo and acoustic rhythm guitar on the offbeats, muted trumpet and brass stabs, playful clarinet fills, snare brushes, woodblock clacks, energetic charming 1930s vintage female vocal, crisp Broadway diction, bright retro tone, rhythmic talk-singing in swing time, playful vibrato on held notes, fast clear enunciation, old gramophone warmth\\\",\\\"lyrics\\\":\\\"[Verse, vocals start immediately, no intro]\\\\nAttention nurses!\\\\nWhy do your squishy running sneakers feel like a cloud at seven in the morning,\\\\nbut by two in the afternoon your heels hit rock bottom?\\\\nExplained like you are five!\\\\n[End]\\\\n\\\",\\\"vocal_gender\\\":\\\"f\\\"}\",\"model\":\"ai-music-api/generate\"}",
+ "resultJson": "{\"code\":200,\"data\":[{\"audio_url\":\"https://tempfile.aiquickdraw.com/r/7e6bcad8-bad2-43cf-a56b-fe3e5fad8921.mp3\",\"createTime\":1796182667267,\"duration\":21.2,\"id\":\"7e6bcad8-bad2-43cf-a56b-fe3e5fad8921\",\"image_url\":\"https://cdn2.suno.ai/image_7e6bcad8-bad2-43cf-a56b-fe3e5fad8921.jpeg\",\"model_name\":\"chirp-hawk\",\"prompt\":\"[Verse, vocals start immediately, no intro]\\nAttention nurses!\\nWhy do your squishy running sneakers feel like a cloud at seven in the morning,\\nbut by two in the afternoon your heels hit rock bottom?\\nExplained like you are five!\\n[End]\",\"stream_audio_url\":\"https://audiostream.kie.ai/stream/7e6bcad8-bad2-43cf-a56b-fe3e5fad8921.mp3\",\"tags\":\"1930s novelty cartoon swing, vintage ragtime jazz, theatrical vaudeville show tune, 108 bpm bouncy 4/4 swing shuffle, upright walking bass, bouncy stride piano, banjo and acoustic rhythm guitar on the offbeats, muted trumpet and brass stabs, playful clarinet fills, snare brushes, woodblock clacks, energetic charming 1930s vintage female vocal, crisp Broadway diction, bright retro tone, rhythmic talk-singing in swing time, playful vibrato on held notes, fast clear enunciation, old gramophone warmth\",\"title\":\"Why Nurses Never Wore Foam\"},{\"audio_url\":\"https://tempfile.aiquickdraw.com/r/2293b26d-d367-40d0-9edd-d3d2b98e7206.mp3\",\"createTime\":1796182667267,\"duration\":21.2,\"id\":\"2293b26d-d367-40d0-9edd-d3d2b98e7206\",\"image_url\":\"https://cdn2.suno.ai/image_2293b26d-d367-40d0-9edd-d3d2b98e7206.jpeg\",\"model_name\":\"chirp-hawk\",\"prompt\":\"[Verse, vocals start immediately, no intro]\\nAttention nurses!\\nWhy do your squishy running sneakers feel like a cloud at seven in the morning,\\nbut by two in the afternoon your heels hit rock bottom?\\nExplained like you are five!\\n[End]\",\"stream_audio_url\":\"https://audiostream.kie.ai/stream/2293b26d-d367-40d0-9edd-d3d2b98e7206.mp3\",\"tags\":\"1930s novelty cartoon swing, vintage ragtime jazz, theatrical vaudeville show tune, 108 bpm bouncy 4/4 swing shuffle, upright walking bass, bouncy stride piano, banjo and acoustic rhythm guitar on the offbeats, muted trumpet and brass stabs, playful clarinet fills, snare brushes, woodblock clacks, energetic charming 1930s vintage female vocal, crisp Broadway diction, bright retro tone, rhythmic talk-singing in swing time, playful vibrato on held notes, fast clear enunciation, old gramophone warmth\",\"title\":\"Why Nurses Never Wore Foam\"}],\"msg\":\"success\",\"task_id\":\"47a313dea59819ae6f89969623bead3b\"}",
+ "failCode": null,
+ "failMsg": null,
+ "costTime": 23,
+ "completeTime": 1796182667267,
+ "createTime": 1796182644066,
+ "creditsConsumed": 12.0,
+ "operationType": "ai-music-api/generate",
+ "status": "SUCCESS",
+ "type": "chirp-hawk",
+ "parentMusicId": "",
+ "paramJson": "{\"input\":\"{\\\"negative_tags\\\":\\\"modern pop, electronic, autotune, male vocal, rap, rock drums\\\",\\\"title\\\":\\\"Why Nurses Never Wore Foam\\\",\\\"persona_model\\\":\\\"voice_persona\\\",\\\"instrumental\\\":false,\\\"persona_id\\\":\\\"cc00948a012549570f486463d4bf9a21\\\",\\\"custom_mode\\\":true,\\\"model\\\":\\\"V6\\\",\\\"style\\\":\\\"1930s novelty cartoon swing, vintage ragtime jazz, theatrical vaudeville show tune, 108 bpm bouncy 4/4 swing shuffle, upright walking bass, bouncy stride piano, banjo and acoustic rhythm guitar on the offbeats, muted trumpet and brass stabs, playful clarinet fills, snare brushes, woodblock clacks, energetic charming 1930s vintage female vocal, crisp Broadway diction, bright retro tone, rhythmic talk-singing in swing time, playful vibrato on held notes, fast clear enunciation, old gramophone warmth\\\",\\\"lyrics\\\":\\\"[Verse, vocals start immediately, no intro]\\\\nAttention nurses!\\\\nWhy do your squishy running sneakers feel like a cloud at seven in the morning,\\\\nbut by two in the afternoon your heels hit rock bottom?\\\\nExplained like you are five!\\\\n[End]\\\\n\\\",\\\"vocal_gender\\\":\\\"f\\\"}\",\"model\":\"ai-music-api/generate\"}",
+ "successFlag": 1,
+ "response": {
+  "msg": "success",
+  "code": 200,
+  "data": [
+   {
+    "duration": 21.2,
+    "stream_audio_url": "https://audiostream.kie.ai/stream/7e6bcad8-bad2-43cf-a56b-fe3e5fad8921.mp3",
+    "model_name": "chirp-hawk",
+    "createTime": 1796182667267,
+    "image_url": "https://cdn2.suno.ai/image_7e6bcad8-bad2-43cf-a56b-fe3e5fad8921.jpeg",
+    "audio_url": "https://tempfile.aiquickdraw.com/r/7e6bcad8-bad2-43cf-a56b-fe3e5fad8921.mp3",
+    "id": "7e6bcad8-bad2-43cf-a56b-fe3e5fad8921",
+    "title": "Why Nurses Never Wore Foam",
+    "prompt": "[Verse, vocals start immediately, no intro]\nAttention nurses!\nWhy do your squishy running sneakers feel like a cloud at seven in the morning,\nbut by two in the afternoon your heels hit rock bottom?\nExplained like you are five!\n[End]",
+    "tags": "1930s novelty cartoon swing, vintage ragtime jazz, theatrical vaudeville show tune, 108 bpm bouncy 4/4 swing shuffle, upright walking bass, bouncy stride piano, banjo and acoustic rhythm guitar on the offbeats, muted trumpet and brass stabs, playful clarinet fills, snare brushes, woodblock clacks, energetic charming 1930s vintage female vocal, crisp Broadway diction, bright retro tone, rhythmic talk-singing in swing time, playful vibrato on held notes, fast clear enunciation, old gramophone warmth"
+   },
+   {
+    "duration": 21.2,
+    "stream_audio_url": "https://audiostream.kie.ai/stream/2293b26d-d367-40d0-9edd-d3d2b98e7206.mp3",
+    "model_name": "chirp-hawk",
+    "createTime": 1796182667267,
+    "image_url": "https://cdn2.suno.ai/image_2293b26d-d367-40d0-9edd-d3d2b98e7206.jpeg",
+    "audio_url": "https://tempfile.aiquickdraw.com/r/2293b26d-d367-40d0-9edd-d3d2b98e7206.mp3",
+    "id": "2293b26d-d367-40d0-9edd-d3d2b98e7206",
+    "title": "Why Nurses Never Wore Foam",
+    "prompt": "[Verse, vocals start immediately, no intro]\nAttention nurses!\nWhy do your squishy running sneakers feel like a cloud at seven in the morning,\nbut by two in the afternoon your heels hit rock bottom?\nExplained like you are five!\n[End]",
+    "tags": "1930s novelty cartoon swing, vintage ragtime jazz, theatrical vaudeville show tune, 108 bpm bouncy 4/4 swing shuffle, upright walking bass, bouncy stride piano, banjo and acoustic rhythm guitar on the offbeats, muted trumpet and brass stabs, playful clarinet fills, snare brushes, woodblock clacks, energetic charming 1930s vintage female vocal, crisp Broadway diction, bright retro tone, rhythmic talk-singing in swing time, playful vibrato on held notes, fast clear enunciation, old gramophone warmth"
+   }
+  ],
+  "task_id": "47a313dea59819ae6f89969623bead3b"
+ }
+}
