@@ -1,0 +1,75 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFFAF2;--ink:#2A1A1F;--accent:#D9381E;--wine:#7C1C2F;--plum:#2B0E18;--sand:#F1EADF}
+body{margin:0;background:transparent;font-family:Inter,sans-serif}
+.tile{width:1600px;height:1600px;position:relative;overflow:hidden;background:var(--bg);margin:0 0 20px}
+.cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+h1{font-family:Poppins;font-weight:700;color:var(--ink);margin:0;letter-spacing:-.02em}
+.logo{display:inline-flex;align-items:center;font-family:Poppins;font-weight:400;letter-spacing:.24em;color:var(--ink)}
+.logo svg{height:.78em;width:auto;margin:0 .05em 0 .02em}
+/* kit */
+#kit .top{position:absolute;top:70px;left:0;right:0;text-align:center}
+#kit .top h1{font-size:92px}
+#kit .icons{position:absolute;left:60px;right:60px;bottom:250px;display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+#kit .icons div{background:rgba(255,255,255,.92);border-radius:28px;padding:26px 18px;display:flex;align-items:center;gap:16px;font-family:Poppins;font-weight:500;font-size:34px;color:var(--ink);box-shadow:0 8px 24px rgba(42,26,31,.1)}
+#kit .icons svg{width:52px;height:52px;flex:none;color:var(--accent)}
+#kit .strip{position:absolute;left:150px;right:150px;bottom:80px;background:var(--plum);color:#fff;border-radius:999px;padding:34px;text-align:center;font-family:Poppins;font-weight:600;font-size:46px}
+#kit .strip b{color:#FF8C6E}
+/* split */
+.split{display:grid;grid-template-columns:50% 50%;height:100%}
+.split .panel{padding:80px 56px;display:flex;flex-direction:column;justify-content:center;gap:28px}
+.split .ph{position:relative}
+.split h1{font-size:96px;line-height:1.05}
+.split .k{font-family:Poppins;font-weight:600;font-size:24px;letter-spacing:.18em;color:var(--wine);text-transform:uppercase}
+.list{display:grid;gap:22px;margin-top:10px}
+.list div{display:flex;align-items:center;gap:22px;font-family:Poppins;font-weight:500;font-size:44px;color:var(--ink)}
+.list i{width:64px;height:64px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-style:normal;font-size:28px;flex:none}
+.list.tech div{align-items:flex-start} .list.tech div div{display:block;font-size:inherit}
+.list.tech b{display:block;font-size:46px;font-weight:600}
+.list.tech span{display:block;font-family:Inter;font-weight:400;font-size:34px;color:#5A4A4F;margin-top:4px}
+/* guarantee */
+#gu .panel{background:var(--plum);color:#fff;align-items:center;text-align:center}
+#gu h1{color:#fff;font-size:84px}
+#gu h1 span{color:#FF8C6E}
+.badge{width:430px;height:430px}
+</style></head><body>
+
+<!-- 1. kit hero -->
+<div class="tile" id="kit"><img class="cover" src="../images/gen/m-kit2.png">
+ <div class="top"><h1>Complete 4-in-1 System</h1></div>
+ <div class="icons">
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>Red Light Therapy</div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 3c-1.5 2 1.5 4 0 6s1.5 4 0 6M12 3c-1.5 2 1.5 4 0 6s1.5 4 0 6M16 3c-1.5 2 1.5 4 0 6s1.5 4 0 6M5 20h14"/></svg>Soothing Warmth</div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/></svg>Dynamic Cupping</div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>EMS Microcurrent</div>
+ </div>
+ <div class="strip">Includes Full Kit + <b>Pro Gel Tube</b></div>
+</div>
+
+<!-- 2. thigh -->
+<div class="tile" id="thigh"><div class="split"><div class="panel">
+ <div class="k">SolaSculpt</div><h1>Target Dimples &amp; Crepey Texture</h1>
+ <div class="list"><div><i>✓</i>Gliding Vacuum Suction</div><div><i>✓</i>Warming Tissue Relief</div><div><i>✓</i>Cellular Light Support</div><div><i>✓</i>Firming Muscle Pulses</div><div><i>✓</i>Noticeably Smoother Look</div></div>
+</div><div class="ph"><img class="cover" src="../images/solasculpt-p-thigh.jpg"></div></div></div>
+
+<!-- 3. arm -->
+<div class="tile" id="arm"><div class="split"><div class="panel">
+ <div class="k">SolaSculpt</div><h1>4 Technologies for Arms</h1>
+ <div class="list tech">
+  <div><i>1</i><div><b>Red Light</b><span>Supports natural collagen appearance</span></div></div>
+  <div><i>2</i><div><b>Gentle Heat</b><span>Boosts local surface blood flow</span></div></div>
+  <div><i>3</i><div><b>Dynamic Cups</b><span>Smooths the look of loose skin folds</span></div></div>
+  <div><i>4</i><div><b>EMS Toning</b><span>Contracts and stimulates muscles</span></div></div>
+ </div>
+</div><div class="ph"><img class="cover" src="../images/solasculpt-p-arm.jpg"></div></div></div>
+
+<!-- 4. guarantee -->
+<div class="tile" id="gu"><div class="split" style="grid-template-columns:50% 50%"><div class="ph"><img class="cover" src="../images/solasculpt-p-guarantee.jpg"></div><div class="panel">
+ <img class="badge" src="badge.svg"><h1>Try SolaSculpt at Home, <span>Risk-Free for 30 Days</span></h1>
+</div></div></div>
+
+<!-- logo -->
+<div id="logo" style="display:inline-block;padding:10px 4px;background:transparent"><span class="logo" style="font-size:120px">SOL<svg viewBox="0 0 70 100"><path d="M5 100L35 0l30 100" fill="none" stroke="#2A1A1F" stroke-width="9"/></svg>SCULPT</span></div>
+<div id="fav" style="width:256px;height:256px;border-radius:56px;background:#2B0E18;display:grid;place-items:center"><svg viewBox="0 0 70 100" style="height:150px"><path d="M8 100L35 8l27 92" fill="none" stroke="#FF8C6E" stroke-width="12"/></svg></div>
+</body></html>

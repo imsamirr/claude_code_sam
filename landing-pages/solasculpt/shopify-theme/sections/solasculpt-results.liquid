@@ -1,0 +1,31 @@
+<section class="sec" id="results" aria-labelledby="rs-{{ section.id }}" data-rs>
+  <div class="wrap">
+    <div class="head">
+      {%- if section.settings.kicker != blank %}<p class="kicker">{{ section.settings.kicker }}</p>{% endif -%}
+      <h2 id="rs-{{ section.id }}">{{ section.settings.heading }} <span class="hl">{{ section.settings.heading_2 }}</span></h2>
+    </div>
+    <div class="rs-track">
+      {%- for block in section.blocks -%}
+      <figure class="rs-card" {{ block.shopify_attributes }}>
+        {%- if block.settings.image -%}<img src="{{ block.settings.image | image_url: width: 700 }}" alt="{{ block.settings.title | escape }}" width="700" height="933" loading="lazy">{%- endif -%}
+        <figcaption><b>{{ block.settings.title }}</b>{{ block.settings.text }}</figcaption>
+      </figure>
+      {%- endfor -%}
+    </div>
+    <div class="rs-nav"><button type="button" data-rs-dir="-1" aria-label="Previous"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg></button><button type="button" data-rs-dir="1" aria-label="Next"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg></button></div>
+    {%- if section.settings.disclaimer != blank %}<p class="disclaim">{{ section.settings.disclaimer }}</p>{% endif -%}
+  </div>
+</section>
+{% schema %}
+{
+  "name": "SolaSculpt results",
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Kicker" },
+    { "type": "text", "id": "heading", "label": "Heading" },
+    { "type": "text", "id": "heading_2", "label": "Heading (highlighted part)" },
+    { "type": "textarea", "id": "disclaimer", "label": "Disclaimer" }
+  ],
+  "blocks": [ { "type": "card", "name": "Photo", "settings": [ { "type": "image_picker", "id": "image", "label": "Photo" }, { "type": "text", "id": "title", "label": "Title" }, { "type": "text", "id": "text", "label": "Line" } ] } ],
+  "presets": [ { "name": "SolaSculpt results" } ]
+}
+{% endschema %}

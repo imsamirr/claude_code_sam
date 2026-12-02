@@ -314,3 +314,11 @@ document.addEventListener('change', function (e) {
       .then(function () { if (btn) btn.disabled = false; });
   }, true);
 })();
+
+/* Results carousel arrows */
+document.querySelectorAll('[data-rs]').forEach(function (sec) {
+  var tr = sec.querySelector('.rs-track'); if (!tr) return;
+  sec.querySelectorAll('[data-rs-dir]').forEach(function (b) {
+    b.addEventListener('click', function () { var c = tr.querySelector('.rs-card'); tr.scrollBy({ left: Number(b.dataset.rsDir) * ((c ? c.getBoundingClientRect().width : 280) + 16), behavior: 'smooth' }); });
+  });
+});

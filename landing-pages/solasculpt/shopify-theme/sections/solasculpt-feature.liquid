@@ -1,0 +1,54 @@
+{%- comment -%} Dark plum panel: photo + icon rows + CTA. Used for the benefits panel and the 4-in-1 system panel. {%- endcomment -%}
+<section class="sec panel-sec"{% if section.settings.anchor != blank %} id="{{ section.settings.anchor }}"{% endif %} aria-labelledby="ft-{{ section.id }}">
+  <div class="wrap feat{% if section.settings.flip %} flip{% endif %}">
+    <div class="feat__media" style="--ar:{{ section.settings.ratio }}">
+      {%- if section.settings.image -%}<img src="{{ section.settings.image | image_url: width: 1100 }}" srcset="{{ section.settings.image | image_url: width: 600 }} 600w, {{ section.settings.image | image_url: width: 1100 }} 1100w" sizes="(max-width: 960px) 100vw, 50vw" alt="{{ section.settings.image.alt | escape }}" width="1100" height="1100" loading="lazy">{%- endif -%}
+    </div>
+    <div>
+      {%- if section.settings.kicker != blank %}<p class="kicker">{{ section.settings.kicker }}</p>{% endif -%}
+      <h2 id="ft-{{ section.id }}">{{ section.settings.heading }} <span class="hl">{{ section.settings.heading_2 }}</span></h2>
+      {%- if section.settings.text != blank %}<p class="para">{{ section.settings.text }}</p>{% endif -%}
+      <div class="feat__rows">
+        {%- for block in section.blocks -%}
+        <div class="feat__row" {{ block.shopify_attributes }}>
+          <span class="feat__ico">{%- case block.settings.icon -%}
+            {%- when 'light' -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>
+            {%- when 'heat' -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M8 3c-1.5 2 1.5 4 0 6s1.5 4 0 6M12 3c-1.5 2 1.5 4 0 6s1.5 4 0 6M16 3c-1.5 2 1.5 4 0 6s1.5 4 0 6M5 20h14"/></svg>
+            {%- when 'cup' -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/></svg>
+            {%- when 'bolt' -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>
+            {%- when 'heart' -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg>
+            {%- else -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg>
+          {%- endcase -%}</span>
+          <div><h3>{{ block.settings.title }}</h3><p>{{ block.settings.text }}</p></div>
+        </div>
+        {%- endfor -%}
+      </div>
+      {%- if section.settings.foot != blank %}<p class="feat__foot">{{ section.settings.foot }}</p>{% endif -%}
+      {%- if section.settings.button_label != blank %}<a class="cta" href="{{ section.settings.button_link | default: '#sola-cta' }}">{{ section.settings.button_label }} →</a>{% endif -%}
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "SolaSculpt dark panel",
+  "settings": [
+    { "type": "text", "id": "anchor", "label": "Anchor id (for menu links)" },
+    { "type": "image_picker", "id": "image", "label": "Photo" },
+    { "type": "select", "id": "ratio", "label": "Photo shape", "default": "4/5", "options": [ { "value": "4/5", "label": "Portrait" }, { "value": "1/1", "label": "Square" }, { "value": "16/10", "label": "Landscape" } ] },
+    { "type": "checkbox", "id": "flip", "label": "Photo on the right", "default": false },
+    { "type": "text", "id": "kicker", "label": "Kicker" },
+    { "type": "text", "id": "heading", "label": "Heading" },
+    { "type": "text", "id": "heading_2", "label": "Heading (highlighted part)" },
+    { "type": "textarea", "id": "text", "label": "Intro" },
+    { "type": "textarea", "id": "foot", "label": "Closing line" },
+    { "type": "text", "id": "button_label", "label": "Button" },
+    { "type": "text", "id": "button_link", "label": "Button link", "default": "#sola-cta" }
+  ],
+  "blocks": [ { "type": "row", "name": "Row", "settings": [
+    { "type": "select", "id": "icon", "label": "Icon", "default": "star", "options": [ { "value": "star", "label": "Sparkle" }, { "value": "light", "label": "Light" }, { "value": "heat", "label": "Heat" }, { "value": "cup", "label": "Cupping" }, { "value": "bolt", "label": "EMS" }, { "value": "heart", "label": "Heart" } ] },
+    { "type": "text", "id": "title", "label": "Title" },
+    { "type": "textarea", "id": "text", "label": "Text" }
+  ] } ],
+  "presets": [ { "name": "SolaSculpt dark panel" } ]
+}
+{% endschema %}

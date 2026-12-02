@@ -1,55 +1,30 @@
-{%- style -%}
-.bar { position: relative; isolation: isolate; overflow: hidden; background: #0b1622 var(--bar-m) center / cover; color: #fff; }
-.bar::before { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(ellipse 60% 160% at 50% 50%, rgba(0,0,0,.5), rgba(0,0,0,.15)); pointer-events: none; }
-.bar-in { display: flex; max-width: 1440px; min-height: 40px; margin: 0 auto; align-items: center; justify-content: center; padding: 8px 16px; }
-.bar-copy { display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 12px; text-align: center; }
-.bar-title { font-family: var(--f-display); font-size: 15px; line-height: 18px; letter-spacing: -.01em; color: #fff; white-space: nowrap; }
-.bar-offer { display: inline-flex; flex: none; border-radius: 2px; padding: 1px 5px; background: #f9f7f2; box-shadow: 0 1px 2px rgba(0,0,0,.2); color: #022b49; font-size: 12px; font-weight: 700; letter-spacing: .02em; line-height: 16px; text-transform: uppercase; white-space: nowrap; }
-@media (min-width: 1000px) {
-  .bar { background-image: var(--bar-d); }
-  .bar-in { min-height: 44px; padding-block: 0; }
-  .bar-copy { gap: 16px; }
-  .bar-title { font-size: 16px; }
-  .bar-offer { padding: 2px 6px; font-size: 13px; }
-}
-{%- endstyle -%}
-{%- if section.settings.show_bar -%}
+{%- if section.settings.show_bar and section.settings.bar_text != blank -%}
+<div class="bar" role="region" aria-label="{{ section.settings.bar_aria | escape }}" style="background:{{ section.settings.bar_bg }};color:#fff;text-align:center;font-size:13.5px;font-weight:600;letter-spacing:.03em;padding:9px 16px;font-family:var(--f-display)">{{ section.settings.bar_text }}</div>
+{%- endif -%}
 {%- liquid
-  if section.settings.bar_bg_desktop
-    assign bg_d = section.settings.bar_bg_desktop | image_url: width: 2400
-  else
-    assign bg_d = 'solasculpt-bar-desktop.jpg' | file_img_url: '2400x'
-  endif
-  if section.settings.bar_bg_mobile
-    assign bg_m = section.settings.bar_bg_mobile | image_url: width: 1200
-  else
-    assign bg_m = 'solasculpt-bar-mobile.jpg' | file_img_url: '1200x'
-  endif
+  assign items = ''
+  for block in section.blocks
+    if block.type == 'marquee_item' and block.settings.text != blank
+      assign items = items | append: '<span>' | append: block.settings.text | append: '</span>'
+    endif
+  endfor
 -%}
-<div class="bar" role="region" aria-label="{{ section.settings.bar_aria | escape }}" style="--bar-d:url('{{ bg_d }}');--bar-m:url('{{ bg_m }}')">
-  <div class="bar-in">
-    <span class="bar-copy">
-      {%- if section.settings.bar_lead != blank %}<span class="bar-title">{{ section.settings.bar_lead }}</span>{% endif -%}
-      {%- if section.settings.offer_tag != blank %}<span class="bar-offer">{{ section.settings.offer_tag }}</span>{% endif -%}
-    </span>
-  </div>
-</div>
+{%- if items != '' -%}
+<div class="marquee" aria-label="{{ section.settings.marquee_aria | escape }}"><div class="marquee__track">{{ items }}{{ items }}{{ items }}{{ items }}</div></div>
 {%- endif -%}
 
 <header class="nav">
   <div class="wrap">
     <button class="menu-btn" type="button" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
     <nav aria-label="Main" id="main-nav">
-      {%- for block in section.blocks -%}
+      {%- for block in section.blocks -%}{%- if block.type == 'nav_link' -%}
         <a href="{{ block.settings.link | default: '#buy' }}" {{ block.shopify_attributes }}>{{ block.settings.label }}</a>
-      {%- endfor -%}
+      {%- endif -%}{%- endfor -%}
     </nav>
-    <a class="logo" href="{{ routes.root_url }}">{{ section.settings.logo_text }}</a>
+    <a class="logo" href="{{ routes.root_url }}" aria-label="{{ shop.name | escape }}">
+      {%- if section.settings.logo -%}<img src="{{ section.settings.logo | image_url: width: 400 }}" alt="{{ section.settings.logo_text | escape }}" width="180" height="22">{%- else -%}<span>{{ section.settings.logo_text }}</span>{%- endif -%}
+    </a>
     <div class="tools">
-      {%- if section.settings.support_label != blank -%}
-        <a class="txt" href="{{ section.settings.support_link | default: '/pages/contact' }}">{{ section.settings.support_label }}</a>
-      {%- endif -%}
-      <a href="{{ routes.search_url }}" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></a>
       {%- if shop.customer_accounts_enabled -%}
         <a href="{{ routes.account_url }}" aria-label="Account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="10" r="3.2"/><path d="M6.5 18.5c1.5-2.3 3.4-3.3 5.5-3.3s4 1 5.5 3.3"/></svg></a>
       {%- endif -%}
@@ -61,36 +36,32 @@
 {% schema %}
 {
   "name": "SolaSculpt header",
-  "class": "solasculpt-header",
+  "class": "sola-header",
   "settings": [
     { "type": "header", "content": "Announcement bar" },
     { "type": "checkbox", "id": "show_bar", "label": "Show announcement bar", "default": true },
-    { "type": "text", "id": "bar_lead", "label": "Title (serif)", "default": "Black Friday Sale" },
-    { "type": "text", "id": "offer_tag", "label": "Offer tag", "default": "BUY 2, GET 1 FREE" },
+    { "type": "text", "id": "bar_text", "label": "Text", "default": "Holiday Special: Save $260 Today + 30-Day Risk-Free Trial" },
+    { "type": "color", "id": "bar_bg", "label": "Background", "default": "#2B0E18" },
     { "type": "text", "id": "bar_aria", "label": "Screen-reader label", "default": "Offer" },
-    { "type": "image_picker", "id": "bar_bg_desktop", "label": "Background (desktop)", "info": "Empty uses the satin texture file solasculpt-bar-desktop.jpg." },
-    { "type": "image_picker", "id": "bar_bg_mobile", "label": "Background (mobile)", "info": "Empty uses solasculpt-bar-mobile.jpg." },
+    { "type": "text", "id": "marquee_aria", "label": "Trust strip label (screen readers)", "default": "Why shop with us" },
     { "type": "header", "content": "Header" },
-    { "type": "text", "id": "logo_text", "label": "Logo text", "default": "SolaSculpt" },
-    { "type": "text", "id": "support_label", "label": "Support link label", "default": "Support" },
-    { "type": "text", "id": "support_link", "label": "Support link", "default": "/pages/contact" }
+    { "type": "image_picker", "id": "logo", "label": "Logo image" },
+    { "type": "text", "id": "logo_text", "label": "Logo text (if no image)", "default": "SOLASCULPT" }
   ],
   "blocks": [
-    {
-      "type": "nav_link",
-      "name": "Menu link",
-      "settings": [
-        { "type": "text", "id": "label", "label": "Label", "default": "Home" },
-        { "type": "text", "id": "link", "label": "Link (URL or #section)" }
-      ]
-    }
+    { "type": "marquee_item", "name": "Trust strip item", "settings": [ { "type": "text", "id": "text", "label": "Text" } ] },
+    { "type": "nav_link", "name": "Menu link", "settings": [ { "type": "text", "id": "label", "label": "Label", "default": "Home" }, { "type": "text", "id": "link", "label": "Link (URL or #section)" } ] }
   ],
   "default": {
     "blocks": [
-      { "type": "nav_link", "settings": { "label": "Home", "link": "/" } },
-      { "type": "nav_link", "settings": { "label": "Shop All", "link": "/products/solasculpt-screen-free-camera" } },
-      { "type": "nav_link", "settings": { "label": "Our Story", "link": "#how" } },
-      { "type": "nav_link", "settings": { "label": "Track Your Order", "link": "/pages/track-order" } }
+      { "type": "marquee_item", "settings": { "text": "30-Day Money-Back Guarantee" } },
+      { "type": "marquee_item", "settings": { "text": "4 Technologies in 1 Device" } },
+      { "type": "marquee_item", "settings": { "text": "Includes Full 80g Gel Tube" } },
+      { "type": "marquee_item", "settings": { "text": "Gentle & Non-Invasive Care" } },
+      { "type": "nav_link", "settings": { "label": "Shop", "link": "#buy" } },
+      { "type": "nav_link", "settings": { "label": "How It Works", "link": "#tech" } },
+      { "type": "nav_link", "settings": { "label": "Results", "link": "#results" } },
+      { "type": "nav_link", "settings": { "label": "FAQ", "link": "#faq" } }
     ]
   }
 }

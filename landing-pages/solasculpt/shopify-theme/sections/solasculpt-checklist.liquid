@@ -1,0 +1,27 @@
+<section class="sec blush" aria-labelledby="ck-{{ section.id }}">
+  <div class="wrap">
+    <div class="head">
+      {%- if section.settings.kicker != blank %}<p class="kicker">{{ section.settings.kicker }}</p>{% endif -%}
+      <h2 id="ck-{{ section.id }}">{{ section.settings.heading }} <span class="hl">{{ section.settings.heading_2 }}</span></h2>
+    </div>
+    <ul class="chk">{%- for block in section.blocks -%}<li {{ block.shopify_attributes }}>{{ block.settings.text }}</li>{%- endfor -%}</ul>
+    {%- if section.settings.offer != blank %}<p class="chk-foot">{{ section.settings.offer }}</p>{% endif -%}
+    <div class="cta-row" style="margin-top:14px">{%- if section.settings.button_label != blank %}<a class="cta hot" href="#sola-cta">{{ section.settings.button_label }} →</a>{% endif -%}
+      {%- if section.settings.note != blank %}<br><span class="ship-pill">{{ section.settings.note }}</span>{% endif -%}</div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "SolaSculpt checklist",
+  "settings": [
+    { "type": "text", "id": "kicker", "label": "Kicker" },
+    { "type": "text", "id": "heading", "label": "Heading" },
+    { "type": "text", "id": "heading_2", "label": "Heading (highlighted part)" },
+    { "type": "text", "id": "offer", "label": "Offer line" },
+    { "type": "text", "id": "button_label", "label": "Button" },
+    { "type": "text", "id": "note", "label": "Note under the button" }
+  ],
+  "blocks": [ { "type": "item", "name": "Item", "settings": [ { "type": "text", "id": "text", "label": "Text" } ] } ],
+  "presets": [ { "name": "SolaSculpt checklist" } ]
+}
+{% endschema %}

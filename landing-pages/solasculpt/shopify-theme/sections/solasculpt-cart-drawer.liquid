@@ -1,13 +1,12 @@
 {%- comment -%}
-  SolaSculpt slide-out cart, modelled on Retro-pia's drawer: serif title + count pill, rewards journey bar,
-  line items with compare-at prices, "Others also bought these..." upsell carousel, total with savings pill.
+  SolaSculpt slide-out cart: title + count pill, rewards bar (free gel tubes), line items with compare-at prices, upsell carousel, total with savings pill.
   Rendered by Shopify and re-fetched with the Section Rendering API (/?sections=solasculpt-cart-drawer) after every cart change.
 {%- endcomment -%}
 {%- liquid
-  assign r1 = section.settings.reward_1_product | default: all_products['solasculpt-gift-strap']
-  assign r2 = section.settings.reward_2_product | default: all_products['solasculpt-gift-bag']
-  assign a1 = all_products['solasculpt-woven-camera-strap-leash'].selected_or_first_available_variant.id | default: 0
-  assign a2 = all_products['solasculpt-leather-camera-bag'].selected_or_first_available_variant.id | default: 0
+  assign r1 = section.settings.reward_1_product | default: all_products['solasculpt-gift-gel']
+  assign r2 = section.settings.reward_2_product | default: all_products['solasculpt-gift-gel']
+  assign a1 = all_products['solasculpt-pro-conductive-gel'].selected_or_first_available_variant.id | default: 0
+  assign a2 = all_products['solasculpt-pro-conductive-gel'].selected_or_first_available_variant.id | default: 0
   assign t1 = section.settings.reward_1_threshold | times: 100
   assign t2 = section.settings.reward_2_threshold | times: 100
 
@@ -28,7 +27,7 @@
   if section.settings.upsell_products != blank
     assign upsells = section.settings.upsell_products
   else
-    assign upsells = 'solasculpt-screen-free-camera,solasculpt-woven-camera-strap-leash,solasculpt-leather-camera-bag' | split: ','
+    assign upsells = 'solasculpt-pro-conductive-gel,solasculpt-4-in-1-body-system' | split: ','
   endif
 -%}
 <div class="cart-drawer" id="cart-drawer" hidden role="dialog" aria-modal="true" aria-labelledby="cart-h"
@@ -174,29 +173,29 @@
     { "type": "text", "id": "empty", "label": "Empty message", "default": "Your cart is currently empty." },
     { "type": "text", "id": "remove_label", "label": "Remove button (screen readers)", "default": "Remove" },
     { "type": "header", "content": "Rewards bar" },
-    { "type": "checkbox", "id": "show_rewards", "label": "Show rewards bar and add the free gifts", "default": true, "info": "The gifts are made free at checkout by the automatic discounts \"SolaSculpt reward: ...\" in Shopify Discounts. Turn those off too if you hide this." },
-    { "type": "number", "id": "reward_1_threshold", "label": "Reward 1: spend (dollars)", "default": 150 },
-    { "type": "product", "id": "reward_1_product", "label": "Reward 1: free product", "info": "Empty uses the hidden product \"Free Gift: SolaSculpt Woven Camera Strap Leash\"." },
-    { "type": "number", "id": "reward_2_threshold", "label": "Reward 2: spend (dollars)", "default": 250 },
-    { "type": "product", "id": "reward_2_product", "label": "Reward 2: free product", "info": "Empty uses the hidden product \"Free Gift: SolaSculpt Leather Camera Bag\"." },
-    { "type": "text", "id": "msg_1", "label": "Message before reward 1", "default": "Add [amount] to unlock a <strong>FREE Camera Strap Leash</strong>", "info": "[amount] is filled in automatically. Wrap words in <strong></strong> to bold them." },
-    { "type": "text", "id": "msg_2", "label": "Message after reward 1", "default": "<strong>Free Strap</strong> unlocked! Add [amount] for a <strong>FREE Leather Camera Bag</strong>" },
-    { "type": "text", "id": "msg_3", "label": "Message after reward 2", "default": "You unlocked <strong>both free gifts</strong>!" },
-    { "type": "text", "id": "label_1", "label": "Reward 1 label", "default": "Free Strap" },
-    { "type": "text", "id": "label_2", "label": "Reward 2 label", "default": "Free Bag" },
+    { "type": "checkbox", "id": "show_rewards", "label": "Show rewards bar and add the free gifts", "default": true, "info": "The free gel tubes are hidden $0 products added by the cart at each spend level." },
+    { "type": "number", "id": "reward_1_threshold", "label": "Reward 1: spend (dollars)", "default": 200 },
+    { "type": "product", "id": "reward_1_product", "label": "Reward 1: free product", "info": "Empty uses the hidden product \"Free Gift: SolaSculpt Pro Gel\"." },
+    { "type": "number", "id": "reward_2_threshold", "label": "Reward 2: spend (dollars)", "default": 300 },
+    { "type": "product", "id": "reward_2_product", "label": "Reward 2: free product", "info": "Empty uses the hidden product \"Free Gift: SolaSculpt Pro Gel\"." },
+    { "type": "text", "id": "msg_1", "label": "Message before reward 1", "default": "Add [amount] more to unlock a <strong>FREE extra Pro Gel tube!</strong>", "info": "[amount] is filled in automatically. Wrap words in <strong></strong> to bold them." },
+    { "type": "text", "id": "msg_2", "label": "Message after reward 1", "default": "Tier 1 unlocked! Add [amount] more for a <strong>2nd FREE Pro Gel!</strong>" },
+    { "type": "text", "id": "msg_3", "label": "Message after reward 2", "default": "Congratulations! You unlocked <strong>2 FREE Pro Gel tubes!</strong>" },
+    { "type": "text", "id": "label_1", "label": "Reward 1 label", "default": "Free Gel" },
+    { "type": "text", "id": "label_2", "label": "Reward 2 label", "default": "2nd Free Gel" },
     { "type": "text", "id": "gift_tag", "label": "Free gift tag", "default": "FREE GIFT" },
     { "type": "header", "content": "Upsells" },
     { "type": "checkbox", "id": "show_upsells", "label": "Show upsell carousel", "default": true },
-    { "type": "text", "id": "upsell_heading", "label": "Heading", "default": "Others also bought these..." },
-    { "type": "product_list", "id": "upsell_products", "label": "Products", "limit": 8, "info": "Empty shows the camera, strap leash and leather bag." },
+    { "type": "text", "id": "upsell_heading", "label": "Heading", "default": "Complete Your Routine" },
+    { "type": "product_list", "id": "upsell_products", "label": "Products", "limit": 8, "info": "Empty shows the gel refill and the kit." },
     { "type": "text", "id": "upsell_add", "label": "Add button", "default": "+ Add" },
-    { "type": "text", "id": "upsell_select", "label": "Colour dropdown placeholder", "default": "Select Color" },
-    { "type": "text", "id": "upsell_default_color", "label": "Camera colour selected by default", "default": "Midnight", "info": "Use the colour name exactly as in the product. Empty shows the placeholder." },
+    { "type": "text", "id": "upsell_select", "label": "Colour dropdown placeholder", "default": "Select" },
+    { "type": "text", "id": "upsell_default_color", "label": "Variant selected by default", "default": "", "info": "Use the colour name exactly as in the product. Empty shows the placeholder." },
     { "type": "header", "content": "Footer" },
     { "type": "text", "id": "total_label", "label": "Total label", "default": "Estimated Total" },
     { "type": "text", "id": "save_prefix", "label": "Savings pill prefix", "default": "SAVE" },
-    { "type": "text", "id": "checkout", "label": "Checkout button", "default": "Check Out" },
-    { "type": "text", "id": "note", "label": "Note under the button", "default": "Shipping, taxes, and discounts calculated at checkout." },
+    { "type": "text", "id": "checkout", "label": "Checkout button", "default": "CHECKOUT NOW" },
+    { "type": "text", "id": "note", "label": "Note under the button", "default": "Taxes and shipping calculated at checkout. 30-day trial." },
     { "type": "checkbox", "id": "show_payment_icons", "label": "Show payment icons", "default": true }
   ]
 }
