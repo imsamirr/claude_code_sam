@@ -60,3 +60,16 @@ Built 2026-12-02 with the `shopify-product-page` skill, starting from the Retra-
 - **Tagline:** "The Original 4-in-1" is Sculpiflex's exact tagline, so the page uses StefanBrain's "The 4-in-1 Daily Body Contouring System". The kit image box print uses it too.
 - **Device facts still needed** (nothing on the page states them): wavelengths, temperature, battery, FDA/Health Canada status (EMS and red light are Class II in the US), shipping times, support email.
 - **Leftover theme files:** the Dawn copy brought old Replo templates (`*.replo.*`). They're unused.
+
+## 2026-12-02 (round 2)
+
+- **Kit hero:** the gel tube now matches the standalone gel's glowing-sun design (`images/solasculpt-m-kit3.jpg`, gallery `g-kit`, Why It Works image).
+- **Videos:** 9 Veo 3.1 clips via Kie.ai (`tools/kie_video.py`, `videos-jobs.json`), silent web encodes in `videos/web/`.
+  - Product gallery: belly, thigh, arm and face videos (13 media in all). Tapping a video thumbnail plays it in the main frame.
+  - 4-in-1 panel: looping device animation (`shopify://files/videos/solasculpt-v-anim.mp4`).
+  - How to use: 4 looping step clips in the circles.
+- **Lab results section:** `sections/solasculpt-study.liquid`, laid out like Sculpiflex's "Tested. Measured.".
+  - It's in the template but disabled, and empty.
+  - It only shows when "Show section" is on and a result is filled in.
+  - It's for a real study of this device: results, study description, footnote and report-page images.
+- **All assets:** `solasculpt-assets.zip` (gitignored; images, full-res product PNGs, brand files, videos).
