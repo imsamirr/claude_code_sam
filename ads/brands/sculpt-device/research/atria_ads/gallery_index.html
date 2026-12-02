@@ -9,6 +9,7 @@
   --bg:#f5f7f7; --surface:#ffffff; --ink:#142022; --muted:#5b6a6c; --line:#dce3e4;
   --accent:#0d6e6a; --accent-ink:#ffffff; --accent-soft:#dcefed;
   --live:#1a7f37; --live-soft:#dcf3e2; --chip:#eef2f2; --frame:#18181b;
+  --pick:#7a1f3d; --pick-ink:#ffffff; --pick-soft:#f6e3e9;
   --display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
   --body:"Instrument Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
   --mono:"JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
@@ -16,11 +17,13 @@
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#0f1516; --surface:#162022; --ink:#e4ecec; --muted:#93a4a6; --line:#26393b;
   --accent:#4fc1b9; --accent-ink:#06201e; --accent-soft:#173836;
-  --live:#5bd17a; --live-soft:#173322; --chip:#1d2a2c; --frame:#0a0a0b; color-scheme:dark}}
+  --live:#5bd17a; --live-soft:#173322; --chip:#1d2a2c; --frame:#0a0a0b;
+  --pick:#ef8fb0; --pick-ink:#2a0b16; --pick-soft:#3a1a25; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#0f1516; --surface:#162022; --ink:#e4ecec; --muted:#93a4a6; --line:#26393b;
   --accent:#4fc1b9; --accent-ink:#06201e; --accent-soft:#173836;
-  --live:#5bd17a; --live-soft:#173322; --chip:#1d2a2c; --frame:#0a0a0b; color-scheme:dark}
+  --live:#5bd17a; --live-soft:#173322; --chip:#1d2a2c; --frame:#0a0a0b;
+  --pick:#ef8fb0; --pick-ink:#2a0b16; --pick-soft:#3a1a25; color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:14px;line-height:1.45}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
@@ -69,6 +72,20 @@ details .full{white-space:pre-line;margin-top:6px;max-height:280px;overflow:auto
 .links a,.links button{font:500 12px var(--body);color:var(--ink);background:var(--chip);border:1px solid var(--line);border-radius:6px;padding:5px 8px;text-decoration:none;cursor:pointer}
 .links a:hover,.links button:hover{border-color:var(--accent)}
 .idtxt{font-family:var(--mono);font-size:11px;color:var(--muted);padding:0 12px 12px;user-select:all;overflow-wrap:anywhere}
+.card.picked{border-color:var(--pick);box-shadow:0 0 0 2px var(--pick)}
+.pickbtn{margin:0 12px 10px;font:600 13px var(--body);border:1.5px solid var(--pick);color:var(--pick);background:transparent;border-radius:8px;padding:8px 10px;cursor:pointer;display:flex;justify-content:center;gap:6px}
+.pickbtn[aria-pressed="true"]{background:var(--pick);color:var(--pick-ink)}
+.pickbtn:disabled{opacity:.5;cursor:default}
+.nopicks .pickbtn,.nopicks .pickextra{display:none}
+.pickextra{padding:0 12px 12px;display:flex;flex-direction:column;gap:4px}
+.pickextra label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
+.pickextra textarea{font:inherit;font-size:13px;color:var(--ink);background:var(--pick-soft);border:1px solid var(--line);border-radius:8px;padding:7px 9px;min-height:56px;resize:vertical;width:100%}
+.pickextra .saved{font-size:11px;color:var(--muted);min-height:1em}
+.b.made{background:var(--pick);color:var(--pick-ink)}
+.picks{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;background:var(--pick-soft);border-radius:12px;padding:12px 14px}
+.picks strong{font-family:var(--display);font-size:18px;color:var(--pick)}
+.picks button{font:600 13px var(--body);background:var(--pick);color:var(--pick-ink);border:0;border-radius:8px;padding:7px 12px;cursor:pointer}
+.picks .msg{color:var(--muted);font-size:13px;flex:1 1 260px;min-width:0}
 .more{display:flex;justify-content:center;margin-top:22px}
 .more button{font:600 14px var(--body);background:var(--accent);color:var(--accent-ink);border:0;border-radius:8px;padding:10px 18px;cursor:pointer}
 .empty,.loading{color:var(--muted);padding:40px 0;text-align:center}
@@ -82,6 +99,7 @@ details .full{white-space:pre-line;margin-top:6px;max-height:280px;overflow:auto
   <h1>Sculpt Competitor Ad Library</h1>
   <p class="lede">Every Meta ad from <b>15 competitors' pages</b> that ran <b>15 days or longer</b>, pulled from Atria on 2 Dec 2026. Each card is one creative: copies of the same image or video are merged, and the card shows the longest run. INIA, Lifepro and Revomadic also sell face devices, vibration plates and walking pads; those ads are hidden until you pick <b>Everything they sell</b>.</p>
   <div class="brands" id="brands"></div>
+  <div class="picks" id="picks"><strong id="pickcount">0 picked</strong><button type="button" id="showpicks">Show my picks</button><span class="msg" id="pickmsg">Tap <b>Pick for SolaSculpt</b> on any ad you want turned into a SolaSculpt static. Add a note on what to borrow. Claude reads your picks when you ask for the statics.</span></div>
   <p class="note">Atria has no public web link per ad, so each card gives the Atria ad ID (paste it into Atria search), the Meta Ad Library page, and Atria's stored preview image and video file.</p>
 </div></header>
 
@@ -91,6 +109,7 @@ details .full{white-space:pre-line;margin-top:6px;max-height:280px;overflow:auto
   <div class="f"><label id="fmtl">Format</label><div class="seg" id="fmt" role="group" aria-labelledby="fmtl">
     <button data-v="" aria-pressed="true">All</button><button data-v="Static" aria-pressed="false">Static</button><button data-v="Video" aria-pressed="false">Video</button></div></div>
   <div class="f"><label for="status">Status</label><select id="status"><option value="">Active + ended</option><option value="1">Active now</option><option value="0">Ended</option></select></div>
+  <div class="f"><label for="show">Picks</label><select id="show"><option value="">All ads</option><option value="picked">Picked only</option><option value="unpicked">Not picked</option></select></div>
   <div class="f"><label for="scope">Products shown</label><select id="scope"><option value="1">Body &amp; skin devices</option><option value="">Everything they sell</option></select></div>
   <div class="f"><label for="prod">Product</label><select id="prod"><option value="">All products</option></select></div>
   <div class="f"><label for="mindays">Min days</label><input id="mindays" type="number" min="15" step="5" value="15"></div>
@@ -108,7 +127,8 @@ details .full{white-space:pre-line;margin-top:6px;max-height:280px;overflow:auto
 const PAGE=60, COLS=10;
 let ALL=[], VIEW=[], shown=0, spriteRows={};
 const $=id=>document.getElementById(id);
-const st={q:"",comp:"",fmt:"",status:"",prod:"",min:15,sort:"days",scope:"1"};
+const st={q:"",comp:"",fmt:"",status:"",prod:"",min:15,sort:"days",scope:"1",show:""};
+let picks=new Map(), pickDb=null, canPick=false;
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fmtDate=d=>d?new Date(d+"T00:00:00Z").toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric",timeZone:"UTC"}):"";
 async function load(){
@@ -131,7 +151,7 @@ function buildFilters(){
 }
 function apply(){
   const q=st.q.trim().toLowerCase();
-  VIEW=ALL.filter(a=>(!st.comp||a.competitor===st.comp)&&(!st.fmt||a.format===st.fmt)&&(st.status===""||String(+a.active)===st.status)&&(!st.prod||a.product===st.prod)&&(!st.scope||a.rel===1)&&a.days>=st.min&&(!q||a._s.includes(q)));
+  VIEW=ALL.filter(a=>(!st.comp||a.competitor===st.comp)&&(!st.fmt||a.format===st.fmt)&&(st.status===""||String(+a.active)===st.status)&&(!st.prod||a.product===st.prod)&&(st.show==="picked"||((!st.scope||a.rel===1)&&a.days>=st.min))&&(!st.show||(st.show==="picked")===picks.has(a.id))&&(!q||a._s.includes(q)));
   const k={days:(a,b)=>b.days-a.days,new:(a,b)=>(b.start||"").localeCompare(a.start||""),ads:(a,b)=>b.n_ads-a.n_ads||b.days-a.days}[st.sort];
   VIEW.sort(k);
   document.querySelectorAll(".brand").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.n===st.comp)));
@@ -148,9 +168,9 @@ function thumbStyle(a){
 }
 function card(a){
   const vid=a.format==="Video";
-  return `<article class="card">
+  return `<article class="card${picks.has(a.id)?" picked":""}" data-id="${esc(a.id)}">
   <a class="thumb" href="${esc(a.preview)}" target="_blank" rel="noopener" style="${thumbStyle(a)}" aria-label="Open preview image">
-    <div class="badges"><span class="b">${a.format}${vid&&a.dur?" · "+a.dur+"s":""}</span>${a.active?'<span class="b live">ACTIVE</span>':""}${a.n_ads>1?`<span class="b">${a.n_ads} ads</span>`:""}</div>
+    <div class="badges"><span class="b">${a.format}${vid&&a.dur?" · "+a.dur+"s":""}</span>${a.active?'<span class="b live">ACTIVE</span>':""}${a.n_ads>1?`<span class="b">${a.n_ads} ads</span>`:""}<span class="b made"${picks.get(a.id)?.made?"":" hidden"}>STATIC MADE</span></div>
     <span class="days">${a.days} days</span>
   </a>
   <div class="body">
@@ -160,6 +180,8 @@ function card(a){
     ${a.body&&a.body.length>220?`<details><summary>Full copy</summary><div class="full">${esc(a.body)}</div></details>`:""}
     <div class="meta"><span>${fmtDate(a.start)} → ${fmtDate(a.end)}</span><span>${esc(a.page)}</span>${a.copies>1?`<span>${a.copies} copy variants</span>`:""}</div>
   </div>
+  <button type="button" class="pickbtn" data-pick="${esc(a.id)}" aria-pressed="${picks.has(a.id)}"${canPick?"":" disabled"}>${picks.has(a.id)?"✓ Picked for SolaSculpt":"Pick for SolaSculpt"}</button>
+  <div class="pickextra"${picks.has(a.id)?"":" hidden"}><label for="note-${esc(a.id)}">Notes for this static</label><textarea id="note-${esc(a.id)}" data-note="${esc(a.id)}" placeholder="What to borrow: layout, hook, offer, angle…"${canPick?"":" disabled"}>${esc(picks.get(a.id)?.note||"")}</textarea><span class="saved" aria-live="polite"></span></div>
   <div class="links">
     <a href="${esc(a.meta)}" target="_blank" rel="noopener">Meta Ad Library ↗</a>
     ${vid&&a.video?`<a href="${esc(a.video)}" target="_blank" rel="noopener">Play video ↗</a>`:`<a href="${esc(a.preview)}" target="_blank" rel="noopener">Full image ↗</a>`}
@@ -185,10 +207,64 @@ $("grid").addEventListener("click",async e=>{
 let qt; $("q").oninput=e=>{clearTimeout(qt); qt=setTimeout(()=>{st.q=e.target.value; apply();},200)};
 $("comp").onchange=e=>{st.comp=e.target.value; apply()};
 $("status").onchange=e=>{st.status=e.target.value; apply()};
+$("show").onchange=e=>{st.show=e.target.value; apply()};
+$("showpicks").onclick=()=>{st.show="picked"; $("show").value="picked"; apply(); $("grid").scrollIntoView({behavior:"smooth"})};
 $("scope").onchange=e=>{st.scope=e.target.value; apply()};
 $("prod").onchange=e=>{st.prod=e.target.value; apply()};
 $("sort").onchange=e=>{st.sort=e.target.value; apply()};
 $("mindays").onchange=e=>{st.min=Math.max(15,+e.target.value||15); e.target.value=st.min; apply()};
 $("fmt").onclick=e=>{const b=e.target.closest("button"); if(!b)return; st.fmt=b.dataset.v; [...$("fmt").children].forEach(x=>x.setAttribute("aria-pressed",String(x===b))); apply()};
-load().catch(()=>{$("loading").textContent="The ad list didn't load. Reload the page to try again."});
+const BY=new Map();
+function syncCard(el){
+  const id=el.dataset.id, p=picks.get(id), on=!!p;
+  el.classList.toggle("picked",on);
+  const b=el.querySelector(".pickbtn"); b.setAttribute("aria-pressed",String(on)); b.textContent=on?"✓ Picked for SolaSculpt":"Pick for SolaSculpt"; b.disabled=!canPick;
+  const x=el.querySelector(".pickextra"); x.hidden=!on;
+  const t=x.querySelector("textarea"); t.disabled=!canPick; if(document.activeElement!==t) t.value=p?.note||"";
+  el.querySelector(".b.made").hidden=!p?.made;
+}
+function renderPicks(){
+  const n=picks.size, made=[...picks.values()].filter(p=>p.made).length;
+  $("pickcount").textContent=`${n} picked${made?` · ${made} made`:""}`;
+  document.querySelectorAll(".card[data-id]").forEach(syncCard);
+}
+function pickMsg(t){$("pickmsg").textContent=t}
+$("grid").addEventListener("click",async e=>{
+  const b=e.target.closest("button[data-pick]"); if(!b||!pickDb||!canPick) return;
+  const id=b.dataset.pick, a=BY.get(id), ref=pickDb.collection("picks").doc(id);
+  b.disabled=true;
+  try{
+    if(picks.has(id)) await ref.delete();
+    else await ref.set({id:a.id,competitor:a.competitor,page:a.page,format:a.format,product:a.product||"",title:a.title||"",body:(a.body||"").slice(0,1500),days:a.days,active:!!a.active,preview:a.preview||"",video:a.video||"",meta:a.meta,link:a.link||"",note:"",made:false,pickedAt:new Date().toISOString()});
+  }catch(err){pickMsg(err?.code==="quota_exceeded"?"The picks list is full. Unpick a few ads, then try again.":"That pick didn't save. Check your connection and tap it again.");}
+  b.disabled=false;
+});
+const noteTimers={};
+$("grid").addEventListener("input",e=>{
+  const t=e.target.closest("textarea[data-note]"); if(!t||!pickDb) return;
+  const id=t.dataset.note, s=t.parentElement.querySelector(".saved"); s.textContent="Saving…";
+  clearTimeout(noteTimers[id]);
+  noteTimers[id]=setTimeout(async()=>{
+    try{ if(picks.has(id)){ await pickDb.collection("picks").doc(id).update({note:t.value.slice(0,2000)}); s.textContent="Saved"; } }
+    catch{ s.textContent="Not saved. Type again to retry."; }
+  },700);
+});
+async function initPicks(){
+  const db=await window.claude?.use?.("db");
+  if(!db){ document.body.classList.add("nopicks"); $("showpicks").hidden=true; pickMsg("Picking works when you open this page on claude.ai, signed in. Here you can still browse every ad."); return; }
+  pickDb=db;
+  const user=await window.claude.use("user");
+  const can=user?await user.can("data.write"):null;
+  canPick=can!==false;
+  if(!canPick) pickMsg("You can see the picks, but only people with edit access can pick ads.");
+  let first=true;
+  const timer=setTimeout(()=>{ if(first) pickMsg("Picks can't be reached right now. Your picks will appear when the connection comes back."); },10000);
+  db.collection("picks").onSnapshot(snap=>{
+    picks=new Map(snap.docs.map(d=>[d.id,d.data()]));
+    if(!snap.metadata.fromCache){ clearTimeout(timer); if(first&&canPick) pickMsg("Tap Pick for SolaSculpt on any ad you want turned into a SolaSculpt static. Add a note on what to borrow. Claude reads your picks when you ask for the statics."); first=false; }
+    renderPicks();
+    if(st.show) apply();
+  },err=>{ clearTimeout(timer); pickMsg("Picks stopped updating. Reload the page to see the latest."); });
+}
+load().then(()=>{ ALL.forEach(a=>BY.set(a.id,a)); initPicks(); }).catch(()=>{$("loading").textContent="The ad list didn't load. Reload the page to try again."});
 </script>

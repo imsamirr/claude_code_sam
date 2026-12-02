@@ -12,3 +12,10 @@ Notes:
 - Atria has no public per-ad web URL; use the Atria ad ID in Atria search, or the Meta Ad Library link.
 - "Days running" is Atria's count for that ad. Static = image ads incl. dynamic-creative (DCO) image ads.
 - Product tags for INIA, Lifepro and Revomadic are keyword-based from the landing URL and copy; mixed-product ads can be tagged wrong.
+
+## SolaSculpt picks
+The gallery has a "Pick for SolaSculpt" button and a notes box on every ad. Picks are stored in the
+artifact's database, collection `picks` (doc id = Atria ad id; fields: competitor, format, title, body,
+preview, video, meta, link, days, note, made, pickedAt). Read them with ArtifactData `list` on
+https://claude.ai/artifact/8mQcuN2GE5uFVzm9MNEKYa; set `made: true` on a pick once its static is
+rendered, and the card shows "STATIC MADE".
