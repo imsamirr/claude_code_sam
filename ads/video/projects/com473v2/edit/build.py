@@ -1,5 +1,5 @@
-"""COM473S renderer (song-led cartoon ad). Run from the project folder:
-    python edit/build.py H1 [--preview]      -> out/COM473S_H1.mp4 (then edit/finish.py masters it)
+"""COM473V2 renderer (song-led cartoon ad). Run from the project folder:
+    python edit/build.py H1 [--preview]      -> out/COM473V2_H1.mp4 (then edit/finish.py masters it)
     python edit/build.py H1 --table           -> prints the shot table only (durations, sources) for checking before a render
 The picture follows the song: every shot starts on a lyric phrase (edl473song.py). Captions are the lyrics (white outlined words, as in the reference)."""
 import difflib, json, math, os, re, subprocess, sys
@@ -114,7 +114,10 @@ def still_src(name):
     im.save(out); return str(out)
 
 def render_shot(k, s, preview):
-    t0, t1, spec, o, _ = s; n = round((t1 - t0) * FPS); d = n / FPS; out = B / "shots" / f"{k:03d}.mp4"
+    t0, t1, spec, o, _ = s; n = round((t1 - t0) * FPS); d = n / FPS
+    import hashlib                                  # shots are cached by content, so the shared body is rendered once for all hooks
+    out = B / "shots" / (hashlib.md5(repr((spec, sorted(o.items(), key=str), n, preview, E.PAINT.get(spec[1] if spec[0] == "s" else "", ""))).encode()).hexdigest()[:16] + ".mp4")
+    if out.exists() and out.stat().st_size > 1000: return out
     grey = "" if o.get("colour") else ",hue=s=0"
     enc = ["-r", str(FPS), "-frames:v", str(n), "-an", "-c:v", "libx264", "-preset", "veryfast" if preview else "medium", "-crf", "20" if preview else "14", "-pix_fmt", "yuv420p", str(out)]
     if spec[0] == "v" and not (P / "gen" / f"V_{spec[1]}.mp4").exists():      # clip not generated (yet): hold its keyframe instead
@@ -184,7 +187,7 @@ def write_ass(h, tl, sh, caps):
 def write_srt(h, caps):
     def ts(t):
         hh, r = divmod(t, 3600); m, s = divmod(r, 60); return f"{int(hh):02d}:{int(m):02d}:{s:06.3f}".replace(".", ",")
-    (P / "out" / f"COM473S_{h}.srt").write_text("".join(f"{k + 1}\n{ts(a)} --> {ts(b)}\n{t}\n\n" for k, (a, b, t) in enumerate(caps)))
+    (P / "out" / f"COM473V2_{h}.srt").write_text("".join(f"{k + 1}\n{ts(a)} --> {ts(b)}\n{t}\n\n" for k, (a, b, t) in enumerate(caps)))
 
 def audio(h, tl):
     out = B / f"{h}_audio.wav"; hd = tl["T0"]; bd = E.BODY_OUT - E.BODY_IN; x = 0.06
@@ -214,8 +217,8 @@ if __name__ == "__main__":
     caps = caption_groups(tl, sh); ass = write_ass(h, tl, sh, caps); write_srt(h, caps); wav = audio(h, tl)
     files = [render_shot(k, s, preview) for k, s in enumerate(sh)]
     (B / f"{h}_list.txt").write_text("".join(f"file '{f.resolve()}'\n" for f in files))
-    raw = P / "out" / f"COM473S_{h}.mp4"
-    vf = f"noise=alls=6:allf=t,ass={ass}:fontsdir=/usr/share/fonts/opentype/inter"
-    run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(B / f"{h}_list.txt"), "-i", str(wav), "-vf", vf, "-c:v", "libx264", "-preset", "veryfast" if preview else "slow",
-         "-crf", "23" if preview else "17", "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(raw)])
+    raw = P / "out" / f"COM473V2_{h}.mp4"
+    vf = f"noise=alls=4:allf=t,ass={ass}:fontsdir=/usr/share/fonts/opentype/inter"
+    run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(B / f"{h}_list.txt"), "-i", str(wav), "-vf", vf, "-c:v", "libx264", "-preset", "veryfast" if preview else "medium",
+         "-crf", "23" if preview else "19", "-maxrate", "16M", "-bufsize", "32M", "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(raw)])
     print("wrote", raw)

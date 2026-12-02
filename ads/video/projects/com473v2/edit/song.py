@@ -1,4 +1,4 @@
-"""Suno (via Kie market API) for the COM473S song.  Run from the project folder.
+"""Suno (via Kie market API) for the COM473V2 song.  Run from the project folder.
     python edit/song.py gen <name> <lyrics.txt> [persona_id]     -> song/<name>_0.mp3, _1.mp3 + song/<name>.json (task, ids, credits)
     python edit/song.py persona <name> <track_index> <start> <end> -> prints persona id, saved in song/persona.json
 Docs: https://docs.kie.ai/suno-api/generate-music (model ai-music-api/generate, input.model V6, custom_mode, lyrics, style)."""

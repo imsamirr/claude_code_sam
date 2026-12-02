@@ -1,4 +1,4 @@
-# COM473S copy record
+# COM473V2 copy record
 
 - Lyrics: the strategist's script from the Notion brief, word for word (three hooks, twelve rows). User, 2026-12-02: "Make sure to follow the script completely. Its ok if we broke some claims rules". Files: song/lyrics_body.txt, song/lyrics_h1.txt, h2, h3. Only change for the song tool: numbers written as words, "HSA or FSA" spelled "H S A or F S A" so it is sung letter by letter.
 - Hook labels and in-scene headlines: the brief's own (WHY 1960s NURSES DID NOT WEAR FOAM / WHY SQUISHY FOAM FAILS BY 2 PM / TRACK FOAM IS RUINING NURSE FEET; ARCH SUPPORT THAT HOLDS ITS SHAPE; WIDE TOE-BOX & NON-SLIP GRIP; 60% OFF).

@@ -1,4 +1,4 @@
-"""COM473S scene direction (Claude). Writes gen/jobs_kf.json (keyframes) and gen/jobs_vid.json (clips).
+"""COM473V2 scene direction (Claude). Writes gen/jobs_kf.json (keyframes) and gen/jobs_vid.json (clips).
 Models per animation_kie.md v2 item 7: keyframes Nano Banana 2 1K (8 cr); face shots Veo 3.1 Lite 720p (30); no-face shots wan/2-6-flash 5 s (20); the rest are stills / pose pairs."""
 import json
 CS = "gen/cs_cast.png"; SHOE = "../../../brands/comfortwear/reference/shoe_black_white.png"   # paths relative to the project folder (run from there)
@@ -84,8 +84,7 @@ F = [
  ("b4a", "The doctor taps his pointer on the drawing of the foot on the mattress; the drawn foot sinks slowly deeper into the mattress; he turns to us, shrugs and shakes his head."),
  ("b6a", "A spotlight sweeps onto the pedestal; the doctor gestures grandly at the black-and-white sneaker like a magician, sparkles twinkle around it; then he gives a big thumbs-up and bounces on his toes, beaming."),
  ("b7a", "The nurse tap-dances joyfully past the counter, kicking her feet and swinging her arms, musical notes floating up; the two nurses behind the counter clap in rhythm."),
-#("b7c" as a still: budget)
-# ("b7c", "The nurse strides forward fresh and springy, waving her clipboard; the two exhausted nurses on the bench turn their heads to follow her, jaws dropping; she gives them a wink."),
+ ("b7c", "The nurse strides forward fresh and springy, waving her clipboard; the two exhausted nurses on the bench turn their heads to follow her, jaws dropping; she gives them a wink."),
  ("b8l", "The locker door swings open and the heap of pointed running sneakers keeps tumbling out onto the floor around the nurse's feet; she looks down, then looks at us and shrugs with both palms up."),
  ("b12a", "The nurse dances a happy two-step on the stage and points straight down with both index fingers again and again in rhythm, winking and grinning."),
 ]
@@ -100,6 +99,23 @@ W = [
  ("b9a", "The five little toe characters inside the wide knit front wiggle, stretch their arms and wave happily; the knit front stretches gently outward and relaxes."),
  ("b7d", "The row of legs dances a chorus-line kick step in perfect rhythm, kicking left then right, musical notes bouncing above."),
  ("b9b", "The shoe steps onto the wet tile and grips firmly without sliding, little grip marks flashing; the hand tugs the heel pull tab up twice."),
+]
+vj = [{"id": "V_" + i, "kind": "video", "model": "veo3_lite", "duration": 8, "resolution": "720p", "first": "@K_" + i, "prompt": p + VS} for i, p in F]
+vj += [{"id": "V_" + i, "kind": "video", "model": "wan/2-6-flash-image-to-video", "first": "@K_" + i, "prompt": p + VS.replace(" quiet ambient sound only, no speech, no voices.", ""),
+        "input": {"image_urls": ["@first"], "duration": "5", "resolution": "720p", "audio": False, "multi_shots": False}} for i, p in W]
+json.dump(vj, open("gen/jobs_vid.json", "w"), indent=1); print(len(vj), "clips")
+
+# Second animation pass (user, 2026-12-02: cartoon ads may go up to 2,000 credits for a clear quality gain): the hook scenes and four body scenes that were held stills now move.
+F += [
+ ("h1b", "The tall nurse strides briskly down the long corridor toward us with her tray, head bobbing, sturdy lace-up shoes stepping firmly; the dotted trail of footprints grows behind her; she gives a cheerful nod."),
+ ("h2c", "The matron swings the big hand bell back and forth, ringing it; the three nurses snap to attention, eyes wide, then all look toward us."),
+ ("h2a", "The nurse floats and bobs gently up and down on the two little fluffy clouds under her squishy sneakers, arms out, smiling blissfully; the clock ticks."),
+ ("h2b", "The nurse wobbles on the hard floor, knees bending, heels thumping down again with little impact stars; she grabs the desk with one hand and winces."),
+ ("h3b", "The line of nurses marches past the bin in rhythm, each tossing a pair of puffy foam sneakers over her shoulder into the overflowing bin; sneakers fly through the air."),
+ ("b6n", "The smiling sun rises higher and beams, rays pulsing; the nurse jumps for joy with both arms up and the doctor tips his head mirror like a hat and bounces on his toes."),
+ ("b4c", "The nurse on the fitting bench hugs the pillow and sways blissfully with eyes closed, sinking her feet into the squishy sneakers; little feathers drift down around her feet."),
+ ("b2a", "The four working women at the bus stop bob gently in rhythm; they all look down at their puffy foam sneakers, lift one foot each to show them, and nod to each other."),
+ ("b10c", "The four working women sway side to side in rhythm, smiling; each lifts one foot to show off her black-and-white slip-on sneaker; the nurse waves at us."),
 ]
 vj = [{"id": "V_" + i, "kind": "video", "model": "veo3_lite", "duration": 8, "resolution": "720p", "first": "@K_" + i, "prompt": p + VS} for i, p in F]
 vj += [{"id": "V_" + i, "kind": "video", "model": "wan/2-6-flash-image-to-video", "first": "@K_" + i, "prompt": p + VS.replace(" quiet ambient sound only, no speech, no voices.", ""),
