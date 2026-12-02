@@ -1,0 +1,428 @@
+<title>Sculpt Device Niche Research</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column (~860px) under a sticky section bar; quotes as an inset wall; tables scroll inside their own box. */
+:root{
+  --bg:#f6f5f7; --surface:#ffffff; --ink:#1d1b22; --muted:#5f5a68; --line:#e2dee7;
+  --accent:#b3261e; --accent-soft:#fbe9e7; --quote:#f1eef4;
+  --ok:#2e7d4f; --ok-soft:#e5f3ea; --warn:#9a6a00; --warn-soft:#fbf1da; --hot:#b3261e; --hot-soft:#fbe4e1;
+  --display:"Bricolage Grotesque", "Inter", system-ui, sans-serif;
+  --body:"Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#141218; --surface:#1d1a22; --ink:#ece8f1; --muted:#a59fae; --line:#322d39;
+  --accent:#ff7a6e; --accent-soft:#3a1d1b; --quote:#221e28;
+  --ok:#7fd3a1; --ok-soft:#173023; --warn:#f0c463; --warn-soft:#33290f; --hot:#ff8a7f; --hot-soft:#3a1c1a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#141218; --surface:#1d1a22; --ink:#ece8f1; --muted:#a59fae; --line:#322d39;
+  --accent:#ff7a6e; --accent-soft:#3a1d1b; --quote:#221e28;
+  --ok:#7fd3a1; --ok-soft:#173023; --warn:#f0c463; --warn-soft:#33290f; --hot:#ff8a7f; --hot-soft:#3a1c1a; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:15px/1.6 var(--body)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
+a{color:var(--accent)}
+.wrap{max-width:880px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header.top{padding-block:40px 24px}
+.eyebrow{font:500 12px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,46px)/1.08 var(--display);letter-spacing:-.02em;margin:10px 0 12px;text-wrap:balance}
+h1 .nm{color:var(--accent)}
+.lede{font-size:17px;color:var(--muted);max-width:64ch;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{font:500 12px/1 var(--mono);padding:7px 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted)}
+
+nav.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--surface);border-block:1px solid var(--line)}
+nav.bar .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-block:8px}
+nav.bar a{flex:none;font:500 13px/1 var(--body);color:var(--muted);text-decoration:none;padding:8px 10px;border-radius:8px}
+nav.bar a:hover,nav.bar a:focus-visible{background:var(--accent-soft);color:var(--accent);outline:none}
+
+main section{padding-block:36px 8px;scroll-margin-top:64px}
+h2{font:700 26px/1.2 var(--display);letter-spacing:-.01em;margin:0 0 6px;text-wrap:balance}
+h2 + .sub{color:var(--muted);margin:0 0 20px;max-width:66ch}
+h3{font:600 17px/1.3 var(--display);margin:26px 0 8px}
+p,li{max-width:68ch}
+ul,ol{padding-left:20px;margin:8px 0}
+li{margin:4px 0}
+
+.findings{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:f}
+.findings li{counter-increment:f;display:grid;grid-template-columns:36px 1fr;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;max-width:none}
+.findings li::before{content:counter(f);font:700 18px/1 var(--display);color:var(--accent);padding-top:3px}
+.findings b{color:var(--ink)}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:8px 0 20px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.stat .v{font:700 28px/1.1 var(--display);color:var(--accent);font-variant-numeric:tabular-nums}
+.stat .l{font-size:13px;color:var(--muted);margin-top:4px}
+.stat .s{font:400 11px/1.4 var(--mono);color:var(--muted);margin-top:6px}
+
+.trend{display:grid;gap:8px;margin:12px 0 6px}
+.trow{display:grid;grid-template-columns:150px 1fr 58px;gap:10px;align-items:center;font-size:13px}
+.track{height:12px;background:var(--quote);border-radius:6px;overflow:hidden}
+.fill{height:100%;background:var(--accent);border-radius:6px}
+.fill.flat{background:var(--muted);opacity:.5}
+.trow .x{font:500 12px/1 var(--mono);text-align:right;font-variant-numeric:tabular-nums}
+.note{font-size:13px;color:var(--muted)}
+
+.personas{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.persona{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;min-width:0;display:flex;flex-direction:column;gap:8px}
+.persona .tag{font:500 11px/1 var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--accent)}
+.persona h3{margin:0;font-size:18px}
+.persona p{margin:0;font-size:14px}
+.persona .who{color:var(--muted);font-size:13px}
+.persona blockquote{margin:4px 0 0;padding:10px 12px;background:var(--quote);border-radius:8px;font-size:13.5px;font-style:italic}
+
+.quotes{columns:2 300px;column-gap:14px}
+.q{break-inside:avoid;margin:0 0 14px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.q p{margin:0;font-size:15px;line-height:1.55}
+.q cite{display:block;margin-top:8px;font:400 11.5px/1.4 var(--mono);color:var(--muted);font-style:normal}
+.q.big p{font:500 18px/1.45 var(--display)}
+
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface);margin:10px 0 18px}
+table{border-collapse:collapse;width:100%;font-size:13.5px;min-width:620px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font:600 12px/1.3 var(--body);color:var(--muted);text-transform:uppercase;letter-spacing:.04em;background:var(--quote)}
+tr:last-child td{border-bottom:0}
+td b{font-weight:600}
+
+.pill{display:inline-block;font:600 11px/1 var(--mono);padding:5px 8px;border-radius:999px;white-space:nowrap}
+.p-open{background:var(--ok-soft);color:var(--ok)}
+.p-med{background:var(--warn-soft);color:var(--warn)}
+.p-crowd{background:var(--hot-soft);color:var(--hot)}
+
+.rank{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.rank li{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 16px;max-width:none}
+.rank li b{display:block;font-family:var(--display);font-size:16px;margin-bottom:2px}
+.rank li span{font-size:14px;color:var(--muted)}
+.rank li q{display:block;margin-top:6px;font-style:italic;font-size:13.5px;color:var(--ink)}
+
+.comp{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:14px 0}
+.comp h3{margin-top:0;font-size:20px}
+.kv{display:grid;grid-template-columns:130px 1fr;gap:6px 14px;font-size:14px;margin:8px 0 12px}
+.kv dt{color:var(--muted);font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;padding-top:2px}
+.kv dd{margin:0;min-width:0}
+.hooks{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:8px}
+.hooks li{max-width:none;padding:10px 12px;background:var(--quote);border-radius:8px;font-size:14px}
+.hooks code{display:block;font:400 11px/1.4 var(--mono);color:var(--muted);margin-top:4px}
+code{font-family:var(--mono);font-size:12px}
+
+.callout{border:1px solid var(--accent);background:var(--accent-soft);border-radius:10px;padding:14px 16px;margin:14px 0}
+.callout b{color:var(--accent)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;min-width:0}
+.box h3{margin-top:0}
+.box ul{margin:0}
+footer{padding-block:40px 60px;color:var(--muted);font-size:13px}
+@media (max-width:520px){.trow{grid-template-columns:110px 1fr 48px}.kv{grid-template-columns:1fr}.kv dt{padding-top:6px}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+html{scroll-behavior:smooth}
+</style>
+
+<header class="top"><div class="wrap">
+  <div class="eyebrow">Launch research · 2 Dec 2026 · research only, no ad copy</div>
+  <h1>Heat + Cupping + <span class="nm">Red Light</span> + Microcurrent: who buys it, what hurts, who's selling it</h1>
+  <p class="lede">A deep read of the body-device niche that Sculpiflex and Revomadic sell into: the buyers, what loose skin, stretch marks and cellulite feel like to live with, what people hate about these devices, and which angles competitors are running.</p>
+  <div class="meta">
+    <span class="chip">StefanBrain research run</span><span class="chip">Reddit · ~55 threads · 300+ quotes</span><span class="chip">Amazon · 26 listings · 135 quotes</span><span class="chip">YouTube / TikTok / Trustpilot · 2,550 comments</span><span class="chip">Meta ads via Atria + Swipes · 22 brands</span>
+  </div>
+</div></header>
+
+<nav class="bar" aria-label="Sections"><div class="wrap">
+  <a href="#bottom-line">Bottom line</a><a href="#market">Market</a><a href="#buyers">Buyers</a><a href="#emotions">Emotions</a><a href="#tried">Already tried</a><a href="#complaints">Complaints</a><a href="#pain">Pain side</a><a href="#competitors">Competitors</a><a href="#angles">Angle map</a><a href="#launch">Launch takeaways</a><a href="#claims">Claims</a><a href="#caveats">Caveats</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="bottom-line">
+  <h2>The bottom line</h2>
+  <p class="sub">Eight things to know if you read nothing else.</p>
+  <ol class="findings">
+    <li><div><b>The buyer is "I lost the weight but my skin didn't come with me."</b> Mostly women aged 40–70, often mothers and grandmothers. They lost 25–80 lb on Zepbound, Mounjaro, Wegovy or Ozempic, or 100+ lb after bariatric surgery. Their loose skin is on the arms, belly, thighs and neck. They are afraid of surgery, can't justify $10–20k for it, and are done with creams.</div></li>
+    <li><div><b>That group is growing fast.</b> 11% of US adults are on a GLP-1 right now, up from 3% in 2024. Searches for "loose skin" have doubled, and 82% of plastic surgeons now get GLP-1 consults.</div></li>
+    <li><div><b>No device owns "loose skin after GLP-1".</b> Sculpiflex uses Ozempic only as a weight-loss comparison ("Ozempic-Free Weight Loss 😂"). The post-GLP-1 loose-skin story is run by oils, leggings and creams, plus one red-light belt.</div></li>
+    <li><div><b>Sculpiflex leads the niche, and its weak point is trust.</b> It runs about 2,800 active ads and gets about 505K visits a month. It also has a made-up "Dr. Christy Matis", a pre-ticked gel subscription, returns that go to Italy, and wild claims. Its top ads are answers to "is it a scam?" comments.</div></li>
+    <li><div><b>Revomadic owns pain and knots and has given up on skin.</b> Nobody sells one device for both "my body looks wrong" and "my body hurts".</div></li>
+    <li><div><b>The #1 product complaint is suction that dies within 1–4 weeks.</b> Next come bruising, features that "feel fake", not being able to reach the release on your own back, and no customer support.</div></li>
+    <li><div><b>The #1 marketing objection is disbelief.</b> People see fake reviews, fake before-and-afters, and "$15 on Temu". They go from a Facebook ad straight to Reddit to check, and one honest unsponsored reviewer stopped buyers cold.</div></li>
+    <li><div><b>Claims are a legal risk.</b> Only the vacuum-massage part has any FDA footing, and only for a temporary improvement in how cellulite looks. In August 2026 the FDA sent a warning letter to a body-device brand over "reduce cellulite appearance" claims.</div></li>
+  </ol>
+</section>
+
+<section id="market">
+  <h2>Market size and timing</h2>
+  <p class="sub">The GLP-1 wave created a large group of people stuck between creams that don't work and surgery they can't afford.</p>
+  <div class="stats">
+    <div class="stat"><div class="v">11%</div><div class="l">of US adults on a GLP-1 now (15% ever)</div><div class="s">Gallup, Jun 2026 · 3% in 2024</div></div>
+    <div class="stat"><div class="v">82%</div><div class="l">of plastic surgeons get GLP-1 consult requests</div><div class="s">ASPS 2025</div></div>
+    <div class="stat"><div class="v">$7k–$19k</div><div class="l">panniculectomy to lower body lift</div><div class="s">CareCredit averages · full body $40–80k</div></div>
+    <div class="stat"><div class="v">80–90%</div><div class="l">of post-pubertal women have cellulite</div><div class="s">Am J Clin Dermatol review</div></div>
+  </div>
+  <h3>US Google search interest, 5-year change</h3>
+  <div class="trend" role="list">
+    <div class="trow" role="listitem"><span>red light therapy</span><div class="track"><div class="fill" style="width:100%"></div></div><span class="x">~9×</span></div>
+    <div class="trow" role="listitem"><span>lymphatic drainage</span><div class="track"><div class="fill" style="width:78%"></div></div><span class="x">~7×</span></div>
+    <div class="trow" role="listitem"><span>loose skin</span><div class="track"><div class="fill" style="width:22%"></div></div><span class="x">~2×</span></div>
+    <div class="trow" role="listitem"><span>cupping</span><div class="track"><div class="fill flat" style="width:12%"></div></div><span class="x">flat</span></div>
+    <div class="trow" role="listitem"><span>stretch marks</span><div class="track"><div class="fill flat" style="width:11%"></div></div><span class="x">flat</span></div>
+    <div class="trow" role="listitem"><span>cellulite</span><div class="track"><div class="fill flat" style="width:11%"></div></div><span class="x">flat</span></div>
+  </div>
+  <p class="note">Each bar is the term's growth from late 2021 to late 2026, relative to red light therapy. Seasonality: red light peaks every Nov–Dec (gift season); cellulite and stretch marks peak Apr–Jul (swimsuit season); "loose skin" peaked Apr–May 2026. Surgeons want a stable weight for 3–6+ months before operating, and many say wait two years. That long wait is when people shop for something in between.</p>
+</section>
+
+<section id="buyers">
+  <h2>Who buys</h2>
+  <p class="sub">Six buyer groups. StefanBrain also gave percentage splits (for example "88% female, $65–140k income"). Those are its estimates, not measured data.</p>
+  <div class="personas">
+    <article class="persona"><span class="tag">A · largest, most emotional</span><h3>The GLP-1 "goal weight paradox" woman</h3><p class="who">40–73, mother or grandmother. Lost 25–80 lb on Zepbound, Mounjaro, Wegovy or Ozempic.</p><p>Arms, neck, belly, thighs, "Ozempic face". She is shocked to have loose skin after a modest loss. Surgery is "not in the budget", and she's already tried crepe creams and collagen.</p><blockquote>"Didn't realize I'd go from hating my body for being fat to hating it for being really jiggly with loose skin, with zero acceptance or satisfaction in between." (42F, r/Semaglutide)</blockquote></article>
+    <article class="persona"><span class="tag">B</span><h3>The big-loss / post-bariatric person</h3><p class="who">20s–40s, including many men. Lost 80–300 lb through diet, gastric sleeve or bypass.</p><p>Aprons, rashes and yeast infections under folds, shapewear every day, TSA pat-downs. Knows a device won't remove an apron, but will try one on "areas that might NOT need surgery".</p><blockquote>"I think I actually feel worse than when I was fat because I feel hopeless now." (r/loseit)</blockquote></article>
+    <article class="persona"><span class="tag">C</span><h3>The postpartum mom</h3><p class="who">Late 20s–40s, 1–10 years after giving birth.</p><p>Belly pouch, crepey skin over toned abs, stretch marks, C-section shelf. No time for clinics; wants something on the sofa after bedtime.</p><blockquote>"I was a dancer before my pregnancy… white and pink shiny tiger stripes alll over my stomach… I feel so totally robbed." (31F, r/30PlusSkinCare)</blockquote></article>
+    <article class="persona"><span class="tag">D</span><h3>The menopause "crepey skin" woman</h3><p class="who">45–65. Skin thinned with no change in weight.</p><p>Arms and above the knees. Dreads sleeveless outfits at weddings. The most worried about pain and whether "older skin" can respond. Evora Body sells her an oil with about 960 active ads.</p><blockquote>"I have loose bumpy skin on the front of my thighs… it jiggles… I feel shallow for saying this." (42F, r/40PlusSkinCare)</blockquote></article>
+    <article class="persona"><span class="tag">E</span><h3>The cellulite fighter</h3><p class="who">20s–60s, every size, including size 0–2.</p><p>Knows it's "fascia, not fat". Has tried dry brushing, wood therapy, caffeine creams and med-spa packages. Believes "blood flow" more than "collagen".</p><blockquote>"I didn't go swimming for 10 years from age 13-23 because I hated my cellulite so much. I cried when I finally got back in the ocean." (r/40PlusSkinCare, 1,581 upvotes)</blockquote></article>
+    <article class="persona"><span class="tag">F</span><h3>The pain and recovery buyer</h3><p class="who">25–60, men and women. Desk workers, athletes, nurses, people with chronic pain.</p><p>Neck and trap knots, sciatica, plantar fasciitis. Buys 2+ cups at once, knows about HSA/FSA, compares the price to a $80–150 massage, and buys gifts in Nov–Dec.</p><blockquote>"I used have to go to PT for this but now I can do it from my bed naked lol." (Amazon, REVO)</blockquote></article>
+  </div>
+</section>
+
+<section id="emotions">
+  <h2>What it feels like to live with</h2>
+  <p class="sub">The core wound is a win that doesn't feel like one. They did the hard thing, and the reward was a body they still hide. The quotes below are verbatim, from Reddit, YouTube, TikTok and reviews.</p>
+  <div class="quotes">
+    <figure class="q big"><p>"I'm too frightened of the idea of surgery to consider it. Thinking maybe I looked better a little fat, after all."</p><cite>42F · r/Semaglutide</cite></figure>
+    <figure class="q"><p>"I feel like crying whenever I have to change clothes… feel like there was no point in weight loss at all."</p><cite>31F · r/loseit · 166</cite></figure>
+    <figure class="q"><p>"I have always been a nudist and now, don't even really want my husband to see me naked."</p><cite>60F · r/Semaglutide</cite></figure>
+    <figure class="q"><p>"my grandchildren used to grab my arms and the crepey stuff and ask (what's this squishy?) I felt and looked like a melted candle."</p><cite>r/Zepbound</cite></figure>
+    <figure class="q"><p>"I hate taking a shower because I feel disgusted with myself when I wash my body… The stretch marks make me look like I was burned."</p><cite>r/loseit</cite></figure>
+    <figure class="q"><p>"I will always have to explain that I was fat to people I sleep with."</p><cite>r/rs_x · 219</cite></figure>
+    <figure class="q"><p>"realizing I may need a $20K tummy tuck over 30 lbs of weight loss is kind of messing me up mentally."</p><cite>r/Zepbound</cite></figure>
+    <figure class="q"><p>"everyone keeps asking if I'm okay. You look like you're sick."</p><cite>r/Ozempic</cite></figure>
+    <figure class="q"><p>"I lost 50 lbs… after taking Mounjaro… the effects on my skin, particularly the upper arms, have been horrific. I am 70 years old… it is disheartening."</p><cite>YouTube · 64 likes</cite></figure>
+    <figure class="q"><p>"I have no way to afford a tummy tuck… I can take the skin on my stomach and fold it in on itself."</p><cite>TikTok · 356 likes</cite></figure>
+    <figure class="q"><p>"Looking in the mirror makes me want to cry… If I go to the beach or the pool I don't swim anymore. I wear a shirt and make an excuse about trying to avoid sunburns."</p><cite>M24 · r/loseit · stretch marks</cite></figure>
+    <figure class="q"><p>"I'm terrified of finding someone I really enjoy and then having them bounce when they see it."</p><cite>38M · r/AskWomenNoCensor</cite></figure>
+    <figure class="q"><p>"It's so depressing when I try to look at myself in a positive way and just see cottage cheese legs."</p><cite>r/PetiteFitness · cellulite</cite></figure>
+    <figure class="q"><p>"I wore a bikini for the first time in 40 years on vacation this summer."</p><cite>58F · r/Zepbound · what they want</cite></figure>
+  </div>
+  <div class="two">
+    <div class="box"><h3>Where it hits hardest</h3><ul>
+      <li>The mirror, the shower, changing rooms</li>
+      <li>Sex and undressing: lights off, shirt on, the fear of a partner's reaction</li>
+      <li>Summer: sleeves in 90° heat, no shorts for decades, a shirt on at the pool</li>
+      <li>Being treated differently: "you look sick", looking "10 years older", TSA pat-downs</li>
+      <li>The body itself: rashes, chafing, shapewear every day</li>
+      <li>Money and fear: "$20,000", "retirement money", drains, scars</li>
+    </ul></div>
+    <div class="box"><h3>The words they use for their own bodies</h3><ul>
+      <li>melted candle · melted ice cream cone · deflated balloon · raisin</li>
+      <li>crumpled tissue paper · elephant skin · shar-pei</li>
+      <li>"water in a plastic grocery sack" · cottage cheese · tiger stripes</li>
+      <li>bat wings · apron · pouch · crepey</li>
+    </ul></div>
+  </div>
+  <div class="callout"><b>Respect the counter-voice.</b> "Battle scars" and "badge of honor" comments get the most likes (7.2K on one TikTok). People are also angry at "love your body" lecturing: "It bothers me. That's all." Stretch marks matter less to buyers than loose skin ("Idc about my stretch marks… What I want to get rid of is the extra skin").</div>
+</section>
+
+<section id="tried">
+  <h2>What they've already tried</h2>
+  <p class="sub">The buyer arrives tired and skeptical. Each of these has let them down in its own way.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Tried</th><th>What they say</th></tr></thead>
+    <tbody>
+      <tr><td><b>Firming and crepe creams, bio oil</b></td><td>"Creams are scams", "expensive goop", "not sure how much good it's actually doing"</td></tr>
+      <tr><td><b>Collagen supplements</b></td><td>Mocked: "like buying the millennium falcon kit and chucking it at the wall" (170 upvotes)</td></tr>
+      <tr><td><b>Shapewear</b></td><td>The practical daily fix, "until sex is on the table"</td></tr>
+      <tr><td><b>Ab work and lifting</b></td><td>Builds "scaffolding" but doesn't fix the skin</td></tr>
+      <tr><td><b>Waiting</b></td><td>"Time makes a big difference" (3,189 upvotes); surgeons say wait 2 years</td></tr>
+      <tr><td><b>Dry brushing, wood therapy, rollers</b></td><td>The cellulite crowd likes them for "circulation and lymph"; tiring and bruising</td></tr>
+      <tr><td><b>At-home RF, red light, microneedling</b></td><td>Improves texture and stretch-mark color; does little for looseness; very time-hungry</td></tr>
+      <tr><td><b>Med spa (Morpheus8, Thermage, cavitation)</b></td><td>$250–600 a session; "haven't really noticed much of a difference"</td></tr>
+      <tr><td><b>Other devices</b></td><td>"I've spent $6,500 on just devices in the last 2 years"; "HOPEium"; "a bathroom full of useless things"</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="complaints">
+  <h2>What customers don't like about these devices</h2>
+  <p class="sub">Ranked across Amazon, Trustpilot, Reddit, YouTube and TikTok.</p>
+  <h3>Product failures</h3>
+  <ol class="rank">
+    <li><b>1 · Suction dies</b><span>Weak, dead on arrival, or gone within 1–4 weeks. About 190+ Amazon mentions, 150 of them on REVO, often "just after the return window". Oil and gel clogging the pump is the likely cause.</span><q>"Worked great for a week… it's lost suction ability, but I missed the [return] window."</q></li>
+    <li><b>2 · Bruising, pain and marks</b><span>Too strong even on the lowest setting; hickeys, rings, broken veins, "DOTS" that look like new stretch marks. Older users say it hurts.</span><q>"I'm not paying that much money for broken veins and bruises."</q></li>
+    <li><b>3 · No visible results</b><span>"False advertising", "only like 10%", and "it's the diet doing it."</span><q>"Been using it about 6 weeks now and no changes, no way this could ever replace a tummy tuck, it's false advertising by sculpiflex."</q></li>
+    <li><b>4 · Red light and microcurrent feel fake</b><span>Buyers can't tell the features are on.</span><q>"All the functions feel fake. Microcurrent is weak, red light does nothing."</q></li>
+    <li><b>5 · Can't use it on your own back</b><span>The instant-release button is out of reach once the cup is stuck between the shoulder blades.</span></li>
+    <li><b>6 · Won't seal or glide</b><span>On arms and inner thighs, even with gel.</span></li>
+    <li><b>7 · Cheap build</b><span>Charge ports, batteries, short timers, confusing controls, unreadable instructions, loud and heavy units.</span></li>
+    <li><b>8 · Safety fears</b><span>Burns, blood thinners, clots, "pulls blood to the surface", "sucking skin gives you loose skin".</span></li>
+  </ol>
+  <h3>Business-practice complaints</h3>
+  <ol class="rank">
+    <li><b>The subscription trap</b><span>Sculpiflex's pre-ticked gel subscription at $39.90 every 4 weeks.</span><q>"$240 got sucked right out of my bank account for things I was very careful to NOT order!"</q></li>
+    <li><b>Returns and support</b><span>Return shipping to Italy, orders that never ship, fake tracking, a 100-day guarantee that's a "runaround".</span></li>
+    <li><b>"Chinese drop-shipped"</b><span>The same factory model sells under three Amazon brands.</span><q>"Son said 15.00 walmart."</q></li>
+    <li><b>Fake reviews and personas</b><span>Five-star reviews that praise support agents rather than results, AI-looking sales pages, a made-up dermatologist, and "Where are your before and after pics?"</span><q>"Not one of these reviews is about the product. Not one. Only the customer service."</q></li>
+    <li><b>Consistency fatigue</b><span>Gel and mess, 15 minutes per area, "it will sit on a shelf for 20 years".</span></li>
+  </ol>
+  <div class="callout"><b>What earned trust, rarely:</b> "I'm buying one off you specifically because you didn't lie about anything or tell me that there's some flash sale going on for today only." Also weekly progress photos ("Between week 1 and 4 was a real difference"), and owning one simply because "it feels good".</div>
+</section>
+
+<section id="pain">
+  <h2>The pain, blood-flow and knots side</h2>
+  <p class="sub">A different buyer: less skeptical, more loyal, and a gift buyer in Nov–Dec.</p>
+  <ul>
+    <li><b>The belief that sells it:</b> massage guns and hands push down, while cupping lifts. "Pressing your knots? Try lifting them" is Revomadic's most reused idea.</li>
+    <li><b>Their math:</b> "$100+ a session" and "I used to have to go to PT". They buy two cups to treat both sides. REVO is HSA/FSA eligible.</li>
+    <li><b>Revomadic's ad targeting mix:</b> Recovery Enthusiast 24%, Chronic Pain 21%, Self-Care 18%, Beauty 16%.</li>
+    <li><b>The opening:</b> one device that does both jobs. The skin buyer gets a second reason to buy ("it also loosens my neck"), and the pain buyer gets a gift that is also self-care.</li>
+  </ul>
+</section>
+
+<section id="competitors">
+  <h2>Competitors</h2>
+  <p class="sub">Ad IDs are Atria IDs. To open one in the Meta Ad Library, go to facebook.com/ads/library/?id= followed by the number without the leading "m".</p>
+
+  <article class="comp">
+    <h3>Sculpiflex · sculpiflex.com</h3>
+    <dl class="kv">
+      <dt>Device</dt><dd>The same 4-in-1 stack: heat, dynamic cupping, red light, microcurrent. The footer says "NOT A MEDICAL DEVICE". Run by MIDAGENCY LTD in Cyprus.</dd>
+      <dt>Offer</dt><dd>$109.90, shown as "70% OFF" a $369.90 price, but only with the gel subscription ticked ($39.90 every 4 weeks). One-time purchase is $147. 30-day guarantee, rotating discount codes, a $19.90 "VIP 2-Year Protection" warranty, and upsells for gel, creams, gummies and collagen.</dd>
+      <dt>Scale</dt><dd>About 505K visits in October (80% US) and rising. 2,843 active Meta ads in 90 days, 89% of them video. Four Facebook pages: Try Sculpiflex, two "Dr. Christy Matis" pages, and "Body Stories with Anna".</dd>
+      <dt>Funnel</dt><dd>A quiz (1,084 ads point to it), a "'Sculpiflex Is a Scam.' I'm the Founder" advertorial, "7 Reasons Celebrities Are Ditching Surgery" listicles; 26 landing pages in all.</dd>
+      <dt>Angles</dt><dd>Loose belly and tummy-tuck alternative (about 60%+ of ads), then arms, cellulite, scam rebuttal, and postpartum or post-weight-loss. No pain angle. Ozempic appears only as "lose weight without it".</dd>
+      <dt>Reviews</dt><dd>Trustpilot 4.6 from about 1,900 reviews; the five-star ones praise support agents. On Amazon, the 2.0 has 4.6★ and sells 800+ a month; the 1.0 has 3.7★ with 22% one-star.</dd>
+    </dl>
+    <ul class="hooks">
+      <li>"This is the biggest mistake women with loose arm skin can make."<code>m1313071357198844 · #1 of 658 · 155 days</code></li>
+      <li>"I've got the comments under your own ads here. It's a scam. My friends did nothing. The before and afters are fake."<code>m4024043244397840 · #1 on its page, scaling</code></li>
+      <li>"This weird new device is going viral, it's rated the #1 body sculptor for 2025..."<code>m552649704446473 · image · 527 days</code></li>
+      <li>"This is Kim. She paid $10,000 for a tummy tuck... And this is me. I paid $90"<code>m3767333920237651 · 324 days · quiz</code></li>
+      <li>"Make it cheaper and I'll cancel my tummy tuck consultation."<code>m1348372423897191 · skit · rank 1–2</code></li>
+      <li>"Cellulite is not a fat problem, it's not a genetics problem, and it's definitely not a cream problem."<code>m2199692003935717 · Anna page · #1</code></li>
+      <li>Headline "Ozempic-Free Weight Loss 😂" on sale images<code>m937737812059012 · 142 days · still active</code></li>
+    </ul>
+  </article>
+
+  <article class="comp">
+    <h3>Revomadic REVO Smart Cupper · revomadic.com</h3>
+    <dl class="kv">
+      <dt>Device</dt><dd>Heat, suction, red light and vibration; no microcurrent. 12 levels, -5 to -60 kPa, 630–670 nm, 3-hour battery.</dd>
+      <dt>Offer</dt><dd>$138 marked down to $88. Per-unit price falls from $49 (one) to $35 (six). Buy 1 Get 1 / Buy 3 Get 3 deals, a free gift stack, order bumps of +$19 and +$14, HSA/FSA eligible, 30-day returns.</dd>
+      <dt>Scale</dt><dd>The best seller in its Amazon category (4,635 reviews, 5K+ sold a month). About 109K site visits a month. 2,707 active Meta ads in 90 days, run through 28 creator and publisher pages.</dd>
+      <dt>Angles</dt><dd>Recovery, knots and self-care. Skin has moved to a separate product, the REVO Anti-Cellulite Sculptor ($89, 60-day guarantee, sold out).</dd>
+      <dt>Reviews</dt><dd>Trustpilot 3.8 from 536 reviews, 35% of them one-star: orders that never ship, fake tracking, units that die around 90 days.</dd>
+    </dl>
+    <ul class="hooks">
+      <li>"Terrible knots, tight backs, and crunchy shoulders are our best friends." Image text: "Wear your bruises proudly."<code>m2622676241586783 · #1 of 847 · 45 copies</code></li>
+      <li>"That spot between your shoulder blade and your spine has outlasted everything you've thrown at it."<code>m2073174930061154</code></li>
+      <li>"Long day. Tense back. Sore feet. This is how he unwinds."<code>m1673573294413829 · gifting</code></li>
+      <li>"I had this knot in my shoulder for six months."<code>reused across 50 ads</code></li>
+    </ul>
+  </article>
+
+  <h3>Other device competitors</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Brand</th><th>Device</th><th>Price / guarantee</th><th>Main angle</th><th>Activity</th></tr></thead>
+    <tbody>
+      <tr><td><b>Redu Sculpt</b></td><td>vacuum + massage + red light</td><td>20–50% off · 90 days</td><td>Tummy, loose skin, "Skip the Clinic"</td><td>184 active ads, US only, ramping into Black Friday</td></tr>
+      <tr><td><b>DermaQ</b></td><td>heat + suction + red light</td><td>$59 · 100 days</td><td>Price vs spa and lymphatic sessions, cellulite</td><td>177 live, 80 new in 7 days; the fastest-moving</td></tr>
+      <tr><td><b>INIA</b></td><td>RF + EMS + heat + red light; belts</td><td>$130–150 · 90 days</td><td>Moms, apron belly, bat wings</td><td>About 1,000 live; creators; TikTok Shop</td></tr>
+      <tr><td><b>Nordic Sculpt</b></td><td>vacuum + vibration (+ oil)</td><td>25% off · 100 days</td><td>Lymphatic, post-baby</td><td>Slowing: 29 active ads, 31K visits</td></tr>
+      <tr><td><b>Contura</b></td><td>suction + pulses + red light</td><td>$119–249 · 60 days</td><td>Cellulite, loose skin after weight loss</td><td>New; not in ad tools yet</td></tr>
+      <tr><td><b>Lifepro AllevaRed</b></td><td>red/NIR belt + vibration</td><td>$179.99</td><td>Postpartum, lymph</td><td>364K visits, ~313 live ads</td></tr>
+      <tr><td><b>Nomend LumaLean</b></td><td>660/850 nm belt</td><td>53% off</td><td>Menopause belly, 50+</td><td>195K visits</td></tr>
+      <tr><td><b>Capriccio FIRMLY</b></td><td>red light belt</td><td>$99</td><td><b>"Loose belly after Ozempic?"</b>, the only device GLP-1 ad found</td><td>223 days live</td></tr>
+      <tr><td><b>Ascily</b> (AU)</td><td>microcurrent + vacuum + red light</td><td>~US$140</td><td>Loose skin, stretch marks</td><td>Inactive since 2025</td></tr>
+      <tr><td><b>Amazon / TikTok clones</b></td><td>heat + suction + red light ± EMS</td><td>$13–60</td><td>Muscles, "body sculpting"</td><td>Aimilove 5K+/mo; TikTok generic cupper 5,364 sold</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Non-device brands chasing the same buyer: Evora Body (oil for mature crepey skin, ~960 active ads), Besque oil ("The dark side of Ozempic is loose skin…"), Cellumove leggings ("This is my Ozempic best friend, and it is not the one in the fridge."), NØRD BODY oil, IMAGE VOL.U.LIFT BODY ("GLP-1/GIP"). Price bands: $13–60 for clones, $90–180 for most DTC brands, $250–400+ for premium.</p>
+</section>
+
+<section id="angles">
+  <h2>The angle map</h2>
+  <p class="sub">Which angles are crowded, and which are still open for a device like yours.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Angle</th><th>Status</th><th>Who's on it</th></tr></thead>
+    <tbody>
+      <tr><td>Tummy-tuck alternative / loose belly</td><td><span class="pill p-crowd">Crowded</span></td><td>Sculpiflex (dominant), Redu, Nomend, Contura, Besque</td></tr>
+      <tr><td>Cellulite / "shorts and bikini"</td><td><span class="pill p-crowd">Crowded</span></td><td>DermaQ, Contura, SheVitality, NØRD, Cellumove, clones</td></tr>
+      <tr><td>Spa / med-spa price comparison</td><td><span class="pill p-crowd">Crowded</span></td><td>DermaQ, INIA, Redu, Sculpiflex, Veauty</td></tr>
+      <tr><td>Knots / pain / recovery</td><td><span class="pill p-crowd">One owner</span></td><td>Revomadic (plus Therabody, Lifepro)</td></tr>
+      <tr><td>Scam rebuttal / "tested 23 devices"</td><td><span class="pill p-med">Medium</span></td><td>Sculpiflex founder ad, Nomend, Redu</td></tr>
+      <tr><td>Postpartum belly</td><td><span class="pill p-med">Medium</span></td><td>Mostly red-light belts; Nordic Sculpt</td></tr>
+      <tr><td>Menopause / crepey skin, 50+</td><td><span class="pill p-med">Medium</span></td><td>Nomend, Evora Body (oil)</td></tr>
+      <tr><td>Lymphatic drainage</td><td><span class="pill p-med">Rising</span></td><td>Nordic Sculpt leads; search interest up ~7×</td></tr>
+      <tr><td>Bat wings / arms</td><td><span class="pill p-open">Thin</span></td><td>Sculpiflex arms listicle, INIA creators</td></tr>
+      <tr><td><b>Loose skin after GLP-1</b></td><td><span class="pill p-open">Open for devices</span></td><td>Only oils, leggings, creams and one belt</td></tr>
+      <tr><td><b>Stretch marks as the lead</b></td><td><span class="pill p-open">Open</span></td><td>Everyone lists them; nobody leads with them (claims care needed)</td></tr>
+      <tr><td><b>Skin and pain in one device</b></td><td><span class="pill p-open">Open</span></td><td>Nobody</td></tr>
+      <tr><td><b>Why microcurrent is worth more than a $59 device</b></td><td><span class="pill p-open">Open</span></td><td>Nobody explains what the fourth technology adds</td></tr>
+      <tr><td><b>The honest brand: no fake sale, real support</b></td><td><span class="pill p-open">Open</span></td><td>Nobody; the comments are asking for it</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="launch">
+  <h2>What this means for the launch</h2>
+  <p class="sub">These are strategy notes for briefing StefanBrain. StefanBrain writes all the copy.</p>
+  <div class="two">
+    <div class="box"><h3>Product: fix the causes of one-star reviews</h3><ul>
+      <li>A gel trap or washable filter so suction lasts, backed by a warranty well past 30 days</li>
+      <li>A truly gentle lowest setting with a slow ramp-up, a heat cap and auto-off</li>
+      <li>Visible proof that each mode is on: a light you can see, a current you can feel, an indicator per mode</li>
+      <li>A release you can reach on your own back (a side button or a remote)</li>
+      <li>Heads that seal on arms and thighs, timers per body area, a sturdy USB-C port</li>
+    </ul></div>
+    <div class="box"><h3>Offer: be the brand people can trust</h3><ul>
+      <li>No pre-ticked subscription; optional refills with one-click cancel</li>
+      <li>A US returns address and a 60–100 day guarantee (the norm for skin devices)</li>
+      <li>A real support channel</li>
+      <li>Two-device bundles for the pain buyer</li>
+      <li>A weekly progress-photo routine, since the few believers credit consistency</li>
+    </ul></div>
+  </div>
+  <h3>Angles worth briefing</h3>
+  <ol>
+    <li><b>Loose skin after GLP-1 for women aged 40–70.</b> Arms, neck, belly, thighs; "I did everything right".</li>
+    <li><b>The "areas that might not need surgery" person.</b> An honest middle path between creams and a $20k operation, without promising to replace surgery for an apron.</li>
+    <li><b>Skin and body relief in one device.</b> It also loosens the neck and back where she carries her stress.</li>
+    <li><b>The honest brand.</b> Answer the scam fears head-on: real people, unsponsored reviews, real before-and-afters, no fake countdowns.</li>
+    <li><b>Seasonal timing.</b> Gifts and pain in Nov–Dec, post-holiday weight loss in Jan–Mar, summer skin in Apr–Jul.</li>
+  </ol>
+</section>
+
+<section id="claims">
+  <h2>Claims guardrails</h2>
+  <p class="sub">This is a new brand, so the Comfort Wear claims list doesn't apply. It needs its own claims list before launch, and the device's regulatory classification should be checked with legal.</p>
+  <div class="two">
+    <div class="box"><h3>Safest framing</h3><ul>
+      <li>Relaxing massage; relief of minor muscle aches</li>
+      <li>Warmth and blood flow as something you feel</li>
+      <li>Skin that looks smoother or firmer</li>
+      <li>"Temporary reduction in the appearance of cellulite" (the wording FDA uses for vacuum massagers)</li>
+    </ul></div>
+    <div class="box"><h3>Avoid (competitors use these)</h3><ul>
+      <li>"Clinically proven" without your own study; "FDA cleared" unless it's true</li>
+      <li>Removes or erases cellulite or stretch marks; melts or burns fat</li>
+      <li>"Boosts collagen X%"; "replaces a tummy tuck"; detox or "release toxins"; "instant"</li>
+      <li>Invented doctors or customer counts</li>
+    </ul></div>
+  </div>
+  <p class="note">Evidence check: vacuum massage has FDA footing, but only for a temporary improvement in how cellulite looks. In a 2009 study, cellulite grade improved in 15% of women, though measurements shrank for all of them. Red light has small trials, mostly on facial wrinkles. Microcurrent has almost no body-skin evidence. In August 2026 the FDA warned a brand selling RF and light body devices (Advance-Esthetic, maker of Zemits) over "reduce cellulite appearance" and collagen claims.</p>
+</section>
+
+<section id="caveats">
+  <h2>Caveats and sources</h2>
+  <ul>
+    <li><b>Ad comments:</b> Meta ad comments couldn't be scraped directly. Objections come from comments on promo videos and from the brands' own rebuttal ads, which quote their comments. Instagram comments weren't reachable.</li>
+    <li><b>Reddit:</b> skews skeptical and pro-surgery, and happy device buyers rarely post there.</li>
+    <li><b>Trustpilot:</b> Sculpiflex and Revomadic scores may be inflated; reviewers report floods of five-star reviews and solicited reviews.</li>
+    <li><b>Amazon:</b> some review counts are hijacked or merged from other products; "bought in past month" is the better signal.</li>
+    <li><b>Traffic:</b> visit numbers are Similarweb estimates, and Redu Sculpt looks under-tracked.</li>
+    <li><b>StefanBrain:</b> its demographic percentages are estimates. A few of its quotes couldn't be traced, so this page uses only quotes with links from our own scrapes.</li>
+    <li><b>Sources:</b> <a href="https://news.gallup.com/poll/712157/glp-usage-usage-reaches-new-high.aspx">Gallup GLP-1 poll</a> · <a href="https://www.plasticsurgery.org/news/articles/the-glp-1-effect-from-body-to-face-and-what-happens-next">ASPS on GLP-1</a> · <a href="https://www.carecredit.com/well-u/health-wellness/skin-removal-surgery-after-weight-loss/">CareCredit surgery costs</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/25940753/">Cellulite review</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/19261014/">Endermologie study</a> · <a href="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/advance-esthetic-llc-729267-08252026">FDA warning letter</a></li>
+  </ul>
+</section>
+
+</main>
+<footer><div class="wrap">Full notes with every quote, link and ad ID are in the repo under <code>ads/brands/sculpt-device/research/</code>.</div></footer>
