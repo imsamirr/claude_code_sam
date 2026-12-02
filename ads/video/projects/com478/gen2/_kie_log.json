@@ -1,0 +1,569 @@
+{
+ "cs478": {
+  "task": "9436a937e8063f31dada9c008bdf480d",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film character model sheet with two ORIGINAL characters, appealing stylized proportions, soft subsurface skin shading, clean neutral light-gray studio background. No text, no labels, no logos. LEFT HALF: Rosie, a 62-year-old woman, medium build, wavy shoulder-length chestnut-brown hair with silver streaks pinned back on one side with a small clip, green eyes, round rosy cheeks, laugh lines, a light-blue chambray knee-length shirt dress with a thin tan belt, a small tan crossbody bag, and on her feet white-and-pale-blue chunky thick-foam lace-up running sneakers with no logo. Shown as: full-body front view, full-body side view, and two head close-ups (a wince of pain, a joyful laugh). RIGHT HALF: her husband Hal, 66 years old, tall and lean with a slight stoop, neat short silver hair, a trimmed silver beard, bushy silver eyebrows, kind brown eyes, a cream short-sleeved linen shirt with thin terracotta stripes, olive chinos, tan loafers. Shown as: full-body front view, full-body side view, and two head close-ups (a warm loving smile, a hidden wince). Both characters in the same art style and scale.",
+  "state": "success",
+  "t": 1796181599.4700968,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_74afe0e6235ddfa98713d2038b0b741c.png",
+  "credits": 18.0
+ },
+ "_uploads": {
+  "gen2/cs478.png|6738204|1796181635": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796181635_cs478.png",
+  "../../../brands/comfortwear/reference/shoe_red_burgundy.png|1048727|1796094057": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796094057_shoe_red_burgundy.png",
+  "../../../brands/comfortwear/reference/shoe_grey_pink.png|937917|1796094057": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796094057_shoe_grey_pink.png",
+  "gen2/K_prop.png|1488471|1796182264": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182264_K_prop.png",
+  "gen2/K_kneel.png|1424688|1796182265": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182265_K_kneel.png",
+  "gen2/K_lace.png|1458858|1796182266": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182266_K_lace.png",
+  "gen2/K_work.png|1720418|1796182267": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182267_K_work.png",
+  "gen2/K_fix.png|1458628|1796182268": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182268_K_fix.png",
+  "gen2/K_gotic.png|1859884|1796182270": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182270_K_gotic.png",
+  "gen2/K_burn.png|1834324|1796182271": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182271_K_burn.png",
+  "gen2/K_rambla.png|1851183|1796182272": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182272_K_rambla.png",
+  "gen2/K_lobby.png|1514397|1796182273": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182273_K_lobby.png",
+  "gen2/K_press.png|1327981|1796182274": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182274_K_press.png",
+  "gen2/K_hide.png|1261879|1796182277": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182277_K_hide.png",
+  "gen2/K_mirror.png|1007722|1796182278": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182278_K_mirror.png",
+  "gen2/K_watch.png|1581652|1796182279": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182279_K_watch.png",
+  "gen2/K_nurse.png|942669|1796182283": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182283_K_nurse.png",
+  "gen2/K_arch.png|1487839|1796182284": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182284_K_arch.png",
+  "gen2/K_rocker.png|1642739|1796182285": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182285_K_rocker.png",
+  "gen2/K_parcel.png|1438031|1796182286": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182286_K_parcel.png",
+  "gen2/K_slide.png|1317458|1796182288": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182288_K_slide.png",
+  "gen2/K_stand.png|1438071|1796182289": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182289_K_stand.png"
+ },
+ "_spend": [
+  {
+   "jobs": "gen2/jobs_sheet.json",
+   "before": 104353.49,
+   "after": 104335.49,
+   "used": 18.0,
+   "at": "2026-12-02 03:20:36"
+  },
+  {
+   "jobs": "gen2/jobs_kf.json",
+   "before": 103999.49,
+   "after": 103538.49,
+   "used": 461.0,
+   "at": "2026-12-02 03:31:43"
+  }
+ ],
+ "K_prop": {
+  "task": "05ef2213e9bd75e925651eb1af18cbd4",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Flashback, 1980s roller-skating rink with warm neon tube lights and a mirror ball: a young man in his twenties (young Hal: the same face as Hal but with thick dark-brown hair and no beard, striped rugby shirt, roller skates) is down on one knee on the rink floor holding up a small open ring box, wobbling slightly; a young woman (young Rosie: the same face as Rosie, big curly chestnut hair, teal jumpsuit, roller skates) stands in front of him in the upper part of the frame with both hands over her mouth, overjoyed. Other skaters blurred behind.",
+  "state": "success",
+  "t": 1796182187.20381,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_2892013e93d3ba47acf94bd7b3f03e5a.png",
+  "credits": 8.0
+ },
+ "K_kneel": {
+  "task": "586ca0a6228199c57136279febba7bc2",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Wide two-shot in a sunlit Barcelona hotel room with patterned cement floor tiles, a white bed, an open suitcase, and a balcony door showing terracotta rooftops and church spires in morning light: Rosie (from the character sheet: 62, wavy shoulder-length chestnut hair with silver streaks and a small hair clip, round rosy cheeks, light-blue chambray knee-length shirt dress with a thin tan belt) sits on the edge of the bed in the upper part of the frame looking down with a guilty, tender face; her husband Hal (from the character sheet: 66, tall and lean, short silver hair, trimmed silver beard, cream short-sleeved shirt with thin terracotta stripes, olive chinos, tan loafers) kneels stiffly on one knee on the tile floor in front of her, tying the laces of the white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo) on her slightly swollen feet.",
+  "state": "success",
+  "t": 1796182189.1958466,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_8ecaeed134bdf9e46f9f3ce45b0dbc01.png",
+  "credits": 8.0
+ },
+ "K_lace": {
+  "task": "adeafdedc8487cf2313f2bebaa7ecbcb",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Close-up at floor level in a hotel room with patterned cement tiles: an older man's hands (cream striped shirt cuffs, a wedding ring) tying a bow on the laces of one of the white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo) worn on a woman's slightly swollen foot and ankle; his bent knee in olive chinos rests on the tile beside it. No faces in frame. The shoe sits in the upper half of the frame.",
+  "state": "success",
+  "t": 1796182191.1204288,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_6db987d8aea99b239a78082c6fc002a0.png",
+  "credits": 8.0
+ },
+ "K_work": {
+  "task": "d30b92eb8ee79cafab03f277829358f0",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Flashback, a busy diner at night in the 1990s, seen from behind and slightly to the side: a younger Rosie (chestnut hair in a ponytail, pale-green waitress dress, white apron, flat white work shoes) strides fast between the booths carrying four full plates along one arm and a coffee pot in the other hand; customers in soft focus, a wall clock shows it is late. Her face is turned away.",
+  "state": "success",
+  "t": 1796182193.1017733,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_15de7613e68939bdfa0aaeea9caa60d1.png",
+  "credits": 8.0
+ },
+ "K_fix": {
+  "task": "25b16ad80614ff1001267e58855bea1f",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Flashback, a 1990s family kitchen: a younger Rosie (chestnut hair tied up in a bandana, denim overalls, a tool belt) stands on a stepladder in the upper part of the frame, seen from behind and below, reaching up with a screwdriver to fix a ceiling light fitting; an open red toolbox on the counter; three small children seen from behind hold the ladder steady and look up at her.",
+  "state": "success",
+  "t": 1796182195.090126,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_bd76007fdf281a5228bb7d582a201bdd.png",
+  "credits": 8.0
+ },
+ "K_gotic": {
+  "task": "93ab0d00ea6ff54b6983fb9b433e5fea",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Barcelona Gothic Quarter: a narrow medieval stone alley with the ornate carved stone bridge (Pont del Bisbe) arching overhead between two old buildings, wrought-iron lanterns, big uneven cobblestones. Rosie (from the character sheet: 62, wavy shoulder-length chestnut hair with silver streaks and a small hair clip, round rosy cheeks, light-blue chambray knee-length shirt dress with a thin tan belt) (wearing white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo)) and her husband Hal (from the character sheet: 66, tall and lean, short silver hair, trimmed silver beard, cream short-sleeved shirt with thin terracotta stripes, olive chinos, tan loafers) walk away from the camera, seen from behind, hand in hand; she is half a step behind, leaning on his arm and limping.",
+  "state": "success",
+  "t": 1796182196.939437,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_b3ae615a0560fab86bd130273b51bc9a.png",
+  "credits": 8.0
+ },
+ "K_burn": {
+  "task": "82b2be50c6f2df94007c31428607e69e",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Extreme low-angle close-up at street level on big uneven rounded cobblestones in a medieval stone alley: the heel of a foot in one of the white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo) coming down on a stone, the thick foam under the heel squashed thin, and small cartoon orange flames flickering from the heel. A light-blue dress hem above, old stone walls blurred behind. The shoe is in the upper half of the frame.",
+  "state": "success",
+  "t": 1796182198.9230723,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_77556ca3dd35fc544bc4ac103d2ea215.png",
+  "credits": 8.0
+ },
+ "K_rambla": {
+  "task": "c5df39d2a6a8bf4b6419426ac699d848",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Barcelona, La Rambla: the wide tree-lined pedestrian boulevard with tall plane trees, flower stalls bursting with colour, crowds and a mosaic pavement, seen from the doorway of a hotel. her husband Hal (from the character sheet: 66, tall and lean, short silver hair, trimmed silver beard, cream short-sleeved shirt with thin terracotta stripes, olive chinos, tan loafers) walks away down the boulevard, seen from behind, turning his head back over his shoulder with a worried look; in the near foreground at the edge of the frame, Rosie's raised hand waves him on.",
+  "state": "success",
+  "t": 1796182200.9245353,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_367e860c77d14eb4012f1371436536e0.png",
+  "credits": 8.0
+ },
+ "K_lobby": {
+  "task": "f6a5ccb8b20a8d479daaddf50d38a1eb",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Elegant old Barcelona hotel lobby with a tiled floor, potted palms and tall windows: Rosie (from the character sheet: 62, wavy shoulder-length chestnut hair with silver streaks and a small hair clip, round rosy cheeks, light-blue chambray knee-length shirt dress with a thin tan belt) sits alone in a velvet armchair in the upper part of the frame, shoes loosened, wiping a tear from her cheek with her fingertips; through the window behind her, sunny La Rambla trees and passers-by.",
+  "state": "success",
+  "t": 1796182202.6740928,
+  "url": "https://tempfile.aiquickdraw.com/a2/f6a5ccb8b20a8d479daaddf50d38a1eb_1796182221598.png",
+  "credits": 8.0
+ },
+ "K_press": {
+  "task": "6cef3dd3736b3cf69b3e828882e888fd",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Close-up in a hotel room: a woman's hands hold one of the white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo) in the upper half of the frame and a thumb presses down hard into the insole at the arch: the soft foam is squashed completely flat and stays dented, no shape left. A light-blue dress in soft focus behind, patterned tile floor below.",
+  "state": "success",
+  "t": 1796182204.6481209,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_4a59f5ebbf020ad01589f32576591f3c.png",
+  "credits": 8.0
+ },
+ "K_marks": {
+  "task": "24d60b9623c229c43c2bf5b9f41532e8",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Close-up on a white hotel bed: a woman's bare, slightly swollen foot just pulled out of a sneaker, with red lace marks pressed across the top of the foot and the toes squeezed together and reddened; her hand rubs the toes. One of the white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo) lies beside it with its laces pulled open. No face in frame. The foot is in the upper half of the frame.",
+  "state": "success",
+  "t": 1796182206.486649,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_931deb15d697eaa3a62f526a56e423c3.png",
+  "credits": 8.0
+ },
+ "K_hide": {
+  "task": "950976ca43fcbbcced3f3b97c51fac42",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Low shot from floor level looking under a hotel bed with a white valance: a woman's hands push a pair of white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo) deep under the bed into the shadow; patterned cement tiles in the foreground; in the bright background the room door is starting to open and a man's legs in olive chinos and tan loafers step in. No faces in frame.",
+  "state": "success",
+  "t": 1796182208.4309328,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_535f684ea835ebbfd408366b5a426a3f.png",
+  "credits": 8.0
+ },
+ "K_mirror": {
+  "task": "b5f7ab5787539f1a8372fa97c9d1a5b0",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Hotel room, seen as a reflection in a round wall mirror above a dresser: her husband Hal (from the character sheet: 66, tall and lean, short silver hair, trimmed silver beard, cream short-sleeved shirt with thin terracotta stripes, olive chinos, tan loafers) stands beside the bed, bent forward with both hands pressed on one knee, wincing, thinking nobody sees him. In the blurred near foreground at the edge of the frame, the back of Rosie's head and shoulder as she watches the mirror.",
+  "state": "success",
+  "t": 1796182210.4405577,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_be108c8937ce254a93aabb477dbd6128.png",
+  "credits": 8.0
+ },
+ "K_watch": {
+  "task": "e37a897f3e48c27620d50fca526f2106",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Close-up of Rosie (from the character sheet: 62, wavy shoulder-length chestnut hair with silver streaks and a small hair clip, round rosy cheeks, light-blue chambray knee-length shirt dress with a thin tan belt) in a hotel room doorway, one hand over her mouth, eyes glistening with tears as she watches something off-screen, warm side light from a window. Her face fills the upper half of the frame.",
+  "state": "success",
+  "t": 1796182212.3666823,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_16abe13b65b9a7963fbacc8f5bdce6c4.png",
+  "credits": 8.0
+ },
+ "K_call": {
+  "task": "71676080b9327ff37ae12635b9377d7c",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Hotel balcony at dusk over Barcelona's terracotta rooftops, over-the-shoulder shot from behind Rosie (chestnut hair with silver streaks, light-blue dress): she holds up a phone in the upper half of the frame; on its screen a video call with her daughter, a woman in her mid-thirties with a dark-brown ponytail and navy hospital scrubs with a stethoscope, in a hospital break room, looking concerned and kind.",
+  "state": "success",
+  "t": 1796182214.132698,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_d012ca9153083d95f3ef35105ac78435.png",
+  "credits": 8.0
+ },
+ "K_nurse": {
+  "task": "897b6e3ea3674f86ff7fbad446816036",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. A video-call view filling the frame: a kind woman in her mid-thirties with a dark-brown ponytail, navy hospital scrubs and a stethoscope sits at a table in a hospital break room and speaks warmly to the camera while holding up a plastic anatomical model of a foot skeleton in one hand, pointing at its arch with a pen. Lockers and a coffee machine blurred behind. Her face is in the upper third of the frame.",
+  "state": "success",
+  "t": 1796182216.1766675,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_c66223490e92a1dac1d12b04c82ee4b6.png",
+  "credits": 8.0
+ },
+ "K_arch": {
+  "task": "6c4d5d9caa36e5d9cd45c09d7b315c12",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Stylized 3D side-view cutaway of ONE single foot (one foot only, seen from the side, toes pointing right) inside the exact shoe from the product photo reference (burgundy stretch-knit sock-style slip-on sneaker, black elastic bungee laces with a round toggle, a small burgundy pull loop at the heel, black square-dot pattern on the side, thick white curved rocker midsole with a wavy side profile, black lug outsole), kept faithful in shape and colour, rendered in the same 3D style standing on a rounded cobblestone: a firm teal arch-support layer under the arch keeps its curved shape and lifts the arch, the foot glows calm blue, and under the heel a thick cushion absorbs a soft blue ripple. Dark warm background, the foot large in the upper two-thirds.",
+  "state": "success",
+  "t": 1796182219.4284403,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_d570460f8f4db625a791d3cfb57a59c3.png",
+  "credits": 8.0
+ },
+ "K_rocker": {
+  "task": "435a04c3719a1e5d2cdfaeede3770cb2",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Low side-view close-up of ONE foot wearing the exact shoe from the product photo reference (burgundy stretch-knit sock-style slip-on sneaker, black elastic bungee laces with a round toggle, a small burgundy pull loop at the heel, black square-dot pattern on the side, thick white curved rocker midsole with a wavy side profile, black lug outsole), kept faithful in shape and colour, rendered in the same 3D style rolling forward over large rounded cobblestones in warm light, caught mid-step with the heel just lifting and the curved rocker sole rolling onto the forefoot; a soft blue glow under the sole where it meets the stone. A light-blue dress hem above. The shoe is large in the upper half of the frame.",
+  "state": "success",
+  "t": 1796182221.4570785,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_05c27748b8ece0775dec887132585aec.png",
+  "credits": 8.0
+ },
+ "K_parcel": {
+  "task": "1fa8128a6f419ce196493413dd2311fb",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. In a sunlit Barcelona hotel room with patterned cement floor tiles, a white bed, an open suitcase, and a balcony door showing terracotta rooftops and church spires in morning light: her husband Hal (from the character sheet: 66, tall and lean, short silver hair, trimmed silver beard, cream short-sleeved shirt with thin terracotta stripes, olive chinos, tan loafers) stands smiling tenderly in the upper part of the frame, holding out an open shoe box with tissue paper toward the camera; inside the box, a pair of the exact shoe from the product photo reference (burgundy stretch-knit sock-style slip-on sneaker, black elastic bungee laces with a round toggle, a small burgundy pull loop at the heel, black square-dot pattern on the side, thick white curved rocker midsole with a wavy side profile, black lug outsole), kept faithful in shape and colour, rendered in the same 3D style. His open suitcase is on the bed behind him.",
+  "state": "success",
+  "t": 1796182223.4662044,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_4cadd57a852af6cae8e9cafeb674096b.png",
+  "credits": 8.0
+ },
+ "K_loop": {
+  "task": "1420fba369bf3eec92240e4faabe0737",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Product close-up: a man's hand holds one the exact shoe from the product photo reference (burgundy stretch-knit sock-style slip-on sneaker, black elastic bungee laces with a round toggle, a small burgundy pull loop at the heel, black square-dot pattern on the side, thick white curved rocker midsole with a wavy side profile, black lug outsole), kept faithful in shape and colour, rendered in the same 3D style in three-quarter view above an open shoe box with tissue paper, and one finger of a woman's hand is hooked through the small pull loop at the heel; the black elastic bungee laces and round toggle are clearly visible; a sunny hotel room with patterned tiles blurred behind. The shoe is large in the upper half of the frame. No faces.",
+  "state": "success",
+  "t": 1796182225.469685,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_34ee631b6cf4baa932d6dbe45ab3ffa0.png",
+  "credits": 8.0
+ },
+ "K_slide": {
+  "task": "e934791d06f401e3c3b0b3b94607e493",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Close-up at floor level on patterned cement tiles in a sunny hotel room: a woman's bare foot sliding into one the exact shoe from the product photo reference (burgundy stretch-knit sock-style slip-on sneaker, black elastic bungee laces with a round toggle, a small burgundy pull loop at the heel, black square-dot pattern on the side, thick white curved rocker midsole with a wavy side profile, black lug outsole), kept faithful in shape and colour, rendered in the same 3D style, her finger hooked through the heel pull loop, the stretch-knit upper stretching softly around the foot with visible room at the toes; light-blue dress hem above. No face. The shoe is in the upper half of the frame.",
+  "state": "success",
+  "t": 1796182227.4309068,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_51803ae43deaa53eda966734f478d20e.png",
+  "credits": 8.0
+ },
+ "K_stand": {
+  "task": "72fe54b50960e5b13a7e6be4306d3b89",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. In a sunlit Barcelona hotel room with patterned cement floor tiles, a white bed, an open suitcase, and a balcony door showing terracotta rooftops and church spires in morning light: Rosie (from the character sheet: 62, wavy shoulder-length chestnut hair with silver streaks and a small hair clip, round rosy cheeks, light-blue chambray knee-length shirt dress with a thin tan belt) has just stood up from the edge of the bed on her own, arms slightly out for balance, a look of happy disbelief, wearing the exact shoe from the product photo reference (burgundy stretch-knit sock-style slip-on sneaker, black elastic bungee laces with a round toggle, a small burgundy pull loop at the heel, black square-dot pattern on the side, thick white curved rocker midsole with a wavy side profile, black lug outsole), kept faithful in shape and colour, rendered in the same 3D style on both feet; her husband Hal (from the character sheet: 66, tall and lean, short silver hair, trimmed silver beard, cream short-sleeved shirt with thin terracotta stripes, olive chinos, tan loafers) stands beside her (standing upright, not kneeling) with both hands raised in delight. Full bodies visible in the upper two-thirds, the tile floor below.",
+  "state": "success",
+  "t": 1796182229.2540338,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_92a0af370290b4c4d0f4a605678192ea.png",
+  "credits": 8.0
+ },
+ "K_guell": {
+  "task": "8de55f7ef600133c12bfa29ad18c5126",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Barcelona, Park G\u00fcell on a bright morning: the long wavy serpentine bench covered in colourful broken-tile mosaic, the two gingerbread-style gatehouses with mosaic roofs, and a panoramic view over the city to the sea. Rosie (from the character sheet: 62, wavy shoulder-length chestnut hair with silver streaks and a small hair clip, round rosy cheeks, light-blue chambray knee-length shirt dress with a thin tan belt), wearing the exact shoe from the product photo reference (burgundy stretch-knit sock-style slip-on sneaker, black elastic bungee laces with a round toggle, a small burgundy pull loop at the heel, black square-dot pattern on the side, thick white curved rocker midsole with a wavy side profile, black lug outsole), kept faithful in shape and colour, rendered in the same 3D style, and her husband Hal (from the character sheet: 66, tall and lean, short silver hair, trimmed silver beard, cream short-sleeved shirt with thin terracotta stripes, olive chinos, tan loafers) walk hand in hand along the terrace toward the camera, laughing. Full bodies in the upper two-thirds.",
+  "state": "success",
+  "t": 1796182231.1163502,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_f224946c09706ad5db78d4252f69950e.png",
+  "credits": 8.0
+ },
+ "K_steps": {
+  "task": "02c42b33686cba6c5677e06505979ff3",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Barcelona, Park G\u00fcell: the grand double stairway with the colourful mosaic salamander fountain in the middle, seen from below and behind: a woman with wavy shoulder-length chestnut hair with silver streaks, in a light-blue chambray shirt dress, wearing the exact shoe from the product photo reference (burgundy stretch-knit sock-style slip-on sneaker, black elastic bungee laces with a round toggle, a small burgundy pull loop at the heel, black square-dot pattern on the side, thick white curved rocker midsole with a wavy side profile, black lug outsole), kept faithful in shape and colour, rendered in the same 3D style, climbs the stone steps beside a tall silver-haired man in a cream striped shirt and olive-green chinos, both seen from behind, her foot mid-step on a stair.",
+  "state": "success",
+  "t": 1796182650.2170775,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_e6d0550349d1f3ca6759794eac8923a7.png",
+  "credits": 8.0
+ },
+ "K_sagrada": {
+  "task": "3f45bb964c545bd7394ef8c36c4e8484",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Barcelona: the Sagrada Fam\u00edlia basilica with its tall ornate honey-coloured stone spires soaring into a blue sky, seen from the plaza in front. In the lower middle of the frame, seen from behind, Rosie (from the character sheet: 62, wavy shoulder-length chestnut hair with silver streaks and a small hair clip, round rosy cheeks, light-blue chambray knee-length shirt dress with a thin tan belt) (wearing the exact shoe from the product photo reference (burgundy stretch-knit sock-style slip-on sneaker, black elastic bungee laces with a round toggle, a small burgundy pull loop at the heel, black square-dot pattern on the side, thick white curved rocker midsole with a wavy side profile, black lug outsole), kept faithful in shape and colour, rendered in the same 3D style) and her husband Hal (from the character sheet: 66, tall and lean, short silver hair, trimmed silver beard, cream short-sleeved shirt with thin terracotta stripes, olive chinos, tan loafers) stand arm in arm gazing up at the towers, small against the huge church.",
+  "state": "success",
+  "t": 1796182234.7559757,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_f1ab9fbfe382b25e0cd39c546a36eef0.png",
+  "credits": 8.0
+ },
+ "K_grip": {
+  "task": "5c28f2806e345f16bb49face0ac11b40",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Ground-level close-up on wet, polished stone steps after rain, with honey-coloured church spires blurred far behind: one foot in the exact shoe from the product photo reference (burgundy stretch-knit sock-style slip-on sneaker, black elastic bungee laces with a round toggle, a small burgundy pull loop at the heel, black square-dot pattern on the side, thick white curved rocker midsole with a wavy side profile, black lug outsole), kept faithful in shape and colour, rendered in the same 3D style planted firmly on a wet step, the black lug outsole gripping the shiny stone, small water droplets around it; light-blue dress hem above. No face. The shoe is in the upper half of the frame.",
+  "state": "success",
+  "t": 1796182236.7497783,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_1edb6584754c4c1050bdebcbeac382f2.png",
+  "credits": 8.0
+ },
+ "K_bench": {
+  "task": "a77ea6e960a829d9d58dac69a5aaec1d",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Barcelona, La Rambla with flower stalls and plane trees: a tired tourist, a woman in her late fifties with short blonde hair, a lilac polo shirt and a sun visor, sits on a stone bench rubbing her sore ankle, one sandal off, looking up in surprise at Rosie (from the character sheet: 62, wavy shoulder-length chestnut hair with silver streaks and a small hair clip, round rosy cheeks, light-blue chambray knee-length shirt dress with a thin tan belt), who strides past in the upper part of the frame with light, springy steps wearing the exact shoe from the product photo reference (burgundy stretch-knit sock-style slip-on sneaker, black elastic bungee laces with a round toggle, a small burgundy pull loop at the heel, black square-dot pattern on the side, thick white curved rocker midsole with a wavy side profile, black lug outsole), kept faithful in shape and colour, rendered in the same 3D style, glancing back with a friendly smile.",
+  "state": "success",
+  "t": 1796182238.7644958,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_f0ee6d96a475689bfd1061b1234feed6.png",
+  "credits": 8.0
+ },
+ "K_point": {
+  "task": "703cf92e624af1c088da05669a98bceb",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Barcelona, La Rambla, flower stalls behind: Rosie (from the character sheet: 62, wavy shoulder-length chestnut hair with silver streaks and a small hair clip, round rosy cheeks, light-blue chambray knee-length shirt dress with a thin tan belt) stands facing the camera with a warm, knowing smile, lifting one foot forward and pointing down at it with one finger; she wears the exact shoe from the product photo reference (burgundy stretch-knit sock-style slip-on sneaker, black elastic bungee laces with a round toggle, a small burgundy pull loop at the heel, black square-dot pattern on the side, thick white curved rocker midsole with a wavy side profile, black lug outsole), kept faithful in shape and colour, rendered in the same 3D style. Full body in the upper two-thirds, patterned pavement below.",
+  "state": "success",
+  "t": 1796182240.746685,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_517e7a2287b203e54e390681b8902105.png",
+  "credits": 8.0
+ },
+ "K_reial": {
+  "task": "3a578eab6078907fbfa2cee9e663917e",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Barcelona, Pla\u00e7a Reial at golden dusk: the elegant square with tall palm trees, cream arcaded buildings with arches all around, the ornate iron lampposts glowing amber, the central fountain, caf\u00e9 tables, and a street guitarist sitting on a stool playing a Spanish guitar near the fountain in the middle distance. Warm lantern light, a few strolling couples.",
+  "state": "success",
+  "t": 1796182242.6324282,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_261f7a354aeba65637db40bb1e8e0f74.png",
+  "credits": 8.0
+ },
+ "K_almost": {
+  "task": "95b913199e7d63b5b8e4a2a5f07da359",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Pla\u00e7a Reial at dusk, palm trees, glowing iron lampposts and arcades behind: her husband Hal (from the character sheet: 66, tall and lean, short silver hair, trimmed silver beard, cream short-sleeved shirt with thin terracotta stripes, olive chinos, tan loafers) has started to bend one knee toward the ground, one hand held out to Rosie like a proposal; Rosie (from the character sheet: 62, wavy shoulder-length chestnut hair with silver streaks and a small hair clip, round rosy cheeks, light-blue chambray knee-length shirt dress with a thin tan belt), wearing the exact shoe from the product photo reference (burgundy stretch-knit sock-style slip-on sneaker, black elastic bungee laces with a round toggle, a small burgundy pull loop at the heel, black square-dot pattern on the side, thick white curved rocker midsole with a wavy side profile, black lug outsole), kept faithful in shape and colour, rendered in the same 3D style, laughs and catches both his hands to stop him and pull him back up. Full bodies in the upper two-thirds.",
+  "state": "success",
+  "t": 1796182244.587699,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_8b761ae744805958dbae74d9367caa49.png",
+  "credits": 8.0
+ },
+ "K_dance": {
+  "task": "c4049e7595b5715829c72f6862d4823d",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Pla\u00e7a Reial at dusk under warm amber lanterns and palm trees, a guitarist blurred behind: her husband Hal (from the character sheet: 66, tall and lean, short silver hair, trimmed silver beard, cream short-sleeved shirt with thin terracotta stripes, olive chinos, tan loafers), standing tall, holds Rosie's raised hand and spins her; Rosie (from the character sheet: 62, wavy shoulder-length chestnut hair with silver streaks and a small hair clip, round rosy cheeks, light-blue chambray knee-length shirt dress with a thin tan belt) twirls with her dress swirling, laughing, wearing the exact shoe from the product photo reference (burgundy stretch-knit sock-style slip-on sneaker, black elastic bungee laces with a round toggle, a small burgundy pull loop at the heel, black square-dot pattern on the side, thick white curved rocker midsole with a wavy side profile, black lug outsole), kept faithful in shape and colour, rendered in the same 3D style. Full bodies in the upper two-thirds, stone paving below.",
+  "state": "success",
+  "t": 1796182246.3637638,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_d4da5d12456de21bd4c410fe35c8f290.png",
+  "credits": 8.0
+ },
+ "K_gift": {
+  "task": "af314a45e77ac7417d676a69067533f9",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Hero product shot at dusk: on a small round caf\u00e9 table in a lantern-lit Barcelona square with palm trees and festive warm string lights in soft bokeh, an open gift box with a red ribbon holds a pair of the exact shoe from the product photo reference (burgundy stretch-knit sock-style slip-on sneaker, black elastic bungee laces with a round toggle, a small burgundy pull loop at the heel, black square-dot pattern on the side, thick white curved rocker midsole with a wavy side profile, black lug outsole), kept faithful in shape and colour, rendered in the same 3D style; beside the box stands one more shoe of the same model in grey with pink accents (the second product photo). Pine sprigs and a small ornament on the table. No people. The box sits in the middle of the frame with open sky above it.",
+  "state": "success",
+  "t": 1796182249.602644,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_5d48af970d46596011f4383444d331c1.png",
+  "credits": 8.0
+ },
+ "K_h2bench": {
+  "task": "80bdd8106804b3a95bbdddffa66949cf",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Barcelona, La Rambla: Rosie (from the character sheet: 62, wavy shoulder-length chestnut hair with silver streaks and a small hair clip, round rosy cheeks, light-blue chambray knee-length shirt dress with a thin tan belt) sits alone on a stone bench under the plane trees in the upper part of the frame, her white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo) kicked off on the ground, rubbing one sore heel with her hand, tears in her eyes, an iced drink beside her; flower stalls and strolling crowds behind.",
+  "state": "success",
+  "t": 1796182251.4600794,
+  "url": "https://tempfile.aiquickdraw.com/a2/80bdd8106804b3a95bbdddffa66949cf_1796182279287.png",
+  "credits": 8.0
+ },
+ "K_h2alone": {
+  "task": "fcef5dbf72e2a30d701ad9c52fe5879e",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Barcelona, La Rambla, the tree-lined boulevard with flower stalls and crowds: her husband Hal (from the character sheet: 66, tall and lean, short silver hair, trimmed silver beard, cream short-sleeved shirt with thin terracotta stripes, olive chinos, tan loafers) walks alone away from the camera in the middle of the boulevard, seen from behind, shoulders low, a folded tourist map in his hand; couples walk arm in arm around him.",
+  "state": "success",
+  "t": 1796182253.4400134,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_762d6d96fa4910e40d5dbafc949909d6.png",
+  "credits": 8.0
+ },
+ "K_oldpair": {
+  "task": "2ef361acc7ebac766aeb8d15fdee59e2",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Close-up in a sunlit Barcelona hotel room with patterned cement floor tiles: a pair of white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo) standing side by side on the tiles next to an open suitcase with a Spain guidebook and a sun hat; the shoes look brand new and proudly placed. No people. The shoes sit in the middle of the frame.",
+  "state": "success",
+  "t": 1796182652.1861415,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_3ad4dc0d69fa3fb70982c89da40009f3.png",
+  "credits": 8.0
+ },
+ "K_foam": {
+  "task": "e446cea2177dc92bcf262d9ba7c249b9",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Stylized 3D side-view cutaway of ONE single foot (one foot only, seen from the side, toes pointing right) inside a thick-foam running sneaker standing on a rounded cobblestone: the soft white foam under the foot is being squashed thin and flat by the weight of the foot, with small downward arrows of pressure. Dark warm background, the foot large in the upper two-thirds.",
+  "state": "success",
+  "t": 1796182654.0853696,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_dd9a1be030317d1e4d1a0294d15e01aa.png",
+  "credits": 8.0
+ },
+ "K_pound": {
+  "task": "970d034dcae08ff03f792314bc48bc9c",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Stylized 3D side-view cutaway close on the arch and heel of ONE single foot (one foot only, seen from the side) inside a flattened thick-foam sneaker on a rounded cobblestone: the arch of the foot has dropped down flat and glows orange, the heel bone glows red, and sharp red shock lines shoot up from the cobblestone into the heel. Dark warm background, the heel and arch large in the upper two-thirds.",
+  "state": "success",
+  "t": 1796182656.005965,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_27f22e77a73e7812046077614167f2b3.png",
+  "credits": 8.0
+ },
+ "K_walk": {
+  "task": "b299c4934ddd4aa50bcc373a04cc0664",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. In a sunlit Barcelona hotel room with patterned cement floor tiles, a white bed, an open suitcase, and a balcony door showing terracotta rooftops and church spires in morning light: Rosie (from the character sheet: 62, wavy shoulder-length chestnut hair with silver streaks and a small hair clip, round rosy cheeks, light-blue chambray knee-length shirt dress with a thin tan belt), wearing the exact shoe from the product photo reference (burgundy stretch-knit sock-style slip-on sneaker, black elastic bungee laces with a round toggle, a small burgundy pull loop at the heel, black square-dot pattern on the side, thick white curved rocker midsole with a wavy side profile, black lug outsole), kept faithful in shape and colour, rendered in the same 3D style, walks toward the camera across the tile floor with both fists raised in a joyful cheer, laughing with happy tears; her husband Hal (from the character sheet: 66, tall and lean, short silver hair, trimmed silver beard, cream short-sleeved shirt with thin terracotta stripes, olive chinos, tan loafers) stands behind her by the bed, beaming and clapping. Full bodies in the upper two-thirds.",
+  "state": "success",
+  "t": 1796182657.9309123,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_7b283a53bd308ba0d653a5dc7805d360.png",
+  "credits": 8.0
+ },
+ "K_stride": {
+  "task": "23be1d423c537339adca3b2b0d1fadf7",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Low tracking close-up at ground level on a sunny Barcelona pavement of hexagonal patterned tiles: a woman's feet in a pair of the exact shoe from the product photo reference (burgundy stretch-knit sock-style slip-on sneaker, black elastic bungee laces with a round toggle, a small burgundy pull loop at the heel, black square-dot pattern on the side, thick white curved rocker midsole with a wavy side profile, black lug outsole), kept faithful in shape and colour, rendered in the same 3D style walking briskly, mid-stride, beside a man's tan loafers; light-blue dress hem above; plane-tree shadows on the ground. No faces. The shoes are in the upper half of the frame.",
+  "state": "success",
+  "t": 1796182659.8146791,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_4f3f47f799285ec9e0923a7108d43be5.png",
+  "credits": 8.0
+ },
+ "K_tab": {
+  "task": "716d7ae0055eef16999d9346e6122c20",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Close-up on a La Rambla stone bench: a woman's foot in the exact shoe from the product photo reference (burgundy stretch-knit sock-style slip-on sneaker, black elastic bungee laces with a round toggle, a small burgundy pull loop at the heel, black square-dot pattern on the side, thick white curved rocker midsole with a wavy side profile, black lug outsole), kept faithful in shape and colour, rendered in the same 3D style rests on the edge of the bench, and her finger tugs the small burgundy pull loop at the heel to show it; the black elastic bungee laces and toggle are clear; flower stalls blurred behind. No faces. The shoe is in the upper half of the frame.",
+  "state": "success",
+  "t": 1796182661.7356234,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_5b2afa78d8c0140a0a5042be20c4ead7.png",
+  "credits": 8.0
+ },
+ "K_feet": {
+  "task": "eed2097e01e934d028352882095e9b0c",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Low close-up at ground level on the stone paving of a lantern-lit Barcelona square at dusk: a woman's feet in the exact shoe from the product photo reference (burgundy stretch-knit sock-style slip-on sneaker, black elastic bungee laces with a round toggle, a small burgundy pull loop at the heel, black square-dot pattern on the side, thick white curved rocker midsole with a wavy side profile, black lug outsole), kept faithful in shape and colour, rendered in the same 3D style and a man's tan loafers dancing close together, mid-turn; light-blue dress hem swirling; warm amber bokeh lights behind. No faces. The shoes are in the upper half of the frame.",
+  "state": "submitted",
+  "t": 1796183083.742066
+ },
+ "K_colors": {
+  "task": "74b37f443a49d03dfcefb9537cb83f21",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Product display at dusk on a low stone ledge in a lantern-lit Barcelona square with palm trees and warm festive string lights in soft bokeh: four shoes of the same model standing in a neat row in three-quarter view, each a different colour: burgundy (the first product photo), grey with pink accents (the second product photo), all black, and light grey; every shoe is the same stretch-knit slip-on with elastic bungee laces, a heel pull loop and a thick white rocker sole. No people. The row sits in the middle of the frame.",
+  "state": "success",
+  "t": 1796182665.46181,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_111d919b7836951c64fdced3cf5fc062.png",
+  "credits": 8.0
+ },
+ "K_h3down": {
+  "task": "895effae42356bc90b0fbb30b24438ef",
+  "kind": "image",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Close on her husband Hal (from the character sheet: 66, tall and lean, short silver hair, trimmed silver beard, cream short-sleeved shirt with thin terracotta stripes, olive chinos, tan loafers) in a sunlit Barcelona hotel room with patterned cement floor tiles, a white bed, an open suitcase, and a balcony door showing terracotta rooftops and church spires in morning light: he is lowering himself stiffly toward the floor, one hand gripping the bed frame, the other on his thigh, wincing but forcing a loving smile upward; his face is in the upper third of the frame; a pair of white-and-pale-blue chunky thick-foam lace-up running sneakers with an extra-thick soft white foam midsole and ordinary tied laces (no logo) waits on the tile below.",
+  "state": "success",
+  "t": 1796182667.1768606,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_966f2b3b903d7884add48ab3eba97e68.png",
+  "credits": 8.0
+ },
+ "V_prop": {
+  "task": "92e271be945ee62c02b071e1f2590fe2",
+  "kind": "video",
+  "prompt": "He holds the ring box up and grins, wobbling on his skates; she gasps, nods yes and reaches for his hands; the mirror ball light drifts across them; slow push-in. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "submitted",
+  "t": 1796183039.7576919
+ },
+ "V_kneel": {
+  "task": "0a7f9094ff43eb21340a0f7050f58922",
+  "kind": "video",
+  "prompt": "He pulls the lace tight and ties a bow, then looks up at her with a patient smile; she bites her lip and looks away toward the balcony, ashamed; slow push-in. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "submitted",
+  "t": 1796183042.7017837
+ },
+ "V_lace": {
+  "task": "c7c964a5ddee165719ba27d061b883eb",
+  "kind": "video",
+  "prompt": "The hands pull both lace loops tight into a bow and pat the shoe gently; the foot shifts a little. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles.",
+  "state": "submitted",
+  "t": 1796183046.3788173
+ },
+ "V_work": {
+  "task": "fe5ace3f03c87ac7b3b22c1c850ccf89",
+  "kind": "video",
+  "prompt": "She walks briskly down the aisle balancing the plates, sets one down without stopping and keeps moving; steam rises from the coffee pot. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles.",
+  "state": "submitted",
+  "t": 1796183050.089637
+ },
+ "V_fix": {
+  "task": "daed97bcc9d0d12747bb14d71c7c3bf1",
+  "kind": "video",
+  "prompt": "She tightens the last screw with the screwdriver and the ceiling light flickers on warm and bright; the children below bounce and cheer. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles.",
+  "state": "submitted",
+  "t": 1796183053.8887732
+ },
+ "V_gotic": {
+  "task": "2b4e28574dd87d7b6fe6b8923b061c30",
+  "kind": "video",
+  "prompt": "They walk slowly up the alley away from the camera; she limps, stops and leans on his arm while he steadies her; pigeons flutter up. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles.",
+  "state": "submitted",
+  "t": 1796183057.8408122
+ },
+ "V_burn": {
+  "task": "168d0fcc82a099c4e6c05645b2ff4640",
+  "kind": "video",
+  "prompt": "The shoe takes two slow painful steps over the stones; the little flames on the heel flare with each step and the squashed foam does not spring back. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles.",
+  "state": "submitted",
+  "t": 1796183061.6375077
+ },
+ "V_rambla": {
+  "task": "6bfe7b6c5c74f8b49ae29edc7cffa4dd",
+  "kind": "video",
+  "prompt": "He walks on a few steps into the crowd, glances back once over his shoulder and lifts a hand; the foreground hand waves him on and then slowly drops. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles.",
+  "state": "submitted",
+  "t": 1796183066.057528
+ },
+ "V_lobby": {
+  "task": "e2f8f563125f2ab877ee256add0fd74c",
+  "kind": "video",
+  "prompt": "She watches the window, her chin trembles and she wipes a tear from her cheek, then looks down at her feet and sighs. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "submitted",
+  "t": 1796183069.236238
+ },
+ "V_press": {
+  "task": "11863741af622d46671e586a15a0979b",
+  "kind": "video",
+  "prompt": "The thumb presses into the foam and lifts away: the foam stays flat and dented and does not spring back; the hands turn the shoe to show its squashed sole. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles.",
+  "state": "submitted",
+  "t": 1796183072.9960742
+ },
+ "V_hide": {
+  "task": "84cf1b0dccba43805c0ef0ab048123a8",
+  "kind": "video",
+  "prompt": "The hands shove the sneakers further under the bed and pull the valance down over them just as the man's legs walk into the room. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles.",
+  "state": "submitted",
+  "t": 1796183076.894679
+ },
+ "V_mirror": {
+  "task": "d542ddfb5ff3c57d5705c926b2a11892",
+  "kind": "video",
+  "prompt": "In the mirror he rubs his knee with both hands and winces, slowly straightens up with a hand on his lower back, then shakes it off; slow push-in on the mirror. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles.",
+  "state": "submitted",
+  "t": 1796183081.3880854
+ },
+ "V_watch": {
+  "task": "f068b59d882b4520fce2d44216ca07c4",
+  "kind": "video",
+  "prompt": "Her eyes fill with tears, she presses her fingers to her lips and slowly shakes her head with love and guilt; slow push-in. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "submitted",
+  "t": 1796183084.4851675
+ },
+ "V_nurse": {
+  "task": "ef41a9bd374036a1521ac6c661348012",
+  "kind": "video",
+  "prompt": "She speaks calmly and warmly to the camera, taps the arch of the foot model with her pen, then presses the arch down with a finger to show it flatten, and nods. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "submitted",
+  "t": 1796183087.5985117
+ },
+ "V_arch": {
+  "task": "ef7925dab5eb9281c6a5d2832b28aaf8",
+  "kind": "video",
+  "prompt": "The foot presses down in a step and the teal arch support holds its curved shape without flattening; a soft blue ripple spreads through the cushion and fades; slow push-in. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles.",
+  "state": "submitted",
+  "t": 1796183091.8830335
+ },
+ "V_rocker": {
+  "task": "34d954d9ba910e8e0697f6a253e5738e",
+  "kind": "video",
+  "prompt": "The shoe rolls smoothly from heel to toe over the cobblestone in one real step and the next step lands; the curved sole rocks forward and soft blue ripples fade where it touches the stones. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles.",
+  "state": "submitted",
+  "t": 1796183095.5627115
+ },
+ "V_parcel": {
+  "task": "df88b2b97cc232d8b80e0fe6b24945f8",
+  "kind": "video",
+  "prompt": "He lifts the lid away, tilts the open box toward the camera to show the shoes and smiles with a hopeful little nod; tissue paper rustles. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "submitted",
+  "t": 1796183100.190034
+ },
+ "V_slide": {
+  "task": "0a197622f4be3a587c5acffb64acecc4",
+  "kind": "video",
+  "prompt": "The foot slides all the way into the shoe in one smooth motion as the finger pulls the heel loop; the knit stretches and settles, and the toes wiggle with room inside. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles.",
+  "state": "submitted",
+  "t": 1796183103.9587193
+ },
+ "V_stand": {
+  "task": "994f57e173e2ebb7782ba084271ec618",
+  "kind": "video",
+  "prompt": "She rises onto her toes and comes down, looks at her feet and then at Hal with a huge smile; he claps his hands once and laughs. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "submitted",
+  "t": 1796183106.9912307
+ }
+}

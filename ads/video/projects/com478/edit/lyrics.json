@@ -1,0 +1,264 @@
+{
+ "title": "He Just Dances With Me",
+ "model": "V4_5",
+ "style": "Acoustic Americana, warm folk storytelling ballad, 100 BPM, B-flat major, fingerpicked acoustic guitar, warm acoustic bass, gentle brush snare, subtle cello swells, warm mature female alto in her late fifties, conversational, tender, heartfelt, clear diction, intimate dry vocal, no theatrical vibrato, each line sung over two bars with no pause between lines, vocal starts immediately, joyful audible smile in the last verses",
+ "negative": "long instrumental intro, instrumental breaks, pop polish, autotune, electric guitar, synth, heavy drums, male vocals, choir, rap",
+ "writer": "Brief script (strategist, Notion COM478), sung verbatim per the user's instruction 2026-12-02 ('make sure to follow our script'). Labels and end-card wording: StefanBrain (chat_dc4af741cde049a2be109a4e0327216b). Persona: The Traveler (European bucket-list vacationer, 50-65+).",
+ "hooks": {
+  "H1": [],
+  "H2": [
+   "We saved for thirty years to walk the streets of Spain.",
+   "Now I sit in tears while Frank explores alone in pain."
+  ],
+  "H3": [
+   "He is sixty-six, his own knees ache, yet he knelt upon the floor.",
+   "Trying to ease the heel pain that had kept me behind the door."
+  ]
+ },
+ "labels": {
+  "H1": "Forty Years Later, He Kneels Again",
+  "H2": "My Feet Almost Ruined Our Spain Trip",
+  "H3": "At 66, He Still Kneels For Me"
+ },
+ "end_card": [
+  "60% OFF HOLIDAY SALE + FREE SHIPPING",
+  "30-Day Money-Back Guarantee | HSA/FSA Eligible",
+  "comfortorthowear.com"
+ ],
+ "features": [
+  "ARCH SUPPORT",
+  "WIDE TOE-BOX",
+  "NON-SLIP GRIP"
+ ],
+ "body": [
+  {
+   "id": "L01",
+   "text": "Forty years ago, Frank got down on one knee.",
+   "section": "[Verse 1]"
+  },
+  {
+   "id": "L02",
+   "text": "Now he kneels each morning tying travel shoes on me."
+  },
+  {
+   "id": "L03",
+   "text": "I raised three kids, worked thirty years, and never asked for help."
+  },
+  {
+   "id": "L04",
+   "text": "If something broke, I fixed it up. I did it all myself."
+  },
+  {
+   "id": "L05",
+   "text": "We saved for years for Spain, but Barcelona's streets were rough.",
+   "section": "[Verse 2]"
+  },
+  {
+   "id": "L06",
+   "text": "By noon my heels were burning, and my feet had had enough."
+  },
+  {
+   "id": "L07",
+   "text": "Frank headed down La Rambla. I said, \"Go without me, dear.\""
+  },
+  {
+   "id": "L08",
+   "text": "I sat back in the hotel lobby wiping off a tear."
+  },
+  {
+   "id": "L09",
+   "text": "The Hokas sneakers that I brought along to Spain",
+   "section": "[Verse 3]"
+  },
+  {
+   "id": "L10",
+   "text": "went flat in just two hours and brought back all my plantar pain."
+  },
+  {
+   "id": "L11",
+   "text": "The laces squeezed my swollen toes, by noon I kicked them down,"
+  },
+  {
+   "id": "L12",
+   "text": "and hid them underneath the bed before Frank came around."
+  },
+  {
+   "id": "L13",
+   "text": "Then I saw him rub his knees when he thought I couldn't see.",
+   "section": "[Verse 4]"
+  },
+  {
+   "id": "L14",
+   "text": "He is sixty-six, his joints are stiff, and he still kneels for me."
+  },
+  {
+   "id": "L15",
+   "text": "I called our daughter crying, saying, \"I'm ruining our stay.\""
+  },
+  {
+   "id": "L16",
+   "text": "She is an ER nurse, she told me: \"Hear what podiatrists say."
+  },
+  {
+   "id": "L17",
+   "text": "Soft foam inside thick walking shoes goes flat beneath your weight.",
+   "section": "[Verse 5]"
+  },
+  {
+   "id": "L18",
+   "text": "Your arches collapse, and cobblestone will pound your heels till late."
+  },
+  {
+   "id": "L19",
+   "text": "You need arch support that holds its shape all day,"
+  },
+  {
+   "id": "L20",
+   "text": "A cushioned rocker sole that rolls the pounding shock away.\""
+  },
+  {
+   "id": "L21",
+   "text": "Frank pulled out ComfortWear Ortho Stretch: \"I ordered these for you.",
+   "section": "[Verse 6]"
+  },
+  {
+   "id": "L22",
+   "text": "There are no laces left to tie, just pull the heel tab through.\""
+  },
+  {
+   "id": "L23",
+   "text": "The wide stretch-knit toe box gave room, my feet slid in with ease."
+  },
+  {
+   "id": "L24",
+   "text": "I pulled the tab and stood right up, without Frank on his knees."
+  },
+  {
+   "id": "L25",
+   "text": "\"I did it, Frank!\" I cried out loud. The arch support held strong.",
+   "section": "[Verse 7]"
+  },
+  {
+   "id": "L26",
+   "text": "The rocker sole rolled every step as we walked right along."
+  },
+  {
+   "id": "L27",
+   "text": "Next morning up at Park Güell, all day upon my feet,"
+  },
+  {
+   "id": "L28",
+   "text": "We climbed the winding Gaudí trails and never took a seat."
+  },
+  {
+   "id": "L29",
+   "text": "Beside Sagrada Família's spires, gazing at the stone,",
+   "section": "[Verse 8]"
+  },
+  {
+   "id": "L30",
+   "text": "With slip-resistant grip beneath, I walked it on my own."
+  },
+  {
+   "id": "L31",
+   "text": "A tourist on a plaza bench said, \"At your age, how are you on the go?\""
+  },
+  {
+   "id": "L32",
+   "text": "\"ComfortWear Ortho Stretch, my dear, now you know."
+  },
+  {
+   "id": "L33",
+   "text": "No laces to tie, just pull the tab, until the day is done.\"",
+   "section": "[Final Verse]"
+  },
+  {
+   "id": "L34",
+   "text": "That night, I danced like I was young."
+  },
+  {
+   "id": "L35",
+   "text": "Forty years ago, Frank got down on one knee."
+  },
+  {
+   "id": "L36",
+   "text": "Now he doesn't kneel at all. He just dances with me."
+  },
+  {
+   "id": "L37",
+   "text": "Get 60% off sitewide with free shipping during the holiday sale,",
+   "section": "[Outro]"
+  },
+  {
+   "id": "L38",
+   "text": "Try them risk-free for a full 30 days with a 30-day money-back guarantee."
+  },
+  {
+   "id": "L39",
+   "text": "HSA and FSA eligible."
+  }
+ ],
+ "sing": {
+  "L27": "Next morning up at Park Gwell, all day upon my feet,",
+  "L28": "We climbed the winding Gowdy trails and never took a seat.",
+  "L29": "Beside Sagrada Familia's spires, gazing at the stone,",
+  "L37": "Get sixty percent off sitewide with free shipping during the holiday sale,",
+  "L38": "Try them risk-free for a full thirty days with a thirty-day money-back guarantee.",
+  "L39": "H S A and F S A eligible."
+ },
+ "sb_alternative": {
+  "note": "StefanBrain original-wording lyric (2026-12-02, chat_dc4af741cde049a2be109a4e0327216b), kept as an alternative; the user asked on 2026-12-02 to follow the brief script",
+  "body": [
+   "Forty years ago, Frank took one knee to ask me for my hand,",
+   "Now he kneels on hotel tile to tie my shoes in a foreign land.",
+   "That morning on the hotel tile, Frank knelt to tie my shoe,",
+   "Trying to ease the walking pain that broke my pride in two.",
+   "I worked on my feet for thirty years and never asked for aid,",
+   "If anything broke around the house, I fixed it, unafraid.",
+   "We saved our whole lives for this trip, but Barcelona's stones were rough,",
+   "By noon the burning in my heels cried out I'd had enough.",
+   "Frank walked out toward La Rambla, I said, \"Go explore, my dear,\"",
+   "I sat back in the lobby chair and wiped away a tear.",
+   "Those thick foam travel shoes went flat, stiff laces dug right down,",
+   "I shoved them underneath the bed before Frank turned around.",
+   "I saw him wince beside the bed, both hands upon his knee,",
+   "He's sixty-six with stiffened joints, yet down he bent for me.",
+   "I called our daughter crying that my feet had ruined Spain,",
+   "She's an ER nurse, she listened close, and started to explain:",
+   "\"Get podiatrist-recommended arch support that holds all day,",
+   "With a cushioned rolling rocker sole to roll the shock away.\"",
+   "Frank pulled a parcel from his bag: \"I ordered these for you,",
+   "They're ComfortWear Ortho Stretch, just pull the heel tab through.\"",
+   "The wide stretch-knit relaxed my toes, I pulled the loop with ease,",
+   "The arch support held strong and firm, without Frank on his knees.",
+   "Next morning up at Park Güell, upon the sunny crest,",
+   "We spent four hours on our feet and never stopped to rest.",
+   "Before Sagrada Família, gazing up at stone,",
+   "With slip-resistant grip beneath, I walked it on my own.",
+   "A weary tourist on a bench asked how I strolled so light,",
+   "I said, \"It's ComfortWear, no ties, they keep my footing right.\"",
+   "That evening in Plaça Reial, a guitar played soft and low,",
+   "Frank took my hand beneath the palms with all the town aglow.",
+   "Forty years ago, Frank took one knee to ask me for my hand,",
+   "Tonight he doesn't kneel at all. He spins me where we stand.",
+   "Save sixty percent on ComfortWear during our holiday sale,",
+   "With a thirty-day money-back guarantee, your comfort will prevail."
+  ],
+  "hooks": {
+   "H1": [],
+   "H2": [
+    "We saved up thirty years to stroll the sunny streets of Spain,",
+    "Now I sit in tears while Frank walks on alone in pain."
+   ],
+   "H3": [
+    "He is sixty-six with stiffened joints, yet down he went once more,",
+    "Lacing up my walking shoes upon the hotel floor."
+   ]
+  },
+  "labels": {
+   "H1": "Forty Years Later, He Kneels Again",
+   "H2": "My Feet Almost Ruined Our Spain Trip",
+   "H3": "At 66, He Still Kneels For Me"
+  }
+ }
+}
