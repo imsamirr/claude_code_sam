@@ -35,6 +35,42 @@ Files: `projects/com471|472|473/edit/scenes47x.py` (my scene direction), `edl47x
    Model test on COM471 keyframes (2026-11-30, 240 cr): Veo Lite holds the Pixar face best. Wan 2.6 Flash (20 cr) is sharp and keeps outfits and shoes, but the face drifts toward a more realistic look within a second and it adds a hard cut unless `multi_shots` is false: no-face shots only. Grok Imagine (27 cr, 6 s) is softer and drifts too. Seedance 2 Mini (41 cr) costs more than Veo and loses the face and the shoe. Seedance V1 Pro Fast (16 cr) returns landscape only: unusable for 9:16. `kie.py` jobs take any market model via `"model": "<vendor/model>", "input": {... "@first" ...}`.
 8. **kie.py rules**: never run two `kie.py jobs` on the same outdir at once unless they touch different ids (the log is merge-saved now); `@K_x` first frames are taken from the file on disk, so re-rolled keyframes are always the ones animated. Verify a prompt edit landed (assert) BEFORE paying for a re-roll.
 
+## Hook scene and transitions (study 2026-12-02)
+Source: `ads/video/research/animation/CARTOON_EDITING_STUDY_2026-12-02.md` (9 Atria ads: 5 HIKE Footwear, Harvest Fusion, Thesis, Rife, Traya; against COM471–473; sheets in `study_2026-12-02/`). Every rule below has at least two ads behind it. [M] = measured, [J] = judged from the sheets. ⚠ = differs from a rule above or in house_style.md; both are kept until the user decides (list at the end).
+
+**Precedence (dispatcher, 2026-12-02, after the user said the cartoon ads were "not focusing on the hook scenes properly, and not transitioning scenes properly"): on cartoon / Pixar / animation ads the rules in this section WIN wherever they are marked ⚠ against an older rule: hard cuts (engine dissolve 0), cuts inside the phrase, inserts of 0.7 to 1.5 s, a returning master shot, coverage sets per beat, frame 1 = the conflict, no hook label on a story cartoon. Live-action ads keep the older rules. If the task's own reference video does something different, the reference wins for that task. Coverage costs more: the per-ad ceiling is 2,000 Kie credits (item 7 above).**
+
+Hook (0–5 s)
+1. Make frame 1 the problem happening: an act between two people, or between her and a thing, with her "before" posture (HIKE: he walks ahead and she trails with her head down; he leaves with the suitcase). Mute it and look for one second: if all you can name is the place, re-do the keyframe. [J] ⚠
+2. First cut by 3.3 s; 2 or 3 set-ups in the first 5 s (HIKE 2.57 / 4.53 s and 1.73 / 4.60 s; Thesis 1.67 / 4.83 s). COM473 held one shot 4.33 s. [M]
+3. Each hook set-up is another place or a clear step closer; same people, same outfits, same sides of the frame. Write the sides into the scene list. [J]
+4. Voice from 0.0–0.3 s. Tell StefanBrain the fact, not the wording: the line that hurts is complete by 2.5 s and the place is shown, not said. [M first sound, J line]
+5. One text element in the hook: the caption. No hook label on a story cartoon (none in the four story winners here, nor in Orthora or Healthy Feet NYE). [J] ⚠
+6. Show the after-state or the deadline by 0:25 (HIKE 0:14 and 0:23; reunion ad calendar 0:09). Ours showed it at 1:15–1:27. [J]
+7. Her old shoes are on her feet in frame 1; our shoe is on feet, unnamed, in the first 15 % of the ad (HIKE 0:45 of 9:02, 1:05 of 7:43). [J]
+
+Scene changes
+8. Hard cuts only: set the engine dissolve to 0 for cartoon EDLs. Winners: 85–97 % of cuts with no mixed frame; COM471–473: 6–23 % (`engine4.py` `DISSOLVE = 4` ghosts two characters into each other). [M] ⚠
+9. One stylised transition per ad, used only on a jump in time: a white flash, a black-and-white or grey flashback grade, a rewind effect, or a chapter card. [J]
+10. Cut inside the phrase: anchor each shot on the noun or verb it shows, two or three anchors per sentence, so the caption runs across the cut (same caption on both sides in 6/9, 8/9, 9/9, 7/8 sampled winner cuts; ours 4/10). [M, sampled] ⚠
+11. Every cut changes size (wide ↔ close-up ↔ insert) or subject. Never cut between two parts of one clip at the same framing (COM473 0:20.0, 0:24.1). [J]
+12. Give every story beat coverage from one set: a master (wide or two-shot), each face, 2–3 inserts; the master may come back. Generate the close-ups and inserts with the master keyframe as a reference ("same room, same light, same outfits; camera now close on …"). A beat told in one shot over 4 s fails (HIKE 2–3 % of shots over 4 s; ours 23–34 %). [M/J] ⚠
+13. When the line names an object or body part, cut to a 0.7–1.5 s insert of it in the scene's light; a list gets one insert per item (HIKE 0:08–0:10; Harvest Fusion 0:37–0:53). [J] ⚠
+14. No character jumps position without a camera change. Inside a scene everyone keeps their side; across locations the heroine keeps her third of the frame and her direction of travel. [J]
+15. Colour carries state and is held: one "before" outfit, one "after" outfit, the mentor in the ad's one saturated colour, one grade for flashbacks. [J]
+16. Mechanism and metaphor shots share one separate look, entered once and held for at least 4 shots. No single dark x-ray frame between two daylight shots (COM473 0:26, COM471 0:29). [J]
+17. The product is the same object in every shot: put all product shots on one contact sheet beside the reference photo; draw feature overlays on that shoe (COM471 0:54–0:57 and COM473 1:05–1:08 showed a different shoe). [J]
+18. Lock the camera off on at least 4 shots in 10 ("locked-off camera, no camera movement" in the motion prompt); push in on no more than 3 in 10, on faces at the lines that hurt and on reveals. HIKE dramas 44–57 % static, 15–26 % push-in; ours 53–63 % push-in. [M]
+19. Pace: voiced story median 1.4–1.9 s with 15–30 % of shots under 1 s and under 5 % over 4 s; song median 2.4–3.5 s. [M] ⚠
+20. No whoosh or hit on ordinary cuts. Ride the music with the story (down at the low point and the product explanation, up at the payoff and close): the quietest 10 s no more than half the loudest. Ours was flat. [M level, J cause]
+21. Captions: one line of 1–4 words (two short lines for a song), box about 4–5 % of the frame height, at 62–70 %; change on the word, not on the cut. [J]
+22. Bring the offer in over the last story shot (logo or badge fades in and holds across the cut to the pack shot). [J]
+23. No headless character shots; feet and hands only as inserts of 1.5 s or less. [J]
+
+Checks before delivery: dissolve test (clean cuts ≥ 85 %), caption-across-cut count on 10 strips (≥ 6), product contact sheet, camera split, shot-length percentiles.
+
+Conflicts flagged, not resolved: rule 8 against the 4-frame dissolve (house_style.md, SKILL.md; that note was on live-action COM458); rules 13 and 19 against "anchors ≥ 1.6 s apart" (step 6 above) and "drop any shot that can't hold ~1.5 s"; rule 10 against "cut in the breath before the word"; rule 12 against "no recognisable shot twice in one ad" and against "one 8 s clip per entry, two 3–4 s shots" (step 3 above); rule 1 against "hook: wide shot of persona + place" (step 3 above); rule 5 is stricter than "hook text small, gone by 0:03" (it removes the label). Coverage needs more keyframes and short clips than v2's 28–31: expect above 1,000 credits, inside the 2,000 ceiling (not tested).
+
 ## Defaults
 **Budget rule (user, 2026-11-30: "We need to be more efficient with the credits" + "Make sure it is still high quality… similar to the reference"): ≈450 credits (~$2.25) per ad, at reference quality.** Everything moves like the reference (no slideshow of stills): stage each 8 s Veo 3.1 Lite clip (30 cr) with 2–3 actions/angles and cut it into 2–3 shots (median ~1.6 s), ~10 clips per ad; real library footage carries the second half (Hybrid Bridge). One Nano Banana Pro character sheet per ad; keyframes on Nano Banana 2 (8 cr) if a side-by-side test on one scene matches Pro, else Pro. Contact-sheet every keyframe before animating. Upgrade a single shot to Veo Fast/Kling only after it failed on Lite. Quote the cost before going over ~$2.50 per ad. The table below is the price list, not the default mix.
 

@@ -2,6 +2,36 @@
 
 Newest first. Each entry: date · ad (Atria/source link) · what's new in the editing · how we'd build it (engine/skill terms) · status (idea / tested in COMxxx / adopted into house_style).
 
+## 2026-12-02 cartoon editing study: hook scenes and scene changes
+Full study, numbers, gap list and 23 checks: `ads/video/research/animation/CARTOON_EDITING_STUDY_2026-12-02.md`; sheets and `metrics.json` in `ads/video/research/animation/study_2026-12-02/`. Rules written as instructions: animation_kie.md "Hook scene and transitions (study 2026-12-02)". Asked for by the user after COM471–473 ("not focusing on the hook scenes properly, and not transitioning scenes properly").
+
+Watched (4 fps of 0–5 s, 1 fps of the ad, 3 frames either side of 10 cuts, a per-cut dissolve test, camera per shot, loudness):
+- HIKE Footwear "he left me cause I got slow" https://app.tryatria.com/ad/m1444337187285929 (9:02, #171 of 2,081, rising): 306 shots, median 1.63 s, 97 % clean cuts.
+- HIKE Footwear "He left me, and I fell apart" https://app.tryatria.com/ad/m2590349628147652 (7:43): median 1.47 s, 93 % clean.
+- HIKE Footwear class-of-1976 reunion https://app.tryatria.com/ad/m40414798204772019 (6:15, lyric-led): median 3.43 s, white flash on time jumps.
+- HIKE Footwear "What 50 years of shoes did to your feet" https://app.tryatria.com/ad/m1137746288771004 (5:09, 2D, #49 of 1,729).
+- HIKE Footwear talking shoe https://app.tryatria.com/ad/m2624998257923571 (1:26).
+- Harvest Fusion "His own mother knew" https://app.tryatria.com/ad/m1118226224476559 (4:16, #1, 48 days).
+- Thesis "She hasn't seen her ex-husband in months" https://app.tryatria.com/ad/m1438989161649291 (3:38, #1).
+- Rife's Secret For Parasites https://app.tryatria.com/ad/m1765590161199333 (3:25, 2D; editing only) and Traya.women https://app.tryatria.com/ad/m3758427984311081 (0:34).
+- Ours: COM471/472/473 H1: median 2.7–2.9 s, 78–94 % of cuts are 4-frame dissolves, push-in on 53–63 % of shots, loudness flat.
+
+**Techniques and how we'd build them**
+1. **Frame 1 is the conflict in progress** (HIKE parking lot 0:00: he walks ahead, she trails; HIKE "fell apart" 0:00: he leaves with a suitcase). Build: keyframe prompt = two characters mid-action with the "before" posture written out (who is ahead, who looks away, head down, old shoes visible), not "wide shot of persona + place". Motion prompt: the action continues (he exits frame by 1.5 s), camera locked or travelling with them. One-second mute test on the keyframe before paying for the clip. Status: rule, flagged against animation_kie v2 step 3.
+2. **Three places in five seconds, same pair, same sides** (HIKE parking lot 0:00 / 2.57 / 4.53). Build: three hook keyframes from the same character sheets, each stating the sides ("she is on the left, he is on the right, both face screen-right"); three clips, use 1.7–2.6 s of each; shot list anchored to the first three clauses of the hook line. Status: rule.
+3. **Hard cuts; continuity does the smoothing** (97 / 93 / 95 % clean cuts in the HIKE dramas; ours 6–23 %). Build: engine cut setting 0 frames for cartoon EDLs (`engine4.py` `DISSOLVE`), then check with the dissolve test. Smoothness comes from techniques 2, 5 and 7. Status: conflicts with house_style "4-frame dissolve"; needs the user's call.
+4. **Cut inside the phrase** (caption identical on both sides of 6/9, 8/9, 9/9, 7/8 sampled winner cuts; ours 4/10). Build: shot list rows anchored to the noun or verb the picture shows (two or three rows per sentence); captions cued by phrase from the word timings, not by shot. Status: rule; conflicts with "cut in the breath before the word".
+5. **Coverage sets** (HIKE parking lot 0:39–0:55: 14 shots from one aisle; Thesis bar 1:48–2:40; Orthora couch, 2026-12-01). Build: per story beat one master keyframe, then close-up and insert keyframes generated with the master as a reference ("same room, same light, same outfits; camera now close on her face / her left shoe / his hand"); face shots on Veo, inserts on the 20-credit model or as stills; shot list alternates master → face → insert → face → master, 0.7–2 s each. Status: rule; conflicts with the 1.6 s anchor minimum and "no shot twice".
+6. **Look, then show** (HIKE parking lot 0:45–0:48: his eyes drop, cut to her shoes; 5:19 she looks down, cut to her foot; Harvest Fusion 0:37–0:53 one insert per noun). Build: for every noun in a line a 0.7–1.5 s insert row anchored on that word; the keyframe prompt copies the scene's light and floor. Status: rule.
+7. **Colour = state** (HIKE: beige "before" outfit, cream-and-jeans "after", orange mentor; reunion ad: purple throughout; Harvest Fusion: cold blue for her, warm gold for the rival). Build: the style bible fixes one before outfit, one after outfit and one accent colour per supporting character; flashbacks get one grade in the engine (desaturate), never a dissolve. Status: rule.
+8. **One effect for time jumps** (reunion ad white flash 1:09 / 1:26 / 1:53 / 2:49; Thesis rewind + "3 MONTHS AGO.." 0:30; HIKE history chapter cards every ~30 s). Build: a `flash` option on the shot-list row that starts a new time ("Four months later"): 3–4 white frames; nothing on any other cut. A text super for the time jump would need the user's OK under the no-supers rule. Status: idea, small engine change.
+9. **Metaphor world entered once** (HIKE parking lot 3:55–4:11: bare feet on a black mirror floor, about 12 shots; Orthora 2:15–2:31). Build: all mechanism lines in one block of the script; one look ("black studio, glowing anatomy") in every keyframe of the block; our product drawn from the reference photo in each. Never one x-ray frame between two story shots. Status: rule.
+10. **Locked-off camera as the default** (HIKE dramas 44–57 % static, 15–26 % push-in; Thesis 83 % static; ours 53–63 % push-in). Build: motion prompts end "locked-off camera, no camera movement" unless the row is marked push; the engine's 1.0 → 1.035 zoom only on stills. Status: rule.
+11. **Early after-state and early shoe** (after-state at 0:14 and 0:23; new shoes on feet, unnamed, at 0:45 of 9:02). Build: the beat list (mine) puts a 2–3 s flash-forward of the after-state before 0:25 and one look-then-show insert of our shoe in the first 15 %; StefanBrain gets these as facts for the words. Status: idea for the next drama brief.
+12. **Music that moves, offer that arrives** (loudness per 10 s 0.05–0.20 in the reunion ad, flat 0.14–0.19 in ours; HIKE logo fades in over the last story shot at 8:56 and 5:03). Build: music prompt with a low section and a lift; level automation at the low point, the product explanation and the payoff; the end-card badge fades in over the last 1 s of the final story shot. Status: idea.
+
+Not learned here: hook rates and spend for these ads (Atria shows rank only); what the music does beyond level (no listening); transcripts for seven of the nine (captions read from the frames).
+
 ## 2026-12-01 weekly study (week ending 2026-11-29)
 8 ads watched: 1 fps sheets of the whole ad, 2 fps sheets of the first 6 s, `scripts/pacing.py`, Atria transcripts. Sheets + `pacing.jsonl`: ads/video/research/weekly/2026-11-29/. Our own ads have no Atria app link, so they are cited by analytics ad id.
 
