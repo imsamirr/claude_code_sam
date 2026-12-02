@@ -22,7 +22,7 @@
       {%- endif -%}{%- endfor -%}
     </nav>
     <a class="logo" href="{{ routes.root_url }}" aria-label="{{ shop.name | escape }}">
-      {%- if section.settings.logo -%}<img src="{{ section.settings.logo | image_url: width: 400 }}" alt="{{ section.settings.logo_text | escape }}" width="180" height="22">{%- else -%}<span>{{ section.settings.logo_text }}</span>{%- endif -%}
+      {%- if section.settings.logo -%}<img src="{{ section.settings.logo | image_url: width: 400 }}" alt="{{ section.settings.logo_text | escape }}" width="180" height="22">{%- else -%}<img src="{{ 'solasculpt-logo.png' | file_img_url: '400x' }}" alt="{{ section.settings.logo_text | escape }}" width="180" height="22">{%- endif -%}
     </a>
     <div class="tools">
       {%- if shop.customer_accounts_enabled -%}

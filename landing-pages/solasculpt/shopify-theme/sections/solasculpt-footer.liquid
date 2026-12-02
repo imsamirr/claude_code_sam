@@ -2,7 +2,7 @@
   <div class="wrap">
     <div class="f-grid">
       <div>
-        <a class="logo" href="{{ routes.root_url }}">{%- if section.settings.logo -%}<img src="{{ section.settings.logo | image_url: width: 400 }}" alt="{{ section.settings.logo_text | escape }}" width="180" height="22">{%- else -%}<span>{{ section.settings.logo_text }}</span>{%- endif -%}</a>
+        <a class="logo" href="{{ routes.root_url }}">{%- if section.settings.logo -%}<img src="{{ section.settings.logo | image_url: width: 400 }}" alt="{{ section.settings.logo_text | escape }}" width="180" height="22">{%- else -%}<img src="{{ 'solasculpt-logo.png' | file_img_url: '400x' }}" alt="{{ section.settings.logo_text | escape }}" width="180" height="22">{%- endif -%}</a>
         {%- if section.settings.tagline != blank %}<p style="margin:14px 0 0;font-size:14px">{{ section.settings.tagline }}</p>{% endif -%}
         {%- if section.settings.disclaimer != blank %}<p class="f-note">{{ section.settings.disclaimer }}</p>{% endif -%}
       </div>

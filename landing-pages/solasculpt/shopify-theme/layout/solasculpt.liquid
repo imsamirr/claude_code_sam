@@ -18,7 +18,7 @@
   -%}
   <title>{{ sola_title }}{% if current_page != 1 %} – {{ current_page }}{% endif %}</title>
   {%- if sola_desc != blank %}<meta name="description" content="{{ sola_desc | escape }}">{% endif %}
-  {%- if settings.favicon != blank %}<link rel="icon" type="image/png" href="{{ settings.favicon | image_url: width: 32, height: 32 }}">{% endif %}
+  <link rel="icon" type="image/png" href="{{ 'solasculpt-favicon.png' | file_img_url: '64x64' }}">
   <meta property="og:site_name" content="SolaSculpt">
   <meta property="og:title" content="{{ sola_title | escape }}">
   <meta property="og:url" content="{{ canonical_url }}">
