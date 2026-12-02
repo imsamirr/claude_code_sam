@@ -1,0 +1,19 @@
+[
+ {
+  "name": "m-kit3",
+  "aspect_ratio": "1:1",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/1a47948/landing-pages/solasculpt/images/solasculpt-m-kit2.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/1a47948/landing-pages/solasculpt/images/solasculpt-m-gel.jpg"
+  ],
+  "prompt": "Recreate the first reference product photo exactly (same box, same black device, same clear cups, same composition, same warm cream background with red-light glow and rays, same box text 'THE 4-IN-1 DAILY BODY CONTOURING SYSTEM' and 'EMS \u2022 CUPPING \u2022 RED LIGHT \u2022 HEAT'). Change ONLY the gel tube on the right: it must look exactly like the tube in the second reference image: ivory cream tube with deep burgundy flip cap, 'MICROCURRENT GEL' and 'PRO GRADE' near the top, the vertical 'SOLASCULPT' wordmark with SOLA bold and SCULPT light, and the soft glowing red-orange sun-like circle in the middle of the tube behind the wordmark, '2.82 fl oz / 80g' at the bottom. Photorealistic, no other changes."
+ },
+ {
+  "name": "a-start",
+  "aspect_ratio": "16:9",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/1a47948/landing-pages/solasculpt/images/solasculpt-m-device.jpg"
+  ],
+  "prompt": "Premium beauty-tech advertising still with clean studio lighting: front view of a woman's midsection from the ribs to the hips, wearing a cream ribbed sports bra and matching cream high-waisted leggings, bare midriff with natural skin texture, standing against a smooth cool grey-blue studio gradient background. The glossy jet-black SOLASCULPT handheld body device from the reference image (silver trim, round RELEASE button, clear vacuum cup glowing soft red inside) rests on the side of her lower belly, held by her hand. Soft cinematic lighting, high-end wellness commercial look, no text, no logos except SOLASCULPT on the device."
+ }
+]
