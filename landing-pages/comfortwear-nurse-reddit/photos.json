@@ -1,0 +1,30 @@
+{
+ "pov_shift": {
+  "src": "images/pov_shift.jpg",
+  "w": 900,
+  "h": 1125,
+  "label": "",
+  "alt": "Nurse's feet in all-black ComfortWear shoes on hospital floor"
+ },
+ "breakroom": {
+  "src": "images/breakroom.jpg",
+  "w": 900,
+  "h": 1125,
+  "label": "Break room breather, hour 7 and toes still happy.",
+  "alt": "Black and purple ComfortWear shoes under a break-room chair"
+ },
+ "closet": {
+  "src": "images/closet.jpg",
+  "w": 900,
+  "h": 1125,
+  "label": "",
+  "alt": "Worn-out work shoes, clogs, insoles and a frozen water bottle on a closet floor"
+ },
+ "frontdoor": {
+  "src": "images/frontdoor.jpg",
+  "w": 900,
+  "h": 1125,
+  "label": "",
+  "alt": "Navy ComfortWear shoes by the front door with a work tote and water bottle"
+ }
+}

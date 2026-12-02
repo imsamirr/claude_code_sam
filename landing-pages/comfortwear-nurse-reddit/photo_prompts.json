@@ -1,0 +1,30 @@
+{
+ "closet": {
+  "ref": null,
+  "size": "1024x1280",
+  "label": "",
+  "alt": "Worn-out work shoes, clogs, insoles and a frozen water bottle on a closet floor",
+  "prompt": "Phone photo looking down at a cluttered closet floor at home in the evening: two pairs of worn, dirty, chunky thick-soled running sneakers with visibly compressed creased midsoles (plain generic shoes, absolutely no brand logos or stripes), a scuffed pair of plain black leather nursing clogs, a pair of rigid blue plastic shoe insoles, and a plastic water bottle frozen with frost sitting on a folded hand towel. Navy scrub pants folded on a laundry basket edge. Warm tungsten lamp light, slightly messy, real life."
+ },
+ "pov_shift": {
+  "ref": "all_black",
+  "size": "1024x1280",
+  "label": "",
+  "alt": "Nurse's feet in all-black ComfortWear shoes on hospital floor",
+  "prompt": "First-person point-of-view photo of a female nurse looking straight down at her own feet while standing on a hospital corridor floor of speckled beige linoleum. She wears the all-black shoes from the reference and teal scrub pants with the cuffs resting at the ankles. The wheel of a hospital bed and the corner of a grey supply cart are visible at the edge of the frame. Flat cool fluorescent hospital lighting, slight motion softness, a phone photo."
+ },
+ "breakroom": {
+  "ref": "black_purple",
+  "size": "1024x1280",
+  "label": "Break room breather, hour 7 and toes still happy.",
+  "alt": "Black and purple ComfortWear shoes under a break-room chair",
+  "prompt": "Phone photo in a small hospital staff break room: a woman in navy scrub pants is sitting on a plain plastic chair, photographed from a low seated angle, showing her feet in the black-and-purple shoes from the reference resting on grey vinyl floor under a laminate table. A paper cup of coffee sits on the table edge in the upper part of the frame. A lanyard and a stethoscope lie on the table. Fluorescent light, a bit cluttered, real and unposed."
+ },
+ "frontdoor": {
+  "ref": "navy_blue",
+  "size": "1024x1280",
+  "label": "",
+  "alt": "Navy ComfortWear shoes by the front door with a work tote and water bottle",
+  "prompt": "Phone photo of the navy shoes from the reference placed neatly side by side on a doormat just inside a home's front door, next to a canvas work tote bag with a stethoscope peeking out and a large insulated water bottle. Wood floor, late afternoon window light, a lived-in hallway. Taken casually from standing height."
+ }
+}
