@@ -1,5 +1,4 @@
 /* SolaSculpt theme behaviour: gallery, AJAX cart + slide-out cart with rewards, bundle picker, sticky offer bar, carousels, mobile menu. Based on the Retra-Shots theme. */
-   sticky offer bar, review carousel, read-more toggles, mobile menu. */
 (function () {
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
