@@ -110,7 +110,7 @@ def base_clip(s):
     if out.exists(): return out
     ch = []
     if fx.get("rev"): ch.append("reverse")
-    ch += [f"setpts=PTS/{fx.get('speed', 1.0)}", f"fps={FPS}"]
+    ch += [f"setpts=PTS/{fx.get('speed', 1.0)}", f"fps={FPS}" if fx.get("speed", 1.0) >= 1 else f"minterpolate=fps={FPS}:mi_mode=blend"]
     if fx.get("crop"): x, y, w, h = fx["crop"]; ch.append(f"crop=iw*{w}:ih*{h}:iw*{x}:ih*{y}")
     z = fx.get("z", 1.0)
     ch += [f"scale=w='if(gt(a,{W}/{H}),-2,{int(W*z)})':h='if(gt(a,{W}/{H}),{int(H*z)},-2)'",
@@ -283,7 +283,7 @@ def fx_frame(fr, s, tl):
     return np.clip(f, 0, 255).astype(np.uint8)
 
 def overlays(fr, s, tl, gt, sec_heads):
-    if s.get("hook"):
+    if s.get("hook") and gt >= s.get("hook_from", 0):
         a = T.hook_box(*s["hook"]); fxlib.blit(fr, a, W / 2, s.get("hook_y", 980), 1.0)
     if s.get("label") and gt < s.get("label_until", 3.0):          # small hook label, top safe area, first 3 s only
         fxlib.blit(fr, T.label(s["label"]), W / 2, s.get("label_y", 330), 1.0, min(1.0, (s.get("label_until", 3.0) - gt) / 0.2))
@@ -291,7 +291,7 @@ def overlays(fr, s, tl, gt, sec_heads):
     for st, en, lines in sec_heads:
         if st <= gt < en: fxlib.blit(fr, T.section(lines), W / 2, 470, 1.0)
     for g in s.get("stickers", []):
-        if tl < g.get("t0", 0): continue
+        if tl < g.get("t0", 0) or gt < s.get("hook_from", 0): continue
         if g["img"] == "ARROW":      # pulsing red CTA arrow
             fxlib.blit(fr, arrow(), g.get("x", W / 2), g.get("y", 900) + 14 * math.sin(2 * math.pi * 1.6 * tl), 1.0); continue
         fxlib.blit(fr, g["img"], g.get("x", W / 2), g.get("y", 900), g.get("sc", 1.0) * (0.8 + 0.2 * fxlib.ease((tl - g.get("t0", 0)) / 0.15)))
@@ -308,22 +308,23 @@ def arrow():
         d.polygon(pts, fill=(232, 20, 30, 255), outline=(255, 255, 255, 255), width=6); _ARROW = np.asarray(im, np.float32)
     return _ARROW
 
+CAP_Y = 1400
 def caption_chunks(words, secs):
-    """COM376 rhythm: 2-5 words per caption, break at punctuation, max 2 lines"""
+    """Song captions, like the reference: one card per sung phrase (a line is split at its comma or full stop when it is long), word-by-word highlight."""
     out = []
+    JOIN = {"and", "but", "that", "with", "as", "before", "when", "until", "during", "for", "without", "saying", "said", "to", "i"}
+    def split(p):
+        if len(p) <= 7: return [p]
+        mid = len(p) / 2; best = None
+        for k in range(3, len(p) - 2):
+            sc = abs(k - mid) - (2.5 if p[k - 1]["w"].rstrip('"”')[-1] in ".,?!:;" else 1.0 if norm(p[k]["w"]) in JOIN else 0) + (3 if norm(p[k - 1]["w"]) in {"the", "a", "an", "in", "of", "my", "our", "his", "full", "thick", "that"} else 0)
+            if best is None or sc < best[0]: best = (sc, k)
+        return split(p[:best[1]]) + split(p[best[1]:])
     for sec in secs:
-        cur = []; ws = words[sec]
-        for i, w in enumerate(ws):
-            cur.append(w); txt = " ".join(x["w"] for x in cur)
-            p = w["w"][-1] in ".,?!:;"; nxt = ws[i + 1]["w"] if i + 1 < len(ws) else None
-            if p or nxt is None or len(cur) >= 4 or (len(cur) >= 3 and len(T.wrap(txt + " " + nxt, T.F(T.CAP["size"]), T.CAP["track"], T.CAP["maxw"])) > 2):
-                out.append({"s": cur[0]["s"], "e": cur[-1]["e"], "text": re.sub(r"[.,;:]$", "", txt)}); cur = []
-    for a, b in zip(out, out[1:]):                       # display form of the approved claim (user note: write "500,000+")
-        if b["text"].startswith("500,000") and re.search(r"\bover$", a["text"]): a["text"] = a["text"][:-4].strip()
-    for c in out:
-        c["text"] = re.sub(r"(?:\bover )?500,000(?!\+)", "500,000+", c["text"])
-    out = [c for c in out if c["text"]]
-    for a, b in zip(out, out[1:]): a["e"] = b["s"] if b["s"] - a["e"] < 0.6 else a["e"] + 0.2
+        for p in split(words[sec]):
+            out.append({"s": p[0]["s"], "e": p[-1]["e"], "text": " ".join(x["w"] for x in p), "ts": [x["s"] for x in p]})
+    for a, b in zip(out, out[1:]): a["e"] = b["s"] if b["s"] - a["e"] < 1.2 else a["e"] + 0.4
+    out[-1]["e"] += 0.4
     return out
 
 def render(hook, only=None, preview=False, out=None):
@@ -368,9 +369,11 @@ def render(hook, only=None, preview=False, out=None):
                 al = (k + 1) / (DISSOLVE + 1); fr = (prev.astype(np.float32) * (1 - al) + fr.astype(np.float32) * al).astype(np.uint8)
             if k == s["n"] - 1: prev = fr.copy()
             overlays(fr, s, tl, gt, heads)
-            if not s.get("nocap"):
+            if not s.get("nocap") and not (s.get("hook") and gt >= s.get("hook_from", 0)) and not (s.get("label") and s.get("label_nocap") and gt < s.get("label_until", 3.0)):
                 for c in chunks:
-                    if c["s"] - 0.02 <= gt < c["e"]: fxlib.blit(fr, T.caption(c["text"]), W / 2, s.get("cap_y", 1320)); break
+                    if c["s"] - 0.02 <= gt < c["e"]:
+                        k = sum(1 for t in c["ts"] if t <= gt + 0.03)
+                        fxlib.blit(fr, T.lyric(c["text"], k), W / 2, s.get("cap_y", CAP_Y)); break
             enc.stdin.write(np.ascontiguousarray(fr).tobytes())
     enc.stdin.close(); enc.wait(); print("wrote", out, f"{(f1 - f0) / FPS:.1f}s", len(sel), "shots")
     return shots

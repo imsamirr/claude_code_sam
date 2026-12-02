@@ -54,7 +54,7 @@ S = [
  ("call", "still", [CS], "Hotel balcony at dusk over Barcelona's terracotta rooftops, over-the-shoulder shot from behind Rosie (chestnut hair with silver streaks, light-blue dress): she holds up a phone in the upper half of the frame; on its screen a video call with her daughter, a woman in her mid-thirties with a dark-brown ponytail and navy hospital scrubs with a stethoscope, in a hospital break room, looking concerned and kind.",
   "On the phone screen the daughter listens and nods kindly, then raises a calming hand; Rosie's shoulders shake once and settle."),
  ("nurse", "veo", [], "A video-call view filling the frame: a kind woman in her mid-thirties with a dark-brown ponytail, navy hospital scrubs and a stethoscope sits at a table in a hospital break room and speaks warmly to the camera while holding up a plastic anatomical model of a foot skeleton in one hand, pointing at its arch with a pen. Lockers and a coffee machine blurred behind. Her face is in the upper third of the frame.",
-  "She speaks calmly and warmly to the camera, taps the arch of the foot model with her pen, then presses the arch down with a finger to show it flatten, and nods."),
+  "She slowly turns the foot model in her hand and nods with a gentle closed-mouth smile; slow push-in."),
  # ---- row 9: mechanism (one foot, side view)
  ("arch", "wan", [SHOE], "Stylized 3D side-view cutaway of ONE single foot (one foot only, seen from the side, toes pointing right) inside " + OURS + " standing on a rounded cobblestone: a firm teal arch-support layer under the arch keeps its curved shape and lifts the arch, the foot glows calm blue, and under the heel a thick cushion absorbs a soft blue ripple. Dark warm background, the foot large in the upper two-thirds.",
   "The foot presses down in a step and the teal arch support holds its curved shape without flattening; a soft blue ripple spreads through the cushion and fades; slow push-in."),
@@ -78,7 +78,7 @@ S = [
   "The burgundy shoe steps down onto the wet stone and holds firm without slipping, then the second foot lands beside it just as steadily; droplets scatter."),
  # ---- row 15: the tourist
  ("bench", "veo", [CS, SHOE], "Barcelona, La Rambla with flower stalls and plane trees: a tired tourist, a woman in her late fifties with short blonde hair, a lilac polo shirt and a sun visor, sits on a stone bench rubbing her sore ankle, one sandal off, looking up in surprise at " + R + ", who strides past in the upper part of the frame with light, springy steps wearing " + OURS + ", glancing back with a friendly smile.",
-  "Rosie strides past with a spring in her step; the tourist on the bench stops rubbing her ankle, looks up amazed and calls out with a raised hand; Rosie slows and turns back smiling."),
+  "Rosie walks past with light steps; the woman on the bench looks up, surprised, and raises a hand; Rosie turns back and smiles."),
  ("point", "veo", [CS, SHOE], "Barcelona, La Rambla, flower stalls behind: " + R + " stands facing the camera with a warm, knowing smile, lifting one foot forward and pointing down at it with one finger; she wears " + OURS + ". Full body in the upper two-thirds, patterned pavement below.",
   "She lifts her foot, turns it left and right to show the shoe, points at it and gives a warm wink and a nod."),
  # ---- row 16: Plaça Reial
@@ -117,8 +117,8 @@ if __name__ == "__main__":
     for sid, kind, refs, k, m in S:
         kf.append({"id": "K_" + sid, "kind": "image", "model": "nano-banana-2", "res": "1K", "prompt": ST + k, "refs": refs})
         if kind == "veo": vid.append({"id": "V_" + sid, "kind": "video", "model": "veo3_lite", "duration": 8, "resolution": "720p", "first": "@K_" + sid, "prompt": m + MT})
-        if kind == "wan": vid.append({"id": "V_" + sid, "kind": "video", "model": "wan/2-6-flash-image-to-video", "first": "@K_" + sid, "prompt": m + MT.replace(", quiet ambient sound only, no speech, no voices", ""),
-                                      "input": {"image_urls": ["@first"], "resolution": "720p", "duration": "5", "audio": False, "multi_shots": False}})
+        if kind == "wan":   # planned for wan/2-6-flash (20 cr); on 2026-12-02 every Wan task failed with "Internal Error" after 610 s, so these run on Veo 3.1 Lite too
+            vid.append({"id": "V_" + sid, "kind": "video", "model": "veo3_lite", "duration": 8, "resolution": "720p", "first": "@K_" + sid, "prompt": m + MT})
     json.dump(kf, open(G / "jobs_kf.json", "w"), indent=1); json.dump(vid, open(G / "jobs_vid.json", "w"), indent=1)
     n = {k: sum(1 for s in S if s[1] == k) for k in ("veo", "wan", "still")}
     print(n, "est credits:", 8 * len(S) + 30 * n["veo"] + 20 * n["wan"])

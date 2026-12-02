@@ -30,7 +30,20 @@
   "gen2/K_rocker.png|1642739|1796182285": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182285_K_rocker.png",
   "gen2/K_parcel.png|1438031|1796182286": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182286_K_parcel.png",
   "gen2/K_slide.png|1317458|1796182288": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182288_K_slide.png",
-  "gen2/K_stand.png|1438071|1796182289": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182289_K_stand.png"
+  "gen2/K_stand.png|1438071|1796182289": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182289_K_stand.png",
+  "gen2/K_guell.png|1604937|1796182290": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182290_K_guell.png",
+  "gen2/K_bench.png|1745690|1796182295": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182295_K_bench.png",
+  "gen2/K_point.png|1694520|1796182296": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182296_K_point.png",
+  "gen2/K_almost.png|1593905|1796182298": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182298_K_almost.png",
+  "gen2/K_dance.png|1572138|1796182299": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182299_K_dance.png",
+  "gen2/K_h2bench.png|1531845|1796182301": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182301_K_h2bench.png",
+  "gen2/K_foam.png|1522896|1796182704": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182704_K_foam.png",
+  "gen2/K_pound.png|1018662|1796182691": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182691_K_pound.png",
+  "gen2/K_walk.png|1455483|1796182692": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182692_K_walk.png",
+  "gen2/K_stride.png|1195229|1796182692": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182692_K_stride.png",
+  "gen2/K_tab.png|1801814|1796182680": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182680_K_tab.png",
+  "gen2/K_h3down.png|1251914|1796182706": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796182706_K_h3down.png",
+  "gen2/K_feet.png|1356610|1796183118": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796183118_K_feet.png"
  },
  "_spend": [
   {
@@ -46,6 +59,34 @@
    "after": 103538.49,
    "used": 461.0,
    "at": "2026-12-02 03:31:43"
+  },
+  {
+   "jobs": "gen2/jobs_vid.json",
+   "before": 100470.49,
+   "after": 100938.49,
+   "used": -468.0,
+   "at": "2026-12-02 03:57:00"
+  },
+  {
+   "jobs": "gen2/jobs_vid.json",
+   "before": 100938.49,
+   "after": 100234.49,
+   "used": 704.0,
+   "at": "2026-12-02 04:03:02"
+  },
+  {
+   "jobs": "gen2/jobs_vid.json",
+   "before": 100172.49,
+   "after": 100192.49,
+   "used": -20.0,
+   "at": "2026-12-02 04:12:29"
+  },
+  {
+   "jobs": "gen2/jobs_vid.json",
+   "before": 100152.49,
+   "after": 100122.49,
+   "used": 30.0,
+   "at": "2026-12-02 04:14:56"
   }
  ],
  "K_prop": {
@@ -412,8 +453,10 @@
   "task": "eed2097e01e934d028352882095e9b0c",
   "kind": "image",
   "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Low close-up at ground level on the stone paving of a lantern-lit Barcelona square at dusk: a woman's feet in the exact shoe from the product photo reference (burgundy stretch-knit sock-style slip-on sneaker, black elastic bungee laces with a round toggle, a small burgundy pull loop at the heel, black square-dot pattern on the side, thick white curved rocker midsole with a wavy side profile, black lug outsole), kept faithful in shape and colour, rendered in the same 3D style and a man's tan loafers dancing close together, mid-turn; light-blue dress hem swirling; warm amber bokeh lights behind. No faces. The shoes are in the upper half of the frame.",
-  "state": "submitted",
-  "t": 1796183083.742066
+  "state": "success",
+  "t": 1796183083.742066,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_bae6ed3d78a388f88e4d186595cd7752.png",
+  "credits": 8.0
  },
  "K_colors": {
   "task": "74b37f443a49d03dfcefb9537cb83f21",
@@ -437,133 +480,288 @@
   "task": "92e271be945ee62c02b071e1f2590fe2",
   "kind": "video",
   "prompt": "He holds the ring box up and grins, wobbling on his skates; she gasps, nods yes and reaches for his hands; the mirror ball light drifts across them; slow push-in. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
-  "state": "submitted",
-  "t": 1796183039.7576919
+  "state": "success",
+  "t": 1796183039.7576919,
+  "url": "https://tempfile.aiquickdraw.com/v/92e271be945ee62c02b071e1f2590fe2_0_1796183106.mp4",
+  "credits": 30.0
  },
  "V_kneel": {
   "task": "0a7f9094ff43eb21340a0f7050f58922",
   "kind": "video",
   "prompt": "He pulls the lace tight and ties a bow, then looks up at her with a patient smile; she bites her lip and looks away toward the balcony, ashamed; slow push-in. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
-  "state": "submitted",
-  "t": 1796183042.7017837
+  "state": "success",
+  "t": 1796183042.7017837,
+  "url": "https://tempfile.aiquickdraw.com/v/0a7f9094ff43eb21340a0f7050f58922_0_1796183119.mp4",
+  "credits": 30.0
  },
  "V_lace": {
-  "task": "c7c964a5ddee165719ba27d061b883eb",
+  "task": "ac19c544cdaf4577cfd7f41923701880",
   "kind": "video",
-  "prompt": "The hands pull both lace loops tight into a bow and pat the shoe gently; the foot shifts a little. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles.",
-  "state": "submitted",
-  "t": 1796183046.3788173
+  "prompt": "The hands pull both lace loops tight into a bow and pat the shoe gently; the foot shifts a little. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796183997.9001105,
+  "url": "https://tempfile.aiquickdraw.com/v/ac19c544cdaf4577cfd7f41923701880_0_1796184152.mp4",
+  "credits": 30.0
  },
  "V_work": {
-  "task": "fe5ace3f03c87ac7b3b22c1c850ccf89",
+  "task": "c7dcfbafef9f7b1c815cddf05a5489c6",
   "kind": "video",
-  "prompt": "She walks briskly down the aisle balancing the plates, sets one down without stopping and keeps moving; steam rises from the coffee pot. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles.",
-  "state": "submitted",
-  "t": 1796183050.089637
+  "prompt": "She walks briskly down the aisle balancing the plates, sets one down without stopping and keeps moving; steam rises from the coffee pot. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796183999.8186684,
+  "url": "https://tempfile.aiquickdraw.com/v/c7dcfbafef9f7b1c815cddf05a5489c6_0_1796184082.mp4",
+  "credits": 30.0
  },
  "V_fix": {
-  "task": "daed97bcc9d0d12747bb14d71c7c3bf1",
+  "task": "2d9d9943325bbabcf2540a9fd8e9b97a",
   "kind": "video",
-  "prompt": "She tightens the last screw with the screwdriver and the ceiling light flickers on warm and bright; the children below bounce and cheer. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles.",
-  "state": "submitted",
-  "t": 1796183053.8887732
+  "prompt": "She tightens the last screw with the screwdriver and the ceiling light flickers on warm and bright; the children below bounce and cheer. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796184001.7126534,
+  "url": "https://tempfile.aiquickdraw.com/v/2d9d9943325bbabcf2540a9fd8e9b97a_0_1796184069.mp4",
+  "credits": 30.0
  },
  "V_gotic": {
-  "task": "2b4e28574dd87d7b6fe6b8923b061c30",
+  "task": "18d9a8ba848dc758e76f2771f20a9b5c",
   "kind": "video",
-  "prompt": "They walk slowly up the alley away from the camera; she limps, stops and leans on his arm while he steadies her; pigeons flutter up. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles.",
-  "state": "submitted",
-  "t": 1796183057.8408122
+  "prompt": "They walk slowly up the alley away from the camera; she limps, stops and leans on his arm while he steadies her; pigeons flutter up. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796184003.6821947,
+  "url": "https://tempfile.aiquickdraw.com/v/18d9a8ba848dc758e76f2771f20a9b5c_0_1796184075.mp4",
+  "credits": 30.0
  },
  "V_burn": {
-  "task": "168d0fcc82a099c4e6c05645b2ff4640",
+  "task": "467a6ae06898097b126006b4ee0e6ce1",
   "kind": "video",
-  "prompt": "The shoe takes two slow painful steps over the stones; the little flames on the heel flare with each step and the squashed foam does not spring back. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles.",
-  "state": "submitted",
-  "t": 1796183061.6375077
+  "prompt": "The shoe takes two slow painful steps over the stones; the little flames on the heel flare with each step and the squashed foam does not spring back. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796184005.6466746,
+  "url": "https://tempfile.aiquickdraw.com/v/467a6ae06898097b126006b4ee0e6ce1_0_1796184074.mp4",
+  "credits": 30.0
  },
  "V_rambla": {
-  "task": "6bfe7b6c5c74f8b49ae29edc7cffa4dd",
+  "task": "2a0f64cdf28ad01dcccef411e0c528cf",
   "kind": "video",
-  "prompt": "He walks on a few steps into the crowd, glances back once over his shoulder and lifts a hand; the foreground hand waves him on and then slowly drops. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles.",
-  "state": "submitted",
-  "t": 1796183066.057528
+  "prompt": "He walks on a few steps into the crowd, glances back once over his shoulder and lifts a hand; the foreground hand waves him on and then slowly drops. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796184007.5147152,
+  "url": "https://tempfile.aiquickdraw.com/v/2a0f64cdf28ad01dcccef411e0c528cf_0_1796184166.mp4",
+  "credits": 30.0
  },
  "V_lobby": {
   "task": "e2f8f563125f2ab877ee256add0fd74c",
   "kind": "video",
   "prompt": "She watches the window, her chin trembles and she wipes a tear from her cheek, then looks down at her feet and sighs. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
-  "state": "submitted",
-  "t": 1796183069.236238
+  "state": "success",
+  "t": 1796183069.236238,
+  "url": "https://tempfile.aiquickdraw.com/v/e2f8f563125f2ab877ee256add0fd74c_0_1796183148.mp4",
+  "credits": 30.0
  },
  "V_press": {
-  "task": "11863741af622d46671e586a15a0979b",
+  "task": "0e96fc7fc46bfa1ba68d2fb130d94f98",
   "kind": "video",
-  "prompt": "The thumb presses into the foam and lifts away: the foam stays flat and dented and does not spring back; the hands turn the shoe to show its squashed sole. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles.",
-  "state": "submitted",
-  "t": 1796183072.9960742
+  "prompt": "The thumb presses into the foam and lifts away: the foam stays flat and dented and does not spring back; the hands turn the shoe to show its squashed sole. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796184009.4045498,
+  "url": "https://tempfile.aiquickdraw.com/v/0e96fc7fc46bfa1ba68d2fb130d94f98_0_1796184151.mp4",
+  "credits": 30.0
  },
  "V_hide": {
-  "task": "84cf1b0dccba43805c0ef0ab048123a8",
+  "task": "ede6c1af1807db967209d585feb66d9b",
   "kind": "video",
-  "prompt": "The hands shove the sneakers further under the bed and pull the valance down over them just as the man's legs walk into the room. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles.",
-  "state": "submitted",
-  "t": 1796183076.894679
+  "prompt": "The hands shove the sneakers further under the bed and pull the valance down over them just as the man's legs walk into the room. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796184011.2826998,
+  "url": "https://tempfile.aiquickdraw.com/v/ede6c1af1807db967209d585feb66d9b_0_1796184077.mp4",
+  "credits": 30.0
  },
  "V_mirror": {
-  "task": "d542ddfb5ff3c57d5705c926b2a11892",
+  "task": "1d1c73a114beaa65326198e64c78379c",
   "kind": "video",
-  "prompt": "In the mirror he rubs his knee with both hands and winces, slowly straightens up with a hand on his lower back, then shakes it off; slow push-in on the mirror. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles.",
-  "state": "submitted",
-  "t": 1796183081.3880854
+  "prompt": "In the mirror he rubs his knee with both hands and winces, slowly straightens up with a hand on his lower back, then shakes it off; slow push-in on the mirror. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796184013.2565076,
+  "url": "https://tempfile.aiquickdraw.com/v/1d1c73a114beaa65326198e64c78379c_0_1796184079.mp4",
+  "credits": 30.0
  },
  "V_watch": {
   "task": "f068b59d882b4520fce2d44216ca07c4",
   "kind": "video",
   "prompt": "Her eyes fill with tears, she presses her fingers to her lips and slowly shakes her head with love and guilt; slow push-in. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
-  "state": "submitted",
-  "t": 1796183084.4851675
+  "state": "success",
+  "t": 1796183084.4851675,
+  "url": "https://tempfile.aiquickdraw.com/v/f068b59d882b4520fce2d44216ca07c4_0_1796183150.mp4",
+  "credits": 30.0
  },
  "V_nurse": {
-  "task": "ef41a9bd374036a1521ac6c661348012",
+  "task": "8ea194b85bce000bcc35f25982c6f0d8",
   "kind": "video",
-  "prompt": "She speaks calmly and warmly to the camera, taps the arch of the foot model with her pen, then presses the arch down with a finger to show it flatten, and nods. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
-  "state": "submitted",
-  "t": 1796183087.5985117
+  "prompt": "Slow gentle push-in. The woman blinks, breathes and gives one small nod. Pixar-style 3D animation, keep everything exactly as in the first frame, no on-screen text, silent.",
+  "state": "success",
+  "t": 1796184768.1986768,
+  "url": "https://tempfile.aiquickdraw.com/v/8ea194b85bce000bcc35f25982c6f0d8_0_1796184888.mp4",
+  "credits": 30.0
  },
  "V_arch": {
-  "task": "ef7925dab5eb9281c6a5d2832b28aaf8",
+  "task": "8b70e3e69dac528edbae84e0bd8f0bc1",
   "kind": "video",
-  "prompt": "The foot presses down in a step and the teal arch support holds its curved shape without flattening; a soft blue ripple spreads through the cushion and fades; slow push-in. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles.",
-  "state": "submitted",
-  "t": 1796183091.8830335
+  "prompt": "The foot presses down in a step and the teal arch support holds its curved shape without flattening; a soft blue ripple spreads through the cushion and fades; slow push-in. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796184017.1827977,
+  "url": "https://tempfile.aiquickdraw.com/v/8b70e3e69dac528edbae84e0bd8f0bc1_0_1796184082.mp4",
+  "credits": 30.0
  },
  "V_rocker": {
-  "task": "34d954d9ba910e8e0697f6a253e5738e",
+  "task": "5351b6f691e4e0afee63009973814465",
   "kind": "video",
-  "prompt": "The shoe rolls smoothly from heel to toe over the cobblestone in one real step and the next step lands; the curved sole rocks forward and soft blue ripples fade where it touches the stones. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles.",
-  "state": "submitted",
-  "t": 1796183095.5627115
+  "prompt": "The shoe rolls smoothly from heel to toe over the cobblestone in one real step and the next step lands; the curved sole rocks forward and soft blue ripples fade where it touches the stones. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796184019.127179,
+  "url": "https://tempfile.aiquickdraw.com/v/5351b6f691e4e0afee63009973814465_0_1796184080.mp4",
+  "credits": 30.0
  },
  "V_parcel": {
   "task": "df88b2b97cc232d8b80e0fe6b24945f8",
   "kind": "video",
   "prompt": "He lifts the lid away, tilts the open box toward the camera to show the shoes and smiles with a hopeful little nod; tissue paper rustles. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
-  "state": "submitted",
-  "t": 1796183100.190034
+  "state": "success",
+  "t": 1796183100.190034,
+  "url": "https://tempfile.aiquickdraw.com/v/df88b2b97cc232d8b80e0fe6b24945f8_0_1796183182.mp4",
+  "credits": 30.0
  },
  "V_slide": {
-  "task": "0a197622f4be3a587c5acffb64acecc4",
+  "task": "2a6fce6ba78743ee6270fb7c4e10f990",
   "kind": "video",
-  "prompt": "The foot slides all the way into the shoe in one smooth motion as the finger pulls the heel loop; the knit stretches and settles, and the toes wiggle with room inside. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles.",
-  "state": "submitted",
-  "t": 1796183103.9587193
+  "prompt": "The foot slides all the way into the shoe in one smooth motion as the finger pulls the heel loop; the knit stretches and settles, and the toes wiggle with room inside. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796184020.8549821,
+  "url": "https://tempfile.aiquickdraw.com/v/2a6fce6ba78743ee6270fb7c4e10f990_0_1796184078.mp4",
+  "credits": 30.0
  },
  "V_stand": {
   "task": "994f57e173e2ebb7782ba084271ec618",
   "kind": "video",
   "prompt": "She rises onto her toes and comes down, looks at her feet and then at Hal with a huge smile; he claps his hands once and laughs. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
-  "state": "submitted",
-  "t": 1796183106.9912307
+  "state": "success",
+  "t": 1796183106.9912307,
+  "url": "https://tempfile.aiquickdraw.com/v/994f57e173e2ebb7782ba084271ec618_0_1796183178.mp4",
+  "credits": 30.0
+ },
+ "V_guell": {
+  "task": "44573a5807fb2db3cf69765161ff49bb",
+  "kind": "video",
+  "prompt": "They stroll toward the camera hand in hand, she points out at the view and he laughs; her steps are light and easy. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796184022.802171,
+  "url": "https://tempfile.aiquickdraw.com/v/44573a5807fb2db3cf69765161ff49bb_0_1796184080.mp4",
+  "credits": 30.0
+ },
+ "V_bench": {
+  "task": "c1359c59976a8229ee20da73edd87cdb",
+  "kind": "video",
+  "prompt": "Rosie walks past with light steps; the woman on the bench looks up, surprised, and raises a hand; Rosie turns back and smiles. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796184024.7119317,
+  "url": "https://tempfile.aiquickdraw.com/v/c1359c59976a8229ee20da73edd87cdb_0_1796184123.mp4",
+  "credits": 30.0
+ },
+ "V_point": {
+  "task": "683e7667cd7b547d769ca4f5db94bb0c",
+  "kind": "video",
+  "prompt": "She lifts her foot, turns it left and right to show the shoe, points at it and gives a warm wink and a nod. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796183118.968965,
+  "url": "https://tempfile.aiquickdraw.com/v/683e7667cd7b547d769ca4f5db94bb0c_0_1796183255.mp4",
+  "credits": 30.0
+ },
+ "V_almost": {
+  "task": "47c75986f713c9d57a8a4587b57d33f5",
+  "kind": "video",
+  "prompt": "He begins to lower himself toward one knee with a playful grin; she laughs, shakes her head and pulls him back up to standing by both hands; they end face to face, smiling. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796183122.007861,
+  "url": "https://tempfile.aiquickdraw.com/v/47c75986f713c9d57a8a4587b57d33f5_0_1796183179.mp4",
+  "credits": 30.0
+ },
+ "V_dance": {
+  "task": "f4552620289338c0a369f6f188c28320",
+  "kind": "video",
+  "prompt": "He spins her under his arm, her dress swirls and she laughs; they come together and sway, cheek to cheek, turning slowly. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796183125.07327,
+  "url": "https://tempfile.aiquickdraw.com/v/f4552620289338c0a369f6f188c28320_0_1796183201.mp4",
+  "credits": 30.0
+ },
+ "V_h2bench": {
+  "task": "89d871e6633797fb739f745f1aa57560",
+  "kind": "video",
+  "prompt": "She rubs her heel and winces, looks up the boulevard, and a tear rolls down her cheek which she wipes with the back of her hand. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796183128.3117864,
+  "url": "https://tempfile.aiquickdraw.com/v/89d871e6633797fb739f745f1aa57560_0_1796183188.mp4",
+  "credits": 30.0
+ },
+ "V_foam": {
+  "task": "0f1be123333c975893fc7d1c15fa8cf4",
+  "kind": "video",
+  "prompt": "The foot presses down and the thick soft foam squashes flatter and flatter like a pancake under the weight, and does not spring back; slow push-in. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796184026.7236252,
+  "url": "https://tempfile.aiquickdraw.com/v/0f1be123333c975893fc7d1c15fa8cf4_0_1796184092.mp4",
+  "credits": 30.0
+ },
+ "V_pound": {
+  "task": "0d3064c3eca28c3de7fa98fc18618f67",
+  "kind": "video",
+  "prompt": "The arch sags lower and throbs orange, and with each pulse a red shockwave pounds up from the cobblestone into the glowing red heel bone. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796184028.7031856,
+  "url": "https://tempfile.aiquickdraw.com/v/0d3064c3eca28c3de7fa98fc18618f67_0_1796184115.mp4",
+  "credits": 30.0
+ },
+ "V_walk": {
+  "task": "17a84413514757930642920a1b0b1c52",
+  "kind": "video",
+  "prompt": "She takes several easy, confident steps toward the camera with her fists in the air, laughing; behind her Hal claps and wipes his eye. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796183139.2363923,
+  "url": "https://tempfile.aiquickdraw.com/v/17a84413514757930642920a1b0b1c52_0_1796183206.mp4",
+  "credits": 30.0
+ },
+ "V_stride": {
+  "task": "3cb2a2364bffa0b92a25bd707b637f8f",
+  "kind": "video",
+  "prompt": "The burgundy shoes walk briskly with real heel-to-toe steps, the curved soles rolling smoothly, keeping pace beside the tan loafers; the camera tracks alongside. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796184030.5943093,
+  "url": "https://tempfile.aiquickdraw.com/v/3cb2a2364bffa0b92a25bd707b637f8f_0_1796184098.mp4",
+  "credits": 30.0
+ },
+ "V_tab": {
+  "task": "7d846985d6c98484e6aa515f2977d617",
+  "kind": "video",
+  "prompt": "The finger hooks the heel loop and tugs it twice, then taps the elastic laces and toggle; the foot turns to show the side of the shoe. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796184032.358289,
+  "url": "https://tempfile.aiquickdraw.com/v/7d846985d6c98484e6aa515f2977d617_0_1796184103.mp4",
+  "credits": 30.0
+ },
+ "V_h3down": {
+  "task": "19b8600e199ed75932e8eff92b050633",
+  "kind": "video",
+  "prompt": "He lowers himself slowly onto one knee with a stiff wince, steadies himself on the bed frame, then looks up and forces a warm, reassuring smile. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796183150.9341471,
+  "url": "https://tempfile.aiquickdraw.com/v/19b8600e199ed75932e8eff92b050633_0_1796183219.mp4",
+  "credits": 30.0
+ },
+ "V_feet": {
+  "task": "222ad6cb1f599110ce01677630fec869",
+  "kind": "video",
+  "prompt": "The two pairs of feet dance a slow turning step together; the burgundy shoes pivot lightly and step, the dress hem swirls. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth cinematic motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796184034.3717027,
+  "url": "https://tempfile.aiquickdraw.com/v/222ad6cb1f599110ce01677630fec869_0_1796184103.mp4",
+  "credits": 30.0
  }
 }

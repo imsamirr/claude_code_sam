@@ -109,3 +109,24 @@ def doctor_label(name="Dr. Moore, DPM", title="PODIATRIST PHYSICIAN"):
     d = ImageDraw.Draw(im); td(d, 12, 4, name, fn, (255, 255, 255), -2, 3, (60, 60, 60))
     d.rectangle((12, 100, 12 + wt + 30, 160), fill=(20, 98, 200, 255)); td(d, 27, 108, title, ft, (255, 255, 255), -0.5)
     return np.asarray(im, np.float32)
+
+
+LYR = dict(size=64, track=-1.0, maxw=930, hi=(120, 214, 255), lo=(255, 255, 255))
+@lru_cache(maxsize=4096)
+def lyric(text, k):
+    """Song caption in the reference's style (Viasox sung ad): the sung phrase on up to two centred lines, white bold with a dark outline,
+    the words already sung in light blue. k = number of words sung so far."""
+    c = LYR; size = c["size"]; f = F(size); lines = wrap(text, f, c["track"], c["maxw"])
+    while len(lines) > 2 and size > 46: size -= 3; f = F(size); lines = wrap(text, f, c["track"], c["maxw"])
+    asc, desc = f.getmetrics(); lh = asc + desc + 6; ws = [tl(l, f, c["track"]) for l in lines]
+    Wd = int(max(ws)) + 40; Hd = lh * len(lines) + 24
+    im = Image.new("RGBA", (Wd, Hd), (0, 0, 0, 0)); sh = Image.new("RGBA", (Wd, Hd), (0, 0, 0, 0)); ds = ImageDraw.Draw(sh); n = 0; pos = []
+    sp = _D.textlength(" ", font=f) + c["track"]
+    for i, (l, w) in enumerate(zip(lines, ws)):
+        x = (Wd - w) / 2; y = 10 + i * lh
+        for wd in l.split():
+            pos.append((x, y, wd, n < k)); n += 1; x += tl(wd, f, c["track"]) + c["track"] + sp
+    for x, y, wd, on in pos: td(ds, x + 2, y + 4, wd, f, (0, 0, 0, 190), c["track"], 6, (0, 0, 0, 190))
+    im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(5))); d = ImageDraw.Draw(im)
+    for x, y, wd, on in pos: td(d, x, y, wd, f, c["hi"] if on else c["lo"], c["track"], 5, (0, 0, 0))
+    return np.asarray(im, np.float32)
