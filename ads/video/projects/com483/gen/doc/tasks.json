@@ -1,0 +1,60 @@
+{
+ "D_H1": {
+  "task": "bc6d4afe056a03a80e594073fe44174f",
+  "key": "K_green",
+  "prompt": "Male podiatrist in a blue scrub cap and light-blue clinic jacket talking to camera, speaking with urgent authority straight to camera, a firm stop gesture with his raised hand on the word stop; natural blinking and head movement; static camera, plain flat green screen background stays perfectly uniform and unchanged."
+ },
+ "D_H2": {
+  "task": "497363d9e780a7c7476c0294d3e48027",
+  "key": "K_green",
+  "prompt": "Male podiatrist in a blue scrub cap and light-blue clinic jacket talking to camera, speaking with urgent authority straight to camera, a firm stop gesture with his raised hand on the word stop; natural blinking and head movement; static camera, plain flat green screen background stays perfectly uniform and unchanged.",
+  "fail": "internal error, please try again later."
+ },
+ "D_H3": {
+  "task": "7c92c8dfa164e7064f608382764ae2eb",
+  "key": "K_green",
+  "prompt": "Male podiatrist in a blue scrub cap and light-blue clinic jacket talking to camera, speaking with urgent authority straight to camera, a firm stop gesture with his raised hand on the word stop; natural blinking and head movement; static camera, plain flat green screen background stays perfectly uniform and unchanged.",
+  "fail": "internal error, please try again later."
+ },
+ "D_P1": {
+  "task": "2a7d032b7f811786e65fc77697326224",
+  "key": "K_doc",
+  "prompt": "Male podiatrist in a blue scrub cap and light-blue clinic jacket talking to camera, explaining seriously, small open-hand gesture; natural blinking and head movement; static camera, clinic background unchanged.",
+  "fail": "internal error, please try again later."
+ },
+ "D_P3": {
+  "task": "00f5e9ceecd7522574e751a570bee27c",
+  "key": "K_doc",
+  "prompt": "Male podiatrist in a blue scrub cap and light-blue clinic jacket talking to camera, introducing the first item, matter-of-fact, small hand gesture; natural blinking and head movement; static camera, clinic background unchanged.",
+  "fail": "internal error, please try again later."
+ },
+ "D_P4": {
+  "task": "d510276f645299cb0366c9637fdf5539",
+  "key": "K_doc",
+  "prompt": "Male podiatrist in a blue scrub cap and light-blue clinic jacket talking to camera, matter-of-fact, slight nod; natural blinking and head movement; static camera, clinic background unchanged.",
+  "fail": "internal error, please try again later."
+ },
+ "D_P5": {
+  "task": "a8411afbd2bec998c78c9919273a916e",
+  "key": "K_doc",
+  "prompt": "Male podiatrist in a blue scrub cap and light-blue clinic jacket talking to camera, matter-of-fact, slight raised eyebrows; natural blinking and head movement; static camera, clinic background unchanged."
+ },
+ "D_P6": {
+  "task": "a88dedfa39eccecbc9430af21f6c61e8",
+  "key": "K_shoe",
+  "prompt": "Male podiatrist in a blue scrub cap and light-blue clinic jacket talking to camera, warm and confident, smiling, holding the shoe steady in both hands and glancing down at it once; natural blinking and head movement; static camera, clinic background unchanged.",
+  "fail": "internal error, please try again later."
+ },
+ "D_P9": {
+  "task": "cf26fdaa8bc8730dcbe012df68146a56",
+  "key": "K_shoe",
+  "prompt": "Male podiatrist in a blue scrub cap and light-blue clinic jacket talking to camera, upbeat and friendly, holding the shoe steady in both hands; natural blinking and head movement; static camera, clinic background unchanged.",
+  "fail": "internal error, please try again later."
+ },
+ "D_P10": {
+  "task": "56bca8d579fb18a77b426e361ad95f76",
+  "key": "K_shoe",
+  "prompt": "Male podiatrist in a blue scrub cap and light-blue clinic jacket talking to camera, friendly call to action, holding the shoe steady in both hands, nodding once; natural blinking and head movement; static camera, clinic background unchanged.",
+  "fail": "internal error, please try again later."
+ }
+}

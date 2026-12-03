@@ -1,0 +1,63 @@
+{
+ "platform_ad_id": "120251068625690335",
+ "account_id": "a829d015648d481fb70eb471556cdb77",
+ "platform": "facebook",
+ "ad_name": "TOFV1_QG2 | H2_COM387_Kyro369v2_Avatar Iteration_Ortho_Travel_Black Friday_UGC+ExistingFootage_Iteration_Expert _ Doctor__Mica_V2",
+ "status": "ADSET_PAUSED",
+ "asset_format": "VIDEO",
+ "campaign_name": null,
+ "adset_name": null,
+ "comments": null,
+ "creative": {
+  "title": "2026's Favorite Shoes For Traveling",
+  "body": "Shoes made for long flights, traveling, and walking 50,000+ steps.\n\n\u2708\ufe0f All-Day Comfort: Travel comfortably without sore feet.\n\n\ud83e\uddb6 Superior Arch Support: Keeps your feet energized and supported\n\n\ud83c\udf2c\ufe0f Breathable & Lightweight: Stay fresh and comfortable from take-off to landing.\n\nTravel smart. Travel comfortably.\n\nGet your pair with 40% OFF today, tap 'Shop Now'.",
+  "caption": null,
+  "cta_text": null,
+  "cta_type": "SHOP_NOW",
+  "link_url": "https://comfortorthowear.com/pages/10-reasons-why-these-shoes-are-your-perfect-travel-companion-this-summer",
+  "images": [],
+  "videos": [
+   {
+    "video_id": "910403825428766",
+    "url": "https://cdn.tryatria.com/analytics/a829d015648d481fb70eb471556cdb77/a6bfdadb4f6c9f62068efb5302dbdd40.mp4",
+    "preview_image_url": "https://cdn.tryatria.com/analytics/a829d015648d481fb70eb471556cdb77/355b43988ca1537267bcdd63594c150d.jpg",
+    "duration": 253.818,
+    "width": 1440,
+    "height": 2560
+   }
+  ]
+ },
+ "metrics": {
+  "spend": 87.11,
+  "impressions": 642.0,
+  "clicks_all": 41.0,
+  "ctr_all": 0.06386292834890965,
+  "cpm": 135.68535825545172,
+  "cpc_all": 2.1246341463414633,
+  "purchases": 1.0,
+  "cost_per_purchase": 87.11,
+  "roas": 2.4250947078406613,
+  "leads_all": 9.0,
+  "cost_per_lead": 9.678888888888888,
+  "leads_on_facebook": 0.0,
+  "cost_per_leads_on_facebook": null
+ },
+ "metric_names": {
+  "spend": "Spend",
+  "impressions": "Impressions",
+  "clicks_all": "Clicks (all)",
+  "ctr_all": "CTR (all)",
+  "cpm": "CPM",
+  "cpc_all": "CPC (all)",
+  "purchases": "Purchases",
+  "cost_per_purchase": "CPA",
+  "roas": "ROAS",
+  "leads_all": "Leads",
+  "cost_per_lead": "Cost per lead",
+  "leads_on_facebook": "On-Facebook lead",
+  "cost_per_leads_on_facebook": "Cost per on-Facebook lead"
+ },
+ "period": "last_30d",
+ "date_start": "2026-11-03",
+ "date_stop": "2026-12-02"
+}
