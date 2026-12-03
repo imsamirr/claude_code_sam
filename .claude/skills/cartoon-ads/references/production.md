@@ -1,0 +1,21 @@
+# Tools and delivery (mechanics only; no creative rules live here)
+
+## Generation (Kie.ai, key in env `KIE_AI`)
+- `python ads/video/scripts/kie.py balance | jobs <jobs.json> <outdir> [--only ids] [--force]`. Jobs: `{"id", "kind": "image", "prompt", "refs": [files or urls], "res": "1K"|"2K"}` and `{"id", "kind": "video", "first": "@<image id>", "prompt", "model", "duration", "resolution"}`. The log in `<outdir>/_kie_log.json` records credits per job.
+- Images: Nano Banana 2 (keyframes), Nano Banana Pro (character and product sheets). Use 2K for sheets and for any keyframe with a product close-up.
+- Video: Veo 3.1 Lite (`veo3_lite`, 8 s) holds a cartoon face and outfit best of the models tested (2026-11-30: Wan 2.6 Flash and Grok drift toward a realistic face within a second; Seedance 2 Mini loses the face and the shoe). `wan/2-6-flash` failed or stalled on every job on 2026-12-02. Choose the model that keeps the shot on-model; cost is not a reason to pick a weaker one.
+- Veo refusals ("Audio generation failed", "third-party content", "Internal Error") cost nothing: retry with a shorter, calmer prompt ending "no speech, no voices".
+- Two runs of kie.py on one folder at once are safe (the log merges), but check that a prompt edit landed before paying for a re-roll.
+- Song: Suno through Kie (`edit/song.py` in com480 or com478 is a working example); voiceover: ElevenLabs `eleven_v3`, speed about 1.0, no tempo filter.
+
+## Edit
+- Start a project by copying the newest finished cartoon project's `edit/` tools (ads/video/projects/com480/edit: `engine4.py` with dissolve 0, `text376.py` captions, `scenes480.py` scene and prompt list, `edl480.py` shot list anchored to lyric or voiceover words, `checks480.py`). Copy the tools, not that ad's scene choices: its v1 was rejected for stills and continuity.
+- Masters are 1080x1920; a 4-minute master is about 350 to 450 MB. Check free disk before rendering and commit before long renders.
+
+## Review, Drive, board
+- Review platform: https://claude.ai/artifact/SDqfxCRYqNgyitms2iK6ss. `python ads/video/scripts/review_copy.py <master> <AD-ID>` makes the small copy; upload with the Artifact tool (`asset: true`), one file per call; write the `ads/<AD-ID>` row with ArtifactData: `{code, title, version, video_url, notion_url, status: "in_review", added, review_folder}`. Storyboards and previews are rows too (`<CODE>-H1-v<N>-storyboard`, `-preview1`). Mark the previous version `superseded`. The platform plays a compressed preview; say so in the Notion comment.
+- The user's timestamped notes are in the `notes` collection (`status: "open"`); reply on each (`reply`, `status: "fixed"`).
+- Drive: `python ads/video/scripts/drive_deliver.py "<CODE> - <concept> (in review)" <masters> <srt files>`; run it twice and confirm every file says "skip". On approval the dispatcher renames the folder.
+- Board: To Do → In Progress when you start → In Review with the Frame Link `…#<AD-ID>` and a summary comment. Approved hooks are frozen.
+- Several editors push to branch `claude/sleepy-goodall-a21k60`: touch your project folder and this skill only, `git pull --rebase` before each push.
+- If a permission check refuses a step, do not work around it: finish the rest and name the step in your summary.

@@ -1,0 +1,20 @@
+# Checks on a finished cartoon cut
+
+Each check exists because the user found that fault in a delivered ad (`user_review_2026-12-03_loom.md`). Record every result in the project's `edit/checks.md` with the numbers and the timestamps of anything found. A check that finds something sends the shot back to its gate; "found but left in" is not a result.
+
+| # | Check | How | Pass |
+|---|---|---|---|
+| 1 | Still images | For every shot compare a frame near its start with one near its end (mean absolute pixel difference on the subject area, plus your own look at the pair). List every shot where nothing in the scene moves. | Zero, apart from flat-object inserts under 1.5 s and the end card |
+| 2 | Freezes | Step through each shot at full frame rate near its end; flag any run of identical frames longer than 4. | Zero |
+| 3 | Glitches | Contact sheets of the whole cut at 3 frames per second; look at every sheet. Limbs through furniture, floating figures, objects vanishing from hands, props appearing, extra fingers, warped faces, a figure that looks pasted in. | Zero |
+| 4 | Continuity | One sheet with the first frame of every shot in order, grouped by scene; read it against `edit/scene_bible.md`: who is present, where each sits or stands, what each holds, shoes on or off, shoe colour, light. | No change that a shot does not show happening |
+| 5 | Line to picture | The cut beside `edit/script_table.md`, row by row: does the shot show what the row says, the right body part, the right shoe? Mark each row yes or no. | Every row yes |
+| 6 | Repeats | Any scene or clip used twice. | Zero, unless the script returns to that moment |
+| 7 | Our shoe | All product shots on one sheet beside the product photos: knit, panel, sole, laces, tread, colour per character, scale against the room. | The same object every time, true scale, two colours when two people wear it |
+| 8 | Competitor shoes | Each named rival beside a photo of the real model. | Recognisable design with logo, cartoon style |
+| 9 | Text | A frame from every shot with its caption: is the shoe or the named thing covered? Is any caption hard to read? Any top label? | No cover, all readable, no top labels |
+| 10 | Offer props | The HSA/FSA card and the guarantee badge frames. | Read at a glance, look like the real things, wording as the brief |
+| 11 | Words | Two transcription passes of the final audio against the script; list brand and medical words and whether each came back right in both. | All right in both; the delivery names any word not confirmed by ear |
+| 12 | Persona | The lead beside the brief's persona line. | Obvious without the caption |
+| 13 | Reference match | The cut's measured pace, caption style and song numbers beside the reference's. | Stated, with any difference explained |
+| 14 | Brief re-read | Read the brief and its comments again, then watch the whole cut once more start to finish. | Nothing in the brief is unanswered |

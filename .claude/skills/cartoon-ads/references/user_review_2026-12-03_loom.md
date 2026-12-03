@@ -17,7 +17,7 @@
 9. SOUND. "Podiatrist" is mispronounced in the song.
 10. LEARNING. "study other brands, other footwear brands, especially the Hike Footwear ads, and understand how they're developing the scenes, where they're putting the shoes, how they're talking about the shoes."
 
-## Rules (cartoon ads; written into references/animation_kie.md "Production rules after the Loom review")
+## Where these rules live now: SKILL.md gates 2 to 8 and references/checks.md of this skill
 - No credit cap on cartoon ads. Report the spend; never trade a moving scene for a still to save credits.
 - No stills. The only static frames allowed are a calendar/card insert under 1.5 s and the end card.
 - Scene bible before any keyframe; continuity table per shot; consecutive keyframes checked side by side before animating.

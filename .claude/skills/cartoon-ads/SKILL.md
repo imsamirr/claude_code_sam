@@ -1,0 +1,64 @@
+---
+name: cartoon-ads
+description: Make and revise cartoon / Pixar-style / animation / AI-song video ads for ComfortWear (WearOrtho). Use for any Notion Creative Board task whose reference video or brief is a cartoon, 3D animation, retro cartoon or sung story ad, for revisions of one, and whenever the user gives feedback on a cartoon ad. This skill replaces the cartoon parts of dr-video-editing; do not follow that skill's animation rules, budgets or house style for cartoon work.
+---
+
+# Cartoon ads (ComfortWear)
+
+Started fresh on 2026-12-03 at the user's request ("I want you to make a whole new skill... I want to avoid repeating mistakes from the previous skill"). Everything here comes from three sources only: the user's own reviews (`references/user_review_*.md`), frame-by-frame studies of winning cartoon ads (`references/winners.md`), and what a finished build measured. If a rule has no such source, it does not belong here.
+
+**The standard.** The user's verdict on the last build made the old way: "a lot of images, not actual animation scenes. The scenes don't really correspond to the text... fillers and a lot of mistakes in terms of glitches." A cartoon ad is done when every shot is moving animation of exactly what its line says, the story holds together from shot to shot, the shoes look like the real shoes, and nothing glitches. Speed and credits do not count against that: there is no credit cap ("You can remove the limit on the credit... I do not want you to feel limited and make mistakes due to that"). Report what you spent.
+
+**Who does what.** You watch the reference, plan and direct every scene, build, and check. Every word the audience hears or reads (lyrics, voiceover, captions, end card) comes from the brief's script or from StefanBrain (repo `CLAUDE.md`); when the user says the script stands, sing or speak it as written and report claims flags instead of applying them. Work autonomously; the user reviews. Read the Notion task, the Brief page and the Brief page's comments (`notion-get-comments`) before anything else: instructions are left there.
+
+## The build, gate by gate
+
+Do not start a gate until the one before it passes. Each gate has a file you commit, so the next person can see it was done.
+
+### Gate 1: the reference, frame by frame → `reference/REF_breakdown.md`
+Find the task's reference video (brief, Atria). It decides the look, the caption style, the song or voice, and the pacing; where it differs from `references/winners.md`, the reference wins. Make a shot list of it: one row per shot with time, the words over it, what is on screen, shot size, what moves. Measure the music (tempo, key, seconds per line). Look at every contact sheet yourself.
+
+### Gate 2: the script table → `edit/script_table.md`
+One row per line of the script:
+
+| Line | What the viewer must SEE | Who is in it, doing what | Where | Shoes on whose feet (which, what colour) | What this proves about the line |
+
+Rules for filling it in, each from the user's review:
+- The picture shows the line, literally. If you cannot fill the last column, the shot is filler: change it.
+- One pain per shot, on the body part the line names. Foot pain is acted at the foot; hip pain is a hand on the hip and a struggle to stand. Never a general "in pain" pose that wanders between body parts.
+- Ordinary logic holds. At home with sore feet the shoes are off. A cousin who has just flown in comes through the door with luggage. People sit beside a path, not on it. Someone who feels good walks straight and confident.
+- The person who brings the shoes is sure of them. The person in pain is the one who struggles up and tries them.
+- A feature line shows that feature and nothing else: toe box = a top view of the toe box (and bunions pushing against the narrow rival); grip = the real tread and someone walking through water on the floor; "as your feet swell" = the knit visibly giving.
+- The product appears as early as the script allows and gets close-ups.
+
+### Gate 3: the scene bible → `edit/scene_bible.md`
+For each location: a floor plan in words (every seat, table, door, fence, path and where they are), who is present for the whole scene, who sits and who stands, what each holds, what each wears. Nobody and nothing appears, vanishes, changes seat or changes hands between shots unless a shot shows it happen. Two characters in our shoe wear two different colours.
+
+### Gate 4: characters and products → `gen/sheets/`
+- Character sheets that make the persona obvious (a plus-size persona is clearly plus-size), original designs only: no existing studio's characters, logos or likenesses.
+- Our shoe from the product photos (`ads/brands/comfortwear/` product references; "white-blue" is `navy_blue` in brand.json): same knit, panel, sole, laces and real tread in every shot, at true scale.
+- Competitor shoes as the real, recognisable design with the logo, drawn in the cartoon's style (the actual Hoka Bondi, not a generic foam shoe). A flattened sole is that shoe's own foam gone flat.
+
+### Gate 5: storyboard → preview A to the user
+One keyframe per row of the script table, generated with the character and product sheets and the scene's master keyframe as references. Then lay consecutive keyframes side by side in story order and check every pair against the scene bible (people present, positions, seated or standing, props in hands, shoes on or off, shoe colour, light). Put all product keyframes on one sheet beside the product photos. Fix keyframes now; motion is paid for only on keyframes that pass. Upload the storyboard (each keyframe with its line under it) to the review platform as `<CODE>-H1-v<N>-storyboard` and comment on the Notion task. Keep working; apply any note that arrives.
+
+### Gate 6: animation → preview B to the user
+Every shot is an animated clip of the action in its row. The motion prompt describes what the people and objects do, not a camera move. No still images and no slow zoom on a still; the only static frames allowed are an insert of a flat object (calendar, card) under 1.5 s and the end card. A shot never outlasts the usable motion in its clip: if the line is longer, generate a longer clip or a second angle, never hold a frame. Watch every clip; re-roll anything off-model, warped or physically wrong before it reaches the timeline. Upload the animated hook plus the first full scene as `<CODE>-H1-v<N>-preview1` and comment on the task.
+
+### Gate 7: cut, sound, text
+- Cuts follow the reference; absent a reference, `references/winners.md` (clean cuts, no dissolves; the picture changes inside the line; each scene covered by a wide shot, the faces and inserts).
+- Captions only. No top labels of any kind, numbered features included. A caption never covers the shoe or the thing the line names: move the caption or reframe. Drop a caption that cannot be read against its background.
+- Offer props look real: HSA/FSA as a benefits-card design without numbers, square in frame; the guarantee as a certificate-style "30-day money-back guarantee" badge. Offer wording exactly as the brief gives it; no invented discount, date, price or stock figure.
+- Brand and medical words are pronounced right ("podiatrist" was sung wrong once). Run two different transcription passes; where a word is in doubt, respell it phonetically and regenerate. You cannot hear: say in the delivery which words nobody has confirmed by ear.
+
+### Gate 8: checks on the finished cut → `edit/checks.md`
+Run all of `references/checks.md` and record each result: the 3 fps glitch scan, the freeze check, the still-image count (must be zero outside the two exceptions), the continuity read-through, the caption-over-subject scan, the product sheet, and the brief re-read (the whole cut against the script table, line by line). Anything that fails goes back to its gate.
+
+### Gate 9: delivery → preview C
+Full cut to the review platform, masters and subtitle files to the "(in review)" Drive folder, card to In Review, a Notion comment with: the review link, what the reference dictated, the check results, credits spent, and the words not confirmed by ear. The mechanics (review platform rows, Drive scripts, board stages, the Approve flow) are in `references/production.md`.
+
+## Revisions
+Start from the user's notes, not from the old cut. Make a remark table (`edit/remarks_v<N>.md`): each remark in their words, the ad timestamp, what was wrong, what the new version shows. A remark about one shot usually names a rule: check the whole ad for the same fault. Then re-enter the gates at the earliest one a remark touches (a scene that does not match its line re-enters at gate 2, a continuity break at gate 3, a still at gate 6) and run gate 8 again in full.
+
+## When the user gives feedback
+Write it to `feedback/<date>_<CODE>_<slug>.md` in their words first, then the rule you take from it, then where in this skill the rule now lives. Change this skill so the mistake cannot recur: a new row in a gate or a new check, not a note at the bottom. Their newest instruction wins over anything written here.
