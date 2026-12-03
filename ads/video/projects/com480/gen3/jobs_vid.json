@@ -729,6 +729,15 @@
   "prompt": "She slows to a stop in the middle of the sidewalk, looks down at her feet, lifts her right heel and sets it down, waiting for pain; none comes, and she smiles in surprise and walks on. Locked-off camera, no camera movement. Pixar-style 3D animation. Keep every character, body shape, outfit, shoe and prop exactly as in the first frame for the whole clip: nothing appears, nothing disappears, nothing changes hands unless described. Feet stay on the ground, bodies never pass through furniture. Natural, continuous motion from the first frame to the last, no freeze. No on-screen text, no subtitles. Quiet ambient sound only, no speech, no voices."
  },
  {
+  "id": "V_40b",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_40b",
+  "prompt": "The right heel lifts off the ground, hovers, and comes back down to rest flat; the foot presses down firmly twice, then both shoes walk on out of frame toward the camera. Locked-off camera, no camera movement. Pixar-style 3D animation. Keep every character, body shape, outfit, shoe and prop exactly as in the first frame for the whole clip: nothing appears, nothing disappears, nothing changes hands unless described. Feet stay on the ground, bodies never pass through furniture. Natural, continuous motion from the first frame to the last, no freeze. No on-screen text, no subtitles. Quiet ambient sound only, no speech, no voices."
+ },
+ {
   "id": "V_41a",
   "kind": "video",
   "model": "veo3_lite",

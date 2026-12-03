@@ -1,0 +1,13 @@
+[
+ {
+  "id": "K_01a",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "aspect": "9:16",
+  "res": "2K",
+  "refs": [
+   "gen3/rej/K_01a_v1.png"
+  ],
+  "prompt": "Edit this exact picture: change ONLY the seated woman's leggings to plain charcoal grey (a neutral dark grey with no blue in it). Keep everything else exactly the same: composition, people, faces, clothes, the light-blue shoes, chair, tree, path, picnic table, light and style."
+ }
+]
