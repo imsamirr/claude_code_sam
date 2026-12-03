@@ -54,3 +54,13 @@ every board round: add the new approvals/rejections, keep the counts, and refine
    stick-figure meme, handwritten sign).
 3. Max 5% of a board from the "does not approve" list, only when a format is clearly new.
 4. Never re-show an inspiration id already on a past board (keep `seen_ids` in the board README).
+
+## Watch list: brands the user approved (user rule 2026-12-03)
+"For the brands I approved, their newly released static formats I am always open to receiving new ideas."
+Every new board FIRST pulls statics these brands launched since the last board (Atria `inspo_ad_search`,
+scope advertiser, `launched_after` = last board date, images, collapse_variants), filtered by the claims rules
+and this profile, then fills the rest from other sources. List + advertiser ids: brand.json
+`program.board_watch_brands` (resolve missing ids with `inspo_advertiser_resolve` and save them). Add a brand
+whenever the user approves one of its statics; drop it only if the user says so.
+Current: Hike Footwear, ComfoFeet, Stepprs, Hollow Socks, Flux Footwear, Canopy, The Luna Zone, NuFACE,
+Boxhero, NanoRevive, Uqora, WAMA, Resilia/Blood Pressure Daily, biocol labs.

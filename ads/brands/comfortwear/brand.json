@@ -364,6 +364,127 @@
       "offer_update_2026_11_27": "User 2026-11-27: HOLIDAY SALE = 60% OFF SITEWIDE + FREE GIFTS ADDED TO ALL ORDERS + FREE SHIPPING (gifts assumed = 3-pack cushioned socks + travel bag, as in the BF offer; confirm). The BF 'never both' rule does not apply to this offer.",
       "last_sale_2026_11_27": "User 2026-11-27: the Holiday Sale may be called our 'last sale' (of the year) in copy.",
       "hsa_fsa_note": "HSA/FSA year-end angle (user 2026-11-27): say 'many FSA plans expire Dec 31' / 'use your FSA dollars before Dec 31'; HSA balances roll over, so never say HSA dollars expire. Ortho Stretch is HSA/FSA eligible (approved claim)."
+    },
+    "board_watch_brands": {
+      "rule": "User 2026-12-03: for brands whose statics the user approved on the approval board, ALWAYS pull their newly released static formats (launched since the last board) into every new board, before other sources. Brands are added after each board round.",
+      "brands": [
+        {
+          "name": "Hike Footwear",
+          "advertiser_id": "m275270825974823",
+          "approved": [
+            "K01",
+            "K03",
+            "K06",
+            "K07",
+            "K08",
+            "K10",
+            "K11",
+            "H01",
+            "H13",
+            "HKe"
+          ]
+        },
+        {
+          "name": "ComfoFeet",
+          "advertiser_id": "m358314890708719",
+          "approved": [
+            "K22",
+            "K23",
+            "K24",
+            "K26",
+            "CFc",
+            "CFd"
+          ]
+        },
+        {
+          "name": "Stepprs",
+          "advertiser_id": "m216540858213050",
+          "approved": [
+            "K17",
+            "K19"
+          ]
+        },
+        {
+          "name": "Hollow Alpaca Socks",
+          "advertiser_id": "m111034490269087",
+          "approved": [
+            "W03",
+            "W09",
+            "W12"
+          ]
+        },
+        {
+          "name": "Flux Footwear",
+          "advertiser_id": null,
+          "approved": [
+            "F14"
+          ],
+          "note": "resolve with inspo_advertiser_resolve"
+        },
+        {
+          "name": "Canopy",
+          "advertiser_id": null,
+          "approved": [
+            "F02"
+          ]
+        },
+        {
+          "name": "The Luna Zone",
+          "advertiser_id": null,
+          "approved": [
+            "F12"
+          ]
+        },
+        {
+          "name": "NuFACE",
+          "advertiser_id": null,
+          "approved": [
+            "N25"
+          ]
+        },
+        {
+          "name": "Boxhero US",
+          "advertiser_id": null,
+          "approved": [
+            "N18"
+          ]
+        },
+        {
+          "name": "NanoRevive",
+          "advertiser_id": null,
+          "approved": [
+            "N22"
+          ]
+        },
+        {
+          "name": "Uqora",
+          "advertiser_id": null,
+          "approved": [
+            "N28"
+          ]
+        },
+        {
+          "name": "WAMA",
+          "advertiser_id": null,
+          "approved": [
+            "N30"
+          ]
+        },
+        {
+          "name": "Blood Pressure Daily (Resilia)",
+          "advertiser_id": null,
+          "approved": [
+            "N13"
+          ]
+        },
+        {
+          "name": "biocol labs",
+          "advertiser_id": null,
+          "approved": [
+            "N37"
+          ]
+        }
+      ]
     }
   },
   "colorway_template": "The shoe is the {label} colorway shown in the reference photo.",
