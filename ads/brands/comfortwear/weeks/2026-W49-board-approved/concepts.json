@@ -78,7 +78,8 @@
    "copy_angle": "active_retiree x Holiday Sale gifts",
    "copy_why": "Transplants the ComfoFeet detail-strip layout to show arch, knit, and rocker sole proof for retirees with morning heel pain.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_e414afada6b046f09694623831ad766a"
+   "stefanbrain_chat": "chat_e414afada6b046f09694623831ad766a",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: Shoe + 3 detail crops (arch, knit, sole) + 'Built for standing all day' Text in reading order: headline \"Built For Standing All Day\" ; then \"Arch support\" ; \"Stretch knit\" ; \"Cushioned sole\" ; \"60% Off Sitewide\". Every shoe is EXACTLY the knit shoe from the product reference (main color light grey unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_CFd",
@@ -143,7 +144,7 @@
    ],
    "board_note": "Make same as them, same headline too. We need to emphasize on our wide toe-box",
    "board_ours": "Real review quote on a warm burst + 4 icons",
-   "headline": "\"Toes Finally Have Room!\"",
+   "headline": "\"The toe box looks narrow but isn't at all. Plenty of room for your toes to wiggle around.\"",
    "on_image_text": [
     "Wide toe box",
     "Arch support",
@@ -151,13 +152,14 @@
     "Grip sole",
     "60% Off"
    ],
-   "primary_text": "If your toes feel cramped by midday and your heels ache every time you stand up from a chair, your sneakers are pinching where they should give. Most comfort brands build shoes with tapered toes. Your toes get squeezed together, your arch gets zero support, and pressure shoots right up through your heels. Shoving thick insoles inside makes it worse. The insole takes up the remaining room, so your toes get squished even tighter against the front of the shoe. Ortho Stretch Cushion Shoe fixes all three problems at once: wide toe box lets your toes spread out naturally with no pinching or rubbing, built-in arch support cushions your step without bulky inserts, thick rocker sole absorbs shock on hard pavement and rolls your step forward, and stretch knit upper flexes easily as feet swell during the day. Instead of spending $350 on custom inserts, you get complete support for $59.95. Test them on your feet for 30 days. If you are not walking with total comfort, return them within 30 days for a full refund. Holiday Sale is on: take 60% OFF sitewide, plus get a free 3-pack of cushioned socks and a travel bag with your order, plus free shipping. Use code LEAKED10 at checkout for an extra 10% off.",
+   "primary_text": "If your toes feel cramped by midday and your heels ache every time you stand up from a chair, your sneakers are pinching where they should give. Most comfort brands build shoes with tapered toes. Your toes get squeezed together, your arch gets zero support, and pressure shoots right up through your heels. Shoving thick insoles inside makes it worse. The insole takes up the remaining room, so your toes get squished even tighter against the front of the shoe. Ortho Stretch Cushion Shoe fixes all three problems at once: the toe box looks narrow but gives plenty of room for your toes to wiggle around, built-in arch support cushions your step without bulky inserts, a thick rocker sole absorbs shock on hard pavement and rolls your step forward, and the stretch knit upper flexes easily as feet swell during the day. Instead of spending $350 on custom inserts, you get complete support for $59.95. Test them on your feet for 30 days. If you are not walking with total comfort, return them within 30 days for a full refund. Holiday Sale is on: take 60% OFF sitewide, plus get a free 3-pack of cushioned socks and a travel bag with your order, plus free shipping. Use code LEAKED10 at checkout for an extra 10% off.",
    "fb_headline": "Wide Toe Box + 60% Off Holiday Sale",
    "fb_description": "30-Day Wear Trial + Free Gifts",
    "copy_angle": "active_retiree x Holiday Sale gifts (wide toe-box focus)",
-   "copy_why": "Models the ComfoFeet warm-burst testimonial format with 4 feature icons, emphasizing the wide toe box for retirees whose toes get pinched by tapered runners.",
+   "copy_why": "Models the ComfoFeet warm-burst testimonial format with 4 feature icons, using a verbatim customer quote highlighting the roomy toe box.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_e414afada6b046f09694623831ad766a"
+   "stefanbrain_chat": "chat_e414afada6b046f09694623831ad766a",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: Real review quote on a warm burst + 4 icons User note: Make same as them, same headline too. We need to emphasize on our wide toe-box. Text in reading order: headline \"\"The toe box looks narrow but isn't at all. Plenty of room for your toes to wiggle around.\"\" ; then \"Wide toe box\" ; \"Arch support\" ; \"Cushion heel\" ; \"Grip sole\" ; \"60% Off\". Every shoe is EXACTLY the knit shoe from the product reference (main color purple with white accents unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_F02",
@@ -235,7 +237,8 @@
    "copy_angle": "nurse x Holiday Sale gifts (FSA deadline)",
    "copy_why": "Transplants the Canopy FSA deadline gifting static to nurses facing shift foot fatigue before their pre-tax funds expire on Dec 31.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_e414afada6b046f09694623831ad766a"
+   "stefanbrain_chat": "chat_e414afada6b046f09694623831ad766a",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: 'Many FSA plans expire Dec 31' gift scene with the shoe Text in reading order: headline \"Many FSA Plans Expire Dec 31\" ; then \"HSA/FSA Eligible\" ; \"Free Gifts Included\" ; \"60% Off\". Every shoe is EXACTLY the knit shoe from the product reference (main color black with purple accents unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_F12",
@@ -300,19 +303,20 @@
    ],
    "board_note": "",
    "board_ours": "Walking photo + 'HSA/FSA eligible' kicker + offer",
-   "headline": "Up To 30% Savings",
+   "headline": "Use Your Pre-Tax Dollars",
    "on_image_text": [
     "HSA/FSA Eligible",
     "Holiday Sale: 60% Off",
     "Free Gifts Included"
    ],
-   "primary_text": "Many people do not know that HSA and FSA funds can cover supportive daily walking shoes. If your plan is eligible, you can save up to 30% using pre-tax dollars. And for many FSA accounts, those funds expire on December 31. Whatever balance you leave behind is gone. If you have been cutting daily walks short because heel pain hits after twenty minutes, this is the time to put those dollars to work. Most walking sneakers look plush on the shelf, but they are built narrow with flimsy foam. Within half a mile, the sole flattens out, your heel takes the pounding, and your toes are cramped. Moving $50 gel inserts around does not solve it. The insert just eats up the remaining toe room in an already tight sneaker. Ortho Stretch Cushion Shoe gives you support, room, and roll in one shoe: built-in arch support that stays firm through every errand, cushioned rocker sole that takes the shock off your heel and rolls your stride forward, wide stretch-knit toe box that never rubs or binds, and no-tie bungee laces that slip on and off without bending over. Instead of paying $350 for custom orthotic inserts, you get full support for $59.95. Wear them on your daily walks for 30 days. If your feet do not feel easier with every step, return them within 30 days for a full refund. Holiday Sale is on: 60% OFF sitewide with free shipping, plus a free 3-pack of cushioned socks and a travel bag with every order. Apply code LEAKED10 at checkout for an extra 10% off.",
-   "fb_headline": "Save Up to 30% with HSA/FSA + 60% Off",
+   "primary_text": "Many people do not know that HSA and FSA funds can cover supportive daily walking shoes. If your plan is eligible, you can use pre-tax dollars to cover your pair. And for many FSA accounts, those funds expire on December 31. Whatever balance you leave behind is gone. If you have been cutting daily walks short because heel pain hits after twenty minutes, this is the time to put those dollars to work. Most walking sneakers look plush on the shelf, but they are built narrow with flimsy foam. Within half a mile, the sole flattens out, your heel takes the pounding, and your toes are cramped. Moving $50 gel inserts around does not solve it. The insert just eats up the remaining toe room in an already tight sneaker. Ortho Stretch Cushion Shoe gives you support, room, and roll in one shoe: built-in arch support that stays firm through every errand, cushioned rocker sole that takes the shock off your heel and rolls your stride forward, wide stretch-knit toe box that never rubs or binds, and no-tie bungee laces that slip on and off without bending over. Instead of paying $350 for custom orthotic inserts, you get full support for $59.95. Wear them on your daily walks for 30 days. If your feet do not feel easier with every step, return them within 30 days for a full refund. Holiday Sale is on: 60% OFF sitewide with free shipping, plus a free 3-pack of cushioned socks and a travel bag with every order. Apply code LEAKED10 at checkout for an extra 10% off.",
+   "fb_headline": "HSA/FSA Eligible + 60% Off Holiday Sale",
    "fb_description": "30-Day Money-Back Guarantee",
    "copy_angle": "active_retiree x Holiday Sale gifts (HSA/FSA benefit first)",
-   "copy_why": "Models the Luna benefit-number-first kicker format to show active retirees how pre-tax HSA/FSA dollars stack with the 60% off Holiday Sale.",
+   "copy_why": "Models the Luna benefit-first kicker format to show active retirees how pre-tax HSA/FSA dollars apply toward the 60% off Holiday Sale.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_e414afada6b046f09694623831ad766a"
+   "stefanbrain_chat": "chat_e414afada6b046f09694623831ad766a",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: Walking photo + 'HSA/FSA eligible' kicker + offer Text in reading order: headline \"Use Your Pre-Tax Dollars\" ; then \"HSA/FSA Eligible\" ; \"Holiday Sale: 60% Off\" ; \"Free Gifts Included\". Every shoe is EXACTLY the knit shoe from the product reference (main color grey with pink accents unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_F14",
@@ -388,7 +392,8 @@
    "copy_angle": "plus_size x Holiday Sale gifts (HSA/FSA year-end spend)",
    "copy_why": "Models top-spending footwear static F14, addressing plus-size shoe pancake and December 31 FSA expiration.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_5af7ea6dbff2416282ff3c8f65693e02"
+   "stefanbrain_chat": "chat_5af7ea6dbff2416282ff3c8f65693e02",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: 'Your HSA/FSA just found your next pair' muted product shot Text in reading order: headline \"Your HSA/FSA Just Found Your Next Pair\" ; then \"HSA/FSA Eligible\" ; \"60% Off Sitewide\". Every shoe is EXACTLY the knit shoe from the product reference (main color all black (black upper, black midsole) unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_H01",
@@ -465,7 +470,8 @@
    "copy_angle": "gift_for_her x Holiday Sale gifts (thoughtful comfort for mom)",
    "copy_why": "Models Hike Footwear price anchor static H01, replacing useless gifts with everyday comfort for older moms.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_5af7ea6dbff2416282ff3c8f65693e02"
+   "stefanbrain_chat": "chat_5af7ea6dbff2416282ff3c8f65693e02",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: 'Our lowest price this year' + shoe + 60% badge (no 'never again' claim) Text in reading order: headline \"Our Lowest Price This Year\" ; then \"60% OFF\" ; \"$59.95 (Was $120)\" ; \"Free Gifts Included\". Every shoe is EXACTLY the knit shoe from the product reference (main color grey with pink accents unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_H13",
@@ -544,7 +550,8 @@
    "copy_angle": "nurse x Holiday Sale gifts (12-hour winter shift feature tags)",
    "copy_why": "Models Hike Footwear seasonal static H13, targeting tile fatigue and swelling during long winter hospital shifts.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_5af7ea6dbff2416282ff3c8f65693e02"
+   "stefanbrain_chat": "chat_5af7ea6dbff2416282ff3c8f65693e02",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: 'The winter shoe for 12-hour shifts' + 4 tags (no fall-prevention claim) Text in reading order: headline \"The Winter Shoe For 12-Hour Shifts\" ; then \"Arch Support\" ; \"Cushioned Heel\" ; \"Wide Toe Box\" ; \"Traction\". Every shoe is EXACTLY the knit shoe from the product reference (main color black with white accents (team name: BlackWhite) unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_HKe",
@@ -621,7 +628,8 @@
    "copy_angle": "nurse x Holiday Sale gifts (two-panel split statement)",
    "copy_why": "Models Hike Footwear split message HKe, contrasting typical soft sneakers against a shoe built to survive a 12.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_5af7ea6dbff2416282ff3c8f65693e02"
+   "stefanbrain_chat": "chat_5af7ea6dbff2416282ff3c8f65693e02",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: Split: 'It's a shoe' / 'that gets you through a 12' (no safety claims) Text in reading order: headline \"It's A Shoe\" ; then \"That Gets You Through A 12\" ; \"60% Off Sitewide\". Every shoe is EXACTLY the knit shoe from the product reference (main color all black (black upper, black midsole) unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_K01",
@@ -700,7 +708,8 @@
    "copy_angle": "nurse x Holiday Sale gifts",
    "copy_why": "Transplants Hike Footwear's winning price-led 'Lowest price of the year' layout with proof checks to hospital nurses facing hour-10 fatigue on hard floors.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_d672fe0cd3654eae8a35aa03b3ea1fb4"
+   "stefanbrain_chat": "chat_d672fe0cd3654eae8a35aa03b3ea1fb4",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: 'Lowest price of the year' + 60% off + 3 checks (no deadline) Text in reading order: headline \"Lowest Price of the Year\" ; then \"60% OFF\" ; \"Arch support\" ; \"Wide toe box\" ; \"Free gifts\". Every shoe is EXACTLY the knit shoe from the product reference (main color navy with bright blue accents (team name: White Blue) unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_K03",
@@ -778,7 +787,8 @@
    "copy_angle": "active_retiree x Holiday Sale gifts",
    "copy_why": "Transplants Hike Footwear's cozy product-lineup static ('Made for slow, cozy days') to active retirees tired of moving $350 insoles from shoe to shoe.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_d672fe0cd3654eae8a35aa03b3ea1fb4"
+   "stefanbrain_chat": "chat_d672fe0cd3654eae8a35aa03b3ea1fb4",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: 'Made for long holiday days' 4 colorways in a row + icons + price Text in reading order: headline \"Made for Long Holiday Days\" ; then \"Arch support\" ; \"Wide toe box\" ; \"$59.95\" ; \"60% OFF\". Every shoe is EXACTLY the knit shoe from the product reference (main color black with turquoise accents (team name: Turquoise/Black) unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_K06",
@@ -857,7 +867,8 @@
    "copy_angle": "active_retiree x Holiday Sale gifts",
    "copy_why": "Transplants Hike Footwear's elegant transformation line ('Goodbye X. Hello Y.') to active women cutting walks short from afternoon heel fatigue.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_d672fe0cd3654eae8a35aa03b3ea1fb4"
+   "stefanbrain_chat": "chat_d672fe0cd3654eae8a35aa03b3ea1fb4",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: 'Goodbye hour-10 limp. Hello long walks.' (no cure promise) Text in reading order: headline \"Goodbye hour-10 limp. Hello long walks.\" ; then \"60% OFF SITEWIDE legislation remainder placeholder -> actual slot copy below:\" ; \"60% OFF SITEWIDE into offer pill: 60% OFF SITEWIDE\" ; \"wait slot exact values:\" ; \"60% OFF SITEWIDE\" ; \"and price box: $59.95 + Free Gifts\". Every shoe is EXACTLY the knit shoe from the product reference (main color light grey unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_K07",
@@ -936,7 +947,8 @@
    "copy_angle": "traveler x Holiday Sale gifts",
    "copy_why": "Transplants Hike Footwear's #406 risk-reversal static ('Try them risk-free: 30 days' with 4 proof checks) to bucket-list travelers dreading ruined vacation walking days.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_d672fe0cd3654eae8a35aa03b3ea1fb4"
+   "stefanbrain_chat": "chat_d672fe0cd3654eae8a35aa03b3ea1fb4",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: 'Try them risk-free: 30 days' warm brown, shoe, 4 checks Text in reading order: headline \"Try Them Risk-Free: 30 Days\" ; then \"Arch support\" ; \"Wide toe box\" ; \"60% OFF\" ; \"Free gifts\". Every shoe is EXACTLY the knit shoe from the product reference (main color navy with bright blue accents (team name: White Blue) unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_K08",
@@ -1001,17 +1013,19 @@
    ],
    "board_note": "Make it the same as them, but with our shoes",
    "board_ours": "'Made for women on their feet all day, at every size' (no 'fits everyone')",
-   "headline": "Made for women on their feet all day, at every size",
+   "headline": "DESIGNED FOR HEAVIER WOMEN",
    "on_image_text": [
-    "60% OFF SITEWIDE"
+    "Arch Support • Cushioned Heel • Wide Toe Box",
+    "30-Day Money-Back Guarantee"
    ],
-   "primary_text": "If your shoes feel great for twenty minutes in the store and completely flat by 2:00 PM, your weight is not the problem. The foam is. Most comfort sneakers use soft, squishy EVA foam. Under 240 pounds, that foam compresses flat in about three weeks. Once it flattens, your heels take every hard strike against the floor. Then your feet swell through the day. By the afternoon, a narrow toe box is clamping down on your toes, and you find yourself hunting for an empty chair just to get off your heels. Sizing up just makes your heels slip. Shoving in thick insoles eats up what little room your toes had left. The Ortho Stretch Cushion Shoe was built differently: 1. Built-in arch support and a cushioned rocker sole that will not crush flat under your weight. 2. A stretch-knit upper with a wide toe box that expands as your feet swell, so nothing pinches. 3. Elastic no-tie laces that slip on and adjust in seconds. 4. Slip-resistant grip so you stay steady on any floor. It is podiatrist-recommended support, built for real bodies on their feet all day. Right now during our Holiday Sale, get 60% off sitewide: just $59.95 (normally $120). Every order also includes a free 3-pack of cushioned socks and a free travel bag, plus free shipping. Try them on your own feet for 30 days. If your heels still throb by the afternoon, return them within 30 days for a full refund. Use code LEAKED10 at checkout for an extra 10% off. HSA and FSA eligible (remember, many FSA funds expire December 31).",
-   "fb_headline": "Made For Every Size: 60% Off",
-   "fb_description": "Free Gifts With Every Order",
+   "primary_text": "Most comfort sneakers are built for a 120-pound runner, not a heavier woman on her feet all day. Under more weight, cheap squishy foam flattens out in a few weeks. Once the foam collapses, there is zero support under your arches, and your heels take the full brunt of every step against the floor. Sizing up does not solve it. That just makes your heels slip. And adding thick drugstore insoles eats up what little room your toes had left. The Ortho Stretch Cushion Shoe was engineered with the structure heavier women need: 1. Built-in arch support and a cushioned rocker sole that hold their shape and roll your step forward. 2. A wide toe box with a breathable stretch-knit upper that gives your toes plenty of room to spread naturally. 3. Elastic no-tie laces that slip on and adjust in seconds. 4. Slip-resistant outsoles to keep you steady and confident on any floor. It is podiatrist-recommended support built for women on their feet all day. Right now during our Holiday Sale, get 60% off sitewide: just $59.95 (was $120). Every order includes a free 3-pack of cushioned socks and a free travel bag, plus free shipping. Wear them on your own feet for 30 days. If they do not give you the support and comfort you need, return them within 30 days for a full refund. Use code LEAKED10 at checkout for an extra 10% off. HSA and FSA eligible (many FSA funds expire December 31).",
+   "fb_headline": "Designed For Heavier Women: 60% Off",
+   "fb_description": "30-Day Money-Back Guarantee",
    "copy_angle": "plus_size x Holiday Sale gifts",
-   "copy_why": "Modeled on Hike Footwear plus-size winner K08 (#210) targeting sneaker foam flattening under weight, paired with our Holiday Sale gift stack.",
+   "copy_why": "Direct heavier-women callout modeled on Hike Footwear winner K08 with 3 approved physical features and 30-day money-back guarantee.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_7c89415183f444e9b7a0ab16ea2e6630"
+   "stefanbrain_chat": "chat_7c89415183f444e9b7a0ab16ea2e6630",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: 'Made for women on their feet all day, at every size' (no 'fits everyone') User note: Make it the same as them, but with our shoes. Text in reading order: headline \"DESIGNED FOR HEAVIER WOMEN\" ; then \"Arch Support • Cushioned Heel • Wide Toe Box\" ; \"30-Day Money-Back Guarantee\". Every shoe is EXACTLY the knit shoe from the product reference (main color black with purple accents unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_K10",
@@ -1086,7 +1100,8 @@
    "copy_angle": "gift_for_her x Holiday Sale gifts",
    "copy_why": "Modeled on Hike Footwear adult-child gift winner K10 addressing mom foot-pain complaints and wasted gifts, paired with our Holiday Sale gift stack.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_7c89415183f444e9b7a0ab16ea2e6630"
+   "stefanbrain_chat": "chat_7c89415183f444e9b7a0ab16ea2e6630",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: 'She raised you. Get her shoes she'll actually wear.' + gift box Text in reading order: headline \"She raised you. Get her shoes she'll actually wear.\" ; then \"60% OFF + FREE GIFTS\". Every shoe is EXACTLY the knit shoe from the product reference (main color purple with white accents unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_K11",
@@ -1164,7 +1179,8 @@
    "copy_angle": "nurse x Holiday Sale gifts",
    "copy_why": "Modeled on Hike Footwear K11 warm set with feature icons tackling shift-long floor fatigue, paired with our Holiday Sale gift stack.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_7c89415183f444e9b7a0ab16ea2e6630"
+   "stefanbrain_chat": "chat_7c89415183f444e9b7a0ab16ea2e6630",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: 'Comfortable from hour 1 to hour 12' warm set + icons Text in reading order: headline \"Comfortable from hour 1 to hour 12\" ; then \"Arch Support\" ; \"Wide Toe Box\" ; \"60% OFF\". Every shoe is EXACTLY the knit shoe from the product reference (main color black with purple accents unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_K17",
@@ -1240,7 +1256,8 @@
    "copy_angle": "nurse x Holiday Sale gifts",
    "copy_why": "Modeled on Stepprs billboard winner K17 using a public service announcement frame to explain athletic shoe biomechanical failure, paired with our Holiday Sale gift stack.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_7c89415183f444e9b7a0ab16ea2e6630"
+   "stefanbrain_chat": "chat_7c89415183f444e9b7a0ab16ea2e6630",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: Street billboard: 'PSA: Your sneakers weren't made for 12-hour shifts' Text in reading order: headline \"PSA: Your sneakers weren't made for 12-hour shifts.\" ; then \"60% OFF SITEWIDE\". Every shoe is EXACTLY the knit shoe from the product reference (main color black with white accents (team name: BlackWhite) unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_K19",
@@ -1317,7 +1334,8 @@
    "copy_angle": "nurse x Holiday Sale gifts",
    "copy_why": "Stepprs winning stick-figure meme layout combined with nurse VOC on running shoes flattening on 12-hour shifts",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_cfa7201e7948487583b9762eed968248"
+   "stefanbrain_chat": "chat_cfa7201e7948487583b9762eed968248",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: Stick-figure nurses: 'You got the shoes?' 'Ya I got the shoes' + offer bar Text in reading order: headline \"“You got the shoes?”\" ; then \"“Ya, I got the shoes.”\" ; \"60% Off + Free Gifts\". Every shoe is EXACTLY the knit shoe from the product reference (main color all black (black upper, black midsole) unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_K22",
@@ -1393,7 +1411,8 @@
    "copy_angle": "gift_for_her x Holiday Sale gifts",
    "copy_why": "ComfoFeet #231 gift box benchmark targeted at daughters whose mothers struggle with sore feet during family outings",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_cfa7201e7948487583b9762eed968248"
+   "stefanbrain_chat": "chat_cfa7201e7948487583b9762eed968248",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: 'The best gift for Mom' + pair in a lit gift box (light set) Text in reading order: headline \"The Best Gift For Mom\" ; then \"Doctor-Recommended Comfort\" ; \"60% Off + Free Gifts\". Every shoe is EXACTLY the knit shoe from the product reference (main color light grey unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_K23",
@@ -1460,16 +1479,17 @@
    "board_ours": "Hands holding the pair against sky blue + 'Our biggest holiday sale'",
    "headline": "Our Biggest Holiday Sale",
    "on_image_text": [
-    "Cushion that won't go flat",
+    "Arch support & cushioned heel",
     "60% Off + Free Gifts"
    ],
-   "primary_text": "When you carry extra weight, standard 'cloud' sneakers are a trap.\\n\\nThey feel soft for the first twenty minutes. But after a few weeks, the foam crushes down flat as cardboard. By 2 PM, every step feels like your bare heels are slamming directly into the pavement.\\n\\nYour arches throb. Your feet swell. And you catch yourself scanning the grocery store just looking for an empty bench to sit down.\\n\\nSizing up does not fix it because your heels slip right out. Thick insoles just cramp your toes.\\n\\nThe Ortho Stretch Cushion Shoe was engineered for real daily support:\\n• Multi-layer arch support and a reinforced heel cushion that do not collapse under weight\\n• A wide, foot-shaped toe box that lets your toes spread naturally without pressure\\n• Stretch-knit fabric that expands comfortably as your feet swell throughout the day\\n• A smooth rocker sole that rolls your momentum forward and eases impact on knees and heels\\n• Reliable slip-resistant tread and no-tie bungee laces you never have to wrestle with\\n\\nRight now during our Holiday Sale, take 60% off sitewide: get them for $59.95 (was $120).\\n\\nEvery order includes a free 3-pack of cushioned socks and a free travel bag, plus free shipping. Use code LEAKED10 at checkout for an extra 10% off.\\n\\nHSA/FSA eligible as well.\\n\\nTry them on your feet for 30 full days. If they don't hold up and keep you moving comfortably, return them within 30 days for a full refund.",
+   "primary_text": "When you carry extra weight, standard 'cloud' sneakers are a trap.\n\nThey feel soft for the first twenty minutes. But after a few weeks, the foam crushes down flat as cardboard. By 2 PM, every step feels like your bare heels are slamming directly into the pavement.\n\nYour arches throb. Your feet swell. And you catch yourself scanning the grocery store just looking for an empty bench to sit down.\n\nSizing up does not fix it because your heels slip right out. Thick insoles just cramp your toes.\n\nThe Ortho Stretch Cushion Shoe was engineered for real daily support:\n• Built-in anatomical arch support and a reinforced shock-absorbing heel cushion\n• A wide, foot-shaped toe box that lets your toes spread naturally without pressure\n• Stretch-knit fabric that expands comfortably as your feet swell throughout the day\n• A smooth rocker sole that rolls your momentum forward and eases impact on knees and heels\n• Reliable slip-resistant tread and no-tie bungee laces you never have to wrestle with\n\nRight now during our Holiday Sale, take 60% off sitewide: get them for $59.95 (was $120).\n\nEvery order includes a free 3-pack of cushioned socks and a free travel bag, plus free shipping. Use code LEAKED10 at checkout for an extra 10% off.\n\nHSA/FSA eligible as well.\n\nTry them on your feet for 30 full days. If you don't love how comfortable your feet feel, return them within 30 days for a full refund.",
    "fb_headline": "Holiday Sale: 60% Off + Free Gifts",
    "fb_description": "$59.95 | Full 30-Day Refund",
    "copy_angle": "plus_size x Holiday Sale gifts",
    "copy_why": "Customer survey findings on shoe foam flattening under 200+ lbs combined with ComfoFeet #173 trophy hold layout",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_cfa7201e7948487583b9762eed968248"
+   "stefanbrain_chat": "chat_cfa7201e7948487583b9762eed968248",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: Hands holding the pair against sky blue + 'Our biggest holiday sale' Text in reading order: headline \"Our Biggest Holiday Sale\" ; then \"Arch support & cushioned heel\" ; \"60% Off + Free Gifts\". Every shoe is EXACTLY the knit shoe from the product reference (main color navy with bright blue accents (team name: White Blue) unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_K24",
@@ -1536,16 +1556,17 @@
    "board_ours": "'The shoe for women who are on their feet all day' plus-size, no weight claims",
    "headline": "The Shoe For Women Over 250 lbs",
    "on_image_text": [
-    "Support that won't flatten",
+    "Built-in arch support",
     "60% Off Holiday Sale"
    ],
-   "primary_text": "If you are over 200 or 250 lbs, most walking shoes feel like a joke after three weeks.\\n\\nStandard brand-name sneakers are designed for a 130-pound runner on a treadmill. When you put real weight on them eight hours a day, the soft foam inside completely collapses.\\n\\nThe arch flattens into nothing.\\nYour heel bones strike hard tile with every step.\\nAnd by 3 PM, your feet are so swollen that the narrow toe seams dig straight into your skin.\\n\\nYou don't need softer foam that squishes down to zero. You need real structural support that holds its shape.\\n\\nThat is why the Ortho Stretch Cushion Shoe was built:\\n• Firm anatomical arch support that will not cave under your weight\\n• Thick heel cushioning that absorbs heavy joint impact step after step\\n• An anatomical wide toe box and flexible stretch knit so your toes never feel crammed\\n• A rolling rocker sole that propels your stride forward and relieves pressure on your lower back and knees\\n• High-traction rubber grip and elastic no-tie laces that slip on in seconds\\n\\nDuring our Holiday Sale, you get 60% off sitewide. That brings them to $59.95 (regularly $120).\\n\\nPlus, every order includes a free 3-pack of cushioned socks and a free travel bag, along with free shipping. Use code LEAKED10 at checkout for an extra 10% off.\\n\\nThey are HSA/FSA eligible too.\\n\\nTest them for 30 full days on your own feet. If they crush flat or don't keep your feet comfortable, send them back for a full refund.",
+   "primary_text": "If you are over 200 or 250 lbs, most walking shoes feel like a joke after three weeks.\n\nStandard brand-name sneakers are designed for a 130-pound runner on a treadmill. When you put real weight on them eight hours a day, the soft foam inside compresses completely.\n\nThe arch goes flat.\nYour heel bones strike hard tile with every step.\nAnd by 3 PM, your feet are so swollen that the narrow toe seams dig straight into your skin.\n\nYou don't need flimsy foam that squishes down to zero. You need real structural support.\n\nThat is why the Ortho Stretch Cushion Shoe was built:\n• Built-in anatomical arch support and a shock-absorbing heel cushion\n• An anatomical wide toe box and flexible stretch knit so your toes never feel crammed\n• A rolling rocker sole that propels your stride forward and relieves pressure on your lower back and knees\n• High-traction rubber grip and elastic no-tie laces that slip on in seconds\n\nDuring our Holiday Sale, you get 60% off sitewide. That brings them to $59.95 (regularly $120).\n\nPlus, every order includes a free 3-pack of cushioned socks and a free travel bag, along with free shipping. Use code LEAKED10 at checkout for an extra 10% off.\n\nThey are HSA/FSA eligible too.\n\nTest them for 30 full days on your own feet. If you don't love how comfortable your feet feel, send them back for a full refund.",
    "fb_headline": "The Shoe For Women Over 250 lbs",
    "fb_description": "$59.95 | Full 30-Day Refund",
    "copy_angle": "plus_size x Holiday Sale gifts",
    "copy_why": "ComfoFeet #253 aggressive audience callout combined with plus-size customer feedback on footwear compressing under heavy steps",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_cfa7201e7948487583b9762eed968248"
+   "stefanbrain_chat": "chat_cfa7201e7948487583b9762eed968248",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: 'The shoe for women who are on their feet all day' plus-size, no weight claims User note: Be aggressive in the weight claim. The shoe for women over 250lbs. Text in reading order: headline \"The Shoe For Women Over 250 lbs\" ; then \"Built-in arch support\" ; \"60% Off Holiday Sale\". Every shoe is EXACTLY the knit shoe from the product reference (main color all black (black upper, black midsole) unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_K26",
@@ -1623,7 +1644,8 @@
    "copy_angle": "active_retiree x Holiday Sale gifts",
    "copy_why": "Targets morning heel pain identification from survey digest, anchored against $350 custom orthotics with the approved holiday gift bundle.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_eb7336ba06524bb0bb3e6c439f779d82"
+   "stefanbrain_chat": "chat_eb7336ba06524bb0bb3e6c439f779d82",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: 'Comfortable from the first step' winter outdoor photo + 3 checks Text in reading order: headline \"Comfortable from the first step\" ; then \"Arch support\" ; \"Wide toe box\" ; \"Cushioned heel\" ; \"60% off sitewide\". Every shoe is EXACTLY the knit shoe from the product reference (main color purple with white accents unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_N13",
@@ -1689,21 +1711,21 @@
    ],
    "board_note": "Make this with amazon/skechers (blur the logo)/hokas",
    "board_ours": "'Regular sneaker vs Ortho Stretch' two columns with crosses and checks",
-   "headline": "Regular vs Ortho Stretch",
+   "headline": "Which shoe for 12-hour shifts?",
    "on_image_text": [
-    "Flat foam",
-    "Pinches toes",
-    "Arch support",
-    "Wide toe box",
-    "60% off"
+    "Amazon knockoff: narrow toe box",
+    "Skechers: soft foam",
+    "Hoka: built for running",
+    "Ortho Stretch: all checks"
    ],
-   "primary_text": "At 7:00 AM in the hospital locker room, your running shoes feel like walking on clouds. By hour 10 on the unit floor, it is a completely different story. The squishy running foam has completely compressed under your heels. Your feet have naturally swollen, and those tapered toe boxes are squeezing your toes with every single step. By the time you clock out, you are literally limping out to your car in the parking lot. Running shoes were engineered for twenty minutes on a treadmill, not twelve hours pounding concrete hospital tiles. Clogs give you no shock absorption, and heavy orthotics take up all the room in your toe box. That is why nurses on our unit switched over to the Ortho Stretch Cushion Shoe. It combines firm anatomical arch support that never collapses with a cushioned rocker sole that glides your steps forward across hard floors. The wide toe box and flexible stretch-knit upper let your feet expand through a 12-hour shift without rubbing or cramping. Elastic no-tie laces mean you never bend down to re-tie loose laces during a busy code, and the slip-resistant grip holds firm on wet hospital tile. Podiatrist-recommended. Stop dropping $160 on running shoes that quit halfway through your shift. Right now during our Holiday Sale, Ortho Stretch is marked down 60% to just $59.95 (regularly $120). That works out to less than a dollar a shift. Every holiday order also gets two free gifts added automatically: a 3-pack of cushioned socks and a durable travel bag ($54 value). Plus, you can use your HSA or FSA card for up to 30% in extra savings before end-of-year deadlines. Put them on your feet for 10 or more shifts. If you are not walking out to your car at the end of a long 12 feeling fresh, return them within 30 days for a full refund. Use code LEAKED10 at checkout for an extra 10% off plus free shipping.",
+   "primary_text": "Walk into any hospital break room and you will see the exact same shoe graveyard under the lockers. Most of us have tried all three. You order a cheap Amazon pair, but the narrow toe box clamps down on your toes the second your feet start swelling at hour 4. You try Skechers because the soft memory foam feels plush when you step into them, but by noon the foam compresses flat against concrete tile. Then you drop $160 on Hokas. They are fantastic running shoes, but they were engineered for forward jogging on asphalt, not standing twelve hours on hard hospital floors. That is why nurses on our unit switched over to the Ortho Stretch Cushion Shoe. It gives you all the checks in one shoe: built-in anatomical arch support that never flattens out, a wide toe box with stretch-knit fabric that gives as your feet expand, and a cushioned rocker sole that absorbs shock with every step. Plus slip-resistant grip for wet room floors and no-tie elastic laces so you never touch loose laces mid-shift. Podiatrist-recommended. Right now during our Holiday Sale, Ortho Stretch is 60% off at just $59.95 (was $120). Every holiday order includes two free gifts: a 3-pack of cushioned socks and a travel bag ($54 value). You can also use your HSA or FSA card for up to 30% in savings before yearly funds expire on December 31. Wear them for 10 or more shifts. If your feet do not feel supported all twelve hours, return them within 30 days for a full refund. Use code LEAKED10 at checkout for an extra 10% off plus free shipping.",
    "fb_headline": "Built for 12-Hour Shifts: 60% Off",
    "fb_description": "Free socks + travel bag added",
    "copy_angle": "nurse x Holiday Sale gifts",
-   "copy_why": "Transforms the winning Resilia split-comparison format into a 12-hour hospital shift reality check, addressing the hour 10 compression drop-off and foot swelling.",
+   "copy_why": "Revised per user note to compare Amazon knockoffs (narrow toe box), Skechers (soft foam), and Hokas (built for running) against Ortho Stretch checks for 12-hour shifts.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_eb7336ba06524bb0bb3e6c439f779d82"
+   "stefanbrain_chat": "chat_eb7336ba06524bb0bb3e6c439f779d82",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: 'Regular sneaker vs Ortho Stretch' two columns with crosses and checks User note: Make this with amazon/skechers (blur the logo)/hokas. Show four shoes side by side: a cheap generic knockoff sneaker, a Skechers-style sneaker with its logo BLURRED, a chunky max-cushion running shoe with no visible logo, and our shoe; our shoe gets the green checks. Text in reading order: headline \"Which shoe for 12-hour shifts?\" ; then \"Amazon knockoff: narrow toe box\" ; \"Skechers: soft foam\" ; \"Hoka: built for running\" ; \"Ortho Stretch: all checks\". Every shoe is EXACTLY the knit shoe from the product reference (main color navy with bright blue accents (team name: White Blue) unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_N18",
@@ -1780,7 +1802,8 @@
    "copy_angle": "nurse x Holiday Sale gifts",
    "copy_why": "Translates the Boxhero soft floating visual proof into the daily nursing dream of having energy left after a 12-hour shift, resolving the clog vs memory-foam dilemma.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_eb7336ba06524bb0bb3e6c439f779d82"
+   "stefanbrain_chat": "chat_eb7336ba06524bb0bb3e6c439f779d82",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: Ortho Stretch floating on white clouds, 'Cloud comfort for 12-hour shifts' Text in reading order: headline \"Cloud comfort for 12-hour shifts\" ; then \"Made for hospital floors\" ; \"Holiday Sale: 60% off\". Every shoe is EXACTLY the knit shoe from the product reference (main color black with purple accents unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_N22",
@@ -1858,7 +1881,8 @@
    "copy_angle": "active_retiree x Holiday Sale gifts",
    "copy_why": "Targets the insole-fatigue habit and mall-bench resting pain from customer survey digest, pairing the NanoRevive 3-pill scan format with the holiday gift stack.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_eb7336ba06524bb0bb3e6c439f779d82"
+   "stefanbrain_chat": "chat_eb7336ba06524bb0bb3e6c439f779d82",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: Shoe hero + pills 'Arch support · Wide toe box · Slip-resistant' on light blue Text in reading order: headline \"Walk without counting steps\" ; then \"Arch support\" ; \"Wide toe box\" ; \"Slip-resistant\" ; \"60% off sitewide\". Every shoe is EXACTLY the knit shoe from the product reference (main color grey with pink accents unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_N25",
@@ -1935,7 +1959,8 @@
    "copy_angle": "nurse x Holiday Sale gifts (FSA year-end deadline)",
    "copy_why": "NuFACE #1 calm type layout adapted for hospital nurses with expiring Dec 31 FSA funds, solving shift foot swelling and flat foam.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_16140d8907264b7195a74437ce90560b"
+   "stefanbrain_chat": "chat_16140d8907264b7195a74437ce90560b",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: 'Want to use your FSA before year's end?' minimal, shoe on white Text in reading order: headline \"Want to use your FSA before year's end?\" ; then \"HSA/FSA Eligible\" ; \"Holiday Sale: 60% Off\". Every shoe is EXACTLY the knit shoe from the product reference (main color black with white accents (team name: BlackWhite) unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_N28",
@@ -2011,7 +2036,8 @@
    "copy_angle": "gift_for_her x Holiday Sale gifts (daughter for mom)",
    "copy_why": "Uqora #1 two-word high-contrast layout, speaking to daughters whose mothers sit out family outings due to tired feet.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_16140d8907264b7195a74437ce90560b"
+   "stefanbrain_chat": "chat_16140d8907264b7195a74437ce90560b",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: 'Stand longer.' + giant '60% OFF' on deep blue, product on the right Text in reading order: headline \"Stand longer.\" ; then \"60% OFF\" ; \"Holiday Sale + Free Gifts\". Every shoe is EXACTLY the knit shoe from the product reference (main color grey with pink accents unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_N30",
@@ -2076,17 +2102,18 @@
    ],
    "board_note": "Most shoes are made for skinny people, these support your weight",
    "board_ours": "'Most shoes are made for runners. Yours don't have to be.' old sneaker vs Ortho Stretch",
-   "headline": "Most shoes are made for runners. Yours don't have to be.",
+   "headline": "Most shoes are made for skinny people. Yours don't have to be.",
    "on_image_text": [
-    "Holiday Sale: 60% Off"
+    "60% OFF SITEWIDE"
    ],
-   "primary_text": "If you carry extra weight, you already know the cycle with store-bought sneakers: You try them on, and the memory foam feels soft and cushy. Then two or three weeks in, that soft foam compresses completely flat under your weight. By 2 PM, every step feels like your heels are pounding directly against the hard floor. Your arches throb, your feet swell, and the narrow sides squeeze your toes until you are scanning every room for a place to sit down. Most sneakers on the market were engineered for 130-pound runners who need twenty minutes of squishy bounce. They were never constructed to support real weight standing, walking, and running errands all day. That is why cheap sneakers go flat so fast, and why sizing up never works (your toes get a little room, but your heels slip out with every step). The Ortho Stretch Cushion Shoe was built to actually support your body: 1. High-density built-in arch support and a cushioned heel that hold their structure and will not crush flat under your weight. 2. A stretch-knit upper and wide toe box that flex comfortably as your feet swell throughout the day. 3. A rocker sole that redistributes your weight evenly and rolls each step forward, taking pressure off your heels and the balls of your feet. 4. Elastic no-tie laces that give your instep comfortable room without cutting off circulation. Right now, Comfort Wear is running their Holiday Sale: 60% off sitewide, bringing them down to $59.95 (regularly $120). Every order includes free shipping and two free gifts automatically: a 3-pack of cushioned socks and a travel shoe bag. Enter code LEAKED10 at checkout for an extra 10% off. Wear them through your real daily routine for 30 days. Walk through the supermarket, run your errands, and get through the afternoon without hunting for a chair. If they do not give you the support you need, return them within 30 days for a full refund.",
+   "primary_text": "If you carry extra weight, you already know the cycle with store-bought sneakers: You try them on, and the memory foam feels soft and cushy. Then two or three weeks in, that soft foam compresses completely flat under your weight. By 2 PM, every step feels like your heels are pounding directly against the hard floor. Your arches throb, your feet swell, and the narrow sides squeeze your toes until you are scanning every room for a place to sit down. Most sneakers on the market were engineered for skinny people who need twenty minutes of squishy bounce. They were never constructed to support real weight standing, walking, and running errands all day. That is why cheap sneakers go flat so fast, and why sizing up never works (your toes get a little room, but your heels slip out with every step). The Ortho Stretch Cushion Shoe was built to actually support your body: 1. High-density built-in arch support and a cushioned heel that hold their structure and will not crush flat under your weight. 2. A stretch-knit upper and wide toe box that flex comfortably as your feet swell throughout the day. 3. A rocker sole that redistributes your weight evenly and rolls each step forward, taking pressure off your heels and the balls of your feet. 4. Elastic no-tie laces that give your instep comfortable room without cutting off circulation. Right now, Comfort Wear is running their Holiday Sale: 60% off sitewide, bringing them down to $59.95 (regularly $120). Every order includes free shipping and two free gifts automatically: a 3-pack of cushioned socks and a travel shoe bag. Enter code LEAKED10 at checkout for an extra 10% off. Wear them through your real daily routine for 30 days. Walk through the supermarket, run your errands, and get through the afternoon without hunting for a chair. If they do not give you the support you need, return them within 30 days for a full refund.",
    "fb_headline": "Shoes Built for Your Weight: 60% Off",
    "fb_description": "$59.95 + 2 Free Gifts Included",
-   "copy_angle": "plus_size x Holiday Sale gifts (runner shoe reframe)",
-   "copy_why": "WAMA #1 reframing layout contrasting standard running sneakers that collapse under weight against structured arch support.",
+   "copy_angle": "plus_size x Holiday Sale gifts (skinny shoe reframe)",
+   "copy_why": "WAMA #1 reframing layout calling out that most shoes are made for skinny people and crush flat under real weight.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_16140d8907264b7195a74437ce90560b"
+   "stefanbrain_chat": "chat_16140d8907264b7195a74437ce90560b",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: 'Most shoes are made for runners. Yours don't have to be.' old sneaker vs Ortho Stretch User note: Most shoes are made for skinny people, these support your weight. Text in reading order: headline \"Most shoes are made for skinny people. Yours don't have to be.\" ; then \"60% OFF SITEWIDE\". Every shoe is EXACTLY the knit shoe from the product reference (main color black with purple accents unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_N37",
@@ -2163,7 +2190,8 @@
    "copy_angle": "nurse x Holiday Sale gifts (12-hour shift reality)",
    "copy_why": "Biocol labs #1 handwritten poster layout, diagnosing why running shoes pancake on hospital linoleum by hour 6.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_16140d8907264b7195a74437ce90560b"
+   "stefanbrain_chat": "chat_16140d8907264b7195a74437ce90560b",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: Nurse holding a handwritten poster: 'Your sneakers weren't made for 12-hour shifts' Text in reading order: headline \"Your sneakers weren't made for 12-hour shifts.\" ; then \"Holiday Sale: 60% Off\" ; \"+ 2 Free Gifts\". Every shoe is EXACTLY the knit shoe from the product reference (main color all black (black upper, black midsole) unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_W03",
@@ -2241,7 +2269,8 @@
    "copy_angle": "active_retiree x Holiday Sale gifts",
    "copy_why": "Tackles the morning heel-pain habit of moving insoles from shoe to shoe, anchored against $350 custom inserts from review quote #10.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_71a7b2f4a8b64d6596dc560a08eed190"
+   "stefanbrain_chat": "chat_71a7b2f4a8b64d6596dc560a08eed190",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: 'Swollen by hour 8? Pinched toes?' + 4 icon cards + shoe Text in reading order: headline \"Swollen by hour 8? Pinched toes?\" ; then \"Wide toe box\" ; \"Arch support\" ; \"Cushioned heel\" ; \"Elastic laces\". Every shoe is EXACTLY the knit shoe from the product reference (main color black with turquoise accents (team name: Turquoise/Black) unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_W09",
@@ -2307,17 +2336,18 @@
    ],
    "board_note": "",
    "board_ours": "'Never walk the theme park with sore feet again' crowd on a holiday street",
-   "headline": "Never walk the theme park with sore feet again.",
+   "headline": "Never walk the theme park in flat sneakers again.",
    "on_image_text": [
     "Holiday Sale: 60% Off"
    ],
-   "primary_text": "Nothing ruins a dream vacation faster than spending Day 2 sitting on a park bench while your family walks ahead. Most of us make the mistake of packing running sneakers for a walking trip. But running shoes were built for a quick 30-minute jog on flat pavement. They were never designed for 18,000 steps on cobblestones, museum floors, and theme park concrete. By early afternoon, the typical problems hit: the soft foam under your heel squishes completely flat, the narrow front cramps your toes together, and your feet swell from hours on your feet, turning your comfortable sneakers into tight clamps. That is why Comfort Wear made the Ortho Stretch Cushion Shoe. It gives you the three things long travel days actually demand: built-in arch support and a cushioned rocker sole that absorbs the shock of hard stone and gently rolls your stride forward, a wide toe box paired with flexible stretch knit that expands as your feet swell, reliable slip-resistant grip for slick ramps, wet pavement, and uneven historic steps, and no-tie elastic laces that slide on easily at airport security. You spent thousands on flights, tickets, and hotels. Do not let aching feet keep you from enjoying the trip. Right now, our Holiday Sale makes it easy to get ready for your next getaway: Ortho Stretch Cushion Shoe is $59.95 (was $120), 60% OFF sitewide, with FREE GIFTS added to every order (3-pack of cushioned socks and a travel shoe bag). Get an extra 10% off at checkout with code LEAKED10 (60% OFF SITEWIDE + EXTRA 10% OFF), plus FREE SHIPPING on all orders. HSA/FSA eligible (a smart way to use remaining 2026 FSA dollars before Dec 31). Order a pair and test them on your daily walks at home for 30 days. Break them in before your trip. If they do not give your feet the comfort and support you need, return them within 30 days for a full refund.",
+   "primary_text": "Nothing ruins a dream vacation faster than spending Day 2 sitting on a park bench while your family walks ahead. Most of us make the mistake of packing running sneakers for a walking trip. But running shoes were built for a quick 30-minute jog on flat pavement. They were never designed for 18,000 steps on cobblestones, museum floors, and theme park concrete. By early afternoon, the typical problems hit: the soft foam under your heel squishes completely flat, the narrow front cramps your toes together, and your feet swell from hours on your feet, turning your comfortable sneakers into tight clamps. That is why Comfort Wear made the Ortho Stretch Cushion Shoe. It gives you the three things long travel days actually demand: built-in arch support and a cushioned rocker sole that absorbs the shock of hard stone and gently rolls your stride forward, a wide toe box paired with flexible stretch knit that expands as your feet swell, reliable slip-resistant grip for slick ramps, wet pavement, and uneven historic steps, and no-tie elastic laces that slide on easily at airport security. You spent thousands on flights, tickets, and hotels. Do not let flat sneakers keep you from enjoying the trip. Right now, our Holiday Sale makes it easy to get ready for your next getaway: Ortho Stretch Cushion Shoe is $59.95 (was $120), 60% OFF sitewide, with FREE GIFTS added to every order (3-pack of cushioned socks and a travel shoe bag). Get an extra 10% off at checkout with code LEAKED10 (60% OFF SITEWIDE + EXTRA 10% OFF), plus FREE SHIPPING on all orders. HSA/FSA eligible (a smart way to use remaining 2026 FSA dollars before Dec 31). Order a pair and test them on your daily walks at home for 30 days. Break them in before your trip. If they do not give your feet the comfort and support you need, return them within 30 days for a full refund.",
    "fb_headline": "Holiday Deal: 60% Off Sitewide",
    "fb_description": "Free Gifts + 30-Day Wear Test",
    "copy_angle": "traveler x Holiday Sale gifts",
    "copy_why": "Speaks to the traveler fear of spending day 2 of a dream vacation sitting on a park bench while family walks ahead.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_71a7b2f4a8b64d6596dc560a08eed190"
+   "stefanbrain_chat": "chat_71a7b2f4a8b64d6596dc560a08eed190",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: 'Never walk the theme park with sore feet again' crowd on a holiday street Text in reading order: headline \"Never walk the theme park in flat sneakers again.\" ; then \"Holiday Sale: 60% Off\". Every shoe is EXACTLY the knit shoe from the product reference (main color red / burgundy unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   },
   {
    "id": "BA_W12",
@@ -2396,7 +2426,8 @@
    "copy_angle": "nurse x Holiday Sale gifts",
    "copy_why": "Addresses the 12-hour hospital shift reality where running shoes go flat by hour 6 and nurses limp to their cars.",
    "copy_source": "stefanbrain",
-   "stefanbrain_chat": "chat_71a7b2f4a8b64d6596dc560a08eed190"
+   "stefanbrain_chat": "chat_71a7b2f4a8b64d6596dc560a08eed190",
+   "prompt": "Recreate the reference ad's layout, composition, hierarchy and type style closely for our brand (same number and kind of text elements, same placement). Our concept: 'The shoe that does a 12' + 4 feature lines Text in reading order: headline \"The shoe that does a 12.\" ; then \"Arch support\" ; \"Cushioned heel\" ; \"Wide toe box\" ; \"Grip sole\". Every shoe is EXACTLY the knit shoe from the product reference (main color navy with bright blue accents (team name: White Blue) unless the concept names others): slim sock-knit upper, bungee no-tie laces with toggle, cushioned rocker sole, true proportions, sharp and large. Light, clean backgrounds (no dark shoe on dark background), festive red (#D7141A) for offer elements, small holiday accents only. QUALITY BAR: premium direct-response Meta static, crisp; very large readable text for readers over 60 (no text smaller than about 2.8% of image height); at least 7% margin from every edge; full-bleed. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge text or callouts, and never the reference's own words, brand, logo, product, prices or claims (no 'prevent falls', 'pain relief', 'sold out', 'ends tonight', 'BOGO')."
   }
  ]
 }
