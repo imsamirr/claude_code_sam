@@ -1,0 +1,24 @@
+[
+ {
+  "id": "cs_wh",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "16:9",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_black_purple.png"
+  ],
+  "prompt": "Pixar-quality 3D animated feature film character model sheet on a plain light-grey background, two original characters, each shown full body from the front and in a three-quarter view plus one head close-up. Character one, on the left half: a friendly woman in her mid-forties with freckles and curly copper-red hair in a messy top bun with a yellow pencil stuck through it, a forest-green work shirt with rolled sleeves over a black T-shirt, charcoal work trousers, and on her feet the exact shoe from the product photo reference (a black stretch-knit sock-style slip-on sneaker with a purple collar lining, black elastic bungee laces with a small toggle, a grid of small purple squares on the side panel, a pull tab at the heel, a thick white curved rocker midsole with a wavy side profile and a black lug outsole), kept faithful in shape and colour, rendered in the same 3D style. She is friendly, expressive, slightly exasperated. Character two, on the right half: a big burly man in his fifties with a thick grey walrus moustache, a yellow hard hat, an orange hi-vis vest over a blue plaid shirt, jeans and brown work boots; gruff but lovable. No text, no labels, no logos."
+ },
+ {
+  "id": "cs_nurse",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "16:9",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_grey_pink.png"
+  ],
+  "prompt": "Pixar-quality 3D animated feature film character model sheet on a plain light-grey background, one original character shown four times: full body from the front, full body in three-quarter view, full body from the side, and one head close-up with a warm smile. The character: a woman in her mid-fifties with warm tan skin, a short silver-grey bob and kind laugh lines, teal hospital scrubs and a stethoscope around her neck, and on her feet the exact shoe from the product photo reference (a light-grey stretch-knit sock-style slip-on sneaker with a pink collar lining, grey elastic bungee laces with a small black toggle, a grid of small pink squares on the side panel, a pull tab at the heel, a thick white curved rocker midsole with a wavy side profile and a light-grey lug outsole), kept faithful in shape and colour, rendered in the same 3D style. Appealing, kind, capable. No text, no labels, no logos."
+ }
+]
