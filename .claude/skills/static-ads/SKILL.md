@@ -267,6 +267,16 @@ Every ad is checked against these BEFORE it is shown. `node ads/compose/render.j
 7. **Squint test:** blur your eyes at the 3 contact-sheet sizes. You should see the shoe, then the headline, then the offer, in that order. If anything else competes, remove it.
 8. **Compare with the inspiration ad side by side.** Ours should be as clean as or cleaner than the winner. If it's busier, cut.
 
+
+### Approval board (user rule 2026-12-03: the routine now proposes, the user approves)
+- Each run builds an inspiration **approval board** artifact (~100 statics from competitors and other brands,
+  each with format, why it works, our version, angle) with Approve/Skip + a note per card (db collection
+  `decisions`: `{status, note, decidedAt}`). Template and first board: `ads/brands/comfortwear/weeks/2026-W49-approval-board/`.
+- **Only build statics the user approved**, using each approved card's reference as `format_ref`, the card's
+  "our version" + angle, and the user's note (the note wins). StefanBrain writes the copy; Kie renders; QA; Drive.
+- Before filling a board, read `taste_profile.md` (what the user approves vs skips) and follow its board rules;
+  after each round, update `taste_profile.md` from the new decisions.
+
 ### 1d. Angle gaps (EVERY run, user rule 2026-10-30): test what competitors test and we don't
 1. `python ads/atria_pull.py rivals --wide` (core_competitors + brand.json `angle_rivals`: Footstr, Orthofeet,
    Kuru, Vionic, OrthoFit, Konjoun, Armadilo, Stryde, etc.) → `data/angle_rivals_<date>.csv`.

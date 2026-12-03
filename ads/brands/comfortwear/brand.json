@@ -2325,6 +2325,130 @@
     "rv1201_bench_chalkboard": {
       "file": "reference/benchmarks/rv1201_bench_chalkboard.jpg",
       "use_for": "W49-tue LAYOUT ref (Grönanda (barefoot winter boots), 12d, seasonal (Atria MCP seasonal search), Atria 2026-12-01): entryway_bench_colorway_lineup_tabletop_chalkboard_checks. Recreate the layout only; never their brand, words, claims or product."
+    },
+    "board_CFc": {
+      "file": "weeks/2026-W49-approval-board/refs/CFc.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): ComfoFeet — Product + 3 detail crops + headline below. Recreate the layout; never their brand, product or claims."
+    },
+    "board_CFd": {
+      "file": "weeks/2026-W49-approval-board/refs/CFd.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): ComfoFeet — Quote headline + radial burst + icon row. Recreate the layout; never their brand, product or claims."
+    },
+    "board_F02": {
+      "file": "weeks/2026-W49-approval-board/refs/F02.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): Canopy — 'Your FSA/HSA dollars expire soon' gift scene. Recreate the layout; never their brand, product or claims."
+    },
+    "board_F12": {
+      "file": "weeks/2026-W49-approval-board/refs/F12.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): Luna — '30% benefit' bold kicker over action photo. Recreate the layout; never their brand, product or claims."
+    },
+    "board_F14": {
+      "file": "weeks/2026-W49-approval-board/refs/F14.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): Flux Footwear — Muted product shot + 'Your HSA/FSA just found…'. Recreate the layout; never their brand, product or claims."
+    },
+    "board_H01": {
+      "file": "weeks/2026-W49-approval-board/refs/H01.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): Hike Footwear — 'Never returning at this price' + shoe + % badge. Recreate the layout; never their brand, product or claims."
+    },
+    "board_H13": {
+      "file": "weeks/2026-W49-approval-board/refs/H13.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): Hike Footwear — 'The winter X that…' + 4 tags. Recreate the layout; never their brand, product or claims."
+    },
+    "board_HKe": {
+      "file": "weeks/2026-W49-approval-board/refs/HKe.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): Hike Footwear — Two-panel split statement. Recreate the layout; never their brand, product or claims."
+    },
+    "board_K01": {
+      "file": "weeks/2026-W49-approval-board/refs/K01.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): Hike Footwear — 'Lowest price of the year' pink + checks. Recreate the layout; never their brand, product or claims."
+    },
+    "board_K03": {
+      "file": "weeks/2026-W49-approval-board/refs/K03.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): Hike Footwear — 'Made for slow, cozy days' 4 products + icons. Recreate the layout; never their brand, product or claims."
+    },
+    "board_K06": {
+      "file": "weeks/2026-W49-approval-board/refs/K06.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): Hike Footwear — Serif italic 'Goodbye X. Hello Y.'. Recreate the layout; never their brand, product or claims."
+    },
+    "board_K07": {
+      "file": "weeks/2026-W49-approval-board/refs/K07.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): Hike Footwear — 'Try them risk-free' brown + checks. Recreate the layout; never their brand, product or claims."
+    },
+    "board_K08": {
+      "file": "weeks/2026-W49-approval-board/refs/K08.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): Hike Footwear — 'Designed for heavier women' + flat lay. Recreate the layout; never their brand, product or claims."
+    },
+    "board_K10": {
+      "file": "weeks/2026-W49-approval-board/refs/K10.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): Hike Footwear — 'She raised you. Protect her.' gift. Recreate the layout; never their brand, product or claims."
+    },
+    "board_K11": {
+      "file": "weeks/2026-W49-approval-board/refs/K11.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): Hike Footwear — 'Cozy from the inside out' warm brown. Recreate the layout; never their brand, product or claims."
+    },
+    "board_K17": {
+      "file": "weeks/2026-W49-approval-board/refs/K17.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): Stepprs — Billboard/OOH 'PSA' mockup. Recreate the layout; never their brand, product or claims."
+    },
+    "board_K19": {
+      "file": "weeks/2026-W49-approval-board/refs/K19.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): Stepprs — Stick-figure meme 'You got the stuff?'. Recreate the layout; never their brand, product or claims."
+    },
+    "board_K22": {
+      "file": "weeks/2026-W49-approval-board/refs/K22.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): ComfoFeet — 'The best gift for Dad' gift box. Recreate the layout; never their brand, product or claims."
+    },
+    "board_K23": {
+      "file": "weeks/2026-W49-approval-board/refs/K23.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): ComfoFeet — Hands holding the pair up + sale headline. Recreate the layout; never their brand, product or claims."
+    },
+    "board_K24": {
+      "file": "weeks/2026-W49-approval-board/refs/K24.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): ComfoFeet — 'The shoe for big guys over 200 lbs'. Recreate the layout; never their brand, product or claims."
+    },
+    "board_K26": {
+      "file": "weeks/2026-W49-approval-board/refs/K26.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): ComfoFeet — 'Steady from step one' outdoor photo. Recreate the layout; never their brand, product or claims."
+    },
+    "board_N13": {
+      "file": "weeks/2026-W49-approval-board/refs/N13.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): Resilia — Split comparison: fake vs real. Recreate the layout; never their brand, product or claims."
+    },
+    "board_N18": {
+      "file": "weeks/2026-W49-approval-board/refs/N18.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): Boxhero — Product floating on clouds. Recreate the layout; never their brand, product or claims."
+    },
+    "board_N22": {
+      "file": "weeks/2026-W49-approval-board/refs/N22.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): NanoRevive — Product hero + 3 feature pills. Recreate the layout; never their brand, product or claims."
+    },
+    "board_N25": {
+      "file": "weeks/2026-W49-approval-board/refs/N25.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): NuFACE — Minimal FSA/HSA 'clock is ticking'. Recreate the layout; never their brand, product or claims."
+    },
+    "board_N28": {
+      "file": "weeks/2026-W49-approval-board/refs/N28.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): Uqora — Two-word headline + giant %. Recreate the layout; never their brand, product or claims."
+    },
+    "board_N30": {
+      "file": "weeks/2026-W49-approval-board/refs/N30.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): WAMA — 'Most X is Y. Yours doesn't have to be.'. Recreate the layout; never their brand, product or claims."
+    },
+    "board_N37": {
+      "file": "weeks/2026-W49-approval-board/refs/N37.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): biocol labs — Handwritten sign held up. Recreate the layout; never their brand, product or claims."
+    },
+    "board_W03": {
+      "file": "weeks/2026-W49-approval-board/refs/W03.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): Hollow Socks — Question headline + 4 icon cards. Recreate the layout; never their brand, product or claims."
+    },
+    "board_W09": {
+      "file": "weeks/2026-W49-approval-board/refs/W09.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): Hollow Socks — 'Never X with Y again' crowd photo. Recreate the layout; never their brand, product or claims."
+    },
+    "board_W12": {
+      "file": "weeks/2026-W49-approval-board/refs/W12.jpg",
+      "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): Hollow Socks — 'The X that do it all' feature list. Recreate the layout; never their brand, product or claims."
     }
   },
   "benchmarks_note": "User 2026-10-13: 'the quality is not good, use these statics as references; you should know the benchmark'. Every concept sets 'benchmark' to the closest key; generate.py attaches that image as a style/quality reference.",

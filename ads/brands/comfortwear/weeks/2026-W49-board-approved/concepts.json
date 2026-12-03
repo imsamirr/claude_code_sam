@@ -1,0 +1,2004 @@
+{
+ "week": "2026-W49-board-approved",
+ "notes": "User 2026-12-03 approved 31 of 100 on the approval board; build only these, with the user's notes. Copy by StefanBrain.",
+ "concepts": [
+  {
+   "id": "BA_CFc",
+   "persona": "active_retiree",
+   "colorway": "light_grey",
+   "benchmark": "board_CFc",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved ComfoFeet Product + 3 detail crops + headline below"
+   ],
+   "angle": "active_retiree x Holiday Sale gifts",
+   "format": "Product + 3 detail crops + headline below",
+   "based_on": "Approval board pick CFc: ComfoFeet (Dec 2025) — Detail proof in a strip",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "Product + 3 detail crops + headline below"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "American woman 50-70, active retiree/on her feet, heel and arch pain (plantar fasciitis-type morning heel pain), tried insoles and 'comfort' brands",
+    "language": [
+     "first steps in the morning",
+     "stabbing heel",
+     "plantar fasciitis",
+     "insoles",
+     "standing all day"
+    ],
+    "angle_habit": "buying insoles and moving them shoe to shoe",
+    "dream": "daily walks and errands without counting steps",
+    "identification": "the first steps out of bed / after sitting feel like stepping on a tack",
+    "point_of_contact": "flat, tapered sneakers + hard floors",
+    "function_mechanism": "Insoles add arch support but sit in a narrow shoe and eat toe room; she needs support, room and roll in one shoe. Never cure/treatment/instant-relief claims.",
+    "conditions": "DIY: insoles, ice bottle, stretching, $350 custom inserts (real review quote #10).",
+    "anchoring": "$59.95 vs $350 custom inserts (real review)",
+    "risk_reversal": "30 days on her own feet",
+    "who": "a woman with the same heel pain",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "format": "Product + 3 detail crops + headline below",
+    "concept": "Shoe + 3 detail crops (arch, knit, sole) + 'Built for standing all day'",
+    "visual_hook": "Product + 3 detail crops + headline below",
+    "topic": "active_retiree x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: Shoe + 3 detail crops (arch, knit, sole) + 'Built for standing all day' Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "",
+   "board_ours": "Shoe + 3 detail crops (arch, knit, sole) + 'Built for standing all day'"
+  },
+  {
+   "id": "BA_CFd",
+   "persona": "active_retiree",
+   "colorway": "purple",
+   "benchmark": "board_CFd",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved ComfoFeet Quote headline + radial burst + icon row"
+   ],
+   "angle": "active_retiree x Holiday Sale gifts",
+   "format": "Quote headline + radial burst + icon row",
+   "based_on": "Approval board pick CFd: ComfoFeet (Dec 2025) — Testimonial with energy",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "Quote headline + radial burst + icon row"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "American woman 50-70, active retiree/on her feet, heel and arch pain (plantar fasciitis-type morning heel pain), tried insoles and 'comfort' brands",
+    "language": [
+     "first steps in the morning",
+     "stabbing heel",
+     "plantar fasciitis",
+     "insoles",
+     "standing all day"
+    ],
+    "angle_habit": "buying insoles and moving them shoe to shoe",
+    "dream": "daily walks and errands without counting steps",
+    "identification": "the first steps out of bed / after sitting feel like stepping on a tack",
+    "point_of_contact": "flat, tapered sneakers + hard floors",
+    "function_mechanism": "Insoles add arch support but sit in a narrow shoe and eat toe room; she needs support, room and roll in one shoe. Never cure/treatment/instant-relief claims.",
+    "conditions": "DIY: insoles, ice bottle, stretching, $350 custom inserts (real review quote #10).",
+    "anchoring": "$59.95 vs $350 custom inserts (real review)",
+    "risk_reversal": "30 days on her own feet",
+    "who": "a woman with the same heel pain",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "format": "Quote headline + radial burst + icon row",
+    "concept": "Real review quote on a warm burst + 4 icons USER NOTE (wins): Make same as them, same headline too. We need to emphasize on our wide toe-box",
+    "visual_hook": "Quote headline + radial burst + icon row",
+    "topic": "active_retiree x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: Real review quote on a warm burst + 4 icons USER NOTE (wins): Make same as them, same headline too. We need to emphasize on our wide toe-box Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "Make same as them, same headline too. We need to emphasize on our wide toe-box",
+   "board_ours": "Real review quote on a warm burst + 4 icons"
+  },
+  {
+   "id": "BA_F02",
+   "persona": "nurse",
+   "colorway": "black_purple",
+   "benchmark": "board_F02",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved Canopy 'Your FSA/HSA dollars expire soon' gift scene"
+   ],
+   "angle": "nurse x Holiday Sale gifts",
+   "format": "'Your FSA/HSA dollars expire soon' gift scene",
+   "based_on": "Approval board pick F02: Canopy (Oct 2026 · #9 of 313) — FSA deadline + gifting",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "'Your FSA/HSA dollars expire soon' gift scene"
+   ],
+   "dr_brief": {
+    "avatar": "American woman 40-60, hospital nurse on 3x12s, mom, years of heel/arch pain after shifts",
+    "language": [
+     "12s",
+     "the unit",
+     "my locker",
+     "limping to my car",
+     "hour 10",
+     "break room"
+    ],
+    "angle_habit": "wearing running shoes she bought for comfort to 12-hour shifts",
+    "dream": "nurse with energy left to cook for her kids after a 12",
+    "identification": "limping to her car after a 12; shoes felt fine at 7 AM",
+    "point_of_contact": "her shoes / the hard hospital floors (running nurse ads blame both: WA_NOT_NUR, Orthora 'by hour 6')",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Insoles help others but she's on hard tile 12 hours and her feet swell: an insole eats the toe room in a shoe that's already tapered. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: sizing up (heel slips), insoles (eat toe room), clogs (no give). Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the next $160 running shoes or insoles every few months; at 60% off less than a dollar a shift",
+    "risk_reversal": "30 days = 10+ shifts on her own feet; never 'easy returns'",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "who": "a nurse friend sharing the deal",
+    "topic": "nurse x Holiday Sale (60% off + free gifts)",
+    "format": "'Your FSA/HSA dollars expire soon' gift scene",
+    "concept": "'Many FSA plans expire Dec 31' gift scene with the shoe",
+    "visual_hook": "'Your FSA/HSA dollars expire soon' gift scene"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: 'Many FSA plans expire Dec 31' gift scene with the shoe Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "",
+   "board_ours": "'Many FSA plans expire Dec 31' gift scene with the shoe"
+  },
+  {
+   "id": "BA_F12",
+   "persona": "active_retiree",
+   "colorway": "grey_pink",
+   "benchmark": "board_F12",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved Luna '30% benefit' bold kicker over action photo"
+   ],
+   "angle": "active_retiree x Holiday Sale gifts",
+   "format": "'30% benefit' bold kicker over action photo",
+   "based_on": "Approval board pick F12: Luna (#4) — Benefit number first",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "'30% benefit' bold kicker over action photo"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "American woman 50-70, active retiree/on her feet, heel and arch pain (plantar fasciitis-type morning heel pain), tried insoles and 'comfort' brands",
+    "language": [
+     "first steps in the morning",
+     "stabbing heel",
+     "plantar fasciitis",
+     "insoles",
+     "standing all day"
+    ],
+    "angle_habit": "buying insoles and moving them shoe to shoe",
+    "dream": "daily walks and errands without counting steps",
+    "identification": "the first steps out of bed / after sitting feel like stepping on a tack",
+    "point_of_contact": "flat, tapered sneakers + hard floors",
+    "function_mechanism": "Insoles add arch support but sit in a narrow shoe and eat toe room; she needs support, room and roll in one shoe. Never cure/treatment/instant-relief claims.",
+    "conditions": "DIY: insoles, ice bottle, stretching, $350 custom inserts (real review quote #10).",
+    "anchoring": "$59.95 vs $350 custom inserts (real review)",
+    "risk_reversal": "30 days on her own feet",
+    "who": "a woman with the same heel pain",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "format": "'30% benefit' bold kicker over action photo",
+    "concept": "Walking photo + 'HSA/FSA eligible' kicker + offer",
+    "visual_hook": "'30% benefit' bold kicker over action photo",
+    "topic": "active_retiree x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: Walking photo + 'HSA/FSA eligible' kicker + offer Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "",
+   "board_ours": "Walking photo + 'HSA/FSA eligible' kicker + offer"
+  },
+  {
+   "id": "BA_F14",
+   "persona": "plus_size",
+   "colorway": "all_black",
+   "benchmark": "board_F14",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved Flux Footwear Muted product shot + 'Your HSA/FSA just found…'"
+   ],
+   "angle": "plus_size x Holiday Sale gifts",
+   "format": "Muted product shot + 'Your HSA/FSA just found…'",
+   "based_on": "Approval board pick F14: Flux Footwear (#1 of 918 · 226 days) — Footwear brand's top HSA ad",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "Muted product shot + 'Your HSA/FSA just found…'"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "American woman 45-65, plus-size (220-280 lb), on her feet at work and on errands, sore heels and arches by afternoon, feels most shoes aren't built for her weight",
+    "language": [
+     "my weight",
+     "by the afternoon",
+     "heels pounding",
+     "shoes go flat",
+     "wide feet"
+    ],
+    "angle_habit": "buying cheap 'comfort' sneakers that flatten under her weight in weeks",
+    "dream": "walking the whole day/trip without hunting for a chair",
+    "identification": "sitting down every chance she gets because her heels throb",
+    "point_of_contact": "her shoes going flat under her weight (plus-size winners: 'I lost 50lbs+ after walking 20,000 steps', Kyro 170)",
+    "function_mechanism": "More weight compresses soft foam faster, so 'cushy' shoes go flat sooner and swollen feet get squeezed. She needs support that doesn't collapse, room that gives as feet swell, and a sole that rolls the step forward.",
+    "conditions": "DIY fixes: sizing up (heel slips), insoles (eat toe room), memory-foam slip-ons (collapse). Never promise 'fits everyone' or 'extra wide'.",
+    "anchoring": "$59.95 vs replacing flattened $40 sneakers every few months",
+    "risk_reversal": "30 days of her real days on her own feet",
+    "who": "a woman who's been there",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "format": "Muted product shot + 'Your HSA/FSA just found…'",
+    "concept": "'Your HSA/FSA just found your next pair' muted product shot",
+    "visual_hook": "Muted product shot + 'Your HSA/FSA just found…'",
+    "topic": "plus_size x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: 'Your HSA/FSA just found your next pair' muted product shot Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "",
+   "board_ours": "'Your HSA/FSA just found your next pair' muted product shot"
+  },
+  {
+   "id": "BA_H01",
+   "persona": "gift_for_her",
+   "colorway": "grey_pink",
+   "benchmark": "board_H01",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved Hike Footwear 'Never returning at this price' + shoe + % badge"
+   ],
+   "angle": "gift_for_her x Holiday Sale gifts",
+   "format": "'Never returning at this price' + shoe + % badge",
+   "based_on": "Approval board pick H01: Hike Footwear (Nov 2026) — Price anchor headline",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "'Never returning at this price' + shoe + % badge"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "American woman 35-60 buying a holiday gift for her mom/grandma (65+) who stands or walks a lot and complains about sore feet",
+    "language": [
+     "mom",
+     "her feet",
+     "she never buys herself anything",
+     "stocking",
+     "under the tree"
+    ],
+    "angle_habit": "giving slippers/socks every year",
+    "dream": "mom walking the mall / the grandkids' game comfortably",
+    "identification": "mom saying 'my feet are killing me' at every family outing",
+    "point_of_contact": "mom's old worn-out sneakers",
+    "function_mechanism": "Slippers and soft sneakers have no support; her feet swell; she needs support + room + roll in one shoe.",
+    "conditions": "Gift is easy to return/exchange: 30-day money-back guarantee, free shipping & returns.",
+    "anchoring": "$59.95 vs another sweater she won't wear",
+    "risk_reversal": "30-day money-back guarantee if they don't suit her",
+    "who": "daughter",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "format": "'Never returning at this price' + shoe + % badge",
+    "concept": "'Our lowest price this year' + shoe + 60% badge (no 'never again' claim)",
+    "visual_hook": "'Never returning at this price' + shoe + % badge",
+    "topic": "gift_for_her x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: 'Our lowest price this year' + shoe + 60% badge (no 'never again' claim) Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "",
+   "board_ours": "'Our lowest price this year' + shoe + 60% badge (no 'never again' claim)"
+  },
+  {
+   "id": "BA_H13",
+   "persona": "nurse",
+   "colorway": "black_white",
+   "benchmark": "board_H13",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved Hike Footwear 'The winter X that…' + 4 tags"
+   ],
+   "angle": "nurse x Holiday Sale gifts",
+   "format": "'The winter X that…' + 4 tags",
+   "based_on": "Approval board pick H13: Hike Footwear (Nov 2026) — Seasonal product + feature tags",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "'The winter X that…' + 4 tags"
+   ],
+   "dr_brief": {
+    "avatar": "American woman 40-60, hospital nurse on 3x12s, mom, years of heel/arch pain after shifts",
+    "language": [
+     "12s",
+     "the unit",
+     "my locker",
+     "limping to my car",
+     "hour 10",
+     "break room"
+    ],
+    "angle_habit": "wearing running shoes she bought for comfort to 12-hour shifts",
+    "dream": "nurse with energy left to cook for her kids after a 12",
+    "identification": "limping to her car after a 12; shoes felt fine at 7 AM",
+    "point_of_contact": "her shoes / the hard hospital floors (running nurse ads blame both: WA_NOT_NUR, Orthora 'by hour 6')",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Insoles help others but she's on hard tile 12 hours and her feet swell: an insole eats the toe room in a shoe that's already tapered. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: sizing up (heel slips), insoles (eat toe room), clogs (no give). Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the next $160 running shoes or insoles every few months; at 60% off less than a dollar a shift",
+    "risk_reversal": "30 days = 10+ shifts on her own feet; never 'easy returns'",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "who": "a nurse friend sharing the deal",
+    "topic": "nurse x Holiday Sale (60% off + free gifts)",
+    "format": "'The winter X that…' + 4 tags",
+    "concept": "'The winter shoe for 12-hour shifts' + 4 tags (no fall-prevention claim)",
+    "visual_hook": "'The winter X that…' + 4 tags"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: 'The winter shoe for 12-hour shifts' + 4 tags (no fall-prevention claim) Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "",
+   "board_ours": "'The winter shoe for 12-hour shifts' + 4 tags (no fall-prevention claim)"
+  },
+  {
+   "id": "BA_HKe",
+   "persona": "nurse",
+   "colorway": "all_black",
+   "benchmark": "board_HKe",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved Hike Footwear Two-panel split statement"
+   ],
+   "angle": "nurse x Holiday Sale gifts",
+   "format": "Two-panel split statement",
+   "based_on": "Approval board pick HKe: Hike Footwear (Dec 2025) — Bold split message",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "Two-panel split statement"
+   ],
+   "dr_brief": {
+    "avatar": "American woman 40-60, hospital nurse on 3x12s, mom, years of heel/arch pain after shifts",
+    "language": [
+     "12s",
+     "the unit",
+     "my locker",
+     "limping to my car",
+     "hour 10",
+     "break room"
+    ],
+    "angle_habit": "wearing running shoes she bought for comfort to 12-hour shifts",
+    "dream": "nurse with energy left to cook for her kids after a 12",
+    "identification": "limping to her car after a 12; shoes felt fine at 7 AM",
+    "point_of_contact": "her shoes / the hard hospital floors (running nurse ads blame both: WA_NOT_NUR, Orthora 'by hour 6')",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Insoles help others but she's on hard tile 12 hours and her feet swell: an insole eats the toe room in a shoe that's already tapered. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: sizing up (heel slips), insoles (eat toe room), clogs (no give). Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the next $160 running shoes or insoles every few months; at 60% off less than a dollar a shift",
+    "risk_reversal": "30 days = 10+ shifts on her own feet; never 'easy returns'",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "who": "a nurse friend sharing the deal",
+    "topic": "nurse x Holiday Sale (60% off + free gifts)",
+    "format": "Two-panel split statement",
+    "concept": "Split: 'It's a shoe' / 'that gets you through a 12' (no safety claims)",
+    "visual_hook": "Two-panel split statement"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: Split: 'It's a shoe' / 'that gets you through a 12' (no safety claims) Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "",
+   "board_ours": "Split: 'It's a shoe' / 'that gets you through a 12' (no safety claims)"
+  },
+  {
+   "id": "BA_K01",
+   "persona": "nurse",
+   "colorway": "navy_blue",
+   "benchmark": "board_K01",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved Hike Footwear 'Lowest price of the year' pink + checks"
+   ],
+   "angle": "nurse x Holiday Sale gifts",
+   "format": "'Lowest price of the year' pink + checks",
+   "based_on": "Approval board pick K01: Hike Footwear (launched Dec 2026) — Price-led with proof checks",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "'Lowest price of the year' pink + checks"
+   ],
+   "dr_brief": {
+    "avatar": "American woman 40-60, hospital nurse on 3x12s, mom, years of heel/arch pain after shifts",
+    "language": [
+     "12s",
+     "the unit",
+     "my locker",
+     "limping to my car",
+     "hour 10",
+     "break room"
+    ],
+    "angle_habit": "wearing running shoes she bought for comfort to 12-hour shifts",
+    "dream": "nurse with energy left to cook for her kids after a 12",
+    "identification": "limping to her car after a 12; shoes felt fine at 7 AM",
+    "point_of_contact": "her shoes / the hard hospital floors (running nurse ads blame both: WA_NOT_NUR, Orthora 'by hour 6')",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Insoles help others but she's on hard tile 12 hours and her feet swell: an insole eats the toe room in a shoe that's already tapered. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: sizing up (heel slips), insoles (eat toe room), clogs (no give). Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the next $160 running shoes or insoles every few months; at 60% off less than a dollar a shift",
+    "risk_reversal": "30 days = 10+ shifts on her own feet; never 'easy returns'",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "who": "a nurse friend sharing the deal",
+    "topic": "nurse x Holiday Sale (60% off + free gifts)",
+    "format": "'Lowest price of the year' pink + checks",
+    "concept": "'Lowest price of the year' + 60% off + 3 checks (no deadline)",
+    "visual_hook": "'Lowest price of the year' pink + checks"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: 'Lowest price of the year' + 60% off + 3 checks (no deadline) Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "",
+   "board_ours": "'Lowest price of the year' + 60% off + 3 checks (no deadline)"
+  },
+  {
+   "id": "BA_K03",
+   "persona": "active_retiree",
+   "colorway": "black_mint",
+   "benchmark": "board_K03",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved Hike Footwear 'Made for slow, cozy days' 4 products + icons"
+   ],
+   "angle": "active_retiree x Holiday Sale gifts",
+   "format": "'Made for slow, cozy days' 4 products + icons",
+   "based_on": "Approval board pick K03: Hike Footwear (launched Dec 2026) — Cozy holiday mood",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "'Made for slow, cozy days' 4 products + icons"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "American woman 50-70, active retiree/on her feet, heel and arch pain (plantar fasciitis-type morning heel pain), tried insoles and 'comfort' brands",
+    "language": [
+     "first steps in the morning",
+     "stabbing heel",
+     "plantar fasciitis",
+     "insoles",
+     "standing all day"
+    ],
+    "angle_habit": "buying insoles and moving them shoe to shoe",
+    "dream": "daily walks and errands without counting steps",
+    "identification": "the first steps out of bed / after sitting feel like stepping on a tack",
+    "point_of_contact": "flat, tapered sneakers + hard floors",
+    "function_mechanism": "Insoles add arch support but sit in a narrow shoe and eat toe room; she needs support, room and roll in one shoe. Never cure/treatment/instant-relief claims.",
+    "conditions": "DIY: insoles, ice bottle, stretching, $350 custom inserts (real review quote #10).",
+    "anchoring": "$59.95 vs $350 custom inserts (real review)",
+    "risk_reversal": "30 days on her own feet",
+    "who": "a woman with the same heel pain",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "format": "'Made for slow, cozy days' 4 products + icons",
+    "concept": "'Made for long holiday days' 4 colorways in a row + icons + price",
+    "visual_hook": "'Made for slow, cozy days' 4 products + icons",
+    "topic": "active_retiree x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: 'Made for long holiday days' 4 colorways in a row + icons + price Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "",
+   "board_ours": "'Made for long holiday days' 4 colorways in a row + icons + price"
+  },
+  {
+   "id": "BA_K06",
+   "persona": "active_retiree",
+   "colorway": "light_grey",
+   "benchmark": "board_K06",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved Hike Footwear Serif italic 'Goodbye X. Hello Y.'"
+   ],
+   "angle": "active_retiree x Holiday Sale gifts",
+   "format": "Serif italic 'Goodbye X. Hello Y.'",
+   "based_on": "Approval board pick K06: Hike Footwear (launched Dec 2026) — Elegant transformation line",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "Serif italic 'Goodbye X. Hello Y.'"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "American woman 50-70, active retiree/on her feet, heel and arch pain (plantar fasciitis-type morning heel pain), tried insoles and 'comfort' brands",
+    "language": [
+     "first steps in the morning",
+     "stabbing heel",
+     "plantar fasciitis",
+     "insoles",
+     "standing all day"
+    ],
+    "angle_habit": "buying insoles and moving them shoe to shoe",
+    "dream": "daily walks and errands without counting steps",
+    "identification": "the first steps out of bed / after sitting feel like stepping on a tack",
+    "point_of_contact": "flat, tapered sneakers + hard floors",
+    "function_mechanism": "Insoles add arch support but sit in a narrow shoe and eat toe room; she needs support, room and roll in one shoe. Never cure/treatment/instant-relief claims.",
+    "conditions": "DIY: insoles, ice bottle, stretching, $350 custom inserts (real review quote #10).",
+    "anchoring": "$59.95 vs $350 custom inserts (real review)",
+    "risk_reversal": "30 days on her own feet",
+    "who": "a woman with the same heel pain",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "format": "Serif italic 'Goodbye X. Hello Y.'",
+    "concept": "'Goodbye hour-10 limp. Hello long walks.' (no cure promise)",
+    "visual_hook": "Serif italic 'Goodbye X. Hello Y.'",
+    "topic": "active_retiree x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: 'Goodbye hour-10 limp. Hello long walks.' (no cure promise) Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "",
+   "board_ours": "'Goodbye hour-10 limp. Hello long walks.' (no cure promise)"
+  },
+  {
+   "id": "BA_K07",
+   "persona": "traveler",
+   "colorway": "navy_blue",
+   "benchmark": "board_K07",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved Hike Footwear 'Try them risk-free' brown + checks"
+   ],
+   "angle": "traveler x Holiday Sale gifts",
+   "format": "'Try them risk-free' brown + checks",
+   "based_on": "Approval board pick K07: Hike Footwear (#406 of 1,370) — Risk reversal as the headline",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "'Try them risk-free' brown + checks"
+   ],
+   "dr_brief": {
+    "avatar": "American woman 50-70, bucket-list traveler (Europe/Disney), grandmother, years of sore heels after long sightseeing days",
+    "language": [
+     "cobblestones",
+     "20,000 steps",
+     "the walking tour",
+     "day 2",
+     "packing",
+     "the trip"
+    ],
+    "angle_habit": "packing her 'comfortable sneakers' for a walking trip",
+    "dream": "traveler who does the walking tour instead of the bus",
+    "identification": "the trip of a lifetime spent on a bench by day 2",
+    "point_of_contact": "her sneakers / uneven cobblestones / long walking days (travel winners TOFV1_JW1, Kyro 293/369 trip diaries)",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Running sneakers work on flat pavement for a short jog, not 20,000 steps on uneven stone with travel-swollen feet. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: packing 3 pairs, adding insoles, buying cheap 'comfort' sneakers that go flat. Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the trip she paid thousands for and spent on a bench",
+    "risk_reversal": "30 days = test them on long walks at home before the trip",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "who": "a travel friend sharing the deal",
+    "topic": "traveler x Holiday Sale (60% off + free gifts)",
+    "format": "'Try them risk-free' brown + checks",
+    "concept": "'Try them risk-free: 30 days' warm brown, shoe, 4 checks",
+    "visual_hook": "'Try them risk-free' brown + checks"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: 'Try them risk-free: 30 days' warm brown, shoe, 4 checks Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "",
+   "board_ours": "'Try them risk-free: 30 days' warm brown, shoe, 4 checks"
+  },
+  {
+   "id": "BA_K08",
+   "persona": "plus_size",
+   "colorway": "black_purple",
+   "benchmark": "board_K08",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved Hike Footwear 'Designed for heavier women' + flat lay"
+   ],
+   "angle": "plus_size x Holiday Sale gifts",
+   "format": "'Designed for heavier women' + flat lay",
+   "based_on": "Approval board pick K08: Hike Footwear (#210 of 1,370) — Speaks straight to the plus-size buyer",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "'Designed for heavier women' + flat lay"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "American woman 45-65, plus-size (220-280 lb), on her feet at work and on errands, sore heels and arches by afternoon, feels most shoes aren't built for her weight",
+    "language": [
+     "my weight",
+     "by the afternoon",
+     "heels pounding",
+     "shoes go flat",
+     "wide feet"
+    ],
+    "angle_habit": "buying cheap 'comfort' sneakers that flatten under her weight in weeks",
+    "dream": "walking the whole day/trip without hunting for a chair",
+    "identification": "sitting down every chance she gets because her heels throb",
+    "point_of_contact": "her shoes going flat under her weight (plus-size winners: 'I lost 50lbs+ after walking 20,000 steps', Kyro 170)",
+    "function_mechanism": "More weight compresses soft foam faster, so 'cushy' shoes go flat sooner and swollen feet get squeezed. She needs support that doesn't collapse, room that gives as feet swell, and a sole that rolls the step forward.",
+    "conditions": "DIY fixes: sizing up (heel slips), insoles (eat toe room), memory-foam slip-ons (collapse). Never promise 'fits everyone' or 'extra wide'.",
+    "anchoring": "$59.95 vs replacing flattened $40 sneakers every few months",
+    "risk_reversal": "30 days of her real days on her own feet",
+    "who": "a woman who's been there",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "format": "'Designed for heavier women' + flat lay",
+    "concept": "'Made for women on their feet all day, at every size' (no 'fits everyone') USER NOTE (wins): Make it the same as them, but with our shoes",
+    "visual_hook": "'Designed for heavier women' + flat lay",
+    "topic": "plus_size x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: 'Made for women on their feet all day, at every size' (no 'fits everyone') USER NOTE (wins): Make it the same as them, but with our shoes Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "Make it the same as them, but with our shoes",
+   "board_ours": "'Made for women on their feet all day, at every size' (no 'fits everyone')"
+  },
+  {
+   "id": "BA_K10",
+   "persona": "gift_for_her",
+   "colorway": "purple",
+   "benchmark": "board_K10",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved Hike Footwear 'She raised you. Protect her.' gift"
+   ],
+   "angle": "gift_for_her x Holiday Sale gifts",
+   "format": "'She raised you. Protect her.' gift",
+   "based_on": "Approval board pick K10: Hike Footwear (launched Dec 2026) — Emotional adult-child gift line",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "'She raised you. Protect her.' gift"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "American woman 35-60 buying a holiday gift for her mom/grandma (65+) who stands or walks a lot and complains about sore feet",
+    "language": [
+     "mom",
+     "her feet",
+     "she never buys herself anything",
+     "stocking",
+     "under the tree"
+    ],
+    "angle_habit": "giving slippers/socks every year",
+    "dream": "mom walking the mall / the grandkids' game comfortably",
+    "identification": "mom saying 'my feet are killing me' at every family outing",
+    "point_of_contact": "mom's old worn-out sneakers",
+    "function_mechanism": "Slippers and soft sneakers have no support; her feet swell; she needs support + room + roll in one shoe.",
+    "conditions": "Gift is easy to return/exchange: 30-day money-back guarantee, free shipping & returns.",
+    "anchoring": "$59.95 vs another sweater she won't wear",
+    "risk_reversal": "30-day money-back guarantee if they don't suit her",
+    "who": "daughter",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "format": "'She raised you. Protect her.' gift",
+    "concept": "'She raised you. Get her shoes she'll actually wear.' + gift box",
+    "visual_hook": "'She raised you. Protect her.' gift",
+    "topic": "gift_for_her x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: 'She raised you. Get her shoes she'll actually wear.' + gift box Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "",
+   "board_ours": "'She raised you. Get her shoes she'll actually wear.' + gift box"
+  },
+  {
+   "id": "BA_K11",
+   "persona": "nurse",
+   "colorway": "black_purple",
+   "benchmark": "board_K11",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved Hike Footwear 'Cozy from the inside out' warm brown"
+   ],
+   "angle": "nurse x Holiday Sale gifts",
+   "format": "'Cozy from the inside out' warm brown",
+   "based_on": "Approval board pick K11: Hike Footwear (launched Dec 2026) — Seasonal feel + icons",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "'Cozy from the inside out' warm brown"
+   ],
+   "dr_brief": {
+    "avatar": "American woman 40-60, hospital nurse on 3x12s, mom, years of heel/arch pain after shifts",
+    "language": [
+     "12s",
+     "the unit",
+     "my locker",
+     "limping to my car",
+     "hour 10",
+     "break room"
+    ],
+    "angle_habit": "wearing running shoes she bought for comfort to 12-hour shifts",
+    "dream": "nurse with energy left to cook for her kids after a 12",
+    "identification": "limping to her car after a 12; shoes felt fine at 7 AM",
+    "point_of_contact": "her shoes / the hard hospital floors (running nurse ads blame both: WA_NOT_NUR, Orthora 'by hour 6')",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Insoles help others but she's on hard tile 12 hours and her feet swell: an insole eats the toe room in a shoe that's already tapered. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: sizing up (heel slips), insoles (eat toe room), clogs (no give). Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the next $160 running shoes or insoles every few months; at 60% off less than a dollar a shift",
+    "risk_reversal": "30 days = 10+ shifts on her own feet; never 'easy returns'",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "who": "a nurse friend sharing the deal",
+    "topic": "nurse x Holiday Sale (60% off + free gifts)",
+    "format": "'Cozy from the inside out' warm brown",
+    "concept": "'Comfortable from hour 1 to hour 12' warm set + icons",
+    "visual_hook": "'Cozy from the inside out' warm brown"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: 'Comfortable from hour 1 to hour 12' warm set + icons Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "",
+   "board_ours": "'Comfortable from hour 1 to hour 12' warm set + icons"
+  },
+  {
+   "id": "BA_K17",
+   "persona": "nurse",
+   "colorway": "black_white",
+   "benchmark": "board_K17",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved Stepprs Billboard/OOH 'PSA' mockup"
+   ],
+   "angle": "nurse x Holiday Sale gifts",
+   "format": "Billboard/OOH 'PSA' mockup",
+   "based_on": "Approval board pick K17: Stepprs (#162 of 368) — Public-notice feel",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "Billboard/OOH 'PSA' mockup"
+   ],
+   "dr_brief": {
+    "avatar": "American woman 40-60, hospital nurse on 3x12s, mom, years of heel/arch pain after shifts",
+    "language": [
+     "12s",
+     "the unit",
+     "my locker",
+     "limping to my car",
+     "hour 10",
+     "break room"
+    ],
+    "angle_habit": "wearing running shoes she bought for comfort to 12-hour shifts",
+    "dream": "nurse with energy left to cook for her kids after a 12",
+    "identification": "limping to her car after a 12; shoes felt fine at 7 AM",
+    "point_of_contact": "her shoes / the hard hospital floors (running nurse ads blame both: WA_NOT_NUR, Orthora 'by hour 6')",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Insoles help others but she's on hard tile 12 hours and her feet swell: an insole eats the toe room in a shoe that's already tapered. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: sizing up (heel slips), insoles (eat toe room), clogs (no give). Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the next $160 running shoes or insoles every few months; at 60% off less than a dollar a shift",
+    "risk_reversal": "30 days = 10+ shifts on her own feet; never 'easy returns'",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "who": "a nurse friend sharing the deal",
+    "topic": "nurse x Holiday Sale (60% off + free gifts)",
+    "format": "Billboard/OOH 'PSA' mockup",
+    "concept": "Street billboard: 'PSA: Your sneakers weren't made for 12-hour shifts'",
+    "visual_hook": "Billboard/OOH 'PSA' mockup"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: Street billboard: 'PSA: Your sneakers weren't made for 12-hour shifts' Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "",
+   "board_ours": "Street billboard: 'PSA: Your sneakers weren't made for 12-hour shifts'"
+  },
+  {
+   "id": "BA_K19",
+   "persona": "nurse",
+   "colorway": "all_black",
+   "benchmark": "board_K19",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved Stepprs Stick-figure meme 'You got the stuff?'"
+   ],
+   "angle": "nurse x Holiday Sale gifts",
+   "format": "Stick-figure meme 'You got the stuff?'",
+   "based_on": "Approval board pick K19: Stepprs (#211 of 368) — Funny, very shareable",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "Stick-figure meme 'You got the stuff?'"
+   ],
+   "dr_brief": {
+    "avatar": "American woman 40-60, hospital nurse on 3x12s, mom, years of heel/arch pain after shifts",
+    "language": [
+     "12s",
+     "the unit",
+     "my locker",
+     "limping to my car",
+     "hour 10",
+     "break room"
+    ],
+    "angle_habit": "wearing running shoes she bought for comfort to 12-hour shifts",
+    "dream": "nurse with energy left to cook for her kids after a 12",
+    "identification": "limping to her car after a 12; shoes felt fine at 7 AM",
+    "point_of_contact": "her shoes / the hard hospital floors (running nurse ads blame both: WA_NOT_NUR, Orthora 'by hour 6')",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Insoles help others but she's on hard tile 12 hours and her feet swell: an insole eats the toe room in a shoe that's already tapered. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: sizing up (heel slips), insoles (eat toe room), clogs (no give). Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the next $160 running shoes or insoles every few months; at 60% off less than a dollar a shift",
+    "risk_reversal": "30 days = 10+ shifts on her own feet; never 'easy returns'",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "who": "a nurse friend sharing the deal",
+    "topic": "nurse x Holiday Sale (60% off + free gifts)",
+    "format": "Stick-figure meme 'You got the stuff?'",
+    "concept": "Stick-figure nurses: 'You got the shoes?' 'Ya I got the shoes' + offer bar",
+    "visual_hook": "Stick-figure meme 'You got the stuff?'"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: Stick-figure nurses: 'You got the shoes?' 'Ya I got the shoes' + offer bar Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "",
+   "board_ours": "Stick-figure nurses: 'You got the shoes?' 'Ya I got the shoes' + offer bar"
+  },
+  {
+   "id": "BA_K22",
+   "persona": "gift_for_her",
+   "colorway": "light_grey",
+   "benchmark": "board_K22",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved ComfoFeet 'The best gift for Dad' gift box"
+   ],
+   "angle": "gift_for_her x Holiday Sale gifts",
+   "format": "'The best gift for Dad' gift box",
+   "based_on": "Approval board pick K22: ComfoFeet (#231 of 570) — Gift recipient in the headline",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "'The best gift for Dad' gift box"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "American woman 35-60 buying a holiday gift for her mom/grandma (65+) who stands or walks a lot and complains about sore feet",
+    "language": [
+     "mom",
+     "her feet",
+     "she never buys herself anything",
+     "stocking",
+     "under the tree"
+    ],
+    "angle_habit": "giving slippers/socks every year",
+    "dream": "mom walking the mall / the grandkids' game comfortably",
+    "identification": "mom saying 'my feet are killing me' at every family outing",
+    "point_of_contact": "mom's old worn-out sneakers",
+    "function_mechanism": "Slippers and soft sneakers have no support; her feet swell; she needs support + room + roll in one shoe.",
+    "conditions": "Gift is easy to return/exchange: 30-day money-back guarantee, free shipping & returns.",
+    "anchoring": "$59.95 vs another sweater she won't wear",
+    "risk_reversal": "30-day money-back guarantee if they don't suit her",
+    "who": "daughter",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "format": "'The best gift for Dad' gift box",
+    "concept": "'The best gift for Mom' + pair in a lit gift box (light set)",
+    "visual_hook": "'The best gift for Dad' gift box",
+    "topic": "gift_for_her x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: 'The best gift for Mom' + pair in a lit gift box (light set) Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "",
+   "board_ours": "'The best gift for Mom' + pair in a lit gift box (light set)"
+  },
+  {
+   "id": "BA_K23",
+   "persona": "plus_size",
+   "colorway": "navy_blue",
+   "benchmark": "board_K23",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved ComfoFeet Hands holding the pair up + sale headline"
+   ],
+   "angle": "plus_size x Holiday Sale gifts",
+   "format": "Hands holding the pair up + sale headline",
+   "based_on": "Approval board pick K23: ComfoFeet (#173 of 570) — Product held like a trophy",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "Hands holding the pair up + sale headline"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "American woman 45-65, plus-size (220-280 lb), on her feet at work and on errands, sore heels and arches by afternoon, feels most shoes aren't built for her weight",
+    "language": [
+     "my weight",
+     "by the afternoon",
+     "heels pounding",
+     "shoes go flat",
+     "wide feet"
+    ],
+    "angle_habit": "buying cheap 'comfort' sneakers that flatten under her weight in weeks",
+    "dream": "walking the whole day/trip without hunting for a chair",
+    "identification": "sitting down every chance she gets because her heels throb",
+    "point_of_contact": "her shoes going flat under her weight (plus-size winners: 'I lost 50lbs+ after walking 20,000 steps', Kyro 170)",
+    "function_mechanism": "More weight compresses soft foam faster, so 'cushy' shoes go flat sooner and swollen feet get squeezed. She needs support that doesn't collapse, room that gives as feet swell, and a sole that rolls the step forward.",
+    "conditions": "DIY fixes: sizing up (heel slips), insoles (eat toe room), memory-foam slip-ons (collapse). Never promise 'fits everyone' or 'extra wide'.",
+    "anchoring": "$59.95 vs replacing flattened $40 sneakers every few months",
+    "risk_reversal": "30 days of her real days on her own feet",
+    "who": "a woman who's been there",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "format": "Hands holding the pair up + sale headline",
+    "concept": "Hands holding the pair against sky blue + 'Our biggest holiday sale'",
+    "visual_hook": "Hands holding the pair up + sale headline",
+    "topic": "plus_size x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: Hands holding the pair against sky blue + 'Our biggest holiday sale' Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "",
+   "board_ours": "Hands holding the pair against sky blue + 'Our biggest holiday sale'"
+  },
+  {
+   "id": "BA_K24",
+   "persona": "plus_size",
+   "colorway": "all_black",
+   "benchmark": "board_K24",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved ComfoFeet 'The shoe for big guys over 200 lbs'"
+   ],
+   "angle": "plus_size x Holiday Sale gifts",
+   "format": "'The shoe for big guys over 200 lbs'",
+   "based_on": "Approval board pick K24: ComfoFeet (#253 of 662) — Direct audience callout",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "'The shoe for big guys over 200 lbs'"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "American woman 45-65, plus-size (220-280 lb), on her feet at work and on errands, sore heels and arches by afternoon, feels most shoes aren't built for her weight",
+    "language": [
+     "my weight",
+     "by the afternoon",
+     "heels pounding",
+     "shoes go flat",
+     "wide feet"
+    ],
+    "angle_habit": "buying cheap 'comfort' sneakers that flatten under her weight in weeks",
+    "dream": "walking the whole day/trip without hunting for a chair",
+    "identification": "sitting down every chance she gets because her heels throb",
+    "point_of_contact": "her shoes going flat under her weight (plus-size winners: 'I lost 50lbs+ after walking 20,000 steps', Kyro 170)",
+    "function_mechanism": "More weight compresses soft foam faster, so 'cushy' shoes go flat sooner and swollen feet get squeezed. She needs support that doesn't collapse, room that gives as feet swell, and a sole that rolls the step forward.",
+    "conditions": "DIY fixes: sizing up (heel slips), insoles (eat toe room), memory-foam slip-ons (collapse). Never promise 'fits everyone' or 'extra wide'.",
+    "anchoring": "$59.95 vs replacing flattened $40 sneakers every few months",
+    "risk_reversal": "30 days of her real days on her own feet",
+    "who": "a woman who's been there",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "format": "'The shoe for big guys over 200 lbs'",
+    "concept": "'The shoe for women who are on their feet all day' plus-size, no weight claims USER NOTE (wins): Be aggressive in the weight claim. The shoe for women over 250lbs",
+    "visual_hook": "'The shoe for big guys over 200 lbs'",
+    "topic": "plus_size x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: 'The shoe for women who are on their feet all day' plus-size, no weight claims USER NOTE (wins): Be aggressive in the weight claim. The shoe for women over 250lbs Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "Be aggressive in the weight claim. The shoe for women over 250lbs",
+   "board_ours": "'The shoe for women who are on their feet all day' plus-size, no weight claims"
+  },
+  {
+   "id": "BA_K26",
+   "persona": "active_retiree",
+   "colorway": "purple",
+   "benchmark": "board_K26",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved ComfoFeet 'Steady from step one' outdoor photo"
+   ],
+   "angle": "active_retiree x Holiday Sale gifts",
+   "format": "'Steady from step one' outdoor photo",
+   "based_on": "Approval board pick K26: ComfoFeet (#150 of 570 · 13 days) — Big type over a real outdoor scene",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "'Steady from step one' outdoor photo"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "American woman 50-70, active retiree/on her feet, heel and arch pain (plantar fasciitis-type morning heel pain), tried insoles and 'comfort' brands",
+    "language": [
+     "first steps in the morning",
+     "stabbing heel",
+     "plantar fasciitis",
+     "insoles",
+     "standing all day"
+    ],
+    "angle_habit": "buying insoles and moving them shoe to shoe",
+    "dream": "daily walks and errands without counting steps",
+    "identification": "the first steps out of bed / after sitting feel like stepping on a tack",
+    "point_of_contact": "flat, tapered sneakers + hard floors",
+    "function_mechanism": "Insoles add arch support but sit in a narrow shoe and eat toe room; she needs support, room and roll in one shoe. Never cure/treatment/instant-relief claims.",
+    "conditions": "DIY: insoles, ice bottle, stretching, $350 custom inserts (real review quote #10).",
+    "anchoring": "$59.95 vs $350 custom inserts (real review)",
+    "risk_reversal": "30 days on her own feet",
+    "who": "a woman with the same heel pain",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "format": "'Steady from step one' outdoor photo",
+    "concept": "'Comfortable from the first step' winter outdoor photo + 3 checks",
+    "visual_hook": "'Steady from step one' outdoor photo",
+    "topic": "active_retiree x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: 'Comfortable from the first step' winter outdoor photo + 3 checks Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "",
+   "board_ours": "'Comfortable from the first step' winter outdoor photo + 3 checks"
+  },
+  {
+   "id": "BA_N13",
+   "persona": "nurse",
+   "colorway": "navy_blue",
+   "benchmark": "board_N13",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved Resilia Split comparison: fake vs real"
+   ],
+   "angle": "nurse x Holiday Sale gifts",
+   "format": "Split comparison: fake vs real",
+   "based_on": "Approval board pick N13: Resilia (#1 · 41 days) — Two columns, red X vs green check",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "Split comparison: fake vs real"
+   ],
+   "dr_brief": {
+    "avatar": "American woman 40-60, hospital nurse on 3x12s, mom, years of heel/arch pain after shifts",
+    "language": [
+     "12s",
+     "the unit",
+     "my locker",
+     "limping to my car",
+     "hour 10",
+     "break room"
+    ],
+    "angle_habit": "wearing running shoes she bought for comfort to 12-hour shifts",
+    "dream": "nurse with energy left to cook for her kids after a 12",
+    "identification": "limping to her car after a 12; shoes felt fine at 7 AM",
+    "point_of_contact": "her shoes / the hard hospital floors (running nurse ads blame both: WA_NOT_NUR, Orthora 'by hour 6')",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Insoles help others but she's on hard tile 12 hours and her feet swell: an insole eats the toe room in a shoe that's already tapered. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: sizing up (heel slips), insoles (eat toe room), clogs (no give). Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the next $160 running shoes or insoles every few months; at 60% off less than a dollar a shift",
+    "risk_reversal": "30 days = 10+ shifts on her own feet; never 'easy returns'",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "who": "a nurse friend sharing the deal",
+    "topic": "nurse x Holiday Sale (60% off + free gifts)",
+    "format": "Split comparison: fake vs real",
+    "concept": "'Regular sneaker vs Ortho Stretch' two columns with crosses and checks USER NOTE (wins): Make this with amazon/skechers (blur the logo)/hokas",
+    "visual_hook": "Split comparison: fake vs real"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: 'Regular sneaker vs Ortho Stretch' two columns with crosses and checks USER NOTE (wins): Make this with amazon/skechers (blur the logo)/hokas Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "Make this with amazon/skechers (blur the logo)/hokas",
+   "board_ours": "'Regular sneaker vs Ortho Stretch' two columns with crosses and checks"
+  },
+  {
+   "id": "BA_N18",
+   "persona": "nurse",
+   "colorway": "black_purple",
+   "benchmark": "board_N18",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved Boxhero Product floating on clouds"
+   ],
+   "angle": "nurse x Holiday Sale gifts",
+   "format": "Product floating on clouds",
+   "based_on": "Approval board pick N18: Boxhero (#1 of 706 · 155 days) — Instantly says 'soft' without words",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "Product floating on clouds"
+   ],
+   "dr_brief": {
+    "avatar": "American woman 40-60, hospital nurse on 3x12s, mom, years of heel/arch pain after shifts",
+    "language": [
+     "12s",
+     "the unit",
+     "my locker",
+     "limping to my car",
+     "hour 10",
+     "break room"
+    ],
+    "angle_habit": "wearing running shoes she bought for comfort to 12-hour shifts",
+    "dream": "nurse with energy left to cook for her kids after a 12",
+    "identification": "limping to her car after a 12; shoes felt fine at 7 AM",
+    "point_of_contact": "her shoes / the hard hospital floors (running nurse ads blame both: WA_NOT_NUR, Orthora 'by hour 6')",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Insoles help others but she's on hard tile 12 hours and her feet swell: an insole eats the toe room in a shoe that's already tapered. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: sizing up (heel slips), insoles (eat toe room), clogs (no give). Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the next $160 running shoes or insoles every few months; at 60% off less than a dollar a shift",
+    "risk_reversal": "30 days = 10+ shifts on her own feet; never 'easy returns'",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "who": "a nurse friend sharing the deal",
+    "topic": "nurse x Holiday Sale (60% off + free gifts)",
+    "format": "Product floating on clouds",
+    "concept": "Ortho Stretch floating on white clouds, 'Cloud comfort for 12-hour shifts'",
+    "visual_hook": "Product floating on clouds"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: Ortho Stretch floating on white clouds, 'Cloud comfort for 12-hour shifts' Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "",
+   "board_ours": "Ortho Stretch floating on white clouds, 'Cloud comfort for 12-hour shifts'"
+  },
+  {
+   "id": "BA_N22",
+   "persona": "active_retiree",
+   "colorway": "grey_pink",
+   "benchmark": "board_N22",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved NanoRevive Product hero + 3 feature pills"
+   ],
+   "angle": "active_retiree x Holiday Sale gifts",
+   "format": "Product hero + 3 feature pills",
+   "based_on": "Approval board pick N22: NanoRevive (#1 of 81 · 172 days) — Fast benefit scan",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "Product hero + 3 feature pills"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "American woman 50-70, active retiree/on her feet, heel and arch pain (plantar fasciitis-type morning heel pain), tried insoles and 'comfort' brands",
+    "language": [
+     "first steps in the morning",
+     "stabbing heel",
+     "plantar fasciitis",
+     "insoles",
+     "standing all day"
+    ],
+    "angle_habit": "buying insoles and moving them shoe to shoe",
+    "dream": "daily walks and errands without counting steps",
+    "identification": "the first steps out of bed / after sitting feel like stepping on a tack",
+    "point_of_contact": "flat, tapered sneakers + hard floors",
+    "function_mechanism": "Insoles add arch support but sit in a narrow shoe and eat toe room; she needs support, room and roll in one shoe. Never cure/treatment/instant-relief claims.",
+    "conditions": "DIY: insoles, ice bottle, stretching, $350 custom inserts (real review quote #10).",
+    "anchoring": "$59.95 vs $350 custom inserts (real review)",
+    "risk_reversal": "30 days on her own feet",
+    "who": "a woman with the same heel pain",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "format": "Product hero + 3 feature pills",
+    "concept": "Shoe hero + pills 'Arch support · Wide toe box · Slip-resistant' on light blue",
+    "visual_hook": "Product hero + 3 feature pills",
+    "topic": "active_retiree x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: Shoe hero + pills 'Arch support · Wide toe box · Slip-resistant' on light blue Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "",
+   "board_ours": "Shoe hero + pills 'Arch support · Wide toe box · Slip-resistant' on light blue"
+  },
+  {
+   "id": "BA_N25",
+   "persona": "nurse",
+   "colorway": "black_white",
+   "benchmark": "board_N25",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved NuFACE Minimal FSA/HSA 'clock is ticking'"
+   ],
+   "angle": "nurse x Holiday Sale gifts",
+   "format": "Minimal FSA/HSA 'clock is ticking'",
+   "based_on": "Approval board pick N25: NuFACE (#1 of 74 · 30 days) — Calm type, real deadline (FSA year-end)",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "Minimal FSA/HSA 'clock is ticking'"
+   ],
+   "dr_brief": {
+    "avatar": "American woman 40-60, hospital nurse on 3x12s, mom, years of heel/arch pain after shifts",
+    "language": [
+     "12s",
+     "the unit",
+     "my locker",
+     "limping to my car",
+     "hour 10",
+     "break room"
+    ],
+    "angle_habit": "wearing running shoes she bought for comfort to 12-hour shifts",
+    "dream": "nurse with energy left to cook for her kids after a 12",
+    "identification": "limping to her car after a 12; shoes felt fine at 7 AM",
+    "point_of_contact": "her shoes / the hard hospital floors (running nurse ads blame both: WA_NOT_NUR, Orthora 'by hour 6')",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Insoles help others but she's on hard tile 12 hours and her feet swell: an insole eats the toe room in a shoe that's already tapered. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: sizing up (heel slips), insoles (eat toe room), clogs (no give). Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the next $160 running shoes or insoles every few months; at 60% off less than a dollar a shift",
+    "risk_reversal": "30 days = 10+ shifts on her own feet; never 'easy returns'",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "who": "a nurse friend sharing the deal",
+    "topic": "nurse x Holiday Sale (60% off + free gifts)",
+    "format": "Minimal FSA/HSA 'clock is ticking'",
+    "concept": "'Want to use your FSA before year's end?' minimal, shoe on white",
+    "visual_hook": "Minimal FSA/HSA 'clock is ticking'"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: 'Want to use your FSA before year's end?' minimal, shoe on white Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "",
+   "board_ours": "'Want to use your FSA before year's end?' minimal, shoe on white"
+  },
+  {
+   "id": "BA_N28",
+   "persona": "gift_for_her",
+   "colorway": "grey_pink",
+   "benchmark": "board_N28",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved Uqora Two-word headline + giant %"
+   ],
+   "angle": "gift_for_her x Holiday Sale gifts",
+   "format": "Two-word headline + giant %",
+   "based_on": "Approval board pick N28: Uqora (#1 of 20) — Bold, minimal, readable at a glance",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "Two-word headline + giant %"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "American woman 35-60 buying a holiday gift for her mom/grandma (65+) who stands or walks a lot and complains about sore feet",
+    "language": [
+     "mom",
+     "her feet",
+     "she never buys herself anything",
+     "stocking",
+     "under the tree"
+    ],
+    "angle_habit": "giving slippers/socks every year",
+    "dream": "mom walking the mall / the grandkids' game comfortably",
+    "identification": "mom saying 'my feet are killing me' at every family outing",
+    "point_of_contact": "mom's old worn-out sneakers",
+    "function_mechanism": "Slippers and soft sneakers have no support; her feet swell; she needs support + room + roll in one shoe.",
+    "conditions": "Gift is easy to return/exchange: 30-day money-back guarantee, free shipping & returns.",
+    "anchoring": "$59.95 vs another sweater she won't wear",
+    "risk_reversal": "30-day money-back guarantee if they don't suit her",
+    "who": "daughter",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "format": "Two-word headline + giant %",
+    "concept": "'Stand longer.' + giant '60% OFF' on deep blue, product on the right",
+    "visual_hook": "Two-word headline + giant %",
+    "topic": "gift_for_her x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: 'Stand longer.' + giant '60% OFF' on deep blue, product on the right Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "",
+   "board_ours": "'Stand longer.' + giant '60% OFF' on deep blue, product on the right"
+  },
+  {
+   "id": "BA_N30",
+   "persona": "plus_size",
+   "colorway": "black_purple",
+   "benchmark": "board_N30",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved WAMA 'Most X is Y. Yours doesn't have to be.'"
+   ],
+   "angle": "plus_size x Holiday Sale gifts",
+   "format": "'Most X is Y. Yours doesn't have to be.'",
+   "based_on": "Approval board pick N30: WAMA (#1 of 78 · 43 days) — Reframes the whole category",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "'Most X is Y. Yours doesn't have to be.'"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "American woman 45-65, plus-size (220-280 lb), on her feet at work and on errands, sore heels and arches by afternoon, feels most shoes aren't built for her weight",
+    "language": [
+     "my weight",
+     "by the afternoon",
+     "heels pounding",
+     "shoes go flat",
+     "wide feet"
+    ],
+    "angle_habit": "buying cheap 'comfort' sneakers that flatten under her weight in weeks",
+    "dream": "walking the whole day/trip without hunting for a chair",
+    "identification": "sitting down every chance she gets because her heels throb",
+    "point_of_contact": "her shoes going flat under her weight (plus-size winners: 'I lost 50lbs+ after walking 20,000 steps', Kyro 170)",
+    "function_mechanism": "More weight compresses soft foam faster, so 'cushy' shoes go flat sooner and swollen feet get squeezed. She needs support that doesn't collapse, room that gives as feet swell, and a sole that rolls the step forward.",
+    "conditions": "DIY fixes: sizing up (heel slips), insoles (eat toe room), memory-foam slip-ons (collapse). Never promise 'fits everyone' or 'extra wide'.",
+    "anchoring": "$59.95 vs replacing flattened $40 sneakers every few months",
+    "risk_reversal": "30 days of her real days on her own feet",
+    "who": "a woman who's been there",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "format": "'Most X is Y. Yours doesn't have to be.'",
+    "concept": "'Most shoes are made for runners. Yours don't have to be.' old sneaker vs Ortho Stretch USER NOTE (wins): Most shoes are made for skinny people, these support your weight",
+    "visual_hook": "'Most X is Y. Yours doesn't have to be.'",
+    "topic": "plus_size x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: 'Most shoes are made for runners. Yours don't have to be.' old sneaker vs Ortho Stretch USER NOTE (wins): Most shoes are made for skinny people, these support your weight Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "Most shoes are made for skinny people, these support your weight",
+   "board_ours": "'Most shoes are made for runners. Yours don't have to be.' old sneaker vs Ortho Stretch"
+  },
+  {
+   "id": "BA_N37",
+   "persona": "nurse",
+   "colorway": "all_black",
+   "benchmark": "board_N37",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved biocol labs Handwritten sign held up"
+   ],
+   "angle": "nurse x Holiday Sale gifts",
+   "format": "Handwritten sign held up",
+   "based_on": "Approval board pick N37: biocol labs (#1 of 157) — Raw, human, scroll-stopping",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "Handwritten sign held up"
+   ],
+   "dr_brief": {
+    "avatar": "American woman 40-60, hospital nurse on 3x12s, mom, years of heel/arch pain after shifts",
+    "language": [
+     "12s",
+     "the unit",
+     "my locker",
+     "limping to my car",
+     "hour 10",
+     "break room"
+    ],
+    "angle_habit": "wearing running shoes she bought for comfort to 12-hour shifts",
+    "dream": "nurse with energy left to cook for her kids after a 12",
+    "identification": "limping to her car after a 12; shoes felt fine at 7 AM",
+    "point_of_contact": "her shoes / the hard hospital floors (running nurse ads blame both: WA_NOT_NUR, Orthora 'by hour 6')",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Insoles help others but she's on hard tile 12 hours and her feet swell: an insole eats the toe room in a shoe that's already tapered. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: sizing up (heel slips), insoles (eat toe room), clogs (no give). Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the next $160 running shoes or insoles every few months; at 60% off less than a dollar a shift",
+    "risk_reversal": "30 days = 10+ shifts on her own feet; never 'easy returns'",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "who": "a nurse friend sharing the deal",
+    "topic": "nurse x Holiday Sale (60% off + free gifts)",
+    "format": "Handwritten sign held up",
+    "concept": "Nurse holding a handwritten poster: 'Your sneakers weren't made for 12-hour shifts'",
+    "visual_hook": "Handwritten sign held up"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: Nurse holding a handwritten poster: 'Your sneakers weren't made for 12-hour shifts' Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "",
+   "board_ours": "Nurse holding a handwritten poster: 'Your sneakers weren't made for 12-hour shifts'"
+  },
+  {
+   "id": "BA_W03",
+   "persona": "active_retiree",
+   "colorway": "black_mint",
+   "benchmark": "board_W03",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved Hollow Socks Question headline + 4 icon cards"
+   ],
+   "angle": "active_retiree x Holiday Sale gifts",
+   "format": "Question headline + 4 icon cards",
+   "based_on": "Approval board pick W03: Hollow Socks (Nov 2026) — Problem questions, product answers",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "Question headline + 4 icon cards"
+   ],
+   "dr_brief": {
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "avatar": "American woman 50-70, active retiree/on her feet, heel and arch pain (plantar fasciitis-type morning heel pain), tried insoles and 'comfort' brands",
+    "language": [
+     "first steps in the morning",
+     "stabbing heel",
+     "plantar fasciitis",
+     "insoles",
+     "standing all day"
+    ],
+    "angle_habit": "buying insoles and moving them shoe to shoe",
+    "dream": "daily walks and errands without counting steps",
+    "identification": "the first steps out of bed / after sitting feel like stepping on a tack",
+    "point_of_contact": "flat, tapered sneakers + hard floors",
+    "function_mechanism": "Insoles add arch support but sit in a narrow shoe and eat toe room; she needs support, room and roll in one shoe. Never cure/treatment/instant-relief claims.",
+    "conditions": "DIY: insoles, ice bottle, stretching, $350 custom inserts (real review quote #10).",
+    "anchoring": "$59.95 vs $350 custom inserts (real review)",
+    "risk_reversal": "30 days on her own feet",
+    "who": "a woman with the same heel pain",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "format": "Question headline + 4 icon cards",
+    "concept": "'Swollen by hour 8? Pinched toes?' + 4 icon cards + shoe",
+    "visual_hook": "Question headline + 4 icon cards",
+    "topic": "active_retiree x Holiday Sale (60% off + free gifts)"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: 'Swollen by hour 8? Pinched toes?' + 4 icon cards + shoe Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "",
+   "board_ours": "'Swollen by hour 8? Pinched toes?' + 4 icon cards + shoe"
+  },
+  {
+   "id": "BA_W09",
+   "persona": "traveler",
+   "colorway": "red_burgundy",
+   "benchmark": "board_W09",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved Hollow Socks 'Never X with Y again' crowd photo"
+   ],
+   "angle": "traveler x Holiday Sale gifts",
+   "format": "'Never X with Y again' crowd photo",
+   "based_on": "Approval board pick W09: Hollow Socks (Nov 2026) — Real-life scene, relatable pain",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "'Never X with Y again' crowd photo"
+   ],
+   "dr_brief": {
+    "avatar": "American woman 50-70, bucket-list traveler (Europe/Disney), grandmother, years of sore heels after long sightseeing days",
+    "language": [
+     "cobblestones",
+     "20,000 steps",
+     "the walking tour",
+     "day 2",
+     "packing",
+     "the trip"
+    ],
+    "angle_habit": "packing her 'comfortable sneakers' for a walking trip",
+    "dream": "traveler who does the walking tour instead of the bus",
+    "identification": "the trip of a lifetime spent on a bench by day 2",
+    "point_of_contact": "her sneakers / uneven cobblestones / long walking days (travel winners TOFV1_JW1, Kyro 293/369 trip diaries)",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Running sneakers work on flat pavement for a short jog, not 20,000 steps on uneven stone with travel-swollen feet. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: packing 3 pairs, adding insoles, buying cheap 'comfort' sneakers that go flat. Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the trip she paid thousands for and spent on a bench",
+    "risk_reversal": "30 days = test them on long walks at home before the trip",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "who": "a travel friend sharing the deal",
+    "topic": "traveler x Holiday Sale (60% off + free gifts)",
+    "format": "'Never X with Y again' crowd photo",
+    "concept": "'Never walk the theme park with sore feet again' crowd on a holiday street",
+    "visual_hook": "'Never X with Y again' crowd photo"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: 'Never walk the theme park with sore feet again' crowd on a holiday street Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "",
+   "board_ours": "'Never walk the theme park with sore feet again' crowd on a holiday street"
+  },
+  {
+   "id": "BA_W12",
+   "persona": "nurse",
+   "colorway": "navy_blue",
+   "benchmark": "board_W12",
+   "format_ref": true,
+   "funnel": "offer",
+   "offer": "HOLIDAY SALE: 60% OFF SITEWIDE + FREE GIFTS added to every order (3-pack cushioned socks + travel bag) + FREE SHIPPING; $59.95 (was $120); 30-day money-back guarantee; HSA/FSA eligible (many FSA plans expire Dec 31; HSA never expires). No end date / hours-left, no stock stories. Offer as a line, badge or bar per the layout.",
+   "risk": "safe",
+   "bets": [
+    "format: user-approved Hollow Socks 'The X that do it all' feature list"
+   ],
+   "angle": "nurse x Holiday Sale gifts",
+   "format": "'The X that do it all' feature list",
+   "based_on": "Approval board pick W12: Hollow Socks (Nov 2026) — Product + stacked feature list",
+   "copy_slots": [
+    "text elements exactly as the reference layout has them (headline, sub, labels/checks/tags, offer)"
+   ],
+   "reference_blocks": [
+    "'The X that do it all' feature list"
+   ],
+   "dr_brief": {
+    "avatar": "American woman 40-60, hospital nurse on 3x12s, mom, years of heel/arch pain after shifts",
+    "language": [
+     "12s",
+     "the unit",
+     "my locker",
+     "limping to my car",
+     "hour 10",
+     "break room"
+    ],
+    "angle_habit": "wearing running shoes she bought for comfort to 12-hour shifts",
+    "dream": "nurse with energy left to cook for her kids after a 12",
+    "identification": "limping to her car after a 12; shoes felt fine at 7 AM",
+    "point_of_contact": "her shoes / the hard hospital floors (running nurse ads blame both: WA_NOT_NUR, Orthora 'by hour 6')",
+    "problem_mechanism": "Her 'comfortable' sneakers were built for short forward runs: tapered toe box pinches, raised heel tips weight onto the balls of the feet, soft foam compresses by hour 4-6, and feet swell through the day so a 7 AM fit clamps by 2 PM.",
+    "function_mechanism": "Insoles help others but she's on hard tile 12 hours and her feet swell: an insole eats the toe room in a shoe that's already tapered. She needs support that doesn't go flat, room that gives as feet swell, and a sole that rolls the step forward, all at once. Insoles sit in the same narrow shoe; clogs/orthotics don't give; memory-foam slip-ons collapse.",
+    "solution_mechanism": "Ortho Stretch puts all three in one shoe: built-in arch support + cushioned rocker sole, stretch-knit upper + wide toe box that gives as feet swell, no-tie laces.",
+    "conditions": "Her DIY fixes: sizing up (heel slips), insoles (eat toe room), clogs (no give). Sizing up slips at the heel; insoles eat toe room; most comfort shoes pick support OR give.",
+    "usp": "support + room + roll in one shoe, at $59.95",
+    "features": {
+     "built-in arch support + cushioned rocker sole": "odds",
+     "stretch-knit upper + wide toe box": "odds/dream",
+     "no-tie bungee laces": "effort",
+     "slip-resistant grip": "dream"
+    },
+    "anchoring": "$59.95 vs the next $160 running shoes or insoles every few months; at 60% off less than a dollar a shift",
+    "risk_reversal": "30 days = 10+ shifts on her own feet; never 'easy returns'",
+    "gain_now": "60% OFF SITEWIDE + free gifts (3-pack socks + travel bag) with every order + free shipping; LEAKED10 extra 10%",
+    "lose_later": "Holiday Sale price ends when the sale ends; no stock stories, no deadline",
+    "who": "a nurse friend sharing the deal",
+    "topic": "nurse x Holiday Sale (60% off + free gifts)",
+    "format": "'The X that do it all' feature list",
+    "concept": "'The shoe that does a 12' + 4 feature lines",
+    "visual_hook": "'The X that do it all' feature list"
+   },
+   "copy_notes": "User approved this layout on the approval board. Concept: 'The shoe that does a 12' + 4 feature lines Match the reference's text structure (same number and kind of text elements). Claims rules still apply: no invented reviews/names, no cure/relief/durability promises; real Trustpilot quotes allowed verbatim.",
+   "group": "net_new",
+   "lang": "en",
+   "tags": [
+    "board_approved"
+   ],
+   "board_note": "",
+   "board_ours": "'The shoe that does a 12' + 4 feature lines"
+  }
+ ]
+}
