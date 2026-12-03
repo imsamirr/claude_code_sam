@@ -4,7 +4,16 @@ Research only. No ad copy. All copy goes through StefanBrain.
 
 ## 1. Our account
 
-(filled by the main run)
+`atria_pull.py longform --brand dentalpulse --lf-min-spend 1000 --days 180 --transcribe` covered 2026-06-06 to 2026-12-02 (the first attempt failed on Atria rate limits; the retry worked). Prospecting ROAS baseline 1.65; 12 of 28 families qualify (`research/data/longform_winners.md` refreshed). Family 1 (TOFv1_A36 "I tested 7 pods", "6 of 7 pods leave live bacteria") is now $173.0k at 1.71 ROAS.
+
+**DLF/DV results (Atria analytics, last 14 days, 2026-11-19 to 12-02):** no long-form ad has proven spend yet (bar: $1,000 at 1.65+).
+- DV02 "What the death certificate said" (aspiration pneumonia): $348, 3 purchases, ROAS 1.90, active.
+- DV08 "The box under Mom's sink": $210, 3 purchases, ROAS 2.24, active. The cheapest CPA of any long-form so far ($70).
+- DLF14 (grandfather's dental-lab logbook): $120, 1 purchase, ROAS 1.54, active.
+- DLF13 (overheard at a wedding): $141, 0 purchases, paused.
+So this batch is 10 net-new concepts again: no iterations and no 15-20k long cut (those are for proven bodies). The two scroll videos with purchases are both denture caregiver stories about a parent, which is why angle A this week (DV37-39) stays with caregivers and aspiration pneumonia in a new setting (the nursing home). If DV02 or DV08 passes $1,000 at 1.65+, next week's batch should re-hook them (same body, new first two paragraphs) before writing new stories.
+
+**Customer voice (this run):** 6 new feedback-sheet rows (219 total; night guard 3, retainer 2, aligner 1; yellow stains ticked by 5) and a 10-day Reddit pull (31 quotes, 10 seeds). See the 2026-12-03 sections of `feedback_angles.md` and `reddit_angles.md`.
 
 ## 2. New market long-form this week (launched since 2026-11-26)
 
