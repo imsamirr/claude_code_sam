@@ -17,5 +17,12 @@ Each line names the ads behind it. Full notes, tables and contact sheets: `ads/v
 - When a line names an object or body part, there is a short insert of it. [J]
 - One special transition per ad, used only for a jump in time (white flash, grey flashback grade). [J]
 
-## Still to be filled from the scene study (2026-12-03)
-How winners build a scene shot by shot, where and how the shoe appears, how each pain and feature is shown, the try-on, the offer props, and reusable scene recipes. When that study lands its results go in `references/scene_recipes.md` and this heading is removed.
+## Scenes and the product (study 2026-12-03, six ads, 802 shots; recipes in `scene_recipes.md`)
+- A story is two or three scenes, each on one set, each covered by 40 to 150 shots (HIKE's plane cabin holds 152 shots, 0:00 to 3:47; Orthora's kitchen runs 1:33 to 3:25). Sides and seats do not change inside a scene. [M]
+- Almost nothing is a still: HIKE 97 to 100 % animated shots, Healthy Feet and Stepprs 100 %, Orthora 88 % (its stills are 2.2 s or less, on moments of stillness). Pack shots move too. [M]
+- The advertised shoe arrives early, unnamed, on a confident friend's feet: first seen 3 to 14 % into the HIKE ads, by a face, eyes down, shoes, face sequence. [M]
+- The product section is a run of about 12 kinds of shot, 0.8 to 2.5 s each; every feature is proved by a hand or a foot (folding it, a thumb on the heel, a finger on the knit over the bunion). The product is the subject for 21 to 29 % of a HIKE ad. [M]
+- True scale comes from an anchor in every close-up: a hand, an ankle, a floorboard. [J]
+- One pain per shot, one body part, with something to lean on; no effects in HIKE; old shoes are off when she rests. [J]
+- Offers are short (0 to 11 s) and shown as objects. [M]
+- Winners slip on continuity too (a suitcase colour, a window side), each for under 2.5 s; that is not a licence: the user caught ours.

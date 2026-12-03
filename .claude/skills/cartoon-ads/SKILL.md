@@ -23,6 +23,8 @@ One row per line of the script:
 
 | Line | What the viewer must SEE | Who is in it, doing what | Where | Shoes on whose feet (which, what colour) | What this proves about the line |
 
+Before filling it in, read `references/scene_recipes.md`: fifteen scene patterns from winning footwear cartoons (how the shoe is first revealed, the flat-foam proof, the toe box from above, the first try-on, the pain beat, the offer) with the shots in order. Plan the story as two or three scenes, each on one set and covered by many shots, not as one location per line.
+
 Rules for filling it in, each from the user's review:
 - The picture shows the line, literally. If you cannot fill the last column, the shot is filler: change it.
 - One pain per shot, on the body part the line names. Foot pain is acted at the foot; hip pain is a hand on the hip and a struggle to stand. Never a general "in pain" pose that wanders between body parts.
