@@ -38,7 +38,7 @@ def wi(words, sec, w):
             if k == nth: return i
     raise KeyError(f"{sec}: {w}")
 
-MIN_SHOT, DISSOLVE = 1.2, 4          # feedback: cuts felt abrupt -> no flash shots, cut inside the breath, 4-frame soft cut
+MIN_SHOT, DISSOLVE = 1.2, 0          # feedback: cuts felt abrupt -> no flash shots, cut inside the breath, 4-frame soft cut
 def build(shots, words, total):
     out = []
     for s in shots:

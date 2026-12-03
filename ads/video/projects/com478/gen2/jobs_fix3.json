@@ -1,0 +1,21 @@
+[
+ {
+  "id": "K_fix3",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "refs": [
+   "gen2/cs478.png"
+  ],
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, shallow depth of field. One continuous full-frame picture from top to bottom. The key action sits in the upper two-thirds; the floor continues to the bottom edge. No text, no letters, no logos, no watermarks. Flashback, a 1990s family kitchen: a younger Rosie in her thirties (the same face as Rosie from the character sheet, chestnut-brown hair with no grey tied up in a red bandana, denim overalls over a white t-shirt, a tool belt) kneels in front of the open cabinet under the kitchen sink, facing the camera, tightening a pipe with a big wrench, a proud determined smile, a smudge of grease on her cheek; an open red toolbox beside her; three small children stand behind her watching in awe."
+ },
+ {
+  "id": "V_fix3",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_fix3",
+  "prompt": "She gives the pipe one last firm turn with the wrench and wipes her forehead with the back of her hand, smiling. The three children behind her stay exactly where they are and clap. Nobody else enters the frame; there are exactly three children the whole time. Pixar-style 3D animation, keep characters and outfits exactly as in the first frame, smooth natural motion, locked-off camera with no camera movement, no on-screen text, quiet ambient sound only, no speech, no voices."
+ }
+]

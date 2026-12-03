@@ -1,0 +1,137 @@
+[
+ {
+  "id": "K_lobby2",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text or logos other than the HOKA logo on the shoe, no watermarks. Elegant old Barcelona hotel lobby with a tiled floor, potted palms and tall windows: Rosie (from the character sheet: 62, wavy shoulder-length chestnut hair with silver streaks and a small hair clip, round rosy cheeks, light-blue chambray knee-length shirt dress with a thin tan belt) sits alone in a velvet armchair in the upper part of the frame, wiping a tear from her cheek with her fingertips. She wears ONE pair of shoes, on her feet: the real HOKA Bondi running shoe from the shoe photo reference, drawn in the same 3D cartoon style: white mesh upper with pale-blue accents, ordinary tied laces, an oversized extra-thick white foam midsole, and the HOKA wordmark logo clearly readable on the side of the shoe. There are no other shoes anywhere in the room, the floor around the chair is empty. Through the window behind her, sunny La Rambla trees and passers-by.",
+  "refs": [
+   "gen2/cs478.png",
+   "../sciatica_v1/edit/gfx/src_hoka_a.png"
+  ]
+ },
+ {
+  "id": "K_oldpair2",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text or logos other than the HOKA logo on the shoe, no watermarks. Close-up in a sunlit Barcelona hotel room with patterned cement floor tiles: a woman's hands (light-blue chambray sleeves) lift a pair of shoes out of an open suitcase that holds a Spain guidebook and a sun hat. The shoes are the real HOKA Bondi running shoe from the shoe photo reference, drawn in the same 3D cartoon style: white mesh upper with pale-blue accents, ordinary tied laces, an oversized extra-thick white foam midsole, and the HOKA wordmark logo clearly readable on the side of the shoe, brand new, held side-on so the logo is readable. No face in frame. The shoes are in the upper half of the frame.",
+  "refs": [
+   "../sciatica_v1/edit/gfx/src_hoka_a.png"
+  ]
+ },
+ {
+  "id": "K_insole",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text or logos other than the HOKA logo on the shoe, no watermarks. Close-up in a hotel room, patterned tiles below: a woman's hands (light-blue chambray sleeves) hold one worn shoe side-on in the upper half of the frame: the real HOKA Bondi running shoe from the shoe photo reference, drawn in the same 3D cartoon style: white mesh upper with pale-blue accents, ordinary tied laces, an oversized extra-thick white foam midsole, and the HOKA wordmark logo clearly readable on the side of the shoe. Its thick foam midsole is visibly crushed and creased, squashed to half its height under the heel. With her other hand she is pulling the insole out of the shoe: the insole is paper-thin and completely flat like a piece of cardboard, with a deep worn footprint pressed into it. No face in frame.",
+  "refs": [
+   "../sciatica_v1/edit/gfx/src_hoka_a.png"
+  ]
+ },
+ {
+  "id": "K_toes",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Top view, looking straight down at a woman's two bare feet resting side by side on patterned cement hotel floor tiles, the feet large in the upper two-thirds of the frame: all the toes are swollen and red and squeezed together, each foot has a big red, inflamed bunion bulging at the big-toe joint, and red lace marks are pressed across the tops of the feet. The hem of a light-blue chambray dress at the top edge of the frame. A pair of white sneakers lies kicked off at the side.",
+  "refs": [
+   "gen2/cs478.png"
+  ]
+ },
+ {
+  "id": "K_foamA",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Clean stylized 3D medical-illustration cutaway on a plain dark teal background, soft studio light. Side-view cutaway of ONE single shoe with ONE foot inside it (one foot only, seen from the side, toes pointing right), standing on a flat grey stone slab. The shoe is the real HOKA Bondi running shoe from the shoe photo reference, drawn in the same 3D cartoon style: white mesh upper with pale-blue accents, ordinary tied laces, an oversized extra-thick white foam midsole, and the HOKA wordmark logo clearly readable on the side of the shoe. The cutaway shows the inside of the sole: a very thick, tall, soft white foam cushion under the whole foot, at its full height, with the arch of the foot resting high. The shoe and foot are large in the upper two-thirds of the frame. No text other than the HOKA logo on the shoe.",
+  "refs": [
+   "../sciatica_v1/edit/gfx/src_hoka_a.png"
+  ]
+ },
+ {
+  "id": "K_foamB",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Edit the reference image. Keep the same shoe upper, the same foot with bones, the same angle, the same teal background and stone slab. Change only the sole: the thick white foam midsole is now crushed completely flat, only one quarter of its original height, a thin squashed wafer bulging out at the sides like a flattened marshmallow, with crease lines. Because the sole is so thin, the whole foot and shoe upper sit much lower, close to the stone slab. No text other than the HOKA logo on the shoe.",
+  "refs": [
+   "gen2/K_foamA.png"
+  ]
+ },
+ {
+  "id": "K_pound2",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "The same shoe, foot, cutaway style and dark teal background as the reference image, now standing on large rounded cobblestones: the foam cushion is squashed completely flat, the arch of the foot has collapsed flat and glows orange, the heel bone glows red, and sharp red shock lines shoot up from the cobblestone into the heel. The heel and arch are large in the upper two-thirds of the frame. No text, no letters.",
+  "refs": [
+   "gen2/K_foamB.png"
+  ]
+ },
+ {
+  "id": "K_toebox",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Top view, looking straight down at a woman's two feet wearing a pair of the exact shoe from the product photo reference (burgundy stretch-knit sock-style slip-on sneaker, black elastic bungee laces with a round toggle, a small burgundy pull loop at the heel, black square-dot pattern on the side, thick white curved rocker midsole with a wavy side profile, black lug outsole), kept faithful in shape and colour, rendered in the same 3D style, standing side by side on patterned cement hotel floor tiles. The shoes fill the upper two-thirds of the frame at natural size and the wide, rounded, roomy toe box of each shoe is the focus, the knit smooth and relaxed. The hem of a light-blue chambray dress at the top edge of the frame.",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png",
+   "gen2/cs478.png"
+  ]
+ },
+ {
+  "id": "K_dancing",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Barcelona, Pla\u00e7a Reial at night under warm amber lanterns and palm trees, arcades behind: Rosie (from the character sheet: 62, wavy shoulder-length chestnut hair with silver streaks and a small hair clip, round rosy cheeks, light-blue chambray knee-length shirt dress with a thin tan belt) dances joyfully in the middle of the square, mid-step with one foot lifted and her arms out, dress swirling, laughing, her whole body visible from head to shoes. On her feet, clearly visible: the exact shoe from the product photo reference (burgundy stretch-knit sock-style slip-on sneaker, black elastic bungee laces with a round toggle, a small burgundy pull loop at the heel, black square-dot pattern on the side, thick white curved rocker midsole with a wavy side profile, black lug outsole), kept faithful in shape and colour, rendered in the same 3D style. her husband Hal (from the character sheet: 66, tall and lean, short silver hair, trimmed silver beard, cream short-sleeved shirt with thin terracotta stripes, olive chinos, tan loafers) stands a step behind her at the right, clapping along and beaming, beside a street guitarist playing on a stool. Stone paving below.",
+  "refs": [
+   "gen2/cs478.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_feet2",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Low close-up at ground level on the stone paving of a lantern-lit Barcelona square at night: a woman's feet in the exact shoe from the product photo reference (burgundy stretch-knit sock-style slip-on sneaker, black elastic bungee laces with a round toggle, a small burgundy pull loop at the heel, black square-dot pattern on the side, thick white curved rocker midsole with a wavy side profile, black lug outsole), kept faithful in shape and colour, rendered in the same 3D style and, close beside them, a man's tan leather loafers below olive-green chino trouser legs, dancing close together, mid-step; the hem of a light-blue chambray dress swirling above; warm amber bokeh lights behind. No faces. The shoes are in the upper half of the frame.",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_guarantee",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No other text, no watermarks. A caf\u00e9 table in Pla\u00e7a Reial at night, warm lanterns and festive string lights behind: Rosie (from the character sheet: 62, wavy shoulder-length chestnut hair with silver streaks and a small hair clip, round rosy cheeks, light-blue chambray knee-length shirt dress with a thin tan belt) sits at the table smiling at the camera and holds up, in both hands, a cream paper certificate with an ornate border and a gold seal. The certificate reads in large clear letters exactly: \"30-DAY MONEY-BACK GUARANTEE\". On the table in front of her, an open shoe box with a pair of the exact shoe from the product photo reference (burgundy stretch-knit sock-style slip-on sneaker, black elastic bungee laces with a round toggle, a small burgundy pull loop at the heel, black square-dot pattern on the side, thick white curved rocker midsole with a wavy side profile, black lug outsole), kept faithful in shape and colour, rendered in the same 3D style. The certificate is in the upper half of the frame.",
+  "refs": [
+   "gen2/cs478.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_hsa",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No other text, no watermarks. Close-up on a caf\u00e9 table at night with warm lantern bokeh behind: a woman's hand holds a benefits card flat toward the camera in the upper half of the frame. The card is a clean teal-and-white health benefits card design with a small medical cross icon and the words exactly: \"HSA / FSA\" and below them \"ELIGIBLE\". There are no numbers on the card. Beside the hand on the table stands one the exact shoe from the product photo reference (burgundy stretch-knit sock-style slip-on sneaker, black elastic bungee laces with a round toggle, a small burgundy pull loop at the heel, black square-dot pattern on the side, thick white curved rocker midsole with a wavy side profile, black lug outsole), kept faithful in shape and colour, rendered in the same 3D style. No face in frame.",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_h3wait",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text or logos other than the HOKA logo on the shoe, no watermarks. Wide two-shot in a sunlit Barcelona hotel room with patterned cement floor tiles, a white bed, an open suitcase, and a balcony door showing terracotta rooftops and church spires in morning light: Rosie (from the character sheet: 62, wavy shoulder-length chestnut hair with silver streaks and a small hair clip, round rosy cheeks, light-blue chambray knee-length shirt dress with a thin tan belt) sits on the edge of the bed in the upper part of the frame with her hands folded in her lap, in white ankle socks with no shoes on, waiting, looking down with a guilty, tender face at her husband Hal (from the character sheet: 66, tall and lean, short silver hair, trimmed silver beard, cream short-sleeved shirt with thin terracotta stripes, olive chinos, tan loafers), who is lowering himself stiffly onto one knee on the tile floor in front of her, one hand on the bed frame, wincing, holding her pair of shoes in his other hand: the real HOKA Bondi running shoe from the shoe photo reference, drawn in the same 3D cartoon style: white mesh upper with pale-blue accents, ordinary tied laces, an oversized extra-thick white foam midsole, and the HOKA wordmark logo clearly readable on the side of the shoe.",
+  "refs": [
+   "gen2/cs478.png",
+   "../sciatica_v1/edit/gfx/src_hoka_a.png"
+  ]
+ }
+]

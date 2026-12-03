@@ -1,0 +1,61 @@
+[
+ {
+  "id": "K_burn3",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "refs": [
+   "../sciatica_v1/edit/gfx/src_hoka_a.png"
+  ],
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text or logos other than the HOKA logo on the shoe, no watermarks. Extreme low-angle close-up at street level on big uneven rounded cobblestones in a medieval stone alley in Barcelona: one foot in a white ankle sock wearing a shoe, seen side-on, its heel coming down on a stone. The shoe is the real HOKA Bondi running shoe from the shoe photo reference, drawn in the same 3D cartoon style: white mesh upper with pale-blue accents, ordinary tied laces, an oversized extra-thick white foam midsole, and the HOKA wordmark logo clearly readable on the side of the shoe. The thick foam under the heel is squashed thin, and small cartoon orange flames flicker from the heel. A light-blue chambray dress hem above, old stone walls blurred behind. The shoe is in the upper half of the frame."
+ },
+ {
+  "id": "K_lace2",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "refs": [
+   "../sciatica_v1/edit/gfx/src_hoka_a.png",
+   "gen2/cs478.png"
+  ],
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic Mediterranean lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text or logos other than the HOKA logo on the shoe, no watermarks. Close-up at floor level in a hotel room with patterned cement tiles: an older man's hands (cream shirt cuffs with thin terracotta stripes, a wedding ring) tying a bow on the laces of a shoe worn on a woman's slightly swollen foot in a white ankle sock, seen side-on. The shoe is the real HOKA Bondi running shoe from the shoe photo reference, drawn in the same 3D cartoon style: white mesh upper with pale-blue accents, ordinary tied laces, an oversized extra-thick white foam midsole, and the HOKA wordmark logo clearly readable on the side of the shoe. His bent knee in olive-green chinos rests on the tile beside it. No faces in frame. The shoe sits in the upper half of the frame."
+ },
+ {
+  "id": "K_arch2",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "refs": [
+   "gen2/K_foamA.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ],
+  "prompt": "The same clean cutaway illustration style, dark teal background, grey stone slab, lighting and framing as the first reference image, but the shoe is now the exact shoe from the product photo reference (burgundy stretch-knit sock-style slip-on sneaker, black elastic bungee laces with a round toggle, a small burgundy pull loop at the heel, black square-dot pattern on the side, thick white curved rocker midsole with a wavy side profile, black lug outsole), kept faithful in shape and colour, rendered in the same 3D style (the second reference image). Side-view cutaway of ONE single shoe with ONE foot inside it (one foot only, seen from the side, toes pointing right). The cutaway shows the inside of the sole: a firm, contoured teal arch-support layer that rises under the arch of the foot and holds it up high, with a thick white cushion under the heel. The foot bones are well aligned and glow a calm soft blue. No text, no letters."
+ },
+ {
+  "id": "V_burn3",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_burn3",
+  "prompt": "The shoe presses down on the cobblestone in one slow painful step and lifts a little. The small flames at the heel flicker steadily and stay small the whole time. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, locked-off camera with no camera movement, no on-screen text changes, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_lace2",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_lace2",
+  "prompt": "The hands pull both lace loops tight into a bow and pat the shoe gently. The foot shifts a little. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, locked-off camera with no camera movement, no on-screen text changes, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_arch2",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_arch2",
+  "prompt": "The foot presses down with full body weight in a slow step. The teal arch-support layer keeps its curved shape and does not flatten at all, holding the arch of the foot up. A soft blue ripple spreads through the heel cushion and fades. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, locked-off camera with no camera movement, no on-screen text changes, no subtitles, quiet ambient sound only, no speech, no voices."
+ }
+]
