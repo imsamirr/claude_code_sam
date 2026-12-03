@@ -128,3 +128,26 @@ Changes since 11-11: COM374 plus-size dropped below the bar (1.18); COM204 shoe 
 | 11 | COM336 | $4.9k · 1.38 · $69 | — |
 
 **Read:** the 11-26 plan (LF15–LF24) matches this ranking: travel ×1, plus-size Disney ×1, nurse ×2, Disney test ×1, teacher ×1, plus 4 net-new. New signal: COM55's senior "expert – doctor" iteration qualifies (doctor characters are allowed since 11-18), so a doctor-reversal concept goes into the next batch.
+
+## Refresh 2026-12-03 (`atria_pull.py longform --transcribe`, window 2026-09-04 to 2026-12-02, prospecting baseline ROAS 1.40; 11 of 57 families qualify at ≥ $3k and ≥ 1.33)
+
+| Rank | Family | Spend · ROAS · CPA | Angle |
+|---|---|---|---|
+| 1 | Kyro369v2 hook2 (+ COM211 Disney cut) | $70.9k · 1.34 · $73 | Travel shoe test (Europe/Disney) |
+| 2 | Aubrey "Don't waste money" UGC HOOK 03 | $24.9k · 1.47 · $69 | Nurse: running shoe vs standing job |
+| 3 | COM320_HO1 (avatar) | $19.7k · 1.53 · $64 | Disney 7-shoe test |
+| 4 | NH3 GeneralOverweightParkDay Hook2 | $19.2k · 1.50 · $68 | Plus-size park day |
+| 5 | COM225 Kyro390 Spanish | $15.8k · 1.67 · $59 | Nurse scoreboard (Spanish) |
+| 6 | **COM284_HO1** | **$14.9k · 2.18 · $47** | Plus-size Disney (still the most efficient; ROAS down from 2.58 as spend rose 40%) |
+| 7 | Kyro390v1_H5 (Nurse Page) | $13.5k · 1.72 · $59 | Nurse testimonial |
+| 8 | COM55 Senior general foot pain (expert-doctor iteration) | $11.8k · 1.39 · $65 | Senior / general foot pain, doctor expert |
+| 9 | NurseNotRunners Hook1 | $14.9k · 1.57 · $65 | Nurse: not runners |
+| 10 | COM336 | $8.2k · 1.35 · $70 | — |
+| 13 | COM408_HO1 (HSA/FSA page) | $4.3k · 1.62 · $106 | HSA/FSA (new qualifier; CPA is high) |
+
+**Read:**
+- The 12-03 plan (LF25–LF34) still matches the ranking: travel ×1 (LF25), plus-size park ×1 (LF26), nurse ×1 (LF27), Disney test ×1 (LF28), senior doctor-expert ×1 (LF29), teacher ×1 (LF30).
+- **Teacher fell just under the bar:** TeacherTested Hook2 is $5.7k · 1.31 in this window (bar 1.33). LF30 stays as planned because the miss is 0.02 and the smaller teacher cuts are above baseline (COM174 $2.2k · 1.83; Teacher Hook1 $1.0k · 1.64), but if it misses again on 12-10, swap the teacher slot for a second plus-size park iteration (NH3 and COM284 together are now $34k).
+- **COM55 (senior, doctor expert) grew from $7.0k to $11.8k** at 1.39: the doctor-expert slot (LF29) is earning its place.
+- **Long-form statics:** only LF03 shows spend in the top-50 window ($1.6k · 1.05, 20 purchases, images A/C/D). No LF15–LF24 ad names appear yet, so witness vs self cannot be compared this week, and LF34's long cut uses LF15 (the witness model on the biggest angle) rather than a data-picked body.
+- No new transcriptions were needed (all qualifying videos were cached).

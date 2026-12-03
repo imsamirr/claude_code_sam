@@ -1,56 +1,58 @@
 family,qualifies,score,spend,roas,cpa,purchases,n_ads,format,has_transcript,lead_ad
-1,True,71109,73695,1.34,73.18,1007,2,VIDEO,True,TOFv1_HF7 | Kyro369v2 hook2 – Copy
-2,True,22734,21590,1.46,70.32,307,1,VIDEO,True,TOFv1_HF2 | 807_Aubrey_New UGC_Ortho_Stretch_Shoe_Don’t Waste Spent Money_9X16 HOOK 03
-3,True,21514,19533,1.53,64.25,304,1,VIDEO,True,TOFV1_JW1 | COM320_HO1 (avatar)
-7,True,19421,10460,2.58,40.39,259,1,VIDEO,True,TOFV1_KW1 | COM284_HO1
-4,True,16238,14779,1.53,67.79,218,1,VIDEO,True,TOFV1_NH3 | OCTWK4_VID4_JACK_GeneralOverweightParkDay_Hook2
-5,True,15581,12702,1.7,60.48,210,1,VIDEO,False,INT_05.28.26_Nurse Page_Kyro390v1_H5
-6,True,15562,12020,1.8,53.66,224,1,VIDEO,True,TOFV1_HI16 | Nurse | COM225_Kyro390 - Iteration - Spanish Version_Ortho_Everyday User_No Offer_AI_Iteration_Expert - Doctor_Jed_Julieta_H2
-8,True,15334,13965,1.53,66.5,210,2,VIDEO,True,JULYWK3_VID1_JACK_NurseNotRunners_Hook1
-9,True,8223,7755,1.47,76.03,102,1,VIDEO,True,TOFV1_HL60 | AUGWK1_VID2_JACK_TeacherTested_Hook2
-10,True,7371,6974,1.47,62.27,112,1,VIDEO,True,INT_07.03.26_General Foot Pain Page_COM55_TOFv5_AR20 - Senior - 929 Iteration 2_Iteration_Ever green_AI+ExistingFootage_Iteration_Expert - Doctor_Louella_Julieta_IT4_v1
-12,True,4853,4886,1.38,68.81,71,1,VIDEO,True,TOFV1_NJ1 | COM336
-11,False,8876,10461,1.18,83.02,126,2,VIDEO,True,TOFV1_MZ1 | COM374_HO2 (fix)
-14,False,4354,5034,1.2,91.52,55,2,VIDEO,True,TOFV1_HJ27 | JULYWK2_VID1_JACK_Teacher_Hook1
-15,False,3782,2961,1.77,63.0,47,1,VIDEO,True,TOFV1_HZ1 | COM204_Shoe ranking feet only_Ortho_Nurse_No Offer_AI_Iteration_Nurse_Jed_Samir_H1
-13,False,3671,4044,1.26,76.3,53,1,VIDEO,True,TOFV1_MO2 | OCTWK3_VID2_JACK_TravelRetiree_Hook1
-22,False,2833,2157,1.83,58.29,37,1,VIDEO,True,COM174_Kyro362Teacher_Ortho_Teacher_No Offer_Mash-Up_Iteration_Teacher_Aby_Samir_H1 – Copy
-18,False,2824,2473,1.59,103.04,24,1,VIDEO,True,TOFV1_OL2_1 | COM408_HO1 | https://comfortorthowear.com/pages/flexible-spending-hsa-fsa-account
-16,False,2450,2922,1.16,81.18,36,1,VIDEO,True,TOFV1_LR2 | COM316_Hokas and Brooks the worst shoes for work_Spanish
-20,False,2321,2406,1.34,75.2,32,1,VIDEO,False,TOFV1_LZ1 | COM338_Husband tired of nurse wife complaining about foot pain drama_Ortho_Nurse_No Offer_AI_Net New_Nurse_Zirian_Samir_V2
-23,False,2245,2652,1.18,77.99,34,2,IMAGE,False,Task158_DesignedNeuropathy_FeatureCallout_Samir - Comfort Shoes Listicle – Copy
-19,False,2226,2431,1.27,86.83,28,1,VIDEO,True,TOFv1_HF5 | INT_07.03.26_Teacher Page_COM51_Teachers Iteration_Teachers_No Offer_AI+ExistingFootage_Net New_Teachers and Nurses__Julieta_H1
-17,False,2155,2824,1.06,97.37,29,1,VIDEO,True,TOFV1_LI1 | COM296_Nurse wants to quit drama ad_Ortho_Nurse_No Offer_AI_Net New_Nurse_Zirian_Samir_V1
-25,False,1976,2078,1.32,90.35,23,1,VIDEO,True,TOFV1_OR3 | COM406_H1
-26,False,1972,1360,2.02,54.4,25,1,VIDEO,True,TOFv1_HO1 | pages/the-9-best-shoes-for-nurses-and-healthcare-workers-tested-across-480-hours-of-hospital-shifts | INT_07.08.26_Evergreen Listicle Page_COM51_Teachers Iteration_Teachers_No Offer_AI+ExistingFootage_Net New_Teachers and Nurses__Julieta_H3
-24,False,1953,2095,1.3,80.57,26,1,VIDEO,True,TOFV1_NL1 | COM376_HO1 | https://comfortorthowear.com/pages/the-5-best-shoes-for-disney
-21,False,1888,2265,1.16,78.1,29,1,VIDEO,True,TOFV1_MI3 | COM337_HO3
-37,False,1684,655,3.57,38.55,17,1,IMAGE,False,INT_07.03.26_Comfort Shoes PDP_COM111_Tweet_Pains_Ever green_Statics_Net New_Everyday User_Real_Julieta_V2
-27,False,1337,1318,1.41,73.23,18,1,VIDEO,True,TOFV1_HN1 | INT_07.09.26_Nurse Page_H2_COM121_K189 Iteration_Nurse_Ever green_Mash-Up_Iteration_Nurse_Zirian_Samir_V2 – Copy 2
-29,False,1044,1143,1.27,71.45,16,1,VIDEO,False,TOFV1_LX1 | COM322_HO1 (fix)
-30,False,1014,973,1.45,69.51,14,1,VIDEO,False,TOFV1_MC2 | COM339_HO2
-31,False,982,938,1.46,72.13,13,1,VIDEO,True,TOFV1_LB3 | COM295_HO2 (fix)
-28,False,783,1186,0.92,107.8,11,1,VIDEO,False,TOFV1_NS1 | COM362_COM296_Nurse wants to quit drama_SPANISH_Ortho_Nurse__AI_Iteration_Nurse_Anas_Mica_V1
-36,False,771,710,1.51,70.99,10,1,VIDEO,True,RD_07.08.26_Travel Page_Testimonial_18000 Steps Cobblestone_V1 – Copy
-43,False,710,543,1.82,54.26,10,1,VIDEO,False,RD_07.02.26_Senior Page_Side by Side_Podiatrist Rates Safest Shoes for Seniors_10_T004_H1 – Copy 2
-34,False,704,838,1.17,83.76,10,1,VIDEO,False,TOFV1_OU2 | COM404_HO4 (fix)
-54,False,654,417,2.18,52.11,8,1,VIDEO,True,TOFV1_JW2 | Com255 Hk3
-32,False,650,913,0.99,130.38,7,1,VIDEO,False,TOFV1_KP1 | COM275_HO2
-39,False,638,652,1.36,72.45,9,1,VIDEO,False,TOFV1_NP1 | COM297_HO3_NoBFCMBanner.mp4
-42,False,583,555,1.46,69.38,8,1,VIDEO,False,TOFv1_HO53 | INT_06.19.26_Nurse Page_COM57_Text Video Format_Nurse_Ever green_Mash-Up_Net New_Nurse_Jed_Samir_H2 – Copy 2
-38,False,544,653,1.16,93.28,7,1,IMAGE,False,INT_07.03.26_Nurse Page_COM110_On Feet_Pains_Ever green_Statics_Net New_Everyday User_Real_Julieta_V4 – Copy 2
-47,False,511,468,1.52,66.82,7,1,VIDEO,False,TOFV1_NK1 | COM367_HO2 (fix)
-45,False,504,497,1.41,71.06,7,1,VIDEO,True,TOFV1_LF1 | COM288_HO3 (fix again)
-50,False,491,452,1.51,75.33,6,1,VIDEO,False,TOFV1_IW1 | COM219_1
-55,False,467,403,1.61,67.1,6,1,VIDEO,True,TOFV1_JB2 | COM227_COM121_K189 - Iteration_Ortho_Nurse_No Offer_Mash-Up_Iteration_Expert - Doctor_Jed_Samir_H1
-35,False,444,812,0.76,135.41,6,1,VIDEO,False,TOFV1_LP3 | COM335_HO3 (fix)
-40,False,442,589,1.04,98.2,6,1,VIDEO,False,TOFV1_OS1 | COM315_Doctor Recommends Against Hokas and Skechers_Spanish_Ortho_Nurse_No Offer_AI+ExistingFootage_Iteration_Nurse_Anas_Mica_V1 (1)
-51,False,412,440,1.3,62.82,7,1,VIDEO,False,TOFV1_HL58 | AUGWK1_VID1_JACK_TeacherTested_Hook2
-44,False,330,506,0.91,126.42,4,1,VIDEO,False,TOFV1_NM1 | H2_COM364_Doctor rating shoes at Disney_Ortho_Disney__AI_Iteration_Travel__Mica_V2 | https://comfortorthowear.com/pages/the-5-best-shoes-for-disney
-48,False,321,456,0.98,151.98,3,1,VIDEO,False,TOFV1_LQ3 | COM319_HO3 (fix)
-33,False,317,843,0.52,210.77,4,1,VIDEO,False,TOFV1_ME3 | COM342_HO2
-41,False,301,560,0.75,140.02,4,1,VIDEO,False,TOFV1_OA1 | COM365_Hook 2
-52,False,283,425,0.92,141.82,3,1,VIDEO,False,TOFV1_HL59 | AUGWK1_VID2_JACK_TeacherTested_Hook1
-49,False,240,455,0.73,113.81,4,1,VIDEO,False,TOFV1_MM1 | OCTWK3_VID4_JACK_NeuropathyStoppedBuying_Hook2
-53,False,219,423,0.72,105.79,4,1,VIDEO,False,TOFV1_MB1 | COM303_V2
-46,False,195,470,0.58,234.95,2,1,VIDEO,False,TOFV1_KC1 | COM257_Can shoes help with neuropathy_Ortho_Neuropathy_No Offer_AI+ExistingFootage_Net New_Foot Pain_Jed_Samir_H1
+1,True,67839,70907,1.34,72.8,974,2,VIDEO,True,TOFv1_HF7 | Kyro369v2 hook2 – Copy
+2,True,26230,24922,1.47,69.23,360,1,VIDEO,True,TOFv1_HF2 | 807_Aubrey_New UGC_Ortho_Stretch_Shoe_Don’t Waste Spent Money_9X16 HOOK 03
+6,True,23183,14867,2.18,47.05,316,1,VIDEO,True,TOFV1_KW1 | COM284_HO1
+3,True,21541,19655,1.53,64.23,306,1,VIDEO,True,TOFV1_JW1 | COM320_HO1 (avatar)
+4,True,20634,19211,1.5,68.37,281,1,VIDEO,True,TOFV1_NH3 | OCTWK4_VID4_JACK_GeneralOverweightParkDay_Hook2
+5,True,18849,15810,1.67,58.56,270,1,VIDEO,True,TOFV1_HI16 | Nurse | COM225_Kyro390 - Iteration - Spanish Version_Ortho_Everyday User_No Offer_AI_Iteration_Expert - Doctor_Jed_Julieta_H2
+9,True,16761,14943,1.57,65.26,229,2,VIDEO,True,JULYWK3_VID1_JACK_NurseNotRunners_Hook1
+7,True,16704,13548,1.72,59.42,228,1,VIDEO,False,INT_05.28.26_Nurse Page_Kyro390v1_H5
+8,True,11762,11834,1.39,65.02,182,1,VIDEO,True,INT_07.03.26_General Foot Pain Page_COM55_TOFv5_AR20 - Senior - 929 Iteration 2_Iteration_Ever green_AI+ExistingFootage_Iteration_Expert - Doctor_Louella_Julieta_IT4_v1
+10,True,7896,8192,1.35,70.02,117,1,VIDEO,True,TOFV1_NJ1 | COM336
+13,True,4939,4257,1.62,106.42,40,1,VIDEO,True,TOFV1_OL2_1 | COM408_HO1 | https://comfortorthowear.com/pages/flexible-spending-hsa-fsa-account
+12,False,8819,10461,1.18,83.02,126,2,VIDEO,True,TOFV1_MZ1 | COM374_HO2 (fix)
+11,False,5384,5734,1.31,83.1,69,1,VIDEO,True,TOFV1_HL60 | AUGWK1_VID2_JACK_TeacherTested_Hook2
+14,False,3648,4044,1.26,76.3,53,1,VIDEO,True,TOFV1_MO2 | OCTWK3_VID2_JACK_TravelRetiree_Hook1
+18,False,3134,2415,1.81,63.55,38,1,VIDEO,True,TOFV1_HZ1 | COM204_Shoe ranking feet only_Ortho_Nurse_No Offer_AI_Iteration_Nurse_Jed_Samir_H1
+17,False,2834,2785,1.42,66.32,42,1,IMAGE,False,Task158_DesignedNeuropathy_FeatureCallout_Samir - Comfort Shoes Listicle – Copy
+21,False,2815,2157,1.83,58.29,37,1,VIDEO,True,COM174_Kyro362Teacher_Ortho_Teacher_No Offer_Mash-Up_Iteration_Teacher_Aby_Samir_H1 – Copy
+15,False,2434,2922,1.16,81.18,36,1,VIDEO,True,TOFV1_LR2 | COM316_Hokas and Brooks the worst shoes for work_Spanish
+19,False,2306,2406,1.34,75.2,32,1,VIDEO,False,TOFV1_LZ1 | COM338_Husband tired of nurse wife complaining about foot pain drama_Ortho_Nurse_No Offer_AI_Net New_Nurse_Zirian_Samir_V2
+16,False,2142,2824,1.06,97.37,29,1,VIDEO,True,TOFV1_LI1 | COM296_Nurse wants to quit drama ad_Ortho_Nurse_No Offer_AI_Net New_Nurse_Zirian_Samir_V1
+22,False,2069,2139,1.35,73.76,29,1,VIDEO,False,TOFV1_PK1 | COM423_HO1
+24,False,1963,2078,1.32,90.35,23,1,VIDEO,True,TOFV1_OR3 | COM406_H1
+27,False,1959,1360,2.02,54.4,25,1,VIDEO,True,TOFv1_HO1 | pages/the-9-best-shoes-for-nurses-and-healthcare-workers-tested-across-480-hours-of-hospital-shifts | INT_07.08.26_Evergreen Listicle Page_COM51_Teachers Iteration_Teachers_No Offer_AI+ExistingFootage_Net New_Teachers and Nurses__Julieta_H3
+23,False,1940,2095,1.3,80.58,26,1,VIDEO,True,TOFV1_NL1 | COM376_HO1 | https://comfortorthowear.com/pages/the-5-best-shoes-for-disney
+20,False,1876,2265,1.16,78.1,29,1,VIDEO,True,TOFV1_MI3 | COM337_HO3
+30,False,1695,1111,2.13,52.92,21,1,VIDEO,False,COM320_HO1 (avatar)
+42,False,1548,589,3.68,36.81,16,1,IMAGE,False,INT_07.03.26_Comfort Shoes PDP_COM111_Tweet_Pains_Ever green_Statics_Net New_Everyday User_Real_Julieta_V2
+26,False,1462,1574,1.3,82.84,19,1,VIDEO,True,TOFv1_HF5 | INT_07.03.26_Teacher Page_COM51_Teachers Iteration_Teachers_No Offer_AI+ExistingFootage_Net New_Teachers and Nurses__Julieta_H1
+25,False,1229,1629,1.05,81.47,20,1,IMAGE,False,TOFV1_OF10 | LF03_C LF03_A_v2  LF03_D  Task-#224.
+31,False,1177,1002,1.64,71.56,14,1,VIDEO,True,JULYWK2_VID1_JACK_Teacher_Hook1
+29,False,1038,1143,1.27,71.45,16,1,VIDEO,False,TOFV1_LX1 | COM322_HO1 (fix)
+32,False,1007,973,1.45,69.51,14,1,VIDEO,False,TOFV1_MC2 | COM339_HO2
+33,False,976,938,1.46,72.13,13,1,VIDEO,True,TOFV1_LB3 | COM295_HO2 (fix)
+28,False,778,1186,0.92,107.8,11,1,VIDEO,False,TOFV1_NS1 | COM362_COM296_Nurse wants to quit drama_SPANISH_Ortho_Nurse__AI_Iteration_Nurse_Anas_Mica_V1
+38,False,766,710,1.51,70.99,10,1,VIDEO,True,RD_07.08.26_Travel Page_Testimonial_18000 Steps Cobblestone_V1 – Copy
+46,False,705,543,1.82,54.26,10,1,VIDEO,False,RD_07.02.26_Senior Page_Side by Side_Podiatrist Rates Safest Shoes for Seniors_10_T004_H1 – Copy 2
+36,False,700,838,1.17,83.76,10,1,VIDEO,True,TOFV1_OU2 | COM404_HO4 (fix)
+45,False,656,551,1.66,68.86,8,1,VIDEO,True,TOFV1_HN1 | INT_07.09.26_Nurse Page_H2_COM121_K189 Iteration_Nurse_Ever green_Mash-Up_Iteration_Nurse_Zirian_Samir_V2 – Copy 2
+34,False,646,913,0.99,130.38,7,1,VIDEO,False,TOFV1_KP1 | COM275_HO2
+40,False,634,652,1.36,72.45,9,1,VIDEO,False,TOFV1_NP1 | COM297_HO3_NoBFCMBanner.mp4
+44,False,579,555,1.46,69.38,8,1,VIDEO,False,TOFv1_HO53 | INT_06.19.26_Nurse Page_COM57_Text Video Format_Nurse_Ever green_Mash-Up_Net New_Nurse_Jed_Samir_H2 – Copy 2
+39,False,540,653,1.16,93.28,7,1,IMAGE,False,INT_07.03.26_Nurse Page_COM110_On Feet_Pains_Ever green_Statics_Net New_Everyday User_Real_Julieta_V4 – Copy 2
+51,False,507,468,1.52,66.82,7,1,VIDEO,False,TOFV1_NK1 | COM367_HO2 (fix)
+48,False,501,497,1.41,71.06,7,1,VIDEO,True,TOFV1_LF1 | COM288_HO3 (fix again)
+54,False,488,452,1.51,75.33,6,1,VIDEO,False,TOFV1_IW1 | COM219_1
+37,False,441,812,0.76,135.41,6,1,VIDEO,False,TOFV1_LP3 | COM335_HO3 (fix)
+41,False,439,589,1.04,98.2,6,1,VIDEO,False,TOFV1_OS1 | COM315_Doctor Recommends Against Hokas and Skechers_Spanish_Ortho_Nurse_No Offer_AI+ExistingFootage_Iteration_Nurse_Anas_Mica_V1 (1)
+50,False,411,468,1.23,77.99,6,1,VIDEO,False,COM423_HO1
+55,False,410,440,1.3,62.82,7,1,VIDEO,True,TOFV1_HL58 | AUGWK1_VID1_JACK_TeacherTested_Hook2
+47,False,328,506,0.91,126.42,4,1,VIDEO,False,TOFV1_NM1 | H2_COM364_Doctor rating shoes at Disney_Ortho_Disney__AI_Iteration_Travel__Mica_V2 | https://comfortorthowear.com/pages/the-5-best-shoes-for-disney
+52,False,319,456,0.98,151.98,3,1,VIDEO,False,TOFV1_LQ3 | COM319_HO3 (fix)
+35,False,315,843,0.52,210.77,4,1,VIDEO,False,TOFV1_ME3 | COM342_HO2
+43,False,299,560,0.75,140.02,4,1,VIDEO,False,TOFV1_OA1 | COM365_Hook 2
+56,False,281,425,0.92,141.82,3,1,VIDEO,False,TOFV1_HL59 | AUGWK1_VID2_JACK_TeacherTested_Hook1
+53,False,238,455,0.73,113.81,4,1,VIDEO,False,TOFV1_MM1 | OCTWK3_VID4_JACK_NeuropathyStoppedBuying_Hook2
+57,False,217,423,0.72,105.79,4,1,VIDEO,False,TOFV1_MB1 | COM303_V2
+49,False,193,470,0.58,234.95,2,1,VIDEO,False,TOFV1_KC1 | COM257_Can shoes help with neuropathy_Ortho_Neuropathy_No Offer_AI+ExistingFootage_Net New_Foot Pain_Jed_Samir_H1

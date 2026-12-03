@@ -306,3 +306,115 @@ Each angle avoids the five used angles: the nurses' 12-hour shift with running s
 2. **Hiding to rest** (the utility closet, and the shopper who complained about staff complaining). Pain that has to stay invisible on the floor during the holiday rush.
 3. **"Coworkers have plans after the shift; I go home and walk stiff."** A comparison structure that pairs with the outlier-coworker format.
 4. **One pair for the whole trip** (Christmas markets, Europe). Packing anxiety as the story opener.
+
+## 2026-12-03 update
+
+**Access:** StefanBrain's `reddit_search` and `reddit_thread` (Apify backend) worked; I ran 22 searches. WebSearch with `site:reddit.com` returned no Reddit pages on three tries (only Fodor's, Rick Steves and AARP), so it added one non-Reddit quote, marked below. Quotes are copied from post bodies or titles; `reddit_thread` returned comments for only one of five threads, so comment sections are mostly unread. Verify each quote on the page before using it verbatim. Ages are often not the target age (many posters are in their 20s and 30s); the notes say so.
+
+### 1. Friend auditing shoes for a European Christmas-market trip
+- "Our last trip through Europe 2 years ago (Prague, Vienna, Budapest, Dubrovnik) pretty much ruined my feet/legs due to the cobblestones. My shoes were too flexible I think (Skechers boat shoes & go walk) … wide feet that swell even more with travelling!" ([r/travel](https://www.reddit.com/r/travel/comments/17opt0c/best_shoes_for_cobblestones/))
+  - **Moment:** the last trip is the reason for the audit. She names the shoes that failed.
+- "Silly American here - going to first Christmas markets in Germany this December. I'm torn on which two shoes to bring (wearing one on plane and another in luggage). I've seen some people wearing sneakers at Christmas markets and others wearing snow boots. I need help deciding!" ([r/travel](https://www.reddit.com/r/travel/comments/1gj0y69/shoes_for_christmas_markets/))
+- "I am planning to go to the Germany Christmas markets and Amsterdam … I have read mixed reviews on what shoes to wear when visiting … I am traveling with 2 other women and we're going to take trains with our luggage between Munich and Nuremberg" (2026-10-13) ([r/travel](https://www.reddit.com/r/travel/comments/1x4zge2/christmas_markets_shoe_rec_and_luggage_recs/))
+  - **Moment:** three women, trains between market towns, one of them doing the shoe research for the group.
+- "I've spent so long researching I now feel overwhelmed with choices!" (same HerOneBag post quoted on 11-26) ([r/HerOneBag](https://www.reddit.com/r/HerOneBag/comments/1n7570l/boots_recommendations_for_lots_of_walking_at/))
+- Title only: "I almost always get cold feet during Christmas markets" ([r/Raynauds](https://www.reddit.com/r/Raynauds/comments/zj2j0g/i_almost_always_get_cold_feet_during_christmas/))
+  - **Caution:** cold is a real part of the scene, and a knit shoe is not a winter boot. The story can show thick socks; it should not suggest warmth or waterproofing.
+
+### 2. Sitting out at a theme park ("holding the spot", bench)
+- "one of the hardest parts is navigating my incredible foot pain while at the parks. I soldier through it, but it puts a bit of a cloud over our day as I anticipate it's rapid arrival." ([r/WaltDisneyWorld](https://www.reddit.com/r/WaltDisneyWorld/comments/1b6lqit/foot_pain_hot_feet_at_parks_what_is_your_hackbest/))
+  - **Moment:** the dread arrives before the pain does.
+- "instead of starting from our normal pain-free baseline we started Day 2 with sore feet and definitely had less stamina … the long-term standing for lines and fireworks seem to be a killer." (2026-09-22) ([r/DisneyPlanning](https://www.reddit.com/r/DisneyPlanning/comments/1wmx1gt/sore_feet_tips/))
+- "It actually feels better without shoes on on the hard ground than wearing really high end running shoes … There's so much to love about this place but the state of my body is making it difficult." (155 upvotes, 335 comments, 2026-01-24) ([r/Disneyland](https://www.reddit.com/r/Disneyland/comments/1ql9d2z/anybody_elses_feet_absolutely_killing_them_at/))
+- "I am posting literally from Epcot in the little gift game area after you ride Mission Space … today I am still waddling and it hurts. We have been sitting whenever we can" ([r/WaltDisneyWorld](https://www.reddit.com/r/WaltDisneyWorld/comments/4ket58/feet_and_leg_pain_while_at_parks/))
+  - **Moment:** typing from the place she is sitting while the day goes on.
+- Title: "I even miss how much my feet always hurt after a long day at Disneyland. We always hopped on the train just to sit for awhile" (700 upvotes) ([r/Disneyland](https://www.reddit.com/r/Disneyland/comments/lxxg97/really_missing_the_parks_i_even_miss_how_much_my/))
+- "I don't want to slow anyone down, and also I'm the leader of the group, so I kind of have to be there." ([r/PlantarFasciitis](https://www.reddit.com/r/PlantarFasciitis/comments/10ypa9o/tips_for_getting_through_days_of_lots_of_walking/))
+- Plus-size, about rides not feet: "Getting in line all excited for the ride and then having to do the walk of shame with strangers and my friends watching scared the crap out of me." (393 upvotes) ([r/WaltDisneyWorld](https://www.reddit.com/r/WaltDisneyWorld/comments/14xanpk/im_plus_size_and_rode_cosmic_rewind_here_are_my/)) and "I didn't even think I was so big. I got a little teary when I got back to the car" (247 upvotes) ([r/PlusSize](https://www.reddit.com/r/PlusSize/comments/o8mn84/i_was_kicked_off_a_ride_at_an_amusement_park/))
+  - **Caution:** plus-size park posts are about ride restraints ("walk of shame"), not feet. I found no Reddit post with the exact "holding the spot on the bench" wording. Our own feedback says "I don't feel that they are designed to support heavy women" (11-26), so the story must not tie the shoe to body weight.
+
+### 3. Older night-shift nurses, 12-hour shifts, feet at hour 10
+- "I originally tried Hokas and they worked until about 8 hours into a 12 hour shift and then my knees and feet were killing me … I'm nervous to try out another high dollar shoe because dropping $150+ on a shoe that doesn't work is killing my wallet." (2026-01-12) ([r/nursing](https://www.reddit.com/r/nursing/comments/1qatpvw/long_shifts_sore_feet_help/))
+- "my lower back and feet are screaming after every single shift now. Started wearing compression socks and upgraded my shoes but by hour 11 I'm just dragging." (84 upvotes, 2026-11-21) ([r/nursing](https://www.reddit.com/r/nursing/comments/1y1xhqi/how_do_you_guys_handle_the_physical_toll_of_12s/))
+- "Yesterday was almost 20k steps and close to 200 IV bags. Had my compression socks on too. Still wrecked." (78 upvotes, 2026-09-15) ([r/nursing](https://www.reddit.com/r/nursing/comments/1wgqbg1/how_do_you_recover_your_legs_after_a_12hour_shift/))
+- 58-year-old nurse weighing a night med-surg job: "I am concerned whether I can stand for 12 hours. What is reality for me at this point in my nursing career?" ([r/nursing](https://www.reddit.com/r/nursing/comments/142l4rv/58_year_old_nurse_with_knee_issues_needs_advice/))
+  - **Moment:** the older nurse choosing between the better-paid night 12s and a day job her body can do. Her issue is a knee; don't quote it as foot pain.
+- "'You're not retired?', I asked. 'I can't. I still have a house and mortgage. I can't live off social security'" (LPN in her late 70s, med-surg full time; 1,340 upvotes) ([r/nursing](https://www.reddit.com/r/nursing/comments/1lbbucl/i_met_a_nurse_still_working_in_her_late_70s/))
+- "by the time I get home, my feet feel like bricks." ([r/nursing](https://www.reddit.com/r/nursing/comments/1p4cygi/nurses_foot_fatigue/))
+- Parking: "the parking lot we have to park in is a mile away from the main hospital. They also take $20/month out of our paycheck for parking … I am NOT looking forward to that walk in the dark every morning in the winter." ([r/nursing](https://www.reddit.com/r/nursing/comments/15hosnf/have_to_walk_a_mile_to_work_from_the_parking_lot/))
+  - **Caution:** the parking-garage posts are about distance and safety at 3 a.m., not sore feet. The "walk to the car after the shift" as a foot moment is our inference; it has no verbatim source yet.
+
+### 4. Borrowing someone else's shoes mid-trip
+- Thin on Reddit: borrowed-shoe posts are sibling arguments, not travel. The nearest travel moments:
+- "I saw that my Mom was wearing a pair of new wedge boots with a heel. I said 'are those the best shoes? We're going to be walking a [lot].' She said that she wanted to wear those shoes and she wanted to look nice." (558 upvotes) ([r/AmItheAsshole](https://www.reddit.com/r/AmItheAsshole/comments/enrghn/aita_for_acting_annoyed_that_my_mom_wore/))
+  - **Moment:** the daughter's question at the door, and the mother choosing to look nice. By lunchtime the mother is "tired", not "my feet hurt"; she won't name it.
+- "each time my feet have swelled, significantly enough that I had to purchase a pair of thongs on the first cruise." ([r/Cruise](https://www.reddit.com/r/Cruise/comments/18pifub/how_to_prevent_feet_swelling/))
+  - **Moment:** the emergency replacement pair bought mid-trip, the bought version of borrowing.
+- Not Reddit, from a search summary and unverified: "my 25 year old daughter who I was traveling with, had to borrow them because she had forgot her comfy shoes." ([Fodor's forum](https://www.fodors.com/community/europe/comfy-travel-shoes-81014/page2-printthread/))
+  - Here the daughter borrows the mother's comfortable pair, the reverse of the usual direction.
+
+### 5. Apologizing to a podiatrist / "it's your age"
+- "My next appointment is tomorrow and frankly I am nervous to update him and tell him the shots did not work for me." Same post: "I'm pretty sure he thinks I'm lying or being overdramatic about my pain", and she "reminded him of my occupation (waitress) … on my feet for 6 hrs non stop per day." ([r/PlantarFasciitis](https://www.reddit.com/r/PlantarFasciitis/comments/122wmxw/i_think_my_podiatrist_thinks_im_lyingexaggerating/))
+  - **Moment:** she is afraid to tell the doctor his treatment failed. This is the closest verbatim to "apologizing to the podiatrist".
+- "he basically says my mri was pretty normal … the pain I describe when I go in to see him since the beginning has been more than it should for the condition of my feet" (hair stylist, 35–40 hours a week, "no breaks no sitting") ([r/PlantarFasciitis](https://www.reddit.com/r/PlantarFasciitis/comments/1jlx4yo/podiatrist_gave_up/))
+- "They just take an x-ray, poke around, and give me a list of stretches." ([r/PlantarFasciitis](https://www.reddit.com/r/PlantarFasciitis/comments/11fl934/i_dont_trust_podiatrists/))
+- "Anyone else feel like their feet lost all cushioning on the bottom? … I guess it's just aging but i didn't expect to feel this old at 58. I need to work as long…" (56 upvotes, 58 comments) ([r/Menopause](https://www.reddit.com/r/Menopause/comments/1g3j0sp/painful_feet_part_of_menopause_or_just_an_age/))
+  - **Moment:** she says "it's just aging" to herself before any doctor does.
+- "My legs hurt the same! Am I just getting old?" (teacher over 40) ([r/Teachers](https://www.reddit.com/r/Teachers/comments/11urizo/for_those_teachers_over_40_do_your_legs/)) and "Is it age you think?" (server) ([r/Waiters](https://www.reddit.com/r/Waiters/comments/1i5q8z3/my_legs_are_killing_me/))
+  - **Caution:** I found no post where a podiatrist literally says "it's your age". The verbatim evidence is women asking it of themselves. Approved claims allow a podiatrist character, so the line should not be put in a dismissive real-doctor's mouth as fact, and no diagnosis or treatment claim may follow.
+
+### 6. Substitute teachers on their feet
+- "I sub almost exclusively in the elementary schools (I was a middle school teacher in a previous life) and it is destroying my body. I came home from work yesterday in agony." Same post: "besides sitting down more and to hell with judgement from staff or kids who think that means they can suddenly lose their minds" (2026-01-16, 54 comments) ([r/SubstituteTeachers](https://www.reddit.com/r/SubstituteTeachers/comments/1qegf0e/im_in_so_much_pain/))
+  - **Moment:** a former teacher back as a sub, and sitting down is read as losing control of the room.
+- "Does anyone else get sore or tender feet from standing/walking around all day as a substitute?" (2026-06-08) ([r/SubstituteTeachers](https://www.reddit.com/r/SubstituteTeachers/comments/1u0fmor/sore_feet/))
+- "I come home and just sit on the couch. Hard to even make dinner." ([r/SubstituteTeachers](https://www.reddit.com/r/SubstituteTeachers/comments/unmgzn/exhausted_all_the_time/))
+- "I try to sit when I can but I have to mostly stand because our school wants us to circulate all the time" (2026-09-30, 71 comments) ([r/Teachers](https://www.reddit.com/r/Teachers/comments/1wufzlu/teachers_who_stand_all_day_how_do_you_deal_with/))
+- "the floor is concrete and extra hard on me. I'm in gym shoes and I'm still limping by the end of the 4 hour day." ([r/Teachers](https://www.reddit.com/r/Teachers/comments/1djvfr8/foot_pain_and_teaching/))
+  - **Caution:** none of these posters says she is 60+. The retired-teacher-turned-sub age comes from our own feedback sheet (retired teachers appear every week), not Reddit.
+
+### 7. Servers in the December rush, feet after doubles
+- "ever since holiday season it's been a lot busier. i had to call off of my double today because i collapsed in the shower and i knew i couldn't do this shift. my feet were killing me even one shift in." (Italian restaurant "near a major mall", posted 17 December) ([r/Serverlife](https://www.reddit.com/r/Serverlife/comments/zoay3q/holiday_season_doubles_leaving_me_unable_to_walk/))
+- "I walk upwards 16 hours a day… y'all know how those doubles go" ([r/Serverlife](https://www.reddit.com/r/Serverlife/comments/13it72b/my_feet_are_killing_me/))
+- "By Sunday, I can barely touch the ground without feeling my knees a bit weak … serving/bartending is all the experience I have. And I love doing it, pictured my self in the industry until very very old." (3 back-to-back 12–14 hour doubles, 74 comments) ([r/Waiters](https://www.reddit.com/r/Waiters/comments/1i5q8z3/my_legs_are_killing_me/))
+  - **Moment:** the fear is losing the only work she knows and likes.
+- Title: "Was dead on my feet tonight during my double, debating taking a cut." (190 upvotes) ([r/Serverlife](https://www.reddit.com/r/Serverlife/comments/v87nbo/was_dead_on_my_feet_tonight_during_my_double/))
+- For hiding on break, the 11-26 utility-closet post is still the best source (r/Serverlife, 1y325a3).
+
+### 8. First steps at night to the bathroom (heel pain at 2 a.m.)
+- "I'm scared to get up in the morning and walk the first few steps bc they are some of the worst … On my days off I literally spend the entire day with my feet up the wall in preparation of the next day" ([r/PlantarFasciitis](https://www.reddit.com/r/PlantarFasciitis/comments/1o7wjho/insane_pain_scared_to_wake_up_in_the_morning/))
+- "Even if i lay on my back and the blanket touches the bottom of my feet i feel pain … i can never sleep like a normal person with both of my feet on the bed." ([r/PlantarFasciitis](https://www.reddit.com/r/PlantarFasciitis/comments/1nm43hl/pain_during_sleep_time/))
+- "I've been at the point where even walking to the bathroom felt like too much, and I couldn't stand long enough to shower comfortably" (2026-08-20) ([r/PlantarFasciitis](https://www.reddit.com/r/PlantarFasciitis/comments/1vt5rfo/what_finally_helped_my_plantar_fasciitis/))
+- "i limp when trying to get out of bed in the morning before i put on slides" ([r/PlantarFasciitis](https://www.reddit.com/r/PlantarFasciitis/comments/1ed1ctx/did_doctors_misdiagnose_me_please_helpmajor_pain/))
+  - **Moment:** the pair of slides kept by the bed, put on before the first step.
+- The 11-26 r/retailhell quote ("getting up to the bathroom in the middle of the night is a genuine … challenge") remains the only verbatim that names the night-time bathroom trip itself.
+- **Caution:** this scene is about a condition. The story can describe the steps; it cannot say the shoe treats, relieves or fixes heel pain, and "instant relief" is on the never list.
+
+### 9. Cruise: excursions skipped, swelling by day 3
+- "I've been on a cruise three times and each time my feet have swelled, significantly enough that I had to purchase a pair of thongs on the first cruise … Never swells any other time, and I recently had a full checkup. I've wondered if the food is extra salty." (64 comments; top answer, 107 upvotes: "Compression socks") ([r/Cruise](https://www.reddit.com/r/Cruise/comments/18pifub/how_to_prevent_feet_swelling/))
+- "after our trip to Bermuda, my ankles were SO swollen … if you just looked at my ankles you'd think I was 400 pounds." ([r/Cruise](https://www.reddit.com/r/Cruise/comments/1bgqfc1/leg_swelling_duringafter_cruise/))
+- "I'm trying to get a sense of how much walking is usually required between pools and restaurants and entertainment. A five minute walk or a 20 minute walk? … I need to decide if I should rent a scooter" ([r/royalcaribbean](https://www.reddit.com/r/royalcaribbean/comments/1au2dt2/how_much_walking_on_the_ship/))
+  - **Moment:** the ship itself is a long walk before any port.
+- "am trying to decide which of my excursions are actually doable given the circumstances since they're all a level 2 or 3" (2026-04-29) ([r/NCL](https://www.reddit.com/r/NCL/comments/1sz7n8p/excursions_with_a_sprained_ankle/))
+  - **Moment:** excursions carry activity levels, and she is sorting them by what her foot allows. (Her cause is a sprain.)
+- **Caution:** I found no post that says "I skipped the excursion because of my feet", and "by day 3" is not in any quote. Swelling is medical; the shoe can't be said to reduce it, and a knit upper "has room" is the most a story could imply, only if the product facts support it.
+
+### Net-new angle ideas for future batches
+1. **The shoe that stopped working.** "Brooks changed how the ghosts are made and they no longer work for me." A nurse loses her trusted pair to a model update and starts over. Loyal-buyer grief as the opener.
+2. **The $150 gamble.** "Dropping $150+ on a shoe that doesn't work is killing my wallet." The price of being wrong, told by someone with a closet of failed pairs; our ~$60 price is a fact StefanBrain can be given.
+3. **Day 2 starts sore.** The Disney planner who noticed she no longer starts the second day from a "pain-free baseline". A trip story told across mornings instead of one bad afternoon.
+4. **"To hell with judgement": the sub who sits down.** Sitting is read as losing the class. Works for teachers, ushers and retail leads alike.
+5. **The job she can't afford to leave.** The late-70s LPN with a mortgage, and the server who "pictured my self in the industry until very very old". Staying in the work, not escaping it.
+6. **The mother who wanted to look nice.** The daughter's question at the door about the wedge boots, and "tired" used in place of "my feet hurt". A daughter-narrated story.
+7. **Feet up the wall on her day off.** Spending the day off preparing for the next shift. The cost is the day off itself.
+8. **"I didn't expect to feel this old at 58."** The lost-cushioning feeling in menopause, on concrete, from a woman who needs to keep working. Careful: describe the feeling, make no fat-pad or medical claim.
+
+### What users distrust in shoe ads (this week)
+- **A promise quoted back.** Our own buyers this week: "Was supposed to be good for working on cement", "Supposed to have support and there is only support in the heal", "Said they was comfortable". Named use-case promises are what get thrown back.
+- **Facebook-ad shoes assumed to be dropshipped.** "I keep seeing these shoes advertised on Facebook and I'm wondering if these are drop-shipped. They are having a sale from $200 down to $80." (2026-03-19) ([r/dropshipping](https://www.reddit.com/r/dropshipping/comments/1rxwuhp/are_these_shoes_dropshipped/)). A big crossed-out price reads as a tell.
+- **Premium price with no result.** Nurses and servers list Hokas, Brooks, On Clouds, Crocs and Skechers as already tried; a shoe that claims to beat all of them is not believed.
+- **Brands that quietly change the product.** The Brooks Ghost complaint: trust is lost when the pair she re-orders is not the pair she had.
+- **Doctor authority.** The r/PlantarFasciitis threads ("I don't trust podiatrists", "Podiatrists aren't MDs?!") show the audience is not automatically reassured by a podiatrist. "Podiatrist-recommended" is approved, but it should not carry the story alone.
+- **Refund friction.** "You are a scam and won't provide a refund contrary to your written policies" (our sheet). The guarantee is believed only when it is stated plainly, without superlatives.
+
+### Searched with no usable result
+- "Holding the spot" / bench at a theme park in those words; borrowed shoes on a trip; a podiatrist saying "it's your age"; a skipped cruise excursion blamed on feet; substitute teachers aged 60+; nurses' feet on the parking-garage walk. Each concept has adjacent quotes above, but the exact scene is not sourced from Reddit and should not be presented as a quoted customer moment.

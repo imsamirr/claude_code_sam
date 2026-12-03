@@ -646,6 +646,13 @@ def followup_cmd(args):
     """A follow-up in an existing StefanBrain chat (e.g. 'Replace SF04: can't be shot'), polled to the end.
     --shortform constrains the answer to the short-form concept JSON; otherwise prints the text answer."""
     bdir, cfg, sb = brand_cfg(args.brand)
+    if getattr(args, "longform_out", None):  # full long-form JSON to a file (the text answer is cut at 16k chars)
+        sc = ask(args.message, project=sb["project_id"], chat=args.chat, schema=LONGFORM_SCHEMA)
+        res = structured(sc)
+        Path(args.longform_out).write_text(json.dumps(
+            {"chat": args.chat, "url": sc.get("app_url"), **res, "followup": args.message}, ensure_ascii=False, indent=1))
+        print(f"{len(res['concepts'])} concepts -> {args.longform_out}")
+        return
     sc = ask(args.message, project=sb["project_id"], chat=args.chat,
              schema=SHORTFORM_SCHEMA if args.shortform else None)
     if args.shortform:
@@ -697,6 +704,7 @@ def main():
     u2.add_argument("--brand", required=True)
     u2.add_argument("--chat", required=True)
     u2.add_argument("--shortform", action="store_true")
+    u2.add_argument("--longform-out", help="write the long-form concept JSON (full length) to this file")
     u2.add_argument("message")
     a = p.parse_args()
     if a.cmd == "status":

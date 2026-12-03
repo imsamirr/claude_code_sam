@@ -346,3 +346,57 @@ None of these repeats the Disney grandma, the ER nurse shoe graveyard, the Lisbo
 5. **Job list this week:** dog groomer, packer, warehouse non-profit, property management, elevator mechanic, dental assistant, medical receptionist, nurse, nursing assistant, teacher and retired teacher, CS manager. These are the same standing and walking jobs as before; there is no new segment.
 
 **Objections (for the "don't promise" list):** "Advertised as supportive and good for standing all day" with "NO SUPPORT AT ALL"; "feels flat … walking on a heel"; "the advertisement was convincing but…" (3 rows blame the ad's promise directly); a collapsing heel collar; heavier women. Read together, they say the long-form should under-promise on cushion and support feel at first wear.
+
+## 2026-12-03 update (27 new rows, 2026-11-27 13:29 to 2026-12-03 02:30)
+
+**Access:** the Google Drive connector worked. `download_file_content` exported the sheet as CSV (18,573 rows, 2023-04-15 to 2026-12-03) and I read every row after the 11-26 cut-off (2026-11-25 20:37). 27 rows, of which one respondent (a Five Below worker) submitted twice, so 26 people. About 4 responses a day, up again (Black Friday orders arriving). No emails or order numbers are quoted.
+
+**Counts (27 rows, small sample):**
+- **Comfort score:** 1 = 16, 2 = 3, 3 = 3, 4 = 3, 5 = 2. 70% at 1–2, the same mix as the last two weeks.
+- **Age:** 65+ = 17, 50–65 = 7, 40–50 = 2, blank 1. **The 65+ share jumped to 63%** (it was 42% last week).
+- **Foot problem:** "no pain, only comfort" 12, plantar fasciitis 5 (incl. two write-ins), bunions 3, neuropathy 3 (one person twice), Morton's neuroma 1, "standing long hours" 1, "narrow heels and high arches" 1.
+- **Source:** Facebook 16, Google 7, Instagram 2, word of mouth 1, "Family member" 1.
+- **Size received:** too small 13, small 3, good fit 10, big 1. **16 of 27 (59%) say small or too small**, the highest share since these updates started (last week 6 of 24). Sizes named: 7.5, 8.5 wide, 9, 10, 10.5, 11, 12, 13.
+
+**Verbatim quotes useful for today's concepts (newest first):**
+- Nurse, 50–65, 1★, too small: #1 reason "Arch support needed"; current solution "Trying different brands." (night-shift nurse concept: she is mid-search, not loyal to anything)
+- Housekeeping supervisor, 40–50, plantar fasciitis + back pain, 1★: "Because I'm on my feet 12 hrs a day." Current: "I haven't found one yet."
+- Retired, 65+, bunions, 3★: "looking for comfortable waling shoe for travel". Wants "quality, value, and comfort".
+- Social worker, 65+, plantar fasciitis, 1★: "Recommend by family member". Then: "I was informed by you that you're out of stock of the shoes I ordered. I'm requesting a refund".
+- Deli service, 65+, neuropathy, 1★: looking for "Arch support"; current solution written as "Heel pain".
+- Retired, 65+, narrow heels and high arches, 3★: "Shoes are too loose on narrow heals and too small on the toe box".
+- **Retired couple, 65+, 1★ (Europe trip concept):** #1 reason "Vacation"; looking for **"Comfort for going to Europe Dec. 16"**; "your 10.5-11 was too small in mens for my husband"; "I need a bigger size shoe snd sent an email to your company and got NO RESPONSE".
+- Paraprofessional, 50–65, plantar fasciitis + arthritis + neuropathy, 1★: #1 reason "Good price"; current solution **"Haven't found one i am in pain all the time"**.
+- Customer service, 65+, 1★, word of mouth: job written as **"Customer service on cement floor for 9 hours daily"**; "Supposed to have support and there is only support in the heal." Current solution: **"sitting off my feet"**.
+- **Retired, 65+, 4★, good fit (Europe trip concept):** "Your ad said they were good for European travel, cobblestone streets, comfort all day." Wants "Comfort, quality, easy on." This is the first row that quotes the cobblestone ad back to us, and she is satisfied.
+- Office worker, 50–65, 2★: **"I'll be on my feet a lot in the next few months"**. Wants "Comfort; big toe box; support in arch". Current: "Stretching; rest".
+- Attorney, 50–65, 1★, size 13: "You are a scam and won't provide a refund contrary to your written policies".
+- Sales, 65+, 1★: "Maybe I should get my shoes before you survey me" (survey sent before delivery).
+- Fast food, 40–50, "standing long hours", 2★: #1 reason "Said they was comfortable".
+- Retired teacher, 65+, Morton's neuroma, 1★: current solution "Another brand of shies".
+- Five Below worker, 65+, neuropathy, 1★ (twice): "Trying to fine a good walking shoe"; "Just my right foot hurt due knee psin".
+- **Server, 50–65, 4★ (server concept):** "Work restaurant"; wants "Comfort non slip". **Server, 50–65, 4★:** #1 reason "Work"; wants "Comfort". Both servers rated 4 even though both said the size ran small.
+- Patient care coordinator, 65+, 1★: "No pain just need comfortable for walking at clinic"; "For work, they fit too small. Need to return".
+- Inspector, 65+, plantar fasciitis, 1★: looking for "Easy returns".
+- Usher, 65+, 1★: "Was supposed to be good for working on cement"; wants "Something that I can wear all day long while working on cement"; "Nothing, I'll never shop with you again".
+- Sales, 65+, 1★, good fit: wants us to sell "shoes with better cushioning and aren't hard on feet."
+
+**New complaints ("don't promise" guardrails):**
+1. **Runs small.** 16 of 27 this week. Don't say or imply true-to-size, and don't let a character order "her usual size" without a caveat. One buyer ordered a men's-range size for her husband and it was also too small.
+2. **Deadline trips.** The Dec. 16 Europe couple could not get an exchange answered in time. Don't promise arrival or exchange before a travel date (shipping speed is already on the never list); a trip story should have the shoes bought and tested well ahead.
+3. **"Good for working on cement" / standing all day on concrete.** Two 65+ workers on cement (usher, 9-hour customer service) rated 1 and quote the promise back. Don't promise all-day comfort on concrete.
+4. **Arch support.** "Only support in the heal", plus three rows that came for arch support and rated 1. Don't lead with arch support.
+5. **Cushion feel.** "Hard on feet", "better cushioning". Same as last week: under-promise on softness at first wear.
+6. **Non-slip.** A server asked for "Comfort non slip". Slip resistance is not an approved claim; don't state or imply it in the server story.
+7. **Narrow heels.** "Too loose on narrow heals and too small on the toe box". Don't promise a fit for narrow heels (fits-everyone is already banned).
+8. **Refund and stock friction.** "Won't provide a refund contrary to your written policies", an out-of-stock cancellation, and an unanswered email. The 30-day guarantee stays approved, but don't add words like "no questions asked", "easy" or "instant" around it.
+
+**New buying moments:**
+- **Buying ahead of a stretch on her feet:** "I'll be on my feet a lot in the next few months" (office worker, 50–65). The purchase is for a season that hasn't started yet. New.
+- **A dated Europe trip, bought as a couple:** "Comfort for going to Europe Dec. 16", his and hers in one order. New (last week had cruise and Disney).
+- **The cobblestone ad worked for a 65+ retiree:** she bought because of "European travel, cobblestone streets" and rated 4 with a good fit. This is the first evidence that the travel promise lands when the fit is right.
+- **Handed down by family:** "Recommend by family member" (social worker, 65+). Word of mouth inside the family, 2 rows this week.
+- **Servers:** 2 of the 5 ratings of 4–5 this week are restaurant servers aged 50–65. Small sample, but it supports a server story for December.
+- **Usher on cement, 65+:** second week running with a 65+ event worker (last update: stadium and event staff).
+
+**Summary:** the week is older (63% are 65+), more travel-driven (3 rows name a trip or travel) and dominated by small sizing. The happy voices are two servers, one cobblestone-ad retiree and two retirees with a good fit; the unhappy voices are concrete-floor workers and anyone whose size ran small.
