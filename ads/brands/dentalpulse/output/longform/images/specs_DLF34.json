@@ -1,0 +1,23 @@
+{
+ "DLF34_A": {
+  "copy": "DLF34 A",
+  "prompt": "An older Black man's thumb dragging its nail across the pink acrylic of a lower denture, a small smear of gritty yellowish-white scraped plaque packed under the edge of the thumbnail and a scraped track left in the dull filmy coating on the pink acrylic (no toothpaste, no big blob), hard tan tartar crust between the plastic teeth. Gross-out realism: shot extremely close with the harsh direct phone flash, wet glistening highlights, every disgusting detail sharp. It should make the viewer physically recoil, like an unedited photo someone posted to complain. Realistic, not cartoonish, no blood, no gore, no text, no logos, every box, bottle and package plain white or grey with no printing. Absolutely no date stamp, timestamp, watermark or any text anywhere in the frame. The denture is dull with a visible chalky white-yellow film and tan crust between the teeth.",
+  "size": "3:4"
+ },
+ "DLF34_B": {
+  "copy": "DLF34 B",
+  "prompt": "An old stiff toothbrush with flattened yellowed bristles and a squeezed-out plain white toothpaste tube on the edge of a stained sink, next to a lower denture scuffed dull with fine scratches. Ordinary phone photo, slightly crooked, harsh flash or flat everyday light, grimy and unflattering, realistic, no text, no logos, no readable labels; every box and bottle plain white or grey.",
+  "size": "3:4"
+ },
+ "DLF34_C": {
+  "copy": "DLF34 C",
+  "prompt": "A worn barber's station: a jar of blue disinfectant liquid with black combs standing in it, a leather strop and a straight razor on a towel, old and well used. Ordinary phone photo, slightly crooked, harsh flash or flat everyday light, grimy and unflattering, realistic, no text, no logos, no readable labels; every box and bottle plain white or grey.",
+  "size": "3:4"
+ },
+ "DLF34_D": {
+  "copy": "DLF34 D",
+  "prompt": "The open DentalPULSE Pod (the white ribbed dome ultrasonic cleaner from the reference photo) shot from above with the phone flash right after its first 5-minute cycle: the water in the stainless steel basin is murky yellow-brown and cloudy, with floating flecks, stringy whitish film and a scummy ring at the waterline. A lower denture sits in the murky water; an older Black man's hand rests on the counter next to the Pod. Gross-out realism: shot extremely close with the harsh direct phone flash, wet glistening highlights, every disgusting detail sharp. It should make the viewer physically recoil, like an unedited photo someone posted to complain. Realistic, not cartoonish, no blood, no gore, no text, no logos, every box, bottle and package plain white or grey with no printing.",
+  "size": "3:4",
+  "ref": "pod_open"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "DLF36_A": {
+  "copy": "DLF36 A",
+  "prompt": "A clear night guard in its opened plastic case, the guard cloudy with white slimy film and yellow crust in the molar grooves, grey-black specks in the wet hinge and corners of the case, water droplets. Gross-out realism: shot extremely close with the harsh direct phone flash, wet glistening highlights, every disgusting detail sharp. It should make the viewer physically recoil, like an unedited photo someone posted to complain. Realistic, not cartoonish, no blood, no gore, no text, no logos, every box, bottle and package plain white or grey with no printing.",
+  "size": "3:4"
+ },
+ "DLF36_B": {
+  "copy": "DLF36 B",
+  "prompt": "A nightstand covered with three plain white pharmacy bags and amber pill bottles with no labels, a used throat swab stick, a thermometer, tissues, and a closed night guard case in the middle. Ordinary phone photo, slightly crooked, harsh flash or flat everyday light, grimy and unflattering, realistic, no text, no logos, no readable labels; every box and bottle plain white or grey.",
+  "size": "3:4"
+ },
+ "DLF36_C": {
+  "copy": "DLF36 C",
+  "prompt": "A small cheap generic white plastic ultrasonic cleaner bath on a bathroom counter, lid open, with shallow cloudy water, a filmy night guard in it, limescale ring and dried drips. Ordinary phone photo, slightly crooked, harsh flash or flat everyday light, grimy and unflattering, realistic, no text, no logos, no readable labels; every box and bottle plain white or grey.",
+  "size": "3:4"
+ },
+ "DLF36_D": {
+  "copy": "DLF36 D",
+  "prompt": "The open DentalPULSE Pod (the white ribbed dome ultrasonic cleaner from the reference photo) shot from above with the phone flash right after its first 5-minute cycle: the water in the stainless steel basin is murky yellow-brown and cloudy, with floating flecks, stringy whitish film and a scummy ring at the waterline. A clear night guard sits in the murky water; a young woman's hand rests on the counter next to the Pod. Gross-out realism: shot extremely close with the harsh direct phone flash, wet glistening highlights, every disgusting detail sharp. It should make the viewer physically recoil, like an unedited photo someone posted to complain. Realistic, not cartoonish, no blood, no gore, no text, no logos, every box, bottle and package plain white or grey with no printing.",
+  "size": "3:4",
+  "ref": "pod_open"
+ }
+}
