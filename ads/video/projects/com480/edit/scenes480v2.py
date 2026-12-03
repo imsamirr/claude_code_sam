@@ -1,7 +1,7 @@
 """COM480 v2 scene direction (Claude), rebuilt after the user's Loom review of v1 (2026-12-03) on animation_kie.md "Production rules after the Loom review".
 Every shot is an animated clip of the action its lyric line names. No stills, no punch-ins. One clip per shot.
 SHOTS rows: (line, anchor words or None, id, set, refs, keyframe prompt, motion prompt, what the viewer must see)
-python edit/scenes480v2.py            -> gen3/jobs_kf.json, gen3/jobs_vid.json, V2_LINE_TABLE.md
+python edit/scenes480v2.py            -> gen3/jobs_kf.json, gen3/jobs_vid.json, edit/script_table.md, edit/scene_bible.md
 """
 import json
 from pathlib import Path
@@ -211,7 +211,7 @@ add("L22", None, "22a", "hall", [CSF, CSL, OURS], "Medium shot just inside the o
 add("L22", "kept right", "22b", "hall", [CSF, CSL, OURS, "@K_22a"], SAME + "Seen from behind Louise (her broad back and headband in the right foreground, slippers on her feet): the cousin strides away down the hallway toward the kitchen arch pulling the rolling suitcase, upright and light on her purple shoes, her braids swinging.",
     "The cousin walks briskly down the hallway with the suitcase rolling behind her, a bounce in every step; Louise follows slowly on sore feet, shaking her head.",
     "Kept right on beat: the cousin strides ahead; Louise, in pain, trails behind.")
-add("L23", None, "23a", "kit", [CSF, CSL, OURS], "Wide shot of the whole kitchen: " + C + " has just come in through the hallway arch on the left, has set her big patterned tote bag on the round table, and has stopped, looking across the room at the doormat by the back door on the right, where a pair of white-and-light-blue HOKA shoes sits. " + LS + " comes in behind her. The round table with its four chairs is in the centre.",
+add("L23", None, "23a", "kit", [CSF, CSL, OURS, "@K_42a"], "The SAME kitchen as in the reference kitchen picture (same butter-yellow walls, white cabinets, round table, back door, sink, mop and yellow bucket), now in evening lamplight. Wide shot of the whole kitchen: " + C + " has just come in through the hallway arch on the left, has set her big patterned tote bag on the round table, and has stopped, looking across the room at the doormat by the back door on the right, where a pair of white-and-light-blue HOKA shoes sits. " + LS + " comes in behind her. The round table with its four chairs is in the centre.",
     "The cousin sets her tote bag on the table, notices something across the room and walks around the table toward the back door, pointing at the shoes on the doormat; Louise follows a few steps behind.",
     "The kitchen is established: table and four chairs in the centre, tote on the table, the Hokas on the doormat. She sees them.")
 add("L23", "Hokas", "23b", "kit", [HOKA, CSF, OURS, "@K_23a"], SAME + "Low shot at the doormat by the back door: the pair of HOKA Bondi shoes on the mat, their thick foam creased and crushed at the heels, the HOKA logo readable; beside them the cousin's two feet in purple Ortho Stretch shoes and emerald trouser hems; her hand is reaching down toward one shoe. A table leg and chair legs behind.",
@@ -321,12 +321,15 @@ add("L38", "when the floor", "38b", "kit", [OURS, PUR, "@K_23a"], SAME + "Low sh
 add("L39", None, "39a", "bed", [CSL, OURS, NAVY, "@K_11a"], "Same bedroom at dawn. " + "Louise (from her character sheet: " + BODY + ", in a loose grey sleep T-shirt and dark indigo leggings) sits on the edge of the bed, one hand pressing down the top of the ringing alarm clock on the bedside table, already pushing her right foot into a navy-blue Ortho Stretch shoe on the floor; the other navy shoe waits beside it.",
     "She slaps the ringing alarm clock quiet, slides her right foot into the navy-blue shoe, then her left into the other one, and pushes herself up off the bed.",
     "Week one, same alarm: she gets up and steps into the navy pair.")
-add("L39", "same crack", "39b", "walk", [OURS, NAVY, CSL], "Low front-side view at sidewalk level: Louise's feet in the navy-blue Ortho Stretch shoes and her dark indigo leggings, walking toward the camera down the middle of the sidewalk, one foot stepping right over the long crack in the slab.",
+add("L39", "same crack", "39b", "walk", [OURS, NAVY, CSL, "@K_12b"], "The SAME street as in the reference street picture (same sidewalk, same white picket fence with square posts on the right, same houses), in brighter sunrise light. The camera is ON THE GROUND: an extreme low-angle close view at sidewalk level that shows ONLY her legs from the knees down (no torso, no face): Louise's feet in the navy-blue Ortho Stretch shoes and her dark indigo leggings, walking toward the camera down the middle of the sidewalk, one foot stepping right over the long crack in the slab.",
     "The navy-blue shoes walk straight toward the camera with even, steady steps and step over the crack in the slab without a pause.",
     "Same crack in the street: the new shoes step over it.")
 add("L40", None, "40a", "walk", [CSL, OURS, NAVY, "@K_39b"], SAME + "Full-body front view: " + LA + " walks straight toward the camera down the middle of the sidewalk and is just slowing at a street corner, looking down at her own feet with a puzzled, hopeful face.",
     "She slows to a stop in the middle of the sidewalk, looks down at her feet, lifts her right heel and sets it down, waiting for pain; none comes, and she smiles in surprise and walks on.",
     "She reaches the second block and looks down at her feet: no pain.")
+add("L40", "looked down", "40b", "walk", [OURS, NAVY, CSL, "@K_39b"], SAME + "The camera is ON THE GROUND: a low close view at sidewalk level that shows ONLY her legs from the knees down: Louise's feet in the navy-blue Ortho Stretch shoes standing still on the slab, indigo leggings above, the right heel just lifting off the ground.",
+    "The right heel lifts off the ground, hovers, and comes back down to rest flat; the foot presses down firmly twice, then both shoes walk on out of frame toward the camera.",
+    "Looked down at my feet: what she sees. The heel that used to hurt goes down flat.")
 add("L41", None, "41a", "walk", [CSL, OURS, NAVY, "@K_39b"], SAME + "Full-body front view: " + LA + " strides straight toward the camera down the middle of the sidewalk, upright, shoulders back, arms swinging, a confident smile. The white picket fence is well to the side; she is not near it.",
     "She strides straight toward the camera, upright and confident, arms swinging in rhythm, smiling.",
     "Four blocks Monday: she walks STRAIGHT and confident, nowhere near the fence.")
@@ -351,7 +354,7 @@ add("L44", None, "44a", "yard", [CSF, CSL, OURS], "INSIDE the living room, looki
 add("L45", None, "45a", "yard", [CSF, "@K_44a"], SAME + "Medium shot from inside the room, from the side: the husband in his blue-striped pyjamas sets his coffee mug down on the windowsill with one hand, already turning toward the front door with a huge grin, one brown loafer on his right foot and only a sock on his left.",
     "He sets the mug down on the windowsill, turns and hurries toward the front door, hopping as he tries to get his second loafer on and giving up.",
     "He sets down his coffee and runs for the door with one shoe on.")
-add("L45", "came out", "45b", "yard", [CSF], "OUTSIDE, morning sun on the house front. " + HPJ + " bursts out of the white front door and down the porch steps onto the lawn, one brown loafer on his right foot and only a grey sock on his left, arms thrown wide, beaming. His whole body is in frame, feet on the steps.",
+add("L45", "came out", "45b", "yard", [CSF, "@K_19a"], "OUTSIDE, the SAME blue-grey wooden house with the covered porch, three wooden steps, white handrail and white front door as in the reference picture, now in morning sun. " + HPJ + " bursts out of the white front door and down the porch steps onto the lawn, one brown loafer on his right foot and only a grey sock on his left, arms thrown wide, beaming. His whole body is in frame, feet on the steps.",
     "He bursts out of the front door, comes down the porch steps in one loafer and one sock and runs onto the lawn, arms wide.",
     "He comes out in one shoe: full body, the sock foot visible.")
 add("L46", None, "46a", "yard", [CSF, CSL, OURS, "@K_45b"], "Same house front and morning sun as the reference picture. Wide shot: on the lawn the husband in pyjamas, one shoe and one sock, cheers with both fists in the air; on the sidewalk in front of the lawn " + LA + " walks past from left to right, laughing, turning her head toward him.",
@@ -364,13 +367,13 @@ add("L46", "Look", "46b", "yard", [CSL, OURS, NAVY, "@K_45b"], "Same house front
 # =====================================================================================================================
 # VERSE 6: Sunday dinner; the park walk
 # =====================================================================================================================
-add("L47", None, "47a", "dinner", [CSL, OURS, NAVY, CSF], "Wide shot into the dining room: " + LA + " in an apron walks along the long table carrying a stack of white plates on one arm, setting a plate down at a place; three relatives (the grandmother in lilac, the uncle in a white shirt, a small boy) are taking their seats. Her whole body and the navy-blue shoes are visible.",
+add("L47", None, "47a", "dinner", [CSL, OURS, NAVY, CSF, "@K_48a"], "The SAME house as in the reference picture: we are now INSIDE the dining room that is seen through the doorway there, with its LONG rectangular wooden dining table (room for twelve) running away from the camera, a chandelier above, butter-yellow walls. Wide shot down the dining room: " + LA + " in an apron walks along the long table carrying a stack of white plates on one arm, setting a plate down at a place; three relatives (the grandmother in lilac, the uncle in a white shirt, a small boy) are taking their seats. Her whole body and the navy-blue shoes are visible.",
     "She walks along the long table setting down one plate after another from the stack on her arm, moving briskly on her feet; relatives pull out chairs and sit.",
     "Sunday dinner, twelve plates: she is on her feet, walking the table, setting them out.", lock=False)
 add("L47", "twelve", "47b", "dinner", [CSL, OURS, "@K_47a"], SAME + "Seen from the far end of the long table, looking down its length past two rows of white plates: Louise in her apron reaches the end of the table and sets down the last plate; relatives are seated along both sides.",
     "She sets down the last plate at the head of the table, straightens up, counts the places along the table with a finger and nods, satisfied.",
     "Twelve plates down the length of the table, and she set them.")
-add("L48", None, "48a", "dinner", [CSL, OURS, NAVY], "At the stove on the left wall of the kitchen: " + LA + " in her apron stands at the stove, seen from the waist up and the side, stirring a big pot of dark collard greens with a wooden spoon, steam rising, tasting from the spoon.",
+add("L48", None, "48a", "dinner", [CSL, OURS, NAVY, "@K_42a"], "The SAME kitchen and the same stove as in the reference kitchen picture (butter-yellow walls, white cabinets). At the stove on the left wall of the kitchen: " + LA + " in her apron stands at the stove, seen from the waist up and the side, stirring a big pot of dark collard greens with a wooden spoon, steam rising, tasting from the spoon.",
     "She stirs the pot of greens, lifts the spoon to taste, nods and stirs again.",
     "Greens on the stove: she is cooking them.")
 add("L48", "pot roast", "48b", "dinner", [CSL, "@K_48a"], SAME + "Close on the stovetop from her side: beside the pot of greens, a golden-brown pot roast with carrots sizzles on a cast-iron grill pan; Louise's hands in oven mitts lift it with two forks to turn it, her apron and coral sleeves in frame, steam and sizzle.",
@@ -413,7 +416,7 @@ add("L54", "like this", "54b", "stroll", [CSL, "@K_53a"], SAME + "Close-up of Lo
 # =====================================================================================================================
 # VERSE 7 + FINAL CHORUS: the reunion
 # =====================================================================================================================
-add("L55", None, "55a", "cook", [CSL, CSF, OURS], "Wide establishing shot from the lawn: the cookout in full swing on the left (grill smoking, picnic tables, lanterns and bunting from the oak, relatives dancing by the speaker), and on the right, on the grass in the oak's shade beside the gravel path, " + LA + " sitting in the green folding camp chair, small in the frame, watching the party.",
+add("L55", None, "55a", "cook", [CSL, CSF, OURS, "@K_01a"], "The SAME park, the same oak, the same green folding camp chair standing on the GRASS in the oak's shade (not on the gravel) and the same gravel path as in the reference park picture, now at golden hour with a party. Wide establishing shot from the lawn: the cookout in full swing on the left (grill smoking, picnic tables, lanterns and bunting from the oak, relatives dancing by the speaker), and on the right, on the grass in the oak's shade beside the gravel path, " + LA + " sitting in the green folding camp chair, small in the frame, watching the party.",
     "Blue smoke drifts across the golden light, lanterns sway, relatives dance and children run across the lawn; in the shade on the right she sits in the folding chair, tapping her foot.",
     "Week six, same park: the cookout, and her in the same chair in the same shade.")
 add("L55", "smoke", "55b", "cook", [CSF, "@K_55a"], SAME + "Medium shot at the barrel grill: the uncle in a white shirt and an apron turns racks of glazed ribs and corn with long tongs, sweet blue smoke curling up through shafts of sunlight; lanterns and dancing relatives behind.",
@@ -514,10 +517,11 @@ add("L72", None, "72a", "cook", [OURS, NAVY, PUR, "../../../brands/comfortwear/r
     "'Pick your pair': a row of colours, a hand choosing.", lock=False)
 
 SID = [s[2] for s in S]; assert len(SID) == len(set(SID)), "duplicate ids"
+MASTERS = "01a 09a 11a 12b 15a 19a 21a 22a 23a 39b 42a 43a 44a 45b 47a 48a 51a 52b 53a 55a 71b 72a".split()   # Nano Banana Pro 2K; coverage shots take their master as a reference
 if __name__ == "__main__":
     G = P / "gen3"; G.mkdir(exist_ok=True); kf, vid = [], []
     for line, anchor, sid, set_, refs, k, m, see in S:
-        master = not any(r.startswith("@") for r in refs)
+        master = sid in MASTERS
         kf.append({"id": "K_" + sid, "kind": "image", "model": "nano-banana-pro" if master else "nano-banana-2", "res": "2K" if master else "1K", "prompt": K(set_, k), "refs": refs})
         vid.append({"id": "V_" + sid, "kind": "video", "model": "veo3_lite", "duration": 8, "resolution": "720p", "first": "@K_" + sid, "prompt": m + MT})
     json.dump(kf, open(G / "jobs_kf.json", "w"), indent=1); json.dump(vid, open(G / "jobs_vid.json", "w"), indent=1)
@@ -525,8 +529,8 @@ if __name__ == "__main__":
     md = ["# COM480 v2: line by line, what the viewer must see", "", "Every shot is an animated clip (Veo 3.1 Lite from a Nano Banana keyframe). One clip per shot.", "", "| Line | Lyric | Shot | Set | What must be seen |", "|---|---|---|---|---|"]
     for line, anchor, sid, set_, refs, k, m, see in S:
         md.append(f"| {line} | {L[line] if not anchor else '… ' + anchor + ' …'} | {sid} | {set_} | {see} |")
-    md += ["", "## Scene bible", ""] + [f"- **{k}**: {v}" for k, v in BIBLE.items()]
-    (P / "V2_LINE_TABLE.md").write_text("\n".join(md) + "\n")
-    masters = [s[2] for s in S if not any(r.startswith("@") for r in s[4])]
+    (P / "edit" / "script_table.md").write_text("\n".join(md) + "\n")
+    (P / "edit" / "scene_bible.md").write_text("# COM480 v2 scene bible\n\nNobody and nothing appears, vanishes, changes seat or changes hands between shots unless a shot shows it happen. The cousin wears the purple pair; Louise's pair is navy-blue.\n\n" + "\n".join(f"- **{k}**: {v}" for k, v in BIBLE.items()) + "\n")
+    masters = MASTERS
     print(len(S), "shots;", len(masters), "masters; lines covered:", len({s[0] for s in S}), "of 72; est credits", sum(18 if s[2] in masters else 8 for s in S) + 30 * len(S))
     print("masters:", ",".join("K_" + m for m in masters))

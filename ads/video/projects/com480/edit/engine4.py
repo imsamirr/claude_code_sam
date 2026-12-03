@@ -286,6 +286,8 @@ def fx_frame(fr, s, tl):
 def overlays(fr, s, tl, gt, sec_heads):
     if s.get("hook") and gt >= s.get("hook_from", 0):
         a = T.hook_box(*s["hook"]); fxlib.blit(fr, a, W / 2, s.get("hook_y", 980), 1.0)
+    if s.get("offer_props") and gt >= s.get("hook_from", 0) + 0.5:          # offer props that look like the real things (user review 2026-12-03)
+        al = min(1.0, (gt - s["hook_from"] - 0.5) / 0.3); fxlib.blit(fr, T.badge480(), 300, 840, 1.0, al); fxlib.blit(fr, T.hsacard480(), 760, 830, 1.0, al)
     if s.get("label") and gt < s.get("label_until", 3.0):          # small hook label, top safe area, first 3 s only
         fxlib.blit(fr, T.label(s["label"]), W / 2, s.get("label_y", 330), 1.0, min(1.0, (s.get("label_until", 3.0) - gt) / 0.2))
     if s.get("tag"): fxlib.blit(fr, T.label(s["tag"], 46, 700), W / 2, 330, 1.0, min(1.0, tl / 0.15))

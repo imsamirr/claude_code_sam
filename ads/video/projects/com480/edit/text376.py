@@ -142,3 +142,36 @@ def cap480(text, size=60):
     im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(5))); d = ImageDraw.Draw(im)
     for i, (l, w) in enumerate(zip(lines, ws)): td(d, (Wd - w) / 2, 12 + i * lh, l, f, (255, 255, 255), tr, 2, (30, 30, 30))
     return np.asarray(im, np.float32)
+
+
+@lru_cache(maxsize=2)
+def badge480(size=330):
+    """Offer prop (user review 2026-12-03): the guarantee as a certificate-style seal, '30-DAY MONEY-BACK GUARANTEE'."""
+    import math
+    S = size * 2; im = Image.new("RGBA", (S, S + 120), (0, 0, 0, 0)); d = ImageDraw.Draw(im); c = S / 2
+    for dx, col in ((-70, (170, 24, 30, 255)), (70, (200, 30, 36, 255))):                       # ribbon tails
+        d.polygon([(c + dx - 60, c + 120), (c + dx + 60, c + 120), (c + dx + 75, S + 100), (c + dx, S + 40), (c + dx - 75, S + 100)], fill=col)
+    pts = []
+    for k in range(72):
+        r = (S / 2 - 8) if k % 2 == 0 else (S / 2 - 34); a = math.pi * 2 * k / 72; pts.append((c + r * math.cos(a), c + r * math.sin(a)))
+    d.polygon(pts, fill=(212, 164, 42, 255)); d.ellipse((46, 46, S - 46, S - 46), fill=(244, 206, 96, 255)); d.ellipse((70, 70, S - 70, S - 70), fill=(255, 252, 240, 255), outline=(176, 128, 20, 255), width=8)
+    def ctext(t, y, sz, col):
+        f = F(sz); w = _D.textlength(t, font=f); d.text((c - w / 2, y), t, font=f, fill=col)
+    ctext("30-DAY", c - 190, 120, (150, 20, 26)); ctext("MONEY-BACK", c - 46, 64, (40, 40, 40)); ctext("GUARANTEE", c + 36, 64, (40, 40, 40)); ctext("★ ★ ★", c + 135, 54, (176, 128, 20))
+    return np.asarray(im.resize((size, int((S + 120) / 2)), Image.LANCZOS), np.float32)
+
+@lru_cache(maxsize=2)
+def hsacard480(w=400):
+    """Offer prop: an HSA/FSA benefits-card design without numbers, square in frame."""
+    W2, H2 = w * 2, int(w * 2 * 0.63); im = Image.new("RGBA", (W2 + 24, H2 + 24), (0, 0, 0, 0))
+    sh = Image.new("RGBA", im.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle((16, 20, W2 + 16, H2 + 20), 44, fill=(0, 0, 0, 120)); im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(10)))
+    card = Image.new("RGBA", (W2, H2), (0, 0, 0, 0)); g = np.zeros((H2, W2, 4), np.uint8); x = np.linspace(0, 1, W2)[None, :]; y = np.linspace(0, 1, H2)[:, None]; t = (x + y) / 2
+    g[..., 0] = 14 + 20 * t; g[..., 1] = 110 + 50 * t; g[..., 2] = 150 + 60 * t; g[..., 3] = 255
+    m = Image.new("L", (W2, H2), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, W2 - 1, H2 - 1), 44, fill=255); card = Image.fromarray(g, "RGBA"); card.putalpha(m)
+    ov = Image.new("RGBA", (W2, H2), (0, 0, 0, 0)); ImageDraw.Draw(ov).ellipse((W2 * 0.55, -H2 * 0.5, W2 * 1.4, H2 * 0.8), fill=(255, 255, 255, 34)); ov.putalpha(Image.composite(ov.getchannel("A"), Image.new("L", (W2, H2), 0), m)); card = Image.alpha_composite(card, ov); d = ImageDraw.Draw(card)
+    d.rounded_rectangle((60, H2 * 0.36, 170, H2 * 0.36 + 84), 14, fill=(232, 196, 96, 255), outline=(150, 118, 40, 255), width=3)                # chip
+    for k in range(1, 3): d.line((60, H2 * 0.36 + 28 * k, 170, H2 * 0.36 + 28 * k), fill=(150, 118, 40, 255), width=3)
+    d.text((60, 40), "HSA / FSA", font=F(92), fill=(255, 255, 255, 255)); d.text((60, H2 - 120), "ELIGIBLE", font=F(64), fill=(255, 255, 255, 255))
+    d.text((W2 - 330, H2 - 96), "BENEFITS CARD", font=F(30), fill=(225, 245, 250, 255))
+    im.alpha_composite(card, (4, 4))
+    return np.asarray(im.resize(((W2 + 24) // 2, (H2 + 24) // 2), Image.LANCZOS), np.float32)

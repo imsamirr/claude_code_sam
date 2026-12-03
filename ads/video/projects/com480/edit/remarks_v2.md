@@ -1,7 +1,7 @@
 # COM480 v1 → v2: the user's Loom review, remark by remark
 
 Source: ads/video/review/loom_2026-12-03/transcript.txt (0:24 to 12:25) and frames_0..2.jpg. Ad times are v1 times, read from the caption on screen in each Loom frame and the v1 shot list.
-v2 shot ids are the rows of `V2_LINE_TABLE.md` (`edit/scenes480v2.py`). Status is filled in after the v2 cut is checked frame by frame.
+v2 shot ids are the rows of `edit/script_table.md` (`edit/scenes480v2.py`). Status is filled in after the v2 cut is checked frame by frame.
 
 | # | Loom | v1 ad time | Remark | What was wrong in v1 | What v2 shows instead | v2 shots |
 |---|---|---|---|---|---|---|
