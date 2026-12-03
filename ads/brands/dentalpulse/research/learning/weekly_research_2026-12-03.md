@@ -173,3 +173,28 @@ I rechecked all 72 existing rows through the Atria Open API (`ad-library/{id}`),
 About 21 Atria MCP calls this run (14 `inspo_ad_search`, 6 `inspo_ad_transcript_get`, 1 tool load), billed at 1 credit each if the plan allowance is used up. Two of them returned 429 and one was retried. About 95 Atria Open API `ad-library/{id}` reads with `ATRIA_API_KEY` covered the survival rechecks and the full bodies; the Open API also rate-limited (42901) and was retried with backoff. Paid transcriptions: **0**. All five transcripts read were free.
 
 Skipped for the time cap: opening the Remi and Sonic Dental advertiser pages one by one; sibling checks for most non-dental rows; transcripts for four listed videos; full-body reads for most other-niche ads (hooks and first lines come from the search excerpts).
+
+
+## 5. What this batch tested (2026-12-03, filled by the main run)
+
+**Working-formats list (tag per concept; update as results come in):**
+| Format | Used in | Outside proof | Our result so far |
+|---|---|---|---|
+| Expert who failed her own family (authority narrator) | DLF31 | launch-stage (rank 1/25) | new |
+| Double standard | DLF32 | Radiancy 246–325 d | new |
+| Industry defiance from an insider + dose ladder | DLF33 | SmoothSpine 232–254 d | new |
+| Prediction to the reader + self-test refrain | DLF34 | Nuflos 154 d, SelenePets 77 d | new |
+| Adult child's apology (witness) | DLF35 | launch-stage | new |
+| Quoted (real) forum post | DLF36 | Radiancy 249–261 d | new |
+| Skeptic with the return label + side-by-side test | DLF37 | our Family 1 test format ($173k, 1.71) | new |
+| The photo she asked to be cropped out of | DLF38 | Zima explainer 77 d | new |
+| Absurd animal behaviour, single-sentence hook | DLF39 | Stefan Georgi hook pattern | new |
+| Anomaly messenger + ledger | DLF40 | Niptic, launch-stage | new |
+| Mode A scroll video, caregiver + aspiration pneumonia | DV37–39 | Ploise 153–173 d | DV02 $348 at 1.90, DV08 $210 at 2.24 (early) |
+| Mode A scroll video, smell / silent hint | DV40–42 | – | new |
+| Mode A scroll video, replacement cost | DV43–45 | – | new |
+| Mode A scroll video, soft liner + stomatitis | DV46–48 | r/Dentures weekly posts | new |
+
+**Overlaps to watch (from section 2):** Janeston launched a "36 years in a dental lab" insider and a bridge-partner comparison this week for a reliner; DLF33 (clinic front desk + lab tech) and DV40 (bridge partner's peppermint tin) sit near those frames but sell cleaning, not fit. The brown-water proof shot is now used by NovaPod, Ploise, Zima and GuruNanda; our D images keep it because it is our own winning line, but the A images lead with the dirty appliance.
+
+**StefanBrain send-back causes this run (add to next week's brief):** almost no contractions in the first drafts (all 9 chats); a reference ad's opening line reused nearly word for word (DLF31, DLF37); "independent" lab test (7 pieces); narrators watching the cycle through a "viewing window" or "translucent lid" (the lid is solid white; 8 statics); postscripts after the CTA in scroll scripts (DV40–42, DV46–48); conditional or extended guarantee wording ("no questions asked", "or every penny back"); delivery times ("arrived three days later"); stain-fading or teeth-whitening lines; names already used (Martha, Brenda, Wayne) and one clash inside the batch (Lorraine); a brief label left in the copy ("Planted clue:"); literal "\n" sequences instead of line breaks (angle C); "free travel case" instead of travel bag + dental case.
