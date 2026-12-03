@@ -1,45 +1,45 @@
 # DentalPULSE: what competitors and other brands run (Atria)
 
-Built 2026-11-27 from the repo's latest Atria pulls. Each ad: brand, format, status, days running (long-running = the brand keeps paying for it), impression percentile (lower = more impressions), then its headline and primary text. Use for patterns, hooks and formats; never copy another brand's words, claims or names into our ads.
+Built 2026-12-01 from the repo's latest Atria pulls. Each ad: brand, format, status, days running (long-running = the brand keeps paying for it), impression percentile (lower = more impressions), then its headline and primary text. Use for patterns, hooks and formats; never copy another brand's words, claims or names into our ads.
 
-## Core competitors: every ad we pulled (active first, longest-running first) (48, from core_competitors_2026-11-27.csv)
+## Core competitors: every ad we pulled (active first, longest-running first) (49, from core_competitors_2026-12-01.csv)
 
-### Sonic Dental · video · active · 587 days · pct 0.14563106796116504
+### Sonic Dental · video · active · 592 days · pct 0.1464088397790055
 **Headline:** $25 off The Sonic Spa v2.0 Bundle
 
 New Year. Clean Start. Clinical grade Ultrasonic and U.V. cleaning technology to give you a sparkling clean and germ-free Dental Appliance every time. The Sonic Spa v2.0 Bundle contains: ✅ 1 x Sonic Spa v2.0 ✅ 1 x Organic Cotton Travel Bag ✅ Sonic Dental Cleaning Tablets (12 tablets)
 
-### Sonic Dental · image · active · 163 days · pct 0.11234396671289876
+### Sonic Dental · image · active · 167 days · pct 0.11187845303867404
 **Headline:** Jusqu'à -30%
 
 Jusqu'à -30% sur le Sonic Pro. Pour une durée limitée.
 
-### Sonic Dental · image · active · 163 days · pct 0.18030513176144244
+### Sonic Dental · image · active · 167 days · pct 0.18093922651933703
 **Headline:** Bis zu 30% sparen
 
 Bis zu 30% sparen auf den Sonic Pro. Nur für kurze Zeit.
 
-### Sonic Dental · image · active · 162 days · pct 0.0027739251040221915
+### Sonic Dental · image · active · 166 days · pct 0.0027624309392265192
 **Headline:** Up to 30% Off
 
 Save up to 30% on the Sonic Pro. Limited time.
 
-### Sonic Dental · image · active · 162 days · pct 0.18585298196948682
+### Sonic Dental · image · active · 166 days · pct 0.18646408839779005
 **Headline:** Up to 35% Off
 
 Save up to 35% on the Sonic Pro. Limited time.
 
-### Sonic Dental · image · active · 133 days · pct 0.3273231622746186
+### Sonic Dental · image · active · 133 days · pct 0.3287292817679558
 **Headline:** Modernste Ultraschall- und UVC-Technologie
 
 Profi-Reinigung für deine Aligner, Retainer, Schienen, Prothesen & mehr ✨
 
-### Sonic Dental · image · active · 95 days · pct 0.12482662968099861
+### Sonic Dental · image · active · 95 days · pct 0.12430939226519337
 **Headline:** New: Sonic Odyssey ✨
 
 Introducing the Sonic Odyssey — our newest portable ultrasonic cleaner. Wireless, powerful and designed to work on or off the base.
 
-### Dr Phil End with Zima Dental · video · active · 72 days · pct 0.2021598272138229
+### Dr Phil End with Zima Dental · video · active · 76 days
 **Headline:** Never Brush Your Retainer, Aligner or Guard Again.
 
 Keep your retainers fresh, blessed, and clean with the Zima Dental Pod ✨
@@ -54,6 +54,26 @@ The clean girl routine isn't clean if your aligners aren't.
 
 The Dental Pod: ✔️ Removes plaque ✔️ Lifts yellow stains ✔️ Destroys bad smells The result? A crystal clean retainer.
 
+### Zima Dental · image · active · 31 days · pct 0.04723745255166596
+**Headline:** NEW: Dental Pod Go! Don't Miss Out.
+
+Meet the next generation of on-the-go cleaning ✈️ The Dental Pod Go: the same 42,000 Hz ultrasonic clean, now cordless and rechargeable. ✔️ 3-minute cleaning cycle ✔️ Up to 2 weeks of daily use per charge ✔️ Free carry case included
+
+### Sonic Dental · image · active · 30 days
+**Headline:** 🖤 Black Friday: Up to 40% Off
+
+🖤 Black Friday is here. Get up to 40% off Sonic Dental, the easiest upgrade your smile will get all year. Treat yourself or tick off the gift list early. ⚫ Limited time only.
+
+### Sonic Dental · image · active · 30 days · pct 0.3674033149171271
+**Headline:** 🖤 Black Friday : jusqu’à -40 %
+
+🖤 Le Black Friday est là. Profitez de jusqu’à -40 % chez Sonic Dental, la plus belle mise à niveau pour votre sourire cette année. Pour vous ou pour gâter vos proches. ⚫ Offre limitée.
+
+### Sonic Dental · image · active · 30 days · pct 0.28591160220994477
+**Headline:** 🖤 Black Friday: Bis zu 40 % Rabatt
+
+🖤 Black Friday ist da. Spare bis zu 40 % bei Sonic Dental, das beste Upgrade für dein Lächeln in diesem Jahr. Für dich selbst oder als Geschenk. ⚫ Nur für kurze Zeit.
+
 ### Zima Dental · image · active · 29 days
 **Headline:** Free shipping in Australia
 
@@ -64,27 +84,12 @@ The award-winning Dental Pod is back. Limited stock. Don’t wait!
 
 Cleans retainers, aligners, guards and more.
 
-### Sonic Dental · image · active · 26 days · pct 0.37031900138696255
-**Headline:** 🖤 Black Friday : jusqu’à -40 %
+### Zima Dental · image · active · 25 days · pct 0.17714044706874738
+**Headline:** Double Award-Winner. 1M+ Customers. FSA/HSA Eligible.
 
-🖤 Le Black Friday est là. Profitez de jusqu’à -40 % chez Sonic Dental, la plus belle mise à niveau pour votre sourire cette année. Pour vous ou pour gâter vos proches. ⚫ Offre limitée.
+You asked. We listened. NEW Dental Pod Go is here!
 
-### Sonic Dental · image · active · 26 days
-**Headline:** 🖤 Black Friday: Up to 40% Off
-
-🖤 Black Friday is here. Get up to 40% off Sonic Dental, the easiest upgrade your smile will get all year. Treat yourself or tick off the gift list early. ⚫ Limited time only.
-
-### Sonic Dental · image · active · 25 days · pct 0.34951456310679613
-**Headline:** 🖤 Black Friday: Bis zu 40 % Rabatt
-
-🖤 Black Friday ist da. Spare bis zu 40 % bei Sonic Dental, das beste Upgrade für dein Lächeln in diesem Jahr. Für dich selbst oder als Geschenk. ⚫ Nur für kurze Zeit.
-
-### Zima Dental · image · active · 25 days · pct 0.04146868250539957
-**Headline:** NEW: Dental Pod Go! Don't Miss Out.
-
-Meet the next generation of on-the-go cleaning ✈️ The Dental Pod Go: the same 42,000 Hz ultrasonic clean, now cordless and rechargeable. ✔️ 3-minute cleaning cycle ✔️ Up to 2 weeks of daily use per charge ✔️ Free carry case included
-
-### Zima Dental · image · active · 18 days · pct 0.06695464362850972
+### Zima Dental · image · active · 18 days · pct 0.07971320118093632
 **Headline:** Free shipping in the US
 
 Enjoy a hygienically clean retainer every day
@@ -94,117 +99,122 @@ Enjoy a hygienically clean retainer every day
 
 Your retainers deserve this. Up to 30% off — for now.
 
-### Zima Dental · image · active · 10 days · pct 0.1244060475161987
-**Headline:** Ultrasonic + UV tech in one bundle.
-
-The 360 Bundle combines powerful ultrasonic cleaning technology with dual-UV technology to keep your retainer clean, hygienic and fresh at all times.
-
-### Zima Dental · image · active · 9 days
+### Zima Dental · image · active · 13 days
 **Headline:** Only Sale of the Year. Don't miss out ❗⌛
 
 This Black Friday get your retainer’s best friend: the market’s leading ultrasonic cleaner, the Dental Pod Pro, paired with boosting tablets for the most powerful clean for less! 💸
 
-### Nicole Oliva - Dental Student with Zima Dental · video · active · 9 days · pct 0.2017278617710583
+### Nicole Oliva - Dental Student with Zima Dental · video · active · 11 days · pct 0.11134542387178406
 **Headline:** Double Award-Winner. 5* Reviews. HSA/FSA Eligible.
 
 As a dental student at UCLA and retainer-wearer, I know how important it is to keep my retainer clean. The Dental Pod by Zima Dental is my go-to for keeping it fresh, clear and clean 🫧🖤
 
-### Zima Dental · image · active · 7 days · pct 0.11490280777537797
-**Headline:** Don’t miss out! Sale ends soon ⏰
-
-Black Friday is live - get your Dental Pod before it sells out ⏳‼️
-
-### Zima Dental · video · active · 7 days · pct 0.10064794816414686
+### Zima Dental · video · active · 11 days
 **Headline:** Only Sale of the Year. Don't miss out ❗⌛
 
 It's our ONLY sale of the year, so if you want a cleaner & fresher oral appliance, now's the time to get one whilst stock lasts. ✨
 
-### Honest Myo with Zima Dental · video · active · 7 days
+### Zima Dental · image · active · 7 days · pct 0.15858287642345
+**Headline:** Only Sale of the Year. Don't miss out ❗⌛
+
+This Black Friday get your retainer’s best friend: the market’s leading ultrasonic cleaner, the Dental Pod, paired with boosting tablets for the most powerful clean for less! 💸
+
+### Zima Dental · image · active · 7 days · pct 0.08603964571910586
+**Headline:** Double award-winner. 5* reviews. FSA/HSA eligible.
+
+Get the Dental Pod Pro with 90 FREE cleaning tablets this Black Friday 🖤 Crystal clear, fresh retainers at the touch of a button.
+
+### Honest Myo with Zima Dental · video · active · 6 days
 **Headline:** Zima's Only Sale of the Year. Don't Miss Out!
 
 It's the Dental Pod Go's first-ever Black Friday! ✈️💙🫧 Zima recently launched this travel-friendly, portable ultrasonic retainer cleaner, and as a dental hygienist, I'm obsessed. I love that I can take it anywhere and keep my retainers fresh even when I'm travelling. If you've had your eye on one, this is the time to get it.
 
-### Zima Dental · video · active · 7 days
-**Headline:** Only Sale of the Year. Don't miss out ❗⌛
+### Zima Dental · image · active · 5 days · pct 0.20413327709827078
+**Headline:** Double award-winner. 5* reviews. FSA/HSA eligible.
 
-Cloudy retainer = plaque biofilm 🤢 Get rid of it with the Dental Pod, now on sale in our Only Sale of the Year 🫧
+This Black Friday get your retainer’s best friend: the market’s leading ultrasonic cleaner, the Dental Pod, paired with boosting tablets for the most powerful clean for less! 💸
 
-### Dr. Charlotte Drumi with Zima Dental · video · active · 7 days
-**Headline:** Zima's Only Sale of the Year. Don't Miss Out!
+### annellueth with Zima Dental · video · active · 5 days · pct 0.19148038802193168
+**Headline:** Double Award-Winner. 5* Reviews. HSA/FSA Eligible.
 
-Cloudy retainers? Dentist here, and yes, I wear them too 🙈 This is what I use on mine: the Dental Pod. I pop them in while I brush my teeth, press the button, done. It’s on sale for Black Friday, so grab one before the offer ends 💚
+This is the one retainer cleaning product worth your money as a dentist 🖤💵
 
 ### Zima Dental · image · active · 4 days
 **Headline:** Le secret d'une gouttière impeccable
 
 Nettoie les gouttières, aligneurs, protège-dents et bien plus encore
 
+### Zima Dental · video · active · 4 days
+**Headline:** Only Sale of the Year. Don't miss out ❗⌛
+
+This Black Friday get your retainer’s best friend: the award-winning ultrasonic cleaner, the Dental Pod paired with Zima UV Case for the most powerful clean for less! 💸
+
 ### emilymay784 with Zima Dental · video · active · 4 days
 **Headline:** Rated ★★★★★ by customers worldwide
 
 The Dental Pod: ✔️ Removes plaque ✔️ Lifts yellow stains ✔️ Destroys bad smells The result? A crystal clean retainer.
 
-### Zima Dental · image · active · 3 days · pct 0.16025917926565875
-**Headline:** Only Sale of the Year. Don't miss out ❗⌛
+### Zima Dental · image · active · 3 days · pct 0.1813580767608604
+**Headline:** Double award-winner. 5* reviews.
 
-This Black Friday get your retainer’s best friend: the market’s leading ultrasonic cleaner, the Dental Pod, paired with boosting tablets for the most powerful clean for less! 💸
+Get the Dental Pod Pro with 90 FREE cleaning tablets this Black Friday 🖤 Crystal clear, fresh retainers at the touch of a button.
 
-### Zima Dental · image · active · 3 days · pct 0.13952483801295895
-**Headline:** Don't miss out! 💰
+### Zima Dental · video · active · 3 days
+**Headline:** Don’t miss out! Sale ends soon ⏰
 
-Don't miss out on this limited bundle offer ⏳
+Black Friday is live - get your Dental Pod before it sells out ⏳‼️
 
-### Zima Dental · video · active · 3 days · pct 0.1732181425485961
-**Headline:** Ne manquez pas cette offre ! La promotion se termine bientôt ⏰
+### Zima Dental · video · active · 3 days
+**Headline:** Zima's Only Sale of the Year. Trusted by 1M+ Customers.
 
-Le Black Friday est en ligne - procurez-vous votre Dental Pod avant qu’il ne soit vendu
+This Black Friday get your retainer’s best friend: the market’s leading ultrasonic cleaner, the Dental Pod Pro, paired with boosting tablets for the most powerful clean for less! 💸
+
+### Zima Dental · image · active · 2 days · pct 0.16406579502319696
+**Headline:** Double award-winner. 5* reviews. FSA/HSA eligible.
+
+This Black Friday get your retainer’s best friend: the award-winning ultrasonic cleaner, the Dental Pod, paired with boosting tablets for the most powerful clean for less! 💸
 
 ### Zima Dental · image · active · 2 days
 **Headline:** Double award-winner. 5* reviews. OHF-Approved.
 
 Get the Dental Pod Pro with 90 FREE cleaning tablets this Black Friday 🖤 Crystal clear, fresh retainers at the touch of a button.
 
-### Zima Dental · image · active · 2 days · pct 0.15377969762419005
-**Headline:** Double Award-Winner. 1M+ Customers. FSA/HSA Eligible.
+### Zima Dental · video · active · 2 days · pct 0.04892450442851118
+**Headline:** Double award-winner. 5* reviews. FSA/HSA eligible.
 
-You asked. We listened. NEW Dental Pod Go is here!
+Our ONLY sale of the year is here - don’t miss out ❗⏳
 
-### Zima Dental · image · active · 1 days · pct 0.1913606911447084
-**Headline:** Double award-winner. 5* reviews.
+### Zima Dental · video · active · 2 days · pct 0.14719527625474482
+**Headline:** Award-winning. Rated 5*.
 
-Get the Dental Pod Pro with 90 FREE cleaning tablets this Black Friday 🖤 Crystal clear, fresh retainers at the touch of a button.
-
-### Zima Dental · image · active · 1 days
-**Headline:** Available in 3 colours.
-
-Our Zima UV case is the perfect travel companion, for 360° Protection on-the-move.
+Our ONLY sale of the year is here - don’t miss out ❗⏳
 
 ### Zima Dental · image · active · 1 days
 **Headline:** Recommended by 11,000+ Dentists Worldwide
 
 Enjoy a hygienically clean retainer every single day
 
-### annellueth with Zima Dental · video · active · 1 days
-**Headline:** Double Award-Winner. 5* Reviews. HSA/FSA Eligible.
-
-This is the one retainer cleaning product worth your money as a dentist 🖤💵
-
-### Zima Dental · video · active · 1 days
-**Headline:** Only Sale of the Year. Don't miss out ❗⌛
-
-This Black Friday get your retainer’s best friend: the award-winning ultrasonic cleaner, the Dental Pod paired with Zima UV Case for the most powerful clean for less! 💸
-
-### Sonic Dental · image · active · 0 days · pct 0.3814147018030513
+### Sonic Dental · image · active · 0 days · pct 0.3812154696132597
 **Headline:** Ultrasonic Cleaning. Anywhere.
 
 Meet the Sonic Odyssey. Advanced ultrasonic + UVC cleaning, now fully portable and cordless. Clean aligners, retainers, dentures, mouthguards and more, wherever you are. With multi-frequency ultrasonic cleaning, integrated UVC and up to 8–10 cleans on a full charge. Trusted by dental professionals. Over 1 million Sonic Dental units sold worldwide.
 
-### Zima Dental · image · active · 0 days · pct 0.18228941684665226
-**Headline:** Double award-winner. 5* reviews. FSA/HSA eligible.
+### Zima Dental · image · active · 0 days · pct 0.18810628426824125
+**Headline:** NEW: Dental Pod Go! Claim Black Friday Price Now.
 
-This Black Friday get your retainer’s best friend: the market’s leading ultrasonic cleaner, the Dental Pod, paired with boosting tablets for the most powerful clean for less! 💸
+You asked, we listened. The NEW Dental Pod Go is finally in our Only Sale of The Year: rechargeable, compact, and ready to clean your retainer rapidly wherever you are.
 
-### Zima Dental · image · active · 0 days · pct 0.17451403887688985
+### Zima Dental · image · active · 0 days · pct 0.15225643188528049
+**Headline:** Award-winning. Rated 5*. FSA/HSA eligible.
+
+Our ONLY sale of the year is here - don’t miss out ❗⏳
+
+### Zima Dental · image · active · 0 days · pct 0.18346689160691693
+**Headline:** Sale ends tomorrow. Don't Miss Out.
+
+Its our ONLY Sale of the Year. Run, don't walk 🏃‍♂️🛒 Sale ends today.
+
+### Zima Dental · image · active · 0 days · pct 0.20497680303669338
 **Headline:** ★★★★★
 
 Dental pod cleans retainers, aligners, guards and more
@@ -214,20 +224,15 @@ Dental pod cleans retainers, aligners, guards and more
 
 Zahnärzte lieben ihn. Hol dir heute deinen Dental Pod!
 
-### Zima Dental · image · active · 0 days · pct 0.1611231101511879
-**Headline:** ★★★★★
+### Zima Dental · video · active · 0 days
+**Headline:** Zima's Only Sale of the Year. Trusted by 1M+ Customers.
 
-Enjoy a hygienically clean retainer every single day
+Yes, the Dental Pod is finally on Sale 🫧
 
 ### Zima Dental · video · active · 0 days
-**Headline:** Zima's Only Sale of the Year. Don't Miss Out!
+**Headline:** Double award-winner. 5* reviews. OHF-Approved.
 
-Everyones' out here fighting over TV's for Black Friday, but i'm here for THIS! 👇🏻 🖤
-
-### Zima Dental · video · active · 0 days
-**Headline:** #1 Best Ultrasonic Retainer Cleaner
-
-Forget Black Friday, it’s Plaque Friday 🤢 Our award-winning Dental Pod is on sale for Black Friday, so you can get cleaner, fresher retainers for less 🖤
+Our ONLY sale of the year is here - don’t miss out ❗⏳
 
 ### Zima Dental · image · inactive · 11 days
 **Headline:** Rated ★★★★★ by customers worldwide
@@ -246,156 +251,7 @@ Never Brush Your Retainer Again.
 
 ## Curated inspiration (growing statics) (120, from inspiration_curated.csv)
 
-### Reliefsweb · 44 days · pct 0.02040816326530612
-**Headline:** This Is Not Allopurinol (Your Liver Will Thank You)
-
-If you've been hesitating to start a daily synthetic prescription for the rest of your life, you're not alone.
-
-Most daily maintenance options work by blocking the Xanthine Oxidase (XO) enzyme—the root enzyme in your liver that converts purines into excess uric acid.
-
-The problem? Many people dread the potential liver strain, frequent blood lab tests, or digestive sluggishness that come with long-term synthetics.
-
-Soursop Daily Uric Acid Balance Drops target the exact same biological pathway—completely naturally.
-
-Its wild-harvested mature soursop leaf extract contains concentrated bioflavonoi
-
-### Your Pet Nutrition · 44 days · pct 0.1346153846153846
-**Headline:** Works for any breed at any age!
-
-Join dog owners across the UK seeing amazing results with Canine Prime today...
-
-This revolutionary new formula is designed to upgrade the six core areas of canine health and longevity: A fortified immune system, healthy digestion, smooth joints, strong bones and teeth, deeply hydrated skin and coats, and internal organs.
-
-Your dog's life changing transformation could be just around the corner.
-
-Available today at 35% OFF
-
-Tap “Shop Now” below to claim offer…
-
-### Novex Biotech · 43 days · pct 0.012345679012345678
-**Headline:** 15% Off With Code: nx15
-
-No more “I’ll start Monday.”
-GF-9 Black Label is a 2-part system formulated for men 40+ who want more from their workouts, their focus and their mornings.
-
-• GF-9: patented formula shown to raise HGH up to 682% in a clinical study*
-
-• Performance AMP: Alpha-GPC, natural caffeine and L-Theanine for strength output and focus
-
-• 15 patents. Hormone-free. No injections.
-
-Free OxyDrene NAD+ Booster With Orders $50+
-
-Try it risk free for 90 days. Free U.S. shipping.
-*Double-blind, placebo-controlled study of GF-9. Individual results vary.
-
-### Nuamore · 42 days · pct 0.0055248618784530384
-**Headline:** ✨ LIMITED TIME: 50% OFF ✨
-
-✨ 50% OFF! LIMITED TIME  
-💙 100% Waterproof – Wear it everywhere. 
-✨ Tarnish-Free – Shine that lasts forever. 
-💕 Hypoallergenic – Perfect for sensitive skin. 
-✈️ Free Shipping on all orders!
-
-### Bruce Harold · 42 days · pct 0.014285714285714285
-**Headline:** “My Guts Are Coming Out of Me"
-
-I've cut raw fish for 24 years. Salmon, tuna, yellowtail. Every fillet goes under my light before it goes on a plate.
-
-So when I tell you a story about sushi scared me, understand that I don't scare easily about fish.
-
-A few years back, a young man in Fresno, California, sat down on his toilet and felt something moving.
-
-He thought his intestines were coming out of his body. He grabbed it and pulled. It kept coming. And then it started to wiggle in his hand.
-
-It was a tapeworm. He wrapped it around a toilet paper roll, put it in a grocery bag, and drove to the emergency room. The doctor unroll
-
-### Moma shoes · 42 days · pct 0.041666666666666664
-**Headline:** True Made in Italy.
-
-What has character does not need to follow the rules. The new MOMA FW26/27 collection is born from craftsmanship, research and an aesthetic that defies convention.
-
-Shoes for those who recognise the value of what looks like nothing else.
-
-Discover the new collection.
-
-### Faction Labs · 42 days · pct 0.14285714285714285
-**Headline:** instagram.com
-
-Energy for every occasion. Zero sugar. Banned substance tested. Built for energy and focus.
-
-### Faction Labs · 42 days · pct 0.21428571428571427
-**Headline:** instagram.com
-
-DISORDER ULTRA ENERGY. Energy for every occasion. Zero sugar. Banned substance tested. Built for energy and focus.
-
-### Wholesome Story · 41 days · pct 0.2
-**Headline:** One cycle isn't a read
-
-One cycle isn't always a read. Three is where a real decision lies.
-
-That's why people take inositol for 90 days. It's a daily nutrient for hormone support*, not a magic fix :)
-
-It's a 90 day habit. So our guarantee is 90 days too: if it's not for you, it's on us.
-
-One serving, every day. See how it goes!
-
-*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.
-
-### Heather Kristin · 41 days · pct 0.2857142857142857
-**Headline:** If you've been reading the Bible your entire life, you NEED to see this. 👆
-
-The same Bible that told you a generation would stop getting married also tells you exactly what a family hands over during a famine, and in what order, and I had never once read past the part where Joseph is the hero.
-
-I did not have to look up the first one. A quarter of forty-year-olds in this country have never been married, the highest it has ever been, and I have three of them in my own family. Paul wrote that a day would come when men forbid to marry, and I have watched it come.
-
-I did not know the second chapter was in there until Pastor Ed sat at my kitchen table on Thursday, going th
-
-### Linda Warren · 41 days · pct 0.36363636363636365
-**Headline:** I Checked Radiancy's Receipts Before Buying
-
-How does a vaginal dryness supplement get fewer than 3.1% of buyers asking for a refund? I wanted receipts before I spent a dime.
-
-WARNING: I assumed every 5-star review for a vaginal dryness supplement was fake, so I went full Nancy Drew on Radiancy.
-
-Here's what I found.
-
-That assumption almost cost me another year of planning intimacy around pain.
-
-Let me explain...
-
-I'm 57, I spent 30 years as a paralegal, and sex has felt like sandpaper since my late 40s.
-
-I have a drawer full of lubes.
-
-A prescription estrogen cream I was too nervous to open because of my family history.
-
-And a boric aci
-
-### Heather Kristin · 41 days · pct 0.42857142857142855
-**Headline:** If your from america, read this!
-
-I took my late husband's deer rifle to Vern's shop to have it cleaned, and the man who has fixed guns for 32 years told me the government is not coming for that rifle first. It is coming for my pantry.
-
-I live outside Waxahachie, Texas. I am 61. Wade passed two years ago and his rifles have sat in the closet since. My son Mark wants them, so I took the deer rifle to Vern, who has run the gun shop on the highway for as long as I have lived here.
-
-Vern is 64. Thirty two years as a gunsmith and a dealer. He can tell you what a rifle is worth by lifting it.
-
-He laid Wade's rifle on the bench, look
-
-### Marcus King · 40 days · pct 0.23529411764705882
-**Headline:** The part of Parkinson’s nobody checks
-
-I f*cking refuse to take levodopa until somebody tells me what each dose costs. Nobody ever told my father. He took 12,045 of them 😭
-
-I'm 56. I inspect houses for a living. Twenty six years of crawling under floors and up into attics so somebody doesn't buy a place with a problem nobody told them about.
-
-Last winter my wife asked me if I even cared anymore.
-
-We were at Sunday dinner. Our daughter Kelly stood up with her phone in her hand and told us she was pregnant with her second. Diane started crying before Kelly finished the sentence. Our grandson Owen banged a spoon on his tray because ev
-
-### Gary Whitfield · 40 days · pct 0.6666666666666666
+### Gary Whitfield · 43 days · pct 0.028735632183908046
 **Headline:** Your tinnitus is sending you a warning.
 
 My old boss pressed a humming metal fork to his head after every piano we tuned. I called it superstition for forty years. Now I do it every night.
@@ -410,114 +266,62 @@ The man who taught me the trade was named Walt.
 
 My first week riding with him, 1984, he finished a job, took a fork from his cas
 
-### Grönanda · 39 days · pct 0.05084745762711865
-**Headline:** Why Is Everyone Grabbing These High-Top Barefoot Boots in 2026? | Grönanda
+### Ventamin · 42 days · pct 0.010362694300518135
+**Headline:** Formulated by dermatologist Dr Ingky
 
-"I didn't realize how weak my feet had become until I tried barefoot boots. After 4 weeks in X-Forest boots, I could feel my feet getting stronger. My arches lifted. My balance improved. My posture straightened out naturally. These boots don't just feel good. They actually make your body healthier."
+Ticked all three? Here's what one customer told us.
 
-Gronanda X-Forest Boots help restore what "Supportive Shoes" take away, letting your feet move naturally, even when the weather doesn't cooperate.
+"Two months in, my skin holds moisture now and my makeup sits better."
 
-➤ Rain-Proof Upper: Stay dry through puddles, mud, and everything autumn throws at you.
-➤ Fleece-Lined Interior: Warm from the first step, all day lon
+Hydration tends to show first. Firmness builds as you keep going.
 
-### drawdeck · 39 days · pct 0.3333333333333333
-**Headline:** Museum-Grade
+That timeline isn't a guess. A systematic review of 26 randomised controlled trials found oral collagen significantly improves skin hydration and elasticity after 8+ weeks of daily use.
 
-Art with cultural meaning deserves more than ordinary presentation.
+COLLAGEN PARTY is formulated by dermatologist Dr Ingky and clinically dosed for one goal: firmer, better-hydrated skin.
 
-This considered gallery wall brings together Arabic calligraphy, contemporary abstraction, photography, and illustration in a refined composition designed for a living room, entrance, or majlis.
+Keep your cleanser, serum and sunscreen. This adds what they can't reach.
 
-Each piece is printed in Dubai using museum-grade materials, then finished with premium FSC-certified wood or metal framing and carefully inspected before delivery.
+Try it for 90 days. Not h
 
-Choose paper or canvas and the finish that suits your home. Our team will handle the framing and delivery with care, with professional installation available in Dubai.
-
-### Savvy Touch · 38 days · pct 0.023255813953488372
-**Headline:** Stocked At Unichem & Life Pharmacy
-
-As a New Zealand made, FernMark-licensed brand, Rocket Fuel belongs in homegrown New Zealand businesses.
-
-Proud to be stocked at Unichem and Life Pharmacy stores throughout 
-New Zealand.
-
-Real stores. Real people buying Rocket Fuel every day.
-Trusted by families, athletes & everyday legends 💙
-
-12 years in. 150,000+ repeat customers.
-And we're only getting started.
-⭐⭐⭐⭐⭐
-
-Ask for Rocket Fuel by name 🚀
-Find your nearest stockist 👇🏼
-
-### Betterbrand · 38 days · pct 0.0945945945945946
-**Headline:** Clean Your Lungs Today ➡️
-
-Your lungs need a reset. Two pear-flavored gummies a day is where it starts.
-
-### Tiimo · 38 days · pct 0.38095238095238093
-**Headline:** Start making progress
-
-Are you tired of planning your day and still not getting anything done? It is frustrating to know what matters and still feel stuck when it is time to act. Tiimo helps bridge that gap so your plans become progress
-
-### Frederick's of Hollywood · 37 days · pct 0.6956521739130435
-**Headline:** New in Ultra-Sexy Lingerie
-
-Meet Petra in electric coral, featuring signature curve-contouring construction and push-up support.
-
-### Viasox Canada  · 36 days · pct 0.3333333333333333
+### Viasox Canada  · 41 days · pct 0.2727272727272727
 **Headline:** The Comfiest Canadian Socks 🇨🇦
 
 Viasox started in 2019 with one simple goal: to bring comfort and relief to Canadians, one step at a time. Every pair of socks we make is designed with care, crafted for those who deserve the best—our fellow Canadians.
 
 🇨🇦 Thank you for supporting a homegrown Canadian company!
 
-### Bedros Keuilian · 35 days · pct 0.15384615384615385
-**Headline:** Get my scale playbook for $99
+### Pet Snacks · 41 days · pct 0.5961538461538461
+**Headline:** SAVE 35% Off!
 
-$99 for the playbook my $100K clients use? Yeah, I know how that sounds.
+Start The Fresh Breath Routine on Autoship and get **3 FREE welcome gifts** with your first order:
 
-So let me be straight with you. I’m not giving away the coaching. I’m giving away the system the coaching is built on, because I’d rather a thousand owners run the 5 systems than keep them behind a six-figure price tag.
+🧡 Premium Organ Meat Treats (worth $25)
+🧡 Freeze Dried Chicken Necks (worth $19)
+🧡 Premium Roo Steak Treats (worth $25)
 
-Lead generation, sales and conversion, average order value, lifetime value, and operational scale. Five pillars, self-paced, lifetime access, 30-day money-back guarantee.
+All included with your first delivery of Fresh Breath Dental Chews. **Total value $242.97, yours for $107.43.*
 
-If it turns out you want me in the room too, you’ll know where to find me.
+Fresher breath. Happy chewing. A simple daily routine, backed by our 60-day money-back guarantee.
 
->>> Get the system for $99.
+### Because · 39 days · pct 0.0375
+**Headline:** Still flat. No curl.
 
-### The Smile Authority · 35 days · pct 0.25806451612903225
-**Headline:** Get Your Dream Smile From Home 🦷
+Still flat in the morning. Because Overnight Underwear keeps its shape through the night and holds up to 6 cups.
 
-Bad teeth stole your confidence? Get your smile back instantly. 😁
+### Kristen Williams · 39 days · pct 0.14814814814814814
+**Headline:** Spray. Sleep. Repeat.
 
-Shiny Smile Veneers are custom-made to fit over your existing teeth, helping conceal gaps, missing teeth, stains, chips, and uneven smiles in seconds.
+Melatonin Gummy: chew → swallow → stomach → digest → bloodstream → brain. 45-60 minutes. Half the ingredients lost on the way.
 
-✅ Natural-looking appearance
-✅ No painful dental procedures
-✅ No expensive cosmetic treatments
-✅ Custom-made by dental professionals
-✅ Backed by a 3-year warranty
+Rejuvia Spray: spray under tongue → bloodstream. 10 minutes. Done.
 
-Join 3,000+ happy customers who transformed their smile and confidence without spending thousands at the dentist.
+Same melatonin. Completely different route.
 
-Smile. Speak. Laugh. Without holding back.
+That's why gummies need 5x the dose, and why you wake up groggy. It's still in your system at 7am.
 
-### The Smile Authority · 35 days · pct 0.2903225806451613
-**Headline:** Birthday Sale: 40% OFF Shiny Smile ✨
+300,000+ people made the switch. BOGO free 💜
 
-It’s our birthday, and we’re celebrating by dropping prices to their lowest of the season! 🎂✨
-
-Get your first full custom set of Shiny Smile Veneers for just $469 (down from $570) .
-
-No dentist visits, no drilling, and no $10,000+ bills. Designed under dentist supervision, each set is 100% custom-crafted from ultra-slim dental resin to comfortably snap over gaps, stains, and missing teeth.
-
-Included with every birthday order:
-🎁 FREE Gift Included
-🚚 FREE Shipping
-🛡️ 60-Day Money-Back Guarantee
-
-Claim your discount today before the birthday sale ends! 👇
-
-### The Smile Authority · 35 days · pct 0.3225806451612903
+### The Smile Authority · 39 days · pct 0.16666666666666666
 **Headline:** Get #1 Custom Snap On Veneers (40% OFF)
 
 Traditional cosmetic dental work can easily quote you $6,000+ for a smile makeover. 
@@ -528,88 +332,42 @@ No dentist visits, no painful drilling, and no hidden fees.
 
 Get the bright, straight smile you deserve right from home, backed by our 60-day guarantee and free re-dos.
 
-### Safe kitchen guide · 35 days · pct 0.35714285714285715
-**Headline:** 12 perfect eggs. None on my stove.
+### Dr. Rachael Simmons, MD. · 39 days · pct 0.2857142857142857
+**Headline:** 2 to 3 Times the Heart Attack Risk. LDL Won't Show It.
 
-It was a normal Saturday at Costco. I had gone in for groceries with my husband and ended up in the cookware aisle the way you do, drawn by the demo booth at the end of the row. The demo guy was cracking eggs into a pan in front of a small crowd of maybe twenty people. He was wearing a polo shirt and a black apron with the brand logo on the chest. He had the easy patter of a man who has done this hundreds of times. He cracked one egg, tilted the pan, watched the egg slide out perfectly onto a paper plate. He cracked a second egg, same result. Twelve eggs in a row. Every single one slid out of
+The single best predictor of whether you will have a heart attack in the next 10 years is not your LDL cholesterol. It is not your total cholesterol. It is not your blood pressure. It is the ratio of your total cholesterol to your HDL, and specifically the level of your HDL by itself.
 
-### Native Pet · 34 days · pct 0.037914691943127965
-**Headline:** Buy 1, Get 1 Free
+I am a primary care physician. I have practiced for 22 years. I have ordered north of 40,000 lipid panels. I have written, conservatively, 6,000 statin prescriptions. And I am writing this essay because the number I was trained to watch — the LDL number your doctor points at every year and says we need to bring
 
-Buy 1, Get 1 FREE on your choice of Native Pet's Bestsellers!
+### Riverwell · 38 days · pct 0.16563146997929606
+**Headline:** The 10 second spray for tonsil stones
 
-Vet-formulated, whole-food formulas designed to support digestion, joints, skin, immunity, and vitality.
+Tonsil stones form inside tonsil pockets. Your toothbrush can't reach them. Mouthwash coats the surface and rinses off. Scraping risks gagging or damaging tissue. None of these tools were built for this specific problem.
 
-For a limited time only!
+Riverwell is.
 
-### Silas Thorne · 34 days · pct 0.043478260869565216
-**Headline:** Check it out right now!
+✅ Spray reaches directly into tonsil pockets
+✅ Dissolves the white buildup toothbrushes miss
+✅ 10 seconds per use, no tools, no gagging
+✅ Works where your current routine physically cannot
 
-Take the quiz right now!
+This isn't a stronger mouthwash. It's a different mechanism entirely, designed for the one spot your oral care routine skips every single day.
 
-### Dr. Sarah Clarke - Wellness Expert · 34 days · pct 0.11764705882352941
-**Headline:** I prepared for the worst. Cancer? Diabetes? Something terminal?
+If you've been looking for a
 
-One switch. 60 days. Six blood markers transformed.
-
-Not a new medication. Not an expensive program. Not a specialist.
-
-A water bottle.
-
-My doctor is still documenting my case.
-
-She pulled up two screens: Left: My blood work from 6 months ago Right: Current results
-
-"What did you do?" she asked.
-
-The transformation was impossible: CRP (inflammation): 11.8 → 2.9 TSH (thyroid): 4.7 → 2.1 Ferritin (iron): 12 → 52 Triglycerides: 287 → 124
-
-"What medication are you on?" "What program did you join?" "Who's treating you?"
-
-"No one. I just switched water bottles."
-
-She actually laughed. "From what to
-
-### Sarah Mitchell Menopause Joint Expert · 34 days · pct 0.13513513513513514
-**Headline:** Why I No Longer Recommend Gabapentin for Neuropathy
-
-I've been a neuropathy pain specialist for 19 years. And if your feet are burning, tingling, or going numb...
-
-I am about to tell you the real reason it keeps getting worse, no matter what you take.
-
-The one they will never tell you.
-
-And by the end of this, you are going to be outraged.
-
-My name is Dr. Blane. Board-certified pain management specialist.
-
-Nineteen years treating chronic nerve pain, burning feet, numbness, tingling, electric shocks, and the kind of neuropathy pain that steals sleep, balance, and independence from people after 60.
-
-And I am breaking ranks with my own profession t
-
-### Milamiamor · 34 days · pct 0.25
+### Milamiamor · 38 days · pct 0.16666666666666666
 **Headline:** Caffeine-Free Recovery
 
 Caffeine-free after-party support with DHM, prickly pear, and electrolytes for the routine after the celebration.
 
-### Self Growth Journey · 33 days · pct 0.0034965034965034965
-**Headline:** One App. Every Topic That Matters. 15 Minutes a Day. 📚
+### Feed Your Good Guys · 37 days · pct 0.17647058823529413
+**Headline:** Fresh, never fiery
 
-Some days you want to grow your career. Some days you want to fix your sleep. Some days you just want something fascinating. 📚 Headway has a book for all of it — 15 minutes, whatever you need today.
+Mint that doesn't burn. Fygg Mild Mint skips the essential oils that make your mouth sting, so brushing actually feels good.
 
-### Sarah Mitchell Menopause Joint Expert · 33 days · pct 0.10810810810810811
-**Headline:** After 12 Years Neuropathy I Finally Found Relief
+Fluoride-free with nano-hydroxyapatite and a prebiotic from chicory root.
 
-"The damage is permanent, and it's progressing." My neurologist told me that at 57. I'm 71 now. Turns out my nerves were never dead. They were starving, and for fourteen years I'd been swallowing the wrong thing to feed them.
-
-It never would have reached them anyway.
-For fourteen years, I "managed" a condition nobody ever actually explained to me.
-
-Fourteen years of compression socks that helped for an hour during the day and did absolutely nothing when the burning woke me up at 2 AM.
-
-Fourteen years of capsaicin creams that burned like fire for twenty minutes and wore off before I finished my
-
-### Ray Colburn · 33 days · pct 0.36363636363636365
+### Ray Colburn · 37 days · pct 0.23529411764705882
 **Headline:** Lab With Arthritis? Try BPC-157 Chews Risk-Free 90 Days
 
 WE'RE LOOKING FOR LABRADORS WITH ARTHRITIS 🐾
@@ -624,184 +382,163 @@ BPC-157 + TB-500 on a glucosamine + MSM base, cold-pressed into a chicken-liver 
 
 Labs over 65 lbs get 2 chews a day. Pick his weight and the third jar is free automatically.
 
-### Feed Your Good Guys · 33 days · pct 0.42857142857142855
-**Headline:** Fresh, never fiery
+### Drdent.co · 37 days · pct 0.27978339350180503
+**Headline:** The 30-Second Step Missing From Your Morning 🦷
 
-Mint that doesn't burn. Fygg Mild Mint skips the essential oils that make your mouth sting, so brushing actually feels good.
+"These mouth washes are excellent for everyday use and they are also travel friendly."
 
-Fluoride-free with nano-hydroxyapatite and a prebiotic from chicory root.
+⭐️⭐️⭐️⭐️⭐️ — Rachel O.
 
-### ScrubsyClean · 32 days · pct 0.25
-**Headline:** 🎁 Your Diwali Cleaning Combo Is Here!
+Brush, tear, swish, done. DR.DENT Purple Mouthwash is the easiest habit you'll ever add to your morning, and your smile looks brighter every time you do it.
 
-🎇 Diwali Cleaning? Tackle Grease & Hard Water Stains Together!
+✅ 1 sachet a day after brushing
 
-Get your kitchen and bathroom ready for the festive season with the Scrubsy™ Kitchen + Bathroom Combo. ✨
+✅ 3-Pack: 1 box for home, 1 for your bag, 1 for the car
 
-🔥 Kitchen Cleaner loosens stubborn oil, grease & masala buildup  
-💧 Bathroom Cleaner targets white hard water stains & limescale  
-🫧 Foam that clings to grease for easier cleaning  
-✨ Bring back the shine to your kitchen and bathroom with less scrubbing
+❌ No extra time in your morning
 
-Just Spray → Wait → Wipe!
+Rated Excellent on Trustpilot by 973+ customers.
 
-🎁 DIWALI COMBO: 2 Different Cleaners
+Subscribe & Save 20%, or grab the 3-Pack, our BEST VALUE!
 
-🚚 Free Delivery | COD Available
+### Drdent.co · 37 days · pct 0.2924187725631769
+**Headline:** Sort Out Coffee Breath And Yellow Tones In 30 Seconds ☕
 
-👉 Shop Now & Get Your Home Diwali Ready!
+"I drink quite a lot of coffee during the day .. my teeth needed brightening up - and oh my god! IT BLOODY WORKS!!!!!"
 
-### Invisalign UK & Ireland · 32 days · pct 0.28688524590163933
-**Headline:** Over 22M+ Invisalign® smile transformations worldwide.*
+⭐️⭐️⭐️⭐️⭐️ — Kerry A.
 
-Hear why Invisalign® clear aligners are the no. 1 Dr recommended clear aligner brand worldwide.**
+Your 3rd coffee of the morning is showing every time you smile. Keep the coffee, tear a DR.DENT Purple Mouthwash sachet, and swish it away for a brighter-looking smile and fresh breath.
 
-*Data on file at Align Technology, as of December 31, 2025.
-**Based on a global survey of 1,786 doctors (dentists and orthodontists who use clear aligners) by IQVIA in NA, EMEA, LATAM, and APAC. Data on File at Align Technology, as of June 30, 2022.
+✅ Purple sits opposite yellow on the colour wheel, so yellow tones fade from view
 
-### The Modern Man Style · 31 days · pct 0.05555555555555555
-**Headline:** instagram.com
+✅ Fresh mint breath after coffee or a cigarette
 
-Embrace the power of transformation with Shaperluv – the ultimate solution for men who want to redefine their silhouette and radiate confidence. Born from the desire to help men look sharp and feel unstoppable, Shaperluv has become the secret behind the sleek, commanding presence of men around the globe.
+❌ Nothing to quit
 
-### House Of Ayurveda · 31 days · pct 0.06153846153846154
-**Headline:** Attention: Halloween Sale Almost Over — 63% Off the Copper Bottle Thousands of Women Use Every Morning.
+Rated Excellent on Trustpilot by 973+ customers.
 
-Attention: the Halloween Sale is almost over.
+Subscribe & Save 20%, or grab the 3-Pack, our BEST VALUE!
 
-Thousands of women start every morning with this copper bottle. Not as a wellness trend — as a practice. Fill it at bedtime. Copper works overnight. Drink it at dawn. The bloating gets quieter. The water tastes cleaner. The mornings get clearer.
+### Feed Your Good Guys · 37 days · pct 0.4117647058823529
+**Headline:** 4.5 stars from 500+ reviews
 
-House of Ayurveda. 99.9% pure, SGS certified, hand-hammered, no lining. 63% off sitewide while the sale lasts — extra 10% with code HalloWELL10. Thirty-day money-back:
+Why 500+ people gave Mild Mint five stars:
 
-https://houseofayurveda.co/pages/10-reasons-why-house-of-ayurveda-article-1
+"Doesn't irritate my mouth with burning mint." Grace W.
+"The taste is delightful and the texture is good too." Morgan T.
 
-### Dr. Sarah Clarke - Wellness Expert · 29 days · pct 0.058823529411764705
-**Headline:** $45 Stanley cup that grows mold. $25 plastic bottle that grows 10 million bacteria. $12 Amazon “copper” that’s steel underneath.
+Fluoride-free, SLS-free and made without essential oils.
 
-I spent $187 on Amazon copper bottles before I found a real one. Five bottles. Five fakes.
+### Drdent.co · 35 days · pct 0.11010830324909747
+**Headline:** Is The Purple Mouthwash Really Worth It? 👀
 
-Bottle 1: $12. “Pure Copper” in the title. 4.3 stars. 1,200 reviews. Cut it open — dark steel interior.
+"I wanted to try as I had seen Dr Dent all over my social media. Always a sceptic I can't emphasise how surprised I was"
 
-Bottle 2: $18. “Authentic Ayurvedic Copper.” 4.5 stars. Steel interior.
+⭐️⭐️⭐️⭐️⭐️ — Michelle F.
 
-Bottle 3: $22. “Lab Tested.” No lab named anywhere. Aluminum interior with copper-colored spray.
+You've seen DR.DENT Purple Mouthwash all over your feed and you're sure it's a filter. Try it in your own bathroom light and judge for yourself.
 
-Bottle 4: $35. The “premium” option. Copper-plated steel. Still steel where the water sits.
+✅ Purple colour correction, the same idea as purple shampoo for blonde hair
 
-Bottle 5: $14. “Handcrafted in India.” Machine-stamped steel from a factory.
+✅ 30 seconds after brushing
 
-Total wasted: $101 on Amazon garbage.
+❌ No filters
 
-Then House of Ayurveda
+Rated Excellent on Trustpilot by 973+ customers.
 
-### Sarah Mitchell Menopause Joint Expert · 29 days · pct 0.08108108108108109
-**Headline:** Can Sciatica Be Treated That Fast?
+Subscribe & Save 20%, or grab the 3-Pack, our BEST VALUE!
 
-I cancelled my spinal fusion 6 weeks before they were supposed to cut me open.
+### Elitone by Elidah · 35 days · pct 0.125
+**Headline:** Activate Your Pelvic Floor
 
-Last year, my sciatica got so bad I couldn't even bend to put my socks on.
+Elitone activates your pelvic floor, giving you better control. FDA-cleared to help reduce leaks. Take an active role in your recovery
 
-I was walking at the speed of a snail.
+### The Smile Authority · 34 days · pct 0.5333333333333333
+**Headline:** Get Your Confidence back here
 
-And that searing demon in my hip and leg wouldn’t let me breathe.
+Covering your mouth every time you laugh? 
 
-Today I ran for a bus.
+Tightening your lips into that awkward closed-mouth smile in every single photo?
 
-Walked 4 miles with my buddy, Tom.
+Whitening strips and toothpastes can't fix decades of damage, chips, or missing teeth. 
 
-And brought home 5 bags of groceries.
+But you also don't need to drop $20,000 at a cosmetic dentist or spend 2 years in braces.Shiny Smile Veneers gives you a complete smile transformation from the comfort of home:  
 
-Without a single twinge.
+🔬 SmilePrint Technology: Maps over 40+ unique data points across your teeth, gums, and bite for a seamless, flush fit.
+💎 German Medical-Grade Resin: Individually layered to mimic real enamel depth and tran
 
-Here’s how:
+### Korean Skincare Tips · 33 days · pct 0.0213903743315508
+**Headline:** The £4 mask Korean women in their fifties actually use
 
-Summer of 2006, my first crisis... One morning, I tried to get out of bed and realized… I couldn’t move…
+My marriage ended the year I turned 52.
 
-Then came the burning. It started in my lower back, burned down through my hip, and shot down
+And once the dust settled, I made myself a quiet promise: the next chapter was going to be mine.
+I'd look after myself properly. Feel like me again. Maybe even feel good.
 
-### Alpha Dog Nutrition · 29 days · pct 0.11538461538461539
-**Headline:** Free Range Joint Support
+But every time I caught my reflection, I didn't quite recognise her.
+She looked tired. Older than I felt inside.
+Like the last few hard years had landed all at once, right on my face.
 
-Stiff mornings. Slower on the stairs. Hanging back on the trail.
-Most dogs don't show joint discomfort until it's already slowing them down. The sooner you support their joints, the longer they keep doing what they love.
+So I started with facials.
+One a month — £70 a time, my little ritual.
+For a day or two I'd feel brand new. Then it faded, and by the weekend I was back to avoiding mirrors.
 
-Free Range gives them 700 mg glucosamine, 600 mg MSM and 300 mg chondroitin in every scoop. No fillers, no sugar.
+I tried the lot after that.
 
-One scoop on their food, every day. Made in the USA and backed by our 60-day money-back guarantee.
+### Susan Brown · 32 days · pct 0.05982905982905983
+**Headline:** Sale Ends Tonight
 
-### UMZU · 29 days · pct 0.125
-**Headline:** Blood Flow Support. Stamina Support.
+I work on one of the most expensive yachts in the Mediterranean. And this week I got the strangest set of demands I've ever had from a family staying aboard.
 
-Put circulation on your training checklist.
+The stuff rich people at this level spend money on would shock you. But it was the last thing on their list that I couldn't stop thinking about.
 
-Redwood MAX supports nitric oxide production, healthy blood flow, and exercise stamina—bringing daily circulation support to your active routine.
+They're old-money out of the Hamptons, and before they ever set foot aboard, their estate manager sent over a list of requirements. In this world, you do not say no to a client at that level. Whatever they ask, the answer is yes. The captain made that very clear. Clients like this do not get re
 
-Support the work you put in. Shop Redwood MAX.
+### Susan Brown · 32 days · pct 0.1282051282051282
+**Headline:** Sale Ends Tonight
 
-### MetLife · 29 days · pct 0.2
-**Headline:** Federal Dental Benefits
+The richest family in American history built a house with 43 bathrooms. What they put in every single one would shock you.
 
-Save more when you select an in-network dentist. Compare MetLife's Standard & High plans.
+I give tours of the Biltmore for a living. If you don't know it, it's the largest private home ever built in America. 250 rooms. 35 bedrooms. 65 fireplaces. 175,000 square feet in the mountains of North Carolina, built by George Vanderbilt in 1895, back when the Vanderbilts were the richest family this country had ever produced. Richer, adjusted for the time, than almost anyone alive today.
 
-### Propr · 29 days · pct 0.6923076923076923
-**Headline:** Propr Brush 1 Pack | Ultra Soft Toothbrush for Gentle Care
+The money started with George's grandfather, Cornelius, the railroad tycoon they
 
-Your hygienist sees the damage your toothbrush is causing.
+### T-Drive Testosterone Booster · 32 days · pct 0.15
+**Headline:** Get BIG or Your Money Back – Nitro Wood Magnum
 
-Nylon scrapes. Propr doesn't. Super soft medical-grade TPE scrubbers, no bristle trauma, designed by a periodontist.
+🚨 💪 Gentlemen: Get BIG or get your money back. We’re so confident in Nitro Wood Magnum, it’s backed by a 100% Money-Back Guarantee.
 
-Shop the 4-pack for $65.92. Stop The Damage, Start The Healing®
+This powerful formula is clinically shown to support:
+🔹 Increased full-body blood flow
+🔹 Elevated nitric oxide for massive pumps
+🔹 Improved heart performance and circulation
+🔹 Enhanced strength, stamina, and recovery
 
-### Harry Harrington · 28 days · pct 0.09090909090909091
-**Headline:** He Finally Said It
+Users report stronger pumps by Day 7 and noticeable performance gains by Day 30+.
 
-One of my customers has been sitting in the same barber chair for 22 years, and last October he finally admitted something I'd been thinking for a while.
+Don’t just take our word for it — top doctors recommend it, and thousands of men swear by it.
 
-His name is David. He's 58.
+Use code MAGNUM to save 20% today while supplies last.
 
-I've known his wife's name since 2006. I cut both his sons' hair before either of them could grow a beard.
+### Breath Lab · 32 days · pct 0.2777777777777778
+**Headline:** Keep The Results ➡️➡️➡️
 
-I know which football club he supports, what car he drives and exactly how short he wants the hair around his ears. He has sat in the same chair hundreds of times.
+Nice, isn’t it? Not having to think about bad breath anymore. 😌
 
-And if you cut men's hair for long enough, you start noticing things.
+No second-guessing yourself during conversations. No worrying when someone gets a little too close. Just the confidence of knowing your breath is fresh.
 
-You notice when a man changes his glasses. You notice when he loses weig
+But here’s the thing about your oral microbiome: it’s constantly changing.
 
-### DOC Pouches · 28 days · pct 0.2894736842105263
-**Headline:** a miracle for pouch users !
+Every day, things like coffee, stress, dry mouth, and diet can influence the balance of bacteria living in your mouth.
 
-A few overdue apologies.
+That’s why consistency matters.
 
-Sorry, Zyn — the third pouch just switched sides.
-Sorry, gum recession — you're not invited anymore.
-And sorry to the dentist who's been warning you: he's officially off the hook.
+Breath Lab Oral Probiotics help replenish beneficial bacteria in your mouth, supporting a healthier oral microbiome and fresher breath over time.
 
-DOC keeps the exact ritual — same pouch, same routine, same hit of flavor — just none of the nicotine, tobacco, or sugar. 55mg Nano-Hydroxyapatite goes to work remineralizing enamel while you use it.
+Think
 
-The price? Still not sorry about that part.
-
-Rated 4.8 from 2,000+ reviews. In our consumer survey, 93% of users noticed less gum sensitivity within 4 weeks.
-
-Make your third pouch a DOC.
-
-### Puppy Harbor · 28 days · pct 0.3064516129032258
-**Headline:** The Only Chew That Ticks Every Box
-
-Every chew on the shelf makes you give something up. His teeth, his gut, his waistline, or your couch. 🐶
-
-Kofibone is the only dog chew that ticks ALL the boxes:
-
-✅ One solid wood branch, nothing added
-✅ Wears into soft flakes, not sharp shards
-✅ Gives before his teeth do
-✅ 0 calories, no smell, no grease
-✅ Lasts weeks, not minutes
-
-Size it by his weight. Power chewer? Go one size up.
-
-🐶 Buy 2, get 1 free. 30-day money-back guarantee.
-
-### Movesmethod · 27 days · pct 0.04285714285714286
+### Movesmethod · 31 days · pct 0.01107011070110701
 **Headline:** Feel Stronger, Move Freer — A Simple Daily Routine
 
 As we get older, many people start to feel like they'll never move like they used to.
@@ -822,60 +559,98 @@ You understand that small, consistent investments today create massive returns l
 
 But you're applying zero of th
 
-### The Get Well · 27 days · pct 0.06976744186046512
-**Headline:** The Sleep Tech That Ended Blanket Wars (and Boosts Deep Sleep by up to 34%) 🔥
+### Balmbare US · 31 days · pct 0.024390243902439025
+**Headline:** Learn More
 
-Eight Sleep's Pod 6 has dual temperature zones that regulate from 55°F to 110°F, so you each get your perfect side. Its redesigned thermal engine delivers relief 20% faster than the last generation. Get smarter sleep and better mornings. 🤌
+Let's be real - most collagen products are a waste of money. 💸
 
-### Cardiology News · 27 days · pct 0.07692307692307693
-**Headline:** What 500,000+ Customers Take Every Morning for Their Heart
+Overpriced. Underdosed. Full of fillers. And absolutely zero difference to your skin, hair or nails after months of trying.
 
-🫀Warning Signs I ignored for far too long…
+BALMVE’s More Than Collagen is different - and over 2,000 customers will back us up on that.
 
-😴 Always tired by 3pm
-🥶 Cold hands and feet
-🧠 Brain fog by mid-afternoon
-😮‍💨 Out of breath on the stairs
-🐌 Slow to recover from a workout
-💪 Tired muscles after light activity
-😟 Stressing about my last lipid panel
-📈 Numbers creeping up at my annual physical
-😬 Feeling older than my birthday says
-🫀 Just not feeling like myself
+This is the collagen that actually works. The one that makes people stop and ask what you've changed. The one that delivers what every other brand promises but never delivers.
 
-Yep… they all had one thing in common… My heart needed more support than I was giving it!
+And right now, you can get 2 bags for the price of 1.
 
-So I started taking the Heart Health Protocol daily…
+That’s 50% off per bag!
 
-https://lumanutrition.com/products/heart-health
+If you have arthritis and you've tried collagen before, this
 
-It's this science-backed stack of t
+### Elm Dirt · 31 days · pct 0.044444444444444446
+**Headline:** First Time Trying Plant Juice? Up to 63% Off
 
-### Mustela USA · 27 days · pct 0.1111111111111111
-**Headline:** Shop Gentle Care for Eczema-Prone Skin
+First time buyer?
 
-Soothe and nourish dry, eczema-prone skin using our clinically proven Stelatopia + lipid-replenishing cream. Explore all of our gentle, daily skincare essentials designed to calm and nourish even the most sensitive skin.
+Here's what you need to know.
 
-### AirDoctor Pro · 27 days · pct 0.1282051282051282
-**Headline:** Bring Your AirDoctor Routine Along
+Plant Juice is made from premium worm castings and organic nutrients.
 
-You’ve made cleaner air part of your home. Why leave that routine behind when you travel?
+With no harsh chemicals.
 
-Introducing AirDoctor GO!, the newest addition to the AirDoctor family, built for the places you stay away from home.
+The same formula 100,000+ customers use.
 
-GO! cleans the air in a 270 square foot space three times per hour, with UltraHEPA filtration, a Premium Carbon/VOC filter, and auto mode that adjusts to your air quality.
+It's CDFA Certified Organic.
 
-It also includes a carrying case, so bringing your own purifier is one less thing to figure out.
+Lab data shows it releases 80% of its nitrogen and frees 27% of the phosphorus already in your soil.
 
-Your next hotel stay just got an AirDoctor upgrade.
+And it comes with a 180-day money-back guarantee.
 
-### BISSELL · 26 days · pct 0.026595744680851064
-**Headline:** CrossWave® Reach​
+If your plants aren't thriving…
 
-Vacuum and mop in one go with the CrossWave® Reach all-in-one multi-surface cleaner ✨
+You get every penny back.
 
-### Dr. Michael Green · 25 days · pct 0.02040816326530612
-**Headline:** Fix Sleep Apnea At The Root ☝️
+Right now you get up to 63% off…
+
+PLUS free Bloom Juice, a free gardening course, and free shipping.
+
+Everyone needs a little more green in their lives.
+
+Including all
+
+### Riverwell · 31 days · pct 0.19461697722567287
+**Headline:** The 10 second spray for bad breath
+
+Your tongue doesn't smell because it's dirty. It smells because it's producing gas.
+
+Bacteria between your back papillae break down proteins and release sulfur compounds — continuously. Brushing cleans your teeth. The gas keeps coming from behind them.
+
+Mint covers it. Alcohol mouthwash dries the zone and makes it worse. Zinc binds to the sulfur and neutralizes it chemically.
+
+That's not masking. That's shutting it off. Works by tonight.
+
+### Naoki Matcha · 30 days · pct 0.03225806451612903
+**Headline:** For your elevated daily ritual | Uji Harmony
+
+Sourced from Uji, Kyoto, Uji Harmony is a smooth, nutty matcha with subtle dark chocolate notes.
+
+Made for your everyday cup, it’s an easy next step for those ready to explore matcha beyond the basics.
+
+Enjoy it straight to experience a deeper side of matcha, or make a rich, creamy latte.
+
+✅ Authentic Japanese Matcha ⏱️ Fast & Secure Delivery 📦 Free Shipping on Orders Over $50
+
+### ScrubsyClean · 30 days · pct 0.425
+**Headline:** 🎁 Your Diwali Cleaning Combo Is Here!
+
+🎇 Diwali Cleaning? Tackle Grease & Hard Water Stains Together!
+
+Get your kitchen and bathroom ready for the festive season with the Scrubsy™ Kitchen + Bathroom Combo. ✨
+
+🔥 Kitchen Cleaner loosens stubborn oil, grease & masala buildup  
+💧 Bathroom Cleaner targets white hard water stains & limescale  
+🫧 Foam that clings to grease for easier cleaning  
+✨ Bring back the shine to your kitchen and bathroom with less scrubbing
+
+Just Spray → Wait → Wipe!
+
+🎁 DIWALI COMBO: 2 Different Cleaners
+
+🚚 Free Delivery | COD Available
+
+👉 Shop Now & Get Your Home Diwali Ready!
+
+### Dr. Michael Thompson · 29 days · pct 0.04
+**Headline:** Quit The CPAP For Good ☝️
 
 If you sleep with a CPAP machine, or you tried one and gave up, read this before you spend another night with that mask on your face.
 
@@ -884,12 +659,7 @@ There may finally be a way to sleep through the night without the hose, the nois
 After more than 20 years treating sleep and breathing problems, I've watched the same story play out thousands of times.
 People get diagnosed with sleep apnea. They get handed a CPAP machine. And they're told what I was trained to tell them: "This is it. Wear it every night, for the rest of your
 
-### Making Movies · 25 days · pct 0.041666666666666664
-**Headline:** Latin psych rock in Boyle Heights
-
-Afro-Latin rhythms, psychedelic guitars and a crowd that sings back. Making Movies is a Latin Grammy-nominated band that has shared stages with Los Lobos and Rubén Blades. L.A., Dec 9. Ven a bailar.
-
-### Dr. Michael Thompson · 25 days · pct 0.13636363636363635
+### Dr. Michael Thompson · 29 days · pct 0.06
 **Headline:** Patients Ask Me How To Stop Snoring For Good
 
 Patients ask me this almost every day:
@@ -901,24 +671,17 @@ For 20 years, all we could do was treat the symptoms. CPAP, which most patients 
 
 Now there's something different. A small device I recommend to my patients.
 
-### King Law · 25 days · pct 0.3333333333333333
-**Headline:** Used Suboxone?
+### Alpha Dog Nutrition · 29 days · pct 0.11538461538461539
+**Headline:** Free Range Joint Support
 
-If you have taken Suboxone and experienced any of the following:
+Stiff mornings. Slower on the stairs. Hanging back on the trail.
+Most dogs don't show joint discomfort until it's already slowing them down. The sooner you support their joints, the longer they keep doing what they love.
 
- • Severe tooth decay
- • Cracked/broken teeth
- • Tooth loss or extraction
- • Oral infection
+Free Range gives them 700 mg glucosamine, 600 mg MSM and 300 mg chondroitin in every scoop. No fillers, no sugar.
 
-Contact us today to determine whether you may be eligible for compensation.
+One scoop on their food, every day. Made in the USA and backed by our 60-day money-back guarantee.
 
-### Culligan of Dallas-Fort Worth Metro · 25 days · pct 0.3333333333333333
-**Headline:** Limited-time holiday offer ends soon.
-
-Choose the perfect gift for your whole home with free installation of a Culligan water softener or filtration system.
-
-### Ink+Volt · 25 days · pct 0.4111111111111111
+### Ink+Volt · 29 days · pct 0.4084507042253521
 **Headline:** Deskpad Proven To Transform Your Work Week
 
 "This pad literally changed my life! Thank you for making this ultra-awesome productivity tool! Every human needs this!" - Amanda T. ⭐⭐⭐⭐⭐
@@ -933,12 +696,42 @@ The Dashboard Deskpad's most beloved features include:
 Plan, track, and achieve your goals with a planner as unique as you are!
 ➡️ https://inkandvolt.com/pages/spiraldashboard
 
-### TopCashbackUSA · 25 days · pct 0.5
-**Headline:** Opt for free in-store pick up for more savings!
+### The Skin Health Review · 29 days · pct 0.5714285714285714
+**Headline:** 2 tubes for $39.95, free shipping
 
-OWALA! Purchase any Owala at Walmart through TopCashback for $29+ and we'll give you a $20 Cash Back reward 💰
+"Yes it's pricey... I took the chance... Worth every penny on two tubes." — Faye, 2026
 
-### UMZU · 24 days · pct 0.08333333333333333
+Try two tubes and see why she calls it worth every penny.
+
+❤️ Get two and you don't pay the $4.95 shipping
+🌿 10% undecylenic acid + 15% zinc oxide per tube
+⚡ Dries like a powder, protects like a barrier — absorbs sweat all day to help prevent recurrence
+✅ Dermatologist-tested — no steroids, no talc, no fragrance
+💯 365-Day Money-Back Guarantee — not feeling the difference? Full refund, no questions asked
+
+2 tubes $39.95 with free shipping · healora.com
+
+### Pawira · 28 days · pct 0.015151515151515152
+**Headline:** Half Price Today
+
+This is the lowest price we've ever run on Pawira. If you've been thinking about it, today's the day.
+
+Here's why 50,000+ cat parents already made the switch:
+
+✅ Protects kidneys with triple-stage hospital filtration
+✅ UV sterilization kills 99.9% of bacteria — automatically
+✅ 316 surgical-grade stainless steel — zero mold, zero slime
+✅ Whisper-quiet pump your cat won't fear
+✅ Dishwasher safe — 5 minute cleanup
+✅ Lifetime warranty + free shipping
+
+This is the last fountain you'll ever buy. And right now it's half price.
+
+🐾 50% OFF + FREE gifts + Free Shipping
+
+👉 Shop Now
+
+### UMZU · 28 days · pct 0.06896551724137931
 **Headline:** 5 Ingredients. Blood Sugar Support.
 
 Shopping for blood sugar support? Sensolin gives you more than a single-ingredient formula. 🔎
@@ -956,21 +749,17 @@ Two capsules with your morning meal. One simple daily routine.
 
 🛒 Know what’s inside. Choose Sensolin.
 
-### Wonderly · 24 days · pct 0.09565217391304348
-**Headline:** $0 ad spend out of pocket. You pay when we book you jobs.
+### Honest Prepper Reviews · 28 days · pct 0.10204081632653061
+**Headline:** We Tested 5 Emergency Water Filters — Only 1 Actually Worked
 
-Most remodelers skip paid ads because it's money they're not sure they'll get back. 
+We tested the 5 most popular emergency water filters on the market.
 
-Wonderly takes that risk off the table. 
+❌ 4 clogged, expired, or failed the moment we needed them most.
+🔥 1 is protecting 147,587 American families from whatever comes next.
 
-We cover the ad spend out of pocket, build and run the campaigns, and you only pay once the jobs are actually booked. No upfront cost, no retainer.
+👉 Here is the one that actually works when the grid goes down.
 
-### Invisalign UK & Ireland · 24 days · pct 0.12295081967213115
-**Headline:** Smile Architect™ clinical article.
-
-Plan complex cases with clarity. Get expert guidance from Invisalign Smile Architect™. Download for free to explore the clinical article.
-
-### FunPunch  · 24 days · pct 0.16666666666666666
+### FunPunch  · 28 days · pct 0.125
 **Headline:** Bundle Up & Save Up to 50%
 
 For the kid who’s always ready for another round.
@@ -979,80 +768,115 @@ Pick Dark, Lightning or Camo and bring more active play into their day.
 
 Bundle up and save up to 50%.
 
-### EXALT · 23 days · pct 0.125
-**Headline:** Fed Up With Your Protein Shake?
+### Cat Care Corner · 28 days · pct 0.16428571428571428
+**Headline:** I Took My Grandson To The Zoo And Cancelled My Cat's Dental Cleaning
 
-One bad tub is all it takes to write off protein powder for good. Most tubs use sucralose to cover the flat taste of one basic whey. EXALT starts with three proteins instead: grass-fed whey, free-range egg white and micellar casein.
+I signed a consent form at 8:50 AM saying that if cat died during the dental cleaning it was not the clinic's fault. At 9:41 AM his heart rate dropped to 21BPM.
 
-The sweetness comes from Deglet Nour dates, British apple and coconut nectar. The chocolate comes from raw cacao.
+Charlie had a hidden heart murmur. He was 7 years old. Passed every test they ran. The vet called it a routine cleaning.
 
-💪 All nine essential amino acids in every serving
-⏱️ Fast, medium and slow release for steady fuel
-🌿 Free from fillers, emulsifiers and thickeners
+His heart couldn't handle the anesthesia. They worked on him for 40 minutes before he stabilized.
 
-Now that you've found one worth finishing, what are you waiting for?
+He survived. I paid $1,187 and carried him to my car in a towel. The vet told me he got very lucky.
 
-### Digestive Health News · 23 days · pct 0.3055555555555556
-**Headline:** If you’ve been told to just live with chronic diarrhea, read this 👉
+That was November 2024. 6 months later, his gums were getting red again. Plaque building back up. His breath was so
 
-"I've had Chronic Diarrhea for 20 years. Isn't this just how I am now?" Is the #1 thing the men in my clinic say to me. Here are the 7 exact reasons why, and what you can do right now to fix it.
+### Strands of Silk · 28 days · pct 0.4
+**Headline:** Your Style, Protected Overnight
 
-I'm a gastroenterologist.
+Wake up with the hair you went to bed with. ✨
+Our 100% mulberry silk sleep cap protects your hair overnight, so mornings start with a quick fluff, not a full restyle.
 
-The man who says that to me is almost always retired and over 65.
+### Mustela USA · 27 days · pct 0.1111111111111111
+**Headline:** Shop Gentle Care for Eczema-Prone Skin
 
-Let's call him James. He's 69.
+Soothe and nourish dry, eczema-prone skin using our clinically proven Stelatopia + lipid-replenishing cream. Explore all of our gentle, daily skincare essentials designed to calm and nourish even the most sensitive skin.
 
-He drove a route for thirty years, and he knew every bathroom and port-a-potty on it.
+### Dynamic Golfers · 27 days · pct 0.25
+**Headline:** 20 Minutes a Day >> Play Pain Free
 
-He takes two Imodium before any drive over an hour.
+“The movements in golf were hurting a lot in my back and hips. I sometimes couldn’t walk right and my back felt like it was frozen it was so stiff after a round of golf. Then I started the Dynamic Golfers program and within a few weeks I could feel a huge difference. Now 6 months in, I can play 3-4 times a week with no back pain. It’s straightforward and helps me be accountable to daily mobility work.” John M.
 
-He skips breakfast on the days he has somewhere to be.
+### Cynthia Adams · 26 days · pct 0.06451612903225806
+**Headline:** Don't buy a copper bracelet until you read this ☝️
 
-He's had the scope and the bloodwork, and every result came back normal.
+5 reasons I will NEVER buy another copper bracelet from Mae & Rose.
 
-One doct
+I'll keep this short because honestly, I'm still annoyed.
 
-### SikaRoots · 22 days · pct 0.07142857142857142
-**Headline:** Ethopian Black Seed Oil 600mg with Ceylon Cinnamon
+My daughter gave me one for my 64th birthday. I smiled. I said thank you. I said it was beautiful.
 
-Looking to Support Healthy Blood Sugar Naturally? 🌿
+And the second she left, I told my husband exactly where it was going.
 
-Experience the Power of Sika Roots Black Seed & Ceylon Cinnamon Softgels!
+The drawer.
 
-✅ Helps support healthy blood sugar levels
-✅ Supports steady daily energy
-✅ Helps reduce blood sugar crashes
-✅ Authentic Ceylon cinnamon & Cold-Pressed Black Seed
-✅ Research-backed synergistic formula
-✅ Maximum absorption softgel formula
+With the twenty other bracelets I've never worn.
 
-Support healthier glucose metabolism naturally with a potent blend designed for daily stability.
+I put it on that night anyway — just so I could tell her I tried.
 
-### Davids Oral Care · 22 days · pct 0.125
-**Headline:** Bold cinnamon. Cool, clean finish
+Six months later, I have to admit something. I was wrong about the bracelet.
 
-NEW from Davids. A bold, sophisticated warmth that builds slowly, lingers on the tongue, and leaves your mouth feeling fully alive. Powered by nano hydroxyapatite to support whitening and your enamel health without fluoride. Brushing has never tasted, or felt, like this.
+But I'm still never buying another one.
 
-### Icy Bear Dental · 22 days · pct 0.24242424242424243
-**Headline:** BLACK FRIDAY: SAVE 57%
+Here's why.
 
-Black Friday Bundle: £39.99, save £52.97.
+1. I can't sleep in anymore.
 
-Get Whitening Strips + PAP+ Whitening Powder + Diamond Whitening Toothpaste + a FREE Whitening Pen worth £14.99.
+For fift
 
-Up to 6 shades whiter in 14 days, with zero sensitivity.
+### Bescher Beauty · 26 days · pct 0.08695652173913043
+**Headline:** Rebuild Collagen Morning & Night
 
-Free shipping + money-back guarantee.
+𝐍𝐨𝐭 𝐚𝐥𝐥 𝐬𝐤𝐢𝐧𝐜𝐚𝐫𝐞 𝐢𝐬 𝐜𝐫𝐞𝐚𝐭𝐞𝐝 𝐞𝐪𝐮𝐚𝐥 🤍
 
-*Gift packaging is not included with this bundle.
+Our Trio Pack is powered by the world’s first biomedical-grade Sea Cucumber Collagen — exclusive to Bescher and clinically clean from ocean to bottle.
 
-### douxds · 21 days · pct 0.045454545454545456
-**Headline:** Best Father's Day Gift
+Unlike fish or bovine collagen, it’s packed with bioactive peptides that help your skin rebuild its own collagen — restoring firmness, hydration, and elasticity.
 
-He takes care of you. Now take care of his face. For a limited time, the FLEX™ face brush comes with a 30-Day Free Trial of all 3 serums.
+✨ 91% saw visible results
+📈 85% of customers return — 3x the industry average
+🌿 Fragrance-free & sensitive-skin safe
 
-### Growth & Wellness Guide · 21 days · pct 0.0784313725490196
+### Dr Sarah Martinez · 26 days · pct 0.5
+**Headline:** Read This If You Have High BP
+
+I'm a cardiologist. I ran a 60-day experiment on myself with beetroot to see if it could lower my own blood pressure without medication. Here are the actual numbers.
+
+I've been a practicing cardiologist for 26 years, and high blood pressure is the single most common thing I treat.
+
+I've sat across the desk from thousands of patients and explained the same things over and over.
+
+The morning headaches at the base of the skull. The dizziness when you stand up too fast. The cuff anxiety that spikes your numbers the second you walk into the office.
+
+I've watched patients break down in my exam room
+
+### Veirdo.in · 25 days · pct 0.02304147465437788
+**Headline:** Men's Bottomwear
+
+Everyday Comfort. Effortless Style.
+✔️ Comfortable Jogger Styles
+✔️ Easy Movement & Versatile Looks
+✔️ Perfect for Everyday Wear
+🔥 BUY 2 & GET 10% OFF & BUY 3 & GET 20% OFF
+
+### Honey Gummies · 25 days · pct 0.09523809523809523
+**Headline:** 33% Off + 90 Days to Try It
+
+33% off, with 90 days to try it.
+
+If you leave the car door open an extra few seconds before you swing your leg out, read this.
+
+Or you plan your whole day around where you can sit.
+
+Most guys with stiff hips and knees blame age and keep stacking ibuprofen, creams and the occasional shot.
+
+Here’s what nobody tells you. It’s not the bone that hurts. Cartilage has no pain nerves.
+
+It’s the lining of the joint, pinched thousands of times a day until it swells. Most quick fixes only quiet it for a few weeks.
+
+So we made Honey Gummies. A daily gummy with New Zealand Manuka honey, Shilajit, Ashwagan
+
+### Growth & Wellness Guide · 25 days · pct 0.0963855421686747
 **Headline:** 10mg Zinc + 200mcg Vitamin K2 (MK-7) in 2 Berry Chewable Tablets
 
 10mg Zinc + 200mcg Vitamin K2 (MK-7) in 2 Berry Chewable Tablets
@@ -1067,33 +891,180 @@ Let me back up.
 
 I run a growth clinic at a large children's hospital. Pediatricians sen
 
-### Health Geek · 21 days · pct 0.09090909090909091
-**Headline:** Get Featured on Health Geek
+### American Ready · 24 days · pct 0.002512562814070352
+**Headline:** Before the Next Emergency, Read This 👆
 
-Less than 90 days from "new year, new me" - when Health Brands should be scaling like crazy.
+My 7-year-old daughter told the neighbors we had poop on the bathroom floor, and I watched my wife's face go completely white before she turned around, walked back into the house, and locked herself in our bedroom for 3 hours.
 
-If you're looking for new ways to acquire new customers...
+My name is Brian.
 
-Partner with us to reach high-intent consumers using Health Geek to make informed purchase decisions.
+I'm 39 years old.
 
-We craft deep research-driven reviews, comparisons, comprehensive guides and editorials across hair loss, TRT, ED, GLP-1, supplements and more — Highlighting real analysis and real breakdowns — the kind of content high-intent customers actually read before they book a consultation or buy.
+I'm a mechanical engineer.
 
-✅ Educated buyers are committed to the outcome = LTV
+I live in a suburb outside Charlotte, North Carolina.
 
-### Sarah Mitchell Menopause Joint Expert · 21 days · pct 0.16216216216216217
-**Headline:** How Long Does a Sciatica Injection Really Last?
+And 6 months ago, I watched my marriage almost end and my daughter learn what shame feels like because I spent $1,400 preparing for an emergency and $0 on the one thing that happens every single day whether there's an emergency or not.
 
-At 10 in the morning I felt so good from my sciatica injection that I drove myself to Aldi.
+I'm telling yo
 
-By 7 that night I'd been stuck on my living room carpet for almost 8 hours, with my groceries still in the car.
+### Elizabeth Smith · 24 days · pct 0.08450704225352113
+**Headline:** 🍂  Fall Sale: 60% Off Bioma GLP-1 Booster
 
-The next morning my doctor said it like I should've known: "That injection was never going to fix it. It just takes the pain away for a while."
+GLP-1 has become one of the biggest wellness trends in recent years 💭
 
-My first injection got me five months. This one didn't even get me through Aldi, and he was already telling me to get another one.
+Why?
 
-That was February.
+Because GLP-1 is a natural hormone involved in appetite regulation, feelings of fullness, and metabolic function.
 
-Last Saturday I carried all 5 bags in from that same Aldi by myself, and this morning I woke up w
+But here's what many people don't realize:
+
+Your daily habits, diet, and gut health can all play a role in supporting your body's natural GLP-1 activity.
+
+That's why more people are exploring ways to support their wellness routines without injections.
+
+Bioma GLP-1 is formulated with science-backed ingredients designed to support your body's natural GLP-1 production and healthy appetite regulation.
+
+✨ Feel
+
+### My Clean Pet Home · 24 days · pct 0.10526315789473684
+**Headline:** Get Rid of Bacteria & Pet Odor from Your Washer
+
+I wrote my husband 212 letters while he was deployed, and I read the last 30 out loud to him in a hospital bed in Germany while he couldn't open his eyes. When he finally came home to us, he slept on the floor instead of beside me, and I couldn't understand why.
+
+Two days before Thanksgiving, I stood in the hallway of a military hospital in Germany at 3am and looked through a window at the man I married 16 years ago. Tubes in both arms. A machine breathing for him. His left leg in a frame of metal pins.
+
+The nurse said I could hold his hand, so I did. I held it for 9 hours straight.
+
+Then I pu
+
+### Biovitic · 24 days · pct 0.5882352941176471
+**Headline:** Finally Trust Your Gut
+
+Sudden urgency after meals. Imodium before you leave the house. Mapping every bathroom within fifteen minutes of wherever you're going. Sound familiar?
+
+Most probiotics use Lactobacillus strains that ferment in your small intestine - producing gas and pulling water into the exact part of your gut that triggers the sprint to the bathroom. The probiotic you're taking could be making the urgency worse.
+
+Biovitic Kombucha Probiotic Gummies were built for this specific problem.
+
+A patented spore-forming probiotic that bypasses the small intestine and only activates in the colon - clinically studied
+
+### Healthy Hearts Community · 23 days · pct 0.18518518518518517
+**Headline:** Elvarim® Aged Garlic Extract - 7500mg Odorless Softgels
+
+My neighbour died and left her house, her savings, and her jewellery to people who barely knew her. She left me — the one who showed up every week for four years — nothing. Until her solicitor knocked the next morning.
+
+Her name was Dorothy Bancroft. Everyone on the street called her Mrs. Bancroft and nobody called her Dorothy except the postman, and she didn't like the postman.
+
+I was nineteen. Just aged out of the care system. No family. No one. I'd been renting the ground-floor flat in the converted terrace next to her house for two months when she knocked on my door on a Saturday morning a
+
+### Healthy Hearts Community · 23 days · pct 0.25925925925925924
+**Headline:** Elvarim® Aged Garlic Extract - 7500mg Odorless Softgels
+
+My cousin's wife grabbed my wrist at his funeral and said seven words that sent me home terrified about my own husband.
+
+Colin was 61 when he died.
+
+My husband Keith is 63.
+
+And the thing Pat said to me in that church corridor wasn't about Colin anymore.
+
+It was a warning.
+
+"His numbers looked fine as well."
+
+I'm getting ahead of myself. Let me start at the funeral.
+
+My name is Diane. I'm 59 years old. I live in a three-bed bungalow just outside Warwick that Keith and I bought in 2006 when our daughter was still doing her A-levels. Keith is 63. He worked for Severn Trent Water for 32 years, mo
+
+### Vivoo · 22 days · pct 0.08695652173913043
+**Headline:** Vivoo At-Home UTI Test
+
+Hoping discomfort magically goes away on its own is not a strategy 🤷‍♀️. 
+
+Get direct answers right at home on your own terms with the Vivoo UTI Test and keep your day moving.
+
+#Vivoo #SayItOutLoud #WomensHealth #UTITest  #AtHomeTesting
+
+### Hair Growth Secrets · 22 days · pct 0.16129032258064516
+**Headline:** We're sorry. Buy 2 Get 2 Free, on us
+
+We're so sorry to anyone with thinning hair who tried one bottle of our spray and then gave up. We forgot to tell you the one thing that decides if it works for you: time. Most women quit after one bottle, long before their scalp gets a fair shot. To make it right, it's Buy 2 Get 2 Free for the next 48 hours, on us.
+
+We're the small team behind TryBello Hair Helper Spray.
+
+Here is what we should have said from day one.
+
+One bottle lasts about a month.
+
+For most women, a month is not enough.
+
+The spray was made by Dr. Yolanda Holmes, a skin doctor, and Lisa Renner, a hairdresser for 22 years.
+
+### Primal Storm Supp · 22 days · pct 0.2
+**Headline:** 50% of Diabetic Men Have ED — See If You're One of Them
+
+Diabetes didn't just attack your blood sugar. It attacked your erections. 
+
+Here's what nobody tells diabetic men:
+
+High blood sugar slowly destroys the nerves and blood vessels that control erections. Not gradually. Not eventually. It's happening right now, every day your levels stay elevated.
+
+That's why 35–75% of men with diabetes will develop erectile dysfunction and experience it 10–15 years earlier than men without diabetes.
+
+It's not age. It's not stress. It's biology. And it hits two places:
+
+→ Your blood vessels — glucose damages artery linings, cutting blood flow
+
+→ Your testosterone
+
+### Gibson · 22 days · pct 0.4
+**Headline:** Only at Gibson
+
+Shop our extensive range of electric and acoustic guitars in eye-catching exclusive finishes, available only on Gibson.com.
+
+### Bear Mattress · 21 days · pct 0.015873015873015872
+**Headline:** Oprah Sleep Award Winner ✨
+
+Big News for Better Sleep: Elite Hybrid Is Oprah Best Overall Mattress
+
+### Imbibe Living · 21 days · pct 0.03355704697986577
+**Headline:** Hydrate & Nourish
+
+Beauty Renewal is a concentrated probiotic blend formulated to support gut balance and digestive comfort. Add a splash to water for a bright, refreshing ritual that is easy to look forward to every day.
+
+### Harry Miller · 21 days · pct 0.06896551724137931
+**Headline:** I ordered these as a joke. My wife is the one who told me to stop being cheap and order them properly.
+
+This is going to be the least professional thing you read today. I don't know how to write. I run a small landscaping business in Cape Coral, Florida. 
+
+I have never written a review of anything longer than "good tacos" on Yelp. But my wife has now told me three times to write this down, and when your wife tells you three times to do something you do it.
+
+I am 41. I know that is younger than most guys reading this. Bear with me.
+
+I have been with my wife for eleven years. We have two kids, seven and four. I love her more than anything. And for about the last three years — call it since our sec
+
+### Drdent.co · 21 days · pct 0.10288808664259928
+**Headline:** 30 Seconds To Stop Hiding Your Smile 💜
+
+Wedding morning, 7am, and the father of the bride was squaring up to his bathroom mirror. 
+
+Graham, 58, had dodged every family photo for 2 years, and he’d promised his daughter he’d sort it “after the wedding”. 
+
+In his fist was the little purple packet she’d bought him in the spring, still sealed.
+
+In 22 years of photographing weddings, I've learned to spot who's hiding their smile long before anyone says cheese. When I say that at parties, people laugh and assume I mean the bride's ex or a teenager who's been dragged along. I let them think that. Most guests imagine I spend the whole day ch
+
+### Drdent.co · 21 days · pct 0.1407942238267148
+**Headline:** 30 Seconds To Stop Hiding Your Smile 💜
+
+One hand over his mouth, the other straight at my lens, and he was the father of the bride. 
+
+Graham, 58, had been dodging cameras for 2 years over something nobody had ever mentioned to him. 
+
+His daughter had already bought the fix, and he’d hidden it at the back of the cabinet.
+
+In 22 years of photographing weddings, I've learned to spot who's hiding their smile long before anyone says cheese. When I say that at parties, people laugh and assume I mean the bride's ex or a teenager who's been dragged along. I let them think that. Most guests imagine I spend the whole day chasing happy faces.
 
 ### Cacao Research Institute · 21 days · pct 0.16467780429594273
 **Headline:** Forget Beetroot. Try This
@@ -1115,110 +1086,91 @@ On a GLP-1 you've already got enough to keep track of. Scooping fiber powder out
 
 SoWell Fiber comes in single apple cinnamon sticks you can keep in your desk, your car or your carry-on. One a day, a triple-blend fiber + probiotic, made by a GLP-1 doctor for GLP-1 users.
 
-### Heather Kristin · 21 days · pct 0.5714285714285714
-**Headline:** Over 16,000 Non-GMO heirloom seeds.
+### Drdent.co · 21 days · pct 0.2545126353790614
+**Headline:** The 30-Second Step Missing From Your Morning 🦷
 
-The guest who checked into my inn last Tuesday for three nights paid cash, gave me a first name that didn't match the one on his license, asked me Wednesday at dinner if my husband and I had a basement, and Thursday night at my kitchen island told me what he actually did for a living. Four days at my inn and he hadn't made a phone call.
+"These mouth washes are excellent for everyday use and they are also travel friendly."
 
-Hadn't used my WiFi. Walked the back acre alone every evening at dusk. I haven't told anyone what he told me Thursday. I'm writing it down now because every story on the news this past week answers a question he asked me on Wednesday. I've run this inn for twe
+⭐️⭐️⭐️⭐️⭐️ — Rachel O.
 
-### Amanda Grace · 21 days
-**Headline:** Read this before starting...
+Your toothbrush, your coffee and your phone all have 1 thing in common: you use them every morning. Add DR.DENT Purple Mouthwash to the list. Brush, tear, swish, done.
 
-My husband accidentally kissed my identical twin sister at our 50th birthday party.
+✅ 1 sachet a day after brushing
 
-That’s how I found out why he stopped kissing me.
+✅ 3-Pack: 1 box for home, 1 for your bag, 1 for the car
 
-Let me explain.
+❌ No extra time in your morning
 
-My name is Diane. My twin sister is Donna. We’re 50. Identical. Born 6 minutes apart at Hillcrest in Tulsa, and our mother has dressed us alike, mixed us up and sworn she could tell us apart for half a century.
+Rated Excellent on Trustpilot by 1,096+ customers.
 
-I’m a CPA. Donna is a school nurse. We live 10 minutes apart. Same church. Same hairdresser. Same dentist since we were 4 years old, Dr. Pruitt, and then his son after him.
+Subscribe & Save 20%, or grab the 3-Pack, our BEST VALUE!
 
-Our mother made us brush our teeth together every night until
+### Petunia Pickle Bottom · 20 days · pct 0.014925373134328358
+**Headline:** Save Up to 50% TODAY!!
 
-### American Ready · 20 days · pct 0.03654970760233918
-**Headline:** Before the Next Emergency, Read This 👆
+Black Friday is HERE! Save up to 50% Site Wide! Get Early Access NOW! 
 
-The shelter will hold 600 people. About 60 of them will die. Another 200 will get sick enough to need medical intervention we can't provide. And the rest will be living in conditions so disgusting they'll willingly return to their homes even if there's no power, no heat, and no water. 
+The Boxy Backpack from Petunia Pickle Bottom unzips into its own padded changing station, so you never have to use theirs. The pad is removable and machine washable, and it all zips back in when you're done.
 
-I heard a Red Cross coordinator say that to a county official in the hallway outside the high school gym at 11pm on Tuesday.
+"I loved having the diaper changing station on it so I never had to worry about somewhere being clean in order to change my baby"
+— Brittney S. ⭐⭐⭐⭐⭐
 
-I wasn't supposed to hear it.
+✅ Zip-Out Changing Station
+✅ Removable, Machine Washable Pad
+✅ Free Shipping Over $125, 30 Days to Return
 
-I was dropping off blankets. Volunteer shift. My wife and I had signed up weeks earlier because we wanted to help if something ever happened.
+➡️ Shop Now: https://petunia.com/collections/boxy-backpack-co
 
-The coordina
+### Lifelong Health Centre · 20 days · pct 0.05263157894736842
+**Headline:** This article explains how you can solve it too...
 
-### Growth & Wellness Guide · 20 days · pct 0.0392156862745098
-**Headline:** Read this if your son is still waiting for his growth spurt 👆
+Dermatologists found remedy that will eliminate skin fold rash naturally
 
-Read this if your son is still waiting for his growth spurt 👆
+### Icy Bear Dental · 20 days · pct 0.1111111111111111
+**Headline:** Back in Stock. Whiter Teeth Fast.
 
-If your son is 12 or 13, everyone around him has shot up and he hasn't, and you don't want to end up in a specialist's office talking about growth hormone injections, here's what I would do as a pediatrician. A children's doctor.
+10% OFF with code MISSYOU10 - The whitening powder that sold out 3 times last year is back in stock!
 
-I would stop pretending that "come back in six months" is a plan.
+✅ Whitens teeth and removes stains FAST
+🌟 No sensitivity or painful side effects
+❤️ Supports enamel over time
+🌱Made by dentists
 
-That is not a plan.
+Shop now before they sell out (Again)!
 
-That is a schedule for watching him fall further behind his friends while the years he has left to grow get used up, one checkup at a time.
+### FoodCycler · 20 days · pct 0.20588235294117646
+**Headline:** Make Cleanup Easier
 
-I'm Dr. Anne Calloway. I've been a board-certified pediatrician for 21 years.
+The part nobody talks about after cooking is what happens next.
 
-### Armadilo · 20 days · pct 0.05714285714285714
-**Headline:** Complete All-Day Foot Support
+The scraps.
+The smell.
+The trash that somehow gets gross faster than everything else in the kitchen. 🤢
 
-Is Your Footwear Holding You Back? Discover the Unseen Comfort and Support of Torrey Clogs.
+FoodCycler Eco 3 helps make that whole routine feel easier.
+It turns everyday food waste into dry Foodilizer, so your kitchen feels cleaner, fresher, and less weighed down by the mess.
 
-### Holistic Health Labs · 20 days · pct 0.061224489795918366
-**Headline:** Last Chance: Uri Alive Price Hike
+You still get free shipping, a 90-day money-back guarantee, a 3-year warranty, and flexible payment options.
+Shop now.
 
-LOCK YOUR PRICE IN BEFORE IT CLIMBS SOON.
+### Welzo · 20 days · pct 0.2158273381294964
+**Headline:** Now £769.99. Was £1,899.99
 
-📢 HEADS UP: A Uri Alive Price Bump Is Coming - We Wanted You to Hear It From Us First.
+Getting around shouldn’t depend on anyone else.
 
-We held out as long as we could…
-But look around… the world isn't exactly getting cheaper right now. 😬
+The Welzo Electric Mobility Scooter folds down in seconds, fits in your car boot, and gives you the freedom to go wherever you want, whenever you want.
 
-You've noticed it. At checkout. At the gas station. On your monthly bills.
-Everyone's feeling it. We are too.
+Shopping trips. Family outings. A morning walk around the park. No planning around someone else’s schedule. No worrying about whether there’s space.
 
-The cost of our imported ingredients keeps climbing - freight, bottles, supplier rates - all up. All at once.
+Unfold, sit down, and go.
 
-We've absorbed it quietly.
-Eaten the margin.
-Kept prices exactly where they were.
+Black Friday: £769.99 (was £1,899.99)
 
-But we've hit the wall. A bump is coming.
-
-🔴 Here's what we
-
-### Sarah Mitchell Menopause Joint Expert · 20 days · pct 0.11891891891891893
-**Headline:** Why I No Longer Recommend Gabapentin for Neuropathy
-
-I've been a neuropathy pain specialist for 19 years. And if your feet are burning, tingling, or going numb...
-
-I am about to tell you exactly what they are hiding from you and why they will never tell you the truth.
-
-And by the end of this, you are going to be outraged.
-
-My name is Dr. Blane. Board-certified pain management specialist.
-
-Nineteen years treating chronic nerve pain, burning feet, numbness, tingling, electric shocks, and the kind of neuropathy pain that steals sleep, balance, and independence from people after 60.
-
-And I am breaking ranks with my own profession to tell you this.
-
-### Printable WITH Lisa · 20 days · pct 0.23529411764705882
-**Headline:** Discover Our Proven Tools and Strategies to Start Your Healing Journey Today!
-
-Unlock Healing with Our Exclusive Therapy Bundle Workbook - Now at an unbelievably 90% Off! 🌟
-
-The Ultimate Therapy Bundle is designed to cater to a wide range of mental health needs, making it suitable for individuals of all ages and backgrounds. 
-
-🧠 Transformative Exercises: Target the root of anxiety and trauma for lasting relief.
-📚 Curated Worksheets: Engage in self-reflection and personal growth with expertly designed therapy worksheets.
-🚨 Crisis Therapy Tools: Navigate challenging moments effectively with specialized support tools.
-💡 Personalized Safety Plan: Strengthen your emotional we
+✅ Folds flat for car boot storage
+✅ 4-wheel stability for confident daily use
+✅ LED lights for safe low-light riding
+✅ 30-day money-back guarantee
+✅ Rated Excellent from 28,951+ revi
 
 ### Wild Earth · 20 days · pct 0.23529411764705882
 **Headline:** Vegan Dog Food - 20% OFF
@@ -1240,21 +1192,6 @@ Most fiber tastes like a chore. Ours tastes like apple pie, which makes it a lot
 
 SoWell Fiber is a triple-blend fiber + probiotic made for GLP-1 users, whose slower digestion needs a little help. One glass daily helps keep things moving, and it's the fiber you'll actually look forward to. A GLP-1 brand for the GLP-1 user.
 
-### Karen Whitmore · 20 days · pct 0.3333333333333333
-**Headline:** The herbs Britain buried are finally exposed
-
-In 1947 the British Empire left India and took something with them that would have kept Western women healthy for the next eighty years.
-
-They didn’t take gold. They didn’t take oil. They didn’t take land.
-
-They took knowledge.
-
-And then they buried it so deep that your doctor has never heard of it and your pharmacy will never carry it.
-
-This is not a conspiracy theory. This is colonial history. It’s in the records. And once you see it you will never look at your body the same way again.
-
-For three thousand years Indian women used three botanicals to keep their hormones balanced through every
-
 ### SoWell · 20 days · pct 0.4117647058823529
 **Headline:** Constipated on Your GLP-1? Try the Fiber Made for It
 
@@ -1269,56 +1206,60 @@ Feeling full longer is the whole point of a GLP-1. Feeling backed up on a trip y
 
 SoWell Fiber is a triple-blend fiber + probiotic in an apple cinnamon stick, made for GLP-1 users. Take it once a day so your gut keeps up with your calendar. A GLP-1 brand for the GLP-1 user.
 
-### Linda Warren · 19 days · pct 0.2727272727272727
-**Headline:** Read This Before Buying Radiancy
+### The Good Book Company US · 19 days · pct 0.09090909090909091
+**Headline:** Now Available on Yoto
 
-WARNING: I Made a HUGE mistake after starting Radiancy. Don’t do what I did.
+God’s big story. Made for little listeners. 🎧
 
-I almost threw them away.
+Discover 70 engaging Bible stories on 2 Yoto cards! With captivating narration by Bob Hartman, kids can explore the amazing story of God’s everlasting kingdom wherever they go.
 
-Three weeks after starting Radiancy, I nearly tossed the bottle in the trash.
+Perfect for car rides, quiet time, and bedtime!
 
-Not because it wasn’t working.
+### Drdent.co · 19 days · pct 0.11191335740072202
+**Headline:** The Bet I Was Happy to Lose
 
-But because of what happened after I took it.
+For 2 years I've been teaching people to drive with my hand over my mouth.
 
-Let me explain...
+It started with their eyes. I'd pull over to explain something that matters, like checking your blind spot before you pull out, and halfway through, the learner would glance down at my teeth and then quickly back up again, as if they'd been caught.
 
-I'm 47, post-hysterectomy, and I had accepted that certain "female problems" were just my new normal.
+My name's Mike, I'm 51, and I've been a driving instructor for 23 years. That means 8 hours a day in the passenger seat, about 40 centimetres from someone who's very nervous, and after that long you learn to read people. I can tell someone's about to stall before they do it
 
-The sandpaper dryness.
-The constant UTIs.
-The need to plan my entire life around bathroom proximity.
+### Forever Beaumore · 19 days · pct 0.13636363636363635
+**Headline:** Made for every day.
 
-After my doctor shrugged and said, "It's just part of aging," I went down the internet rabbit hole.
+Meet Daily Collagen Beauty Drink—a ready-to-drink beauty shot formulated to support:
+✨ Firmer-looking skin*
+💧 Hydration and smoothness*
+✨ Elasticity and resilience*
 
-That’s when
+### Primal Edge · 19 days · pct 0.2692307692307692
+**Headline:** Energy, Drive & Focus In One Gummy
 
-### Jalissa Brown · 19 days · pct 0.5
-**Headline:** Why 40,000+ added NovaFlow 2.0 to their routine
+Most men blame the tiredness on work, kids, age. It's usually none of those 😴
 
-Don’t buy another temporary solution from the pharmacy aisle that leaves you stuck in the same congestion cycle.
+Free testosterone drops around 1% a year after 30, so it doesn't arrive as one bad week. It just slowly becomes the new normal.
 
-NovaFlow 2.0 uses two clinical wavelengths with two different jobs. The blue-light phase targets the biofilm protecting bacteria. The red-light phase supports the inflamed nasal tissue afterward.
+Flat energy by 3pm. Recovery taking days instead of hours. Focus that drifts. A middle that won't shift no matter what you do.
 
-The full sequence runs automatically in 10 minutes, giving you a simple at-home routine instead of another temporary fix.
+What speeds it up is cortisol — and almost all of your testosterone is made during deep sleep, which cortisol keeps you out of 🌙
 
-See how NovaFlow 2.0 works.
+✅ Ashwagandha — cortisol down 27%
+✅ Shilajit — testosterone up 20% in 90 days
+✅ Tongkat ali — up 37% in 4 weeks
+✅ Black pepper — so it
 
-### Amanda Grace · 19 days
-**Headline:** Read this before starting...
+### Carol’s Cat Tips · 19 days · pct 0.4418604651162791
+**Headline:** Read if cat needs teeth cleaned ☝️
 
-A client left me a 1 star review on Google.
+I am going to say something that nobody whose cat needs a dental cleaning wants to hear and I genuinely do not care if it upsets you.
 
-It said, “Lashes were perfect. Couldn’t breathe for 2 hours.”
+Brushing your cat's teeth won't help you avoid the cleaning.
 
-Let me explain.
+Not brushing. Not Greenies. Not dental kibble. Not the $30 water additive everyone in your Facebook group swears by.
 
-My name is Gina. I’m 47. I own a lash and brow studio in Scottsdale, Arizona. I opened it 12 years ago with a $15,000 loan from my dad, a rented chair in somebody else’s salon and a stack of business cards I printed at Staples.
+None of it is going to keep your cat off that table.
 
-Now I have my own studio. 3 treatment rooms. 2 employees. A waitlist most months. I’m a single mom with a 16 year old son, and that studio has paid for every single thing in our lives. Our house. His braces. His travel baseball. My car.
-
-My job i
+I know because I tried all of it. Every brush. Every treat. Every additive. For 3 years. And my cat got so bad that my vet started using the words "quality of life." Because I spent 3 years scraping off symptoms of a problem that n
 
 ### Denture Care Tips · 19 days
 **Headline:** This "Sunken Face-Eraser" Has Sold Out 4x This Year!
@@ -1334,302 +1275,481 @@ That's the sunken mouth in the BEFORE photo. It's also why it takes more glue ev
 
 Your lips also keep thinning, your bone keeps shrinking, the foundation basically becomes ruble, and the relines
 
-### AquaTru · 18 days · pct 0.08333333333333333
-**Headline:** Save 35% on Smart Bundles
+### The Custom Captain · 18 days · pct 0.0136986301369863
+**Headline:** Custom HUK Men's LoPro Pursuit Long Sleeve
 
-Smarter water at a price you'll love! Save 35% on AquaTru Smart bundles this Black Friday and enjoy cleaner, great-tasting water right from home.
+The fishing shirt you like, customized with your boat. Your artwork proof comes first, so you can review the design before it’s printed.
 
-### Agenzia Property Investment Strategists · 18 days · pct 0.125
-**Headline:** How Everyday Aussies Scaled to 5+ Properties Using This Exact Strategy
+Shop your custom HUK Men's LoPro Pursuit Long Sleeve T-Shirt:
+https://thecustomcaptain.com/products/custom-huk-mens-lopro-pursuit-long-sleeve-t-shirt
 
-𝐈𝐧𝐯𝐞𝐬𝐭𝐨𝐫𝐬: What if I told you that you could secure 3x rental returns…
+### DrinkNowadays · 18 days · pct 0.02702702702702703
+**Headline:** 40% Off + A Spicy Signature Recipe
 
-…AND a $𝟏𝟓𝟎𝐊 𝐮𝐩𝐥𝐢𝐟𝐭 from a single property? 
-🤯Sounds unbelievable, right? Especially in today’s market.
+40% off is live. No code needed so you’ve got plenty for mixing.
 
-But here’s the truth: One of our clients did exactly that.
+Try our Chilled Heat: muddle cucumber and jalapeño, add Nowadays, lime, agave and soda over ice. 
 
-They were able to transition into part-time employment, travel the world and help their family pay off their debts…
+Spicy, refreshing and zero proof.
 
-…by investing in a co-living property.
+### PRFCT Hydration · 18 days · pct 0.045454545454545456
+**Headline:** BLACK FRIDAY: NOW AS LOW AS $31/BAG
 
-😍The thing is, with the current housing crisis and a growing demand for affordable, flexible living...co-living has become a high-yield opportunity that savvy investors are tapping into.
+Black Friday's officially live. 🖤
 
-As young professio
+Stock up on multiple bags of PRFCT Morning at the lowest price we've ever offered, as low as $31 a bag (normally $59.99).  And there's NO subscription required. 
 
-### Hair Growth Insider · 18 days · pct 0.25
-**Headline:** Fed All Day, Every Day🌱
+🚫 No sneaky subscriptions, and we're not going to jam you with recurring charges.
 
-This is what feeding your hair all day looks like.
+If you've been on the fence, here's the truth about cellular dehydration 👇
 
-Before and after. Look at the part.
+Sugar free electrolytes take over an hour to hydrate your cells. Without a tiny bit of glucose, water and minerals sit outside your cells and wash right out as expensive urine, leaving you puffy, bloated, and parched.
 
-The difference didn't come from a serum. It came from feeding the hair every day the slow way: slow release technology delivers nutrients for up to 8 hours instead of one quick spike.
+PRFCT Morning uses the s
 
-The new 2.0 formula is built on it, for 2x faster hair growth and 2x slower hair loss.
+### Carol Bennett · 18 days · pct 0.046052631578947366
+**Headline:** Walk 7,000 Steps in Comfort
 
-Week 3: less shedding. Week 8: baby hairs. Month 3: thicker hair.
+Please do not buy another pair of walking sneakers. 
 
-### FEAR OF GOD · 17 days · pct 0.0410958904109589
-**Headline:** The Eternal Order
+I am 70 years old, and my morning walk is my lifeline.
+ 
+For the last twenty years, rain or shine, I’ve put in 7,000 steps around the neighborhood before breakfast. It’s how I keep my joints moving, stay healthy, and clear my head.
+ 
+Three years ago, my walks turned into absolute torture.
+ 
+A sharp, burning ache started on the side of my big toe. By step 3,000, my bunion was throbbing. By step 5,000, my pinky toe was pinched completely raw. And by the time I finished my 7,000 steps and got home, I had to limp inside, throw ice bags on both
 
-The Eternal Order. An evolving expression of the Fear of God vision, defined by considered proportions, purposeful construction, and an enduring commitment to craft.
+### AquaTru · 18 days · pct 0.0502283105022831
+**Headline:** Get matched today
 
-### Susan Miller · 17 days · pct 0.05128205128205128
-**Headline:** Stop Muscle Loss Before It's Too Late 👉
+Looking for the perfect gift for the water lover in your life? 🎁
 
-My father's assisted living cost $8,472 a month. By his fourth month there, he could no longer stand up from his chair on his own.
+AquaTru’s award-winning reverse osmosis purifiers are certified to NSF standards for fresher, cleaner water right from your countertop. It’s easy to set up and easy to love.
 
-I had felt so relieved when he moved in. A registered dietitian. Physical therapy four mornings a week. Protein shakes with every meal. A printed menu taped to the wall by his bed with the daily protein targets circled in red. I toured four facilities before choosing this one, and I chose it because of that menu.
+Take a quick quiz to find the perfect match for that special someone in your life — even if that special someone is you! 😉
 
-Four months later I watched two aides lift him out of his recliner by the elbows while he stared at the floor.
+### The Custom Captain · 18 days · pct 0.0684931506849315
+**Headline:** Custom Pelagic Vaportek Hoodie
 
-His arms had gone thin in a way I couldn
+One boat photo starts it. Our artists create the artwork, you approve the proof, and then the design goes on the gear you choose.
 
-### Psychiatry Redefined · 17 days · pct 0.09375
-**Headline:** Master Nutritional Psychiatry
+Shop your custom Pelagic Vaportek Hoodie: https://thecustomcaptain.com/products/pelagic-vaportek-custom-dri-fit-fishing-hoodies
 
-Tired of symptom-only treatment? Discover how targeted nutrition can transform your patients’ mental health in this focused nutritional psychiatry intensive. Self-paced, with live sessions, accredited for 3 AMA PRA Category 1 Credits™.
+### Carol Bennett · 18 days · pct 0.07894736842105263
+**Headline:** Keep Your 7,000 Steps
 
-### Just Thrive · 17 days · pct 0.11290322580645161
-**Headline:** Your gut has a say in glucose
+Please do not buy another pair of walking sneakers until you read this.
+ 
+I am 68 years old, and my morning walk is my lifeline.
+ 
+For the last twenty years, rain or shine, I walked 7,000 steps every single morning with my neighborhood walking group. It’s how I stay healthy, keep my joints moving, and feel like myself.
+ 
+Three years ago, my walks turned into absolute torture.
+ 
+A sharp, burning ache started on the side of my big toe. By step 3,000, my bunion was throbbing. By step 5,000, my pinky toe was rubbed completely raw. And by the time I limped through the front door, I had to collapse
 
-Most probiotics are a pile of popular strains. Good glucose was built the other way around. 🧬
+### Clean Health · 18 days · pct 0.10526315789473684
+**Headline:** Up to 50% Off + $2,500 Bonus Bundle
 
-The team started with the job they wanted to support, then chose six strains to work together, with prebiotic fibers and a postbiotic in the same capsule.
+Become the complete coach this Black Friday. 🏋️🥗
 
-It supports healthy glucose metabolism and helps maintain blood glucose levels already within the normal range.\*
+Get qualified as an Elite Personal Trainer AND Nutrition Coach with up to 50% off, plus a FREE bonus bundle worth $2,500+.
 
-👉 Try the 3-bottle plan: $149 every 3 months, which works out to $49.67 a bottle. Free shipping, your price locked in for life, and a 30-day money-back guarantee.
+🎁 Bonus bundle includes:
+✅ Nutrition Foundation
+✅ Strength & Conditioning
+✅ Female Specialist
 
-### Clara Scott · 17 days · pct 0.13725490196078433
-**Headline:** Clinically Formulated Magnesium
+All for less than $95 a week, with interest-free payment plans.
 
-If you've been lying in the middle of the night with your heart pounding while everyone around you sleeps fine, your doctor keeps telling you it's "just stress" or "perimenopause," and every magnesium supplement you've tried has done absolutely nothing... I'm about to tell you exactly what they're not telling you and why they'll NEVER give you the real answer.
+Train your clients and fuel them too. Unlock your savings now.
 
-And by the end of this, you're gonna PISSED.
+Personal Training delivered by Australian Institute of Fitness, RTO 121508. Nutrition delivered by Vast Nutrition Academy, RTO 41564.
 
-Because there are 3 things happening right now:
+### Carol Bennett · 18 days · pct 0.1513157894736842
+**Headline:** Walking Sneakers Designed With Podiatrists
 
-One.
+"Your balance did not disappear because you turned 60. You are just walking in shoes designed for 20-year-old sprinters." 
 
-Your body is screaming at you that something is seriously wrong.
+I am 70 years old, and my morning walk is my lifeline.
+ 
+For the last twenty years, rain or shine, I’ve put in 7,000 steps around the neighborhood before breakfast. It’s how I keep my joints moving, stay healthy, and clear my head.
+ 
+Three years ago, my walks turned into absolute torture.
+ 
+A sharp, burning ache started on the side of my big toe. By step 3,000, my bunion was throbbing. By step 5,000, my pinky toe was pinched completely raw. And by the time I finished my 7
 
-And it has NOTHING to do with how much you're worrying.
+### Clean Health · 18 days · pct 0.15789473684210525
+**Headline:** Elite PT Under $45/wk + Free Bonus
 
-Two.
+Become an Elite PT this Black Friday. 💪
 
-The me
+Train with the best and get qualified as a Personal Trainer for less than $45 a week, with up to 50% off PLUS a FREE bonus bundle worth $2,500+.
 
-### Elizabeth Smith · 17 days · pct 0.14545454545454545
-**Headline:** ⚫ Black Friday Sale - 60% Off ⚫
+🎁 Bonus bundle includes:
+✅ Nutrition Foundation
+✅ Strength & Conditioning
+✅ Female Specialist
 
-🖤 🔥 BLACK FRIDAY SALE IS LIVE 🔥🖤
-Eating well, staying active, and the scale still won’t budge? Your gut might be the missing piece.
+Interest-free payment plans available.
 
-Clinically researched ingredients within BIOMA’s Prebiotic + Probiotic + Postbiotic formula are designed to aid weight loss, ease cravings, and support long-term gut health. 🚨
+Don't just become a PT. Become the one clients seek out. Unlock your savings now.
 
-✨ Feel satisfied for longer
-✨ Say goodbye to the 3pm snack attack
-✨ Feel lighter and more energized
+Qualification delivered by Australian Institute of Fitness, RTO 121508.
 
-✅ Just 2 capsules a day
-✅ Supports weight loss
-✅ Eases cravings
-✅ Supports healthy metabolism
+### Fuller Heating, Air Conditioning, Plumbing & Electrical · 18 days · pct 0.3333333333333333
+**Headline:** 🎄 Win a New HVAC System!
 
-⚡ BLACK FRIDAY SALE: GET 60% OFF + FREE SHIPPING ⚡
+🎄 BACK BY POPULAR DEMAND! 🎄
 
-👉 Order now and save before the sale ends:
+The Fuller Services Christmas Comfort Giveaway is BACK for another year! ❤️
 
-### Gents Body Butter · 17 days · pct 0.14814814814814814
-**Headline:** Guaranteed To Have Her Go Crazy For You 👀🌶️
+Last year, we had the privilege of bringing comfort to a deserving homeowner, and this Christmas, we're doing it again!
 
-Luxurious body butters infused with designer-inspired fragrances to level up your confidence and attract 😍
+We're giving away a brand-new American Standard High-Efficiency HVAC System, including complete professional installation!
 
-🌶️ Attraction enhancing
-😏 Charisma boosting
-💦 Deeply moisturizing
-😎 Inspired by designer fragrances
-🤝 30 day money back guarantee
+Imagine starting the new year with a more comfortable home and a brand-new heating and cooling system — on us!
 
-Free, fast shipping - https://gentsbodycare.com
+🎁 Ready to enter?
 
-### Jennings & Earley · 17 days · pct 0.15789473684210525
-**Headline:** COBRA Payment Fee Investigation
+Click the link below for giveaway details and to submit your entry:
 
-Some COBRA administrators charge additional convenience or processing fees when consumers pay their health insurance premiums online.
+https://www.fullerhvac.com/christmascomfortgiveaw
 
-Attorneys are investigating whether certain fees were improperly charged or inadequately disclosed.
+### Zanna Skin  · 18 days · pct 0.375
+**Headline:** Calm your daughter’s acne.
 
-Individuals who paid these additional fees within the past 3 years may qualify for a free case review.
+Most acne products work by attacking the skin. Strip the oil, dry the spot out, and deal with the redness as the price of it.
 
-See if you qualify.
+Teenage skin can't take that trade. It's still developing, it reacts more, and every harsh product sets it back a week, which is why the strong stuff seems to work for a fortnight and then stops.
 
-### Reevul · 17 days · pct 0.25
-**Headline:** ✅ The winner was $1.07 per day
+Bakuchiol does the opposite. It calms the inflammation that makes breakouts red and swollen, while supporting the cell turnover that keeps pores clear.
 
-What's the best blood pressure supplement in 2026?
-We tested the top 10... but a few of them tasted like dirt.
-See which one came out on top and crushed the others.
+Gentle isn't the compromise. On skin this age it's what makes it work.
 
-### MinVasive Health  · 17 days · pct 0.2857142857142857
-**Headline:** NEW TREATMENT FOR KNEE ARTHRITIS
+Dermatologically tested. Made for teen skin.
 
-If that painful, dull, "bone-on-bone" knee stiffness is putting your life on pause, take two minutes to read this...
+### Sarah Bennett · 17 days · pct 0.029940119760479042
+**Headline:** My sister turned 58 and quietly changed everything. I watched from a distance and felt uncomfortable about it.
 
-There's a newer, non-surgical treatment for knee arthritis called GAE, and most people have never heard of it.
+My sister turned 58 last year and made a decision that I thought was slightly insane. She quit her job, sold the house she'd lived in for twenty years, moved to a smaller place forty minutes outside the city, and stopped doing almost everything she'd been doing for the previous three decades.
 
-Here's what makes it different from what you've probably already tried:
+Not in a crisis way. In a very calm, very deliberate way that made the rest of us feel vaguely uncomfortable because we couldn't find anything wrong with it.
 
-❌ No PT. 
-❌ No chiropractors.
-❌ No injections.
-❌ No surgery.
+She stopped saying yes to things she didn't want to do. She stopped eating in a hurry. She stopped buying things she didn't love. She let her hair
 
-It takes about 30 minutes, and you walk out the door the same day.
+### RuffRover · 17 days · pct 0.0625
+**Headline:** Black Friday: Cover + Free Luxe Bed
 
-And many patients get 1 to 3 years of knee joint relief.
+Your dog's Black Friday bundle: the cover and the bed.
 
-An honest note: GAE is not a magic solution.
+RuffRover 2.0 pairs a hard-bottom back-seat extender with a Luxe Dog Bed included free.
 
-We generally see patients get about 60 to 70% better, and how m
+See what's included, check the fit for your vehicle and shop the Black Friday offer.
 
-### Zendrop · 17 days · pct 0.3333333333333333
-**Headline:** Free ecommerce case study + BFCM playbook.
+### Stories & Ink · 17 days · pct 0.06666666666666667
+**Headline:** Safe and effective tattoo care, clinically tested and vegan
 
-🚨 **Attention Ecom Store Owners Doing 50+ Orders a Day!**
+Your tattoo is fading and your balm is watching it happen.
 
-Black Friday is coming. And if you're planning to spend more on ads, there's something you should fix FIRST.
+No pigment protection. No collagen support. No tattoo-specific ingredients.
+Generic balms were never designed to fight fade. Vibrancy Serum was. Clinically tested. Built for inked skin.
 
-Your email marketing.
+4.8★ from 5000+ reviews.
 
-Because getting more traffic is only half the battle. The real money comes from turning that traffic into subscribers, customers, and repeat buyers.
+### Indie Lee · 17 days · pct 0.07692307692307693
+**Headline:** Indie Lee’s Holiday Gift Guide
 
-That's why Zendrop put together **The Ultimate BFCM Ecom Playbook** to help established store owners:
+A little care. A beautiful gift. 🌿 Discover thoughtful, clean skincare gifts for everyone on your list in Indie Lee’s Holiday Gift Guide.
 
-✅ Turn more website visitors into email subscribers
+### EverWell · 17 days · pct 0.16666666666666666
+**Headline:** If you’re over 50 and your energy is gone by noon, your hands are cold in a warm room, and your doctor keeps saying you’re “fine” — read this about garlic.
 
-✅ Recover more abandoned carts with automated email flows
+If you're over 50 and your energy is gone by noon, listen to me about garlic.
 
-✅ Build an email list that actually generat
+If your hands and feet are cold in a warm room, listen to me about garlic.
 
-### Denture Care Tips · 17 days
-**Headline:** Read This If You Wear Dentures 👆
+If your legs feel heavy on the stairs and your body feels older than your years, listen to me about garlic.
 
-I wasn't going to share this. It's the most embarrassing thing that's ever happened to me. But my wife says it might be the reason somebody's husband is still around next year.
+If your doctor says your numbers are "fine" but you don't feel fine, listen to me about garlic.
 
-So here it is. I had a stroke last February. Two days later, I swallowed my teeth.
+Not the raw clove in your kitchen. I'm talking about fermented black garlic — and there's a reason that one word, fermented, changes everything.
 
-My name's Hank. I'm 69. Did heating and air for 41 years in Dayton. I've crawled through every attic in Montgomery County and I've never once been hurt on the job.
+Throw out the detox teas. Put down the sugary energy drinks and the trendy powder of the mont
 
-Then I retired. That's when the trouble started.
+### Mice Secrets · 17 days · pct 0.16666666666666666
+**Headline:** Keep Mice Out All Winter
 
-For eleven years there's been a brochure on our fridge. Alaska. One of those cruises with the glaciers. Bev put it up the w
+🐭 NEW PRODUCT ALERT: Vamoose Pro! 🚨
 
-### sofiafranklyn with Minted · 16 days · pct 0.023255813953488372
-**Headline:** Custom Ceremony & Reception Essentials
+  50% larger pouches, 33% more powerful formula!
 
-John and I got married at Villa Pizzo in Lake Como and I still can’t believe it was real.  Every piece of our stationery, from save the dates to day-of details, was designed to feel completely us — coordinated across our welcome dinner, ceremony, and reception. I worked with Minted’s wedding concierge team to bring the whole vision to life and they made the process so easy. Use code SOFIAWED for 20% off wedding stationery.
+  Pumice rock, three essential oils, nothing in it to eat. Mice smell it, mice leave. Up to 30 days a pouch.
 
-### Lifelong Health Centre · 16 days · pct 0.05263157894736842
-**Headline:** This article explains how you can solve it too...
+  Same low price. The first batch is limited.
 
-Dermatologists found remedy that will eliminate skin fold rash naturally
+### Olymp Trade · 17 days · pct 0.23529411764705882
 
-### Body Science · 16 days · pct 0.06666666666666667
-**Headline:** Not sedation. Real overnight recovery.
+🏆 Olymptrade has won two Finance Magnates Awards 2026:
 
-One bad week of sleep. 10–15% less testosterone.
+🌍 Most Accessible Trading Platform 2026 (MENA)
+🎧 Best Customer Support Experience 2026 (Philippines)
 
-You know the signs. Energy that dies at 2pm. Recovery that needs an extra day. Drive that isn't what it was two years ago.
+Thank you to everyone who voted for us 🙌
 
-So you added the training, the supplements, the cold exposure. What you never fixed was the six broken hours underneath all of it — the window where those hormones actually get restored. 
+The MENA award is about how easy it is to start trading and keep learning. The Philippines award goes to our support team, who help traders with their questions every day.
 
-Cortisol stays up, deep sleep stays short, and you run the same deficit every night. Then you spend six months blaming a number on a blood test for something your bedroom is doing to you.
+Finance Magnates has covered online trading since 2009. Its awards recognize brokers for service quality and how they treat clients. We’re proud to share this moment with you.
 
-Cadence Sleep Hydration is built for that window
+Olymptrade. Care that counts 💚
 
-### Margaret Thronton · 16 days · pct 0.075
-**Headline:** You've Been Missing This...
+### Fisherman Frank · 16 days · pct 0.1111111111111111
+**Headline:** Ravine FieldOps Pro Review
 
-Last month I stayed one night at Claridge’s. The amount of money hotels at this level pour into every tiny detail would honestly shock you.
+Finally pulled the trigger on the Ravine Field Ops Pro (pun intended).
 
-It was our anniversary. Nearly £1,500 for a single night, the kind of splurge you do once in your life and quietly refuse to tell anyone what it cost. Marble floors in the lobby that echoed under every step. A bed so cloud-like I nearly disappeared into it. A robe hanging in the wardrobe they sell for £240. The bottle of wine we ordered from room service was £160, and that was the cheapest bottle on the entire list. Breakfast arrived under a polished silv
+Figured I owe y’all an honest review since I’ve been scrolling past these ads for like 4 months.
 
-### SHREDDY · 16 days · pct 0.08547008547008547
-**Headline:** the ultimate multi-tasker…
+I’m cheap. Not gonna pretend otherwise.
 
-Introducing, the ultimate multi-tasker… 👀
-‍
-SHREDDY SUPERGREENS! Our NEW pre & probiotic, beauty & antioxidant blend 🌱💪
-‍
-💚 Over 30 superfoods & antioxidants to top up your daily greens
-💚 100% NRV of your key vitamins & minerals, including hair, skin & nail support
-💚 5 billion probiotic bacteria in every glass
-💚 Tasty & refreshing mango & pineapple flavour.
-‍
-✨ Ready to try SHREDDY SUPERGREENS yourself?
+I wasn’t about to drop that kind of money on earbuds when I had a perfectly good bag of foam plugs in my truck.
 
-### Armadilo · 16 days · pct 0.11428571428571428
-**Headline:** Complete All-Day Foot Support
+Then they ran the 70% off sale, and my wife said “just buy them so you stop talking about them.” So I did.
 
-Say goodbye to aching feet! 
-57,000+ people have already discovered their comfort paradise. Ready to join them?
+For 20 years I’ve used foamies. Put them in, pull one out every time my buddy whispers something, forget to put it back, and then a shot goes off.
 
-### Pawprint Lab · 16 days · pct 0.14285714285714285
-**Headline:** Daily Drops That Will Give Your Dog Puppy Energy & Easy Movement →
+But I’ve had my Ravi
 
-Daily Drops That 𝗦𝘁𝗼𝗽 Stiff Joints & Dog Aging?! 🐾
+### Guardian Ads · 16 days · pct 0.14285714285714285
+**Headline:** Vocational learning for all
 
-This 4-in-1 cellular blend has helped 100,000+ dog parents nationwide bring back their dog’s puppy-like energy & thickest coat.
+Too many young people miss out on vocational experiences that prepare them for life. Discover what needs to change.
 
-Made with 4 USA-tested longevity ingredients, 1 dropper a day in their food is all you need to ease stiffness & boost daily energy!
+### Drdent.co · 16 days · pct 0.24368231046931407
+**Headline:** Black Friday Special: Buy 2, Get 1 FREE 🖤
 
-Take our 90-day Senior Dog Challenge with Black Friday Early Access (Code: BF15PP) → https://pawprintlab.com/products/pawprint-protocol
+"I wanted to try as I had seen Dr Dent all over my social media. Always a sceptic I can't emphasise how surprised I was"
 
-“I’ve been using it for 3 months now, and my dog’s energy is the best at age 11 that it has ever been” - Megan R. ⭐️⭐️⭐️⭐️⭐️
+⭐️⭐️⭐️⭐️⭐️ — Michelle F.
 
-P.S. Don’t see results
+1,096+ customers rated DR.DENT Purple Mouthwash Excellent on Trustpilot, and plenty of them started as sceptics. This Black Friday is the cheapest way to find out for yourself.
 
-### Just Thrive · 16 days · pct 0.16129032258064516
-**Headline:** Good glucose is here!
+✅ 30 seconds after brushing
 
-Most probiotics are a pile of popular strains. Good glucose was built the other way around. 🧬
+✅ Alcohol-free, peroxide-free, vegan
 
-The team started with the job they wanted to support, then chose six strains to work together, with prebiotic fibers and a postbiotic in the same capsule.
+❌ No filters, just your own bathroom light
 
-It supports healthy glucose metabolism and helps maintain blood glucose levels already within the normal range.*
+🖤 BLACK FRIDAY: 3 boxes of Purple Mouthwash for £39.98 (Buy 2, Get 1 FREE) + FREE Purple Whitening Strips & Purple Toothpaste Tablets. FREE shipping. 20-30 Nov onl
 
-👉 Try the 3-bottle plan: $149 every 3 months, which works out to $49.67 a bottle. Free shipping, your price locked in for life, and a 30-day money-back guarantee.
+### VOFINA · 16 days · pct 0.3225806451612903
+**Headline:** VOFINA™ | Onecare
 
-### ResBiotic · 16 days · pct 0.16666666666666666
-**Headline:** Meet resB Lung Support
+🌸 Rebuild Your Balance, Rediscover Intimate Comfort
 
-As the seasons change, make respiratory wellness part of your everyday routine.
+Dryness, discharge, or irritation aren’t just surface issues - they’re signs your microbiome is out of balance.
+When the good bacteria that protect your intimate area weaken, the environment becomes vulnerable to infection, odor, and discomfort.
 
-resB® Lung Support Probiotic combines clinically studied probiotic strains and botanical ingredients to support respiratory health, digestive wellness, and immune function.
+💡 Everyday factors like stress, hormonal shifts, antibiotics, or tight clothing can disrupt this delicate balance - but the key to lasting comfort lies in rebuilding it from within.
 
-Discover a science-backed approach to everyday wellness.
-
-### Dynamic Golfers · 16 days · pct 0.1875
-**Headline:** Targeted Stretching & Strength for Golfers (TRY FREE)
-
-🏌 Increase mobility in the thoracic spine 
-🏌 Unlock the Hip Flexors 
-🏌 Play Pain Free
-Developed to help golfers unlock their swing in just 20 minutes a day. Join golfers from around the world who are getting stronger, more mobile and seeing their scores drop.
+✨ VOFINA™ restores balance from within with a clinically formulated probiotic blend that strengthens your body’s natu
 
 ### Demi Gonzales · 15 days · pct 0.012658227848101266
 **Headline:** 45% Off Today Only - Kits Selling Fast ➡️
 
 Your brain hasn't stopped all day 🌿 Tuck fabric into a numbered board and watch it finally go quiet 🧵 Last kits left of our brand-new Traditional Japanese Kinusaiga Art Kit ➡️ lanefic.com/kin
 
-### Braxley Bands · 15 days · pct 0.0136986301369863
-**Headline:** 🛍️✨HUGE SALE! 🛍️✨
+### Cacao Research Institute · 15 days · pct 0.07575757575757576
+**Headline:** The Ancient Protocol For Neuropathy
 
-Toss it in the wash, snap it back on, forget it's even there.
-Soft woven comfort that breathes through every workout, meeting, and midnight snack run.
+After four years of living with burning feet that no one could explain, I finally found the answer at my kitchen table on a Sunday afternoon.
+
+I'm 63.
+
+For four years, my feet burned every single night.
+
+I couldn't tolerate anything touching them. Not socks. Not sheets. Not my wife's foot brushing against mine in bed. Nothing.
+
+I slept with a fan aimed at my feet from November through April.
+
+I bought seventeen different creams. Every single one made a promise. None of them kept it.
+
+I tried compression socks. I tried loose socks. I tried no socks. I tried elevating my feet. I tried soaking th
+
+### LAB SERIES · 15 days · pct 0.07692307692307693
+**Headline:** Get 15% Off
+
+Get 15% off targeted formulas engineered for men and made for pressure, recovery, and results you can see.
+
+### ZBiotics · 15 days · pct 0.10810810810810811
+**Headline:** Subscribe Now and Save 20%
+
+ZBiotics Pre-Alcohol is your most important drink of the night. Get a 12-pack to share with the table and pay less per bottle.
+
+### Sandy Thompson · 15 days · pct 0.125
+**Headline:** Try grounding for menopause today!
+
+6 weeks after my hysterectomy and I thought I’d made a huge mistake.
+Everyone told me I’d feel so much better once it was done. My surgeon said most women are turning the corner by now. My GP said I was doing everything right.
+But nobody really prepared me for what happens when they take your ovaries out. I went into menopause overnight.
+The night sweats started within days. I’d wake up drenched 4 or 5 times a night. And the aches... my hips and knees felt like they’d aged 10 years in a month. I’d lie in bed staring at the ceiling because I couldn’t get comfortable no matter what I tried.
+I’m
+
+### Smile White · 15 days · pct 0.1893491124260355
+**Headline:** Whitening & retainers included
+
+Dentist-led aligners, from only £995 😍
+
+### Drdent.co · 15 days · pct 0.1967509025270758
+**Headline:** Achievement Unlocked: A Second Chance 💜
+
+"The flavor is pleasantly refreshing without being overly harsh or burning"
+
+⭐️⭐️⭐️⭐️⭐️ — Natalie S.
+
+Smoked for years and think your smile is a lost cause? It isn't. DR.DENT Purple Mouthwash tones down the yellow look in 30 seconds after brushing, like purple shampoo does for blonde hair, and it's alcohol-free with no hydrogen peroxide, so nothing burns. If you decide to quit, we're rooting for you.
+
+✅ Purple color correction you can see straight away
+
+✅ Alcohol-free, peroxide-free, SLS-free
+
+❌ No burning sting
+
+Rated Excellent on Trustpilot by 1,096+ customers.
+
+Try it with our 30-day money-
+
+### Ocean Home + Lifestyle · 15 days · pct 0.21739130434782608
+**Headline:** FREE Steam Jr. + Save 42% Today 🎁
+
+The old way: a heavy bucket, a dripping mop and a wet floor. The better way is on sale this Black Friday. 👇
+
+Smart Living Steam Mop Plus™: $229.97 (normally $249.99)
+
+Steam Jr.: FREE (valued at $89.95)
+
+3 extra pads: FREE
+
+Shipping in the Continental US: FREE
+
+That's $394.93 of cleaning gear for $229.97. Save $164.96, or 42%.
+
+Just tap water and steam, and floors are bone-dry within 60 seconds.
+
+Offer ends December 1. 👉 Tap Shop Now
+
+### Alpha Dog Nutrition · 15 days · pct 0.2692307692307692
+**Headline:** 60-Day Money-Back Guarantee
+
+Most dog owners are piecing together three or four different supplements.
+A fish oil. A joint chew. A probiotic. Something for the coat. Four lids, four doses, and by Thursday half of them get skipped.
+
+OptiLife puts it in one scoop: glucosamine, MSM and green lipped mussel for joints. An 8-strain probiotic for digestion. Krill and flax omega-3s for skin and coat. Reishi, chaga and shiitake for immune support. Beef liver flavor, so it goes down with breakfast.
+
+No fillers, no GMOs. Made in the USA and backed by our 60-day money-back guarantee.
+
+### Digestive Health News · 15 days · pct 0.3333333333333333
+**Headline:** If you’ve been told to just live with chronic diarrhea, read this 👉
+
+"I've had Chronic Diarrhea for 20 years. Isn't this just how I am now?" Is the #1 thing the men in my clinic say to me. Here are the 7 exact reasons why, and what you can do right now to fix it.
+
+I'm a gastroenterologist.
+
+The man who says that to me is almost always retired and over 65.
+
+Let's call him James. He's 69.
+
+He drove a route for thirty years, and he knew every bathroom and port-a-potty on it.
+
+He takes two Imodium before any drive over an hour.
+
+He skips breakfast on the days he has somewhere to be.
+
+He's had the scope and the bloodwork, and every result came back normal.
+
+One doct
+
+### Headlight Glasses UK · 14 days · pct 0.028268551236749116
+**Headline:** I Tested 6 Night Driving Glasses. Five Failed.
+
+I bought 6 of the top-rated night driving glasses on Amazon.
+
+All 4+ stars.
+
+All claiming to cut headlight glare.
+
+I wore them on the same stretch of the A15 every night for a fortnight, with my wife in the passenger seat and a stopwatch.
+
+By night 14, five had completely failed.
+
+Here's what happened.
+
+This was after a pair of LED headlights came over the brow of a hill and I lost the road.
+
+Clipped the kerb at 40. Burst tyre, buckled alloy. £340.
+
+My grandson was asleep in the back.
+
+I was done messing about with this.
+
+Figured I'd test every highly rated pair at once and see what actually w
+
+### Eiyan Lens · 14 days · pct 0.02857142857142857
+**Headline:** Stop Overpaying for Contacts!
+
+🚨 Monthly contacts shouldn’t cost $70–$100.
+Eiyan Monthlies give you premium, FDA-approved lenses for just $4 a month on your first order — no retail markup, no hidden fees. 👀💸
+
+### Arthritis Support Community · 14 days · pct 0.05
+**Headline:** Feel Like Yourself Again
+
+A jar of pickles exploded in aisle 7 of the Kroger on Watson Boulevard last Tuesday and the woman who dropped it just stood there.
+
+She didn't jump back. She didn't apologize. She didn't do that little laugh you're supposed to do when you drop something in a grocery store and half a dozen strangers pretend not to look.
+
+She just stood there with her hand still curled the way it had been when the jar was in it. Staring down at the mess like she was trying to figure out how it got there.
+
+I was two carts down grabbing buttermilk for a pound cake I'd promised my daughter in law for Sunday. And I
+
+### Patriot Exteriors LLC · 14 days · pct 0.05
+**Headline:** Siding Without the Markup
+
+Hi, I'm Joe. I own Patriot Exteriors here in Portage — and I want to explain something about siding prices most people never hear.
+
+When you get a quote from a big corporate exterior company, you're not just paying for siding. You're paying for their TV commercials. Their regional managers. Their fancy sales office. Their commissioned closer's bonus. All of that overhead is baked into your price.
+
+We don't have any of that. Here's what we have:
+
+✅ One office on Shaver Road (you can drive past it)
+✅ Our own local crew — no layers of subcontractors marking things up
+✅ Me and my family answering
+
+### Saatva · 14 days · pct 0.054945054945054944
+**Headline:** Healthy spinal alignment in any sleep position. Test it for 365 nights
+
+Saatva Classic Mattress: Approved by the American Chiropractic Association for spinal support and ergonomic design
+
+### Pawira · 14 days · pct 0.05555555555555555
+**Headline:** Black Friday — 50% OFF + Free Shipping
+
+BLACK FRIDAY SALE IS HERE 🎁
+
+Upgrade your cat's water before the prices go back to normal.
+
+✅ Built-in UV sterilization
+✅ 316 surgical-grade stainless steel
+✅ Triple-stage hospital filtration
+✅ Dishwasher safe and easy to clean
+✅ Whisper-quiet pump
+
+No more slimy plastic bowls, constant scrubbing, or fountains that stop working after a few months.
+
+Give your cat cleaner water she'll actually drink, backed by a lifetime warranty.
+
+For a limited time, get 50% OFF + 4 FREE gifts! 🏅
+
+👉 Shop Pawira
 
 ## Category competitors (top impressions) (120, from competitor_top_dental.csv)
 
@@ -2114,18 +2234,6 @@ Every single symptom.
 For the past 18 years, I've watched thousands of denture wearers walk into my office with these exact complaints.
 
 And here's what almos
-
-### Dr. Michael Thompson · image · active · 125 days · pct 0.0013966480446927375
-**Headline:** Quit The CPAP For Good ☝️
-
-If you sleep with a CPAP machine, or you tried one and gave up, read this before you spend another night with that mask on your face.
-
-There may finally be a way to sleep through the night without the hose, the noise, or the straps. And unlike the machine, this one actually fixes the problem for good.
-
-After more than 20 years treating sleep and breathing problems, I've watched the same story play out thousands of times.
-People get diagnosed with sleep apnea. They get handed a CPAP machine. And they're told what I was trained to tell them: "This is it. Wear it every night, for the rest of your life."
-
-So they try. They strap on the mask. They sleep with a hose running across the bed. They li
 
 ### Denture Care Tips · image · active · 125 days · pct 0.16666666666666666
 **Headline:** Read This If You Wear Dentures 👆
@@ -3284,6 +3392,13 @@ No April Fools’, just a reminder to change your brush head 😉
 
 It’s transformation Thursday and @pablotut has the smile to prove it 😁
 
+### Invisalign · image · active · 11 days · pct 0.14285714285714285
+**Headline:** Find a Doctor Today!
+
+You take care of your skin, your hair, your body. Your smile deserves that same attention. Shift happens, we got you.
+
+*Data on file at Align Technology, as of December 31, 2025.
+
 ## Ultrasonic-cleaner ads in the market (120, from ultrasonic_relevant.csv)
 
 ### Markus Baulig · video · active · 831.0 days · pct 0.01818181818181818
@@ -4217,6 +4332,15 @@ Ineffective cleaning methods like brushing creates scratches in the retainers pl
 
 Retainer/aligner/guard life hack 😌
 
+### Wonderly · video · active · 34.0 days · pct 0.006493506493506494
+**Headline:** $0 ad spend out of pocket. You pay when we book you jobs.
+
+Most remodelers skip paid ads because it's money they're not sure they'll get back. 
+
+Wonderly takes that risk off the table. 
+
+We cover the ad spend out of pocket, build and run the campaigns, and you only pay once the jobs are actually booked. No upfront cost, no retainer.
+
 ### Wonderly · video · active · 34.0 days · pct 0.025974025974025976
 **Headline:** Wonderly is $0 dollars to start.
 
@@ -4286,6 +4410,11 @@ Using 12,000 ultrasonic vibrations per minute, it helps lift away surface buildu
 And right now, you can upgrade your routine for 50% OFF.
 
 Your daily routine shouldn't feel like it's missing a step. Upgrade your smile care today.
+
+### Zima Dental · image · active · 30.0 days
+**Headline:** ★★★★★
+
+Enjoy a hygienically clean retainer every single day
 
 ### Denture Care Tips · video · active · 29.0 days · pct 0.07234042553191489
 **Headline:** What Your Dentures Are Really Sitting On 🦷
@@ -5000,24 +5129,6 @@ When teeth shift, we need to be proactive and find a solution! That is where @in
 
 Straightening the teeth back so they create a flatter cleaning surface and a better bite will be all together less traumatic in the long run. 
 Check the link in my bio, because #shifthappens #SmileSquad #Invisalign
-
-### Anna Janeston · image · active · 3.0 days · pct 0.21341463414634146
-**Headline:** Why Your Bottom Denture Won’t Stay Put (And Why No Cream Ever Will)
-
-My pharmacist told me to stop putting cream on my bottom denture. I thought she was out of line. She wasn’t.
-
-I’m writing this for anyone who’s standing in the denture aisle every couple of weeks thinking maybe this brand will be different. I stood in that aisle for seven years.
-
-I’m 69. I’ve had a full upper and lower since I was 62. The top one was always fine. It was the bottom one that ruined everything.
-
-It rode up when I chewed. It clicked when I talked. It popped loose when I laughed too hard, so I learned not to laugh too hard.
-
-At my granddaughter’s graduation dinner I felt it lift on the first bite of chicken. I excused myself, went into the restaurant bathroom, took it out and wrapped it in a paper napkin. Then I sat back down and ate mashed potatoes for the rest of the night and told everyone I wasn’t very hungry. My husband Jim ordered the soup so I wouldn’t be the only one.
-
-### Zima Dental · video · active · 3.0 days · pct 0.21568627450980393
-**Headline:** Trusted by 20,000+ Dentists
-
-Stop putting dirty retainers in your mouth, use the dentist recommended ultrasonic cleaner instead.
 
 ## Category competitors (150, from competitor_ads.csv)
 
@@ -5917,18 +6028,6 @@ On the other hand, the 71% who saw their labs actually move had committed to the
 These results didn't come as a surprise to us.
 
 After looking at this data for years — you start to see very clear patterns for what works and what doesn't. T
-
-### Icy Bear Dental · image · active · 114 days · pct 0.006802721088435374
-**Headline:** Back in Stock. Whiter Teeth Fast.
-
-10% OFF with code MISSYOU10 - The whitening powder that sold out 3 times last year is back in stock!
-
-✅ Whitens teeth and removes stains FAST
-🌟 No sensitivity or painful side effects
-❤️ Supports enamel over time
-🌱Made by dentists
-
-Shop now before they sell out (Again)!
 
 ### Susan Henderson · image · active · 114 days · pct 0.023255813953488372
 **Headline:** Read This If You Have Unexplained Dizziness
@@ -7080,3 +7179,16 @@ Pawprint was made to help.
 No pills to fight over. No cheap fillers. No fake promises.
 
 Just 10 real ingredients that sup
+
+### Smyle · video · active · 43 days · pct 0.125
+**Headline:** Gratis Whitening Kit t.w.v. €59,99!
+
+Sluit je aan bij duizenden gelukkige poetsers die al zijn overgestapt op de Smyle E-Brush!
+
+⚡️ Slechts 3x per jaar opladen;
+✔️ levenslange garantie;
+🎋 Bamboe opzetstukjes, GEEN plastic;
+🦷 22% gezonder tandvlees, 18% minder gaatjes;
+🚫 Geen plastic verpakking.
+
+✨ Ontvang tijdelijk een gratis Whitening Kit t.w.v. €59,99 bij aankoop van de Smyle Ebrush! ✨

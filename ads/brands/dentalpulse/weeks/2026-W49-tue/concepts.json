@@ -1,0 +1,1328 @@
+{
+ "week": "2026-W49-tue",
+ "batch": "iteration",
+ "brand": "dentalpulse",
+ "concepts": [
+  {
+   "id": "T49_01_den_tested_seven_shelf",
+   "group": "iteration",
+   "persona": "switcher",
+   "lang": "en",
+   "colorway": "pod",
+   "funnel": "tof",
+   "appliance": "denture_full",
+   "format_name": "tested_five_lineup",
+   "benchmark": "rv_ref_t49_tested_five_lineup",
+   "format_ref": true,
+   "angle": "Seven ultrasonic cleaners lined up on her bathroom shelf: she bought her way through them and one test settled it",
+   "based_on": "Source winner: VID_DEN32 '6 of 7 pods leave live bacteria' (30d $12.6K, ROAS 2.03, 161 purchases) + DEN81 H3/H1 '6 of 7 pods can't remove bacteria' ($5.2K/1.91, $3.6K/2.70) + VID_DEN105 ($689/3.17). Primary text: 'A 90-day side-by-side lab test of seven leading ultrasonic dental cleaners... six out of seven machines left live bacterial biofilm active on appliances overnight... only system tested that completely cleared subsurface buildup.' Core emotion kept: shock + distrust (you thought it was clean); new situation: Seven ultrasonic cleaners lined up on her bathroom shelf: she bought her way through them and one test settled it. Layout reference: Honest Prepper Reviews 'We Tested 5 Emergency Water Filters — Only 1 Act' (inspiration pull 2026-12-01, water flosser query, 28d, top 10.2%) (loud 2-line caps headline on dark bars (white line + red highlighted line) over a row of the tested products standing side by side outdoors; we move it to a bathroom shelf). Angle -> mechanism: Seven ultrasonic cleaners lined up on her bathroom shelf: she bought her way through them and one test settled it; Hero mechanism: biofilm lives in the appliance's tiny scratches and pores that brushing, soaking and tablets can't reach (so it grows back, yellows and smells); 42,000 Hz ultrasonic in one 5-minute cycle reaches it. One dominant pain: dentures that still carry live bacteria after a pod cycle. Render note: headline set as the fixed Inter overlay in sentence case (same StefanBrain words) because the reference's condensed caps bars kept rendering in a condensed typeface.",
+   "core_emotion": "shock + distrust (you thought it was clean)",
+   "pain_point": "dentures that still carry live bacteria after a pod cycle",
+   "copy_slots": [
+    "headline line 1 (white on dark bar, under 6 words)",
+    "headline line 2 (highlighted bar, under 5 words)"
+   ],
+   "reference_blocks": [
+    "line 1: I/we tested N",
+    "line 2: the verdict on the rest",
+    "row of products"
+   ],
+   "risk": "conservative",
+   "bets": [],
+   "dr_brief": {
+    "who": "switcher",
+    "avatar": "woman or man 60-80, US, full upper denture 5-20 years, often a grandparent, cleans with Polident tablets + brush",
+    "topic": "Seven ultrasonic cleaners lined up on her bathroom shelf: she bought her way through them and one test settled it",
+    "point_of_contact": "'Polident every night, and they still don't feel clean' / 'You could still see food on the denture' (feedback §4)",
+    "problem_mechanism": "biofilm and bacteria settle in micro-scratches and porous acrylic/plastic; the surface looks rinsed but the film stays, turns yellow and smells",
+    "function_mechanism": "tablets perfume and bleach the surface, brushes scratch it; neither reaches the pores, so the film is back by morning",
+    "solution_mechanism": "42,000 Hz ultrasonic cavitation in plain tap water reaches the scratches and pores; one 5-minute cycle eliminates 99.9% of bacteria",
+    "conditions": "Polident/Efferdent tablets, a denture brush, a cheaper pod",
+    "usp": "tap water only, no tablets or refills; 5 minutes; lab-tested #1 of 7 pods; dentist-recommended",
+    "anchoring": "a $2,400 replacement denture / tablets every month vs one cleaner",
+    "risk_reversal": "120-day money-back guarantee (about four months of nightly cycles)",
+    "gain_now": "dentures that feel and smell clean tonight, whiter over daily cycles",
+    "lose_later": "the film keeps growing in the pores and the appliance keeps yellowing"
+   },
+   "source_ad": "A",
+   "copy_notes": "Use '6 of 7' exactly as approved; never name other brands; we do not say other products are scams or fail, only the approved lab finding. Photo is in a bathroom; the Pod rests on the vanity (never held). The main on-image line must name bacteria, yellow/stain/film or what is left on the appliance; say 'ultrasonic cleaner' where it fits. Cycle is always 5 minutes. Situational, specific, curiosity-driven; no AI tropes ('you need to see this', 'here's the truth', 'let that sink in'). Keep every line inside its slot's word limit: the image holds little text.",
+   "headline": "We tested 7 ultrasonic cleaners: 6 leave live bacteria",
+   "on_image_text": [],
+   "primary_text": "If you clean your dentures with Polident tablets or an ultrasonic pod, read this before you put them back in your mouth tonight. A 90-day side-by-side laboratory test evaluated seven of the leading ultrasonic dental cleaners on the market. The result? Six out of seven machines left live bacterial biofilm active on appliances overnight. Denture acrylic is naturally porous. Brushing scratches the surface, while chemical tablets only bleach and perfume the outer layer. Neither penetrates the microscopic pores where bacteria hide, multiply, and turn into stubborn yellow stains and stale odors. Only one machine cleared the subsurface buildup: the DentalPULSE ultrasonic cleaner. Its 42,000 Hz ultrasonic soundwaves create millions of microscopic cavitation bubbles in plain tap water. In just one 5-minute cycle, it eliminates 99.9% of bacteria from deep inside the acrylic pores. No tablets. No harsh chemicals. Your dentures come out completely clean to the touch, smelling fresh, and as white as when you first got them. Recommended by dentists and backed by a risk-free 120-day money-back guarantee.",
+   "fb_headline": "6 of 7 Pods Leave Live Bacteria",
+   "fb_description": "Eliminates 99.9% of bacteria",
+   "copy_angle": "Shelf comparison of 7 cleaners showing 6 of 7 leave live bacteria",
+   "copy_why": "Based on winning ad VID_DEN32 ($12.6K / 2.03 ROAS) and the approved 90-day lab test finding.",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_c07a0730cc6b44bb8e2fd23e2acf5d48",
+   "prompt": "From the SECOND attached image take ONLY the idea of a row of tested products standing side by side; do NOT draw any headline, bar, banner, brush stroke, caption or lettering of any kind (the headline is typeset separately afterwards). A text-free photograph: a close, eye-level real photo of a home bathroom wall shelf (white shelf, pale tiled wall, soft daylight from the side), framed so the shelf with its row of gadgets fills the lower 60% of the picture. SEVEN small ultrasonic cleaners stand side by side in one row, each large and clearly visible: six plain generic unbranded gadgets of clearly different shapes and colours (a grey cylinder, a black cube, a mint-green flat-topped tub, a pink oval, a blue box, a beige round tub), with no logos or text, and at the right end the white DentalPULSE Pod, slightly forward and the largest-looking item, about 22% of the image width. There is exactly ONE DentalPULSE Pod and exactly seven gadgets. The whole row is centered with empty shelf on both sides: no gadget is cut off by the left or right edge of the picture and there is no eighth object. The denture is heavily stained: dark mustard-yellow and brown teeth with a dull beige film, obviously dirty even at a glance. On the shelf right in front of the Pod, a small yellowed denture on a small white dish (half the Pod's width). The top 34% of the image is a calm, plain, light tiled wall with no objects and NO text (a headline is added later). The dirty denture is a real FULL UPPER DENTURE (pink acrylic gums + full row of teeth) that is UNMISTAKABLY yellow at first glance: mustard-yellow to brown stain on the teeth, a thick dull yellow-beige filmy coat and chalky spots on the pink gums, bits of debris in the grooves. There is no text anywhere in the image except the DentalPULSE wordmark on the Pod. IMPORTANT: there are NO words, bars or banners in the image, in clean Inter (Barlow Bold for prices and big numbers); handwriting only where stated; star ratings are plain gold stars; no other text, no logos except the DentalPULSE wordmark printed on the Pod, no competitor names or logos. Never copy any word, product or logo from the reference image. POD RULES: the DentalPULSE Pod (exact product from the first reference image) RESTS on a surface; NOBODY holds it, no hand touches it. It is a compact bathroom-counter device about 13 cm wide and 8.5 cm tall (lower than a soap dispenser, smaller than a tissue box), never a big machine. The Pod lid is closed (no aligner or tray inside or on the Pod; the lid is empty). Every photo is set in a real home BATHROOM (vanity by the sink, shelf, mirror, tiles); no kitchen, dining table, food, coffee, bedroom, office or outdoors. Any dental appliance is about HALF the Pod's width and sits beside it at the same distance from the camera (never in the foreground, never bigger than the Pod). Type is Inter at normal letter width, never condensed (not Bebas, Oswald or Impact). Keep every text element at least 7% from the canvas edges. Must look like a real photograph / real designed ad, not an AI render.",
+   "overlay": {
+    "headline": "We tested 7 ultrasonic cleaners: 6 leave live bacteria",
+    "pos": "top",
+    "tone": "dark"
+   }
+  },
+  {
+   "id": "T49_02_den_tablets_vs_ultrasonic_columns",
+   "group": "iteration",
+   "persona": "denture_wearer",
+   "lang": "en",
+   "colorway": "pod",
+   "funnel": "tof",
+   "appliance": "denture_full",
+   "format_name": "two_column_fixes_why",
+   "benchmark": "rv_ref_t49_two_column_fixes_why",
+   "format_ref": true,
+   "angle": "Side-by-side columns: what the nightly tablet soak does vs what one ultrasonic cycle does to the film in the pores",
+   "based_on": "Source winner: IMG_DEN62 'Top 7 Ultrasonic Cleaners for Dentures' (30d $2.2K, ROAS 4.49, best ROAS in the account, up from 4.04) + NEW this week TOFv1_ER2 DEN332 Hook 2 '#1 Dentures Cleaner (Clinical Grade At-Home)' ($514/1.92: 'We tested every popular ultrasonic denture cleaner so you don't have to... One model consistently outperformed every competitor') + lifetime DEN_IMG_COMPARISON_US_VS_THEM ($14.7K/1.89). Primary text: 'We spent 3 months testing 7 of the most popular ultrasonic dental cleaners... you shouldn't have to guess when it comes to something you put in your mouth every single day.' Core emotion kept: relief at not having to guess; new situation: Side-by-side columns: what the nightly tablet soak does vs what one ultrasonic cycle does to the film in the pores. Layout reference: Voraya 'Buy 2 Get 1 Free Ends Soon!' (inspiration pull 2026-12-01, blood sugar query, 9d, top 8.3%) (white page: 2-line headline (black line, then a red line), two photo columns each with a dark title pill, left column green check rows, right column red X rows). Angle -> mechanism: Side-by-side columns: what the nightly tablet soak does vs what one ultrasonic cycle does to the film in the pores; Hero mechanism: biofilm lives in the appliance's tiny scratches and pores that brushing, soaking and tablets can't reach (so it grows back, yellows and smells); 42,000 Hz ultrasonic in one 5-minute cycle reaches it. One dominant pain: yellow film that survives the nightly tablet soak.",
+   "core_emotion": "relief at not having to guess",
+   "pain_point": "yellow film that survives the nightly tablet soak",
+   "copy_slots": [
+    "headline line 1 (black, under 9 words)",
+    "headline line 2 (accent, under 8 words)",
+    "left column title (2-3 words)",
+    "right column title (2-3 words)",
+    "4 check rows for the ultrasonic cleaner (2-5 words each)",
+    "4 X rows for tablets (2-5 words each)"
+   ],
+   "reference_blocks": [
+    "headline: their fix lasts X / ours fixes why",
+    "column titles",
+    "4 check rows",
+    "4 X rows"
+   ],
+   "risk": "conservative",
+   "bets": [],
+   "dr_brief": {
+    "who": "denture wearer",
+    "avatar": "woman or man 60-80, US, full upper denture 5-20 years, often a grandparent, cleans with Polident tablets + brush",
+    "topic": "Side-by-side columns: what the nightly tablet soak does vs what one ultrasonic cycle does to the film in the pores",
+    "point_of_contact": "'Polident every night, and they still don't feel clean' / 'You could still see food on the denture' (feedback §4)",
+    "problem_mechanism": "biofilm and bacteria settle in micro-scratches and porous acrylic/plastic; the surface looks rinsed but the film stays, turns yellow and smells",
+    "function_mechanism": "tablets perfume and bleach the surface, brushes scratch it; neither reaches the pores, so the film is back by morning",
+    "solution_mechanism": "42,000 Hz ultrasonic cavitation in plain tap water reaches the scratches and pores; one 5-minute cycle eliminates 99.9% of bacteria",
+    "conditions": "Polident/Efferdent tablets, a denture brush, a cheaper pod",
+    "usp": "tap water only, no tablets or refills; 5 minutes; lab-tested #1 of 7 pods; dentist-recommended",
+    "anchoring": "a $2,400 replacement denture / tablets every month vs one cleaner",
+    "risk_reversal": "120-day money-back guarantee (about four months of nightly cycles)",
+    "gain_now": "dentures that feel and smell clean tonight, whiter over daily cycles",
+    "lose_later": "the film keeps growing in the pores and the appliance keeps yellowing"
+   },
+   "source_ad": "D",
+   "copy_notes": "Tablets may be named generically or as Polident/Efferdent. Rows use approved claims only (99.9%, 5 minutes, tap water only, no tablets or refills, 42,000 Hz). Photo is in a bathroom; the Pod rests on the vanity (never held). The main on-image line must name bacteria, yellow/stain/film or what is left on the appliance; say 'ultrasonic cleaner' where it fits. Cycle is always 5 minutes. Situational, specific, curiosity-driven; no AI tropes ('you need to see this', 'here's the truth', 'let that sink in'). Keep every line inside its slot's word limit: the image holds little text.",
+   "gif": {
+    "build": true,
+    "first_ms": 2400,
+    "frames": [
+     {
+      "edit": "Remove the four red X rows and the four green check rows, keeping everything else identical.",
+      "ms": 900
+     },
+     {
+      "edit": "Remove the two column title pills, keeping everything else identical.",
+      "ms": 900
+     }
+    ]
+   },
+   "headline": "Tablets Leave Bacteria In Pores: Ultrasonic Cleaner Clears The Film",
+   "on_image_text": [
+    "Tablets Leave Bacteria In Pores",
+    "Ultrasonic Cleaner Clears The Film",
+    "Ultrasonic Cleaner",
+    "Nightly Tablets",
+    "Eliminates 99.9% bacteria",
+    "Cleans deep in pores",
+    "Plain tap water only",
+    "One 5-minute cycle",
+    "Leaves live bacteria",
+    "Yellow film stays",
+    "Monthly chemical refills",
+    "Soaks overnight"
+   ],
+   "primary_text": "You drop a tablet in the cup every night. The water turns bright blue, it fizzes, and it smells like mint. But when you put your dentures in the next morning, they still do not feel truly clean. You can still feel that slick film with your tongue. You can still see food debris and yellow stains around the gumline. Here is why tablets fail: denture acrylic is filled with microscopic pores and surface grooves. Efferdent and Polident tablets only deodorize the water and bleach the surface. They do not have the mechanical force to dislodge bacteria embedded deep inside the acrylic. Over time, that trapped bacteria hardens into set-in yellow stains. The DentalPULSE ultrasonic cleaner works differently. It uses 42,000 Hz soundwaves to create microscopic cavitation bubbles in plain tap water. These micro-bubbles penetrate every microscopic scratch and pore, lifting out trapped debris and eliminating 99.9% of bacteria in one 5-minute cycle. No tablets to buy. No harsh chemical taste. Just clinical-grade cleaning that leaves your dentures as white as when you first got them. Dentist-recommended and backed by our 120-day money-back guarantee.",
+   "fb_headline": "Tablets vs Ultrasonic Cleaner",
+   "fb_description": "Eliminates 99.9% of bacteria",
+   "copy_angle": "Side-by-side comparison of nightly tablet soak versus 5-minute ultrasonic cleaning",
+   "copy_why": "Based on winning ad IMG_DEN62 ($2.2K / 4.49 ROAS) and customer feedback on tablets leaving yellow film.",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_c07a0730cc6b44bb8e2fd23e2acf5d48",
+   "prompt": "Recreate the layout of the SECOND attached image (layout, structure and type treatment only) as a DentalPULSE ad: a clean white page with exactly two columns and nothing else (no partial pills, bars or fragments at the left or right canvas edges). Top: a 2-line centered Inter Bold headline: line 1 in black \"Tablets Leave Bacteria In Pores\", line 2 in blue #1188FF \"Ultrasonic Cleaner Clears The Film\". Below, two columns separated by a thin grey line. LEFT column: a real photo of the white DentalPULSE Pod resting on a white bathroom vanity with a clean white denture beside it; under it a navy rounded title pill with white text \"Ultrasonic Cleaner\"; then four rows each with a green check circle: \"Eliminates 99.9% bacteria\", \"Cleans deep in pores\", \"Plain tap water only\", \"One 5-minute cycle\". RIGHT column: a real photo of a glass of blue fizzing tablet water on a bathroom sink edge with a yellowed denture inside it; under it a dark grey rounded title pill with white text \"Nightly Tablets\"; then four rows each with a red X circle: \"Leaves live bacteria\", \"Yellow film stays\", \"Monthly chemical refills\", \"Soaks overnight\". Row text is Inter SemiBold, dark navy, large and readable. The dirty denture is a real FULL UPPER DENTURE (pink acrylic gums + full row of teeth) that is UNMISTAKABLY yellow at first glance: mustard-yellow to brown stain on the teeth, a thick dull yellow-beige filmy coat and chalky spots on the pink gums, bits of debris in the grooves. IMPORTANT: the ONLY words in the image are the quoted texts above, each rendered exactly once and spelled exactly, in clean Inter (Barlow Bold for prices and big numbers); handwriting only where stated; star ratings are plain gold stars; no other text, no logos except the DentalPULSE wordmark printed on the Pod, no competitor names or logos. Never copy any word, product or logo from the reference image. POD RULES: the DentalPULSE Pod (exact product from the first reference image) RESTS on a surface; NOBODY holds it, no hand touches it. It is a compact bathroom-counter device about 13 cm wide and 8.5 cm tall (lower than a soap dispenser, smaller than a tissue box), never a big machine. The Pod lid is closed (no aligner or tray inside or on the Pod; the lid is empty). Every photo is set in a real home BATHROOM (vanity by the sink, shelf, mirror, tiles); no kitchen, dining table, food, coffee, bedroom, office or outdoors. Any dental appliance is about HALF the Pod's width and sits beside it at the same distance from the camera (never in the foreground, never bigger than the Pod). Type is Inter at normal letter width, never condensed (not Bebas, Oswald or Impact). Keep every text element at least 7% from the canvas edges. Must look like a real photograph / real designed ad, not an AI render."
+  },
+  {
+   "id": "T49_03_den_tagged_drawer",
+   "group": "iteration",
+   "persona": "switcher",
+   "lang": "en",
+   "colorway": "pod",
+   "funnel": "tof",
+   "appliance": "denture_full",
+   "format_name": "price_tag_objects",
+   "benchmark": "rv_ref_t49_price_tag_objects",
+   "format_ref": true,
+   "angle": "Ray empties the drawer onto the bathroom counter and tags everything he tried by what it left behind",
+   "based_on": "Source winner: IMG_DEN64 51_12 + 51_3 'read this before you consider ultrasonic cleaners' (30d $3.7K/2.04 and $1.6K/2.43; lifetime $10K+). Primary text: Ray, 71, retired machinist, three weeks researching every way to clean dentures; 'Dentist's quote to replace my dentures: $2,400. A drawer of receipts: tablets, brushes, two professional cleanings. Hundreds of dollars.'; 'there is a big difference between clean and looks clean.' Core emotion kept: anger + embarrassment at money spent on what only looked clean; new situation: Ray empties the drawer onto the bathroom counter and tags everything he tried by what it left behind. Layout reference: Dr. Sarah Clarke - Wellness Expert '$45 Stanley cup that grows mold. $25 plastic bot' (inspiration pull 2026-12-01, water flosser query, 8d, top 5.6%) (raw top-down phone photo of several similar objects on a wooden surface, each with a small handwritten paper tag beside it; no headline, the tags are the copy). Angle -> mechanism: Ray empties the drawer onto the bathroom counter and tags everything he tried by what it left behind; Hero mechanism: biofilm lives in the appliance's tiny scratches and pores that brushing, soaking and tablets can't reach (so it grows back, yellows and smells); 42,000 Hz ultrasonic in one 5-minute cycle reaches it. One dominant pain: years of products that left the same yellow film.",
+   "core_emotion": "anger + embarrassment at money spent on what only looked clean",
+   "pain_point": "years of products that left the same yellow film",
+   "copy_slots": [
+    "5 small handwritten tags (2-4 words each): one per old method (tablets, brush, soak cup, vinegar, a cheaper pod) saying what it left behind",
+    "1 tag on the DentalPULSE Pod (2-4 words)",
+    "headline = one slightly larger handwritten note (under 9 words)"
+   ],
+   "reference_blocks": [
+    "tagged objects, the tag is the verdict",
+    "one larger note"
+   ],
+   "risk": "moderate",
+   "bets": [
+    "format"
+   ],
+   "dr_brief": {
+    "who": "switcher",
+    "avatar": "woman or man 60-80, US, full upper denture 5-20 years, often a grandparent, cleans with Polident tablets + brush",
+    "topic": "Ray empties the drawer onto the bathroom counter and tags everything he tried by what it left behind",
+    "point_of_contact": "'Polident every night, and they still don't feel clean' / 'You could still see food on the denture' (feedback §4)",
+    "problem_mechanism": "biofilm and bacteria settle in micro-scratches and porous acrylic/plastic; the surface looks rinsed but the film stays, turns yellow and smells",
+    "function_mechanism": "tablets perfume and bleach the surface, brushes scratch it; neither reaches the pores, so the film is back by morning",
+    "solution_mechanism": "42,000 Hz ultrasonic cavitation in plain tap water reaches the scratches and pores; one 5-minute cycle eliminates 99.9% of bacteria",
+    "conditions": "Polident/Efferdent tablets, a denture brush, a cheaper pod",
+    "usp": "tap water only, no tablets or refills; 5 minutes; lab-tested #1 of 7 pods; dentist-recommended",
+    "anchoring": "a $2,400 replacement denture / tablets every month vs one cleaner",
+    "risk_reversal": "120-day money-back guarantee (about four months of nightly cycles)",
+    "gain_now": "dentures that feel and smell clean tonight, whiter over daily cycles",
+    "lose_later": "the film keeps growing in the pores and the appliance keeps yellowing"
+   },
+   "source_ad": "B",
+   "copy_notes": "Handwritten tags (the reference is handwritten). No prices on the tags except Ray's own '$2,400' dentist quote if you want it; no invented prices. The cheaper pod is unbranded. Photo is in a bathroom; the Pod rests on the vanity (never held). The main on-image line must name bacteria, yellow/stain/film or what is left on the appliance; say 'ultrasonic cleaner' where it fits. Cycle is always 5 minutes. Situational, specific, curiosity-driven; no AI tropes ('you need to see this', 'here's the truth', 'let that sink in'). Keep every line inside its slot's word limit: the image holds little text.",
+   "headline": "Every method left bacteria until this ultrasonic cleaner",
+   "on_image_text": [
+    "Tablets: Left yellow film",
+    "Brush: Scratched the acrylic",
+    "Cup: Trapped stale bacteria",
+    "Vinegar: Left cloudy stains",
+    "Cheaper pod: Left live bacteria",
+    "DentalPULSE Pod: Eliminates 99.9% bacteria"
+   ],
+   "primary_text": "When my dentist handed me a $2,400 quote to replace my dentures, I knew I had to make a change. I went home, opened my bathroom cabinet, and pulled out every cleaning product I had bought over the last five years: Polident tablets, stiff denture brushes, soaking cups, vinegar, and a cheap $30 pod from the internet. Hundreds of dollars wasted. And every single one had left the exact same problem behind. My dentures still had that dull yellow film along the gumline. By noon, they smelled stale, and I could feel a slimy layer against the roof of my mouth. As a retired machinist, I finally looked into the science. Acrylic is porous. Brushing scratches the surface and creates deeper grooves for bacteria to lodge in. Tablets only mask the odor while live bacteria and yellow stains remain trapped beneath the surface. That was when I found the 90-day lab test showing six out of seven ultrasonic pods failed to remove bacteria. The only machine that cleared subsurface buildup was the DentalPULSE ultrasonic cleaner. Its 42,000 Hz ultrasonic waves generate microscopic cavitation bubbles in plain tap water, eliminating 99.9% of bacteria in one 5-minute cycle. The first time I ran it, the water turned murky brown with debris my brush never reached. My dentures came out completely smooth, smelling fresh, and as white as when I first got them. Recommended by dentists. Try it risk-free with the 120-day money-back guarantee.",
+   "fb_headline": "Why My Dentures Never Felt Clean",
+   "fb_description": "Eliminates 99.9% of bacteria",
+   "copy_angle": "Retired machinist tags a drawer of failed cleaning methods by what each left behind",
+   "copy_why": "Based on winning ad IMG_DEN64 (Ray, 71, lifetime $10K+) and customer pain around products that only look clean.",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_c07a0730cc6b44bb8e2fd23e2acf5d48",
+   "prompt": "Recreate the layout of the SECOND attached image (layout, structure and type treatment only) as a DentalPULSE ad: a raw top-down phone photo of a real bathroom vanity counter (beige laminate, the edge of the sink at the top): six objects laid out with space between them, each with a small torn-paper tag beside it handwritten in black marker. A plain blue box of denture cleaning tablets with tag \"Tablets: Left yellow film\"; a worn denture brush with tag \"Brush: Scratched the acrylic\"; a plastic denture soak cup with tag \"Cup: Trapped stale bacteria\"; a small plain bottle of white vinegar with tag \"Vinegar: Left cloudy stains\"; a plain grey unbranded cylinder gadget with tag \"Cheaper pod: Left live bacteria\"; and the white DentalPULSE Pod with tag \"DentalPULSE Pod: Eliminates 99.9% bacteria\". In the middle, a yellowed denture on a tissue. At the top left a yellow sticky note, handwritten larger: \"Every method left bacteria until this ultrasonic cleaner\". Uneven bathroom light, slight grain, nothing styled. All handwriting is neat, legible block handwriting. The dirty denture is a real FULL UPPER DENTURE (pink acrylic gums + full row of teeth) that is UNMISTAKABLY yellow at first glance: mustard-yellow to brown stain on the teeth, a thick dull yellow-beige filmy coat and chalky spots on the pink gums, bits of debris in the grooves. IMPORTANT: the ONLY words in the image are the quoted texts above, each rendered exactly once and spelled exactly, in clean Inter (Barlow Bold for prices and big numbers); handwriting only where stated; star ratings are plain gold stars; no other text, no logos except the DentalPULSE wordmark printed on the Pod, no competitor names or logos. Never copy any word, product or logo from the reference image. POD RULES: the DentalPULSE Pod (exact product from the first reference image) RESTS on a surface; NOBODY holds it, no hand touches it. It is a compact bathroom-counter device about 13 cm wide and 8.5 cm tall (lower than a soap dispenser, smaller than a tissue box), never a big machine. The Pod lid is closed (no aligner or tray inside or on the Pod; the lid is empty). Every photo is set in a real home BATHROOM (vanity by the sink, shelf, mirror, tiles); no kitchen, dining table, food, coffee, bedroom, office or outdoors. Any dental appliance is about HALF the Pod's width and sits beside it at the same distance from the camera (never in the foreground, never bigger than the Pod). Type is Inter at normal letter width, never condensed (not Bebas, Oswald or Impact). Keep every text element at least 7% from the canvas edges. Must look like a real photograph / real designed ad, not an AI render."
+  },
+  {
+   "id": "T49_04_den_note_on_the_brush",
+   "group": "iteration",
+   "persona": "denture_wearer",
+   "lang": "en",
+   "colorway": "pod",
+   "funnel": "tof",
+   "appliance": "denture_full",
+   "format_name": "sorry_note_on_object",
+   "benchmark": "rv_ref_t49_sorry_note_on_object",
+   "format_ref": true,
+   "angle": "A break-up note stuck on the old denture brush: she has met something that reaches the film",
+   "based_on": "Source winner: Seasonal: '11/15 Never brush your dentures again - Story - Advertorial' ($460, ROAS 3.00 same weeks last year; lifetime $12.0K/1.75). Image: a denture going into the open Pod on a counter, 'Never brush your dentures again'. Core emotion kept: relief from the daily scrubbing chore; new situation: A break-up note stuck on the old denture brush: she has met something that reaches the film. Layout reference: Peachy Men 'Douche Less, Bottom More' (inspiration pull 2026-12-01, retainer cleaner query, 8d, top 6.1%) (raw bathroom-sink phone photo: the old product stands on the sink edge with a yellow sticky note stuck on it carrying a short handwritten break-up message; nothing else). Angle -> mechanism: A break-up note stuck on the old denture brush: she has met something that reaches the film; Hero mechanism: biofilm lives in the appliance's tiny scratches and pores that brushing, soaking and tablets can't reach (so it grows back, yellows and smells); 42,000 Hz ultrasonic in one 5-minute cycle reaches it. One dominant pain: scrubbing every night and the film is still there.",
+   "core_emotion": "relief from the daily scrubbing chore",
+   "pain_point": "scrubbing every night and the film is still there",
+   "copy_slots": [
+    "headline = the handwritten sticky note (3 short lines, under 12 words total), written to the old denture brush"
+   ],
+   "reference_blocks": [
+    "the break-up note"
+   ],
+   "risk": "moderate",
+   "bets": [
+    "concept"
+   ],
+   "dr_brief": {
+    "who": "denture wearer",
+    "avatar": "woman or man 60-80, US, full upper denture 5-20 years, often a grandparent, cleans with Polident tablets + brush",
+    "topic": "A break-up note stuck on the old denture brush: she has met something that reaches the film",
+    "point_of_contact": "'Polident every night, and they still don't feel clean' / 'You could still see food on the denture' (feedback §4)",
+    "problem_mechanism": "biofilm and bacteria settle in micro-scratches and porous acrylic/plastic; the surface looks rinsed but the film stays, turns yellow and smells",
+    "function_mechanism": "tablets perfume and bleach the surface, brushes scratch it; neither reaches the pores, so the film is back by morning",
+    "solution_mechanism": "42,000 Hz ultrasonic cavitation in plain tap water reaches the scratches and pores; one 5-minute cycle eliminates 99.9% of bacteria",
+    "conditions": "Polident/Efferdent tablets, a denture brush, a cheaper pod",
+    "usp": "tap water only, no tablets or refills; 5 minutes; lab-tested #1 of 7 pods; dentist-recommended",
+    "anchoring": "a $2,400 replacement denture / tablets every month vs one cleaner",
+    "risk_reversal": "120-day money-back guarantee (about four months of nightly cycles)",
+    "gain_now": "dentures that feel and smell clean tonight, whiter over daily cycles",
+    "lose_later": "the film keeps growing in the pores and the appliance keeps yellowing"
+   },
+   "source_ad": "H",
+   "copy_notes": "The note must name what the brush left (yellow film / bacteria in the grooves). First person. No signature name. Photo is in a bathroom; the Pod rests on the vanity (never held). The main on-image line must name bacteria, yellow/stain/film or what is left on the appliance; say 'ultrasonic cleaner' where it fits. Cycle is always 5 minutes. Situational, specific, curiosity-driven; no AI tropes ('you need to see this', 'here's the truth', 'let that sink in'). Keep every line inside its slot's word limit: the image holds little text.",
+   "headline": "We are done. You left yellow film and bacteria behind.",
+   "on_image_text": [],
+   "primary_text": "Standing over the bathroom sink every night, scrubbing dentures with a stiff brush and paste, is exhausting. And the worst part is realizing that all that scrubbing still does not work. You rinse them off, but you can still see yellow stains in the grooves. By afternoon, that familiar stale smell is back. Here is what nobody tells you about manual brushing: denture acrylic is softer than natural teeth. Stiff bristles cannot bend into the microscopic pores of the acrylic. Instead, they leave tiny micro-abrasions that give bacteria and food particles even more room to hide. Over time, that trapped bacteria turns into set-in yellow stains. You do not need to scrub your dentures ever again. The DentalPULSE ultrasonic cleaner cleans with 42,000 Hz soundwaves instead of abrasive bristles. Filled with plain tap water, it produces microscopic cavitation bubbles that reach deep into every groove and pore. In one 5-minute cycle, it eliminates 99.9% of bacteria and washes away the microscopic biofilm that brushing misses. Your dentures come out completely smooth against your gums, fresh, and as white as when you first got them. Dentist-recommended and backed by a 120-day money-back guarantee.",
+   "fb_headline": "Never Brush Your Dentures Again",
+   "fb_description": "Eliminates 99.9% of bacteria",
+   "copy_angle": "Break-up note stuck to an old denture brush replacing manual scrubbing with ultrasonic cleaning",
+   "copy_why": "Based on seasonal winner 'Never brush your dentures again' ($12K lifetime / 3.00 ROAS) and customer feedback on brushing scratching dentures.",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_c07a0730cc6b44bb8e2fd23e2acf5d48",
+   "prompt": "Recreate the layout of the SECOND attached image (layout, structure and type treatment only) as a DentalPULSE ad: a raw phone photo of a real bathroom sink in soft daylight (beige counter, chrome tap, bottles blurred behind): an old worn denture brush with splayed bristles stands upright in a plain cup on the sink edge, and stuck on the cup is a yellow sticky note with neat legible handwriting in black pen on three lines: \"We are done. You left yellow film and bacteria behind.\". On the counter to the right, at the SAME distance from the camera as the cup, the white DentalPULSE Pod rests, about as wide as the cup is tall; right beside the Pod, touching distance, a small yellowed denture lies on a folded tissue: the denture is only HALF as wide as the Pod and clearly smaller than it (not in the foreground). No other text anywhere. The dirty denture is a real FULL UPPER DENTURE (pink acrylic gums + full row of teeth) that is UNMISTAKABLY yellow at first glance: mustard-yellow to brown stain on the teeth, a thick dull yellow-beige filmy coat and chalky spots on the pink gums, bits of debris in the grooves. IMPORTANT: the ONLY words in the image are the quoted texts above, each rendered exactly once and spelled exactly, in clean Inter (Barlow Bold for prices and big numbers); handwriting only where stated; star ratings are plain gold stars; no other text, no logos except the DentalPULSE wordmark printed on the Pod, no competitor names or logos. Never copy any word, product or logo from the reference image. POD RULES: the DentalPULSE Pod (exact product from the first reference image) RESTS on a surface; NOBODY holds it, no hand touches it. It is a compact bathroom-counter device about 13 cm wide and 8.5 cm tall (lower than a soap dispenser, smaller than a tissue box), never a big machine. The Pod lid is closed (no aligner or tray inside or on the Pod; the lid is empty). Every photo is set in a real home BATHROOM (vanity by the sink, shelf, mirror, tiles); no kitchen, dining table, food, coffee, bedroom, office or outdoors. Any dental appliance is about HALF the Pod's width and sits beside it at the same distance from the camera (never in the foreground, never bigger than the Pod). Type is Inter at normal letter width, never condensed (not Bebas, Oswald or Impact). Keep every text element at least 7% from the canvas edges. Must look like a real photograph / real designed ad, not an AI render."
+  },
+  {
+   "id": "T49_05_den_highlighted_page",
+   "group": "iteration",
+   "persona": "denture_wearer",
+   "lang": "en",
+   "colorway": "pod",
+   "funnel": "tof",
+   "appliance": "denture_full",
+   "format_name": "book_highlighted_paragraph",
+   "benchmark": "rv_ref_t49_book_highlighted_paragraph",
+   "format_ref": true,
+   "angle": "The page she wishes someone had handed her: one highlighted paragraph about what lives on a soaked denture",
+   "based_on": "Source winner: Seasonal (same weeks last year): '11/5 Denture Native 4 - Story - Advertorial' ($3.5K, ROAS 3.40; + Native 2 $852/3.35, Native 10 $738/2.73, Native 18 $275/2.74). Headline 'Read This If You Wear Dentures'. Text: 'I debated for weeks whether to share this story... I've worn dentures for almost 8 years... A scratchy throat here and there. Some chest congestion that wouldn't quit.' UNVERIFIED health link (pneumonia): keep every health claim and stat off the image; the image stays on what was living on the denture. Core emotion kept: fear + embarrassment (it was the denture all along); new situation: The page she wishes someone had handed her: one highlighted paragraph about what lives on a soaked denture. Layout reference: Balmbare US 'Learn More' (inspiration pull 2026-12-01, supplement for seniors query, 31d, top 2.4%) (close photo of an open paperback page on a wooden surface, one paragraph marked with a highlighter, and a white label box over the page with a 3-line bold headline). Angle -> mechanism: The page she wishes someone had handed her: one highlighted paragraph about what lives on a soaked denture; Hero mechanism: biofilm lives in the appliance's tiny scratches and pores that brushing, soaking and tablets can't reach (so it grows back, yellows and smells); 42,000 Hz ultrasonic in one 5-minute cycle reaches it. One dominant pain: a denture soaked every night that still carries live bacteria.",
+   "core_emotion": "fear + embarrassment (it was the denture all along)",
+   "pain_point": "a denture soaked every night that still carries live bacteria",
+   "copy_slots": [
+    "headline label (3 lines, under 13 words, 'if you wear dentures, this paragraph...' pattern)",
+    "the highlighted sentence on the page (under 22 words, the mechanism in plain words)"
+   ],
+   "reference_blocks": [
+    "label: who should read this paragraph",
+    "highlighted paragraph = the mechanism"
+   ],
+   "risk": "moderate",
+   "bets": [
+    "format"
+   ],
+   "dr_brief": {
+    "who": "denture wearer",
+    "avatar": "woman or man 60-80, US, full upper denture 5-20 years, often a grandparent, cleans with Polident tablets + brush",
+    "topic": "The page she wishes someone had handed her: one highlighted paragraph about what lives on a soaked denture",
+    "point_of_contact": "'Polident every night, and they still don't feel clean' / 'You could still see food on the denture' (feedback §4)",
+    "problem_mechanism": "biofilm and bacteria settle in micro-scratches and porous acrylic/plastic; the surface looks rinsed but the film stays, turns yellow and smells",
+    "function_mechanism": "tablets perfume and bleach the surface, brushes scratch it; neither reaches the pores, so the film is back by morning",
+    "solution_mechanism": "42,000 Hz ultrasonic cavitation in plain tap water reaches the scratches and pores; one 5-minute cycle eliminates 99.9% of bacteria",
+    "conditions": "Polident/Efferdent tablets, a denture brush, a cheaper pod",
+    "usp": "tap water only, no tablets or refills; 5 minutes; lab-tested #1 of 7 pods; dentist-recommended",
+    "anchoring": "a $2,400 replacement denture / tablets every month vs one cleaner",
+    "risk_reversal": "120-day money-back guarantee (about four months of nightly cycles)",
+    "gain_now": "dentures that feel and smell clean tonight, whiter over daily cycles",
+    "lose_later": "the film keeps growing in the pores and the appliance keeps yellowing"
+   },
+   "source_ad": "F",
+   "copy_notes": "NO health or illness claim, no pneumonia, no stats on the image. The highlighted sentence is the biofilm-in-the-pores mechanism only. Photo is in a bathroom; the Pod rests on the vanity (never held). The main on-image line must name bacteria, yellow/stain/film or what is left on the appliance; say 'ultrasonic cleaner' where it fits. Cycle is always 5 minutes. Situational, specific, curiosity-driven; no AI tropes ('you need to see this', 'here's the truth', 'let that sink in'). Keep every line inside its slot's word limit: the image holds little text.",
+   "headline": "If you wear dentures, this paragraph explains why yellow bacteria stay.",
+   "on_image_text": [
+    "Tablets cannot reach the bacteria and yellow film trapped inside microscopic pores."
+   ],
+   "primary_text": "I wore full upper dentures for nine years before anyone handed me this page. Every night, I dropped them into a blue bath of Polident tablets. Every morning, I brushed them under the tap. They smelled like mint, but they never felt clean. You could still see faint yellow stains along the gumline, and by midday that sour film was right back. Here is the paragraph my dentist finally pointed to: Denture acrylic is not smooth glass. Under a microscope, it is full of tiny pores and micro-scratches. Toothbrushes scratch the surface even deeper, while chemical soaking tablets only perfume the outside water. Neither one can penetrate the pores. Trapped bacteria and yellow biofilm stay buried inside the plastic, multiplying every night. That is why regular soaking fails. The DentalPULSE ultrasonic cleaner works on simple physics instead of chemicals. You fill the tank with plain tap water and press the button. For 5 minutes, 42,000 Hz ultrasonic sound waves create millions of microscopic cavitation bubbles. They implode against the acrylic, pulling out 99.9% of bacteria, trapped food particles, and deep yellow film that scrubbing can never touch. In an independent 90-day lab test of 7 leading ultrasonic cleaners, 6 of 7 pods left live bacteria behind. DentalPULSE ranked #1. Dentists now recommend it because it protects your appliance without scratching the acrylic. Over daily cycles, cloudy yellow stains lift away and your dentures look as white as when you first got them. No more monthly tablet subscriptions. No harsh chemicals. Just tap water and one 5-minute cycle. Try the DentalPULSE ultrasonic cleaner risk-free for 120 days. If your dentures do not look and smell cleaner than they have in years, send it back for a full refund.",
+   "fb_headline": "Ultrasonic Cleaner for Dentures",
+   "fb_description": "Try risk-free for 120 days",
+   "copy_angle": "The page she wishes someone had handed her: one highlighted paragraph about what lives on a soaked denture",
+   "copy_why": "Iterates the winning advertorial angle from Seasonal winner 11/5 Denture Native 4 ($3.5K, ROAS 3.40), paired with customer feedback on soaked dentures that never felt clean.",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_e4bc2379ea094334aaae7a4bdd280036",
+   "prompt": "Recreate the layout of the SECOND attached image (layout, structure and type treatment only) as a DentalPULSE ad: a close real photo of an open paperback book lying on a wooden bathroom vanity top next to the sink; at the top edge of the frame, slightly out of focus, the white DentalPULSE Pod rests on the vanity with a yellowed denture on a small dish beside it. On the left page a white rounded label box with a 3-line black Inter Bold headline \"If you wear dentures, this paragraph explains why yellow bacteria stay.\". Under it ONE paragraph is marked with yellow highlighter and a hand-drawn red pen box, and it reads, large enough to read clearly: \"Tablets cannot reach the bacteria and yellow film trapped inside microscopic pores.\". All the other text on both pages is tiny, soft and out of focus so it cannot be read. The dirty denture is a real FULL UPPER DENTURE (pink acrylic gums + full row of teeth) that is UNMISTAKABLY yellow at first glance: mustard-yellow to brown stain on the teeth, a thick dull yellow-beige filmy coat and chalky spots on the pink gums, bits of debris in the grooves. IMPORTANT: the ONLY words in the image are the quoted texts above, each rendered exactly once and spelled exactly, in clean Inter (Barlow Bold for prices and big numbers); handwriting only where stated; star ratings are plain gold stars; no other text, no logos except the DentalPULSE wordmark printed on the Pod, no competitor names or logos. Never copy any word, product or logo from the reference image. POD RULES: the DentalPULSE Pod (exact product from the first reference image) RESTS on a surface; NOBODY holds it, no hand touches it. It is a compact bathroom-counter device about 13 cm wide and 8.5 cm tall (lower than a soap dispenser, smaller than a tissue box), never a big machine. The Pod lid is closed (no aligner or tray inside or on the Pod; the lid is empty). Every photo is set in a real home BATHROOM (vanity by the sink, shelf, mirror, tiles); no kitchen, dining table, food, coffee, bedroom, office or outdoors. Any dental appliance is about HALF the Pod's width and sits beside it at the same distance from the camera (never in the foreground, never bigger than the Pod). Type is Inter at normal letter width, never condensed (not Bebas, Oswald or Impact). Keep every text element at least 7% from the canvas edges. Must look like a real photograph / real designed ad, not an AI render."
+  },
+  {
+   "id": "T49_06_den_half_and_half_macro",
+   "group": "iteration",
+   "persona": "denture_caregiver",
+   "lang": "en",
+   "colorway": "pod",
+   "funnel": "tof",
+   "appliance": "denture_full",
+   "format_name": "macro_half_split_button",
+   "benchmark": "rv_ref_t49_macro_half_split_button",
+   "format_ref": true,
+   "angle": "One denture, two halves: the half that kept being soaked and the half after daily cycles",
+   "based_on": "Source winner: Seasonal: '11/5 Clean & clear dentures in under 3 min_LP_PDP_V2' ($470, ROAS 3.78 same weeks last year; we now always say 5 minutes). Text: 'Stop scrubbing your dentures. Start living... removes 99.9% of bacteria your toothbrush can't reach... crystal clear, odor-free... No more cloudy buildup.' Core emotion kept: pride / confidence (it looks clean again); new situation: One denture, two halves: the half that kept being soaked and the half after daily cycles. Layout reference: Icy Bear Dental 'Back in Stock. Whiter Teeth Fast.' (inspiration pull 2026-12-01, teeth whitening query, 20d, top 11.1%) (pale page: 2-line bold navy headline, one small grey sub line, a big macro photo of teeth where one is stained and its neighbour clean, the product below, a rounded button at the bottom). Angle -> mechanism: One denture, two halves: the half that kept being soaked and the half after daily cycles; Hero mechanism: biofilm lives in the appliance's tiny scratches and pores that brushing, soaking and tablets can't reach (so it grows back, yellows and smells); 42,000 Hz ultrasonic in one 5-minute cycle reaches it. One dominant pain: a denture that lost its white.",
+   "core_emotion": "pride / confidence (it looks clean again)",
+   "pain_point": "a denture that lost its white",
+   "copy_slots": [
+    "headline (2 lines, under 10 words)",
+    "sub line (under 14 words, sets the honest expectation: results build over daily cycles)",
+    "button label (2-4 words, no price)"
+   ],
+   "reference_blocks": [
+    "benefit headline",
+    "how-it-works sub line",
+    "macro proof",
+    "button"
+   ],
+   "risk": "conservative",
+   "bets": [],
+   "dr_brief": {
+    "who": "denture caregiver",
+    "avatar": "woman or man 60-80, US, full upper denture 5-20 years, often a grandparent, cleans with Polident tablets + brush",
+    "topic": "One denture, two halves: the half that kept being soaked and the half after daily cycles",
+    "point_of_contact": "'Polident every night, and they still don't feel clean' / 'You could still see food on the denture' (feedback §4)",
+    "problem_mechanism": "biofilm and bacteria settle in micro-scratches and porous acrylic/plastic; the surface looks rinsed but the film stays, turns yellow and smells",
+    "function_mechanism": "tablets perfume and bleach the surface, brushes scratch it; neither reaches the pores, so the film is back by morning",
+    "solution_mechanism": "42,000 Hz ultrasonic cavitation in plain tap water reaches the scratches and pores; one 5-minute cycle eliminates 99.9% of bacteria",
+    "conditions": "Polident/Efferdent tablets, a denture brush, a cheaper pod",
+    "usp": "tap water only, no tablets or refills; 5 minutes; lab-tested #1 of 7 pods; dentist-recommended",
+    "anchoring": "a $2,400 replacement denture / tablets every month vs one cleaner",
+    "risk_reversal": "120-day money-back guarantee (about four months of nightly cycles)",
+    "gain_now": "dentures that feel and smell clean tonight, whiter over daily cycles",
+    "lose_later": "the film keeps growing in the pores and the appliance keeps yellowing"
+   },
+   "source_ad": "G",
+   "copy_notes": "Earlier draft headline 'Yellow denture stains vs. 5-minute ultrasonic cleaner' was too generic: make the headline situational and specific to the one-denture-two-halves picture, weirder, scroll-stopping, 10X less generic. Dentures only: yellow to white is allowed, but say it builds over daily cycles; never 'one cycle'. Photo is in a bathroom; the Pod rests on the vanity (never held). The main on-image line must name bacteria, yellow/stain/film or what is left on the appliance; say 'ultrasonic cleaner' where it fits. Cycle is always 5 minutes. Situational, specific, curiosity-driven; no AI tropes ('you need to see this', 'here's the truth', 'let that sink in'). Keep every line inside its slot's word limit: the image holds little text.",
+   "headline": "Left Half Kept Yellow Stains: Right Half Ultrasonic Cleaned",
+   "on_image_text": [
+    "Left Half Kept Yellow Stains",
+    "Right Half Ultrasonic Cleaned",
+    "Eliminates bacteria in 5 minutes. Original white restores over daily cycles.",
+    "See The Difference"
+   ],
+   "primary_text": "If you are caring for a loved one with dentures or wearing them yourself, you know the nightly soaking routine all too well. You drop them in a cup with Polident or Efferdent tablets, but the acrylic never truly looks clean. The surface looks rinsed, but you can still see trapped food particles and dark yellow stains along the gumline. That is because acrylic is full of microscopic pores and tiny scratches from daily brushing. Overnight soaking tablets only perfume the water and bleach the surface; they cannot reach into the microscopic pores where bacteria breed and multiply. Over time, that trapped bacterial buildup causes persistent odors and deep discoloration. Look closely at this split test: the left half was soaked nightly in chemical tablets, while the right half was cleaned with the DentalPULSE ultrasonic cleaner. Using 42,000 Hz ultrasonic soundwaves in plain tap water, it generates microscopic cavitation bubbles that lift trapped debris and bacteria out of every microscopic pore. In one 5-minute cycle, it eliminates 99.9% of bacteria. And while set-in yellow stains do not vanish overnight, daily cycles gradually lift years of deep discoloration until the dentures look as white as when they first came from the lab. Dentist-recommended, clinical-grade cleaning with zero tablets or chemical refills. Try it risk-free with our 120-day money-back guarantee.",
+   "fb_headline": "The Ultrasonic Denture Split Test",
+   "fb_description": "Eliminates 99.9% of bacteria",
+   "copy_angle": "Split macro test showing soaked denture half versus daily ultrasonic cleaned half",
+   "copy_why": "Based on seasonal winner 'Clean & clear dentures' (ROAS 3.78) and customer voice on yellow stains remaining after tablet soaks.",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_c07a0730cc6b44bb8e2fd23e2acf5d48",
+   "prompt": "Recreate the layout of the SECOND attached image (layout, structure and type treatment only) as a DentalPULSE ad: a pale blue-white page. Top: a centered navy #0E283C Inter Bold headline in sentence-style wide letters (it may wrap to three or four lines to keep the letters wide), first \"Left Half Kept Yellow Stains\", then on a new line \"Right Half Ultrasonic Cleaned\". FONT: every headline is set in Inter Bold, a modern sans with a round O and wide letters at generous width (similar to Helvetica Neue Bold or Arial Bold); it must NOT be a condensed, compressed, tall or narrow typeface (not Anton, Bebas, Impact, Oswald, League Gothic), even though the reference image uses one. Under it one grey Inter Regular line: \"Eliminates bacteria in 5 minutes. Original white restores over daily cycles.\". Middle: a framed, rounded-corner MACRO PHOTO PANEL with a thin grey border (a separate close-up image, like a magnifier view) showing ONE full upper denture on a white hand towel, seen from the front: its LEFT half is heavily yellow-brown with a dull filmy coat and debris, its RIGHT half is clean, white teeth and glossy pink gums, with a clear line down the middle. Below that panel, a SEPARATE second rounded photo panel: a normal-distance photo of a bathroom vanity by the sink with the white DentalPULSE Pod resting on it and the same small denture beside it at true scale (half the Pod's width). The two panels are clearly separate pictures. Bottom center: a rounded #1188FF button with white Inter Bold \"See The Difference\". The left half is a real FULL UPPER DENTURE (pink acrylic gums + full row of teeth) that is UNMISTAKABLY yellow at first glance: mustard-yellow to brown stain on the teeth, a thick dull yellow-beige filmy coat and chalky spots on the pink gums, bits of debris in the grooves. IMPORTANT: the ONLY words in the image are the quoted texts above, each rendered exactly once and spelled exactly, in clean Inter (Barlow Bold for prices and big numbers); handwriting only where stated; star ratings are plain gold stars; no other text, no logos except the DentalPULSE wordmark printed on the Pod, no competitor names or logos. Never copy any word, product or logo from the reference image. POD RULES: the DentalPULSE Pod (exact product from the first reference image) RESTS on a surface; NOBODY holds it, no hand touches it. It is a compact bathroom-counter device about 13 cm wide and 8.5 cm tall (lower than a soap dispenser, smaller than a tissue box), never a big machine. The Pod lid is closed (no aligner or tray inside or on the Pod; the lid is empty). Every photo is set in a real home BATHROOM (vanity by the sink, shelf, mirror, tiles); no kitchen, dining table, food, coffee, bedroom, office or outdoors. Any dental appliance is about HALF the Pod's width and sits beside it at the same distance from the camera (never in the foreground, never bigger than the Pod). Type is Inter at normal letter width, never condensed (not Bebas, Oswald or Impact). Keep every text element at least 7% from the canvas edges. Must look like a real photograph / real designed ad, not an AI render."
+  },
+  {
+   "id": "T49_07_den_is_it_clean_card",
+   "group": "iteration",
+   "persona": "denture_wearer",
+   "lang": "en",
+   "colorway": "pod",
+   "funnel": "tof",
+   "appliance": "denture_full",
+   "format_name": "diagnosis_checklist_card",
+   "benchmark": "rv_ref_t49_diagnosis_checklist_card",
+   "format_ref": true,
+   "angle": "The mirror self-check nobody gave her: three signs the denture she was told is clean isn't",
+   "based_on": "Source winner: VID_DEN24 'You've Been Lied To' (30d $2.4K, ROAS 2.54). Primary text: 'For decades, dental patients have been given outdated advice. We were told that a standard toothbrush and a chemical tablet were enough... Traditional brushing creates micro-scratches that trap bacterial colonies, while tablets only mask the odor without clearing the porous buildup.' Core emotion kept: betrayal (the advice was outdated); new situation: The mirror self-check nobody gave her: three signs the denture she was told is clean isn't. Layout reference: Ventamin 'Formulated by dermatologist Dr Ingky' (inspiration pull 2026-12-01, oral care query, 42d, top 1.0%) (real photo of a woman checking her face at a mirror; a white rounded card on the right with a small colored tag, a big 2-line question, three checkbox lines, then 'Plan:' with a 2-line answer; product at the bottom of the card). Angle -> mechanism: The mirror self-check nobody gave her: three signs the denture she was told is clean isn't; Hero mechanism: biofilm lives in the appliance's tiny scratches and pores that brushing, soaking and tablets can't reach (so it grows back, yellows and smells); 42,000 Hz ultrasonic in one 5-minute cycle reaches it. One dominant pain: a denture that looks clean and isn't.",
+   "core_emotion": "betrayal (the advice was outdated)",
+   "pain_point": "a denture that looks clean and isn't",
+   "copy_slots": [
+    "tag (2 words)",
+    "question headline (2-4 words)",
+    "3 checkbox signs (3-7 words each, things she can see/feel/smell on the denture)",
+    "plan label + plan line (under 12 words: one 5-minute cycle, tap water)"
+   ],
+   "reference_blocks": [
+    "tag",
+    "question",
+    "3 tick-box signs",
+    "the plan"
+   ],
+   "risk": "moderate",
+   "bets": [
+    "format"
+   ],
+   "dr_brief": {
+    "who": "denture wearer",
+    "avatar": "woman or man 60-80, US, full upper denture 5-20 years, often a grandparent, cleans with Polident tablets + brush",
+    "topic": "The mirror self-check nobody gave her: three signs the denture she was told is clean isn't",
+    "point_of_contact": "'Polident every night, and they still don't feel clean' / 'You could still see food on the denture' (feedback §4)",
+    "problem_mechanism": "biofilm and bacteria settle in micro-scratches and porous acrylic/plastic; the surface looks rinsed but the film stays, turns yellow and smells",
+    "function_mechanism": "tablets perfume and bleach the surface, brushes scratch it; neither reaches the pores, so the film is back by morning",
+    "solution_mechanism": "42,000 Hz ultrasonic cavitation in plain tap water reaches the scratches and pores; one 5-minute cycle eliminates 99.9% of bacteria",
+    "conditions": "Polident/Efferdent tablets, a denture brush, a cheaper pod",
+    "usp": "tap water only, no tablets or refills; 5 minutes; lab-tested #1 of 7 pods; dentist-recommended",
+    "anchoring": "a $2,400 replacement denture / tablets every month vs one cleaner",
+    "risk_reversal": "120-day money-back guarantee (about four months of nightly cycles)",
+    "gain_now": "dentures that feel and smell clean tonight, whiter over daily cycles",
+    "lose_later": "the film keeps growing in the pores and the appliance keeps yellowing"
+   },
+   "source_ad": "C",
+   "copy_notes": "The woman holds the DENTURE, never the Pod. One pain: the leftover film (three ways to notice it). Photo is in a bathroom; the Pod rests on the vanity (never held). The main on-image line must name bacteria, yellow/stain/film or what is left on the appliance; say 'ultrasonic cleaner' where it fits. Cycle is always 5 minutes. Situational, specific, curiosity-driven; no AI tropes ('you need to see this', 'here's the truth', 'let that sink in'). Keep every line inside its slot's word limit: the image holds little text.",
+   "gif": {
+    "build": true,
+    "first_ms": 2400,
+    "frames": [
+     {
+      "edit": "Remove the 'Plan' block at the bottom of the card, keeping everything else identical.",
+      "ms": 900
+     },
+     {
+      "edit": "Remove the three checkbox lines from the card, keeping everything else identical.",
+      "ms": 900
+     }
+    ]
+   },
+   "headline": "Still seeing yellow stains?",
+   "on_image_text": [
+    "DENTURE CHECK",
+    "Yellow stains along the gumline",
+    "Slippery film after tablet soak",
+    "Sour odor from trapped bacteria",
+    "Plan: One 5-minute ultrasonic cleaner cycle with tap water."
+   ],
+   "primary_text": "Hold your dentures up to the bathroom mirror tomorrow morning and look closely. If you soak them in Polident or Efferdent every night, you were probably told they are completely clean. But check for these three signs: 1. Yellow stains settling into the tiny seams along the gumline. 2. A slick, slippery film on the palate that stays even after brushing. 3. A sour smell that creeps back just a few hours after putting them in. If you notice any of those, your dentures are not clean. For years, denture wearers were given outdated advice. We were told a standard brush and a fizzy blue tablet were all we needed. But denture acrylic is porous. Brushing creates micro-scratches that trap bacterial colonies, while chemical tablets only mask the odor without reaching into the pores. The bacteria and yellow biofilm stay trapped inside, multiplying day after day. The DentalPULSE ultrasonic cleaner replaces the old soaking routine with clinical-grade cavitation. Fill it with plain tap water and press start. Over one 5-minute cycle, 42,000 Hz sound waves generate millions of microscopic bubbles that expand and implode deep inside every acrylic pore. That cavitation force safely eliminates 99.9% of bacteria and dislodges trapped yellow film that scrubbing cannot touch. In an independent 90-day lab test of 7 leading ultrasonic cleaners, 6 of 7 pods left live bacteria behind. DentalPULSE was ranked #1. Dentists now recommend it because it cleans thoroughly without harsh chemicals or abrasive scratching. Over daily cycles, cloudy yellow stains lift away until your dentures look as white as when you first got them. No more buying tablets every month. No chemicals. Just tap water and 5 minutes. Try the DentalPULSE ultrasonic cleaner risk-free for 120 days. If your dentures do not look, feel, and smell truly clean, send it back for a full refund.",
+   "fb_headline": "3 Signs Your Dentures Aren't Clean",
+   "fb_description": "Eliminates 99.9% of bacteria",
+   "copy_angle": "The mirror self-check nobody gave her: three signs the denture she was told is clean isn't",
+   "copy_why": "Iterates winning video VID_DEN24 'You've Been Lied To' ($2.4K, ROAS 2.54) exposing outdated brushing and tablets, translated into a 3-sign mirror inspection card.",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_e4bc2379ea094334aaae7a4bdd280036",
+   "prompt": "Recreate the layout of the SECOND attached image (layout, structure and type treatment only) as a DentalPULSE ad: a real photo in a home bathroom: an ordinary woman about 68 with grey hair stands at the mirror under vanity light, holding her own upper denture up in her fingers and looking at it closely with a worried face (the denture is yellow along the gumline with a filmy coat). The white DentalPULSE Pod rests on the vanity counter at the bottom left, untouched. On the right a white rounded card: a small #1188FF tag with white caps \"DENTURE CHECK\"; a big black Inter Bold question \"Still seeing yellow stains?\"; three lines each with a ticked checkbox: \"Yellow stains along the gumline\", \"Slippery film after tablet soak\", \"Sour odor from trapped bacteria\"; a thin divider; then in navy Inter SemiBold \"Plan: One 5-minute ultrasonic cleaner cycle with tap water.\" with the word Plan: in bold. The dirty denture is a real FULL UPPER DENTURE (pink acrylic gums + full row of teeth) that is UNMISTAKABLY yellow at first glance: mustard-yellow to brown stain on the teeth, a thick dull yellow-beige filmy coat and chalky spots on the pink gums, bits of debris in the grooves. She holds only the denture. IMPORTANT: the ONLY words in the image are the quoted texts above, each rendered exactly once and spelled exactly, in clean Inter (Barlow Bold for prices and big numbers); handwriting only where stated; star ratings are plain gold stars; no other text, no logos except the DentalPULSE wordmark printed on the Pod, no competitor names or logos. Never copy any word, product or logo from the reference image. POD RULES: the DentalPULSE Pod (exact product from the first reference image) RESTS on a surface; NOBODY holds it, no hand touches it. It is a compact bathroom-counter device about 13 cm wide and 8.5 cm tall (lower than a soap dispenser, smaller than a tissue box), never a big machine. The Pod lid is closed (no aligner or tray inside or on the Pod; the lid is empty). Every photo is set in a real home BATHROOM (vanity by the sink, shelf, mirror, tiles); no kitchen, dining table, food, coffee, bedroom, office or outdoors. Any dental appliance is about HALF the Pod's width and sits beside it at the same distance from the camera (never in the foreground, never bigger than the Pod). Type is Inter at normal letter width, never condensed (not Bebas, Oswald or Impact). Keep every text element at least 7% from the canvas edges. Must look like a real photograph / real designed ad, not an AI render."
+  },
+  {
+   "id": "T49_08_den_was_180_price",
+   "group": "iteration",
+   "persona": "denture_wearer",
+   "lang": "en",
+   "colorway": "denture_gift_bundle",
+   "funnel": "offer",
+   "appliance": "denture_full",
+   "format_name": "was_price_giant_number",
+   "benchmark": "rv_ref_t49_was_price_giant_number",
+   "format_ref": true,
+   "angle": "The Pod Denture Bundle at its store compare-at: was $180, now $99.95 with both gifts",
+   "based_on": "Source winner: 'Denture - HALF PRICE TODAY ONLY - Gift PDP' (30d $317, ROAS 4.40; headline '40% Off + Free Gifts'; text 'Clinical-grade cleaning for your Dentures, Guards, Retainers & more! Say goodbye to bacteria and bad smell') + lifetime 'Denture - 40% OFF' PDP ($12.1K, ROAS 3.27). Core emotion kept: smart-buy value (more in the box than expected); new situation: The Pod Denture Bundle at its store compare-at: was $180, now $99.95 with both gifts. Layout reference: PureFlow 'Black Friday: $9.99 Per Straw' (inspiration pull 2026-12-01, water flosser query, 8d, top 0.4%) (photo background with a black/red headline bar at the top, a 'Was $X' line with the old price struck through, a giant black price, a small unit line, the product standing tall on the left, five stars and 'Rated 5 Star' bottom right). Angle -> mechanism: The Pod Denture Bundle at its store compare-at: was $180, now $99.95 with both gifts; Hero mechanism: biofilm lives in the appliance's tiny scratches and pores that brushing, soaking and tablets can't reach (so it grows back, yellows and smells); 42,000 Hz ultrasonic in one 5-minute cycle reaches it. One dominant pain: paying every month for tablets that leave yellow stains.",
+   "core_emotion": "smart-buy value (more in the box than expected)",
+   "pain_point": "paying every month for tablets that leave yellow stains",
+   "copy_slots": [
+    "headline bar (under 6 words, names yellow stains or bacteria)",
+    "bundle label (exactly 2-3 words, the product name only, e.g. 'Pod Denture Bundle'; it prints as its own small line; the layout itself prints 'Was $180' struck through and '$99.95' as fixed numbers, so do not put prices or any other words in this label)",
+    "small line under the price (free case + free travel bag + free shipping, under 10 words)",
+    "rating line: 'Rated 4.8/5'"
+   ],
+   "reference_blocks": [
+    "headline bar",
+    "was price struck through",
+    "giant price",
+    "unit line",
+    "stars"
+   ],
+   "risk": "conservative",
+   "bets": [],
+   "dr_brief": {
+    "who": "denture wearer",
+    "avatar": "woman or man 60-80, US, full upper denture 5-20 years, often a grandparent, cleans with Polident tablets + brush",
+    "topic": "The Pod Denture Bundle at its store compare-at: was $180, now $99.95 with both gifts",
+    "point_of_contact": "'Polident every night, and they still don't feel clean' / 'You could still see food on the denture' (feedback §4)",
+    "problem_mechanism": "biofilm and bacteria settle in micro-scratches and porous acrylic/plastic; the surface looks rinsed but the film stays, turns yellow and smells",
+    "function_mechanism": "tablets perfume and bleach the surface, brushes scratch it; neither reaches the pores, so the film is back by morning",
+    "solution_mechanism": "42,000 Hz ultrasonic cavitation in plain tap water reaches the scratches and pores; one 5-minute cycle eliminates 99.9% of bacteria",
+    "conditions": "Polident/Efferdent tablets, a denture brush, a cheaper pod",
+    "usp": "tap water only, no tablets or refills; 5 minutes; lab-tested #1 of 7 pods; dentist-recommended",
+    "anchoring": "a $2,400 replacement denture / tablets every month vs one cleaner",
+    "risk_reversal": "120-day money-back guarantee (about four months of nightly cycles)",
+    "gain_now": "dentures that feel and smell clean tonight, whiter over daily cycles",
+    "lose_later": "the film keeps growing in the pores and the appliance keeps yellowing"
+   },
+   "source_ad": "E",
+   "copy_notes": "on_image_text must be exactly three items: the 2-3 word bundle label, the free-gifts line, 'Rated 4.8/5'. Strike-through ONLY $180 (Pod Denture Bundle compare-at). Price $99.95. No deadline words. Photo is in a bathroom; the Pod rests on the vanity (never held). The main on-image line must name bacteria, yellow/stain/film or what is left on the appliance; say 'ultrasonic cleaner' where it fits. Cycle is always 5 minutes. Situational, specific, curiosity-driven; no AI tropes ('you need to see this', 'here's the truth', 'let that sink in'). Keep every line inside its slot's word limit: the image holds little text.",
+   "offer": "40% OFF sitewide + FREE shipping + FREE dental case + FREE travel bag with your order + 120-day money-back guarantee; Pod $99.95",
+   "headline": "Eliminates Bacteria And Yellow Stains",
+   "on_image_text": [
+    "Pod Denture Bundle",
+    "FREE Case, Travel Bag & Free Shipping",
+    "Rated 4.8/5"
+   ],
+   "primary_text": "If you are still buying boxes of Polident or Efferdent tablets every month, you already know the frustration. The water turns bright blue, but the yellow stains and stubborn bacterial film never leave the acrylic. Over a single year, monthly tablets and replacement brushes add up to hundreds of dollars. Yet dentures remain full of microscopic pores where bacteria hide, multiply, and cause persistent odor and discoloration. The DentalPULSE ultrasonic cleaner solves the root cause without chemical tablets. Using 42,000 Hz soundwaves in plain tap water, it produces microscopic cavitation bubbles that penetrate every groove and pore. In one 5-minute cycle, it eliminates 99.9% of bacteria and lifts away the trapped buildup that causes yellow stains, leaving dentures feeling smooth, fresh, and as white as when you first got them. Right now, get the complete Pod Denture Bundle for just $99.95 (regularly $180). Every order includes the DentalPULSE ultrasonic cleaner, a FREE travel bag, a FREE protective dental case, and FREE shipping. Recommended by dentists and backed by our risk-free 120-day money-back guarantee.",
+   "fb_headline": "Pod Denture Bundle: Was $180",
+   "fb_description": "Free Case, Bag & Shipping",
+   "copy_angle": "Direct offer on the Pod Denture Bundle at store compare-at price of $99.95 was $180 with free gifts",
+   "copy_why": "Based on winning ad 'Denture - HALF PRICE TODAY ONLY - Gift PDP' ($317 / 4.40 ROAS) and lifetime 40% OFF winners ($12.1K / 3.27 ROAS).",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_c07a0730cc6b44bb8e2fd23e2acf5d48",
+   "prompt": "Recreate the layout of the SECOND attached image (layout, structure and type treatment only) as a DentalPULSE ad: a bright real photo of a home bathroom (white tiled wall, a window with soft daylight, a white vanity along the bottom). Top: a solid black bar with white Inter Bold caps \"Eliminates Bacteria And Yellow Stains\". Under it, centered on the light wall, small navy Inter SemiBold \"Pod Denture Bundle\"; then a line in black Barlow Bold: \"Was $180\" with a red strike line through the $180; then a GIANT black Barlow Bold price \"$99.95\"; then a navy Inter SemiBold line \"FREE Case, Travel Bag & Free Shipping\". Bottom left on the vanity: the white DentalPULSE Pod with the two gifts and a yellowed denture on a small dish beside it. Bottom right: five plain gold stars and under them \"Rated 4.8/5\". Beside the Pod, clearly visible and easy to read: a black zip travel bag with a clear front window (about the Pod's size) and a smoky dark-grey denture case (about half the Pod's width); both never tiny. No warranty badge or card. The dirty denture is a real FULL UPPER DENTURE (pink acrylic gums + full row of teeth) that is UNMISTAKABLY yellow at first glance: mustard-yellow to brown stain on the teeth, a thick dull yellow-beige filmy coat and chalky spots on the pink gums, bits of debris in the grooves. IMPORTANT: the ONLY words in the image are the quoted texts above, each rendered exactly once and spelled exactly, in clean Inter (Barlow Bold for prices and big numbers); handwriting only where stated; star ratings are plain gold stars; no other text, no logos except the DentalPULSE wordmark printed on the Pod, no competitor names or logos. Never copy any word, product or logo from the reference image. POD RULES: the DentalPULSE Pod (exact product from the first reference image) RESTS on a surface; NOBODY holds it, no hand touches it. It is a compact bathroom-counter device about 13 cm wide and 8.5 cm tall (lower than a soap dispenser, smaller than a tissue box), never a big machine. The Pod lid is closed (no aligner or tray inside or on the Pod; the lid is empty). Every photo is set in a real home BATHROOM (vanity by the sink, shelf, mirror, tiles); no kitchen, dining table, food, coffee, bedroom, office or outdoors. Any dental appliance is about HALF the Pod's width and sits beside it at the same distance from the camera (never in the foreground, never bigger than the Pod). Type is Inter at normal letter width, never condensed (not Bebas, Oswald or Impact). Keep every text element at least 7% from the canvas edges. Must look like a real photograph / real designed ad, not an AI render."
+  },
+  {
+   "id": "T49_09_den_gift_idea_note",
+   "group": "iteration",
+   "persona": "denture_caregiver",
+   "lang": "en",
+   "colorway": "denture_gift_bundle",
+   "funnel": "offer",
+   "appliance": "denture_full",
+   "format_name": "gift_idea_letter_black",
+   "benchmark": "rv_ref_t49_gift_idea_letter_black",
+   "format_ref": true,
+   "angle": "The gift for the parent who would never ask for it: a short note to the adult child",
+   "based_on": "Source winner: 'Denture - HALF PRICE TODAY ONLY - Gift PDP' (30d $317, ROAS 4.40; headline '40% Off + Free Gifts'; text 'Clinical-grade cleaning for your Dentures, Guards, Retainers & more! Say goodbye to bacteria and bad smell') + lifetime 'Denture - 40% OFF' PDP ($12.1K, ROAS 3.27). Core emotion kept: smart-buy value (more in the box than expected); new situation: The gift for the parent who would never ask for it: a short note to the adult child. Layout reference: Oralux 'Early Black Friday: 55% Off + 2 Gifts' (inspiration pull 2026-12-01, teeth whitening query, 7d, top 7.6%) (black top half with a red-orange headline line between two gift icons and three short white paragraphs like a note from the brand, a script sign-off, then the product on a white block with a slanted price tag). Angle -> mechanism: The gift for the parent who would never ask for it: a short note to the adult child; Hero mechanism: biofilm lives in the appliance's tiny scratches and pores that brushing, soaking and tablets can't reach (so it grows back, yellows and smells); 42,000 Hz ultrasonic in one 5-minute cycle reaches it. One dominant pain: Mom/Dad still soaking in a cup and the dentures keep yellowing.",
+   "core_emotion": "smart-buy value (more in the box than expected)",
+   "pain_point": "Mom/Dad still soaking in a cup and the dentures keep yellowing",
+   "copy_slots": [
+    "headline line (under 7 words, gift idea for a parent with dentures)",
+    "paragraph 1 (under 22 words)",
+    "paragraph 2 (under 22 words, mechanism + 5 minutes + tap water)",
+    "offer line (40% off, free case, free travel bag, free shipping, 120-day guarantee)",
+    "sign-off 'The DentalPULSE Team'",
+    "tag '40% OFF'"
+   ],
+   "reference_blocks": [
+    "gift headline",
+    "who it is for",
+    "what it does",
+    "the offer",
+    "sign-off",
+    "price tag"
+   ],
+   "risk": "moderate",
+   "bets": [
+    "format"
+   ],
+   "dr_brief": {
+    "who": "denture caregiver",
+    "avatar": "woman or man 60-80, US, full upper denture 5-20 years, often a grandparent, cleans with Polident tablets + brush",
+    "topic": "The gift for the parent who would never ask for it: a short note to the adult child",
+    "point_of_contact": "'Polident every night, and they still don't feel clean' / 'You could still see food on the denture' (feedback §4)",
+    "problem_mechanism": "biofilm and bacteria settle in micro-scratches and porous acrylic/plastic; the surface looks rinsed but the film stays, turns yellow and smells",
+    "function_mechanism": "tablets perfume and bleach the surface, brushes scratch it; neither reaches the pores, so the film is back by morning",
+    "solution_mechanism": "42,000 Hz ultrasonic cavitation in plain tap water reaches the scratches and pores; one 5-minute cycle eliminates 99.9% of bacteria",
+    "conditions": "Polident/Efferdent tablets, a denture brush, a cheaper pod",
+    "usp": "tap water only, no tablets or refills; 5 minutes; lab-tested #1 of 7 pods; dentist-recommended",
+    "anchoring": "a $2,400 replacement denture / tablets every month vs one cleaner",
+    "risk_reversal": "120-day money-back guarantee (about four months of nightly cycles)",
+    "gain_now": "dentures that feel and smell clean tonight, whiter over daily cycles",
+    "lose_later": "the film keeps growing in the pores and the appliance keeps yellowing"
+   },
+   "source_ad": "E",
+   "copy_notes": "No arrival/shipping-date promise ('arrives in time' is NOT allowed). No 'Black Friday' deadline. Photo is in a bathroom; the Pod rests on the vanity (never held). The main on-image line must name bacteria, yellow/stain/film or what is left on the appliance; say 'ultrasonic cleaner' where it fits. Cycle is always 5 minutes. Situational, specific, curiosity-driven; no AI tropes ('you need to see this', 'here's the truth', 'let that sink in'). Keep every line inside its slot's word limit: the image holds little text.",
+   "rival": "Zima's first denture static 'The best way to keep Dad's dentures clean' (no proof, no dirty denture) -> the gift note with the yellow film shown + flat 40% + two free gifts + 120 days",
+   "offer": "40% OFF sitewide + FREE shipping + FREE dental case + FREE travel bag with your order + 120-day money-back guarantee; Pod $99.95",
+   "headline": "Ultrasonic Cleaner For Dad's Yellow Dentures",
+   "on_image_text": [
+    "If your parent still soaks dentures in blue water, yellow stains and bacteria remain trapped in porous acrylic.",
+    "42,000 Hz soundwaves in tap water flush the microscopic pores. One 5-minute cycle eliminates 99.9% of bacteria.",
+    "40% OFF + FREE Case & Travel Bag + FREE Shipping · 120-Day Money-Back Guarantee",
+    "The DentalPULSE Team",
+    "40% OFF"
+   ],
+   "primary_text": "Most parents will never ask you for this. They will keep soaking their dentures on the bathroom counter in a glass of blue water every single night. You visit, and you notice it: the cloudy film, the faint odor, and the yellow stains along the gum line that a denture brush simply skips over. Denture acrylic is porous, full of microscopic pockets. When your parent scrubs with a toothbrush, the bristles create hairline scratches where food particles and bacteria settle deep inside. Soaking tablets like Polident or Efferdent turn the water blue and give it a minty smell, but bleaching the surface does not flush out the bacteria stuck inside the pores. By morning, that sticky yellow biofilm is still there. That is why so many older adults quietly accept sore gums and bad breath as part of aging. It is not aging. It is trapped bacteria. The DentalPULSE ultrasonic cleaner fixes the problem with physics instead of harsh chemicals. Your parent drops their dentures into the stainless steel tank with plain tap water and presses the button. For 5 minutes, 42,000 Hz ultrasonic soundwaves create millions of microscopic cavitation bubbles. These bubbles reach deep into the porous acrylic, imploding with enough force to lift out yellow stains, stuck food, and 99.9% of bacteria. No scrubbing. No chemical tablets. No blue water left out on the sink. In a 90-day lab test comparing 7 leading ultrasonic cleaners, 6 left live bacteria behind. DentalPULSE was ranked #1. It is recommended by dentists and earned the Clinicians' Choice seal. A replacement set of dentures costs upwards of $2,400. This is the $99 device that keeps their current pair clean, white, and odor-free for years. Right now during our sale, get 40% OFF sitewide ($99.95), plus a FREE Dental Case, FREE Travel Bag, FREE Shipping, and our 120-Day Money-Back Guarantee. That gives your parent about four full months to use it every night. If their dentures do not look whiter, smell fresher, and feel smoother, return it for a 100% refund. Give them the clean they would never buy for themselves.",
+   "fb_headline": "The Ultrasonic Gift For Dentures",
+   "fb_description": "40% OFF + Free Gifts Today",
+   "copy_angle": "The gift for the parent who would never ask for it: a short note to the adult child",
+   "copy_why": "Built on winner 'Denture - HALF PRICE TODAY ONLY - Gift PDP' ($317, ROAS 4.40) and VOC pain of parents still soaking dentures in blue water while yellow biofilm remains.",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_671468e054654b5fb67225bd18317e91",
+   "prompt": "Recreate the layout of the SECOND attached image (layout, structure and type treatment only) as a DentalPULSE ad: a tile with a black top half and a photo bottom half. Top: a centered warm orange-red Inter Bold caps headline \"Ultrasonic Cleaner For Dad's Yellow Dentures\". Under it, left aligned in white Inter Regular, two short paragraphs: \"If your parent still soaks dentures in blue water, yellow stains and bacteria remain trapped in porous acrylic.\" and \"42,000 Hz soundwaves in tap water flush the microscopic pores. One 5-minute cycle eliminates 99.9% of bacteria.\". Then one white Inter Bold line: \"40% OFF + FREE Case & Travel Bag + FREE Shipping · 120-Day Money-Back Guarantee\". Then a white handwritten script sign-off \"The DentalPULSE Team\". Bottom half: a real photo of a white bathroom shelf against white tiles with the white DentalPULSE Pod, the two gifts and a yellowed denture on a small dish; pinned to the shelf edge a slanted white price tag with blue Barlow Bold \"40% OFF\". Beside the Pod, clearly visible and easy to read: a black zip travel bag with a clear front window (about the Pod's size) and a smoky dark-grey denture case (about half the Pod's width); both never tiny. No warranty badge or card. The dirty denture is a real FULL UPPER DENTURE (pink acrylic gums + full row of teeth) that is UNMISTAKABLY yellow at first glance: mustard-yellow to brown stain on the teeth, a thick dull yellow-beige filmy coat and chalky spots on the pink gums, bits of debris in the grooves. IMPORTANT: the ONLY words in the image are the quoted texts above, each rendered exactly once and spelled exactly, in clean Inter (Barlow Bold for prices and big numbers); handwriting only where stated; star ratings are plain gold stars; no other text, no logos except the DentalPULSE wordmark printed on the Pod, no competitor names or logos. Never copy any word, product or logo from the reference image. POD RULES: the DentalPULSE Pod (exact product from the first reference image) RESTS on a surface; NOBODY holds it, no hand touches it. It is a compact bathroom-counter device about 13 cm wide and 8.5 cm tall (lower than a soap dispenser, smaller than a tissue box), never a big machine. The Pod lid is closed (no aligner or tray inside or on the Pod; the lid is empty). Every photo is set in a real home BATHROOM (vanity by the sink, shelf, mirror, tiles); no kitchen, dining table, food, coffee, bedroom, office or outdoors. Any dental appliance is about HALF the Pod's width and sits beside it at the same distance from the camera (never in the foreground, never bigger than the Pod). Type is Inter at normal letter width, never condensed (not Bebas, Oswald or Impact). Keep every text element at least 7% from the canvas edges. Must look like a real photograph / real designed ad, not an AI render."
+  },
+  {
+   "id": "T49_10_den_dentist_quote",
+   "group": "iteration",
+   "persona": "switcher",
+   "lang": "en",
+   "colorway": "denture_gift_bundle",
+   "funnel": "offer",
+   "appliance": "denture_full",
+   "format_name": "bill_or_you_could",
+   "benchmark": "rv_ref_t49_bill_or_you_could",
+   "format_ref": true,
+   "angle": "Ray's two pieces of paper: the dentist's $2,400 replacement quote, or the one-time cleaner",
+   "based_on": "Source winner: IMG_DEN64 51_12 + 51_3 'read this before you consider ultrasonic cleaners' (30d $3.7K/2.04 and $1.6K/2.43; lifetime $10K+). Primary text: Ray, 71, retired machinist, three weeks researching every way to clean dentures; 'Dentist's quote to replace my dentures: $2,400. A drawer of receipts: tablets, brushes, two professional cleanings. Hundreds of dollars.'; 'there is a big difference between clean and looks clean.' Core emotion kept: anger + embarrassment at money spent on what only looked clean; new situation: Ray's two pieces of paper: the dentist's $2,400 replacement quote, or the one-time cleaner. Layout reference: Pawira 'Black Friday — 50% OFF + Free Shipping' (inspiration pull 2026-12-01, denture cleaner query, 14d, top 11.6%) (black tile: a printed bill/receipt photo at the top with itemised lines and a TOTAL, one white line under it ('or you could just...'), the product in the middle, an orange offer line and a small grey terms line at the bottom). Angle -> mechanism: Ray's two pieces of paper: the dentist's $2,400 replacement quote, or the one-time cleaner; Hero mechanism: biofilm lives in the appliance's tiny scratches and pores that brushing, soaking and tablets can't reach (so it grows back, yellows and smells); 42,000 Hz ultrasonic in one 5-minute cycle reaches it. One dominant pain: a $2,400 replacement quote for dentures ruined by film.",
+   "core_emotion": "anger + embarrassment at money spent on what only looked clean",
+   "pain_point": "a $2,400 replacement quote for dentures ruined by film",
+   "copy_slots": [
+    "paper title (2-3 words)",
+    "2 itemised lines without amounts (2-4 words each)",
+    "'TOTAL: $2,400.00'",
+    "white turn line under the paper (under 10 words, names the yellow film or bacteria)",
+    "offer line (40% OFF + free case + free travel bag)",
+    "small terms line (free shipping, 120-day money-back guarantee)"
+   ],
+   "reference_blocks": [
+    "the bill",
+    "the turn line",
+    "product",
+    "offer line",
+    "terms"
+   ],
+   "risk": "moderate",
+   "bets": [
+    "format"
+   ],
+   "dr_brief": {
+    "who": "switcher",
+    "avatar": "woman or man 60-80, US, full upper denture 5-20 years, often a grandparent, cleans with Polident tablets + brush",
+    "topic": "Ray's two pieces of paper: the dentist's $2,400 replacement quote, or the one-time cleaner",
+    "point_of_contact": "'Polident every night, and they still don't feel clean' / 'You could still see food on the denture' (feedback §4)",
+    "problem_mechanism": "biofilm and bacteria settle in micro-scratches and porous acrylic/plastic; the surface looks rinsed but the film stays, turns yellow and smells",
+    "function_mechanism": "tablets perfume and bleach the surface, brushes scratch it; neither reaches the pores, so the film is back by morning",
+    "solution_mechanism": "42,000 Hz ultrasonic cavitation in plain tap water reaches the scratches and pores; one 5-minute cycle eliminates 99.9% of bacteria",
+    "conditions": "Polident/Efferdent tablets, a denture brush, a cheaper pod",
+    "usp": "tap water only, no tablets or refills; 5 minutes; lab-tested #1 of 7 pods; dentist-recommended",
+    "anchoring": "a $2,400 replacement denture / tablets every month vs one cleaner",
+    "risk_reversal": "120-day money-back guarantee (about four months of nightly cycles)",
+    "gain_now": "dentures that feel and smell clean tonight, whiter over daily cycles",
+    "lose_later": "the film keeps growing in the pores and the appliance keeps yellowing"
+   },
+   "source_ad": "B",
+   "copy_notes": "$2,400 is Ray's quote from the source ad (illustrative, flagged). No other amounts on the paper. No clinic name. Photo is in a bathroom; the Pod rests on the vanity (never held). The main on-image line must name bacteria, yellow/stain/film or what is left on the appliance; say 'ultrasonic cleaner' where it fits. Cycle is always 5 minutes. Situational, specific, curiosity-driven; no AI tropes ('you need to see this', 'here's the truth', 'let that sink in'). Keep every line inside its slot's word limit: the image holds little text.",
+   "offer": "40% OFF sitewide + FREE shipping + FREE dental case + FREE travel bag with your order + 120-day money-back guarantee; Pod $99.95",
+   "headline": "Or clear yellow bacteria with an ultrasonic cleaner.",
+   "on_image_text": [
+    "Denture Replacement Estimate",
+    "Porous Acrylic Wear",
+    "Deep Biofilm Staining",
+    "TOTAL: $2,400.00",
+    "40% OFF + FREE Case & Travel Bag",
+    "Free shipping · 120-day money-back guarantee"
+   ],
+   "primary_text": "I sat at my kitchen table with two pieces of paper. On my left was a printed estimate from my dentist: $2,400 to replace my upper denture. On my right was a receipt from the pharmacy for denture brushes, Polident tablets, and paste. Over the last four years, I spent hundreds of dollars trying to keep those dentures clean. Every night, I dropped them into a glass of blue water. Every morning, they smelled minty. But if you looked closely in the light, you could still see that dull yellow film clinging to the grooves. My dentist explained why: denture acrylic is porous. Brushing scratches the surface. Tablets only perfume the outside. Meanwhile, sticky biofilm and bacteria burrow deep into the microscopic pores where no bristle can reach. Over time, that bacteria turns yellow, smells stale, and weakens the acrylic. His solution was a new $2,400 denture. Instead, my daughter told me to look into an ultrasonic cleaner. The DentalPULSE Pod uses 42,000 Hz soundwaves in plain tap water. When you drop your dentures in and press the button, it creates millions of microscopic bubbles. In 5 minutes, those bubbles blast the trapped yellow film, food debris, and 99.9% of bacteria right out of the pores. The very first time I ran it, the water in the tank turned murky brown. That was the junk my tablets had been leaving behind for years. After three weeks of nightly cycles, my dentures look as white as when I first got them. Smooth against my gums. Zero morning smell. Before you hand over thousands of dollars for a new set of dentures, try this first. The DentalPULSE Pod Denture Bundle is currently 40% OFF: $99.95 (was $180), with a FREE Travel Bag, FREE Portable Case, FREE Shipping, and our 120-Day Money-Back Guarantee. You get four months to test it every night at home. If it does not eliminate the yellow stains and odor, send it back for a full refund.",
+   "fb_headline": "Skip The $2,400 Denture Replacement",
+   "fb_description": "40% OFF + Free Gifts Today",
+   "copy_angle": "Ray's two pieces of paper: the dentist's $2,400 replacement quote, or the one-time cleaner",
+   "copy_why": "Source winner IMG_DEN64 51_12 + 51_3 'read this before you consider ultrasonic cleaners' ($3.7K/2.04 and $1.6K/2.43), transplanting Ray's real shock at a $2,400 replacement estimate for stained, film-ruined dentures.",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_671468e054654b5fb67225bd18317e91",
+   "prompt": "Recreate the layout of the SECOND attached image (layout, structure and type treatment only) as a DentalPULSE ad: a black tile. Top: a real photo of a slightly crumpled printed paper estimate under a spotlight, typed in a typewriter font: title \"Denture Replacement Estimate\", two item lines \"Porous Acrylic Wear\" and \"Deep Biofilm Staining\" with no amounts, a dashed rule, and in bold \"TOTAL: $2,400.00\". Under the paper one centered white Inter Bold line \"Or clear yellow bacteria with an ultrasonic cleaner.\". Middle: a real photo of the white DentalPULSE Pod resting on a dark stone bathroom vanity in low light, dark tiles and a chrome tap behind, with the two gifts and a yellowed denture on a small dish beside it. Bottom: a #1188FF Barlow Bold line \"40% OFF + FREE Case & Travel Bag\" and under it a small light grey Inter line \"Free shipping · 120-day money-back guarantee\". Beside the Pod, clearly visible and easy to read: a black zip travel bag with a clear front window (about the Pod's size) and a smoky dark-grey denture case (about half the Pod's width); both never tiny. No warranty badge or card. The dirty denture is a real FULL UPPER DENTURE (pink acrylic gums + full row of teeth) that is UNMISTAKABLY yellow at first glance: mustard-yellow to brown stain on the teeth, a thick dull yellow-beige filmy coat and chalky spots on the pink gums, bits of debris in the grooves. IMPORTANT: the ONLY words in the image are the quoted texts above, each rendered exactly once and spelled exactly, in clean Inter (Barlow Bold for prices and big numbers); handwriting only where stated; star ratings are plain gold stars; no other text, no logos except the DentalPULSE wordmark printed on the Pod, no competitor names or logos. Never copy any word, product or logo from the reference image. POD RULES: the DentalPULSE Pod (exact product from the first reference image) RESTS on a surface; NOBODY holds it, no hand touches it. It is a compact bathroom-counter device about 13 cm wide and 8.5 cm tall (lower than a soap dispenser, smaller than a tissue box), never a big machine. The Pod lid is closed (no aligner or tray inside or on the Pod; the lid is empty). Every photo is set in a real home BATHROOM (vanity by the sink, shelf, mirror, tiles); no kitchen, dining table, food, coffee, bedroom, office or outdoors. Any dental appliance is about HALF the Pod's width and sits beside it at the same distance from the camera (never in the foreground, never bigger than the Pod). Type is Inter at normal letter width, never condensed (not Bebas, Oswald or Impact). Keep every text element at least 7% from the canvas edges. Must look like a real photograph / real designed ad, not an AI render."
+  },
+  {
+   "id": "T49_11_ng_blaming_the_wrong_thing",
+   "group": "iteration",
+   "persona": "night_guard",
+   "lang": "en",
+   "colorway": "pod",
+   "funnel": "tof",
+   "appliance": "night_guard",
+   "format_name": "blaming_x_its_y_callouts",
+   "benchmark": "rv_ref_t49_blaming_x_its_y_callouts",
+   "format_ref": true,
+   "angle": "She blamed age and coffee for the yellow guard; it's biofilm in the scratches her toothpaste made",
+   "based_on": "Source winner: VID_DEN24 'You've Been Lied To' (30d $2.4K, ROAS 2.54). Primary text: 'For decades, dental patients have been given outdated advice. We were told that a standard toothbrush and a chemical tablet were enough... Traditional brushing creates micro-scratches that trap bacterial colonies, while tablets only mask the odor without clearing the porous buildup.' Core emotion kept: betrayal (the advice was outdated); new situation: She blamed age and coffee for the yellow guard; it's biofilm in the scratches her toothpaste made. Layout reference: Herbal Roots Journal 'Support Your Kidneys Naturally' (inspiration pull 2026-12-01, denture cleaner query, 12d, top 14.3%) (cream page: bold green 2-line headline ('You've been blaming X.' + smaller 'It's Y.'), a centered subject with three thin callout labels pointing at parts of it, products bottom right, a solid dark bar with one white line at the bottom (the reference uses a line drawing; we use a real photo)). Angle -> mechanism: She blamed age and coffee for the yellow guard; it's biofilm in the scratches her toothpaste made; Hero mechanism: biofilm lives in the appliance's tiny scratches and pores that brushing, soaking and tablets can't reach (so it grows back, yellows and smells); 42,000 Hz ultrasonic in one 5-minute cycle reaches it. One dominant pain: a night guard going yellow no matter how she rinses.",
+   "core_emotion": "betrayal (the advice was outdated)",
+   "pain_point": "a night guard going yellow no matter how she rinses",
+   "copy_slots": [
+    "headline line 1 ('You've been blaming ...' pattern, under 6 words)",
+    "headline line 2 (what it really is, under 5 words)",
+    "3 callout labels (2-3 words each, parts of the guard)",
+    "bottom bar line (under 7 words, no price)"
+   ],
+   "reference_blocks": [
+    "blame line",
+    "real cause line",
+    "3 callouts",
+    "bar"
+   ],
+   "risk": "moderate",
+   "bets": [
+    "format"
+   ],
+   "dr_brief": {
+    "who": "night guard",
+    "avatar": "adult 30-60 who grinds/clenches, rigid night guard 2-8 years, cleans with toothpaste, soap or a rinse; guard has turned yellow and cloudy",
+    "topic": "She blamed age and coffee for the yellow guard; it's biofilm in the scratches her toothpaste made",
+    "point_of_contact": "'My old night guard looked gross yellow and cloudy' / 'It did not stop the guard from discoloring' (feedback §4)",
+    "problem_mechanism": "biofilm and bacteria settle in micro-scratches and porous acrylic/plastic; the surface looks rinsed but the film stays, turns yellow and smells",
+    "function_mechanism": "toothpaste and brushes scratch the hard acrylic and soap only rinses the surface; the film rebuilds every night and yellows",
+    "solution_mechanism": "42,000 Hz ultrasonic cavitation in plain tap water reaches the scratches and pores; one 5-minute cycle eliminates 99.9% of bacteria",
+    "conditions": "toothpaste, hand soap, a rinse, a cheaper pod",
+    "usp": "tap water only, no tablets or refills; 5 minutes; lab-tested #1 of 7 pods; dentist-recommended",
+    "anchoring": "a new night guard vs one cleaner",
+    "risk_reversal": "120-day money-back guarantee (about four months of nightly cycles)",
+    "gain_now": "no film, no morning taste; stops new yellow setting in",
+    "lose_later": "the film keeps growing in the pores and the appliance keeps yellowing"
+   },
+   "source_ad": "C",
+   "copy_notes": "Night guard, not dentures. Do NOT promise set-in yellow disappears ('stops it turning yellow', 'no white film'). TOF: no price or discount in the bar. Photo is in a bathroom; the Pod rests on the vanity (never held). The main on-image line must name bacteria, yellow/stain/film or what is left on the appliance; say 'ultrasonic cleaner' where it fits. Cycle is always 5 minutes. Situational, specific, curiosity-driven; no AI tropes ('you need to see this', 'here's the truth', 'let that sink in'). Keep every line inside its slot's word limit: the image holds little text.",
+   "headline": "You've been blaming coffee stains.",
+   "on_image_text": [
+    "It's trapped bacterial biofilm.",
+    "Micro-scratched bite surface",
+    "Deep yellow grooves",
+    "Cloudy white film",
+    "Clinical-grade ultrasonic cleaner at home"
+   ],
+   "primary_text": "For years, you were told that a toothbrush and a dab of toothpaste were all your night guard needed. Then your guard started turning yellow. You figured it was morning coffee. Or maybe just the plastic aging. You scrubbed harder, soaked it in dish soap, or bought those fizzing tablets at the drugstore. The yellow stain remained. The cloudy white film kept coming back. And every morning, that stale taste was right there waiting for you. Here is what actually happened. Most commercial toothpastes contain abrasive silicas designed to polish enamel. Acrylic night guards are far softer than teeth. Every time you brush your guard, those abrasive particles carve millions of microscopic scratches across the surface. Rinsing cannot clean inside a microscopic scratch. Soap cannot reach it. Bacteria and oral biofilm move into those microscopic grooves within hours. They anchor deep into the acrylic, multiplying every night while you sleep. That trapped biofilm is what turns yellow, smells stale, and leaves that slick white film across the bite surface. Scrubbing harder only cuts deeper scratches and gives the bacteria more room to colonize. The DentalPULSE ultrasonic cleaner uses 42,000 Hz soundwaves in plain tap water to clean where bristles cannot fit. In one 5-minute cycle, it generates millions of microscopic cavitation bubbles that pass through every hairline scratch and groove. The bubbles implode to lift out trapped debris and eliminate 99.9% of bacteria. It stops your night guard from turning yellow and keeps your acrylic clear again, with no white film and zero morning taste. Tap water only. No tablets, no chemicals, no monthly subscriptions. In a 90-day lab test comparing 7 leading ultrasonic cleaners, 6 left live bacteria behind. DentalPULSE was ranked #1 and is recommended by dentists. Try the DentalPULSE ultrasonic cleaner risk-free with our 120-Day Money-Back Guarantee. If your night guard does not feel smoother, fresher, and cleaner every morning, send it back for a full refund.",
+   "fb_headline": "Stop Night Guards Turning Yellow",
+   "fb_description": "Tap Water Only · 5 Minutes",
+   "copy_angle": "She blamed age and coffee for the yellow guard: it's biofilm in the scratches her toothpaste made",
+   "copy_why": "Built on winner VID_DEN24 'You've Been Lied To' ($2.4K, ROAS 2.54) exposing how abrasive toothpaste scratches acrylic guards and traps bacterial biofilm.",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_671468e054654b5fb67225bd18317e91",
+   "prompt": "Recreate the layout of the SECOND attached image (layout, structure and type treatment only) as a DentalPULSE ad: a cream page with nothing touching or cut off at the left and right canvas edges (no extra panels or slivers). Top: a centered navy Inter Bold headline \"You've been blaming coffee stains.\" and under it a smaller navy Inter SemiBold line \"It's trapped bacterial biofilm.\". Center left: a framed, rounded-corner MACRO PHOTO PANEL with a thin grey border (a separate close-up image, REAL PHOTO not a drawing) of a yellowed night guard on a white hand towel, with three thin dark callout lines pointing at parts of it, labelled in small navy text \"Micro-scratched bite surface\", \"Deep yellow grooves\", \"Cloudy white film\". Bottom right: a SEPARATE smaller rounded photo panel, a normal-distance photo of a bathroom vanity by the sink with the white DentalPULSE Pod resting on it and the same night guard beside it at true scale (half the Pod's width). The two panels are clearly separate pictures. Bottom: a solid navy bar with white Inter Bold \"Clinical-grade ultrasonic cleaner at home\". The night guard is a real thick rigid horseshoe-shaped hard-acrylic tray, about 3 mm thick, bulkier than an aligner, no teeth, no pink gums, no wire; it is deep mustard-yellow, almost brown at the edges, with a thick milky film and chalky white spots. IMPORTANT: the ONLY words in the image are the quoted texts above, each rendered exactly once and spelled exactly, in clean Inter (Barlow Bold for prices and big numbers); handwriting only where stated; star ratings are plain gold stars; no other text, no logos except the DentalPULSE wordmark printed on the Pod, no competitor names or logos. Never copy any word, product or logo from the reference image. POD RULES: the DentalPULSE Pod (exact product from the first reference image) RESTS on a surface; NOBODY holds it, no hand touches it. It is a compact bathroom-counter device about 13 cm wide and 8.5 cm tall (lower than a soap dispenser, smaller than a tissue box), never a big machine. The Pod lid is closed (no aligner or tray inside or on the Pod; the lid is empty). Every photo is set in a real home BATHROOM (vanity by the sink, shelf, mirror, tiles); no kitchen, dining table, food, coffee, bedroom, office or outdoors. Any dental appliance is about HALF the Pod's width and sits beside it at the same distance from the camera (never in the foreground, never bigger than the Pod). Type is Inter at normal letter width, never condensed (not Bebas, Oswald or Impact). Keep every text element at least 7% from the canvas edges. Must look like a real photograph / real designed ad, not an AI render."
+  },
+  {
+   "id": "T49_12_ng_bought_for_kept_for",
+   "group": "iteration",
+   "persona": "night_guard",
+   "lang": "en",
+   "colorway": "pod",
+   "funnel": "tof",
+   "appliance": "night_guard",
+   "format_name": "bought_for_kept_for_circle",
+   "benchmark": "rv_ref_t49_bought_for_kept_for_circle",
+   "format_ref": true,
+   "angle": "Bought it for the yellow, kept it for the morning taste: the honest night-guard result",
+   "based_on": "Source winner: Seasonal: '11/5 Clean & clear dentures in under 3 min_LP_PDP_V2' ($470, ROAS 3.78 same weeks last year; we now always say 5 minutes). Text: 'Stop scrubbing your dentures. Start living... removes 99.9% of bacteria your toothbrush can't reach... crystal clear, odor-free... No more cloudy buildup.' Core emotion kept: pride / confidence (it looks clean again); new situation: Bought it for the yellow, kept it for the morning taste: the honest night-guard result. Layout reference: Menopause And Me 'Bought This For My Belly. Kept It For My Hips.' (inspiration pull 2026-12-01, bad breath query, 10d, top 13.6%) (real close photo with two stacked text boxes at the top (white box with black text, blue box with white text), a hand-drawn red circle and a red arrow on the subject, the product bottom right). Angle -> mechanism: Bought it for the yellow, kept it for the morning taste: the honest night-guard result; Hero mechanism: biofilm lives in the appliance's tiny scratches and pores that brushing, soaking and tablets can't reach (so it grows back, yellows and smells); 42,000 Hz ultrasonic in one 5-minute cycle reaches it. One dominant pain: the stale morning taste on a guard that looks rinsed.",
+   "core_emotion": "pride / confidence (it looks clean again)",
+   "pain_point": "the stale morning taste on a guard that looks rinsed",
+   "copy_slots": [
+    "line 1 in a white box ('Bought it for my ...', under 6 words)",
+    "line 2 in a blue box ('Kept it for ...', under 6 words)"
+   ],
+   "reference_blocks": [
+    "bought-it-for line",
+    "kept-it-for line",
+    "circled proof"
+   ],
+   "risk": "moderate",
+   "bets": [
+    "concept"
+   ],
+   "dr_brief": {
+    "who": "night guard",
+    "avatar": "adult 30-60 who grinds/clenches, rigid night guard 2-8 years, cleans with toothpaste, soap or a rinse; guard has turned yellow and cloudy",
+    "topic": "Bought it for the yellow, kept it for the morning taste: the honest night-guard result",
+    "point_of_contact": "'My old night guard looked gross yellow and cloudy' / 'It did not stop the guard from discoloring' (feedback §4)",
+    "problem_mechanism": "biofilm and bacteria settle in micro-scratches and porous acrylic/plastic; the surface looks rinsed but the film stays, turns yellow and smells",
+    "function_mechanism": "toothpaste and brushes scratch the hard acrylic and soap only rinses the surface; the film rebuilds every night and yellows",
+    "solution_mechanism": "42,000 Hz ultrasonic cavitation in plain tap water reaches the scratches and pores; one 5-minute cycle eliminates 99.9% of bacteria",
+    "conditions": "toothpaste, hand soap, a rinse, a cheaper pod",
+    "usp": "tap water only, no tablets or refills; 5 minutes; lab-tested #1 of 7 pods; dentist-recommended",
+    "anchoring": "a new night guard vs one cleaner",
+    "risk_reversal": "120-day money-back guarantee (about four months of nightly cycles)",
+    "gain_now": "no film, no morning taste; stops new yellow setting in",
+    "lose_later": "the film keeps growing in the pores and the appliance keeps yellowing"
+   },
+   "source_ad": "G",
+   "copy_notes": "Honest framing for night guards: she bought it for the yellow; what she kept it for is no film / no taste / no smell. Never promise the old yellow vanishes. Photo is in a bathroom; the Pod rests on the vanity (never held). The main on-image line must name bacteria, yellow/stain/film or what is left on the appliance; say 'ultrasonic cleaner' where it fits. Cycle is always 5 minutes. Situational, specific, curiosity-driven; no AI tropes ('you need to see this', 'here's the truth', 'let that sink in'). Keep every line inside its slot's word limit: the image holds little text.",
+   "headline": "Bought it for yellow stains.",
+   "on_image_text": [
+    "Kept it for zero smell."
+   ],
+   "primary_text": "I will be honest about why I bought the DentalPULSE ultrasonic cleaner. My night guard was turning a dull, cloudy yellow. I scrubbed it with dish soap. I tried toothpaste. I soaked it in fizzy blue tablet water. The yellow stains stayed, and worse, my guard always had that unpleasant morning taste when I popped it in at night. Here is the truth about yellowing night guards. Once acrylic absorbs years of deep stains and micro-scratches, no cleaner can magically restore an old guard to day-one factory clear in a single cycle. Anyone promising that is lying to you. What the DentalPULSE ultrasonic cleaner actually does is much more important. In one 5-minute cycle with plain tap water, 42,000 Hz soundwaves blast away the sticky white film and eliminate 99.9% of odor-causing bacteria trapped in the grooves. The result? The morning after my first clean, that sour, stale taste was completely gone. The guard felt completely smooth against my teeth, like glass. And over the past few months of nightly 5-minute cycles, it stopped my night guard from turning any darker. The cloudy buildup vanished, leaving it clear again. I bought this cleaner hoping for a cosmetic miracle on yellow stains. I kept it because I never have to put a smelly, bacteria-covered piece of plastic in my mouth again. In a 90-day lab test of 7 leading ultrasonic cleaners, 6 failed to eliminate live bacteria. DentalPULSE was rated #1. It is recommended by dentists and comes with a 120-Day Money-Back Guarantee. Try it on your bathroom vanity risk-free for four months. If your night guard does not feel cleaner and fresher every single morning, send it back for a full refund.",
+   "fb_headline": "The Honest Night Guard Cleaner",
+   "fb_description": "120-Day Risk-Free Trial",
+   "copy_angle": "Bought it for the yellow, kept it for the morning taste: the honest night-guard result",
+   "copy_why": "Built on winner Seasonal '11/5 Clean & clear dentures in under 3 min' ($470, ROAS 3.78) and customer feedback where buyers got it for cloudy yellowing but stayed for the total elimination of morning film and bad taste.",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_671468e054654b5fb67225bd18317e91",
+   "prompt": "Recreate the layout of the SECOND attached image (layout, structure and type treatment only) as a DentalPULSE ad: a real close phone photo on a bathroom vanity by the sink: a yellowed night guard lies on a small white soap dish in the center (the guard is small: only HALF as wide as the Pod, about 6 cm), with a hand-drawn red marker circle around its brown-yellow edge and a red hand-drawn arrow pointing at it. At the top, two stacked text boxes like the reference: a white box with black Inter Bold \"Bought it for yellow stains.\" and under it a blue #1188FF box with white Inter Bold \"Kept it for zero smell.\". Right beside the dish, at the same distance from the camera, the white DentalPULSE Pod rests on the vanity and is clearly the bigger object: twice as wide as the night guard. The night guard is a real thick rigid horseshoe-shaped hard-acrylic tray, about 3 mm thick, bulkier than an aligner, no teeth, no pink gums, no wire; it is deep mustard-yellow, almost brown at the edges, with a thick milky film and chalky white spots. IMPORTANT: the ONLY words in the image are the quoted texts above, each rendered exactly once and spelled exactly, in clean Inter (Barlow Bold for prices and big numbers); handwriting only where stated; star ratings are plain gold stars; no other text, no logos except the DentalPULSE wordmark printed on the Pod, no competitor names or logos. Never copy any word, product or logo from the reference image. POD RULES: the DentalPULSE Pod (exact product from the first reference image) RESTS on a surface; NOBODY holds it, no hand touches it. It is a compact bathroom-counter device about 13 cm wide and 8.5 cm tall (lower than a soap dispenser, smaller than a tissue box), never a big machine. The Pod lid is closed (no aligner or tray inside or on the Pod; the lid is empty). Every photo is set in a real home BATHROOM (vanity by the sink, shelf, mirror, tiles); no kitchen, dining table, food, coffee, bedroom, office or outdoors. Any dental appliance is about HALF the Pod's width and sits beside it at the same distance from the camera (never in the foreground, never bigger than the Pod). Type is Inter at normal letter width, never condensed (not Bebas, Oswald or Impact). Keep every text element at least 7% from the canvas edges. Must look like a real photograph / real designed ad, not an AI render."
+  },
+  {
+   "id": "T49_13_ng_three_questions",
+   "group": "iteration",
+   "persona": "night_guard",
+   "lang": "en",
+   "colorway": "pod",
+   "funnel": "tof",
+   "appliance": "night_guard",
+   "format_name": "before_after_question_stack",
+   "benchmark": "rv_ref_t49_before_after_question_stack",
+   "format_ref": true,
+   "angle": "Three questions about the same film (rough? cloudy? yellow at the edges?) and the 6-of-7 finding as the answer",
+   "based_on": "Source winner: VID_DEN32 '6 of 7 pods leave live bacteria' (30d $12.6K, ROAS 2.03, 161 purchases) + DEN81 H3/H1 '6 of 7 pods can't remove bacteria' ($5.2K/1.91, $3.6K/2.70) + VID_DEN105 ($689/3.17). Primary text: 'A 90-day side-by-side lab test of seven leading ultrasonic dental cleaners... six out of seven machines left live bacterial biofilm active on appliances overnight... only system tested that completely cleared subsurface buildup.' Core emotion kept: shock + distrust (you thought it was clean); new situation: Three questions about the same film (rough? cloudy? yellow at the edges?) and the 6-of-7 finding as the answer. Layout reference: Absolut Pet India 'Vet Approved Chews\n★★★★★ (4.95/5)' (inspiration pull 2026-12-01, teeth whitening query, 12d, top 7.1%) (solid green field: two round photos on the left labelled BEFORE and AFTER, the product pouch top right, then three stacked red label bars each with a short white question and a final dark bar with the answer line). Angle -> mechanism: Three questions about the same film (rough? cloudy? yellow at the edges?) and the 6-of-7 finding as the answer; Hero mechanism: biofilm lives in the appliance's tiny scratches and pores that brushing, soaking and tablets can't reach (so it grows back, yellows and smells); 42,000 Hz ultrasonic in one 5-minute cycle reaches it. One dominant pain: film on the guard.",
+   "core_emotion": "shock + distrust (you thought it was clean)",
+   "pain_point": "film on the guard",
+   "copy_slots": [
+    "3 stacked question labels (2-3 words each, all about the film on a night guard)",
+    "answer bar (under 8 words)",
+    "circle labels 'BEFORE' and 'AFTER'"
+   ],
+   "reference_blocks": [
+    "before/after circles",
+    "3 questions",
+    "answer bar"
+   ],
+   "risk": "moderate",
+   "bets": [
+    "format"
+   ],
+   "dr_brief": {
+    "who": "night guard",
+    "avatar": "adult 30-60 who grinds/clenches, rigid night guard 2-8 years, cleans with toothpaste, soap or a rinse; guard has turned yellow and cloudy",
+    "topic": "Three questions about the same film (rough? cloudy? yellow at the edges?) and the 6-of-7 finding as the answer",
+    "point_of_contact": "'My old night guard looked gross yellow and cloudy' / 'It did not stop the guard from discoloring' (feedback §4)",
+    "problem_mechanism": "biofilm and bacteria settle in micro-scratches and porous acrylic/plastic; the surface looks rinsed but the film stays, turns yellow and smells",
+    "function_mechanism": "toothpaste and brushes scratch the hard acrylic and soap only rinses the surface; the film rebuilds every night and yellows",
+    "solution_mechanism": "42,000 Hz ultrasonic cavitation in plain tap water reaches the scratches and pores; one 5-minute cycle eliminates 99.9% of bacteria",
+    "conditions": "toothpaste, hand soap, a rinse, a cheaper pod",
+    "usp": "tap water only, no tablets or refills; 5 minutes; lab-tested #1 of 7 pods; dentist-recommended",
+    "anchoring": "a new night guard vs one cleaner",
+    "risk_reversal": "120-day money-back guarantee (about four months of nightly cycles)",
+    "gain_now": "no film, no morning taste; stops new yellow setting in",
+    "lose_later": "the film keeps growing in the pores and the appliance keeps yellowing"
+   },
+   "source_ad": "A",
+   "copy_notes": "One pain (the film) seen three ways. AFTER shows a clear guard with no white film (not a brand-new colour change claim). You may use '6 of 7 pods leave live bacteria' in the answer or leave it for the primary text. Photo is in a bathroom; the Pod rests on the vanity (never held). The main on-image line must name bacteria, yellow/stain/film or what is left on the appliance; say 'ultrasonic cleaner' where it fits. Cycle is always 5 minutes. Situational, specific, curiosity-driven; no AI tropes ('you need to see this', 'here's the truth', 'let that sink in'). Keep every line inside its slot's word limit: the image holds little text.",
+   "gif": {
+    "build": true,
+    "first_ms": 2400,
+    "frames": [
+     {
+      "edit": "Remove the final answer bar, keeping everything else identical.",
+      "ms": 900
+     },
+     {
+      "edit": "Remove the three question label bars, keeping everything else identical.",
+      "ms": 900
+     }
+    ]
+   },
+   "headline": "All three: living bacteria nesting in micro-scratches.",
+   "on_image_text": [
+    "BEFORE",
+    "AFTER",
+    "Rough feel?",
+    "Cloudy film?",
+    "Yellow edges?"
+   ],
+   "primary_text": "If your night guard feels rough on your tongue, looks cloudy, or is starting to yellow at the edges, that is not normal aging. It is bacterial biofilm. Most people try brushing their guard with toothpaste or soaking it in soap. But toothpaste actually scratches the acrylic, creating microscopic grooves where bacteria hide and multiply. Soap only washes the slick surface. The film stays locked in the pores, turning yellow and causing that sour morning taste. Even worse: in a 90-day side-by-side lab test of 7 leading ultrasonic cleaners, 6 of 7 pods left live bacteria behind on appliances overnight. The DentalPULSE ultrasonic cleaner was the #1 performer tested. Its 42,000 Hz ultrasonic soundwaves create millions of microscopic cavitation bubbles in plain tap water. They penetrate deep into the pores and micro-scratches that bristles and tablets cannot reach, eliminating 99.9% of bacteria in one 5-minute cycle. It leaves your guard completely clear again, with no white film, no odor, and it stops new yellow stains from setting in. No expensive cleaning tablets. No harsh chemicals. Just tap water and 5 minutes. Try the DentalPULSE ultrasonic cleaner risk-free with our 120-day money-back guarantee. If your night guard does not look and feel clinically clean, send it back for a full refund. Tap the link below to get 40% OFF today.",
+   "fb_headline": "Eliminates 99.9% of Guard Bacteria",
+   "fb_description": "120-Day Money-Back Guarantee",
+   "copy_angle": "Three questions about the same film (rough? cloudy? yellow at the edges?) and the 6-of-7 finding as the answer",
+   "copy_why": "VID_DEN32 / DEN81 lab test proof ('6 of 7 pods leave live bacteria') paired with customer voice on night guard film ('gross yellow and cloudy')",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_7eba5ae85dd942f785693e8c811c702d",
+   "prompt": "Recreate the layout of the SECOND attached image (layout, structure and type treatment only) as a DentalPULSE ad: a solid deep navy #0E283C field. Left: two round photos one above the other. The top one, with a small red pill label \"BEFORE\", shows a yellowed filmy night guard on a bathroom counter; the bottom one, with a small green pill label \"AFTER\", shows the same night guard clear and glossy with no white film. Top right: the white DentalPULSE Pod resting on a small white bathroom shelf with tiles behind (a rounded photo). Lower half: three stacked #1188FF label bars with large white Inter Bold text \"Rough feel?\", \"Cloudy film?\", \"Yellow edges?\", and under them one white bar with navy Inter Bold text \"All three: living bacteria nesting in micro-scratches.\". In the BEFORE photo: The night guard is a real thick rigid horseshoe-shaped hard-acrylic tray, about 3 mm thick, bulkier than an aligner, no teeth, no pink gums, no wire; it is deep mustard-yellow, almost brown at the edges, with a thick milky film and chalky white spots. In the AFTER photo it is the same thick tray but clear. IMPORTANT: the ONLY words in the image are the quoted texts above, each rendered exactly once and spelled exactly, in clean Inter (Barlow Bold for prices and big numbers); handwriting only where stated; star ratings are plain gold stars; no other text, no logos except the DentalPULSE wordmark printed on the Pod, no competitor names or logos. Never copy any word, product or logo from the reference image. POD RULES: the DentalPULSE Pod (exact product from the first reference image) RESTS on a surface; NOBODY holds it, no hand touches it. It is a compact bathroom-counter device about 13 cm wide and 8.5 cm tall (lower than a soap dispenser, smaller than a tissue box), never a big machine. The Pod lid is closed (no aligner or tray inside or on the Pod; the lid is empty). Every photo is set in a real home BATHROOM (vanity by the sink, shelf, mirror, tiles); no kitchen, dining table, food, coffee, bedroom, office or outdoors. Any dental appliance is about HALF the Pod's width and sits beside it at the same distance from the camera (never in the foreground, never bigger than the Pod). Type is Inter at normal letter width, never condensed (not Bebas, Oswald or Impact). Keep every text element at least 7% from the canvas edges. Must look like a real photograph / real designed ad, not an AI render."
+  },
+  {
+   "id": "T49_14_ng_story_question",
+   "group": "iteration",
+   "persona": "switcher",
+   "lang": "en",
+   "colorway": "pod",
+   "funnel": "tof",
+   "appliance": "night_guard",
+   "format_name": "story_question_typed_answers",
+   "benchmark": "rv_ref_t49_story_question_typed_answers",
+   "format_ref": true,
+   "angle": "A follower's question in a story: what makes this ultrasonic cleaner different from the other pods? Three typed answers",
+   "based_on": "Source winner: IMG_DEN62 'Top 7 Ultrasonic Cleaners for Dentures' (30d $2.2K, ROAS 4.49, best ROAS in the account, up from 4.04) + NEW this week TOFv1_ER2 DEN332 Hook 2 '#1 Dentures Cleaner (Clinical Grade At-Home)' ($514/1.92: 'We tested every popular ultrasonic denture cleaner so you don't have to... One model consistently outperformed every competitor') + lifetime DEN_IMG_COMPARISON_US_VS_THEM ($14.7K/1.89). Primary text: 'We spent 3 months testing 7 of the most popular ultrasonic dental cleaners... you shouldn't have to guess when it comes to something you put in your mouth every single day.' Core emotion kept: relief at not having to guess; new situation: A follower's question in a story: what makes this ultrasonic cleaner different from the other pods? Three typed answers. Layout reference: The Stack 'Pure Magnesium + Glycine for Relaxation, Recover' (inspiration pull 2026-12-01, sleep apnea snoring query, 9d, top 4.2%) (phone story screenshot: story header, a white question sticker ('What makes your X better than others?'), the product on the left, and three numbered answers typed in monospace on black bars down the right). Angle -> mechanism: A follower's question in a story: what makes this ultrasonic cleaner different from the other pods? Three typed answers; Hero mechanism: biofilm lives in the appliance's tiny scratches and pores that brushing, soaking and tablets can't reach (so it grows back, yellows and smells); 42,000 Hz ultrasonic in one 5-minute cycle reaches it. One dominant pain: not trusting another pod after the last one.",
+   "core_emotion": "relief at not having to guess",
+   "pain_point": "not trusting another pod after the last one",
+   "copy_slots": [
+    "sticker prompt line (3-5 words)",
+    "the question (under 12 words)",
+    "3 numbered answers (under 13 words each): the 90-day test of 7 pods, 42,000 Hz + 99.9% in one 5-minute cycle, tap water only / no tablets"
+   ],
+   "reference_blocks": [
+    "question sticker",
+    "3 typed answers"
+   ],
+   "risk": "moderate",
+   "bets": [
+    "format"
+   ],
+   "dr_brief": {
+    "who": "switcher",
+    "avatar": "adult 30-60 who grinds/clenches, rigid night guard 2-8 years, cleans with toothpaste, soap or a rinse; guard has turned yellow and cloudy",
+    "topic": "A follower's question in a story: what makes this ultrasonic cleaner different from the other pods? Three typed answers",
+    "point_of_contact": "'My old night guard looked gross yellow and cloudy' / 'It did not stop the guard from discoloring' (feedback §4)",
+    "problem_mechanism": "biofilm and bacteria settle in micro-scratches and porous acrylic/plastic; the surface looks rinsed but the film stays, turns yellow and smells",
+    "function_mechanism": "toothpaste and brushes scratch the hard acrylic and soap only rinses the surface; the film rebuilds every night and yellows",
+    "solution_mechanism": "42,000 Hz ultrasonic cavitation in plain tap water reaches the scratches and pores; one 5-minute cycle eliminates 99.9% of bacteria",
+    "conditions": "toothpaste, hand soap, a rinse, a cheaper pod",
+    "usp": "tap water only, no tablets or refills; 5 minutes; lab-tested #1 of 7 pods; dentist-recommended",
+    "anchoring": "a new night guard vs one cleaner",
+    "risk_reversal": "120-day money-back guarantee (about four months of nightly cycles)",
+    "gain_now": "no film, no morning taste; stops new yellow setting in",
+    "lose_later": "the film keeps growing in the pores and the appliance keeps yellowing"
+   },
+   "source_ad": "D",
+   "copy_notes": "No customer counts, no awards. Night-guard context (the Pod on a bathroom vanity with a yellowed night guard). No platform logo. Photo is in a bathroom; the Pod rests on the vanity (never held). The main on-image line must name bacteria, yellow/stain/film or what is left on the appliance; say 'ultrasonic cleaner' where it fits. Cycle is always 5 minutes. Situational, specific, curiosity-driven; no AI tropes ('you need to see this', 'here's the truth', 'let that sink in'). Keep every line inside its slot's word limit: the image holds little text.",
+   "rival": "Zima 'Double award-winner. 5* reviews.' / 'Trusted by 1M+ Customers' (no test shown) -> the 90-day lab test of 7 pods, 99.9% in 5 minutes, tap water only; no counts",
+   "headline": "Why is this ultrasonic cleaner better for yellow bacteria film?",
+   "on_image_text": [
+    "Question from a follower:",
+    "1. Ranked #1 of 7 pods in a 90-day lab test.",
+    "2. 42,000 Hz soundwaves eliminate 99.9% of bacteria in 5 minutes.",
+    "3. Cleans with plain tap water. No tablets or chemicals needed."
+   ],
+   "primary_text": "If you have already tried a cheap pod from Amazon, or soaked your night guard in blue tablet water for hours, you already know the frustration. The guard still smells sour by morning. The yellow stains keep creeping along the edges. And that cloudy white film never really goes away. You shouldn't have to guess when it comes to something you put in your mouth every single night. In a recent 90-day side-by-side lab test of 7 leading ultrasonic cleaners, 6 of the 7 pods failed to eliminate active bacterial biofilm overnight. Most vibration baths simply cannot produce enough power to clean porous dental acrylic. DentalPULSE ranked #1 overall. Here is why: 1. True 42,000 Hz Cavitation: It generates high-frequency soundwaves that implode microscopic bubbles against the guard, eliminating 99.9% of bacteria in one 5-minute cycle. 2. Reaches Subsurface Pores: Brushing only scuffs the plastic and creates micro-scratches where bacteria hide. Ultrasonic waves reach straight into those microscopic grooves, clearing the cloudy film that tablets leave behind. 3. Tap Water Only: You never have to buy expensive chemical tablets or refill powders. Just add warm tap water and press start. It stops your night guard from turning yellow, leaves it completely clear again, and removes that stubborn morning taste. Dentist-recommended and backed by a 120-day money-back guarantee. Try it on your bathroom counter for four full months. If it doesn't give you clinical-grade cleaning at home, you get every penny back. Tap below to claim 40% OFF during our site sale.",
+   "fb_headline": "Why 6 of 7 Ultrasonic Pods Failed",
+   "fb_description": "Tested #1 in 90-Day Lab Test",
+   "copy_angle": "A follower's question in a story: what makes this ultrasonic cleaner different from the other pods? Three typed answers",
+   "copy_why": "IMG_DEN62 'Top 7 Ultrasonic Cleaners' (best ROAS 4.49) + TOFv1_ER2 DEN332 Hook 2 '#1 Dentures Cleaner' + customer voice on cloudy guards",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_7eba5ae85dd942f785693e8c811c702d",
+   "prompt": "Recreate the layout of the SECOND attached image (layout, structure and type treatment only) as a DentalPULSE ad: a phone story screenshot, full-bleed raw vertical phone photo of a bathroom vanity: at the left the white DentalPULSE Pod resting on the counter with a yellowed night guard on a tissue beside it. Story chrome at the top: a thin progress bar, a plain grey avatar circle, small white text \"Your story\" and an X. Near the top a white rounded question sticker with a small dark strip \"Question from a follower:\" and under it in black Inter SemiBold \"Why is this ultrasonic cleaner better for yellow bacteria film?\". Down the right side three black rectangular bars with white monospace typed text: \"1. Ranked #1 of 7 pods in a 90-day lab test.\", \"2. 42,000 Hz soundwaves eliminate 99.9% of bacteria in 5 minutes.\", \"3. Cleans with plain tap water. No tablets or chemicals needed.\". No platform logo. The night guard is a real thick rigid horseshoe-shaped hard-acrylic tray, about 3 mm thick, bulkier than an aligner, no teeth, no pink gums, no wire; it is deep mustard-yellow, almost brown at the edges, with a thick milky film and chalky white spots. IMPORTANT: the ONLY words in the image are the quoted texts above, each rendered exactly once and spelled exactly, in clean Inter (Barlow Bold for prices and big numbers); handwriting only where stated; star ratings are plain gold stars; no other text, no logos except the DentalPULSE wordmark printed on the Pod, no competitor names or logos. Never copy any word, product or logo from the reference image. POD RULES: the DentalPULSE Pod (exact product from the first reference image) RESTS on a surface; NOBODY holds it, no hand touches it. It is a compact bathroom-counter device about 13 cm wide and 8.5 cm tall (lower than a soap dispenser, smaller than a tissue box), never a big machine. The Pod lid is closed (no aligner or tray inside or on the Pod; the lid is empty). Every photo is set in a real home BATHROOM (vanity by the sink, shelf, mirror, tiles); no kitchen, dining table, food, coffee, bedroom, office or outdoors. Any dental appliance is about HALF the Pod's width and sits beside it at the same distance from the camera (never in the foreground, never bigger than the Pod). Type is Inter at normal letter width, never condensed (not Bebas, Oswald or Impact). Keep every text element at least 7% from the canvas edges. Must look like a real photograph / real designed ad, not an AI render."
+  },
+  {
+   "id": "T49_15_ng_no_tablets_required_offer",
+   "group": "iteration",
+   "persona": "night_guard",
+   "lang": "en",
+   "colorway": "denture_gift_bundle",
+   "funnel": "offer",
+   "appliance": "night_guard",
+   "format_name": "no_subscription_was_now_list",
+   "benchmark": "rv_ref_t49_no_subscription_was_now_list",
+   "format_ref": true,
+   "angle": "No tablets required, ever: the flat 40% offer for night-guard wearers",
+   "based_on": "Source winner: 'Denture - HALF PRICE TODAY ONLY - Gift PDP' (30d $317, ROAS 4.40; headline '40% Off + Free Gifts'; text 'Clinical-grade cleaning for your Dentures, Guards, Retainers & more! Say goodbye to bacteria and bad smell') + lifetime 'Denture - 40% OFF' PDP ($12.1K, ROAS 3.27). Core emotion kept: smart-buy value (more in the box than expected); new situation: No tablets required, ever: the flat 40% offer for night-guard wearers. Layout reference: PRFCT Hydration 'BLACK FRIDAY: NOW AS LOW AS $31/BAG' (inspiration pull 2026-12-01, water flosser query, 18d, top 4.5%) (warm cream page with an orange splash: a black tag bar at the top ('SALE: NO SUBSCRIPTION REQUIRED'), a 'Was $X' line and a big orange price, a bullet list of six short facts, the product on the right, one small line at the bottom). Angle -> mechanism: No tablets required, ever: the flat 40% offer for night-guard wearers; Hero mechanism: biofilm lives in the appliance's tiny scratches and pores that brushing, soaking and tablets can't reach (so it grows back, yellows and smells); 42,000 Hz ultrasonic in one 5-minute cycle reaches it. One dominant pain: yellow bacteria film on the guard and a bundle that makes you rebuy tablets.",
+   "core_emotion": "smart-buy value (more in the box than expected)",
+   "pain_point": "yellow bacteria film on the guard and a bundle that makes you rebuy tablets",
+   "copy_slots": [
+    "black tag bar (under 7 words: no tablets / no refills required)",
+    "big offer '40% OFF' + 'Now $99.95'",
+    "5 bullet facts (2-6 words each, approved claims; one names the yellow film or bacteria)",
+    "bottom line (free dental case + free travel bag + free shipping + 120-day guarantee)"
+   ],
+   "reference_blocks": [
+    "tag bar",
+    "offer number",
+    "fact list",
+    "terms line"
+   ],
+   "risk": "conservative",
+   "bets": [],
+   "dr_brief": {
+    "who": "night guard",
+    "avatar": "adult 30-60 who grinds/clenches, rigid night guard 2-8 years, cleans with toothpaste, soap or a rinse; guard has turned yellow and cloudy",
+    "topic": "No tablets required, ever: the flat 40% offer for night-guard wearers",
+    "point_of_contact": "'My old night guard looked gross yellow and cloudy' / 'It did not stop the guard from discoloring' (feedback §4)",
+    "problem_mechanism": "biofilm and bacteria settle in micro-scratches and porous acrylic/plastic; the surface looks rinsed but the film stays, turns yellow and smells",
+    "function_mechanism": "toothpaste and brushes scratch the hard acrylic and soap only rinses the surface; the film rebuilds every night and yellows",
+    "solution_mechanism": "42,000 Hz ultrasonic cavitation in plain tap water reaches the scratches and pores; one 5-minute cycle eliminates 99.9% of bacteria",
+    "conditions": "toothpaste, hand soap, a rinse, a cheaper pod",
+    "usp": "tap water only, no tablets or refills; 5 minutes; lab-tested #1 of 7 pods; dentist-recommended",
+    "anchoring": "a new night guard vs one cleaner",
+    "risk_reversal": "120-day money-back guarantee (about four months of nightly cycles)",
+    "gain_now": "no film, no morning taste; stops new yellow setting in",
+    "lose_later": "the film keeps growing in the pores and the appliance keeps yellowing"
+   },
+   "source_ad": "E",
+   "copy_notes": "No strike-through price here (the Pod alone has no approved compare-at): '40% OFF' + '$99.95' only. Photo is in a bathroom; the Pod rests on the vanity (never held). The main on-image line must name bacteria, yellow/stain/film or what is left on the appliance; say 'ultrasonic cleaner' where it fits. Cycle is always 5 minutes. Situational, specific, curiosity-driven; no AI tropes ('you need to see this', 'here's the truth', 'let that sink in'). Keep every line inside its slot's word limit: the image holds little text.",
+   "rival": "Zima '90 FREE cleaning tablets' / 'paired with boosting tablets' in every Black Friday bundle -> tap water only, no tablets or refills ever, flat 40% + two gifts",
+   "offer": "40% OFF sitewide + FREE shipping + FREE dental case + FREE travel bag with your order + 120-day money-back guarantee; Pod $99.95",
+   "gif": {
+    "build": true,
+    "first_ms": 2400,
+    "frames": [
+     {
+      "edit": "Remove the bullet list of facts, keeping everything else identical.",
+      "ms": 900
+     },
+     {
+      "edit": "Remove the big offer number and price, keeping everything else identical.",
+      "ms": 900
+     }
+    ]
+   },
+   "headline": "40% OFF Ultrasonic Cleaner: Clears Yellow Bacteria Film",
+   "on_image_text": [
+    "No tablets or refills required ever",
+    "Now $99.95 (40% OFF)",
+    "Eliminates 99.9% of bacteria",
+    "Stops cloudy yellow film",
+    "One automatic 5-minute cycle",
+    "Plain tap water only",
+    "Dentist recommended",
+    "FREE case + travel bag + shipping + 120-day guarantee"
+   ],
+   "primary_text": "Stop wasting money on monthly cleaning tablet subscriptions that still leave your night guard cloudy, slimy, and yellowing at the edges. Efferdent and Polident tablets were designed for old-fashioned denture cups. They turn the water blue and add a mint smell, but they cannot penetrate the microscopic pores in your acrylic night guard where bacteria and biofilm breed. The DentalPULSE ultrasonic cleaner uses 42,000 Hz medical-grade soundwaves in plain tap water. In just one 5-minute cycle, it generates microscopic cavitation bubbles that lift out 99.9% of bacteria, stops yellow stains from taking hold, and leaves your night guard completely clear again. No tablets. No powders. No ongoing costs ever. For a limited time, get our complete Night Guard bundle at our biggest discount of the season: DentalPULSE Ultrasonic Cleaner (Now $99.95 | 40% OFF), FREE Dental Appliance Case ($19 Value), FREE Travel Storage Bag ($25 Value), FREE Tracked Shipping, and a 120-Day Money-Back Guarantee. Try it risk-free on your bathroom counter for four months. If your night guard isn't cleaner and clearer than the day you got it, return it for a 100% refund. Tap the link to lock in 40% OFF and claim your free gifts while stock lasts.",
+   "fb_headline": "40% OFF Ultrasonic Cleaner + Gifts",
+   "fb_description": "Now $99.95 + 2 Free Gifts",
+   "copy_angle": "No tablets required, ever: the flat 40% offer for night-guard wearers",
+   "copy_why": "'Denture - HALF PRICE TODAY ONLY - Gift PDP' ($317, ROAS 4.40) + lifetime 'Denture - 40% OFF' PDP ($12.1K, ROAS 3.27)",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_7eba5ae85dd942f785693e8c811c702d",
+   "prompt": "Recreate the layout of the SECOND attached image (layout, structure and type treatment only) as a DentalPULSE ad: a warm cream page. Top: a full-width black tag bar with white Inter Bold caps \"No tablets or refills required ever\". Under it a 2-line navy Inter Bold headline \"40% OFF Ultrasonic Cleaner: Clears Yellow Bacteria Film\". Under it a big #1188FF Barlow Bold line \"Now $99.95 (40% OFF)\". Left: five bullet lines in navy Inter SemiBold, each with a small blue dot: \"Eliminates 99.9% of bacteria\", \"Stops cloudy yellow film\", \"One automatic 5-minute cycle\", \"Plain tap water only\", \"Dentist recommended\". Right: a rounded real photo of a bathroom vanity with the white DentalPULSE Pod, the two gifts and a yellowed night guard on a small dish. Bottom: a navy rounded bar with small white Inter text \"FREE case + travel bag + shipping + 120-day guarantee\". Beside the Pod, clearly visible and easy to read: a black zip travel bag with a clear front window (about the Pod's size) and a smoky dark-grey denture case (about half the Pod's width); both never tiny. No warranty badge or card. The night guard is a real thick rigid horseshoe-shaped hard-acrylic tray, about 3 mm thick, bulkier than an aligner, no teeth, no pink gums, no wire; it is deep mustard-yellow, almost brown at the edges, with a thick milky film and chalky white spots. IMPORTANT: the ONLY words in the image are the quoted texts above, each rendered exactly once and spelled exactly, in clean Inter (Barlow Bold for prices and big numbers); handwriting only where stated; star ratings are plain gold stars; no other text, no logos except the DentalPULSE wordmark printed on the Pod, no competitor names or logos. Never copy any word, product or logo from the reference image. POD RULES: the DentalPULSE Pod (exact product from the first reference image) RESTS on a surface; NOBODY holds it, no hand touches it. It is a compact bathroom-counter device about 13 cm wide and 8.5 cm tall (lower than a soap dispenser, smaller than a tissue box), never a big machine. The Pod lid is closed (no aligner or tray inside or on the Pod; the lid is empty). Every photo is set in a real home BATHROOM (vanity by the sink, shelf, mirror, tiles); no kitchen, dining table, food, coffee, bedroom, office or outdoors. Any dental appliance is about HALF the Pod's width and sits beside it at the same distance from the camera (never in the foreground, never bigger than the Pod). Type is Inter at normal letter width, never condensed (not Bebas, Oswald or Impact). Keep every text element at least 7% from the canvas edges. Must look like a real photograph / real designed ad, not an AI render."
+  },
+  {
+   "id": "T49_16_ret_future_self",
+   "group": "iteration",
+   "persona": "retainer",
+   "lang": "en",
+   "colorway": "pod",
+   "funnel": "tof",
+   "appliance": "retainer_clear",
+   "format_name": "future_self_curves",
+   "benchmark": "rv_ref_t49_future_self_curves",
+   "format_ref": true,
+   "angle": "The retainer she'll still be wearing at 70: the scratches she brushes in today are where the film lives tomorrow",
+   "based_on": "Source winner: Seasonal: '12/3 D4_IfYouWearRetainers_YouNeedToHearThis - Jesse' (video, $184, ROAS 1.52 in this window; 2.17 in last week's window: small spend, flagged). Text: 'Thought I was doing everything right, brushing my retainer with toothpaste, but then I learned I was actually creating tiny scratches where bacteria could hide.' Core emotion kept: betrayal turning into relief (doing it 'right' was the problem); new situation: The retainer she'll still be wearing at 70: the scratches she brushes in today are where the film lives tomorrow. Layout reference: New Chapter 'Build it so you can keep it' (inspiration pull 2026-12-01, teeth whitening query, 12d, top 11.0%) (soft lilac page with white curved shapes: a large real photo of a grey-haired woman in a curved frame, one short white sentence bottom left ('Your 70-year-old self will thank you'), the product bottom right, a small brand mark). Angle -> mechanism: The retainer she'll still be wearing at 70: the scratches she brushes in today are where the film lives tomorrow; Hero mechanism: biofilm lives in the appliance's tiny scratches and pores that brushing, soaking and tablets can't reach (so it grows back, yellows and smells); 42,000 Hz ultrasonic in one 5-minute cycle reaches it. One dominant pain: toothpaste scratches that hold bacteria and turn a clear retainer milky.",
+   "core_emotion": "betrayal turning into relief (doing it 'right' was the problem)",
+   "pain_point": "toothpaste scratches that hold bacteria and turn a clear retainer milky",
+   "copy_slots": [
+    "headline (one sentence, under 10 words, future-self pattern, names the film or bacteria)",
+    "small line (under 8 words, optional)"
+   ],
+   "reference_blocks": [
+    "future-self sentence",
+    "product"
+   ],
+   "risk": "aggressive",
+   "bets": [
+    "format",
+    "concept"
+   ],
+   "dr_brief": {
+    "who": "retainer",
+    "avatar": "adult 50-70 (survey: most retainer buyers are 60+) wearing a retainer nightly for years, brushes it with toothpaste or soaks in tablets",
+    "topic": "The retainer she'll still be wearing at 70: the scratches she brushes in today are where the film lives tomorrow",
+    "point_of_contact": "'Retainer was dull and buildup inside crevice' / 'Stains won't come out; tablets made the retainer fragile' (feedback §4)",
+    "problem_mechanism": "biofilm and bacteria settle in micro-scratches and porous acrylic/plastic; the surface looks rinsed but the film stays, turns yellow and smells",
+    "function_mechanism": "toothpaste scratches the plastic and tablets can make it brittle; the film sits in the scratches and around the wire",
+    "solution_mechanism": "42,000 Hz ultrasonic cavitation in plain tap water reaches the scratches and pores; one 5-minute cycle eliminates 99.9% of bacteria",
+    "conditions": "toothpaste, tablets, a rinse",
+    "usp": "tap water only, no tablets or refills; 5 minutes; lab-tested #1 of 7 pods; dentist-recommended",
+    "anchoring": "a replacement retainer vs one cleaner",
+    "risk_reversal": "120-day money-back guarantee (about four months of nightly cycles)",
+    "gain_now": "clear again, not milky, odor-free",
+    "lose_later": "the film keeps growing in the pores and the appliance keeps yellowing"
+   },
+   "source_ad": "I",
+   "copy_notes": "Clear retainer: 'clear again', 'not milky', 'stops the film'. No set-in-yellow promise. Photo is in a bathroom; the Pod rests on the vanity (never held). The main on-image line must name bacteria, yellow/stain/film or what is left on the appliance; say 'ultrasonic cleaner' where it fits. Cycle is always 5 minutes. Situational, specific, curiosity-driven; no AI tropes ('you need to see this', 'here's the truth', 'let that sink in'). Keep every line inside its slot's word limit: the image holds little text.",
+   "headline": "Still wearing this at 70 without yellow bacteria film.",
+   "on_image_text": [
+    "Ultrasonic cleaner: clear in 5 minutes."
+   ],
+   "primary_text": "If you brush your clear retainer with a toothbrush and toothpaste every morning, you think you are doing everything right. Most of us were told to do that. Here is what your dentist probably forgot to mention: toothpaste contains abrasive scrubbing agents made for hard tooth enamel. On soft retainer plastic, that daily brushing creates thousands of microscopic scratches. Those tiny grooves become permanent hiding spots for bacteria and biofilm. Over time, bacteria multiply deep inside those scratches. Brushing cannot reach them. Tablets only bleach the surface while making the acrylic brittle. That is why retainers turn dull and milky, develop stubborn yellow stains, and start smelling stale no matter how hard you scrub. The DentalPULSE ultrasonic cleaner solves the problem without scratching your appliance. It uses 42,000 Hz ultrasonic soundwaves in plain tap water. In one 5-minute cycle, millions of microscopic cavitation bubbles reach inside every micro-scratch and crevice, eliminating 99.9% of bacteria. It stops the yellow film from taking hold, prevents that milky discoloration, and keeps your retainer completely clear again. No abrasive brushing. No brittle tablet soaking. Just tap water and 5 minutes on your bathroom vanity. A replacement retainer can cost $400 to $600 at the dental office. DentalPULSE protects the one you have for $99.95, backed by our 120-day money-back guarantee. Tap the link to get 40% OFF today.",
+   "fb_headline": "Stops Retainer Bacteria & Milky Film",
+   "fb_description": "5-Minute Ultrasonic Clean",
+   "copy_angle": "The retainer she'll still be wearing at 70: the scratches she brushes in today are where the film lives tomorrow",
+   "copy_why": "Seasonal winner 'IfYouWearRetainers_YouNeedToHearThis' (scratching acrylic with toothpaste) + customer voice ('Retainer was dull and buildup inside crevice')",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_7eba5ae85dd942f785693e8c811c702d",
+   "prompt": "Recreate the layout of the SECOND attached image (layout, structure and type treatment only) as a DentalPULSE ad: a soft lilac page with white flowing curved shapes like the reference. A large real photo in a curved frame: an ordinary grey-haired woman about 68 in a bright home bathroom, holding her clear retainer up to the window light between two fingers and looking at it; the retainer is visibly milky. Bottom left, white Inter SemiBold on the lilac: \"Still wearing this at 70 without yellow bacteria film.\" and under it smaller \"Ultrasonic cleaner: clear in 5 minutes.\". Bottom right: the white DentalPULSE Pod resting on a white bathroom shelf, untouched. The clear retainer: It has a strong amber-yellow tint, a thick milky film and chalky white spots (clearly dirty at first glance), thin vacuum-formed clear plastic tray shaped like a row of teeth. She holds only the retainer. IMPORTANT: the ONLY words in the image are the quoted texts above, each rendered exactly once and spelled exactly, in clean Inter (Barlow Bold for prices and big numbers); handwriting only where stated; star ratings are plain gold stars; no other text, no logos except the DentalPULSE wordmark printed on the Pod, no competitor names or logos. Never copy any word, product or logo from the reference image. POD RULES: the DentalPULSE Pod (exact product from the first reference image) RESTS on a surface; NOBODY holds it, no hand touches it. It is a compact bathroom-counter device about 13 cm wide and 8.5 cm tall (lower than a soap dispenser, smaller than a tissue box), never a big machine. The Pod lid is closed (no aligner or tray inside or on the Pod; the lid is empty). Every photo is set in a real home BATHROOM (vanity by the sink, shelf, mirror, tiles); no kitchen, dining table, food, coffee, bedroom, office or outdoors. Any dental appliance is about HALF the Pod's width and sits beside it at the same distance from the camera (never in the foreground, never bigger than the Pod). Type is Inter at normal letter width, never condensed (not Bebas, Oswald or Impact). Keep every text element at least 7% from the canvas edges. Must look like a real photograph / real designed ad, not an AI render."
+  },
+  {
+   "id": "T49_17_al_recommended_panel",
+   "group": "iteration",
+   "persona": "aligner",
+   "lang": "en",
+   "colorway": "pod",
+   "funnel": "tof",
+   "appliance": "aligner",
+   "format_name": "approved_box_feature_panel",
+   "benchmark": "rv_ref_t49_approved_box_feature_panel",
+   "format_ref": true,
+   "angle": "What 'clinical-grade at home' means for aligners: five checkable facts next to the tray with the white film",
+   "based_on": "Source winner: IMG_DEN62 'Top 7 Ultrasonic Cleaners for Dentures' (30d $2.2K, ROAS 4.49, best ROAS in the account, up from 4.04) + NEW this week TOFv1_ER2 DEN332 Hook 2 '#1 Dentures Cleaner (Clinical Grade At-Home)' ($514/1.92: 'We tested every popular ultrasonic denture cleaner so you don't have to... One model consistently outperformed every competitor') + lifetime DEN_IMG_COMPARISON_US_VS_THEM ($14.7K/1.89). Primary text: 'We spent 3 months testing 7 of the most popular ultrasonic dental cleaners... you shouldn't have to guess when it comes to something you put in your mouth every single day.' Core emotion kept: relief at not having to guess; new situation: What 'clinical-grade at home' means for aligners: five checkable facts next to the tray with the white film. Layout reference: Saatva 'Healthy spinal alignment in any sleep position. ' (inspiration pull 2026-12-01, sleep apnea snoring query, 14d, top 5.5%) (split tile: left a real room photo with the product and a white box top-left carrying 3 lines ('APPROVED BY THE ... ASSOCIATION / FOR ...'); right a dark panel with five thin-line icons each with a short feature line). Angle -> mechanism: What 'clinical-grade at home' means for aligners: five checkable facts next to the tray with the white film; Hero mechanism: biofilm lives in the appliance's tiny scratches and pores that brushing, soaking and tablets can't reach (so it grows back, yellows and smells); 42,000 Hz ultrasonic in one 5-minute cycle reaches it. One dominant pain: white film and smell on aligner trays.",
+   "core_emotion": "relief at not having to guess",
+   "pain_point": "white film and smell on aligner trays",
+   "copy_slots": [
+    "white box (3 short lines: 'Dentist-recommended' wording, what for)",
+    "5 feature lines (2-5 words each, approved claims only; one names the white film or bacteria)"
+   ],
+   "reference_blocks": [
+    "authority box",
+    "5 feature lines"
+   ],
+   "risk": "conservative",
+   "bets": [],
+   "dr_brief": {
+    "who": "aligner",
+    "avatar": "clear aligner wearer 30-65, trays in 22 hours a day, rinses and brushes them; white film and smell by day 3",
+    "topic": "What 'clinical-grade at home' means for aligners: five checkable facts next to the tray with the white film",
+    "point_of_contact": "'Always seeing something, like a film, left on my appliance even after brushing' / 'White film' (feedback §4)",
+    "problem_mechanism": "biofilm and bacteria settle in micro-scratches and porous acrylic/plastic; the surface looks rinsed but the film stays, turns yellow and smells",
+    "function_mechanism": "a brush can't reach the tooth-shaped pockets of a thin tray; the film rebuilds between trays",
+    "solution_mechanism": "42,000 Hz ultrasonic cavitation in plain tap water reaches the scratches and pores; one 5-minute cycle eliminates 99.9% of bacteria",
+    "conditions": "brushing, a rinse, cleaning crystals/tablets",
+    "usp": "tap water only, no tablets or refills; 5 minutes; lab-tested #1 of 7 pods; dentist-recommended",
+    "anchoring": "replacement trays vs one cleaner",
+    "risk_reversal": "120-day money-back guarantee (about four months of nightly cycles)",
+    "gain_now": "no white film, no smell, trays that look new",
+    "lose_later": "the film keeps growing in the pores and the appliance keeps yellowing"
+   },
+   "source_ad": "D",
+   "copy_notes": "NO named association, award, count or HSA/FSA. 'Dentist-recommended' / 'Recommended by dentists' / 'Clinicians' Choice' only. Photo is in a bathroom; the Pod rests on the vanity (never held). The main on-image line must name bacteria, yellow/stain/film or what is left on the appliance; say 'ultrasonic cleaner' where it fits. Cycle is always 5 minutes. Situational, specific, curiosity-driven; no AI tropes ('you need to see this', 'here's the truth', 'let that sink in'). Keep every line inside its slot's word limit: the image holds little text.",
+   "rival": "Zima 'Double award-winner. 5* reviews. OHF-Approved. FSA/HSA eligible.' -> 'Dentist-recommended' + five checkable facts (99.9%, 42,000 Hz, 5 minutes, tap water only, #1 of 7 in the 90-day test); no awards or counts",
+   "gif": {
+    "build": true,
+    "first_ms": 2400,
+    "frames": [
+     {
+      "edit": "Remove the five feature lines and icons from the dark panel, keeping the panel empty and everything else identical.",
+      "ms": 900
+     },
+     {
+      "edit": "Remove the white box at the top left, keeping everything else identical.",
+      "ms": 900
+     }
+    ]
+   },
+   "headline": "Dentist-Recommended Ultrasonic Cleaner: Clears Aligner White Film",
+   "on_image_text": [
+    "Eliminates 99.9% of bacteria",
+    "Clinical-grade clean at home",
+    "42,000 Hz ultrasonic waves",
+    "One 5-minute cycle",
+    "Plain tap water only"
+   ],
+   "primary_text": "By day three of a new aligner tray, the cloudy white film starts showing up. You brush it with a soft toothbrush. You soak it in rinse. It looks wet, but as soon as it dries, the milky haze and stale smell are still there. That film is trapped bacteria and plaque settling into the microscopic pores of the plastic. A toothbrush cannot reach inside those tiny crevices. Over time, that trapped buildup creates stubborn yellow stains and leaves your trays feeling gritty against your teeth. In a recent 90-day side-by-side lab test of seven leading ultrasonic cleaners, six out of seven left live bacteria on appliances overnight. DentalPULSE was rated #1. Here is what clinical-grade cleaning at home actually means: 42,000 Hz ultrasonic waves create millions of micro-bubbles that reach deep into every crevice a brush misses. In one 5-minute cycle, it eliminates 99.9% of bacteria using plain tap water. No special crystals. No tablets. No ongoing subscription. Your trays come out clear again, with no white film, no odor, and no yellow discoloration. Dentist-recommended and backed by our risk-free 120-day money-back guarantee. If your aligners do not feel fresh and look completely clear every morning, send it back for a full refund. Tap below to clear aligner film and keep your trays clean.",
+   "fb_headline": "Clears Aligner White Film & Bacteria",
+   "fb_description": "Eliminates 99.9% of bacteria",
+   "copy_angle": "What clinical-grade at home means for aligners: five checkable facts next to the white film",
+   "copy_why": "Transplanted from top ROAS winner IMG_DEN62 and DEN332 Hook 2, answering customer feedback on persistent white film and cloudy trays",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_7ae25680231141f08f6ba0216a77cab7",
+   "prompt": "Recreate the layout of the SECOND attached image (layout, structure and type treatment only) as a DentalPULSE ad: a split tile. LEFT 55%: a real photo of a bright home bathroom vanity with the white DentalPULSE Pod resting on it and, beside it on a small tray, a clear aligner with a white film; top-left over the photo a white rounded box with a centered 3-line navy Inter Bold text \"Dentist-Recommended Ultrasonic Cleaner: Clears Aligner White Film\". RIGHT 45%: a dark navy #0E283C panel with five rows, each a thin white line icon and a white Inter Regular line: \"Eliminates 99.9% of bacteria\", \"Clinical-grade clean at home\", \"42,000 Hz ultrasonic waves\", \"One 5-minute cycle\", \"Plain tap water only\". The aligner: It has a strong amber-yellow tint, a thick milky film and chalky white spots (clearly dirty at first glance), thin vacuum-formed clear plastic tray shaped like a row of teeth. with detailed tooth contours. IMPORTANT: the ONLY words in the image are the quoted texts above, each rendered exactly once and spelled exactly, in clean Inter (Barlow Bold for prices and big numbers); handwriting only where stated; star ratings are plain gold stars; no other text, no logos except the DentalPULSE wordmark printed on the Pod, no competitor names or logos. Never copy any word, product or logo from the reference image. POD RULES: the DentalPULSE Pod (exact product from the first reference image) RESTS on a surface; NOBODY holds it, no hand touches it. It is a compact bathroom-counter device about 13 cm wide and 8.5 cm tall (lower than a soap dispenser, smaller than a tissue box), never a big machine. The Pod lid is closed (no aligner or tray inside or on the Pod; the lid is empty). Every photo is set in a real home BATHROOM (vanity by the sink, shelf, mirror, tiles); no kitchen, dining table, food, coffee, bedroom, office or outdoors. Any dental appliance is about HALF the Pod's width and sits beside it at the same distance from the camera (never in the foreground, never bigger than the Pod). Type is Inter at normal letter width, never condensed (not Bebas, Oswald or Impact). Keep every text element at least 7% from the canvas edges. Must look like a real photograph / real designed ad, not an AI render."
+  },
+  {
+   "id": "T49_18_ret_two_halves",
+   "group": "iteration",
+   "persona": "retainer",
+   "lang": "en",
+   "colorway": "pod",
+   "funnel": "tof",
+   "appliance": "retainer_hawley",
+   "format_name": "zima_black_white_split",
+   "benchmark": "rv_ref_t49_zima_black_white_split",
+   "format_ref": true,
+   "angle": "The same Hawley retainer on both sides of the line: rinsed, and after one cycle",
+   "based_on": "Source winner: VID_DEN32 '6 of 7 pods leave live bacteria' (30d $12.6K, ROAS 2.03, 161 purchases) + DEN81 H3/H1 '6 of 7 pods can't remove bacteria' ($5.2K/1.91, $3.6K/2.70) + VID_DEN105 ($689/3.17). Primary text: 'A 90-day side-by-side lab test of seven leading ultrasonic dental cleaners... six out of seven machines left live bacterial biofilm active on appliances overnight... only system tested that completely cleared subsurface buildup.' Core emotion kept: shock + distrust (you thought it was clean); new situation: The same Hawley retainer on both sides of the line: rinsed, and after one cycle. Layout reference: Zima Dental 'Award-winning. Rated 5*. FSA/HSA eligible.' (rivals pull 2026-12-01, 0d, top 15.2%) (tile split vertically, black left half and white right half; a 2-line headline and a 2-line sub line centered across the split so the text changes colour at the seam (white on black, black on white); one product on each half; small brand mark at the bottom). Angle -> mechanism: The same Hawley retainer on both sides of the line: rinsed, and after one cycle; Hero mechanism: biofilm lives in the appliance's tiny scratches and pores that brushing, soaking and tablets can't reach (so it grows back, yellows and smells); 42,000 Hz ultrasonic in one 5-minute cycle reaches it. One dominant pain: buildup around the wire that rinsing leaves.",
+   "core_emotion": "shock + distrust (you thought it was clean)",
+   "pain_point": "buildup around the wire that rinsing leaves",
+   "copy_slots": [
+    "headline (2 lines of 2 words each, a contrast pair across the split, names film/bacteria vs clear)",
+    "sub line (2 lines, under 14 words)"
+   ],
+   "reference_blocks": [
+    "two-word contrast headline",
+    "sub line"
+   ],
+   "risk": "moderate",
+   "bets": [
+    "format"
+   ],
+   "dr_brief": {
+    "who": "retainer",
+    "avatar": "adult 50-70 (survey: most retainer buyers are 60+) wearing a retainer nightly for years, brushes it with toothpaste or soaks in tablets",
+    "topic": "The same Hawley retainer on both sides of the line: rinsed, and after one cycle",
+    "point_of_contact": "'Retainer was dull and buildup inside crevice' / 'Stains won't come out; tablets made the retainer fragile' (feedback §4)",
+    "problem_mechanism": "biofilm and bacteria settle in micro-scratches and porous acrylic/plastic; the surface looks rinsed but the film stays, turns yellow and smells",
+    "function_mechanism": "toothpaste scratches the plastic and tablets can make it brittle; the film sits in the scratches and around the wire",
+    "solution_mechanism": "42,000 Hz ultrasonic cavitation in plain tap water reaches the scratches and pores; one 5-minute cycle eliminates 99.9% of bacteria",
+    "conditions": "toothpaste, tablets, a rinse",
+    "usp": "tap water only, no tablets or refills; 5 minutes; lab-tested #1 of 7 pods; dentist-recommended",
+    "anchoring": "a replacement retainer vs one cleaner",
+    "risk_reversal": "120-day money-back guarantee (about four months of nightly cycles)",
+    "gain_now": "clear again, not milky, odor-free",
+    "lose_later": "the film keeps growing in the pores and the appliance keeps yellowing"
+   },
+   "source_ad": "A",
+   "copy_notes": "Hawley retainer (acrylic plate + wire). TOF: no price, no Black Friday. Photo is in a bathroom; the Pod rests on the vanity (never held). The main on-image line must name bacteria, yellow/stain/film or what is left on the appliance; say 'ultrasonic cleaner' where it fits. Cycle is always 5 minutes. Situational, specific, curiosity-driven; no AI tropes ('you need to see this', 'here's the truth', 'let that sink in'). Keep every line inside its slot's word limit: the image holds little text.",
+   "rival": "Zima 'Black Friday / White Teeth... Keep your dentist happy' split tile (two clean pods, no appliance, no proof) -> the same split with the filmy retainer on the dark half and the clean one beside the Pod on the white half",
+   "headline": "BACTERIA FILM / CLEAR AGAIN",
+   "on_image_text": [
+    "One 5-minute ultrasonic cleaner cycle.",
+    "Tap water only. No tablets."
+   ],
+   "primary_text": "If you run your tongue along your Hawley retainer and feel a rough layer, rinsing it in the sink is not doing the job. Most people brush their retainer with toothpaste or drop it into a cup with blue Polident tablets. Here is the problem: toothpaste creates micro-abrasions in the acrylic where bacteria hide, and daily tablet soaks can make the wire solder and plastic brittle over time. The milky buildup stays locked in the crevices around the wire. That trapped bacteria turns into cloudy film, yellow stains, and a stale morning taste you cannot scrub away. In a 90-day side-by-side lab test of seven leading ultrasonic dental cleaners, six out of seven left live bacteria active on appliances overnight. DentalPULSE was the only cleaner tested that cleared subsurface buildup completely. Place your retainer inside, add ordinary tap water, and run one 5-minute cycle. 42,000 Hz soundwaves generate microscopic cavitation bubbles that reach into every groove, seam, and wire fold. It eliminates 99.9% of bacteria and stops your retainer from turning yellow. No scrubbing. No soaking tablets. No chemicals. Your retainer comes out clear again, clean to the touch, and odor-free. Dentist-recommended and protected by a 120-day money-back guarantee. Try it nightly for four full months. If it does not keep your retainer completely clean, send it back for a 100% refund. Tap below to learn more about the DentalPULSE ultrasonic cleaner.",
+   "fb_headline": "Clears Retainer Bacteria & Film",
+   "fb_description": "Eliminates 99.9% of bacteria",
+   "copy_angle": "The same Hawley retainer on both sides of the split: rinsed vs after one 5-minute ultrasonic cycle",
+   "copy_why": "Transplanted from winning lab-test campaigns VID_DEN32 and DEN81, addressing customer complaints about dull acrylic and buildup around retainer wires",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_7ae25680231141f08f6ba0216a77cab7",
+   "prompt": "Recreate the layout of the SECOND attached image (layout, structure and type treatment only) as a DentalPULSE ad: a tile split vertically down the middle: the left half is black, the right half is white. LEFT (black): near the top, white Inter Bold caps \"BACTERIA FILM\"; below it a real photo of a Hawley retainer on a dark slate bathroom tile, covered in yellow-brown buildup and chalky white film in the crevices around the wire. RIGHT (white): near the top, black Inter Bold caps \"CLEAR AGAIN\"; under it two small navy Inter lines \"One 5-minute ultrasonic cleaner cycle.\" and \"Tap water only. No tablets.\"; below, a real photo of the white DentalPULSE Pod resting on a white bathroom vanity with the same Hawley retainer beside it, clean and glossy. The Hawley retainer is a pink acrylic palate plate with a thin stainless wire across the front and small wire clasps (no tooth row, not a tray). Both halves are bathroom surfaces. IMPORTANT: the ONLY words in the image are the quoted texts above, each rendered exactly once and spelled exactly, in clean Inter (Barlow Bold for prices and big numbers); handwriting only where stated; star ratings are plain gold stars; no other text, no logos except the DentalPULSE wordmark printed on the Pod, no competitor names or logos. Never copy any word, product or logo from the reference image. POD RULES: the DentalPULSE Pod (exact product from the first reference image) RESTS on a surface; NOBODY holds it, no hand touches it. It is a compact bathroom-counter device about 13 cm wide and 8.5 cm tall (lower than a soap dispenser, smaller than a tissue box), never a big machine. The Pod lid is closed (no aligner or tray inside or on the Pod; the lid is empty). Every photo is set in a real home BATHROOM (vanity by the sink, shelf, mirror, tiles); no kitchen, dining table, food, coffee, bedroom, office or outdoors. Any dental appliance is about HALF the Pod's width and sits beside it at the same distance from the camera (never in the foreground, never bigger than the Pod). Type is Inter at normal letter width, never condensed (not Bebas, Oswald or Impact). Keep every text element at least 7% from the canvas edges. Must look like a real photograph / real designed ad, not an AI render."
+  },
+  {
+   "id": "T49_19_ret_circle_forty",
+   "group": "iteration",
+   "persona": "retainer",
+   "lang": "en",
+   "colorway": "denture_gift_bundle",
+   "funnel": "offer",
+   "appliance": "retainer_clear",
+   "format_name": "only_sale_black_circle",
+   "benchmark": "rv_ref_t49_only_sale_black_circle",
+   "format_ref": true,
+   "angle": "A calm, plain offer for retainer wearers: flat 40%, two gifts, 120 days to decide",
+   "based_on": "Source winner: 'Denture - HALF PRICE TODAY ONLY - Gift PDP' (30d $317, ROAS 4.40; headline '40% Off + Free Gifts'; text 'Clinical-grade cleaning for your Dentures, Guards, Retainers & more! Say goodbye to bacteria and bad smell') + lifetime 'Denture - 40% OFF' PDP ($12.1K, ROAS 3.27). Core emotion kept: smart-buy value (more in the box than expected); new situation: A calm, plain offer for retainer wearers: flat 40%, two gifts, 120 days to decide. Layout reference: Versed Skincare '25% OFF EVERYTHING' (inspiration pull 2026-12-01, skin care wrinkles query, 12d, top 5.9%) (light grey studio tile: small spaced caps line at the top, a thin 2-3 word headline, a big solid black circle with white '25% OFF', products standing in a row along the bottom). Angle -> mechanism: A calm, plain offer for retainer wearers: flat 40%, two gifts, 120 days to decide; Hero mechanism: biofilm lives in the appliance's tiny scratches and pores that brushing, soaking and tablets can't reach (so it grows back, yellows and smells); 42,000 Hz ultrasonic in one 5-minute cycle reaches it. One dominant pain: a milky retainer film that won't rinse off.",
+   "core_emotion": "smart-buy value (more in the box than expected)",
+   "pain_point": "a milky retainer film that won't rinse off",
+   "copy_slots": [
+    "small caps kicker (2-4 words)",
+    "headline (3-5 words, names the milky film or bacteria)",
+    "circle text '40% OFF'",
+    "line under the circle (free case + free travel bag, 120-day guarantee, under 12 words)"
+   ],
+   "reference_blocks": [
+    "kicker",
+    "headline",
+    "offer circle",
+    "product row"
+   ],
+   "risk": "conservative",
+   "bets": [],
+   "dr_brief": {
+    "who": "retainer",
+    "avatar": "adult 50-70 (survey: most retainer buyers are 60+) wearing a retainer nightly for years, brushes it with toothpaste or soaks in tablets",
+    "topic": "A calm, plain offer for retainer wearers: flat 40%, two gifts, 120 days to decide",
+    "point_of_contact": "'Retainer was dull and buildup inside crevice' / 'Stains won't come out; tablets made the retainer fragile' (feedback §4)",
+    "problem_mechanism": "biofilm and bacteria settle in micro-scratches and porous acrylic/plastic; the surface looks rinsed but the film stays, turns yellow and smells",
+    "function_mechanism": "toothpaste scratches the plastic and tablets can make it brittle; the film sits in the scratches and around the wire",
+    "solution_mechanism": "42,000 Hz ultrasonic cavitation in plain tap water reaches the scratches and pores; one 5-minute cycle eliminates 99.9% of bacteria",
+    "conditions": "toothpaste, tablets, a rinse",
+    "usp": "tap water only, no tablets or refills; 5 minutes; lab-tested #1 of 7 pods; dentist-recommended",
+    "anchoring": "a replacement retainer vs one cleaner",
+    "risk_reversal": "120-day money-back guarantee (about four months of nightly cycles)",
+    "gain_now": "clear again, not milky, odor-free",
+    "lose_later": "the film keeps growing in the pores and the appliance keeps yellowing"
+   },
+   "source_ad": "E",
+   "copy_notes": "No 'only sale', no 'ends' or deadline wording (we have no confirmed end date). Photo is in a bathroom; the Pod rests on the vanity (never held). The main on-image line must name bacteria, yellow/stain/film or what is left on the appliance; say 'ultrasonic cleaner' where it fits. Cycle is always 5 minutes. Situational, specific, curiosity-driven; no AI tropes ('you need to see this', 'here's the truth', 'let that sink in'). Keep every line inside its slot's word limit: the image holds little text.",
+   "rival": "Zima 'Our ONLY sale of the year' / 'Sale ends tomorrow. Don't Miss Out.' -> flat 40% with no invented deadline + two free gifts + 120 days to try it",
+   "offer": "40% OFF sitewide + FREE shipping + FREE dental case + FREE travel bag with your order + 120-day money-back guarantee; Pod $99.95",
+   "headline": "Clears Milky Retainer Film",
+   "on_image_text": [
+    "ULTRASONIC CLEANER",
+    "40% OFF",
+    "Free case, free travel bag, 120-day guarantee."
+   ],
+   "primary_text": "A cloudy, milky film on your clear retainer is not just dried saliva. It is bacterial biofilm. Over months of nightly wear, bacteria lodge into the microscopic pores of the plastic. Brushing with toothpaste scratches the surface, while harsh chemical tablets can weaken the material. The film stays trapped, turns into dull yellow stains, and gives off an unpleasant smell. The DentalPULSE ultrasonic cleaner uses 42,000 Hz soundwaves to lift trapped buildup at a microscopic level. In one 5-minute cycle using plain tap water, it eliminates 99.9% of bacteria without chemicals, scrubbing, or expensive tablets. Your retainer comes out clear again, smooth, and fresh. Right now, get 40% OFF sitewide during our sale. Here is what comes in your box for $99.95: The DentalPULSE Ultrasonic Cleaner Pod, a FREE Portable Dental Case ($19 value), a FREE Travel Bag ($25 value), and FREE Shipping. Every order is protected by our risk-free 120-day money-back guarantee. Use it every night for four full months. If it does not keep your retainer free of yellow stains and bacteria, return it for a complete refund. Tap below to claim 40% off and your free gifts while inventory lasts.",
+   "fb_headline": "40% Off + Free Gifts ($99.95)",
+   "fb_description": "Free shipping & 120-day trial",
+   "copy_angle": "A calm, plain offer for retainer wearers: flat 40% off, two free gifts, and 120 days to decide",
+   "copy_why": "Transplanted from proven $12.1K PDP winner Denture 40% OFF and Versed deal architecture, addressing customer frustration with recurring tablet costs",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_7ae25680231141f08f6ba0216a77cab7",
+   "prompt": "Recreate the layout of the SECOND attached image (layout, structure and type treatment only) as a DentalPULSE ad: a calm light-grey real photo of a bathroom: pale grey tiled wall and a white vanity ledge along the bottom. Top center: a small spaced navy caps kicker \"ULTRASONIC CLEANER\"; under it a navy Inter SemiBold headline \"Clears Milky Retainer Film\"; under it a big solid navy circle with white Barlow Bold \"40% OFF\"; under the circle a small navy Inter line \"Free case, free travel bag, 120-day guarantee.\". Along the bottom on the ledge, in a row: the white DentalPULSE Pod, the two gifts, and, lying on a small white dish in front, a clear retainer that is OBVIOUSLY dirty: strongly amber-yellow, coated in a thick opaque milky-white film with chalky spots, dull, not shiny (half the Pod's width). Beside the Pod, clearly visible and easy to read: a black zip travel bag with a clear front window (about the Pod's size) and a smoky dark-grey denture case (about half the Pod's width); both never tiny. No warranty badge or card. The clear retainer: It has a strong amber-yellow tint, a thick milky film and chalky white spots (clearly dirty at first glance), thin vacuum-formed clear plastic tray shaped like a row of teeth. IMPORTANT: the ONLY words in the image are the quoted texts above, each rendered exactly once and spelled exactly, in clean Inter (Barlow Bold for prices and big numbers); handwriting only where stated; star ratings are plain gold stars; no other text, no logos except the DentalPULSE wordmark printed on the Pod, no competitor names or logos. Never copy any word, product or logo from the reference image. POD RULES: the DentalPULSE Pod (exact product from the first reference image) RESTS on a surface; NOBODY holds it, no hand touches it. It is a compact bathroom-counter device about 13 cm wide and 8.5 cm tall (lower than a soap dispenser, smaller than a tissue box), never a big machine. The Pod lid is closed (no aligner or tray inside or on the Pod; the lid is empty). Every photo is set in a real home BATHROOM (vanity by the sink, shelf, mirror, tiles); no kitchen, dining table, food, coffee, bedroom, office or outdoors. Any dental appliance is about HALF the Pod's width and sits beside it at the same distance from the camera (never in the foreground, never bigger than the Pod). Type is Inter at normal letter width, never condensed (not Bebas, Oswald or Impact). Keep every text element at least 7% from the canvas edges. Must look like a real photograph / real designed ad, not an AI render."
+  },
+  {
+   "id": "T49_20_al_notes_app_offer",
+   "group": "iteration",
+   "persona": "aligner",
+   "lang": "en",
+   "colorway": "denture_gift_bundle",
+   "funnel": "offer",
+   "appliance": "aligner",
+   "format_name": "notes_app_sale_grid",
+   "benchmark": "rv_ref_t49_notes_app_sale_grid",
+   "format_ref": true,
+   "angle": "The note she typed to herself: what's in the box at 40% off, and why the trays stop smelling",
+   "based_on": "Source winner: 'Denture - HALF PRICE TODAY ONLY - Gift PDP' (30d $317, ROAS 4.40; headline '40% Off + Free Gifts'; text 'Clinical-grade cleaning for your Dentures, Guards, Retainers & more! Say goodbye to bacteria and bad smell') + lifetime 'Denture - 40% OFF' PDP ($12.1K, ROAS 3.27). Core emotion kept: smart-buy value (more in the box than expected); new situation: The note she typed to herself: what's in the box at 40% off, and why the trays stop smelling. Layout reference: Petunia Pickle Bottom 'Save Up to 50% TODAY!!' (inspiration pull 2026-12-01, supplement for seniors query, 20d, top 1.5%) (iPhone Notes app screenshot: yellow 'Notes' back link and 'Done' at the top, a short typed note in a serif-like notes font, then small product photos pasted into the note in a loose grid). Angle -> mechanism: The note she typed to herself: what's in the box at 40% off, and why the trays stop smelling; Hero mechanism: biofilm lives in the appliance's tiny scratches and pores that brushing, soaking and tablets can't reach (so it grows back, yellows and smells); 42,000 Hz ultrasonic in one 5-minute cycle reaches it. One dominant pain: white film and smell on the trays by day three.",
+   "core_emotion": "smart-buy value (more in the box than expected)",
+   "pain_point": "white film and smell on the trays by day three",
+   "copy_slots": [
+    "note text (2-3 lines, under 22 words: the 40% off + free case + free travel bag, in her own typed words)",
+    "4 tiny captions under the pasted photos (1-3 words each)"
+   ],
+   "reference_blocks": [
+    "typed note",
+    "pasted photo grid with captions"
+   ],
+   "risk": "moderate",
+   "bets": [
+    "format"
+   ],
+   "dr_brief": {
+    "who": "aligner",
+    "avatar": "clear aligner wearer 30-65, trays in 22 hours a day, rinses and brushes them; white film and smell by day 3",
+    "topic": "The note she typed to herself: what's in the box at 40% off, and why the trays stop smelling",
+    "point_of_contact": "'Always seeing something, like a film, left on my appliance even after brushing' / 'White film' (feedback §4)",
+    "problem_mechanism": "biofilm and bacteria settle in micro-scratches and porous acrylic/plastic; the surface looks rinsed but the film stays, turns yellow and smells",
+    "function_mechanism": "a brush can't reach the tooth-shaped pockets of a thin tray; the film rebuilds between trays",
+    "solution_mechanism": "42,000 Hz ultrasonic cavitation in plain tap water reaches the scratches and pores; one 5-minute cycle eliminates 99.9% of bacteria",
+    "conditions": "brushing, a rinse, cleaning crystals/tablets",
+    "usp": "tap water only, no tablets or refills; 5 minutes; lab-tested #1 of 7 pods; dentist-recommended",
+    "anchoring": "replacement trays vs one cleaner",
+    "risk_reversal": "120-day money-back guarantee (about four months of nightly cycles)",
+    "gain_now": "no white film, no smell, trays that look new",
+    "lose_later": "the film keeps growing in the pores and the appliance keeps yellowing"
+   },
+   "source_ad": "E",
+   "copy_notes": "Native iOS Notes look. First person. One line names the white film or bacteria. Photo is in a bathroom; the Pod rests on the vanity (never held). The main on-image line must name bacteria, yellow/stain/film or what is left on the appliance; say 'ultrasonic cleaner' where it fits. Cycle is always 5 minutes. Situational, specific, curiosity-driven; no AI tropes ('you need to see this', 'here's the truth', 'let that sink in'). Keep every line inside its slot's word limit: the image holds little text.",
+   "offer": "40% OFF sitewide + FREE shipping + FREE dental case + FREE travel bag with your order + 120-day money-back guarantee; Pod $99.95",
+   "headline": "Got this ultrasonic cleaner at 40% off. Clears aligner bacteria and white film. Free case and bag included.",
+   "on_image_text": [
+    "DentalPULSE Pod",
+    "Free travel bag",
+    "Free dental case",
+    "No white film"
+   ],
+   "primary_text": "By the third morning with a new aligner set, you start noticing that cloudy white film. You brush them under the faucet and rinse them with mouthwash. But by mid-afternoon, they smell stale and feel slimy against your tongue. Here is why: clear aligners sit tight against your teeth for 22 hours a day. Bacteria and saliva proteins get trapped inside the microscopic pores of the thin plastic. A toothbrush cannot squeeze into those tiny tooth-shaped pockets, and aggressive scrubbing only scratches the surface. Over time, that trapped bacterial film causes permanent yellow stains. The DentalPULSE ultrasonic cleaner solves this in plain tap water. In one 5-minute cycle, 42,000 Hz ultrasonic waves generate millions of microscopic bubbles that penetrate every groove and pore. It eliminates 99.9% of bacteria and clears the white film before it turns into set-in yellow discoloration. In independent 90-day lab tests comparing seven leading cleaners, six out of seven left live bacteria on dental appliances. DentalPULSE was rated #1. Right now, take advantage of our 40% OFF sitewide sale. For $99.95, your bundle includes the DentalPULSE Ultrasonic Cleaner Pod, a FREE Portable Dental Case ($19 value), a FREE Travel Bag ($25 value), and FREE Shipping. Try it risk-free with our 120-day money-back guarantee. If your trays are not crystal clear and completely odor-free after four months of daily wear, return it for a full refund. Tap below to claim 40% off plus both free gifts.",
+   "fb_headline": "40% Off + Free Gifts: Aligner Pod",
+   "fb_description": "Free shipping & 120-day trial",
+   "copy_angle": "Personal notes-app checklist: what arrives in the 40% off bundle and why aligner trays stop smelling",
+   "copy_why": "Transplanted from high-ROAS PDP offer winners and customer feedback on persistent day-three aligner film",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_7ae25680231141f08f6ba0216a77cab7",
+   "prompt": "Recreate the layout of the SECOND attached image (layout, structure and type treatment only) as a DentalPULSE ad: an iPhone Notes app screenshot on a white background: at the top left a yellow back chevron with yellow text \"Notes\", at the top right yellow text \"Done\", small grey share icons between. Then a typed note in dark Notes-app text, left aligned, on four or five lines: \"Got this ultrasonic cleaner at 40% off. Clears aligner bacteria and white film. Free case and bag included.\". Under the note, four small real photos pasted in a 2 by 2 grid with a tiny grey caption under each: photo 1, the white DentalPULSE Pod resting on a bathroom vanity next to a clear aligner with a white film, caption \"DentalPULSE Pod\"; photo 2, a black zip travel bag with a clear front window on a bathroom shelf, caption \"Free travel bag\"; photo 3, a smoky dark-grey dental case on a bathroom counter, caption \"Free dental case\"; photo 4, a crystal-clear clean aligner on a white towel by the sink, caption \"No white film\". The filmy aligner in photo 1: It has a strong amber-yellow tint, a thick milky film and chalky white spots (clearly dirty at first glance), thin vacuum-formed clear plastic tray shaped like a row of teeth. IMPORTANT: the ONLY words in the image are the quoted texts above, each rendered exactly once and spelled exactly, in the native iOS Notes look; handwriting only where stated; star ratings are plain gold stars; no other text, no logos except the DentalPULSE wordmark printed on the Pod, no competitor names or logos. Never copy any word, product or logo from the reference image. POD RULES: the DentalPULSE Pod (exact product from the first reference image) RESTS on a surface; NOBODY holds it, no hand touches it. It is a compact bathroom-counter device about 13 cm wide and 8.5 cm tall (lower than a soap dispenser, smaller than a tissue box), never a big machine. The Pod lid is closed (no aligner or tray inside or on the Pod; the lid is empty). Every photo is set in a real home BATHROOM (vanity by the sink, shelf, mirror, tiles); no kitchen, dining table, food, coffee, bedroom, office or outdoors. Any dental appliance is about HALF the Pod's width and sits beside it at the same distance from the camera (never in the foreground, never bigger than the Pod). Type is Inter at normal letter width, never condensed (not Bebas, Oswald or Impact). Keep every text element at least 7% from the canvas edges. Must look like a real photograph / real designed ad, not an AI render."
+  }
+ ]
+}

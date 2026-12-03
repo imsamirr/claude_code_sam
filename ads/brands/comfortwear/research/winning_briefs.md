@@ -228,3 +228,49 @@ Sources: Creative Strategy Tracker (`collection://34b23caf-f444-8135-a7cf-000bf1
 13. "If you find yourself secretly kicking your shoes off under your desk just to make it to the final bell, you're not alone." (COM399)
 14. "Standing isn't slow running. No landing to cushion, no push off to spring, just your full weight parked on your arches on a floor." (COM399)
 15. "ATTENTION NURSES: / USE FSA BEFORE DEC 31" (COM455 static; FSA only, since HSA balances roll over)
+
+## 2026-12-01 (Tuesday run)
+
+Sources: Creative Strategy Tracker (`collection://34b23caf-f444-8135-a7cf-000bf1574806`), Ad Angle Databank (`collection://2ea9d8f4-2c38-4b5e-b41b-921787603735`), Email Marketing Calendar (`collection://38323caf-f444-8049-b93d-000b62fecfcf`), ComfortWear Creative Board (`collection://fc6096bb-6bca-4768-8e0d-b62435082e48`). Read-only pull on 2026-12-01. New tracker rows since 11-27: 10 rows created 11-30 (COM471–COM478; codes COM472 and COM473 are each used twice). I fetched COM472 (bigger women), COM474, COM475, COM476, COM478 and five email-calendar pages. Not fetched: COM477, COM473 song, the three Pixar pilot rows.
+
+**Winners / learnings:** no change. COM49 is still the only `🏆 Winner`; `Learnings` is empty on every row; no new account numbers. **Databank:** no change (167 rows, newest 2026-06-15, all "Not started", no Performance Notes).
+
+**What changed:** every new brief from 11-30 is tagged Offer = `Christmas Sale` (first use of that tag) and all five fetched carry the "copy: StefanBrain" editor callout. The offer line in all five is the same: **"60% off sitewide + free shipping", "holiday sale", 30-day money-back guarantee, HSA/FSA eligible**; COM475, 476 and 478 add an end date, **"through December 31st"**. None mentions free gifts, a dollar price or "last sale".
+
+### New briefs (11-30; Status blank unless noted, none launched)
+- **COM472 "If you're a bigger woman, this one's for you" (plus-size 250–300+ lbs, southern narrator, UGC + footage).** Wear test: 5 plus-size women vs Hoka Bondi, New Balance, Brooks, Skechers → "designed for lightweight runners" → hour 1 / hour 4 / hour 8 timeline → a month later "hadn't collapsed under their weight" → thumb/weighted-block press on the arch → testimonial ("Brenda") → offer.
+- **COM474 "Nurse checks 3 things on every nursing shoe" (nurse 35–55, break-room tabletop teardown, UGC).** Check 1 flip it over, toe shape; check 2 thumb-press the insole arch; check 3 grip on a wet tile. Hook 3 is the HSA/FSA version.
+- **COM476 "Nurses, try this plantar fasciitis test" (nurse in her 50s, UGC + footage, long form).** Thumb test → compensation chain (outside edge of the shoe → knees → hips → lower back) → failed fixes (cortisone "best six weeks all year", gel insoles, rigid orthotics, pills) → "None of that was your fault" → two things: arch that holds + rocker → cost add-up → offer.
+- **COM475 "5 women stair challenge without railings" (senior 60+, retro cartoon, AI).** Editor note: **no balance or fall-prevention claims**; outcomes are "how each woman felt". Beats: every one reached for the rail → thick-cushion shoes built for young runners → "your world gets smaller" → hour 1/4/8 test → five features, hands-free last.
+- **COM478 "Husband helps wife walk Barcelona" (travel, early-60s wife, Pixar-style AI song).** Proposal bookend: he knelt to propose, now kneels to tie her shoes → cobblestones, she sends him ahead → ER-nurse daughter explains the foam → no-tie pull tab, she stands up on her own → Park Güell, Sagrada Família → "He just dances with me."
+- Not fetched: COM477 AI baby nurses explain PF; COM473 "Why 1960s nurses never had foot pain" retro song; COM471/472/473 Pixar drama pilots (Europe, nurse, plus-size Disney; Samir, "Ready to Review", Offer still `Black Friday`, V-Editor Claude on the board, due 12-02).
+- Board movement: COM461 (COM404 gifting, overweight seniors) and COM400 (neuropathy static) are "Done"; COM455 HSA/FSA nurse static and COM459 are "In Review"; COM462 gifting nurse is "To Do"; COM441 went "In Progress" on 12-01.
+- **Pattern:** the thumb-press arch test is now the shared demo (COM472, 474, 475, 476). "Test with a timeline" (hour 1/4/8, then a month later) is replacing the survey open. Hands-free is framed as independence (COM478, COM475).
+
+### Offer calendar (Dec 1–8)
+- **Verified in Notion (email calendar titles; the pages are still blank):** 12-01 "Cyber Monday Extended"; 12-02 "Some free gifts left from Black Friday (Last chance to claim it)"; 12-03 "Plain Text I know you didn't buy"; 12-04 "Plain Text - Don't tell finance, but we forgot to change the prices"; 12-05 "Founder Note - Black Friday craziness, Christmas Sale Starting"; 12-06 "Christmas Sale - Restocked Bestsellers"; 12-07 "Buy 1, Get 1 FREE Compression Socks"; 12-08 "Free $25 Gift Card with All Orders Made The Next 3 Hours". Later: 12-09 "HSA/FSA", 12-15 shipping cut-off, 12-17→21 BOGO 50% off, 12-26→31 Year-End Clearance 60% off, 12-28 "HSA/FSA Campaign".
+- **Verified in the 11-30 briefs:** 60% off sitewide + free shipping, called "holiday sale", through Dec 31 (3 of 5 briefs); 30-day guarantee; HSA/FSA eligible on every end card.
+- **Inferred, not stated anywhere:** that 60% runs unbroken across the Black Friday → Christmas Sale switch on Dec 5/6; what the Christmas Sale discount and gift terms are (the email pages are blank; LF14 said 60% + 2 gifts with 2 pairs, the BF emails said spend $75/$100); whether Black Friday gifts end 12-02 as the email title suggests.
+- **Still open:** (1) free shipping is now stated flatly in all five new briefs, but COM468 marked it unconfirmed and nothing in Notion confirms it; (2) gift trigger (spend threshold vs 2 pairs vs all orders) is unresolved, and no new brief mentions gifts; (3) "last sale" still contradicts the 12-26 Year-End Clearance; (4) the December emails bring new mechanics (BOGO socks 12-07, $25 gift card 12-08) that no ad brief covers.
+- **HSA/FSA:** no dedicated new brief; it is an end-card line everywhere, plus COM474 hook 3. The emails are scheduled 12-09 and 12-28. No Notion page gives approved wording beyond "HSA/FSA eligible".
+
+### Claims flags in the new briefs (don't lift)
+- COM472: "all five finished pain-free", "HOUR 8: ZERO HEEL PAIN", "ARCH SUPPORT THAT NEVER CRUSHES", named competitors with scripted failures, fictional "Dr. Rachel", "they still feel like day one".
+- COM474: "certified slip-resistant", "locks onto wet floors… completely stable", "never crushes flat".
+- COM475: fictional "Dr. Sarah"; the stair/rail outcome sits close to a balance claim; "Thousands of women".
+- COM476: "podiatrists recommend the ComfortWear…", "keeping your plantar fascia relaxed", a scripted "30 years at the bedside" credential, "licensed… Dr. Sarah".
+- COM478: "zero heel strike pain" (visual note).
+
+### 12 sharpest hooks / lines (verbatim; none proven yet)
+1. "I check three things on every nursing shoe before a 12-hour shift now. Most fail the first one." (COM474)
+2. "Before you spend your HSA or FSA dollars on another pair of popular nursing shoes, do these three quick checks." (COM474)
+3. "If your work shoes fail even one of these, that's why your feet are killing you by hour eight." (COM474)
+4. "Take off your work shoe, reach inside, and press your thumb straight down into the arch. Does that foam smash flat as paper without pushing back?" (COM476)
+5. "The cortisone shot probably bought you your best six weeks all year, and then it wore off." (COM476)
+6. "None of that was your fault. Those fixes were built for soft cushion in the store" (COM476)
+7. "If you're a bigger woman, this one's for you. We test real shoes on heavy women, not runners" (COM472)
+8. "Most walking shoes are made for hundred-and-ten-pound joggers, not women our size." (COM472)
+9. "'These feel stable and supportive,' Brenda said, 'but so did my Hokas at first.'" (COM472)
+10. "We challenged five women over 60 to walk up the stairs without gripping the handrail." / "Your world gets smaller, one avoided staircase at a time." (COM475)
+11. "Forty years ago, Frank got down on one knee. Now he kneels each morning tying travel shoes on me." (COM478)
+12. "We saved for thirty years to walk the streets of Spain." / "No laces to tie, just pull the tab" (COM478)

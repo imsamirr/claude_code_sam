@@ -1,25 +1,46 @@
 # DentalPULSE ad account digest
 
-Built 2026-11-27 from our Meta ad account (Atria pulls in research/data). Currency CAD. Spend shows what scaled; ROAS is Meta-reported. Note: Comparison/listicle ads send traffic to an advertorial (LP_LISTICLE); ROAS is the account's reported figure.
+Built 2026-12-01 from our Meta ad account (Atria pulls in research/data). Currency CAD. Spend shows what scaled; ROAS is Meta-reported. Note: Comparison/listicle ads send traffic to an advertorial (LP_LISTICLE); ROAS is the account's reported figure.
 
-## Current winners, last 30 days (spend $300+, ROAS 1.8+) (9)
+## Current winners, last 30 days (spend $300+, ROAS 1.8+) (11)
 
 ### VID_DEN32_COMPARISON_IT_02_LP_LISTICLE_V2 - Copy
-VIDEO · prospecting · ACTIVE · spend 12,074 · ROAS 2.15 · purchases 164.0
+VIDEO · prospecting · ACTIVE · spend 12,573 · ROAS 2.03 · purchases 161.0
 
 **Headline:** 6 of 7 pods leave live bacteria
 
 **Primary text:** A 90-day side-by-side lab test of seven leading ultrasonic dental cleaners revealed that most units available online fall short on deep decontamination. While many brands look identical on the outside, subsequent microscopic testing showed that six out of seven machines left live bacterial biofilm active on appliances overnight. Most consumer pods fail because they lack the specific mechanical frequency required to penetrate porous acrylic or use weak UV-C wavelengths that do not fully sanitize. This engineered unit was the only system tested that completely cleared subsurface buildup without damaging the appliance material. Read the full comparison breakdown to see the raw lab findings before choosing a device.
 
+### IMG_DEN62_PROBSOL_ITERATION_02_LP_LISTICLE_V1_DUPLICATED
+IMAGE · prospecting · ACTIVE · spend 2,246 · ROAS 4.49 · purchases 65.0
+
+**Headline:** Top 7 Ultrasonic Cleaners for Dentures
+
+**Primary text:** We spent 3 months testing 7 of the most popular ultrasonic dental cleaners on the market.
+Not just reading Amazon reviews. Not just looking at specs.
+Actually using them. Every day. On real dentures, retainers, night guards, and aligners.
+We wanted to know: Which ones actually work? Which ones are overpriced junk? And which one is worth your money?
+Because let's be honest — you shouldn't have to guess when it comes to something you put in your mouth every single day.
+After 90+ days of real-world testing, we found a clear winner.
+One device outperformed the rest in cleaning power, ease of use, and durability.
+See the full results ⬇️
+
 ### _DEN_VID_DEN81_H3 REVISED_LP_LISTICLE_V1
-VIDEO · prospecting · ACTIVE · spend 5,730 · ROAS 1.88 · purchases 66.0
+VIDEO · prospecting · ACTIVE · spend 5,243 · ROAS 1.91 · purchases 61.0
+
+**Headline:** 6 of 7 pods can't remove bacteria
+
+**Primary text:** A 90-day side-by-side lab test of seven leading ultrasonic dental cleaners revealed that most units available online fall short on deep decontamination. While many brands look identical on the outside, subsequent microscopic testing showed that six out of seven machines left live bacterial biofilm active on appliances overnight. Most consumer pods fail because they lack the specific mechanical frequency required to penetrate porous acrylic or use weak UV-C wavelengths that do not fully sanitize. This engineered unit was the only system tested that completely cleared subsurface buildup without damaging the appliance material. Read the full comparison breakdown to see the raw lab findings before choosing a device.
+
+### _DEN_VID_DEN81_H1 REVISED_LP_LISTICLE_V1
+VIDEO · prospecting · ACTIVE · spend 3,634 · ROAS 2.7 · purchases 58.0
 
 **Headline:** 6 of 7 pods can't remove bacteria
 
 **Primary text:** A 90-day side-by-side lab test of seven leading ultrasonic dental cleaners revealed that most units available online fall short on deep decontamination. While many brands look identical on the outside, subsequent microscopic testing showed that six out of seven machines left live bacterial biofilm active on appliances overnight. Most consumer pods fail because they lack the specific mechanical frequency required to penetrate porous acrylic or use weak UV-C wavelengths that do not fully sanitize. This engineered unit was the only system tested that completely cleared subsurface buildup without damaging the appliance material. Read the full comparison breakdown to see the raw lab findings before choosing a device.
 
 ### IMG_DEN64_COMPARISON_IT_NATIVEAD_51_12_LP_LISTICLE_V1_DUPLICATED
-IMAGE · prospecting · ACTIVE · spend 3,763 · ROAS 2.05 · purchases 50.0
+IMAGE · prospecting · ACTIVE · spend 3,680 · ROAS 2.04 · purchases 48.0
 
 **Headline:** read this before you consider ultrasonic cleaners
 
@@ -44,35 +65,14 @@ Thirty-eight years running precision lathes. When you make parts to the thousand
 There is a big difference between clean and looks clean. Something
 
 ### VID_DEN24_COMPARISON_IT_02_LP_LISTICLE_V1_DUPLICATED
-VIDEO · prospecting · ACTIVE · spend 2,446 · ROAS 2.8 · purchases 43.0
+VIDEO · prospecting · ACTIVE · spend 2,365 · ROAS 2.54 · purchases 37.0
 
 **Headline:** You've Been Lied To
 
 **Primary text:** For decades, dental patients have been given outdated advice. We were told that a standard toothbrush and a chemical tablet were enough to keep dentures and oral appliances sanitized. Under a microscope, the science tells a completely different story. Traditional brushing creates micro-scratches that trap bacterial colonies, while tablets only mask the odor without clearing the porous buildup. New clinical research reveals that medical-grade ultrasonic cleaning at home is the only way to safely reach 99.9% of hidden pathogens. We tested the leading devices on the market to find out which ones actually protect your oral health. Read our official 90-day durability report to see the results.
 
-### IMG_DEN62_PROBSOL_ITERATION_02_LP_LISTICLE_V1_DUPLICATED
-IMAGE · prospecting · ACTIVE · spend 1,522 · ROAS 4.04 · purchases 41.0
-
-**Headline:** Top 7 Ultrasonic Cleaners for Dentures
-
-**Primary text:** We spent 3 months testing 7 of the most popular ultrasonic dental cleaners on the market.
-Not just reading Amazon reviews. Not just looking at specs.
-Actually using them. Every day. On real dentures, retainers, night guards, and aligners.
-We wanted to know: Which ones actually work? Which ones are overpriced junk? And which one is worth your money?
-Because let's be honest — you shouldn't have to guess when it comes to something you put in your mouth every single day.
-After 90+ days of real-world testing, we found a clear winner.
-One device outperformed the rest in cleaning power, ease of use, and durability.
-See the full results ⬇️
-
-### _DEN_VID_DEN81_H1 REVISED_LP_LISTICLE_V1
-VIDEO · prospecting · ACTIVE · spend 2,095 · ROAS 2.79 · purchases 34.0
-
-**Headline:** 6 of 7 pods can't remove bacteria
-
-**Primary text:** A 90-day side-by-side lab test of seven leading ultrasonic dental cleaners revealed that most units available online fall short on deep decontamination. While many brands look identical on the outside, subsequent microscopic testing showed that six out of seven machines left live bacterial biofilm active on appliances overnight. Most consumer pods fail because they lack the specific mechanical frequency required to penetrate porous acrylic or use weak UV-C wavelengths that do not fully sanitize. This engineered unit was the only system tested that completely cleared subsurface buildup without damaging the appliance material. Read the full comparison breakdown to see the raw lab findings before choosing a device.
-
 ### IMG_DEN64_COMPARISON_IT_NATIVEAD_51_3_LP_LISTICLE_V1 - Copy
-IMAGE · prospecting · ACTIVE · spend 1,716 · ROAS 2.43 · purchases 26.0
+IMAGE · prospecting · ACTIVE · spend 1,640 · ROAS 2.43 · purchases 25.0
 
 **Headline:** read this before you consider ultrasonic cleaners
 
@@ -97,14 +97,14 @@ Thirty-eight years running precision lathes. When you make parts to the thousand
 There is a big difference between clean and looks clean. Something
 
 ### VID_DEN105_COMPARISON_IT_02_LP_LISTICLE_V2 - Copy
-VIDEO · prospecting · ACTIVE · spend 476 · ROAS 3.08 · purchases 10.0
+VIDEO · prospecting · ACTIVE · spend 689 · ROAS 3.17 · purchases 15.0
 
 **Headline:** 6 of 7 pods leave live bacteria
 
 **Primary text:** A 90-day side-by-side lab test of seven leading ultrasonic dental cleaners revealed that most units available online fall short on deep decontamination. While many brands look identical on the outside, subsequent microscopic testing showed that six out of seven machines left live bacterial biofilm active on appliances overnight. Most consumer pods fail because they lack the specific mechanical frequency required to penetrate porous acrylic or use weak UV-C wavelengths that do not fully sanitize. This engineered unit was the only system tested that completely cleared subsurface buildup without damaging the appliance material. Read the full comparison breakdown to see the raw lab findings before choosing a device.
 
 ### Denture - HALF PRICE TODAY ONLY - Gift PDP
-IMAGE · prospecting · ACTIVE · spend 352 · ROAS 3.96 · purchases 9.0
+IMAGE · prospecting · ACTIVE · spend 317 · ROAS 4.4 · purchases 9.0
 
 **Headline:** 40% Off + Free Gifts
 
@@ -113,6 +113,40 @@ IMAGE · prospecting · ACTIVE · spend 352 · ROAS 3.96 · purchases 9.0
 Say goodbye to bacteria and bad smell coming from your dental appliance.
 
 Shop now: https://dentalpulsepro.com/products/dentalpulse-pod-pro-dentures
+
+### TOFv1_ER2 | DEN332_HOOK 2 V2
+VIDEO · prospecting · ACTIVE · spend 514 · ROAS 1.92 · purchases 6.0
+
+**Headline:** #1 Dentures Cleaner (Clinical Grade At-Home)
+
+**Primary text:** We tested every popular ultrasonic denture cleaner so you don't have to.
+
+🦷 Cleaning performance
+⚡ Ultrasonic power
+💧 Build quality
+⏱️ Daily usability
+💰 Overall value
+
+One model consistently outperformed every competitor.
+
+The DentalPulse Pod.
+
+And here's what customers say:
+
+"I was ready to buy the first cleaner I found on Amazon. This comparison saved me from wasting my money. I'm so glad I read it first." (⭐⭐⭐⭐⭐) Jennifer L. | Phoenix, AZ
+
+"I appreciated seeing an honest side-by-side comparison instead of another sales page. It made my decision really easy." ⭐⭐⭐⭐⭐ Ashley P. | Dallas, TX
+
+Read the full comparison before you buy.
+
+Tap 'Learn more' now.
+
+### VID_DEN32_COMPARISON_IT_02_LP_LISTICLE_V2 – Copy
+VIDEO · prospecting · ACTIVE · spend 302 · ROAS 2.02 · purchases 4.0
+
+**Headline:** 6 of 7 pods leave live bacteria
+
+**Primary text:** A 90-day side-by-side lab test of seven leading ultrasonic dental cleaners revealed that most units available online fall short on deep decontamination. While many brands look identical on the outside, subsequent microscopic testing showed that six out of seven machines left live bacterial biofilm active on appliances overnight. Most consumer pods fail because they lack the specific mechanical frequency required to penetrate porous acrylic or use weak UV-C wavelengths that do not fully sanitize. This engineered unit was the only system tested that completely cleared subsurface buildup without damaging the appliance material. Read the full comparison breakdown to see the raw lab findings before choosing a device.
 
 ## Rising: launched in the last 30 days and already winning (4)
 
@@ -934,6 +968,106 @@ VIDEO · ADSET_PAUSED · spend 86 · ROAS 0.0 · purchases 0.0
 **Headline:** Read more on how to clean your retainers In under 3 Minutes (no brushing..)
 
 **Primary text:** "Thought I was doing everything right, brushing my retainer with toothpaste, but then I learned I was actually creating tiny scratches where bacteria could hide. With DentalPULSE's ultrasonic cleaning, it's a whole new level of clean. It's not just about looking clear, it's about knowing my retainer is truly sanitized and bacteria-free every time it goes in my mouth. What a relief!" - Sarah M. ⭐⭐⭐⭐⭐
+
+(target week 2026-W49)
+### 11/15 Never brush your dentures again - Story - Advertorial 1
+IMAGE · ADSET_PAUSED · spend 460 · ROAS 3.0 · purchases 9.0
+
+**Headline:** Read This If You Wear Dentures....more
+
+**Primary text:** I debated for weeks whether to share this story.
+
+But if it can save even one person from going through what I did, it's worth the embarrassment.
+
+I've worn dentures for almost 8 years now. They changed my life, gave me back my confidence, my smile, my ability to enjoy meals with my family.
+
+I never thought they'd be the thing that nearly killed me.
+
+It started so innocently.
+
+A scratchy throat here and there. Some chest congestion that wouldn't quit. I'd wake up every morning feeling like I was getting over a cold that never actually arrived.
+I chalked it up to winter weather. Maybe my age catching up with me. I'm 72, these things happen, right?
+
+I doubled down on my health routine. Started taking elderberry and vitamin C. Bought a humidifier for the bedroom. Cut out dairy thinking maybe
+
+(target week 2026-W49)
+### 12/02 Denture Native 13 - Story - Advertorial 1
+IMAGE · ADSET_PAUSED · spend 334 · ROAS 1.38 · purchases 3.0
+
+**Headline:** Read This If You Wear Dentures....more
+
+**Primary text:** I debated for weeks whether to share this story.
+
+But if it can save even one person from going through what I did, it's worth the embarrassment.
+
+I've worn dentures for almost 8 years now. They changed my life, gave me back my confidence, my smile, my ability to enjoy meals with my family.
+
+I never thought they'd be the thing that nearly killed me.
+
+It started so innocently.
+
+A scratchy throat here and there. Some chest congestion that wouldn't quit. I'd wake up every morning feeling like I was getting over a cold that never actually arrived.
+I chalked it up to winter weather. Maybe my age catching up with me. I'm 72, these things happen, right?
+
+I doubled down on my health routine. Started taking elderberry and vitamin C. Bought a humidifier for the bedroom. Cut out dairy thinking maybe
+
+(target week 2026-W49)
+### 12/02 Denture Native 18 - Story_LP_ADVERTORIAL_V1
+IMAGE · PAUSED · spend 275 · ROAS 2.74 · purchases 5.0
+
+**Headline:** Read This If You Wear Dentures....more
+
+**Primary text:** I debated for weeks whether to share this story.
+
+But if it can save even one person from going through what I did, it's worth the embarrassment.
+
+I've worn dentures for almost 8 years now. They changed my life, gave me back my confidence, my smile, my ability to enjoy meals with my family.
+
+I never thought they'd be the thing that nearly killed me.
+
+It started so innocently.
+
+A scratchy throat here and there. Some chest congestion that wouldn't quit. I'd wake up every morning feeling like I was getting over a cold that never actually arrived.
+I chalked it up to winter weather. Maybe my age catching up with me. I'm 72, these things happen, right?
+
+I doubled down on my health routine. Started taking elderberry and vitamin C. Bought a humidifier for the bedroom. Cut out dairy thinking maybe
+
+(target week 2026-W49)
+### 12/3 - D5_StopBrushingYourRetainers_DentalPulse__Samir_H1V1 - PDP
+VIDEO · PAUSED · spend 172 · ROAS 0.81 · purchases 1.0
+
+**Headline:** Read more on how to clean your retainers In under 3 Minutes (no brushing..)
+
+**Primary text:** "Thought I was doing everything right, brushing my retainer with toothpaste, but then I learned I was actually creating tiny scratches where bacteria could hide. With DentalPULSE's ultrasonic cleaning, it's a whole new level of clean. It's not just about looking clear, it's about knowing my retainer is truly sanitized and bacteria-free every time it goes in my mouth. What a relief!" - Sarah M. ⭐⭐⭐⭐⭐
+
+(target week 2026-W49)
+### 12/08 Denture Native -  D15_TreatYourTeethBetter - Story - PDP
+VIDEO · PAUSED · spend 132 · ROAS 1.28 · purchases 1.0
+
+**Headline:** Made For Retainers, Aligners, Mouthguards
+
+**Primary text:** "Thought I was doing everything right, brushing my retainer with toothpaste, but then I learned I was actually creating tiny scratches where bacteria could hide. With DentalPULSE's ultrasonic cleaning, it's a whole new level of clean. It's not just about looking clear, it's about knowing my retainer is truly sanitized and bacteria-free every time it goes in my mouth. What a relief!" - Jesse M. ⭐⭐⭐⭐⭐
+
+(target week 2026-W49)
+### 12/08 Denture Native - Woman Dentures #6 - Story - Advertorial 1
+IMAGE · PAUSED · spend 131 · ROAS 2.34 · purchases 2.0
+
+**Headline:** Read This If You Wear Dentures....more
+
+**Primary text:** I debated for weeks whether to share this story.
+
+But if it can save even one person from going through what I did, it's worth the embarrassment.
+
+I've worn dentures for almost 8 years now. They changed my life, gave me back my confidence, my smile, my ability to enjoy meals with my family.
+
+I never thought they'd be the thing that nearly killed me.
+
+It started so innocently.
+
+A scratchy throat here and there. Some chest congestion that wouldn't quit. I'd wake up every morning feeling like I was getting over a cold that never actually arrived.
+I chalked it up to winter weather. Maybe my age catching up with me. I'm 72, these things happen, right?
+
+I doubled down on my health routine. Started taking elderberry and vitamin C. Bought a humidifier for the bedroom. Cut out dairy thinking maybe
 
 ## Statics that failed (paused at under $200 spend)
 
