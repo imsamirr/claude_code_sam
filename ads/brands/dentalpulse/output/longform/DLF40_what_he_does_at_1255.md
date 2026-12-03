@@ -1,5 +1,5 @@
 # DLF40: "What Desmond does at 12:55" (White Spots / Cavities, net-new)
-**Notion:** NOTION_URL_40
+**Notion:** https://app.notion.com/p/42b23caff44481efbb79d3085fe6e8cc
 **Type:** net-new (no DLF ad has proven spend yet). **Copy source:** StefanBrain (https://stefanbrain.com/chat/65e090c2-f9d9-49c8-bf12-d7d2b03b9e4b, session dentalpulse-longform-2026-12-03-s5). Copy pasted verbatim; `copy_source: stefanbrain`.
 **Persona:** Aligner wearer, woman ~40 · narrator=self
 **Angle → hero mechanism:** The tray is a lid: film in its micro-scratches sits on the enamel 22 hours a day; rinsing cleans the tray's surface only; 42,000 Hz + UV-C reaches the scratches.
@@ -10,8 +10,8 @@
 **Format (fatigue check):** Investigation story; device is launch-stage evidence only
 **DR tags:** Awareness: problem-aware · Lead: story/investigation · One belief: the tray holds the film on the enamel · Messenger: coworker · Proof: hygienist's check-up, brown water
 **Scorecard:** 17/20 (hook 2, awareness 2, one belief 2, mechanism 2, proof 2, objections 1, enemy/price inversion 2, payoff 2, offer/close 1, line craft 1). Graded by Claude after StefanBrain's revision. Sent back twice (prevention headline and lines, delivery time, no viewing window, gift wording).
-**Measured:** 12,202 characters · brand first named at 55%.
-**StefanBrain notes:** Angle: White spots and early enamel decay caused by aligners acting as a tight lid holding acid-producing bacterial biofilm against teeth up to 22 hours a day, which brushing and effervescent tablets fail to remove. Mechanism trace: Aligner plastic seals acid-producing bacterial biofilm directly against tooth enamel, which only true 42,000 Hz cavitation and UV-C light in tap water can blast out of micro-scratches. Core emotion: Envy and betrayal at doing everything right yet developing early cavities, turning into investigative curiosity and total relief after achieving spotless enamel. Reference structure modelled: The anomaly messenger device (studying the rule-breaking coworker whose trays are pristine), a paralegal ledger with a planted clue in entry one (tap water only, no chemicals), and the 'tray is a lid' mechanism family. Hook type: The anomaly / coworker who breaks the pattern. Open loop type: Procedural mystery (what the coworker does at 12:55 in the office kitchen to maintain diamond-clear trays and clean checkup reports). Lead type: Story lead with an investigation (paralegal workplace observation). Awareness level: Problem-aware (narrator knows she has white spots and cloudy trays, but lacks the true mechanism and solution). One-belief sentence: Because clear aligners act as a lid that seals bacteria against my enamel, I need a clinical-grade 42,000 Hz ultrasonic cleaner with UV-C to eliminate the biofilm at the root before early white spots become permanent cavities. Measured character count: 12202.
+**Measured:** 12,323 characters · brand first named at 55%.
+**StefanBrain notes:** Angle: White spots and early enamel decay caused by aligners acting as a tight lid holding acid-producing bacterial biofilm against teeth up to 22 hours a day, which brushing and effervescent tablets fail to remove. Mechanism trace: Aligner plastic seals acid-producing bacterial biofilm directly against tooth enamel, which only true 42,000 Hz cavitation and UV-C light in tap water can blast out of micro-scratches. Core emotion: Envy and betrayal at doing everything right yet developing early cavities, turning into investigative curiosity and total relief after achieving spotless enamel. Reference structure modelled: The anomaly messenger device (studying the rule-breaking coworker whose trays are pristine), a paralegal ledger with a planted clue in entry one (tap water only, no chemicals), and the 'tray is a lid' mechanism family. Hook type: The anomaly / coworker who breaks the pattern. Open loop type: Procedural mystery (what the coworker does at 12:55 in the office kitchen to maintain diamond-clear trays and clean checkup reports). Lead type: Story lead with an investigation (paralegal workplace observation). Awareness level: Problem-aware (narrator knows she has white spots and cloudy trays, but lacks the true mechanism and solution). One-belief sentence: Because clear aligners act as a lid that seals bacteria against my enamel, I need a clinical-grade 42,000 Hz ultrasonic cleaner with UV-C to eliminate the biofilm at the root before early white spots become permanent cavities. Measured character count: 12323.
 **Headline:** Why Aligner Trays Cause White Spots (And The Ultrasonic Cleaner My Coworker Keeps At His Desk)
 **CTA:** Learn More
 **Images:** `images/DLF40_A.jpg` (main), `_B`, `_C`, `_D` (A milky tray at the window; B office kitchen; C legal-pad notes; D Pod)
@@ -148,17 +148,19 @@ So, being a paralegal, I opened a clean yellow legal pad and started a ledger.
 
 Entry 1: Oct 14, 12:55 PM.
 
-Desmond walks into the office kitchen carrying a small black zipper pouch and a plain mug of cold tap water.
+Desmond walks into the office kitchen carrying a small black zipper pouch for his trays and a coffee mug full of cold tap water.
 
-Planted clue: no tablet tube, no blue water, no toothbrush, no chemical powders.
+First thing I noted: no tablet tube, no blue water, no toothbrush, no chemical powders.
 
-He took his trays out, rinsed them for two seconds, and zipped the black pouch shut.
+He walked over to a compact white device sitting on the counter next to the microwave.
+
+He unzipped the pouch, dropped his trays into the water, closed the lid, and pressed the button.
 
 He sat at the kitchen table eating his sandwich while a soft, quiet humming sound came from the counter.
 
 Five minutes later, a tiny chime clicked.
 
-Desmond opened the pouch, pulled out a small white device, lifted his trays out of clear water, and snapped them right into his mouth.
+Desmond walked over to the counter, lifted his trays out of clear water, and snapped them right into his mouth.
 
 They were sparkling.
 
@@ -186,7 +188,7 @@ I followed him into the kitchenette while he was pouring water from the cooler i
 
 He looked up and laughed.
 
-"My secret weapon," he said, holding up the sleek white unit.
+"My secret weapon," he said, gesturing to the sleek white unit on the counter.
 
 "I'm serious," I said. "I paid five thousand dollars for my aligners. My trays are turning cloudy, and my hygienist just found three chalky white spots on my front teeth. You drink four cups of black coffee a day and your trays look like diamonds. What is that machine?"
 

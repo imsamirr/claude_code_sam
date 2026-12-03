@@ -1,5 +1,5 @@
 # DLF32: "His knee got an MRI, my mouth got a shrug" (Denture Stomatitis, net-new)
-**Notion:** NOTION_URL_32
+**Notion:** https://app.notion.com/p/42b23caff44481af9519ff10e5928167
 **Type:** net-new (no DLF ad has proven spend yet). **Copy source:** StefanBrain (https://stefanbrain.com/chat/ef1f36ac-d69b-4113-a39e-987019c3611e, session dentalpulse-longform-2026-12-03-s1). Copy pasted verbatim; `copy_source: stefanbrain`.
 **Persona:** Denture wearer, woman 60+ · narrator=self
 **Angle → hero mechanism:** Candida lives in the porous acrylic and re-seeds the palate every morning; rinses, tablets and brushing never reach the pores, 42,000 Hz + UV-C does.

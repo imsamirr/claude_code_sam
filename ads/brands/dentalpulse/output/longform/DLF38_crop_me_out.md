@@ -1,5 +1,5 @@
 # DLF38: "Crop me out of the Christmas card" (Yellow, Cloudy Trays, net-new)
-**Notion:** NOTION_URL_38
+**Notion:** https://app.notion.com/p/42b23caff44481489e5fe86e85f50471
 **Type:** net-new (no DLF ad has proven spend yet). **Copy source:** StefanBrain (https://stefanbrain.com/chat/b6ed51dc-54c1-485f-8e74-d854685d8676, session dentalpulse-longform-2026-12-03-s4). Copy pasted verbatim; `copy_source: stefanbrain`.
 **Persona:** Aligner wearer, woman 30s · narrator=self
 **Angle → hero mechanism:** The yellow cast is plaque biofilm in the tray's micro-scratches (toothpaste makes them, soap and tablets clean the top) held on her teeth 22 hours a day; 42,000 Hz + UV-C reaches it.

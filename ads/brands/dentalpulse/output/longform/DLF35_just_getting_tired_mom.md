@@ -1,5 +1,5 @@
 # DLF35: "I told her she was just getting tired" (Smell, net-new)
-**Notion:** NOTION_URL_35
+**Notion:** https://app.notion.com/p/42b23caff44481b8a498e7a484d35ef6
 **Type:** net-new (no DLF ad has proven spend yet). **Copy source:** StefanBrain (https://stefanbrain.com/chat/c2a4d43d-4474-4b15-960e-7f8afbc40c0d, session dentalpulse-longform-2026-12-03-s3). Copy pasted verbatim; `copy_source: stefanbrain`.
 **Persona:** Denture caregiver (adult daughter) · narrator=witness
 **Angle → hero mechanism:** The odor is the biofilm in the acrylic's pores and scratches that tablets and brushing don't reach, so it's back within hours; 42,000 Hz + UV-C reaches it.

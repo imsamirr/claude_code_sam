@@ -1,5 +1,5 @@
 # DLF34: "Drag your thumbnail across the pink part" (White Film & Buildup, net-new)
-**Notion:** NOTION_URL_34
+**Notion:** https://app.notion.com/p/42b23caff444816da8c4ecfb398d6578
 **Type:** net-new (no DLF ad has proven spend yet). **Copy source:** StefanBrain (https://stefanbrain.com/chat/541d63d1-8aaa-48cd-bf96-e36d2091a431, session dentalpulse-longform-2026-12-03-s2). Copy pasted verbatim; `copy_source: stefanbrain`.
 **Persona:** Denture wearer, man 60+ · narrator=self
 **Angle → hero mechanism:** The white crust is hardened biofilm in the scratches; toothpaste brushing cuts more scratches and tablets bleach the top; 42,000 Hz + UV-C reaches into them.
@@ -9,9 +9,9 @@
 **What's new:** Clifford, 74, retired barber, Mobile AL; wife Odessa; lab tech Percy at the domino table; summer. Hook type: Prediction to the reader in line 1 (thumbnail self-test refrain). Reveal: In person with an expert friend (retired dental-lab tech).
 **Format (fatigue check):** Reader-does-the-test spine; proven 77–154 d elsewhere
 **DR tags:** Awareness: problem-aware · Lead: self-test/proclamation · One belief: brushing made the film a home · Messenger: retired lab tech · Proof: the thumbnail, brown water, 6 of 7
-**Scorecard:** 17/20 (hook 2, awareness 2, one belief 2, mechanism 2, proof 2, objections 1, enemy/price inversion 2, payoff 2, offer/close 1, line craft 1). Graded by Claude after StefanBrain's revision. Sent back (stain-fading line, headline, brand name in a hook, prices, contractions).
-**Measured:** 12,866 characters · brand first named at 60%.
-**StefanBrain notes:** Angle: Abrasive toothpaste and stiff brushes carve microscopic scratches into soft acrylic resin where bacterial biofilm mineralizes into hard white-yellow calculus that soaking tablets merely bleach. | Hero mechanism trace: Brushing soft acrylic with abrasive paste creates micro-grooves that trap mineralizing biofilm, while 42,000 Hz ultrasonic sound waves in plain tap water create micro-cavitation implosions that blast calculus and bacteria free, paired with medical-grade UV-C light to destroy 99.9% of bacteria without scratching the plate. | Core emotion: Visceral disgust at the hidden biofilm under the nail, followed by the restored pride of a lifelong craftsman. | Reference structure modelled: Nuflos prediction-to-the-reader opener combined with SelenePets recurring thumbnail self-test refrain across diagnosis, failed attempts, lab proof, and close. | Hook type: Prediction to the reader in line 1. | Open loop type: What disgusting substance scrapes off under the thumbnail and why eleven years of diligent brushing actually worsened the crust. | Lead type: Self-test / proclamation. | Awareness level: Problem-aware. | One-belief sentence: Scrubbing a denture with abrasive toothpaste and soaking it in tablets only damages the acrylic and bleaches the surface, while true 42,000 Hz ultrasonic cavitation in plain water dislodges hardened crust without cutting scratches. | Measured character count: 12866.
+**Scorecard:** 17/20 (hook 2, awareness 2, one belief 2, mechanism 2, proof 2, objections 1, enemy/price inversion 2, payoff 2, offer/close 1, line craft 1). Graded by Claude after StefanBrain's revision. Sent back three times (stain-fading line, headline, brand name in a hook, prices, contractions, no viewing window, guarantee wording).
+**Measured:** 12,810 characters · brand first named at 60%.
+**StefanBrain notes:** Angle: Abrasive toothpaste and stiff brushes carve microscopic scratches into soft acrylic resin where bacterial biofilm mineralizes into hard white-yellow calculus that soaking tablets merely bleach. | Hero mechanism trace: Brushing soft acrylic with abrasive paste creates micro-grooves that trap mineralizing biofilm, while 42,000 Hz ultrasonic sound waves in plain tap water create micro-cavitation implosions that blast calculus and bacteria free, paired with medical-grade UV-C light to destroy 99.9% of bacteria without scratching the plate. | Core emotion: Visceral disgust at the hidden biofilm under the nail, followed by the restored pride of a lifelong craftsman. | Reference structure modelled: Nuflos prediction-to-the-reader opener combined with SelenePets recurring thumbnail self-test refrain across diagnosis, failed attempts, lab proof, and close. | Hook type: Prediction to the reader in line 1. | Open loop type: What disgusting substance scrapes off under the thumbnail and why eleven years of diligent brushing actually worsened the crust. | Lead type: Self-test / proclamation. | Awareness level: Problem-aware. | One-belief sentence: Scrubbing a denture with abrasive toothpaste and soaking it in tablets only damages the acrylic and bleaches the surface, while true 42,000 Hz ultrasonic cavitation in plain water dislodges hardened crust without cutting scratches. | Measured character count: 12810.
 **Headline:** The 5-Minute Ultrasonic Cleaner That Passes The Denture Thumbnail Test
 **CTA:** Learn More
 **Images:** `images/DLF34_A.jpg` (main), `_B`, `_C`, `_D` (A thumbnail scraping film; B worn brush + scuffed denture; C barber's disinfectant jar; D Pod)
@@ -336,11 +336,9 @@ And your purchase is backed by an unconditional 120-day money-back guarantee.
 
 Try it risk-free for 120 days. If you don't see the difference, send it back for your money back.
 
-No hassle, no questions asked.
-
 Tap below to claim your DentalPULSE Pod with the free travel bag and dental case before you scratch your denture another day.
 
-P.S. Take your denture out right now and do the thumbnail test. Drag your nail hard across the pink acrylic plate right along the gum line. If a waxy white-yellow curl scrapes up under your nail, your brushing routine is failing you. The DentalPULSE Pod clears that buildup on cycle one, or you get every cent back within 120 days.
+P.S. Take your denture out right now and do the thumbnail test. Drag your nail hard across the pink acrylic plate right along the gum line. If a waxy white-yellow curl scrapes up under your nail, your brushing routine is failing you. Try the DentalPULSE Pod risk-free for 120 days and test your plate again.
 
 P.P.S. If your wife, husband, or a friend has been complaining about cloudy buildup or yellow film on their denture or night guard, pick up a second unit for them while the free travel bag and dental case are included. Giving someone their clean smile back is worth ten times ninety-nine dollars.
 

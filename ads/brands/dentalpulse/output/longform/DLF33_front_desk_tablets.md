@@ -1,17 +1,17 @@
 # DLF33: "26 years handing out the tablets" (Tablets Fail, net-new)
-**Notion:** NOTION_URL_33
+**Notion:** https://app.notion.com/p/42b23caff44481f9972ecdc127faeb3d
 **Type:** net-new (no DLF ad has proven spend yet). **Copy source:** StefanBrain (https://stefanbrain.com/chat/541d63d1-8aaa-48cd-bf96-e36d2091a431, session dentalpulse-longform-2026-12-03-s2). Copy pasted verbatim; `copy_source: stefanbrain`.
 **Persona:** Denture wearer 60+, tablet user (insider narrator) · narrator=self
 **Angle → hero mechanism:** Tablets clean the surface; the film in the pores and scratches is back by lunchtime, which is why people escalate; the lab used an ultrasonic tank, and 42,000 Hz + UV-C is that at home.
 **References (structure modelled):** SmoothSpine industry-defiance long-runner (232–254 d) + the dose-ladder structure (North Ridge, 23k) + Family 1 tablet lines
 **Core emotion:** Indignation, a little guilt · **Dominant pain point:** The slimy film that's back by lunchtime
 **What's kept from the winners:** tablets and brushing clean only the surface; biofilm in the pores and scratches; the $30 pod that dies; "6 of 7 pods leave live bacteria" (90-day lab test of 7 pods, DentalPULSE #1); 42,000 Hz + medical-grade UV-C in one 5-minute cycle; tap water only; the brown first-cycle water; price inversion (years of tablets / a new appliance vs $99.95).
-**What's new:** Maureen, 63, 26 years at a denture clinic's front desk, Fort Wayne IN; lab tech Hollis; autumn. Hook type: Industry defiance from an insider. Reveal: In person with an expert friend (the clinic's lab technician).
+**What's new:** Maureen, 63, 26 years at a denture clinic's front desk, South Bend IN (StefanBrain moved her from Fort Wayne); lab tech Hollis; autumn. Hook type: Industry defiance from an insider. Reveal: In person with an expert friend (the clinic's lab technician).
 **Format (fatigue check):** Insider defiance; proven 254 d in another niche, no dental version
 **DR tags:** Awareness: solution-aware · Lead: secret/insider · One belief: tablets only wash the top · Messenger: lab technician · Proof: the lab's ultrasonic tank, 6 of 7 lab test, brown water
-**Scorecard:** 17/20 (hook 2, awareness 2, one belief 2, mechanism 2, proof 2, objections 1, enemy/price inversion 2, payoff 1, offer/close 1, line craft 2). Graded by Claude after StefanBrain's revision. Sent back (reused name, stain-fading line, prices, contractions).
-**Measured:** 12,853 characters · brand first named at 62%.
-**StefanBrain notes:** Angle: Cleaning tablets only clean the surface while bacterial biofilm lives trapped inside microscopic acrylic pores, creating an escalating dose ladder and a slick film by lunchtime. | Hero mechanism trace: Tablets and brushes cannot enter the microscopic pores of cured acrylic, whereas 42,000 Hz ultrasonic cavitation and medical-grade UV-C light implode inside every pore in 5 minutes using plain tap water to eliminate 99.9% of bacteria and stop biofilm regrowth. | Core emotion: Indignation at the recurring chemical tablet industry, with personal guilt for handing out sample boxes to trusting patients. | Reference structure modelled: SmoothSpine industry-defiance insider opener and rock bottom, combined with the dose-ladder escalation framework and Family 1 recurring-cost price inversion. | Hook type: Industry defiance from an insider. | Open loop type: The secret cleaning method the clinic's back lab actually used on dentures instead of tablets, and why patients were never told. | Lead type: Secret / insider. | Awareness level: Solution-aware (tablets). | One-belief sentence: Denture tablets are an endless recurring cost that only masks the surface, while clinical ultrasonic cavitation with plain tap water is the only way to remove the deep bacterial film that causes midday slime. | Measured character count: 12828.
+**Scorecard:** 17/20 (hook 2, awareness 2, one belief 2, mechanism 2, proof 2, objections 1, enemy/price inversion 2, payoff 1, offer/close 1, line craft 2). Graded by Claude after StefanBrain's revision. Sent back three times (reused name, stain-fading line, prices, contractions, no viewing window, guarantee wording).
+**Measured:** 12,790 characters · brand first named at 62%.
+**StefanBrain notes:** Angle: Cleaning tablets only clean the surface while bacterial biofilm lives trapped inside microscopic acrylic pores, creating an escalating dose ladder and a slick film by lunchtime. | Hero mechanism trace: Tablets and brushes cannot enter the microscopic pores of cured acrylic, whereas 42,000 Hz ultrasonic cavitation and medical-grade UV-C light implode inside every pore in 5 minutes using plain tap water to eliminate 99.9% of bacteria and stop biofilm regrowth. | Core emotion: Indignation at the recurring chemical tablet industry, with personal guilt for handing out sample boxes to trusting patients. | Reference structure modelled: SmoothSpine industry-defiance insider opener and rock bottom, combined with the dose-ladder escalation framework and Family 1 recurring-cost price inversion. | Hook type: Industry defiance from an insider. | Open loop type: The secret cleaning method the clinic's back lab actually used on dentures instead of tablets, and why patients were never told. | Lead type: Secret / insider. | Awareness level: Solution-aware (tablets). | One-belief sentence: Denture tablets are an endless recurring cost that only masks the surface, while clinical ultrasonic cavitation with plain tap water is the only way to remove the deep bacterial film that causes midday slime. | Measured character count: 12790.
 **Headline:** The 5-Minute Ultrasonic Cleaner That Ends Midday Denture Slime
 **CTA:** Learn More
 **Images:** `images/DLF33_A.jpg` (main), `_B`, `_C`, `_D` (A slimy denture at midday; B drawer of sample boxes; C three tablets + bleach; D Pod)
@@ -166,7 +166,7 @@ I looked at him. "What do you mean inside the plastic?"
 
 He picked up a pink acrylic denture plate from his bench.
 
-"Look at this," he said. "People think denture acrylic is smooth like a glass window. It isn't. Under a microscope, cured acrylic is full of millions of microscopic pores and tiny scratches."
+"People think denture acrylic is smooth like a glass window. It isn't. Under a microscope, cured acrylic is full of millions of microscopic pores and tiny scratches."
 
 He tapped the plate with his fingernail.
 
@@ -348,11 +348,9 @@ You're protected by an unconditional 120-day money-back guarantee.
 
 Try it risk-free for 120 days. If you don't see the difference, send it back for your money back.
 
-No questions asked.
-
 Tap below to claim your DentalPULSE Pod with the free travel bag and dental case before you spend another dollar on tablets.
 
-P.S. Don't take my word for it before you try the lunchtime test. Tomorrow at twelve-thirty, run your tongue across the palate of your plate. If you feel that slick, greasy layer, your tablets are only cleaning the surface. The DentalPULSE Pod ends that slimy feeling on day one, or you get every penny back within 120 days.
+P.S. Don't take my word for it before you try the lunchtime test. Tomorrow at twelve-thirty, run your tongue across the palate of your plate. If you feel that slick, greasy layer, your tablets are only cleaning the surface. Try the DentalPULSE Pod risk-free for 120 days and see the difference for yourself.
 
 P.P.S. If your spouse or an aging parent wears a denture or a night guard, grab a second unit for them while the free travel bag and dental case are included. Watching someone you love stop worrying about dirty teeth and foul midday taste is worth ten times ninety-nine dollars.
 

@@ -1,5 +1,5 @@
 # DLF37: "I printed the return label first" (Yellow Crust (switcher), net-new)
-**Notion:** NOTION_URL_37
+**Notion:** https://app.notion.com/p/42b23caff444813b8893f67407e197bf
 **Type:** net-new (no DLF ad has proven spend yet). **Copy source:** StefanBrain (https://stefanbrain.com/chat/b6ed51dc-54c1-485f-8e74-d854685d8676, session dentalpulse-longform-2026-12-03-s4). Copy pasted verbatim; `copy_source: stefanbrain`.
 **Persona:** Switcher, night guard wearer, man · narrator=self
 **Angle → hero mechanism:** The yellow crust is film in the guard's pores; the bundled mini-cleaner buzzes and leaves it; 42,000 Hz + UV-C in one cycle lifts it (side-by-side water test).

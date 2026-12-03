@@ -1,5 +1,5 @@
 # DLF39: "The dog walked past a croissant for it" (Smell, net-new)
-**Notion:** NOTION_URL_39
+**Notion:** https://app.notion.com/p/42b23caff44481d4851fdde8e1436b1a
 **Type:** net-new (no DLF ad has proven spend yet). **Copy source:** StefanBrain (https://stefanbrain.com/chat/65e090c2-f9d9-49c8-bf12-d7d2b03b9e4b, session dentalpulse-longform-2026-12-03-s5). Copy pasted verbatim; `copy_source: stefanbrain`.
 **Persona:** Adult retainer wearer, woman late 20s · narrator=self
 **Angle → hero mechanism:** The retainer smells like mouth because of the biofilm in its pores that rinsing and tablets don't reach, and that's what the dog wants; 42,000 Hz + UV-C reaches it.

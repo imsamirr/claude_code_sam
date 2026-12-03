@@ -1,5 +1,5 @@
 # DLF36: "Strep three times in six weeks" (Recurring Strep Throat, net-new)
-**Notion:** NOTION_URL_36
+**Notion:** https://app.notion.com/p/42b23caff44481cb8f47e3804e40a523
 **Type:** net-new (no DLF ad has proven spend yet). **Copy source:** StefanBrain (https://stefanbrain.com/chat/c2a4d43d-4474-4b15-960e-7f8afbc40c0d, session dentalpulse-longform-2026-12-03-s3). Copy pasted verbatim; `copy_source: stefanbrain`.
 **Persona:** Night guard wearer, woman 30s · narrator=self
 **Angle → hero mechanism:** The film in the guard's pores survives a rinse, a tablet and a weak ultrasonic bath in a wet closed case, and goes back in every night; 42,000 Hz + UV-C reaches it.
@@ -10,8 +10,8 @@
 **Format (fatigue check):** Verified forum-post open; long-run proof, unused in dental
 **DR tags:** Awareness: problem-aware · Lead: problem-solution · One belief: the one thing she never replaced was the guard · Messenger: ENT-nurse friend · Proof: three tests, 6 of 7 lab test, brown water
 **Scorecard:** 17/20 (hook 2, awareness 2, one belief 2, mechanism 2, proof 2, objections 1, enemy/price inversion 2, payoff 1, offer/close 1, line craft 2). Graded by Claude after StefanBrain's revision. Sent back twice (headline, 'independent' test wording, yellowing promise, contractions).
-**Measured:** 12,670 characters · brand first named at 59%.
-**StefanBrain notes:** Angle: Recurrent throat infections caused by night guard biofilm incubating in a closed damp case. How it traces to hero mechanism: A night guard stored wet in a dark case becomes an incubator where Streptococcus bacteria multiply in porous acrylic micro-fissures, surviving basic tablets and weak vibration until true 42,000 Hz cavitation and UV-C light destroy the biofilm in tap water. Core emotion: Exhaustion and suspicion, then vindication. Reference structure modelled: Quoted forum post cold open (Radiancy: sufferer post in quotes, 'Sound familiar? Because this was my life', narrator's infection loop, cheap-copy kill, outcome report). Hook type: Quoted forum post. Open-loop type: The one daily object touching her throat for eight hours that she never thought to disinfect. Lead type: Problem-solution. Awareness level: Problem-aware. One-belief sentence: My recurring strep throat isn't coming from the kindergarten classroom or random bad luck, but from bacterial biofilm reinfecting my throat every night from a night guard that cheap Amazon pods and tablets can't clean. Measured character count: 12670.
+**Measured:** 12,650 characters · brand first named at 59%.
+**StefanBrain notes:** Angle: Recurrent throat infections caused by night guard biofilm incubating in a closed damp case. How it traces to hero mechanism: A night guard stored wet in a dark case becomes an incubator where Streptococcus bacteria multiply in porous acrylic micro-fissures, surviving basic tablets and weak vibration until true 42,000 Hz cavitation and UV-C light destroy the biofilm in tap water. Core emotion: Exhaustion and suspicion, then vindication. Reference structure modelled: Quoted forum post cold open (Radiancy: sufferer post in quotes, 'Sound familiar? Because this was my life', narrator's infection loop, cheap-copy kill, outcome report). Hook type: Quoted forum post. Open-loop type: The one daily object touching her throat for eight hours that she never thought to disinfect. Lead type: Problem-solution. Awareness level: Problem-aware. One-belief sentence: My recurring strep throat isn't coming from the kindergarten classroom or random bad luck, but from bacterial biofilm reinfecting my throat every night from a night guard that cheap Amazon pods and tablets can't clean. Measured character count: 12650.
 **Headline:** The 5-Minute Ultrasonic Cleaner That Eliminates 99.9% of Bacteria on Night Guards
 **CTA:** Learn More
 **Images:** `images/DLF36_A.jpg` (main), `_B`, `_C`, `_D` (A filmy guard, specks in case; B pharmacy bags; C cheap ultrasonic bath; D Pod)
@@ -194,13 +194,13 @@ My antibiotic prescriptions were another $40.
 
 A replacement night guard from my dentist costs $650 out of pocket.
 
-And that cheap $30 Amazon pod was nothing more than plastic junk that had failed to protect my health.
+And that cheap $30 Amazon pod was nothing more than plastic junk that had failed to clean my guard.
 
 Spending $99.95 once for an ultrasonic cleaner that actually eliminates 99.9% of bacteria in plain tap water was an obvious investment.
 
 I ordered the DentalPULSE Pod immediately.
 
-When it arrived at our house in Colorado Springs three days later, I took it straight to the bathroom.
+When it arrived at our house in Colorado Springs, I took it straight to the bathroom.
 
 I plugged the DentalPULSE Pod into the outlet on my counter.
 

@@ -1,5 +1,5 @@
 # DLF31: "The hygienist who never looked at her dad's teeth" (Aspiration Pneumonia, net-new)
-**Notion:** NOTION_URL_31
+**Notion:** https://app.notion.com/p/42b23caff4448129ba2bf757ba078d84
 **Type:** net-new (no DLF ad has proven spend yet). **Copy source:** StefanBrain (https://stefanbrain.com/chat/ef1f36ac-d69b-4113-a39e-987019c3611e, session dentalpulse-longform-2026-12-03-s1). Copy pasted verbatim; `copy_source: stefanbrain`.
 **Persona:** Denture caregiver (adult daughter, authority narrator) · narrator=self
 **Angle → hero mechanism:** The film in the pores of her father's dentures is what he breathes into his lungs in his sleep; tablets and a brush only reach the surface, 42,000 Hz + UV-C reaches the pores.
