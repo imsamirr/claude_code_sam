@@ -141,6 +141,8 @@ Hero mechanism (every row): biofilm in the appliance's tiny scratches and pores 
 
 Names used (for next week's no-reuse list): Bridget, Emmett, Curtis, Ingrid, Lorraine, Vernon, Maureen, Hollis, Clifford, Odessa, Percy, Hannah, Geraldine, Jocelyn, Kendra, Dustin, Simone, Garrett, Jolene, Nina, Leah, Ramona, Molly, Waffles, Theo, Erica, Monica, Desmond, Pauline, Edith, Roland, Floyd, Imani, Marjorie, Lyle, Alma, Estelle, Otis, Rosa, Nia, Jared, Kimberly, Cora, Victor, Felix, Troy, Dolores, Earl, Norma, Burt, Tamara, Gwen. Towns: Scranton, Roanoke, South Bend, Mobile, Greenville SC, Colorado Springs, Oklahoma City, Atlanta, Syracuse, Kalamazoo, Akron, Tallahassee, Bakersfield, Shreveport, Peoria, Corpus Christi, Fayetteville AR, Manchester NH, Tampa, Worcester MA, Fargo, Knoxville.
 
+Status: **written and delivered 2026-12-03** (StefanBrain copy after send-backs; 40 images; 10 DLF + 4 DV Notion cards In Review; 12 videos on Drive, DV39 with voice). Send-back causes are listed in `weekly_research_2026-12-03.md` section 5. Product fact learned this run: the Pod's lid is solid white (no viewing window), so narrators see the brown water only when the lid opens.
+
 ### Backlog carried forward
 - Outsider professional asks the one question (paramedic / home-health aide) for a denture caregiver.
 - Splitting Polident tablets to save money (r/Dentures 11-16).
