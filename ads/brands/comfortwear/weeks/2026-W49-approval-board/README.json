@@ -1,0 +1,10 @@
+{
+ "artifact": "https://claude.ai/artifact/4QCAWfhkzxk499hKT9k8dE",
+ "db_collection": "decisions",
+ "doc_shape": {
+  "status": "approved|skipped|''",
+  "note": "user note",
+  "decidedAt": "ISO time"
+ },
+ "how_to_build": "Read decisions where status==approved; for each id use refs/<id>.jpg as format_ref benchmark, site/inspirations.json 'ours' + 'angle' + the user's note as the concept brief; StefanBrain writes copy; Kie renders 2 versions; QA; upload to Drive."
+}

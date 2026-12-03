@@ -1,0 +1,228 @@
+<title>ComfortWear Statics Board</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: sticky control bar over a masonry wall of reference cards; each card ends in an approve/skip + note strip. */
+:root{
+  --bg:#eef1ef; --card:#ffffff; --ink:#18211d; --muted:#5d6a63; --line:#d6ddd9;
+  --pine:#1f5a44; --pine-soft:#e3efe9; --red:#c3242f; --red-soft:#fbe7e8; --gold:#b88a1d;
+  --display:"Archivo","Helvetica Neue",Arial,sans-serif; --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#121715; --card:#1b2220; --ink:#e8eeeb; --muted:#9aa8a1; --line:#2c3632;
+  --pine:#5fbf96; --pine-soft:#1d3029; --red:#ff6b74; --red-soft:#3a1d20; --gold:#e0b64a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121715; --card:#1b2220; --ink:#e8eeeb; --muted:#9aa8a1; --line:#2c3632;
+  --pine:#5fbf96; --pine-soft:#1d3029; --red:#ff6b74; --red-soft:#3a1d20; --gold:#e0b64a; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 var(--body)}
+.wrap{max-width:1400px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 60px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+header.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;margin-bottom:14px}
+h1{font:800 clamp(26px,4vw,38px)/1.05 var(--display);letter-spacing:-.01em;margin:0;text-wrap:balance}
+.sub{color:var(--muted);max-width:68ch;margin:6px 0 0}
+.tally{display:flex;gap:10px;flex-wrap:wrap}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 14px;min-width:96px}
+.tile b{display:block;font:800 24px/1 var(--display);font-variant-numeric:tabular-nums}
+.tile span{font-size:12px;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+.tile.ok b{color:var(--pine)}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:10px;border-bottom:1px solid var(--line);margin-bottom:16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;font:500 13px var(--body);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sep{width:1px;height:22px;background:var(--line);margin:0 4px}
+.status{margin-left:auto;font-size:13px;color:var(--muted)}
+.notice{background:var(--red-soft);color:var(--ink);border:1px solid var(--red);border-radius:10px;padding:10px 14px;margin-bottom:14px}
+.grid{columns:4 300px;column-gap:16px}
+.card{break-inside:avoid;margin:0 0 16px;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.card.approved{border:2px solid var(--pine);box-shadow:0 0 0 3px var(--pine-soft)}
+.card.skipped{opacity:.55}
+.shot{position:relative;background:var(--line);cursor:zoom-in;display:block;width:100%;border:0;padding:0}
+.shot img{display:block;width:100%;height:auto}
+.num{position:absolute;top:8px;left:8px;background:rgba(0,0,0,.72);color:#fff;font:600 12px var(--body);border-radius:6px;padding:2px 7px;font-variant-numeric:tabular-nums}
+.flag{position:absolute;top:8px;right:8px;background:var(--pine);color:#fff;font:600 12px var(--body);border-radius:6px;padding:2px 8px}
+.body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12px}
+.brand{font-weight:600}
+.proof{color:var(--muted)}
+.angle{margin-left:auto;background:var(--red-soft);color:var(--red);border-radius:999px;padding:1px 8px;font-weight:600}
+.fmt{font:700 16px/1.25 var(--display);margin:0;text-wrap:balance}
+.lbl{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0}
+.why{margin:0;color:var(--muted);font-size:14px}
+.ours{margin:0;font-size:14px;background:var(--pine-soft);border-radius:8px;padding:8px 10px}
+textarea{width:100%;min-height:58px;resize:vertical;border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:14px/1.4 var(--body);background:var(--bg);color:var(--ink);box-sizing:border-box}
+textarea:focus,.chip:focus-visible,button:focus-visible{outline:2px solid var(--pine);outline-offset:2px}
+.actions{display:flex;gap:8px;align-items:center}
+.btn{border:0;border-radius:8px;padding:9px 14px;font:600 14px var(--body);cursor:pointer}
+.approve{background:var(--pine);color:#fff;flex:1}
+.approved .approve{background:var(--ink);color:var(--bg)}
+.skip{background:transparent;border:1px solid var(--line);color:var(--muted)}
+.saved{font-size:12px;color:var(--muted);min-height:1em}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.empty{color:var(--muted);padding:40px 0;text-align:center}
+dialog{border:0;padding:0;background:transparent;max-width:min(92vw,720px)}
+dialog::backdrop{background:rgba(0,0,0,.75)}
+dialog img{display:block;max-width:100%;max-height:88vh;border-radius:10px}
+@media (prefers-reduced-motion:no-preference){.card{transition:box-shadow .2s,opacity .2s}}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>ComfortWear Statics Board</h1>
+      <p class="sub">100 statics from competitors and other brands, each with how we'd make it ours. Approve the ones you want built and add a note. Claude only makes the approved ones.</p>
+    </div>
+    <div class="tally" aria-live="polite">
+      <div class="tile ok"><b id="tApproved">0</b><span>Approved</span></div>
+      <div class="tile"><b id="tSkipped">0</b><span>Skipped</span></div>
+      <div class="tile"><b id="tLeft">100</b><span>To review</span></div>
+    </div>
+  </header>
+
+  <div class="bar" role="toolbar" aria-label="Filters">
+    <button class="chip" data-f="all" aria-pressed="true">All</button>
+    <button class="chip" data-f="open" aria-pressed="false">To review</button>
+    <button class="chip" data-f="approved" aria-pressed="false">Approved</button>
+    <button class="chip" data-f="skipped" aria-pressed="false">Skipped</button>
+    <span class="sep" aria-hidden="true"></span>
+    <span id="angles"></span>
+    <span class="status" id="status">Loading your decisions…</span>
+  </div>
+
+  <div id="notice" class="notice" hidden></div>
+  <div id="grid" class="grid"><p class="empty">Loading inspirations…</p></div>
+</div>
+
+<dialog id="zoom"><img id="zoomImg" alt=""></dialog>
+
+<script>
+(function(){
+  const $=s=>document.querySelector(s);
+  let items=[], decisions={}, filter="all", angle="all", db=null, coll=null;
+  const queue={}; // per-doc write chain
+  const timers={};
+
+  function setStatus(t){ $("#status").textContent=t; }
+  function esc(s){ return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+
+  function tally(){
+    let a=0,s=0; items.forEach(it=>{const d=decisions[it.id]; if(d&&d.status==="approved")a++; else if(d&&d.status==="skipped")s++;});
+    $("#tApproved").textContent=a; $("#tSkipped").textContent=s; $("#tLeft").textContent=items.length-a-s;
+  }
+
+  function cardHTML(it){
+    return `<article class="card" id="c-${esc(it.id)}" data-id="${esc(it.id)}">
+      <button class="shot" type="button" aria-label="Enlarge ${esc(it.brand)} ad">
+        <img loading="lazy" src="${esc(it.img)}" width="${it.w}" height="${it.h}" alt="${esc(it.brand)}: ${esc(it.format)}">
+        <span class="num">#${it.n}</span><span class="flag" hidden>Approved</span>
+      </button>
+      <div class="body">
+        <div class="meta"><span class="brand">${esc(it.brand)}</span><span class="proof">${esc(it.proof)}</span><span class="angle">${esc(it.angle)}</span></div>
+        <h2 class="fmt">${esc(it.format)}</h2>
+        <p class="why">${esc(it.why)}</p>
+        <p class="lbl">Our version</p>
+        <p class="ours">${esc(it.ours)}</p>
+        <label class="lbl" for="note-${esc(it.id)}">Your note</label>
+        <textarea id="note-${esc(it.id)}" placeholder="e.g. Nurse angle, use black/purple, make the offer bigger"></textarea>
+        <div class="actions">
+          <button class="btn approve" type="button">Approve</button>
+          <button class="btn skip" type="button">Skip</button>
+        </div>
+        <div class="saved" aria-live="polite"></div>
+      </div>
+    </article>`;
+  }
+
+  function paintCard(id){
+    const el=document.getElementById("c-"+id); if(!el) return;
+    const d=decisions[id]||{};
+    el.classList.toggle("approved",d.status==="approved");
+    el.classList.toggle("skipped",d.status==="skipped");
+    el.querySelector(".flag").hidden=d.status!=="approved";
+    el.querySelector(".approve").textContent=d.status==="approved"?"Approved ✓ (undo)":"Approve";
+    el.querySelector(".skip").textContent=d.status==="skipped"?"Skipped (undo)":"Skip";
+    const ta=el.querySelector("textarea");
+    if(document.activeElement!==ta && typeof d.note==="string" && ta.value!==d.note) ta.value=d.note;
+  }
+
+  function visible(it){
+    const st=(decisions[it.id]||{}).status;
+    if(angle!=="all" && it.angle!==angle) return false;
+    if(filter==="approved") return st==="approved";
+    if(filter==="skipped") return st==="skipped";
+    if(filter==="open") return !st;
+    return true;
+  }
+  function applyFilter(){
+    let shown=0;
+    items.forEach(it=>{const el=document.getElementById("c-"+it.id); const v=visible(it); el.hidden=!v; if(v)shown++;});
+    let e=$("#emptyMsg"); if(!shown){ if(!e){e=document.createElement("p");e.id="emptyMsg";e.className="empty";$("#grid").after(e);} e.textContent="Nothing here yet."; e.hidden=false;} else if(e) e.hidden=true;
+  }
+
+  function write(id, data){
+    if(!coll) return;
+    const el=document.getElementById("c-"+id), s=el&&el.querySelector(".saved");
+    if(s) s.textContent="Saving…";
+    queue[id]=(queue[id]||Promise.resolve()).then(()=>coll.doc(id).set(data)).then(()=>{ if(s) s.textContent="Saved"; },(err)=>{ if(s) s.textContent="Couldn't save: "+(err&&err.code==="permission_denied"?"you need edit access to this board":"try again"); });
+  }
+
+  function decide(id, status){
+    const cur=decisions[id]||{};
+    const next=cur.status===status?null:status;
+    const ta=document.getElementById("note-"+id);
+    const data={status:next||"", note:ta?ta.value:"", decidedAt:new Date().toISOString()};
+    decisions[id]=data; paintCard(id); tally(); applyFilter();
+    write(id,data);
+  }
+
+  function noteChanged(id){
+    clearTimeout(timers[id]);
+    timers[id]=setTimeout(()=>{
+      const cur=decisions[id]||{status:""};
+      const ta=document.getElementById("note-"+id);
+      if((cur.note||"")===ta.value) return;
+      const data={status:cur.status||"", note:ta.value, decidedAt:new Date().toISOString()};
+      decisions[id]=data; write(id,data);
+    },900);
+  }
+
+  function render(){
+    $("#grid").innerHTML=items.map(cardHTML).join("");
+    const angles=[...new Set(items.map(i=>i.angle))];
+    $("#angles").innerHTML=['all',...angles].map(a=>`<button class="chip" data-a="${esc(a)}" aria-pressed="${a===angle}">${a==="all"?"All angles":esc(a)}</button>`).join(" ");
+    items.forEach(it=>paintCard(it.id)); tally(); applyFilter();
+  }
+
+  document.addEventListener("click",e=>{
+    const f=e.target.closest("[data-f]"); if(f){ filter=f.dataset.f; document.querySelectorAll("[data-f]").forEach(b=>b.setAttribute("aria-pressed",b===f)); applyFilter(); return; }
+    const a=e.target.closest("[data-a]"); if(a){ angle=a.dataset.a; document.querySelectorAll("[data-a]").forEach(b=>b.setAttribute("aria-pressed",b===a)); applyFilter(); return; }
+    const card=e.target.closest(".card"); if(!card) return;
+    const id=card.dataset.id;
+    if(e.target.closest(".approve")){ if(!coll) return; decide(id,"approved"); }
+    else if(e.target.closest(".skip")){ if(!coll) return; decide(id,"skipped"); }
+    else if(e.target.closest(".shot")){ const img=card.querySelector("img"); $("#zoomImg").src=img.src; $("#zoomImg").alt=img.alt; $("#zoom").showModal(); }
+  });
+  $("#zoom").addEventListener("click",()=>$("#zoom").close());
+  document.addEventListener("input",e=>{ if(e.target.matches("textarea")){ const id=e.target.closest(".card").dataset.id; if(coll) noteChanged(id); } });
+
+  function lockEditing(msg){
+    const n=$("#notice"); n.textContent=msg; n.hidden=false;
+    document.querySelectorAll(".approve,.skip").forEach(b=>b.disabled=true);
+    document.querySelectorAll("textarea").forEach(t=>t.disabled=true);
+  }
+
+  fetch("inspirations.json").then(r=>r.json()).then(data=>{
+    items=data; render();
+    const timeout=setTimeout(()=>setStatus("Can't reach saved decisions yet; they may be out of date."),10000);
+    (window.claude?window.claude.use("db"):Promise.resolve(null)).then(d=>{
+      db=d;
+      if(!db){ clearTimeout(timeout); setStatus("View only"); lockEditing("Approvals can't be saved here. Open this board signed in to claude.ai to approve and add notes."); return; }
+      coll=db.collection("decisions");
+      coll.onSnapshot(snap=>{
+        if(!snap.metadata.fromCache){ clearTimeout(timeout); setStatus("Saved decisions are live"); }
+        snap.docs.forEach(doc=>{ const v=doc.data()||{}; decisions[doc.id]={status:typeof v.status==="string"?v.status:"", note:typeof v.note==="string"?v.note:"", decidedAt:v.decidedAt}; paintCard(doc.id); });
+        tally(); applyFilter();
+      },err=>{ clearTimeout(timeout); setStatus("Couldn't load saved decisions"); });
+    });
+  }).catch(()=>{ $("#grid").innerHTML='<p class="empty">Couldn\'t load the inspirations. Reload the page.</p>'; });
+})();
+</script>
