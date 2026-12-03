@@ -12,3 +12,8 @@ reference/*.mp4
 reference/*.wav
 gen2/_kie_log.json
 gen2/*_run*.txt
+gen3/*.png
+gen3/*.mp4
+gen3/_kie_log.json
+gen3/*_run*.txt
+gen3/rej/
