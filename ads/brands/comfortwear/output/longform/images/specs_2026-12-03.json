@@ -1,7 +1,7 @@
 {
  "LF25_A": {
   "copy": "hook: the suitcase audit the night before the flight",
-  "prompt": "A guest bedroom at night in early December, lit by one bedside lamp: an open hard-shell suitcase on a quilted bed with winter clothes half unpacked, and beside it on the quilt a row of shoes taken out of it: one pair of tall brown leather boots, one pair of grey mesh running sneakers and a pair of thin black flats. A wool scarf and a folded puffer coat on the pillow. Phone photo taken standing at the foot of the bed, slightly tilted. Any shoes have plain smooth side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers, screens or bags; no brand logos anywhere.",
+  "prompt": "A guest bedroom at night in early December, lit by one bedside lamp: an open hard-shell suitcase on a quilted bed with winter clothes half unpacked, and beside it on the quilt a row of three pairs of shoes taken out of it: one pair of new brown leather ankle boots with brass buckles and a low block heel, one pair of white max-cushion running shoes with very thick soles, and one pair of worn grey mesh gym sneakers. A wool scarf and a folded puffer coat on the pillow. Phone photo taken standing at the foot of the bed, slightly tilted. Any shoes have plain smooth side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers, screens or bags; no brand logos anywhere.",
   "size": "3:4"
  },
  "LF26_A": {
@@ -16,7 +16,7 @@
  },
  "LF28_A": {
   "copy": "hook: two pairs swapped by the hotel-room door",
-  "prompt": "A Florida hotel room in the morning, low angle near the door: on the patterned carpet by the door a pair of stiff tan leather walking shoes standing neatly together, untouched, and next to them an empty gap and one child's small sandal; in the background, out of focus, a woman of 68 in a sun visor and capri pants walking out of the door wearing plain black knit sneakers. Phone photo from floor level. Any shoes have plain smooth side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers, screens or bags; no brand logos anywhere.",
+  "prompt": "A Florida hotel room in the morning, low angle near the door: on the patterned carpet by the door a pair of grey mesh running shoes with thick white foam soles standing neatly together, untouched, and next to them an empty gap and one child's small sandal; in the background, out of focus, a woman of 68 in a sun visor and capri pants walking out of the door wearing plain black knit sneakers. Phone photo from floor level. Any shoes have plain smooth side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers, screens or bags; no brand logos anywhere.",
   "size": "3:4"
  },
  "LF29_A": {
@@ -175,5 +175,22 @@
   "prompt": "Bright midday on a wood-and-rope suspension footbridge through green jungle canopy: a woman of 66 in a sun hat and linen shirt walking toward the camera in the middle of the bridge with a wide grin, one hand on the rope rail, full body visible, wearing the sneakers from the reference photo. Phone photo taken by her sister from the end of the bridge. Any shoes have plain smooth side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers, screens or bags; no brand logos anywhere. The image is only the photograph, edge to edge: no phone interface, no timestamp, no caption.",
   "size": "3:4",
   "ref": "light_grey"
+ },
+ "LF30_B": {
+  "copy": "Room 18: teaching with one hand on the tray, her weight off one heel",
+  "prompt": "A third-grade classroom in late October with paper leaves on the wall: a woman of 63 with a grey bob in slacks, a cardigan and grey foam sneakers standing at a whiteboard covered in simple hand-drawn shapes, her right hand gripping the marker tray, her body tilted so her weight is on her left hip and her right heel barely touches the floor, children at desks seen from behind in the foreground. Phone photo taken from the classroom doorway. Any shoes have plain smooth side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers, screens or bags; no brand logos anywhere. The image is only the photograph, edge to edge: no phone interface, no timestamp, no caption.",
+  "size": "3:4"
+ },
+ "LF30_C": {
+  "copy": "the crossing guard: 'You are not walking. You are planted.'",
+  "prompt": "An empty elementary classroom after dismissal: a sturdy woman of 66 with short white hair in a bright yellow reflective crossing-guard vest over a rain jacket leaning against the edge of the whiteboard, pointing down at her own feet, wearing the all-black sneakers from the reference photo, a wooden stool and a pair of thick-soled running shoes on the floor nearby. Phone photo taken from the teacher's desk. Any shoes have plain smooth side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers, screens or bags; no brand logos anywhere. The image is only the photograph, edge to edge: no phone interface, no timestamp, no caption.",
+  "size": "3:4",
+  "ref": "all_black"
+ },
+ "LF30_D": {
+  "copy": "payoff: she walks the fifth graders down both flights herself",
+  "prompt": "A school stairwell with painted cinder-block walls and paper snowflakes: a woman of 63 with a grey bob in slacks and a cardigan walking down the stairs at the head of a line of fifth graders, one hand lightly on the rail, smiling back at them, full body visible, wearing the all-black sneakers from the reference photo. Phone photo taken from the bottom landing. Any shoes have plain smooth side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers, screens or bags; no brand logos anywhere. The image is only the photograph, edge to edge: no phone interface, no timestamp, no caption.",
+  "size": "3:4",
+  "ref": "all_black"
  }
 }

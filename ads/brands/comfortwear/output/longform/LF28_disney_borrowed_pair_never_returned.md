@@ -29,7 +29,7 @@
 - **B:** day one, 1 p.m.: on the bench with her laces yanked loose (`images/LF28_B.jpg`)
 - **C:** day two: the friend sets her spare pair at Mom's feet (`images/LF28_C.jpg`)
 - **D:** payoff: 3:30 p.m., a six-year-old on her hip at the rope line (`images/LF28_D.jpg`)
-- **Scroll video background (`LF28V`, its own photo):** A park bench in bright Florida midday sun in early December: a pair of stiff tan leather walking shoes sitting unlaced and empty on the bench slats next to a sun visor and a folded park map with blank pages, garlands on a lamp post and blurred crowds in the upper half, shaded dark pavement below.
+- **Scroll video background (`LF28V`, its own photo):** A park bench in bright Florida midday sun in early December: a pair of grey mesh running shoes with thick white foam soles sitting empty on the bench slats with the laces pulled wide open next to a sun visor and a folded park map with blank pages, garlands on a lamp post and blurred crowds in the upper half, shaded dark pavement below.
 
 ---
 
