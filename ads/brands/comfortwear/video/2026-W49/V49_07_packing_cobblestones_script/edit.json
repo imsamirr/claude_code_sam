@@ -1,0 +1,107 @@
+{
+  "id": "V49_07_packing_cobblestones_script",
+  "version": 1,
+  "created": "2026-12-03",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "Lightweight carry-on packing and traction on historic cobblestones",
+  "format": "Vacation packing script (suitcase → shoe → cobblestones)",
+  "caption_style": "Black bold serif in a white box, one line per beat (Mason Gear look)",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/park_whimsical_100bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:1NSIFM0s8E5ULp-Dluzg7jamVWvNnpj1g",
+    "c1": "drive:1Gtd6ddckQialrM8BBWglnSmgsrN6aMVG",
+    "c2": "drive:1QiW1IGIksEN6LrW6z1q_JYoh4pbGgCNM"
+  },
+  "source_notes": {
+    "c0": "2026/Aracelli Folder/964_Zirian_New UGC_Ortho_Stretch_Shoe_Spanish Creator - Travel_@Nayara Cantanzaro/Brief2_Home_Suitcase /hook2.mp4",
+    "c1": "2026/Aracelli Folder/964_Zirian_New UGC_Ortho_Stretch_Shoe_Spanish Creator - Travel_@Nayara Cantanzaro/Brief2_Home_Suitcase /broll3.mp4",
+    "c2": "MISC B-ROLL/Retail Workers/Broll topview walking outside then hop.MOV"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 0.5,
+      "out": 3.5,
+      "gain": 0
+    },
+    {
+      "src": "c1",
+      "in": 0.5,
+      "out": 4.5,
+      "gain": 0,
+      "shift_y": 0.16
+    },
+    {
+      "src": "c2",
+      "in": 0.3,
+      "out": 4.3,
+      "gain": 0
+    }
+  ],
+  "captions": [
+    {
+      "clip": 0,
+      "text": "Bulky sneakers take up half your suitcase and still hurt on cobblestones 🧳",
+      "style": "box",
+      "font": "serif",
+      "weight": "Bold",
+      "size": 54,
+      "width": 0.8,
+      "y": 0.3,
+      "avoid_faces": false
+    },
+    {
+      "clip": 1,
+      "text": "Pack these *featherlight stretch shoes* with non-slip rubber grip instead 🏛️👟",
+      "style": "box",
+      "font": "serif",
+      "weight": "Bold",
+      "size": 54,
+      "width": 0.8,
+      "y": 0.74,
+      "avoid_faces": false
+    },
+    {
+      "clip": 2,
+      "text": "Walked 8 miles across historic cobblestones with zero arch fatigue 🍕✨",
+      "style": "box",
+      "font": "serif",
+      "weight": "Bold",
+      "size": 54,
+      "width": 0.8,
+      "y": 0.24,
+      "avoid_faces": false
+    }
+  ],
+  "persona": "Persona 8: The Cobblestone Explorer",
+  "based_on": "COM320_HO1 (avatar) (top, $1,111 spend, ROAS 2.13, 7d to 2026-12-02). StefanBrain concept SF07: keeps its angle; new format/hook/story.",
+  "primary_text": "Ancient European cobblestones and steep historic hills will punish your feet if you pack thin lifestyle sneakers. Stiff soles slip on slick stone, while flat insoles trigger agonizing arch fatigue by day two. Comfort Wear gives you slip-resistant rubber grip, targeted arch support, and deep heel cushioning in an ultra-lightweight design that packs flat in any carry-on. No-tie stretch laces make airport TSA security completely painless. Take advantage of discounts, 40% off sitewide. Backed by our full 30-day money-back guarantee. Tap Shop Now to prepare for your trip.",
+  "headline": "Cobblestone Walking Shoes | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/pages/10-reasons-why-these-shoes-are-your-perfect-travel-companion-this-summer",
+  "copy_source": "stefanbrain",
+  "stefanbrain_chat": "chat_af7bf4b3ca684d169dbccd19e3578b3a",
+  "stefanbrain_concept": "SF07",
+  "stefanbrain_title": "Minimal Packing Cobblestone Walking Essential",
+  "stefanbrain_shots": [
+    "Shot 1 (3.0s): Woman packing carry-on suitcase on bed, shaking head and tossing aside heavy leather sneakers (source from TikTok).",
+    "Shot 2 (4.0s): Hero shot: woman holding featherlight Comfort Wear shoe, squeezing knit upper flat and showing grooved rubber traction lugs on sole.",
+    "Shot 3 (4.0s): Payoff shot: woman walking steadily across ancient cobblestone street in an Italian piazza, tracking shot showing our shoes on her feet."
+  ],
+  "qa": {
+    "shoe_seconds": 8.0,
+    "content_seconds": 10.1,
+    "shoe_share": 0.79,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-03"
+  }
+}

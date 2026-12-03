@@ -1,0 +1,122 @@
+{
+  "id": "V49_01_f40_torsion_heel_test",
+  "version": 1,
+  "created": "2026-12-03",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "Tactile resistance testing proving firm arch support and flexible bunion relief",
+  "format": "F40 touch demo (press, twist, stretch) with test labels",
+  "caption_style": "TikTok Classic white box, one test label per shot",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/soft_acoustic_80bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:1StWbylaJ_rLkK9Cx2yeRJmIGGcnW2NmD",
+    "c1": "drive:1hs4duDa_jk6oHgKVFT6Ha2j4WoXuMlVW",
+    "c2": "drive:1sAdIHmqt5mxDLRm_gh_TXYKW-QOdc3ju",
+    "c3": "drive:1NEmFwlwaMayl3n95iYbvvs6jelpKmHoY"
+  },
+  "source_notes": {
+    "c0": "MISC B-ROLL/Others/Broll 360 degrees view of the shoes.MOV",
+    "c1": "MISC B-ROLL/Others/Broll close up of the CW shoes.MOV",
+    "c2": "2026/Brenda Folder/Brenda COM 75/B-Roll/Body 2-stretching knit upper.mov",
+    "c3": "MISC B-ROLL/Others/Broll on tiptoe while wearing CW shoes.mov"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 6.3,
+      "out": 9.3,
+      "gain": 0
+    },
+    {
+      "src": "c1",
+      "in": 0.4,
+      "out": 3.9,
+      "gain": 0
+    },
+    {
+      "src": "c2",
+      "in": 0.4,
+      "out": 3.4,
+      "gain": 0
+    },
+    {
+      "src": "c3",
+      "in": 2.0,
+      "out": 5.5,
+      "gain": 0
+    }
+  ],
+  "captions": [
+    {
+      "clip": 0,
+      "text": "Torsion test: firm arch resistance that will not bend flat 🩺",
+      "style": "box",
+      "weight": "SemiBold",
+      "size": 46,
+      "width": 0.84,
+      "y": 0.78,
+      "avoid_faces": false
+    },
+    {
+      "clip": 1,
+      "text": "Heel test: responsive cushion cup absorbs hard ground shock ☁️",
+      "style": "box",
+      "weight": "SemiBold",
+      "size": 46,
+      "width": 0.84,
+      "y": 0.2,
+      "avoid_faces": false
+    },
+    {
+      "clip": 2,
+      "text": "Stretch test: flexible knit eases pressure over bunions 👣",
+      "style": "box",
+      "weight": "SemiBold",
+      "size": 46,
+      "width": 0.84,
+      "y": 0.2,
+      "avoid_faces": false
+    },
+    {
+      "clip": 3,
+      "text": "Comfortable toe room and firm arch support for daily walks 🙌👟",
+      "style": "box",
+      "weight": "SemiBold",
+      "size": 46,
+      "width": 0.84,
+      "y": 0.2,
+      "avoid_faces": false
+    }
+  ],
+  "persona": "Persona 6: The Weight-Bearing Walker (bunions, daily walks)",
+  "based_on": "RTGv1_H3 | Ortho-Stretch-Cushion-Shoe-#753_2.jpg (top, $1,332 spend, ROAS 4.87, 7d to 2026-12-02). StefanBrain concept SF01: keeps its angle; new format/hook/story.",
+  "primary_text": "Stiff walking shoes squeeze your bunions and leave your arches aching before lunchtime. The Ortho Stretch Cushion Shoe gives your feet room to relax: an anatomical wide toe box lets your toes spread naturally, while built-in podiatrist-recommended arch support and deep heel cushioning absorb ground shock on every stride. The breathable stretch knit adapts naturally to your foot shape without friction. Take advantage of discounts, 40% off sitewide. Backed by our full 30-day money-back guarantee. Tap Shop Now to claim your pair today.",
+  "headline": "Bunion & Arch Comfort | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+  "copy_source": "stefanbrain",
+  "stefanbrain_chat": "chat_af7bf4b3ca684d169dbccd19e3578b3a",
+  "stefanbrain_concept": "SF01",
+  "stefanbrain_title": "Product Touch Demo Torsion and Heel Test",
+  "stefanbrain_shots": [
+    "Shot 1 (3.0s): Hands holding shoe, flexing sole in torsion twist to show firm arch bridge.",
+    "Shot 2 (3.5s): Macro close-up pressing thumb deep into thick heel cushion cup showing rebound.",
+    "Shot 3 (3.0s): Hand stretching the knit upper side-to-side over wide toe box area.",
+    "Shot 4 (3.5s): Payoff shot: woman walking comfortably along paved pathway in daylight, camera low showing shoes on feet."
+  ],
+  "qa": {
+    "shoe_seconds": 11.9,
+    "content_seconds": 11.9,
+    "shoe_share": 1.0,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-03"
+  }
+}

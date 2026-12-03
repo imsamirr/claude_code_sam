@@ -1,0 +1,335 @@
+{
+ "concepts": [
+  {
+   "angle": "Tactile resistance testing proving firm arch support and flexible bunion relief",
+   "caption_mode": "script",
+   "captions": [
+    {
+     "shot": 1,
+     "text": "Torsion test: firm arch resistance that will not bend flat 🩺"
+    },
+    {
+     "shot": 2,
+     "text": "Heel test: responsive cushion cup absorbs hard ground shock ☁️"
+    },
+    {
+     "shot": 3,
+     "text": "Stretch test: flexible knit eases pressure over bunions 👣"
+    },
+    {
+     "shot": 4,
+     "text": "Comfortable toe room and firm arch support for daily walks 🙌👟"
+    }
+   ],
+   "fb_headline": "Bunion & Arch Comfort | 40% OFF",
+   "format": "F40 Product touch demo / physical test",
+   "id": "SF01",
+   "length_s": 16,
+   "music_mood": "soft acoustic upbeat",
+   "primary_text": "Stiff walking shoes squeeze your bunions and leave your arches aching before lunchtime. The Ortho Stretch Cushion Shoe gives your feet room to relax: an anatomical wide toe box lets your toes spread naturally, while built-in podiatrist-recommended arch support and deep heel cushioning absorb ground shock on every stride. The breathable stretch knit adapts naturally to your foot shape without friction. Take advantage of discounts, 40% off sitewide. Backed by our full 30-day money-back guarantee. Tap Shop Now to claim your pair today.",
+   "shots": [
+    "Shot 1 (3.0s): Hands holding shoe, flexing sole in torsion twist to show firm arch bridge.",
+    "Shot 2 (3.5s): Macro close-up pressing thumb deep into thick heel cushion cup showing rebound.",
+    "Shot 3 (3.0s): Hand stretching the knit upper side-to-side over wide toe box area.",
+    "Shot 4 (3.5s): Payoff shot: woman walking comfortably along paved pathway in daylight, camera low showing shoes on feet."
+   ],
+   "title": "Product Touch Demo Torsion and Heel Test",
+   "why": "Iterates RTGv1_H3 by proving physical claims through hands-on torsion and cushion testing before the walking payoff.",
+   "winner": "RTGv1_H3"
+  },
+  {
+   "angle": "Competitor price contrast and nurse shift durability",
+   "caption_mode": "static",
+   "captions": [
+    {
+     "shot": 0,
+     "text": "When your card declines on OnClouds so you grab the *podiatrist-recommended stretch shoes* that actually save 12-hour shifts 😭🙏👟"
+    }
+   ],
+   "fb_headline": "12-Hour Nurse Shoes | 40% OFF",
+   "format": "F39 Mellow Sleep 'if ur card declines' meme over slow product shot",
+   "id": "SF02",
+   "length_s": 17,
+   "music_mood": "lighthearted meme pop",
+   "primary_text": "Running shoes are built for forward sprints, not standing twelve hours straight on concrete hospital floors. The Ortho Stretch Cushion Shoe delivers reinforced arch support that will not collapse under continuous weight, a wide toe box that prevents cramped toes, and slip-resistant rubber soles for hospital spill zones. Step off your shift without aching heels or tired arches. Take advantage of discounts, 40% off sitewide right now. Try them on your next shift with our 30-day money-back guarantee, full refund if you do not love them. Tap Shop Now.",
+   "shots": [
+    "Shot 1 (11.0s): Slow push-in on a single pair of black-and-purple Ortho Stretch Cushion Shoes resting on a clean wooden display surface, showcasing arch profile and slip-resistant tread.",
+    "Shot 2 (3.0s): Payoff shot: nurse in scrub pants walking down hospital hallway at shift end, close tracking shot showing our shoes on her feet."
+   ],
+   "title": "Card Declines On Expensive Runners Meme",
+   "why": "Iterates RTGv1_B6 by addressing the high cost of brand-name running shoes that collapse on hospital concrete floors.",
+   "winner": "RTGv1_B6"
+  },
+  {
+   "angle": "Barefoot impact on hard indoor home tile and hardwood",
+   "caption_mode": "static",
+   "captions": [
+    {
+     "shot": 0,
+     "text": "Walking barefoot on hard tile used to leave my heels throbbing every evening. Slipping into these *podiatrist-recommended stretch shoes* gave my arches firm support inside the house. Never walking barefoot on hard floors again! 🏠👣🙌"
+    }
+   ],
+   "fb_headline": "Hard Floor Comfort | 40% OFF",
+   "format": "F32 Archies text-you-read at home",
+   "id": "SF03",
+   "length_s": 14,
+   "music_mood": "calm acoustic home lofi",
+   "primary_text": "Hard tile and hardwood floors send harsh impact straight through your heels when you walk barefoot or in flat slippers at home. The Ortho Stretch Cushion Shoe protects your feet with podiatrist-recommended arch support and deep shock-absorbing heel cushioning built right into the sole. The breathable knit upper slips on effortlessly with elastic no-tie laces. Protect your arches from hard floors all day long. Take advantage of discounts, 40% off sitewide. Test them in your own home risk-free with our 30-day money-back guarantee, full refund if not completely satisfied. Tap Shop Now.",
+   "shots": [
+    "Shot 1 (10.5s): Continuous single take looking down at woman's feet wearing the Ortho Stretch Cushion Shoes as she walks across hard kitchen tile and hardwood floor, stopping by the counter, our shoes on her feet the entire time."
+   ],
+   "title": "Hard Floors At Home Continuous Walk",
+   "why": "Iterates RTGv1_H3 into the untested indoor at-home hard floors use case with continuous on-foot demonstration.",
+   "winner": "RTGv1_H3"
+  },
+  {
+   "angle": "Running shoes fail on 12-hour shifts versus reinforced arch work shoes",
+   "caption_mode": "script",
+   "captions": [
+    {
+     "shot": 1,
+     "text": "Squishy running sneakers collapse under pressure by hour four 😮‍💨"
+    },
+    {
+     "shot": 2,
+     "text": "Comfort Wear provides *reinforced arch support* built for concrete floors 🩺"
+    },
+    {
+     "shot": 3,
+     "text": "Slip-resistant grip keeps you steady on slick hospital tile 🧼"
+    },
+    {
+     "shot": 4,
+     "text": "Clock out after three 12s with zero aching heels 🙌👟"
+    }
+   ],
+   "fb_headline": "Shift-Proof Nurse Shoes | 40% OFF",
+   "format": "F36 Script walk-along (category contrast: running shoes vs shift shoes)",
+   "id": "SF04",
+   "length_s": 17,
+   "music_mood": "confident strut upbeat",
+   "primary_text": "Standard athletic shoes are designed for thirty-minute jogs, not 12-hour nursing shifts on solid hospital concrete. Soft foam insoles bottom out before lunch, leaving your heels and lower back to absorb every step. Comfort Wear combines podiatrist-recommended arch support that will not flatten, a wide anatomical toe box for natural foot expansion, and slip-resistant outsoles for hospital floors. Finish back-to-back shifts without limping to your car. Take advantage of discounts, 40% off sitewide. Protected by our 30-day money-back guarantee, full refund if your feet do not thank you. Tap Shop Now.",
+   "shots": [
+    "Shot 1 (3.0s): Close-up of squishy foam running sneaker bending completely in half under two fingers (source from TikTok, Skech*rs markings blurred).",
+    "Shot 2 (3.5s): In-hand hero shot of Comfort Wear shoe, creator tapping firm built-in arch bridge to show structural stability.",
+    "Shot 3 (3.5s): Close-up tracking shot of outsole rubber gripping wet linoleum hospital floor without slipping.",
+    "Shot 4 (3.5s): Payoff shot: nurse walking briskly down hospital corridor toward the exit, close tracking shot showing our shoes on her feet."
+   ],
+   "title": "Running Shoes vs Shift Shoes Contrast Walk",
+   "why": "Iterates RTGv1_B6 by dismantling the belief that standard running sneakers are suitable for hospital standing.",
+   "winner": "RTGv1_B6"
+  },
+  {
+   "angle": "HSA/FSA tax-advantaged pre-tax savings for medical-grade shift shoes",
+   "caption_mode": "script",
+   "captions": [
+    {
+     "shot": 1,
+     "text": "Replying to @shiftnurse_kayla94: *Yes, Comfort Wear is HSA/FSA eligible!* 💳🩺"
+    },
+    {
+     "shot": 2,
+     "text": "Built-in arch will not flatten, and knit upper expands as feet swell ☁️"
+    },
+    {
+     "shot": 3,
+     "text": "Use pre-tax funds for all-day shift comfort before they expire 🙌👣"
+    }
+   ],
+   "fb_headline": "HSA/FSA Shift Shoes | 40% OFF",
+   "format": "F34 TikTok comment reply bubble",
+   "id": "SF05",
+   "length_s": 14,
+   "music_mood": "upbeat explanatory vlog",
+   "primary_text": "Do not let your hard-earned HSA or FSA pre-tax balance go unused at the end of the year. Invest those healthcare dollars into the shoes you stand in for 12 hours at work. The Ortho Stretch Cushion Shoe delivers podiatrist-recommended arch support that holds its shape all shift, an anatomical wide toe box, and an adaptive 4-way stretch knit that gives as your feet swell throughout the day. Take advantage of discounts, 40% off sitewide today. Backed by our full 30-day money-back guarantee. Tap Shop Now to claim your pair with HSA/FSA.",
+   "shots": [
+    "Shot 1 (3.5s): Sara in blue scrubs, selfie at home holding the black/purple pair up to camera with TikTok reply sticker on screen: '@shiftnurse_kayla94: Can I really use my HSA funds on work shoes for 12-hour shifts?'",
+    "Shot 2 (3.5s): Nurse in scrubs stretching flexible knit collar and slipping pair on while seated on sofa.",
+    "Shot 3 (4.0s): Payoff shot: her feet in the black/purple pair standing and walking on hardwood floor in scrub pants."
+   ],
+   "title": "HSA FSA Healthcare Shift Reply",
+   "why": "Iterates TOFV1_OL2_1 using exact available footage of Sara in scrubs with comment reply sticker addressing end-of-year FSA funds.",
+   "winner": "TOFV1_OL2_1"
+  },
+  {
+   "angle": "Airport terminal endurance and swelling relief for frequent travelers",
+   "caption_mode": "script",
+   "captions": [
+    {
+     "shot": 1,
+     "text": "Rushing through airport terminals in stiff sneakers is exhausting 🏃‍♀️✈️"
+    },
+    {
+     "shot": 2,
+     "text": "*Podiatrist-recommended arch support* cushions miles of hard terminal floors ☁️"
+    },
+    {
+     "shot": 3,
+     "text": "Passed 10,000 steps through the airport and my feet still feel fresh 🙌👟"
+    }
+   ],
+   "fb_headline": "Airport Walking Shoes | 40% OFF",
+   "format": "F36 Travel script walk-along (airport terminal marathon)",
+   "id": "SF06",
+   "length_s": 14,
+   "music_mood": "breezy travel acoustic",
+   "primary_text": "Long flights and frantic airport terminal sprints will punish your feet if you wear flat fashion sneakers. Hard concourse floors compress cheap foam in minutes, leaving your arches strained before take-off. Comfort Wear gives you built-in podiatrist-recommended arch support, shock-absorbing heel cushioning, and elastic stretch knit that expands as feet swell at high altitudes. No-tie stretch laces slip on effortlessly at airport security. Take advantage of discounts, 40% off sitewide. Backed by our full 30-day money-back guarantee. Tap Shop Now to travel comfortably.",
+   "shots": [
+    "Shot 1 (3.5s): Close-up of the navy pair sitting on top of a suitcase near the gate as traveller rests on airport bench.",
+    "Shot 2 (3.5s): POV feet in the navy pair gliding on an airport moving walkway, cut to phone screen showing 10,000-steps counter.",
+    "Shot 3 (4.0s): Payoff shot: woman traveller walking smoothly through the airport terminal wheeling her suitcase, camera low tracking our shoes on her feet."
+   ],
+   "title": "Airport Terminal Marathon Travel Walk",
+   "why": "Replaces theme park concept with verified unused airport footage, directly iterating travel winner COM320_HO1.",
+   "winner": "COM320_HO1"
+  },
+  {
+   "angle": "Lightweight carry-on packing and traction on historic cobblestones",
+   "caption_mode": "script",
+   "captions": [
+    {
+     "shot": 1,
+     "text": "Bulky sneakers take up half your suitcase and still hurt on cobblestones 🧳"
+    },
+    {
+     "shot": 2,
+     "text": "Pack these *featherlight stretch shoes* with non-slip rubber grip instead 🏛️👟"
+    },
+    {
+     "shot": 3,
+     "text": "Walked 8 miles across historic cobblestones with zero arch fatigue 🍕✨"
+    }
+   ],
+   "fb_headline": "Cobblestone Walking Shoes | 40% OFF",
+   "format": "F41 Vacation packing / minimal bag essential",
+   "id": "SF07",
+   "length_s": 14,
+   "music_mood": "breezy travel acoustic",
+   "primary_text": "Ancient European cobblestones and steep historic hills will punish your feet if you pack thin lifestyle sneakers. Stiff soles slip on slick stone, while flat insoles trigger agonizing arch fatigue by day two. Comfort Wear gives you slip-resistant rubber grip, targeted arch support, and deep heel cushioning in an ultra-lightweight design that packs flat in any carry-on. No-tie stretch laces make airport TSA security completely painless. Take advantage of discounts, 40% off sitewide. Backed by our full 30-day money-back guarantee. Tap Shop Now to prepare for your trip.",
+   "shots": [
+    "Shot 1 (3.0s): Woman packing carry-on suitcase on bed, shaking head and tossing aside heavy leather sneakers (source from TikTok).",
+    "Shot 2 (4.0s): Hero shot: woman holding featherlight Comfort Wear shoe, squeezing knit upper flat and showing grooved rubber traction lugs on sole.",
+    "Shot 3 (4.0s): Payoff shot: woman walking steadily across ancient cobblestone street in an Italian piazza, tracking shot showing our shoes on her feet."
+   ],
+   "title": "Minimal Packing Cobblestone Walking Essential",
+   "why": "Iterates COM320_HO1 by solving suitcase bulk and uneven stone walking fatigue for European travelers.",
+   "winner": "COM320_HO1"
+  },
+  {
+   "angle": "Warning against DIY insoles in narrow tapered shoes",
+   "caption_mode": "script",
+   "captions": [
+    {
+     "shot": 1,
+     "text": "🚨 WARNING: Pulling insoles out of narrow sneakers will not fix foot fatigue 🛑"
+    },
+    {
+     "shot": 2,
+     "text": "Comfort Wear provides *built-in arch support* and an anatomical wide toe box 🩺"
+    },
+    {
+     "shot": 3,
+     "text": "Adaptive knit upper gives bunions room for miles of walking 👣🙌"
+    }
+   ],
+   "fb_headline": "Wide Toe Box Comfort | 40% OFF",
+   "format": "F44 Warning pill format (🚨 stop pulling insoles to fix flat sneakers)",
+   "id": "SF08",
+   "length_s": 14,
+   "music_mood": "punchy dynamic beat",
+   "primary_text": "Tired of cramming expensive store-bought insoles into narrow sneakers that still pinch your toes? If your shoes lack an anatomical wide toe box and proper arch foundation, aftermarket inserts will not stop foot fatigue. The Ortho Stretch Cushion Shoe features podiatrist-recommended arch support integrated directly into the sole, paired with a spacious toe box that lets your toes spread naturally. The breathable 4-way stretch knit flexes comfortably over sensitive bunions. Take advantage of discounts, 40% off sitewide. Try them risk-free with our 30-day money-back guarantee, full refund if not satisfied. Tap Shop Now.",
+   "shots": [
+    "Shot 1 (3.0s): Pile of old sneakers with insoles pulled out, cut to woman sitting in desk chair kneading a sore heel.",
+    "Shot 2 (4.0s): Creator holding Comfort Wear shoe close to lens, pressing the wide toe box and flexing the sole.",
+    "Shot 3 (4.0s): Payoff shot: feet-only walking smoothly on park path, cutting to still front shot of the shoes on her feet."
+   ],
+   "title": "Warning Pill Insoles vs Wide Toe Box",
+   "why": "Replaces V48_04 build-up list with fresh F44 warning pill format using verified available B-roll of insole pile and lens hero shot.",
+   "winner": "RTGv1_H3"
+  },
+  {
+   "angle": "Real-life creator morning prep to workday standing on hard floors",
+   "caption_mode": "script",
+   "captions": [
+    {
+     "shot": 1,
+     "text": "POV: you finally found work shoes that survive 8 hours on hard floors 👟✨"
+    },
+    {
+     "shot": 2,
+     "text": "Switched 60 days ago. On my feet all day teaching and working."
+    },
+    {
+     "shot": 3,
+     "text": "No more aching arches by afternoon / No more throbbing heels 😮‍💨"
+    },
+    {
+     "shot": 4,
+     "text": "*Built-in arch support with deep heel cushion* that never collapses 🩺"
+    },
+    {
+     "shot": 5,
+     "text": "✅ Podiatrist-recommended arch / ✅ Adaptive 4-way stretch knit / ✅ Slip-resistant grip"
+    },
+    {
+     "shot": 6,
+     "text": "10/10 recommend for women standing on hard floors all day 👍👜"
+    }
+   ],
+   "fb_headline": "All-Day Work Comfort | 40% OFF",
+   "format": "F31 Cuurt creator review (6 shots, 25-28 s, one line per shot, creator Susan 50s)",
+   "id": "SF09",
+   "length_s": 29,
+   "music_mood": "warm cheerful lofi",
+   "primary_text": "Working on hard stone tile and unforgiving floors takes a massive toll on your arches and heels by mid-afternoon. When flat sneakers lose their cushion, shock travels straight into your joints. Comfort Wear combines podiatrist-recommended arch support, a deep heel cushion cup, and an adaptive 4-way stretch knit upper built for women on their feet from morning prep to evening errands. Elastic no-tie laces slip on in seconds. Take advantage of discounts, 40% off sitewide right now. Experience lasting walking comfort or receive a full refund within 30 days. Tap Shop Now.",
+   "shots": [
+    "Shot 1 (4.0s): Susan, blonde in 50s, smiling at home holding the navy pair up beside her face.",
+    "Shot 2 (4.5s): Susan in black work outfit carrying pink folder and papers through house, pouring coffee in kitchen before work.",
+    "Shot 3 (4.0s): POV feet in navy shoes walking across stone tile and down carpeted stairs.",
+    "Shot 4 (4.5s): Hero shot: Susan pressing the toe box and arch in her hands directly at camera.",
+    "Shot 5 (4.5s): Susan sitting on the stairs slipping them on effortlessly with no-tie elastic laces.",
+    "Shot 6 (4.5s): Payoff shot: Susan walking briskly along park path in blue jacket, camera low showing our shoes on her feet."
+   ],
+   "title": "Susan Home-to-Work Cuurt Review",
+   "why": "Fulfills F31 Cuurt review using exact verified 6-shot set with creator Susan (blonde 50s, navy pair), iterating TOFV1_QN1.",
+   "winner": "TOFV1_QN1"
+  },
+  {
+   "angle": "Step-count journey across work shifts and evening errands",
+   "caption_mode": "script",
+   "captions": [
+    {
+     "shot": 1,
+     "text": "Sitting all shift or standing on hard floors leaves your arches throbbing 😮‍💨"
+    },
+    {
+     "shot": 2,
+     "text": "Switched to *podiatrist-recommended stretch shoes* with firm arch support 🩺"
+    },
+    {
+     "shot": 3,
+     "text": "Cushions every step from long work shifts to grocery runs 🛒✨"
+    },
+    {
+     "shot": 4,
+     "text": "Passed 10,000 steps with cushioned arch support all the way home 🙌🚗"
+    }
+   ],
+   "fb_headline": "Healthcare Shift Shoes | 40% OFF",
+   "format": "F43 Step-count journey / day in the life",
+   "id": "SF10",
+   "length_s": 17,
+   "music_mood": "motivational rhythmic beat",
+   "primary_text": "Healthcare workers, educators, and service professionals spend entire shifts pacing unforgiving floors, only to face errands and store runs on tired arches. When footwear lacks structured support, heel shock builds up all day long. Comfort Wear provides podiatrist-recommended arch support that holds firm under continuous body weight, a wide anatomical toe box that prevents cramping, and slip-resistant rubber traction for slick surfaces. The ideal gift for anyone on their feet. Take advantage of discounts, 40% off sitewide. Backed by our full 30-day money-back guarantee. Tap Shop Now to claim your pair.",
+   "shots": [
+    "Shot 1 (3.0s): Worker at her desk kneading a sore heel after hours on hard floor.",
+    "Shot 2 (3.5s): Phone screen showing 10,000-steps counter cut to top-down walking on pavement in Comfort Wear shoes.",
+    "Shot 3 (3.5s): Woman walking down grocery aisle and picking an item off shelf wearing Comfort Wear shoes.",
+    "Shot 4 (3.5s): Payoff shot: woman walking out front door and getting into car, camera tracking our shoes on her feet."
+   ],
+   "title": "Healthcare Worker Daily Step Journey",
+   "why": "Replaces retail store setting with exact verified unused footage of desk foot rub, grocery aisle, step counter, and car exit walk for TOFV1_PX2.",
+   "winner": "TOFV1_PX2"
+  }
+ ]
+}

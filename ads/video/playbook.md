@@ -545,6 +545,9 @@ it's new; drop it when results say so.
 | W49 | 🚨 warning pill: white rounded box with the emoji at both ends | cole_schwartzz × Hollow `m1131496639653948` — F44 | `"style": "box", "weight": "Bold", "size": 46`, emoji in the text |
 | W49 (seen, not built yet) | Karaoke subtitles: small white bold words, the key word in a hot-pink rounded box | jonathanpatterson × Peak `m1746384913104551` (rising, up 322) | needs a `highlight_bg` option for `*…*` words in render_caption (box behind the accented run); until then, `*…*` in accent colour |
 | W49 (seen, offer-only) | Vertical side tab on the right edge (beige, rotated all-caps "BLACK FRIDAY SALE"); diagonal corner "SALE" sash | Monique Alyce × Archies `m3671118863052176`; Archies `m2021490688499354` | offer stickers: not for our captions (§1) |
+| W49 (Dec 3, batch run) | Black rounded box, white heavy condensed text ("Unpopular Opinion: Maybe your feet aren't the problem. Maybe it's your shoes.") | LambertCo × Peak Footwear `m1885684495805798` (launched 2026-11-24, 24 s) | `"style": "dark", "font": "condensed", "weight": "Bold", "size": 58, "width": 0.8, "radius": 16`; used in `V49_10` |
+| W49 (seen, not built) | White product cut-out card (rounded white tile with the shoe) pinned beside a talking creator, small white subtitle under it | Senior Times Daily (Cozely barefoot boot) `m1175314414954479` (launched 2026-11-27, rising) | needs an image-overlay caption type (`"style": "card"`, PNG + rounded white tile); until then a `box` label next to an in-hand shot |
+| W49 (seen, not for us) | One huge yellow all-caps word with black stroke, word-by-word (karaoke of a voiceover) | ComfoFeet Footwear `m1676614524261216` family | VO-led; our ads have no voiceover |
 
 ## 8. Script captions (user, Nov 14)
 
@@ -696,3 +699,21 @@ the user's picks. Mark promising ones "candidate" and say so in the summary.
 - **Footage gap confirmed (W48):** the Drive inventory (4,545 files) has **no multi-pair display or colour-fan clip**. The search covered pairs, flat-lay, display, rack, collection, colours and 360.
   - The closest real clips are Susan "Showing in closet" (`1BECfPmBrG96AL4gFqxMtk29guZw_R5tq`, 8 s: she pulls the navy pair off a full shoe rack, other brands visible top row), the 360 views of a single pair (`1StWbylaJ_rLkK9Cx2yeRJmIGGcnW2NmD`, `19RIQsh9bHXL9I3d0Olvaayc8iGFjndlG`) and the site colour grid screen recording (`1-fl1DhSUO_x7dlvK0Pcdm9mTUc1u8HtP`).
   - **Ask the creators for a 15 s slow orbit of 4-6 Comfort Wear pairs on a table or rack** (serves F34, F39 and Halara-style showcases).
+
+## 12. Weekly refresh — 2026-12-03 (W49 batch run)
+
+- **TikTok this week:** no dated trend report newer than mid-November turned up in search (SocialPilot's November update is the latest; it covers sounds from Oct 27 to Nov 5). Its one useful note: **photo-carousel sounds** are growing because of the format, not the song. Nothing new for #nursesoftiktok. Treat §11's list as still current and check TikTok Creative Center by hand before picking a trending sound at upload.
+- **Atria, tracked advertisers, rising launches 11-26 to 12-02:**
+  - Viasox `m1425731546391760` (19.5 s, rank #15 of ~1,440 in its first week): socks laid next to a white sneaker on carpet, then pulled on. Product-first, no face. Partner cut "Lauren - Stufflaulauloves" `m1611136163674521` (23 s, #32) opens on a nurse selfie with a yellow outlined question, "Want to see what's under my scrubs?": a curiosity hook that fits our nurse persona and our F31 text look.
+  - Senior Times Daily (Cozely barefoot boot) `m1175314414954479` (22.8 s, rising): "Me last winter… / Me this winter" copy, an older man in a hardware store with a white product card pinned beside him. The winter "then vs now" frame is seasonal for our 65+ buyers.
+  - Halara: still price bursts ("BIG SALE ONCE A YEAR‼️", "Lowest Price Of The Year"), plus "my condolences to everyone who bought a single pair…" over a shocked selfie (F38 deal family, not for us).
+  - Peak Footwear partner pages (LambertCo, Jessica Instagram) launched a text-card opener: "Unpopular Opinion: Maybe your feet aren't the problem. Maybe it's your shoes." in a black box over the shoe bag → new look logged in §7 and used in `V49_10`.
+- **Looks first used in this batch:** 🚨 warning pill (F44, `V49_08`), black bold serif in a white box (`V49_07`; the bold-serif-with-shadow look was tried and dropped, unreadable on a white bedroom wall), black condensed box (`V49_10`).
+- **Footage: the library is much bigger than `footage.csv`.** Triage of the Drive inventory found large unused sets, now tagged in `footage.csv`:
+  - `2026/Sara/Sara B-rolls` (~95 clips): Sara in blue scrubs and at home with the black/purple pair: product on a wooden table (slow pans), in hand over grass, selfies holding the pair, exercise bike, front-door bench, hallway.
+  - `2026/Susan Ceklosky/B-Rolls` (~70): navy pair: POV on stone tile and stairs, work outfit with a folder, kitchen coffee, park path, toe-box press to camera, a pile of old shoes with insoles.
+  - `MISC B-ROLL/Retail Workers`, `/Seniors`, `/Nurses`, `/Others` (500+ clips with descriptive names): grocery aisle, 10,000-steps phone screen, wet-ground steps, airport bench and suitcase, shoes on a scale, getting into a car, mopping, washing dishes, 360 views, old-shoe and insole props.
+  - `2026/Tiffanie/Script 888` (plus-size nurse, navy pair) and `2026/Brenda Folder/Brenda COM 75/B-Roll` (nurse, grey pair, hospital-style corridor).
+- **Still missing (ask the creators):** a multi-pair display or colour-fan orbit (F34, F39, F42); a teacher in a classroom (F31 for the Classroom Pacer was cut from Susan's at-home set instead); our shoes at a theme park; a close tracking shot of our shoes in an airport terminal (the only terminal walk is wide).
+- **Briefing StefanBrain, what happened this run:** its first pass repeated two W48 concepts (theme-park Q&A, "Do not buy these if…") and wrote three shot lists for footage we don't have. Sending the list of real unused clips with the "replace" request fixed all of them in one round. Next run: put the newly tagged clips in `footage.csv` first (the brief reads it) and name last week's concept titles in `--focus` as "already made".
+

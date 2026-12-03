@@ -1,0 +1,120 @@
+{
+  "id": "V49_04_running_vs_shift_script",
+  "version": 1,
+  "created": "2026-12-03",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "Running shoes fail on 12-hour shifts versus reinforced arch work shoes",
+  "format": "Script contrast: running sneakers vs shift shoes (4 beats)",
+  "caption_style": "Translucent black box, white text, one line per shot",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/confident_strut_95bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:1LeRg_MiuMs9s6TMvkoZ890IHklTfNYPd",
+    "c1": "drive:1oBEk9oLoHESXjaqLQ_uJPlVR5DFHknZI",
+    "c2": "drive:1dbZPmAzEv12UpS-Gcb7ChTbZTTJdW8EI",
+    "c3": "drive:1KUdQSBpafXEOLrNaAbtUQlHstXBoH3mE"
+  },
+  "source_notes": {
+    "c0": "MISC B-ROLL/Others/Broll 360-view old shoes.MOV",
+    "c1": "2026/Brenda Folder/Brenda COM 75/B-Roll/Body 5-holding show showing each part.mov",
+    "c2": "MISC B-ROLL/Nurses/Broll nurse stepping on a wet ground w/ CW shoes on.MOV",
+    "c3": "2026/Brenda Folder/Brenda COM 75/B-Roll/Body 1-Walking hallway in scrubs.mov"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 1.5,
+      "out": 4.5,
+      "gain": 0
+    },
+    {
+      "src": "c1",
+      "in": 15.4,
+      "out": 18.9,
+      "gain": 0
+    },
+    {
+      "src": "c2",
+      "in": 4.0,
+      "out": 7.5,
+      "gain": 0
+    },
+    {
+      "src": "c3",
+      "in": 7.6,
+      "out": 11.1,
+      "gain": 0,
+      "zoom": 1.7,
+      "focus_y": 0.7
+    }
+  ],
+  "captions": [
+    {
+      "clip": 0,
+      "text": "Squishy running sneakers collapse under pressure by hour four 😮‍💨",
+      "style": "glass",
+      "weight": "SemiBold",
+      "size": 48,
+      "width": 0.84,
+      "y": 0.24
+    },
+    {
+      "clip": 1,
+      "text": "Comfort Wear provides *reinforced arch support* built for concrete floors 🩺",
+      "style": "glass",
+      "weight": "SemiBold",
+      "size": 48,
+      "width": 0.84,
+      "y": 0.24
+    },
+    {
+      "clip": 2,
+      "text": "Slip-resistant grip keeps you steady on slick hospital tile 🧼",
+      "style": "glass",
+      "weight": "SemiBold",
+      "size": 48,
+      "width": 0.84,
+      "y": 0.24
+    },
+    {
+      "clip": 3,
+      "text": "Clock out after three 12s with zero aching heels 🙌👟",
+      "style": "glass",
+      "weight": "SemiBold",
+      "size": 48,
+      "width": 0.84,
+      "y": 0.24
+    }
+  ],
+  "persona": "Persona 1: The Shift Survivor",
+  "based_on": "RTGv1_B6 | 203_Iteration_UGC_OrthoStretch_H1 V1 - Copy (top, $1,152 spend, ROAS 4.41, 7d to 2026-12-02). StefanBrain concept SF04: keeps its angle; new format/hook/story.",
+  "primary_text": "Standard athletic shoes are designed for thirty-minute jogs, not 12-hour nursing shifts on solid hospital concrete. Soft foam insoles bottom out before lunch, leaving your heels and lower back to absorb every step. Comfort Wear combines podiatrist-recommended arch support that will not flatten, a wide anatomical toe box for natural foot expansion, and slip-resistant outsoles for hospital floors. Finish back-to-back shifts without limping to your car. Take advantage of discounts, 40% off sitewide. Protected by our 30-day money-back guarantee, full refund if your feet do not thank you. Tap Shop Now.",
+  "headline": "Shift-Proof Nurse Shoes | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+  "copy_source": "stefanbrain",
+  "stefanbrain_chat": "chat_af7bf4b3ca684d169dbccd19e3578b3a",
+  "stefanbrain_concept": "SF04",
+  "stefanbrain_title": "Running Shoes vs Shift Shoes Contrast Walk",
+  "stefanbrain_shots": [
+    "Shot 1 (3.0s): Close-up of squishy foam running sneaker bending completely in half under two fingers (source from TikTok, Skech*rs markings blurred).",
+    "Shot 2 (3.5s): In-hand hero shot of Comfort Wear shoe, creator tapping firm built-in arch bridge to show structural stability.",
+    "Shot 3 (3.5s): Close-up tracking shot of outsole rubber gripping wet linoleum hospital floor without slipping.",
+    "Shot 4 (3.5s): Payoff shot: nurse walking briskly down hospital corridor toward the exit, close tracking shot showing our shoes on her feet."
+  ],
+  "qa": {
+    "shoe_seconds": 9.5,
+    "content_seconds": 12.4,
+    "shoe_share": 0.77,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-03"
+  }
+}

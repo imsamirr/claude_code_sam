@@ -1,0 +1,127 @@
+{
+  "id": "V49_08_f44_warning_insoles",
+  "version": 1,
+  "created": "2026-12-03",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "Warning against DIY insoles in narrow tapered shoes",
+  "format": "F44 🚨 warning pill, then two script beats",
+  "caption_style": "🚨 warning pill (white box, new W49 look) + TikTok Classic outline lines",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/cuurt_chiro_lofi_89bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:1JtB5QM8x0xETT-aiEDSDuosCwQNCT2bK",
+    "c1": "drive:1G4UUiOFOvC2qpFZdZPwjEbnRY8pm7vIk",
+    "c2": "drive:11lnUZTESVVN_5E3BZk0toXgIXDmAFsEk",
+    "c3": "drive:1JINGNRyGvOFfM_lBFOS6qPITj4xVa-hV",
+    "c4": "drive:1r8K9igZcg1ylJVC1vGY1pYziBK-Bm-j3"
+  },
+  "source_notes": {
+    "c0": "2026/Susan Ceklosky's Folder/The Morning Hobble/B-Roll - Pile of Shoes Inserts A.mov",
+    "c1": "MISC B-ROLL/Retail Workers/Broll female in pain while putting on heels.mov",
+    "c2": "MISC B-ROLL/Retail Workers/Broll female comparing CW and non-CW shoes.MOV",
+    "c3": "MISC B-ROLL/Retail Workers/Broll jumping outdoor w/ shoes on.mov",
+    "c4": "MISC B-ROLL/Others/top POV shot wiggling toes in CW shoes"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 0.4,
+      "out": 2.2,
+      "gain": 0
+    },
+    {
+      "src": "c1",
+      "in": 2.0,
+      "out": 3.6,
+      "gain": 0,
+      "shift_y": 0.1
+    },
+    {
+      "src": "c2",
+      "in": 1.5,
+      "out": 5.5,
+      "gain": 0,
+      "shift_y": 0.1
+    },
+    {
+      "src": "c3",
+      "in": 0.0,
+      "out": 2.0,
+      "gain": 0
+    },
+    {
+      "src": "c4",
+      "in": 0.5,
+      "out": 2.8,
+      "gain": 0
+    }
+  ],
+  "captions": [
+    {
+      "clips": [
+        0,
+        1
+      ],
+      "text": "🚨 WARNING: Pulling insoles out of narrow sneakers will not fix foot fatigue 🛑",
+      "style": "box",
+      "weight": "Bold",
+      "size": 46,
+      "width": 0.84,
+      "y": 0.24
+    },
+    {
+      "clip": 2,
+      "text": "Comfort Wear provides *built-in arch support* and an anatomical wide toe box 🩺",
+      "style": "classic",
+      "font": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.94,
+      "y": 0.22,
+      "avoid_faces": false
+    },
+    {
+      "clips": [
+        3,
+        4
+      ],
+      "text": "Adaptive knit upper gives bunions room for miles of walking 👣🙌",
+      "style": "classic",
+      "font": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.9,
+      "y": 0.24
+    }
+  ],
+  "persona": "Persona 6: The Weight-Bearing Walker (shoe graveyard, insoles tried)",
+  "based_on": "RTGv1_H3 | Ortho-Stretch-Cushion-Shoe-#753_2.jpg (top, $1,332 spend, ROAS 4.87, 7d to 2026-12-02). StefanBrain concept SF08: keeps its angle; new format/hook/story.",
+  "primary_text": "Tired of cramming expensive store-bought insoles into narrow sneakers that still pinch your toes? If your shoes lack an anatomical wide toe box and proper arch foundation, aftermarket inserts will not stop foot fatigue. The Ortho Stretch Cushion Shoe features podiatrist-recommended arch support integrated directly into the sole, paired with a spacious toe box that lets your toes spread naturally. The breathable 4-way stretch knit flexes comfortably over sensitive bunions. Take advantage of discounts, 40% off sitewide. Try them risk-free with our 30-day money-back guarantee, full refund if not satisfied. Tap Shop Now.",
+  "headline": "Wide Toe Box Comfort | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+  "copy_source": "stefanbrain",
+  "stefanbrain_chat": "chat_af7bf4b3ca684d169dbccd19e3578b3a",
+  "stefanbrain_concept": "SF08",
+  "stefanbrain_title": "Warning Pill Insoles vs Wide Toe Box",
+  "stefanbrain_shots": [
+    "Shot 1 (3.0s): Pile of old sneakers with insoles pulled out, cut to woman sitting in desk chair kneading a sore heel.",
+    "Shot 2 (4.0s): Creator holding Comfort Wear shoe close to lens, pressing the wide toe box and flexing the sole.",
+    "Shot 3 (4.0s): Payoff shot: feet-only walking smoothly on park path, cutting to still front shot of the shoes on her feet."
+  ],
+  "qa": {
+    "shoe_seconds": 8.3,
+    "content_seconds": 10.3,
+    "shoe_share": 0.81,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-03"
+  }
+}

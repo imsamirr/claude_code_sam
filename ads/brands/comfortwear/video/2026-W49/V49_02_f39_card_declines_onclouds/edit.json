@@ -1,0 +1,82 @@
+{
+  "id": "V49_02_f39_card_declines_onclouds",
+  "version": 1,
+  "created": "2026-12-03",
+  "end_card": "auto",
+  "loudness": -15,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "Competitor price contrast and nurse shift durability",
+  "format": "F39 Mellow Sleep \"card declines\" meme over one slow product shot ⭐",
+  "caption_style": "TikTok Classic white text, thin outline (F39)",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/upbeat_pop_vlog_105bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:1K9dRCUrJe9HfuiDQYPYvuONW61Mik5EA",
+    "c1": "drive:1nzutfdu_P5jRT-1QtWqcqLk0oNinawGS"
+  },
+  "source_notes": {
+    "c0": "2026/Sara/Sara B-rolls/557_body 6 visual 2b.MOV",
+    "c1": "2026/Tiffanie/Script 888/IMG_8145.MOV"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 0.0,
+      "out": 8.8,
+      "gain": 0,
+      "speed": 0.8,
+      "shift_y": 0.3
+    },
+    {
+      "src": "c1",
+      "in": 4.0,
+      "out": 7.0,
+      "gain": 0,
+      "zoom": 1.5,
+      "focus_y": 0.85
+    }
+  ],
+  "captions": [
+    {
+      "clips": [
+        0,
+        1
+      ],
+      "text": "When your card declines on OnClouds so you grab the *podiatrist-recommended stretch shoes* that actually save 12-hour shifts 😭🙏👟",
+      "style": "classic",
+      "font": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.98,
+      "y": 0.24,
+      "avoid_faces": false
+    }
+  ],
+  "persona": "Persona 1: The Shift Survivor (hospital nurse, 12-hour shifts)",
+  "based_on": "RTGv1_B6 | 203_Iteration_UGC_OrthoStretch_H1 V1 - Copy (top, $1,152 spend, ROAS 4.41, 7d to 2026-12-02). StefanBrain concept SF02: keeps its angle; new format/hook/story.",
+  "primary_text": "Running shoes are built for forward sprints, not standing twelve hours straight on concrete hospital floors. The Ortho Stretch Cushion Shoe delivers reinforced arch support that will not collapse under continuous weight, a wide toe box that prevents cramped toes, and slip-resistant rubber soles for hospital spill zones. Step off your shift without aching heels or tired arches. Take advantage of discounts, 40% off sitewide right now. Try them on your next shift with our 30-day money-back guarantee, full refund if you do not love them. Tap Shop Now.",
+  "headline": "12-Hour Nurse Shoes | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+  "copy_source": "stefanbrain",
+  "stefanbrain_chat": "chat_af7bf4b3ca684d169dbccd19e3578b3a",
+  "stefanbrain_concept": "SF02",
+  "stefanbrain_title": "Card Declines On Expensive Runners Meme",
+  "stefanbrain_shots": [
+    "Shot 1 (11.0s): Slow push-in on a single pair of black-and-purple Ortho Stretch Cushion Shoes resting on a clean wooden display surface, showcasing arch profile and slip-resistant tread.",
+    "Shot 2 (3.0s): Payoff shot: nurse in scrub pants walking down hospital hallway at shift end, close tracking shot showing our shoes on her feet."
+  ],
+  "qa": {
+    "shoe_seconds": 13.4,
+    "content_seconds": 13.4,
+    "shoe_share": 1.0,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-03"
+  }
+}

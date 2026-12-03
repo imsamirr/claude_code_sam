@@ -1,0 +1,194 @@
+{
+  "id": "V49_09_f31_susan_work_review",
+  "version": 1,
+  "created": "2026-12-03",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "Real-life creator morning prep to workday standing on hard floors",
+  "format": "F31 Cuurt creator review ⭐",
+  "caption_style": "F31: yellow text, thin dark outline, one line per shot, ✅ checklist, 👍 (Cuurt)",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/cuurt_lofi_89bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:1z1BNx7KkjE4RStz4jyViUPSym6LVoF1_",
+    "c1": "drive:1OMVDLnU_4ncbRpMu-_5CTy4ejesyTRvx",
+    "c2": "drive:14n7ut3lFXIEbhgcLNkHkxs0NDD39i8d6",
+    "c3": "drive:1c75ocYlfFCC_QG5umGFSXP48gNoktY1U",
+    "c4": "drive:1XeOCeCJonqL3oi3UAMkDsmM4mgRQl0l5",
+    "c5": "drive:1_HdPHHtoEt7YjaaZSZBiYSbusF1xFfrM",
+    "c6": "drive:1geCAhiGboA_70kE65aqh63fNhDJvIf-G"
+  },
+  "source_notes": {
+    "c0": "2026/Susan Ceklosky/B-Rolls/Talking to camera - wide feet.MOV",
+    "c1": "2026/Susan Ceklosky/B-Rolls/Standing all day forgot wearing.MOV",
+    "c2": "2026/Susan Ceklosky's Folder/The Morning Hobble/B-Roll - Making Coffee Pain Free.MOV",
+    "c3": "2026/Susan Ceklosky/B-Rolls/POV Climbing stairs (A).MOV",
+    "c4": "2026/Susan Ceklosky/B-Rolls/Bending showing show and sole.MOV",
+    "c5": "2026/Susan Ceklosky/B-Rolls/Putting on shoes for work.MOV",
+    "c6": "2026/Susan Ceklosky's Folder/The Trip You Refuse To Ruin/B-Roll - Outside 6.MOV"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 0.3,
+      "out": 4.7,
+      "gain": 0,
+      "shift_y": 0.15
+    },
+    {
+      "src": "c1",
+      "in": 0.0,
+      "out": 2.2,
+      "gain": 0
+    },
+    {
+      "src": "c2",
+      "in": 2.4,
+      "out": 4.6,
+      "gain": 0
+    },
+    {
+      "src": "c3",
+      "in": 3.5,
+      "out": 8.0,
+      "gain": 0
+    },
+    {
+      "src": "c4",
+      "in": 9.0,
+      "out": 13.5,
+      "gain": 0,
+      "shift_y": 0.16
+    },
+    {
+      "src": "c5",
+      "in": 3.0,
+      "out": 7.5,
+      "gain": 0
+    },
+    {
+      "src": "c6",
+      "in": 0.0,
+      "out": 3.7,
+      "gain": 0,
+      "speed": 0.82,
+      "shift_y": 0.1
+    }
+  ],
+  "captions": [
+    {
+      "text": "*POV: you finally found work shoes that survive 8 hours on hard floors 👟✨*",
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.94,
+      "x": 0.5,
+      "y": 0.2,
+      "fade": 0,
+      "font": "condensed",
+      "avoid_faces": false,
+      "clip": 0
+    },
+    {
+      "text": "*Switched 60 days ago. On my feet all day teaching and working.*",
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.94,
+      "x": 0.5,
+      "y": 0.2,
+      "fade": 0,
+      "font": "condensed",
+      "avoid_faces": false,
+      "clips": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "*No more aching arches by afternoon*\n*No more throbbing heels 😮‍💨*",
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.94,
+      "x": 0.5,
+      "y": 0.2,
+      "fade": 0,
+      "font": "condensed",
+      "avoid_faces": false,
+      "clip": 3
+    },
+    {
+      "text": "*Built-in arch support with deep heel cushion that never collapses 🩺*",
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.94,
+      "x": 0.5,
+      "y": 0.2,
+      "fade": 0,
+      "font": "condensed",
+      "avoid_faces": false,
+      "clip": 4
+    },
+    {
+      "text": "*✅ Podiatrist-recommended arch*\n*✅ Adaptive 4-way stretch knit*\n*✅ Slip-resistant grip*",
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 1.0,
+      "x": 0.5,
+      "y": 0.2,
+      "fade": 0,
+      "font": "condensed",
+      "avoid_faces": false,
+      "clip": 5
+    },
+    {
+      "text": "*10/10 recommend for women standing on hard floors all day 👍👜*",
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.72,
+      "x": 0.62,
+      "y": 0.2,
+      "fade": 0,
+      "font": "condensed",
+      "avoid_faces": false,
+      "clip": 6
+    }
+  ],
+  "persona": "Persona 5: The Classroom Pacer / working woman 50s on hard floors (creator Susan)",
+  "based_on": "TOFV1_QN1 | COM461_HO1 (new, $200 spend, ROAS 2.43, 7d to 2026-12-02). StefanBrain concept SF09: keeps its angle; new format/hook/story.",
+  "primary_text": "Working on hard stone tile and unforgiving floors takes a massive toll on your arches and heels by mid-afternoon. When flat sneakers lose their cushion, shock travels straight into your joints. Comfort Wear combines podiatrist-recommended arch support, a deep heel cushion cup, and an adaptive 4-way stretch knit upper built for women on their feet from morning prep to evening errands. Elastic no-tie laces slip on in seconds. Take advantage of discounts, 40% off sitewide right now. Experience lasting walking comfort or receive a full refund within 30 days. Tap Shop Now.",
+  "headline": "All-Day Work Comfort | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/pages/how-american-women-over-52-are-transforming-their-foot-health-naturally-no-costly-orthotics-no-painkillers-no-surgery",
+  "copy_source": "stefanbrain",
+  "stefanbrain_chat": "chat_af7bf4b3ca684d169dbccd19e3578b3a",
+  "stefanbrain_concept": "SF09",
+  "stefanbrain_title": "Susan Home-to-Work Cuurt Review",
+  "stefanbrain_shots": [
+    "Shot 1 (4.0s): Susan, blonde in 50s, smiling at home holding the navy pair up beside her face.",
+    "Shot 2 (4.5s): Susan in black work outfit carrying pink folder and papers through house, pouring coffee in kitchen before work.",
+    "Shot 3 (4.0s): POV feet in navy shoes walking across stone tile and down carpeted stairs.",
+    "Shot 4 (4.5s): Hero shot: Susan pressing the toe box and arch in her hands directly at camera.",
+    "Shot 5 (4.5s): Susan sitting on the stairs slipping them on effortlessly with no-tie elastic laces.",
+    "Shot 6 (4.5s): Payoff shot: Susan walking briskly along park path in blue jacket, camera low showing our shoes on her feet."
+  ],
+  "transition": "cut",
+  "qa": {
+    "shoe_seconds": 19.5,
+    "content_seconds": 26.1,
+    "shoe_share": 0.75,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-03"
+  }
+}
