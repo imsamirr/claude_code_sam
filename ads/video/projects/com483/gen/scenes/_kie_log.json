@@ -1,0 +1,333 @@
+{
+ "T0": {
+  "task": "e995a0c44b83c30c03a2d365137bfa4f",
+  "kind": "image",
+  "prompt": "Photorealistic vertical 9:16 phone photo, candid, natural daylight. Full-body shot of a friendly woman in her mid-forties, average-to-curvy build, shoulder-length wavy brown hair, wearing a plain teal short-sleeve t-shirt, light-wash denim capri pants, a small tan crossbody bag and plain white sneakers. She stands on a wide sunny concrete walkway inside a generic storybook-style family theme park: pastel shopfronts, flower beds, lamp posts, a blurred crowd of visitors, and far in the distance a generic fairytale castle with grey-blue spires, softly out of focus. No mouse ears, no costumed characters, no logos, no signs with text, no brand names anywhere. Realistic skin, real phone-camera look, not a studio shot.",
+  "state": "success",
+  "t": 1796320553.4054508,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_c4f90b12f5496b15cc093d9fd192fd32.png",
+  "credits": 18.0
+ },
+ "_uploads": {
+  "scenes/T0.png|8131202|1796320589": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796320589_T0.png",
+  "ref/on_side.jpg|82940|1796320550": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796320550_on_side.jpg",
+  "ref/hoka_side.jpg|96665|1796320551": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796320551_hoka_side.jpg",
+  "ref/skx_side.jpg|66157|1796320552": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796320552_skx_side.jpg",
+  "/home/user/claude_code_sam/ads/brands/comfortwear/reference/shoe_black_purple.png|907298|1796318627": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796318627_shoe_black_purple.png",
+  "scenes/K_on1.png|8645953|1796322817": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796322817_K_on1.png",
+  "scenes/K_on2.png|8724161|1796322832": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796322832_K_on2.png",
+  "scenes/K_hk1.png|7695583|1796322785": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796322785_K_hk1.png",
+  "scenes/K_hk2.png|8384595|1796322818": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796322818_K_hk2.png",
+  "scenes/K_hk3.png|8112062|1796322787": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796322787_K_hk3.png",
+  "scenes/K_sk1.png|7963280|1796322819": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796322819_K_sk1.png",
+  "scenes/K_sk2.png|7831742|1796322821": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796322821_K_sk2.png",
+  "scenes/K_sk3.png|8483677|1796322878": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796322878_K_sk3.png",
+  "scenes/K_cw1.png|8111660|1796322835": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796322835_K_cw1.png",
+  "scenes/K_cw2.png|7796084|1796322803": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796322803_K_cw2.png",
+  "scenes/K_cw3.png|8420636|1796322804": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796322804_K_cw3.png",
+  "scenes/K_cw4.png|7904207|1796322823": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796322823_K_cw4.png",
+  "scenes/K_cw5.png|7817166|1796322806": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796322806_K_cw5.png",
+  "scenes/K_cw6.png|7560671|1796322807": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796322807_K_cw6.png",
+  "scenes/K_hsa.png|7595763|1796323204": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796323204_K_hsa.png"
+ },
+ "_spend": [
+  {
+   "jobs": "scenes_master.json",
+   "before": 89556.99,
+   "after": 89538.99,
+   "used": 18.0,
+   "at": "2026-12-03 17:56:30"
+  },
+  {
+   "jobs": "scene_keys.json",
+   "before": 88281.67,
+   "after": 87824.49,
+   "used": 457.18,
+   "at": "2026-12-03 18:34:38"
+  },
+  {
+   "jobs": "scene_vids.json",
+   "before": 87764.49,
+   "after": 86894.49,
+   "used": 870.0,
+   "at": "2026-12-03 18:38:18"
+  },
+  {
+   "jobs": "scene_vids.json",
+   "before": 86789.64,
+   "after": 85645.64,
+   "used": 1144.0,
+   "at": "2026-12-03 18:42:15"
+  }
+ ],
+ "K_on1": {
+  "task": "7b37ad9bb2885ae273df410081d9f8cb",
+  "kind": "image",
+  "prompt": "Low-angle shot from knee height of the same woman as in the first reference image (mid-forties, shoulder-length wavy brown hair, plain teal short-sleeve t-shirt, light-wash denim capri pants, small tan crossbody bag), standing still in a long outdoor ride queue between grey metal railings on hot sunlit concrete in a generic storybook-style family theme park in bright daylight (pastel shopfronts, flower beds, lamp posts, blurred crowd of visitors). No mouse ears, no costumed characters, no logos, no readable signs or text anywhere. She is seen from the thighs down in the foreground with other waiting visitors' legs ahead of her. She wears exactly the sneakers in the second reference image: white mesh running shoes whose thick white sole is made of separate hollow cushion pods with see-through holes along the side, narrow pointed toe; no logo or text on the shoes. Harsh midday sun, short shadows. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark.",
+  "state": "success",
+  "t": 1796322731.1849172,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_7a774163723bbd662384fe93de12b9b6.png",
+  "credits": 18.0
+ },
+ "K_on2": {
+  "task": "67fa0eeb4eedeadc5783b2116d29601c",
+  "kind": "image",
+  "prompt": "the same woman as in the first reference image (mid-forties, shoulder-length wavy brown hair, plain teal short-sleeve t-shirt, light-wash denim capri pants, small tan crossbody bag) sits on a wooden park bench in the shade of a tree in a generic storybook-style family theme park in bright daylight (pastel shopfronts, flower beds, lamp posts, blurred crowd of visitors). No mouse ears, no costumed characters, no logos, no readable signs or text anywhere, leaning forward with a pained, tired expression. One shoe is slipped half off her heel and she holds the front of that foot with one hand. She wears exactly the sneakers in the second reference image: white mesh running shoes whose thick white sole is made of separate hollow cushion pods with see-through holes along the side, narrow pointed toe; no logo or text on the shoes. Framed from head to feet, feet clearly visible. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark.",
+  "state": "success",
+  "t": 1796322733.0780835,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_2263c19506a41c87874b36f46cca92db.png",
+  "credits": 18.0
+ },
+ "K_hk1": {
+  "task": "c8add77183f90511c0368067ee0a37ea",
+  "kind": "image",
+  "prompt": "Very low angle close-up at ground level of a woman's feet and lower legs (light-wash denim capri pants) stepping down off a grey concrete curb onto a crowded walkway in a generic storybook-style family theme park in bright daylight (pastel shopfronts, flower beds, lamp posts, blurred crowd of visitors). No mouse ears, no costumed characters, no logos, no readable signs or text anywhere. She wears exactly the sneakers in the second reference image: cream-white running shoes with an extremely thick, tall, oversized foam midsole; no logo or text on the shoes. Seen from behind and slightly to the side, the rear foot's ankle tilting slightly outward on the tall sole. Other visitors' legs blurred in the background. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark.",
+  "state": "success",
+  "t": 1796322736.2700527,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_570fd284c2ce4060f2e117795ca8b44b.png",
+  "credits": 18.0
+ },
+ "K_hk2": {
+  "task": "56afae278cdec4515b92e827695af62c",
+  "kind": "image",
+  "prompt": "the same woman as in the first reference image (mid-forties, shoulder-length wavy brown hair, plain teal short-sleeve t-shirt, light-wash denim capri pants, small tan crossbody bag) stands beside a row of parked strollers in a generic storybook-style family theme park in bright daylight (pastel shopfronts, flower beds, lamp posts, blurred crowd of visitors). No mouse ears, no costumed characters, no logos, no readable signs or text anywhere, stopped, one hand pressed on her lower back, wincing, her other hand reaching down to her knee. Full body, feet visible, she wears exactly the sneakers in the second reference image: cream-white running shoes with an extremely thick, tall, oversized foam midsole; no logo or text on the shoes. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark.",
+  "state": "success",
+  "t": 1796322738.1359153,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_ce0c636f9dec2c2b3fb17ea805a45130.png",
+  "credits": 18.0
+ },
+ "K_hk3": {
+  "task": "17c856b6a90ee0ff4a1bc47af6850081",
+  "kind": "image",
+  "prompt": "the same woman as in the first reference image (mid-forties, shoulder-length wavy brown hair, plain teal short-sleeve t-shirt, light-wash denim capri pants, small tan crossbody bag) sits on a low concrete planter edge in a generic storybook-style family theme park in bright daylight (pastel shopfronts, flower beds, lamp posts, blurred crowd of visitors). No mouse ears, no costumed characters, no logos, no readable signs or text anywhere, bent forward, rubbing her shin and calf with both hands, tired expression. Framed from shoulders to feet. She wears exactly the sneakers in the second reference image: cream-white running shoes with an extremely thick, tall, oversized foam midsole; no logo or text on the shoes. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark.",
+  "state": "success",
+  "t": 1796322740.4154153,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_0dc15129f656833ed2097b35ea70654b.png",
+  "credits": 18.0
+ },
+ "K_sk1": {
+  "task": "e40cc8fc4f821896f286062e89d3211c",
+  "kind": "image",
+  "prompt": "the same woman as in the first reference image (mid-forties, shoulder-length wavy brown hair, plain teal short-sleeve t-shirt, light-wash denim capri pants, small tan crossbody bag) sits on the edge of a neatly made white hotel bed in a bright resort hotel room, warm early-morning sunlight through the window, a small suitcase beside the bed. She smiles, relaxed, pulling a shoe onto her foot. Framed from shoulders to feet on the carpet. She wears exactly the sneakers in the second reference image: black knit slip-on walking sneakers with a white foam sole; no logo or text on the shoes. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark.",
+  "state": "success",
+  "t": 1796322743.560057,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_0069edd0cfab57effce659c2a2d25724.png",
+  "credits": 18.0
+ },
+ "K_sk2": {
+  "task": "77f87753517d78c6e564816989b97778",
+  "kind": "image",
+  "prompt": "the same woman as in the first reference image (mid-forties, shoulder-length wavy brown hair, plain teal short-sleeve t-shirt, light-wash denim capri pants, small tan crossbody bag) stands in a very long outdoor ride queue between rope-and-post barriers on hot sunlit concrete in a generic storybook-style family theme park in bright daylight (pastel shopfronts, flower beds, lamp posts, blurred crowd of visitors). No mouse ears, no costumed characters, no logos, no readable signs or text anywhere, shoulders slumped, visibly exhausted, wiping her forehead with the back of her hand. Full body, feet visible, people ahead and behind her. She wears exactly the sneakers in the second reference image: black knit slip-on walking sneakers with a white foam sole; no logo or text on the shoes. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark.",
+  "state": "success",
+  "t": 1796322745.3339133,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_b676b3bf3c15a45d8bcb43774e8bd070.png",
+  "credits": 18.0
+ },
+ "K_sk3": {
+  "task": "4c750bcfeb70b4efa162a531e3b78b07",
+  "kind": "image",
+  "prompt": "the same woman as in the first reference image (mid-forties, shoulder-length wavy brown hair, plain teal short-sleeve t-shirt, light-wash denim capri pants, small tan crossbody bag) sits on a concrete bench in a generic storybook-style family theme park in bright daylight (pastel shopfronts, flower beds, lamp posts, blurred crowd of visitors). No mouse ears, no costumed characters, no logos, no readable signs or text anywhere with one shoe off beside her, her sock foot resting on her opposite knee, both thumbs pressing into the arch of that foot, wincing. Framed from shoulders to feet. The shoe on the ground and the one on her other foot are exactly the sneakers in the second reference image: black knit slip-on walking sneakers with a white foam sole; no logo or text on the shoes. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark.",
+  "state": "success",
+  "t": 1796322747.3536,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_0023f589f1b131df791546dc49ff06c0.png",
+  "credits": 18.0
+ },
+ "K_cw1": {
+  "task": "45978600f59085b77fcb6020d6078098",
+  "kind": "image",
+  "prompt": "the same woman as in the first reference image (mid-forties, shoulder-length wavy brown hair, plain teal short-sleeve t-shirt, light-wash denim capri pants, small tan crossbody bag) walks toward the camera with an upright, energetic, happy stride down a wide sunny promenade in a generic storybook-style family theme park in bright daylight (pastel shopfronts, flower beds, lamp posts, blurred crowd of visitors). No mouse ears, no costumed characters, no logos, no readable signs or text anywhere. Full body, low camera angle so her shoes are prominent. She wears exactly the sneakers in the second reference image: black stretch-knit slip-on sneakers with purple collar lining, purple knit dots on the side, black elastic no-tie laces with a toggle, and a thick white curved rocker sole with a black outsole. The shoes must match the reference product exactly. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark.",
+  "state": "success",
+  "t": 1796322750.7046459,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_9c65f18dd30793d78e6b437f129ba0fb.png",
+  "credits": 18.0
+ },
+ "K_cw2": {
+  "task": "037503e87a571ac0e25f3f576de047e8",
+  "kind": "image",
+  "prompt": "Night scene. the same woman as in the first reference image (mid-forties, shoulder-length wavy brown hair, plain teal short-sleeve t-shirt, light-wash denim capri pants, small tan crossbody bag) walks relaxed and smiling along a lamp-lit paved path toward a resort shuttle bus stop with a glowing shelter, other families walking nearby, warm string lights in the trees, no logos or readable text. Full body, shoes visible. She wears exactly the sneakers in the second reference image: black stretch-knit slip-on sneakers with purple collar lining, purple knit dots on the side, black elastic no-tie laces with a toggle, and a thick white curved rocker sole with a black outsole. The shoes must match the reference product exactly. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark.",
+  "state": "success",
+  "t": 1796322752.6286888,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_f60cff4f21ae081caa95995e4fa567bb.png",
+  "credits": 18.0
+ },
+ "K_cw3": {
+  "task": "f52af8ea608f5445db89b36c15b62eed",
+  "kind": "image",
+  "prompt": "Low-angle close-up at ground level of a woman's feet and lower legs (light-wash denim capri pants) walking confidently across wet, glistening park pavement beside a splash fountain with water jets and puddles, in a generic storybook-style family theme park in bright daylight (pastel shopfronts, flower beds, lamp posts, blurred crowd of visitors). No mouse ears, no costumed characters, no logos, no readable signs or text anywhere. She wears exactly the sneakers in the second reference image: black stretch-knit slip-on sneakers with purple collar lining, purple knit dots on the side, black elastic no-tie laces with a toggle, and a thick white curved rocker sole with a black outsole. The shoes must match the reference product exactly. Water droplets and reflections on the ground. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark.",
+  "state": "success",
+  "t": 1796322754.5347586,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_55001d93abd03fecc771b534c3e61472.png",
+  "credits": 18.0
+ },
+ "K_cw4": {
+  "task": "27b8e723c26920fc2d02af161e7fbdc7",
+  "kind": "image",
+  "prompt": "the same woman as in the first reference image (mid-forties, shoulder-length wavy brown hair, plain teal short-sleeve t-shirt, light-wash denim capri pants, small tan crossbody bag) stands on a sunny walkway in a generic storybook-style family theme park in bright daylight (pastel shopfronts, flower beds, lamp posts, blurred crowd of visitors). No mouse ears, no costumed characters, no logos, no readable signs or text anywhere in late-afternoon golden light, smiling as she glances at the plain black fitness watch on her raised wrist (watch screen not readable). Full body, shoes visible. She wears exactly the sneakers in the second reference image: black stretch-knit slip-on sneakers with purple collar lining, purple knit dots on the side, black elastic no-tie laces with a toggle, and a thick white curved rocker sole with a black outsole. The shoes must match the reference product exactly. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark.",
+  "state": "success",
+  "t": 1796322756.494074,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_acf2a09570e2780dff890573a6d0d30d.png",
+  "credits": 18.0
+ },
+ "K_cw5": {
+  "task": "520ade17790abd070d686d1d00a1348d",
+  "kind": "image",
+  "prompt": "the same woman as in the first reference image (mid-forties, shoulder-length wavy brown hair, plain teal short-sleeve t-shirt, light-wash denim capri pants, small tan crossbody bag) poses for a family photo with her husband (mid-forties, plain grey t-shirt, khaki shorts) and their two children (a boy about 9 and a girl about 7 in plain t-shirts), all smiling, standing together on a plaza in a generic storybook-style family theme park in bright daylight (pastel shopfronts, flower beds, lamp posts, blurred crowd of visitors). No mouse ears, no costumed characters, no logos, no readable signs or text anywhere, with a generic fairytale castle with grey-blue spires far behind them, softly out of focus. Full body, her shoes visible. She wears exactly the sneakers in the second reference image: black stretch-knit slip-on sneakers with purple collar lining, purple knit dots on the side, black elastic no-tie laces with a toggle, and a thick white curved rocker sole with a black outsole. The shoes must match the reference product exactly. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark.",
+  "state": "success",
+  "t": 1796322758.4691734,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_32b49e752cccb3be5b84d6217a014db0.png",
+  "credits": 18.0
+ },
+ "K_cw6": {
+  "task": "5d9fa2ceb9f5c741bee07e0ef9a2216b",
+  "kind": "image",
+  "prompt": "Night scene. Seen from behind and slightly to the side, the same woman as in the first reference image (mid-forties, shoulder-length wavy brown hair, plain teal short-sleeve t-shirt, light-wash denim capri pants, small tan crossbody bag) stands comfortably in a crowd on a plaza, looking up at colourful fireworks bursting in the night sky above a distant, softly blurred generic fairytale castle. Full body, lit by the fireworks' glow, shoes visible. She wears exactly the sneakers in the second reference image: black stretch-knit slip-on sneakers with purple collar lining, purple knit dots on the side, black elastic no-tie laces with a toggle, and a thick white curved rocker sole with a black outsole. The shoes must match the reference product exactly. No mouse ears, no logos. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark.",
+  "state": "success",
+  "t": 1796322760.2555845,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_a45bb4ed27d6b30b606e9c91c96f5a1e.png",
+  "credits": 18.0
+ },
+ "V_on1": {
+  "task": "0f3c170560f4ca077f969477ac3a1d15",
+  "kind": "video",
+  "prompt": "She shifts her weight uncomfortably from one foot to the other, lifting one heel and then the other, standing in place; the queue does not move. Camera static. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music.",
+  "state": "success",
+  "t": 1796322899.235638,
+  "url": "https://tempfile.aiquickdraw.com/v/685cbc9df05810f9017eb59615d4c5bd_0_1796323037.mp4",
+  "credits": 35.0
+ },
+ "V_on2": {
+  "task": "a79a6fcb501b66bc1f0a31fa0f7eb065",
+  "kind": "video",
+  "prompt": "She slides the shoe further off her heel and rubs the ball of her foot with her thumb, wincing, then exhales. Camera static. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music.",
+  "state": "success",
+  "t": 1796322903.1622431,
+  "url": "https://tempfile.aiquickdraw.com/v/7e679e3390f7c105c46e09b742fc3224_0_1796323036.mp4",
+  "credits": 35.0
+ },
+ "V_hk1": {
+  "task": "b21a632252a484a30596a9b9eb41d461",
+  "kind": "video",
+  "prompt": "She steps down off the curb; her foot lands and the ankle wobbles slightly side to side on the tall sole before she takes the next step forward. Camera static at ground level. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music.",
+  "state": "success",
+  "t": 1796322907.2116075,
+  "url": "https://tempfile.aiquickdraw.com/v/cbd00ae5c6fd4072151d2688376fba3f_0_1796323061.mp4",
+  "credits": 35.0
+ },
+ "V_hk2": {
+  "task": "0bc335b4d1836ae2d1deb946369f0c57",
+  "kind": "video",
+  "prompt": "She presses her hand into her lower back and arches slightly, wincing, then bends a little and rubs her knee. Camera static. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music.",
+  "state": "success",
+  "t": 1796322911.3953192,
+  "url": "https://tempfile.aiquickdraw.com/v/c5976c072cf058c1cd2025474b622ef1_0_1796323058.mp4",
+  "credits": 35.0
+ },
+ "V_hk3": {
+  "task": "ef6892ce5bd7a1c9b7819aad1012eaef",
+  "kind": "video",
+  "prompt": "She rubs her shin and calf slowly with both hands, up and down, then flexes her foot. Camera static. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music.",
+  "state": "success",
+  "t": 1796323195.7448738,
+  "url": "https://tempfile.aiquickdraw.com/v/f3f69d00713e83613db45f14ddf5889b_0_1796323307.mp4",
+  "credits": 35.0
+ },
+ "V_sk1": {
+  "task": "6eebb060e7a391be7876cc375e5a58da",
+  "kind": "video",
+  "prompt": "She pulls the slip-on shoe onto her foot, presses her foot down into it, wiggles it and smiles, then stands up. Camera static. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music.",
+  "state": "success",
+  "t": 1796322918.6506932,
+  "url": "https://tempfile.aiquickdraw.com/v/0fcfa9a63e9668e4fabc8df4fafc2a02_0_1796323053.mp4",
+  "credits": 35.0
+ },
+ "V_sk2": {
+  "task": "30b209495a8bb5bea04bd50a6487dd7b",
+  "kind": "video",
+  "prompt": "She stands in place, shifts her weight, lets her shoulders drop and sighs, wiping her forehead; the queue barely moves. Camera static. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music.",
+  "state": "success",
+  "t": 1796322922.4884582,
+  "url": "https://tempfile.aiquickdraw.com/v/d5718650124c31c00996113cd35bb013_0_1796323051.mp4",
+  "credits": 35.0
+ },
+ "V_sk3": {
+  "task": "14861e518d37dbecf4f3c6ec7b70b83a",
+  "kind": "video",
+  "prompt": "She presses her thumbs into the arch of her foot and winces, then moves her hand to her heel and squeezes it. Camera static. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music.",
+  "state": "success",
+  "t": 1796322927.5195897,
+  "url": "https://tempfile.aiquickdraw.com/v/1fc9a87d9e3968b66dc8bf6feffd7e1f_0_1796323056.mp4",
+  "credits": 35.0
+ },
+ "V_cw1": {
+  "task": "3afd42d596ee11945b8cb10c3628c5c4",
+  "kind": "video",
+  "prompt": "She walks toward the camera with a light, energetic stride, smiling; the camera moves backward smoothly at her pace. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music.",
+  "state": "success",
+  "t": 1796322931.3078356,
+  "url": "https://tempfile.aiquickdraw.com/v/1d91df82617f33bb60246e36de76618f_0_1796323067.mp4",
+  "credits": 35.0
+ },
+ "V_cw2": {
+  "task": "e78ec221d958e4ff14a0e171aeab2fb0",
+  "kind": "video",
+  "prompt": "She walks at an easy pace along the path, smiling; the camera follows beside her. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music.",
+  "state": "success",
+  "t": 1796322934.8806639,
+  "url": "https://tempfile.aiquickdraw.com/v/63e3b9b81c843cb548d0c16f02605e61_0_1796323085.mp4",
+  "credits": 35.0
+ },
+ "V_cw3": {
+  "task": "7cd310c2790b0efced473ee69d617529",
+  "kind": "video",
+  "prompt": "She walks steadily across the wet pavement, each step landing securely with no slipping, small splashes from the puddles. Camera static at ground level. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music.",
+  "state": "success",
+  "t": 1796323197.643244,
+  "url": "https://tempfile.aiquickdraw.com/v/9687d854e0e66a19897402a06952b67a_0_1796323326.mp4",
+  "credits": 35.0
+ },
+ "V_cw4": {
+  "task": "afaa5ebbd65b25e23de0f8f3b408bbc0",
+  "kind": "video",
+  "prompt": "She lowers her wrist, smiles, and walks on briskly past the camera. Camera static. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music.",
+  "state": "success",
+  "t": 1796322941.5079699,
+  "url": "https://tempfile.aiquickdraw.com/v/feec76a3ab69d1310b5fe721946e4372_0_1796323085.mp4",
+  "credits": 35.0
+ },
+ "V_cw5": {
+  "task": "a6e856257d2565f4e8b200229766f431",
+  "kind": "video",
+  "prompt": "The family holds the pose, laughing; the children wave at the camera; she shifts her weight easily and smiles. Camera static. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music.",
+  "state": "success",
+  "t": 1796322945.4931262,
+  "url": "https://tempfile.aiquickdraw.com/v/eeb9021ae4b4866dc6c230fae9e0594d_0_1796323071.mp4",
+  "credits": 35.0
+ },
+ "V_cw6": {
+  "task": "a948361d2552e9bf3308e42f0612b051",
+  "kind": "video",
+  "prompt": "Fireworks burst and fade in the sky; she stands relaxed, watching, and points up once. Camera static. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music.",
+  "state": "success",
+  "t": 1796322949.138315,
+  "url": "https://tempfile.aiquickdraw.com/v/3e13ec1efeb274de8ed421bd338ac306_0_1796323082.mp4",
+  "credits": 35.0
+ },
+ "K_hsa": {
+  "task": "2d762b48880af578eb1dd2069c173b66",
+  "kind": "image",
+  "prompt": "Photorealistic vertical 9:16 phone photo, top-down over-the-shoulder view of a woman's hands at a kitchen table: one hand holds a plain blue health-savings debit card with a small generic chip and no readable text or logo, the other hand rests on the trackpad of an open laptop whose screen shows a blurred online shoe store checkout page with a black sneaker thumbnail (no readable text). A coffee mug beside the laptop. Warm daylight. The card and hands sit in the upper two-thirds of the frame. No text, no captions, no logos, no watermark.",
+  "state": "success",
+  "t": 1796323121.278393,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_36936d63c973ac1d0acb098296c1bb82.png",
+  "credits": 18.0
+ },
+ "V_hsa": {
+  "task": "7b0c8fa8fd29a5af213801183c9295d5",
+  "kind": "video",
+  "prompt": "She lifts the card slightly, glances between the card and the laptop, and types a few keys with her other hand, then taps the trackpad. Camera static. Handheld phone video, realistic motion, real-time speed. Quiet room sound only, no speech, no voices, no music.",
+  "state": "success",
+  "t": 1796323207.4644437,
+  "url": "https://tempfile.aiquickdraw.com/v/3aca2a826aa35b44e6786e5d339669fa_0_1796323322.mp4",
+  "credits": 35.0
+ }
+}

@@ -1,1 +1,321 @@
-[]
+[
+ {
+  "shot": "A01",
+  "file": "tiktok/queue/waltdisneyworldparks_7337815084124605739.mp4",
+  "in": 8.0,
+  "usable_s": 3.7,
+  "continuous": true,
+  "what": "Wide sunny crowded walkway (Frontierland, Magic Kingdom), dense crowd walking away from camera, couple holding hands in foreground, Big Thunder Mountain far behind",
+  "text_band": null,
+  "creator": "@waltdisneyworldparks",
+  "url": "https://www.tiktok.com/@waltdisneyworldparks/video/7337815084124605739",
+  "note": "720x1280 action-cam look, very saturated. Cuts at ~7.9 and 11.87. No castle (mountain instead). Same take style continues 12.0-15.4 closer to the crowd."
+ },
+ {
+  "shot": "A01",
+  "file": "tiktok/park/disneyforfoodies_7354121301021314346.mp4",
+  "in": 52.0,
+  "usable_s": 4.5,
+  "continuous": true,
+  "what": "Wide: packed Main Street USA in bright sun, crowd walking toward Cinderella Castle away from camera (castle far behind)",
+  "text_band": null,
+  "creator": "@disneyforfoodies",
+  "url": "https://www.tiktok.com/@disneyforfoodies/video/7354121301021314346",
+  "note": "Option 2 (has the castle). Cuts at 51.92 and 56.62 (app screenshot after)."
+ },
+ {
+  "shot": "A02",
+  "file": "tiktok/park/disneyforfoodies_7417554300882144542.mp4",
+  "in": 36.2,
+  "usable_s": 3.7,
+  "continuous": true,
+  "what": "Epcot World Showcase: dense crowd walking away from camera on wide pink-paved path, bright sun, big clouds",
+  "text_band": null,
+  "creator": "@disneyforfoodies",
+  "url": "https://www.tiktok.com/@disneyforfoodies/video/7417554300882144542",
+  "note": "Different park from A01 (Epcot). Cuts at ~35.8 and 40.0. 40.0-45.4 is another take (crowd, then pans to booths)."
+ },
+ {
+  "shot": "A02",
+  "file": "tiktok/park/disneyforfoodies_7480703209653161247.mp4",
+  "in": 19.2,
+  "usable_s": 6.0,
+  "continuous": true,
+  "what": "Walking POV through a packed Liberty Square (Magic Kingdom) in hard sun, crowd walking away, red-paved path",
+  "text_band": null,
+  "creator": "@disneyforfoodies",
+  "url": "https://www.tiktok.com/@disneyforfoodies/video/7480703209653161247",
+  "note": "Option 2. Take runs 19.0-27.9 with no cut (camera swings a little). Also usable as A15 (moving through a tight crowd), feet not in frame."
+ },
+ {
+  "shot": "A03",
+  "file": "tiktok/park/jerendelle_7696530204516158733.mp4",
+  "in": 28.3,
+  "usable_s": 5.7,
+  "continuous": true,
+  "what": "Top-down walking POV on Epcot's red stamped pavement: own feet in teal sneakers stepping forward, wrist with fitness band in frame, people walking ahead",
+  "text_band": null,
+  "creator": "@jerendelle",
+  "url": "https://www.tiktok.com/@jerendelle/video/7696530204516158733",
+  "note": "Weak: the walker is a man (yellow shorts, arm hair visible); camera swings off the feet 30.7-31.7 and back. Cuts at 28.19 and 34.19. Fitness band shows a timer, not steps (not A09)."
+ },
+ {
+  "shot": "A04",
+  "status": "missing",
+  "note": "Searched queue/standing-in-line feet (TikTok search + creator lists: disneyforfoodies, waltdisneyworldparks, jerendelle). Queue shots with ropes/railings and feet exist only as 1-2 s fragments in fast-cut crowd montages (disneyforfoodies 7354121301021314346 @18.5-20.2; 7587120700175994143 @42.4-44.7), under 2.5 s. Nearest: A13 entry plussizeparkhoppers 7391997795810463006 @28.2 (ankles standing still on pavement, no railing)."
+ },
+ {
+  "shot": "A05",
+  "file": "tiktok/queue/waltdisneyworldparks_7337815084124605739.mp4",
+  "in": 27.0,
+  "usable_s": 6.4,
+  "continuous": true,
+  "what": "Slow pan along a packed outdoor standby queue in full sun (Big Thunder Mountain), people standing between rope/wood railings, 'Stand-by entrance 120' sign visible from ~30s",
+  "text_band": null,
+  "creator": "@waltdisneyworldparks",
+  "url": "https://www.tiktok.com/@waltdisneyworldparks/video/7337815084124605739",
+  "note": "Cuts at 26.8 and 33.7. Ride sign readable in upper third from 30s; 27.0-29.8 has no sign."
+ },
+ {
+  "shot": "A05",
+  "file": "tiktok/queue/waltdisneyworldparks_7337815084124605739.mp4",
+  "in": 37.7,
+  "usable_s": 5.0,
+  "continuous": true,
+  "what": "Wide: long line of people standing in the sun across a red-paved plaza, queue stretching into the distance, slow pan",
+  "text_band": null,
+  "creator": "@waltdisneyworldparks",
+  "url": "https://www.tiktok.com/@waltdisneyworldparks/video/7337815084124605739",
+  "note": "Option 2, wider. Cut at 37.47; take runs on to ~46."
+ },
+ {
+  "shot": "A06",
+  "status": "missing",
+  "note": "No mom-pushing-stroller take >=2.5 s found. Stroller-tip videos (mydisneyadventure22) show only parked strollers/squirrels; disneyforfoodies 7587120700175994143 @56.0-57.3 shows a jogging stroller pushed past a queue for ~1.3 s only."
+ },
+ {
+  "shot": "A07",
+  "file": "tiktok/queue/jerendelle_7465488428730404142.mp4",
+  "in": 45.0,
+  "usable_s": 6.0,
+  "continuous": true,
+  "what": "Rope drop: huge crowd of backs shuffling forward into Fantasyland at opening, seen from inside the crowd",
+  "text_band": "top",
+  "creator": "@jerendelle",
+  "url": "https://www.tiktok.com/@jerendelle/video/7465488428730404142",
+  "note": "Weak option: overcast morning, burned-in title at 14-22% of height plus a white caption box at ~32% ('730am SPEEDWALK SASHAY?'); usable only cropped to the lower 2/3. Cuts at 44.77 and 51.6."
+ },
+ {
+  "shot": "A08",
+  "file": "tiktok/park/themeparkmom_7683744320180014367.mp4",
+  "in": 137.5,
+  "usable_s": 8.0,
+  "continuous": true,
+  "what": "Night: fireworks bursting over Sleeping Beauty Castle (Disneyland) lit green/purple, crowd heads as dark silhouettes at the bottom",
+  "text_band": "top",
+  "creator": "@themeparkmom",
+  "url": "https://www.tiktok.com/@themeparkmom/video/7683744320180014367",
+  "note": "Weak: word-by-word burned caption at ~17% height (crop/cover top band); castle has Halloween projection; crowd barely visible. Cut at 137.3, next cut ~146."
+ },
+ {
+  "shot": "A08",
+  "file": "tiktok/night/emilyyyrosess_7673278261719338271.mp4",
+  "in": 130.0,
+  "usable_s": 8.0,
+  "continuous": true,
+  "what": "Night, Magic Kingdom hub: big multicolour fireworks bursting over Cinderella Castle, packed crowd silhouettes with phones raised filling the lower third",
+  "text_band": null,
+  "creator": "@emilyyyrosess",
+  "url": "https://www.tiktok.com/@emilyyyrosess/video/7673278261719338271",
+  "note": "Best A08. Take runs 126.6 to end (142.8) with no cut, wide and steady. No captions in this part."
+ },
+ {
+  "shot": "A08",
+  "file": "tiktok/night/emilyyyrosess_7673278261719338271.mp4",
+  "in": 62.0,
+  "usable_s": 7.5,
+  "continuous": true,
+  "what": "Fireworks over the projection-lit castle seen up Main Street, crowd heads and phones at the bottom",
+  "text_band": null,
+  "creator": "@emilyyyrosess",
+  "url": "https://www.tiktok.com/@emilyyyrosess/video/7673278261719338271",
+  "note": "Option 2, same video. One long take 43.9-70.2 (walks from Main Street into the crowd, lasers 50-61, fireworks 62-70)."
+ },
+ {
+  "shot": "A09",
+  "status": "missing",
+  "note": "guide2wdw 7298440041007762719 has step totals only as big burned-in graphics over crowd shots (cuts every ~0.7 s); jerendelle 7696530204516158733 wrist band shows a timer. No phone/watch step-count close-up found."
+ },
+ {
+  "shot": "A10",
+  "file": "tiktok/tired/plussizeparkhoppers_7391997795810463006.mp4",
+  "in": 0.0,
+  "usable_s": 5.6,
+  "continuous": true,
+  "what": "Plus-size woman sitting on a sunny stone ledge at Epcot rubbing her sore, red lower leg above white sneakers; camera tilts up to her pained pout",
+  "text_band": null,
+  "creator": "@plussizeparkhoppers",
+  "url": "https://www.tiktok.com/@plussizeparkhoppers/video/7391997795810463006",
+  "note": "Best A10. The red is heat rash ('Disney rash'), reads as sore/irritated legs. Cut at 5.67. Legs-only part 0-2.4 can be trimmed for A13."
+ },
+ {
+  "shot": "A10",
+  "file": "tiktok/tired/plussizeparkhoppers_7391997795810463006.mp4",
+  "in": 33.6,
+  "usable_s": 4.3,
+  "continuous": true,
+  "what": "Plus-size woman in yellow top sitting on a park bench by flower beds, bent over rubbing gel onto her red, sore shins",
+  "text_band": null,
+  "creator": "@plussizeparkhoppers",
+  "url": "https://www.tiktok.com/@plussizeparkhoppers/video/7391997795810463006",
+  "note": "Option 2 (also works for A12 tired sitting). Cuts at 33.47 and 38.0; aloe bottle label briefly visible at the very end (~37.9), stop before it."
+ },
+ {
+  "shot": "A11",
+  "file": "tiktok/tired/plussizeparkhoppers_7391997795810463006.mp4",
+  "in": 25.0,
+  "usable_s": 3.1,
+  "continuous": true,
+  "what": "Behind a plus-size woman walking slowly across park pavement: black capris, white sneakers, red irritated ankles, Stitch backpack",
+  "text_band": null,
+  "creator": "@plussizeparkhoppers",
+  "url": "https://www.tiktok.com/@plussizeparkhoppers/video/7391997795810463006",
+  "note": "Partial fit: slow plodding walk, not an obvious limp. Cuts at 24.9 and ~28.1."
+ },
+ {
+  "shot": "A11",
+  "file": "tiktok/tired/plussizeparkhoppers_7243945406613228842.mp4",
+  "in": 4.7,
+  "usable_s": 6.9,
+  "continuous": true,
+  "what": "Following a plus-size woman (white tee, backpack, ears) walking through Magic Kingdom (Frontierland), legs with rash visible, heavy steps",
+  "text_band": "mid",
+  "creator": "@plussizeparkhoppers",
+  "url": "https://www.tiktok.com/@plussizeparkhoppers/video/7243945406613228842",
+  "note": "Option 2, weak: small 2-line caption at ~70% height ('It's also known as exercise induced vasculitis'), cover it. Cuts at 4.6 and 11.73."
+ },
+ {
+  "shot": "A12",
+  "status": "missing",
+  "note": "madidoesdisney 7455829654159559978 ('When that Disney exhaustion hits', plus-size woman slumped on benches/rocks at Disneyland) is ideal but every take is 1.2-2.47 s with a mid-frame caption; rejected and deleted. Use A10 option 2 (plussizeparkhoppers 7391997795810463006 @33.6, woman sitting on a bench tending sore legs) as the stand-in."
+ },
+ {
+  "shot": "A13",
+  "file": "tiktok/tired/plussizeparkhoppers_7391997795810463006.mp4",
+  "in": 28.2,
+  "usable_s": 3.0,
+  "continuous": true,
+  "what": "Close: woman's red, blotchy swollen-looking ankles above white sneakers, standing on park pavement by a yellow line",
+  "text_band": null,
+  "creator": "@plussizeparkhoppers",
+  "url": "https://www.tiktok.com/@plussizeparkhoppers/video/7391997795810463006",
+  "note": "Heat rash reads as red/irritated legs, not blisters. Cuts ~28.1 and 31.23. Also 18.9-24.9 close of red shins in flip-flops (check before use)."
+ },
+ {
+  "shot": "A13",
+  "file": "tiktok/tired/plussizeparkhoppers_7243945406613228842.mp4",
+  "in": 0.1,
+  "usable_s": 4.4,
+  "continuous": true,
+  "what": "Close: woman's red, inflamed lower leg and ankle in black sneakers, seated",
+  "text_band": "mid",
+  "creator": "@plussizeparkhoppers",
+  "url": "https://www.tiktok.com/@plussizeparkhoppers/video/7243945406613228842",
+  "note": "Option 2. Letterboxed (black bars) and tiny caption at ~65% height. Cut at 4.6."
+ },
+ {
+  "shot": "A14",
+  "status": "missing",
+  "note": "Not searched in depth (lower priority); nothing seen in the checked clips of a woman holding her back/knee in a queue."
+ },
+ {
+  "shot": "A15",
+  "file": "tiktok/park/disneyforfoodies_7354121301021314346.mp4",
+  "in": 47.7,
+  "usable_s": 4.1,
+  "continuous": true,
+  "what": "Walking POV inside a tight crowd in Adventureland (Magic Kingdom), backs of women and families walking away, legs and steps visible at the bottom of frame, hard sun",
+  "text_band": null,
+  "creator": "@disneyforfoodies",
+  "url": "https://www.tiktok.com/@disneyforfoodies/video/7354121301021314346",
+  "note": "Weak: feet only partly in frame (legs/calves). Cuts at 47.55 and 51.92. Also 44.6-47.5 (women holding hands walking away), and A02 option 2 (Liberty Square 19.2-25.2) fits too."
+ },
+ {
+  "shot": "A16",
+  "file": "tiktok/park/sociallyvikki_7694507465055948045.mp4",
+  "in": 0.3,
+  "usable_s": 6.0,
+  "continuous": true,
+  "what": "Rain-soaked Main Street USA, shiny wet pavement and puddles; plus-size woman in black dress and flip-flops dancing in the rain, castle and ponchoed crowd behind",
+  "text_band": "top",
+  "creator": "@sociallyvikki",
+  "url": "https://www.tiktok.com/@sociallyvikki/video/7694507465055948045",
+  "note": "Weak for A16 (she stands/dances, no walking feet). Caption 'Them: It's raining...' top 10-28% until 4.5 s, small mid-line caption 5.0-6.5. Also fits A19 as an extra option."
+ },
+ {
+  "shot": "A17",
+  "status": "missing",
+  "note": "Not found; the fireworks vlogs checked (emilyyyrosess, themeparkmom) cut away before the exit crowd."
+ },
+ {
+  "shot": "A18",
+  "status": "missing",
+  "note": "Not searched in depth. themeparkmom 7683744320180014367 has family poses but in front of a Halloween display/Haunted Mansion with a mid caption, not the castle."
+ },
+ {
+  "shot": "A19",
+  "file": "tiktok/park/plussizeparkhoppers_7634338191922728206.mp4",
+  "in": 44.0,
+  "usable_s": 6.0,
+  "continuous": true,
+  "what": "Plus-size woman (teal jersey, black dress, navy sneakers) walking toward camera full body on a path in front of Cinderella Castle, bright sun",
+  "text_band": "bottom",
+  "creator": "@plussizeparkhoppers",
+  "url": "https://www.tiktok.com/@plussizeparkhoppers/video/7634338191922728206",
+  "note": "Small word-by-word caption at ~87% height (reads 'my shoes are Hoka' 44.5-46.5): crop/cover the bottom band. She talks to camera. Take runs 40.7-55.0; pink name sticker at top until 43.5."
+ },
+ {
+  "shot": "A19",
+  "file": "tiktok/park/plussizeparkhoppers_7634338191922728206.mp4",
+  "in": 141.5,
+  "usable_s": 5.5,
+  "continuous": true,
+  "what": "Second plus-size woman (teal jersey, blue dress, mint ears) walking toward camera full body, castle behind, sunny",
+  "text_band": "bottom",
+  "creator": "@plussizeparkhoppers",
+  "url": "https://www.tiktok.com/@plussizeparkhoppers/video/7634338191922728206",
+  "note": "Option 2, same video. Small caption at ~87% height. Also 3.0-8.5 (third woman, lilac shirt/white skirt) is the same framing."
+ },
+ {
+  "shot": "A20",
+  "status": "missing",
+  "note": "No woman over 60 as the subject of a continuous take. Grey-haired women only pass through crowd shots for <1 s (disneyforfoodies 7480703209653161247 @23.0; 7417554300882144542 @42.5). Grandma/senior search hits were news reposts (unilad) or scooter content."
+ },
+ {
+  "shot": "A21",
+  "file": "tiktok/park/plussizeparkhoppers_7665146272474533134.mp4",
+  "in": 42.1,
+  "usable_s": 4.6,
+  "continuous": true,
+  "what": "Blazing sun straight overhead at Epcot: two plus-size women in ears walking toward camera holding sun umbrellas over themselves, hot red pavement",
+  "text_band": "bottom",
+  "creator": "@plussizeparkhoppers",
+  "url": "https://www.tiktok.com/@plussizeparkhoppers/video/7665146272474533134",
+  "note": "Word-by-word caption at ~78-82% height (crop/cover bottom band). Cuts at 42.03 and 46.77. Umbrellas carry no logo."
+ },
+ {
+  "shot": "A22",
+  "status": "missing",
+  "note": "Checked 6 Disney pack-with-me videos (emilyyyrosess x2, jaydajonae, rileejsmith, operation_niki, meganmoves): clothes, ears, cosmetics, sandals, Crocs; no running sneakers going into a suitcase."
+ },
+ {
+  "shot": "A23",
+  "status": "missing",
+  "note": "happlily.disney 7382623902725442847 shows Dr Scholl's / Hoka Bondi 8 / sneakers but held in hand in a talking-head shoe review, not a suitcase or lineup; rejected. Nothing else found."
+ },
+ {
+  "shot": "A24",
+  "status": "missing",
+  "note": "Not found; checked resort-room clips (emilyyyrosess vlogs) show no shoes going on."
+ }
+]

@@ -38,7 +38,7 @@ for name, (take, sec, first, last, key, act) in LINES.items():
     e = next(k for k in range(i, len(ws)) if ws[k]["w"] == last)
     s0, s1 = max(0, ws[i]["s"] - 0.10), ws[e]["e"] + 0.30
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{s0:.3f}", "-to", f"{s1:.3f}", "-i", f"{E}/{take}_final.wav", "-af", "afade=t=out:st=%.3f:d=0.1" % (s1 - s0 - 0.1), "-ar", "44100", f"doc/{name}.wav"], check=True)
-    if key not in imgs: imgs[key] = up(f"keys/{key}.png")
+    if key not in imgs: imgs[key] = up(f"keys/{key}.jpg")
     bg = "plain flat green screen background stays perfectly uniform and unchanged" if key == "K_green" else "clinic background unchanged"
     prompt = f"Male podiatrist in a blue scrub cap and light-blue clinic jacket talking to camera, {act}; natural blinking and head movement; static camera, {bg}."
     t = requests.post("https://api.kie.ai/api/v1/jobs/createTask", headers=H, json={"model": "kling/ai-avatar-pro", "input": {"image_url": imgs[key], "audio_url": up(f"doc/{name}.wav"), "prompt": prompt}}, timeout=60).json()

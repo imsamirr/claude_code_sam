@@ -1,0 +1,156 @@
+[
+ {
+  "id": "K_on1",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "refs": [
+   "@T0",
+   "ref/on_side.jpg"
+  ],
+  "prompt": "Low-angle shot from knee height of the same woman as in the first reference image (mid-forties, shoulder-length wavy brown hair, plain teal short-sleeve t-shirt, light-wash denim capri pants, small tan crossbody bag), standing still in a long outdoor ride queue between grey metal railings on hot sunlit concrete in a generic storybook-style family theme park in bright daylight (pastel shopfronts, flower beds, lamp posts, blurred crowd of visitors). No mouse ears, no costumed characters, no logos, no readable signs or text anywhere. She is seen from the thighs down in the foreground with other waiting visitors' legs ahead of her. She wears exactly the sneakers in the second reference image: white mesh running shoes whose thick white sole is made of separate hollow cushion pods with see-through holes along the side, narrow pointed toe; no logo or text on the shoes. Harsh midday sun, short shadows. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark."
+ },
+ {
+  "id": "K_on2",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "refs": [
+   "@T0",
+   "ref/on_side.jpg"
+  ],
+  "prompt": "the same woman as in the first reference image (mid-forties, shoulder-length wavy brown hair, plain teal short-sleeve t-shirt, light-wash denim capri pants, small tan crossbody bag) sits on a wooden park bench in the shade of a tree in a generic storybook-style family theme park in bright daylight (pastel shopfronts, flower beds, lamp posts, blurred crowd of visitors). No mouse ears, no costumed characters, no logos, no readable signs or text anywhere, leaning forward with a pained, tired expression. One shoe is slipped half off her heel and she holds the front of that foot with one hand. She wears exactly the sneakers in the second reference image: white mesh running shoes whose thick white sole is made of separate hollow cushion pods with see-through holes along the side, narrow pointed toe; no logo or text on the shoes. Framed from head to feet, feet clearly visible. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark."
+ },
+ {
+  "id": "K_hk1",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "refs": [
+   "@T0",
+   "ref/hoka_side.jpg"
+  ],
+  "prompt": "Very low angle close-up at ground level of a woman's feet and lower legs (light-wash denim capri pants) stepping down off a grey concrete curb onto a crowded walkway in a generic storybook-style family theme park in bright daylight (pastel shopfronts, flower beds, lamp posts, blurred crowd of visitors). No mouse ears, no costumed characters, no logos, no readable signs or text anywhere. She wears exactly the sneakers in the second reference image: cream-white running shoes with an extremely thick, tall, oversized foam midsole; no logo or text on the shoes. Seen from behind and slightly to the side, the rear foot's ankle tilting slightly outward on the tall sole. Other visitors' legs blurred in the background. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark."
+ },
+ {
+  "id": "K_hk2",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "refs": [
+   "@T0",
+   "ref/hoka_side.jpg"
+  ],
+  "prompt": "the same woman as in the first reference image (mid-forties, shoulder-length wavy brown hair, plain teal short-sleeve t-shirt, light-wash denim capri pants, small tan crossbody bag) stands beside a row of parked strollers in a generic storybook-style family theme park in bright daylight (pastel shopfronts, flower beds, lamp posts, blurred crowd of visitors). No mouse ears, no costumed characters, no logos, no readable signs or text anywhere, stopped, one hand pressed on her lower back, wincing, her other hand reaching down to her knee. Full body, feet visible, she wears exactly the sneakers in the second reference image: cream-white running shoes with an extremely thick, tall, oversized foam midsole; no logo or text on the shoes. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark."
+ },
+ {
+  "id": "K_hk3",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "refs": [
+   "@T0",
+   "ref/hoka_side.jpg"
+  ],
+  "prompt": "the same woman as in the first reference image (mid-forties, shoulder-length wavy brown hair, plain teal short-sleeve t-shirt, light-wash denim capri pants, small tan crossbody bag) sits on a low concrete planter edge in a generic storybook-style family theme park in bright daylight (pastel shopfronts, flower beds, lamp posts, blurred crowd of visitors). No mouse ears, no costumed characters, no logos, no readable signs or text anywhere, bent forward, rubbing her shin and calf with both hands, tired expression. Framed from shoulders to feet. She wears exactly the sneakers in the second reference image: cream-white running shoes with an extremely thick, tall, oversized foam midsole; no logo or text on the shoes. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark."
+ },
+ {
+  "id": "K_sk1",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "refs": [
+   "@T0",
+   "ref/skx_side.jpg"
+  ],
+  "prompt": "the same woman as in the first reference image (mid-forties, shoulder-length wavy brown hair, plain teal short-sleeve t-shirt, light-wash denim capri pants, small tan crossbody bag) sits on the edge of a neatly made white hotel bed in a bright resort hotel room, warm early-morning sunlight through the window, a small suitcase beside the bed. She smiles, relaxed, pulling a shoe onto her foot. Framed from shoulders to feet on the carpet. She wears exactly the sneakers in the second reference image: black knit slip-on walking sneakers with a white foam sole; no logo or text on the shoes. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark."
+ },
+ {
+  "id": "K_sk2",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "refs": [
+   "@T0",
+   "ref/skx_side.jpg"
+  ],
+  "prompt": "the same woman as in the first reference image (mid-forties, shoulder-length wavy brown hair, plain teal short-sleeve t-shirt, light-wash denim capri pants, small tan crossbody bag) stands in a very long outdoor ride queue between rope-and-post barriers on hot sunlit concrete in a generic storybook-style family theme park in bright daylight (pastel shopfronts, flower beds, lamp posts, blurred crowd of visitors). No mouse ears, no costumed characters, no logos, no readable signs or text anywhere, shoulders slumped, visibly exhausted, wiping her forehead with the back of her hand. Full body, feet visible, people ahead and behind her. She wears exactly the sneakers in the second reference image: black knit slip-on walking sneakers with a white foam sole; no logo or text on the shoes. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark."
+ },
+ {
+  "id": "K_sk3",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "refs": [
+   "@T0",
+   "ref/skx_side.jpg"
+  ],
+  "prompt": "the same woman as in the first reference image (mid-forties, shoulder-length wavy brown hair, plain teal short-sleeve t-shirt, light-wash denim capri pants, small tan crossbody bag) sits on a concrete bench in a generic storybook-style family theme park in bright daylight (pastel shopfronts, flower beds, lamp posts, blurred crowd of visitors). No mouse ears, no costumed characters, no logos, no readable signs or text anywhere with one shoe off beside her, her sock foot resting on her opposite knee, both thumbs pressing into the arch of that foot, wincing. Framed from shoulders to feet. The shoe on the ground and the one on her other foot are exactly the sneakers in the second reference image: black knit slip-on walking sneakers with a white foam sole; no logo or text on the shoes. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark."
+ },
+ {
+  "id": "K_cw1",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "refs": [
+   "@T0",
+   "/home/user/claude_code_sam/ads/brands/comfortwear/reference/shoe_black_purple.png"
+  ],
+  "prompt": "the same woman as in the first reference image (mid-forties, shoulder-length wavy brown hair, plain teal short-sleeve t-shirt, light-wash denim capri pants, small tan crossbody bag) walks toward the camera with an upright, energetic, happy stride down a wide sunny promenade in a generic storybook-style family theme park in bright daylight (pastel shopfronts, flower beds, lamp posts, blurred crowd of visitors). No mouse ears, no costumed characters, no logos, no readable signs or text anywhere. Full body, low camera angle so her shoes are prominent. She wears exactly the sneakers in the second reference image: black stretch-knit slip-on sneakers with purple collar lining, purple knit dots on the side, black elastic no-tie laces with a toggle, and a thick white curved rocker sole with a black outsole. The shoes must match the reference product exactly. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark."
+ },
+ {
+  "id": "K_cw2",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "refs": [
+   "@T0",
+   "/home/user/claude_code_sam/ads/brands/comfortwear/reference/shoe_black_purple.png"
+  ],
+  "prompt": "Night scene. the same woman as in the first reference image (mid-forties, shoulder-length wavy brown hair, plain teal short-sleeve t-shirt, light-wash denim capri pants, small tan crossbody bag) walks relaxed and smiling along a lamp-lit paved path toward a resort shuttle bus stop with a glowing shelter, other families walking nearby, warm string lights in the trees, no logos or readable text. Full body, shoes visible. She wears exactly the sneakers in the second reference image: black stretch-knit slip-on sneakers with purple collar lining, purple knit dots on the side, black elastic no-tie laces with a toggle, and a thick white curved rocker sole with a black outsole. The shoes must match the reference product exactly. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark."
+ },
+ {
+  "id": "K_cw3",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "refs": [
+   "@T0",
+   "/home/user/claude_code_sam/ads/brands/comfortwear/reference/shoe_black_purple.png"
+  ],
+  "prompt": "Low-angle close-up at ground level of a woman's feet and lower legs (light-wash denim capri pants) walking confidently across wet, glistening park pavement beside a splash fountain with water jets and puddles, in a generic storybook-style family theme park in bright daylight (pastel shopfronts, flower beds, lamp posts, blurred crowd of visitors). No mouse ears, no costumed characters, no logos, no readable signs or text anywhere. She wears exactly the sneakers in the second reference image: black stretch-knit slip-on sneakers with purple collar lining, purple knit dots on the side, black elastic no-tie laces with a toggle, and a thick white curved rocker sole with a black outsole. The shoes must match the reference product exactly. Water droplets and reflections on the ground. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark."
+ },
+ {
+  "id": "K_cw4",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "refs": [
+   "@T0",
+   "/home/user/claude_code_sam/ads/brands/comfortwear/reference/shoe_black_purple.png"
+  ],
+  "prompt": "the same woman as in the first reference image (mid-forties, shoulder-length wavy brown hair, plain teal short-sleeve t-shirt, light-wash denim capri pants, small tan crossbody bag) stands on a sunny walkway in a generic storybook-style family theme park in bright daylight (pastel shopfronts, flower beds, lamp posts, blurred crowd of visitors). No mouse ears, no costumed characters, no logos, no readable signs or text anywhere in late-afternoon golden light, smiling as she glances at the plain black fitness watch on her raised wrist (watch screen not readable). Full body, shoes visible. She wears exactly the sneakers in the second reference image: black stretch-knit slip-on sneakers with purple collar lining, purple knit dots on the side, black elastic no-tie laces with a toggle, and a thick white curved rocker sole with a black outsole. The shoes must match the reference product exactly. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark."
+ },
+ {
+  "id": "K_cw5",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "refs": [
+   "@T0",
+   "/home/user/claude_code_sam/ads/brands/comfortwear/reference/shoe_black_purple.png"
+  ],
+  "prompt": "the same woman as in the first reference image (mid-forties, shoulder-length wavy brown hair, plain teal short-sleeve t-shirt, light-wash denim capri pants, small tan crossbody bag) poses for a family photo with her husband (mid-forties, plain grey t-shirt, khaki shorts) and their two children (a boy about 9 and a girl about 7 in plain t-shirts), all smiling, standing together on a plaza in a generic storybook-style family theme park in bright daylight (pastel shopfronts, flower beds, lamp posts, blurred crowd of visitors). No mouse ears, no costumed characters, no logos, no readable signs or text anywhere, with a generic fairytale castle with grey-blue spires far behind them, softly out of focus. Full body, her shoes visible. She wears exactly the sneakers in the second reference image: black stretch-knit slip-on sneakers with purple collar lining, purple knit dots on the side, black elastic no-tie laces with a toggle, and a thick white curved rocker sole with a black outsole. The shoes must match the reference product exactly. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark."
+ },
+ {
+  "id": "K_cw6",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "refs": [
+   "@T0",
+   "/home/user/claude_code_sam/ads/brands/comfortwear/reference/shoe_black_purple.png"
+  ],
+  "prompt": "Night scene. Seen from behind and slightly to the side, the same woman as in the first reference image (mid-forties, shoulder-length wavy brown hair, plain teal short-sleeve t-shirt, light-wash denim capri pants, small tan crossbody bag) stands comfortably in a crowd on a plaza, looking up at colourful fireworks bursting in the night sky above a distant, softly blurred generic fairytale castle. Full body, lit by the fireworks' glow, shoes visible. She wears exactly the sneakers in the second reference image: black stretch-knit slip-on sneakers with purple collar lining, purple knit dots on the side, black elastic no-tie laces with a toggle, and a thick white curved rocker sole with a black outsole. The shoes must match the reference product exactly. No mouse ears, no logos. Photorealistic vertical 9:16 phone-camera frame, candid, natural light, realistic skin and fabric. The subject sits in the upper two-thirds of the frame. No text, no captions, no watermark."
+ }
+]
