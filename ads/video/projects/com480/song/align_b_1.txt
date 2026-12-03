@@ -1,0 +1,73 @@
+H1 681 words unmatched: ['We’re', '“Y’all', 'I’ll', 'Hokas', 'couldn’t', 'she’d', '’em', 'Hokas', 'far’d', 'you’re', '“I’ve', 'Here’s', '“ComfortWear', 'That’s', '“That’s', 'ain’t', 'she’d', 'There’s', '’cross', 'They’re', 'I’ll', 'y’all', 'That’s', 'you’ve', 'ComfortWears'] last word ends 284.912
+    0.45-  6.03 L01   My baby girl said, “Mama, why you sittin’ in that chair?
+    6.03- 10.96 L02   We’re walking round the park. I want you there.”
+   10.98- 15.75 L03   I waved from my seat like I liked the view.
+   15.81- 20.26 L04   My husband pulled a chair up. Somehow he knew.
+   20.32- 25.63 L05   He took my hand. I leaned into his side.
+   25.69- 30.74 L06   He let me have my minute while I cried.
+   30.74- 35.61 L07   “Y’all go on ahead, baby. I’ll sit right here.”
+   35.66- 39.87 L08   She blew me a kiss till the path curved clear.
+   39.93- 44.86 L09   Six weeks till the cookout. I wanted one dance.
+   44.92- 49.84 L10   Next time she asked me, I wanted that chance.
+   49.86- 54.78 L11   Bought me a pair of Hokas with a thick foam sole.
+   54.88- 59.40 L12   Set my clock for six. Two blocks was my goal.
+   59.44- 63.59 L13   Halfway down the second, that old heel pain came back.
+   63.63- 68.80 L14   I leaned on every fence post on the long walk back.
+   68.87- 73.33 L15   Sat on the edge of the tub, shoes still tied,
+   73.39- 77.52 L16   Cold cloth on my heel, and Lord, how I cried.
+   77.56- 82.03 L17   I could hear my girl asking, “Mama, you coming too?”
+   82.09- 89.37 L18   What good was that alarm if I couldn’t make it through?
+   89.38- 93.09 L19   My cousin flew from Atlanta on a Friday night,
+   93.15- 98.04 L20   Two bags up my front steps like she’d packed ’em light.
+   98.13-102.81 L21   Last time she came, we sat and soaked our feet.
+  102.87-107.82 L22   Now she grabbed my suitcase handle, kept right on beat.
+  107.91-112.78 L23   She saw those Hokas by the kitchen door.
+  112.83-117.88 L24   “Sis, how far’d you get before your heels got sore?”
+  117.92-122.76 L25   “Two blocks,” I told her. She pulled up a chair.
+  122.80-127.39 L26   “Come sit beside me, girl. Lemme show you my pair.”
+  127.41-131.87 L27   She pressed her thumb in my shoe. “See how deep that goes?
+  131.93-136.49 L28   Now tell me how that feels by the time you’re home.”
+  136.51-141.71 L29   I said, “Soft when I start, sore when I stop.
+  141.76-146.05 L30   And by noon my toes press up against the top.”
+  146.08-149.84 L31   She said, “I’ve got curves too, sis. Here’s what I wear.
+  149.92-154.38 L32   Slip these on, baby.” Then she handed me her pair.
+  154.38-158.30 L33   “ComfortWear Ortho Stretch. Stand up. Take your time.
+  158.36-160.75 L34   Feel that arch? That’s what I love in mine.
+  160.77-163.12 L35   Cushion at the heel, a little roll through the stride,
+  163.16-165.45 L36   Stretch across the toes when your feet swell wide.
+  165.49-169.72 L37   And see that tread?” She tipped one on its side.
+  169.72-177.14 L38   “That’s for my kitchen when the floor ain’t dry.”
+  177.16-179.54 L39   Week one, same alarm, same crack in the street.
+  179.58-182.12 L40   I reached that second block and looked down at my feet.
+  182.19-184.63 L41   Four blocks Monday. By Friday, six.
+  184.69-187.16 L42   Came home hungry, made my eggs and grits.
+  187.20-189.55 L43   Week two, took the long way home instead.
+  189.59-191.93 L44   My man at the window, still dressed for bed,
+  191.99-194.52 L45   Set down his coffee, came out in one shoe,
+  194.59-197.00 L46   Yelling, “Go on, girl! Look at you!”
+  197.02-199.46 L47   Week three, Sunday dinner, twelve plates to fill,
+  199.50-201.88 L48   Greens on the stove, pot roast on the grill.
+  201.93-204.45 L49   My girl brought my chair like she’d done before.
+  204.49-206.78 L50   “Baby, grab the mac and cheese. There’s room for one more.”
+  206.81-209.33 L51   Week four, my husband took my hand at the park.
+  209.38-211.83 L52   Three miles of talking till it nearly got dark.
+  211.88-214.33 L53   By that old oak tree, he gave my hand a squeeze.
+  214.34-217.35 L54   “Been a while since we took our time like this, Louise.”
+  217.37-219.83 L55   Week six, same park, smoke sweet in the air,
+  219.90-222.43 L56   Same little patch of shade, same folding chair.
+  222.45-225.32 L57   Then my baby girl came running ’cross the lawn.
+  225.37-227.66 L58   “Mama, come quick! They’re putting our song on!”
+  227.69-231.45 L59   I used to say, “Go on, baby. I’ll sit right here.”
+  231.48-235.82 L60   This time I took her hand. “Which foot first, my dear?”
+  235.87-240.87 L61   She laughed. “Left, Mama!” I stepped on her shoe.
+  240.92-245.40 L62   By the second chorus, she was following my moves.
+  245.45-251.21 L63   My husband held our plates and hollered from the line,
+  251.26-257.08 L64   “Save a dance for me when y’all get time!”
+  257.09-260.11 L65   Two songs later, she said, “Mama, one more?”
+  260.16-262.40 L66   “Baby, pick a good one. That’s what I came for.”
+  262.44-265.01 L67   If you’ve waved from that chair when you wanted to dance,
+  265.07-267.49 L68   Tap below and give my ComfortWears a chance.
+  267.58-269.96 L69   Room for your toes and support for your feet,
+  269.98-272.43 L70   Cushion at your heels when you step to the beat.
+  272.52-279.18 L71   Sixty percent off sitewide this holiday.
+  279.24-284.91 L72   Pick your pair below. Free shipping today.

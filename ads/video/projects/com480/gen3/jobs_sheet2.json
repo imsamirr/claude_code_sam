@@ -1,0 +1,15 @@
+[
+ {
+  "id": "cs_lou2",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "aspect": "16:9",
+  "res": "2K",
+  "refs": [
+   "gen3/cs_lou_v1.png",
+   "gen3/prop_hoka.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ],
+  "prompt": "Redraw this exact character model sheet (same Pixar-quality 3D style, same layout, same face, hair, mustard headband, outfits and light-gray background, no text) with ONE change: make the woman much heavier, so that she is unmistakably a very plus-size woman of about 330 pounds: a much wider torso, a large round belly that pushes her T-shirt and wrap top forward, a heavy bust, very wide hips and bottom, very thick upper arms, thick thighs that touch, thick calves and ankles, a fuller face with a soft double chin. In the side views her belly and bottom project clearly. Keep her warm, dignified and appealing. Shoes: on the left outfit the light-blue HOKA Bondi running shoes exactly as on the second reference (HOKA wordmark on the side); on the right outfit the navy-blue shoes exactly as in the third reference photo."
+ }
+]

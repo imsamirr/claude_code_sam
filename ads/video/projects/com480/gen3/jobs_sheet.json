@@ -1,0 +1,36 @@
+[
+ {
+  "id": "cs_lou",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "aspect": "16:9",
+  "res": "2K",
+  "refs": [
+   "gen2/cs_lou.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ],
+  "prompt": "Pixar-quality 3D animated feature film character model sheet, ORIGINAL character, appealing stylized proportions, soft subsurface skin shading, clean neutral light-gray studio background. No text, no labels. Redesign the woman from the first reference sheet as a clearly, unmistakably PLUS-SIZE woman: Louise, a warm, expressive Black woman in her mid-forties, about 300 pounds, a very large round body with a big soft belly, very wide hips, a heavy bust, thick upper arms, thick thighs and calves, a soft double chin and full round cheeks. Keep her face, deep brown skin, dimples, warm brown eyes, shoulder-length natural coily black hair, mustard-yellow headband and small gold stud earrings exactly as in the reference. ONE character shown in two outfits. LEFT HALF, outfit one: a loose dusty-blue long T-shirt, charcoal-grey leggings, and on her feet white-and-light-blue HOKA Bondi max-cushion running shoes (very thick rounded white foam midsole, light-blue mesh upper, the HOKA wordmark logo on the side of the shoe, white laces); shown as a full-body front view, a full-body side view, and two head close-ups (a brave forced smile with sad eyes; crying). RIGHT HALF, outfit two: a coral-orange wrap top, dark indigo ankle-length leggings, and on her feet the exact shoe from the product photo reference (navy-blue stretch-knit sock-style slip-on sneaker with a bright-blue collar lining, a bright-blue square-dot pattern on the side, black elastic bungee laces with a round toggle, a thick white curved rocker midsole with a wavy side profile, a black lug outsole); shown as a full-body front view, a full-body side view, and two head close-ups (a big joyful laugh; a proud confident smile). Exactly the same face, hair, headband and the same very large plus-size body in both outfits."
+ },
+ {
+  "id": "prop_hoka",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "aspect": "16:9",
+  "res": "2K",
+  "refs": [],
+  "prompt": "Pixar-quality 3D animated film prop model sheet on a clean neutral light-gray studio background: one pair of HOKA Bondi max-cushion running shoes, faithful to the real shoe's design, drawn in a stylized 3D animated-film look: a very thick, tall, rounded white EVA foam midsole with the Bondi's smooth rocker shape and sculpted side walls, a light-blue engineered-mesh upper with white overlays, white flat laces, a padded heel collar with a pull tab, and the HOKA wordmark logo in capital letters clearly readable on the outer side of the upper. Shown four times in a row: outer side view, three-quarter front view, top view looking straight down (showing the tapered, narrow toe box), and the insole/heel seen from above and behind. No other text, no labels."
+ },
+ {
+  "id": "prop_ours",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "aspect": "16:9",
+  "res": "2K",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "gen3/ref_tread.png"
+  ],
+  "prompt": "Pixar-quality 3D animated film prop model sheet on a clean neutral light-gray studio background, faithful to the product photos (first reference: the navy-blue shoe; second reference: the same model in purple; third reference: a real photo of this shoe's outsole). TOP ROW: the navy-blue shoe exactly as in the first photo (navy stretch-knit sock-style slip-on upper with a heel pull loop, bright-blue collar lining with a small double-chevron mark, a bright-blue square-dot panel on the side, black elastic bungee laces with a round toggle, a thick white rocker midsole with a wavy sculpted side, a black lug outsole) shown as: outer side view, three-quarter front view, top view looking straight down (showing the wide rounded toe box), and the UNDERSIDE of the sole exactly like the outsole photo: a black rubber outsole with curved lugs around the rim and two translucent amber-orange gum rubber zones (a large one under the forefoot, a smaller one under the heel) with round suction-cup pods and curved bars. BOTTOM ROW: the same four views of the same shoe model in purple with a white collar lining, white square-dot panel and purple laces, with the identical outsole. Same stylized 3D film look, true to the real shoe's shape and details. No text, no labels."
+ }
+]
