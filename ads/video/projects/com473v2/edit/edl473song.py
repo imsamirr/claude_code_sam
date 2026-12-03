@@ -5,9 +5,11 @@ Each anchor is (first words of the lyric where the shot starts, source[, options
   ("card", n)                           Step n title card
 options: dt (shift the cut, s), callout (small top text, numbered-feature style), offer (large top text), colour (keep colour), nocap (no caption), zoom, fy, pre."""
 
-HOOK_TAKE = {"H1": ("h1", 0), "H2": ("h2", 0), "H3": ("h3", 1)}       # song/<name>_<take>.mp3 (same voice persona as the body)
-BODY_TAKE = ("body", 1)
-BODY_IN, BODY_OUT = 5.55, 225.6       # body take: "Step one!" starts at 6.10 s; last word ends 222.6 s
+HOOK_TAKE = {"H1": ("h1", 0), "H2": ("h2", 0), "H3": ("h33", 1)}   # v3: H3 re-sung, "podiatrists" respelled phonetically for the song tool       # song/<name>_<take>.mp3 (same voice persona as the body)
+BODY_TAKE = ("body3a", 1)                 # v3: body re-sung with "podiatrist" respelled; no 8 s instrumental break in this take
+BODY_IN, BODY_OUT = 5.60, 198.6       # "Step one!" starts at 6.14 s; last word ends 195.3 s
+CARD_MAX = 1.4                        # a step card is the only static frame besides the end card
+SHOE_CAP = 1640                       # caption baseline for shoe close-ups whose shoe sits in the upper half (never over the shoe)
 HOOK_LEAD, HOOK_TAIL = 0.30, 0.50     # audio kept before the first / after the last sung word of the hook
 CUT_LEAD = 0.10                       # picture cuts this long before the word
 FADE_OUT = 1.6
@@ -42,96 +44,77 @@ BODY_TEXT = (
  "Click the link below right now, choose your favorite color, and give your feet the support that lasts all twelve hours!"
 )
 
-HX = [("Explained like you", ("v", "hx", 0.0, 3.9)), ("are five!", ("v", "hx", 4.0, 3.8), {"z": 1.5, "fx": 0.8, "fy": 0.42})]
-# Hooks (study 2026-12-02): frame 1 = the problem happening, first cut by 3.3 s, each cut changes size or subject, an insert of the thing the line names.
+HX = [("Explained like you", ("v", "hx", 0.0, 7.8))]
+# v3 (Loom review 2026-12-03): every shot is a clip of the action in its line; no held frames; no top labels; H3's repeat in the bin scene removed.
 HOOK = {
- "H1": [("If you are a nurse", ("v", "h1a", 0.0, 2.6)),                                              # master: Clara hobbling, heels on fire
-        ("on a 12-hour shift", ("v", "h1a", 2.6, 1.6), {"z": 1.5, "fy": 0.22}),                      # her face
-        ("with heels on fire", ("v", "h1c", 0.0, 7.8)),                                              # insert: the burning heels
-        ("why did nurses in", ("v", "h1b", 0.0, 3.9)),                                               # master: the 1960s nurse
-        ("walk for miles", ("v", "h1d", 0.0, 7.8)),                                                  # insert: her sturdy lace-ups
+ "H1": [("If you are a nurse", ("v", "h1a", 0.0, 7.8)),                      # Clara hobbles down the corridor clutching her heel
+        ("with heels on fire", ("v", "h1c", 0.0, 7.8)),                      # insert: the burning heels
+        ("why did nurses in", ("v", "h1b", 0.0, 7.8)),                       # the 1960s nurse strides
+        ("walk for miles", ("v", "h1d", 0.0, 7.8)),                          # insert: her sturdy lace-ups
         ("without that squishy shoe", ("v", "h1b", 4.0, 3.8), {"z": 1.4, "fy": 0.25})] + HX,
- "H2": [("Attention nurses!", ("v", "h2c", 0.0, 7.8)),                                               # master: the bell, nurses snap to attention
-        ("Why do your squishy", ("v", "h2d", 0.0, 7.8)),                                             # insert: squishy sneakers on clouds
-        ("feel like a cloud", ("v", "h2a", 0.0, 3.9)),                                               # master: Clara floating at 7
-        ("at seven in the", ("v", "h2a", 4.0, 3.8), {"z": 1.45, "fx": 0.62, "fy": 0.08}),            # her face and the clock
-        ("but by two in", ("v", "h2b", 0.0, 3.9)),                                                   # master: the drop at 2
-        ("your heels hit rock bottom", ("v", "h2e", 0.0, 7.8))] + HX,                                # insert: heels hit the tile
- "H3": [("Podiatrists agree:", ("v", "h3a", 0.0, 3.9)),                                              # master: Dr. Ray and the track shoe
-        ("your heavy nursing shift", ("v", "h3c", 0.0, 7.8)),                                        # Clara rushing across the ward
-        ("was never meant for", ("v", "h3d", 0.0, 7.8)),                                             # insert: the spiked track shoe
-        ("track shoes!", ("v", "h3a", 4.0, 2.0), {"z": 1.3, "fx": 0.6, "fy": 0.7, "dt": -0.5}),             # he drops it in the bin
-        ("Here is why nurses", ("v", "h3b", 0.0, 4.4)),                                              # master: nurses binning foam sneakers
-        ("are ditching soft foam", ("v", "h3b", 2.0, 2.4), {"z": 1.5, "fx": 0.08, "fy": 0.6}),       # the bin
-        ("for doctor-recommended comfort", ("v", "h3a", 6.0, 1.9), {"z": 1.45, "fx": 0.3, "fy": 0.2})] + HX,   # Dr. Ray approves
+ "H2": [("Attention nurses!", ("v", "h2c", 0.0, 7.8)),
+        ("Why do your squishy", ("v", "h2d", 0.0, 7.8)),
+        ("feel like a cloud", ("v", "h2a", 0.0, 7.8)),
+        ("but by two in", ("v", "h2b", 0.0, 7.8)),
+        ("your heels hit rock bottom", ("v", "h2e", 0.0, 7.8))] + HX,
+ "H3": [("Podiatrists agree:", ("v", "h3a", 0.0, 3.9)),
+        ("your heavy nursing shift", ("v", "h3c", 0.0, 7.8)),
+        ("was never meant for", ("v", "h3d", 0.0, 7.8)),
+        ("Here is why nurses", ("v", "h3b", 0.0, 7.8)),                       # one continuous take of the nurses binning foam sneakers
+        ("for doctor-recommended comfort", ("v", "b10a2", 0.0, 7.8))] + HX,   # the doctors' thumbs-up with our shoe
 }
 BODY = [
  ("Step one!", ("card", 1)),
- ("Back in the 1970s", ("v", "b1a", 0.0, 3.9)),
- ("The jogging boom arrived", ("v", "b1a", 4.0, 3.8), {"z": 1.35, "fy": 0.5}),
- ("were suddenly under every", ("s", "K_b1c"), {"zoom": (1.0, 1.08)}),
- ("Foam soles were cheap", ("v", "b1b", 0.0, 2.4)),
- ("and soft to the", ("v", "b1b", 2.4, 2.4), {"z": 1.4, "fy": 0.65}),
- ("so within 20 years", ("v", "b2a", 0.0, 3.9)),
- ("almost every working woman", ("v", "b2a", 4.0, 3.8), {"z": 1.5, "fy": 0.82}),
- ("But a 12-hour hospital", ("v", "b2b", 0.0, 3.9)),
- ("is not a 20-minute", ("v", "b2b", 4.0, 3.8), {"z": 1.4, "fy": 0.62}),
+ ("Back in the 1970s", ("v", "b1a", 0.0, 7.8)),                              # joggers bounce down a 1970s street
+ ("The jogging boom arrived", ("v", "b1d", 0.0, 7.8)),                       # close: their thick foam soles
+ ("were suddenly under every", ("v", "b1c", 0.0, 7.8)),                      # foam sneakers marching coast to coast
+ ("Foam soles were cheap", ("v", "b1b2", 0.0, 7.8)),                         # factory stamps out foam soles
+ ("so within 20 years", ("v", "b2a", 0.0, 7.8)),                             # working women, all in foam sneakers
+ ("But a 12-hour hospital", ("v", "b2b", 0.0, 7.8)),                         # Clara wobbles, the clock spins
  ("Step two!", ("card", 2)),
- ("Back in the 60s", ("v", "b3a", 0.0, 4.6)),
- ("They were stiff and", ("v", "b3a", 5.9, 2.0), {"slow": 1.7, "z": 1.5, "fx": 0.55, "fy": 0.85}),
- ("When the shoe giants", ("v", "b3b", 0.0, 3.6)),
- ("not if it holds", ("v", "b3b", 3.6, 4.2), {"z": 1.4, "fy": 0.5}),
+ ("Back in the 60s", ("v", "b3a", 0.0, 5.2)),                                # the 1960s nurse taps her sturdy shoe on the scale
+ ("They were stiff and", ("v", "b3c", 0.0, 7.8)),       # close: knuckles knock on the solid shoe
+ ("When the shoe giants", ("v", "b3b2", 0.0, 7.8)),                          # tycoons mould foam shoe soles
+ ("not if it holds", ("v", "b3d", 0.0, 7.8)),                                # Clara at hour ten on flattened foam
  ("Step three!", ("card", 3)),
- ("Here is why soft", ("v", "b4a", 0.0, 4.2)),
- ("Soft foam acts like", ("v", "b4a", 4.4, 3.4), {"z": 1.4, "fx": 0.75, "fy": 0.35}),
- ("It feels plush in", ("v", "b4c", 0.0, 3.9)),
- ("because you feel nothing", ("v", "b4c", 4.0, 3.8), {"z": 1.5, "fx": 0.65, "fy": 0.78}),
- ("But your body weight", ("v", "b4b", 0.0, 2.7), {"slow": 1.5}),
- ("By hour four", ("s", "K_b5a"), {"zoom": (1.0, 1.05)}),
- ("Your arch caves in", ("s", "K_b5a"), {"zoom": (1.16, 1.22), "fy": 0.72}),
- ("your heel slams the", ("s", "K_b5c"), {"zoom": (1.0, 1.1), "fy": 0.6}),
- ("and your plantar fascia", ("v", "b5b", 0.0, 2.4), {"slow": 1.35}),
- ("takes every single jolt", ("v", "b5b", 2.4, 2.4), {"slow": 1.5, "z": 1.4, "fx": 0.4, "fy": 0.3}),
+ ("Here is why soft", ("v", "b4a", 0.0, 7.8)),                               # Dr. Ray and the foot diagram
+ ("Soft foam acts like", ("v", "b4d", 0.0, 7.8)),       # the foot sinks into a mattress-like sole
+ ("It feels plush in", ("v", "b4c", 0.0, 7.8)),                              # Clara in the shoe shop
+ ("But your body weight", ("v", "b4b2", 0.0, 7.8)),     # the thumb presses the foam sole down
+ ("By hour four", ("v", "b5d", 0.0, 7.8)),              # the sole completely flat, like cardboard
+ ("Your arch caves in", ("v", "b5a", 0.0, 7.8)),                             # the arch collapses inside the flat shoe
+ ("your heel slams the", ("v", "b5f", 0.0, 7.8), {"cap_y": 1420}),       # the heel takes every step
+ ("and your plantar fascia", ("v", "b5b2", 0.0, 7.8)),                       # bells and sparks along the sole of the foot
  ("But here is the good", ("v", "b6n", 0.0, 7.8)),
- ("Podiatrists recommend firm", ("v", "b6a", 0.0, 3.9)),
- ("that never packs down", ("v", "b6a", 4.0, 3.8), {"z": 1.5, "fx": 0.18, "fy": 0.45}),
- ("ComfortWear's built-in arch", ("v", "b6b", 0.0, 4.8), {"callout": r"ARCH SUPPORT\NTHAT HOLDS ITS SHAPE"}),
- ("while the cushioned rocker", ("v", "b6c", 0.0, 4.8)),
- ("No more flattened foam", ("v", "b7a", 0.0, 3.9)),
- ("Support that holds its", ("v", "b7b", 0.0, 4.8)),
- ("Glide through hour twelve", ("v", "b7c", 0.0, 3.0)),
- ("like you just began", ("v", "b7c", 3.0, 3.4), {"z": 1.4, "fy": 0.75}),
- ("ComfortWear gives your feet", ("v", "b7a", 4.0, 3.8), {"z": 1.35, "fx": 0.3, "fy": 0.6}),
+ ("Podiatrists recommend firm", ("v", "b6a", 0.0, 7.8)),                     # Dr. Ray presents our shoe
+ ("that never packs down", ("v", "b6d", 0.0, 7.8), {"cap_y": 1500}),     # close-up of our shoe on the pedestal
+ ("ComfortWear's built-in arch", ("v", "b6b2", 0.0, 7.8), {"cap_y": SHOE_CAP}),   # the arch holds under the thumb
+ ("while the cushioned rocker", ("v", "b6c", 0.0, 4.8), {"cap_y": 860}),                     # close: the rocker sole rolls
+ ("takes the shock off", ("v", "b6e", 0.0, 7.8)),                            # Clara walks light, knees and back
+ ("No more flattened foam", ("v", "b7a", 0.0, 7.8)),
+ ("Support that holds its", ("v", "b7b2", 0.0, 7.8), {"cap_y": 1180}),   # close: our shoes dancing
+ ("Glide through hour twelve", ("v", "b7c", 0.0, 6.4)),
+ ("ComfortWear gives your feet", ("v", "b7d2", 0.0, 7.8)),                   # the kick line in our shoes
  ("Step four!", ("card", 4)),
- ("Now look at the", ("v", "b7d", 0.0, 4.8), {"dt": -8.0, "slow": 1.25}),
- ("Now look at the", ("v", "b8l", 0.0, 7.8), {"dt": -2.2, "pre": 0.1}),
- ("They taper to a", ("v", "b8a", 0.0, 4.8)),
- ("And after hours on", ("s", "K_b8b"), {"zoom": (1.0, 1.06)}),
- ("Your feet swell up", ("s", "K_b8b"), {"zoom": (1.15, 1.22), "fy": 0.35}),
- ("ComfortWear gives you a", ("s", "K_b9a"), {"callout": r"WIDE TOE-BOX\N& NON-SLIP GRIP", "zoom": (1.0, 1.06)}),
- ("so all five toes", ("v", "b9a", 0.0, 4.8), {"callout": r"WIDE TOE-BOX\N& NON-SLIP GRIP", "slow": 1.2, "pre": 0.0}),
- ("It stretches gently as", ("s", "K_b9a"), {"zoom": (1.1, 1.18), "fy": 0.75}),
- ("with slip-resistant grip", ("v", "b9b", 0.0, 2.6), {"callout": r"WIDE TOE-BOX\N& NON-SLIP GRIP", "slow": 1.4}),
- ("and no laces to", ("v", "b9b", 2.6, 2.3), {"callout": r"WIDE TOE-BOX\N& NON-SLIP GRIP", "slow": 1.5}),
+ ("Now look at the", ("v", "b8l", 0.0, 7.8)),                                # the locker spills running sneakers
+ ("They taper to a", ("v", "b8a2", 0.0, 7.8)),                               # the pointed shoe as a vice on five toes
+ ("And after hours on", ("v", "b8b", 0.0, 7.8)),                             # the foot swells, the thermometer climbs
+ ("ComfortWear gives you a", ("v", "b9c", 0.0, 7.8), {"cap_y": SHOE_CAP}),   # top view of the wide toe box
+ ("so all five toes", ("v", "b9a2", 0.0, 7.8), {"cap_y": 1700}),         # five toes spread out
+ ("It stretches gently as", ("v", "b9d", 0.0, 7.8), {"cap_y": 1420}),    # the knit expands with the foot
+ ("with slip-resistant grip", ("v", "b9e", 0.0, 7.8), {"cap_y": 1560}),                       # Clara walks through the puddle
+ ("and no laces to", ("v", "b9f", 0.0, 7.8)),                                # she pulls the tab
  ("Step five!", ("card", 5)),
- ("ComfortWear is doctor and", ("s", "K_b10a"), {"zoom": (1.0, 1.07)}),
- ("designed specifically for women", ("v", "b10c", 0.0, 3.9)),
- ("on their feet all", ("v", "b10c", 4.0, 3.8), {"z": 1.5, "fy": 0.92}),
- ("Nine stylish colorways to", ("s", "K_b10b"), {"colour": True, "zoom": (1.0, 1.08), "fy": 0.4}),
- ("Right now, get 60%", ("s", "K_b11a"), {"zoom": (1.0, 1.06), "fy": 0.2}),
- ("for our holiday sale", ("s", "K_b11c"), {"zoom": (1.0, 1.05)}),
- ("through December 31st", ("s", "K_b11c"), {"zoom": (1.5, 1.62), "fy": 0.16, "fx": 0.05}),
- ("Backed by a full", ("s", "K_b11b"), {"zoom": (1.5, 1.58), "fy": 1.0, "fx": 0.15}),
- ("and HSA or FSA", ("s", "K_b11b"), {"zoom": (1.5, 1.58), "fy": 1.0, "fx": 0.9}),
- ("Click the link below", ("v", "b12a", 0.0, 3.9)),
- ("and give your feet", ("v", "b12a", 4.0, 3.8), {"z": 1.35, "fy": 0.75}),
+ ("ComfortWear is doctor and", ("v", "b10a2", 0.0, 7.8)),
+ ("designed specifically for women", ("v", "b10c", 0.0, 7.8)),
+ ("Nine stylish colorways to", ("v", "b10b", 0.0, 7.8), {"colour": True}),
+ ("Right now, get 60%", ("v", "b11a2", 0.0, 7.8)),                           # the 60% OFF gift tag
+ ("for our holiday sale", ("v", "b11c2", 0.0, 7.8)),                         # the calendar: DEC 31
+ ("Backed by a full", ("v", "b11d", 0.0, 7.8)),                              # the guarantee certificate
+ ("and HSA or FSA", ("v", "b11e", 0.0, 7.8), {"cap_y": 1740}),                                # the benefits card
+ ("Click the link below", ("v", "b12a", 0.0, 7.8)),
+ ("and give your feet", ("v", "b12b", 0.0, 7.8), {"cap_y": 1150}),       # close: our shoes on her feet
  ("all twelve hours!", ("s", "K_end"), {"colour": True, "zoom": (1.0, 1.04), "dt": 0.9, "nocap": True,
                                        "offer": r"60% OFF SITEWIDE\N+ FREE SHIPPING\N{\fs58}Holiday Sale through Dec 31{\r}\N{\fs46}30-Day Money-Back Guarantee  |  HSA/FSA Eligible"}),
 ]
-# in-scene words painted onto stills (x, y on a 1000-wide frame; text; size; rotation; colour)
-INK = (25, 25, 25, 255)
-PAINT = {
- "K_b11a": [(570, 392, "60% OFF", 128, 3, INK), (575, 500, "+ FREE SHIPPING", 50, 3, INK)],
- "K_b11b": [(312, 1140, "30-DAY\nMONEY-BACK\nGUARANTEE", 28, 0, INK), (684, 1206, "HSA / FSA\nELIGIBLE", 30, 12, INK)],
- "K_b11c": [(232, 440, "DEC", 62, 4, INK), (236, 520, "31", 100, 4, INK)],
-}
+PAINT = {}

@@ -1,0 +1,50 @@
+{
+ "taskId": "26c84a2f64accbe8970af97f0e56ddc8",
+ "model": "ai-music-api/generate",
+ "state": "success",
+ "param": "{\"input\":\"{\\\"negative_tags\\\":\\\"modern pop, electronic, autotune, male vocal, rap, rock drums\\\",\\\"title\\\":\\\"Why Nurses Never Wore Foam\\\",\\\"persona_model\\\":\\\"voice_persona\\\",\\\"instrumental\\\":false,\\\"persona_id\\\":\\\"cc00948a012549570f486463d4bf9a21\\\",\\\"custom_mode\\\":true,\\\"model\\\":\\\"V6\\\",\\\"style\\\":\\\"1930s novelty cartoon swing, vintage ragtime jazz, theatrical vaudeville show tune, 108 bpm bouncy 4/4 swing shuffle, upright walking bass, bouncy stride piano, banjo and acoustic rhythm guitar on the offbeats, muted trumpet and brass stabs, playful clarinet fills, snare brushes, woodblock clacks, energetic charming 1930s vintage female vocal, crisp Broadway diction, bright retro tone, rhythmic talk-singing in swing time, playful vibrato on held notes, fast clear enunciation, old gramophone warmth\\\",\\\"lyrics\\\":\\\"[Verse, vocals start immediately, no intro]\\\\nPuh-DYE-uh-trists agree: your heavy nursing shift was never meant for track shoes!\\\\nHere is why nurses across the country are ditching soft foam for doctor-recommended comfort.\\\\nExplained like you are five!\\\\n[End]\\\\n\\\",\\\"vocal_gender\\\":\\\"f\\\"}\",\"model\":\"ai-music-api/generate\"}",
+ "resultJson": "{\"code\":200,\"data\":[{\"audio_url\":\"https://tempfile.aiquickdraw.com/r/8d9de195-e08d-4b26-a290-29fb5c19e25f.mp3\",\"createTime\":1796322666759,\"duration\":21.6,\"id\":\"8d9de195-e08d-4b26-a290-29fb5c19e25f\",\"image_url\":\"https://cdn2.suno.ai/image_8d9de195-e08d-4b26-a290-29fb5c19e25f.jpeg\",\"model_name\":\"chirp-hawk\",\"prompt\":\"[Verse, vocals start immediately, no intro]\\nPuh-DYE-uh-trists agree: your heavy nursing shift was never meant for track shoes!\\nHere is why nurses across the country are ditching soft foam for doctor-recommended comfort.\\nExplained like you are five!\\n[End]\",\"stream_audio_url\":\"https://audiostream.kie.ai/stream/8d9de195-e08d-4b26-a290-29fb5c19e25f.mp3\",\"tags\":\"1930s novelty cartoon swing, vintage ragtime jazz, theatrical vaudeville show tune, 108 bpm bouncy 4/4 swing shuffle, upright walking bass, bouncy stride piano, banjo and acoustic rhythm guitar on the offbeats, muted trumpet and brass stabs, playful clarinet fills, snare brushes, woodblock clacks, energetic charming 1930s vintage female vocal, crisp Broadway diction, bright retro tone, rhythmic talk-singing in swing time, playful vibrato on held notes, fast clear enunciation, old gramophone warmth\",\"title\":\"Why Nurses Never Wore Foam\"},{\"audio_url\":\"https://tempfile.aiquickdraw.com/r/28765a47-e3fe-4a04-9100-fedd59d5fa40.mp3\",\"createTime\":1796322666759,\"duration\":20.36,\"id\":\"28765a47-e3fe-4a04-9100-fedd59d5fa40\",\"image_url\":\"https://cdn2.suno.ai/image_28765a47-e3fe-4a04-9100-fedd59d5fa40.jpeg\",\"model_name\":\"chirp-hawk\",\"prompt\":\"[Verse, vocals start immediately, no intro]\\nPuh-DYE-uh-trists agree: your heavy nursing shift was never meant for track shoes!\\nHere is why nurses across the country are ditching soft foam for doctor-recommended comfort.\\nExplained like you are five!\\n[End]\",\"stream_audio_url\":\"https://audiostream.kie.ai/stream/28765a47-e3fe-4a04-9100-fedd59d5fa40.mp3\",\"tags\":\"1930s novelty cartoon swing, vintage ragtime jazz, theatrical vaudeville show tune, 108 bpm bouncy 4/4 swing shuffle, upright walking bass, bouncy stride piano, banjo and acoustic rhythm guitar on the offbeats, muted trumpet and brass stabs, playful clarinet fills, snare brushes, woodblock clacks, energetic charming 1930s vintage female vocal, crisp Broadway diction, bright retro tone, rhythmic talk-singing in swing time, playful vibrato on held notes, fast clear enunciation, old gramophone warmth\",\"title\":\"Why Nurses Never Wore Foam\"}],\"msg\":\"success\",\"task_id\":\"26c84a2f64accbe8970af97f0e56ddc8\"}",
+ "failCode": null,
+ "failMsg": null,
+ "costTime": 19,
+ "completeTime": 1796322666759,
+ "createTime": 1796322647403,
+ "creditsConsumed": 12.0,
+ "operationType": "ai-music-api/generate",
+ "status": "SUCCESS",
+ "type": "chirp-hawk",
+ "parentMusicId": "",
+ "response": {
+  "msg": "success",
+  "code": 200,
+  "data": [
+   {
+    "duration": 21.6,
+    "stream_audio_url": "https://audiostream.kie.ai/stream/8d9de195-e08d-4b26-a290-29fb5c19e25f.mp3",
+    "model_name": "chirp-hawk",
+    "createTime": 1796322666759,
+    "image_url": "https://cdn2.suno.ai/image_8d9de195-e08d-4b26-a290-29fb5c19e25f.jpeg",
+    "audio_url": "https://tempfile.aiquickdraw.com/r/8d9de195-e08d-4b26-a290-29fb5c19e25f.mp3",
+    "id": "8d9de195-e08d-4b26-a290-29fb5c19e25f",
+    "title": "Why Nurses Never Wore Foam",
+    "prompt": "[Verse, vocals start immediately, no intro]\nPuh-DYE-uh-trists agree: your heavy nursing shift was never meant for track shoes!\nHere is why nurses across the country are ditching soft foam for doctor-recommended comfort.\nExplained like you are five!\n[End]",
+    "tags": "1930s novelty cartoon swing, vintage ragtime jazz, theatrical vaudeville show tune, 108 bpm bouncy 4/4 swing shuffle, upright walking bass, bouncy stride piano, banjo and acoustic rhythm guitar on the offbeats, muted trumpet and brass stabs, playful clarinet fills, snare brushes, woodblock clacks, energetic charming 1930s vintage female vocal, crisp Broadway diction, bright retro tone, rhythmic talk-singing in swing time, playful vibrato on held notes, fast clear enunciation, old gramophone warmth"
+   },
+   {
+    "duration": 20.36,
+    "stream_audio_url": "https://audiostream.kie.ai/stream/28765a47-e3fe-4a04-9100-fedd59d5fa40.mp3",
+    "model_name": "chirp-hawk",
+    "createTime": 1796322666759,
+    "image_url": "https://cdn2.suno.ai/image_28765a47-e3fe-4a04-9100-fedd59d5fa40.jpeg",
+    "audio_url": "https://tempfile.aiquickdraw.com/r/28765a47-e3fe-4a04-9100-fedd59d5fa40.mp3",
+    "id": "28765a47-e3fe-4a04-9100-fedd59d5fa40",
+    "title": "Why Nurses Never Wore Foam",
+    "prompt": "[Verse, vocals start immediately, no intro]\nPuh-DYE-uh-trists agree: your heavy nursing shift was never meant for track shoes!\nHere is why nurses across the country are ditching soft foam for doctor-recommended comfort.\nExplained like you are five!\n[End]",
+    "tags": "1930s novelty cartoon swing, vintage ragtime jazz, theatrical vaudeville show tune, 108 bpm bouncy 4/4 swing shuffle, upright walking bass, bouncy stride piano, banjo and acoustic rhythm guitar on the offbeats, muted trumpet and brass stabs, playful clarinet fills, snare brushes, woodblock clacks, energetic charming 1930s vintage female vocal, crisp Broadway diction, bright retro tone, rhythmic talk-singing in swing time, playful vibrato on held notes, fast clear enunciation, old gramophone warmth"
+   }
+  ],
+  "task_id": "26c84a2f64accbe8970af97f0e56ddc8"
+ },
+ "paramJson": "{\"input\":\"{\\\"negative_tags\\\":\\\"modern pop, electronic, autotune, male vocal, rap, rock drums\\\",\\\"title\\\":\\\"Why Nurses Never Wore Foam\\\",\\\"persona_model\\\":\\\"voice_persona\\\",\\\"instrumental\\\":false,\\\"persona_id\\\":\\\"cc00948a012549570f486463d4bf9a21\\\",\\\"custom_mode\\\":true,\\\"model\\\":\\\"V6\\\",\\\"style\\\":\\\"1930s novelty cartoon swing, vintage ragtime jazz, theatrical vaudeville show tune, 108 bpm bouncy 4/4 swing shuffle, upright walking bass, bouncy stride piano, banjo and acoustic rhythm guitar on the offbeats, muted trumpet and brass stabs, playful clarinet fills, snare brushes, woodblock clacks, energetic charming 1930s vintage female vocal, crisp Broadway diction, bright retro tone, rhythmic talk-singing in swing time, playful vibrato on held notes, fast clear enunciation, old gramophone warmth\\\",\\\"lyrics\\\":\\\"[Verse, vocals start immediately, no intro]\\\\nPuh-DYE-uh-trists agree: your heavy nursing shift was never meant for track shoes!\\\\nHere is why nurses across the country are ditching soft foam for doctor-recommended comfort.\\\\nExplained like you are five!\\\\n[End]\\\\n\\\",\\\"vocal_gender\\\":\\\"f\\\"}\",\"model\":\"ai-music-api/generate\"}",
+ "successFlag": 1
+}

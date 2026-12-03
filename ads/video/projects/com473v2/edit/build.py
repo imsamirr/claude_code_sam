@@ -74,9 +74,19 @@ def shots(h, tl):
             out.append([t, None, spec, o, i])
     for k in range(len(out) - 1): out[k][1] = out[k + 1][0]
     out[-1][1] = tl["total"]
-    # snap to frames
+    for k in range(len(out) - 1):                 # a title card is a static frame: at most CARD_MAX s, the next scene starts early
+        if out[k][2][0] == "card" and out[k][1] - out[k][0] > E.CARD_MAX: out[k][1] = out[k + 1][0] = out[k][0] + E.CARD_MAX
     for s in out: s[0] = round(s[0] * FPS) / FPS; s[1] = round(s[1] * FPS) / FPS
+    for k, s in enumerate(out):                   # "cont": this shot continues the previous shot's clip from where it ended (no jump back, no repeat)
+        if s[3].get("cont"):
+            pv = out[k - 1]; assert pv[2][0] == "v" and pv[2][1] == s[2][1], f"cont without the same clip before it: {s[2]}"
+            st = pv[2][2] + (pv[1] - pv[0]); s[2] = ("v", s[2][1], round(st, 3), round(clip_len(s[2][1]) - st - 0.1, 3))
     return out
+
+_len = {}
+def clip_len(name):
+    if name not in _len: _len[name] = float(subprocess.run(["ffprobe", "-v", "quiet", "-show_entries", "format=duration", "-of", "csv=p=0", f"gen/V_{name}.mp4"], capture_output=True, text=True).stdout or 0)
+    return _len[name]
 
 # ---------- picture helpers
 def txt_img(path, lines, size, font=FONT_X, fill=(255, 255, 255, 255), stroke=6, w=W, pad=30, spacing=10):
@@ -124,11 +134,12 @@ def render_shot(k, s, preview):
     grey = "" if o.get("colour") else ",hue=s=0"
     enc = ["-r", str(FPS), "-frames:v", str(n), "-an", "-c:v", "libx264", "-preset", "veryfast" if preview else "medium", "-crf", "20" if preview else "14", "-pix_fmt", "yuv420p", str(out)]
     if spec[0] == "v" and not (P / "gen" / f"V_{spec[1]}.mp4").exists():      # clip not generated (yet): hold its keyframe instead
+        if not preview: raise SystemExit(f"missing clip V_{spec[1]} (no stills in a final render)")
         print("  no clip for", spec[1], "- using its keyframe", flush=True); spec = ("s", "K_" + spec[1]); o = {k: v for k, v in o.items() if k != "slow"}
     if spec[0] == "v":
-        _, name, ss, avail = spec; clip = P / "gen" / f"V_{name}.mp4"; slow = o.get("slow", 1.0); use = min(avail * slow, d); extra = d - use
-        pre = round(extra * o.get("pre", 0.35), 3); post = round(extra - pre + 0.2, 3)
-        vf = (f"setpts={slow}*PTS,fps={FPS},trim=duration={use:.3f},setpts=PTS-STARTPTS,tpad=start_mode=clone:start_duration={pre}:stop_mode=clone:stop_duration={post},"
+        _, name, ss, avail = spec; clip = P / "gen" / f"V_{name}.mp4"
+        if d > avail + 0.05: raise SystemExit(f"FREEZE: shot {k} needs {d:.2f} s but V_{name} has {avail:.2f} s from {ss:.2f}")
+        vf = (f"fps={FPS},trim=duration={d + 0.1:.3f},setpts=PTS-STARTPTS,"
               f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setsar=1{grey}")
         if o.get("z"):                               # punch-in: a cut inside one scene changes shot size (z = zoom, fx/fy = where to look)
             z = o["z"]; zw, zh = int(W * z / 2) * 2, int(H * z / 2) * 2
@@ -183,10 +194,10 @@ def write_ass(h, tl, sh, caps):
          f"Style: Label,Inter ExtraBold,{E.LABEL_SIZE},&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,5,1,8,150,150,{E.LABEL_Y},1",
          f"Style: Offer,Inter ExtraBold,{E.OFFER_SIZE},&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,2,8,60,60,{E.OFFER_Y},1",
          "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
-    for a, b, t in caps: L.append(f"Dialogue: 0,{at(a)},{at(b)},Cap,,0,0,0,,{t}")
-    L.append(f"Dialogue: 1,{at(0)},{at(3.0)},Label,,0,0,0,,{E.LABEL[h]}")
-    for s in sh:
-        if s[3].get("callout"): L.append(f"Dialogue: 1,{at(s[0] + 0.1)},{at(s[1] - 0.05)},Label,,0,0,0,,{s[3]['callout']}")
+    for a, b, t in caps:
+        mid = (a + b) / 2; y = next((s[3]["cap_y"] for s in sh if s[0] <= mid < s[1] and s[3].get("cap_y")), None)   # a caption never covers the shoe: such shots set cap_y
+        L.append(f"Dialogue: 0,{at(a)},{at(b)},Cap,,0,0,0,,{'{' + chr(92) + 'an2' + chr(92) + f'pos({W // 2},{y})' + '}' if y else ''}{t}")
+    for s in sh:                                   # no top labels of any kind on cartoon ads (user, 2026-12-03); the end card keeps its offer text
         if s[3].get("offer"): L.append(f"Dialogue: 1,{at(s[0] + 0.25)},{at(s[1])},Offer,,0,0,0,,{s[3]['offer']}")
     p = B / f"{h}.ass"; p.write_text("\n".join(L) + "\n"); return p
 
@@ -215,7 +226,7 @@ if __name__ == "__main__":
     tl = timeline(h); sh = shots(h, tl)
     print(h, "hook", round(tl["T0"], 2), "s, total", round(tl["total"], 2), "s, unaligned lyric words (hook, body):", tl["miss"])
     for k, t, d, spec, vo in table(h, tl, sh):
-        flag = "  <-- SHORT" if d < 1.2 else ("  <-- clip shorter than shot" if spec[0] == "v" and d > spec[3] * sh[k][3].get("slow", 1.0) + 1.5 else "")
+        flag = "  <-- SHORT" if d < 1.2 else ("  <-- FREEZE (clip too short)" if spec[0] == "v" and d > spec[3] + 0.05 else ("  <-- STILL" if spec[0] == "s" and k < len(sh) - 1 else ""))
         print(f"{k:3d} {t:7.2f} {d:5.2f} {str(spec):28s} {vo[:70]}{flag}")
     if "--table" in sys.argv: sys.exit()
     if "--upto" in sys.argv:                      # test render of the first N shots
