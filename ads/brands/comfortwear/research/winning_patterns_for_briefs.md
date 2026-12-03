@@ -20,6 +20,12 @@ Built 2026-11-19 from: `stefanbrain_kb/ad_account_digest.md`, `winning_briefs.md
    - In-scene headlines on the hook, ≤2 key beats and the offer only.
 8. **Hooks from account winners.** When Samir asks for hooks, base each on a named account winner (COM284 survey / "over 200lbs, the wrong shoes will ruin your trip", Kyro 373 "worst travel advice", Kyro 99 "why I'll never wear running shoes…", Kyro 170 "my doctor said… because of my weight", 203 UGC "I regret not buying them sooner", Kyro 154/172 "three things…"), give each an in-scene headline, and make it hand off into the body's first line.
 9. **Survey brand facts (2026-11-25).** Customers' current brands: Skechers 323, Hoka 281, Brooks 129, New Balance 84, Orthofeet 45, Crocs 42; On Cloud only 28. Travel customers: Skechers, Hoka, Brooks, New Balance, Vionic. Prefer these names in teardowns. Orthofeet wearers were less happy with us than average (79% rated our comfort 1–2 vs 63% across the whole sheet, which skews negative) and some thought we were Orthofeet: if named, keep it soft and never imply a link.
+11. **Introduce the product the way the reference does (Samir, 2026-12-03: "StefanBrain is writing the same exact feature/benefit… the reference videos are not being analyzed correctly").** Fill the reference intro card (`mechanism_playbook.md`) before briefing. Keep:
+   - the reference's device, messenger and reveal timing;
+   - its analogy or coined name, re-pointed at a true feature;
+   - its feature count, plus at most one.
+
+   Map its features one for one. A feature with no true equivalent (zero-drop, thin sole, compression, proprioception, nodes) gets rewritten in the same device, never replaced with the stock block. Never sell the rocker in a script whose enemy is tilting, wobbling or "too high off the ground" (COM448, COM475).
 10. **Don't carry over the reference's unverifiable bits:** customer counts ("300,000+", "2.4 million"), stats ("85% of nurses", "10x more likely"), "sold out in hours", free shipping, healing timelines, barefoot/zero-drop mechanisms. Flag them in the editor notes instead.
 
 ## The patterns that won (with evidence)
@@ -41,12 +47,12 @@ Built 2026-11-19 from: `stefanbrain_kb/ad_account_digest.md`, `winning_briefs.md
 ## Masterclass upgrades (Blue Sense Digital, added 2026-11-20 — see `inspiration/masterclass_bluesense_LoL1w-k9Mgg/takeaways.md`)
 Layer these on top of the winning patterns above; where they conflict, our account data and Samir's calls win.
 1. **Survey hook → accommodation bridge.** Line 2 after "We asked 500…" must land on what she *changed in her life* to cope (holds the bags on the bench, sits in the car dreading the walk to the door, stopped saying yes to the zoo), not a generic symptom or an instant product pitch.
-2. **Promise before mechanism, every time.** Say what changes in her day, then why (arch support, rocker, stretch-knit).
+2. **Promise before mechanism, every time.** Say what changes in her day, then why. The "why" is the one to three features that answer this reference's enemy, introduced with the reference's own device (see `mechanism_playbook.md`). It's never the stock "arch + rocker + stretch-knit" paragraph.
 3. **Competitor teardown = named shoe + category mechanism.** Keep the names and prices (Samir's call; Kyro 369/293 proof) but make each flaw an engineering truth about the category (EVA foam compresses under body weight, tapered toe box, tall stack rolls on uneven ground), so the argument holds even if a name is cut.
 4. **"Didn't hurt" stays as the payoff** (proven), but earn it with a specific, believable morning/shift moment, and test one smaller-promise variant per batch ("first steps out of bed without the stab in my heel").
 5. **Price: use all four frames.** Anchor (Hoka $165, orthotics $300, podiatrist visit), price the problem ("you've already spent more than this on insoles that didn't work"), per-day cost, and effort as price (slip-on, no laces, no inserts to swap).
 6. **Make the 30-day guarantee specific and a little uncomfortable**, without changing the terms: "Wear them for your next three 12-hour shifts / your whole trip. If your heels still throb, send them back within 30 days for a full refund." The wording "30-day money-back guarantee" must still appear.
-7. **Shoes are a visible-edge product → demonstration is the load-bearing proof.** Every brief needs on-camera demos: thumb into flattened foam vs. ours, toe-box stretch, rocker roll, hands-free slip-on.
+7. **Shoes are a visible-edge product, so demonstration is the load-bearing proof.** Every brief needs one on-camera demo. It's the reference's own proof event (a clock test, a ranked try-on, a messenger's check), or the demo that matches the hero feature: a press test only when the arch is the hero; the toe-box stretch for swelling or bunions; the roll only when the reference talks about impact or roll. Don't default to the thumb press. It was in 31 of 45 briefs, and it's a competitor's device (Orthora).
 8. **Story with stakes, first person past tense** (Confession / Failed-Solutions Journey / Witness: "my daughter noticed before I did").
 9. **Close on identity**, not just the offer ("The women still walking Disney at 65 aren't lucky. They stopped wearing shoes made for 25-year-old runners.").
 10. **Read-aloud test:** Grade 5–7, contractions, one idea per sentence, long-long-short rhythm.

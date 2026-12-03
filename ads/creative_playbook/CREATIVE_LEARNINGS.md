@@ -96,8 +96,8 @@ Added 2026-11-23 at Samir's request: "apply the learnings from this when copywri
 ## D. Brand hero mechanisms (working drafts; use as the spine of every concept until Samir edits them)
 
 **ComfortWear**
-- **Mechanism:** soft foam (memory foam, max-cushion running shoes) compresses under body weight within hours, so by afternoon the arch collapses and the heel and plantar fascia take every step on hard ground.
-- **Fix:** ComfortWear's anatomical arch support holds its shape all day; the rocker sole rolls you forward so the heel isn't absorbing every strike; the roomy stretch-knit toe box gives room as feet swell.
+- **Mechanism (the enemy, background only):** soft foam (memory foam, max-cushion running shoes) compresses under body weight within hours, so by afternoon the arch collapses and the heel and plantar fascia take every step on hard ground.
+- **Fix: not a fixed paragraph (Samir, 2026-12-03).** We used to hard-code "arch holds its shape + rocker takes the pounding + stretch-knit gives as feet swell". It ended up in 44 of 45 briefs and replaced each reference's own product introduction. See `ads/brands/comfortwear/research/mechanism_playbook.md`. Each script introduces the product with **the reference's own device**: a test, a named principle, an enemy reframe, a messenger, an origin story, one hero feature, an analogy or a ranked comparison. It names **only the features that answer that script's enemy**, mapped one for one from the reference's features.
 - **Angles that trace back to it:**
   - heel stab / plantar fasciitis;
   - bunion pressure by afternoon;

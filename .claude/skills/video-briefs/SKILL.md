@@ -13,8 +13,13 @@ StefanBrain or list them for the editor in the page's yellow notes box. No `[ ]`
 Read first, every time:
 - `ads/brands/comfortwear/research/winning_patterns_for_briefs.md`: what wins in the account, the brief rules.
 - `ads/brands/comfortwear/research/wearortho_deepdive_learnings.md`: the weekly account-review learnings.
-- `ads/creative_playbook/CREATIVE_LEARNINGS.md`: Stefan Georgi + Jamil Rashid; hero mechanism (section D).
+- `ads/creative_playbook/CREATIVE_LEARNINGS.md`: Stefan Georgi + Jamil Rashid; the enemy mechanism (section D).
   Do **not** use the "lean StefanBrain project" approach.
+- `ads/brands/comfortwear/research/mechanism_playbook.md`: **how to introduce the product.** It has the
+  reference intro card, the eight devices, the feature map and competitor examples. Read it before every brief.
+- `ads/brands/comfortwear/research/ComfortWear_brief_rules.md`: the facts and rules file to upload to
+  StefanBrain with every brief. Uploads expire after 24 hours, so re-upload it each batch. Edit this file,
+  not old batch copies.
 
 Scripts in `scripts/` (run Python with `-I`):
 
@@ -48,6 +53,41 @@ Scripts in `scripts/` (run Python with `-I`):
 - YouTube downloads are bot-blocked here; X/Twitter videos work with yt-dlp. Third-party transcripts
   (masterclasses etc.) stay in the scratchpad, not the repo.
 
+## 2b. Tear down the reference before briefing (Samir, 2026-12-03)
+
+Samir: "StefanBrain is writing the same exact feature/benefit… the reference videos are not being analyzed
+correctly." He was right. In 44 of 45 briefs, the reference's product introduction was replaced by our
+stock "arch holds its shape + rocker takes the pounding + stretch-knit gives as feet swell + thumb press"
+block. The block came from our own rules, not from the references. Across 22 references, "rocker" appears
+twice, and "holds its shape", "podiatrist-recommended" and "stretch-knit" never appear. Evidence is in
+`research/mechanism_review_2026-12-03/`.
+
+**Read the whole transcript and fill the reference intro card** (template in `mechanism_playbook.md`) for
+every task. Save it as `<CODE>_teardown.md` in the batch folder and send it to StefanBrain with the
+transcript. The card records:
+- the hook device;
+- the enemy or reframe, quoted;
+- **the product reveal**: % of the script, the device (test before features, named principle, enemy
+  reframe, messenger, origin or founder story, single hero feature, analogy, ranked comparison) and who
+  delivers it;
+- the bridge sentence from enemy to product, quoted;
+- the analogy or coined mechanism name, quoted;
+- **the feature count and the reference's exact feature words**;
+- the proof event shown on screen;
+- the one-for-one map to true ComfortWear features, including what to do with features that have no
+  equivalent.
+
+For a format conversion (cartoon or claymation of an existing script), fill the card for the **copy
+source**, and use the format reference only for visuals.
+
+**Look at one or two competitor ads that use the same device.** Use `swipes_search_ads` /
+`swipes_get_ad` (StefanBrain MCP, free), and quote only what's stored (transcript, read). Kept examples
+are in `mechanism_playbook.md`, for instance the Stepprs ER story: "the problem was never the shoe, it was
+what was inside it", then a podiatrist messenger, then three features, each tied to that enemy.
+
+**Check your input before review:** confirm the transcript belongs to this task, and that multi-column
+dialogue tables (Speaker | Line | Visual) were read in full.
+
 ## 3. Brief StefanBrain
 
 `ask_stefanbrain` with `project: proj_59a994cdb82b45a4b43afb8ba51c357a`, `session: notion-COMxxx` (one
@@ -57,9 +97,9 @@ Always include:
 - **Samir's standing direction:** follow the reference's **own voice, structure and length** (not our usual
   winner template), short and simple, spoken with contractions. When the reference is a conversational
   guide, keep it conversational (react, act out the guest, short verdicts, one plain product line).
-- **Product facts:** Ortho Stretch Cushion Shoe; podiatrist-recommended anatomical arch-support insole
-  that holds its shape all day; cushioned **rocker** midsole; wide **stretch-knit** toe box; slip-resistant
-  tread; elastic no-tie laces + heel pull tab; 9 colorways (Black Purple, All Black, Black White, White
+- **Product facts** (a menu to pick from per the intro card, never a list to recite): Ortho Stretch Cushion
+  Shoe; podiatrist-recommended anatomical arch-support insole; cushioned heel; rocker midsole; roomy toe box
+  with a stretch-knit upper; slip-resistant tread; elastic no-tie laces + heel pull tab; 9 colorways (Black Purple, All Black, Black White, White
   Blue, Burgundy, Black Mint, Purple, Light Grey, Grey Pink). Walking/standing shoe, **not** a court shoe,
   **not** zero-drop, thin, flat or barefoot. Buyers and on-camera wearers are **women**.
 - **Offer:** one offer only, always the current one. **Holiday sale (Samir, 2026-11-30): 60% off sitewide
@@ -73,10 +113,14 @@ Always include:
   hands-free ("slip in without bending"); no "no questions asked / no hassle" (refund complaints).
   Competitors' numbers ("300,000 people", "2.4 million") and invented stats ("85% of nurses", "10x more
   likely") are not ours: unsourced stats get flagged, never presented as fact.
-- **Hero mechanism** (CREATIVE_LEARNINGS section D): soft foam compresses under body weight within hours →
-  arch collapses → heel and plantar fascia take every step; our arch support holds its shape, the rocker
-  takes the pounding, the stretch-knit toe box gives as feet swell. When a reference argues the opposite
-  (barefoot, "feel the floor", zero-drop), keep its **format** and swap in this mechanism.
+- **The reference intro card (section 2b), plus this instruction:** introduce the product with the
+  reference's own device, messenger and timing; keep its analogy or coined name, re-pointed at a true
+  feature; name no more features than the reference does, plus at most one. The enemy behind every
+  ComfortWear ad (soft foam compresses under body weight, the arch collapses by afternoon) is **background,
+  not a paragraph to recite**. **Never send the old fixed "arch holds its shape / rocker takes the
+  pounding / stretch-knit gives as feet swell" wording.** When a reference argues something we can't claim
+  (barefoot, zero-drop, compression, proprioception), keep its device and rewrite just that sentence around
+  a true feature. Don't sell the rocker when the enemy is tilting or wobbling.
 - **Data the survey/account gives** (only aggregates, never raw rows): brands customers wear most are
   Skechers (323), Hoka (281), Brooks (129), New Balance (84), then Orthofeet (45), Crocs; On Cloud is rare
   (28). 1,804 nurses (502 with plantar fasciitis), 251 Morton's neuroma, ~390 flat-feet mentions.
@@ -107,8 +151,9 @@ Pass the relevant ones to StefanBrain as facts and check drafts against them:
 3. **Reveal ComfortWear early** (~0:15–0:45). Most top videos name it at 1:16–2:31 when 2–9% are left;
    early reveals double p50 retention (COM225 at 0:32, COM367 in frame 1). If the reference reveals late,
    keep its structure but flag the reveal timing in the editor notes, or ask for an answer-first cut.
-4. **Prove the mechanism on camera:** thumb press into flattened foam vs our arch, hour 1 vs hour 10, or one
-   shoe each on the same person for a shift. No current video does it yet.
+4. **Prove it on camera** with the reference's own proof event (a clock test such as hour 1 vs hour 10, a
+   ranked try-on, one shoe each on the same person for a shift, a messenger's check), or the demo that
+   matches the hero feature. Use the thumb press only when the arch is the hero (it was in 31 of 45 briefs).
 5. **One offer per ad**, the same in voiceover, text, headline and end card, **30 days everywhere** (the
    30/45 split is the #1 objection). Give a non-discount reason to buy now (FSA deadline Dec 31, gifting,
    trip date); COM408's FSA angle has the account's highest AOV.
@@ -134,8 +179,8 @@ Pass the relevant ones to StefanBrain as facts and check drafts against them:
 - **Real footage of our shoe**, never AI-recreated b-roll (AI only for avatars or fully animated ads; check
   every AI shoe for design flaws). B-roll = our shoe scenes + real TikTok/YouTube clips of the persona at
   work (nurses, teachers), not creators at home; travel ads list many destination scenes by name.
-- **On-screen text** readable, never one word at a time; feature callouts fixed: ARCH SUPPORT / WIDE
-  TOE-BOX / NON-SLIP GRIP.
+- **On-screen text** readable, never one word at a time; feature callouts use fixed wording
+  (ARCH SUPPORT / WIDE TOE-BOX / NON-SLIP GRIP), and only for the features the script actually names.
 - **Delivery:** 9:16 always (even from a 4:5 reference), text inside Meta's safe zone.
 - **Reference fidelity:** "EXACT same style of ad as reference, BUT with our script + shoes", the
   reference's music; comparisons use real competitor shoes with logos blurred.
@@ -146,6 +191,18 @@ Pass the relevant ones to StefanBrain as facts and check drafts against them:
 
 Send substantive fixes back in the same chat ("keep everything else as is, return the full revised
 brief"); put small ones in the editor notes. Check for:
+- **Product introduction vs the reference (check first; this is what Samir flagged on 2026-12-03):**
+  - Put the reference's product paragraph beside ours. Every one of our sentences should map to a
+    reference sentence. Three or more unmatched sentences in a row means send it back.
+  - Device, messenger and reveal timing match the intro card.
+  - The analogy or coined name is kept.
+  - Feature count is no more than the reference's, plus one.
+  - Stock phrases ("holds its shape", "takes/absorbs the pounding", "gives as feet swell",
+    "podiatrist-recommended", thumb press) appear at most once each. Three or more stock phrases fails,
+    unless the reference names four or more features.
+  - Nothing contradicts the script's own enemy (rocker vs a "don't tilt" enemy; "cloud-soft" vs a
+    soft-foam enemy).
+  - Run a phrase count against the last batch, so one batch doesn't reuse another's product lines.
 - **Drift from the reference:** extra beats, feature dumps, lecture-mode explanations, longer than the
   reference, the survey/open loop set up in the hook but never paid off.
 - **Hands-free wording** ("slide right in without bending down", "step in", "tongue tab") → "no laces to
