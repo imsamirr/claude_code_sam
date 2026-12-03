@@ -1,0 +1,1 @@
+Approval board artifact: https://claude.ai/artifact/MkqH8968shzpb9qd9myHNT (db collection 'decisions', doc id = board id B001-B100, fields status/note). board.json maps each id to its Atria reference (refs/) and proposed angle.
