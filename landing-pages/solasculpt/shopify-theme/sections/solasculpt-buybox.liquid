@@ -150,7 +150,11 @@
 
 {%- if section.settings.sticky_show -%}
 <div class="sticky-atc" id="sticky-atc" aria-hidden="true">
-  {%- if hero -%}<img id="sticky-img" src="{{ hero | image_url: width: 140 }}" alt="" width="48" height="48" loading="lazy">{%- endif -%}
+  <div class="s-name">{{ p.title }}</div>
+  <div class="s-offer">{%- if section.settings.sticky_sub != blank %}<em>●</em>{{ section.settings.sticky_sub }}{% endif -%}<b>{%- if current.compare_at_price > current.price %}<s>{{ current.compare_at_price | money }}</s>{% endif %}{{ current.price | money }}</b></div>
+  <button type="button" class="cta" data-sticky-buy tabindex="-1">{{ section.settings.sticky_label }}</button>
+</div>
+{%- endif -%}
   <div><b>{{ p.title }}</b><span>{{ section.settings.sticky_sub | default: current.price | money }}</span></div>
   <a class="cta" href="#sola-cta" tabindex="-1">{{ section.settings.sticky_label }}</a>
 </div>

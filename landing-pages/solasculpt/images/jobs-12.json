@@ -1,0 +1,20 @@
+[
+ {
+  "name": "zone-abdomen",
+  "aspect_ratio": "4:3",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/refs/user/ref-9.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/images/solasculpt-m-device.jpg"
+  ],
+  "prompt": "Recreate the style, lighting and red studio background of the top-left tile of the first reference: a woman (different model: brunette, olive skin, slim but with soft lower belly) in a nude seamless sports bra and high-waisted nude leggings folded down to her hips, holding the glossy jet-black SOLASCULPT device from the second reference with its clear cup glowing red against the side of her abdomen. Dramatic red-lit studio, photorealistic, cropped torso, no text."
+ },
+ {
+  "name": "zone-glutes",
+  "aspect_ratio": "4:3",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/refs/user/ref-9.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/images/solasculpt-m-device.jpg"
+  ],
+  "prompt": "Recreate the style, lighting and red studio background of the bottom-right tile of the first reference: a different model (East Asian, light skin) in fitted nude cycling shorts, holding the glossy jet-black SOLASCULPT device from the second reference against the side of her hip and upper glute over the shorts edge, red glow from the cup. Dramatic red-lit studio, photorealistic, tasteful crop, no text."
+ }
+]

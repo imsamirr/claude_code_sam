@@ -82,7 +82,7 @@ def page(product_handle):
     ])
     S["tech"] = section("solasculpt-feature", {
         "anchor": "tech", "image": IMG("s-tech.jpg"), "video": "shopify://files/videos/solasculpt-v-anim2.mp4", "caption": "CGI illustration: simulated skin smoothing over daily use.", "ratio": "16/10", "flip": True, "kicker": "THE 4-IN-1 MODALITIES",
-        "heading": "Four Active Methods,", "heading_2": "One Handheld Ritual",
+        "heading": "Four Clinical-Grade Technologies", "heading_2": "in One Device",
         "text": "Instead of booking expensive appointments for separate sessions, SolaSculpt stacks four complementary technologies into a single 15-minute home routine.",
         "foot": "Working together rather than alone, they give you layered skin and contour care without appointments or needles."}, [
         ("row", {"icon": "light", "title": "Red Light Therapy", "text": "Penetrates the surface layer to energize skin cells and support natural collagen and elastin. Helps soften the appearance of fine wrinkles and crepey texture over consistent weeks of use."}),
@@ -119,6 +119,15 @@ def page(product_handle):
         ("item", {"icon": "heat", "title": "Gentle Thermal Warmth", "text": "Warms stagnant tissue, boosts local surface blood flow, and relaxes tight muscles to keep every daily session comfortable."}),
         ("item", {"icon": "cup", "title": "Dynamic Vacuum Cupping", "text": "Rhythmic moving suction lifts tissue, encouraging healthy fluid movement and smoothing the appearance of dimpled areas."}),
         ("item", {"icon": "bolt", "title": "EMS & Microcurrent", "text": "Mild electrical impulses gently contract underlying muscles, delivering a toned, refreshed feeling beneath your skin."}),
+    ])
+    S["why"] = section("solasculpt-science", {
+        "kicker": "THE SCIENCE OF MULTI-MODALITY", "heading": "Why It", "heading_2": "Really Works",
+        "text": "SolaSculpt stacks four complementary actions that work together across surface, deeper tissue, and muscle base in one 15-minute daily home routine.",
+        "image": IMG("why-callouts.jpg"), "lead": "The Four Technologies, Explained:", "button_label": "CLAIM YOUR KIT"}, [
+        ("item", {"title": "Red Light, Collagen Support", "text": "Red light penetrates into the dermis where skin fibroblasts live. Over weeks of daily use, light exposure supports skin collagen and texture, helping crepey folds and the look of stretch marks appear softer, smoother, and more resilient."}),
+        ("item", {"title": "Thermal Heat, Tissue Activation", "text": "Areas with loose skin or persistent fat deposits often have sluggish blood flow and feel cool to the touch. Soothing thermal warmth widens local vessels, inviting fresh circulation and nutrients into tired tissue while making each treatment comfortable."}),
+        ("item", {"title": "Dynamic Cupping, Smoothing", "text": "Unlike stationary cups that leave dark circle bruises, moving suction creates continuous negative pressure. It gently lifts and manipulates the subcutaneous layer, softening the appearance of dimples and helping fluid drain for a smoother silhouette."}),
+        ("item", {"title": "EMS Microcurrent, Muscle Tone", "text": "Electrical muscle stimulation sends mild microcurrent pulses into the muscle base beneath your skin. Gentle contractions help wake up inactive muscle tone around the lower abdomen, arms, and thighs, providing a firmer foundation beneath your skin."}),
     ])
     S["study"] = section("solasculpt-study", {"show": False}, [("stat", {"value": "", "label": ""}) for _ in range(3)] + [("doc", {"caption": ""}) for _ in range(2)])
     S["study"]["disabled"] = True

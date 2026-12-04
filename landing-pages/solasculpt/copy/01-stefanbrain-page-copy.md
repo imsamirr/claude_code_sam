@@ -561,3 +561,80 @@
     - Title: EMS & Microcurrent *(Constraint: <= 22 | Count: 18)*
     - Text: Mild electrical impulses gently contract underlying muscles, delivering a toned, refreshed feeling beneath your skin. *(Constraint: <= 130 | Count: 117)*
 - **CTA Button:** CLAIM YOUR KIT *(Constraint: <= 16 | Count: 14)*
+
+---
+
+### New Section: "The Science Behind / Why It Really Works" (Image Left + Accordion Right)
+
+- **Kicker:** THE SCIENCE OF MULTI-MODALITY *(Constraint: <= 32 | Count: 29)*
+- **2-Part Headline (<= 26 total):**
+  - Part 1: The Science, *(12 chars)*
+  - Part 2: Made Simple *(11 chars)*
+  - Combined: The Science, Made Simple *(Constraint: <= 26 | Count: 24)*
+- **Subtitle:** SolaSculpt stacks four complementary actions that work together across surface, deeper tissue, and muscle base in one 15-minute daily home routine. *(Constraint: <= 150 | Count: 147)*
+- **3 Kit Image Callouts (Value <= 6 chars, Label <= 24 chars):**
+  - Callout 1:
+    - Value: 4-IN-1 *(Count: 6)*
+    - Label: Stacked Technologies *(Count: 20)*
+  - Callout 2:
+    - Value: 15 MIN *(Count: 6)*
+    - Label: Daily Home Protocol *(Count: 19)*
+  - Callout 3:
+    - Value: 30 DAY *(Count: 6)*
+    - Label: Risk-Free Home Trial *(Count: 20)*
+- **Accordion Lead Line:** The Four Technologies, Explained: *(Constraint: <= 36 | Count: 33)*
+- **4 Accordion Titles (<= 34 chars each):**
+  - Item 1: Red Light, Collagen Support *(Count: 27)*
+  - Item 2: Thermal Heat, Tissue Activation *(Count: 31)*
+  - Item 3: Dynamic Cupping, Smoothing *(Count: 26)*
+  - Item 4: EMS Microcurrent, Muscle Tone *(Count: 29)*
+- **CTA Button:** CLAIM YOUR KIT *(Constraint: <= 18 | Count: 14)*
+
+---
+
+### Additional Gallery Infographic & On-Image Copy
+
+#### A. Main Product Image (Kit Hero Overlay)
+- **4 Benefit Pills (<= 30 chars each):**
+  - Pill 1 (Loose Skin): Firmer Look on Loose Skin *(Count: 25)*
+  - Pill 2 (Stretch Marks): Softens Look of Stretch Marks *(Count: 29)*
+  - Pill 3 (Cellulite): Smooths Cellulite Dimples *(Count: 25)*
+  - Pill 4 (Circulation): Boosts Surface Circulation *(Count: 26)*
+- **Headline:** The Complete 4-in-1 Kit *(Constraint: <= 24 | Count: 23)*
+- **Technologies Line:** Red Light · Gentle Heat · Dynamic Cupping · EMS
+- **Offer Strip:** 70% OFF · $109.95 + Free Pro Gel *(Constraint: <= 34 | Count: 32)*
+
+#### B. "Spa Technology" Image (4 Device Cross-Section Renders)
+- **Headline:** Inside the 4-in-1 System *(Constraint: <= 26 | Count: 24)*
+- **4 Modality Callouts (Number + Title <= 22 chars + Line <= 70 chars):**
+  - Item 01:
+    - Title: Red Light Therapy *(Count: 17)*
+    - Line: Reaches into skin to support natural collagen and elasticity. *(Count: 61)*
+  - Item 02:
+    - Title: Gentle Thermal Warmth *(Count: 21)*
+    - Line: Warms tissue and boosts local circulation for a soothing feel. *(Count: 62)*
+  - Item 03:
+    - Title: Dynamic Cupping *(Count: 15)*
+    - Line: Moving suction lifts tissue to smooth dimples and fluid buildup. *(Count: 64)*
+  - Item 04:
+    - Title: EMS Microcurrent *(Count: 16)*
+    - Line: Mild electrical pulses gently contract and tone underlying muscle. *(Count: 66)*
+
+#### C. Results Image (Before/After Photo Grid & Device)
+- **Headline:** Targeted Care for Body Contours *(Constraint: <= 40 | Count: 31)*
+- **2 Fact Callout Boxes (Big Value <= 6 chars + Line <= 45 chars):**
+  - Box 1:
+    - Value: 30 DAY *(Count: 6)*
+    - Line: Risk-free at-home money-back trial. *(Count: 35)*
+  - Box 2:
+    - Value: 15 MIN *(Count: 6)*
+    - Line: Daily non-invasive routine at home. *(Count: 35)*
+- **Footnote Disclaimer:** Illustrative focus areas. Results vary by person and depend on consistent daily use. *(Constraint: <= 90 | Count: 84)*
+
+#### D. "Body Zones" Image (4 Treatment Tiles)
+- **Headline:** Target Multiple Areas *(Constraint: <= 26 | Count: 21)*
+- **4 Tile Labels (<= 14 chars each):**
+  - Tile 1: Abdomen *(Count: 7)*
+  - Tile 2: Love Handles *(Count: 12)*
+  - Tile 3: Legs *(Count: 4)*
+  - Tile 4: Glutes *(Count: 6)*

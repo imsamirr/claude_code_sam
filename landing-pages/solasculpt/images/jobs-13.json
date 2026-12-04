@@ -1,0 +1,11 @@
+[
+ {
+  "name": "zone-abdomen",
+  "aspect_ratio": "4:3",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/refs/user/ref-9.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/images/solasculpt-m-device.jpg"
+  ],
+  "prompt": "Fitness-brand advertising photo in a dramatic red-lit studio with a deep red background, same mood as the first reference's tiles: side view of a woman (brunette, olive skin) wearing a black athletic crop top and black high-waisted gym leggings, bare midriff, holding the glossy jet-black SOLASCULPT device from the second reference against the side of her stomach, warm red glow from the clear cup. Cropped from chest to hips, photorealistic, no text."
+ }
+]

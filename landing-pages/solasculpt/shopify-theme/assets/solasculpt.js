@@ -251,7 +251,7 @@
     window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(check); } }, { passive: true });
     window.addEventListener('resize', check);
     check();
-    if (stickyBtn) stickyBtn.addEventListener('click', function () {
+    if (stickyBtn && stickyBtn.getAttribute('href')) stickyBtn.addEventListener('click', function () {
       var target = document.getElementById(stickyBtn.getAttribute('href').replace('#', ''));
       if (target) setTimeout(function () { var f = target.querySelector('input:checked, input, button'); if (f) f.focus({ preventScroll: true }); }, 600);
     });
@@ -336,4 +336,12 @@ document.querySelectorAll('[data-ba]').forEach(function (s) {
   var r = s.querySelector('.ba-range'); if (!r) return;
   function set() { s.style.setProperty('--pos', r.value + '%'); }
   r.addEventListener('input', set); set();
+});
+
+
+/* Sticky bar button: add the currently selected bundle straight to the cart (Solawave style) */
+document.addEventListener('click', function (e) {
+  var b = e.target.closest && e.target.closest('[data-sticky-buy]'); if (!b) return;
+  var f = document.querySelector('form[data-sola-atc]'); if (!f) return;
+  if (f.requestSubmit) f.requestSubmit(); else f.querySelector('button[type="submit"]').click();
 });

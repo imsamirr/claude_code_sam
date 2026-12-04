@@ -2,24 +2,25 @@
    (cream paper, charcoal Poppins headings, beige chips, red-orange offer accents, gift grid) and Solawave
    (deep plum ink, wine pill buttons, blush bands, red-light glow). Light only. Based on the Retra-Shots theme. */
 :root {
-  --bg: #FFFAF2;          /* Revomadic cream */
-  --tint: #FBF2EC;        /* warm blush tint */
-  --blush: #F4E1DE;       /* Solawave blush band */
-  --sand: #F1EADF;        /* Revomadic beige chips */
+  /* Solawave system: white page, rose-tint panels, deep plum ink, wine buttons, red offer accent */
+  --bg: #FFFFFF;
+  --tint: #FAF3F4;
+  --blush: #FBEDE9;
+  --sand: #F7EFEE;
   --card: #FFFFFF;
-  --ink: #2A1A1F;         /* plum-charcoal headings */
-  --text: #5A4A4F;        /* body */
+  --ink: #290217;
+  --text: #4A3540;
   --muted: #8C7B80;
-  --line: rgba(42, 26, 31, .12);
-  --accent: #D9381E;      /* red-light / offer red */
+  --line: rgba(41, 2, 23, .12);
+  --accent: #D72C0D;
   --accent-soft: #FBE3DC;
-  --wine: #7C1C2F;        /* Solawave wine buttons */
-  --plum: #2B0E18;        /* dark panels */
-  --star: #F2A33A;
+  --wine: #7C1C2F;
+  --plum: #290217;
+  --star: #290217;
   --ok: #2E7D4F;
-  --shadow: 0 1px 2px rgba(42,26,31,.05), 0 12px 32px rgba(42,26,31,.08);
-  --f-display: "Poppins", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
-  --f-body: "Inter", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --shadow: 0 1px 2px rgba(41,2,23,.04), 0 10px 30px rgba(41,2,23,.06);
+  --f-display: "Inter Tight", "Helvetica Neue", Arial, sans-serif;
+  --f-body: "Inter Tight", "Helvetica Neue", Arial, sans-serif;
   --wrap: 1240px;
   color-scheme: light;
 }
@@ -502,3 +503,79 @@ body.cart-open { overflow: hidden; }
 .tmap__cta { min-width: min(420px, 100%); margin-top: 40px; }
 @media (max-width: 960px) { .tmap { grid-template-columns: minmax(0, 1fr); } .tmap__img img { max-width: 300px; } .tmap__item:nth-child(even) { transform: none; } }
 @media (max-width: 560px) { .tmap__items { grid-template-columns: 1fr 1fr; gap: 26px 14px; } .tmap__ico, .tmap__ico svg { width: 48px; height: 48px; } .tmap__item h3 { font-size: 16px; } .tmap__item p { font-size: 13px; } .tmap__cta { margin-top: 10px; } }
+
+
+/* ===== Solawave restyle (round 5): light panels, regular-weight type, wine pill CTAs ===== */
+h1, h2, h3, .serif { font-weight: 400; letter-spacing: -.01em; }
+h1 { font-size: clamp(26px, 2.3vw, 30px); line-height: 1.2; }
+h2 { font-size: clamp(28px, 3.2vw, 44px); line-height: 1.15; font-weight: 300; }
+h2 .hl, h1 .hl { color: var(--wine); font-weight: 400; }
+h3 { font-weight: 500; }
+.kicker { color: var(--wine); font-weight: 600; }
+body { font-size: 16px; color: var(--ink); }
+.para, .sub, .acc .body, .faq details > *:not(summary) { color: var(--text); }
+.cta, .cta.hot { background: var(--wine); color: #fff; border-radius: 999px; font-family: var(--f-body); font-weight: 500; font-size: 18px; letter-spacing: 0; text-transform: none; box-shadow: none; min-height: 58px; }
+.cta.full { font-size: 20px; min-height: 62px; }
+.cta:hover { filter: brightness(1.15); transform: none; }
+.marquee { background: var(--tint); }
+.marquee__track span::before { color: var(--wine); }
+header.nav { background: color-mix(in srgb, #fff 94%, transparent); }
+.price { font-weight: 500; color: var(--ink); }
+.save { background: var(--accent); border-radius: 4px; }
+.chips li { background: var(--tint); }
+.checks li::before { background: var(--wine); box-shadow: 0 0 0 3px #F3DDE1; }
+.b-opt.is-on { border-color: var(--wine); background: #FFF8F9; box-shadow: 0 0 0 1px var(--wine); }
+.b-opt.is-on .b-radio { border-color: var(--wine); }
+.b-opt.is-on .b-radio::after { background: var(--wine); }
+.b-opt__title { font-weight: 500; }
+.b-opt__price b { color: var(--ink); font-weight: 600; }
+.b-badge { background: var(--wine); }
+.b-gifts { background: var(--tint); border-top-color: #EBD9DC; }
+.gbox { background: var(--blush); border: 0; }
+.warn { background: #fff; border-color: #EBD9DC; color: var(--wine); }
+.offer-note { background: var(--tint); }
+/* dark panels become light rose-tint panels */
+.panel-sec { background: var(--tint); color: var(--text); }
+.panel-sec::before { display: none; }
+.panel-sec h2, .panel-sec h3 { color: var(--ink); }
+.panel-sec h2 .hl { color: var(--wine); }
+.panel-sec .kicker { color: var(--wine); }
+.feat__ico { background: #fff; color: var(--wine); }
+.panel-sec .cta { background: var(--wine); color: #fff; }
+.feat__cap { color: var(--muted); opacity: 1; }
+.sec.tint { background: var(--tint); }
+.sec.blush { background: var(--blush); }
+.how .n, .plan__stat b, .study__stats b { color: var(--wine); }
+.how .n { background: var(--wine); color: #fff; }
+.cell.no i { color: var(--wine); }
+.c-us { background: #F6E4E8; }
+footer#footer { background: var(--tint); color: var(--text); }
+.f-grid .logo span, .f-grid p.serif { color: var(--ink); }
+.f-grid .logo img { filter: none; }
+.f-grid a:hover { color: var(--wine); }
+.f-bottom { border-top-color: var(--line); }
+#footer input[type=email] { border-color: var(--line) !important; color: var(--ink) !important; }
+#footer .cta { background: var(--wine) !important; }
+.c-rewards__track > i { background: var(--wine); }
+.c-rewards__stop.is-on { border-color: var(--wine); }
+.c-rewards__msg strong { color: var(--wine); }
+.c-gift, .c-save { background: var(--wine); }
+.c-checkout { background: var(--wine) !important; text-transform: none; letter-spacing: 0; font-weight: 500; }
+.rs-card, .rv { border-radius: 14px; }
+
+/* ===== Solawave-style sticky add-to-cart bar ===== */
+.sticky-atc { left: 0 !important; right: 0 !important; bottom: 0 !important; width: auto !important; border-radius: 0 !important; border: 0; border-top: 1px solid #F1E2E5; background: var(--tint); box-shadow: 0 -6px 24px rgba(41,2,23,.06); padding: 12px max(16px, calc((100vw - 1180px) / 2)) calc(12px + env(safe-area-inset-bottom, 0px)); grid-template-columns: minmax(0, 1fr) auto auto; gap: 24px; transform: translateY(110%) !important; }
+.sticky-atc.on { transform: none !important; }
+.sticky-atc img { display: none; }
+.sticky-atc .s-name { font-size: 20px; font-weight: 400; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sticky-atc .s-offer { text-align: right; font-size: 15px; font-weight: 500; color: var(--ink); line-height: 1.3; }
+.sticky-atc .s-offer em { font-style: normal; color: var(--wine); margin-right: 4px; }
+.sticky-atc .s-offer b { display: block; font-size: 18px; font-weight: 500; }
+.sticky-atc .s-offer s { color: var(--muted); font-weight: 400; font-size: 14px; margin-right: 6px; }
+.sticky-atc .cta { background: var(--wine); border-radius: 8px; min-height: 48px; padding: 12px 56px; font-size: 16px; font-weight: 500; }
+@media (max-width: 760px) {
+  .sticky-atc { grid-template-columns: minmax(0, 1fr) auto; gap: 12px; }
+  .sticky-atc .s-name { display: none; }
+  .sticky-atc .s-offer { text-align: left; font-size: 13px; }
+  .sticky-atc .cta { padding: 12px 22px; }
+}

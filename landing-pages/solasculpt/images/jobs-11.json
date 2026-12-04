@@ -1,0 +1,104 @@
+[
+ {
+  "name": "hero-kit",
+  "aspect_ratio": "1:1",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/refs/user/ref-6.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/images/solasculpt-m-kit3.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/images/solasculpt-m-gel.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/images/solasculpt-m-device.jpg"
+  ],
+  "prompt": "Recreate the exact composition, camera angle, lighting and bright white-silver background with soft radiating light rays of the first reference image, occupying only the TOP 68% of the frame, with the bottom 32% left as clean plain very light background (empty, for text later). Replace every product with ours: the ivory-and-burgundy SOLASCULPT box from the second reference (printed 'THE 4-IN-1 DAILY BODY CONTOURING SYSTEM' and 'EMS \u2022 CUPPING \u2022 RED LIGHT \u2022 HEAT') standing behind on the left, the glossy jet-black SOLASCULPT device with silver trim and clear vacuum cup in the centre leaning at the same angle, the spare clear cup lying front-left, and the ivory SOLASCULPT Microcurrent Gel tube with burgundy cap and glowing sun design (third reference) standing on the right. Photorealistic, premium, no other text."
+ },
+ {
+  "name": "xs-light",
+  "aspect_ratio": "16:9",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/refs/user/ref-7.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/images/solasculpt-m-device.jpg"
+  ],
+  "prompt": "Match the style of the top panel of the first reference. photorealistic premium 3D medical-advertising render, clean light studio background, no text, no labels, no logos except SOLASCULPT on the device. Above: the glossy jet-black SOLASCULPT handheld device (from the device reference: silver trim, round RELEASE button) pressed onto a cut-away block of human skin showing epidermis, pink dermis and a lower layer; the clear vacuum cup sits on the skin. Warm red light beams and a red glow radiate down from inside the cup deep into the pink dermis, the skin layers glowing red."
+ },
+ {
+  "name": "xs-cup",
+  "aspect_ratio": "16:9",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/refs/user/ref-7.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/images/solasculpt-m-device.jpg"
+  ],
+  "prompt": "Match the style of the middle panel of the first reference. photorealistic premium 3D medical-advertising render, clean light studio background, no text, no labels, no logos except SOLASCULPT on the device. Above: the glossy jet-black SOLASCULPT handheld device (from the device reference: silver trim, round RELEASE button) pressed onto a cut-away block of human skin showing epidermis, pink dermis and a lower layer; the clear vacuum cup sits on the skin. The skin is gently lifted up into the clear cup by suction, with soft white motion arrows and wavy lines showing the lift and massage."
+ },
+ {
+  "name": "xs-ems",
+  "aspect_ratio": "16:9",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/refs/user/ref-7.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/images/solasculpt-m-device.jpg"
+  ],
+  "prompt": "Match the style of the bottom panel of the first reference. photorealistic premium 3D medical-advertising render, clean light studio background, no text, no labels, no logos except SOLASCULPT on the device. Above: the glossy jet-black SOLASCULPT handheld device (from the device reference: silver trim, round RELEASE button) pressed onto a cut-away block of human skin showing epidermis, pink dermis and a lower layer; the clear vacuum cup sits on the skin. Fine glowing white-blue electric pulse lines travel from the metal balls through the skin into a band of muscle fibres in the lower layer, which subtly contract."
+ },
+ {
+  "name": "xs-heat",
+  "aspect_ratio": "16:9",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/refs/user/ref-7.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/images/solasculpt-m-device.jpg"
+  ],
+  "prompt": "Match the style of the panels of the first reference. photorealistic premium 3D medical-advertising render, clean light studio background, no text, no labels, no logos except SOLASCULPT on the device. Above: the glossy jet-black SOLASCULPT handheld device (from the device reference: silver trim, round RELEASE button) pressed onto a cut-away block of human skin showing epidermis, pink dermis and a lower layer; the clear vacuum cup sits on the skin. Soft warm orange heat waves radiate from the cup into the skin layers, with gently glowing warm tones and tiny bright capillaries showing increased circulation."
+ },
+ {
+  "name": "zone-abdomen",
+  "aspect_ratio": "4:3",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/refs/user/ref-9.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/images/solasculpt-m-device.jpg"
+  ],
+  "prompt": "Recreate the style, lighting and red studio background of the top-left tile of the first reference: a woman (different model: brunette, olive skin, slim but with soft lower belly) in a nude seamless bra and briefs, holding the glossy jet-black SOLASCULPT device from the second reference with its clear cup glowing red against the side of her abdomen. Dramatic red-lit studio, photorealistic, cropped torso, no text."
+ },
+ {
+  "name": "zone-love",
+  "aspect_ratio": "4:3",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/refs/user/ref-9.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/images/solasculpt-m-device.jpg"
+  ],
+  "prompt": "Recreate the style, lighting and red studio background of the top-right tile of the first reference: back view of a different model (blonde, fair skin, curvy) in a patterned sports bra and briefs, holding the glossy jet-black SOLASCULPT device from the second reference against her love handle at the waist, red glow from the cup. Dramatic red-lit studio, photorealistic, cropped, no text."
+ },
+ {
+  "name": "zone-legs",
+  "aspect_ratio": "4:3",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/refs/user/ref-9.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/images/solasculpt-m-device.jpg"
+  ],
+  "prompt": "Recreate the style, lighting and red studio background of the bottom-left tile of the first reference: a different model (dark skin) with one knee raised, gliding the glossy jet-black SOLASCULPT device from the second reference along the back of her thigh, red glow from the cup. Dramatic red-lit studio, photorealistic, cropped legs, no text."
+ },
+ {
+  "name": "zone-glutes",
+  "aspect_ratio": "4:3",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/refs/user/ref-9.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/images/solasculpt-m-device.jpg"
+  ],
+  "prompt": "Recreate the style, lighting and red studio background of the bottom-right tile of the first reference: a different model (East Asian, light skin) in high-cut nude briefs, holding the glossy jet-black SOLASCULPT device from the second reference against the side of her glute, red glow from the cup. Dramatic red-lit studio, photorealistic, tasteful crop, no text."
+ },
+ {
+  "name": "hand-device",
+  "aspect_ratio": "3:4",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/refs/user/ref-8.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/images/solasculpt-m-device.jpg"
+  ],
+  "prompt": "Like the device-in-hand cut-out at the bottom right of the first reference: a woman's hand with neutral manicure holding the glossy jet-black SOLASCULPT device from the second reference so the clear cup faces the camera, metal balls glowing red inside. Isolated on a pure light-grey (#F4F2F2) background, photorealistic, no text."
+ },
+ {
+  "name": "why-kit",
+  "aspect_ratio": "4:3",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/refs/user/ref-10.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/images/solasculpt-m-kit3.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/010f6186e240a9290c39a6bffceab23701047fec/landing-pages/solasculpt/images/solasculpt-m-device.jpg"
+  ],
+  "prompt": "Like the product image in the first reference: the ivory-and-burgundy SOLASCULPT box and the glossy jet-black SOLASCULPT device with clear cups from the second reference, arranged in the RIGHT 62% of the frame on a soft light-grey studio background, leaving the LEFT 38% as clean empty light background for text. Photorealistic, premium, no text other than the printed box."
+ }
+]
