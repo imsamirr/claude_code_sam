@@ -1,0 +1,73 @@
+[
+ {
+  "name": "b02",
+  "aspect_ratio": "9:16",
+  "refs": [],
+  "prompt": "Photorealistic vertical 9:16 video still, natural soft light, shallow depth of field, no text, no logos, no watermark. Close-up looking down into an open bathroom drawer cluttered with cheap generic plastic beauty gadgets, rollers, and half-used unbranded firming cream jars and tubes. Slightly messy, honest, everyday."
+ },
+ {
+  "name": "b04",
+  "aspect_ratio": "9:16",
+  "refs": [],
+  "prompt": "Vertical 9:16 premium 3D medical illustration of a skin cross-section: smooth pink epidermis on top, a dermis layer with wavy white collagen and elastin fibres and fine red and blue capillaries, yellow fat cells below. Clean soft lighting, glossy CGI style, no text, no labels."
+ },
+ {
+  "name": "b06",
+  "aspect_ratio": "9:16",
+  "refs": [],
+  "prompt": "Photorealistic vertical 9:16 video still, natural soft light, shallow depth of field, no text, no logos, no watermark. Close-up of a slim woman in her 50s wearing a sleeveless athletic top, her hand gently pinching soft, slightly crepey loose skin on the back of her upper arm, warm window sunlight. Tasteful, realistic skin texture."
+ },
+ {
+  "name": "b08",
+  "aspect_ratio": "9:16",
+  "refs": [],
+  "prompt": "Photorealistic vertical 9:16 video still, natural soft light, shallow depth of field, no text, no logos, no watermark. Bright modern medical-spa treatment room: a female aesthetician in a white tunic uses a professional body-contouring machine with a handpiece on the abdomen of a client lying on a treatment bed in leggings and a sports top, clinic equipment with screens around."
+ },
+ {
+  "name": "b10",
+  "aspect_ratio": "9:16",
+  "refs": [],
+  "prompt": "Vertical 9:16 premium 3D CGI illustration: soft red light beams entering a skin cross-section from above, reaching the dermis where glowing fibroblast cells sit among wavy collagen fibres. Deep red and pink tones, glossy medical render, no text."
+ },
+ {
+  "name": "b11",
+  "aspect_ratio": "9:16",
+  "refs": [],
+  "prompt": "Vertical 9:16 thermal-camera style image of a woman's thigh in leggings being massaged by a handheld device: false-colour heat map, warm oranges and yellows spreading out from the device, blue cooler edges. No text, no numbers."
+ },
+ {
+  "name": "b12",
+  "aspect_ratio": "9:16",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/045d3146f40aa2f9e4b574ef94d4b2e87e65711d/landing-pages/solasculpt/images/solasculpt-m-device.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/045d3146f40aa2f9e4b574ef94d4b2e87e65711d/landing-pages/solasculpt/images/solasculpt-hand-device.jpg"
+  ],
+  "prompt": "Photorealistic vertical 9:16 video still, natural soft light, shallow depth of field, no text, no logos, no watermark. Extreme close-up: the glossy jet-black SolaSculpt handheld device (exactly as in the references, silver trim, clear vacuum cup with glowing red light inside) gliding over glistening conductive gel on the outer calf of a woman's leg below her knee-length leggings, skin gently drawn up into the clear cup, bright bathroom."
+ },
+ {
+  "name": "b13",
+  "aspect_ratio": "9:16",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/045d3146f40aa2f9e4b574ef94d4b2e87e65711d/landing-pages/solasculpt/images/solasculpt-m-device.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/045d3146f40aa2f9e4b574ef94d4b2e87e65711d/landing-pages/solasculpt/images/solasculpt-hand-device.jpg"
+  ],
+  "prompt": "Photorealistic vertical 9:16 video still, natural soft light, shallow depth of field, no text, no logos, no watermark. Close-up of a woman in her 50s holding the glossy jet-black SolaSculpt device (exactly as in the references, clear cup, red light inside) against the back of her upper arm, light gel on the skin, sleeveless athletic top, bright bathroom."
+ },
+ {
+  "name": "b19",
+  "aspect_ratio": "9:16",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/045d3146f40aa2f9e4b574ef94d4b2e87e65711d/landing-pages/solasculpt/images/solasculpt-m-device.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/045d3146f40aa2f9e4b574ef94d4b2e87e65711d/landing-pages/solasculpt/images/solasculpt-hand-device.jpg"
+  ],
+  "prompt": "Photorealistic vertical 9:16 video still, natural soft light, shallow depth of field, no text, no logos, no watermark. A slim woman in her 50s in a black sports bra and high-waist leggings, standing in a bright living room, gliding the glossy jet-black SolaSculpt device (exactly as in the references, clear cup, red light) over her lower belly, looking down at it, relaxed."
+ },
+ {
+  "name": "b20",
+  "aspect_ratio": "9:16",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/045d3146f40aa2f9e4b574ef94d4b2e87e65711d/landing-pages/solasculpt/images/solasculpt-m-gel.jpg"
+  ],
+  "prompt": "Photorealistic vertical 9:16 video still, natural soft light, shallow depth of field, no text, no logos, no watermark. Close-up of a woman's hand squeezing clear conductive gel from the ivory SolaSculpt Microcurrent Gel tube with burgundy cap and orange sun design (exactly as in the reference) onto the skin of her thigh, bathroom counter blurred behind."
+ }
+]
