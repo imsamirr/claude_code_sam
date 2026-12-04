@@ -16,6 +16,7 @@ Started fresh on 2026-12-03 at the user's request ("I want you to make a whole n
 Do not start a gate until the one before it passes. Each gate has a file you commit, so the next person can see it was done.
 
 ### Gate 1: the reference, frame by frame → `reference/REF_breakdown.md`
+If the reference is a mechanism explainer or an offer-led ad and not a story drama, it still decides the structure; take from `references/scene_recipes.md` only the product and proof shots.
 Find the task's reference video (brief, Atria). It decides the look, the caption style, the song or voice, and the pacing; where it differs from `references/winners.md`, the reference wins. Make a shot list of it: one row per shot with time, the words over it, what is on screen, shot size, what moves. Measure the music (tempo, key, seconds per line). Look at every contact sheet yourself.
 
 ### Gate 2: the script table → `edit/script_table.md`
@@ -53,6 +54,7 @@ One keyframe per row of the script table, generated with the character and produ
 Every shot is an animated clip of the action in its row. The motion prompt describes what the people and objects do, not a camera move. No still images and no slow zoom on a still; the only static frames allowed are an insert of a flat object (calendar, card) under 1.5 s and the end card. A shot never outlasts the usable motion in its clip: if the line is longer, generate a longer clip or a second angle, never hold a frame. Watch every clip; re-roll anything off-model, warped or physically wrong before it reaches the timeline. Upload the animated hook plus the first full scene as `<CODE>-H1-v<N>-preview1` and comment on the task.
 
 ### Gate 7: cut, sound, text
+- Lettering that is part of the picture (a banner in the warehouse, a tag on a box, a seal) is scenery, not a top label, and is allowed when the brief's headline needs it; it must be spelled right and readable.
 - Song ads: lyric timing comes from a transcription of the chosen take, aligned to the script. If a word is respelled so the song tool sings it right, the respelling lives only in the song prompt; captions always use the script's spelling.
 - Cuts follow the reference; absent a reference, `references/winners.md` (clean cuts, no dissolves; the picture changes inside the line; each scene covered by a wide shot, the faces and inserts).
 - Captions only, in ONE style from the first frame to the last: no boxed or differently styled hook caption, even when the reference has one (user, 2026-12-03). No top labels of any kind, numbered features included. A caption is never on a face.

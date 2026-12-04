@@ -4,6 +4,9 @@
 - `python ads/video/scripts/kie.py balance | jobs <jobs.json> <outdir> [--only ids] [--force]`. Jobs: `{"id", "kind": "image", "prompt", "refs": [files or urls], "res": "1K"|"2K"}` and `{"id", "kind": "video", "first": "@<image id>", "prompt", "model", "duration", "resolution"}`. The log in `<outdir>/_kie_log.json` records credits per job.
 - Images: Nano Banana 2 (keyframes), Nano Banana Pro (character and product sheets). Use 2K for sheets and for any keyframe with a product close-up.
 - Video: Veo 3.1 Lite (`veo3_lite`, 8 s) holds a cartoon face and outfit best of the models tested (2026-11-30: Wan 2.6 Flash and Grok drift toward a realistic face within a second; Seedance 2 Mini loses the face and the shoe). `wan/2-6-flash` failed or stalled on every job on 2026-12-02. Choose the model that keeps the shot on-model; cost is not a reason to pick a weaker one.
+- When Veo keeps refusing a shot ("Audio generation failed" on close face shots survived three rewordings on COM485) or deforms a product close-up, use Kling 3.0 pro (5 s, about 101 credits): it passed first time there and held the shoe.
+- `kie.py` keeps the old clip when a keyframe is re-rolled under an unchanged motion prompt: pass `--force` for that clip id.
+- Keyframe prompts: do not ask for "action in the upper two-thirds, floor continues to the bottom"; it makes waist-up shots look pasted behind a counter. Frame the shot the row needs and place the caption afterwards.
 - Veo refusals ("Audio generation failed", "third-party content", "Internal Error") cost nothing: retry with a shorter, calmer prompt ending "no speech, no voices".
 - Reference images uploaded to Kie's file host expire within about a day: when you resume a project after a break, clear `_uploads` in `_kie_log.json` or every keyframe with refs fails.
 - Veo refuses frames with a white-gloved cartoon hand ("third-party content"): keep gloved hands out of keyframes.
