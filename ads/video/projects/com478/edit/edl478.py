@@ -25,10 +25,10 @@ PLAN = {
  "L11": [(None, "toes", 0.0, {})], "L12": [(None, "hide", 0.0, {})],
  "L13": [(None, "mirror", 0.0, {"end": 4.8})], "L14": [(None, "watch", 0.0, {})],
  "L15": [(None, "call2", 0.0, {"end": 6.0})], "L16": [(None, "nurse", 0.0, {})],
- "L17": [(None, "foam2", 0.0, {"speed": 1.35, "cap_y": 470})], "L18": [(None, "pound2", 0.0, {"cap_y": 470})],
+ "L17": [(None, "foam3", 0.0, {"cap_y": 470})], "L18": [(None, "pound2", 0.0, {"cap_y": 470})],
  "L19": [(None, "arch2", 0.0, {"cap_y": 470})], "L20": [(None, "rocker", 0.0, {})],
  "L21": [(None, "parcel", 0.0, {})], "L22": [(None, "loop2", 0.0, {})],
- "L23": [(None, "toebox", 0.0, {"cap_y": 470, "end": 5.0})], "L24": [(None, "stand", 0.0, {})],
+ "L23": [(None, "toebox", 0.0, {"cap_y": 1500, "end": 5.0})], "L24": [(None, "stand", 0.0, {})],
  "L25": [(None, "walk", 0.0, {})], "L26": [(None, "stride", 0.0, {})],
  "L27": [(None, "guell", 0.0, {})], "L28": [(None, "steps2", 0.0, {})],
  "L29": [(None, "sagrada2", 0.0, {"end": 5.6})], "L30": [(None, "grip2", 0.0, {"end": 4.2})],
@@ -36,7 +36,7 @@ PLAN = {
  "L33": [(None, "tab", 0.0, {"end": 4.4}), ("until the day", "point", 4.6, {"zoom": (1.30, 1.34), "zc": (540, 330)})],
  "L34": [(None, "dancing", 0.0, {})],
  "L35": [(None, "almost", 0.0, {})], "L36": [(None, "dance2", 0.0, {})],
- "L37": [(None, "feet2", 0.0, {"cap_y": 470})], "L38": [(None, "guarantee", 0.0, {"cap_y": 470})],
+ "L37": [(None, "feet2", 0.0, {"cap_y": 470})], "L38": [(None, "guarantee", 0.0, {"cap_y": 1545})],
  "L39": [(None, "hsa", 0.0, {"cap_y": 470})],
 }
 LABELS = L["brief_headlines"]
@@ -64,11 +64,13 @@ def shots(hook):
                  "fx": {"zoom": ex.get("zoom", (1.0, 1.035)), **{k: v for k, v in ex.items() if k in ("zc", "fy", "fx", "crop")}}}
             s["_len"] = min(LEN[kind], ex.get("end", 99))
             if ex.get("cap_y"): s["cap_y"] = ex["cap_y"]
+            if ex.get("fit"): s["_fit"] = True
             if ex.get("speed"): s["fx"]["speed"] = ex["speed"]; s["_len"] = s["_len"] / ex["speed"]
             out.append(s)
     total = last + 4.2
     for a, b in zip(out, out[1:] + [None]):
         d = (b["_t"] if b else last + 0.45) - a["_t"] + 0.2; avail = a["_len"] - a["ss"]
+        if a.get("_fit"): a["fx"]["speed"] = round(7.75 / d, 3); continue      # play the whole clip inside the line (thick -> completely flat)
         if d > avail: a["fx"]["speed"] = round(max(0.6, a["fx"].get("speed", 1.0) * avail / d), 3)
         a["_d"] = round(d, 2)
     lw = W[sec]; z = lw[-1]                                   # end card: the one static frame (gift-box still), from just after the last sung word

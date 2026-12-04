@@ -38,7 +38,8 @@
   "gen2/K_fix3.png|1414022|1796323685": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796323685_K_fix3.png",
   "gen2/K_burn3.png|1493219|1796324343": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796324343_K_burn3.png",
   "gen2/K_lace2.png|1435325|1796324370": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796324370_K_lace2.png",
-  "gen2/K_arch2.png|1210426|1796324405": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796324405_K_arch2.png"
+  "gen2/K_arch2.png|1210426|1796324405": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796324405_K_arch2.png",
+  "gen2/K_foamC.png|1119540|1796346905": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen2/1796346905_K_foamC.png"
  },
  "_spend": [
   {
@@ -180,6 +181,20 @@
    "after": 80525.97,
    "used": 1262.0,
    "at": "2026-12-03 19:01:37"
+  },
+  {
+   "jobs": "gen2/jobs_foam3.json",
+   "before": 75097.97,
+   "after": 75079.97,
+   "used": 18.0,
+   "at": "2026-12-04 01:14:27"
+  },
+  {
+   "jobs": "gen2/jobs_foam3.json",
+   "before": 75069.97,
+   "after": 75039.97,
+   "used": 30.0,
+   "at": "2026-12-04 01:16:57"
   }
  ],
  "K_prop": {
@@ -1242,6 +1257,24 @@
   "state": "success",
   "t": 1796324417.9886675,
   "url": "https://tempfile.aiquickdraw.com/v/b1aeff71f8ed1c6ca528b1ee5ebdad5e_0_1796324479.mp4",
+  "credits": 30.0
+ },
+ "K_foamC": {
+  "task": "0d7448706c2aa3ace23ba58c384e836c",
+  "kind": "image",
+  "prompt": "Edit the reference image. Keep the same shoe upper with the HOKA logo, the same foot with bones, the same side angle, the same dark teal background and the same grey stone slab. Change only the sole: the thick white foam midsole is gone flat. It is now a completely flat, thin, hard strip only as thick as a slice of bread, perfectly level, like a sheet of cardboard under the foot, with no bulges and no puffiness. Because the sole is now so thin, the foot, the bones and the shoe upper sit right down on the stone slab, much lower in the frame than before, and the arch of the foot lies flat. No text other than the HOKA logo on the shoe.",
+  "state": "success",
+  "t": 1796346806.1681879,
+  "url": "https://tempfile.aiquickdraw.com/a2/0d7448706c2aa3ace23ba58c384e836c_1796346861698.png",
+  "credits": 8.0
+ },
+ "V_foam3": {
+  "task": "ebb1e8099c7317648ad212c1274e15fe",
+  "kind": "video",
+  "prompt": "The foot pushes straight down with full body weight. The thick white foam sole is squeezed steadily thinner and thinner, like a sponge being pressed, until it is a completely flat thin strip, and it stays flat. The foot and shoe sink straight down toward the stone as the sole thins. The foam never puffs up or bulges. Pixar-style 3D animation, smooth natural motion, locked-off camera with no camera movement, no on-screen text, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796346914.3881102,
+  "url": "https://tempfile.aiquickdraw.com/v/ebb1e8099c7317648ad212c1274e15fe_0_1796347014.mp4",
   "credits": 30.0
  }
 }
