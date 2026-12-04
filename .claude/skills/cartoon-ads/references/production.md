@@ -5,6 +5,9 @@
 - Images: Nano Banana 2 (keyframes), Nano Banana Pro (character and product sheets). Use 2K for sheets and for any keyframe with a product close-up.
 - Video: Veo 3.1 Lite (`veo3_lite`, 8 s) holds a cartoon face and outfit best of the models tested (2026-11-30: Wan 2.6 Flash and Grok drift toward a realistic face within a second; Seedance 2 Mini loses the face and the shoe). `wan/2-6-flash` failed or stalled on every job on 2026-12-02. Choose the model that keeps the shot on-model; cost is not a reason to pick a weaker one.
 - Veo refusals ("Audio generation failed", "third-party content", "Internal Error") cost nothing: retry with a shorter, calmer prompt ending "no speech, no voices".
+- Reference images uploaded to Kie's file host expire within about a day: when you resume a project after a break, clear `_uploads` in `_kie_log.json` or every keyframe with refs fails.
+- Veo refuses frames with a white-gloved cartoon hand ("third-party content"): keep gloved hands out of keyframes.
+- `drive_deliver.py` skips a file whose size matches the one already in Drive: a re-timed SRT of the same length needs a forced re-upload (delete it in the folder first or change the script's check).
 - Two runs of kie.py on one folder at once are safe (the log merges), but check that a prompt edit landed before paying for a re-roll.
 - Song: Suno through Kie (`edit/song.py` in com480 or com478 is a working example); voiceover: ElevenLabs `eleven_v3`, speed about 1.0, no tempo filter.
 

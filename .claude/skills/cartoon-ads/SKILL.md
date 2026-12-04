@@ -37,9 +37,11 @@ Rules for filling it in, each from the user's review:
 - A hook about a trip to a place opens on that place's landmark with the persona struggling there (France: the Eiffel Tower, limping).
 
 ### Gate 3: the scene bible → `edit/scene_bible.md`
+For an explainer ad with no continuing set (one scene per line), the bible still exists: one entry per recurring character (outfit, shoe and colour, props) and one per recurring place, plus the rule for the crowd (see gate 4).
 For each location: a floor plan in words (every seat, table, door, fence, path and where they are), who is present for the whole scene, who sits and who stands, what each holds, what each wears. Nobody and nothing appears, vanishes, changes seat or changes hands between shots unless a shot shows it happen. Two characters in our shoe wear two different colours.
 
 ### Gate 4: characters and products → `gen/sheets/`
+- Competitors: when the script names a brand, draw that brand's real model with its logo. When the script names no brand ("cloud foam sneakers"), draw the type recognisably with no logo and no invented brand. In a crowd wearing our shoe, the two people nearest the camera wear two different colours; the rest may repeat.
 - Character sheets that make the persona obvious (a plus-size persona is clearly plus-size), original designs only: no existing studio's characters, logos or likenesses.
 - Our shoe from the product photos (`ads/brands/comfortwear/` product references; "white-blue" is `navy_blue` in brand.json): same knit, panel, sole, laces and real tread in every shot, at true scale.
 - Competitor shoes as the real, recognisable design with the logo, drawn in the cartoon's style (the actual Hoka Bondi, not a generic foam shoe). A flattened sole is that shoe's own foam gone flat.
@@ -51,6 +53,7 @@ One keyframe per row of the script table, generated with the character and produ
 Every shot is an animated clip of the action in its row. The motion prompt describes what the people and objects do, not a camera move. No still images and no slow zoom on a still; the only static frames allowed are an insert of a flat object (calendar, card) under 1.5 s and the end card. A shot never outlasts the usable motion in its clip: if the line is longer, generate a longer clip or a second angle, never hold a frame. Watch every clip; re-roll anything off-model, warped or physically wrong before it reaches the timeline. Upload the animated hook plus the first full scene as `<CODE>-H1-v<N>-preview1` and comment on the task.
 
 ### Gate 7: cut, sound, text
+- Song ads: lyric timing comes from a transcription of the chosen take, aligned to the script. If a word is respelled so the song tool sings it right, the respelling lives only in the song prompt; captions always use the script's spelling.
 - Cuts follow the reference; absent a reference, `references/winners.md` (clean cuts, no dissolves; the picture changes inside the line; each scene covered by a wide shot, the faces and inserts).
 - Captions only, in ONE style from the first frame to the last: no boxed or differently styled hook caption, even when the reference has one (user, 2026-12-03). No top labels of any kind, numbered features included. A caption is never on a face.
 - 4:5 safe area: Meta crops a 9:16 video to 4:5 in feed, so on 1080x1920 the subject, the product, every caption and the end-card text sit between y = 285 and y = 1635. Frame product close-ups mid-frame, not low. A caption never covers the shoe or the thing the line names: move the caption or reframe. Drop a caption that cannot be read against its background.
@@ -64,6 +67,7 @@ Run all of `references/checks.md` and record each result: the 3 fps glitch scan,
 Full cut to the review platform, masters and subtitle files to the "(in review)" Drive folder, card to In Review, a Notion comment with: the review link, what the reference dictated, the check results, credits spent, and the words not confirmed by ear. The mechanics (review platform rows, Drive scripts, board stages, the Approve flow) are in `references/production.md`.
 
 ## Revisions
+Previews on a revision: the full cut is always uploaded. Upload a storyboard as well when a remark changes what a scene shows for more than a few shots, or when the user asks for previews; say in the summary which previews you sent.
 Start from the user's notes, not from the old cut. Make a remark table (`edit/remarks_v<N>.md`): each remark in their words, the ad timestamp, what was wrong, what the new version shows. A remark about one shot usually names a rule: check the whole ad for the same fault. Then re-enter the gates at the earliest one a remark touches (a scene that does not match its line re-enters at gate 2, a continuity break at gate 3, a still at gate 6) and run gate 8 again in full.
 
 ## When the user gives feedback
