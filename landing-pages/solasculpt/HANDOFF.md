@@ -128,3 +128,36 @@ Built 2026-12-02 with the `shopify-product-page` skill, starting from the Retra-
   - StefanBrain rates "clinical-grade" high risk (FTC, and Meta/Google ad review).
   - Its alternative is "Four Advanced Technologies in One". Change it in Theme editor → 4-in-1 panel.
 - **Results image:** it uses facts (30 DAY / 15 MIN), not Redusculpt's study percentages.
+
+## Round 6 (2026-12-04): Sculpiflex structure
+- **Order** (desktop and mobile), the same as Sculpiflex:
+  - buy box
+  - dark benefits panel with the presenter video
+  - dark 4-in-1 panel
+  - how to use
+  - comparison
+  - why it really works
+  - 30-day guarantee
+  - "so you can" list
+  - FAQ
+  - reviews
+- **Disabled, not deleted:** the technology map, the 30-day plan slider and the results zones. They can be switched back on in the theme editor.
+- **Styling:**
+  - Bold uppercase headings, with the second line in the accent colour.
+  - Bold product title and price.
+  - Dark charcoal panels (#211C1E) with a coral highlight. This is not dark red.
+  - The four keyword chips are removed.
+  - The gallery is static, like Sculpiflex's.
+- **Main image** `images/solasculpt-g-hero2.jpg`:
+  - Same layout as Sculpiflex's: two badges top left, four pills, headline, tech line and a "Save 70% Today + Free Pro Gel" strip.
+  - Source is `gallery-src/hero2.html`.
+  - Copy is StefanBrain's. "Non-Invasive Care" replaces Sculpiflex's "lab tested" badge.
+- **Presenter video** `videos/web/solasculpt-presenter.mp4`:
+  - 2:48 long, 4:5.
+  - Built with `video-presenter/build.py`.
+  - 24 StefanBrain lines (`video-presenter/script.json`), each a Kie Veo 3.1 clip of the presenter still `images/solasculpt-presenter.jpg`.
+  - B-roll comes from `video-presenter/broll/` and 3 graphics from `video-presenter/gfx/`.
+  - Captions are burned in from Whisper word timings.
+  - The presenter is "Elena, SolaSculpt Team", an AI-generated woman in her 50s. She is not a doctor, and the lower-third says "AI-generated presenter". There is no study segment, because we have no study.
+  - Shopify file: `shopify://files/videos/solasculpt-presenter.mp4`. The feature section has new "Video has sound and a play button" and "Dark background" settings.
+- **Upload note:** for a staged video upload, `fileSize` must be the exact byte count of the final file. Re-encoding changes the size.
