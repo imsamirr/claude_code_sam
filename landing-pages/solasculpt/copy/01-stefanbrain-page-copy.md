@@ -638,3 +638,54 @@
   - Tile 2: Love Handles *(Count: 12)*
   - Tile 3: Legs *(Count: 4)*
   - Tile 4: Glutes *(Count: 6)*
+
+---
+
+## Additional Assets: Presenter Video Script & Main Product Image Revision
+
+### 1. Presenter Video Script (~2:42 Duration)
+- **Presenter Profile:** Elena, SolaSculpt Team (AI-generated woman in her 50s; approachable, transparent, empathetic; speaking as an educated brand representative, not a doctor or customer).
+- **Lower-Third Graphic:** Elena | SolaSculpt Team
+- **Production Format:** 24 numbered lines, each timed to ~8 seconds of speech (all spoken lines <= 20 words). Burned-in caption text corresponds directly to the spoken line.
+
+| Line | Shot Type | Visual Description | On-Screen Label (<= 18 chars) | Spoken Line (<= 20 words) / Burned-In Caption |
+| :--- | :--- | :--- | :--- | :--- |
+| **01** | PRESENTER | Presenter looking into camera with calm, friendly, empathetic expression. | HONEST TALK | If you are skeptical about at-home body devices, I completely understand. Most of them simply do not work. |
+| **02** | B-ROLL | Close-up of drawer full of cheap plastic beauty gadgets and half-used firming cream jars. | EMPTY PROMISES | They make wild promises about melting fat overnight, leaving you disappointed and out of pocket. |
+| **03** | PRESENTER | Presenter holding glossy black SolaSculpt device with silver trim, showing it to camera. | SOLASCULPT | That is why we wanted to explain honestly what SolaSculpt does, and what it cannot do. |
+| **04** | B-ROLL | Clean 3D animation showing skin layers, collagen fibers, and capillary blood vessels. | SKIN BIOLOGY | Firm, smooth skin relies on collagen, elastin, and healthy blood flow beneath the surface. |
+| **05** | PRESENTER | Presenter speaking warmly, gesturing naturally. | COLLAGEN LOSS | After forty, weight loss, or pregnancy, our bodies naturally produce less collagen every year. |
+| **06** | B-ROLL | Close-up of woman's hands gently touching soft upper arm skin and lower abdomen in sunlight. | CREPEY TEXTURE | The skin stretches, circulation slows, and you notice crepey folds, dimples, or stretch marks. |
+| **07** | PRESENTER | Presenter speaking honestly, holding up a standard pump bottle of body lotion. | SURFACE CREAMS | Firming lotions only hydrate the top layer, and the gym builds muscle, but cannot train skin. |
+| **08** | B-ROLL | Modern medical spa treatment room with high-end clinical aesthetic equipment. | CLINICAL CARE | Professional clinics know this. That is why they layer multiple separate treatments together. |
+| **09** | PRESENTER | Presenter holding SolaSculpt, pointing to glowing red LEDs and clear suction cup. | 4-IN-1 ROUTINE | SolaSculpt combines those same four non-invasive modalities into one easy 15-minute home routine. |
+| **10** | B-ROLL | Animated 3D graphic showing red light waves penetrating into dermis to stimulate fibroblasts. | RED LIGHT | First, red light therapy reaches the dermis to support your skin's natural collagen framework. |
+| **11** | B-ROLL | Thermal camera view showing comforting warmth spreading and blood vessels opening in tissue. | THERMAL WARMTH | Second, gentle thermal warmth eases stagnant tissue and brings fresh blood flow to the surface. |
+| **12** | B-ROLL | Device gliding smoothly over conductive gel on thigh with rhythmic dynamic cupping movement. | DYNAMIC CUPPING | Third, dynamic moving cupping lifts tissue to smooth the look of dimples without static bruising. |
+| **13** | B-ROLL | Close-up showing subtle, gentle muscle pulses as EMS microcurrent activates under skin. | EMS MICROCURRENT | Fourth, gentle EMS microcurrent pulses stimulate the underlying muscle foundation for a firmer feel. |
+| **14** | B-ROLL | Text graphic showing typical clinic session costs: $150 to $500 per single visit. | CLINIC COSTS | Booking each of these at a clinic costs hundreds per visit, running into thousands. |
+| **15** | PRESENTER | Presenter holding full SolaSculpt kit in hand, smiling warmly. | AT-HOME SAVINGS | SolaSculpt delivers all four together in one handheld device for a fraction of that cost. |
+| **16** | PRESENTER | Presenter speaking directly and seriously to camera, leaning in slightly. | REAL EXPECTATIONS | Now, let us be completely clear about what to expect: this is not surgery. |
+| **17** | B-ROLL | Calendar animation progressing from Week 1 to Week 8 and Week 12. | 8 TO 12 WEEKS | It will not cut away loose aprons or melt fat. Collagen renewal takes eight to twelve weeks. |
+| **18** | PRESENTER | Presenter demonstrating smooth, soothing glide of device on her forearm. | DAILY RITUAL | You will feel soothing warmth and invigorating massage on day one, while texture improves with consistency. |
+| **19** | B-ROLL | Montage of quick clips: device gliding across belly, tricep, outer hip, and along jawline. | BODY & FACE | Use it just fifteen minutes a day on your belly, upper arms, thighs, hips, or jawline. |
+| **20** | B-ROLL | Step-by-step: applying SolaSculpt Pro Gel, powering on, and pressing quick RELEASE button. | SIMPLE TO USE | Simply apply the conductive gel, power it on, and let the cup glide comfortably over your skin. |
+| **21** | PRESENTER | Presenter speaking transparently with clear safety advisory text on screen. | SAFETY FIRST | If you have a pacemaker, are pregnant, or have medical concerns, always check with your doctor first. |
+| **22** | B-ROLL | Clean graphic of official 30-Day Money-Back Guarantee badge with unboxed kit. | 30-DAY TRIAL | Because we have no doubt about our quality, you get a full 30-day money-back guarantee. |
+| **23** | PRESENTER | Presenter smiling warmly with device resting on table beside her. | TRY RISK-FREE | Try it at home, feel the difference yourself, and if you are not delighted, return it. |
+| **24** | PRESENTER | Presenter smiling as website address and offer details appear on screen. | DECIDE FOR YOU | Take your time, review the details on this page, and decide what is right for your body. |
+
+---
+
+### 2. Main Product Image Revision (Sculpiflex-Style Layout)
+
+- **Top-Left Badge 1:** Money-Back 30 Days Guarantee
+- **Top-Left Badge 2 (Recommended Replacement for "Lab Tested"):** Non-Invasive Care *(Alternative options: "Body & Face", "Painless & Gentle")*
+- **4 Benefit Pills (<= 34 chars each):**
+  - Pill 1 (Cellulite): Smooths the Look of Cellulite *(29 / 34 chars)*
+  - Pill 2 (Loose Skin): Firms the Look of Loose Skin *(28 / 34 chars)*
+  - Pill 3 (Stretch Marks): Softens the Look of Stretch Marks *(33 / 34 chars)*
+  - Pill 4 (Circulation & Elasticity): Boosts Circulation & Elasticity *(31 / 34 chars)*
+- **Headline:** 4-in-1 Sculpting Tech
+- **Technologies Subline:** Microcurrent • Dynamic Cupping • Red Light • Heat Therapy
+- **Bottom Offer Strip:** Save 70% Today + Free Pro Gel
