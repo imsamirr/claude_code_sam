@@ -296,10 +296,10 @@ add("P6", "trusted", "p6e", "park", [OURS, NAVY, PUR, "../../../brands/comfortwe
     "Wide shot down the park path: the dozen women walk toward the camera in a loose, cheerful group filling the path, full bodies visible from head to shoes, every pair of feet on the ground in Ortho Stretch shoes of different colours.",
     "The group of women walk toward the camera together at an easy pace, chatting and laughing; every foot steps naturally on the path.",
     "'Trusted by over 500,000 customers': many women, all in the shoe, walking. Feet on the ground.", "ours on many feet (anchor: the path, full bodies)", lock=False)
-add("P6", "customers", "p6f", "park", [OURS, NAVY, PUR, "../../../brands/comfortwear/reference/shoe_grey_pink.png", "@K_p6e"],
-    SAME + "Low shot at path level from the side: five pairs of women's feet walk past from left to right in Ortho Stretch shoes: purple, navy-blue, grey with pink, black with white, light grey; ankles and hems above, the lawn behind.",
-    "The feet walk past from left to right in an easy rhythm, each shoe landing heel first and rolling forward.",
-    "Customers: their feet, in five colours of the shoe, walking past.", "ours on feet, five colours (anchor: path, ankles)")
+add("P6", "customers", "p6f", "park", [OURS, "@K_p6e"],
+    SAME + "Medium full shot of just TWO women from the group walking side by side toward the camera on the park path, whole bodies in frame from head to shoes: on the left a woman of about 55 with short grey curls, a teal top and white trousers, wearing a matching pair of purple Ortho Stretch shoes; on the right a woman of about 40 with dark skin, a yellow top and blue jeans, wearing a matching pair of navy-blue Ortho Stretch shoes. They are laughing together. The rest of the group is soft behind them.",
+    "The two women walk toward the camera side by side, laughing and chatting, each step landing naturally on the path.",
+    "Customers: two of them close, whole bodies, each in a matching pair of the shoe.", "ours on feet, two colours (anchor: path, full bodies)", lock=False)
 add("P6", "thirty-day", "p6g", "liv", [CSM, OURS, NAVY, "@K_p6a"],
     SAME + "A few days later, same room: Margaret (home outfit, grey socks) kneels at the low coffee table in front of the sofa; on the table is an open white shoe box with tissue paper, the pair of navy-blue Ortho Stretch shoes inside; her hands hold the lid she has just lifted off. The space above the box on the right is plain wall. Her old flattened pink shoes stand on the doormat by the door at the back.",
     "She lifts the lid fully away and sets it down, folds the tissue paper back with both hands and looks at the navy pair with a delighted smile.",
@@ -363,8 +363,8 @@ add("P9", None, "p9a", "flo", [CSM, HOKA, OURS, "@K_p7c"],
     SAME + "Medium shot: Margaret stands alone in the street on the LEFT of the frame, facing the camera, speaking warmly to the viewer; in her right hand she holds up ONE old flattened pale-pink HOKA shoe by its heel (the HOKA wordmark visible, the foam squashed flat). Her navy-blue shoes are on her feet. The cafe and the dome are behind her.",
     "She speaks warmly to the camera, lifts the old flattened pink shoe a little higher and gives it a rueful look, then looks back at the camera.",
     "To the viewer: she holds up the old flattened HOKA; the navy pair is on her feet.")
-add("P9", "collapsing", "p9b", "flo", [HOKA, CSM, "@K_p7c"],
-    SAME + "Close shot: Margaret's two hands (striped sleeves) hold the old pale-pink HOKA shoe on its side, the HOKA wordmark visible, and her thumb pushes into the collapsed white foam under the heel, which folds like cardboard.",
+add("P9", "collapsing", "p9b", "flo", [HOKA],
+    "Golden late-afternoon light. Close shot: a woman's two hands (navy-and-white striped sleeves) hold the old pale-pink HOKA shoe on its side, the HOKA wordmark visible, and her thumb pushes into the collapsed white foam under the heel, which folds like cardboard.",
     "Her thumb pushes into the collapsed heel foam: it folds flat like cardboard and stays; she squeezes the whole sole and it crumples.",
     "Collapsing foam: the HOKA's heel folding flat under her thumb.", "rival in hands (anchor: her hands)")
 add("P9", "not your age", "p9c", "flo", [CSM, "@K_p7c"],
@@ -392,6 +392,20 @@ add("P9", "Tap below", "p9h", "flo", [CSM, CSF, OURS, "@K_p7c"],
     "Margaret walks toward the camera pulling David along by the hand, laughing; she points down toward the bottom of the frame with her free hand and nods to the camera.",
     "The closing beat: the opening reversed. She leads, he follows, she points down ('Tap below').", "ours on her feet (anchor: cobbles, full bodies)", lock=False)
 
+# ---- keyframe corrections after the storyboard read-through (gate 5): each line is appended to that shot's keyframe prompt
+FAR = " David, Ruth and the tour group are far away now, tiny figures by the arches at the back: nobody stands near Margaret and nobody watches her."
+KFIX = {
+ "p2f": " There are NO shoes anywhere in this picture: the bedside table holds only a lamp.",
+ "p3a": " This is a LOW CLOSE shot of her two shoes only: the frame shows her legs from the knees down and the cobblestones, no faces." + FAR,
+ "p3d": FAR, "p3f": FAR, "p3g": FAR,
+ "p3e": " The frame shows only her legs from the knees down, seen from behind, on ordinary rounded cobblestones (no boulder, no bollard)." + FAR,
+ "p5n": " Ruth's leg above the shoe is a bare ankle and calf below a NAVY-BLUE capri hem (not purple, not leggings).",
+ "p6b": " On her feet she still wears her old flattened pale-pink HOKA shoes (she does NOT have the navy-blue shoes yet: the only navy-blue shoe in the picture is the photo on the phone screen).",
+ "p6f": " ONE single tall vertical photograph: the paved path fills the lower two thirds from edge to edge and the lawn and trees continue behind the legs up to the top edge. Not a collage, no horizontal strip, no inset panel.",
+ "p8b": " ONLY David is in this picture (Margaret is out of frame).",
+ "p9b": " ONLY the two hands and the shoe are in this picture, large and close; behind them just the blurred honey-coloured Florence street continuing to the top and bottom edges of ONE single tall vertical photograph (not a collage, no blurred bars, no inset panel, no table).",
+}
+S = [(a, b, c, d, e, f + KFIX.get(c, ""), g, h, i) for a, b, c, d, e, f, g, h, i in S]
 SID = [s[2] for s in S]; assert len(SID) == len(set(SID)), "duplicate ids"
 MASTERS = "h1a h3a p1c p2a p5a p6a p6c p6e p7a p7c p7f p9e".split()      # Nano Banana Pro 2K; coverage shots take their master as a reference
 SHEETS = [

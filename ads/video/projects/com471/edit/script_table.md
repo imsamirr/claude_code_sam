@@ -57,7 +57,7 @@ Copy: StefanBrain's v2 script, unchanged. Every shot is an animated clip (Veo 3.
 | P6 | … Seeing … | p6c | clinic | Doctor-recommended: a doctor with our shoe in her hands, approving. A doctor character, no name. | ours in hands (anchor: the doctor's hands) |
 | P6 | … podiatrist-recommended, … | p6d | clinic | Podiatrist-recommended: the podiatrist matching the shoe's arch to the foot model. | ours in a hand (anchor: his hand, the foot model) |
 | P6 | … trusted … | p6e | park | 'Trusted by over 500,000 customers': many women, all in the shoe, walking. Feet on the ground. | ours on many feet (anchor: the path, full bodies) |
-| P6 | … customers … | p6f | park | Customers: their feet, in five colours of the shoe, walking past. | ours on feet, five colours (anchor: path, ankles) |
+| P6 | … customers … | p6f | park | Customers: two of them close, whole bodies, each in a matching pair of the shoe. | ours on feet, two colours (anchor: path, full bodies) |
 | P6 | … thirty-day … | p6g | liv | The pair arrives; the guarantee badge is drawn beside the box by the edit ('thirty-day money-back guarantee'). | ours in the box (anchor: her hands, the table) |
 | P6 | … made it easy … | p6h | liv | 'Made it easy': her first try-on of the navy pair (her colour; Ruth's is purple). | ours going on her foot (anchor: her hands, sofa) |
 | P7 | (line start) Daily neighborhood walks felt weightless. … | p7a | walk | Daily neighbourhood walks: her, upright and brisk, in the navy pair. | ours on her feet, walking (anchor: sidewalk, full body) |
