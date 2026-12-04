@@ -28,34 +28,49 @@
    "after": 72156.47,
    "used": 24.0,
    "at": "2026-12-04 12:23:51"
+  },
+  {
+   "jobs": "gen/hooks.json",
+   "before": 71778.89,
+   "after": 71638.89,
+   "used": 140.0,
+   "at": "2026-12-04 12:31:28"
   }
  ],
  "h2a": {
   "task": "563938b77f04d31df207e9c7bc7b40e3",
   "kind": "video",
   "prompt": "Vertical smartphone video, handheld, natural daylight. Low angle close-up following a woman's feet from behind as she walks at an easy pace along a clean brick promenade in a sunny theme park. She wears plain white cushioned running sneakers with no logos or brand marks, ankle socks, light jeans. Other visitors' legs pass softly out of focus in the background. Real phone footage look, slight natural shake, no text, no logos, no cartoon characters, no music.",
-  "state": "submitted",
-  "t": 1796387347.9494388
+  "state": "success",
+  "t": 1796387347.9494388,
+  "url": "https://tempfile.aiquickdraw.com/v/76fd5e8e3e6df3a746817d0e8b6d2a2c_0_1796387452.mp4",
+  "credits": 35.0
  },
  "h2b": {
   "task": "089de27b234c888466da26407b4b7be0",
   "kind": "video",
   "prompt": "Vertical smartphone video, handheld, natural daylight. A long, slow switchback queue of ordinary tourists standing between metal railings outside a large white futuristic dome-shaped indoor roller coaster building at a theme park. In the foreground a woman in her forties in a t-shirt and jeans, wearing plain white running sneakers with no logos, stands in the line, shifts her weight from one foot to the other and rubs her lower back, looking tired of standing. The line barely moves. Real phone footage look, no text, no signs with words, no logos, no cartoon characters, no costumed characters.",
-  "state": "submitted",
-  "t": 1796387349.8515904
+  "state": "success",
+  "t": 1796387349.8515904,
+  "url": "https://tempfile.aiquickdraw.com/v/f6c9512b22475806ee0aa6260cde2ae3_0_1796387478.mp4",
+  "credits": 35.0
  },
  "h3a": {
   "task": "e5ff7aa25f7308c1fbe142c00126208f",
   "kind": "video",
   "prompt": "Vertical smartphone video, handheld, natural daylight. A family of four seen from behind walking down a busy theme park main street decorated with green holiday garlands, red bows and wreaths on the lampposts, crowds of visitors around them, festive winter-holiday atmosphere in warm Florida weather. Real phone footage look, slight natural shake, no text, no signs with words, no logos, no cartoon characters, no costumed characters, no castle.",
-  "state": "submitted",
-  "t": 1796387351.6863122
+  "state": "success",
+  "t": 1796387351.6863122,
+  "url": "https://tempfile.aiquickdraw.com/v/ad50be59af387d87f743f75f1f074253_0_1796387479.mp4",
+  "credits": 35.0
  },
  "h3b": {
   "task": "5a151511a906c264b00143ae6f30dddf",
   "kind": "video",
   "prompt": "Vertical smartphone video, handheld, indoor store lighting. Over-the-shoulder shot of a woman in her forties standing in a shoe store in front of a wall of athletic sneakers on shelves, holiday garland along the top of the wall. She picks up one plain white running sneaker with no logo, turns it over in her hands, squeezes the sole, looks unsure and compares it with a second plain grey sneaker. Real phone footage look, no text, no price tags with words, no logos or brand marks on any shoe, no signs with words.",
-  "state": "submitted",
-  "t": 1796387353.5341196
+  "state": "success",
+  "t": 1796387353.5341196,
+  "url": "https://tempfile.aiquickdraw.com/v/8aa0fa6c016fba7bdb70febed0064cf5_0_1796387454.mp4",
+  "credits": 35.0
  }
 }

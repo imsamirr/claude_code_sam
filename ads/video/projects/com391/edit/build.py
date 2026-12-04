@@ -75,7 +75,7 @@ def plan(hook):
     cur = None
     for i, r in enumerate(rows):
         k = r["row"]; d = r["o1"] - r["o0"]
-        if k in ("H1", "H2", "H3"): r["kind"] = "hook"; r["src0"], r["src1"] = 0.0, 3.0; cur = None; continue
+        if k in ("H1", "H2", "H3"): r["kind"] = "hook"; r["src0"], r["src1"] = 0.0, 2.867; cur = None; continue
         if k in HARD: r["kind"] = "doc"; cur = None; continue
         if cur is None: cur = EN[k]
         nxt = rows[i + 1]["row"] if i + 1 < len(rows) else None
@@ -104,22 +104,42 @@ if __name__ == "__main__" and sys.argv[1] == "plan":
 
 # ================= render =================
 def load_ocr(tag="H1"):
+    """English caption label per scanned frame: OCR lines that read like the voiceover at that moment, plus their neighbouring lines."""
+    import difflib
     o = {int(f): v for f, v in json.load(open(f"build/ref/{tag}_ocr.json")).items()}
     w = json.load(open(f"build/ref/{tag}_words.json")); rect = {}
+    def like(n, v):
+        if len(n) >= 2 and n in v: return True
+        if len(n) < 6: return False
+        m = difflib.SequenceMatcher(None, n, v, autojunk=False).find_longest_match(0, len(n), 0, len(v)); return m.size >= 0.6 * len(n)
     for f, items in o.items():
-        t = f / 30; v = norm("".join(x["w"] for x in w if t - 3 <= x["s"] <= t + 3)); box = None
+        t = f / 30; v = norm("".join(x["w"] for x in w if t - 3 <= x["s"] <= t + 3)); cand = []; geo = []
         for x0, y0, x1, y1, txt, s in items:
             n = norm(txt); cx = (x0 + x1) / 2; h = y1 - y0
-            cap = (len(n) >= 2 and n in v and x0 > 30) or (abs(cx - 540) < 70 and 56 <= h <= 112 and re.search(r"[\d$]", txt) and 150 < (y0 + y1) / 2 < 1700)
-            if not cap or h > 125 or abs(cx - 540) > 260: continue
-            box = [x0, y0, x1, y1] if box is None else [min(box[0], x0), min(box[1], y0), max(box[2], x1), max(box[3], y1)]
-        if box: rect[f] = [box[0] - 34, box[1] - 26, box[2] + 34, box[3] + 26]
+            if h > 125 or h < 50 or abs(cx - 540) > 260 or not n: continue
+            centred = abs(cx - 540) < 70 and 150 < (y0 + y1) / 2 < 1700
+            if centred: geo.append((len(n), x0, y0, x1, y1))
+            if (like(n, v) and x0 > 30) or (centred and 56 <= h <= 112 and re.search(r"[\d$]", txt)): cand.append((len(n), x0, y0, x1, y1))
+        if cand:
+            a = max(cand); ay = (a[2] + a[4]) / 2      # anchor = longest matched line; a second caption line sits within ~100 px of it (keeps logos like HOKA on a shoe out)
+            keep = [c for c in cand + geo if abs((c[2] + c[4]) / 2 - ay) < 125]
+            rect[f] = [min(c[1] for c in keep) - 34, min(c[2] for c in keep) - 26, max(c[3] for c in keep) + 34, max(c[4] for c in keep) + 26]
     return rect
+_shot = None
+def shot(f):
+    global _shot
+    if _shot is None:
+        import bisect; cuts = json.load(open("build/ref/H1_cuts.json")); _shot = lambda g: bisect.bisect_right(cuts, g)
+    return _shot(f)
 def en_rect(rect, f):
-    b = None
-    for g in (f - 2, f - 1, f, f + 1, f + 2):
+    """label at source frame f: the nearest scanned frame's box inside the same shot (a label never carries across a cut), widened by same-shot neighbours at the same height"""
+    sh = shot(f)
+    b = next((rect[g] for g in (f, f + 1, f - 1, f + 2, f - 2, f + 3, f + 4) if g in rect and shot(g) == sh), None)
+    if b is None: return None
+    b = b[:]; cy = (b[1] + b[3]) / 2
+    for g in range(f - 3, f + 5):
         r = rect.get(g)
-        if r: b = r[:] if b is None else [min(b[0], r[0]), min(b[1], r[1]), max(b[2], r[2]), max(b[3], r[3])]
+        if r and shot(g) == sh and abs((r[1] + r[3]) / 2 - cy) < 70: b = [min(b[0], r[0]), min(b[1], r[1]), max(b[2], r[2]), max(b[3], r[3])]
     return b
 _font = {}
 def font(n, s):
@@ -133,13 +153,13 @@ def wrap(text, f, maxw=900):
         a, b = " ".join(ws[:i]), " ".join(ws[i:]); sc = abs(d.textlength(a, font=f) - d.textlength(b, font=f))
         if best is None or sc < best[0]: best = (sc, [a, b])
     return best[1]
-def text_box(text, fs=FS):
-    f = font("Montserrat-Bold", fs); lines = wrap(text, f); d = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+def text_box(text, fs=FS, two=False):
+    f = font("Montserrat-Bold", fs); lines = wrap(text, f, 10 if two else 900); d = ImageDraw.Draw(Image.new("RGB", (8, 8)))
     w = max(d.textlength(l, font=f) for l in lines); lh = int(fs * 1.16)
     return lines, f, w + 56, lh * len(lines) + 40, lh
 def draw_caption(img, text, box):
     """box = area the white label must cover (already includes the English label, if any)."""
-    lines, f, tw, th, lh = text_box(text); d = ImageDraw.Draw(img)
+    lines, f, tw, th, lh = text_box(text, two=(box[3] - box[1]) > 190 and len(text) > 9); d = ImageDraw.Draw(img)
     cx, cy = (box[0] + box[2]) / 2, (box[1] + box[3]) / 2
     x0, y0, x1, y1 = min(box[0], cx - tw / 2), min(box[1], cy - th / 2), max(box[2], cx + tw / 2), max(box[3], cy + th / 2)
     x0, x1 = max(8, x0), min(W - 8, x1)
@@ -172,7 +192,7 @@ def lower_third(img, a):
 
 def sticker(img, k):
     """k = seconds since the sticker appeared"""
-    s = min(1.0, k / 0.20); s = s * (1.18 - 0.18 * s) if s < 1 else 1.0
+    s = max(0.08, min(1.0, k / 0.20)); s = s * (1.18 - 0.18 * s) if s < 1 else 1.0
     ov = Image.new("RGBA", (W, 700), (0, 0, 0, 0)); d = ImageDraw.Draw(ov); l1, l2 = STICKER.split("\n")
     f1 = font("Montserrat-Black", 250); f2 = font("Montserrat-Black", 128)
     for txt, f, y in ((l1, f1, 40), (l2, f2, 330)):
@@ -189,7 +209,19 @@ def encoder(out):
     return subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17",
                              "-pix_fmt", "yuv420p", "-g", "60", "-video_track_timescale", "15360", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
 
-STICKER_SRC = (212.20, 214.75)     # English "40% OFF" sticker on the blurred shot (measured from the OCR scan)
+# Skechers wordmark fragments left readable in the original (its editor blurred the S marks only): source time span -> boxes to blur (skechers_blur.md)
+SKX = [((129.867, 130.833), [(330, 1100, 510, 1225), (835, 1070, 940, 1180)]), ((130.833, 131.600), [(0, 715, 185, 855), (100, 490, 200, 620)])]
+def skx(img, st):
+    import cv2
+    for (a, b), boxes in SKX:
+        if a <= st < b:
+            for x0, y0, x1, y1 in boxes:
+                reg = np.array(img.crop((x0, y0, x1, y1))); h, w = reg.shape[:2]
+                small = cv2.resize(cv2.resize(reg, (max(2, w // 14), max(2, h // 14))), (w, h), interpolation=cv2.INTER_LINEAR); bl = cv2.GaussianBlur(small, (0, 0), 7)
+                m = Image.new("L", (w, h), 0); ImageDraw.Draw(m).ellipse((2, 2, w - 3, h - 3), fill=255); m = m.filter(ImageFilter.GaussianBlur(8))
+                img.paste(Image.fromarray(bl), (x0, y0), m)
+NEW_HOOKS = {"H2": (("h2a", "h2b"), "pero"), "H3": (("h3a", "h3b"), "aprovechar")}   # new opening b-roll (two shots; second starts on the cue word)
+STICKER_SRC = (211.86, 213.96)     # English "40% OFF" sticker on the blurred shot (measured from the OCR scan)
 
 def render(part, hook="H1"):
     P = json.load(open(f"build/plan_{hook}.json")); rect = load_ocr(); rows = P["rows"]
@@ -205,7 +237,11 @@ def render(part, hook="H1"):
             img = Image.blend(last, c, a) if a < 1 else c; enc.stdin.write(img.tobytes()); continue
         r = next(x for x in rows if x["o0"] <= t < x["o1"]) if t < rows[-1]["o1"] else rows[-1]
         E = None
-        if r["kind"] == "doc":
+        if part in NEW_HOOKS:
+            (ca, cb), cue = NEW_HOOKS[part]; tc = next(w["s"] for w in r["words"] if norm(w["w"]) == cue) - 0.08
+            if "a" not in docs: docs["a"] = Reader(f"gen/{ca}.mp4", start=0.8); docs["b"] = Reader(f"gen/{cb}.mp4", start=1.3)
+            img = docs["a"].get(n) if t < tc else docs["b"].get(round((t - tc) * FPS)); pos = (540, 1400)
+        elif r["kind"] == "doc":
             k = r["row"]
             if k not in docs: docs[k] = Reader(HARD[k])
             img = docs[k].get(max(0, round((t - (r["words"][0]["s"] - 0.02)) * FPS)))
@@ -215,9 +251,11 @@ def render(part, hook="H1"):
             st = r["src0"] + (t - r["o0"]) * (r["src1"] - r["src0"]) / (r["o1"] - r["o0"]) if r["kind"] == "hook" else min(r["src1"] - 1 / FPS, r["src0"] + (t - r["o0"]) * r["speed"])
             f = int(st * FPS + 1e-6)
             if src is None: base = f; src = Reader(SRC, start=base / FPS, vf=f"scale={W}:{H}")
-            img = src.get(f - base); E = en_rect(rect, f)
+            img = src.get(f - base); E = en_rect(rect, f); skx(img, f / FPS)
             if STICKER_SRC[0] - 0.35 <= st <= STICKER_SRC[1]:
-                if st < STICKER_SRC[0]: stick_bg = img.copy()          # last clean (unblurred) frames of the shot
+                if st < STICKER_SRC[0]:
+                    stick_bg = img.copy()
+                    if E: _blank(stick_bg, E)       # last clean (unblurred) frames of the shot
                 else:
                     if stick_t0 is None: stick_t0 = t
                     k = t - stick_t0; bg = stick_bg.filter(ImageFilter.GaussianBlur(26 * min(1.0, k / 0.15 + 0.3)))
@@ -231,17 +269,19 @@ def render(part, hook="H1"):
         if E: pos = ((E[0] + E[2]) / 2, (E[1] + E[3]) / 2)
         if ch:
             # stable label per chunk: cover every English label seen (same position cluster) while this chunk is up
-            key = (r["row"], ch["s"], round(pos[1] / 160))
+            key = (r["row"], ch["s"], round(pos[1] / 24))
             if key not in _cover:
                 boxes = []
-                if r["kind"] == "src" or r["kind"] == "hook":
+                if (r["kind"] == "src" or r["kind"] == "hook") and part not in NEW_HOOKS:
                     for m in range(round(ch["s"] * FPS), round(ch["e"] * FPS)):
                         tt = m / FPS
                         if not (r["o0"] <= tt < r["o1"]): continue
                         s2 = r["src0"] + (tt - r["o0"]) * ((r["src1"] - r["src0"]) / (r["o1"] - r["o0"]) if r["kind"] == "hook" else r["speed"]); e2 = en_rect(rect, int(s2 * FPS + 1e-6))
-                        if e2 and abs((e2[1] + e2[3]) / 2 - pos[1]) < 130: boxes.append(e2)
+                        if e2 and abs((e2[1] + e2[3]) / 2 - pos[1]) < 110: boxes.append(e2)
                 _cover[key] = [min(b[0] for b in boxes), min(b[1] for b in boxes), max(b[2] for b in boxes), max(b[3] for b in boxes)] if boxes else [pos[0] - 1, pos[1] - 1, pos[0] + 1, pos[1] + 1]
-            draw_caption(img, ch["t"], _cover[key])
+            cv = _cover[key]
+            if E and abs((E[1] + E[3]) / 2 - (cv[1] + cv[3]) / 2) < 110: cv = [min(cv[0], E[0]), min(cv[1], E[1]), max(cv[2], E[2]), max(cv[3], E[3])]
+            draw_caption(img, ch["t"], cv)
         elif E:
             draw_caption(img, "", E) if False else _blank(img, E)
         last = img; enc.stdin.write(img.tobytes())

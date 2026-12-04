@@ -2,7 +2,7 @@
 src: 'brief' = strategist's Spanish, 'SB' = StefanBrain (line missing/out of date in the brief)."""
 ROWS = [  # id, EN start (s), Spanish, source, avatar on screen
  ("H1", 0.00, "Si vas a viajar a Disney, tienes que ver esto.", "brief"),
- ("B01", 3.00, "Cuando recorres Epcot, Magic Kingdom o Animal Kingdom, no solo estás caminando.", "brief"),
+ ("B01", 2.867, "Cuando recorres Epcot, Magic Kingdom o Animal Kingdom, no solo estás caminando.", "brief"),
  ("B02", 7.36, "Caminas por calles empedradas, subes escaleras, haces filas y pasas por terrenos irregulares durante ocho, nueve y a veces hasta diez horas seguidas.", "brief"),
  ("B03", 16.18, "Así que pusimos a prueba los siete modelos de calzado más populares entre quienes viajan a Disney.", "brief"),
  ("B04", 20.48, "Empezamos con las Nike Air Max, que cuestan unos $130.", "brief"),
