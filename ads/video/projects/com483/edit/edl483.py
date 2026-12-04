@@ -67,7 +67,7 @@ SHOTS = {
         ("to see what", S("7525309732953820447", " (1)"), 0.2, {})],
  "P3": [(0, D("D_P3"), 0, {"doc": "D_P3", "super": ("On Clouds", "($150)")}),
         ("They look sleek", TT + "oncloud/stylewitheugenia_7511469708109958443.mp4", 48.1, {}),
-        ("but they're built", TT + "oncloud/stylewitheugenia_7511469708109958443.mp4", 21.1, {}),
+        ("but they're built", TT + "oncloud/thevalley.ph_7484547053314395399.mp4", 7.8, {}),
         ("and open hollow", TT + "oncloud/allthingsdapper_7438194666291481874.mp4", 26.05, {"speed": 0.85}),
         ("not standing on", WDW, 37.5, {"speed": 0.78}),
         ("When you're walking", TT + "park/plussizeparkhoppers_7665146272474533134.mp4", 42.2, {"crop": (0.1, 0.0, 0.76, 0.76)}),
