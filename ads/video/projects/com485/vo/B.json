@@ -1,0 +1,416 @@
+{
+"dur": 24.545,
+"words": [
+{
+"sec": "R06",
+"w": "Podiatrist-recommended",
+"s": 0.0,
+"e": 1.08
+},
+{
+"sec": "R06",
+"w": "design",
+"s": 1.08,
+"e": 1.68
+},
+{
+"sec": "R06",
+"w": "with",
+"s": 1.68,
+"e": 2.14
+},
+{
+"sec": "R06",
+"w": "an",
+"s": 2.14,
+"e": 2.32
+},
+{
+"sec": "R06",
+"w": "anatomical",
+"s": 2.32,
+"e": 2.8
+},
+{
+"sec": "R06",
+"w": "arch",
+"s": 2.8,
+"e": 3.3
+},
+{
+"sec": "R06",
+"w": "that",
+"s": 3.3,
+"e": 3.56
+},
+{
+"sec": "R06",
+"w": "supports",
+"s": 3.56,
+"e": 3.92
+},
+{
+"sec": "R06",
+"w": "your",
+"s": 3.92,
+"e": 4.16
+},
+{
+"sec": "R06",
+"w": "plantar",
+"s": 4.16,
+"e": 4.34
+},
+{
+"sec": "R06",
+"w": "fascia,",
+"s": 4.52,
+"e": 4.98
+},
+{
+"sec": "R06",
+"w": "a",
+"s": 5.36,
+"e": 5.48
+},
+{
+"sec": "R06",
+"w": "deep",
+"s": 5.48,
+"e": 5.68
+},
+{
+"sec": "R06",
+"w": "cushioned",
+"s": 5.68,
+"e": 6.12
+},
+{
+"sec": "R06",
+"w": "heel",
+"s": 6.12,
+"e": 6.36
+},
+{
+"sec": "R06",
+"w": "cup",
+"s": 6.36,
+"e": 6.62
+},
+{
+"sec": "R06",
+"w": "that",
+"s": 6.62,
+"e": 6.86
+},
+{
+"sec": "R06",
+"w": "absorbs",
+"s": 6.86,
+"e": 7.14
+},
+{
+"sec": "R06",
+"w": "shock",
+"s": 7.14,
+"e": 7.54
+},
+{
+"sec": "R06",
+"w": "on",
+"s": 7.54,
+"e": 7.76
+},
+{
+"sec": "R06",
+"w": "hard",
+"s": 7.76,
+"e": 8.04
+},
+{
+"sec": "R06",
+"w": "tile,",
+"s": 8.04,
+"e": 8.36
+},
+{
+"sec": "R06",
+"w": "and",
+"s": 8.74,
+"e": 8.94
+},
+{
+"sec": "R06",
+"w": "a",
+"s": 8.94,
+"e": 9.06
+},
+{
+"sec": "R06",
+"w": "wide",
+"s": 9.06,
+"e": 9.36
+},
+{
+"sec": "R06",
+"w": "toe",
+"s": 9.36,
+"e": 9.62
+},
+{
+"sec": "R06",
+"w": "box",
+"s": 9.62,
+"e": 9.92
+},
+{
+"sec": "R06",
+"w": "so",
+"s": 9.92,
+"e": 10.24
+},
+{
+"sec": "R06",
+"w": "your",
+"s": 10.24,
+"e": 10.4
+},
+{
+"sec": "R06",
+"w": "toes",
+"s": 10.4,
+"e": 10.68
+},
+{
+"sec": "R06",
+"w": "can",
+"s": 10.68,
+"e": 10.92
+},
+{
+"sec": "R06",
+"w": "spread",
+"s": 10.92,
+"e": 11.2
+},
+{
+"sec": "R06",
+"w": "out",
+"s": 11.2,
+"e": 11.46
+},
+{
+"sec": "R06",
+"w": "without",
+"s": 11.46,
+"e": 11.84
+},
+{
+"sec": "R06",
+"w": "pinching",
+"s": 11.84,
+"e": 12.24
+},
+{
+"sec": "R06",
+"w": "bunions.",
+"s": 12.24,
+"e": 12.76
+},
+{
+"sec": "R07",
+"w": "The",
+"s": 13.14,
+"e": 13.28
+},
+{
+"sec": "R07",
+"w": "stretch-knit",
+"s": 13.28,
+"e": 13.56
+},
+{
+"sec": "R07",
+"w": "upper",
+"s": 13.84,
+"e": 14.2
+},
+{
+"sec": "R07",
+"w": "breathes",
+"s": 14.2,
+"e": 14.74
+},
+{
+"sec": "R07",
+"w": "easily",
+"s": 14.74,
+"e": 15.12
+},
+{
+"sec": "R07",
+"w": "and",
+"s": 15.12,
+"e": 15.52
+},
+{
+"sec": "R07",
+"w": "stretches",
+"s": 15.52,
+"e": 16.02
+},
+{
+"sec": "R07",
+"w": "if",
+"s": 16.02,
+"e": 16.32
+},
+{
+"sec": "R07",
+"w": "your",
+"s": 16.32,
+"e": 16.48
+},
+{
+"sec": "R07",
+"w": "feet",
+"s": 16.48,
+"e": 16.7
+},
+{
+"sec": "R07",
+"w": "swell",
+"s": 16.7,
+"e": 17.0
+},
+{
+"sec": "R07",
+"w": "during",
+"s": 17.0,
+"e": 17.32
+},
+{
+"sec": "R07",
+"w": "long",
+"s": 17.32,
+"e": 17.74
+},
+{
+"sec": "R07",
+"w": "12-hour",
+"s": 17.74,
+"e": 18.04
+},
+{
+"sec": "R07",
+"w": "shifts.",
+"s": 18.34,
+"e": 18.92
+},
+{
+"sec": "R07",
+"w": "Plus",
+"s": 19.3,
+"e": 19.52
+},
+{
+"sec": "R07",
+"w": "slip-resistant",
+"s": 19.52,
+"e": 19.88
+},
+{
+"sec": "R07",
+"w": "traction",
+"s": 20.24,
+"e": 20.82
+},
+{
+"sec": "R07",
+"w": "to",
+"s": 20.82,
+"e": 21.12
+},
+{
+"sec": "R07",
+"w": "keep",
+"s": 21.12,
+"e": 21.28
+},
+{
+"sec": "R07",
+"w": "you",
+"s": 21.28,
+"e": 21.46
+},
+{
+"sec": "R07",
+"w": "on",
+"s": 21.46,
+"e": 21.62
+},
+{
+"sec": "R07",
+"w": "your",
+"s": 21.62,
+"e": 21.8
+},
+{
+"sec": "R07",
+"w": "feet",
+"s": 21.8,
+"e": 22.04
+},
+{
+"sec": "R07",
+"w": "in",
+"s": 22.04,
+"e": 22.3
+},
+{
+"sec": "R07",
+"w": "case",
+"s": 22.3,
+"e": 22.46
+},
+{
+"sec": "R07",
+"w": "of",
+"s": 22.46,
+"e": 22.66
+},
+{
+"sec": "R07",
+"w": "wet",
+"s": 22.66,
+"e": 22.86
+},
+{
+"sec": "R07",
+"w": "floors",
+"s": 22.86,
+"e": 23.24
+},
+{
+"sec": "R07",
+"w": "or",
+"s": 23.24,
+"e": 23.5
+},
+{
+"sec": "R07",
+"w": "slippery",
+"s": 23.5,
+"e": 23.8
+},
+{
+"sec": "R07",
+"w": "tiles.",
+"s": 23.8,
+"e": 24.24
+}
+],
+"unaligned": 5,
+"gaps": [],
+"heard": "Pediatrist recommended design with an anatomical arch that supports your planar fascia, a deep cushioned heel cup that absorbs shock on hard tile, and a wide toe box so your toes can spread out without pinching bunions. The stretch -knit upper breathes easily and stretches if your feet swell during long 12 -hour shifts, plus slip -resistant traction to keep you on your feet in case of wet floors or slippery tiles."
+}

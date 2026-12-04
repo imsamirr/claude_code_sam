@@ -1,0 +1,16 @@
+# media stays out of git (skill rule: never commit media); masters and subtitles are in Drive, clips come back from gen2/jobs_*.json
+gen2/*.png
+gen2/*.mp4
+gen2/_kie_log.json
+gen/
+build/
+out/*.mp4
+music/
+reference/*.mp4
+reference/*.wav
+reference/*.png
+reference/sheets/
+tl/*.wav
+vo/*.wav
+vo/*.mp3
+vo/alt/
