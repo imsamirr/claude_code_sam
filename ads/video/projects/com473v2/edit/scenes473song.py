@@ -216,5 +216,27 @@ F5 = [
  ("b12b", "The two black-and-white sneakers tap and shuffle a happy dance step on the stage floor in the spotlight, heel and toe, in rhythm."),
 ]
 vj5 = [{"id": "V_" + i, "kind": "video", "model": "veo3_lite", "duration": 8, "resolution": "720p", "first": "@K_" + (i[:-1] if i in ("b1b2", "b5b2", "b7d2", "b8a2") else i),
-        "prompt": p + LK + VS.replace(" fixed camera,", "") if i != "b10b" else p + LK + " 1930s rubber-hose cartoon animation; the room is monochrome grey but the nine shoes stay in full colour; no on-screen text, quiet ambient sound only, no speech, no voices."} for i, p in F5]
+        "prompt": p + LK + VS.replace(" fixed camera,", "") if i != "b10b" else "A spotlight sweeps slowly across the shelves; the presenter's arm gestures along them from top to bottom; the nine shoes stay still, in full colour. Locked-off camera. Vintage cartoon animation, quiet ambient sound only, no speech, no voices."} for i, p in F5]
 json.dump(json.load(open("gen/jobs_vid.json")) + vj5, open("gen/jobs_vid.json", "w"), indent=1); print(len(vj5), "v3 clips")
+
+# b10b redo: Veo refused the shelf keyframe twice ("third-party content"); the white-gloved presenter arm is the likely cause. Clara presents the shelf instead.
+kb = {"id": "K_b10b2", "kind": "image", "model": "nano-banana-pro", "res": "2K", "refs": [CS] + [B + f for f in ("shoe_black_purple.png", "shoe_all_black.png", "shoe_black_white.png", "shoe_navy_blue.png", "shoe_red_burgundy.png", "shoe_black_mint.png", "shoe_purple.png")],
+      "prompt": "1930s black-and-white rubber-hose cartoon film frame, vertical 9:16, hand-inked line art, soft grey wash, film grain, vignette. A theatre stage with grey curtains and a spotlight on a three-tier wooden display shelf holding nine slip-on knit sneakers, three per shelf, each seen from the side. The world and the people are monochrome grey, but the nine shoes are in FULL COLOUR, each a stretch-knit slip-on with bungee toggle laces and a thick white curved rocker sole like the product photos: black with purple, all black, black with white dots, white with blue, burgundy red, black with mint, purple, light grey, grey with pink. Beside the shelf on the right stands " + C + ", in greyscale, presenting the shelf with one open bare hand and smiling. The shelf is in the upper two-thirds of the picture. No text, no letters, no logos, no gloves."}
+json.dump(json.load(open("gen/jobs_kf.json")) + [kb], open("gen/jobs_kf.json", "w"), indent=1)
+vv = json.load(open("gen/jobs_vid.json"))
+vv = [j for j in vv if j["id"] != "V_b5f"] + [
+  {"id": "V_b5f", "kind": "video", "model": "veo3_lite", "duration": 8, "resolution": "720p", "first": "@K_b5f", "prompt": "The shoe steps in place on the tile, heel first, again and again; a star flashes under the heel on each step. Locked-off camera. Black-and-white vintage cartoon animation, quiet ambient sound only, no speech, no voices."},
+  {"id": "V_b10b2", "kind": "video", "model": "veo3_lite", "duration": 8, "resolution": "720p", "first": "@K_b10b2", "prompt": "The nurse sweeps her open hand along the three shelves from top to bottom and nods to us, bobbing gently; the spotlight shimmers; the nine shoes stay still and keep their colours. Locked-off camera. Vintage cartoon animation, quiet ambient sound only, no speech, no voices."}]
+json.dump(vv, open("gen/jobs_vid.json", "w"), indent=1)
+
+# b7e: the kick-line clip (legs only) animated as headless bent bodies; replaced by Clara and two nurses dancing, full figures.
+ke = {"id": "K_b7e", "kind": "image", "model": "nano-banana-2", "res": "1K", "refs": [CS, SHOE], "prompt": STYLE + "The hospital nurse station: " + C + " in the middle and two younger nurses in vintage caps on either side, arm in arm, dance a happy side-step together toward us, all three full figure from head to toe, all three wearing " + OURS + "; musical notes above them."}
+json.dump(json.load(open("gen/jobs_kf.json")) + [ke], open("gen/jobs_kf.json", "w"), indent=1)
+json.dump(json.load(open("gen/jobs_vid.json")) + [{"id": "V_b7e", "kind": "video", "model": "veo3_lite", "duration": 8, "resolution": "720p", "first": "@K_b7e",
+  "prompt": "The three nurses dance a happy side-step in rhythm, arm in arm, stepping left and right and kicking lightly, smiling; musical notes bounce above them." + LK + VS.replace(" fixed camera,", "")}], open("gen/jobs_vid.json", "w"), indent=1)
+
+# b8m: insert for "the running sneakers in your locker" (the locker clip is 8 s; the line plus the pause after "Step four!" is 9 s).
+km = {"id": "K_b8m", "kind": "image", "model": "nano-banana-2", "res": "1K", "refs": ["gen/K_b8l.png"], "prompt": STYLE + SAME + "the heap of pointed, narrow running sneakers with thick foam soles lying on the locker-room floor in front of the open locker, a few more tumbling out of it; each sneaker tapers to a sharp narrow toe. No people in frame."}
+json.dump(json.load(open("gen/jobs_kf.json")) + [km], open("gen/jobs_kf.json", "w"), indent=1)
+json.dump(json.load(open("gen/jobs_vid.json")) + [{"id": "V_b8m", "kind": "video", "model": "veo3_lite", "duration": 8, "resolution": "720p", "first": "@K_b8m",
+  "prompt": "More pointed running sneakers tumble out of the open locker one after another and land on the heap, which wobbles and settles." + LK + VS.replace(" fixed camera,", "")}], open("gen/jobs_vid.json", "w"), indent=1)

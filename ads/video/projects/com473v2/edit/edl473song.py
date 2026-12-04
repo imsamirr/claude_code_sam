@@ -73,17 +73,17 @@ BODY = [
  ("But a 12-hour hospital", ("v", "b2b", 0.0, 7.8)),                         # Clara wobbles, the clock spins
  ("Step two!", ("card", 2)),
  ("Back in the 60s", ("v", "b3a", 0.0, 5.2)),                                # the 1960s nurse taps her sturdy shoe on the scale
- ("They were stiff and", ("v", "b3c", 0.0, 7.8)),       # close: knuckles knock on the solid shoe
+ ("They were stiff and", ("v", "b3c", 1.0, 6.8), {"cap_y": 1640}),       # close: knuckles knock on the solid shoe
  ("When the shoe giants", ("v", "b3b2", 0.0, 7.8)),                          # tycoons mould foam shoe soles
  ("not if it holds", ("v", "b3d", 0.0, 7.8)),                                # Clara at hour ten on flattened foam
  ("Step three!", ("card", 3)),
  ("Here is why soft", ("v", "b4a", 0.0, 7.8)),                               # Dr. Ray and the foot diagram
  ("Soft foam acts like", ("v", "b4d", 0.0, 7.8)),       # the foot sinks into a mattress-like sole
  ("It feels plush in", ("v", "b4c", 0.0, 7.8)),                              # Clara in the shoe shop
- ("But your body weight", ("v", "b4b2", 0.0, 7.8)),     # the thumb presses the foam sole down
- ("By hour four", ("v", "b5d", 0.0, 7.8)),              # the sole completely flat, like cardboard
- ("Your arch caves in", ("v", "b5a", 0.0, 7.8)),                             # the arch collapses inside the flat shoe
- ("your heel slams the", ("v", "b5f", 0.0, 7.8), {"cap_y": 1420}),       # the heel takes every step
+ ("But your body weight", ("v", "b4b2", 0.0, 6.5)),     # the thumb presses the foam sole down
+ ("By hour four", ("v", "b5d", 0.0, 5.0)),              # the sole completely flat, like cardboard
+ ("Your arch caves in", ("v", "b5a", 0.0, 2.5)),                             # the arch collapses inside the flat shoe
+ ("your heel slams the", ("v", "b5f", 5.3, 2.5), {"cap_y": 1420}),       # the heel takes every step
  ("and your plantar fascia", ("v", "b5b2", 0.0, 7.8)),                       # bells and sparks along the sole of the foot
  ("But here is the good", ("v", "b6n", 0.0, 7.8)),
  ("Podiatrists recommend firm", ("v", "b6a", 0.0, 7.8)),                     # Dr. Ray presents our shoe
@@ -92,28 +92,29 @@ BODY = [
  ("while the cushioned rocker", ("v", "b6c", 0.0, 4.8), {"cap_y": 860}),                     # close: the rocker sole rolls
  ("takes the shock off", ("v", "b6e", 0.0, 7.8)),                            # Clara walks light, knees and back
  ("No more flattened foam", ("v", "b7a", 0.0, 7.8)),
- ("Support that holds its", ("v", "b7b2", 0.0, 7.8), {"cap_y": 1180}),   # close: our shoes dancing
+ ("Support that holds its", ("v", "b7b2", 0.0, 7.8), {"cap_y": 1620}),   # close: our shoes dancing
  ("Glide through hour twelve", ("v", "b7c", 0.0, 6.4)),
- ("ComfortWear gives your feet", ("v", "b7d2", 0.0, 7.8)),                   # the kick line in our shoes
+ ("ComfortWear gives your feet", ("v", "b7e", 0.0, 7.8)),                   # the kick line in our shoes
  ("Step four!", ("card", 4)),
- ("Now look at the", ("v", "b8l", 0.0, 7.8)),                                # the locker spills running sneakers
+ ("Now look at the", ("v", "b8m", 0.0, 7.8)),                                # close: pointed sneakers tumble out of the locker
+ ("running sneakers in your", ("v", "b8l", 2.0, 5.8)),                       # Clara looks at the heap
  ("They taper to a", ("v", "b8a2", 0.0, 7.8)),                               # the pointed shoe as a vice on five toes
  ("And after hours on", ("v", "b8b", 0.0, 7.8)),                             # the foot swells, the thermometer climbs
  ("ComfortWear gives you a", ("v", "b9c", 0.0, 7.8), {"cap_y": SHOE_CAP}),   # top view of the wide toe box
  ("so all five toes", ("v", "b9a2", 0.0, 7.8), {"cap_y": 1700}),         # five toes spread out
- ("It stretches gently as", ("v", "b9d", 0.0, 7.8), {"cap_y": 1420}),    # the knit expands with the foot
+ ("It stretches gently as", ("v", "b9d", 0.0, 5.0), {"cap_y": 1420}),    # the knit expands with the foot
  ("with slip-resistant grip", ("v", "b9e", 0.0, 7.8), {"cap_y": 1560}),                       # Clara walks through the puddle
  ("and no laces to", ("v", "b9f", 0.0, 7.8)),                                # she pulls the tab
  ("Step five!", ("card", 5)),
  ("ComfortWear is doctor and", ("v", "b10a2", 0.0, 7.8)),
  ("designed specifically for women", ("v", "b10c", 0.0, 7.8)),
- ("Nine stylish colorways to", ("v", "b10b", 0.0, 7.8), {"colour": True}),
+ ("Nine stylish colorways to", ("v", "b10b2", 0.0, 7.8), {"colour": True}),
  ("Right now, get 60%", ("v", "b11a2", 0.0, 7.8)),                           # the 60% OFF gift tag
  ("for our holiday sale", ("v", "b11c2", 0.0, 7.8)),                         # the calendar: DEC 31
- ("Backed by a full", ("v", "b11d", 0.0, 7.8)),                              # the guarantee certificate
+ ("Backed by a full", ("v", "b11d", 0.0, 7.8), {"cap_y": 1580}),                              # the guarantee certificate
  ("and HSA or FSA", ("v", "b11e", 0.0, 7.8), {"cap_y": 1740}),                                # the benefits card
  ("Click the link below", ("v", "b12a", 0.0, 7.8)),
- ("and give your feet", ("v", "b12b", 0.0, 7.8), {"cap_y": 1150}),       # close: our shoes on her feet
+ ("and give your feet", ("v", "b12b", 0.0, 7.8), {"cap_y": 1560}),       # close: our shoes on her feet
  ("all twelve hours!", ("s", "K_end"), {"colour": True, "zoom": (1.0, 1.04), "dt": 0.9, "nocap": True,
                                        "offer": r"60% OFF SITEWIDE\N+ FREE SHIPPING\N{\fs58}Holiday Sale through Dec 31{\r}\N{\fs46}30-Day Money-Back Guarantee  |  HSA/FSA Eligible"}),
 ]

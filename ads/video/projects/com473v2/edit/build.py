@@ -67,10 +67,8 @@ def shots(h, tl):
         for a in part:
             phrase, spec = a[0], a[1]; o = a[2] if len(a) > 2 else {}
             i = find(words, phrase, cur); cur = i
-            # cut inside the phrase (study 2026-12-02, rule 10): the picture changes on the second word, so the caption runs across the cut.
-            # Step cards and the shot after a card cut on the first word, so "Step N!" sits exactly on its card.
-            inside = spec[0] != "card" and out and out[-1][2][0] != "card" and "dt" not in o and i + 1 < len(words)
-            t = 0.0 if not out else (words[i + 1][1] - 0.03 if inside else words[i][1] - E.CUT_LEAD + o.get("dt", 0))
+            # v3: the picture changes on the first word of its line, as in the reference (the user's review: every scene must match its line).
+            t = 0.0 if not out else words[i][1] - E.CUT_LEAD + o.get("dt", 0)
             out.append([t, None, spec, o, i])
     for k in range(len(out) - 1): out[k][1] = out[k + 1][0]
     out[-1][1] = tl["total"]
