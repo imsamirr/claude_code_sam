@@ -611,3 +611,4 @@ h3 { font-weight: 700; }
 .buy h1 { font-weight: 800; text-transform: none; }
 .price { font-weight: 800; }
 .acc summary, .faq summary { font-weight: 600; }
+.gallery { position: static; }
