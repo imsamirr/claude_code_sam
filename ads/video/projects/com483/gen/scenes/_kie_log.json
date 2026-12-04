@@ -28,7 +28,8 @@
   "scenes/K_cw4.png|7904207|1796322823": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796322823_K_cw4.png",
   "scenes/K_cw5.png|7817166|1796322806": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796322806_K_cw5.png",
   "scenes/K_cw6.png|7560671|1796322807": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796322807_K_cw6.png",
-  "scenes/K_hsa.png|7595763|1796323204": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796323204_K_hsa.png"
+  "scenes/K_hsa.png|7595763|1796323204": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796323204_K_hsa.png",
+  "scenes/K_h3.png|8544451|1796385955": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796385955_K_h3.png"
  },
  "_spend": [
   {
@@ -58,6 +59,20 @@
    "after": 85645.64,
    "used": 1144.0,
    "at": "2026-12-03 18:42:15"
+  },
+  {
+   "jobs": "scene_h3_k.json",
+   "before": 73335.97,
+   "after": 73329.97,
+   "used": 6.0,
+   "at": "2026-12-04 12:05:56"
+  },
+  {
+   "jobs": "scene_h3_v.json",
+   "before": 73329.97,
+   "after": 73150.97,
+   "used": 179.0,
+   "at": "2026-12-04 12:09:07"
   }
  ],
  "K_on1": {
@@ -328,6 +343,24 @@
   "state": "success",
   "t": 1796323207.4644437,
   "url": "https://tempfile.aiquickdraw.com/v/3aca2a826aa35b44e6786e5d339669fa_0_1796323322.mp4",
+  "credits": 35.0
+ },
+ "K_h3": {
+  "task": "4e067b629a660aa05a1e838cc08e551f",
+  "kind": "image",
+  "prompt": "Photorealistic vertical 9:16 phone photo, candid, bright daylight. A cheerful woman in her mid-sixties with shoulder-length silver-grey hair, wearing a coral short-sleeve blouse, white capri pants, a small crossbody bag and plain white sneakers, walks toward the camera holding the hand of her granddaughter (about 6, seen mostly from the side, plain yellow t-shirt), with her adult daughter beside them pushing a stroller. They are on a wide sunny concrete walkway in a generic storybook-style family theme park: pastel shopfronts, flower beds, lamp posts, a blurred crowd. No castle, no mouse ears, no costumed characters, no logos, no signs with readable text. The grandmother is the clear subject, full body, in the upper two-thirds of the frame. Realistic skin, real phone-camera look. No text, no captions, no watermark.",
+  "state": "success",
+  "t": 1796385919.7728474,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_28a78b01dd0103eab971bd927dd063a1.png",
+  "credits": 18.0
+ },
+ "V_h3": {
+  "task": "b216a1552820e7c8d875de3fb5b93aa9",
+  "kind": "video",
+  "prompt": "They walk toward the camera at an easy pace, the grandmother smiling and glancing down at her granddaughter; the camera moves backward smoothly at their pace. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music.",
+  "state": "success",
+  "t": 1796385959.4329114,
+  "url": "https://tempfile.aiquickdraw.com/v/191f12ad09d73b9050f5eda9d5139aeb_0_1796386136.mp4",
   "credits": 35.0
  }
 }

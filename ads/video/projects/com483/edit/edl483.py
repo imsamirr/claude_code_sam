@@ -38,14 +38,14 @@ SHOTS = {
         ("Skechers,", TT + "skechers/kylensuttner_7558181566627777822.mp4", 15.2, {"keep": True, "dt": 0.07}),                    # Skechers slip-on in hand
         ("or On Clouds", S("7492152354947583278"), 7.0, {"keep": True, "dt": 0.25}),           # On Cloud out of the box
         ("STOP.", CROWD, 2.0, {}),
-        ("those are the", PSP, 0.3, {}),                                                        # sitting, rubbing her sore leg
+        ("those are the", PSP, 0.05, {}),                                                        # sitting, rubbing her sore leg
         ("ruin dream vacations", PSP, 33.7, {})],
  "H2": [(0, TT + "park/plussizeparkhoppers_7634338191922728206.mp4", 44.0, {"keep": True, "crop": (0.08, 0.0, 0.84, 0.84)}),
         ("Skechers or Crocs", TT + "crocs/walruscarp_7237098640836136238.mp4", 13.76, {"keep": True}),
         ("STOP.", CROWD, 2.0, {}),
         ("those are the", S("7626962630917229845"), 7.5, {}),
-        ("ruin dream vacations", Y + "generated_video (10).mp4", 0.0, {})],
- "H3": [(0, Y + "generated_video (7).mp4", 0.1, {"keep": True}),                               # three women over 50 walking at the park
+        ("ruin dream vacations", PSP, 33.7, {})],
+ "H3": [(0, G("h3"), 0.3, {"keep": True}),                               # three women over 50 walking at the park
         ("traveling to Disney", S("7503650485539294507"), 1.0, {}),
         ("STOP packing big", Y + "hf_20261004_055036_cf72207b-b3d2-4890-9015-e7fea55c1f88.mp4", 0.2, {}),
         ("shoes like Hokas,", S("7626962630917229845"), 12.3, {}),
@@ -67,8 +67,8 @@ SHOTS = {
         ("to see what", S("7525309732953820447", " (1)"), 0.2, {})],
  "P3": [(0, D("D_P3"), 0, {"doc": "D_P3", "super": ("On Clouds", "($150)")}),
         ("They look sleek", TT + "oncloud/stylewitheugenia_7511469708109958443.mp4", 48.1, {}),
-        ("but they're built", TT + "oncloud/thevalley.ph_7484547053314395399.mp4", 7.8, {}),
-        ("and open hollow", TT + "oncloud/allthingsdapper_7438194666291481874.mp4", 25.6, {}),
+        ("but they're built", TT + "oncloud/stylewitheugenia_7511469708109958443.mp4", 21.1, {}),
+        ("and open hollow", TT + "oncloud/allthingsdapper_7438194666291481874.mp4", 26.05, {"speed": 0.85}),
         ("not standing on", WDW, 37.5, {"speed": 0.78}),
         ("When you're walking", TT + "park/plussizeparkhoppers_7665146272474533134.mp4", 42.2, {"crop": (0.1, 0.0, 0.76, 0.76)}),
         ("your feet naturally", S("7661801701602610463"), 0.7, {"speed": 0.8}),
@@ -106,7 +106,7 @@ SHOTS = {
         ("So by early", S("7511803351269395754"), 8.0, {}),
         ("for the main", G("sk2"), 0.3, {}),
         ("or walking across", Y + "generated_video (6).mp4", 0.1, {}),
-        ("you're basically standing", S("7582065658905496850"), 13.0, {"speed": 0.6}),
+        ("you're basically standing", INS + "BROKEN INSOLES_5.mov", 0.2, {}),
         ("Zero arch support.", S("7601578512855715094", " (1)"), 0.2, {}),
         ("and your heels", G("sk3"), 0.3, {})],
  "P6": [(0, D("D_P6"), 0, {"doc": "D_P6"}),
@@ -129,7 +129,7 @@ SHOTS = {
         ("Your toes can", N2 + "OSCS_Comparison 02.MOV", 0.1, {}),
         ("instead of being", L2 + "OSCS_Wide Toe Box 06.MOV", 4.6, {}),
         ("Third,", L1 + "OSCS_Arch Support 04.MOV", 7.6, {}),
-        ("the constant pounding", N2 + "OSCS_Walking 05.MOV", 5.0, {}),
+        ("the constant pounding", N2 + "OSCS_Walking 05.MOV", 5.3, {}),
         ("rolling you smoothly", A + "misc/stepping final.mp4", 1.2, {}),
         ("while the slip-resistant", L4 + "OSCS_Slip Resistant 03.MOV", 1.9, {"super": ("3. NON-SLIP GRIP",)}),
         ("completely secure around", G("cw3"), 0.3, {}),
