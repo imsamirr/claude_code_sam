@@ -1,4 +1,4 @@
-"""Finish a rendered COM369 cut: loudnorm to -15 LUFS, 540p review copy, SRT, per-shot asset/licence sheet.
+"""Finish a rendered COM471 v3 cut (copied from com485): loudnorm to -15 LUFS, 540p copy, SRT, per-shot asset sheet.
     python edit/deliver.py H1 [H2 H3]       (expects out/COM369_<h>.mp4 from engine4.py)"""
 import csv, subprocess, sys
 from pathlib import Path
@@ -6,9 +6,7 @@ import engine4 as E, edl4
 
 OUT = E.P / "out"
 SRC = {}
-for tsv in (E.P / "tiktok" / "sources.tsv", *(E.P.parent / p / "tiktok" / "sources.tsv" for p in ("com458", "com459", "com429"))):
-    for row in csv.reader(open(tsv), delimiter="\t"):
-        if len(row) >= 6: SRC.setdefault(f"{row[1]}_{row[2]}", (row[1], row[5]))
+
 
 def ts(t):
     h, r = divmod(t, 3600); m, s = divmod(r, 60)
@@ -19,7 +17,7 @@ def origin(src):
         stem = Path(src).stem; c, u = SRC.get(stem, ("?", "?"))
         note = " | real doctor: faceless use only" if "doc_olga" in src or "flamingo_foot" in src else ""
         return "TikTok UGC", "@" + c, u, "NEEDS CREATOR LICENCE before launch" + note
-    if src.startswith("gen/"): return "AI generated (Kie Kling avatar / Atria Kling 4.0)", "", "", "owned"
+    if src.startswith("gen/"): return "AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite or Kling 3.0; music: Suno via Kie; voice: ElevenLabs)", "", "", "owned"
     if src.startswith("stock/"): return "Mixkit stock (free licence)", "", "https://mixkit.co/free-stock-video/" + Path(src).stem + "/", "Mixkit Stock Video Free License"
     return "ComfortWear Drive library", "", "", "owned"
 
@@ -35,10 +33,10 @@ def run(h):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(fin), "-vf", "scale=540:960", "-c:v", "libx264", "-crf", "24", "-preset", "veryfast",
                     "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(OUT / f"{E.CODE}_{h}_preview540.mp4")], check=True)
     audio, words, off, total = E.timeline_audio(h)
-    secs = [h] + E.BODY_SECS
+    secs = E.secs_for(h); E.set_cuts(h)
     with open(OUT / f"{E.CODE}_{h}.srt", "w") as f:
         for i, c in enumerate(E.caption_chunks(words, secs), 1): f.write(f"{i}\n{ts(c['s'])} --> {ts(c['e'])}\n{c['text']}\n\n")
-    shots = E.build([dict(x) for x in edl4.HOOKS[h] + edl4.BODY], words, total)
+    shots = E.build([dict(x) for x in edl4.shots(h)], words, total)
     with open(OUT / f"{E.CODE}_{h}_asset_sources.csv", "w", newline="") as f:
         w = csv.writer(f); w.writerow(["#", "start_s", "dur_s", "section", "vo_cue", "source_type", "file", "in_s", "creator", "url", "rights"])
         for s in shots:
