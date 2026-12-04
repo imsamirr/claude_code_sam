@@ -1,4 +1,7 @@
-"""COM429 v2 "If you want to avoid assisted living" (rebuilt after review round 1, 2026-11-30).
+"""COM429 v3 "If you want to avoid assisted living" (v2 rebuilt after review round 1, 2026-11-30; v3 = six notes left on v2
+after approval, 2026-12-02: bunions on the bunion line, a woman struggling to tie her shoes, the Hoka logo up close, an orthotic
+going into a shoe, an animated insole insert, the knit giving around a bunion; plus the same fault fixed elsewhere, see
+edit/remarks_v3.md). Voiceover, copy, captions and supers are unchanged.
 Review notes: hook scene like the reference (woman in a wheelchair pushed down a care-home corridor), no top text that
 repeats the subtitle, no animation scenes, UGC first, no scene used twice, slower cuts (MIN_SHOT 1.5 s in engine4.py).
 Footage: owned ComfortWear library (../sciatica_v1/assets: 103 senior b-roll clips), TikTok UGC (licence before launch),
@@ -27,12 +30,18 @@ NORMA = TT + "sr_chair/jessandnorma_7259495504218770714.mp4"
 LR = TT + "skechers/lr_podiatry_7499918196691012886.mp4"
 NB = TT + "newbalance/paulthepodiatrist_7701355007144152342.mp4"
 NBCROP = {"crop": (0.2, 0.43, 0.6, 0.57)}                       # creator's blue label sits above this window
+G3 = lambda k: f"gen3/{k}.mp4"                                    # owned mechanism animations set in 9:16 (edit/make_inserts.py)
+V3 = TT + "v3/"                                                  # creator clips sourced for v3 (edit/sourcing_v3.json)
+PF = A + "misc/Plantar Fasciitis/"
 HOOK = "gen2/V_hook.mp4"                                         # reference-style open: woman in a wheelchair pushed down a care-home corridor
 
 # Skechers logo seeds measured for COM369 on the same clip and in-points (blur ONLY the logo)
 _sp = importlib.util.spec_from_file_location("edl369", P.parent / "com369" / "edit" / "edl369.py"); _m = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(_m)
-LOGO = {"SKX_LIFT": _m.LOGO["P5_01"], "SKX_PRESS": _m.LOGO["P5_05"]}
+LOGO = {"SKX_LIFT": _m.LOGO["SKX_LIFT"], "SKX_PRESS": _m.LOGO["SKX_PRESS"]}   # COM369 v4 renamed its keys (same seeds: v3 P5_01, P5_05)
 
+# creator clips for notes 1-4 (filled in from edit/sourcing_v3.json once sourcing is done)
+BUNION_SRC = TIE_SRC = HOKA_SRC = ORTH_SRC = None; BUNION_IN = TIE_IN = HOKA_IN = ORTH_IN = 0.0; BUNION_EX = TIE_EX = HOKA_EX = ORTH_EX = {}
+ANIM = {"z": 1.0, "keep_text": True}                             # no push-in on the animation inserts
 SHOTS = {
  "H1": [(0, HOOK, 0.3, {"keep": True, "z": 1.0}),
         ("get rid of", S + "Throwing Away BadShoes.mov", 1.0, {}),
@@ -90,12 +99,13 @@ SHOTS = {
         ("your doctor probably", JESSE, 3.0, {}),
         ("Look at this", "../com458/tiktok/toebox/barefootshoeguide_7515486466978434350.mp4", 10.5, {}),
         ("It squeezes your", PP + "Pain point_Putting rubberband on toes.px.mp4", 6.0, {}),
-        ("and pinches your", NB, 41.3, NBCROP),
+        ("rubs directly against", BUNION_SRC, BUNION_IN, BUNION_EX),                       # note 1: a real bunion on the bunion line
+        ("and pinches your", A + "lib/12_Animations/Bunion Animation.mp4", 3.4, ANIM),   # owned animation: the toe box squeezing the bunion
         ("And do not", C369 + "comp_nb/minahuynhartis_7382291783213944106.mp4", 14.0, {}),
         ("If you have", AI("SCENE_11"), 0.5, {}),
-        ("bending over to", SN + "back pain lower .MOV", 2.0, {}),
+        ("bending over to", TIE_SRC, TIE_IN, TIE_EX),                                      # note 2: she struggles to reach her laces
         ("is an absolute", TT + "sr_walk/thejockandbelleshow_7426176247534849323.mp4", 100.5, {})],
- "P4": [(0, H58 + "runningshoesworld_7483517265959390487.mp4", 3.0, {"super": ("#3 HOKA",)}),
+ "P4": [(0, HOKA_SRC, HOKA_IN, {"super": ("#3 HOKA",), **HOKA_EX}),                           # note 3: the Hoka logo up close
         ("These break my", H58 + "psaprockyxoxo11_7518821487051148574.mp4", 19.5, {}),
         ("These shoes are", TT + "sr_walk/franziskaschoebel_6913557322463776002.mp4", 2.6, {}),
         ("That sole is", H58 + "krista_detulio_7259436047388445995.mp4", 19.3, {}),
@@ -107,13 +117,13 @@ SHOTS = {
         ("and you have", S + "senior w_ backpain after getting up from the couch.mov", 1.0, {}),
         ("You are paying", N2 + "Senior_Unhappy with old shoe 01.mov", 3.0, {}),
         ("you are walking", "../com459/tiktok/hoka/raechelmariephoto_7339875170321976606.mp4", 40.0, {})],
- "P5": [(0, "gen2/P_orthotic.mp4", 0.2, {"super": ("#4 CUSTOM", "ORTHOTICS")}),
+ "P5": [(0, ORTH_SRC, ORTH_IN, {"super": ("#4 CUSTOM", "ORTHOTICS"), **ORTH_EX}),            # note 4: a custom orthotic going into a shoe
         ("Your podiatrist charged", AI("SCENE_12"), 0.5, {}),
         ("for a piece", S + "senior counting coins.mov", 1.0, {}),
-        ("You tried them", S + "senior in pain while massaging foot.mov", 3.0, {}),
+        ("You tried them", A + "misc/Nurses/Broll nurse dismayed taking off the insole of a non-CW shoes. .MOV", 3.6, {}),   # v2 showed a woman in a plaid shirt; now an insert coming back out of a shoe
         ("They made your", S + "senior tried putting on non-CW shoes but ended throwing it.mov", 0.3, {}),
         ("bruised your arches,", S + "senior closeup view of the foot.mov", 1.0, {}),
-        ("and now they", "gen2/SCENE_13b.mp4", 1.5, {}),
+        ("and now they", A + "misc/BROLL showing expensive runners in the closet going unused.MOV", 0.2, {}),   # owned closet shot (v2's generated closet clip was not kept)
         ("while your feet", S + "senior doing just woke up gesture.mov", 1.0, {}),
         ("Stop taking shoe", TT + "sr_feet/janedoesdsgn_7346959786941975840.mp4", 4.5, {}),
         ("that have never", S + "senior with back pain.mov", 1.0, {}),
@@ -125,11 +135,13 @@ SHOTS = {
         ("for plantar fasciitis,", OT + "close up view of CW shoes.MOV", 1.0, {}),
         ("Podiatrists and doctors", A + "misc/Dr. Jesse BROLL/Just smiling to the camera 2.px.mp4", 1.0, {}),
         ("because it combines", L7 + "OSCS_Montage 06.MOV", 2.0, {}),
-        ("First: the Anatomical", S + "senior twisting insole.mov", 0.5, {"super": ("1. ANATOMICAL", "ARCH INSOLE")}),
-        ("Instead of letting", L1 + "OSCS_Arch Support 04.MOV", 2.0, {}),
-        ("this supportive orthotic", L1 + "Larissa_Mom_Arch Support 02.MOV", 2.0, {}),
-        ("taking painful tension", L1 + "OSCS_Nurse_Arch Support 01.MOV", 3.0, {}),
-        ("Second: the High-Rebound", L1 + "OSCS_Cushion 01.MOV", 2.0, {"super": ("2. CUSHIONING", "ROCKER MIDSOLE")}),
+        # note 5: animated insole insert (owned 3D animations, every shot moving), the real insole between them
+        ("First: the Anatomical", G3("INS_cradle"), 0.1, {"super": ("1. ANATOMICAL", "ARCH INSOLE"), **ANIM}),
+        ("Instead of letting", G3("INS_collapse"), 1.3, ANIM),
+        ("this supportive orthotic", S + "senior twisting insole.mov", 0.5, {}),
+        ("cradles your arch", G3("INS_arch"), 1.3, ANIM),
+        ("taking painful tension", G3("INS_fascia"), 4.2, ANIM),
+        ("Second: the High-Rebound", OT + "close POV of shoe heel to toe .MOV", 2.4, {"super": ("2. CUSHIONING", "ROCKER MIDSOLE")}),   # v2 showed the insole on the midsole line
         ("Memory foam flattens", N2 + "OSCS_Comparison 01.px.mp4", 2.0, {}),
         ("This shock-absorbing cushion", L1 + "OSCS_Nurse_Arch Support 02.mov", 2.0, {}),
         ("And notice this", OT + "showing arch on shoe heel to toe .MOV", 1.0, {}),
@@ -138,8 +150,9 @@ SHOTS = {
         ("while letting your", S + "showing outsole of the shoes while being worn.mov", 1.0, {}),
         ("Third: the Roomy", L2 + "OSCS_Wide Toe Box 01.mov", 1.0, {"super": ("3. ROOMY", "STRETCH-KNIT UPPER")}),
         ("The front toe", L2 + "OSCS_Wide Toe Box 02.mov", 3.0, {}),
-        ("The breathable knit", L3 + "OSCS_Fabric 01.MOV", 1.0, {}),
-        ("around painful bunions", L3 + "Larissa_Mom_Fabric 01.MOV", 3.0, {}),
+        # note 6: the knit giving, by hand and around a bunion
+        ("The breathable knit", L3 + "Brianna_Nurse_Showing fabric 01.mov", 12.6, {}),
+        ("bunions and swollen", G3("BUNION_knit"), 1.5, {**ANIM, "speed": 1.6}),
         ("helping avoid uncomfortable", L3 + "OSCS_Fabric 02.MOV", 1.0, {}),
         ("Fourth: the Hands-Free", S + "easy slip on feature of black CW shoes.px.mp4", 3.0, {"super": ("4. HANDS-FREE", "NO-TIE LACES")}),
         ("You never have", S + "senior putting on CW shoes.mov", 1.0, {}),
@@ -208,8 +221,10 @@ def build_shots(hook):
             if "crop" in ex: fx["crop"] = ex["crop"]
             if "z" in ex: fx["zoom"] = (ex["z"], ex["z"] + 0.04)
             if "fy" in ex: fx["fy"] = ex["fy"]
+            if "speed" in ex: fx["speed"] = ex["speed"]
             s = {"sec": sec, "w": w, "sb": f"{sec}_{k + 1:02d}", "src": src, "ss": ss, "fx": fx}
             if ex.get("keep"): s["keep"] = True
+            if ex.get("keep_text"): s["keep_text"] = True; s["allow_cuts"] = True      # animation inserts: nothing to clean, colour changes are not cuts
             if ex.get("super"): s["super"] = ex["super"]
             if ex.get("logo"): s["logo_blur"] = LOGO[ex["logo"]]
             if ex.get("end"): s.update(hook=END_CARD, hook_y=900, nocap=True, stickers=[{"img": "ARROW", "x": 540, "y": 1330, "t0": 0.4, "sc": 1.0}])
