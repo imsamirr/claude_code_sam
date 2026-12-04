@@ -124,7 +124,7 @@ SHOTS = {
  "P5": [(0, ORTH_SRC, ORTH_IN, {"super": ("#4 CUSTOM", "ORTHOTICS"), **ORTH_EX}),            # note 4: a custom orthotic going into a shoe
         ("Your podiatrist charged", AI("SCENE_12"), 0.5, {}),
         ("for a piece", S + "senior counting coins.mov", 1.0, {}),
-        ("You tried them", A + "misc/Nurses/Broll nurse dismayed taking off the insole of a non-CW shoes. .MOV", 3.6, {}),   # v2 showed a woman in a plaid shirt; now an insert coming back out of a shoe
+        ("You tried them", A + "misc/Nurses/Broll nurse dismayed taking off the insole of a non-CW shoes. .MOV", 5.0, {}),   # v2 showed a woman in a plaid shirt; now an insert coming back out of a shoe
         ("They made your", S + "senior tried putting on non-CW shoes but ended throwing it.mov", 0.3, {}),
         ("bruised your arches,", S + "senior closeup view of the foot.mov", 1.0, {}),
         ("and now they", A + "misc/BROLL showing expensive runners in the closet going unused.MOV", 0.2, {}),   # owned closet shot (v2's generated closet clip was not kept)
