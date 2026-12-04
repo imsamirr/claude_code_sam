@@ -7,6 +7,7 @@ import engine4 as E, edl4
 OUT = E.P / "out"
 SRC = {}
 for tsv in (E.P / "tiktok" / "sources.tsv", *(E.P.parent / p / "tiktok" / "sources.tsv" for p in ("com458", "com459", "com429", "com369"))):
+    if not tsv.exists(): continue
     for row in csv.reader(open(tsv), delimiter="\t"):
         if len(row) >= 6: SRC.setdefault(f"{row[1]}_{row[2]}", (row[1], row[5]))
 
@@ -19,7 +20,10 @@ def origin(src):
         stem = Path(src).stem; c, u = SRC.get(stem, ("?", "?"))
         note = " | real doctor: faceless use only" if "doc_olga" in src or "flamingo_foot" in src else ""
         return "TikTok UGC", "@" + c, u, "NEEDS CREATOR LICENCE before launch" + note
-    if src.startswith("gen/"): return "AI generated (Kie Kling avatar / Atria Kling 4.0)", "", "", "owned"
+    if src.startswith("gen/doc"): return "AI generated avatar (Kie nano-banana-pro keyframe + kling/ai-avatar-pro lip-sync)", "", "", "owned"
+    if src.startswith("gen/"): return "AI generated scene (Kie nano-banana-pro keyframe + Veo 3.1 Lite)", "", "", "owned"
+    if "Youtube/Tiktok Content/generated_video" in src or "Tiktok Content/hf_" in src: return "AI generated scene from the Drive library (earlier Disney ads)", "", "", "owned"
+    if "Youtube/Tiktok Content" in src: return "Creator content saved in the Drive library (TikTok)", "", "tiktok video id " + "".join(c for c in Path(src).stem if c.isdigit())[:19], "NEEDS CREATOR LICENCE before launch"
     if src.startswith("stock/"): return "Mixkit stock (free licence)", "", "https://mixkit.co/free-stock-video/" + Path(src).stem + "/", "Mixkit Stock Video Free License"
     return "ComfortWear Drive library", "", "", "owned"
 

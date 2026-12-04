@@ -7,16 +7,18 @@
   "credits": 242.32
  },
  "D_H2": {
-  "task": "d24be657a58263d6cb1e9b2e2ea9644f",
+  "task": "5b4f88d9c2f5d2b7173b017ebb402b7c",
   "key": "K_green",
   "prompt": "Male podiatrist in a blue scrub cap and light-blue clinic jacket talking to camera, speaking with urgent authority straight to camera, a firm stop gesture with his raised hand on the word stop; natural blinking and head movement; static camera, plain flat green screen background stays perfectly uniform and unchanged.",
-  "fail": "internal error, please try again later."
+  "url": "https://tempfile.aiquickdraw.com/k/5b4f88d9c2f5d2b7173b017ebb402b7c_1_1796324290_4311.mp4",
+  "credits": 243.16
  },
  "D_H3": {
-  "task": "fcbd1aebfb98465b1f54e2d4fd5a537f",
+  "task": "a4401037b04d63f6f772621c21404fd1",
   "key": "K_green",
   "prompt": "Male podiatrist in a blue scrub cap and light-blue clinic jacket talking to camera, speaking with urgent authority straight to camera, a firm stop gesture with his raised hand on the word stop; natural blinking and head movement; static camera, plain flat green screen background stays perfectly uniform and unchanged.",
-  "fail": "internal error, please try again later."
+  "url": "https://tempfile.aiquickdraw.com/k/a4401037b04d63f6f772621c21404fd1_1_1796324756_5562.mp4",
+  "credits": 303.49
  },
  "D_P1": {
   "task": "b2a4385940e6aab68e88e07b1f415c1c",
@@ -56,7 +58,9 @@
  "D_P9": {
   "task": "49292cbc05ddacee4af2a3c96fc58ce9",
   "key": "K_shoe",
-  "prompt": "Male podiatrist in a blue scrub cap and light-blue clinic jacket talking to camera, upbeat and friendly, holding the shoe steady in both hands; natural blinking and head movement; static camera, clinic background unchanged."
+  "prompt": "Male podiatrist in a blue scrub cap and light-blue clinic jacket talking to camera, upbeat and friendly, holding the shoe steady in both hands; natural blinking and head movement; static camera, clinic background unchanged.",
+  "url": "https://tempfile.aiquickdraw.com/k/49292cbc05ddacee4af2a3c96fc58ce9_1_1796323747_7934.mp4",
+  "credits": 124.02
  },
  "D_P10": {
   "task": "03495479cbc2a884309756e6bd33ba72",
