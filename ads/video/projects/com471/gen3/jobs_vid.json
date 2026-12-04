@@ -11,11 +11,19 @@
  {
   "id": "V_h1b",
   "kind": "video",
-  "model": "veo3_lite",
-  "duration": 8,
-  "resolution": "1080p",
+  "model": "kling-3.0/video",
   "first": "@K_h1b",
-  "prompt": "The man smiles gently, tilts his head and points back over his shoulder with his thumb; the group walks on behind him. Locked-off camera, no camera movement. Pixar-style 3D animation. Keep every character, face, outfit, shoe and prop exactly as in the first frame for the whole clip: nothing appears, nothing disappears, nothing changes hands unless described. Hands hold objects firmly, feet stay on the ground, bodies and bags never pass through each other or through furniture. Natural, continuous motion from the first frame to the last, no freeze. No on-screen text, no subtitles. Quiet ambient sound only, no speech, no voices."
+  "prompt": "The man silently tilts his head with a gentle closed-mouth smile and points back over his shoulder with his thumb; the group walks on behind him. He does not speak. Locked-off camera, no camera movement. Pixar-style 3D animation. Keep every character, face, outfit, shoe and prop exactly as in the first frame for the whole clip: nothing appears, nothing disappears, nothing changes hands unless described. Hands hold objects firmly, feet stay on the ground, bodies and bags never pass through each other or through furniture. Natural, continuous motion from the first frame to the last, no freeze. No on-screen text, no subtitles. Quiet ambient sound only, no speech, no voices.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
  },
  {
   "id": "V_h1c",
@@ -411,7 +419,7 @@
   "duration": 8,
   "resolution": "1080p",
   "first": "@K_p5m",
-  "prompt": "Her toes lift and wiggle UNDER the closed purple knit: small bumps move under the fabric of the toe boxes. The shoes stay closed and whole the entire time: the knit never opens and no bare toes are ever visible. Locked-off camera, no camera movement. Pixar-style 3D animation. Keep every character, face, outfit, shoe and prop exactly as in the first frame for the whole clip: nothing appears, nothing disappears, nothing changes hands unless described. Hands hold objects firmly, feet stay on the ground, bodies and bags never pass through each other or through furniture. Natural, continuous motion from the first frame to the last, no freeze. No on-screen text, no subtitles. Quiet ambient sound only, no speech, no voices."
+  "prompt": "She lifts the fronts of both purple shoes a little off the tiles and sets them down again, twice, then rocks both feet gently side to side. The shoes stay closed and whole and keep their design the entire time. Locked-off camera, no camera movement. Pixar-style 3D animation. Keep every character, face, outfit, shoe and prop exactly as in the first frame for the whole clip: nothing appears, nothing disappears, nothing changes hands unless described. Hands hold objects firmly, feet stay on the ground, bodies and bags never pass through each other or through furniture. Natural, continuous motion from the first frame to the last, no freeze. No on-screen text, no subtitles. Quiet ambient sound only, no speech, no voices."
  },
  {
   "id": "V_p5n",
@@ -452,20 +460,36 @@
  {
   "id": "V_p6c",
   "kind": "video",
-  "model": "veo3_lite",
-  "duration": 8,
-  "resolution": "1080p",
+  "model": "kling-3.0/video",
   "first": "@K_p6c",
-  "prompt": "The doctor turns the navy shoe in her hands to show its side, presses the arch of the sole with her thumb, and nods warmly toward the camera. Locked-off camera, no camera movement. Pixar-style 3D animation. Keep every character, face, outfit, shoe and prop exactly as in the first frame for the whole clip: nothing appears, nothing disappears, nothing changes hands unless described. Hands hold objects firmly, feet stay on the ground, bodies and bags never pass through each other or through furniture. Natural, continuous motion from the first frame to the last, no freeze. No on-screen text, no subtitles. Quiet ambient sound only, no speech, no voices."
+  "prompt": "The doctor silently turns the navy shoe in her hands to show its side and presses the arch of the sole with her thumb; the man beside her watches the shoe. Nobody speaks; mouths stay closed. Locked-off camera, no camera movement. Pixar-style 3D animation. Keep every character, face, outfit, shoe and prop exactly as in the first frame for the whole clip: nothing appears, nothing disappears, nothing changes hands unless described. Hands hold objects firmly, feet stay on the ground, bodies and bags never pass through each other or through furniture. Natural, continuous motion from the first frame to the last, no freeze. No on-screen text, no subtitles. Quiet ambient sound only, no speech, no voices.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
  },
  {
   "id": "V_p6d",
   "kind": "video",
-  "model": "veo3_lite",
-  "duration": 8,
-  "resolution": "1080p",
+  "model": "kling-3.0/video",
   "first": "@K_p6d",
-  "prompt": "The podiatrist points his pen at the arch of the foot model, then at the arch of the navy shoe's sole, and nods with a confident smile. Locked-off camera, no camera movement. Pixar-style 3D animation. Keep every character, face, outfit, shoe and prop exactly as in the first frame for the whole clip: nothing appears, nothing disappears, nothing changes hands unless described. Hands hold objects firmly, feet stay on the ground, bodies and bags never pass through each other or through furniture. Natural, continuous motion from the first frame to the last, no freeze. No on-screen text, no subtitles. Quiet ambient sound only, no speech, no voices."
+  "prompt": "The man silently points his pen at the arch of the foot model, then at the arch of the navy shoe's sole. He does not speak; his mouth stays closed. Locked-off camera, no camera movement. Pixar-style 3D animation. Keep every character, face, outfit, shoe and prop exactly as in the first frame for the whole clip: nothing appears, nothing disappears, nothing changes hands unless described. Hands hold objects firmly, feet stay on the ground, bodies and bags never pass through each other or through furniture. Natural, continuous motion from the first frame to the last, no freeze. No on-screen text, no subtitles. Quiet ambient sound only, no speech, no voices.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
  },
  {
   "id": "V_p6e",

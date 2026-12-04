@@ -325,9 +325,10 @@ def caption_chunks(words, secs):
         ws = words[sec]
         for i, w in enumerate(ws):
             cur.append(w); txt = " ".join(x["w"] for x in cur); left = len(ws) - i - 1
-            endp = w["w"].rstrip('"”’\'')[-1:] in ".,?!:;"
-            if (endp and len(cur) >= 2) or len(cur) >= 4 or len(txt) >= 18 or left == 0:
+            endp = w["w"].rstrip('"”’\'')[-1:] in ".,?!:;"; ends = w["w"].rstrip('"”’\'')[-1:] in ".?!"
+            if ends or (endp and len(cur) >= 2) or len(cur) >= 4 or len(txt) >= 18 or left == 0:
                 if left == 1 and not endp and len(cur) <= 3: continue
+                if ends: out.append({"s": cur[0]["s"], "e": cur[-1]["e"], "text": txt}); cur = []; continue      # COM471: a caption never runs across a full stop
                 nxt = ws[i + 1]["s"] if left else None
                 if nxt is not None and len(cur) <= 4 and len(txt) < 24 and any(abs(c - nxt) < 0.12 for c in CUTS): continue      # the next word starts a new shot: keep it in this caption
                 out.append({"s": cur[0]["s"], "e": cur[-1]["e"], "text": txt}); cur = []

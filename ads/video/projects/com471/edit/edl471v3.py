@@ -41,7 +41,6 @@ def shots(hook="H1"):
         cur[sec] = i + 1
         s = {"sec": sec, "w": i if not anchor else " ".join(w["w"] for w in ws[i:i + len(anchor.split())]), "src": f"gen/V_{sid}.mp4", "ss": ex.get("ss", 0.3), "_t": ws[i]["s"] + ex.get("dt", 0), "keep": True, "_clip": sid, "dt": ex.get("dt", 0),
              "fx": {"zoom": (1.0, 1.0), **{q: v for q, v in ex.items() if q in ("flash", "fy", "fx", "z", "zc")}}, "_len": ex.get("end", 7.8)}
-        if "z" in ex: s["fx"]["zoom"] = (ex["z"], ex["z"])
         if ex.get("cap_y"): s["cap_y"] = ex["cap_y"]
         st = []
         if sid in ("p6g", "p9g"): st.append({"img": T.badge471(), "x": ex.get("bx", 800), "y": ex.get("by", 760), "fade": s["_t"] + 0.25})

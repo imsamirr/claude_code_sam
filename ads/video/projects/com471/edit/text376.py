@@ -173,7 +173,7 @@ def endcard485(lines, button):
 
 # ---- COM471 v3 (user, 2026-12-03: "the text should not have white background ... it is covering a lot of the main elements"):
 # white bold sentence-case captions with a dark outline and soft shadow, no box, one size for the whole ad; offer lines in the same family.
-def cap471(text, size=58, fill=(255, 255, 255), maxw=860):
+def cap471(text, size=64, fill=(255, 255, 255), maxw=860):
     text = text.replace("“", "").replace("”", "").replace('"', "").strip("'"); f = FM(size); tr = -0.4; lines = wrap(text, f, tr, maxw)
     asc, desc = f.getmetrics(); lh = asc + desc + 4; ws = [tl(l, f, tr) for l in lines]; Wd = int(max(ws)) + 64; Hd = lh * len(lines) + 40
     sh = Image.new("RGBA", (Wd, Hd), (0, 0, 0, 0)); ds = ImageDraw.Draw(sh)

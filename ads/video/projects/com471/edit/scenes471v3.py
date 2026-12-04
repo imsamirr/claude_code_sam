@@ -403,6 +403,9 @@ KFIX = {
  "p6b": " On her feet she still wears her old flattened pale-pink HOKA shoes (she does NOT have the navy-blue shoes yet: the only navy-blue shoe in the picture is the photo on the phone screen).",
  "p6f": " ONE single tall vertical photograph: the paved path fills the lower two thirds from edge to edge and the lawn and trees continue behind the legs up to the top edge. Not a collage, no horizontal strip, no inset panel.",
  "p8b": " ONLY David is in this picture (Margaret is out of frame).",
+ "h1b": " His mouth is closed in a gentle, apologetic smile; he is NOT speaking.",
+ "p6c": " Both have closed mouths and calm smiles; nobody is speaking. The doctor looks down at the shoe in her hands.",
+ "p6d": " His mouth is closed in a calm smile; he is not speaking; he looks at the shoe and the foot model, not at the camera.",
  "p9b": " ONLY the two hands and the shoe are in this picture, large and close; behind them just the blurred honey-coloured Florence street continuing to the top and bottom edges of ONE single tall vertical photograph (not a collage, no blurred bars, no inset panel, no table).",
 }
 S = [(a, b, c, d, e, f + KFIX.get(c, ""), g, h, i) for a, b, c, d, e, f, g, h, i in S]
@@ -411,17 +414,18 @@ MFIX = {
  "h1b": "The man gives a small, kind, apologetic smile, tilts his head and gestures back over his shoulder with his thumb; his other hand rests on her shoulder; the group walks on behind him.",
  "p5b": "She leans forward with an open hand, eyebrows raised, curious, then tips her head and waits.",
  "p5f": "The woman in coral leans forward, points down at the flattened pink shoes on the tiles and shakes her head with a knowing smile; the other woman looks down at them.",
- "p6c": "The doctor turns the navy shoe in her hands to show its side, presses the arch of the sole with her thumb, and nods warmly toward the camera.",
- "p6d": "The podiatrist points his pen at the arch of the foot model, then at the arch of the navy shoe's sole, and nods with a confident smile.",
+ "p6c": "The doctor silently turns the navy shoe in her hands to show its side and presses the arch of the sole with her thumb; the man beside her watches the shoe. Nobody speaks; mouths stay closed.",
+ "p6d": "The man silently points his pen at the arch of the foot model, then at the arch of the navy shoe's sole. He does not speak; his mouth stays closed.",
  "p8b": "The man points toward the cafe tables, puts his palms together in a pleading gesture and nods hopefully.",
  "p9c": "She shakes her head gently with a kind, knowing smile and raises one finger.",
  "p3c": "The woman's weight presses down on the shoe: the thick white sole compresses thinner and flatter under the heel, like a pressed sponge, and stays thin and creased when the heel lifts a little. The sole keeps its smooth shape: no bubbles, no bulges, no inflating.",
- "p5m": "Her toes lift and wiggle UNDER the closed purple knit: small bumps move under the fabric of the toe boxes. The shoes stay closed and whole the entire time: the knit never opens and no bare toes are ever visible.",
+ "p5m": "She lifts the fronts of both purple shoes a little off the tiles and sets them down again, twice, then rocks both feet gently side to side. The shoes stay closed and whole and keep their design the entire time.",
  "p9g": "The hand gently turns the open box a little toward the camera and smooths the tissue paper; the navy-blue shoes stay in the box, unchanged; the string lights twinkle.",
- "h1b": "The man smiles gently, tilts his head and points back over his shoulder with his thumb; the group walks on behind him.",
+ "h1b": "The man silently tilts his head with a gentle closed-mouth smile and points back over his shoulder with his thumb; the group walks on behind him. He does not speak.",
 }
 S = [(a, b, c, d, e, f, (MFIX[c] + (LOCK if LOCK in g else "")) if c in MFIX else g, h, i) for a, b, c, d, e, f, g, h, i in S]
 SID = [s[2] for s in S]; assert len(SID) == len(set(SID)), "duplicate ids"
+KLING = ("h1b", "p6c", "p6d")
 MASTERS = "h1a h3a p1c p2a p5a p6a p6c p6e p7a p7c p7f p9e".split()      # Nano Banana Pro 2K; coverage shots take their master as a reference
 SHEETS = [
  {"id": "cs_m", "kind": "image", "model": "nano-banana-pro", "aspect": "16:9", "res": "2K", "refs": [NAVY],
@@ -449,7 +453,11 @@ if __name__ == "__main__":
     for sec, anchor, sid, set_, refs, k, m, see, prod in S:
         master = sid in MASTERS
         kf.append({"id": "K_" + sid, "kind": "image", "model": "nano-banana-pro" if master else "nano-banana-2", "res": "2K", "prompt": K(set_, k), "refs": refs})
-        vid.append({"id": "V_" + sid, "kind": "video", "model": "veo3_lite", "duration": 8, "resolution": "1080p", "first": "@K_" + sid, "prompt": m + MT})
+        if sid in KLING:      # Veo 3.1 Lite and Fast refused these (audio) five times; Kling 3.0 pro, no sound, 5 s
+            vid.append({"id": "V_" + sid, "kind": "video", "model": "kling-3.0/video", "first": "@K_" + sid, "prompt": m + MT,
+                        "input": {"image_urls": ["@first"], "mode": "pro", "sound": False, "duration": "5", "aspect_ratio": "9:16", "multi_shots": False}})
+        else:
+            vid.append({"id": "V_" + sid, "kind": "video", "model": "veo3_lite", "duration": 8, "resolution": "1080p", "first": "@K_" + sid, "prompt": m + MT})
     kf.sort(key=lambda j: j["id"][2:] not in MASTERS)
     json.dump(SHEETS, open(G / "jobs_sheet.json", "w"), indent=1); json.dump(kf, open(G / "jobs_kf.json", "w"), indent=1); json.dump(vid, open(G / "jobs_vid.json", "w"), indent=1)
     T = {r["id"]: r["text"] for r in json.load(open(P / "edit" / "vo_script.json"))}
