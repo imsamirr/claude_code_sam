@@ -16,6 +16,7 @@ PROD = {s[2]: s[8] for s in D.SC.S}
 w, hh = 108, 192
 raw = subprocess.run(["ffmpeg", "-v", "quiet", "-i", str(fin), "-vf", f"scale={w}:{hh}", "-f", "rawvideo", "-pix_fmt", "gray", "-"], capture_output=True).stdout
 F = np.frombuffer(raw, np.uint8).reshape(-1, hh, w).astype(np.float32); U = F[:, :119, :]; d1 = np.abs(U[1:] - U[:-1]).mean(axis=(1, 2))
+assert abs(len(F) / 30 - total) < 0.5, f"master is {len(F) / 30:.1f} s, timeline is {total:.1f} s"
 R = {"file": fin.name, "frames": len(F), "length_s": round(len(F) / 30, 1), "shots": len(shots)}
 stills, freezes, per = [], [], []
 for s in shots:
@@ -43,8 +44,9 @@ R["cuts"] = {"total": len(shots) - 1, "white_flash": sum(1 for s in shots if s["
 d = [s["n"] / 30 for s in shots[:-1]]
 R["13_pace"] = {"median_s": round(st.median(d), 2), "p10": round(float(np.percentile(d, 10)), 2), "p90": round(float(np.percentile(d, 90)), 2), "under_1s_pct": round(100 * sum(x < 1 for x in d) / len(d), 1), "over_4s_pct": round(100 * sum(x > 4 for x in d) / len(d), 1),
                  "cuts_in_first_5s": [round(s["f0"] / 30, 2) for s in shots[1:] if s["f0"] / 30 < 5], "locked_camera_pct": round(100 * sum(1 for s in shots if D.SC.LOCK in next(r[6] for r in D.SC.S if r[2] == s["_clip"])) / len(shots), 1)}
-ours = [s for s in shots if PROD.get(s["_clip"], "").startswith(("ours", "pack", "two shoes"))]
-R["shoe"] = {"our_shoe_subject_s": round(sum(s["n"] for s in ours) / 30, 1), "share_pct": round(100 * sum(s["n"] for s in ours) / len(F), 1), "first_seen_s": round(min(s["f0"] for s in ours) / 30, 1), "first_seen_pct": round(100 * min(s["f0"] for s in ours) / len(F), 1)}
+SUBJ = set("p5d p5h p5i p5j p5k p5l p5m p5n p6b p6c p6d p6f p6g p6h p7b p7d p9d p9e p9f p9g".split())      # shots where our shoe is the subject of the frame
+ours = [s for s in shots if s["_clip"] in SUBJ]; seen = [s for s in shots if PROD.get(s["_clip"], "").startswith(("ours", "pack", "two shoes"))]
+R["shoe"] = {"our_shoe_subject_s": round(sum(s["n"] for s in ours) / 30, 1), "share_pct": round(100 * sum(s["n"] for s in ours) / len(F), 1), "first_seen_s": round(min(s["f0"] for s in seen) / 30, 1), "first_insert_s": round(min(s["f0"] for s in ours) / 30, 1), "first_insert_pct": round(100 * min(s["f0"] for s in ours) / len(F), 1)}
 from collections import Counter
 R["6_repeats"] = [k for k, v in Counter(s["_clip"] for s in shots).items() if v > 1]
 seg = [float(np.sqrt(np.mean(audio[i:i + 480000] ** 2))) for i in range(0, len(audio) - 480000, 480000)]

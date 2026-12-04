@@ -45,7 +45,7 @@ def shots(hook="H1"):
         st = []
         if sid in ("p6g", "p9g"): st.append({"img": T.badge471(), "x": ex.get("bx", 800), "y": ex.get("by", 760), "fade": s["_t"] + 0.25})
         if sid in ("p9f", "p9g", "p9h"): st.append({"img": T.offer471(*END_CARD), "x": 540, "y": 420, "fade": next(w["s"] for w in W["P9"] if norm(w["w"]) == "sixty") + 0.05})
-        if sid == "p9h": st.append({"img": "ARROW", "x": 540, "y": 1600, "t0": 0.0, "sc": 1.0})
+        if sid == "p9h": st.append({"img": "ARROW", "x": 150, "y": 1540, "t0": 0.0, "sc": 1.0})   # beside them, not over the shoes
         if st: s["stickers"] = st
         out.append(s)
     for a, b in zip(out, out[1:] + [None]):

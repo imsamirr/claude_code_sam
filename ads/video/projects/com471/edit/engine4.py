@@ -294,7 +294,7 @@ def overlays(fr, s, tl, gt, sec_heads):
         if st <= gt < en: fxlib.blit(fr, T.section(lines), W / 2, 470, 1.0)
     for g in s.get("stickers", []):
         if tl < g.get("t0", 0) or gt < s.get("hook_from", 0) or gt < g.get("fade", 0): continue
-        if g["img"] == "ARROW":      # pulsing red CTA arrow
+        if isinstance(g["img"], str) and g["img"] == "ARROW":      # pulsing red CTA arrow
             fxlib.blit(fr, arrow(), g.get("x", W / 2), g.get("y", 900) + 14 * math.sin(2 * math.pi * 1.6 * tl), 1.0); continue
         if g.get("fade"): fxlib.blit(fr, g["img"], g.get("x", W / 2), g.get("y", 900), 1.0, min(1.0, (gt - g["fade"]) / 0.35) if gt >= g["fade"] else 0.0); continue
         fxlib.blit(fr, g["img"], g.get("x", W / 2), g.get("y", 900), g.get("sc", 1.0) * (0.8 + 0.2 * fxlib.ease((tl - g.get("t0", 0)) / 0.15)))
