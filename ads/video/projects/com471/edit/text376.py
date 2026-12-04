@@ -203,5 +203,5 @@ def badge471(size=300):
     def ctext(t, y, sz, col):
         f = F(sz); w = _D.textlength(t, font=f); d.text((c - w / 2, y), t, font=f, fill=col)
     k = S / 660
-    ctext("30-DAY", c - 190 * k, int(120 * k), (150, 20, 26)); ctext("MONEY-BACK", c - 46 * k, int(64 * k), (40, 40, 40)); ctext("GUARANTEE", c + 36 * k, int(64 * k), (40, 40, 40)); ctext("★ ★ ★", c + 135 * k, int(54 * k), (176, 128, 20))
+    ctext("30-DAY", c - 170 * k, int(98 * k), (150, 20, 26)); ctext("MONEY-BACK", c - 46 * k, int(64 * k), (40, 40, 40)); ctext("GUARANTEE", c + 36 * k, int(64 * k), (40, 40, 40)); ctext("★ ★ ★", c + 135 * k, int(54 * k), (176, 128, 20))
     return np.asarray(im.resize((size, int((S + 120) / 2)), Image.LANCZOS), np.float32)
