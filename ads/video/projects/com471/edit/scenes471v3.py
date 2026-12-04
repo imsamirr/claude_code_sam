@@ -189,9 +189,9 @@ add("P3", "leaving", "p3g", "col", [CSM, HOKA, "@K_h1a"],
     "She kneads the arch of her bare right foot with both thumbs, winces and rocks forward a little, then presses again.",
     "'Leaving my arches burning': now the arch, in her hands, shoe off beside her on the bench. People sit beside the forecourt, not on it.")
 add("P3", "like fire", "p3h", "col", [CSM, "@K_p3g"],
-    SAME + "Close shot of her bare right foot resting on her knee, seen from the side: the skin of the arch is flushed red; her two thumbs press along the arch. Her olive sleeve and cream trouser knee frame it; the stone bench and cobbles are soft behind.",
-    "Her thumbs press slowly along the red, sore arch from heel to ball; the toes curl with the pain and relax.",
-    "Burning arches: the sore red arch under her thumbs. One body part, no flames.")
+    SAME + "Medium close shot of Margaret, 61, sitting on the low stone bench: her face, wincing with her eyes squeezed shut, is in the upper half of the frame; in the lower half her bare right foot rests on her left knee and both her hands grip it, thumbs pressed into the reddened arch. Her right HOKA shoe lies on the bench beside her.",
+    "The adult woman winces, presses her thumbs along the sore arch of her foot, sucks in a breath through her teeth and blows it out slowly.",
+    "Burning arches: her face and the sore arch under her thumbs in one frame. One body part, no flames.")
 # ============================== P4: the low point ==============================
 add("P4", None, "p4a", "hotel", [CSM, HOKA, "@K_h3a"],
     SAME + "Wide shot from the foot of the bed, a little to the right of the first picture's camera: Margaret sits alone on the edge of the bed, upright but tired, hands in her lap around her phone, looking at the empty half of the bed beside her; her bare feet are on the floor next to the silver ice bucket; her flattened pink shoes lie to the left of the bucket.",
@@ -406,6 +406,21 @@ KFIX = {
  "p9b": " ONLY the two hands and the shoe are in this picture, large and close; behind them just the blurred honey-coloured Florence street continuing to the top and bottom edges of ONE single tall vertical photograph (not a collage, no blurred bars, no inset panel, no table).",
 }
 S = [(a, b, c, d, e, f + KFIX.get(c, ""), g, h, i) for a, b, c, d, e, f, g, h, i in S]
+# ---- motion prompts reworded after Veo refused them (no talking verbs; refusals cost nothing)
+MFIX = {
+ "h1b": "The man gives a small, kind, apologetic smile, tilts his head and gestures back over his shoulder with his thumb; his other hand rests on her shoulder; the group walks on behind him.",
+ "p5b": "She leans forward with an open hand, eyebrows raised, curious, then tips her head and waits.",
+ "p5f": "The woman in coral leans forward, points down at the flattened pink shoes on the tiles and shakes her head with a knowing smile; the other woman looks down at them.",
+ "p6c": "The doctor turns the navy shoe in her hands to show its side, presses the arch of the sole with her thumb, and nods warmly toward the camera.",
+ "p6d": "The podiatrist points his pen at the arch of the foot model, then at the arch of the navy shoe's sole, and nods with a confident smile.",
+ "p8b": "The man points toward the cafe tables, puts his palms together in a pleading gesture and nods hopefully.",
+ "p9c": "She shakes her head gently with a kind, knowing smile and raises one finger.",
+ "p3c": "The woman's weight presses down on the shoe: the thick white sole compresses thinner and flatter under the heel, like a pressed sponge, and stays thin and creased when the heel lifts a little. The sole keeps its smooth shape: no bubbles, no bulges, no inflating.",
+ "p5m": "Her toes lift and wiggle UNDER the closed purple knit: small bumps move under the fabric of the toe boxes. The shoes stay closed and whole the entire time: the knit never opens and no bare toes are ever visible.",
+ "p9g": "The hand gently turns the open box a little toward the camera and smooths the tissue paper; the navy-blue shoes stay in the box, unchanged; the string lights twinkle.",
+ "h1b": "The man smiles gently, tilts his head and points back over his shoulder with his thumb; the group walks on behind him.",
+}
+S = [(a, b, c, d, e, f, (MFIX[c] + (LOCK if LOCK in g else "")) if c in MFIX else g, h, i) for a, b, c, d, e, f, g, h, i in S]
 SID = [s[2] for s in S]; assert len(SID) == len(set(SID)), "duplicate ids"
 MASTERS = "h1a h3a p1c p2a p5a p6a p6c p6e p7a p7c p7f p9e".split()      # Nano Banana Pro 2K; coverage shots take their master as a reference
 SHEETS = [

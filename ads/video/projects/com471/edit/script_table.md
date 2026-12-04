@@ -31,7 +31,7 @@ Copy: StefanBrain's v2 script, unchanged. Every shot is an animated clip (Veo 3.
 | P3 | … Every stone … | p3e | col | Every stone drives the shock into her heel: the heel strike on stone, the flinch. Daylight, no x-ray. | rival on foot, from behind (anchor: cobble, hem) |
 | P3 | … into my … | p3f | col | Heel pain, one body part: the right heel lifted, her hand on it, the bollard for support. |  |
 | P3 | … leaving … | p3g | col | 'Leaving my arches burning': now the arch, in her hands, shoe off beside her on the bench. People sit beside the forecourt, not on it. |  |
-| P3 | … like fire … | p3h | col | Burning arches: the sore red arch under her thumbs. One body part, no flames. |  |
+| P3 | … like fire … | p3h | col | Burning arches: her face and the sore arch under her thumbs in one frame. One body part, no flames. |  |
 | P4 | (line start) That night, alone on our … | p4a | hotel | That night, alone on the hotel bed: the empty side of the bed, the ice bucket at her feet. |  |
 | P4 | … ice bucket … | p4b | hotel | The ice bucket: her sore feet going into the ice, the flattened HOKAs beside it (off, in frame). | rival on the floor (anchor: her feet, the bucket) |
 | P4 | … I scrolled … | p4c | hotel | Pictures of David smiling at the Trevi Fountain without her. Phone held in her hand, forearm in frame (user note 4). |  |
