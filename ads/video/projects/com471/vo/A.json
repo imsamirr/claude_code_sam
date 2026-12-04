@@ -1,0 +1,973 @@
+{
+"dur": 57.367,
+"words": [
+{
+"sec": "P1",
+"w": "Hearing",
+"s": 0.0,
+"e": 0.24
+},
+{
+"sec": "P1",
+"w": "David",
+"s": 0.24,
+"e": 0.52
+},
+{
+"sec": "P1",
+"w": "say",
+"s": 0.52,
+"e": 0.78
+},
+{
+"sec": "P1",
+"w": "that",
+"s": 0.78,
+"e": 0.98
+},
+{
+"sec": "P1",
+"w": "broke",
+"s": 0.98,
+"e": 1.18
+},
+{
+"sec": "P1",
+"w": "my",
+"s": 1.18,
+"e": 1.4
+},
+{
+"sec": "P1",
+"w": "heart.",
+"s": 1.4,
+"e": 1.76
+},
+{
+"sec": "P1",
+"w": "I'd",
+"s": 2.18,
+"e": 2.4
+},
+{
+"sec": "P1",
+"w": "spent",
+"s": 2.4,
+"e": 2.58
+},
+{
+"sec": "P1",
+"w": "five",
+"s": 2.58,
+"e": 2.94
+},
+{
+"sec": "P1",
+"w": "years",
+"s": 2.94,
+"e": 3.26
+},
+{
+"sec": "P1",
+"w": "saving",
+"s": 3.26,
+"e": 3.58
+},
+{
+"sec": "P1",
+"w": "my",
+"s": 3.58,
+"e": 3.8
+},
+{
+"sec": "P1",
+"w": "teacher",
+"s": 3.8,
+"e": 4.08
+},
+{
+"sec": "P1",
+"w": "pension",
+"s": 4.08,
+"e": 4.32
+},
+{
+"sec": "P1",
+"w": "for",
+"s": 4.32,
+"e": 4.62
+},
+{
+"sec": "P1",
+"w": "Italy,",
+"s": 4.62,
+"e": 5.0
+},
+{
+"sec": "P1",
+"w": "dreaming",
+"s": 5.42,
+"e": 5.68
+},
+{
+"sec": "P1",
+"w": "of",
+"s": 5.68,
+"e": 5.88
+},
+{
+"sec": "P1",
+"w": "walking",
+"s": 5.88,
+"e": 6.2
+},
+{
+"sec": "P1",
+"w": "beside",
+"s": 6.2,
+"e": 6.56
+},
+{
+"sec": "P1",
+"w": "him.",
+"s": 6.56,
+"e": 6.88
+},
+{
+"sec": "P2",
+"w": "Every",
+"s": 7.3,
+"e": 7.6
+},
+{
+"sec": "P2",
+"w": "travel",
+"s": 7.6,
+"e": 7.98
+},
+{
+"sec": "P2",
+"w": "blog",
+"s": 7.98,
+"e": 8.26
+},
+{
+"sec": "P2",
+"w": "insisted",
+"s": 8.26,
+"e": 8.64
+},
+{
+"sec": "P2",
+"w": "on",
+"s": 8.64,
+"e": 8.94
+},
+{
+"sec": "P2",
+"w": "thick",
+"s": 8.94,
+"e": 9.22
+},
+{
+"sec": "P2",
+"w": "cloud",
+"s": 9.22,
+"e": 9.5
+},
+{
+"sec": "P2",
+"w": "sneakers,",
+"s": 9.5,
+"e": 9.9
+},
+{
+"sec": "P2",
+"w": "so",
+"s": 10.24,
+"e": 10.62
+},
+{
+"sec": "P2",
+"w": "I",
+"s": 10.62,
+"e": 10.74
+},
+{
+"sec": "P2",
+"w": "packed",
+"s": 10.74,
+"e": 10.98
+},
+{
+"sec": "P2",
+"w": "expensive",
+"s": 10.98,
+"e": 11.46
+},
+{
+"sec": "P2",
+"w": "pairs",
+"s": 11.46,
+"e": 11.8
+},
+{
+"sec": "P2",
+"w": "of",
+"s": 11.8,
+"e": 12.08
+},
+{
+"sec": "P2",
+"w": "Hokas",
+"s": 12.08,
+"e": 12.24
+},
+{
+"sec": "P2",
+"w": "and",
+"s": 12.4,
+"e": 12.66
+},
+{
+"sec": "P2",
+"w": "On",
+"s": 12.66,
+"e": 12.9
+},
+{
+"sec": "P2",
+"w": "Clouds,",
+"s": 12.9,
+"e": 13.34
+},
+{
+"sec": "P2",
+"w": "convinced",
+"s": 13.76,
+"e": 14.1
+},
+{
+"sec": "P2",
+"w": "they'd",
+"s": 14.1,
+"e": 14.42
+},
+{
+"sec": "P2",
+"w": "protect",
+"s": 14.42,
+"e": 14.7
+},
+{
+"sec": "P2",
+"w": "me.",
+"s": 14.7,
+"e": 15.08
+},
+{
+"sec": "P3",
+"w": "But",
+"s": 15.5,
+"e": 15.7
+},
+{
+"sec": "P3",
+"w": "ancient",
+"s": 15.7,
+"e": 16.08
+},
+{
+"sec": "P3",
+"w": "cobblestones",
+"s": 16.08,
+"e": 16.68
+},
+{
+"sec": "P3",
+"w": "showed",
+"s": 16.68,
+"e": 17.04
+},
+{
+"sec": "P3",
+"w": "no",
+"s": 17.04,
+"e": 17.36
+},
+{
+"sec": "P3",
+"w": "mercy.",
+"s": 17.36,
+"e": 17.72
+},
+{
+"sec": "P3",
+"w": "By",
+"s": 18.14,
+"e": 18.3
+},
+{
+"sec": "P3",
+"w": "noon,",
+"s": 18.3,
+"e": 18.58
+},
+{
+"sec": "P3",
+"w": "that",
+"s": 18.96,
+"e": 19.2
+},
+{
+"sec": "P3",
+"w": "squishy",
+"s": 19.2,
+"e": 19.7
+},
+{
+"sec": "P3",
+"w": "foam",
+"s": 19.7,
+"e": 20.06
+},
+{
+"sec": "P3",
+"w": "flattened",
+"s": 20.06,
+"e": 20.46
+},
+{
+"sec": "P3",
+"w": "into",
+"s": 20.46,
+"e": 20.78
+},
+{
+"sec": "P3",
+"w": "dead",
+"s": 20.78,
+"e": 21.06
+},
+{
+"sec": "P3",
+"w": "wafers.",
+"s": 21.06,
+"e": 21.52
+},
+{
+"sec": "P3",
+"w": "Every",
+"s": 21.94,
+"e": 22.24
+},
+{
+"sec": "P3",
+"w": "stone",
+"s": 22.24,
+"e": 22.64
+},
+{
+"sec": "P3",
+"w": "drove",
+"s": 22.64,
+"e": 22.92
+},
+{
+"sec": "P3",
+"w": "shock",
+"s": 22.92,
+"e": 23.34
+},
+{
+"sec": "P3",
+"w": "into",
+"s": 23.34,
+"e": 23.58
+},
+{
+"sec": "P3",
+"w": "my",
+"s": 23.58,
+"e": 23.76
+},
+{
+"sec": "P3",
+"w": "heel",
+"s": 23.76,
+"e": 23.98
+},
+{
+"sec": "P3",
+"w": "bones,",
+"s": 23.98,
+"e": 24.32
+},
+{
+"sec": "P3",
+"w": "leaving",
+"s": 24.32,
+"e": 24.92
+},
+{
+"sec": "P3",
+"w": "my",
+"s": 24.92,
+"e": 25.18
+},
+{
+"sec": "P3",
+"w": "arches",
+"s": 25.18,
+"e": 25.56
+},
+{
+"sec": "P3",
+"w": "burning",
+"s": 25.56,
+"e": 25.9
+},
+{
+"sec": "P3",
+"w": "like",
+"s": 25.9,
+"e": 26.16
+},
+{
+"sec": "P3",
+"w": "fire",
+"s": 26.16,
+"e": 26.54
+},
+{
+"sec": "P3",
+"w": "before",
+"s": 26.54,
+"e": 26.82
+},
+{
+"sec": "P3",
+"w": "lunch.",
+"s": 26.82,
+"e": 27.24
+},
+{
+"sec": "P4",
+"w": "That",
+"s": 27.66,
+"e": 27.8
+},
+{
+"sec": "P4",
+"w": "night,",
+"s": 27.8,
+"e": 28.1
+},
+{
+"sec": "P4",
+"w": "alone",
+"s": 28.4,
+"e": 28.7
+},
+{
+"sec": "P4",
+"w": "on",
+"s": 28.7,
+"e": 28.9
+},
+{
+"sec": "P4",
+"w": "our",
+"s": 28.9,
+"e": 29.04
+},
+{
+"sec": "P4",
+"w": "hotel",
+"s": 29.04,
+"e": 29.36
+},
+{
+"sec": "P4",
+"w": "bed",
+"s": 29.36,
+"e": 29.54
+},
+{
+"sec": "P4",
+"w": "with",
+"s": 29.54,
+"e": 29.72
+},
+{
+"sec": "P4",
+"w": "an",
+"s": 29.72,
+"e": 29.84
+},
+{
+"sec": "P4",
+"w": "ice",
+"s": 29.84,
+"e": 30.06
+},
+{
+"sec": "P4",
+"w": "bucket,",
+"s": 30.06,
+"e": 30.38
+},
+{
+"sec": "P4",
+"w": "I",
+"s": 30.8,
+"e": 31.04
+},
+{
+"sec": "P4",
+"w": "scrolled",
+"s": 31.04,
+"e": 31.36
+},
+{
+"sec": "P4",
+"w": "through",
+"s": 31.36,
+"e": 31.62
+},
+{
+"sec": "P4",
+"w": "pictures",
+"s": 31.62,
+"e": 31.92
+},
+{
+"sec": "P4",
+"w": "of",
+"s": 31.92,
+"e": 32.16
+},
+{
+"sec": "P4",
+"w": "David",
+"s": 32.16,
+"e": 32.44
+},
+{
+"sec": "P4",
+"w": "smiling",
+"s": 32.44,
+"e": 32.84
+},
+{
+"sec": "P4",
+"w": "at",
+"s": 32.84,
+"e": 33.14
+},
+{
+"sec": "P4",
+"w": "the",
+"s": 33.14,
+"e": 33.26
+},
+{
+"sec": "P4",
+"w": "Trevi",
+"s": 33.26,
+"e": 33.52
+},
+{
+"sec": "P4",
+"w": "Fountain",
+"s": 33.52,
+"e": 33.78
+},
+{
+"sec": "P4",
+"w": "without",
+"s": 33.78,
+"e": 34.1
+},
+{
+"sec": "P4",
+"w": "me.",
+"s": 34.1,
+"e": 34.4
+},
+{
+"sec": "P4",
+"w": "I",
+"s": 34.82,
+"e": 35.16
+},
+{
+"sec": "P4",
+"w": "felt",
+"s": 35.16,
+"e": 35.38
+},
+{
+"sec": "P4",
+"w": "like",
+"s": 35.38,
+"e": 35.6
+},
+{
+"sec": "P4",
+"w": "an",
+"s": 35.6,
+"e": 35.7
+},
+{
+"sec": "P4",
+"w": "exhausted",
+"s": 35.7,
+"e": 36.18
+},
+{
+"sec": "P4",
+"w": "burden.",
+"s": 36.18,
+"e": 36.64
+},
+{
+"sec": "P5",
+"w": "On",
+"s": 37.06,
+"e": 37.2
+},
+{
+"sec": "P5",
+"w": "our",
+"s": 37.2,
+"e": 37.34
+},
+{
+"sec": "P5",
+"w": "last",
+"s": 37.34,
+"e": 37.64
+},
+{
+"sec": "P5",
+"w": "morning,",
+"s": 37.64,
+"e": 37.98
+},
+{
+"sec": "P5",
+"w": "I",
+"s": 38.22,
+"e": 38.38
+},
+{
+"sec": "P5",
+"w": "asked",
+"s": 38.38,
+"e": 38.64
+},
+{
+"sec": "P5",
+"w": "Ruth,",
+"s": 38.64,
+"e": 38.96
+},
+{
+"sec": "P5",
+"w": "seventy-two,",
+"s": 38.96,
+"e": 39.67
+},
+{
+"sec": "P5",
+"w": "how",
+"s": 40.38,
+"e": 40.54
+},
+{
+"sec": "P5",
+"w": "she",
+"s": 40.54,
+"e": 40.76
+},
+{
+"sec": "P5",
+"w": "easily",
+"s": 40.76,
+"e": 41.2
+},
+{
+"sec": "P5",
+"w": "out-walked",
+"s": 41.2,
+"e": 41.92
+},
+{
+"sec": "P5",
+"w": "our",
+"s": 41.92,
+"e": 42.02
+},
+{
+"sec": "P5",
+"w": "entire",
+"s": 42.02,
+"e": 42.42
+},
+{
+"sec": "P5",
+"w": "tour",
+"s": 42.42,
+"e": 42.68
+},
+{
+"sec": "P5",
+"w": "group.",
+"s": 42.68,
+"e": 43.04
+},
+{
+"sec": "P5",
+"w": "She",
+"s": 43.46,
+"e": 43.64
+},
+{
+"sec": "P5",
+"w": "pointed",
+"s": 43.64,
+"e": 43.92
+},
+{
+"sec": "P5",
+"w": "at",
+"s": 43.92,
+"e": 44.14
+},
+{
+"sec": "P5",
+"w": "my",
+"s": 44.14,
+"e": 44.32
+},
+{
+"sec": "P5",
+"w": "squashed",
+"s": 44.32,
+"e": 44.7
+},
+{
+"sec": "P5",
+"w": "sneakers",
+"s": 44.7,
+"e": 45.08
+},
+{
+"sec": "P5",
+"w": "and",
+"s": 45.08,
+"e": 45.6
+},
+{
+"sec": "P5",
+"w": "showed",
+"s": 45.6,
+"e": 45.82
+},
+{
+"sec": "P5",
+"w": "me",
+"s": 45.82,
+"e": 46.0
+},
+{
+"sec": "P5",
+"w": "her",
+"s": 46.0,
+"e": 46.18
+},
+{
+"sec": "P5",
+"w": "ComfortWear",
+"s": 46.18,
+"e": 46.7
+},
+{
+"sec": "P5",
+"w": "Ortho",
+"s": 46.7,
+"e": 47.16
+},
+{
+"sec": "P5",
+"w": "shoes:",
+"s": 47.16,
+"e": 47.5
+},
+{
+"sec": "P5",
+"w": "firm",
+"s": 47.92,
+"e": 48.14
+},
+{
+"sec": "P5",
+"w": "anatomical",
+"s": 48.14,
+"e": 48.7
+},
+{
+"sec": "P5",
+"w": "arch",
+"s": 48.7,
+"e": 49.12
+},
+{
+"sec": "P5",
+"w": "support",
+"s": 49.12,
+"e": 49.48
+},
+{
+"sec": "P5",
+"w": "that",
+"s": 49.48,
+"e": 49.84
+},
+{
+"sec": "P5",
+"w": "resists",
+"s": 49.84,
+"e": 50.16
+},
+{
+"sec": "P5",
+"w": "flattening",
+"s": 50.16,
+"e": 50.76
+},
+{
+"sec": "P5",
+"w": "under",
+"s": 50.76,
+"e": 51.02
+},
+{
+"sec": "P5",
+"w": "walking",
+"s": 51.02,
+"e": 51.34
+},
+{
+"sec": "P5",
+"w": "weight,",
+"s": 51.34,
+"e": 51.74
+},
+{
+"sec": "P5",
+"w": "roomy",
+"s": 52.16,
+"e": 52.36
+},
+{
+"sec": "P5",
+"w": "toe",
+"s": 52.36,
+"e": 52.52
+},
+{
+"sec": "P5",
+"w": "space,",
+"s": 52.52,
+"e": 52.84
+},
+{
+"sec": "P5",
+"w": "and",
+"s": 53.26,
+"e": 53.42
+},
+{
+"sec": "P5",
+"w": "a",
+"s": 53.42,
+"e": 53.56
+},
+{
+"sec": "P5",
+"w": "soft",
+"s": 53.56,
+"e": 53.9
+},
+{
+"sec": "P5",
+"w": "stretch-knit",
+"s": 53.9,
+"e": 54.21
+},
+{
+"sec": "P5",
+"w": "upper",
+"s": 54.52,
+"e": 54.88
+},
+{
+"sec": "P5",
+"w": "that",
+"s": 54.88,
+"e": 55.24
+},
+{
+"sec": "P5",
+"w": "gave",
+"s": 55.24,
+"e": 55.42
+},
+{
+"sec": "P5",
+"w": "her",
+"s": 55.42,
+"e": 55.58
+},
+{
+"sec": "P5",
+"w": "bunion",
+"s": 55.58,
+"e": 55.92
+},
+{
+"sec": "P5",
+"w": "plenty",
+"s": 55.92,
+"e": 56.22
+},
+{
+"sec": "P5",
+"w": "of",
+"s": 56.22,
+"e": 56.44
+},
+{
+"sec": "P5",
+"w": "room",
+"s": 56.44,
+"e": 56.6
+},
+{
+"sec": "P5",
+"w": "without",
+"s": 56.6,
+"e": 56.9
+},
+{
+"sec": "P5",
+"w": "rubbing.",
+"s": 56.9,
+"e": 57.16
+}
+],
+"unaligned": 3,
+"heard": "hearing David say that broke my heart. I'd spent five years saving my teacher pension for Italy, dreaming of walking beside him. Every travel blog insisted on thick cloud sneakers, so I packed expensive pairs of hokos and on clouds, convinced they'd protect me. But ancient cobblestones showed no mercy. By noon, that squishy foam flattened into dead wafers. Every stone drove shock into my heel bones, leaving my arches burning like fire before lunch. That night, alone on our hotel bed with an ice bucket, I scrolled through pictures of David smiling at the Trevi Fountain without me. I felt like an exhausted burden. On our last morning, I asked Ruth, 72, how she easily outwalked our entire tour group. She pointed at my squashed sneakers and showed me her comfort wear ortho shoes. Firm anatomical arch support that resists flattening under walking weight, roomy toe space, and a soft stretch knit upper that gave her bunion plenty of room without rubbing."
+}

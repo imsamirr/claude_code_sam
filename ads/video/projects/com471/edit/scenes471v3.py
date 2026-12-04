@@ -47,7 +47,7 @@ BIBLE = {
         "an open travel brochure with a photo of Rome, a small red toy scooter. Margaret (home outfit) stands at the worktop on the LEFT, David on the RIGHT.",
  "dream": "MEMORY (her daydream). A sunlit Roman street of ochre houses with a soft golden glow at the edges of the picture: Margaret and David stroll side by side, arm in arm, she on the LEFT, he on the RIGHT.",
  "bed": "MEMORY. MARGARET'S BEDROOM AT HOME, bright morning, before the trip. A double bed with a cream quilt in the middle of the frame; on the bed an OPEN brown suitcase, its lid leaning against the headboard; a window with white curtains on the right. "
-        "Margaret (home outfit, NO bag) is alone. The pair of pale-pink HOKA Bondi shoes and the pair of white On Cloud shoes are new and plump (not flattened) and go from the quilt into the suitcase.",
+        "Margaret (home outfit, NO bag) is alone. Any shoes in this room are new and plump (not flattened). Only the shoes named in THIS SHOT are in the picture.",
  "hotel": "ANCHOR SCENE. THE HOTEL ROOM IN ROME, night three. A double bed with a carved wooden headboard against the BACK wall; a bedside table with a lit lamp on the LEFT of the bed; a tall window on the RIGHT wall showing a lit church dome at night. "
           "Margaret sits ALONE on the near edge of the bed facing the camera, barefoot, in her olive shirt and cream trousers; a silver ice bucket full of ice stands on the wooden floor at her feet; her flattened pale-pink HOKA shoes lie on the floor to the LEFT of the bucket. "
           "David's side of the bed is empty. Her phone is always held IN her hand, fingers wrapped round it. No tears fall through the air.",
@@ -55,13 +55,12 @@ BIBLE = {
          "Margaret sits in the chair on the LEFT of the table for the whole scene, in white ankle socks: her flattened pale-pink HOKA shoes stand on the tiles beside her chair. Ruth walks in from the RIGHT, sits in the chair on the RIGHT and stays there until she stands up in p5l. "
          "The two women are turned toward each other with the table between and slightly behind them. Ruth wears the purple pair; she slips her RIGHT shoe off in p5h, holds it until p5k, and puts it back on in p5l. One flattened HOKA goes from the tiles into Ruth's hand in p5g and onto the table in p5k.",
  "liv": "MARGARET'S LIVING ROOM AT HOME, afternoon light. The front door is on the BACK wall at the LEFT with a doormat; a beige sofa stands on the RIGHT with a low wooden coffee table in front of it. Her brown suitcase stands by the front door from the moment she comes in. "
-        "Margaret wears the home outfit. Her old flattened pink HOKA shoes stand on the doormat by the door once she is home.",
+        "Margaret wears the home outfit. There is exactly one pair of pink shoes in the room.",
  "clinic": "MEMORY (what she read). A BRIGHT FOOT CLINIC ROOM: pale wood cabinets, a desk with a model of a foot skeleton, an anatomy poster of a foot without words. A woman doctor in a white coat (dark bob, about 45) stands on the LEFT; a male podiatrist in teal scrubs (short dark hair, about 40) stands on the RIGHT. One navy-blue Ortho Stretch shoe is the only shoe in the room.",
  "park": "MEMORY (other customers). A SUNNY PARK PATH, morning: a wide paved path between lawns and trees. A dozen women of different ages, sizes and skin tones walk toward the camera in a loose group, chatting, every one wearing Ortho Stretch shoes of the same model in different colours (purple, navy-blue, grey with pink, black with white, light grey).",
  "walk": "MARGARET'S STREET AT HOME, bright morning: a straight sidewalk under leafy trees, front gardens on the right. Margaret (home outfit, the navy-blue pair) walks alone, upright, straight down the middle of the sidewalk.",
  "flo": "ANCHOR SCENE. A STREET IN FLORENCE, four months later, golden late-afternoon light. A cobblestone street of honey-coloured houses climbs gently away from the camera; the red-brick cathedral dome rises above the rooftops at the BACK. "
-        "On the LEFT side of the street is a small cafe with three round tables and bentwood chairs under a striped awning. Margaret (outfit three: striped top, cream trousers, the NAVY-BLUE pair) is always on the LEFT of a two-shot and David (same polo, shorts, camera) on the RIGHT. "
-        "In p9a and p9b she holds ONE old flattened pink HOKA that she takes out of her crossbody bag.",
+        "On the LEFT side of the street is a small cafe with three round tables and bentwood chairs under a striped awning. Margaret (outfit three: striped top, cream trousers, the NAVY-BLUE pair) is always on the LEFT of a two-shot and David (same polo, shorts, camera) on the RIGHT. Her hands are empty unless the shot says otherwise.",
  "steps": "FLORENCE, the same afternoon: a long flight of wide old stone steps climbing a green hill between cypress trees, the city and the red dome below and behind. Margaret (outfit three, navy-blue pair) climbs ahead on the LEFT, David follows on the RIGHT.",
  "gift": "THE OFFER. A HOLIDAY TABLE in a plain warm studio: a wooden table top, warm golden string lights in soft bokeh behind, pine sprigs, red berries and small gold baubles. An open white shoe box with a wide red satin ribbon holds the pair of navy-blue Ortho Stretch shoes; a pair of purple Ortho Stretch shoes stands beside the box. "
          "The shoes sit in the MIDDLE of the frame; the upper third is only soft warm lights.",
@@ -137,7 +136,7 @@ add("P1", "dreaming", "p1e", "dream", [CSM, CSF],
     "The dream: walking beside him. (The picture of the 'after' she wanted, at about 0:13.)", lock=False)
 # ============================== P2: what she packed ==============================
 add("P2", None, "p2a", "bed", [CSM],
-    "Medium shot. " + MH + " sits on the edge of the bed beside the open suitcase, holding a tablet in both hands and reading it with an earnest, trusting nod. On the tablet screen: a travel-blog page with one large photo of a chunky thick-soled sneaker and grey lines where the words would be. The quilt beside her is empty.",
+    "Medium shot. " + MH + " sits on the edge of the bed beside the open suitcase, holding a tablet in both hands and reading it with an earnest, trusting nod. On the tablet screen: a travel-blog page with one large photo of a chunky thick-soled sneaker and grey lines where the words would be. The open suitcase beside her holds only folded clothes and a sun hat: there are NO shoes and NO sneakers anywhere in the room in this picture.",
     "She reads the tablet, nods earnestly, scrolls once with her finger and nods again, convinced.",
     "'Every travel blog insisted': she reads the blog and believes it.")
 add("P2", "thick cloud", "p2b", "bed", [CSM, HOKA, "@K_p2a"],
@@ -148,7 +147,7 @@ add("P2", "so I packed", "p2c", "bed", [CSM, HOKA, ONC, "@K_p2a"],
     SAME + "Medium shot from the foot of the bed. Margaret stands at the bedside, no bag on her, holding the pair of new pale-pink HOKA Bondi shoes, one in each hand, above the open suitcase; the pair of new white On Cloud shoes sits on the quilt beside the suitcase. She looks pleased.",
     "She lowers the two pink HOKA shoes into the suitcase and sets them side by side, then reaches for the white pair on the quilt.",
     "Packing them: the HOKA pair goes into the suitcase. No bag on her body (the v2 glitch).", "rival in hands (anchor: her hands, the suitcase)")
-add("P2", "Hokas", "p2d", "bed", [HOKA, CSM, "@K_p2a"],
+add("P2", "pairs of", "p2d", "bed", [HOKA, CSM, "@K_p2a"],
     SAME + "Close shot: Margaret's two hands (lilac sleeves) hold ONE new pale-pink HOKA Bondi shoe in profile at chest height, the HOKA wordmark on its side clear and readable, the very thick white foam sole toward the camera; her thumb presses into the soft foam. The open suitcase is soft behind.",
     "Her thumb squeezes the thick soft foam of the sole twice, it springs back; she turns the shoe a little so the HOKA wordmark faces the camera, pleased.",
     "'Hokas': the real HOKA Bondi with its logo, close, in her hands (user note 3).", "rival in hands, profile (anchor: hands)")
@@ -181,11 +180,11 @@ add("P3", "Every stone", "p3e", "col", [HOKA, CSM, "@K_h1a"],
     SAME + "Low close shot from behind at ground level: Margaret's right heel in the flattened pink HOKA shoe comes down hard on the top of a rounded cobblestone; the thin squashed foam gives no cushion. Cream trouser hems; the forecourt stretches ahead of her.",
     "Her right heel lands hard on the top of a cobblestone, the flat sole gives nothing, and the foot jerks up again at once as if stung; the next step lands gingerly on the toes.",
     "Every stone drives the shock into her heel: the heel strike on stone, the flinch. Daylight, no x-ray.", "rival on foot, from behind (anchor: cobble, hem)")
-add("P3", "heel bones", "p3f", "col", [CSM, HOKA, "@K_h1a"],
+add("P3", "into my", "p3f", "col", [CSM, HOKA, "@K_h1a"],
     SAME + "Medium full shot at the RIGHT side of the forecourt: " + MRF + " has stopped at the round stone bollard; she holds it with her left hand, stands on her left leg and keeps her right heel lifted off the ground, her right hand reaching down toward that heel, her face screwed up in pain.",
     "She grips the bollard, lifts her right heel off the ground and holds it there, reaches down and cups the back of that heel with her hand, breathing out through her teeth.",
     "Heel pain, one body part: the right heel lifted, her hand on it, the bollard for support.")
-add("P3", "arches", "p3g", "col", [CSM, HOKA, "@K_h1a"],
+add("P3", "leaving", "p3g", "col", [CSM, HOKA, "@K_h1a"],
     SAME + "Medium shot: " + MRS + " now sits on the low stone bench-wall at the RIGHT side of the forecourt, her right ankle resting on her left knee, both hands holding her bare right foot (the sock pushed off the toes onto the bench), thumbs pressed into the arch. Her right HOKA shoe lies on its side on the bench beside her, its sole flattened; her left shoe is still on. Her face is tight with pain.",
     "She kneads the arch of her bare right foot with both thumbs, winces and rocks forward a little, then presses again.",
     "'Leaving my arches burning': now the arch, in her hands, shoe off beside her on the bench. People sit beside the forecourt, not on it.")
@@ -244,7 +243,7 @@ add("P5", "squashed", "p5g", "terr", [HOKA, CSF, "@K_p5a"],
     SAME + "Close shot above the table edge: Ruth's hand (coral sleeve) holds ONE of Margaret's flattened pink HOKA shoes on its side, heel toward the camera, the HOKA wordmark visible, and her thumb presses into the squashed white foam under the heel, leaving a dent.",
     "Ruth's thumb presses hard into the flattened heel foam: it dents and the dent stays; she turns the shoe to show the flat sole.",
     "The flat-foam proof: a thumb in the HOKA's heel, the dent stays. The real shoe, logo visible.", "rival in a hand (anchor: Ruth's hand)")
-add("P5", "showed me", "p5h", "terr", [OURS, PUR, CSF, "@K_p5a"],
+add("P5", "and showed", "p5h", "terr", [OURS, PUR, CSF, "@K_p5a"],
     SAME + "Close shot at chair level: Ruth, seated, has lifted her right foot onto her left knee and her hand hooks a finger in the heel loop of her purple Ortho Stretch shoe, slipping it off her foot; a white sock underneath. Her other foot, in its purple shoe, is on the tiles.",
     "Ruth hooks a finger in the heel loop and slips the purple shoe off her right foot in one easy pull, and lifts it up in her hand.",
     "Ruth slips her own shoe off her foot to show it (the shoe leaving her foot is shown).", "ours, slipped off the foot (anchor: her hand, her knee)")
@@ -285,11 +284,11 @@ add("P6", "ordered", "p6b", "liv", [CSM, OURS, NAVY, "@K_p6a"],
     SAME + "Medium close shot: Margaret has sat down on the arm of the sofa on the RIGHT, still in her cardigan; she holds her phone in her left hand, fingers wrapped round it, forearm in frame, and her right thumb is over the screen. On the screen: a product page with one large photo of a navy-blue Ortho Stretch shoe and a big plain button under it. The suitcase stands by the door behind her.",
     "She looks at the navy shoe on the phone, nods, and presses the big button firmly with her thumb; she lets out a breath and smiles.",
     "'I ordered a pair': her thumb on the button, the navy pair on the screen, the suitcase still by the door.", "ours on a phone screen (anchor: her hand)")
-add("P6", "doctor", "p6c", "clinic", [OURS, NAVY],
+add("P6", "Seeing", "p6c", "clinic", [OURS, NAVY],
     "Medium shot. The woman doctor in the white coat on the LEFT holds the navy-blue Ortho Stretch shoe in both hands at chest height and looks at the camera with a warm, sure nod; the podiatrist in teal scrubs on the RIGHT stands beside the desk with the foot-skeleton model, watching the shoe.",
     "The doctor turns the navy shoe in her hands to show its side, presses the arch of the sole with her thumb, and gives the camera a warm, approving nod.",
     "Doctor-recommended: a doctor with our shoe in her hands, approving. A doctor character, no name.", "ours in hands (anchor: the doctor's hands)")
-add("P6", "podiatrist", "p6d", "clinic", [OURS, NAVY, "@K_p6c"],
+add("P6", "podiatrist-recommended,", "p6d", "clinic", [OURS, NAVY, "@K_p6c"],
     SAME + "Medium close shot of the podiatrist in teal scrubs on the RIGHT, beside the foot-skeleton model on the desk: he now holds the navy-blue shoe in one hand next to the model and points with a pen from the arch of the skeleton foot to the arch of the shoe's sole.",
     "The podiatrist points his pen at the arch of the foot model, then at the arch of the navy shoe's sole, and nods to the camera with a confident smile.",
     "Podiatrist-recommended: the podiatrist matching the shoe's arch to the foot model.", "ours in a hand (anchor: his hand, the foot model)")
@@ -376,8 +375,8 @@ add("P9", "structural", "p9d", "flo", [OURS, NAVY, CSM, "@K_p7c"],
     SAME + "Low close shot at street level in profile: Margaret's right navy-blue Ortho Stretch shoe planted on a big rounded cobblestone, her weight on it, cream trouser hem and ankle above; the thick white sole keeps its tall, curved arch on the stone. The shoe is in the middle of the frame.",
     "She rocks her full weight from heel to toe on the cobblestone and back: the sole keeps its height and its arch, steady on the stone.",
     "Real structural support: our sole holding its arch under her weight on a cobblestone (the same test the HOKA failed in p3c).", "ours on foot, profile under load (anchor: ankle, cobble)")
-add("P9", "ComfortWear is", "p9e", "gift", [OURS, NAVY, PUR],
-    "Medium close shot of the holiday table: the white shoe box with the red ribbon, its lid resting on it at an angle; a woman's two hands in striped navy-and-white sleeves hold the lid. The purple pair stands beside the box on the right.",
+add("P9", "ComfortWear is", "p9e", "gift", [OURS],
+    "A single tall vertical picture that fills the whole 9:16 frame from the top edge to the bottom edge: the real wooden table top runs all the way down to the bottom edge and real string lights fill the top; no blurred bands, no letterbox, no picture-in-picture. Medium close shot looking slightly down at the holiday table: the white shoe box with the red ribbon in the middle of the frame, its lid tilted up on one side by a woman's two hands in striped navy-and-white sleeves, the navy-blue pair visible inside in tissue paper. The purple pair stands on the table beside the box on the right.",
     "The two hands lift the lid away: inside lies the pair of navy-blue Ortho Stretch shoes in tissue paper; the string lights twinkle.",
     "The Holiday Sale: the gift box opens on the navy pair, the purple pair beside it.", "pack shot, both colours (anchor: hands, box)")
 add("P9", "sixty percent", "p9f", "gift", [OURS, NAVY, PUR, "../../../brands/comfortwear/reference/shoe_grey_pink.png", "../../../brands/comfortwear/reference/shoe_black_white.png"],

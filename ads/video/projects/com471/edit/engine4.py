@@ -1,4 +1,4 @@
-"""COM485 edit engine (COM480's cartoon engine: hard cuts, cuts on the word, captions across cuts; timeline = spoken VO in tl/). Originally the COM369 edit engine (from COM459/COM458): hook variant + shared body, COM376 text system, Laura VO, 1080x1920@30.
+"""COM471 v3 edit engine (copied from com485: hard cuts, cuts on the word, captions across cuts; timeline = spoken VO in tl/); captions = text376.cap471 (no box).
     python edit/engine4.py H1 [--preview] [--only P1-P3] [--out file]
 Shot lists live in edl4.py (HOOKS[h] and BODY), each shot: dict(sec, w=word index/prefix, src, ss, fx, text overlays...)."""
 import argparse, hashlib, json, math, re, subprocess, sys
@@ -311,7 +311,7 @@ def arrow():
         d.polygon(pts, fill=(232, 20, 30, 255), outline=(255, 255, 255, 255), width=6); _ARROW = np.asarray(im, np.float32)
     return _ARROW
 
-CAP_Y = 1345          # reference (Resilia): caption pill centred at about 70 % of the frame height
+CAP_Y = 1490          # COM471 v3: low, inside the 4:5 area (rows 285 to 1635), under the subject band of the keyframes
 CUTS = []
 def set_cuts(hook):
     """cut times of this hook's shot list: captions are chunked so that a cut falls inside a caption, not on its edge (study rule 10)."""
@@ -384,7 +384,7 @@ def render(hook, only=None, preview=False, out=None):
             if not s.get("nocap") and not (s.get("hook") and gt >= s.get("hook_from", 0)) and not (s.get("label") and s.get("label_nocap") and gt < s.get("label_until", 3.0)):
                 for c in chunks:
                     if c["s"] - 0.02 <= gt < c["e"]:
-                        fxlib.blit(fr, T.cap485(c["text"]), W / 2, s.get("cap_y", CAP_Y)); break
+                        fxlib.blit(fr, T.cap471(c["text"]), W / 2, s.get("cap_y", CAP_Y)); break
             enc.stdin.write(np.ascontiguousarray(fr).tobytes())
     enc.stdin.close(); enc.wait(); print("wrote", out, f"{(f1 - f0) / FPS:.1f}s", len(sel), "shots")
     return shots

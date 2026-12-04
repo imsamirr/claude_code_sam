@@ -170,3 +170,38 @@ def endcard485(lines, button):
     f = FM(46); w = tl(button, f, -0.5); bx = (W_ - w) / 2 - 44; y += 12
     d.rounded_rectangle((bx, y, bx + w + 88, y + 96), 48, fill=(122, 47, 224, 255)); td(d, bx + 44, y + 18, button, f, (255, 255, 255), -0.5)
     return np.asarray(im.crop((0, 0, W_, min(H_, y + 110))), np.float32)
+
+# ---- COM471 v3 (user, 2026-12-03: "the text should not have white background ... it is covering a lot of the main elements"):
+# white bold sentence-case captions with a dark outline and soft shadow, no box, one size for the whole ad; offer lines in the same family.
+def cap471(text, size=58, fill=(255, 255, 255), maxw=860):
+    text = text.replace("“", "").replace("”", "").replace('"', "").strip("'"); f = FM(size); tr = -0.4; lines = wrap(text, f, tr, maxw)
+    asc, desc = f.getmetrics(); lh = asc + desc + 4; ws = [tl(l, f, tr) for l in lines]; Wd = int(max(ws)) + 64; Hd = lh * len(lines) + 40
+    sh = Image.new("RGBA", (Wd, Hd), (0, 0, 0, 0)); ds = ImageDraw.Draw(sh)
+    for i, (l, w) in enumerate(zip(lines, ws)): td(ds, (Wd - w) / 2 + 1, 18 + i * lh + 3, l, f, (0, 0, 0, 200), tr, 7, (0, 0, 0, 200))
+    im = Image.alpha_composite(Image.new("RGBA", (Wd, Hd), (0, 0, 0, 0)), sh.filter(ImageFilter.GaussianBlur(6))); d = ImageDraw.Draw(im)
+    for i, (l, w) in enumerate(zip(lines, ws)): td(d, (Wd - w) / 2, 18 + i * lh, l, f, fill, tr, 5, (18, 18, 22))
+    return np.asarray(im, np.float32)
+
+@lru_cache(maxsize=4)
+def offer471(l1, l2):
+    """End-card offer lines (StefanBrain's end card, as written): two centred lines, no box."""
+    a = Image.fromarray(cap471(l1, 66, (255, 222, 89)).astype(np.uint8), "RGBA"); b = Image.fromarray(cap471(l2, 50).astype(np.uint8), "RGBA")
+    im = Image.new("RGBA", (max(a.width, b.width), a.height + b.height - 14), (0, 0, 0, 0)); im.alpha_composite(a, ((im.width - a.width) // 2, 0)); im.alpha_composite(b, ((im.width - b.width) // 2, a.height - 14))
+    return np.asarray(im, np.float32)
+
+@lru_cache(maxsize=2)
+def badge471(size=300):
+    """Offer prop (user review 2026-12-03): the guarantee as a certificate-style seal, '30-DAY MONEY-BACK GUARANTEE'. From com480's badge480."""
+    import math
+    S = size * 2; im = Image.new("RGBA", (S, S + 120), (0, 0, 0, 0)); d = ImageDraw.Draw(im); c = S / 2
+    for dx, col in ((-70, (170, 24, 30, 255)), (70, (200, 30, 36, 255))):
+        d.polygon([(c + dx - 60, c + 120), (c + dx + 60, c + 120), (c + dx + 75, S + 100), (c + dx, S + 40), (c + dx - 75, S + 100)], fill=col)
+    pts = []
+    for k in range(72):
+        r = (S / 2 - 8) if k % 2 == 0 else (S / 2 - 34); a = math.pi * 2 * k / 72; pts.append((c + r * math.cos(a), c + r * math.sin(a)))
+    d.polygon(pts, fill=(212, 164, 42, 255)); d.ellipse((46, 46, S - 46, S - 46), fill=(244, 206, 96, 255)); d.ellipse((70, 70, S - 70, S - 70), fill=(255, 252, 240, 255), outline=(176, 128, 20, 255), width=8)
+    def ctext(t, y, sz, col):
+        f = F(sz); w = _D.textlength(t, font=f); d.text((c - w / 2, y), t, font=f, fill=col)
+    k = S / 660
+    ctext("30-DAY", c - 190 * k, int(120 * k), (150, 20, 26)); ctext("MONEY-BACK", c - 46 * k, int(64 * k), (40, 40, 40)); ctext("GUARANTEE", c + 36 * k, int(64 * k), (40, 40, 40)); ctext("★ ★ ★", c + 135 * k, int(54 * k), (176, 128, 20))
+    return np.asarray(im.resize((size, int((S + 120) / 2)), Image.LANCZOS), np.float32)

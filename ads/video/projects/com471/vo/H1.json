@@ -1,0 +1,121 @@
+{
+"dur": 6.395,
+"words": [
+{
+"sec": "H1",
+"w": "Outside",
+"s": 0.0,
+"e": 0.38
+},
+{
+"sec": "H1",
+"w": "the",
+"s": 0.38,
+"e": 0.58
+},
+{
+"sec": "H1",
+"w": "Colosseum,",
+"s": 0.58,
+"e": 1.03
+},
+{
+"sec": "H1",
+"w": "my",
+"s": 1.48,
+"e": 1.56
+},
+{
+"sec": "H1",
+"w": "husband",
+"s": 1.56,
+"e": 1.84
+},
+{
+"sec": "H1",
+"w": "David",
+"s": 1.84,
+"e": 2.18
+},
+{
+"sec": "H1",
+"w": "said",
+"s": 2.18,
+"e": 2.44
+},
+{
+"sec": "H1",
+"w": "kindly,",
+"s": 2.44,
+"e": 2.86
+},
+{
+"sec": "H1",
+"w": "'Maybe",
+"s": 3.28,
+"e": 3.52
+},
+{
+"sec": "H1",
+"w": "wait",
+"s": 3.52,
+"e": 3.78
+},
+{
+"sec": "H1",
+"w": "at",
+"s": 3.78,
+"e": 3.92
+},
+{
+"sec": "H1",
+"w": "the",
+"s": 3.92,
+"e": 4.04
+},
+{
+"sec": "H1",
+"w": "hotel",
+"s": 4.04,
+"e": 4.34
+},
+{
+"sec": "H1",
+"w": "tomorrow,",
+"s": 4.34,
+"e": 4.66
+},
+{
+"sec": "H1",
+"w": "honey.",
+"s": 4.86,
+"e": 4.92
+},
+{
+"sec": "H1",
+"w": "I'll",
+"s": 5.34,
+"e": 5.48
+},
+{
+"sec": "H1",
+"w": "send",
+"s": 5.48,
+"e": 5.62
+},
+{
+"sec": "H1",
+"w": "you",
+"s": 5.62,
+"e": 5.78
+},
+{
+"sec": "H1",
+"w": "pictures.'",
+"s": 5.78,
+"e": 6.02
+}
+],
+"unaligned": 1,
+"heard": "Outside the coliseum, my husband David said kindly, maybe wait at the hotel tomorrow, honey. I'll send you pictures."
+}

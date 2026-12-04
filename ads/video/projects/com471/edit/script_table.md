@@ -21,7 +21,7 @@ Copy: StefanBrain's v2 script, unchanged. Every shot is an animated clip (Veo 3.
 | P2 | (line start) Every travel blog insisted on … | p2a | bed | 'Every travel blog insisted': she reads the blog and believes it. |  |
 | P2 | … thick cloud … | p2b | bed | 'Thick cloud sneakers': the shoes the blog shows. |  |
 | P2 | … so I packed … | p2c | bed | Packing them: the HOKA pair goes into the suitcase. No bag on her body (the v2 glitch). | rival in hands (anchor: her hands, the suitcase) |
-| P2 | … Hokas … | p2d | bed | 'Hokas': the real HOKA Bondi with its logo, close, in her hands (user note 3). | rival in hands, profile (anchor: hands) |
+| P2 | … pairs of … | p2d | bed | 'Hokas': the real HOKA Bondi with its logo, close, in her hands (user note 3). | rival in hands, profile (anchor: hands) |
 | P2 | … On Clouds … | p2e | bed | 'On Clouds': the real On design with its pod sole and logo, into the suitcase beside the HOKAs. | rival in hands, from above (anchor: hands, suitcase) |
 | P2 | … convinced … | p2f | bed | 'Convinced they'd protect me': she shuts the case, sure of herself. |  |
 | P3 | (line start) But ancient cobblestones showed no … | p3a | col | Ancient cobblestones under her HOKAs: uneven, hard, every step crooked. | rival on feet (anchor: cobbles, hems) |
@@ -29,8 +29,8 @@ Copy: StefanBrain's v2 script, unchanged. Every shot is an animated clip (Veo 3.
 | P3 | … By noon … | p3c | col | By noon the squishy foam has flattened: the HOKA midsole squashed under her heel, staying flat. | rival on foot, profile (anchor: ankle, cobble) |
 | P3 | … dead wafers … | p3d | col | 'Dead wafers': the foam flat and thin as cardboard; her finger leaves it flat. | rival on foot, sole (anchor: her finger, the bollard) |
 | P3 | … Every stone … | p3e | col | Every stone drives the shock into her heel: the heel strike on stone, the flinch. Daylight, no x-ray. | rival on foot, from behind (anchor: cobble, hem) |
-| P3 | … heel bones … | p3f | col | Heel pain, one body part: the right heel lifted, her hand on it, the bollard for support. |  |
-| P3 | … arches … | p3g | col | 'Leaving my arches burning': now the arch, in her hands, shoe off beside her on the bench. People sit beside the forecourt, not on it. |  |
+| P3 | … into my … | p3f | col | Heel pain, one body part: the right heel lifted, her hand on it, the bollard for support. |  |
+| P3 | … leaving … | p3g | col | 'Leaving my arches burning': now the arch, in her hands, shoe off beside her on the bench. People sit beside the forecourt, not on it. |  |
 | P3 | … like fire … | p3h | col | Burning arches: the sore red arch under her thumbs. One body part, no flames. |  |
 | P4 | (line start) That night, alone on our … | p4a | hotel | That night, alone on the hotel bed: the empty side of the bed, the ice bucket at her feet. |  |
 | P4 | … ice bucket … | p4b | hotel | The ice bucket: her sore feet going into the ice, the flattened HOKAs beside it (off, in frame). | rival on the floor (anchor: her feet, the bucket) |
@@ -44,7 +44,7 @@ Copy: StefanBrain's v2 script, unchanged. Every shot is an animated clip (Veo 3.
 | P5 | … tour group … | p5e | terr | Margaret's eyes go down to the shoes and back up. |  |
 | P5 | … She pointed … | p5f | terr | 'She pointed at my squashed sneakers': Ruth's finger, the flattened HOKAs on the tiles, both women seated. |  |
 | P5 | … squashed … | p5g | terr | The flat-foam proof: a thumb in the HOKA's heel, the dent stays. The real shoe, logo visible. | rival in a hand (anchor: Ruth's hand) |
-| P5 | … showed me … | p5h | terr | Ruth slips her own shoe off her foot to show it (the shoe leaving her foot is shown). | ours, slipped off the foot (anchor: her hand, her knee) |
+| P5 | … and showed … | p5h | terr | Ruth slips her own shoe off her foot to show it (the shoe leaving her foot is shown). | ours, slipped off the foot (anchor: her hand, her knee) |
 | P5 | … ComfortWear … | p5i | terr | 'Her ComfortWear Ortho shoes': the purple shoe on Ruth's palm between them, at true scale. | ours on a palm, profile (anchor: hand, both women) |
 | P5 | … firm … | p5j | terr | Firm anatomical arch support: her thumbs cannot flatten the arch of our sole. The real shoe, no cutaway. | ours in two hands, arch (anchor: hands) |
 | P5 | … resists … | p5k | terr | 'Resists flattening': the two shoes on one surface; ours holds under her palm, the HOKA squashes. | two shoes on one surface (anchor: hand, cup, table) |
@@ -54,8 +54,8 @@ Copy: StefanBrain's v2 script, unchanged. Every shot is an animated clip (Veo 3.
 | P5 | … without rubbing … | p5o | terr | Ruth comfortable and sure in her shoes; Margaret, the one in pain, starts to hope. |  |
 | P6 | (line start) The second we landed home, … | p6a | liv | 'The second we landed home': through the front door with the luggage, phone already coming out. |  |
 | P6 | … ordered … | p6b | liv | 'I ordered a pair': her thumb on the button, the navy pair on the screen, the suitcase still by the door. | ours on a phone screen (anchor: her hand) |
-| P6 | … doctor … | p6c | clinic | Doctor-recommended: a doctor with our shoe in her hands, approving. A doctor character, no name. | ours in hands (anchor: the doctor's hands) |
-| P6 | … podiatrist … | p6d | clinic | Podiatrist-recommended: the podiatrist matching the shoe's arch to the foot model. | ours in a hand (anchor: his hand, the foot model) |
+| P6 | … Seeing … | p6c | clinic | Doctor-recommended: a doctor with our shoe in her hands, approving. A doctor character, no name. | ours in hands (anchor: the doctor's hands) |
+| P6 | … podiatrist-recommended, … | p6d | clinic | Podiatrist-recommended: the podiatrist matching the shoe's arch to the foot model. | ours in a hand (anchor: his hand, the foot model) |
 | P6 | … trusted … | p6e | park | 'Trusted by over 500,000 customers': many women, all in the shoe, walking. Feet on the ground. | ours on many feet (anchor: the path, full bodies) |
 | P6 | … customers … | p6f | park | Customers: their feet, in five colours of the shoe, walking past. | ours on feet, five colours (anchor: path, ankles) |
 | P6 | … thirty-day … | p6g | liv | The pair arrives; the guarantee badge is drawn beside the box by the edit ('thirty-day money-back guarantee'). | ours in the box (anchor: her hands, the table) |
