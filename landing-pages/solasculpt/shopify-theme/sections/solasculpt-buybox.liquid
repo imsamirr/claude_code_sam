@@ -155,10 +155,6 @@
   <button type="button" class="cta" data-sticky-buy tabindex="-1">{{ section.settings.sticky_label }}</button>
 </div>
 {%- endif -%}
-  <div><b>{{ p.title }}</b><span>{{ section.settings.sticky_sub | default: current.price | money }}</span></div>
-  <a class="cta" href="#sola-cta" tabindex="-1">{{ section.settings.sticky_label }}</a>
-</div>
-{%- endif -%}
 
 <script type="application/ld+json">
 {
@@ -224,8 +220,8 @@
     { "type": "text", "id": "gifts_heading", "label": "What's included heading" },
     { "type": "header", "content": "Sticky offer bar" },
     { "type": "checkbox", "id": "sticky_show", "label": "Show sticky bar", "default": true },
-    { "type": "text", "id": "sticky_sub", "label": "Text under the name" },
-    { "type": "text", "id": "sticky_label", "label": "Button (scrolls to the offer)" }
+    { "type": "text", "id": "sticky_sub", "label": "Offer line" },
+    { "type": "text", "id": "sticky_label", "label": "Button (adds the selected bundle)" }
   ],
   "blocks": [
     { "type": "chip", "name": "Trust chip", "settings": [ { "type": "image_picker", "id": "icon", "label": "Icon" }, { "type": "text", "id": "text", "label": "Text" } ] },
