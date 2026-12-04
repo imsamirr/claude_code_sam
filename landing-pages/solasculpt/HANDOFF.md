@@ -107,3 +107,24 @@ Built 2026-12-02 with the `shopify-product-page` skill, starting from the Retra-
   - Replaces "Why It Works" in the template. Both old sections still exist and can be re-added in the theme editor.
 - **Copy:** StefanBrain (same chat).
 - **Not copied from Redusculpt:** the "95% / consumer study of 34 women" and "4.8★ from 1,000+ customers" stats are theirs. The stat rows hold real facts until we have our own.
+
+## 2026-12-04 (round 5): Solawave look, sticky bar, new gallery images
+
+- **Solawave styling** (block "Solawave restyle" at the end of `solasculpt.css`):
+  - white page, rose-tint (#FAF3F4) panels instead of the dark plum ones;
+  - deep plum ink #290217, wine #7C1C2F pill CTAs, red #D72C0D offer pills;
+  - Inter Tight (a free stand-in for Solawave's Lausanne), regular-weight headings;
+  - black announcement bar.
+- **Sticky bar** (Solawave style):
+  - A full-width rose-tint bar with the product name, offer line, price and button.
+  - The button adds the selected bundle to the cart directly; tested on desktop and iPhone.
+- **Gallery** (14 items):
+  - `g-hero` (Sculpiflex-layout kit image), 5 before/afters;
+  - `g-spa` (4 cross-sections), `g-results`, `g-zones`;
+  - then 4 videos.
+  - Sources: `gallery-src/g2.html`, renders `images/solasculpt-xs-*`, `zone-*`, `hero-kit`, `hand-device`, `why-kit`.
+- **"Why It Really Works":** the `why` section (solasculpt-science), with the `why-callouts.jpg` image and StefanBrain's accordion titles.
+- **4-in-1 panel headline:** now "Four Clinical-Grade Technologies in One Device", at the owner's request.
+  - StefanBrain rates "clinical-grade" high risk (FTC, and Meta/Google ad review).
+  - Its alternative is "Four Advanced Technologies in One". Change it in Theme editor → 4-in-1 panel.
+- **Results image:** it uses facts (30 DAY / 15 MIN), not Redusculpt's study percentages.
