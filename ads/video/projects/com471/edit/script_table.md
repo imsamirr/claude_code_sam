@@ -21,7 +21,7 @@ Copy: StefanBrain's v2 script, unchanged. Every shot is an animated clip (Veo 3.
 | P2 | (line start) Every travel blog insisted on … | p2a | bed | 'Every travel blog insisted': she reads the blog and believes it. |  |
 | P2 | … thick cloud … | p2b | bed | 'Thick cloud sneakers': the shoes the blog shows. |  |
 | P2 | … so I packed … | p2c | bed | Packing them: the HOKA pair goes into the suitcase. No bag on her body (the v2 glitch). | rival in hands (anchor: her hands, the suitcase) |
-| P2 | … pairs of … | p2d | bed | 'Hokas': the real HOKA Bondi with its logo, close, in her hands (user note 3). | rival in hands, profile (anchor: hands) |
+| P2 | … pairs of … | p2d | bed | 'Hokas': the real HOKA Bondi with its logo, held up in her two hands (user note 3). | rival in hands, profile (anchor: hands, her face) |
 | P2 | … On Clouds … | p2e | bed | 'On Clouds': the real On design with its pod sole and logo, into the suitcase beside the HOKAs. | rival in hands, from above (anchor: hands, suitcase) |
 | P2 | … convinced … | p2f | bed | 'Convinced they'd protect me': she shuts the case, sure of herself. |  |
 | P3 | (line start) But ancient cobblestones showed no … | p3a | col | Ancient cobblestones under her HOKAs: uneven, hard, every step crooked. | rival on feet (anchor: cobbles, hems) |

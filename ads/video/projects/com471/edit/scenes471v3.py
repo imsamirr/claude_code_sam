@@ -148,9 +148,9 @@ add("P2", "so I packed", "p2c", "bed", [CSM, HOKA, ONC, "@K_p2a"],
     "She lowers the two pink HOKA shoes into the suitcase and sets them side by side, then reaches for the white pair on the quilt.",
     "Packing them: the HOKA pair goes into the suitcase. No bag on her body (the v2 glitch).", "rival in hands (anchor: her hands, the suitcase)")
 add("P2", "pairs of", "p2d", "bed", [HOKA, CSM, "@K_p2a"],
-    SAME + "Close shot: Margaret's two hands (lilac sleeves) hold ONE new pale-pink HOKA Bondi shoe in profile at chest height, the HOKA wordmark on its side clear and readable, the very thick white foam sole toward the camera; her thumb presses into the soft foam. The open suitcase is soft behind.",
-    "Her thumb squeezes the thick soft foam of the sole twice, it springs back; she turns the shoe a little so the HOKA wordmark faces the camera, pleased.",
-    "'Hokas': the real HOKA Bondi with its logo, close, in her hands (user note 3).", "rival in hands, profile (anchor: hands)")
+    SAME + "Medium close shot from the side: Margaret stands at the bedside in profile, facing right, and holds ONE new pale-pink HOKA Bondi shoe up in front of her chest with her two hands, its side toward the camera so the HOKA wordmark is clear and readable, the very thick white foam sole at the bottom; she looks at it, pleased. The open suitcase is on the bed behind the shoe. She has two arms and two hands.",
+    "She squeezes the thick soft foam of the sole with her thumbs twice, it springs back; she tilts the shoe a little so the HOKA wordmark faces the camera, and smiles.",
+    "'Hokas': the real HOKA Bondi with its logo, held up in her two hands (user note 3).", "rival in hands, profile (anchor: hands, her face)")
 add("P2", "On Clouds", "p2e", "bed", [ONC, HOKA, CSM, "@K_p2a"],
     SAME + "Close shot looking down into the open suitcase on the bed: the pink HOKA pair already lies inside on folded clothes; Margaret's hands (lilac sleeves) lower the pair of white On Cloud shoes in beside them, the hollow cloud-pod soles and the small 'On' logo clear.",
     "Her hands set the white On Cloud pair down in the suitcase beside the pink HOKA pair and tuck a rolled scarf next to them.",
