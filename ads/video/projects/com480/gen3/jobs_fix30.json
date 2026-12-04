@@ -1,0 +1,13 @@
+[
+ {
+  "id": "K_30b",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "aspect": "9:16",
+  "res": "1K",
+  "refs": [
+   "gen3/rej/K_30b_pre.png"
+  ],
+  "prompt": "Edit this exact top-view picture, keeping the camera, floor, hands, legging and the light-blue shoe: make the shoe visibly too NARROW for the wide foot inside it. On the inner side at the big-toe joint a large round BUNION bump pushes the mesh outward so the shoe's outline bulges there; on the outer side the little toe bulges the mesh outward too; five toe shapes press up under the mesh at the front like knuckles. The shoe looks tight and strained. Same Pixar-style 3D look. No text."
+ }
+]

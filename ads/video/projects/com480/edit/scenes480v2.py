@@ -71,16 +71,16 @@ def add(line, anchor, sid, set_, refs, kf, motion, see, lock=True): S.append((li
 add("L01", None, "01a", "park", [CSL, CSF, HOKA], "Wide shot from the lawn. " + LB + " sits heavily in the green folding camp chair on the grass under the oak, clearly seated, her face sad, one hand on her right knee. On her left stands " + D + ", holding her mother's other hand with both hands and leaning back toward the path, pleading. Behind them at the picnic table stands " + HB + ", watching quietly, one hand on the folded second chair. On the gravel path at the back, the five relatives walk away to the left.",
     "The girl tugs her seated mother's hand and nods toward the path, pleading; the mother stays seated, slowly shakes her head with a sad forced smile and rubs her right knee; behind them the father watches with concern; on the path the relatives keep walking away.",
     "Frame 1 is the conflict: the daughter tugging the hand of her SEATED mother (chair on the grass beside the path), father behind at the picnic table, family walking away. Hokas on her feet.")
-add("L01", "Mama", "01b", "park", [CSF, CSL, "@K_01a"], SAME + "The camera is now over the seated mother's shoulder. Close on " + D + " standing in front of the chair, eyebrows raised, pleading down at her mother, holding her mother's hand. In the near foreground at the right edge: the back of the seated mother's head with the mustard headband and her large dusty-blue shoulder, clearly lower than the girl because she is sitting. The path and the walking relatives are behind the girl.",
+add("L01", "Mama", "01b", "park", [CSF, CSL, "@K_01a"], SAME + "The camera is now over the seated mother's shoulder. Close on " + D + " STANDING upright on her feet (not kneeling, not crouching) in front of the chair, eyebrows raised, pleading down at her mother, holding her mother's hand. In the near foreground at the right edge: the back of the seated mother's head with the mustard headband and her large dusty-blue shoulder, clearly lower than the girl because she is sitting. The path and the walking relatives are behind the girl.",
     "The girl pleads with big eyes, gives the hand a little tug and tilts her head toward the path behind her; the seated mother's head shakes slightly.",
     "The daughter asking; the mother's head and shoulder low in the foreground prove she is sitting.")
 add("L01", "sittin", "01c", "park", [CSL, HOKA, "@K_01a"], SAME + "The camera is now in front of the mother. Medium full shot of " + LB + " seated in the green folding camp chair on the grass, her whole very large body and the chair visible, shoulders slumped, eyes down, one hand rubbing her right shin just above her HOKA shoe; her daughter's arm in yellow still holds her other hand from the left edge.",
     "She sits heavily in the chair, looks down at her feet, sighs, and rubs her sore right shin and ankle above the shoe; her shoulders sink; she glances up to the left with sad eyes and looks down again.",
     "Her in that chair, acting sad, hand going to the sore foot. The whole chair and her whole body are in frame.")
-add("L02", None, "02a", "park", [CSF, CSL, "@K_01a"], SAME + "Seen from just behind the seated mother (the back of her head, headband and broad shoulders low in the right foreground, the chair's backrest visible). " + D + " stands on the left, turned half toward the path, one arm stretched out pointing at the five relatives who walk away along the gravel path at the back, looking back at her mother.",
+add("L02", None, "02a", "park", [CSF, CSL, "@K_01a"], SAME + "Seen from just behind the mother, who is SITTING in the green folding camp chair (she is NOT standing): in the right foreground we see the green fabric backrest of the chair with the back of her head, headband and broad shoulders above it, her head no higher than the standing girl's chest. " + D + " stands on the left, turned half toward the path, one arm stretched out pointing at the five relatives who walk away along the gravel path at the back, looking back at her mother.",
     "The girl points at the relatives walking along the path and beckons with her whole arm, bouncing on her toes; on the path the relatives stroll away, one small boy skipping.",
     "The family walking round the park, the daughter pointing at them, the mother seated in the foreground.")
-add("L02", "I want", "02b", "park", [CSF, "@K_01a"], SAME + "Close-up of " + D + " in front of the chair, both hands pressed together under her chin, begging with a hopeful little smile; the path and relatives soft behind her; her mother's dusty-blue shoulder low at the right edge.",
+add("L02", "I want", "02b", "park", [CSF, "@K_01a"], SAME + "Close-up of " + D + " standing in front of the chair, bending forward a little toward her seated mother, both hands pressed together under her chin, begging with a hopeful little smile; the path and relatives soft behind her; in the bottom right corner, low in the frame, the top of the seated mother's headband and coily hair.",
     "She presses her hands together and begs with a hopeful smile; when no answer comes her smile fades into a small disappointed pout and her hands drop.",
     "The daughter's 'I want you there', then her disappointment.")
 add("L03", None, "03a", "park", [CSL, HOKA, CSF, "@K_01a"], SAME + "Medium shot from the front-left: " + LB + " seated in the folding chair on the grass, one hand raised in a bright little wave toward the left, a brave forced smile, sad eyes. In the left foreground, walking away from the chair toward the path with her back to the camera, " + D + " looks back over her shoulder.",
@@ -104,7 +104,7 @@ add("L05", "I leaned", "05b", "park", [CSL, CSF, "@K_04b"], SAME + "Medium two-s
 add("L06", None, "06a", "park", [CSL, CSF, "@K_04b"], SAME + "Seen from behind the two folding chairs: the backs of the seated couple, her head on his shoulder, his arm now around her broad shoulders; beyond them the lawn, the gravel path and the far relatives walking.",
     "He holds her and sits perfectly patient; her shoulders shake once with a quiet sob and settle; leaves move in the oak above.",
     "He lets her have her minute: from behind, the two of them and the path they are not on.")
-add("L06", "while I", "06b", "park", [CSL, CSF, "@K_04b"], SAME + "Close-up of Louise's round face resting on her husband's teal shoulder (his bearded chin and glasses at the top right), eyes closed, a tear on her cheek, mustard headband, dusty-blue T-shirt.",
+add("L06", "while I", "06b", "park", [CSL, CSF, "@K_04b"], SAME + "ONE single close-up picture filling the whole frame: Louise's round face resting on her husband's teal shoulder (his bearded chin and glasses at the top right), eyes closed, a tear on her cheek, mustard headband, the neckline of her dusty-blue T-shirt at the bottom; soft green park blur behind. No chairs or legs visible.",
     "A tear rolls down her cheek, her chin trembles and she breathes out slowly; his hand comes up and gently wipes her cheek.",
     "Her crying, close.", lock=False)
 add("L07", None, "07a", "park", [CSF, CSL, "@K_04b"], "Same park, light and outfits as the reference picture. Seen from behind the two seated parents (their heads and shoulders low in the foreground, hers with the mustard headband on the left, his bald head on the right): out on the gravel path, at a distance, " + D + " has stopped and turned back toward them, hands cupped at her mouth, calling; the relatives wait a little further along the path.",
@@ -220,7 +220,7 @@ add("L23", "Hokas", "23b", "kit", [HOKA, CSF, OURS, "@K_23a"], SAME + "Low shot 
 add("L24", None, "24a", "kit", [CSF, HOKA, CSL, "@K_23a"], SAME + "Medium shot by the back door: the cousin stands holding up ONE HOKA shoe in her right hand at chest height, one eyebrow raised, looking toward Louise, who stands on the right by the table with one hand on a chair back.",
     "The cousin holds the shoe up, turns it over to look at its crushed heel, raises an eyebrow and tilts her head at Louise, asking.",
     "'How far'd you get?': the cousin asking, the Hoka in her hand.")
-add("L24", "heels", "24b", "kit", [CSL, "@K_23a"], SAME + "Medium full shot of " + LS + " standing by the table with one hand gripping a chair back, her right foot lifted out of its slipper so the bare heel hovers off the floor, wincing a little, looking down at it.",
+add("L24", "heels", "24b", "kit", [CSL, "@K_23a"], SAME + "Only Louise is in this shot (the cousin is out of frame). Medium full shot of " + LS + " standing by the table with one hand gripping a chair back, her right foot lifted out of its slipper so the bare heel hovers off the floor, wincing a little, looking down at it.",
     "Holding the chair back, she eases her right heel out of the slipper, rolls the ankle with a wince and sets the foot down again gently.",
     "Her heels got sore: at home, out of shoes, she nurses the right heel.")
 add("L25", None, "25a", "kit", [CSL, "@K_23a"], SAME + "Close-up of Louise by the table, sheepish, holding up two fingers, eyes sliding away to the side.",
@@ -239,7 +239,7 @@ add("L26", "Lemme", "26b", "kit", [CSF, CSL, OURS, PUR, "@K_26a"], "Same kitchen
 # =====================================================================================================================
 # VERSE 4: the swap at the kitchen table
 # =====================================================================================================================
-add("L27", None, "27a", "kit", [HOKA, CSF, CSL, "@K_26a"], SAME + "Over the table edge, both seated women in frame from the chest down to the table top, their faces at the top of the frame looking down: the cousin holds the HOKA Bondi shoe in her left hand above the table with its opening facing up and presses her right thumb down into the insole at the heel. The shoe is a normal shoe size in her hands; the HOKA logo is readable.",
+add("L27", None, "27a", "kit", [HOKA, CSF, CSL, "@K_26a"], SAME + "Medium close two-shot at the table, both women SEATED on their chairs (cousin left, Louise right), nobody else and no other hands in the picture: the cousin holds the HOKA Bondi shoe in her left hand above the table with its opening facing up and presses her right thumb down into the insole at the heel. The shoe is a normal shoe size in her hands; the HOKA logo is readable.",
     "The cousin pushes her thumb down into the heel of the insole: the soft foam gives way and her thumb sinks in deep; she holds it there.",
     "She presses her thumb into my shoe: a real shoe, real foam, sinking under a thumb.")
 add("L27", "See how", "27b", "kit", [HOKA, CSF, CSL, "@K_26a"], SAME + "Close two-shot: the cousin tilts the HOKA shoe toward Louise so both look into it; a deep thumb-shaped dent stays pressed into the heel of the insole; Louise leans in, frowning at it.",
@@ -252,7 +252,7 @@ add("L28", "by the time", "28b", "kit", [CSL, "@K_26a"], SAME + "Medium close-up
     "She listens, looks down at her feet, lets out a breath and slowly nods, remembering.",
     "'By the time you're home': Louise's answer starting on her face.")
 add("L29", None, "29a", "kit", [CSL, CSF, "@K_26a"], SAME + "Two-shot conversation at the table from slightly behind the cousin's shoulder: Louise, seated on the right, explains with both hands, palms up, a small bounce in them, an honest tired face; the cousin listens, nodding. The table, tote bag and HOKA shoe are beside them.",
-    "Louise explains with her hands: a light, soft, bouncing gesture and a small smile; the cousin nods along.",
+    "The woman on the right moves her open hands in a light, soft, bouncing gesture with a small smile; the woman on the left nods; both blink and breathe, silent.",
     "A conversation at the table: 'soft when I start'.")
 add("L29", "sore", "29b", "kit", [CSL, "@K_26a"], SAME + "Medium shot of Louise on her chair: she has lifted her right foot out of its slipper onto her left knee and rubs the bare heel with both thumbs, wincing.",
     "She rubs her bare right heel with both thumbs, winces and sucks in a breath through her teeth.",
@@ -260,7 +260,7 @@ add("L29", "sore", "29b", "kit", [CSL, "@K_26a"], SAME + "Medium shot of Louise 
 add("L30", None, "30a", "kit", [CSL, HOKA, "@K_26a"], SAME + "Medium shot: Louise leans forward on her chair and, with the HOKA shoe taken from the table in her hands, points with one finger at the front of the shoe, the tapered toe box, looking at her cousin.",
     "She takes the shoe from the table, turns its toe toward her cousin and taps the narrow front of it with her finger, shaking her head.",
     "'By noon my toes': she points at the narrow toe box of the Hoka.")
-add("L30", "toes", "30b", "kit", [HOKA, CSL, "@K_26a"], SAME + "TOP VIEW looking straight down at the kitchen floor beside her chair: Louise's bare right foot, wide, with a clear bunion at the big-toe joint and slightly swollen toes, stands half inside the HOKA Bondi shoe; the shoe's toe box is visibly NARROWER than her foot, so the bunion and the little toe push the mesh out at both sides. Her hands hold the shoe steady. The floor tiles around.",
+add("L30", "toes", "30b", "kit", [HOKA, CSL, "@K_26a"], SAME + "TOP VIEW looking straight down at the kitchen floor beside her chair: ONE light-blue HOKA Bondi shoe with Louise's right foot INSIDE it (her charcoal-grey legging and bare ankle come out of the shoe's opening). The toe box is too NARROW for her wide foot: at the big-toe joint a round bunion bump pushes the mesh outward on the inner side, the little toe bulges it on the outer side, and toe shapes press up under the mesh. Her two hands hold the shoe's heel. Only this one shoe and foot, the floor tiles around.",
     "She pushes her foot further into the shoe: the toes press up against the top and the bunion bulges the mesh outward at the side; she wiggles her toes and they have no room.",
     "Top view: the narrow toe box, toes pressing up, the bunion pushing out at the side.")
 add("L31", None, "31a", "kit", [CSF, OURS, CSL, "@K_26a"], SAME + "Medium full shot: the cousin stands up from her chair on the left, one hand on her curvy hip, the other sweeping down her own full figure, proud and playful; Louise, seated on the right, looks up at her. The table with the tote bag is beside them.",
@@ -386,7 +386,7 @@ add("L50", None, "50a", "dinner", [CSL, CSF, OURS, "@K_48a"], SAME + "Two-shot a
     "Louise shakes her head at the chair with a smile and puts the big dish of macaroni and cheese into her daughter's hands instead; the girl takes it, surprised.",
     "'Grab the mac and cheese': she does not need the chair; the dish goes to the daughter.")
 add("L50", "There’s", "50b", "dinner", [CSL, CSF, OURS, "@K_47a"], "Same dining room, light and outfits as the reference picture. Wide shot: Louise carries the spare wooden chair to the long dining table and sets it down at an empty corner as an extra place; seated relatives shuffle their chairs to make room; her daughter sets the dish of macaroni and cheese on the table.",
-    "Louise sets the chair down at the table as one more place and waves a relative into it; the relatives shuffle along; the girl puts the macaroni and cheese on the table.",
+    "The woman in the apron sets the wooden chair down at the table and gestures to it with an open hand; the seated people shift their chairs a little; a dish is set on the table.",
     "'Room for one more': her old chair becomes a guest's seat.")
 add("L51", None, "51a", "stroll", [CSL, CSF, OURS], "Golden hour. Medium two-shot from the front on the gravel path: " + HB + " on the right holds out his open hand; " + LA + " on the left is putting her hand into it, smiling up at him. Both full bodies and her navy-blue shoes are visible.",
     "He holds out his hand, she lays hers in it, and they set off walking toward the camera side by side.",
@@ -417,7 +417,7 @@ add("L54", "like this", "54b", "stroll", [CSL, "@K_53a"], SAME + "Close-up of Lo
 # VERSE 7 + FINAL CHORUS: the reunion
 # =====================================================================================================================
 add("L55", None, "55a", "cook", [CSL, CSF, OURS, "@K_01a"], "The SAME park, the same oak, the same green folding camp chair standing on the GRASS in the oak's shade (not on the gravel) and the same gravel path as in the reference park picture, now at golden hour with a party. Wide establishing shot from the lawn: the cookout in full swing on the left (grill smoking, picnic tables, lanterns and bunting from the oak, relatives dancing by the speaker), and on the right, on the grass in the oak's shade beside the gravel path, " + LA + " sitting in the green folding camp chair, small in the frame, watching the party.",
-    "Blue smoke drifts across the golden light, lanterns sway, relatives dance and children run across the lawn; in the shade on the right she sits in the folding chair, tapping her foot.",
+    "Smoke drifts across the golden light and the lanterns sway; the people on the lawn dance gently; the woman in the folding chair taps her foot.",
     "Week six, same park: the cookout, and her in the same chair in the same shade.")
 add("L55", "smoke", "55b", "cook", [CSF, "@K_55a"], SAME + "Medium shot at the barrel grill: the uncle in a white shirt and an apron turns racks of glazed ribs and corn with long tongs, sweet blue smoke curling up through shafts of sunlight; lanterns and dancing relatives behind.",
     "The uncle turns the ribs with his tongs; they sizzle and sweet smoke billows up through the sunlight; he fans it and grins.",
@@ -434,7 +434,7 @@ add("L58", None, "58a", "cook", [CSF, CSL, OURS, "@K_56a"], SAME + "Two-shot at 
 add("L58", "They’re", "58b", "cook", [CSF, "@K_55a"], SAME + "Medium shot at a picnic table with a big party speaker: the cousin in the emerald-green jumpsuit and purple shoes presses a button on the phone plugged into the speaker and throws her other hand in the air; relatives around her cheer and start to dance; lanterns above.",
     "The cousin taps the phone, the speaker starts to thump, and she throws both hands up; the relatives around her cheer and begin to dance.",
     "'They're putting our song on': someone puts the song on, people react.")
-add("L59", None, "59a", "park", [CSL, HOKA, "@K_01a"], "A MEMORY in soft faded grey tones, the same park and the same day as the reference picture: " + LB + " sits in the green folding camp chair on the grass under the oak and waves with a brave forced smile toward the left, sad eyes, shoulders low.",
+add("L59", None, "59a", "park", [CSL, HOKA, "@K_01a"], "A MEMORY in soft faded grey tones, the same park and the same day as the reference picture: " + LB + " sits ALONE (nobody near her) in the green folding camp chair on the grass under the oak and waves with a brave forced smile toward the left, sad eyes, shoulders low.",
     "She waves with a brave forced smile, then lets her hand sink and looks down at her lap.",
     "'I used to say go on, baby': the old her, in the same chair (memory look).")
 add("L59", "I’ll sit", "59b", "park", [CSL, HOKA, CSF, "@K_01a"], "A MEMORY in soft faded grey tones, the same park and day as the reference picture. Wide shot from behind the folding chair: the seated mother, alone under the oak, watches the daughter in the distance walk away along the gravel path with the relatives.",
@@ -494,17 +494,17 @@ add("L68", None, "68a", "cook", [CSL, OURS, NAVY, "@K_60b"], SAME + "Medium full
 add("L68", "ComfortWears", "68b", "cook", [OURS, NAVY, CSL, "@K_60b"], SAME + "Low medium shot at grass level from the front-side: Louise's navy-blue Ortho Stretch shoes dancing on the grass, the bright-blue dot panels and white wavy soles clear, indigo leggings above, lantern light and dancing feet soft behind.",
     "The navy-blue shoes dance a happy step-touch on the grass, turning to show their sides.",
     "My ComfortWears: the shoes, dancing, close.", lock=False)
-add("L69", None, "69a", "cook", [OURS, NAVY, CSL, "@K_60b"], SAME + "From above and in front, close: Louise's two navy-blue Ortho Stretch shoes on the grass, the wide rounded toe boxes toward the camera, her toes lifting inside the stretchy knit.",
+add("L69", None, "69a", "cook", [OURS, NAVY, CSL, "@K_60b"], SAME + "From above and in front, close: Louise's two feet WEARING the navy-blue Ortho Stretch shoes on the grass (her indigo leggings and ankles come down into the shoes from the top of the frame), the wide rounded toe boxes toward the camera, her toes lifting inside the stretchy knit. No other shoes anywhere.",
     "Inside the wide toe boxes her toes lift and spread and the knit moves with them; she rocks back onto her heels and forward again.",
     "Room for your toes: the toe box.")
 add("L69", "support", "69b", "cook", [OURS, NAVY, CSL, "@K_60b"], SAME + "Low side view at grass level: Louise's navy-blue shoes in profile, standing then stepping, the curved arch of the white sole clear against the grass, indigo leggings above.",
     "She rises onto her toes and comes down, then takes two steps: the arch of the sole holds its curve under her foot each time.",
     "Support for your feet: the arch, side view, under load.")
-add("L70", None, "70a", "cook", [OURS, NAVY, CSL, "@K_60b"], SAME + "Low view from behind her at grass level: the heels of Louise's navy-blue Ortho Stretch shoes with their pull loops and thick white heels, stepping in rhythm on the grass, the dancing crowd and lanterns ahead of her.",
+add("L70", None, "70a", "cook", [OURS, NAVY, CSL, "@K_60b"], SAME + "Low view from behind her at grass level: Louise's lower legs in indigo leggings, from the calves down, continuing out of the top of the frame, and the heels of her navy-blue Ortho Stretch shoes with their pull loops and thick white heels, stepping in rhythm on the grass; the dancing crowd and lanterns ahead of her.",
     "Her heels land in rhythm, left, right, left: each time the thick white heel of the sole cushions the landing and springs back.",
     "Cushion at your heels, when you step to the beat: the heels landing on the beat.")
 add("L70", "when you step", "70b", "cook", [CSL, CSF, OURS, "@K_55a"], SAME + "Wide shot of the whole dance under the glowing lanterns: Louise in the middle dancing with her daughter and husband, relatives all around, the cousin in emerald green dancing nearby.",
-    "Everyone dances on the beat together, Louise in the middle with her arms up.",
+    "The people on the lawn dance together in rhythm, the woman in the coral top in the middle with her arms up; lanterns sway.",
     "Step to the beat: everybody, her in the middle.", lock=False)
 add("L71", None, "71a", "cook", [CSL, CSF, OURS, "@K_55a"], SAME + "Medium wide shot: Louise and her daughter dance toward the camera side by side, laughing, relatives behind, lanterns glowing; the upper third of the frame is tree canopy and lanterns.",
     "Mother and daughter dance toward the camera side by side, laughing, in step with each other.",
@@ -516,13 +516,35 @@ add("L72", None, "72a", "cook", [OURS, NAVY, PUR, "../../../brands/comfortwear/r
     "The hand moves along the row of shoes, hesitates, and picks up the navy-blue one; the string lights twinkle.",
     "'Pick your pair': a row of colours, a hand choosing.", lock=False)
 
+AFTER_SETS = ("walk", "yard", "dinner", "stroll", "cook")
+def auto_refs(set_, refs, k):
+    """one outfit per reference: the model mixed outfits and shoe colours when it was shown sheets with two outfits or three people."""
+    out = []; t = k.lower()
+    if "louise" in t or "mother" in t:
+        out.append("gen3/ref_lou_after.png" if ("outfit two" in t or "coral" in t or (set_ in AFTER_SETS and "dusty-blue" not in t)) else "gen3/ref_lou_before.png")
+    if "daughter" in t or "girl" in t: out.append("gen3/ref_daughter.png")
+    if "husband" in t or "father" in t: out.append("gen3/ref_husband.png")
+    if "cousin" in t: out.append("gen3/ref_cousin.png")
+    if "hoka" in t: out.append(HOKA)
+    if "navy" in t: out.append("gen3/ref_navy.png")
+    if "purple" in t: out.append("gen3/ref_purple.png")
+    out += [r for r in refs if r not in (CSL, CSF, OURS, HOKA, NAVY, PUR)]
+    return out[:8]
+def wardrobe(line, sid, set_):
+    n = int(line[1:])
+    if set_ == "park": return " WARDROBE AND PLACE CHECK: Louise wears the dusty-blue T-shirt, charcoal-grey leggings and LIGHT-BLUE HOKA shoes (never navy shoes). The folding chairs stand on the GRASS; the gravel path is behind them in the background, never under the chairs."
+    if set_ == "kit":
+        lou = "grey house slippers (no sneakers on her feet)" if (n < 33) else "the NAVY-BLUE Ortho Stretch shoes"
+        return " WARDROBE CHECK: the cousin wears her EMERALD-GREEN jumpsuit and PURPLE Ortho Stretch shoes (never white shoes, never slippers, never a coral or purple outfit). Louise wears her dusty-blue T-shirt, charcoal-grey leggings and " + lou + " (never a coral top here)."
+    if set_ == "cook": return " WARDROBE CHECK: Louise wears the coral-orange wrap top, indigo leggings and navy-blue Ortho Stretch shoes; the cousin wears emerald green and purple shoes. No loose shoes lie on the grass."
+    return ""
 SID = [s[2] for s in S]; assert len(SID) == len(set(SID)), "duplicate ids"
 MASTERS = "01a 09a 11a 12b 15a 19a 21a 22a 23a 39b 42a 43a 44a 45b 47a 48a 51a 52b 53a 55a 71b 72a".split()   # Nano Banana Pro 2K; coverage shots take their master as a reference
 if __name__ == "__main__":
     G = P / "gen3"; G.mkdir(exist_ok=True); kf, vid = [], []
     for line, anchor, sid, set_, refs, k, m, see in S:
         master = sid in MASTERS
-        kf.append({"id": "K_" + sid, "kind": "image", "model": "nano-banana-pro" if master else "nano-banana-2", "res": "2K" if master else "1K", "prompt": K(set_, k), "refs": refs})
+        kf.append({"id": "K_" + sid, "kind": "image", "model": "nano-banana-pro", "res": "2K" if master else "1K", "prompt": K(set_, k) + wardrobe(line, sid, set_), "refs": auto_refs(set_, refs, k)})
         vid.append({"id": "V_" + sid, "kind": "video", "model": "veo3_lite", "duration": 8, "resolution": "720p", "first": "@K_" + sid, "prompt": m + MT})
     json.dump(kf, open(G / "jobs_kf.json", "w"), indent=1); json.dump(vid, open(G / "jobs_vid.json", "w"), indent=1)
     L = {r["id"]: r["text"] for r in json.load(open(P / "edit" / "lyrics.json"))["body"]}
