@@ -1,4 +1,4 @@
-# COM469 "I lived in France for 2 years" (v2)
+# COM469 "I lived in France for 2 years" (v3)
 
 Pixar-style 3D story ad, built like its reference (Atria m1166990789313159, reference/REF_breakdown.md). 100 % generated footage, no live action.
 - Copy: StefanBrain (edit/sb_script_v2.md, edit/vo_script.json). Persona: The Mature Traveler / Walking Vacationer.
@@ -22,3 +22,6 @@ Also used: 6 Atria credits for the music bed, plus Atria call fees (3 credits).
 ## v2 (review round 1, 2026-12-02)
 Captions in the reference's style (edit/capref.py), continuous takes for same-angle pairs and caption-safe framing (edit/edl469.py), regenerated clips h1c3, p2a2, p4m3, p4i2, p4c2 (played backwards), p4f2, still p2b3. Music bed un-filtered and set 18 dB under the voice.
 Kie credits for v2: about 280 (10 clips and 5 keyframes, including two takes that were not used). Total for the ad: about 2,240.
+
+## v3 (review round 2, 2026-12-04)
+14 notes: edit/remarks_v3.md; checks: edit/checks.md. Kie credits for v3: about 510 (16 clips, 9 keyframes, including 3 re-rolls). Total for the ad: about 2,750.

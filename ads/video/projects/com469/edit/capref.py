@@ -1,7 +1,8 @@
 """Captions in the style of the task's reference (Hike Footwear, Atria m1166990789313159), measured on its frames:
 - one caption per clause, 1-2 short lines, sentence case; it appears on the cut and never runs across a cut;
 - small: TikTok Sans semibold, about 38 px at 720 wide (57 px at 1080), line pitch 72 px, centred at about 56 % of the height;
-- white with a soft dark shadow and no box; during the hook, black text on white rounded boxes (one per line) at about 52 %.
+- white with a soft dark shadow and no box. The reference boxes its hook caption; the user asked for ONE style across the whole video (2026-12-03), so ours never has a box.
+- 4:5 safe area (user, 2026-12-03): captions stay between y = 285 and y = 1635; a shot may set its own height ("cy") so the text is never on a face or on the thing the line names.
 The house caption (text376: bold 83 px in boxes, 2-4 words) covered the scene and changed inside and across shots (user note, 2026-12-02)."""
 import re
 from functools import lru_cache
@@ -76,5 +77,5 @@ def plan(shots, words, hook, wi):
         t0 = s["t0"]; t1 = t0 + s["n"] / 30.0; parts = split_shot(ws[i0:i1])
         for j, c in enumerate(parts):
             a = t0 if j == 0 else c[0]["s"] - 0.04; b = parts[j + 1][0]["s"] - 0.04 if j + 1 < len(parts) else min(t1, c[-1]["e"] + 1.2)
-            out.append({"s": a, "e": b, "text": clean(" ".join(x["w"] for x in c)), "boxed": s["sec"] == hook})
+            out.append({"s": a, "e": b, "text": clean(" ".join(x["w"] for x in c)), "boxed": False, "y": s.get("cy", Y_BODY)})   # one caption style from first frame to last (user, 2026-12-03); "cy" moves it off a face or the subject
     return out

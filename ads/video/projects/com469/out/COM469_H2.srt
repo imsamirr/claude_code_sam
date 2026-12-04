@@ -219,11 +219,11 @@ and narrow toe boxes
 it feels heavenly at first
 
 56
-00:01:59,367 --> 00:02:01,372
+00:01:59,367 --> 00:02:01,300
 but after two hours of walking
 
 57
-00:02:01,372 --> 00:02:03,767
+00:02:01,300 --> 00:02:03,767
 that soft foam flattens out
 
 58

@@ -17,4 +17,5 @@ Each check exists because the user found that fault in a delivered ad (`user_rev
 | 11 | Words | Two transcription passes of the final audio against the script; list brand and medical words and whether each came back right in both. | All right in both; the delivery names any word not confirmed by ear |
 | 12 | Persona | The lead beside the brief's persona line. | Obvious without the caption |
 | 13 | Reference match | The cut's measured pace, caption style and song numbers beside the reference's. | Stated, with any difference explained |
+| 15 | 4:5 safe area | One frame per shot with its caption and the 4:5 guide drawn on it (com469 `edit/safe45.py`): is the subject, the shoe, the caption or the end-card text outside y 285 to 1635? Is the caption style the same in every shot? | Nothing that matters outside the guide; one caption style |
 | 14 | Brief re-read | Read the brief and its comments again, then watch the whole cut once more start to finish. | Nothing in the brief is unanswered |

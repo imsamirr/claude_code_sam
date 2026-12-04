@@ -21,3 +21,11 @@ quotes and the rule each becomes:
 9. H3 0:04 "For the hook, can you put a scene of the Eiffel travel and the woman traveling, but struggling to walk"
    → A "trip to <place>" hook opens on that place's landmark with the persona struggling there.
 scope: all (1, 3, 4, 5, 7), cartoon ads (2, 6, 8), travel hooks (9)
+
+where each rule now lives in the cartoon-ads skill:
+- one caption style for the whole video, caption never on a face, 4:5 safe area → SKILL.md gate 7; checks.md rows 9 and 15
+- named rival = that model with its logo, the same shoe in every beat about it → already gate 4 and check 8 (COM469 v2 predated the skill)
+- floating or appearing props → already check 3
+- expression matches the line → SKILL.md gate 2
+- insole line = animation of the insole itself; toe room = toes moving, no finger → SKILL.md gate 2 (feature line)
+- landmark hook → SKILL.md gate 2

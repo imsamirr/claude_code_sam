@@ -501,6 +501,142 @@
   "prompt": "The body weight presses gently down on the foot twice; the teal arch support under the arch keeps its curved shape each time and a soft blue ripple spreads along it. The foot stays level, upright and balanced the whole time. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
  },
  {
+  "id": "V_hk1",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_hk1",
+  "prompt": "Her thumb presses into the thick white midsole and the foam gives softly and springs back, twice; she turns the shoe a little toward the camera so the word HOKA on its side stays clearly readable. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_hk2",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_hk2",
+  "prompt": "Her thumb presses the flattened heel of the midsole: the foam does not spring back, it stays flat and wrinkled. She lifts the shoe a little and the thin, floppy sole bends limply. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_hk3",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_hk3",
+  "prompt": "The foot stays planted on the stones the whole time and never lifts. The body weight presses straight down and the thick white midsole slowly sinks and compresses, like a cushion losing its air, getting steadily thinner and more wrinkled until it is completely flat and the shoe looks worn out. The shoe stays in one piece: nothing separates, splits, doubles or lifts off. One smooth continuous change. Fixed camera, side view. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "last": "@K_hk3b"
+ },
+ {
+  "id": "V_hk4",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_hk4",
+  "prompt": "Her hands pat the two shoes proudly, lift the HOKA shoe a little and set it back down next to the BROOKS shoe, then slide both a little toward the open suitcase. Both words HOKA and BROOKS stay readable. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_h3e",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_h3e",
+  "prompt": "She limps two slow, painful steps toward the camera, stops, leans on the stone balustrade and lifts one sore foot off the ground with a wince, looking down at her chunky sneakers. The tourists far behind keep strolling and stay visible. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_p3f2",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p3f",
+  "prompt": "First Sylvie points down at Anne's chunky sneakers and shakes her head gently. Then Anne looks down at her own sneakers; her face falls, her shoulders drop and she looks discouraged and a little embarrassed, lips pressed together; she does not smile at any time. Sylvie lays a kind hand on the table. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_p4m4",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p4m4",
+  "prompt": "The insole is a solid, rigid object and keeps exactly its shape the whole time: it only turns very slowly a few degrees left and back, like a product on a turntable, while a soft pulse of teal light travels along its raised arch again and again and the small arrows under the arch pulse upward. The shoe above hovers gently. Nothing bends, morphs, grows or changes shape. Nothing else enters the picture. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_p4j2",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p4j",
+  "prompt": "The five toes inside the roomy, see-through front of the shoe spread wide apart and wiggle freely up and down, again and again, with plenty of space on both sides. No hand, no finger and nothing else enters the picture at any time. The shoe stays in place. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_p8c2",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p8c",
+  "prompt": "First she walks three slow steps across the rug in the navy shoes, looking down at them, and gives a thumbs-up. Then she sits down on the sofa, relaxed, and rests her hand on the lid of the open shoe box beside her. There are exactly two shoes in the picture the whole time, the two on her feet; the shoe box holds only tissue paper; no other shoe ever appears. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_p2c2",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p2c",
+  "prompt": "She sits on the edge of the bed with her head in her hand and sighs. She picks one loose insole up from the pile on the floor, looks at it, shakes her head and lets it drop back onto the pile. The pile of shoes and boxes stays as it is. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_p4b2",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p4b",
+  "prompt": "A woman's hand comes in from the right, lifts the narrow pointed shoe a little and sets it back down exactly on the chalk foot outline, pressing it into place: the chalk toes still stick out on both sides of the narrow front. Her finger then taps the narrow toe of the shoe twice. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_p4e2",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p4e",
+  "prompt": "Inside the narrow, see-through shoe the five toes are squeezed tightly together and try to spread but cannot; they press against the sides, and the red glow at the big-toe joint pulses stronger with each push. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_p4g2",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p4g",
+  "prompt": "An older woman's hand (red-and-white striped sleeve) comes in from the right, turns the front shoe slowly so its side and its thick white sole face the camera, and sets it back down beside the other shoe on the marble table. The shoes keep their exact design. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_p7d2",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p7d",
+  "prompt": "The last sand trickles steadily through the hourglass, snow falls softly outside the window, the string lights twinkle and the little Santa hat on the piggy bank wobbles once. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_p2b4",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_p2b3",
+  "prompt": "An older woman's hand (red-and-white striped sleeve) reaches in from the right, picks the single pair of shoes up off the empty shelf by their heels and carries them out of the picture to the right; dust motes drift in the sunlight. The shelf stays completely empty. Fixed camera. Pixar-style 3D animation, keep characters, outfits and shoes exactly as in the first frame, smooth natural motion, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
   "id": "V_p5a",
   "kind": "video",
   "model": "wan/2-6-flash-image-to-video",

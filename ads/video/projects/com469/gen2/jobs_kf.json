@@ -421,6 +421,74 @@
   ]
  },
  {
+  "id": "K_hk1",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Close-up over a bed in a bright American bedroom: a woman's hands (navy cardigan sleeves) hold ONE brand-new shoe sideways to the camera, a cartoon-style version of the real HOKA Bondi running shoe: maximal-cushion shoe with a very thick, smooth, rocker-shaped white foam midsole that flares wide at the heel, light sky-blue engineered-mesh upper with white overlays, a pull tab at the heel, and the word HOKA in bold capital letters clearly readable on the side of the upper. The shoe is spotless and its thick midsole is plump and tall. Her thumb rests on the side of the midsole. The shoe fills the middle of the frame between 25% and 55% of the height; her face is out of frame.",
+  "refs": []
+ },
+ {
+  "id": "K_hk2",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. The SAME shoe as in the reference picture (a cartoon-style version of the real HOKA Bondi running shoe: maximal-cushion shoe with a very thick, smooth, rocker-shaped white foam midsole that flares wide at the heel, light sky-blue engineered-mesh upper with white overlays, a pull tab at the heel, and the word HOKA in bold capital letters clearly readable on the side of the upper), but now badly worn out, seen sideways in close-up on grey cobblestones in a French village street: the upper is dirty and creased, and its thick white midsole is crushed completely flat, thin and wrinkled like a pancake, with deep compression creases; the heel has collapsed. The word HOKA is still readable on the side. A woman's hand (navy cardigan sleeve) reaches toward the heel. The shoe sits in the middle of the frame between 30% and 58% of the height.",
+  "refs": [
+   "K_hk1.png"
+  ]
+ },
+ {
+  "id": "K_hk3",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Low side view at street level on rounded cobblestones in a French village: a woman's foot and ankle (beige ankle trousers) wearing the SAME shoe as in the reference picture (a cartoon-style version of the real HOKA Bondi running shoe: maximal-cushion shoe with a very thick, smooth, rocker-shaped white foam midsole that flares wide at the heel, light sky-blue engineered-mesh upper with white overlays, a pull tab at the heel, and the word HOKA in bold capital letters clearly readable on the side of the upper), brand-new, its thick white midsole plump and tall. The shoe stands flat on the stones, seen exactly from the side, in the middle of the frame between 30% and 58% of the height.",
+  "refs": [
+   "K_hk1.png"
+  ]
+ },
+ {
+  "id": "K_hk3b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Same camera, same French street, same foot and beige trouser leg as the reference picture, same sky-blue upper with the word HOKA on its side. But the sole is completely different now: the thick white midsole is GONE. In its place there is only a very thin, flat, floppy white strip no thicker than a slice of bread, squashed and spread out sideways on the cobblestones like a deflated tyre, with deep cracks and wrinkles. The foot has sunk down so the heel is almost touching the stones. The shoe looks dead, dirty and worn out.",
+  "refs": [
+   "K_hk3.png"
+  ]
+ },
+ {
+  "id": "K_hk4",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Close-up on a bedspread in a bright American bedroom, the edge of an open suitcase with a striped shirt at the very top of the frame. Two running shoes are shown one above the other, each standing upright on its sole and seen exactly from the side, toes pointing right, like a product comparison. Upper shoe, between 26% and 43% of the frame height: the same shoe as in the reference picture (a cartoon-style version of the real HOKA Bondi running shoe: maximal-cushion shoe with a very thick, smooth, rocker-shaped white foam midsole that flares wide at the heel, light sky-blue engineered-mesh upper with white overlays, a pull tab at the heel, and the word HOKA in bold capital letters clearly readable on the side of the upper). Lower shoe, between 46% and 63% of the frame height: a cartoon-style version of the real BROOKS Adrenaline GTS running shoe: a classic supportive road running shoe with a dark navy and grey engineered-mesh upper, a white midsole of normal thickness with a darker grey support section under the heel, and the word BROOKS in white capital letters clearly readable on the side of the upper. A woman's two hands (navy cardigan sleeves) come in from the left edge. Nothing important in the bottom 30% of the frame.",
+  "refs": [
+   "K_hk1.png"
+  ]
+ },
+ {
+  "id": "K_h3e",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Paris on a sunny day, the Eiffel Tower large and unmistakable in the upper background, a wide cobbled promenade with a few tourists far away. Anne (from the character sheet: 62-year-old American woman, soft silver-grey chin-length bob, round tortoiseshell glasses, navy cardigan over a cream blouse, beige ankle trousers, tan crossbody bag) is a tourist with a small backpack and a camera around her neck; she limps toward the camera in chunky maximal-cushion running sneakers with an exaggerated extra-thick soft white foam sole (light grey and peach upper, no logo), wincing, one hand pressed on a stone balustrade for support. Full body, in the middle of the frame.",
+  "refs": [
+   "cs469_anne.png"
+  ]
+ },
+ {
+  "id": "K_p4m4",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no numbers, no logos, no watermarks. Friendly 3D product animation on a soft warm cream studio background. The hero is a removable shoe INSOLE, large, in the middle of the frame between 34% and 52% of the height, seen from the side at a slight three-quarter angle: a thick contoured dark-grey insole with a clearly raised, sculpted arch zone glowing teal and a deep cushioned heel cup; small soft arrows point up under the arch. Above it, smaller, between 16% and 30% of the height, floats the exact shoe from the product photo reference (ComfortWear Ortho: navy-blue stretch-knit slip-on sneaker with a pattern of small bright-blue squares on the side, black bungee toggle laces, thick white curved sole with a black tread), kept faithful in shape and colour, rendered in the same 3D style seen from the side. No people, no hands, nothing in the lower 40% of the frame except the soft shadow.",
+  "refs": [
+   "../../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
   "id": "K_p5a",
   "kind": "image",
   "model": "nano-banana-2",

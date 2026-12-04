@@ -371,7 +371,7 @@ def render(hook, only=None, preview=False, out=None):
             overlays(fr, s, tl, gt, heads)
             if not s.get("nocap") and not (s.get("hook") and gt < s.get("hook_until", 1e9)):
                 for c in chunks:
-                    if c["s"] - 0.001 <= gt < c["e"]: fxlib.blit(fr, capref.caption(c["text"], c["boxed"]), W / 2, capref.Y_HOOK if c["boxed"] else capref.Y_BODY); break
+                    if c["s"] - 0.001 <= gt < c["e"]: fxlib.blit(fr, capref.caption(c["text"], c["boxed"]), W / 2, c["y"]); break
             enc.stdin.write(np.ascontiguousarray(fr).tobytes())
     enc.stdin.close(); enc.wait(); print("wrote", out, f"{(f1 - f0) / FPS:.1f}s", len(sel), "shots")
     return shots

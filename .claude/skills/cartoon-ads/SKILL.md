@@ -32,6 +32,9 @@ Rules for filling it in, each from the user's review:
 - The person who brings the shoes is sure of them. The person in pain is the one who struggles up and tries them.
 - A feature line shows that feature and nothing else: toe box = a top view of the toe box (and bunions pushing against the narrow rival); grip = the real tread and someone walking through water on the floor; "as your feet swell" = the knit visibly giving.
 - The product appears as early as the script allows and gets close-ups.
+- A face shows what the line feels at that moment: discouraged or in pain on problem lines, relief only once the product has done something. (COM469: she smiled under "shoes that give up on you by lunch".)
+- The arch-insole line is an animation of the insole itself, large in frame, with the shoe secondary. Toe room is shown by toes moving freely inside the shoe, never by a finger pressing the knit.
+- A hook about a trip to a place opens on that place's landmark with the persona struggling there (France: the Eiffel Tower, limping).
 
 ### Gate 3: the scene bible → `edit/scene_bible.md`
 For each location: a floor plan in words (every seat, table, door, fence, path and where they are), who is present for the whole scene, who sits and who stands, what each holds, what each wears. Nobody and nothing appears, vanishes, changes seat or changes hands between shots unless a shot shows it happen. Two characters in our shoe wear two different colours.
@@ -49,7 +52,8 @@ Every shot is an animated clip of the action in its row. The motion prompt descr
 
 ### Gate 7: cut, sound, text
 - Cuts follow the reference; absent a reference, `references/winners.md` (clean cuts, no dissolves; the picture changes inside the line; each scene covered by a wide shot, the faces and inserts).
-- Captions only. No top labels of any kind, numbered features included. A caption never covers the shoe or the thing the line names: move the caption or reframe. Drop a caption that cannot be read against its background.
+- Captions only, in ONE style from the first frame to the last: no boxed or differently styled hook caption, even when the reference has one (user, 2026-12-03). No top labels of any kind, numbered features included. A caption is never on a face.
+- 4:5 safe area: Meta crops a 9:16 video to 4:5 in feed, so on 1080x1920 the subject, the product, every caption and the end-card text sit between y = 285 and y = 1635. Frame product close-ups mid-frame, not low. A caption never covers the shoe or the thing the line names: move the caption or reframe. Drop a caption that cannot be read against its background.
 - Offer props look real: HSA/FSA as a benefits-card design without numbers, square in frame; the guarantee as a certificate-style "30-day money-back guarantee" badge. Offer wording exactly as the brief gives it; no invented discount, date, price or stock figure.
 - Brand and medical words are pronounced right ("podiatrist" was sung wrong once). Run two different transcription passes; where a word is in doubt, respell it phonetically and regenerate. You cannot hear: say in the delivery which words nobody has confirmed by ear.
 
