@@ -1,0 +1,14 @@
+# media stays out of git
+gen/
+gen2/*.png
+gen2/*.mp4
+gen3/*.png
+gen3/*.mp4
+gen3/rej/
+gen3/_kie_log.json
+gen3/*_run*.txt
+vo/*.mp3
+vo/*.wav
+tl/*.wav
+build/
+out/*.mp4

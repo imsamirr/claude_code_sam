@@ -1,0 +1,928 @@
+[
+ {
+  "id": "K_h1a",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE COLOSSEUM FORECOURT, ROME, sunny late morning, day three of the tour. The Colosseum stands large at the BACK LEFT. A wide forecourt of big, uneven, rounded cobblestones runs from the camera to the arches. Along the RIGHT edge of the forecourt runs a low stone bench-wall, knee high, with one waist-high round stone bollard at its near end. Margaret is always on the LEFT of a two-shot and David on the RIGHT. A tour group of eight tourists follows a guide with a small yellow flag, walking AWAY toward the arches at the back; Ruth, in her coral windbreaker and purple shoes, walks briskly at the rear of that group. Margaret wears the pale-pink HOKA Bondi shoes in every shot here until she takes ONE off on the bench (p3g); pain here is foot pain only: first the right heel, then the right arch. THIS SHOT: Wide shot from the forecourt. On the LEFT, Margaret (from her character sheet, outfit one: a 61-year-old woman of petite-medium build with a silver-streaked soft blonde bob that ends above the jawline, hazel eyes, laugh lines and rosy cheeks, an olive linen short-sleeve button shirt, cream trousers, a tan leather crossbody bag on a strap across her chest, and on her feet pale-pink HOKA Bondi max-cushion running shoes exactly as on the HOKA prop sheet (very thick rounded white foam midsole, pale-pink mesh upper, the HOKA wordmark logo on the side, white laces)) has fallen behind: she is bent forward, limping, her right heel lifted off the stones, her left hand gripping the round stone bollard for support, her face tight with pain, looking up toward her husband. Three steps ahead of her on the RIGHT, her husband David (from the family sheet: 63, tall with a soft build, neat silver hair, wire-rimmed glasses, a sky-blue polo shirt, khaki shorts, grey sneakers, a camera on a strap around his neck) has stopped and turned back to face her, one hand half raised, his face kind and worried. Behind him the tour group of eight follows the guide's yellow flag away toward the arches; at the rear of the group Ruth (from the family sheet: 72, short white pixie hair, bright blue eyes, upright and sprightly, a bright coral windbreaker, navy capri trousers, a small tan backpack, and on her feet the purple Ortho Stretch shoes exactly as on the product sheet and product photo (purple stretch-knit sock-style slip-on upper with a heel pull loop, white collar lining, white square-dot panel on the side, purple bungee laces with a round toggle, thick white rocker midsole with a wavy sculpted side, black lug outsole)) strides briskly, upright.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/cs_fam.png",
+   "gen3/prop_hoka.png",
+   "gen3/prop_ours.png"
+  ]
+ },
+ {
+  "id": "K_h3a",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE HOTEL ROOM IN ROME, night three. A double bed with a carved wooden headboard against the BACK wall; a bedside table with a lit lamp on the LEFT of the bed; a tall window on the RIGHT wall showing a lit church dome at night. Margaret sits ALONE on the near edge of the bed facing the camera, barefoot, in her olive shirt and cream trousers; a silver ice bucket full of ice stands on the wooden floor at her feet; her flattened pale-pink HOKA shoes lie on the floor to the LEFT of the bucket. David's side of the bed is empty. Her phone is always held IN her hand, fingers wrapped round it. No tears fall through the air. THIS SHOT: Wide shot of the room. Margaret (from her character sheet: a 61-year-old woman of petite-medium build with a silver-streaked soft blonde bob that ends above the jawline, hazel eyes, laugh lines and rosy cheeks, an olive linen short-sleeve button shirt and cream trousers rolled to mid-calf, no bag, barefoot) sits alone on the near edge of the bed, shoulders shaking, crying quietly, one hand over her mouth, her phone held in her other hand on her knee; both bare feet rest in the silver ice bucket on the floor; her flattened pink HOKA shoes lie on the floor to the left of the bucket. The lit dome glows in the window on the right; the other side of the bed is empty.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/prop_hoka.png"
+  ]
+ },
+ {
+  "id": "K_p1c",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. MEMORY. MARGARET'S KITCHEN AT HOME, before the trip, warm evening lamplight, cream cabinets, a wooden worktop in the middle of the frame. On the worktop: a big glass jar full of coins and banknotes with a small green-white-red ribbon tied round it, an open travel brochure with a photo of Rome, a small red toy scooter. Margaret (home outfit) stands at the worktop on the LEFT, David on the RIGHT. THIS SHOT: Medium shot across the worktop. On the LEFT, Margaret (from her character sheet, outfit two: a 61-year-old woman of petite-medium build with a silver-streaked soft blonde bob that ends above the jawline, hazel eyes, laugh lines and rosy cheeks, a soft lilac cardigan over a white T-shirt, blue jeans, grey socks, no bag) drops a handful of coins into the big glass jar with the green-white-red ribbon, smiling with hope; on the RIGHT, her husband David (from the family sheet: 63, tall with a soft build, neat silver hair, wire-rimmed glasses, a sky-blue polo shirt, khaki shorts, grey sneakers, a camera on a strap around his neck) (at home, without the camera) leans on the worktop watching her fondly. The open Rome brochure and the red toy scooter are beside the jar.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/cs_fam.png"
+  ]
+ },
+ {
+  "id": "K_p2a",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. MEMORY. MARGARET'S BEDROOM AT HOME, bright morning, before the trip. A double bed with a cream quilt in the middle of the frame; on the bed an OPEN brown suitcase, its lid leaning against the headboard; a window with white curtains on the right. Margaret (home outfit, NO bag) is alone. The pair of pale-pink HOKA Bondi shoes and the pair of white On Cloud shoes are new and plump (not flattened) and go from the quilt into the suitcase. THIS SHOT: Medium shot. Margaret (from her character sheet, outfit two: a 61-year-old woman of petite-medium build with a silver-streaked soft blonde bob that ends above the jawline, hazel eyes, laugh lines and rosy cheeks, a soft lilac cardigan over a white T-shirt, blue jeans, grey socks, no bag) sits on the edge of the bed beside the open suitcase, holding a tablet in both hands and reading it with an earnest, trusting nod. On the tablet screen: a travel-blog page with one large photo of a chunky thick-soled sneaker and grey lines where the words would be. The quilt beside her is empty.",
+  "refs": [
+   "gen3/cs_m.png"
+  ]
+ },
+ {
+  "id": "K_p5a",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE HOTEL BREAKFAST TERRACE, the last morning, soft early sun. A stone balustrade runs along the BACK with Rome's rooftops and domes beyond. In the middle of the terracotta-tiled terrace stands ONE small round table with a white cloth, two coffee cups and a basket of rolls, and TWO wicker chairs. Margaret sits in the chair on the LEFT of the table for the whole scene, in white ankle socks: her flattened pale-pink HOKA shoes stand on the tiles beside her chair. Ruth walks in from the RIGHT, sits in the chair on the RIGHT and stays there until she stands up in p5l. The two women are turned toward each other with the table between and slightly behind them. Ruth wears the purple pair; she slips her RIGHT shoe off in p5h, holds it until p5k, and puts it back on in p5l. One flattened HOKA goes from the tiles into Ruth's hand in p5g and onto the table in p5k. THIS SHOT: Wide shot of the terrace. On the LEFT of the round table, Margaret (from her character sheet, outfit one: a 61-year-old woman of petite-medium build with a silver-streaked soft blonde bob that ends above the jawline, hazel eyes, laugh lines and rosy cheeks, an olive linen short-sleeve button shirt, cream trousers, white ankle socks, no shoes on) sits in the left wicker chair, rubbing her right foot, which rests on her left knee; her two flattened pink HOKA shoes stand on the tiles beside her chair. From the RIGHT, Ruth (from the family sheet: 72, short white pixie hair, bright blue eyes, upright and sprightly, a bright coral windbreaker, navy capri trousers, a small tan backpack, and on her feet the purple Ortho Stretch shoes exactly as on the product sheet and product photo (purple stretch-knit sock-style slip-on upper with a heel pull loop, white collar lining, white square-dot panel on the side, purple bungee laces with a round toggle, thick white rocker midsole with a wavy sculpted side, black lug outsole)) walks in briskly toward the empty right chair, a coffee cup in her hand, cheerful and upright.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/cs_fam.png",
+   "gen3/prop_hoka.png",
+   "gen3/prop_ours.png"
+  ]
+ },
+ {
+  "id": "K_p6a",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. MARGARET'S LIVING ROOM AT HOME, afternoon light. The front door is on the BACK wall at the LEFT with a doormat; a beige sofa stands on the RIGHT with a low wooden coffee table in front of it. Her brown suitcase stands by the front door from the moment she comes in. Margaret wears the home outfit. Her old flattened pink HOKA shoes stand on the doormat by the door once she is home. THIS SHOT: Wide shot of the living room. The front door at the back left is open: Margaret (from her character sheet, outfit two: a 61-year-old woman of petite-medium build with a silver-streaked soft blonde bob that ends above the jawline, hazel eyes, laugh lines and rosy cheeks, a soft lilac cardigan over a white T-shirt, blue jeans, grey socks, no bag, and on her feet her worn-out pale-pink HOKA Bondi shoes exactly as the flattened pair on the HOKA prop sheet (the same shoe with the HOKA wordmark, but the white foam midsole is squashed down to half its height, creased and sagging, flat as cardboard under the heel)) comes in through the door pulling her brown suitcase, tired; behind her in the doorway her husband David (from the family sheet: 63, tall with a soft build, neat silver hair, wire-rimmed glasses, a sky-blue polo shirt, khaki shorts, grey sneakers, a camera on a strap around his neck) carries two bags. She is already taking her phone out of her cardigan pocket.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/cs_fam.png",
+   "gen3/prop_hoka.png"
+  ]
+ },
+ {
+  "id": "K_p6c",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. MEMORY (what she read). A BRIGHT FOOT CLINIC ROOM: pale wood cabinets, a desk with a model of a foot skeleton, an anatomy poster of a foot without words. A woman doctor in a white coat (dark bob, about 45) stands on the LEFT; a male podiatrist in teal scrubs (short dark hair, about 40) stands on the RIGHT. One navy-blue Ortho Stretch shoe is the only shoe in the room. THIS SHOT: Medium shot. The woman doctor in the white coat on the LEFT holds the navy-blue Ortho Stretch shoe in both hands at chest height and looks at the camera with a warm, sure nod; the podiatrist in teal scrubs on the RIGHT stands beside the desk with the foot-skeleton model, watching the shoe.",
+  "refs": [
+   "gen3/prop_ours.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p6e",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. MEMORY (other customers). A SUNNY PARK PATH, morning: a wide paved path between lawns and trees. A dozen women of different ages, sizes and skin tones walk toward the camera in a loose group, chatting, every one wearing Ortho Stretch shoes of the same model in different colours (purple, navy-blue, grey with pink, black with white, light grey). THIS SHOT: Wide shot down the park path: the dozen women walk toward the camera in a loose, cheerful group filling the path, full bodies visible from head to shoes, every pair of feet on the ground in Ortho Stretch shoes of different colours.",
+  "refs": [
+   "gen3/prop_ours.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "../../../brands/comfortwear/reference/shoe_grey_pink.png",
+   "../../../brands/comfortwear/reference/shoe_black_white.png"
+  ]
+ },
+ {
+  "id": "K_p7a",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. MARGARET'S STREET AT HOME, bright morning: a straight sidewalk under leafy trees, front gardens on the right. Margaret (home outfit, the navy-blue pair) walks alone, upright, straight down the middle of the sidewalk. THIS SHOT: Medium full shot from the front: Margaret (from her character sheet, outfit two: a 61-year-old woman of petite-medium build with a silver-streaked soft blonde bob that ends above the jawline, hazel eyes, laugh lines and rosy cheeks, a soft lilac cardigan over a white T-shirt, blue jeans, and on her feet the navy-blue Ortho Stretch shoes exactly as on the product sheet and product photo (navy stretch-knit sock-style slip-on upper with a heel pull loop, bright-blue collar lining, bright-blue square-dot panel on the side, black elastic bungee laces with a round toggle, thick white rocker midsole with a wavy sculpted side, black lug outsole)) walks briskly toward the camera straight down the middle of the sidewalk, upright, arms swinging, smiling, her whole body visible, navy shoes clear on the pavement.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/prop_ours.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p7c",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. A STREET IN FLORENCE, four months later, golden late-afternoon light. A cobblestone street of honey-coloured houses climbs gently away from the camera; the red-brick cathedral dome rises above the rooftops at the BACK. On the LEFT side of the street is a small cafe with three round tables and bentwood chairs under a striped awning. Margaret (outfit three: striped top, cream trousers, the NAVY-BLUE pair) is always on the LEFT of a two-shot and David (same polo, shorts, camera) on the RIGHT. In p9a and p9b she holds ONE old flattened pink HOKA that she takes out of her crossbody bag. THIS SHOT: Wide shot up the street. Margaret (from her character sheet, outfit three: a 61-year-old woman of petite-medium build with a silver-streaked soft blonde bob that ends above the jawline, hazel eyes, laugh lines and rosy cheeks, a navy-and-white striped boat-neck top, cream trousers, a tan leather crossbody bag on a strap across her chest, and on her feet the navy-blue Ortho Stretch shoes exactly as on the product sheet and product photo (navy stretch-knit sock-style slip-on upper with a heel pull loop, bright-blue collar lining, bright-blue square-dot panel on the side, black elastic bungee laces with a round toggle, thick white rocker midsole with a wavy sculpted side, black lug outsole)) on the LEFT and her husband David (from the family sheet: 63, tall with a soft build, neat silver hair, wire-rimmed glasses, a sky-blue polo shirt, khaki shorts, grey sneakers, a camera on a strap around his neck) on the RIGHT walk up the cobblestone street away from the cafe toward the camera, hand in hand, both smiling, the red dome above the roofs behind them.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/cs_fam.png",
+   "gen3/prop_ours.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p7f",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. FLORENCE, the same afternoon: a long flight of wide old stone steps climbing a green hill between cypress trees, the city and the red dome below and behind. Margaret (outfit three, navy-blue pair) climbs ahead on the LEFT, David follows on the RIGHT. THIS SHOT: Wide shot from the foot of the steps. Margaret (from her character sheet, outfit three: a 61-year-old woman of petite-medium build with a silver-streaked soft blonde bob that ends above the jawline, hazel eyes, laugh lines and rosy cheeks, a navy-and-white striped boat-neck top, cream trousers, a tan leather crossbody bag on a strap across her chest, and on her feet the navy-blue Ortho Stretch shoes exactly as on the product sheet and product photo (navy stretch-knit sock-style slip-on upper with a heel pull loop, bright-blue collar lining, bright-blue square-dot panel on the side, black elastic bungee laces with a round toggle, thick white rocker midsole with a wavy sculpted side, black lug outsole)) climbs the old stone steps on the LEFT, three steps ahead, looking back down with a grin and beckoning; her husband David (from the family sheet: 63, tall with a soft build, neat silver hair, wire-rimmed glasses, a sky-blue polo shirt, khaki shorts, grey sneakers, a camera on a strap around his neck) climbs behind on the RIGHT, one hand on his knee. The city and the red dome lie below and behind them.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/cs_fam.png",
+   "gen3/prop_ours.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_p9e",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. THE OFFER. A HOLIDAY TABLE in a plain warm studio: a wooden table top, warm golden string lights in soft bokeh behind, pine sprigs, red berries and small gold baubles. An open white shoe box with a wide red satin ribbon holds the pair of navy-blue Ortho Stretch shoes; a pair of purple Ortho Stretch shoes stands beside the box. The shoes sit in the MIDDLE of the frame; the upper third is only soft warm lights. THIS SHOT: Medium close shot of the holiday table: the white shoe box with the red ribbon, its lid resting on it at an angle; a woman's two hands in striped navy-and-white sleeves hold the lid. The purple pair stands beside the box on the right.",
+  "refs": [
+   "gen3/prop_ours.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png"
+  ]
+ },
+ {
+  "id": "K_h1b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE COLOSSEUM FORECOURT, ROME, sunny late morning, day three of the tour. The Colosseum stands large at the BACK LEFT. A wide forecourt of big, uneven, rounded cobblestones runs from the camera to the arches. Along the RIGHT edge of the forecourt runs a low stone bench-wall, knee high, with one waist-high round stone bollard at its near end. Margaret is always on the LEFT of a two-shot and David on the RIGHT. A tour group of eight tourists follows a guide with a small yellow flag, walking AWAY toward the arches at the back; Ruth, in her coral windbreaker and purple shoes, walks briskly at the rear of that group. Margaret wears the pale-pink HOKA Bondi shoes in every shot here until she takes ONE off on the bench (p3g); pain here is foot pain only: first the right heel, then the right arch. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. The camera is now over Margaret's shoulder. Medium close-up of her husband David (from the family sheet: 63, tall with a soft build, neat silver hair, wire-rimmed glasses, a sky-blue polo shirt, khaki shorts, grey sneakers, a camera on a strap around his neck) facing her, kind and apologetic, eyebrows raised, one hand on her shoulder, the other hand pointing gently back over his own shoulder with his thumb, away from the Colosseum. In the near foreground at the LEFT edge: the back of Margaret's blonde bob and her olive shoulder. The Colosseum and the departing tour group are behind him.",
+  "refs": [
+   "gen3/cs_fam.png",
+   "gen3/cs_m.png",
+   "@K_h1a"
+  ]
+ },
+ {
+  "id": "K_h1c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE COLOSSEUM FORECOURT, ROME, sunny late morning, day three of the tour. The Colosseum stands large at the BACK LEFT. A wide forecourt of big, uneven, rounded cobblestones runs from the camera to the arches. Along the RIGHT edge of the forecourt runs a low stone bench-wall, knee high, with one waist-high round stone bollard at its near end. Margaret is always on the LEFT of a two-shot and David on the RIGHT. A tour group of eight tourists follows a guide with a small yellow flag, walking AWAY toward the arches at the back; Ruth, in her coral windbreaker and purple shoes, walks briskly at the rear of that group. Margaret wears the pale-pink HOKA Bondi shoes in every shot here until she takes ONE off on the bench (p3g); pain here is foot pain only: first the right heel, then the right arch. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. The camera is now in front of Margaret. Close-up of Margaret's face and shoulders (olive shirt, crossbody strap), on the LEFT of the frame: her brave smile is failing, her eyes are glistening, her lips pressed together. David's sky-blue shoulder and his hand on her shoulder are at the RIGHT edge. The Colosseum is soft behind her.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/cs_fam.png",
+   "@K_h1a"
+  ]
+ },
+ {
+  "id": "K_h1d",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE COLOSSEUM FORECOURT, ROME, sunny late morning, day three of the tour. The Colosseum stands large at the BACK LEFT. A wide forecourt of big, uneven, rounded cobblestones runs from the camera to the arches. Along the RIGHT edge of the forecourt runs a low stone bench-wall, knee high, with one waist-high round stone bollard at its near end. Margaret is always on the LEFT of a two-shot and David on the RIGHT. A tour group of eight tourists follows a guide with a small yellow flag, walking AWAY toward the arches at the back; Ruth, in her coral windbreaker and purple shoes, walks briskly at the rear of that group. Margaret wears the pale-pink HOKA Bondi shoes in every shot here until she takes ONE off on the bench (p3g); pain here is foot pain only: first the right heel, then the right arch. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Medium wide shot from behind Margaret, who stands on the LEFT with her hand on the stone bollard, seen from behind and slightly to the side. On the RIGHT, David has turned to go and is walking away toward the tour group, looking back over his shoulder at her and lifting his camera a little in one hand to show her, with a kind smile. The group and the Colosseum arches are ahead of him.",
+  "refs": [
+   "gen3/cs_fam.png",
+   "gen3/cs_m.png",
+   "@K_h1a"
+  ]
+ },
+ {
+  "id": "K_h2a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE COLOSSEUM FORECOURT, ROME, sunny late morning, day three of the tour. The Colosseum stands large at the BACK LEFT. A wide forecourt of big, uneven, rounded cobblestones runs from the camera to the arches. Along the RIGHT edge of the forecourt runs a low stone bench-wall, knee high, with one waist-high round stone bollard at its near end. Margaret is always on the LEFT of a two-shot and David on the RIGHT. A tour group of eight tourists follows a guide with a small yellow flag, walking AWAY toward the arches at the back; Ruth, in her coral windbreaker and purple shoes, walks briskly at the rear of that group. Margaret wears the pale-pink HOKA Bondi shoes in every shot here until she takes ONE off on the bench (p3g); pain here is foot pain only: first the right heel, then the right arch. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Wide shot, a little earlier: the tour group and David walk away up the forecourt in the middle distance with the yellow flag. In the foreground on the LEFT, Margaret hobbles after them alone over the big uneven cobblestones, shoulders tight, arms out a little for balance, wincing, clearly falling behind.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/cs_fam.png",
+   "gen3/prop_hoka.png",
+   "@K_h1a"
+  ]
+ },
+ {
+  "id": "K_h2b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE COLOSSEUM FORECOURT, ROME, sunny late morning, day three of the tour. The Colosseum stands large at the BACK LEFT. A wide forecourt of big, uneven, rounded cobblestones runs from the camera to the arches. Along the RIGHT edge of the forecourt runs a low stone bench-wall, knee high, with one waist-high round stone bollard at its near end. Margaret is always on the LEFT of a two-shot and David on the RIGHT. A tour group of eight tourists follows a guide with a small yellow flag, walking AWAY toward the arches at the back; Ruth, in her coral windbreaker and purple shoes, walks briskly at the rear of that group. Margaret wears the pale-pink HOKA Bondi shoes in every shot here until she takes ONE off on the bench (p3g); pain here is foot pain only: first the right heel, then the right arch. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Low close shot at ground level from the side: Margaret's two pale-pink HOKA Bondi shoes (the HOKA wordmark on the side) on the big rounded cobblestones, cream trouser hems above. Her right foot is set down on the edge of a stone, the thick foam squashed, the ankle tilted.",
+  "refs": [
+   "gen3/prop_hoka.png",
+   "gen3/cs_m.png",
+   "@K_h1a"
+  ]
+ },
+ {
+  "id": "K_h3b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE HOTEL ROOM IN ROME, night three. A double bed with a carved wooden headboard against the BACK wall; a bedside table with a lit lamp on the LEFT of the bed; a tall window on the RIGHT wall showing a lit church dome at night. Margaret sits ALONE on the near edge of the bed facing the camera, barefoot, in her olive shirt and cream trousers; a silver ice bucket full of ice stands on the wooden floor at her feet; her flattened pale-pink HOKA shoes lie on the floor to the LEFT of the bucket. David's side of the bed is empty. Her phone is always held IN her hand, fingers wrapped round it. No tears fall through the air. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Close-up of Margaret's face and shoulders as she sits on the bed, lit warm by the lamp from the left and cool by the phone from below: her eyes are red and wet, her chin trembles, she wipes under one eye with the back of her hand. The carved headboard is soft behind her.",
+  "refs": [
+   "gen3/cs_m.png",
+   "@K_h3a"
+  ]
+ },
+ {
+  "id": "K_h3c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE HOTEL ROOM IN ROME, night three. A double bed with a carved wooden headboard against the BACK wall; a bedside table with a lit lamp on the LEFT of the bed; a tall window on the RIGHT wall showing a lit church dome at night. Margaret sits ALONE on the near edge of the bed facing the camera, barefoot, in her olive shirt and cream trousers; a silver ice bucket full of ice stands on the wooden floor at her feet; her flattened pale-pink HOKA shoes lie on the floor to the LEFT of the bucket. David's side of the bed is empty. Her phone is always held IN her hand, fingers wrapped round it. No tears fall through the air. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Over-the-shoulder shot from behind Margaret's right shoulder as she sits on the bed: her right hand, with her forearm and olive sleeve in frame, holds a smartphone firmly, fingers wrapped round its edges, thumb on the glass. On the screen: a holiday photo of David alone, smiling, in front of a big baroque fountain. Her knee and the bed are below; the phone is in the middle of the frame.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/cs_fam.png",
+   "@K_h3a"
+  ]
+ },
+ {
+  "id": "K_p1a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE COLOSSEUM FORECOURT, ROME, sunny late morning, day three of the tour. The Colosseum stands large at the BACK LEFT. A wide forecourt of big, uneven, rounded cobblestones runs from the camera to the arches. Along the RIGHT edge of the forecourt runs a low stone bench-wall, knee high, with one waist-high round stone bollard at its near end. Margaret is always on the LEFT of a two-shot and David on the RIGHT. A tour group of eight tourists follows a guide with a small yellow flag, walking AWAY toward the arches at the back; Ruth, in her coral windbreaker and purple shoes, walks briskly at the rear of that group. Margaret wears the pale-pink HOKA Bondi shoes in every shot here until she takes ONE off on the bench (p3g); pain here is foot pain only: first the right heel, then the right arch. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Seen from just behind Margaret on the LEFT (the back of her bob and olive shoulder in the near foreground, her hand on the stone bollard): in the middle distance David catches up with the tour group and waves back at her once; at the rear of the group Ruth in her coral windbreaker walks briskly on the cobblestones in her purple shoes, clearly visible.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/cs_fam.png",
+   "gen3/prop_ours.png",
+   "@K_h1a"
+  ]
+ },
+ {
+  "id": "K_p1b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE COLOSSEUM FORECOURT, ROME, sunny late morning, day three of the tour. The Colosseum stands large at the BACK LEFT. A wide forecourt of big, uneven, rounded cobblestones runs from the camera to the arches. Along the RIGHT edge of the forecourt runs a low stone bench-wall, knee high, with one waist-high round stone bollard at its near end. Margaret is always on the LEFT of a two-shot and David on the RIGHT. A tour group of eight tourists follows a guide with a small yellow flag, walking AWAY toward the arches at the back; Ruth, in her coral windbreaker and purple shoes, walks briskly at the rear of that group. Margaret wears the pale-pink HOKA Bondi shoes in every shot here until she takes ONE off on the bench (p3g); pain here is foot pain only: first the right heel, then the right arch. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Close-up of Margaret alone by the bollard, on the LEFT of the frame: her eyes are wet, her face crumples a little, one hand is pressed flat to her chest over her heart. The Colosseum is soft behind her; nobody else is near.",
+  "refs": [
+   "gen3/cs_m.png",
+   "@K_h1a"
+  ]
+ },
+ {
+  "id": "K_p1d",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. MEMORY. MARGARET'S KITCHEN AT HOME, before the trip, warm evening lamplight, cream cabinets, a wooden worktop in the middle of the frame. On the worktop: a big glass jar full of coins and banknotes with a small green-white-red ribbon tied round it, an open travel brochure with a photo of Rome, a small red toy scooter. Margaret (home outfit) stands at the worktop on the LEFT, David on the RIGHT. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Close shot on the worktop: the glass jar full of coins and banknotes with the green-white-red ribbon, the red toy scooter and the open brochure with its photo of Rome. Margaret's hand, in its lilac cardigan sleeve, pushes a folded banknote into the slot of the jar lid.",
+  "refs": [
+   "gen3/cs_m.png",
+   "@K_p1c"
+  ]
+ },
+ {
+  "id": "K_p1e",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. MEMORY (her daydream). A sunlit Roman street of ochre houses with a soft golden glow at the edges of the picture: Margaret and David stroll side by side, arm in arm, she on the LEFT, he on the RIGHT. THIS SHOT: Medium wide shot. Margaret (from her character sheet, outfit two: a 61-year-old woman of petite-medium build with a silver-streaked soft blonde bob that ends above the jawline, hazel eyes, laugh lines and rosy cheeks, a soft lilac cardigan over a white T-shirt, blue jeans, grey socks, no bag) on the LEFT and her husband David (from the family sheet: 63, tall with a soft build, neat silver hair, wire-rimmed glasses, a sky-blue polo shirt, khaki shorts, grey sneakers, a camera on a strap around his neck) on the RIGHT stroll toward the camera arm in arm down the glowing Roman street, both smiling, her head tipped toward his shoulder, walking in step.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/cs_fam.png"
+  ]
+ },
+ {
+  "id": "K_p2b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. MEMORY. MARGARET'S BEDROOM AT HOME, bright morning, before the trip. A double bed with a cream quilt in the middle of the frame; on the bed an OPEN brown suitcase, its lid leaning against the headboard; a window with white curtains on the right. Margaret (home outfit, NO bag) is alone. The pair of pale-pink HOKA Bondi shoes and the pair of white On Cloud shoes are new and plump (not flattened) and go from the quilt into the suitcase. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Over-the-shoulder close shot of the tablet held in her two hands (lilac sleeves): the screen shows a large photo of a chunky, very thick-soled white running shoe on a pale background and grey lines where the words would be. Her index finger rests on the picture.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/prop_hoka.png",
+   "@K_p2a"
+  ]
+ },
+ {
+  "id": "K_p2c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. MEMORY. MARGARET'S BEDROOM AT HOME, bright morning, before the trip. A double bed with a cream quilt in the middle of the frame; on the bed an OPEN brown suitcase, its lid leaning against the headboard; a window with white curtains on the right. Margaret (home outfit, NO bag) is alone. The pair of pale-pink HOKA Bondi shoes and the pair of white On Cloud shoes are new and plump (not flattened) and go from the quilt into the suitcase. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Medium shot from the foot of the bed. Margaret stands at the bedside, no bag on her, holding the pair of new pale-pink HOKA Bondi shoes, one in each hand, above the open suitcase; the pair of new white On Cloud shoes sits on the quilt beside the suitcase. She looks pleased.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/prop_hoka.png",
+   "gen3/prop_on.png",
+   "@K_p2a"
+  ]
+ },
+ {
+  "id": "K_p2d",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. MEMORY. MARGARET'S BEDROOM AT HOME, bright morning, before the trip. A double bed with a cream quilt in the middle of the frame; on the bed an OPEN brown suitcase, its lid leaning against the headboard; a window with white curtains on the right. Margaret (home outfit, NO bag) is alone. The pair of pale-pink HOKA Bondi shoes and the pair of white On Cloud shoes are new and plump (not flattened) and go from the quilt into the suitcase. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Close shot: Margaret's two hands (lilac sleeves) hold ONE new pale-pink HOKA Bondi shoe in profile at chest height, the HOKA wordmark on its side clear and readable, the very thick white foam sole toward the camera; her thumb presses into the soft foam. The open suitcase is soft behind.",
+  "refs": [
+   "gen3/prop_hoka.png",
+   "gen3/cs_m.png",
+   "@K_p2a"
+  ]
+ },
+ {
+  "id": "K_p2e",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. MEMORY. MARGARET'S BEDROOM AT HOME, bright morning, before the trip. A double bed with a cream quilt in the middle of the frame; on the bed an OPEN brown suitcase, its lid leaning against the headboard; a window with white curtains on the right. Margaret (home outfit, NO bag) is alone. The pair of pale-pink HOKA Bondi shoes and the pair of white On Cloud shoes are new and plump (not flattened) and go from the quilt into the suitcase. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Close shot looking down into the open suitcase on the bed: the pink HOKA pair already lies inside on folded clothes; Margaret's hands (lilac sleeves) lower the pair of white On Cloud shoes in beside them, the hollow cloud-pod soles and the small 'On' logo clear.",
+  "refs": [
+   "gen3/prop_on.png",
+   "gen3/prop_hoka.png",
+   "gen3/cs_m.png",
+   "@K_p2a"
+  ]
+ },
+ {
+  "id": "K_p2f",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. MEMORY. MARGARET'S BEDROOM AT HOME, bright morning, before the trip. A double bed with a cream quilt in the middle of the frame; on the bed an OPEN brown suitcase, its lid leaning against the headboard; a window with white curtains on the right. Margaret (home outfit, NO bag) is alone. The pair of pale-pink HOKA Bondi shoes and the pair of white On Cloud shoes are new and plump (not flattened) and go from the quilt into the suitcase. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Medium shot. Margaret stands at the bedside with both hands on the suitcase lid, half closed, smiling, confident and proud, chin up. No bag on her.",
+  "refs": [
+   "gen3/cs_m.png",
+   "@K_p2a"
+  ]
+ },
+ {
+  "id": "K_p3a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE COLOSSEUM FORECOURT, ROME, sunny late morning, day three of the tour. The Colosseum stands large at the BACK LEFT. A wide forecourt of big, uneven, rounded cobblestones runs from the camera to the arches. Along the RIGHT edge of the forecourt runs a low stone bench-wall, knee high, with one waist-high round stone bollard at its near end. Margaret is always on the LEFT of a two-shot and David on the RIGHT. A tour group of eight tourists follows a guide with a small yellow flag, walking AWAY toward the arches at the back; Ruth, in her coral windbreaker and purple shoes, walks briskly at the rear of that group. Margaret wears the pale-pink HOKA Bondi shoes in every shot here until she takes ONE off on the bench (p3g); pain here is foot pain only: first the right heel, then the right arch. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Low close shot at ground level from the front: big, uneven, rounded cobblestones fill the lower frame; Margaret's pale-pink HOKA Bondi shoes (HOKA wordmark visible) step toward the camera over them, cream trouser hems above, the Colosseum soft at the back.",
+  "refs": [
+   "gen3/prop_hoka.png",
+   "gen3/cs_m.png",
+   "@K_h1a"
+  ]
+ },
+ {
+  "id": "K_p3b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE COLOSSEUM FORECOURT, ROME, sunny late morning, day three of the tour. The Colosseum stands large at the BACK LEFT. A wide forecourt of big, uneven, rounded cobblestones runs from the camera to the arches. Along the RIGHT edge of the forecourt runs a low stone bench-wall, knee high, with one waist-high round stone bollard at its near end. Margaret is always on the LEFT of a two-shot and David on the RIGHT. A tour group of eight tourists follows a guide with a small yellow flag, walking AWAY toward the arches at the back; Ruth, in her coral windbreaker and purple shoes, walks briskly at the rear of that group. Margaret wears the pale-pink HOKA Bondi shoes in every shot here until she takes ONE off on the bench (p3g); pain here is foot pain only: first the right heel, then the right arch. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Medium full shot from the front: Margaret walks toward the camera on the LEFT of the frame, alone, wincing at each step, shoulders tense, one hand gripping the strap of her crossbody bag; the tour group is far behind her up the forecourt, walking away.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/cs_fam.png",
+   "@K_h1a"
+  ]
+ },
+ {
+  "id": "K_p3c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE COLOSSEUM FORECOURT, ROME, sunny late morning, day three of the tour. The Colosseum stands large at the BACK LEFT. A wide forecourt of big, uneven, rounded cobblestones runs from the camera to the arches. Along the RIGHT edge of the forecourt runs a low stone bench-wall, knee high, with one waist-high round stone bollard at its near end. Margaret is always on the LEFT of a two-shot and David on the RIGHT. A tour group of eight tourists follows a guide with a small yellow flag, walking AWAY toward the arches at the back; Ruth, in her coral windbreaker and purple shoes, walks briskly at the rear of that group. Margaret wears the pale-pink HOKA Bondi shoes in every shot here until she takes ONE off on the bench (p3g); pain here is foot pain only: first the right heel, then the right arch. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Extreme low side view at ground level, in profile: ONE pale-pink HOKA Bondi shoe (HOKA wordmark on its side) pressing down on a rounded cobblestone under her weight; the thick white foam midsole is squashed to half its height under the heel and bulges at the sides. Cream trouser hem and ankle above; bright noon sun, short shadows.",
+  "refs": [
+   "gen3/prop_hoka.png",
+   "@K_h1a"
+  ]
+ },
+ {
+  "id": "K_p3d",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE COLOSSEUM FORECOURT, ROME, sunny late morning, day three of the tour. The Colosseum stands large at the BACK LEFT. A wide forecourt of big, uneven, rounded cobblestones runs from the camera to the arches. Along the RIGHT edge of the forecourt runs a low stone bench-wall, knee high, with one waist-high round stone bollard at its near end. Margaret is always on the LEFT of a two-shot and David on the RIGHT. A tour group of eight tourists follows a guide with a small yellow flag, walking AWAY toward the arches at the back; Ruth, in her coral windbreaker and purple shoes, walks briskly at the rear of that group. Margaret wears the pale-pink HOKA Bondi shoes in every shot here until she takes ONE off on the bench (p3g); pain here is foot pain only: first the right heel, then the right arch. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Close shot from above and in front: Margaret stands still and has tipped her right foot onto its outer edge to look at the sole of her pink HOKA shoe: the white foam under the heel is flat, thin and creased like cardboard. Her hand holds the stone bollard at the left edge; her worried face leans into the top of the frame, looking down.",
+  "refs": [
+   "gen3/prop_hoka.png",
+   "gen3/cs_m.png",
+   "@K_h1a"
+  ]
+ },
+ {
+  "id": "K_p3e",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE COLOSSEUM FORECOURT, ROME, sunny late morning, day three of the tour. The Colosseum stands large at the BACK LEFT. A wide forecourt of big, uneven, rounded cobblestones runs from the camera to the arches. Along the RIGHT edge of the forecourt runs a low stone bench-wall, knee high, with one waist-high round stone bollard at its near end. Margaret is always on the LEFT of a two-shot and David on the RIGHT. A tour group of eight tourists follows a guide with a small yellow flag, walking AWAY toward the arches at the back; Ruth, in her coral windbreaker and purple shoes, walks briskly at the rear of that group. Margaret wears the pale-pink HOKA Bondi shoes in every shot here until she takes ONE off on the bench (p3g); pain here is foot pain only: first the right heel, then the right arch. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Low close shot from behind at ground level: Margaret's right heel in the flattened pink HOKA shoe comes down hard on the top of a rounded cobblestone; the thin squashed foam gives no cushion. Cream trouser hems; the forecourt stretches ahead of her.",
+  "refs": [
+   "gen3/prop_hoka.png",
+   "gen3/cs_m.png",
+   "@K_h1a"
+  ]
+ },
+ {
+  "id": "K_p3f",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE COLOSSEUM FORECOURT, ROME, sunny late morning, day three of the tour. The Colosseum stands large at the BACK LEFT. A wide forecourt of big, uneven, rounded cobblestones runs from the camera to the arches. Along the RIGHT edge of the forecourt runs a low stone bench-wall, knee high, with one waist-high round stone bollard at its near end. Margaret is always on the LEFT of a two-shot and David on the RIGHT. A tour group of eight tourists follows a guide with a small yellow flag, walking AWAY toward the arches at the back; Ruth, in her coral windbreaker and purple shoes, walks briskly at the rear of that group. Margaret wears the pale-pink HOKA Bondi shoes in every shot here until she takes ONE off on the bench (p3g); pain here is foot pain only: first the right heel, then the right arch. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Medium full shot at the RIGHT side of the forecourt: Margaret (from her character sheet, outfit one: a 61-year-old woman of petite-medium build with a silver-streaked soft blonde bob that ends above the jawline, hazel eyes, laugh lines and rosy cheeks, an olive linen short-sleeve button shirt, cream trousers, a tan leather crossbody bag on a strap across her chest, and on her feet her worn-out pale-pink HOKA Bondi shoes exactly as the flattened pair on the HOKA prop sheet (the same shoe with the HOKA wordmark, but the white foam midsole is squashed down to half its height, creased and sagging, flat as cardboard under the heel)) has stopped at the round stone bollard; she holds it with her left hand, stands on her left leg and keeps her right heel lifted off the ground, her right hand reaching down toward that heel, her face screwed up in pain.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/prop_hoka.png",
+   "@K_h1a"
+  ]
+ },
+ {
+  "id": "K_p3g",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE COLOSSEUM FORECOURT, ROME, sunny late morning, day three of the tour. The Colosseum stands large at the BACK LEFT. A wide forecourt of big, uneven, rounded cobblestones runs from the camera to the arches. Along the RIGHT edge of the forecourt runs a low stone bench-wall, knee high, with one waist-high round stone bollard at its near end. Margaret is always on the LEFT of a two-shot and David on the RIGHT. A tour group of eight tourists follows a guide with a small yellow flag, walking AWAY toward the arches at the back; Ruth, in her coral windbreaker and purple shoes, walks briskly at the rear of that group. Margaret wears the pale-pink HOKA Bondi shoes in every shot here until she takes ONE off on the bench (p3g); pain here is foot pain only: first the right heel, then the right arch. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Medium shot: Margaret (from her character sheet, outfit one: a 61-year-old woman of petite-medium build with a silver-streaked soft blonde bob that ends above the jawline, hazel eyes, laugh lines and rosy cheeks, an olive linen short-sleeve button shirt, cream trousers, white ankle socks, no shoes on) now sits on the low stone bench-wall at the RIGHT side of the forecourt, her right ankle resting on her left knee, both hands holding her bare right foot (the sock pushed off the toes onto the bench), thumbs pressed into the arch. Her right HOKA shoe lies on its side on the bench beside her, its sole flattened; her left shoe is still on. Her face is tight with pain.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/prop_hoka.png",
+   "@K_h1a"
+  ]
+ },
+ {
+  "id": "K_p3h",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE COLOSSEUM FORECOURT, ROME, sunny late morning, day three of the tour. The Colosseum stands large at the BACK LEFT. A wide forecourt of big, uneven, rounded cobblestones runs from the camera to the arches. Along the RIGHT edge of the forecourt runs a low stone bench-wall, knee high, with one waist-high round stone bollard at its near end. Margaret is always on the LEFT of a two-shot and David on the RIGHT. A tour group of eight tourists follows a guide with a small yellow flag, walking AWAY toward the arches at the back; Ruth, in her coral windbreaker and purple shoes, walks briskly at the rear of that group. Margaret wears the pale-pink HOKA Bondi shoes in every shot here until she takes ONE off on the bench (p3g); pain here is foot pain only: first the right heel, then the right arch. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Close shot of her bare right foot resting on her knee, seen from the side: the skin of the arch is flushed red; her two thumbs press along the arch. Her olive sleeve and cream trouser knee frame it; the stone bench and cobbles are soft behind.",
+  "refs": [
+   "gen3/cs_m.png",
+   "@K_p3g"
+  ]
+ },
+ {
+  "id": "K_p4a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE HOTEL ROOM IN ROME, night three. A double bed with a carved wooden headboard against the BACK wall; a bedside table with a lit lamp on the LEFT of the bed; a tall window on the RIGHT wall showing a lit church dome at night. Margaret sits ALONE on the near edge of the bed facing the camera, barefoot, in her olive shirt and cream trousers; a silver ice bucket full of ice stands on the wooden floor at her feet; her flattened pale-pink HOKA shoes lie on the floor to the LEFT of the bucket. David's side of the bed is empty. Her phone is always held IN her hand, fingers wrapped round it. No tears fall through the air. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Wide shot from the foot of the bed, a little to the right of the first picture's camera: Margaret sits alone on the edge of the bed, upright but tired, hands in her lap around her phone, looking at the empty half of the bed beside her; her bare feet are on the floor next to the silver ice bucket; her flattened pink shoes lie to the left of the bucket.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/prop_hoka.png",
+   "@K_h3a"
+  ]
+ },
+ {
+  "id": "K_p4b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE HOTEL ROOM IN ROME, night three. A double bed with a carved wooden headboard against the BACK wall; a bedside table with a lit lamp on the LEFT of the bed; a tall window on the RIGHT wall showing a lit church dome at night. Margaret sits ALONE on the near edge of the bed facing the camera, barefoot, in her olive shirt and cream trousers; a silver ice bucket full of ice stands on the wooden floor at her feet; her flattened pale-pink HOKA shoes lie on the floor to the LEFT of the bucket. David's side of the bed is empty. Her phone is always held IN her hand, fingers wrapped round it. No tears fall through the air. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Low close shot at floor level: Margaret's two bare feet, cream trousers rolled to mid-calf, lowering into the silver ice bucket full of ice cubes; her flattened pink HOKA shoes lie on the wooden floor just to the left of the bucket; the bed edge and quilt above.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/prop_hoka.png",
+   "@K_h3a"
+  ]
+ },
+ {
+  "id": "K_p4c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE HOTEL ROOM IN ROME, night three. A double bed with a carved wooden headboard against the BACK wall; a bedside table with a lit lamp on the LEFT of the bed; a tall window on the RIGHT wall showing a lit church dome at night. Margaret sits ALONE on the near edge of the bed facing the camera, barefoot, in her olive shirt and cream trousers; a silver ice bucket full of ice stands on the wooden floor at her feet; her flattened pale-pink HOKA shoes lie on the floor to the LEFT of the bucket. David's side of the bed is empty. Her phone is always held IN her hand, fingers wrapped round it. No tears fall through the air. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Over-the-shoulder shot from behind Margaret's LEFT shoulder as she sits on the bed: her left hand, with her forearm and olive sleeve in frame, holds the smartphone firmly, fingers wrapped round its edges; her right index finger touches the glass. On the screen: a photo of David alone, grinning, arms wide, in front of a big baroque fountain with statues. The phone is in the middle of the frame, her knees below.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/cs_fam.png",
+   "@K_h3a"
+  ]
+ },
+ {
+  "id": "K_p4d",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE HOTEL ROOM IN ROME, night three. A double bed with a carved wooden headboard against the BACK wall; a bedside table with a lit lamp on the LEFT of the bed; a tall window on the RIGHT wall showing a lit church dome at night. Margaret sits ALONE on the near edge of the bed facing the camera, barefoot, in her olive shirt and cream trousers; a silver ice bucket full of ice stands on the wooden floor at her feet; her flattened pale-pink HOKA shoes lie on the floor to the LEFT of the bucket. David's side of the bed is empty. Her phone is always held IN her hand, fingers wrapped round it. No tears fall through the air. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Close-up of Margaret's face from the front, lit from below by the phone: she tries to smile at the photo and cannot hold it; her eyes shine. The lamp glows behind her on the left.",
+  "refs": [
+   "gen3/cs_m.png",
+   "@K_h3a"
+  ]
+ },
+ {
+  "id": "K_p4e",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE HOTEL ROOM IN ROME, night three. A double bed with a carved wooden headboard against the BACK wall; a bedside table with a lit lamp on the LEFT of the bed; a tall window on the RIGHT wall showing a lit church dome at night. Margaret sits ALONE on the near edge of the bed facing the camera, barefoot, in her olive shirt and cream trousers; a silver ice bucket full of ice stands on the wooden floor at her feet; her flattened pale-pink HOKA shoes lie on the floor to the LEFT of the bucket. David's side of the bed is empty. Her phone is always held IN her hand, fingers wrapped round it. No tears fall through the air. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Medium wide shot from the side of the bed: Margaret sits on the bed edge in profile facing right toward the window with the lit dome, shoulders rounded, holding the phone in one hand above the quilt; her feet are in the ice bucket.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/prop_hoka.png",
+   "@K_h3a"
+  ]
+ },
+ {
+  "id": "K_p5b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE HOTEL BREAKFAST TERRACE, the last morning, soft early sun. A stone balustrade runs along the BACK with Rome's rooftops and domes beyond. In the middle of the terracotta-tiled terrace stands ONE small round table with a white cloth, two coffee cups and a basket of rolls, and TWO wicker chairs. Margaret sits in the chair on the LEFT of the table for the whole scene, in white ankle socks: her flattened pale-pink HOKA shoes stand on the tiles beside her chair. Ruth walks in from the RIGHT, sits in the chair on the RIGHT and stays there until she stands up in p5l. The two women are turned toward each other with the table between and slightly behind them. Ruth wears the purple pair; she slips her RIGHT shoe off in p5h, holds it until p5k, and puts it back on in p5l. One flattened HOKA goes from the tiles into Ruth's hand in p5g and onto the table in p5k. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Medium close-up of Margaret in the left chair, turned to the right, looking up, one hand open in a question, her eyebrows raised, curious and a little desperate; her foot still rests on her knee. The balustrade and rooftops behind her.",
+  "refs": [
+   "gen3/cs_m.png",
+   "@K_p5a"
+  ]
+ },
+ {
+  "id": "K_p5c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE HOTEL BREAKFAST TERRACE, the last morning, soft early sun. A stone balustrade runs along the BACK with Rome's rooftops and domes beyond. In the middle of the terracotta-tiled terrace stands ONE small round table with a white cloth, two coffee cups and a basket of rolls, and TWO wicker chairs. Margaret sits in the chair on the LEFT of the table for the whole scene, in white ankle socks: her flattened pale-pink HOKA shoes stand on the tiles beside her chair. Ruth walks in from the RIGHT, sits in the chair on the RIGHT and stays there until she stands up in p5l. The two women are turned toward each other with the table between and slightly behind them. Ruth wears the purple pair; she slips her RIGHT shoe off in p5h, holds it until p5k, and puts it back on in p5l. One flattened HOKA goes from the tiles into Ruth's hand in p5g and onto the table in p5k. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Medium shot of Ruth on the RIGHT side of the table: she sets her coffee cup on the table and lowers herself lightly into the right wicker chair, smiling, bright-eyed and sprightly. The table edge and Margaret's olive sleeve are at the left edge.",
+  "refs": [
+   "gen3/cs_fam.png",
+   "@K_p5a"
+  ]
+ },
+ {
+  "id": "K_p5d",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE HOTEL BREAKFAST TERRACE, the last morning, soft early sun. A stone balustrade runs along the BACK with Rome's rooftops and domes beyond. In the middle of the terracotta-tiled terrace stands ONE small round table with a white cloth, two coffee cups and a basket of rolls, and TWO wicker chairs. Margaret sits in the chair on the LEFT of the table for the whole scene, in white ankle socks: her flattened pale-pink HOKA shoes stand on the tiles beside her chair. Ruth walks in from the RIGHT, sits in the chair on the RIGHT and stays there until she stands up in p5l. The two women are turned toward each other with the table between and slightly behind them. Ruth wears the purple pair; she slips her RIGHT shoe off in p5h, holds it until p5k, and puts it back on in p5l. One flattened HOKA goes from the tiles into Ruth's hand in p5g and onto the table in p5k. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Close shot under the right side of the table at tile level: Ruth's two feet in the purple Ortho Stretch shoes, ankles crossed, navy capri hems above, the white dot panels and wavy white soles clear; a leg of her wicker chair and the terracotta tiles beside them. The shoes are in the middle of the frame.",
+  "refs": [
+   "gen3/prop_ours.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "gen3/cs_fam.png",
+   "@K_p5a"
+  ]
+ },
+ {
+  "id": "K_p5e",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE HOTEL BREAKFAST TERRACE, the last morning, soft early sun. A stone balustrade runs along the BACK with Rome's rooftops and domes beyond. In the middle of the terracotta-tiled terrace stands ONE small round table with a white cloth, two coffee cups and a basket of rolls, and TWO wicker chairs. Margaret sits in the chair on the LEFT of the table for the whole scene, in white ankle socks: her flattened pale-pink HOKA shoes stand on the tiles beside her chair. Ruth walks in from the RIGHT, sits in the chair on the RIGHT and stays there until she stands up in p5l. The two women are turned toward each other with the table between and slightly behind them. Ruth wears the purple pair; she slips her RIGHT shoe off in p5h, holds it until p5k, and puts it back on in p5l. One flattened HOKA goes from the tiles into Ruth's hand in p5g and onto the table in p5k. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Close-up of Margaret in the left chair: her eyes are lowered toward Ruth's feet, then she looks up, impressed and puzzled, mouth a little open.",
+  "refs": [
+   "gen3/cs_m.png",
+   "@K_p5a"
+  ]
+ },
+ {
+  "id": "K_p5f",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE HOTEL BREAKFAST TERRACE, the last morning, soft early sun. A stone balustrade runs along the BACK with Rome's rooftops and domes beyond. In the middle of the terracotta-tiled terrace stands ONE small round table with a white cloth, two coffee cups and a basket of rolls, and TWO wicker chairs. Margaret sits in the chair on the LEFT of the table for the whole scene, in white ankle socks: her flattened pale-pink HOKA shoes stand on the tiles beside her chair. Ruth walks in from the RIGHT, sits in the chair on the RIGHT and stays there until she stands up in p5l. The two women are turned toward each other with the table between and slightly behind them. Ruth wears the purple pair; she slips her RIGHT shoe off in p5h, holds it until p5k, and puts it back on in p5l. One flattened HOKA goes from the tiles into Ruth's hand in p5g and onto the table in p5k. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Medium two-shot across the table: Margaret seated on the LEFT in her socks, Ruth seated on the RIGHT, leaning forward and pointing down with her index finger at Margaret's two flattened pink HOKA shoes standing on the tiles beside Margaret's chair; Ruth has a knowing look; Margaret looks down at her shoes too.",
+  "refs": [
+   "gen3/cs_fam.png",
+   "gen3/cs_m.png",
+   "gen3/prop_hoka.png",
+   "@K_p5a"
+  ]
+ },
+ {
+  "id": "K_p5g",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE HOTEL BREAKFAST TERRACE, the last morning, soft early sun. A stone balustrade runs along the BACK with Rome's rooftops and domes beyond. In the middle of the terracotta-tiled terrace stands ONE small round table with a white cloth, two coffee cups and a basket of rolls, and TWO wicker chairs. Margaret sits in the chair on the LEFT of the table for the whole scene, in white ankle socks: her flattened pale-pink HOKA shoes stand on the tiles beside her chair. Ruth walks in from the RIGHT, sits in the chair on the RIGHT and stays there until she stands up in p5l. The two women are turned toward each other with the table between and slightly behind them. Ruth wears the purple pair; she slips her RIGHT shoe off in p5h, holds it until p5k, and puts it back on in p5l. One flattened HOKA goes from the tiles into Ruth's hand in p5g and onto the table in p5k. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Close shot above the table edge: Ruth's hand (coral sleeve) holds ONE of Margaret's flattened pink HOKA shoes on its side, heel toward the camera, the HOKA wordmark visible, and her thumb presses into the squashed white foam under the heel, leaving a dent.",
+  "refs": [
+   "gen3/prop_hoka.png",
+   "gen3/cs_fam.png",
+   "@K_p5a"
+  ]
+ },
+ {
+  "id": "K_p5h",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE HOTEL BREAKFAST TERRACE, the last morning, soft early sun. A stone balustrade runs along the BACK with Rome's rooftops and domes beyond. In the middle of the terracotta-tiled terrace stands ONE small round table with a white cloth, two coffee cups and a basket of rolls, and TWO wicker chairs. Margaret sits in the chair on the LEFT of the table for the whole scene, in white ankle socks: her flattened pale-pink HOKA shoes stand on the tiles beside her chair. Ruth walks in from the RIGHT, sits in the chair on the RIGHT and stays there until she stands up in p5l. The two women are turned toward each other with the table between and slightly behind them. Ruth wears the purple pair; she slips her RIGHT shoe off in p5h, holds it until p5k, and puts it back on in p5l. One flattened HOKA goes from the tiles into Ruth's hand in p5g and onto the table in p5k. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Close shot at chair level: Ruth, seated, has lifted her right foot onto her left knee and her hand hooks a finger in the heel loop of her purple Ortho Stretch shoe, slipping it off her foot; a white sock underneath. Her other foot, in its purple shoe, is on the tiles.",
+  "refs": [
+   "gen3/prop_ours.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "gen3/cs_fam.png",
+   "@K_p5a"
+  ]
+ },
+ {
+  "id": "K_p5i",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE HOTEL BREAKFAST TERRACE, the last morning, soft early sun. A stone balustrade runs along the BACK with Rome's rooftops and domes beyond. In the middle of the terracotta-tiled terrace stands ONE small round table with a white cloth, two coffee cups and a basket of rolls, and TWO wicker chairs. Margaret sits in the chair on the LEFT of the table for the whole scene, in white ankle socks: her flattened pale-pink HOKA shoes stand on the tiles beside her chair. Ruth walks in from the RIGHT, sits in the chair on the RIGHT and stays there until she stands up in p5l. The two women are turned toward each other with the table between and slightly behind them. Ruth wears the purple pair; she slips her RIGHT shoe off in p5h, holds it until p5k, and puts it back on in p5l. One flattened HOKA goes from the tiles into Ruth's hand in p5g and onto the table in p5k. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Medium two-shot across the table: Ruth on the RIGHT holds her purple Ortho Stretch shoe up on her open palm between the two of them, in profile, at chest height; Margaret on the LEFT leans in to look at it, intrigued. Ruth's right foot is in its white sock; the flattened pink HOKA lies on the table in front of Ruth.",
+  "refs": [
+   "gen3/prop_ours.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "gen3/cs_fam.png",
+   "gen3/cs_m.png",
+   "@K_p5a"
+  ]
+ },
+ {
+  "id": "K_p5j",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE HOTEL BREAKFAST TERRACE, the last morning, soft early sun. A stone balustrade runs along the BACK with Rome's rooftops and domes beyond. In the middle of the terracotta-tiled terrace stands ONE small round table with a white cloth, two coffee cups and a basket of rolls, and TWO wicker chairs. Margaret sits in the chair on the LEFT of the table for the whole scene, in white ankle socks: her flattened pale-pink HOKA shoes stand on the tiles beside her chair. Ruth walks in from the RIGHT, sits in the chair on the RIGHT and stays there until she stands up in p5l. The two women are turned toward each other with the table between and slightly behind them. Ruth wears the purple pair; she slips her RIGHT shoe off in p5h, holds it until p5k, and puts it back on in p5l. One flattened HOKA goes from the tiles into Ruth's hand in p5g and onto the table in p5k. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Close shot over the table: Ruth's two hands (coral sleeves) hold the purple Ortho Stretch shoe sideways, the sole toward the camera a little, and both thumbs press up hard under the arch of the thick white sole. The arch keeps its curve.",
+  "refs": [
+   "gen3/prop_ours.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "@K_p5a"
+  ]
+ },
+ {
+  "id": "K_p5k",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE HOTEL BREAKFAST TERRACE, the last morning, soft early sun. A stone balustrade runs along the BACK with Rome's rooftops and domes beyond. In the middle of the terracotta-tiled terrace stands ONE small round table with a white cloth, two coffee cups and a basket of rolls, and TWO wicker chairs. Margaret sits in the chair on the LEFT of the table for the whole scene, in white ankle socks: her flattened pale-pink HOKA shoes stand on the tiles beside her chair. Ruth walks in from the RIGHT, sits in the chair on the RIGHT and stays there until she stands up in p5l. The two women are turned toward each other with the table between and slightly behind them. Ruth wears the purple pair; she slips her RIGHT shoe off in p5h, holds it until p5k, and puts it back on in p5l. One flattened HOKA goes from the tiles into Ruth's hand in p5g and onto the table in p5k. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Close shot of the table top: the purple Ortho Stretch shoe and the flattened pink HOKA shoe stand side by side on the white cloth in profile, toes pointing the same way, same size; the HOKA's foam is squashed flat under the heel, the purple shoe's sole stands tall and curved. Ruth's palm presses down on the purple shoe's collar. A coffee cup is beside them for scale.",
+  "refs": [
+   "gen3/prop_ours.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "gen3/prop_hoka.png",
+   "@K_p5a"
+  ]
+ },
+ {
+  "id": "K_p5l",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE HOTEL BREAKFAST TERRACE, the last morning, soft early sun. A stone balustrade runs along the BACK with Rome's rooftops and domes beyond. In the middle of the terracotta-tiled terrace stands ONE small round table with a white cloth, two coffee cups and a basket of rolls, and TWO wicker chairs. Margaret sits in the chair on the LEFT of the table for the whole scene, in white ankle socks: her flattened pale-pink HOKA shoes stand on the tiles beside her chair. Ruth walks in from the RIGHT, sits in the chair on the RIGHT and stays there until she stands up in p5l. The two women are turned toward each other with the table between and slightly behind them. Ruth wears the purple pair; she slips her RIGHT shoe off in p5h, holds it until p5k, and puts it back on in p5l. One flattened HOKA goes from the tiles into Ruth's hand in p5g and onto the table in p5k. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Low medium shot at tile level from the side: Ruth slides her right foot back into the purple shoe and stands up from the right chair; both purple shoes are planted on the terracotta tiles, navy capri hems above, the chair leg beside her; the arch of each white sole clear in profile.",
+  "refs": [
+   "gen3/prop_ours.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "gen3/cs_fam.png",
+   "@K_p5a"
+  ]
+ },
+ {
+  "id": "K_p5m",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE HOTEL BREAKFAST TERRACE, the last morning, soft early sun. A stone balustrade runs along the BACK with Rome's rooftops and domes beyond. In the middle of the terracotta-tiled terrace stands ONE small round table with a white cloth, two coffee cups and a basket of rolls, and TWO wicker chairs. Margaret sits in the chair on the LEFT of the table for the whole scene, in white ankle socks: her flattened pale-pink HOKA shoes stand on the tiles beside her chair. Ruth walks in from the RIGHT, sits in the chair on the RIGHT and stays there until she stands up in p5l. The two women are turned toward each other with the table between and slightly behind them. Ruth wears the purple pair; she slips her RIGHT shoe off in p5h, holds it until p5k, and puts it back on in p5l. One flattened HOKA goes from the tiles into Ruth's hand in p5g and onto the table in p5k. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Top view looking straight down, as if through Ruth's own eyes: her two feet in the purple Ortho Stretch shoes side by side on the terracotta tiles, the wide rounded toe boxes toward the top of the frame, her navy capri knees at the bottom edge. The shoes fill the middle of the frame.",
+  "refs": [
+   "gen3/prop_ours.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "@K_p5a"
+  ]
+ },
+ {
+  "id": "K_p5n",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE HOTEL BREAKFAST TERRACE, the last morning, soft early sun. A stone balustrade runs along the BACK with Rome's rooftops and domes beyond. In the middle of the terracotta-tiled terrace stands ONE small round table with a white cloth, two coffee cups and a basket of rolls, and TWO wicker chairs. Margaret sits in the chair on the LEFT of the table for the whole scene, in white ankle socks: her flattened pale-pink HOKA shoes stand on the tiles beside her chair. Ruth walks in from the RIGHT, sits in the chair on the RIGHT and stays there until she stands up in p5l. The two women are turned toward each other with the table between and slightly behind them. Ruth wears the purple pair; she slips her RIGHT shoe off in p5h, holds it until p5k, and puts it back on in p5l. One flattened HOKA goes from the tiles into Ruth's hand in p5g and onto the table in p5k. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Close shot from the front and a little to the side at tile level: the forefoot of Ruth's right purple Ortho Stretch shoe; at the big-toe joint the soft knit is gently rounded over a small bunion bump, smooth, not tight. Her ankle and capri hem above, the tiles below.",
+  "refs": [
+   "gen3/prop_ours.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "@K_p5a"
+  ]
+ },
+ {
+  "id": "K_p5o",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. THE HOTEL BREAKFAST TERRACE, the last morning, soft early sun. A stone balustrade runs along the BACK with Rome's rooftops and domes beyond. In the middle of the terracotta-tiled terrace stands ONE small round table with a white cloth, two coffee cups and a basket of rolls, and TWO wicker chairs. Margaret sits in the chair on the LEFT of the table for the whole scene, in white ankle socks: her flattened pale-pink HOKA shoes stand on the tiles beside her chair. Ruth walks in from the RIGHT, sits in the chair on the RIGHT and stays there until she stands up in p5l. The two women are turned toward each other with the table between and slightly behind them. Ruth wears the purple pair; she slips her RIGHT shoe off in p5h, holds it until p5k, and puts it back on in p5l. One flattened HOKA goes from the tiles into Ruth's hand in p5g and onto the table in p5k. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Medium two-shot: Ruth stands on the RIGHT beside her chair, hands on her hips, proud, one purple shoe turned out on its heel; Margaret, still seated on the LEFT in her socks, looks from the shoe up to Ruth with a hopeful smile starting.",
+  "refs": [
+   "gen3/cs_fam.png",
+   "gen3/cs_m.png",
+   "gen3/prop_ours.png",
+   "@K_p5a"
+  ]
+ },
+ {
+  "id": "K_p6b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. MARGARET'S LIVING ROOM AT HOME, afternoon light. The front door is on the BACK wall at the LEFT with a doormat; a beige sofa stands on the RIGHT with a low wooden coffee table in front of it. Her brown suitcase stands by the front door from the moment she comes in. Margaret wears the home outfit. Her old flattened pink HOKA shoes stand on the doormat by the door once she is home. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Medium close shot: Margaret has sat down on the arm of the sofa on the RIGHT, still in her cardigan; she holds her phone in her left hand, fingers wrapped round it, forearm in frame, and her right thumb is over the screen. On the screen: a product page with one large photo of a navy-blue Ortho Stretch shoe and a big plain button under it. The suitcase stands by the door behind her.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/prop_ours.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png",
+   "@K_p6a"
+  ]
+ },
+ {
+  "id": "K_p6d",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. MEMORY (what she read). A BRIGHT FOOT CLINIC ROOM: pale wood cabinets, a desk with a model of a foot skeleton, an anatomy poster of a foot without words. A woman doctor in a white coat (dark bob, about 45) stands on the LEFT; a male podiatrist in teal scrubs (short dark hair, about 40) stands on the RIGHT. One navy-blue Ortho Stretch shoe is the only shoe in the room. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Medium close shot of the podiatrist in teal scrubs on the RIGHT, beside the foot-skeleton model on the desk: he now holds the navy-blue shoe in one hand next to the model and points with a pen from the arch of the skeleton foot to the arch of the shoe's sole.",
+  "refs": [
+   "gen3/prop_ours.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png",
+   "@K_p6c"
+  ]
+ },
+ {
+  "id": "K_p6f",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. MEMORY (other customers). A SUNNY PARK PATH, morning: a wide paved path between lawns and trees. A dozen women of different ages, sizes and skin tones walk toward the camera in a loose group, chatting, every one wearing Ortho Stretch shoes of the same model in different colours (purple, navy-blue, grey with pink, black with white, light grey). THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Low shot at path level from the side: five pairs of women's feet walk past from left to right in Ortho Stretch shoes: purple, navy-blue, grey with pink, black with white, light grey; ankles and hems above, the lawn behind.",
+  "refs": [
+   "gen3/prop_ours.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "../../../brands/comfortwear/reference/shoe_grey_pink.png",
+   "@K_p6e"
+  ]
+ },
+ {
+  "id": "K_p6g",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. MARGARET'S LIVING ROOM AT HOME, afternoon light. The front door is on the BACK wall at the LEFT with a doormat; a beige sofa stands on the RIGHT with a low wooden coffee table in front of it. Her brown suitcase stands by the front door from the moment she comes in. Margaret wears the home outfit. Her old flattened pink HOKA shoes stand on the doormat by the door once she is home. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. A few days later, same room: Margaret (home outfit, grey socks) kneels at the low coffee table in front of the sofa; on the table is an open white shoe box with tissue paper, the pair of navy-blue Ortho Stretch shoes inside; her hands hold the lid she has just lifted off. The space above the box on the right is plain wall. Her old flattened pink shoes stand on the doormat by the door at the back.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/prop_ours.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png",
+   "@K_p6a"
+  ]
+ },
+ {
+  "id": "K_p6h",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. MARGARET'S LIVING ROOM AT HOME, afternoon light. The front door is on the BACK wall at the LEFT with a doormat; a beige sofa stands on the RIGHT with a low wooden coffee table in front of it. Her brown suitcase stands by the front door from the moment she comes in. Margaret wears the home outfit. Her old flattened pink HOKA shoes stand on the doormat by the door once she is home. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Medium shot: Margaret sits on the sofa on the RIGHT with the open box on the coffee table in front of her; she has ONE navy-blue Ortho Stretch shoe in her two hands and is sliding her socked right foot into it, smiling. The other navy shoe is in the box.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/prop_ours.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png",
+   "@K_p6a"
+  ]
+ },
+ {
+  "id": "K_p7b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. MARGARET'S STREET AT HOME, bright morning: a straight sidewalk under leafy trees, front gardens on the right. Margaret (home outfit, the navy-blue pair) walks alone, upright, straight down the middle of the sidewalk. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Low close shot at sidewalk level from the side: Margaret's two navy-blue Ortho Stretch shoes in mid-stride on the pavement, blue jeans hems above, the bright-blue dot panels and wavy white soles clear, leaves and garden fence soft behind.",
+  "refs": [
+   "gen3/prop_ours.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png",
+   "gen3/cs_m.png",
+   "@K_p7a"
+  ]
+ },
+ {
+  "id": "K_p7d",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. A STREET IN FLORENCE, four months later, golden late-afternoon light. A cobblestone street of honey-coloured houses climbs gently away from the camera; the red-brick cathedral dome rises above the rooftops at the BACK. On the LEFT side of the street is a small cafe with three round tables and bentwood chairs under a striped awning. Margaret (outfit three: striped top, cream trousers, the NAVY-BLUE pair) is always on the LEFT of a two-shot and David (same polo, shorts, camera) on the RIGHT. In p9a and p9b she holds ONE old flattened pink HOKA that she takes out of her crossbody bag. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Low close shot at street level from the front-side: Margaret's two navy-blue Ortho Stretch shoes stepping over big uneven cobblestones in golden light, cream trouser hems above, the bright-blue dot panels and white wavy soles clear. The shoes are in the middle of the frame.",
+  "refs": [
+   "gen3/prop_ours.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png",
+   "gen3/cs_m.png",
+   "@K_p7c"
+  ]
+ },
+ {
+  "id": "K_p7e",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. A STREET IN FLORENCE, four months later, golden late-afternoon light. A cobblestone street of honey-coloured houses climbs gently away from the camera; the red-brick cathedral dome rises above the rooftops at the BACK. On the LEFT side of the street is a small cafe with three round tables and bentwood chairs under a striped awning. Margaret (outfit three: striped top, cream trousers, the NAVY-BLUE pair) is always on the LEFT of a two-shot and David (same polo, shorts, camera) on the RIGHT. In p9a and p9b she holds ONE old flattened pink HOKA that she takes out of her crossbody bag. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Medium shot from the side, moving with them: Margaret on the LEFT strides up the street with long confident steps, chin up, half a step ahead of David on the RIGHT, who walks beside her smiling at her.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/cs_fam.png",
+   "gen3/prop_ours.png",
+   "@K_p7c"
+  ]
+ },
+ {
+  "id": "K_p8a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. A STREET IN FLORENCE, four months later, golden late-afternoon light. A cobblestone street of honey-coloured houses climbs gently away from the camera; the red-brick cathedral dome rises above the rooftops at the BACK. On the LEFT side of the street is a small cafe with three round tables and bentwood chairs under a striped awning. Margaret (outfit three: striped top, cream trousers, the NAVY-BLUE pair) is always on the LEFT of a two-shot and David (same polo, shorts, camera) on the RIGHT. In p9a and p9b she holds ONE old flattened pink HOKA that she takes out of her crossbody bag. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Medium wide shot: on the RIGHT David has stopped in the street, bent forward with one hand on his knee, out of breath, cheeks puffed; on the LEFT Margaret stands tall two steps ahead, turned back toward him, hands on her hips, amused. The cafe tables are at the left edge.",
+  "refs": [
+   "gen3/cs_fam.png",
+   "gen3/cs_m.png",
+   "gen3/prop_ours.png",
+   "@K_p7c"
+  ]
+ },
+ {
+  "id": "K_p8b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. A STREET IN FLORENCE, four months later, golden late-afternoon light. A cobblestone street of honey-coloured houses climbs gently away from the camera; the red-brick cathedral dome rises above the rooftops at the BACK. On the LEFT side of the street is a small cafe with three round tables and bentwood chairs under a striped awning. Margaret (outfit three: striped top, cream trousers, the NAVY-BLUE pair) is always on the LEFT of a two-shot and David (same polo, shorts, camera) on the RIGHT. In p9a and p9b she holds ONE old flattened pink HOKA that she takes out of her crossbody bag. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Medium close-up of David on the RIGHT of the frame, still a little bent, pleading comically, pointing with his whole arm across the street toward the cafe tables under the striped awning on the left.",
+  "refs": [
+   "gen3/cs_fam.png",
+   "@K_p7c"
+  ]
+ },
+ {
+  "id": "K_p8c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. A STREET IN FLORENCE, four months later, golden late-afternoon light. A cobblestone street of honey-coloured houses climbs gently away from the camera; the red-brick cathedral dome rises above the rooftops at the BACK. On the LEFT side of the street is a small cafe with three round tables and bentwood chairs under a striped awning. Margaret (outfit three: striped top, cream trousers, the NAVY-BLUE pair) is always on the LEFT of a two-shot and David (same polo, shorts, camera) on the RIGHT. In p9a and p9b she holds ONE old flattened pink HOKA that she takes out of her crossbody bag. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Medium two-shot at a round cafe table under the striped awning on the LEFT side of the street: David has dropped into a bentwood chair on the RIGHT, relieved, a tiny espresso cup in front of him; Margaret stands on the LEFT beside the table, laughing, one hand on the back of the other chair, not even sitting.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/cs_fam.png",
+   "@K_p7c"
+  ]
+ },
+ {
+  "id": "K_p8d",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. A STREET IN FLORENCE, four months later, golden late-afternoon light. A cobblestone street of honey-coloured houses climbs gently away from the camera; the red-brick cathedral dome rises above the rooftops at the BACK. On the LEFT side of the street is a small cafe with three round tables and bentwood chairs under a striped awning. Margaret (outfit three: striped top, cream trousers, the NAVY-BLUE pair) is always on the LEFT of a two-shot and David (same polo, shorts, camera) on the RIGHT. In p9a and p9b she holds ONE old flattened pink HOKA that she takes out of her crossbody bag. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Medium two-shot from the front in the street: Margaret on the LEFT and David on the RIGHT stand shoulder to shoulder, cheeks together, both beaming at a smartphone that Margaret holds up at arm's length in her left hand; her whole arm is in frame, fingers wrapped round the phone, the back of the phone toward the camera. The red dome is behind them. Each of them has exactly two hands; no other hands in the picture.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/cs_fam.png",
+   "@K_p7c"
+  ]
+ },
+ {
+  "id": "K_p8e",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. A STREET IN FLORENCE, four months later, golden late-afternoon light. A cobblestone street of honey-coloured houses climbs gently away from the camera; the red-brick cathedral dome rises above the rooftops at the BACK. On the LEFT side of the street is a small cafe with three round tables and bentwood chairs under a striped awning. Margaret (outfit three: striped top, cream trousers, the NAVY-BLUE pair) is always on the LEFT of a two-shot and David (same polo, shorts, camera) on the RIGHT. In p9a and p9b she holds ONE old flattened pink HOKA that she takes out of her crossbody bag. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Close over-the-shoulder shot: Margaret's left hand, with her striped sleeve and forearm in frame, holds the smartphone firmly, fingers wrapped round it; her right index finger touches the screen. On the screen: a photo of Margaret and David together, both smiling, in front of the red dome. David's shoulder leans in at the right edge. The phone is in the middle of the frame.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/cs_fam.png",
+   "@K_p7c"
+  ]
+ },
+ {
+  "id": "K_p8f",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. A STREET IN FLORENCE, four months later, golden late-afternoon light. A cobblestone street of honey-coloured houses climbs gently away from the camera; the red-brick cathedral dome rises above the rooftops at the BACK. On the LEFT side of the street is a small cafe with three round tables and bentwood chairs under a striped awning. Margaret (outfit three: striped top, cream trousers, the NAVY-BLUE pair) is always on the LEFT of a two-shot and David (same polo, shorts, camera) on the RIGHT. In p9a and p9b she holds ONE old flattened pink HOKA that she takes out of her crossbody bag. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Medium close two-shot: Margaret on the LEFT and David on the RIGHT, heads together, looking down at the phone in her hands and laughing; he has an arm round her shoulders.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/cs_fam.png",
+   "@K_p7c"
+  ]
+ },
+ {
+  "id": "K_p9a",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. A STREET IN FLORENCE, four months later, golden late-afternoon light. A cobblestone street of honey-coloured houses climbs gently away from the camera; the red-brick cathedral dome rises above the rooftops at the BACK. On the LEFT side of the street is a small cafe with three round tables and bentwood chairs under a striped awning. Margaret (outfit three: striped top, cream trousers, the NAVY-BLUE pair) is always on the LEFT of a two-shot and David (same polo, shorts, camera) on the RIGHT. In p9a and p9b she holds ONE old flattened pink HOKA that she takes out of her crossbody bag. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Medium shot: Margaret stands alone in the street on the LEFT of the frame, facing the camera, speaking warmly to the viewer; in her right hand she holds up ONE old flattened pale-pink HOKA shoe by its heel (the HOKA wordmark visible, the foam squashed flat). Her navy-blue shoes are on her feet. The cafe and the dome are behind her.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/prop_hoka.png",
+   "gen3/prop_ours.png",
+   "@K_p7c"
+  ]
+ },
+ {
+  "id": "K_p9b",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. A STREET IN FLORENCE, four months later, golden late-afternoon light. A cobblestone street of honey-coloured houses climbs gently away from the camera; the red-brick cathedral dome rises above the rooftops at the BACK. On the LEFT side of the street is a small cafe with three round tables and bentwood chairs under a striped awning. Margaret (outfit three: striped top, cream trousers, the NAVY-BLUE pair) is always on the LEFT of a two-shot and David (same polo, shorts, camera) on the RIGHT. In p9a and p9b she holds ONE old flattened pink HOKA that she takes out of her crossbody bag. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Close shot: Margaret's two hands (striped sleeves) hold the old pale-pink HOKA shoe on its side, the HOKA wordmark visible, and her thumb pushes into the collapsed white foam under the heel, which folds like cardboard.",
+  "refs": [
+   "gen3/prop_hoka.png",
+   "gen3/cs_m.png",
+   "@K_p7c"
+  ]
+ },
+ {
+  "id": "K_p9c",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. A STREET IN FLORENCE, four months later, golden late-afternoon light. A cobblestone street of honey-coloured houses climbs gently away from the camera; the red-brick cathedral dome rises above the rooftops at the BACK. On the LEFT side of the street is a small cafe with three round tables and bentwood chairs under a striped awning. Margaret (outfit three: striped top, cream trousers, the NAVY-BLUE pair) is always on the LEFT of a two-shot and David (same polo, shorts, camera) on the RIGHT. In p9a and p9b she holds ONE old flattened pink HOKA that she takes out of her crossbody bag. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Close-up of Margaret on the LEFT of the frame, facing the camera, kind and sure, shaking her head a little, one finger raised.",
+  "refs": [
+   "gen3/cs_m.png",
+   "@K_p7c"
+  ]
+ },
+ {
+  "id": "K_p9d",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. A STREET IN FLORENCE, four months later, golden late-afternoon light. A cobblestone street of honey-coloured houses climbs gently away from the camera; the red-brick cathedral dome rises above the rooftops at the BACK. On the LEFT side of the street is a small cafe with three round tables and bentwood chairs under a striped awning. Margaret (outfit three: striped top, cream trousers, the NAVY-BLUE pair) is always on the LEFT of a two-shot and David (same polo, shorts, camera) on the RIGHT. In p9a and p9b she holds ONE old flattened pink HOKA that she takes out of her crossbody bag. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Low close shot at street level in profile: Margaret's right navy-blue Ortho Stretch shoe planted on a big rounded cobblestone, her weight on it, cream trouser hem and ankle above; the thick white sole keeps its tall, curved arch on the stone. The shoe is in the middle of the frame.",
+  "refs": [
+   "gen3/prop_ours.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png",
+   "gen3/cs_m.png",
+   "@K_p7c"
+  ]
+ },
+ {
+  "id": "K_p9f",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. THE OFFER. A HOLIDAY TABLE in a plain warm studio: a wooden table top, warm golden string lights in soft bokeh behind, pine sprigs, red berries and small gold baubles. An open white shoe box with a wide red satin ribbon holds the pair of navy-blue Ortho Stretch shoes; a pair of purple Ortho Stretch shoes stands beside the box. The shoes sit in the MIDDLE of the frame; the upper third is only soft warm lights. THIS SHOT: The same holiday table and warm string lights: a row of four Ortho Stretch shoes of the same model standing side by side in three-quarter view among the pine sprigs: navy-blue, purple, grey with pink accents, black with white accents (each exactly as in its product photo). A woman's hand in a striped navy-and-white sleeve hovers over the row.",
+  "refs": [
+   "gen3/prop_ours.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png",
+   "../../../brands/comfortwear/reference/shoe_grey_pink.png",
+   "../../../brands/comfortwear/reference/shoe_black_white.png"
+  ]
+ },
+ {
+  "id": "K_p9g",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. THE OFFER. A HOLIDAY TABLE in a plain warm studio: a wooden table top, warm golden string lights in soft bokeh behind, pine sprigs, red berries and small gold baubles. An open white shoe box with a wide red satin ribbon holds the pair of navy-blue Ortho Stretch shoes; a pair of purple Ortho Stretch shoes stands beside the box. The shoes sit in the MIDDLE of the frame; the upper third is only soft warm lights. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Close shot of the holiday table: the open white box with the navy-blue pair inside on the LEFT half of the frame; the RIGHT half of the table is clear wood with pine sprigs and soft lights behind (room for the guarantee badge). A woman's hand in a striped sleeve rests on the edge of the box.",
+  "refs": [
+   "gen3/prop_ours.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png",
+   "@K_p9e"
+  ]
+ },
+ {
+  "id": "K_p9h",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting, natural depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen, no inset pictures). People and objects are at true, natural scale to the room or street around them. Framing: the faces, hands, shoes and every important object sit in the MIDDLE of the picture, between one fifth and two thirds of the way down; the bottom quarter of the picture is only floor, ground or table and holds nothing important; the top fifth is only sky, wall or ceiling. No captions, no subtitles, no watermarks. ANCHOR SCENE. A STREET IN FLORENCE, four months later, golden late-afternoon light. A cobblestone street of honey-coloured houses climbs gently away from the camera; the red-brick cathedral dome rises above the rooftops at the BACK. On the LEFT side of the street is a small cafe with three round tables and bentwood chairs under a striped awning. Margaret (outfit three: striped top, cream trousers, the NAVY-BLUE pair) is always on the LEFT of a two-shot and David (same polo, shorts, camera) on the RIGHT. In p9a and p9b she holds ONE old flattened pink HOKA that she takes out of her crossbody bag. THIS SHOT: Same place, same light, same people, same outfits and the same positions as in the reference scene picture. Medium wide shot up the street: Margaret on the LEFT walks away from the cafe up the cobblestone street toward the camera, pulling David, on the RIGHT, along by the hand; she is laughing and looking at the camera, he grins and lets himself be pulled. The upper third of the frame is sky and the red dome.",
+  "refs": [
+   "gen3/cs_m.png",
+   "gen3/cs_fam.png",
+   "gen3/prop_ours.png",
+   "@K_p7c"
+  ]
+ }
+]

@@ -1,0 +1,54 @@
+[
+ {
+  "id": "cs_m",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "aspect": "16:9",
+  "res": "2K",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ],
+  "prompt": "Pixar-quality 3D animated feature film character model sheet, ORIGINAL character, appealing stylized proportions, soft subsurface skin shading, expressive eyes, clean neutral light-gray studio background, soft 3-point lighting. No text, no labels. ONE character, Margaret, a 61-year-old woman of petite-medium build with a silver-streaked soft blonde bob that ends above the jawline, hazel eyes, laugh lines and rosy cheeks, a warm retired teacher, shown in three outfits with exactly the same face, hair and body. LEFT, outfit one (Rome): an olive linen short-sleeve button shirt, cream trousers, a tan leather crossbody bag on a strap across her chest, and pale-pink HOKA Bondi max-cushion running shoes (very thick rounded white foam midsole, pale-pink mesh upper, HOKA wordmark on the side, white laces): full-body front view and full-body side view. MIDDLE, outfit two (home): a soft lilac cardigan over a white T-shirt, blue jeans, grey socks, no bag: full-body front view. RIGHT, outfit three (Florence): a navy-and-white striped boat-neck top, cream trousers, the same tan crossbody bag, and on her feet the exact shoe from the product photo reference (navy-blue stretch-knit sock-style slip-on sneaker, bright-blue collar lining, bright-blue square-dot panel on the side, black bungee laces with a round toggle, thick white rocker midsole with a wavy side, black lug outsole): full-body front view and full-body side view. Along the bottom: four head close-ups: radiant joy, wincing pain, holding back tears, a kind sure smile."
+ },
+ {
+  "id": "cs_fam",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "aspect": "16:9",
+  "res": "2K",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_purple.png"
+  ],
+  "prompt": "Pixar-quality 3D animated feature film character model sheet, ORIGINAL characters, appealing stylized proportions, soft subsurface skin shading, clean neutral light-gray studio background. No text, no labels. TWO characters. LEFT HALF: David, 63, tall with a soft build, neat silver hair, wire-rimmed glasses, a kind face, a sky-blue polo shirt, khaki shorts, grey sneakers, a camera on a strap around his neck: full-body front view, full-body side view, and two head close-ups (kind and apologetic; out of breath and laughing). RIGHT HALF: Ruth, a sprightly 72-year-old woman, short white pixie haircut, bright blue eyes, laugh lines, upright energetic posture, a bright coral windbreaker, navy capri trousers, a small tan backpack, and on her feet the exact shoe from the product photo reference (purple stretch-knit sock-style slip-on sneaker with a white collar lining, a white square-dot panel on the side, purple bungee laces with a round toggle, a thick white rocker midsole with a wavy side, a black lug outsole): full-body front view, full-body side view, and two head close-ups (a knowing smile; laughing)."
+ },
+ {
+  "id": "prop_hoka",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "aspect": "16:9",
+  "res": "2K",
+  "refs": [],
+  "prompt": "Pixar-quality 3D animated film prop model sheet on a clean neutral light-gray studio background: HOKA Bondi max-cushion running shoes, faithful to the real shoe's design, drawn in a stylized 3D animated-film look: a very thick, tall, rounded white EVA foam midsole with the Bondi's smooth rocker shape and sculpted side walls, a pale-pink engineered-mesh upper with white overlays, white flat laces, a padded heel collar with a pull tab, and the HOKA wordmark logo in capital letters clearly readable on the outer side of the upper. TOP ROW, the new shoe: outer side view, three-quarter front view, top view looking straight down. BOTTOM ROW, the SAME shoe worn out and flattened: outer side view and view from behind, the white foam midsole squashed down to half its height, creased and sagging, flat as cardboard under the heel, the upper a little dusty. No other text, no labels."
+ },
+ {
+  "id": "prop_on",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "aspect": "16:9",
+  "res": "2K",
+  "refs": [],
+  "prompt": "Pixar-quality 3D animated film prop model sheet on a clean neutral light-gray studio background: one pair of On Cloud running shoes (On Running Cloud 5 style), faithful to the real shoe's design, drawn in a stylized 3D animated-film look: a white engineered-mesh upper with light-grey overlays, elastic speed laces, and the distinctive CloudTec sole made of a row of separate hollow cloud-shaped rubber pods with holes right through them, and the small 'On' logo on the outer side of the upper. Shown three times in a row: outer side view, three-quarter front view, and the sole seen from below. No other text, no labels."
+ },
+ {
+  "id": "prop_ours",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "aspect": "16:9",
+  "res": "2K",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png",
+   "../../../brands/comfortwear/reference/shoe_purple.png"
+  ],
+  "prompt": "Pixar-quality 3D animated film prop model sheet on a clean neutral light-gray studio background, faithful to the product photos (first reference: the navy-blue shoe; second reference: the same model in purple). TOP ROW: the navy-blue shoe exactly as in the first photo (navy stretch-knit sock-style slip-on upper with a heel pull loop, bright-blue collar lining, a bright-blue square-dot panel on the side, black elastic bungee laces with a round toggle, a thick white rocker midsole with a wavy sculpted side, a black lug outsole) shown as: outer side view, three-quarter front view, top view looking straight down (showing the wide rounded toe box), and view from behind. BOTTOM ROW: the same four views of the same shoe model in purple with a white collar lining, a white square-dot panel and purple bungee laces with a round toggle. Same stylized 3D film look, true to the real shoe's shape and details. No text, no labels."
+ }
+]

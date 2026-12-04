@@ -109,3 +109,64 @@ def doctor_label(name="Dr. Moore, DPM", title="PODIATRIST PHYSICIAN"):
     d = ImageDraw.Draw(im); td(d, 12, 4, name, fn, (255, 255, 255), -2, 3, (60, 60, 60))
     d.rectangle((12, 100, 12 + wt + 30, 160), fill=(20, 98, 200, 255)); td(d, 27, 108, title, ft, (255, 255, 255), -0.5)
     return np.asarray(im, np.float32)
+
+
+LYR = dict(size=64, track=-1.0, maxw=930, hi=(120, 214, 255), lo=(255, 255, 255))
+@lru_cache(maxsize=4096)
+def lyric(text, k):
+    """Song caption in the reference's style (Viasox sung ad): the sung phrase on up to two centred lines, white bold with a dark outline,
+    the words already sung in light blue. k = number of words sung so far."""
+    c = LYR; size = c["size"]; f = F(size); lines = wrap(text, f, c["track"], c["maxw"])
+    while len(lines) > 2 and size > 46: size -= 3; f = F(size); lines = wrap(text, f, c["track"], c["maxw"])
+    asc, desc = f.getmetrics(); lh = asc + desc + 6; ws = [tl(l, f, c["track"]) for l in lines]
+    Wd = int(max(ws)) + 40; Hd = lh * len(lines) + 24
+    im = Image.new("RGBA", (Wd, Hd), (0, 0, 0, 0)); sh = Image.new("RGBA", (Wd, Hd), (0, 0, 0, 0)); ds = ImageDraw.Draw(sh); n = 0; pos = []
+    sp = _D.textlength(" ", font=f) + c["track"]
+    for i, (l, w) in enumerate(zip(lines, ws)):
+        x = (Wd - w) / 2; y = 10 + i * lh
+        for wd in l.split():
+            pos.append((x, y, wd, n < k)); n += 1; x += tl(wd, f, c["track"]) + c["track"] + sp
+    for x, y, wd, on in pos: td(ds, x + 2, y + 4, wd, f, (0, 0, 0, 190), c["track"], 6, (0, 0, 0, 190))
+    im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(5))); d = ImageDraw.Draw(im)
+    for x, y, wd, on in pos: td(d, x, y, wd, f, c["hi"] if on else c["lo"], c["track"], 5, (0, 0, 0))
+    return np.asarray(im, np.float32)
+
+
+@lru_cache(maxsize=4096)
+def cap480(text, size=60):
+    """COM480 caption, measured on its reference (Atria m2199408547322926): small white bold capitals, no box, soft dark shadow, one line (two when long)."""
+    text = text.upper().replace("“", "").replace("”", "").replace('"', ""); f = F(size); tr = -0.5; lines = wrap(text, f, tr, 820)
+    asc, desc = f.getmetrics(); lh = asc + desc + 2; ws = [tl(l, f, tr) for l in lines]; Wd = int(max(ws)) + 48; Hd = lh * len(lines) + 28
+    im = Image.new("RGBA", (Wd, Hd), (0, 0, 0, 0)); sh = Image.new("RGBA", (Wd, Hd), (0, 0, 0, 0)); ds = ImageDraw.Draw(sh)
+    for i, (l, w) in enumerate(zip(lines, ws)): td(ds, (Wd - w) / 2 + 1, 12 + i * lh + 3, l, f, (0, 0, 0, 210), tr, 5, (0, 0, 0, 210))
+    im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(5))); d = ImageDraw.Draw(im)
+    for i, (l, w) in enumerate(zip(lines, ws)): td(d, (Wd - w) / 2, 12 + i * lh, l, f, (255, 255, 255), tr, 2, (30, 30, 30))
+    return np.asarray(im, np.float32)
+
+# ---- COM485: captions and end card measured on the reference (Resilia, Atria m1054536687606292):
+# one white rounded pill, bold dark geometric sans, sentence case, 1-4 words, pill about 5 % of the frame height, centred at about 70 %.
+MONT = str(__import__("pathlib").Path(__file__).resolve().parents[3] / "fonts" / "Montserrat-800.ttf")
+MONT6 = MONT.replace("800", "600")
+def FM(s, f=MONT): return ImageFont.truetype(f, s)
+@lru_cache(maxsize=2048)
+def cap485(text, size=54):
+    text = text.replace("“", "").replace("”", "").replace('"', ""); f = FM(size); tr = -0.6
+    while tl(text, f, tr) > 860 and size > 40: size -= 2; f = FM(size)
+    w = tl(text, f, tr); asc, desc = f.getmetrics(); px, py = 24, 15; Wd = int(w + 2 * px) + 12; Hd = asc + desc + 2 * py + 12 - 14
+    im = Image.new("RGBA", (Wd, Hd), (0, 0, 0, 0)); sh = Image.new("RGBA", (Wd, Hd), (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((6, 8, Wd - 6, Hd - 4), 14, fill=(0, 0, 0, 70)); im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(4))); d = ImageDraw.Draw(im)
+    d.rounded_rectangle((6, 6, Wd - 6, Hd - 6), 14, fill=(255, 255, 255, 255)); td(d, 6 + px, 6 + py - 9, text, f, (24, 24, 28), tr)
+    return np.asarray(im, np.float32)
+
+@lru_cache(maxsize=8)
+def endcard485(lines, button):
+    """End card text for the upper half of the hero picture: brand line, offer (large, purple), guarantee, HSA/FSA, button. lines = ((text, size, colour, font), ...)"""
+    W_, H_ = 1000, 760; im = Image.new("RGBA", (W_, H_), (0, 0, 0, 0)); d = ImageDraw.Draw(im); y = 10
+    for text, size, col, font in lines:
+        f = FM(size, MONT if font == "b" else MONT6)
+        for l in wrap(text, f, -0.5, 940):
+            w = tl(l, f, -0.5); td(d, (W_ - w) / 2, y, l, f, col, -0.5); y += int(size * 1.22)
+        y += 22
+    f = FM(46); w = tl(button, f, -0.5); bx = (W_ - w) / 2 - 44; y += 12
+    d.rounded_rectangle((bx, y, bx + w + 88, y + 96), 48, fill=(122, 47, 224, 255)); td(d, bx + 44, y + 18, button, f, (255, 255, 255), -0.5)
+    return np.asarray(im.crop((0, 0, W_, min(H_, y + 110))), np.float32)

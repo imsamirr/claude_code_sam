@@ -1,4 +1,4 @@
-"""COM369 edit engine (from COM459/COM458): hook variant + shared body, COM376 text system, Laura VO, 1080x1920@30.
+"""COM485 edit engine (COM480's cartoon engine: hard cuts, cuts on the word, captions across cuts; timeline = spoken VO in tl/). Originally the COM369 edit engine (from COM459/COM458): hook variant + shared body, COM376 text system, Laura VO, 1080x1920@30.
     python edit/engine4.py H1 [--preview] [--only P1-P3] [--out file]
 Shot lists live in edl4.py (HOOKS[h] and BODY), each shot: dict(sec, w=word index/prefix, src, ss, fx, text overlays...)."""
 import argparse, hashlib, json, math, re, subprocess, sys
@@ -15,17 +15,17 @@ norm = lambda s: re.sub(r"[^a-z0-9']", "", s.lower())
 
 VO3 = HERE / "vo3"
 CODE = P.name.upper()                                             # project dir name = ad code (com369 -> COM369)
-BODY_SECS = [r["id"] for r in json.load(open(HERE / "vo_script.json")) if not r["id"].startswith("H")]
+SONG = P / "tl"
+def secs_for(hook):
+    return list(json.load(open(SONG / f"{hook}_words.json")).keys())
 def timeline_audio(hook):
-    """hook take + body take A (P1-P5) + body take B (P6-P10); each take is one continuous read"""
-    words, off, parts, t = {}, {}, [np.zeros(int(0.15 * SR))], 0.15
-    for take, g in ((hook, 0.38), ("bodyA", 0.30), ("bodyB", 0.0)):
-        a, sr = sf.read(VO3 / f"{take}_final.wav"); a = a if a.ndim == 1 else a.mean(1)
-        j = json.load(open(VO3 / f"{take}_final.json"))
-        for sec, ws in j["sections"].items(): off[sec] = t + ws[0]["s"]; words[sec] = [{**w, "s": w["s"] + t, "e": w["e"] + t} for w in ws]
-        parts += [a, np.zeros(int(g * SR))]; t += len(a) / SR + g
-    parts.append(np.zeros(int(4.0 * SR)))
-    return np.concatenate(parts), words, off, t + 3.0          # end card holds ~3 s
+    """COM478 is a song ad: the timeline is the sung track of that hook (song/<hook>.wav) and its word timings, one section per lyric line."""
+    a, sr = sf.read(SONG / f"{hook}.wav"); a = a if a.ndim == 1 else a.mean(1); assert sr == SR
+    words = json.load(open(SONG / f"{hook}_words.json")); off = {k: v[0]["s"] for k, v in words.items()}
+    last = max(w["e"] for ws in words.values() for w in ws); total = min(len(a) / SR, last + END_HOLD)
+    a = a[:int(total * SR)].copy(); n = int(1.2 * SR); a[-n:] *= np.linspace(1, 0, n)
+    return a, words, off, total
+END_HOLD = 3.6
 
 def wi(words, sec, w):
     if isinstance(w, int): return w
@@ -38,13 +38,13 @@ def wi(words, sec, w):
             if k == nth: return i
     raise KeyError(f"{sec}: {w}")
 
-MIN_SHOT, DISSOLVE = 1.2, 4          # feedback: cuts felt abrupt -> no flash shots, cut inside the breath, 4-frame soft cut
+MIN_SHOT, DISSOLVE = 0.6, 0          # cartoon study 2026-12-02: hard cuts only (no dissolve), cuts inside the phrase, on the word
 def build(shots, words, total):
     out = []
     for s in shots:
         ws = words[s["sec"]]; i = wi(words, s["sec"], s.get("w", 0)); w = ws[i]
         gap = w["s"] - ws[i - 1]["e"] if i > 0 else 0.1
-        s["t"] = w["s"] - max(0.03, min(0.12, gap / 2)) + s.get("dt", 0)     # cut lands in the pause before the word
+        s["t"] = w["s"] - 0.04 + s.get("dt", 0)     # cut lands on the word it shows (study rule 10)
     shots[0]["t"] = 0.0
     keep = [shots[0]]
     for k, s in enumerate(shots[1:], 1):
@@ -110,7 +110,7 @@ def base_clip(s):
     if out.exists(): return out
     ch = []
     if fx.get("rev"): ch.append("reverse")
-    ch += [f"setpts=PTS/{fx.get('speed', 1.0)}", f"fps={FPS}"]
+    ch += [f"setpts=PTS/{fx.get('speed', 1.0)}", f"fps={FPS}" if fx.get("speed", 1.0) >= 1 else f"minterpolate=fps={FPS}:mi_mode=blend"]
     if fx.get("crop"): x, y, w, h = fx["crop"]; ch.append(f"crop=iw*{w}:ih*{h}:iw*{x}:ih*{y}")
     z = fx.get("z", 1.0)
     ch += [f"scale=w='if(gt(a,{W}/{H}),-2,{int(W*z)})':h='if(gt(a,{W}/{H}),{int(H*z)},-2)'",
@@ -277,23 +277,26 @@ def fx_frame(fr, s, tl):
     if s.get("inp_after_zoom"):
         for b in s.get("inp_boxes", []): fr = inpaint_rect(fr, [int(max(0, min(W if i % 2 == 0 else H, v))) for i, v in enumerate(b[:4])])
     f = fr.astype(np.float32)
-    if fx.get("flash") and tl < 0.1: f = f + (255 - f) * (1 - tl / 0.1) * fx["flash"]
+    if fx.get("dream"): f = f * 0.80 + 255 * 0.20
+    if fx.get("flash") and tl < 0.2: f = f + (255 - f) * (1 - tl / 0.2) * fx["flash"]
     if fx.get("leak") is not None: f = fxlib.light_leak(f, tl, side=fx["leak"])
     if fx.get("x"): f = fxlib.red_x(f, tl, 0.08).astype(np.float32)
     return np.clip(f, 0, 255).astype(np.uint8)
 
 def overlays(fr, s, tl, gt, sec_heads):
-    if s.get("hook"):
+    if s.get("hook") and gt >= s.get("hook_from", 0):
         a = T.hook_box(*s["hook"]); fxlib.blit(fr, a, W / 2, s.get("hook_y", 980), 1.0)
     if s.get("label") and gt < s.get("label_until", 3.0):          # small hook label, top safe area, first 3 s only
         fxlib.blit(fr, T.label(s["label"]), W / 2, s.get("label_y", 330), 1.0, min(1.0, (s.get("label_until", 3.0) - gt) / 0.2))
+    if s.get("tag"): fxlib.blit(fr, T.label(s["tag"], 46, 700), W / 2, 330, 1.0, min(1.0, tl / 0.15))
     if s.get("doctor") and tl > 0.15: fxlib.blit(fr, T.doctor_label(), 380, 1030, 1.0)
     for st, en, lines in sec_heads:
         if st <= gt < en: fxlib.blit(fr, T.section(lines), W / 2, 470, 1.0)
     for g in s.get("stickers", []):
-        if tl < g.get("t0", 0): continue
+        if tl < g.get("t0", 0) or gt < s.get("hook_from", 0) or gt < g.get("fade", 0): continue
         if g["img"] == "ARROW":      # pulsing red CTA arrow
             fxlib.blit(fr, arrow(), g.get("x", W / 2), g.get("y", 900) + 14 * math.sin(2 * math.pi * 1.6 * tl), 1.0); continue
+        if g.get("fade"): fxlib.blit(fr, g["img"], g.get("x", W / 2), g.get("y", 900), 1.0, min(1.0, (gt - g["fade"]) / 0.35) if gt >= g["fade"] else 0.0); continue
         fxlib.blit(fr, g["img"], g.get("x", W / 2), g.get("y", 900), g.get("sc", 1.0) * (0.8 + 0.2 * fxlib.ease((tl - g.get("t0", 0)) / 0.15)))
 
 _ARROW = None
@@ -308,35 +311,43 @@ def arrow():
         d.polygon(pts, fill=(232, 20, 30, 255), outline=(255, 255, 255, 255), width=6); _ARROW = np.asarray(im, np.float32)
     return _ARROW
 
+CAP_Y = 1345          # reference (Resilia): caption pill centred at about 70 % of the frame height
+CUTS = []
+def set_cuts(hook):
+    """cut times of this hook's shot list: captions are chunked so that a cut falls inside a caption, not on its edge (study rule 10)."""
+    import edl4
+    audio, words, off, total = timeline_audio(hook); CUTS[:] = [s["t0"] for s in build([dict(x) for x in edl4.shots(hook)], words, total)][1:]
 def caption_chunks(words, secs):
-    """COM376 rhythm: 2-5 words per caption, break at punctuation, max 2 lines"""
+    """Captions like the reference (True Nutra sung cartoon): 1-4 sung words in small white capitals, changing on the word."""
     out = []
     for sec in secs:
-        cur = []; ws = words[sec]
+        cur = []
+        ws = words[sec]
         for i, w in enumerate(ws):
-            cur.append(w); txt = " ".join(x["w"] for x in cur)
-            p = w["w"][-1] in ".,?!:;"; nxt = ws[i + 1]["w"] if i + 1 < len(ws) else None
-            if p or nxt is None or len(cur) >= 4 or (len(cur) >= 3 and len(T.wrap(txt + " " + nxt, T.F(T.CAP["size"]), T.CAP["track"], T.CAP["maxw"])) > 2):
-                out.append({"s": cur[0]["s"], "e": cur[-1]["e"], "text": re.sub(r"[.,;:]$", "", txt)}); cur = []
-    for a, b in zip(out, out[1:]):                       # display form of the approved claim (user note: write "500,000+")
-        if b["text"].startswith("500,000") and re.search(r"\bover$", a["text"]): a["text"] = a["text"][:-4].strip()
-    for c in out:
-        c["text"] = re.sub(r"(?:\bover )?500,000(?!\+)", "500,000+", c["text"])
-    out = [c for c in out if c["text"]]
-    for a, b in zip(out, out[1:]): a["e"] = b["s"] if b["s"] - a["e"] < 0.6 else a["e"] + 0.2
+            cur.append(w); txt = " ".join(x["w"] for x in cur); left = len(ws) - i - 1
+            endp = w["w"].rstrip('"”’\'')[-1:] in ".,?!:;"
+            if (endp and len(cur) >= 2) or len(cur) >= 4 or len(txt) >= 18 or left == 0:
+                if left == 1 and not endp and len(cur) <= 3: continue
+                nxt = ws[i + 1]["s"] if left else None
+                if nxt is not None and len(cur) <= 4 and len(txt) < 24 and any(abs(c - nxt) < 0.12 for c in CUTS): continue      # the next word starts a new shot: keep it in this caption
+                out.append({"s": cur[0]["s"], "e": cur[-1]["e"], "text": txt}); cur = []
+        if cur: out.append({"s": cur[0]["s"], "e": cur[-1]["e"], "text": " ".join(x["w"] for x in cur)})
+    for a, b in zip(out, out[1:]): a["e"] = b["s"] if b["s"] - a["e"] < 1.2 else a["e"] + 0.4
+    out[-1]["e"] += 0.4
     return out
 
 def render(hook, only=None, preview=False, out=None):
     import edl4
     audio, words, off, total = timeline_audio(hook)
-    shots = build([dict(x) for x in edl4.HOOKS[hook] + edl4.BODY], words, total)
+    shots = build([dict(x) for x in edl4.shots(hook)], words, total)
     heads = []
     for sec, a, b, lines in edl4.SECTIONS:
+        if sec not in words: continue
         st = words[sec][wi(words, sec, a)]["s"] - 0.05; en = words[sec][wi(words, sec, b)]["s"] - 0.05 if b is not None else st + edl4.SUPER_MAX
         heads.append((st, min(en, st + edl4.SUPER_MAX), lines))
     heads.sort(key=lambda h: h[0])
     heads = [(a, min(b, n[0] - 0.02) if n else b, l) for (a, b, l), n in zip(heads, heads[1:] + [None])]   # never two supers at once
-    chunks = [c for c in caption_chunks(words, [hook] + BODY_SECS)]
+    set_cuts(hook); chunks = [c for c in caption_chunks(words, secs_for(hook))]
     sel = [s for s in shots if only is None or s["sec"] in only]
     with ThreadPoolExecutor(3) as ex: bases = dict(zip([s["i"] for s in sel], ex.map(base_clip, sel)))
     rep = []
@@ -350,7 +361,10 @@ def render(hook, only=None, preview=False, out=None):
     mpath = P / "build" / "music.wav"
     if mpath.exists():
         m, _ = sf.read(mpath); m = m if m.ndim == 1 else m.mean(1); m = np.tile(m, int(n / len(m)) + 1)[:n]
-        m = m / (np.sqrt(np.mean(m[np.abs(m) > 1e-4] ** 2)) + 1e-9) * 0.12 * 10 ** (edl4.MUSIC_DB / 20); fade = np.ones(n); fade[-int(1.5 * SR):] = np.linspace(1, 0, int(1.5 * SR)); mix += m * fade
+        env = edl4.music_env(words, total); tt = np.arange(n) / SR; g = 10 ** (np.interp(tt, [e[0] for e in env], [e[1] for e in env]) / 20)
+        m = m / (np.sqrt(np.mean(m[np.abs(m) > 1e-4] ** 2)) + 1e-9) * 0.12 * g; fade = np.ones(n); fade[-int(1.5 * SR):] = np.linspace(1, 0, int(1.5 * SR)); mix += m * fade
+    for t, x in edl4.sfx(words, total):
+        i = int(t * SR); x = x[:max(0, n - i)]; mix[i:i + len(x)] += x
     pk = np.abs(mix).max(); mix = mix / pk * 0.9 if pk > 0.9 else mix
     wav = P / "build" / f"mix_{hook}.wav"; sf.write(wav, mix.astype(np.float32), SR)
     f0, f1 = sel[0]["f0"], sel[-1]["f0"] + sel[-1]["n"]
@@ -367,9 +381,10 @@ def render(hook, only=None, preview=False, out=None):
                 al = (k + 1) / (DISSOLVE + 1); fr = (prev.astype(np.float32) * (1 - al) + fr.astype(np.float32) * al).astype(np.uint8)
             if k == s["n"] - 1: prev = fr.copy()
             overlays(fr, s, tl, gt, heads)
-            if not s.get("nocap"):
+            if not s.get("nocap") and not (s.get("hook") and gt >= s.get("hook_from", 0)) and not (s.get("label") and s.get("label_nocap") and gt < s.get("label_until", 3.0)):
                 for c in chunks:
-                    if c["s"] - 0.02 <= gt < c["e"]: fxlib.blit(fr, T.caption(c["text"]), W / 2, s.get("cap_y", 1320)); break
+                    if c["s"] - 0.02 <= gt < c["e"]:
+                        fxlib.blit(fr, T.cap485(c["text"]), W / 2, s.get("cap_y", CAP_Y)); break
             enc.stdin.write(np.ascontiguousarray(fr).tobytes())
     enc.stdin.close(); enc.wait(); print("wrote", out, f"{(f1 - f0) / FPS:.1f}s", len(sel), "shots")
     return shots
