@@ -35,49 +35,25 @@
     "sticky_label": "CLAIM OFFER"
    },
    "blocks": {
-    "chip_1": {
-     "type": "chip",
-     "settings": {
-      "text": "30-Day Home Trial"
-     }
-    },
-    "chip_2": {
-     "type": "chip",
-     "settings": {
-      "text": "Body & Face Modes"
-     }
-    },
-    "chip_3": {
-     "type": "chip",
-     "settings": {
-      "text": "Non-Invasive Care"
-     }
-    },
-    "chip_4": {
-     "type": "chip",
-     "settings": {
-      "text": "Conductive Gel Kit"
-     }
-    },
-    "bullet_5": {
+    "bullet_1": {
      "type": "bullet",
      "settings": {
       "text": "4-in-1 routine: red light, soothing warmth, dynamic cupping, and EMS microcurrent together."
      }
     },
-    "bullet_6": {
+    "bullet_2": {
      "type": "bullet",
      "settings": {
       "text": "Helps skin look firmer and softens the look of stretch marks across belly, arms, and thighs."
      }
     },
-    "bullet_7": {
+    "bullet_3": {
      "type": "bullet",
      "settings": {
       "text": "Gentle moving suction with instant release button: comfortable, needle-free, no downtime."
      }
     },
-    "accordion_8": {
+    "accordion_4": {
      "type": "accordion",
      "settings": {
       "title": "How does SolaSculpt work?",
@@ -85,7 +61,7 @@
       "content": "<p>It pairs four non-invasive modalities in one handheld device. Red light supports skin quality and natural collagen appearance, gentle warmth relaxes tissue and boosts local circulation, moving cupping lifts and massages stubborn spots, and EMS pulses gently stimulate muscles underneath for a firmer look and feel.</p>"
      }
     },
-    "accordion_9": {
+    "accordion_5": {
      "type": "accordion",
      "settings": {
       "title": "What does a daily session feel like?",
@@ -93,7 +69,7 @@
       "content": "<p>Like a comforting, warm deep-tissue massage with a gentle tingling sensation. Dynamic cupping glides smoothly across the skin rather than staying fixed in one place, so there is no harsh pinching. The one-touch release button gives you full control of suction at every second of your 15-minute routine.</p>"
      }
     },
-    "accordion_10": {
+    "accordion_6": {
      "type": "accordion",
      "settings": {
       "title": "Where can I use it on my body?",
@@ -103,25 +79,24 @@
     }
    },
    "block_order": [
-    "chip_1",
-    "chip_2",
-    "chip_3",
-    "chip_4",
-    "bullet_5",
-    "bullet_6",
-    "bullet_7",
-    "accordion_8",
-    "accordion_9",
-    "accordion_10"
+    "bullet_1",
+    "bullet_2",
+    "bullet_3",
+    "accordion_4",
+    "accordion_5",
+    "accordion_6"
    ]
   },
   "benefits": {
    "type": "solasculpt-feature",
    "settings": {
     "image": "shopify://shop_images/solasculpt-s-relax.jpg",
+    "video": "shopify://files/videos/solasculpt-presenter.mp4",
+    "video_controls": true,
+    "dark": true,
     "ratio": "4/5",
     "flip": false,
-    "kicker": "VISIBLE CARE AT HOME",
+    "kicker": "",
     "heading": "Target Loose Skin,",
     "heading_2": "Reveal Your Hard Work",
     "text": "Creams only sit on the surface, while surgery brings heavy downtime. SolaSculpt gives you an active daily ritual that works deeper.",
@@ -167,9 +142,10 @@
     "image": "shopify://shop_images/solasculpt-s-tech.jpg",
     "video": "shopify://files/videos/solasculpt-v-anim2.mp4",
     "caption": "CGI illustration: simulated skin smoothing over daily use.",
-    "ratio": "16/10",
+    "dark": true,
+    "ratio": "1/1",
     "flip": true,
-    "kicker": "THE 4-IN-1 MODALITIES",
+    "kicker": "THE 4-IN-1 SYSTEM",
     "heading": "Four Clinical-Grade Technologies",
     "heading_2": "in One Device",
     "text": "Instead of booking expensive appointments for separate sessions, SolaSculpt stacks four complementary technologies into a single 15-minute home routine.",
@@ -405,7 +381,8 @@
     "item_2",
     "item_3",
     "item_4"
-   ]
+   ],
+   "disabled": true
   },
   "why": {
    "type": "solasculpt-science",
@@ -454,6 +431,18 @@
     "item_3",
     "item_4"
    ]
+  },
+  "guarantee": {
+   "type": "solasculpt-guarantee",
+   "settings": {
+    "badge": "shopify://shop_images/solasculpt-badge-30.png",
+    "heading": "Try SolaSculpt at Home,",
+    "heading_2": "Risk-Free for 30 Days",
+    "p1": "We understand skepticism. You have likely tried firming lotions that did nothing or looked into clinic procedures that cost thousands. That is why we want you to test SolaSculpt in the comfort of your own home first.",
+    "p2": "Use your device 15 minutes a day with the included conductive gel. Feel the soothing warmth, the active moving cupping, and the gentle microcurrent pulses working together on your arms, belly, thighs, or jawline.",
+    "p3": "If you are not delighted with how your skin looks and feels after consistent daily use, send it back within 30 days of receiving it for a prompt refund. No stressful arguments, no hidden catches.",
+    "button_label": "CLAIM YOUR 30-DAY TRIAL"
+   }
   },
   "study": {
    "type": "solasculpt-study",
@@ -546,7 +535,8 @@
     "stat_1",
     "stat_2",
     "stat_3"
-   ]
+   ],
+   "disabled": true
   },
   "checklist": {
    "type": "solasculpt-checklist",
@@ -663,7 +653,8 @@
     "card_4",
     "card_5",
     "card_6"
-   ]
+   ],
+   "disabled": true
   },
   "faq": {
    "type": "solasculpt-faq",
@@ -827,13 +818,14 @@
   "tech",
   "how",
   "compare",
-  "techmap",
   "why",
-  "study",
-  "plan",
+  "guarantee",
   "checklist",
-  "results",
   "faq",
-  "reviews"
+  "reviews",
+  "techmap",
+  "plan",
+  "results",
+  "study"
  ]
 }

@@ -40,8 +40,6 @@ def section(type_, settings, items=()):
 
 def page(product_handle):
     buy_items = [
-        ("chip", {"text": "30-Day Home Trial"}), ("chip", {"text": "Body & Face Modes"}),
-        ("chip", {"text": "Non-Invasive Care"}), ("chip", {"text": "Conductive Gel Kit"}),
         ("bullet", {"text": "4-in-1 routine: red light, soothing warmth, dynamic cupping, and EMS microcurrent together."}),
         ("bullet", {"text": "Helps skin look firmer and softens the look of stretch marks across belly, arms, and thighs."}),
         ("bullet", {"text": "Gentle moving suction with instant release button: comfortable, needle-free, no downtime."}),
@@ -72,7 +70,7 @@ def page(product_handle):
     S = {}
     S["buybox"] = section("solasculpt-buybox", buy, buy_items)
     S["benefits"] = section("solasculpt-feature", {
-        "image": IMG("s-relax.jpg"), "ratio": "4/5", "flip": False, "kicker": "VISIBLE CARE AT HOME",
+        "image": IMG("s-relax.jpg"), "video": "shopify://files/videos/solasculpt-presenter.mp4", "video_controls": True, "dark": True, "ratio": "4/5", "flip": False, "kicker": "",
         "heading": "Target Loose Skin,", "heading_2": "Reveal Your Hard Work",
         "text": "Creams only sit on the surface, while surgery brings heavy downtime. SolaSculpt gives you an active daily ritual that works deeper.",
         "button_label": "GET YOUR KIT TODAY", "button_link": "#sola-cta"}, [
@@ -81,7 +79,7 @@ def page(product_handle):
         ("row", {"icon": "heart", "title": "Comfort in Your Own Clothes Again", "text": "Stop dreading sleeveless tops, fitted waistbands, or changing in front of your partner. A consistent 15-minute session helps you feel at home in your body again without scars, needles, or downtime."}),
     ])
     S["tech"] = section("solasculpt-feature", {
-        "anchor": "tech", "image": IMG("s-tech.jpg"), "video": "shopify://files/videos/solasculpt-v-anim2.mp4", "caption": "CGI illustration: simulated skin smoothing over daily use.", "ratio": "16/10", "flip": True, "kicker": "THE 4-IN-1 MODALITIES",
+        "anchor": "tech", "image": IMG("s-tech.jpg"), "video": "shopify://files/videos/solasculpt-v-anim2.mp4", "caption": "CGI illustration: simulated skin smoothing over daily use.", "dark": True, "ratio": "1/1", "flip": True, "kicker": "THE 4-IN-1 SYSTEM",
         "heading": "Four Clinical-Grade Technologies", "heading_2": "in One Device",
         "text": "Instead of booking expensive appointments for separate sessions, SolaSculpt stacks four complementary technologies into a single 15-minute home routine.",
         "foot": "Working together rather than alone, they give you layered skin and contour care without appointments or needles."}, [
@@ -129,6 +127,12 @@ def page(product_handle):
         ("item", {"title": "Dynamic Cupping, Smoothing", "text": "Unlike stationary cups that leave dark circle bruises, moving suction creates continuous negative pressure. It gently lifts and manipulates the subcutaneous layer, softening the appearance of dimples and helping fluid drain for a smoother silhouette."}),
         ("item", {"title": "EMS Microcurrent, Muscle Tone", "text": "Electrical muscle stimulation sends mild microcurrent pulses into the muscle base beneath your skin. Gentle contractions help wake up inactive muscle tone around the lower abdomen, arms, and thighs, providing a firmer foundation beneath your skin."}),
     ])
+    S["guarantee"] = section("solasculpt-guarantee", {
+        "badge": IMG("badge-30.png"), "heading": "Try SolaSculpt at Home,", "heading_2": "Risk-Free for 30 Days",
+        "p1": "We understand skepticism. You have likely tried firming lotions that did nothing or looked into clinic procedures that cost thousands. That is why we want you to test SolaSculpt in the comfort of your own home first.",
+        "p2": "Use your device 15 minutes a day with the included conductive gel. Feel the soothing warmth, the active moving cupping, and the gentle microcurrent pulses working together on your arms, belly, thighs, or jawline.",
+        "p3": "If you are not delighted with how your skin looks and feels after consistent daily use, send it back within 30 days of receiving it for a prompt refund. No stressful arguments, no hidden catches.",
+        "button_label": "CLAIM YOUR 30-DAY TRIAL"})
     S["study"] = section("solasculpt-study", {"show": False}, [("stat", {"value": "", "label": ""}) for _ in range(3)] + [("doc", {"caption": ""}) for _ in range(2)])
     S["study"]["disabled"] = True
     S["plan"] = section("solasculpt-plan", {
@@ -171,7 +175,9 @@ def page(product_handle):
         "kicker": "COMMUNITY FEEDBACK", "heading": "Real Customer Reviews,", "heading_2": "Coming Soon", "rating_text": "",
         "empty_text": "Be among our first verified users to share your honest SolaSculpt journey."},
         [("review", {"name": "", "meta": "", "stars": 5, "text": ""}) for _ in range(6)])
-    return {"layout": "solasculpt", "sections": S, "order": list(S)}
+    for k in ("techmap", "plan", "results"): S[k]["disabled"] = True
+    order = ["buybox", "benefits", "tech", "how", "compare", "why", "guarantee", "checklist", "faq", "reviews", "techmap", "plan", "results", "study"]
+    return {"layout": "solasculpt", "sections": S, "order": order}
 
 
 if __name__ == '__main__':

@@ -579,3 +579,35 @@ footer#footer { background: var(--tint); color: var(--text); }
   .sticky-atc .s-offer { text-align: left; font-size: 13px; }
   .sticky-atc .cta { padding: 12px 22px; }
 }
+
+/* ===== Round 6: Sculpiflex structure — bold uppercase headings, dark charcoal panels ===== */
+:root { --charcoal: #211C1E; --coral: #F4A08C; }
+h1, h2 { font-weight: 800; letter-spacing: -.015em; }
+h1 { font-size: clamp(26px, 2.4vw, 32px); line-height: 1.12; text-transform: uppercase; }
+h2 { font-size: clamp(30px, 3.2vw, 44px); line-height: 1.04; text-transform: uppercase; }
+h2 .hl, h1 .hl { font-weight: 800; color: var(--accent); }
+h3 { font-weight: 700; }
+.kicker { font-weight: 700; }
+.feat__row h3, .sci h3, .step h3, .how h3 { font-weight: 700; }
+.panel-sec.panel-dark { background: var(--charcoal); color: rgba(255,255,255,.82); }
+.panel-dark h2, .panel-dark h3 { color: #fff; }
+.panel-dark h2 .hl { color: var(--coral); display: block; }
+.panel-dark .kicker { color: var(--coral); }
+.panel-dark .para, .panel-dark .feat__row p, .panel-dark .feat__foot { color: rgba(255,255,255,.78); }
+.panel-dark .feat__ico { background: rgba(255,255,255,.08); color: var(--coral); }
+.panel-dark .cta { background: #fff; color: var(--charcoal); }
+.panel-dark .cta:hover { background: #F7EDEB; }
+.panel-dark .feat__cap { color: rgba(255,255,255,.55); }
+.feat__player { position: relative; }
+.feat__player video { width: 100%; border-radius: 18px; aspect-ratio: 4/5; object-fit: cover; display: block; background: #000; }
+.feat__play { position: absolute; left: 50%; top: 42%; width: 76px; height: 76px; margin: -38px 0 0 -38px; border-radius: 50%; border: 0; background: rgba(0,0,0,.45); color: #fff; display: grid; place-items: center; cursor: pointer; backdrop-filter: blur(4px); }
+.feat__play svg { width: 32px; height: 32px; margin-left: 4px; }
+.feat__player.is-playing .feat__play { display: none; }
+@media (max-width: 960px) {
+  h1 { font-size: 26px; }
+  h2 { font-size: 30px; }
+  .panel-dark .feat { gap: 26px; }
+}
+.buy h1 { font-weight: 800; text-transform: none; }
+.price { font-weight: 800; }
+.acc summary, .faq summary { font-weight: 600; }

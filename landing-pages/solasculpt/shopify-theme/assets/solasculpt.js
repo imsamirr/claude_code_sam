@@ -345,3 +345,10 @@ document.addEventListener('click', function (e) {
   var f = document.querySelector('form[data-sola-atc]'); if (!f) return;
   if (f.requestSubmit) f.requestSubmit(); else f.querySelector('button[type="submit"]').click();
 });
+/* Presenter video: big play button, hidden once the video plays */
+document.querySelectorAll('[data-player]').forEach(function (w) {
+  var v = w.querySelector('video'), b = w.querySelector('.feat__play'); if (!v || !b) return;
+  b.addEventListener('click', function () { v.muted = false; v.play(); });
+  v.addEventListener('play', function () { w.classList.add('is-playing'); });
+  v.addEventListener('pause', function () { if (!v.seeking) w.classList.remove('is-playing'); });
+});
