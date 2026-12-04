@@ -24,3 +24,9 @@ Failed tasks were not charged. 11 scenes are stills with an engine push-in (no v
 
 ## Files
 `edit/scenes478.py` scene direction and prompts · `edit/edl478.py` shot list · `edit/song.py` song generation and word timings · `edit/engine4.py`, `edit/text376.py` (song timeline, lyric captions) · `reference/REF_breakdown.md`.
+
+## v2 (2026-12-04, from the user's 11 review notes; cartoon-ads skill)
+Remark table: `edit/remarks_v2.md`. Checks: `edit/checks.md`. New scenes: `edit/scenes478_v2.py`, `gen2/jobs_fix3.json`, `gen2/jobs_v2b.json`; cushion-flattening shot built from its keyframe by `edit/foam_squash.py`.
+No stills (v1 had 11), no top labels, hard cuts, Hoka Bondi design on every close-up of her old shoe, new song takes for all three hooks (pronunciation of "podiatrists" and the brand checked with two transcription passes).
+Lengths: H1 3:45, H2 3:51, H3 3:48.
+Kie credits for v2: about 1,010 (about 955 for 17 keyframes and 28 Veo clips including re-rolls, plus 4 song generations at 13). Ad total: about 2,400. There is no cap on cartoon ads since 2026-12-03.
