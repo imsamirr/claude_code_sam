@@ -7,6 +7,7 @@
 - When Veo keeps refusing a shot ("Audio generation failed" on close face shots survived three rewordings on COM485) or deforms a product close-up, use Kling 3.0 pro (5 s, about 101 credits): it passed first time there and held the shoe.
 - `kie.py` keeps the old clip when a keyframe is re-rolled under an unchanged motion prompt: pass `--force` for that clip id.
 - Keyframe prompts: do not ask for "action in the upper two-thirds, floor continues to the bottom"; it makes waist-up shots look pasted behind a counter. Frame the shot the row needs and place the caption afterwards.
+- Veo draws bare toes through a closed shoe if the motion prompt mentions toes: describe the shoe's toe box, not toes, when the shoe is on. Veo refuses shots it reads as featuring minors: keep children in the background and word them plainly.
 - Veo refusals ("Audio generation failed", "third-party content", "Internal Error") cost nothing: retry with a shorter, calmer prompt ending "no speech, no voices".
 - Reference images uploaded to Kie's file host expire within about a day: when you resume a project after a break, clear `_uploads` in `_kie_log.json` or every keyframe with refs fails.
 - Veo refuses frames with a white-gloved cartoon hand ("third-party content"): keep gloved hands out of keyframes.
@@ -15,6 +16,8 @@
 - Song: Suno through Kie (`edit/song.py` in com480 or com478 is a working example); voiceover: ElevenLabs `eleven_v3`, speed about 1.0, no tempo filter.
 
 ## Edit
+- `ads/video/projects/com480/edit/checks480v2.py` measures checks 1, 2, 6 and 13 of `checks.md` on a master; copy it into the project. Run the 3 fps glitch scan and the product sheet on the FINAL render, after the last reframing pass.
+- Never move a master inside the repo outside the ignored `out/` path (a commit with media is rejected by GitHub).
 - Start a project by copying the newest finished cartoon project's `edit/` tools (ads/video/projects/com480/edit: `engine4.py` with dissolve 0, `text376.py` captions, `scenes480.py` scene and prompt list, `edl480.py` shot list anchored to lyric or voiceover words, `checks480.py`). Copy the tools, not that ad's scene choices: its v1 was rejected for stills and continuity.
 - Masters are 1080x1920; a 4-minute master is about 350 to 450 MB. Check free disk before rendering and commit before long renders.
 

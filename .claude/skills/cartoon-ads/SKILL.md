@@ -20,6 +20,7 @@ If the reference is a mechanism explainer or an offer-led ad and not a story dra
 Find the task's reference video (brief, Atria). It decides the look, the caption style, the song or voice, and the pacing; where it differs from `references/winners.md`, the reference wins. Make a shot list of it: one row per shot with time, the words over it, what is on screen, shot size, what moves. Measure the music (tempo, key, seconds per line). Look at every contact sheet yourself.
 
 ### Gate 2: the script table → `edit/script_table.md`
+If the brief page's comments describe something the script does not contain (a prop, a line of dialogue), list each difference in the Notion summary for the user; follow the script unless the comment is newer and clearly an instruction.
 One row per line of the script:
 
 | Line | What the viewer must SEE | Who is in it, doing what | Where | Shoes on whose feet (which, what colour) | What this proves about the line |
@@ -48,9 +49,11 @@ For each location: a floor plan in words (every seat, table, door, fence, path a
 - Competitor shoes as the real, recognisable design with the logo, drawn in the cartoon's style (the actual Hoka Bondi, not a generic foam shoe). A flattened sole is that shoe's own foam gone flat.
 
 ### Gate 5: storyboard → preview A to the user
+One outfit per reference image: a sheet showing a character in two outfits makes the model mix them (31 keyframes re-rolled on COM480 v2).
 One keyframe per row of the script table, generated with the character and product sheets and the scene's master keyframe as references. Then lay consecutive keyframes side by side in story order and check every pair against the scene bible (people present, positions, seated or standing, props in hands, shoes on or off, shoe colour, light). Put all product keyframes on one sheet beside the product photos. Fix keyframes now; motion is paid for only on keyframes that pass. Upload the storyboard (each keyframe with its line under it) to the review platform as `<CODE>-H1-v<N>-storyboard` and comment on the Notion task. Keep working; apply any note that arrives.
 
 ### Gate 6: animation → preview B to the user
+Plan shot length before generating: to match a reference that cuts every 1.5 s, take two or three shots (different sizes or angles) from the lines that run long instead of one 8 s clip per shot; slowing a clip below about 0.75x to fill a line shows, so generate more motion instead.
 Every shot is an animated clip of the action in its row. The motion prompt describes what the people and objects do, not a camera move. No still images and no slow zoom on a still; the only static frames allowed are an insert of a flat object (calendar, card) under 1.5 s and the end card. A shot never outlasts the usable motion in its clip: if the line is longer, generate a longer clip or a second angle, never hold a frame. Watch every clip; re-roll anything off-model, warped or physically wrong before it reaches the timeline. Upload the animated hook plus the first full scene as `<CODE>-H1-v<N>-preview1` and comment on the task.
 
 ### Gate 7: cut, sound, text
