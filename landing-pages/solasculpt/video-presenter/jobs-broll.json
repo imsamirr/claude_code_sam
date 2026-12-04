@@ -1,0 +1,65 @@
+[
+ {
+  "name": "b02",
+  "image": "https://raw.githubusercontent.com/imsamirr/claude_code_sam/dbc509304147f6ecf672b0595f02347df66ad8d0/landing-pages/solasculpt/video-presenter/broll/b02.jpg",
+  "aspect_ratio": "9:16",
+  "duration": 6,
+  "prompt": "Slow gentle push-in on the drawer; a hand lifts one cream jar and puts it back. Realistic, smooth, steady camera. Silent: no speech, no voices, no music, no text."
+ },
+ {
+  "name": "b04",
+  "image": "https://raw.githubusercontent.com/imsamirr/claude_code_sam/dbc509304147f6ecf672b0595f02347df66ad8d0/landing-pages/solasculpt/video-presenter/broll/b04.jpg",
+  "aspect_ratio": "9:16",
+  "duration": 6,
+  "prompt": "Slow smooth rotating camera move around the skin cross-section; collagen fibres gently pulse, blood flows in capillaries. Realistic, smooth, steady camera. Silent: no speech, no voices, no music, no text."
+ },
+ {
+  "name": "b06",
+  "image": "https://raw.githubusercontent.com/imsamirr/claude_code_sam/dbc509304147f6ecf672b0595f02347df66ad8d0/landing-pages/solasculpt/video-presenter/broll/b06.jpg",
+  "aspect_ratio": "9:16",
+  "duration": 6,
+  "prompt": "The woman gently pinches and releases the soft skin of her upper arm, slow and natural. Realistic, smooth, steady camera. Silent: no speech, no voices, no music, no text."
+ },
+ {
+  "name": "b08",
+  "image": "https://raw.githubusercontent.com/imsamirr/claude_code_sam/dbc509304147f6ecf672b0595f02347df66ad8d0/landing-pages/solasculpt/video-presenter/broll/b08.jpg",
+  "aspect_ratio": "9:16",
+  "duration": 6,
+  "prompt": "The aesthetician slowly glides the handpiece across the client's abdomen; screens glow; slow dolly move. Realistic, smooth, steady camera. Silent: no speech, no voices, no music, no text."
+ },
+ {
+  "name": "b10",
+  "image": "https://raw.githubusercontent.com/imsamirr/claude_code_sam/dbc509304147f6ecf672b0595f02347df66ad8d0/landing-pages/solasculpt/video-presenter/broll/b10.jpg",
+  "aspect_ratio": "9:16",
+  "duration": 6,
+  "prompt": "Red light beams pulse down into the skin; fibroblast cells glow brighter and new collagen strands slowly form. Realistic, smooth, steady camera. Silent: no speech, no voices, no music, no text."
+ },
+ {
+  "name": "b11",
+  "image": "https://raw.githubusercontent.com/imsamirr/claude_code_sam/dbc509304147f6ecf672b0595f02347df66ad8d0/landing-pages/solasculpt/video-presenter/broll/b11.jpg",
+  "aspect_ratio": "9:16",
+  "duration": 6,
+  "prompt": "The device glides slowly along the thigh; the warm orange-yellow heat area spreads outward with each pass. Realistic, smooth, steady camera. Silent: no speech, no voices, no music, no text."
+ },
+ {
+  "name": "b13",
+  "image": "https://raw.githubusercontent.com/imsamirr/claude_code_sam/dbc509304147f6ecf672b0595f02347df66ad8d0/landing-pages/solasculpt/video-presenter/broll/b13.jpg",
+  "aspect_ratio": "9:16",
+  "duration": 6,
+  "prompt": "The woman glides the device slowly up the back of her upper arm; the red light glows inside the clear cup. Realistic, smooth, steady camera. Silent: no speech, no voices, no music, no text."
+ },
+ {
+  "name": "b19",
+  "image": "https://raw.githubusercontent.com/imsamirr/claude_code_sam/dbc509304147f6ecf672b0595f02347df66ad8d0/landing-pages/solasculpt/video-presenter/broll/b19.jpg",
+  "aspect_ratio": "9:16",
+  "duration": 6,
+  "prompt": "The woman slowly glides the device in circles over her lower belly, relaxed, glancing down. Realistic, smooth, steady camera. Silent: no speech, no voices, no music, no text."
+ },
+ {
+  "name": "b20",
+  "image": "https://raw.githubusercontent.com/imsamirr/claude_code_sam/dbc509304147f6ecf672b0595f02347df66ad8d0/landing-pages/solasculpt/video-presenter/broll/b20.jpg",
+  "aspect_ratio": "9:16",
+  "duration": 6,
+  "prompt": "Gel slowly squeezes out of the tube onto the skin; then the hand spreads it gently. Realistic, smooth, steady camera. Silent: no speech, no voices, no music, no text."
+ }
+]
