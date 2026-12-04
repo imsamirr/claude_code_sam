@@ -61,7 +61,7 @@ HOOK = {
         ("your heavy nursing shift", ("v", "h3c", 0.0, 7.8)),
         ("was never meant for", ("v", "h3d", 0.0, 7.8)),
         ("Here is why nurses", ("v", "h3b", 0.0, 7.8)),                       # one continuous take of the nurses binning foam sneakers
-        ("for doctor-recommended comfort", ("v", "b10a2", 0.0, 7.8))] + HX,   # the doctors' thumbs-up with our shoe
+        ("for doctor-recommended comfort", ("v", "b10a2", 4.6, 3.2), {"cap_y": 1560})] + HX,   # the doctors' thumbs-up with our shoe
 }
 BODY = [
  ("Step one!", ("card", 1)),
@@ -102,11 +102,11 @@ BODY = [
  ("And after hours on", ("v", "b8b", 0.0, 7.8)),                             # the foot swells, the thermometer climbs
  ("ComfortWear gives you a", ("v", "b9c", 0.0, 7.8), {"cap_y": SHOE_CAP}),   # top view of the wide toe box
  ("so all five toes", ("v", "b9a2", 0.0, 7.8), {"cap_y": 1700}),         # five toes spread out
- ("It stretches gently as", ("v", "b9d", 0.0, 5.0), {"cap_y": 1420}),    # the knit expands with the foot
+ ("It stretches gently as", ("v", "b9d", 0.7, 4.3), {"cap_y": 1420}),    # the knit expands with the foot
  ("with slip-resistant grip", ("v", "b9e", 0.0, 7.8), {"cap_y": 1560}),                       # Clara walks through the puddle
  ("and no laces to", ("v", "b9f", 0.0, 7.8)),                                # she pulls the tab
  ("Step five!", ("card", 5)),
- ("ComfortWear is doctor and", ("v", "b10a2", 0.0, 7.8)),
+ ("ComfortWear is doctor and", ("v", "b10a2", 0.0, 7.8), {"cap_y": 1560}),
  ("designed specifically for women", ("v", "b10c", 0.0, 7.8)),
  ("Nine stylish colorways to", ("v", "b10b2", 0.0, 7.8), {"colour": True}),
  ("Right now, get 60%", ("v", "b11a2", 0.0, 7.8)),                           # the 60% OFF gift tag
