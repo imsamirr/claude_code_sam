@@ -36,3 +36,7 @@ Applied `animation_kie.md` "Hook scene and transitions (study 2026-12-02)". Chec
 - Shot length: median 3.3 s (song range 2.4 to 3.5), 42% over 4 s, longest 6.5 s.
 - Product: one contact sheet of all 16 product shots beside the product photo; same shoe in each.
 - Kept from the reference and the brief where the study differs: the hook label (0 to 3 s; the reference and the brief both have one), feet/shoe shots longer than 1.5 s (the reference holds them, and the shoe is the subject), our shoe first shown at the "good news" line (48%; the script places it there).
+
+## v3 (2026-12-04, after the Loom review of H3 v2)
+18 remarks: `edit/remarks_v3.md`; script table: `edit/script_table.md`; checks: `edit/checks.md`. Review: #COM473V2-H1-v3. Lengths 3:27 / 3:31 / 3:30.
+Kie credits for v3: about 1,150 (26 keyframes incl. 4 props on Nano Banana Pro, 34 Veo 3.1 Lite clips, 2 clip re-rolls, 3 song generations). Logged total for the ad: 2,698 plus 36 for the v3 song takes.

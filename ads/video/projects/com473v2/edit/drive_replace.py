@@ -8,12 +8,12 @@ def token():
 def ls(folder):
     r = requests.get("https://www.googleapis.com/drive/v3/files", headers={"Authorization": f"Bearer {token()}"}, params={"q": f"'{folder}' in parents and trashed=false",
                      "fields": "files(id,name,mimeType,size)", "supportsAllDrives": True, "includeItemsFromAllDrives": True, "pageSize": 1000}, timeout=60); r.raise_for_status(); return r.json()["files"]
-name, files = sys.argv[1], sys.argv[2:]
+force = "--force" in sys.argv; name, files = sys.argv[1], [a for a in sys.argv[2:] if a != "--force"]
 fid = [f for f in ls(PARENT) if f["name"] == name and f["mimeType"].endswith("folder")][0]["id"]; have = {f["name"]: f for f in ls(fid)}
 for p in files:
     bn = os.path.basename(p); sz = os.path.getsize(p)
     if bn not in have: print("NOT IN FOLDER", bn); continue
-    if have[bn].get("size") == str(sz): print("same size, skipped", bn); continue
+    if have[bn].get("size") == str(sz) and not force: print("same size, skipped", bn); continue
     mt = "video/mp4" if p.endswith(".mp4") else "application/x-subrip"
     r = requests.patch(f"https://www.googleapis.com/upload/drive/v3/files/{have[bn]['id']}", headers={"Authorization": f"Bearer {token()}", "X-Upload-Content-Type": mt, "X-Upload-Content-Length": str(sz)},
                        params={"uploadType": "resumable", "supportsAllDrives": True}, json={}, timeout=60); r.raise_for_status()
