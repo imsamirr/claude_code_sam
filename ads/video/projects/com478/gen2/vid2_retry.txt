@@ -1,0 +1,13 @@
+balance 84955.62
+submitted V_fix2 ba6e6716a84e1b24679081c9af36f998
+submitted V_lobby2 d3bb3de73299c83a2b8aa41dff9ba6e6
+submitted V_foam2 75d3ff9a57a82aaf3aa3097a7a73c48b
+submitted V_loop2 71c671c08748e49685a0836bd7fb6f51
+submitted V_grip2 4acb04a94cd58e97cb819591b4d42b15
+done V_fix2 2420418
+done V_loop2 2098207
+done V_lobby2 1402425
+done V_foam2 1499741
+done V_grip2 4365707
+project credits (sum of creditsConsumed, all jobs in this outdir): 2086.0
+balance 84531.62 used 424.0 still pending []

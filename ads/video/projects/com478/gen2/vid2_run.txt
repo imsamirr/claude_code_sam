@@ -1,0 +1,45 @@
+balance 87824.49
+submitted V_gotic2 c2f9567469e4567e66482ef2924e1178
+submitted V_fix2 e097b12003fe6f448d6ad21ef3495723
+submitted V_burn2 4ccd396ca7fb6ede78610e94c562965c
+submitted V_lobby2 7c2f4665fc81b2076894dcdba774f899
+submitted V_oldpair2 a133afdd738723b5cbc3b48da6935419
+submitted V_insole fbb6641abb8eedc85bfcecb3419ce943
+submitted V_toes 20b4c70f871367cb97f582c211d64590
+submitted V_call2 eb39f8a91bcac74528d1f9ae88ac66ff
+submitted V_pound2 0eaf30c78a7a0dd531f921b1aeecbca6
+submitted V_loop2 6d405d1fb54738a9f70dc35884c4e2fa
+submitted V_toebox 064c9ee58208691ad3080a39624e0782
+submitted V_steps2 6cc714946b7bc71c9ffcf1baa497ab0c
+submitted V_sagrada2 d602a32834c80b9ba886954f8fd42bbf
+submitted V_grip2 9dccb5ea70856098f8f4e48815298c7e
+submitted V_dancing 223bdcd072238c799c3c92b020873e69
+submitted V_dance2 746109f829b441b35957f8f923765399
+submitted V_feet2 875e605bc18094783deeef0aeada2b2f
+submitted V_guarantee 7ff56757e134ee318739b926869be935
+submitted V_hsa fac41d10649cdbfc74bc06f1d57da49c
+submitted V_h3wait a08aaad7e2d4bd5604256c2660e42303
+submitted V_h2alone2 0854a30aab256f9b93c3f1f56e7c2065
+done V_gotic2 5570917
+FAIL V_fix2 Internal Error, Please try again later.
+done V_burn2 5652415
+FAIL V_lobby2 Internal Error, Please try again later.
+done V_oldpair2 2205942
+done V_insole 2235941
+done V_toes 1334432
+done V_call2 1893770
+done V_pound2 2775331
+done V_loop2 2128128
+done V_toebox 3188718
+done V_steps2 6788735
+FAIL V_sagrada2 Internal Error, Please try again later.
+FAIL V_grip2 Internal Error, Please try again later.
+done V_dancing 3078311
+done V_feet2 3157609
+done V_dance2 2911336
+done V_h3wait 2038220
+done V_h2alone2 5310604
+FAIL V_guarantee Audio generation failed. Please try a different prompt or send feedback.
+done V_hsa 1649063
+project credits (sum of creditsConsumed, all jobs in this outdir): 1906.0
+balance 86882.49 used 942.0 still pending []

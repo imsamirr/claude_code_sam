@@ -1,0 +1,5 @@
+balance 87279.49
+submitted V_foam2 455505bb221a1c98cd55f6136515fec5
+FAIL V_foam2 Internal Error, Please try again later.
+project credits (sum of creditsConsumed, all jobs in this outdir): 1426.0
+balance 86949.49 used 330.0 still pending []
