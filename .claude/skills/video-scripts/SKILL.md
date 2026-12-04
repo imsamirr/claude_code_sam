@@ -28,16 +28,12 @@ The copy rule in CLAUDE.md applies: StefanBrain writes every spoken line, SUPER 
    Don't dictate angle, tone or sample lines. Point StefanBrain at `video_script_style.md` for voice and hooks.
 3. **Format the team uses:** HOOK 1/2/3 (each with [visual direction], a short SUPER and a spoken line), then one SHARED BODY with [visual notes] for the editor. Name the persona each hook is for.
 4. **Check before pasting:**
-   - **Claims:** brand.json only.
-     - No "free shipping", "sitewide", "medical-grade", or stock or scarcity lines.
-     - No invented counts or studies, and no competitor names (unbranded only).
-     - No cure or prevention claims.
-     - 99.9% = "the Pod … in one 5-minute cycle". Always 5 minutes.
-   - **Style:** the checklist in video_script_style.md. Plain words ("smell", not "odor"), no warm-up lines, hooks open on the appliance/person plus one concrete problem, and the three hooks differ in angle.
-   - **Rule from the owner's DEN336 edits:** fewer specs. Don't stack Hz, cavitation and UV-C in one paragraph.
-   - Send any failing line back to StefanBrain in the same chat with the reason, and paste only after the fixes return.
+   - **Owner direction (4 Dec 2026): "Keep the claims present. We're going to be aggressive in the copywriting."** Don't send StefanBrain's claims back to be cut or softened. That includes medical-grade, competitor comparisons, "100% risk-free", lab-test framing and mechanism claims. Only list them in the report, in one short line, when they state a checkable fact the owner should confirm (a price, a test description).
+   - Still hold: no competitor brand names unless the owner asks for them, the offer exactly as given, and always a 5-minute cycle.
+   - **Style:** the checklist in video_script_style.md. Plain words ("smell", not "odor"), no warm-up lines, hooks open on the appliance/person plus one concrete problem, and the three hooks differ in angle. Style edits must never drop a claim.
+   - Send style fixes back to StefanBrain in the same chat, and paste only after they return.
 5. **Paste into Notion** with `insert_content` on the blank page, using the board format: escaped brackets `\[ \]`, escaped `\$`, `<b>` labels. Start with one italic line: "Script written by StefanBrain…" plus the offer. End with short strategy notes. Set properties: Angle, Creator Type, Offer, Execution Style, NN/IT, Status "Ready to Review". Don't touch Strategist or V-Editor unless asked.
-6. **Report** to the user: the link, the hooks (one line each), the claims sent back, and any assumptions (offer, execution style) to confirm.
+6. **Report** to the user: the link, the hooks (one line each), the style fixes made, any facts to confirm, and any assumptions (offer, execution style) to confirm.
 
 ## Learning loop
 
