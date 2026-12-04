@@ -39,8 +39,12 @@ HOOK = "gen2/V_hook.mp4"                                         # reference-sty
 _sp = importlib.util.spec_from_file_location("edl369", P.parent / "com369" / "edit" / "edl369.py"); _m = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(_m)
 LOGO = {"SKX_LIFT": _m.LOGO["SKX_LIFT"], "SKX_PRESS": _m.LOGO["SKX_PRESS"]}   # COM369 v4 renamed its keys (same seeds: v3 P5_01, P5_05)
 
-# creator clips for notes 1-4 (filled in from edit/sourcing_v3.json once sourcing is done)
-BUNION_SRC = TIE_SRC = HOKA_SRC = ORTH_SRC = None; BUNION_IN = TIE_IN = HOKA_IN = ORTH_IN = 0.0; BUNION_EX = TIE_EX = HOKA_EX = ORTH_EX = {}
+# creator and library clips for notes 1-4 (edit/sourcing_v3.json); "exact" = the in-point is checked by eye, the take is short
+BUNION_SRC, BUNION_IN, BUNION_EX = V3 + "callashoes_7498771803632979233.mp4", 5.45, {"exact": True}
+TIE_SRC, TIE_IN, TIE_EX = S + "senior having a hard time putting on non-CW shoes and walked in pain after .px.mp4", 9.2, {}   # she bends down to her laces (P1 uses 3.0 and 16.0 of this take)
+HOKA_SRC, HOKA_IN, HOKA_EX = H58 + "runningshoesworld_7483517265959390487.mp4", 18.05, {"exact": True, "speed": 0.76}      # HOKA wordmark, 2.0 s take slowed to cover the line
+HOKA2 = (V3 + "roadrunnersports_7449056020321783086.mp4", 11.6, {"exact": True})
+ORTH_SRC, ORTH_IN, ORTH_EX = V3 + "podiatristelliott_7403400581508861192.mp4", 48.3, {"exact": True}                      # hands only
 ANIM = {"z": 1.0, "keep_text": True}                             # no push-in on the animation inserts
 SHOTS = {
  "H1": [(0, HOOK, 0.3, {"keep": True, "z": 1.0}),
@@ -106,14 +110,14 @@ SHOTS = {
         ("bending over to", TIE_SRC, TIE_IN, TIE_EX),                                      # note 2: she struggles to reach her laces
         ("is an absolute", TT + "sr_walk/thejockandbelleshow_7426176247534849323.mp4", 100.5, {})],
  "P4": [(0, HOKA_SRC, HOKA_IN, {"super": ("#3 HOKA",), **HOKA_EX}),                           # note 3: the Hoka logo up close
+        ("shoes like Hoka", *HOKA2),
         ("These break my", H58 + "psaprockyxoxo11_7518821487051148574.mp4", 19.5, {}),
         ("These shoes are", TT + "sr_walk/franziskaschoebel_6913557322463776002.mp4", 2.6, {}),
         ("That sole is", H58 + "krista_detulio_7259436047388445995.mp4", 19.3, {}),
         ("of unstable, squishy", H58 + "caroline_so_fine_7490322266648268078.mp4", 16.0, {}),
         ("When you are", H58 + "shoptoday_7591977597106490638.mp4", 43.3, {}),
         ("is like trying", C369 + "comp_hoka/flamingo_foot_7203553343057448238.mp4", 23.0, {"crop": (0.2, 0.45, 0.55, 0.55)}),   # hands and shoe only: a real, named podiatrist stays faceless
-        ("Your ankles roll,", C369 + "comp_pron/anatomiabiegania_7343868134157241633.mp4", 12.2, {"crop": (0.15, 0.3, 0.7, 0.7)}),
-        ("your knees wobble,", SN + "Senior massaging knees.mov", 0.2, {}),
+        ("Your ankles roll,", SN + "Senior massaging knees.mov", 0.2, {}),   # v2 planned two shots under 1.5 s here, so both were dropped and the hands-on-shoe shot ran through the line
         ("and you have", S + "senior w_ backpain after getting up from the couch.mov", 1.0, {}),
         ("You are paying", N2 + "Senior_Unhappy with old shoe 01.mov", 3.0, {}),
         ("you are walking", "../com459/tiktok/hoka/raechelmariephoto_7339875170321976606.mp4", 40.0, {})],
@@ -224,6 +228,7 @@ def build_shots(hook):
             if "speed" in ex: fx["speed"] = ex["speed"]
             s = {"sec": sec, "w": w, "sb": f"{sec}_{k + 1:02d}", "src": src, "ss": ss, "fx": fx}
             if ex.get("keep"): s["keep"] = True
+            if ex.get("exact"): s["allow_cuts"] = True
             if ex.get("keep_text"): s["keep_text"] = True; s["allow_cuts"] = True      # animation inserts: nothing to clean, colour changes are not cuts
             if ex.get("super"): s["super"] = ex["super"]
             if ex.get("logo"): s["logo_blur"] = LOGO[ex["logo"]]
