@@ -1,7 +1,7 @@
 """contact sheet of clips at 0.5/2.5/4.5/7 s: python build/vsheet.py out.jpg V_a V_b ..."""
 import sys, subprocess, os
 from PIL import Image, ImageDraw
-out, ids = sys.argv[1], sys.argv[2:]; W, H = 216, 384; T = (0.5, 2.5, 4.5, 7.0)
+out, ids = sys.argv[1], sys.argv[2:]; W, H = 216, 384; T = (0.4, 1.8, 3.2, 4.6)
 S = Image.new("RGB", (W * 4 * 2, (H + 20) * ((len(ids) + 1) // 2)), "white"); d = ImageDraw.Draw(S)
 for k, i in enumerate(ids):
     for j, t in enumerate(T):

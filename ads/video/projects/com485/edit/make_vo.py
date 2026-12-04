@@ -11,7 +11,7 @@ TAKES = {"H1": ["H1"], "H2": ["H2"], "H3": ["H3"], "A": ["R02", "R03", "R04", "R
 ORDER = ["A", "B", "N", "C"]; GAP = 0.22; MAXGAP = 0.38; SR = 48000
 norm = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
 def say(t):
-    return (t.replace("ComfortWear", "Comfort Wear").replace("60%", "sixty percent").replace("30-day", "thirty-day").replace("12-hour", "twelve-hour"))
+    return (t.replace("ComfortWear", "Comfort Wear").replace("60%", "sixty percent").replace("30-day", "thirty-day").replace("12-hour", "twelve-hour").replace("Podiatrist-recommended", "Podiatrist recommended"))   # the hyphenated form was read as "pediatrist"; checked with two transcription passes
 def tts(text, out, voice):
     r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{voice}", headers={"xi-api-key": os.environ["ElevenLabKey"]},
                       json={"text": text, "model_id": "eleven_v3", "voice_settings": {"stability": 0.5, "similarity_boost": 0.8, "speed": 1.0}}, timeout=600)

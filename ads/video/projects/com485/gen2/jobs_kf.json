@@ -159,7 +159,7 @@
   "kind": "image",
   "model": "nano-banana-2",
   "res": "1K",
-  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Medium close-up in a huge bright distribution warehouse with tall orange steel pallet racks, a polished grey concrete floor with yellow safety lines and skylights, every rack and pallet crammed with plain kraft-brown cardboard shoe boxes with purple lids (no printing on the boxes): Dana (from the warehouse character sheet: a friendly woman in her mid-forties with freckles and curly copper-red hair in a messy top bun with a yellow pencil stuck through it, a forest-green work shirt with rolled sleeves over a black T-shirt) in the centre holds up two fingers on one hand in a 'two' sign beside her face, eyebrows raised, a thoughtful half-smile, looking at the camera.",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). Framed from the waist up: her body fills the frame down to the bottom edge and continues out of it; there is no table, counter, ledge or floor band in front of her. No text, no letters, no logos, no watermarks. Medium close-up in a huge bright distribution warehouse with tall orange steel pallet racks, a polished grey concrete floor with yellow safety lines and skylights, every rack and pallet crammed with plain kraft-brown cardboard shoe boxes with purple lids (no printing on the boxes): Dana (from the warehouse character sheet: a friendly woman in her mid-forties with freckles and curly copper-red hair in a messy top bun with a yellow pencil stuck through it, a forest-green work shirt with rolled sleeves over a black T-shirt) in the centre holds up two fingers on one hand in a 'two' sign beside her face, eyebrows raised, a thoughtful half-smile, looking at the camera.",
   "refs": [
    "gen2/cs_wh.png"
   ]
@@ -370,9 +370,11 @@
   "kind": "image",
   "model": "nano-banana-2",
   "res": "1K",
-  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Product macro: the underside of one the exact shoe from the product photo reference (a light-grey stretch-knit sock-style slip-on sneaker with a pink collar lining, grey elastic bungee laces with a small black toggle, a grid of small pink squares on the side panel, a pull tab at the heel, a thick white curved rocker midsole with a wavy side profile and a light-grey lug outsole), kept faithful in shape and colour, rendered in the same 3D style tilted toward the camera, showing its deep zig-zag lug tread pattern in light-grey rubber with small orange grip pads, water droplets beading on it, against a soft blurred hospital corridor. The sole fills the upper two-thirds.",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same hospital corridor and light as the reference corridor picture; close-up at normal scale: a woman's hand (warm tan skin, teal scrub sleeve) holds one single light-grey-and-pink knit ComfortWear shoe (the shoe from the grey-and-pink product photo) upside down so its outsole faces the camera. The outsole has exactly the tread of the tread reference photo: a rim of deep angled lug grooves all around, a large orange rubber pad under the forefoot with raised curved bars and three round target-shaped grip studs, and a second smaller grooved pad under the heel; here the rubber rim is light grey and the pads are orange. Water droplets bead on it. The sole is in the upper two-thirds of the frame.",
   "refs": [
-   "../../../brands/comfortwear/reference/shoe_grey_pink.png"
+   "../../../brands/comfortwear/reference/shoe_grey_pink.png",
+   "reference/tread_black.png",
+   "@K_n_hall"
   ]
  },
  {
@@ -380,9 +382,11 @@
   "kind": "image",
   "model": "nano-banana-2",
   "res": "1K",
-  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same hospital corridor and light as the reference picture; a wide low shot of a long stretch of wet, glossy cream tile floor with puddles reflecting the ceiling lights, a plain yellow wet-floor cone (a slipping stick-figure icon only) and a mop in a yellow bucket. No people.",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same hospital corridor, same light and same outfit as the reference picture, but now a long stretch of the cream tile floor is wet and glossy with shallow puddles, a plain yellow wet-floor cone (a slipping stick-figure icon only) at the side. Full-body shot of Rosa the nurse (from the nurse character sheet: a woman in her mid-fifties with warm tan skin, a short silver-grey bob and kind laugh lines, teal hospital scrubs and a stethoscope around her neck, and on her feet the exact shoe from the product photo reference (a light-grey stretch-knit sock-style slip-on sneaker with a pink collar lining, grey elastic bungee laces with a small black toggle, a grid of small pink squares on the side panel, a pull tab at the heel, a thick white curved rocker midsole with a wavy side profile and a light-grey lug outsole), kept faithful in shape and colour, rendered in the same 3D style) walking straight toward the camera through the water on the floor with a confident, steady stride, smiling, clipboard under her arm. Her whole body and both grey-and-pink shoes are visible in the upper two-thirds.",
   "refs": [
-   "@K_n_grip"
+   "gen2/cs_nurse.png",
+   "../../../brands/comfortwear/reference/shoe_grey_pink.png",
+   "@K_n_hall"
   ]
  },
  {
@@ -533,7 +537,7 @@
   "kind": "image",
   "model": "nano-banana-2",
   "res": "1K",
-  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. The only lettering anywhere in the picture is the golden shield badge embossed with letters reading exactly \"30-DAY MONEY-BACK GUARANTEE\", spelled exactly, sharp and legible; no other text, no logos, no watermarks. Warm studio product shot: a big shiny golden shield-shaped guarantee badge with a ribbon stands upright on a cream surface next to one the exact shoe from the product photo reference (a black stretch-knit sock-style slip-on sneaker with a purple collar lining, black elastic bungee laces with a small toggle, a grid of small purple squares on the side panel, a pull tab at the heel, a thick white curved rocker midsole with a wavy side profile and a black lug outsole), kept faithful in shape and colour, rendered in the same 3D style in three-quarter view. The badge and shoe are in the upper half of the frame.",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. The only lettering anywhere in the picture is the certificate printed with dark serif capital letters reading exactly \"30-DAY\" on the first line and \"MONEY-BACK GUARANTEE\" on the second line, spelled exactly, sharp and legible; no other text, no logos, no watermarks. Warm studio product shot on a cream surface: an elegant cream parchment certificate with an ornate gold border and a red wax seal with two gold ribbons stands upright on a small wooden easel; beside it stands one single the exact shoe from the product photo reference (a black stretch-knit sock-style slip-on sneaker with a purple collar lining, black elastic bungee laces with a small toggle, a grid of small purple squares on the side panel, a pull tab at the heel, a thick white curved rocker midsole with a wavy side profile and a black lug outsole), kept faithful in shape and colour, rendered in the same 3D style in three-quarter view at normal scale. The certificate and shoe are in the upper two-thirds of the frame.",
   "refs": [
    "../../../brands/comfortwear/reference/shoe_black_purple.png"
   ]
@@ -634,7 +638,7 @@
   "kind": "image",
   "model": "nano-banana-2",
   "res": "1K",
-  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. At the loading dock of a warehouse: an empty white cartoon delivery truck with its rear doors open and nothing inside; in front of it Dana (from the warehouse character sheet: a friendly woman in her mid-forties with freckles and curly copper-red hair in a messy top bun with a yellow pencil stuck through it, a forest-green work shirt with rolled sleeves over a black T-shirt) stands with both arms crossed in a big 'no' X sign, shaking her head, determined. She is in the upper two-thirds.",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). Framed from the waist up: her body fills the frame down to the bottom edge and continues out of it; there is no table, counter, ledge or floor band in front of her. No text, no letters, no logos, no watermarks. At the loading dock of a warehouse: an empty white cartoon delivery truck with its rear doors open and nothing inside; in front of it Dana (from the warehouse character sheet: a friendly woman in her mid-forties with freckles and curly copper-red hair in a messy top bun with a yellow pencil stuck through it, a forest-green work shirt with rolled sleeves over a black T-shirt) stands with both arms crossed in a big 'no' X sign, shaking her head, determined. She is in the upper two-thirds.",
   "refs": [
    "gen2/cs_wh.png"
   ]
@@ -683,6 +687,70 @@
   "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. The only lettering anywhere in the picture is a wide red hanging banner with bold white capital letters reading exactly \"OVERSTOCK CLEARANCE\" on the first line and \"60% OFF FOR SHIFT WORKERS\" on the second line, spelled exactly, sharp and legible; no other text, no logos, no watermarks. Inside a huge bright distribution warehouse with tall orange steel pallet racks, a polished grey concrete floor with yellow safety lines and skylights, every rack and pallet crammed with plain kraft-brown cardboard shoe boxes with purple lids (no printing on the boxes): in the foreground, three shoe boxes stand open in a row on top of a pallet, each lid flipped up, and in each box sits a pair of the exact shoe from the product photo reference (a black stretch-knit sock-style slip-on sneaker with a purple collar lining, black elastic bungee laces with a small toggle, a grid of small purple squares on the side panel, a pull tab at the heel, a thick white curved rocker midsole with a wavy side profile and a black lug outsole), kept faithful in shape and colour, rendered in the same 3D style glowing softly as if treasure; endless racks of boxes behind, and a wide red banner hanging high above. The open boxes are in the upper two-thirds. One single continuous picture. Nobody is in the picture: no people, no hands, no animals, no creatures, no mascots.",
   "refs": [
    "../../../brands/comfortwear/reference/shoe_black_purple.png"
+  ]
+ },
+ {
+  "id": "K_r4_opt",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). Framed from the waist up: her body fills the frame down to the bottom edge and continues out of it; there is no table, counter, ledge or floor band in front of her. No text, no letters, no logos, no watermarks. Same warehouse, same light and same outfit as the reference picture; the camera is now close. Close-up of Dana (from the warehouse character sheet: a friendly woman in her mid-forties with freckles and curly copper-red hair in a messy top bun with a yellow pencil stuck through it, a forest-green work shirt with rolled sleeves over a black T-shirt), face lit up with a bright idea, eyebrows high, one index finger raised beside her face, a delighted open smile.",
+  "refs": [
+   "gen2/cs_wh.png",
+   "@K_r4_two"
+  ]
+ },
+ {
+  "id": "K_m_band",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same cutaway look, same rosy-peach background and same characters as the reference picture; the camera is now very close under the middle of the foot. The long pink band character lies stretched out comfortably like in a hammock on top of the smiling, softly glowing purple arch-pillar character, eyes half closed, a relieved smile; the white curved sole of the shoe below them.",
+  "refs": [
+   "@K_m_arch"
+  ]
+ },
+ {
+  "id": "K_m_shock",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same cutaway look and same rosy-peach background as the reference picture; extreme close-up at floor level where the thick white wavy sole of the shoe meets the hard grey tile: bright blue shock rings rise from the tile and are swallowed by the soft lilac-white cushion inside the sole; just above, the bottom of the round ivory heel-bone character rests calmly in the cushion.",
+  "refs": [
+   "@K_m_heel"
+  ]
+ },
+ {
+  "id": "K_m_spread",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Top view, looking straight down onto the front of one single the exact shoe from the product photo reference (a black stretch-knit sock-style slip-on sneaker with a purple collar lining, black elastic bungee laces with a small toggle, a grid of small purple squares on the side panel, a pull tab at the heel, a thick white curved rocker midsole with a wavy side profile and a black lug outsole), kept faithful in shape and colour, rendered in the same 3D style standing on a hard grey tile floor against the same rosy-peach glow: the knit over the wide rounded toe box is drawn translucent, so the five cute round pink toe characters inside are visible lying side by side with clear space between each of them, relaxed and smiling. The toe box fills the upper two-thirds of the frame.",
+  "refs": [
+   "@K_m_toes2",
+   "../../../brands/comfortwear/reference/shoe_black_purple.png"
+  ]
+ },
+ {
+  "id": "K_n_swell",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same hospital corridor and light as the reference picture; extreme macro close-up on the side of the foot in the light-grey-and-pink knit shoe: the stretch-knit weave over the widest part of the foot, every knitted loop visible, gently stretched outward as the foot inside swells a little, small pale-blue arrows pointing outward along the fabric. The knit fills the upper two-thirds; shiny cream tile at the bottom.",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_grey_pink.png",
+   "@K_n_knit"
+  ]
+ },
+ {
+  "id": "K_c_trick",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Pixar-quality 3D animated feature film still, vertical 9:16, appealing stylized original characters, soft subsurface shading, warm cinematic lighting with rim light, shallow depth of field. One continuous full-frame picture from top to bottom (no bands, no borders, no split screen). The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. No text, no letters, no logos, no watermarks. Same warehouse, same light and same outfit as the reference picture; the camera is now close. Close-up of Dana (from the warehouse character sheet: a friendly woman in her mid-forties with freckles and curly copper-red hair in a messy top bun with a yellow pencil stuck through it, a forest-green work shirt with rolled sleeves over a black T-shirt), one hand flat on her heart, the other palm raised as in an honest promise, sincere eyes looking straight at the camera, a small earnest smile.",
+  "refs": [
+   "gen2/cs_wh.png",
+   "@K_c_jack"
   ]
  }
 ]

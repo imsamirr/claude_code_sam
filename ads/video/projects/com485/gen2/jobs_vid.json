@@ -18,6 +18,24 @@
   "prompt": "She blows a loose curl off her face, shrugs under the boxes with an embarrassed smile, and the box on her head slides off; she winces and grins. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
  },
  {
+  "id": "V_h1_sea",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_h1_sea",
+  "prompt": "The tiny woman in the aisle turns slowly on the spot, looking around at the sea of pallets, and lets her arms drop to her sides; dust drifts in the skylight beams. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_h1_fork",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_h1_fork",
+  "prompt": "The little forklift lurches forward a hand's width and bumps into the boxes, rolls back and bumps the boxes behind; the driver throws both hands up and slumps over the steering wheel. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
   "id": "V_h1_tag",
   "kind": "video",
   "model": "veo3_lite",
@@ -45,22 +63,75 @@
   "prompt": "She looks up the tower, runs her free hand along the boxes, then drops her head and lets out a big exaggerated sigh, shoulders slumping; the tower wobbles slightly. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
  },
  {
+  "id": "V_r2_top",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_r2_top",
+  "prompt": "The tall leaning tower of shoe boxes sways slowly left and right, its top boxes scraping against the roof beam; one box slides loose and tumbles down past the camera. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_r2_trucks",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_r2_trucks",
+  "prompt": "Another white delivery truck rolls up and stops at the end of the queue; at the dock door two boxes slide off the overfull pile and drop to the ground. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_r2_xmas",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_r2_xmas",
+  "prompt": "The fairy lights on the little droopy tree blink; one red bauble drops off and rolls down the mountain of boxes; the tinsel garland sways. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_r2_floor",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_r2_floor",
+  "prompt": "The big man shuffles sideways through the narrow gap with his stomach sucked in, gets stuck for a moment, wriggles, then pops through and puffs out his cheeks. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
   "id": "V_r3_call",
   "kind": "video",
   "model": "veo3_lite",
   "duration": 8,
   "resolution": "720p",
   "first": "@K_r3_call",
-  "prompt": "The big man barks into his phone and taps the wall calendar hard twice with his finger; the woman on the left winces and holds her phone a little away from her ear. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+  "prompt": "The big man taps the wall calendar twice with his thick finger while holding the phone to his ear, frowning, silent; the woman on the left winces and holds her phone a little away from her ear. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
  },
  {
   "id": "V_r3_gus",
   "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_r3_gus",
+  "prompt": "The man frowns sternly with the phone at his ear, his moustache bristling; after one second he holds up two thick fingers toward the camera and keeps them up, eyebrows raised. Locked-off camera, no camera movement. Pixar-style 3D animation, characters, outfits, shoes and lettering stay exactly as in the first frame.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_r3_clock",
+  "kind": "video",
   "model": "veo3_lite",
   "duration": 8,
   "resolution": "720p",
-  "first": "@K_r3_gus",
-  "prompt": "He talks sternly into the phone with his moustache bristling, then holds up two thick fingers toward the camera and raises his eyebrows, as if saying 'double'. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+  "first": "@K_r3_clock",
+  "prompt": "The little clock's hands spin quickly round its dial, its two bells jiggle, and its worried eyes dart left and right. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
  },
  {
   "id": "V_r3_dana",
@@ -72,6 +143,15 @@
   "prompt": "She holds the phone away from her ear and flinches, gulps, then slowly turns her wide eyes to the camera with a nervous 'yikes' smile. Slow gentle push-in. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
  },
  {
+  "id": "V_r4_two",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_r4_two",
+  "prompt": "She holds up two fingers beside her face and tilts her head to one side and then to the other, as if weighing two options, eyebrows raised. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
   "id": "V_r4_truck",
   "kind": "video",
   "model": "veo3_lite",
@@ -79,6 +159,15 @@
   "resolution": "720p",
   "first": "@K_r4_truck",
   "prompt": "The truck trundles away down the wet road toward the factory; a steady stream of green banknotes puffs out of its exhaust pipe and flutters away on the wind. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_r4_bills",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_r4_bills",
+  "prompt": "The winged dollar bills flap away upward into the grey clouds one after another and shrink into the distance. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
  },
  {
   "id": "V_r4_chute",
@@ -90,13 +179,49 @@
   "prompt": "Shoe boxes slide smoothly down the roller chute one after another and the woman's hands catch a box and lift it happily; sparkles drift in the warm light. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
  },
  {
+  "id": "V_r4_gift",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_r4_gift",
+  "prompt": "She hugs the shoe box tight to her chest and rocks happily from side to side, then opens her eyes and beams down at the box. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
   "id": "V_r5_dana",
   "kind": "video",
   "model": "veo3_lite",
   "duration": 8,
   "resolution": "720p",
   "first": "@K_r5_dana",
-  "prompt": "She holds both palms up and shakes her head firmly 'no' three times with her eyes closed, then opens her eyes and gives one confident nod. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+  "prompt": "She holds both palms up and slowly shakes her head from side to side three times with her eyes closed, then opens her eyes and gives one small nod; silent. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_r5_no1",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_r5_no1",
+  "prompt": "The lopsided shoe wobbles in the reject bin and tips over onto its side; a little puff of dust rises. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_r5_no2",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_r5_no2",
+  "prompt": "The peeling sole of the shoe flaps open and shut like a mouth twice, and a loose thread on the torn seam snaps. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_r5_no3",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_r5_no3",
+  "prompt": "The battered parcel sags, its torn corner rips open a little further and the scuffed sneaker slides halfway out. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
  },
  {
   "id": "V_r5_unbox",
@@ -106,6 +231,33 @@
   "resolution": "720p",
   "first": "@K_r5_unbox",
   "prompt": "The hands fold the tissue paper fully open, then gently lift one spotless shoe out of the box and turn it to show its clean white sole and purple square pattern. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_r5_new",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_r5_new",
+  "prompt": "Soft light sweeps slowly along the spotless shoe from heel to toe, catching the crisp knit and the clean white sole; the golden seal glints. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_r5_price",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_r5_price",
+  "prompt": "The red price tag swings gently on its string, and the little white toy delivery van rolls forward a few centimetres beside the shoes. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_m_pod",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_m_pod",
+  "prompt": "She lifts the shoe a little higher, gives a confident thumbs-up and nods with a warm smile; silent. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
  },
  {
   "id": "V_m_dive",
@@ -119,11 +271,19 @@
  {
   "id": "V_m_arch",
   "kind": "video",
-  "model": "veo3_lite",
-  "duration": 8,
-  "resolution": "720p",
+  "model": "kling-3.0/video",
   "first": "@K_m_arch",
-  "prompt": "The glowing purple arch-pillar character rises gently and lifts the pink band character, which sighs, relaxes and smiles; soft golden sparkles drift upward; the heel-bone character claps its tiny hands. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+  "prompt": "The small glowing purple arch-pillar under the middle of the foot gently rises a little and lowers again, lifting the long pink band character, which relaxes and smiles; the heel-bone character blinks. Everything else keeps its shape and place; nothing new appears. Locked-off camera, no camera movement. Pixar-style 3D animation, characters, outfits, shoes and lettering stay exactly as in the first frame.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
  },
  {
   "id": "V_m_heel",
@@ -144,6 +304,15 @@
   "prompt": "The five toe characters stretch their little arms out wide, wiggle happily side to side and cheer; the biggest one gives a tiny thumbs-up. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
  },
  {
+  "id": "V_m_toes",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_m_toes",
+  "prompt": "The squashed toe characters squirm and push against each other in the narrow shoe; the biggest one's sore red bump throbs as it is pressed against the shoe wall, and it winces. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
   "id": "V_n_hall",
   "kind": "video",
   "model": "veo3_lite",
@@ -159,7 +328,16 @@
   "duration": 8,
   "resolution": "720p",
   "first": "@K_n_knit",
-  "prompt": "Pale-blue breeze swirls flow gently in and out through the knit weave of the shoe; the knit upper softly swells outward a little and relaxes back, like breathing. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+  "prompt": "The shoe keeps exactly its shape, sole and size and stands still on the tile; only the pale-blue breeze swirls move, flowing gently through the knit of the upper and out the other side. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_n_clock",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_n_clock",
+  "prompt": "The clock's hands sweep quickly round the dial while, outside the window, the sun sinks and the moon and stars brighten. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
  },
  {
   "id": "V_n_grip",
@@ -168,7 +346,25 @@
   "duration": 8,
   "resolution": "720p",
   "first": "@K_n_grip",
-  "prompt": "The shoe steps down onto the wet tile and plants firmly without sliding; tiny white grip sparks pop where the sole meets the floor and a few water drops splash outward. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+  "prompt": "The foot steps down into the shallow water on the tile and holds firm without sliding; a second step follows through the puddle; small splashes and tiny white grip sparks where the sole meets the floor. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_n_sole",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_n_sole",
+  "prompt": "The hand slowly tilts the shoe's outsole toward the camera and back; water droplets run along the deep grooves of the tread and drip off. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_n_wet",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_n_wet",
+  "prompt": "She walks straight toward the camera through the shallow water on the tile floor with steady, confident steps, each step sending out small ripples, never slipping, smiling. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
  },
  {
   "id": "V_v_break",
@@ -177,16 +373,33 @@
   "duration": 8,
   "resolution": "720p",
   "first": "@K_v_break",
-  "prompt": "She chats happily toward the camera, lifts the mug in a little toast, wiggles her feet on the footstool and laughs. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+  "prompt": "She smiles at the camera, lifts the mug in a little toast and wiggles her feet on the footstool; silent. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
  },
  {
   "id": "V_v_face",
   "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_v_face",
+  "prompt": "She smiles warmly at the camera and nods, puts one hand on her chest and raises her eyebrows with delight. Locked-off camera, no camera movement. Pixar-style 3D animation, characters, outfits, shoes and lettering stay exactly as in the first frame.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_v_feet",
+  "kind": "video",
   "model": "veo3_lite",
   "duration": 8,
   "resolution": "720p",
-  "first": "@K_v_face",
-  "prompt": "She talks warmly to the camera with a delighted smile, nods, puts one hand on her chest and raises her eyebrows as if sharing good news. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+  "first": "@K_v_feet",
+  "prompt": "She wiggles her feet happily on the footstool, uncrossing and crossing her ankles the other way. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
  },
  {
   "id": "V_v_work",
@@ -198,13 +411,73 @@
   "prompt": "She strides briskly past the nurses' station from left to right, hands a chart to the younger nurse without slowing down, and gives a cheerful little wave. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
  },
  {
-  "id": "V_v_point",
+  "id": "V_v_couch",
   "kind": "video",
   "model": "veo3_lite",
   "duration": 8,
   "resolution": "720p",
+  "first": "@K_v_couch",
+  "prompt": "She lies collapsed on the couch, breathing slowly and heavily; her hanging arm slides a little further toward the floor. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_v_home",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_v_home",
+  "prompt": "She steps in through the front door with a spring in her step, bumps the door shut behind her with her hip and twirls her keys around one finger, smiling. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_v_errands",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_v_errands",
+  "prompt": "She walks from left to right along the market street with her grocery bag and flowers, smiling. Locked-off camera, no camera movement. Pixar-style 3D animation, characters, outfits, shoes and lettering stay exactly as in the first frame.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_v_team",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_v_team",
+  "prompt": "The three women smile at the camera; the one in pink scrubs gives a small wave, the one in the cardigan hugs her books, the one in the apron steadies her tray. Locked-off camera, no camera movement. Pixar-style 3D animation, characters, outfits, shoes and lettering stay exactly as in the first frame.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_v_point",
+  "kind": "video",
+  "model": "kling-3.0/video",
   "first": "@K_v_point",
-  "prompt": "She holds the grey-and-pink shoe up beside her face, taps it with one finger, then points straight at the camera with an encouraging nod and a big smile. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+  "prompt": "She holds the grey-and-pink shoe up beside her face and taps it with one finger, then points straight at the camera with an encouraging nod and a big smile. Locked-off camera, no camera movement. Pixar-style 3D animation, characters, outfits, shoes and lettering stay exactly as in the first frame.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
  },
  {
   "id": "V_c_jack",
@@ -225,6 +498,15 @@
   "prompt": "The shoe boxes ride steadily along the conveyor from left to right while the little label printer rapidly feeds out barcode labels one after another. The camera follows smoothly. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
  },
  {
+  "id": "V_c_floor",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_c_floor",
+  "prompt": "The big man sweeps the empty floor with wide, easy strokes of the broom, then stops, leans on the broom handle and looks around with a satisfied nod. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
   "id": "V_e_last",
   "kind": "video",
   "model": "veo3_lite",
@@ -234,13 +516,48 @@
   "prompt": "The forklift rolls out through the dock door with the last pallet toward the truck; the woman on the left waves goodbye and then wipes her brow with relief. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
  },
  {
-  "id": "V_e_tap",
+  "id": "V_e_empty",
   "kind": "video",
   "model": "veo3_lite",
   "duration": 8,
   "resolution": "720p",
+  "first": "@K_e_empty",
+  "prompt": "A woman's freckled hand in a forest-green rolled sleeve reaches in from the right and lifts the last shoe box off the pallet, leaving the pallet empty in the beam of light. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_e_guar",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_e_guar",
+  "prompt": "A soft beam of light sweeps slowly across the certificate so its gold border and red wax seal glint; the gold ribbons sway very slightly; the shoe stands still. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_e_hard",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_e_hard",
+  "prompt": "She pushes the supply cart briskly from left to right through the busy corridor with quick, sure steps, focused, while staff hurry past in the background; nobody appears or disappears. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_e_tap",
+  "kind": "video",
+  "model": "kling-3.0/video",
   "first": "@K_e_tap",
-  "prompt": "She smiles warmly and points her index finger straight down toward the bottom of the frame twice, nodding encouragingly, the shoe held up in her other hand. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+  "prompt": "With a warm closed-mouth smile she points her index finger straight down toward the bottom of the frame twice and nods, the shoe held up in her other hand. Nobody talks. Locked-off camera, no camera movement. Pixar-style 3D animation, characters, outfits, shoes and lettering stay exactly as in the first frame.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
  },
  {
   "id": "V_e_gus",
@@ -254,11 +571,19 @@
  {
   "id": "V_h2_master",
   "kind": "video",
-  "model": "veo3_lite",
-  "duration": 8,
-  "resolution": "720p",
+  "model": "kling-3.0/video",
   "first": "@K_h2_master",
-  "prompt": "The big man barks into his phone and jabs his finger up at the pallet tower again and again; the woman on the left cringes and holds her phone further away from her ear. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+  "prompt": "The big man holds the phone to his ear and jabs his finger up at the pallet tower again and again, frowning; the woman on the left cringes and holds her phone away from her ear. The red banner hangs still. Locked-off camera, no camera movement. Pixar-style 3D animation, characters, outfits, shoes and lettering stay exactly as in the first frame.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
  },
  {
   "id": "V_h2_dana",
@@ -270,13 +595,40 @@
   "prompt": "She listens to the phone with huge worried eyes and clenched teeth, a drop of sweat rolls down her temple, and she slowly sinks her head between her shoulders. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
  },
  {
+  "id": "V_h2_cal",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_h2_cal",
+  "prompt": "The loose calendar pages whirl upward and flutter away out of the frame, while the top page on the block showing the big 31 trembles in the draught. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_h2_rafters",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_h2_rafters",
+  "prompt": "The forklift's forks strain upward a little more; the tall stack presses against the steel rafters, the top boxes crumple, and dust trickles down through the skylight beams. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
   "id": "V_h2_gus",
   "kind": "video",
   "model": "veo3_lite",
   "duration": 8,
   "resolution": "720p",
   "first": "@K_h2_gus",
-  "prompt": "He growls into the phone with his moustache bristling and thrusts two thick fingers toward the camera twice, deadly serious. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+  "prompt": "The man keeps his mouth closed under his moustache, frowning, the phone held at his ear; he pushes two thick fingers toward the camera twice. Nobody talks. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_h2_truck",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_h2_truck",
+  "prompt": "She holds her arms crossed in a firm X and shakes her head, then turns and pushes one rear door of the empty truck shut. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
  },
  {
   "id": "V_h3_nurse",
@@ -288,6 +640,24 @@
   "prompt": "She rubs her aching heel with both thumbs and winces, sucks in a breath through her teeth, then lets her head drop back against the wall with her eyes shut, exhausted; the red glow around the heel pulses. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
  },
  {
+  "id": "V_h3_teacher",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_h3_teacher",
+  "prompt": "She squeezes her sore heel and winces, shifting her weight against the desk, then breathes out slowly. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_h3_waitress",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_h3_waitress",
+  "prompt": "She shifts her weight off her sore foot onto the other one and winces, steadying the loaded tray with both hands. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
   "id": "V_h3_heel",
   "kind": "video",
   "model": "veo3_lite",
@@ -295,5 +665,84 @@
   "resolution": "720p",
   "first": "@K_h3_heel",
   "prompt": "The thumbs knead the glowing red heel; the three tiny flames flicker and flare up, and the red glow pulses brighter with each press. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_h3_boxes",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_h3_boxes",
+  "prompt": "Warm golden light pulses from the three open shoe boxes one after another and small sparkles rise from the shoes; the banner above sways slightly. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_r4_opt",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_r4_opt",
+  "prompt": "The woman's eyebrows lift, she raises her index finger a little higher and smiles wider, nodding. Locked-off camera, no camera movement. Pixar-style 3D animation, characters, outfits, shoes and lettering stay exactly as in the first frame.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_m_band",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_m_band",
+  "prompt": "The purple arch-pillar character gently bounces the pink band character up and down like a hammock; the pink band sighs, closes its eyes and smiles; soft sparkles rise. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_m_shock",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_m_shock",
+  "prompt": "The sole presses down onto the hard tile twice; each time bright blue shock rings rise from the tile, spread into the soft cushion and fade away before they reach the calm heel-bone character. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_m_spread",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_m_spread",
+  "prompt": "Seen from above, the five toe characters inside the wide toe box slowly spread apart from each other, wiggle happily and settle with room between them. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_n_swell",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_n_swell",
+  "prompt": "The knit fabric slowly stretches outward as the foot inside swells a little, the knitted loops opening and widening evenly, then relaxes back; the pale-blue arrows pulse outward. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_c_trick",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_c_trick",
+  "prompt": "With her hand on her heart she shakes her head gently and sincerely, raises her other palm like an honest promise and gives one firm nod. Locked-off camera, no camera movement. Pixar-style 3D animation, characters, outfits, shoes and lettering stay exactly as in the first frame.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
  }
 ]

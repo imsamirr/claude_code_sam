@@ -1,0 +1,19 @@
+[
+ {
+  "id": "V_e_tap",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_e_tap",
+  "prompt": "With a warm closed-mouth smile she points her index finger straight down toward the bottom of the frame twice and nods, the shoe held up in her other hand. Nobody talks. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ }
+]

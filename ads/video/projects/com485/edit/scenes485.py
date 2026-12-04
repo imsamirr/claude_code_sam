@@ -153,6 +153,115 @@ S = [
   "The thumbs knead the glowing red heel; the three tiny flames flicker and flare up, and the red glow pulses brighter with each press.", "L"),
  ("h3", "h3_boxes", "still", [BP], "Inside " + WH + ": in the foreground, three shoe boxes stand open in a row on top of a pallet, each lid flipped up, and in each box sits a pair of " + OURS + " glowing softly as if treasure; endless racks of boxes behind, and a wide red banner hanging high above. The open boxes are in the upper two-thirds. One single continuous picture. Nobody is in the picture: no people, no hands, no animals, no creatures, no mascots.", "", "P", 'a wide red hanging banner with bold white capital letters reading exactly "OVERSTOCK CLEARANCE" on the first line and "60% OFF FOR SHIFT WORKERS" on the second line'),
 ]
+# ---- 2026-12-03, after the user's Loom review (animation_kie.md "Production rules after the Loom review"): no stills, no punch-ins standing in for an angle,
+# the real tread, a certificate-style guarantee, the nurse walking through water. Every former still gets a motion prompt and becomes a clip; the only
+# static frames left are the calendar insert (r3_cal, 0.6 s) and the end card.
+TREAD = "reference/tread_black.png"
+NEW = [
+ ("r4", "r4_opt", "veo", [CSW, "@K_r4_two"], "Same warehouse, same light and same outfit as the reference picture; the camera is now close. Close-up of " + DANAC + ", face lit up with a bright idea, eyebrows high, one index finger raised beside her face, a delighted open smile.",
+  "Her face lights up with a bright idea: her eyebrows shoot up, she raises her index finger higher and breaks into a delighted smile, nodding.", "L"),
+ ("m", "m_band", "veo", ["@K_m_arch"], "Same cutaway look, same rosy-peach background and same characters as the reference picture; the camera is now very close under the middle of the foot. The long pink band character lies stretched out comfortably like in a hammock on top of the smiling, softly glowing purple arch-pillar character, eyes half closed, a relieved smile; the white curved sole of the shoe below them.",
+  "The purple arch-pillar character gently bounces the pink band character up and down like a hammock; the pink band sighs, closes its eyes and smiles; soft sparkles rise.", "L"),
+ ("m", "m_shock", "veo", ["@K_m_heel"], "Same cutaway look and same rosy-peach background as the reference picture; extreme close-up at floor level where the thick white wavy sole of the shoe meets the hard grey tile: bright blue shock rings rise from the tile and are swallowed by the soft lilac-white cushion inside the sole; just above, the bottom of the round ivory heel-bone character rests calmly in the cushion.",
+  "The sole presses down onto the hard tile twice; each time bright blue shock rings rise from the tile, spread into the soft cushion and fade away before they reach the calm heel-bone character.", "L"),
+ ("m", "m_spread", "veo", ["@K_m_toes2", BP], "Top view, looking straight down onto the front of one single " + OURS + " standing on a hard grey tile floor against the same rosy-peach glow: the knit over the wide rounded toe box is drawn translucent, so the five cute round pink toe characters inside are visible lying side by side with clear space between each of them, relaxed and smiling. The toe box fills the upper two-thirds of the frame.",
+  "Seen from above, the five toe characters inside the wide toe box slowly spread apart from each other, wiggle happily and settle with room between them.", "L"),
+ ("n", "n_swell", "veo", [GP, "@K_n_knit"], "Same hospital corridor and light as the reference picture; extreme macro close-up on the side of the foot in the light-grey-and-pink knit shoe: the stretch-knit weave over the widest part of the foot, every knitted loop visible, gently stretched outward as the foot inside swells a little, small pale-blue arrows pointing outward along the fabric. The knit fills the upper two-thirds; shiny cream tile at the bottom.",
+  "The knit fabric slowly stretches outward as the foot inside swells a little, the knitted loops opening and widening evenly, then relaxes back; the pale-blue arrows pulse outward.", "L"),
+ ("n", "n_wet", "veo", [CSN, GP, "@K_n_hall"], "Same hospital corridor, same light and same outfit as the reference picture, but now a long stretch of the cream tile floor is wet and glossy with shallow puddles, a plain yellow wet-floor cone (a slipping stick-figure icon only) at the side. Full-body shot of " + ROSA + " walking straight toward the camera through the water on the floor with a confident, steady stride, smiling, clipboard under her arm. Her whole body and both grey-and-pink shoes are visible in the upper two-thirds.",
+  "She walks straight toward the camera through the shallow water on the tile floor with steady, confident steps, each step sending out small ripples, never slipping, smiling.", "L"),
+ ("n", "n_sole", "veo", [GP, TREAD, "@K_n_hall"], "Same hospital corridor and light as the reference corridor picture; close-up at normal scale: a woman's hand (warm tan skin, teal scrub sleeve) holds one single light-grey-and-pink knit ComfortWear shoe (the shoe from the grey-and-pink product photo) upside down so its outsole faces the camera. The outsole has exactly the tread of the tread reference photo: a rim of deep angled lug grooves all around, a large orange rubber pad under the forefoot with raised curved bars and three round target-shaped grip studs, and a second smaller grooved pad under the heel; here the rubber rim is light grey and the pads are orange. Water droplets bead on it. The sole is in the upper two-thirds of the frame.",
+  "The hand slowly tilts the shoe's outsole toward the camera and back; water droplets run along the deep grooves of the tread and drip off.", "L"),
+ ("c", "c_trick", "veo", [CSW, "@K_c_jack"], "Same warehouse, same light and same outfit as the reference picture; the camera is now close. Close-up of " + DANAC + ", one hand flat on her heart, the other palm raised as in an honest promise, sincere eyes looking straight at the camera, a small earnest smile.",
+  "With her hand on her heart she shakes her head gently and sincerely, raises her other palm like an honest promise and gives one firm, earnest nod.", "L"),
+ ("e", "e_guar", "veo", [BP], "Warm studio product shot on a cream surface: an elegant cream parchment certificate with an ornate gold border and a red wax seal with two gold ribbons stands upright on a small wooden easel; beside it stands one single " + OURS + " in three-quarter view at normal scale. The certificate and shoe are in the upper two-thirds of the frame.",
+  "A soft beam of light sweeps slowly across the certificate so its gold border and red wax seal glint; the gold ribbons sway very slightly; the shoe stands still.", "L", 'the certificate printed with dark serif capital letters reading exactly "30-DAY" on the first line and "MONEY-BACK GUARANTEE" on the second line'),
+]
+_new = {n[1]: n for n in NEW}
+S = [_new.pop(s[1], s) for s in S] + [n for n in NEW if n[1] in _new]
+MOTION = {
+ "h1_sea": "The tiny woman in the aisle turns slowly on the spot, looking around at the sea of pallets, and lets her arms drop to her sides; dust drifts in the skylight beams.",
+ "h1_fork": "The little forklift lurches forward a hand's width and bumps into the boxes, rolls back and bumps the boxes behind; the driver throws both hands up and slumps over the steering wheel.",
+ "r2_top": "The tall leaning tower of shoe boxes sways slowly left and right, its top boxes scraping against the roof beam; one box slides loose and tumbles down past the camera.",
+ "r2_trucks": "Another white delivery truck rolls up and stops at the end of the queue; at the dock door two boxes slide off the overfull pile and drop to the ground.",
+ "r2_xmas": "The fairy lights on the little droopy tree blink; one red bauble drops off and rolls down the mountain of boxes; the tinsel garland sways.",
+ "r2_floor": "The big man shuffles sideways through the narrow gap with his stomach sucked in, gets stuck for a moment, wriggles, then pops through and puffs out his cheeks.",
+ "r3_clock": "The little clock's hands spin quickly round its dial, its two bells jiggle, and its worried eyes dart left and right.",
+ "r4_two": "She holds up two fingers beside her face and tilts her head to one side and then to the other, as if weighing two options, eyebrows raised.",
+ "r4_bills": "The winged dollar bills flap away upward into the grey clouds one after another and shrink into the distance.",
+ "r4_gift": "She hugs the shoe box tight to her chest and rocks happily from side to side, then opens her eyes and beams down at the box.",
+ "r5_no1": "The lopsided shoe wobbles in the reject bin and tips over onto its side; a little puff of dust rises.",
+ "r5_no2": "The peeling sole of the shoe flaps open and shut like a mouth twice, and a loose thread on the torn seam snaps.",
+ "r5_no3": "The battered parcel sags, its torn corner rips open a little further and the scuffed sneaker slides halfway out.",
+ "r5_new": "Soft light sweeps slowly along the spotless shoe from heel to toe, catching the crisp knit and the clean white sole; the golden seal glints.",
+ "r5_price": "The red price tag swings gently on its string, and the little white toy delivery van rolls forward a few centimetres beside the shoes.",
+ "m_pod": "She lifts the shoe a little higher, gives a confident thumbs-up and nods with a warm smile; silent.",
+ "m_toes": "The squashed toe characters squirm and push against each other in the narrow shoe; the biggest one's sore red bump throbs as it is pressed against the shoe wall, and it winces.",
+ "n_clock": "The clock's hands sweep quickly round the dial while, outside the window, the sun sinks and the moon and stars brighten.",
+ "v_feet": "She wiggles her feet happily on the footstool, uncrossing and crossing her ankles the other way.",
+ "v_couch": "She lies collapsed on the couch, breathing slowly and heavily; her hanging arm slides a little further toward the floor.",
+ "v_home": "She steps in through the front door with a spring in her step, bumps the door shut behind her with her hip and twirls her keys around one finger, smiling.",
+ "v_errands": "She walks briskly from left to right along the market street with her grocery bag and flowers, smiling, and gives a friendly nod to a stallholder.",
+ "v_team": "The three women smile at the camera; the nurse gives a small wave, the teacher hugs her books, and the waitress balances her tray and nods.",
+ "c_floor": "The big man sweeps the empty floor with wide, easy strokes of the broom, then stops, leans on the broom handle and looks around with a satisfied nod.",
+ "e_empty": "A woman's freckled hand in a forest-green rolled sleeve reaches in from the right and lifts the last shoe box off the pallet, leaving the pallet empty in the beam of light.",
+ "e_hard": "She pushes the supply cart briskly from left to right through the busy corridor with quick, sure steps, focused, while staff hurry past in the background; nobody appears or disappears.",
+ "h2_cal": "The loose calendar pages whirl upward and flutter away out of the frame, while the top page on the block showing the big 31 trembles in the draught.",
+ "h2_rafters": "The forklift's forks strain upward a little more; the tall stack presses against the steel rafters, the top boxes crumple, and dust trickles down through the skylight beams.",
+ "h2_truck": "She holds her arms crossed in a firm X and shakes her head, then turns and pushes one rear door of the empty truck shut.",
+ "h3_teacher": "She squeezes her sore heel and winces, shifting her weight against the desk, then breathes out slowly.",
+ "h3_waitress": "She shifts her weight off her sore foot onto the other one and winces, steadying the loaded tray with both hands.",
+ "h3_boxes": "Warm golden light pulses from the three open shoe boxes one after another and small sparkles rise from the shoes; the banner above sways slightly.",
+}
+FIX = {   # calmer wording for clips Veo refused ("Audio generation failed" on speech words; one third-party refusal)
+ "r3_call": "The big man taps the wall calendar twice with his thick finger while holding the phone to his ear, frowning, silent; the woman on the left winces and holds her phone a little away from her ear.",
+ "r3_gus": "He frowns with the phone at his ear, his moustache twitching, silent; then he holds up two thick fingers toward the camera and raises his eyebrows.",
+ "h2_gus": "He frowns with the phone at his ear, moustache twitching, silent, and pushes two thick fingers toward the camera twice, deadly serious.",
+ "h2_master": "The big man holds the phone to his ear and jabs his finger up at the pallet tower again and again, frowning, silent; the woman on the left cringes and holds her phone further away from her ear.",
+ "v_point": "She holds the grey-and-pink shoe up beside her face, taps it with one finger, then points straight at the camera with an encouraging nod and a big smile; silent.",
+ "v_face": "She smiles warmly at the camera, nods, puts one hand on her chest and raises her eyebrows with delight; she blinks and breathes; silent.",
+ "v_break": "She smiles at the camera, lifts the mug in a little toast and wiggles her feet on the footstool; silent.",
+ "e_tap": "She smiles warmly and points her index finger straight down toward the bottom of the frame twice, nodding, the shoe held up in her other hand; silent.",
+ "r5_dana": "She holds both palms up and slowly shakes her head from side to side three times with her eyes closed, then opens her eyes and gives one small nod; silent.",
+ "n_grip": "The foot steps down into the shallow water on the tile and holds firm without sliding; a second step follows through the puddle; small splashes and tiny white grip sparks where the sole meets the floor.",
+}
+# second retry wording for face close-ups that Veo still refused with "Audio generation failed": mouth closed, nothing that sounds like talking
+FIX.update({
+ "m_arch": "Everything keeps its shape and place; nothing new appears. The small glowing purple arch-pillar under the middle of the foot gently rises a little and lowers again, lifting the long pink band character, which relaxes and smiles; the heel-bone character blinks. A few soft sparkles.",
+ "n_knit": "The shoe keeps exactly its shape, sole and size and stands still on the tile; only the pale-blue breeze swirls move, flowing gently through the knit of the upper and out the other side.",
+ "r3_gus": "The man keeps his mouth closed under his moustache and frowns with the phone held at his ear; he slowly raises two thick fingers toward the camera and lifts his eyebrows. Nobody talks.",
+ "h2_gus": "The man keeps his mouth closed under his moustache, frowning, the phone held at his ear; he pushes two thick fingers toward the camera twice. Nobody talks.",
+ "v_face": "She keeps her lips together in a warm closed-mouth smile, nods slowly, puts one hand on her chest and raises her eyebrows; she blinks. Nobody talks.",
+ "v_point": "With a closed-mouth smile she holds the grey-and-pink shoe up beside her face, taps it with one finger, then points straight at the camera and nods. Nobody talks.",
+ "e_tap": "With a warm closed-mouth smile she points her index finger straight down toward the bottom of the frame twice and nods, the shoe held up in her other hand. Nobody talks.",
+ "c_trick": "With her lips together in a small earnest smile and her hand on her heart, she slowly shakes her head, raises her other palm and gives one firm nod. Nobody talks.",
+})
+# clips Veo 3.1 Lite refused three times ("Audio generation failed" on face close-ups): Veo 3.1 Fast
+FAST = {"r3_gus", "v_team", "h2_master", "e_tap", "c_trick", "r4_opt", "v_point", "h2_gus", "v_face"}
+FIX["r4_opt"] = "The woman's eyebrows lift, she raises her index finger a little higher and her closed-mouth smile widens as she nods. Nobody talks."
+FIX["v_team"] = "The three women stand smiling with closed mouths; the one in pink scrubs gives a small wave, the one in the cardigan hugs her books, the one in the apron steadies her tray. Nobody talks."
+# Veo 3.1 (Lite and Fast) refused these face shots at its audio step whatever the wording; Kling 3.0 pro makes silent video (5 s, about 100 credits)
+KLING = {
+ "e_tap": FIX["e_tap"],
+ "r3_gus": "The man frowns sternly with the phone at his ear, his moustache bristling; after one second he holds up two thick fingers toward the camera and keeps them up, eyebrows raised.",
+ "h2_master": "The big man holds the phone to his ear and jabs his finger up at the pallet tower again and again, frowning; the woman on the left cringes and holds her phone away from her ear. The red banner hangs still.",
+ "r4_opt": "The woman's eyebrows lift, she raises her index finger a little higher and smiles wider, nodding.",
+ "v_face": "She smiles warmly at the camera and nods, puts one hand on her chest and raises her eyebrows with delight.",
+ "v_team": "The three women smile at the camera; the one in pink scrubs gives a small wave, the one in the cardigan hugs her books, the one in the apron steadies her tray.",
+ "v_point": "She holds the grey-and-pink shoe up beside her face and taps it with one finger, then points straight at the camera with an encouraging nod and a big smile.",
+ "c_trick": "With her hand on her heart she shakes her head gently and sincerely, raises her other palm like an honest promise and gives one firm nod.",
+ "v_errands": "She walks from left to right along the market street with her grocery bag and flowers, smiling.",
+}
+WAIST = {"r4_two", "r4_opt", "h2_truck"}     # first keyframes came back as a bust above an empty floor band (looked pasted in)
+KLING["m_arch"] = "The small glowing purple arch-pillar under the middle of the foot gently rises a little and lowers again, lifting the long pink band character, which relaxes and smiles; the heel-bone character blinks. Everything else keeps its shape and place; nothing new appears."
+STILL_OK = {"r3_cal", "e_card"}
+def _up(s):
+    s = list(s); sid = s[1]
+    if sid in MOTION: s[2], s[5] = "veo", MOTION[sid]; s[6] = "L"
+    if sid in FIX: s[5] = FIX[sid]
+    return tuple(s)
+S = [_up(s) for s in S]
+assert all(s[2] == "veo" or s[1] in STILL_OK for s in S), [s[1] for s in S if s[2] != "veo" and s[1] not in STILL_OK]
 SID = [s[1] for s in S]; assert len(SID) == len(set(SID))
 MASTERS = [s[1] for s in S if not any(r.startswith("@") for r in s[3])]
 SHEETS = [
@@ -169,8 +278,11 @@ if __name__ == "__main__":
     for s in S:
         st, sid, kind, refs, k, m, cam = s[:7]; txt = s[7] if len(s) > 7 else None
         tail = ("The only lettering anywhere in the picture is " + txt + ", spelled exactly, sharp and legible; no other text, no logos, no watermarks. ") if txt else NOTEXT
-        kf.append({"id": "K_" + sid, "kind": "image", "model": "nano-banana-2", "res": "1K", "prompt": ST0 + tail + k, "refs": refs})
-        if kind == "veo": vid.append({"id": "V_" + sid, "kind": "video", "model": "veo3_lite", "duration": 8, "resolution": "720p", "first": "@K_" + sid, "prompt": m + CAM[cam] + MT})
+        st0 = ST0.replace("The key action sits in the upper two-thirds; the ground or floor simply continues naturally to the bottom edge. ", "Framed from the waist up: her body fills the frame down to the bottom edge and continues out of it; there is no table, counter, ledge or floor band in front of her. ") if sid in WAIST else ST0
+        kf.append({"id": "K_" + sid, "kind": "image", "model": "nano-banana-2", "res": "1K", "prompt": st0 + tail + k, "refs": refs})
+        if kind == "veo" and sid in KLING: vid.append({"id": "V_" + sid, "kind": "video", "model": "kling-3.0/video", "first": "@K_" + sid, "prompt": KLING[sid] + CAM[cam] + " Pixar-style 3D animation, characters, outfits, shoes and lettering stay exactly as in the first frame.",
+                                                        "input": {"image_urls": ["@first"], "mode": "pro", "sound": False, "duration": "5", "aspect_ratio": "9:16", "multi_shots": False}})
+        elif kind == "veo": vid.append({"id": "V_" + sid, "kind": "video", "model": "veo3_lite", "duration": 8, "resolution": "720p", "first": "@K_" + sid, "prompt": m + CAM[cam] + MT})
     json.dump(SHEETS, open(G / "jobs_sheet.json", "w"), indent=1); json.dump(kf, open(G / "jobs_kf.json", "w"), indent=1); json.dump(vid, open(G / "jobs_vid.json", "w"), indent=1)
     n = {k: sum(1 for s in S if s[2] == k) for k in ("veo", "still")}
     print(len(S), "scenes", n, "est credits:", 36 + 8 * len(S) + 30 * n["veo"]); print("masters:", ",".join("K_" + m for m in MASTERS))

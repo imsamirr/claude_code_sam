@@ -3,7 +3,8 @@ Scene direction: Claude (scenes485.py). Cutting follows the brief's reference (R
 white caption pills of 1-4 words) and animation_kie.md "Hook scene and transitions (study 2026-12-02)": frame 1 is the mistake happening, cuts on the noun
 or verb inside the phrase, every cut changes size or subject, coverage sets with a returning master, one white flash (the "before" couch memory), no dissolves.
 PLAN[section] = [(anchor words or None for the section's first cut, clip id, in-point s, extra)]
-extra: end (last clean second of the clip), z (punch-in), fx/fy (crop position), zoom (z0, z1 push), zc, flash, bw, dt, cap_y, card."""
+extra: end (last clean second of the clip), flash, bw, dt, cap_y, card. After the user's Loom review (2026-12-03) every shot is an animated clip:
+no stills, no punch-ins standing in for an angle. The only static frames are the 0.6 s calendar insert and the end card."""
 import importlib.util, json, os, re
 from pathlib import Path
 import numpy as np
@@ -11,37 +12,37 @@ E = Path(__file__).resolve().parent; P = E.parent
 norm = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
 _sp = importlib.util.spec_from_file_location("scenes485", E / "scenes485.py"); _sc = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(_sc)
 KIND = {s[1]: s[2] for s in _sc.S}; CAMS = {s[1]: s[6] for s in _sc.S}
-LEN = {"veo": 7.8, "still": 60.0}
+LEN = {"veo": 7.6, "still": 60.0}
 MUSIC_DB, SUPER_MAX = -15.0, 3.2
 F = 0.9
 PUSH = (1.0, 1.07)
 HOOKS = {
- "H1": [(None, "h1_master", 0.0, {}), ("massive", "h1_face", 0.3, {}), ("Thousands", "h1_sea", 0, {"zoom": PUSH}), ("are completely", "h1_fork", 0, {}),
-        ("So for", "h1_master", 4.6, {}), ("slashed", "h1_tag", 0.2, {}), ("sitewide", "h1_shoe", 0.4, {})],
- "H2": [(None, "h2_master", 0.0, {}), ("last week", "h2_dana", 0.3, {}), ("get these", "h2_rafters", 0, {"zoom": PUSH}), ("before", "h2_cal", 0, {"zoom": PUSH}),
-        ("or pay", "h2_gus", 0.3, {}), ("So instead", "h2_truck", 0, {}), ("we're clearing", "h1_tag", 0.2, {}), ("with free", "h1_shoe", 0.4, {})],
- "H3": [(None, "h3_nurse", 0.0, {}), ("a teacher", "h3_teacher", 0, {}), ("or on", "h3_waitress", 0, {}), ("dealing", "h3_nurse", 3.0, {"z": 1.3, "fy": 0.2}), ("burning", "h3_heel", 0.2, {}),
-        ("our warehouse", "h1_sea", 0, {"zoom": PUSH}), ("is your", "h3_boxes", 0, {"zoom": PUSH}), ("holiday sale", "h1_tag", 0.2, {})],
+ "H1": [(None, "h1_master", 0.0, {}), ("mistake", "h1_face", 0.3, {}), ("Thousands", "h1_sea", 0.3, {}), ("are completely", "h1_fork", 0.3, {}),
+        ("So for", "h1_master", 5.6, {}), ("slashed", "h1_tag", 0.2, {}), ("sitewide", "h1_shoe", 0.4, {})],
+ "H2": [(None, "h2_master", 0.0, {}), ("last week", "h2_dana", 0.3, {"end": 4.6}), ("get these", "h2_rafters", 0.3, {}), ("before", "h2_cal", 0.2, {}),
+        ("or pay", "h2_gus", 0.3, {}), ("So instead", "h2_truck", 0.3, {}), ("we're clearing", "h1_tag", 0.2, {}), ("with free", "h1_shoe", 0.4, {})],
+ "H3": [(None, "h3_nurse", 0.0, {"end": 3.4}), ("a teacher", "h3_teacher", 0.3, {}), ("or on", "h3_waitress", 0.3, {}), ("burning", "h3_heel", 0.2, {"end": 5.0}),
+        ("our warehouse", "h1_sea", 0.3, {}), ("is your", "h3_boxes", 0.3, {}), ("holiday sale", "h1_tag", 0.2, {})],
 }
 PLAN = {
- "R02": [(None, "r2_clip", 0.0, {}), ("badly", "r2_top", 0, {"zoom": PUSH}), ("We ordered", "r2_trucks", 0, {"zoom": PUSH}), ("expecting", "r2_xmas", 0, {"zoom": PUSH}),
-         ("and now", "r2_clip", 4.2, {}), ("floor", "r2_floor", 0, {"zoom": PUSH})],
- "R03": [(None, "r3_call", 0.0, {}), ("and said", "r3_gus", 0.3, {}), ("before", "r3_cal", 0, {"zoom": PUSH}), ("31st", "r3_clock", 0, {}),
-         ("he is", "r3_gus", 4.3, {}), ("for storage", "r3_dana", 2.6, {})],
- "R04": [(None, "r4_two", 0, {}), ("pay", "r4_bills", 0, {}), ("to ship", "r4_truck", 0.5, {}), ("or option", "r4_two", 0, {"zoom": (1.45, 1.45), "zc": (540, 620)}),
-         ("pass", "r4_chute", 0.3, {}), ("directly", "r4_gift", 0, {"zoom": PUSH}), ("with our", "r4_chute", 4.2, {})],
- "R05": [(None, "r5_dana", 0.0, {}), ("factory", "r5_no1", 0, {}), ("defective", "r5_no2", 0, {}), ("or customer", "r5_no3", 0, {}), ("They are", "r5_unbox", 0.3, {}),
-         ("but selling", "r5_new", 0, {"zoom": PUSH}), ("60%", "r5_price", 0, {"zoom": PUSH}), ("with free", "r5_unbox", 4.6, {})],
- "R06": [(None, "m_pod", 0, {"zoom": PUSH, "on": 0}), ("design", "m_dive", 0.4, {}), ("anatomical", "m_arch", 0.2, {}), ("supports", "m_arch", 3.8, {"z": 1.3, "fy": 0.65}),
-         ("a deep", "m_heel", 0.2, {}), ("absorbs", "m_heel", 3.8, {"z": 1.25, "fy": 0.7}), ("and a wide", "m_toes2", 0.2, {}), ("so your", "m_toes2", 3.8, {"z": 1.3, "fy": 0.4}),
-         ("without", "m_toes", 0, {})],
- "R07": [(None, "n_knit", 0.2, {}), ("and stretches", "n_knit", 4.2, {"z": 1.3, "fy": 0.3}), ("during", "n_clock", 0, {}), ("12-hour", "n_hall", 0.3, {}),
-         ("Plus", "n_grip", 0.2, {}), ("to keep", "n_hall", 4.2, {}), ("in case", "n_wet", 0, {}), ("slippery", "n_sole", 0, {})],
- "R08": [(None, "v_break", 0.2, {"on": 0}), ("I have", "v_face", 0.3, {}), ("energy", "v_work", 0.3, {}), ("and even", "v_home", 0, {"zoom": PUSH}), ("I don't", "v_couch", 0, {"zoom": PUSH, "bw": 1, "flash": F}),
-         ("I am able", "v_errands", 0, {"zoom": PUSH, "flash": F}), ("get things", "v_feet", 0, {}), ("If you're", "v_face", 4.2, {}), ("or if", "v_team", 0, {}), ("you need", "v_point", 3.4, {})],
- "R09": [(None, "c_jack", 0.2, {"on": 0}), ("sitting", "c_belt", 0.3, {}), ("This is not", "c_jack", 3.8, {}), ("this is us", "c_floor", 0, {"zoom": PUSH}), ("before", "r3_cal", 0, {"zoom": (1.5, 1.6), "zc": (540, 700)})],
- "R10": [(None, "e_last", 0.3, {}), ("this 60%", "e_empty", 0, {"zoom": PUSH}), ("gone", "e_last", 4.6, {}), ("You are", "e_guar", 0, {"zoom": PUSH}), ("so test", "e_hard", 0, {"zoom": PUSH}),
-         ("Tap", "e_tap", 0.4, {}), ("before", "e_gus", 0.3, {}), ("loses", "e_gus", 4.2, {"z": 1.25, "fy": 0.3}), ("mind.", "e_card", 0, {"zoom": (1.0, 1.04), "card": True, "dt": 0.55})],
+ "R02": [(None, "r2_clip", 0.0, {}), ("badly", "r2_top", 0.3, {}), ("We ordered", "r2_trucks", 0.3, {}), ("expecting", "r2_xmas", 0.3, {}),
+         ("and now", "r2_clip", 4.2, {"end": 6.2}), ("floor", "r2_floor", 0.3, {})],
+ "R03": [(None, "r3_call", 0.0, {}), ("and said", "r3_gus", 0.3, {}), ("before", "r3_cal", 0, {}), ("31st", "r3_clock", 0.3, {}),
+         ("he is", "r3_gus", 4.3, {}), ("for storage", "r3_dana", 0.1, {"end": 1.7})],
+ "R04": [(None, "r4_two", 0.3, {}), ("pay", "r4_bills", 0.3, {}), ("to ship", "r4_truck", 0.5, {}), ("or option", "r4_opt", 0.3, {}),
+         ("pass", "r4_chute", 0.3, {}), ("directly", "r4_gift", 0.3, {}), ("with our", "r4_chute", 4.2, {})],
+ "R05": [(None, "r5_dana", 0.0, {}), ("factory", "r5_no1", 0.2, {}), ("defective", "r5_no2", 0.2, {}), ("or customer", "r5_no3", 0.2, {}), ("They are", "r5_unbox", 0.3, {}),
+         ("but selling", "r5_new", 0.3, {}), ("60%", "r5_price", 0.3, {}), ("with free", "r5_unbox", 4.6, {})],
+ "R06": [(None, "m_pod", 0.3, {"on": 0}), ("design", "m_dive", 0.4, {}), ("anatomical", "m_arch", 0.2, {}), ("supports", "m_band", 0.3, {}),
+         ("a deep", "m_heel", 0.2, {}), ("absorbs", "m_shock", 0.3, {}), ("and a wide", "m_toes2", 0.2, {"end": 5.0}), ("so your", "m_spread", 0.3, {}),
+         ("without", "m_toes", 0.3, {})],
+ "R07": [(None, "n_knit", 0.2, {}), ("and stretches", "n_swell", 0.3, {}), ("during", "n_clock", 0.3, {}), ("12-hour", "n_hall", 0.3, {}),
+         ("Plus", "n_sole", 0.3, {}), ("to keep", "n_wet", 0.3, {}), ("in case", "n_grip", 0.2, {}), ("slippery", "n_wet", 4.2, {})],
+ "R08": [(None, "v_break", 0.2, {"on": 0}), ("I have", "v_face", 0.3, {}), ("energy", "v_work", 2.0, {}), ("and even", "v_home", 0.3, {}),
+         ("I don't", "v_couch", 0.3, {"bw": 1, "flash": F}), ("I am able", "v_errands", 0.3, {"flash": F}), ("If you're", "v_face", 4.2, {}), ("or if", "v_team", 0.3, {}), ("on your feet", "v_feet", 0.3, {}), ("you need", "v_point", 3.4, {})],
+ "R09": [(None, "c_jack", 0.2, {"on": 0}), ("This is not", "c_trick", 0.3, {}), ("this is us", "c_belt", 0.3, {}), ("floor space", "c_floor", 0.5, {}), ("before", "r3_call", 4.4, {})],
+ "R10": [(None, "e_last", 0.3, {}), ("this 60%", "e_empty", 0.3, {}), ("is gone", "e_last", 4.6, {}), ("You are", "e_guar", 0.3, {}), ("so test", "e_hard", 0.3, {}),
+         ("Tap", "e_tap", 0.4, {}), ("before", "e_gus", 0.3, {"end": 6.2}), ("mind.", "e_card", 0, {"zoom": (1.0, 1.04), "card": True, "dt": 0.55})],
 }
 # End card: the brief's lines as written (StefanBrain's shorter alternates are in the README; the brief's wording stands)
 END_LINES = (("ComfortWear Ortho Stretch Cushion Shoe", 40, (40, 40, 46), "s"), ("Holiday Clearance:", 54, (24, 24, 28), "b"), ("60% Off Sitewide + Free Shipping", 62, (122, 47, 224), "b"),
