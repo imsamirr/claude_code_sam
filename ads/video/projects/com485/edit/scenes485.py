@@ -254,6 +254,8 @@ KLING = {
 }
 WAIST = {"r4_two", "r4_opt", "h2_truck"}     # first keyframes came back as a bust above an empty floor band (looked pasted in)
 KLING["m_arch"] = "The small glowing purple arch-pillar under the middle of the foot gently rises a little and lowers again, lifting the long pink band character, which relaxes and smiles; the heel-bone character blinks. Everything else keeps its shape and place; nothing new appears."
+KLING["r3_dana"] = "She holds her one smartphone a hand's width away from her ear and flinches, gulps, then slowly turns her wide eyes to the camera with a nervous smile. She holds exactly one phone the whole time."   # the Veo take grew a second phone
+KLING["n_knit"] = "The shoe and the foot stay perfectly still and keep exactly their shape; only the pale-blue breeze swirls move, drifting gently through the knit of the upper from left to right."   # Veo deformed the sole twice
 STILL_OK = {"r3_cal", "e_card"}
 def _up(s):
     s = list(s); sid = s[1]

@@ -1,0 +1,140 @@
+{
+ "hook": "H1",
+ "shots": 74,
+ "length_s": 125.1,
+ "median_s": 1.53,
+ "p10": 0.97,
+ "p90": 2.53,
+ "under_1s_pct": 12.3,
+ "over_4s_pct": 0.0,
+ "cuts_in_first_5s": [
+  0.97,
+  2.43,
+  3.8
+ ],
+ "first_word_s": 0.0,
+ "caption_across_cut": "53/73",
+ "caption_words_max": 5,
+ "caption_words_median": 4.0,
+ "clips_used_twice": {
+  "h1_master": [
+   [
+    "H1",
+    0.0
+   ],
+   [
+    "H1",
+    5.6
+   ]
+  ],
+  "r2_clip": [
+   [
+    "R02",
+    0.0
+   ],
+   [
+    "R02",
+    4.2
+   ]
+  ],
+  "r3_call": [
+   [
+    "R03",
+    0.0
+   ],
+   [
+    "R09",
+    4.4
+   ]
+  ],
+  "r3_gus": [
+   [
+    "R03",
+    0.3
+   ],
+   [
+    "R03",
+    3.0
+   ]
+  ],
+  "r4_chute": [
+   [
+    "R04",
+    0.3
+   ],
+   [
+    "R04",
+    4.2
+   ]
+  ],
+  "r5_unbox": [
+   [
+    "R05",
+    0.3
+   ],
+   [
+    "R05",
+    4.6
+   ]
+  ],
+  "n_wet": [
+   [
+    "R07",
+    0.3
+   ],
+   [
+    "R07",
+    4.2
+   ]
+  ],
+  "v_face": [
+   [
+    "R08",
+    0.3
+   ],
+   [
+    "R08",
+    2.6
+   ]
+  ],
+  "e_last": [
+   [
+    "R10",
+    0.3
+   ],
+   [
+    "R10",
+    4.6
+   ]
+  ]
+ },
+ "still_shots": [
+  [
+   16,
+   28.3,
+   "r3_cal",
+   0.63,
+   0.01
+  ]
+ ],
+ "freezes_over_4_frames": [
+  [
+   16,
+   28.3,
+   "r3_cal",
+   15
+  ]
+ ],
+ "cuts": {
+  "clean": 71,
+  "white_flash_time_jump": 2,
+  "mixed": 0,
+  "clean_pct": 97.3
+ },
+ "vo_rms_per_10s_min_max": [
+  0.088,
+  0.102
+ ],
+ "product_shots_on_sheet": 19,
+ "our_shoe_subject_seconds": 28.5
+}

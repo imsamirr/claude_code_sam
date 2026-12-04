@@ -17,37 +17,47 @@ MUSIC_DB, SUPER_MAX = -15.0, 3.2
 F = 0.9
 PUSH = (1.0, 1.07)
 HOOKS = {
- "H1": [(None, "h1_master", 0.0, {}), ("mistake", "h1_face", 0.3, {}), ("Thousands", "h1_sea", 0.3, {}), ("are completely", "h1_fork", 0.3, {}),
+ "H1": [(None, "h1_master", 0.0, {}), ("mistake", "h1_face", 0.3, {}), ("Thousands", "h1_sea", 0.3, {"end": 2.6}), ("are completely", "h1_fork", 0.3, {}),
         ("So for", "h1_master", 5.6, {}), ("slashed", "h1_tag", 0.2, {}), ("sitewide", "h1_shoe", 0.4, {})],
  "H2": [(None, "h2_master", 0.0, {}), ("last week", "h2_dana", 0.3, {"end": 4.6}), ("get these", "h2_rafters", 0.3, {}), ("before", "h2_cal", 0.2, {}),
-        ("or pay", "h2_gus", 0.3, {}), ("So instead", "h2_truck", 0.3, {}), ("we're clearing", "h1_tag", 0.2, {}), ("with free", "h1_shoe", 0.4, {})],
+        ("or pay", "h2_gus", 0.3, {}), ("So instead", "h2_truck", 0.2, {"z": 1.18, "fy": 0.0, "end": 2.4}), ("we're clearing", "h1_tag", 0.2, {}), ("with free", "h1_shoe", 0.4, {})],
  "H3": [(None, "h3_nurse", 0.0, {"end": 3.4}), ("a teacher", "h3_teacher", 0.3, {}), ("or on", "h3_waitress", 0.3, {}), ("burning", "h3_heel", 0.2, {"end": 5.0}),
-        ("our warehouse", "h1_sea", 0.3, {}), ("is your", "h3_boxes", 0.3, {}), ("holiday sale", "h1_tag", 0.2, {})],
+        ("our warehouse", "h1_sea", 0.3, {"end": 2.6}), ("is your", "h3_boxes", 0.3, {}), ("holiday sale", "h1_tag", 0.2, {})],
 }
 PLAN = {
- "R02": [(None, "r2_clip", 0.0, {}), ("badly", "r2_top", 0.3, {}), ("We ordered", "r2_trucks", 0.3, {}), ("expecting", "r2_xmas", 0.3, {}),
+ "R02": [(None, "r2_clip", 0.0, {}), ("badly", "r2_top", 0.3, {"end": 2.8}), ("We ordered", "r2_trucks", 0.3, {"end": 2.8}), ("expecting", "r2_xmas", 0.3, {}),
          ("and now", "r2_clip", 4.2, {"end": 6.2}), ("floor", "r2_floor", 0.3, {})],
  "R03": [(None, "r3_call", 0.0, {}), ("and said", "r3_gus", 0.3, {}), ("before", "r3_cal", 0, {}), ("31st", "r3_clock", 0.3, {}),
-         ("he is", "r3_gus", 4.3, {}), ("for storage", "r3_dana", 0.1, {"end": 1.7})],
+         ("he is", "r3_gus", 3.0, {}), ("for storage", "r3_dana", 3.1, {})],
  "R04": [(None, "r4_two", 0.3, {}), ("pay", "r4_bills", 0.3, {}), ("to ship", "r4_truck", 0.5, {}), ("or option", "r4_opt", 0.3, {}),
-         ("pass", "r4_chute", 0.3, {}), ("directly", "r4_gift", 0.3, {}), ("with our", "r4_chute", 4.2, {})],
- "R05": [(None, "r5_dana", 0.0, {}), ("factory", "r5_no1", 0.2, {}), ("defective", "r5_no2", 0.2, {}), ("or customer", "r5_no3", 0.2, {}), ("They are", "r5_unbox", 0.3, {}),
+         ("pass", "r4_chute", 0.3, {}), ("directly", "r4_gift", 0.3, {"end": 3.6}), ("with our", "r4_chute", 4.2, {})],
+ "R05": [(None, "r5_dana", 0.0, {}), ("factory", "r5_no1", 0.2, {}), ("defective", "r5_no2", 0.2, {"end": 4.0}), ("or customer", "r5_no3", 0.2, {}), ("They are", "r5_unbox", 0.3, {}),
          ("but selling", "r5_new", 0.3, {}), ("60%", "r5_price", 0.3, {}), ("with free", "r5_unbox", 4.6, {})],
  "R06": [(None, "m_pod", 0.3, {"on": 0}), ("design", "m_dive", 0.4, {}), ("anatomical", "m_arch", 0.2, {}), ("supports", "m_band", 0.3, {}),
-         ("a deep", "m_heel", 0.2, {}), ("absorbs", "m_shock", 0.3, {}), ("and a wide", "m_toes2", 0.2, {"end": 5.0}), ("so your", "m_spread", 0.3, {}),
+         ("a deep", "m_heel", 0.2, {}), ("absorbs", "m_shock", 0.3, {"end": 3.2}), ("and a wide", "m_toes2", 0.2, {"end": 5.0}), ("so your", "m_spread", 0.3, {}),
          ("without", "m_toes", 0.3, {})],
  "R07": [(None, "n_knit", 0.2, {}), ("and stretches", "n_swell", 0.3, {}), ("during", "n_clock", 0.3, {}), ("12-hour", "n_hall", 0.3, {}),
          ("Plus", "n_sole", 0.3, {}), ("to keep", "n_wet", 0.3, {}), ("in case", "n_grip", 0.2, {}), ("slippery", "n_wet", 4.2, {})],
- "R08": [(None, "v_break", 0.2, {"on": 0}), ("I have", "v_face", 0.3, {}), ("energy", "v_work", 2.0, {}), ("and even", "v_home", 0.3, {}),
-         ("I don't", "v_couch", 0.3, {"bw": 1, "flash": F}), ("I am able", "v_errands", 0.3, {"flash": F}), ("If you're", "v_face", 4.2, {}), ("or if", "v_team", 0.3, {}), ("on your feet", "v_feet", 0.3, {}), ("you need", "v_point", 3.4, {})],
+ "R08": [(None, "v_break", 0.2, {"on": 0}), ("I have", "v_face", 0.3, {}), ("energy", "v_work", 2.9, {}), ("and even", "v_home", 0.3, {}),
+         ("I don't", "v_couch", 0.3, {"bw": 1, "flash": F}), ("I am able", "v_errands", 0.3, {"flash": F}), ("If you're", "v_face", 2.6, {}), ("or if", "v_team", 0.3, {"end": 3.2}), ("on your feet", "v_feet", 0.3, {}), ("you need", "v_point", 1.9, {})],
  "R09": [(None, "c_jack", 0.2, {"on": 0}), ("This is not", "c_trick", 0.3, {}), ("this is us", "c_belt", 0.3, {}), ("floor space", "c_floor", 0.5, {}), ("before", "r3_call", 4.4, {})],
- "R10": [(None, "e_last", 0.3, {}), ("this 60%", "e_empty", 0.3, {}), ("is gone", "e_last", 4.6, {}), ("You are", "e_guar", 0.3, {}), ("so test", "e_hard", 0.3, {}),
+ "R10": [(None, "e_last", 0.3, {}), ("this 60%", "e_empty", 0.3, {}), ("is gone", "e_last", 4.6, {}), ("You are", "e_guar", 4.3, {}), ("so test", "e_hard", 0.3, {}),
          ("Tap", "e_tap", 0.4, {}), ("before", "e_gus", 0.3, {"end": 6.2}), ("mind.", "e_card", 0, {"zoom": (1.0, 1.04), "card": True, "dt": 0.55})],
 }
+CAP_LOW = {"m_dive": 1500, "m_arch": 1500, "m_band": 1480, "m_heel": 1520, "m_shock": 1540, "m_toes2": 1500, "m_spread": 1520, "m_toes": 1500, "n_swell": 1540, "e_guar": 1580, "r5_price": 1420, "h1_shoe": 1420}
 # End card: the brief's lines as written (StefanBrain's shorter alternates are in the README; the brief's wording stands)
 END_LINES = (("ComfortWear Ortho Stretch Cushion Shoe", 40, (40, 40, 46), "s"), ("Holiday Clearance:", 54, (24, 24, 28), "b"), ("60% Off Sitewide + Free Shipping", 62, (122, 47, 224), "b"),
              ("30-Day Money-Back Guarantee (Full Refund)", 38, (40, 40, 46), "s"), ("HSA and FSA Eligible", 38, (40, 40, 46), "s"))
 END_BUTTON = "Shop Holiday Sale →"
+
+_DUR = {}
+def clip_len(clip, kind):
+    """usable length of a clip: its real duration minus a 0.25 s tail (Veo clips are 8 s, Kling clips 5 s)"""
+    if kind == "still": return 60.0
+    if clip not in _DUR:
+        import subprocess
+        _DUR[clip] = float(subprocess.run(["ffprobe", "-v", "quiet", "-show_entries", "format=duration", "-of", "csv=p=0", str(P / "gen2" / f"V_{clip}.mp4")], capture_output=True, text=True).stdout or 8) - 0.25
+    return _DUR[clip]
 
 def link():
     (P / "gen").mkdir(exist_ok=True)
@@ -70,8 +80,8 @@ def shots(hook="H1"):
             cur = i + 1; kind = KIND[clip]
             fx = {"zoom": ex.get("zoom", (1.0, 1.0) if CAMS[clip] != "P" or kind == "still" else (1.0, 1.03)), **{k: v for k, v in ex.items() if k in ("zc", "fy", "fx", "crop", "z", "bw", "flash", "dream")}}
             s = {"sec": sec, "w": i if not ph else " ".join(w["w"] for w in ws[i:i + len(ph.split())]), "src": f"gen/{'S' if kind == 'still' else 'V'}_{clip}.mp4", "ss": ss, "_t": ws[i]["s"] + ex.get("dt", 0), "_k": kind, "keep": True, "fx": fx, "_clip": clip, "dt": ex.get("dt", 0)}
-            s["_len"] = min(LEN[kind], ex.get("end", 99))
-            if ex.get("cap_y"): s["cap_y"] = ex["cap_y"]
+            s["_len"] = min(clip_len(clip, kind), ex.get("end", 99))
+            if ex.get("cap_y") or clip in CAP_LOW: s["cap_y"] = ex.get("cap_y") or CAP_LOW[clip]      # the caption never sits on the shoe or the thing the line names
             if ex.get("card"):
                 import text376 as T
                 s["stickers"] = [{"img": T.endcard485(END_LINES, END_BUTTON), "x": 540, "y": 520, "fade": s["_t"] + 0.1}]; s["nocap"] = True

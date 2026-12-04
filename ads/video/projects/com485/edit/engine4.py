@@ -294,7 +294,7 @@ def overlays(fr, s, tl, gt, sec_heads):
         if st <= gt < en: fxlib.blit(fr, T.section(lines), W / 2, 470, 1.0)
     for g in s.get("stickers", []):
         if tl < g.get("t0", 0) or gt < s.get("hook_from", 0) or gt < g.get("fade", 0): continue
-        if g["img"] == "ARROW":      # pulsing red CTA arrow
+        if isinstance(g["img"], str) and g["img"] == "ARROW":      # pulsing red CTA arrow
             fxlib.blit(fr, arrow(), g.get("x", W / 2), g.get("y", 900) + 14 * math.sin(2 * math.pi * 1.6 * tl), 1.0); continue
         if g.get("fade"): fxlib.blit(fr, g["img"], g.get("x", W / 2), g.get("y", 900), 1.0, min(1.0, (gt - g["fade"]) / 0.35) if gt >= g["fade"] else 0.0); continue
         fxlib.blit(fr, g["img"], g.get("x", W / 2), g.get("y", 900), g.get("sc", 1.0) * (0.8 + 0.2 * fxlib.ease((tl - g.get("t0", 0)) / 0.15)))
@@ -326,13 +326,15 @@ def caption_chunks(words, secs):
         for i, w in enumerate(ws):
             cur.append(w); txt = " ".join(x["w"] for x in cur); left = len(ws) - i - 1
             endp = w["w"].rstrip('"”’\'')[-1:] in ".,?!:;"
+            stop = w["w"].rstrip('"”’\'')[-1:] in ".?!:"            # a caption never runs past the end of a sentence (COM485)
+            if stop: out.append({"s": cur[0]["s"], "e": cur[-1]["e"], "text": txt}); cur = []; continue
             if (endp and len(cur) >= 2) or len(cur) >= 4 or len(txt) >= 18 or left == 0:
                 if left == 1 and not endp and len(cur) <= 3: continue
                 nxt = ws[i + 1]["s"] if left else None
                 if nxt is not None and len(cur) <= 4 and len(txt) < 24 and any(abs(c - nxt) < 0.12 for c in CUTS): continue      # the next word starts a new shot: keep it in this caption
                 out.append({"s": cur[0]["s"], "e": cur[-1]["e"], "text": txt}); cur = []
         if cur: out.append({"s": cur[0]["s"], "e": cur[-1]["e"], "text": " ".join(x["w"] for x in cur)})
-    for a, b in zip(out, out[1:]): a["e"] = b["s"] if b["s"] - a["e"] < 1.2 else a["e"] + 0.4
+    for a, b in zip(out, out[1:]): a["e"] = b["s"] - 0.04 if b["s"] - a["e"] < 1.2 else a["e"] + 0.4
     out[-1]["e"] += 0.4
     return out
 

@@ -136,11 +136,19 @@
  {
   "id": "V_r3_dana",
   "kind": "video",
-  "model": "veo3_lite",
-  "duration": 8,
-  "resolution": "720p",
+  "model": "kling-3.0/video",
   "first": "@K_r3_dana",
-  "prompt": "She holds the phone away from her ear and flinches, gulps, then slowly turns her wide eyes to the camera with a nervous 'yikes' smile. Slow gentle push-in. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+  "prompt": "She holds her one smartphone a hand's width away from her ear and flinches, gulps, then slowly turns her wide eyes to the camera with a nervous smile. She holds exactly one phone the whole time. Slow gentle push-in. Pixar-style 3D animation, characters, outfits, shoes and lettering stay exactly as in the first frame.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
  },
  {
   "id": "V_r4_two",
@@ -324,11 +332,19 @@
  {
   "id": "V_n_knit",
   "kind": "video",
-  "model": "veo3_lite",
-  "duration": 8,
-  "resolution": "720p",
+  "model": "kling-3.0/video",
   "first": "@K_n_knit",
-  "prompt": "The shoe keeps exactly its shape, sole and size and stands still on the tile; only the pale-blue breeze swirls move, flowing gently through the knit of the upper and out the other side. Locked-off camera, no camera movement. Pixar-style 3D animation, keep characters, outfits, shoes and any lettering exactly as in the first frame, smooth natural motion, no new on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+  "prompt": "The shoe and the foot stay perfectly still and keep exactly their shape; only the pale-blue breeze swirls move, drifting gently through the knit of the upper from left to right. Locked-off camera, no camera movement. Pixar-style 3D animation, characters, outfits, shoes and lettering stay exactly as in the first frame.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
  },
  {
   "id": "V_n_clock",

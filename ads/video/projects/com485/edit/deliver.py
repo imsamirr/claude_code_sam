@@ -17,7 +17,7 @@ def origin(src):
         stem = Path(src).stem; c, u = SRC.get(stem, ("?", "?"))
         note = " | real doctor: faceless use only" if "doc_olga" in src or "flamingo_foot" in src else ""
         return "TikTok UGC", "@" + c, u, "NEEDS CREATOR LICENCE before launch" + note
-    if src.startswith("gen/"): return "AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie)", "", "", "owned"
+    if src.startswith("gen/"): return "AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite or Kling 3.0; music: Suno via Kie; voice: ElevenLabs)", "", "", "owned"
     if src.startswith("stock/"): return "Mixkit stock (free licence)", "", "https://mixkit.co/free-stock-video/" + Path(src).stem + "/", "Mixkit Stock Video Free License"
     return "ComfortWear Drive library", "", "", "owned"
 
