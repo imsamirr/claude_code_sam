@@ -49,3 +49,6 @@ v2 shot ids are the rows of `edit/script_table.md` (`edit/scenes480v2.py`). Stat
 | 42 | 10:46 | 3:13 | "Why is the scene here? It doesn't make any sense compared to the script" | The husband at a window with nothing to see | From inside, over his shoulder: he sees her walk past | 44a |
 | 43 | 11:03 | 3:17–3:22 | "A lot of images for no reason" | Stills of plates and food | She sets the plates, stirs the greens, turns the roast | 47a, 47b, 48a, 48b |
 | 44 | 11:45–12:25 | 4:21–4:30 | the verdict: images, scenes that do not match the text, glitches | 38 of 78 scenes were stills | 140 animated clips, one per shot; no stills | all |
+
+## Result in v2 (2026-12-04)
+43 of 44 remarks are fixed in the cut. Partly fixed: #28/#29 (the bunion in the top view is a mild bulge in the mesh, not a dramatic one). One new continuity fault found and left in: the Hoka pair still shows on the doormat in wide kitchen shots after one is picked up.

@@ -46,7 +46,7 @@ Every shot is an animated clip (Veo 3.1 Lite from a Nano Banana keyframe). One c
 | L20 | Two bags up my front steps like she’d packed ’em light. | 20a | front | Two bags up the front steps: full body, both bags, feet planted on the steps (no floating). |
 | L20 | … like she’d … | 20b | front | She comes through the door with her luggage and hugs Louise. |
 | L21 | Last time she came, we sat and soaked our feet. | 21a | hall | Last time: both of them soaking sore feet (memory look). |
-| L21 | … soaked … | 21b | hall | The feet soaking, moving in the water. |
+| L21 | … soaked … | 21b | mem | The feet soaking, moving in the water. |
 | L22 | Now she grabbed my suitcase handle, kept right on beat. | 22a | hall | She grabs the suitcase handle herself. |
 | L22 | … kept right … | 22b | hall | Kept right on beat: the cousin strides ahead; Louise, in pain, trails behind. |
 | L23 | She saw those Hokas by the kitchen door. | 23a | kit | The kitchen is established: table and four chairs in the centre, tote on the table, the Hokas on the doormat. She sees them. |

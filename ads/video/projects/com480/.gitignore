@@ -17,3 +17,9 @@ gen3/*.mp4
 gen3/_kie_log.json
 gen3/*_run*.txt
 gen3/rej/
+out/**/*.mp4
+out/v1/
+*.mp4
+*.png
+*.wav
+*.mp3

@@ -1,0 +1,51 @@
+{
+ "shots": 141,
+ "length_s": 312.4,
+ "animated_shots": 141,
+ "still_shots": [],
+ "freezes_over_4_frames": [],
+ "clips_used_twice": [],
+ "slowed_shots": [
+  [
+   "06b",
+   0.9
+  ],
+  [
+   "15a",
+   0.836
+  ],
+  [
+   "28a",
+   0.5
+  ],
+  [
+   "32b",
+   0.589
+  ],
+  [
+   "55b",
+   0.718
+  ],
+  [
+   "72a",
+   0.835
+  ]
+ ],
+ "median_s": 2.12,
+ "p10": 1.2,
+ "p90": 3.37,
+ "under_1s_pct": 2.1,
+ "over_4s_pct": 2.1,
+ "cuts_in_first_5s": [
+  1.9,
+  3.2
+ ],
+ "first_sound_s": 0.45,
+ "caption_across_cut": "120/140",
+ "cuts": {
+  "clean": 129,
+  "white_flash_on_time_jumps": 11,
+  "mixed": 0
+ },
+ "top_labels": 0
+}

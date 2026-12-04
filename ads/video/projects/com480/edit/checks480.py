@@ -3,7 +3,7 @@ import json, subprocess, sys, statistics as st
 from pathlib import Path
 import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import engine4 as E, edl480 as D
+import engine4 as E, edl480v2 as D
 h = sys.argv[1] if len(sys.argv) > 1 else "H1"; fin = E.P / "out" / f"COM480_{h}_final.mp4"
 audio, words, off, total = E.timeline_audio(h); shots = E.build([dict(x) for x in D.shots(h)], words, total)
 d = [s["n"] / E.FPS for s in shots]; body = d[:-1]

@@ -1,134 +1,142 @@
 #,start_s,dur_s,section,vo_cue,source_type,file,in_s,creator,url,rights
-1,0.00,2.23,L01,0,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_p_master.mp4,0.0,,,owned
-2,2.23,0.67,L01,"“Mama,",AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_p_girl.mp4,0.3,,,owned
-3,2.90,3.33,L01,sittin’,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_p_feet.mp4,0,,,owned
-4,6.23,1.50,L02,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_p_family.mp4,0,,,owned
-5,7.73,3.37,L02,I want,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_p_girl.mp4,4.6,,,owned
-6,11.10,1.50,L03,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_p_lou.mp4,0.0,,,owned
-7,12.60,3.33,L03,like I,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_p_master.mp4,4.2,,,owned
-8,15.93,1.73,L04,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_p_husb.mp4,0.0,,,owned
-9,17.67,3.17,L04,Somehow,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_p_lou.mp4,5.0,,,owned
-10,20.83,1.20,L05,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_p_hands.mp4,0,,,owned
-11,22.03,3.60,L05,I leaned,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_p_husb.mp4,4.6,,,owned
-12,25.63,2.07,L06,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_p_cry.mp4,0.2,,,owned
-13,27.70,3.23,L06,while,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_p_cry.mp4,3.0,,,owned
-14,30.93,2.03,L07,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_p_master.mp4,2.0,,,owned
-15,32.97,2.73,L07,I’ll sit,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_p_lou.mp4,2.6,,,owned
-16,35.70,2.17,L08,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_p_kiss.mp4,0.0,,,owned
-17,37.87,2.17,L08,till the,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_p_kiss.mp4,4.6,,,owned
-18,40.03,2.80,L09,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_p_cal.mp4,0,,,owned
-19,42.83,2.13,L09,I wanted,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_r_dance.mp4,1.0,,,owned
-20,44.97,2.80,L10,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_p_cry.mp4,4.6,,,owned
-21,47.77,1.77,L10,I wanted,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_p_kiss.mp4,5.4,,,owned
-22,49.53,1.13,L11,0,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_v2_box.mp4,0.0,,,owned
-23,50.67,1.33,L11,Hokas,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_v2_box.mp4,2.4,,,owned
-24,52.00,2.77,L11,thick,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_v2_foam.mp4,0,,,owned
-25,54.77,1.40,L12,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_v2_clock.mp4,0,,,owned
-26,56.17,3.53,L12,Two blocks,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_v2_street.mp4,0.0,,,owned
-27,59.70,1.23,L13,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_v2_heel.mp4,0.0,,,owned
-28,60.93,2.73,L13,that old,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_v2_street.mp4,3.6,,,owned
-29,63.67,2.07,L14,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_v2_fence.mp4,0.0,,,owned
-30,65.73,2.80,L14,on the long,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_v2_fence.mp4,5.0,,,owned
-31,68.53,2.77,L15,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_v2_tub.mp4,0.0,,,owned
-32,71.30,2.30,L15,shoes,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_v2_cloth.mp4,0,,,owned
-33,73.60,1.73,L16,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_v2_tub.mp4,2.4,,,owned
-34,75.33,2.53,L16,"and Lord,",AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_v2_face.mp4,0.0,,,owned
-35,77.87,1.93,L17,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_v2_door.mp4,0,,,owned
-36,79.80,3.17,L17,"“Mama,",AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_v2_face.mp4,4.2,,,owned
-37,82.97,2.00,L18,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_v2_alarm.mp4,0,,,owned
-38,84.97,3.80,L18,if I,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_v2_tub.mp4,4.2,,,owned
-39,88.77,3.00,L19,0,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_c_plane.mp4,0,,,owned
-40,91.77,2.13,L19,on a Friday,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_c_arrive.mp4,0.0,,,owned
-41,93.90,2.50,L20,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_c_steps.mp4,0,,,owned
-42,96.40,1.70,L20,like she’d,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_c_arrive.mp4,4.2,,,owned
-43,98.10,2.80,L21,0,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_c_soak.mp4,0,,,owned
-44,100.90,1.77,L21,soaked,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_c_soak.mp4,0,,,owned
-45,102.67,2.67,L22,0,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_c_suit.mp4,0.0,,,owned
-46,105.33,1.77,L22,kept right,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_c_suit.mp4,2.6,,,owned
-47,107.10,1.00,L23,0,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_c_ask.mp4,0.0,,,owned
-48,108.10,2.77,L23,Hokas,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_c_hokas.mp4,0,,,owned
-49,110.87,2.10,L24,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_c_ask.mp4,0.0,,,owned
-50,112.97,1.80,L24,heels,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_c_hokas.mp4,0,,,owned
-51,114.77,1.53,L25,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_c_two.mp4,0,,,owned
-52,116.30,1.90,L25,She pulled,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_c_ask.mp4,2.0,,,owned
-53,118.20,1.77,L26,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_c_table.mp4,0.0,,,owned
-54,119.97,2.13,L26,Lemme,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_c_table.mp4,3.6,,,owned
-55,122.10,2.27,L27,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_s_thumb.mp4,0.0,,,owned
-56,124.37,2.47,L27,“See how,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_s_thumb.mp4,4.0,,,owned
-57,126.83,2.40,L28,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_s_cousin.mp4,0.0,,,owned
-58,129.23,2.30,L28,by the time,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_s_cousin.mp4,1.4,,,owned
-59,131.53,2.17,L29,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_s_lou.mp4,0.0,,,owned
-60,133.70,2.87,L29,sore,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_v2_heel.mp4,4.4,,,owned
-61,136.57,1.33,L30,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_s_lou.mp4,5.4,,,owned
-62,137.90,2.90,L30,toes,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_s_toes.mp4,0,,,owned
-63,140.80,2.37,L31,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_s_curves.mp4,0.0,,,owned
-64,143.17,1.97,L31,Here’s,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_s_curves.mp4,5.6,,,owned
-65,145.13,1.27,L32,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_s_slip.mp4,0.0,,,owned
-66,146.40,3.93,L32,Then she,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_s_hand.mp4,0,,,owned
-67,150.33,1.17,L33,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_f_toes.mp4,0,,,owned
-68,151.50,2.87,L33,Stand up.,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_s_stand.mp4,0.0,,,owned
-69,154.37,1.10,L34,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_f_arch.mp4,0,,,owned
-70,155.47,2.73,L34,That’s what,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_s_stand.mp4,5.4,,,owned
-71,158.20,3.27,L35,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_f_heel.mp4,0.0,,,owned
-72,161.47,1.30,L36,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_f_toes.mp4,0,,,owned
-73,162.77,2.10,L36,when your,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_s_slip.mp4,1.0,,,owned
-74,164.87,1.17,L37,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_f_tread.mp4,0,,,owned
-75,166.03,2.63,L37,She tipped,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_f_tread.mp4,0,,,owned
-76,168.67,1.50,L38,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_s_curves.mp4,0.6,,,owned
-77,170.17,1.90,L38,when the floor,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_f_wet.mp4,0,,,owned
-78,172.07,1.83,L39,0,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_v2_clock.mp4,0,,,owned
-79,173.90,1.50,L39,same crack,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_w1_crack.mp4,0,,,owned
-80,175.40,3.03,L40,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_w1_look.mp4,0.4,,,owned
-81,178.43,2.53,L41,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_w1_blocks.mp4,0.5,,,owned
-82,180.97,2.17,L42,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_w1_eggs.mp4,0,,,owned
-83,183.13,2.63,L43,0,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_w2_long.mp4,0,,,owned
-84,185.77,3.47,L44,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_w2_man.mp4,0.6,,,owned
-85,189.23,1.83,L45,came out,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_w2_feet.mp4,0,,,owned
-86,191.07,0.93,L46,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_w2_shoe.mp4,0.3,,,owned
-87,192.00,0.87,L46,Look,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_w2_lou.mp4,0,,,owned
-88,192.87,1.23,L47,0,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_d_cook.mp4,0.0,,,owned
-89,194.10,1.63,L47,twelve,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_d_plates.mp4,0,,,owned
-90,195.73,2.23,L48,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_d_food.mp4,0,,,owned
-91,197.97,2.53,L49,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_d_chair.mp4,0.0,,,owned
-92,200.50,0.93,L50,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_d_mac.mp4,0,,,owned
-93,201.43,1.30,L50,There’s,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_d_chair.mp4,2.5,,,owned
-94,202.73,1.13,L51,0,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_k_walk.mp4,0.0,,,owned
-95,203.87,1.27,L51,took my hand,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_k_hands.mp4,0,,,owned
-96,205.13,1.13,L52,0,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_k_walk.mp4,3.6,,,owned
-97,206.27,1.33,L52,till it,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_k_far.mp4,0,,,owned
-98,207.60,2.53,L53,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_k_oak.mp4,0.0,,,owned
-99,210.13,1.70,L54,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_k_lou.mp4,0,,,owned
-100,211.83,1.20,L54,"like this,",AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_k_oak.mp4,4.6,,,owned
-101,213.03,1.20,L55,0,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_r_wide.mp4,0,,,owned
-102,214.23,1.57,L55,smoke,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_r_smoke.mp4,0,,,owned
-103,215.80,2.33,L56,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_r_chair.mp4,0.0,,,owned
-104,218.13,2.43,L57,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_r_run.mp4,0.0,,,owned
-105,220.57,1.00,L58,0,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_r_run.mp4,4.4,,,owned
-106,221.57,1.47,L58,They’re,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_r_speaker.mp4,0,,,owned
-107,223.03,2.27,L59,0,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_p_lou.mp4,0.0,,,owned
-108,225.30,1.80,L59,I’ll sit,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_p_master.mp4,5.0,,,owned
-109,227.10,1.93,L60,0,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_r_take.mp4,0.0,,,owned
-110,229.03,1.93,L60,“Which foot,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_r_feet.mp4,0.0,,,owned
-111,230.97,1.60,L61,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_r_laugh.mp4,0.0,,,owned
-112,232.57,2.03,L61,I stepped,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_r_feet.mp4,1.6,,,owned
-113,234.60,1.47,L62,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_r_dance.mp4,0.0,,,owned
-114,236.07,1.50,L62,following,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_r_laugh.mp4,4.6,,,owned
-115,237.57,3.07,L63,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_r_husb.mp4,0.0,,,owned
-116,240.63,1.17,L64,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_r_husb.mp4,3.6,,,owned
-117,241.80,2.83,L64,when y’all,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_r_dance.mp4,3.6,,,owned
-118,244.63,1.63,L65,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_r_feet.mp4,5.0,,,owned
-119,246.27,1.77,L65,"“Mama,",AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_r_more.mp4,0,,,owned
-120,248.03,1.13,L66,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_r_lou.mp4,0.0,,,owned
-121,249.17,2.43,L66,That’s what,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_r_take.mp4,4.6,,,owned
-122,251.60,1.80,L67,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_r_empty.mp4,0,,,owned
-123,253.40,1.93,L67,when you,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_r_lou.mp4,5.8,,,owned
-124,255.33,1.03,L68,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_cta_tap.mp4,4.4,,,owned
-125,256.37,1.73,L68,ComfortWears,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_cta_tap.mp4,0.2,,,owned
-126,258.10,1.43,L69,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_cta_toes.mp4,0,,,owned
-127,259.53,2.33,L69,support,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_cta_toes.mp4,0,,,owned
-128,261.87,1.07,L70,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_r_feet.mp4,6.2,,,owned
-129,262.93,2.17,L70,when you step,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_r_dance.mp4,3.9,,,owned
-130,265.10,1.33,L71,0,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/V_r_dance.mp4,5.8,,,owned
-131,266.43,4.30,L71,sitewide,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_cta_gift.mp4,0,,,owned
-132,270.73,2.10,L72,1,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_cta_gift.mp4,0,,,owned
-133,272.83,6.33,L72,Free shipping,AI generated (Kie: Nano Banana keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/S_cta_gift.mp4,0,,,owned
+1,0.00,1.90,L01,0,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_01a.mp4,0.3,,,owned
+2,1.90,1.30,L01,"“Mama,",AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_01b.mp4,0.3,,,owned
+3,3.20,3.50,L01,sittin’,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_01c.mp4,0.3,,,owned
+4,6.70,1.33,L02,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_02a.mp4,0.3,,,owned
+5,8.03,2.90,L02,I want,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_02b.mp4,0.3,,,owned
+6,10.93,1.73,L03,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_03a.mp4,0.3,,,owned
+7,12.67,2.60,L03,like I,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_03b.mp4,0.3,,,owned
+8,15.27,2.33,L04,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_04a.mp4,0.3,,,owned
+9,17.60,2.73,L04,Somehow,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_04b.mp4,0.3,,,owned
+10,20.33,1.77,L05,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_05a.mp4,0.3,,,owned
+11,22.10,3.60,L05,I leaned,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_05b.mp4,0.3,,,owned
+12,25.70,1.77,L06,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_06a.mp4,0.3,,,owned
+13,27.47,2.23,L06,while I,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_06b.mp4,0.3,,,owned
+14,29.70,2.03,L07,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_07a.mp4,0.3,,,owned
+15,31.73,2.77,L07,I’ll sit,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_07b.mp4,0.3,,,owned
+16,34.50,1.83,L08,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_08a.mp4,0.3,,,owned
+17,36.33,3.10,L08,till the,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_08b.mp4,0.3,,,owned
+18,39.43,2.17,L09,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_09a.mp4,0.3,,,owned
+19,41.60,2.80,L09,I wanted,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_09b.mp4,0.3,,,owned
+20,44.40,2.13,L10,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_10a.mp4,0.3,,,owned
+21,46.53,2.40,L10,I wanted,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_10b.mp4,0.3,,,owned
+22,48.93,2.77,L11,0,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_11a.mp4,0.3,,,owned
+23,51.70,2.40,L11,thick,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_11b.mp4,0.3,,,owned
+24,54.10,1.57,L12,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_12a.mp4,0.3,,,owned
+25,55.67,3.63,L12,Two blocks,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_12b.mp4,0.3,,,owned
+26,59.30,1.43,L13,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_13a.mp4,0.3,,,owned
+27,60.73,2.90,L13,that old,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_13b.mp4,0.3,,,owned
+28,63.63,2.17,L14,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_14a.mp4,0.3,,,owned
+29,65.80,2.50,L14,on the long,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_14b.mp4,0.3,,,owned
+30,68.30,2.67,L15,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_15a.mp4,0.3,,,owned
+31,70.97,2.43,L15,shoes,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_15b.mp4,0.3,,,owned
+32,73.40,1.70,L16,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_16a.mp4,0.3,,,owned
+33,75.10,2.70,L16,"and Lord,",AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_16b.mp4,0.3,,,owned
+34,77.80,1.80,L17,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_17a.mp4,0.3,,,owned
+35,79.60,3.23,L17,"“Mama,",AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_17b.mp4,0.3,,,owned
+36,82.83,2.03,L18,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_18a.mp4,0.3,,,owned
+37,84.87,2.57,L18,if I,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_18b.mp4,0.3,,,owned
+38,87.43,3.03,L19,0,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_19a.mp4,0.3,,,owned
+39,90.47,2.27,L19,on a Friday,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_19b.mp4,0.3,,,owned
+40,92.73,2.03,L20,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_20a.mp4,0.3,,,owned
+41,94.77,2.57,L20,like she’d,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_20b.mp4,0.3,,,owned
+42,97.33,3.13,L21,0,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_21a.mp4,0.3,,,owned
+43,100.47,1.60,L21,soaked,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_21b.mp4,0.3,,,owned
+44,102.07,3.13,L22,0,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_22a.mp4,0.3,,,owned
+45,105.20,2.10,L22,kept right,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_22b.mp4,0.3,,,owned
+46,107.30,1.50,L23,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_23a.mp4,0.3,,,owned
+47,108.80,3.43,L23,Hokas,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_23b.mp4,0.3,,,owned
+48,112.23,2.80,L24,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_24a.mp4,0.3,,,owned
+49,115.03,2.03,L24,heels,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_24b.mp4,0.3,,,owned
+50,117.07,2.13,L25,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_25a.mp4,0.3,,,owned
+51,119.20,2.67,L25,She pulled,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_25b.mp4,0.3,,,owned
+52,121.87,2.73,L26,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_26a.mp4,0.3,,,owned
+53,124.60,2.13,L26,Lemme,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_26b.mp4,0.3,,,owned
+54,126.73,2.27,L27,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_27a.mp4,0.3,,,owned
+55,129.00,2.40,L27,“See how,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_27b.mp4,0.3,,,owned
+56,131.40,2.43,L28,0,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_28a.mp4,0.3,,,owned
+57,133.83,2.30,L28,by the time,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_28b.mp4,0.3,,,owned
+58,136.13,2.77,L29,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_29a.mp4,0.3,,,owned
+59,138.90,2.03,L29,sore,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_29b.mp4,0.3,,,owned
+60,140.93,1.10,L30,0,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_30a.mp4,0.3,,,owned
+61,142.03,3.83,L30,toes,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_30b.mp4,0.3,,,owned
+62,145.87,3.00,L31,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_31a.mp4,0.3,,,owned
+63,148.87,2.20,L31,Here’s,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_31b.mp4,0.3,,,owned
+64,151.07,1.53,L32,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_32a.mp4,0.3,,,owned
+65,152.60,4.13,L32,Then she,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_32b.mp4,0.3,,,owned
+66,156.73,1.20,L33,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_33a.mp4,0.3,,,owned
+67,157.93,0.97,L33,Stand up.,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_33b.mp4,0.3,,,owned
+68,158.90,1.73,L33,Take your,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_33c.mp4,0.3,,,owned
+69,160.63,1.20,L34,0,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_34a.mp4,0.3,,,owned
+70,161.83,4.57,L34,That’s what,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_34b.mp4,0.3,,,owned
+71,166.40,1.07,L35,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_35a.mp4,0.3,,,owned
+72,167.47,3.37,L35,a little roll,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_35b.mp4,0.3,,,owned
+73,170.83,1.53,L36,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_36a.mp4,5.7,,,owned
+74,172.37,2.63,L36,when your,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_36b.mp4,0.3,,,owned
+75,175.00,1.23,L37,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_37a.mp4,0.3,,,owned
+76,176.23,4.27,L37,She tipped,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_37b.mp4,0.3,,,owned
+77,180.50,1.70,L38,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_38a.mp4,0.3,,,owned
+78,182.20,2.20,L38,when the floor,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_38b.mp4,0.3,,,owned
+79,184.40,2.43,L39,0,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_39a.mp4,0.3,,,owned
+80,186.83,2.07,L39,same crack,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_39b.mp4,0.3,,,owned
+81,188.90,2.17,L40,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_40a.mp4,0.3,,,owned
+82,191.07,3.03,L40,looked down,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_40b.mp4,0.3,,,owned
+83,194.10,1.27,L41,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_41a.mp4,0.3,,,owned
+84,195.37,3.57,L41,"By Friday,",AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_41b.mp4,0.3,,,owned
+85,198.93,1.20,L42,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_42a.mp4,0.3,,,owned
+86,200.13,2.80,L42,made my,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_42b.mp4,0.3,,,owned
+87,202.93,1.10,L43,0,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_43a.mp4,0.3,,,owned
+88,204.03,3.63,L43,took the,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_43b.mp4,0.3,,,owned
+89,207.67,3.63,L44,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_44a.mp4,0.3,,,owned
+90,211.30,1.53,L45,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_45a.mp4,0.3,,,owned
+91,212.83,3.80,L45,came out,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_45b.mp4,0.3,,,owned
+92,216.63,2.57,L46,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_46a.mp4,0.3,,,owned
+93,219.20,0.93,L46,Look,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_46b.mp4,0.3,,,owned
+94,220.13,1.27,L47,0,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_47a.mp4,0.3,,,owned
+95,221.40,1.27,L47,twelve,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_47b.mp4,0.3,,,owned
+96,222.67,1.23,L48,0,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_48a.mp4,0.3,,,owned
+97,223.90,1.33,L48,pot roast,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_48b.mp4,0.3,,,owned
+98,225.23,2.33,L49,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_49a.mp4,0.3,,,owned
+99,227.57,1.17,L50,0,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_50a.mp4,0.3,,,owned
+100,228.73,1.27,L50,There’s,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_50b.mp4,0.3,,,owned
+101,230.00,1.07,L51,0,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_51a.mp4,0.3,,,owned
+102,231.07,1.37,L51,took my hand,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_51b.mp4,0.3,,,owned
+103,232.43,1.10,L52,0,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_52a.mp4,0.3,,,owned
+104,233.53,1.37,L52,till it,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_52b.mp4,0.3,,,owned
+105,234.90,1.03,L53,0,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_53a.mp4,0.3,,,owned
+106,235.93,1.47,L53,he gave,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_53b.mp4,0.3,,,owned
+107,237.40,1.30,L54,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_54a.mp4,0.3,,,owned
+108,238.70,1.00,L54,"like this,",AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_54b.mp4,0.3,,,owned
+109,239.70,1.13,L55,0,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_55a.mp4,0.3,,,owned
+110,240.83,1.57,L55,smoke,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_55b.mp4,0.3,,,owned
+111,242.40,2.33,L56,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_56a.mp4,0.3,,,owned
+112,244.73,2.37,L57,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_57a.mp4,0.3,,,owned
+113,247.10,1.17,L58,0,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_58a.mp4,0.3,,,owned
+114,248.27,1.70,L58,They’re,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_58b.mp4,0.3,,,owned
+115,249.97,1.87,L59,0,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_59a.mp4,0.3,,,owned
+116,251.83,1.83,L59,I’ll sit,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_59b.mp4,0.3,,,owned
+117,253.67,2.20,L60,0,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_60a.mp4,0.3,,,owned
+118,255.87,2.70,L60,“Which foot,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_60b.mp4,0.3,,,owned
+119,258.57,1.63,L61,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_61a.mp4,0.3,,,owned
+120,260.20,1.57,L61,I stepped,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_61b.mp4,0.3,,,owned
+121,261.77,2.77,L62,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_62a.mp4,0.3,,,owned
+122,264.53,2.00,L62,following,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_62b.mp4,0.3,,,owned
+123,266.53,1.90,L63,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_63a.mp4,0.3,,,owned
+124,268.43,3.40,L63,hollered,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_63b.mp4,0.3,,,owned
+125,271.83,1.80,L64,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_64a.mp4,0.3,,,owned
+126,273.63,2.27,L64,when y’all,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_64b.mp4,0.3,,,owned
+127,275.90,1.77,L65,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_65a.mp4,0.3,,,owned
+128,277.67,1.17,L65,"“Mama,",AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_65b.mp4,0.3,,,owned
+129,278.83,0.93,L66,0,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_66a.mp4,0.3,,,owned
+130,279.77,1.33,L66,That’s what,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_66b.mp4,0.3,,,owned
+131,281.10,1.80,L67,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_67a.mp4,0.3,,,owned
+132,282.90,1.90,L67,when you,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_67b.mp4,3.2,,,owned
+133,284.80,2.37,L68,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_68a.mp4,0.3,,,owned
+134,287.17,3.37,L68,ComfortWears,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_68b.mp4,0.3,,,owned
+135,290.53,1.60,L69,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_69a.mp4,0.3,,,owned
+136,292.13,2.83,L69,support,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_69b.mp4,0.3,,,owned
+137,294.97,1.40,L70,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_70a.mp4,0.3,,,owned
+138,296.37,1.90,L70,when you step,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_70b.mp4,0.3,,,owned
+139,298.27,1.40,L71,0,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_71a.mp4,0.3,,,owned
+140,299.67,3.83,L71,sitewide,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_71b.mp4,0.3,,,owned
+141,303.50,8.93,L72,1,AI generated (Kie: Nano Banana Pro keyframe + Veo 3.1 Lite; song: Suno via Kie),gen/W_72a.mp4,0.3,,,owned
