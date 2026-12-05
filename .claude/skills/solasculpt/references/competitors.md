@@ -30,7 +30,7 @@ Site teardowns, prices, funnels and likely winning ads (Atria IDs; Meta Ad Libra
   - m2199692003935717: "Cellulite is not a fat problem, it's not a genetics problem, and it's definitely not a cream problem."
   - m782046850823278: "Have you still not bought SculpaFlex because you think it's expensive?" (506 days)
   - m937737812059012: "Ozempic-Free Weight Loss 😂" (sale static, 142 days, still active)
-- **Risky claims they make:** "clinically proven", "plastic-surgeon recommended", a "1,000-women trial: 93% tighter, 97% decreased cellulite", "collagen up to 300%", "breaks down fat cells", "melting pulses / alpha 2 receptors". Their customer counts contradict each other (15.6K / 65K / 100K).
+- **Claims they make (study figures and counts look invented):** "clinically proven", "plastic-surgeon recommended", a "1,000-women trial: 93% tighter, 97% decreased cellulite", "collagen up to 300%", "breaks down fat cells", "melting pulses / alpha 2 receptors". Their customer counts contradict each other (15.6K / 65K / 100K).
 - **Weak spot:** trust. The scam narrative, a fake-looking doctor, the subscription trap and contradictory claims.
 
 ### Revomadic / REVO Smart Cupper (revomadic.com): the pain leader
@@ -100,7 +100,7 @@ Guarantees run from 30 days (Sculpiflex, REVO) to 60 (Contura, REVO Sculptor), 9
 | Lymphatic drainage | Medium, rising fast in search | Nordic Sculpt leads; others use it as a supporting point |
 | Bat wings / arms | Thin for devices | Sculpiflex arms listicle, INIA creators |
 | **Loose skin *after* GLP-1** | **Open for devices** | Only oils, leggings, creams and one belt; Sculpiflex uses Ozempic only as "without Ozempic" |
-| **Stretch marks as the lead** | **Open** | Everyone lists it, nobody leads with it (claims care needed) |
+| **Stretch marks as the lead** | **Open** | Everyone lists it, nobody leads with it |
 | **Skin + pain in one device** | **Open** | Nobody |
 | **Microcurrent as the reason it costs more than $59** | **Open** | Nobody explains why the 4th technology matters |
 | **Radical honesty / no fake sale / real support** | **Open** | Nobody; the comments beg for it |

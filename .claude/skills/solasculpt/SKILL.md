@@ -1,6 +1,6 @@
 ---
 name: solasculpt
-description: Everything known about SolaSculpt, the user's 4-in-1 handheld body contouring device (EMS/microcurrent + dynamic cupping + red light + heat, plus Microcurrent Gel): the product, buyer personas, emotional pain points, complaints about the category, competitor angles (Sculpiflex, Revomadic/REVO, Redu Sculpt, Nordic Sculpt, DermaQ, INIA, Lifepro, Nomend, Capriccio, SheVitality, Ascily, Evora Body), which angles are crowded or open, claims guardrails, seasonality, and where the research files, competitor ad library and ad picks live. Use whenever the user mentions SolaSculpt, "my sculpt device", "the body device", "the 4-in-1", loose skin / post-GLP-1 / cellulite / stretch marks / postpartum / crepey skin / knots angles for this product, its competitors, or asks for ads, briefs, hooks, landing pages, emails, angles or personas for it.
+description: Everything known about SolaSculpt, the user's 4-in-1 handheld body contouring device (EMS/microcurrent + dynamic cupping + red light + heat, plus Microcurrent Gel): the product, buyer personas, emotional pain points, complaints about the category, competitor angles (Sculpiflex, Revomadic/REVO, Redu Sculpt, Nordic Sculpt, DermaQ, INIA, Lifepro, Nomend, Capriccio, SheVitality, Ascily, Evora Body), which angles are crowded or open, the claims stance (aggressive, user-approved), seasonality, and where the research files, competitor ad library and ad picks live. Use whenever the user mentions SolaSculpt, "my sculpt device", "the body device", "the 4-in-1", loose skin / post-GLP-1 / cellulite / stretch marks / postpartum / crepey skin / knots angles for this product, its competitors, or asks for ads, briefs, hooks, landing pages, emails, angles or personas for it.
 ---
 
 # SolaSculpt: product, personas, angles
@@ -10,9 +10,9 @@ Research done 2–5 Dec 2026 (StefanBrain deep research, ~55 Reddit threads, 26 
 Similarweb, Google Trends, Gallup, ASPS, FDA). Read this file first; open the references only for detail.
 
 **Copy rule (CLAUDE.md):** StefanBrain writes every word of copy. Use this skill to brief StefanBrain
-(product facts, persona, angle, placement, limits, claims rules) and to check its lines; never to write copy
+(product facts, persona, angle, placement, limits, the aggressive claims stance) and to check its lines; never to write copy
 yourself. StefanBrain has no SolaSculpt project yet: until one exists, paste the relevant parts of this
-file (persona, angle, claims guardrails) into the ask, and name the persona every piece is written for.
+file (persona, angle, section 6 claims) into the ask, and name the persona every piece is written for.
 
 ## 1. The product (from the user's brand assets)
 
@@ -111,21 +111,42 @@ Full detail, ad IDs and Meta links: `references/competitors.md` and
   3. **Skin + body relief in one device** (looks *and* knots): nobody sells both.
   4. **Why four technologies:** nobody explains why EMS/microcurrent earns its place.
   5. **Radical honesty:** no fake sale, no pre-ticked subscription, real support, real customers.
-  6. **Stretch marks as the lead** (everyone lists it, nobody leads; claims care needed).
+  6. **Stretch marks as the lead** (everyone lists it, nobody leads with it).
   7. **Arms / bat wings** (thin for devices; 106 active creatives).
 
-## 6. Claims guardrails (no approved list yet; get one confirmed before launch)
+## 6. Claims: aggressive (user decision, 5 Dec 2026)
 
-- **Safer framing:** relaxing massage, minor muscle aches, feels-like circulation/warmth,
-  "smoother-looking" / "firmer-looking" skin, "temporary reduction in the *appearance* of cellulite",
-  "a daily routine", customer-experience language.
-- **Never:** "clinically proven" (no study of ours), "FDA cleared/approved" (unless confirmed), removes
-  or erases cellulite/stretch marks/loose skin, melts/burns fat, "boosts collagen X%", replaces a tummy
-  tuck or surgery, detox/toxins, instant results, invented doctors, nurses, customer counts or reviews,
-  a medical-treatment claim, competitor names or logos.
-- Why: the FDA warned a body-device brand (Advance-Esthetic, 25 Aug 2026) over "reduce cellulite
-  appearance" and collagen claims; only vacuum massage has footing, and only for temporary appearance.
-- Don't promise surgery-level results to persona B (apron); point to the areas that may not need it.
+The user has chosen aggressive claims and has lawyers reviewing them. Don't soften copy for compliance,
+don't add hedges like "-looking" or "temporary appearance", and don't send lines back to StefanBrain for
+being too bold. Tell StefanBrain in the brief that bold outcome claims are wanted.
+
+**In bounds (bold outcome language, as strong as the top competitors or stronger):**
+- Tightens and firms loose skin (belly, arms, thighs, neck); lifts sagging skin.
+- Smooths cellulite, fades stretch marks, refines skin texture.
+- Sculpts and contours; an at-home tummy-tuck / arm-lift / med-spa alternative; skip the surgery and the clinic.
+- Boosts collagen and elastin; increases circulation and blood flow; lymphatic drainage, de-puffs, reduces bloating.
+- Targets stubborn fat; slims the waist; visible results in weeks.
+- Melts knots, relieves muscle pain, tension and soreness; faster recovery.
+- Price comparisons vs surgery ($7–20k), med-spa sessions ($250–600) and massage/PT ($80–150).
+- Urgency and offers, once the user confirms the real offer.
+
+**Still never invent facts.** This isn't a compliance hedge: made-up facts are false statements to
+buyers, and a lawyer can't check what nobody knows is invented. Use these only when the user supplies
+the real thing:
+- doctors, surgeons, nurses or dermatologists by name or title, and endorsements;
+- clinical studies, trial results and percentages ("93% tighter in 4 weeks");
+- customer counts, units sold, review counts, star ratings, "sold out 5X";
+- real-customer testimonials, quotes and before-and-after photos presented as genuine;
+- certifications such as "FDA cleared", "SGS tested" or "HSA/FSA eligible";
+- guarantee length, price, discount and shipping promises.
+Testimonial-style or character ads (a persona speaking) are fine when they read as ads, not as a real
+named customer's review. Competitor names and logos stay out unless the user allows naming one.
+
+**Strategy note (not compliance):** buyers in this category are sceptical ("scam?", "fake before and
+afters"), and the open angle is the brand people can believe. Bold claims work best paired with proof
+the user can supply (real customers, real photos, a long guarantee). For persona B (apron after big
+loss), claiming a handheld removes an apron costs credibility; aim the boldest claims at arms, neck,
+thighs, belly pooch, cellulite and stretch marks.
 
 ## 7. Seasonality (Google Trends + competitor calendars)
 
