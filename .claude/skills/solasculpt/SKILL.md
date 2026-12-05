@@ -35,7 +35,8 @@ file (persona, angle, section 6 claims) into the ask, and name the persona every
 
 Write every piece for one named persona. Detail and verbatim quotes: `references/personas_and_voc.md`.
 Angle × persona tables (which angles fit which persona, how crowded, season, formats):
-`references/angle_persona_matrix.md`.
+`references/angle_persona_matrix.md`. GLP-1 brands (prices, doses, which drug she's on, her vocabulary, loose-skin
+timeline) and 142 real story anecdotes for persona A: `references/glp1.md` (inspiration only, never our customers).
 
 | Key | Persona | Core line in their words | Notes |
 |---|---|---|---|
@@ -166,6 +167,9 @@ thighs, belly pooch, cellulite and stretch marks.
 - Raw quotes and links: `ads/brands/sculpt-device/research/raw/` (reddit_voc, amazon_reviews,
   social_comments_trustpilot, competitors_sculpiflex_revomadic, other_competitors, gap_fill,
   market_context, stefanbrain/body_device_market_research).
+- GLP-1 research: `ads/brands/sculpt-device/research/raw/glp1_brands.md` (brands, 2026 prices, users, glossary,
+  ASPS data) and `glp1_story_anecdotes.md` (142 anecdotes by story moment, by drug, details bank). Summary:
+  `references/glp1.md`.
 - Competitor ad library (8,901 creatives, 15+ days, previews, Meta links, Atria IDs):
   https://claude.ai/artifact/8mQcuN2GE5uFVzm9MNEKYa; data in
   `ads/brands/sculpt-device/research/atria_ads/` (xlsx/csv, pull and processing scripts).
