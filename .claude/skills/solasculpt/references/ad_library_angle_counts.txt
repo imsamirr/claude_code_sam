@@ -1,0 +1,121 @@
+# Competitor angle counts from the Atria ad library (body/skin device creatives that ran 15+ days, pulled 2026-12-02)
+# Angle shares are keyword matches on headline + primary text; one creative can hit several angles. "active" = still running on 2 Dec 2026.
+
+ALL relevant creatives 6276 active 722
+  loose skin                      2994 (48%)  active now 411
+  guarantee / risk-free           2976 (47%)  active now 414
+  pain / knots / recovery         2038 (32%)  active now 318
+  cupping / vacuum                2024 (32%)  active now 431
+  spa / clinic / surgery price    1737 (28%)  active now 226
+  red light                       1501 (24%)  active now 236
+  cellulite                       1126 (18%)  active now 79
+  tummy tuck / belly              1117 (18%)  active now 162
+  microcurrent / EMS              1013 (16%)  active now 214
+  gift                            1000 (16%)  active now 165
+  menopause / 40+                  807 (13%)  active now 89
+  stretch marks                    616 (10%)  active now 27
+  postpartum / moms                576 (9%)  active now 88
+  doctor / expert authority        575 (9%)  active now 124
+  weight loss                      405 (6%)  active now 44
+  lymphatic / puffiness            360 (6%)  active now 65
+  arms / bat wings                 293 (5%)  active now 106
+  scam / trust rebuttal            192 (3%)  active now 52
+  GLP-1 / Ozempic                   61 (1%)  active now 2
+
+== Sculpiflex: 1191 creatives, 375 active, static 273, video 918
+  angles: loose skin 93%, guarantee / risk-free 63%, cupping / vacuum 58%, microcurrent / EMS 50%, tummy tuck / belly 38%, spa / clinic / surgery price 21%, pain / knots / recovery 18%, cellulite 11%
+  atria themes: Problem & solution 772, Before & after 657, Features/Benefits 452, Promotion/Discount 440, Testimonial 125, Authority/Celebrity 112
+  top headlines: Firm Body or Money Back! (367) | Take the FREE QUIZ ➡️ (143) | Sculpt Your Dream Body in Seconds (76) | Today Only: Extra 20% Off (71) | 👉 At-Home Tummy Tuck (37) | The New Weird Way To Get Rid Of Cellulite (36)
+  * m4227940277427171 Static 527d ACTIVE | Firm Body or Money Back! | 🚨 TODAY ONLY: Get an extra 20% OFF with code SUMMER20‼️  Don’t miss your chance to transform your body with Sculpiflex, the first breakthrough 3-in-1 
+  * m552649704446473 Static 527d ACTIVE | FLASH SALE‼️ | This weird new device is going viral, it's rated the #1 body sculptor for 2025 for sculpting and tightening your figure!
+  * m782046850823278 Video 506d ACTIVE | Today Only: Extra 20% Off | This weird new device is going viral, it's rated the #1 body sculptor for 2025 for sculpting and tightening your figure!
+  * m1354711805621443 Static 502d ACTIVE | Firm Body or Money Back! | 🚨 TODAY ONLY: Get an extra 20% OFF with code SPRING20‼️  Don’t miss your chance to transform your body with Sculpiflex, the first breakthrough 3-in-1 
+
+== Revomadic: 1135 creatives, 177 active, static 245, video 890
+  angles: cupping / vacuum 98%, pain / knots / recovery 92%, guarantee / risk-free 68%, menopause / 40+ 42%, gift 37%, red light 36%, spa / clinic / surgery price 16%, arms / bat wings 5%
+  atria themes: Problem & solution 848, Features/Benefits 626, Promotion/Discount 430, Before & after 163, Comparison 129, Social proof 106
+  top headlines: At-Home Relief. 😌 (252) | Modern Cupping That Actually Works (206) | Take control of your comfort | REVO™️ (97) | Pressing Your Knots? Try Lifting Them. (54) | Stubborn Knots? Try This (34) | Over 500,000 Sold. Your Turn to Save Up to 61% (32)
+  * m1009073147062454 Static 276d ACTIVE | It's not an alternative, it's the solution | REVO™ | Terrible knots, tight backs, and crunchy shoulders are our best friends.
+  * m1880161022559661 Video 189d ACTIVE | At-Home Relief. 😌 | 54% OFF Today!
+  * m1306816587326606 Static 186d ACTIVE | Modern Cupping That Actually Works | Still believe you have to push harder for relief?
+  * m1264374038242186 Static 171d ACTIVE | Get 51% OFF + FREE Gift Set | Say goodbye to tension — and hello to total-body relief.
+
+== Nordic Sculpt: 841 creatives, 3 active, static 506, video 335
+  angles: guarantee / risk-free 64%, spa / clinic / surgery price 18%, doctor / expert authority 16%, tummy tuck / belly 15%, loose skin 13%, weight loss 11%, postpartum / moms 9%, pain / knots / recovery 9%
+  atria themes: Before & after 405, Features/Benefits 396, Problem & solution 336, Promotion/Discount 304, Testimonial 148, Social proof 135
+  top headlines: LOVE IT or Your Money Back (481) | +10.000 danskere anbefaler (61) | BLACK FRIDAY 35% + 10% with code CONFIDENCE10 (50) | +15.000 danskere anbefaler (31) | 100% Proven & Doctor-Approved Results! 💎 (30) | +1000 danskere anbefaler (25)
+  * m722877893488783 Static 361d ACTIVE | Doctor-Approved Results | Unbelievable!
+  * m930825116123612 Static 203d ACTIVE | 50.000+ Women Love It | Meet the #1 BodySculpt device that's sold out 5X!
+  * m955553830134607 Static 202d ACTIVE | LOVE IT or Your Money Back | This BodySculpt device sold out 5X!
+
+== Nomend: 747 creatives, 48 active, static 336, video 411
+  angles: loose skin 38%, menopause / 40+ 38%, red light 36%, tummy tuck / belly 32%, guarantee / risk-free 31%, gift 22%, spa / clinic / surgery price 22%, weight loss 21%
+  atria themes: Problem & solution 532, Features/Benefits 436, Before & after 335, Testimonial 225, Promotion/Discount 104, Social proof 73
+  top headlines: Your Waist Just Got an Upgrade (279) | Women Over 50? The Estrogen Alternative You Need (71) | Don’t Let Menopause Slow You Down (53) | Reduces menopause belly naturally (49) | 53% OFF SITEWIDE + 3  FREE GIFTS - ENDS SOON (43) | Natural Relief vs HRT (32)
+  * m902445432364656 Video 264d ACTIVE | Women Over 50? The Estrogen Alternative You Need | WARNING: I almost made a HUGE mistake that would've cost me my marriage.
+  * m1256746022623244 Static 241d ACTIVE | Not Another Lube [Hormone-Free Fix] | 🍑 I Finally found the secret to menopause relief 👇 Women are switching from lubricants to Nourish gummies and their husbands are very confused about w
+  * m1117561210491923 Static 237d ACTIVE | Not Another Lube [Hormone-Free Fix] | 🍑 I Finally found the secret to menopause relief 👇 Women are switching from lubricants to Nourish gummies and their husbands are very confused about w
+  * m1652243779549579 Video 236d ACTIVE | Women Over 50? The Estrogen Alternative You Need | 99% of vaginal dryness solutions fail, here's why sea buckthorn doesn't   Most lubricants, creams, and even prescriptions don't heal where they need t
+
+== SheVitality: 586 creatives, 0 active, static 229, video 357
+  angles: loose skin 99%, stretch marks 86%, cellulite 84%, gift 47%, spa / clinic / surgery price 27%, red light 7%, cupping / vacuum 7%, lymphatic / puffiness 3%
+  atria themes: Before & after 306, Problem & solution 282, Features/Benefits 262, Promotion/Discount 230, Social proof 97, Testimonial 84
+  top headlines: End of Summer Sale – Save 75% on the #1 Anti-Cellulite Kit! (145) | Summer Sale – Save 75% on the #1 Anti-Cellulite Kit! (83) | The Secret To Glowing Skin (47) | Exclusive Deal: 75% OFF + Free Oils + Mask! (41) | Save 75% on the #1 Anti-Cellulite Kit! (37) | Spring Sales Exclusive – Save 75% on the #1 Anti-Cellulite K (33)
+  * m1614165966116098 Static 318d ended |  | 🌟 Cellulite Be Gone: My 14-Day Journey!
+  * m1095212785518721 Static 262d ended | Say Goodbye to Cellulite Today! | ✨ Say goodbye to stubborn cellulite!
+  * m1705551246656630 Static 262d ended | Black Friday Exclusive: 75% OFF + Free Oils + Mask | The Best Massager for Youthful Skin😍  Say NO to costly treatments.
+  * m542988998727436 Video 227d ended | New Years Exclusive: 75% OFF + Free Oils + Mask! | The Best Massager for Youthful Skin😍  Say NO to costly treatments.
+
+== INIA: 478 creatives, 51 active, static 42, video 436
+  angles: microcurrent / EMS 68%, spa / clinic / surgery price 42%, loose skin 40%, postpartum / moms 8%, red light 8%, pain / knots / recovery 8%, tummy tuck / belly 4%, lymphatic / puffiness 3%
+  atria themes: Features/Benefits 334, Problem & solution 281, Showcase 118, Promotion/Discount 89, Comparison 73, Before & after 55
+  top headlines: Unlock Radiant Skin in Minutes (88) | 🌙 One Device · Complete Clinic Logic (22) | Transform Your Body at Home (20) | INIA Red Light Waist Belt (8) | ✨ Clinic-Style Skin at Home (8) | 🔥$179.99 | At-Home Clinic (7)
+  * m1008464088544187 Video 182d ACTIVE |  | INIA SPHERA, as a beauty founder this is the one skincare device I keep reaching for 🩵 @theinia_official  If I had to choose just one beauty device, t
+  * m1336365485305835 Static 166d ACTIVE | Unlock Radiant Skin in Minutes | 🚨UP TO 70% OFF💆‍♀️ Bring the spa home!
+  * m3198838733644052 Static 166d ACTIVE | Unlock Radiant Skin in Minutes | 🚨UP TO 70% OFF💆‍♀️ Bring the spa home!
+  * m3668609946625771 Video 134d ACTIVE | Unlock Radiant Skin in Minutes | UP TO 70% OFF🚨Bring the spa home!💆‍♀️ INIA Sphera combines RF + EMS + LED for smoother, firmer, younger-looking skin.
+
+== Lifepro: 350 creatives, 26 active, static 157, video 193
+  angles: red light 92%, pain / knots / recovery 61%, spa / clinic / surgery price 51%, guarantee / risk-free 34%, loose skin 30%, lymphatic / puffiness 27%, postpartum / moms 13%, gift 11%
+  atria themes: Features/Benefits 297, Problem & solution 220, Promotion/Discount 56, Testimonial 50, Before & after 40, Showcase 35
+  top headlines: Free $110 Gift With Every Order. (26) | RLT Belt With Built-In Vibration (19) | Clinically studied RLT. Built into a belt. (16) | Get 10% Cash Back or 20% Credit (15) | The Collagen Boost You Need (14) | The tour's been recovering like this for years (13)
+  * m778911901247268 Video 138d ACTIVE | RLT Belt With Built-In Vibration | You lost the weight.
+  * m889812024150253 Static 40d ACTIVE | Boost Circulation, Metabolism, Comfort | "At my age, mornings were a "5-minute process" just to get out of a chair.
+  * m1644171557112832 Static 30d ACTIVE | 200W. 99 Speeds. Red Light. | Budget plates promise a lot and give out in months.
+  * m1678811720517293 Static 30d ACTIVE | Free $60 Gift, November Only | It sold out in under a week.
+
+== Ascily: 309 creatives, 0 active, static 39, video 270
+  angles: cellulite 99%, spa / clinic / surgery price 82%, guarantee / risk-free 22%, cupping / vacuum 0%, pain / knots / recovery 0%, loose skin 0%, doctor / expert authority 0%
+  atria themes: Before & after 208, Problem & solution 187, Testimonial 92, Promotion/Discount 75, Features/Benefits 60, Social proof 25
+  top headlines: NEW YEAR SALE - 2x FREE BODY OIL'S 🎊 (95) | 30 DAYS MONEY BACK GUARANTEE 💕 (67) | SUMMER SALE - 50% OFF 💕 (43) | XMAS SALE - 2x FREE BODY OIL'S 🎅 (27) | FALL SALE - 50% OFF 💕 (21) | BLACK FRIDAY - 50% OFF 💕 (16)
+  * m744258804523392 Static 161d ended | GET 60% OFF ON THE ORIGINAL CELLU MASSAGER 💕 | We're feeling generous..
+  * m1596116010990114 Static 124d ended | BLACK FRIDAY - 50% OFF 💕 | "After years battling stubborn cellulite, I finally found something that works.
+  * m1613051772653330 Static 124d ended | BLACK FRIDAY - 50% OFF 💕 | "After years battling stubborn cellulite, I finally found something that works.
+  * m603100652057411 Static 124d ended | BLACK FRIDAY - 50% OFF 💕 | "After years battling stubborn cellulite, I finally found something that works.
+
+== Redu Sculpt: 306 creatives, 8 active, static 121, video 185
+  angles: guarantee / risk-free 98%, loose skin 94%, cupping / vacuum 12%, red light 9%, spa / clinic / surgery price 6%, postpartum / moms 0%, pain / knots / recovery 0%, stretch marks 0%
+  atria themes: Before & after 161, Features/Benefits 145, Problem & solution 98, Promotion/Discount 88, Social proof 70, Testimonial 44
+  top headlines: LOVE IT or Your Money Back (248) | Skip the Clinic. Sculpt at Home. (17) | Your dream body, up to 65% off (9) | Firmer-Looking Skin in Weeks (5) | Love It or Don’t Pay (4) | Results or Your Money Back (4)
+  * m2322164424869491 Video 376d ACTIVE | LOVE IT or Your Money Back | This revolutionary 3-in-1 body sculptor is going viral!
+  * m1108592274898716 Video 31d ACTIVE | Skip the Clinic. Sculpt at Home. | No surgery.
+  * m1797147148373187 Video 31d ACTIVE | Results or Your Money Back | Tried creams, wraps, and other solutions without seeing the results you wanted?
+  * m2077002089847693 Video 31d ACTIVE | Skip the Clinic. Sculpt at Home. | No surgery.
+
+== Capriccio: 173 creatives, 0 active, static 37, video 136
+  angles: loose skin 100%, tummy tuck / belly 100%, red light 100%, pain / knots / recovery 92%, postpartum / moms 62%, spa / clinic / surgery price 7%, guarantee / risk-free 4%, gift 4%
+  atria themes: Problem & solution 128, Before & after 123, Features/Benefits 86, Promotion/Discount 34, Social proof 23, Testimonial 19
+  top headlines: Post-Baby Skin? This Can Help. (90) | Saggy skin? This can help. (65) | Over $100 OFF FIRMLY™ (6) | Why Your Stretch Marks Look Worse Than Before (4) | I Stopped Dressing Around My C-Section Scar (3) | Two Years Postpartum and My Belly Looked Exactly the Same (3)
+  * m1244474297670883 Static 117d ended | Post-Baby Skin? This Can Help. | 💬 “I’m only 4 weeks in and my skin already feels tighter.
+  * m803615179161024 Static 117d ended | Post-Baby Skin? This Can Help. | 💬 “I’m only 4 weeks in and my skin already feels tighter.
+  * m962778776609008 Static 117d ended | Post-Baby Skin? This Can Help. | 💬 “I’m only 4 weeks in and my skin already feels tighter.
+  * m1260761166220704 Video 117d ended | Post-Baby Skin? This Can Help. | 💬 “I’m only 4 weeks in and my skin already feels tighter.
+
+== DermaQ: 160 creatives, 34 active, static 153, video 7
+  angles: guarantee / risk-free 88%, spa / clinic / surgery price 85%, pain / knots / recovery 76%, doctor / expert authority 68%, postpartum / moms 65%, loose skin 63%, cellulite 63%, red light 63%
+  atria themes: Problem & solution 61, Features/Benefits 59, Before & after 35, Seasonal 31, Showcase 11, Negative marketing 7
+  top headlines: my cellulite is finally GONE (12) | I finally ditched my pumice stone after 7 years (12) | my cellulite is gone (12) | I can finally wear heels again (11) | I can finally wear my favorite bikini (10) | my skin is so tight (10)
+  * m979359601492220 Static 163d ACTIVE | I can finally wear my favorite bikini | I gave away my favorite bikini three summers ago.
+  * m1013789494368206 Static 162d ACTIVE | I can finally wear my favorite bikini | I gave away my favorite bikini three summers ago.
+  * m1387339013510826 Static 80d ACTIVE | I finally shop in fitting rooms again | I know which stores in Chicago have fitting rooms with one mirror instead of three.
+  * m1425774506204043 Static 80d ACTIVE | The summer I stopped buying longer shorts | I tried on five swimsuits at Canyon Beachwear in Brentwood last Saturday and bought the one I would have laughed at last summer.
