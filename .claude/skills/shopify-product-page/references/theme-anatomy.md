@@ -54,3 +54,28 @@ The prefix `retra` appears in file names (`retra-*.liquid`, `retra.css/js`, `lay
 Rename them all to the new slug in one pass (`grep -rl retra | xargs sed -i 's/retra/<slug>/g'` plus `git mv` for file
 names), then `grep -rn -i retra` must return nothing except the brand's own copy. Keep the class names (`.b-opt`, `.c-line`,
 etc.): the test scripts rely on them.
+
+## Second reference: the SolaSculpt theme
+
+Source: `landing-pages/solasculpt/shopify-theme/` (unpublished theme "SolaSculpt",
+`gid://shopify/OnlineStoreTheme/189275668698`, built on a Dawn duplicate). It has the same pattern with the prefix `solasculpt`.
+
+- **Additions:**
+  - `solasculpt-feature`: photo, looping video or video with sound; dark option; icon rows; caption.
+  - `solasculpt-how`: a video per step.
+  - `solasculpt-science`: image plus an accordion ("Why it really works").
+  - `solasculpt-guarantee`.
+  - `solasculpt-plan`: before/after drag slider (`[data-ba]` range → `--pos`).
+  - `solasculpt-techmap`: device with feature callouts.
+  - `solasculpt-study`: hidden lab-results slot, empty until real documents exist.
+  - `solasculpt-results`.
+- **Buy box:**
+  - Per-tier gift lists in textarea settings `b1_gifts/b2_gifts/b3_gifts`, one `handle|text` per line.
+  - Gallery video thumbnails (`data-video`, `.stage-video`).
+  - Solawave-style sticky bar (`data-sticky-buy` submits `form[data-sola-atc]`).
+- **Cart drawer:** multi-item rewards. `syncRewards` reads `r.items [{variant, qty}]`. Gel quantity and extra gift per
+  threshold are settings.
+- **Templates:** `tools/build_templates.py` sets the section order in an explicit `order` list. Sections we no longer
+  show stay in the file with `"disabled": true`.
+- **Styling:** `assets/solasculpt.css` ends with labelled override blocks, one per feedback round. Read the last one
+  (Round 6: bold uppercase headings, dark charcoal panels) before adding styles.

@@ -1,4 +1,4 @@
-# Shopify lessons from the Retra-Shots build
+# Shopify lessons from the Retra-Shots and SolaSculpt builds
 
 Each of these cost time once. Check this list before guessing.
 
@@ -24,6 +24,17 @@ Each of these cost time once. Check this list before guessing.
 - **Schema rules:** section `name` ≤ 25 characters; only one `product` setting per section; settings stored in JSON
   override new defaults (rename the setting id to force a new default).
 - **Deleting a file:** `themeFilesDelete` is blocked; `rm` it in `theme_bash` and commit.
+- **`themeFilesUpsert` is asynchronous and fails silently.** A file with a Liquid or schema error is dropped with no
+  userError. After every upsert, check
+  `theme(id){files(filenames:[...]){nodes{filename updatedAt size}}}` and confirm that `updatedAt` moved.
+  - Causes seen: an empty `"default": ""` in a schema setting; a half-deleted `{% if %}` block left after an edit.
+- **Upload order:** upload sections first, and templates once their new settings exist.
+- **Video references:** a template that points at `shopify://files/videos/<name>` needs that video to be READY.
+- **Liquid `for` variables can't be reassigned** inside the loop. Assign to a new name (`gl_raw` → `gline`) and `strip` it,
+  or a leading newline ends up in a handle and throws "invalid url input".
+- **Dawn duplicate as the base:** delete `templates/index.liquid` (theme_bash `rm` + `theme_commit`) or it shadows
+  `index.json`. Static sections (header, footer, cart drawer) take their copy from schema defaults, so put the
+  StefanBrain copy there.
 - **CDN lag:** after publishing, `assets/*.js` can keep serving the old `?v=` for a while. Check the theme's file through
   the Admin API (`themes(roles:[MAIN]){files(filenames:[...])}`) before assuming the publish failed.
 
@@ -47,6 +58,11 @@ Each of these cost time once. Check this list before guessing.
 - Deprecated fields seen: `totalVariants` → `variantsCount`; `Publication.name` → `catalog.title`.
 
 ## Testing the storefront
+
+- **Shopify preview bar:** on `?preview_theme_id=` pages, the `#PBarNextFrameWrapper` iframe covers the bottom of the
+  screen and swallows clicks on sticky bars. Remove it in test scripts (`document.querySelector('#PBarNextFrameWrapper')?.remove()`).
+- **Sticky elements in full-page screenshots** (a sticky gallery, say) show up wherever the last scroll left them and
+  look broken. Either screenshot before scrolling, or make the element static if the reference site doesn't stick it.
 
 - **Bot protection:** fast automated traffic from the container gets HTTP 429, first on page loads, then `/cart.js`.
   Plain `curl` can still get 200 while the headless browser is blocked. Never change the user agent or otherwise dodge
