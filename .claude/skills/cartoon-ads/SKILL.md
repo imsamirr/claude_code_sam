@@ -17,6 +17,7 @@ Do not start a gate until the one before it passes. Each gate has a file you com
 
 ### Gate 1: the reference, frame by frame → `reference/REF_breakdown.md`
 If the reference is a mechanism explainer or an offer-led ad and not a story drama, it still decides the structure; take from `references/scene_recipes.md` only the product and proof shots.
+If the task has no reference video, commit `reference/REF_breakdown.md` saying so and naming the ad in `references/winners.md` whose look, caption style and pacing you take instead (COM471 v3).
 Find the task's reference video (brief, Atria). It decides the look, the caption style, the song or voice, and the pacing; where it differs from `references/winners.md`, the reference wins. Make a shot list of it: one row per shot with time, the words over it, what is on screen, shot size, what moves. Measure the music (tempo, key, seconds per line). Look at every contact sheet yourself.
 
 ### Gate 2: the script table → `edit/script_table.md`
@@ -33,13 +34,15 @@ Rules for filling it in, each from the user's review:
 - Ordinary logic holds. At home with sore feet the shoes are off. A cousin who has just flown in comes through the door with luggage. People sit beside a path, not on it. Someone who feels good walks straight and confident.
 - The person who brings the shoes is sure of them. The person in pain is the one who struggles up and tries them.
 - A feature line shows that feature and nothing else: toe box = a top view of the toe box (and bunions pushing against the narrow rival); grip = the real tread and someone walking through water on the floor; "as your feet swell" = the knit visibly giving.
-- The product appears as early as the script allows and gets close-ups.
+- The product appears as early as the script allows and gets close-ups. When the script stands and reaches the product late, the script wins: put the shoe on a character's feet in the background from the first scene and take the first close insert where the script gets there (COM471 v3: insert at 41 %).
+- Three hooks on one body: each hook gets its own shots; the hooks share the body's clips and nothing else. A clip is never used twice inside one hook (check 6 is per hook).
 - A face shows what the line feels at that moment: discouraged or in pain on problem lines, relief only once the product has done something. (COM469: she smiled under "shoes that give up on you by lunch".)
 - The arch-insole line is an animation of the insole itself, large in frame, with the shoe secondary. Toe room is shown by toes moving freely inside the shoe, never by a finger pressing the knit.
 - A hook about a trip to a place opens on that place's landmark with the persona struggling there (France: the Eiffel Tower, limping).
 
 ### Gate 3: the scene bible → `edit/scene_bible.md`
 For an explainer ad with no continuing set (one scene per line), the bible still exists: one entry per recurring character (outfit, shoe and colour, props) and one per recurring place, plus the rule for the crowd (see gate 4).
+Write in a location's entry only what is true for the whole scene: a sentence about a later shot (a shoe in her hand, shoes already in the suitcase) leaks into every keyframe of that set.
 For each location: a floor plan in words (every seat, table, door, fence, path and where they are), who is present for the whole scene, who sits and who stands, what each holds, what each wears. Nobody and nothing appears, vanishes, changes seat or changes hands between shots unless a shot shows it happen. Two characters in our shoe wear two different colours.
 
 ### Gate 4: characters and products → `gen/sheets/`

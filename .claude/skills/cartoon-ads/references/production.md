@@ -5,6 +5,9 @@
 - Images: Nano Banana 2 (keyframes), Nano Banana Pro (character and product sheets). Use 2K for sheets and for any keyframe with a product close-up.
 - Video: Veo 3.1 Lite (`veo3_lite`, 8 s) holds a cartoon face and outfit best of the models tested (2026-11-30: Wan 2.6 Flash and Grok drift toward a realistic face within a second; Seedance 2 Mini loses the face and the shoe). `wan/2-6-flash` failed or stalled on every job on 2026-12-02. Choose the model that keeps the shot on-model; cost is not a reason to pick a weaker one.
 - When Veo keeps refusing a shot ("Audio generation failed" on close face shots survived three rewordings on COM485) or deforms a product close-up, use Kling 3.0 pro (5 s, about 101 credits): it passed first time there and held the shoe.
+- Veo (Lite and Fast) also refuses a character facing the camera as if speaking ("Audio generation failed" five times on three clips, COM471 v3): go to Kling 3.0 pro. A bare-foot close-up was refused as "minors"; reframing with the adult's face in shot passed.
+- A keyframe whose only references are square product photos comes back letterboxed with blurred bands: reference the 9:16 prop sheet instead.
+- `kie.py` crashes if a keyframe references another non-master keyframe (`@K_x`) that is not made yet: order the jobs or run `--only` for x first. The log keeps the latest take per id only, so re-roll spend is not in the project total: report spend from the balance before and after as well.
 - `kie.py` keeps the old clip when a keyframe is re-rolled under an unchanged motion prompt: pass `--force` for that clip id.
 - Keyframe prompts: do not ask for "action in the upper two-thirds, floor continues to the bottom"; it makes waist-up shots look pasted behind a counter. Frame the shot the row needs and place the caption afterwards.
 - Veo draws bare toes through a closed shoe if the motion prompt mentions toes: describe the shoe's toe box, not toes, when the shoe is on. Veo refuses shots it reads as featuring minors: keep children in the background and word them plainly.
@@ -17,12 +20,14 @@
 
 ## Edit
 - `ads/video/projects/com480/edit/checks480v2.py` measures checks 1, 2, 6 and 13 of `checks.md` on a master; copy it into the project. Run the 3 fps glitch scan and the product sheet on the FINAL render, after the last reframing pass.
+- A render that dies mid-way still leaves a playable, short master: assert the master's length against the timeline before delivering (com471 `edit/checks471.py`).
 - Never move a master inside the repo outside the ignored `out/` path (a commit with media is rejected by GitHub).
 - Start a project by copying the newest finished cartoon project's `edit/` tools (ads/video/projects/com480/edit: `engine4.py` with dissolve 0, `text376.py` captions, `scenes480.py` scene and prompt list, `edl480.py` shot list anchored to lyric or voiceover words, `checks480.py`). Copy the tools, not that ad's scene choices: its v1 was rejected for stills and continuity.
 - Masters are 1080x1920; a 4-minute master is about 350 to 450 MB. Check free disk before rendering and commit before long renders.
 
 ## Review, Drive, board
 - Review platform: https://claude.ai/artifact/SDqfxCRYqNgyitms2iK6ss. `python ads/video/scripts/review_copy.py <master> <AD-ID>` makes the small copy; upload with the Artifact tool (`asset: true`), one file per call; write the `ads/<AD-ID>` row with ArtifactData: `{code, title, version, video_url, notion_url, status: "in_review", added, review_folder}`. Storyboards and previews are rows too (`<CODE>-H1-v<N>-storyboard`, `-preview1`). Mark the previous version `superseded`. The platform plays a compressed preview; say so in the Notion comment.
+- The platform's asset store holds 1 GB. When an upload is refused as full, do not delete anyone's assets: put the masters in Drive, set the Frame Link to the Drive folder, and name the block in your summary; the dispatcher clears superseded copies with the user's OK.
 - The user's timestamped notes are in the `notes` collection (`status: "open"`); reply on each (`reply`, `status: "fixed"`).
 - Drive: `python ads/video/scripts/drive_deliver.py "<CODE> - <concept> (in review)" <masters> <srt files>`; run it twice and confirm every file says "skip". On approval the dispatcher renames the folder.
 - Board: To Do → In Progress when you start → In Review with the Frame Link `…#<AD-ID>` and a summary comment. Approved hooks are frozen.
