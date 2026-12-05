@@ -4,5 +4,5 @@
 - quote (platform note, COM469-H1-v2, 2:23): "Should put the shoe higher here. Its a bit hard to see and Meta will definitely cut the bottom of this. Everything needs to be visible within 4:5 ratio on a 9:16 video."
 - quote (platform notes, COM471-H1-v2): "Why is the phone floating in the air here" / "Why is there a tear that dropped on the phone" / "Why does the bag travel through her body here. And can you put the real hoka bondi logo and shoes here"
 - rule (my reading): captions on cartoon ads have no white box or card behind them (white bold text with a dark outline), one style for the whole ad, placed low inside the middle 4:5 area and off the subject; every subject, shoe and hand sits inside the middle 4:5 area (rows 285 to 1635 of 1920); a phone is held by a hand with the forearm in frame; no tear, flame, x-ray or confetti effects.
-- where it lives now: SKILL.md gate 5 (4:5 area in the keyframe check) and gate 7 (caption style); references/checks.md check 9.
+- where it lives now: SKILL.md gate 7 (no white box behind any caption, added with this round; the one-style and 4:5 rules were added the same day from the COM469 notes) and references/checks.md check 15 (4:5 area, one caption style).
 - first applied: COM471 v3 (`ads/video/projects/com471/edit/text376.py` cap471, `edit/tools/kfsheet.py` draws the 4:5 lines on the storyboard sheet).
