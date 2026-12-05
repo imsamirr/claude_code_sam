@@ -34,6 +34,8 @@ file (persona, angle, section 6 claims) into the ask, and name the persona every
 ## 2. Who buys (personas)
 
 Write every piece for one named persona. Detail and verbatim quotes: `references/personas_and_voc.md`.
+Angle × persona tables (which angles fit which persona, how crowded, season, formats):
+`references/angle_persona_matrix.md`.
 
 | Key | Persona | Core line in their words | Notes |
 |---|---|---|---|
