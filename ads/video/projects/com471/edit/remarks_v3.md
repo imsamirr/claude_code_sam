@@ -1,6 +1,6 @@
 # COM471 v2 → v3: remark table
 
-Sources: the user's five timestamped notes on COM471-H1-v2 (review platform, 2026-12-01 and 2026-12-03), the user's Notion comment of 2026-12-03, and every fault the skill's 14 checks found in v2 (`edit/checks_v2.md`). Times are v2 H1 times. "Gate" is where v3 re-entered. v3 shot ids are rows of `edit/script_table.md`. The last column is filled in after the v3 cut is checked.
+Sources: the user's five timestamped notes on COM471-H1-v2 (review platform, 2026-12-01 and 2026-12-03), the user's Notion comment of 2026-12-03, and every fault the skill's 14 checks found in v2 (`edit/checks_v2.md`). Times are v2 H1 times. "Gate" is where v3 re-entered. v3 shot ids are rows of `edit/script_table.md`. Status after the v3 cut was checked (`edit/checks.md`): all 28 answered in the cut. Changes from the plan: row 2/3, the Hoka close-up (p2d) is a side-on shot of her holding it, after two takes of the planned close-up came out with four hands; row 14, 'burning like fire' is her face with the sore arch in her hands (p3h), because the video model refused a close-up of the bare foot alone; row 12, the early sight of our shoe is Ruth walking far back in h1a and p1a, with no close insert before 0:48; row 24, H3 has a second white flash for its own cut back to the Colosseum.
 
 | # | Source | v2 time | Remark (user's words where quoted) | What was wrong in v2 | Gate | What v3 shows instead | v3 shots |
 |---|---|---|---|---|---|---|---|
