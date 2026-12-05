@@ -115,6 +115,8 @@ Full detail, ad IDs and Meta links: `references/competitors.md` and
   5. **Radical honesty:** no fake sale, no pre-ticked subscription, real support, real customers.
   6. **Stretch marks as the lead** (everyone lists it, nobody leads with it).
   7. **Arms / bat wings** (thin for devices; 106 active creatives).
+  8. **C-section shelf / pouch over the scar** (persona C, plus A and D moms): only 13 creatives mention it,
+     as a story detail (Sculpiflex) or one short-lived belt headline (Capriccio). Brief for healed scars only.
 
 ## 6. Claims: aggressive (user decision, 5 Dec 2026)
 
