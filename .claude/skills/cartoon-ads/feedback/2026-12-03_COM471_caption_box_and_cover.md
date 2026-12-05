@@ -1,0 +1,8 @@
+- date: 2026-12-03 (Notion comment on the COM471 card) and 2026-12-03 (review-platform notes on COM469-H1-v2, same day)
+- task: COM471 v2 (Pixar Europe Travel); applies to all cartoon ads
+- quote (Notion, COM471): "IN general, this is ok, but please refer to our updated skill + also, the text should not have white background, and also it is covering a lot of the main elements of the video. Can you fix this"
+- quote (platform note, COM469-H1-v2, 2:23): "Should put the shoe higher here. Its a bit hard to see and Meta will definitely cut the bottom of this. Everything needs to be visible within 4:5 ratio on a 9:16 video."
+- quote (platform notes, COM471-H1-v2): "Why is the phone floating in the air here" / "Why is there a tear that dropped on the phone" / "Why does the bag travel through her body here. And can you put the real hoka bondi logo and shoes here"
+- rule (my reading): captions on cartoon ads have no white box or card behind them (white bold text with a dark outline), one style for the whole ad, placed low inside the middle 4:5 area and off the subject; every subject, shoe and hand sits inside the middle 4:5 area (rows 285 to 1635 of 1920); a phone is held by a hand with the forearm in frame; no tear, flame, x-ray or confetti effects.
+- where it lives now: SKILL.md gate 5 (4:5 area in the keyframe check) and gate 7 (caption style); references/checks.md check 9.
+- first applied: COM471 v3 (`ads/video/projects/com471/edit/text376.py` cap471, `edit/tools/kfsheet.py` draws the 4:5 lines on the storyboard sheet).
