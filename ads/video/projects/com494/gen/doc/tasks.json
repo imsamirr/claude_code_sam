@@ -27,6 +27,40 @@
   "task": "a16ca70c3f470992cf06910a4c7c9c2f",
   "key": "K_doc",
   "prompt": "Male podiatrist with salt-and-pepper hair and beard in an open white lab coat over a blue button-up shirt, seated on a stool, explaining to camera in a confident, friendly way with small natural hand gestures; natural blinking and slight head movement; static camera, clinic background unchanged.",
-  "attempt": 0
+  "attempt": 0,
+  "url": "https://tempfile.aiquickdraw.com/k/a16ca70c3f470992cf06910a4c7c9c2f_1_1796442031_1957.mp4",
+  "credits": 74.97
+ },
+ "D_H2t": {
+  "task": "e70a0abaaba82bd779804c86d17a151a",
+  "key": "K_doc",
+  "prompt": "Male podiatrist with salt-and-pepper hair and beard in an open white lab coat over a blue button-up shirt, seated on a stool, explaining to camera in a confident, friendly way with small natural hand gestures; natural blinking and slight head movement; static camera, clinic background unchanged.",
+  "attempt": 0,
+  "url": "https://tempfile.aiquickdraw.com/k/e70a0abaaba82bd779804c86d17a151a_1_1796442334_3200.mp4",
+  "credits": 116.35
+ },
+ "D_H3t": {
+  "task": "993fe44c0d7dcddc98ee2f51e5ada3d4",
+  "key": "K_doc",
+  "prompt": "Male podiatrist with salt-and-pepper hair and beard in an open white lab coat over a blue button-up shirt, seated on a stool, explaining to camera in a confident, friendly way with small natural hand gestures; natural blinking and slight head movement; static camera, clinic background unchanged.",
+  "attempt": 0,
+  "url": "https://tempfile.aiquickdraw.com/k/993fe44c0d7dcddc98ee2f51e5ada3d4_1_1796442542_9312.mp4",
+  "credits": 97.58
+ },
+ "D_P6": {
+  "task": "e07275ad6e6ecbc1df6af0b4ee78a434",
+  "key": "K_shoe",
+  "prompt": "Male podiatrist with salt-and-pepper hair and beard in an open white lab coat over a blue button-up shirt, seated on a stool, holding the two black and purple shoes still in his hands and speaking to camera with a warm confident smile; the shoes stay in his hands and keep their shape; natural blinking and slight head movement; static camera, clinic background unchanged.",
+  "attempt": 0,
+  "url": "https://tempfile.aiquickdraw.com/k/e07275ad6e6ecbc1df6af0b4ee78a434_1_1796442836_4983.mp4",
+  "credits": 115.34
+ },
+ "D_P8": {
+  "task": "f2dd5909c209fcf0b8dc0761e18f34fe",
+  "key": "K_shoe",
+  "prompt": "Male podiatrist with salt-and-pepper hair and beard in an open white lab coat over a blue button-up shirt, seated on a stool, holding the two black and purple shoes still in his hands and speaking to camera, upbeat and friendly; the shoes stay in his hands and keep their shape; natural blinking and slight head movement; static camera, clinic background unchanged.",
+  "attempt": 0,
+  "url": "https://tempfile.aiquickdraw.com/k/f2dd5909c209fcf0b8dc0761e18f34fe_1_1796443177_4157.mp4",
+  "credits": 152.77
  }
 }

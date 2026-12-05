@@ -1,0 +1,7 @@
+date: 2026-12-05
+task: COM494 (brief Editor Notes + brief comment, before v1)
+source: Notion brief page (Mica) and its comment; dispatcher instructions for this task
+quote: "Take the winning ad COM320_HO1(avatar) and adapt it to Christmas Season in Disney... Keep the same structure and doctor avatar" / brief: "REFERENCE EDIT (match it exactly)... The GREEN SCREEN and CUT rules below override any other note." / "HARD CUTS ONLY" / "CAPTIONS (keep them identical to the original ad)" / "The avatar needs a new lip-synced clip for each new VO. Never reuse the old lip movements under new audio."
+fix: v1 copies the original's system instead of the house style: hard cuts with no dissolve, shots of 1-4 s (min 0.99 s, not our 1.5 s floor), captions measured from the original (Montserrat Bold 76 px, white hugging box, 73 % / 23 %), supers shown in that caption style in sentence case in place of the VO caption, doctor keyed bottom-left at a locked size and position, a new lip-synced clip for every doctor line.
+rule: When an iteration brief says to match the original edit exactly, its cut, caption and avatar rules replace the house style for that task (4-frame dissolve, 1.5 s minimum shot, COM376 caption position). Measure the original's caption (font size from OCR box widths, box padding, positions) before drawing any text. A doctor line with new words always gets a new lip-sync; if it cannot be generated cleanly, stop and report.
+scope: iterations of an existing ad

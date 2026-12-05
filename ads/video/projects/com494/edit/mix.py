@@ -16,6 +16,8 @@ if len(m) < N: m = np.concatenate([m, m[-(N - len(m)) - SR:-SR]])
 m = m[:N].copy(); fi, fo = int(0.3 * SR), int(2.0 * SR); m[:fi] *= np.linspace(0, 1, fi, dtype=np.float32)[:, None]; m[-fo:] *= np.linspace(1, 0, fo, dtype=np.float32)[:, None]
 sf.write(f"build/vo_{h}.wav", vo, SR); sf.write(f"build/music_{h}.wav", m, SR); os.makedirs("out", exist_ok=True)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"build/vo_{h}.wav", "-i", f"build/music_{h}.wav", "-filter_complex", "[0:a]aformat=channel_layouts=stereo[v];[v][1:a]amix=inputs=2:normalize=0,loudnorm=I=-15:TP=-1.5:LRA=11[a]", "-map", "[a]", "-ar", "48000", f"build/mix_{h}.wav"], check=True)
+open(f"build/concat_{h}.txt", "w").write(f"file 'video_{h}_hook.mp4'\nfile 'video_body.mp4'\n")
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"build/concat_{h}.txt", "-c", "copy", f"build/video_{h}.mp4"], check=True)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"build/video_{h}.mp4", "-i", f"build/mix_{h}.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", f"out/COM494_{h}_final.mp4"], check=True)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"out/COM494_{h}_final.mp4", "-vf", "scale=540:960", "-c:v", "libx264", "-crf", "27", "-preset", "medium", "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", f"out/COM494_{h}_preview540.mp4"], check=True)
 ts = lambda t: "%02d:%02d:%02d,%03d" % (t // 3600, t % 3600 // 60, t % 60, round(t % 1 * 1000) % 1000); L = []; i = 0

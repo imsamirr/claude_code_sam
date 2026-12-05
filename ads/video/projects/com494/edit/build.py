@@ -67,7 +67,7 @@ def chunks(words, maxc=21, maxw=5):
     m = []
     for c in ch:                                   # no one-word orphan when it fits the previous caption
         t = " ".join(x["w"] for x in c)
-        if m and len(c) == 1 and len(" ".join(x["w"] for x in m[-1])) + len(t) < 2 * maxc - 6 and not re.search(r"[.?!]$", m[-1][-1]["w"]): m[-1] = m[-1] + c
+        if m and len(c) == 1 and len(" ".join(x["w"] for x in m[-1])) + len(t) < 2 * maxc - 3 and not re.search(r"[.?!]$", m[-1][-1]["w"]): m[-1] = m[-1] + c
         else: m.append(c)
     return m
 
@@ -93,17 +93,19 @@ def draw_caption(img, text, cx, cy, cover=None):
         tw = max(_md.textlength(l, font=f) for l in lines) + 44
         x0, x1 = min(cover[0], cx - tw / 2), max(cover[2], cx + tw / 2); a, b = min(cover[1], y0 - 12), max(cover[3], y0 + lh * n + 12)
         d.rounded_rectangle((max(6, x0), a, min(W - 6, x1), b), 18, fill=(255, 255, 255)); y0 = (a + b) / 2 - lh * n / 2
+    if not cover:                                   # all boxes first, then the text (a lower box must not clip the descenders above it)
+        for i, l in enumerate(lines):
+            tw = _md.textlength(l, font=f); y = y0 + i * lh; d.rounded_rectangle((cx - tw / 2 - 24, y - 12, cx + tw / 2 + 24, y + lh + 12), 20, fill=(255, 255, 255))
     for i, l in enumerate(lines):
-        tw = _md.textlength(l, font=f); y = y0 + i * lh
-        if not cover: d.rounded_rectangle((cx - tw / 2 - 24, y - 12, cx + tw / 2 + 24, y + lh + 12), 20, fill=(255, 255, 255))
-        b = d.textbbox((0, 0), l, font=f); d.text((cx - (b[2] + b[0]) / 2, y + (lh - fs) / 2 - 2), l, font=f, fill=(0, 0, 0))
+        y = y0 + i * lh; b = d.textbbox((0, 0), l, font=f); d.text((cx - (b[2] + b[0]) / 2, y + (lh - fs) / 2 - 2), l, font=f, fill=(0, 0, 0))
 def lower_third(img):
-    d = ImageDraw.Draw(img); f1 = font("Montserrat-ExtraBold", 66); f2 = font("Montserrat-ExtraBold", 34)
-    d.text((34, 1052), E.LOWER_THIRD[0], font=f1, fill=(255, 255, 255), stroke_width=3, stroke_fill=(70, 70, 70))
-    wbar = d.textlength(E.LOWER_THIRD[1], font=f2) + 36; d.rectangle((30, 1146, 30 + wbar, 1200), fill=(22, 105, 185)); d.text((48, 1152), E.LOWER_THIRD[1], font=f2, fill=(255, 255, 255))
+    """as in the original: white name with a soft grey edge, white caps on a blue bar, left edge, just above the caption"""
+    d = ImageDraw.Draw(img); f1 = font("Montserrat-ExtraBold", 96); f2 = font("Montserrat-ExtraBold", 50)
+    d.text((30, 1046), E.LOWER_THIRD[0], font=f1, fill=(255, 255, 255), stroke_width=4, stroke_fill=(90, 90, 90))
+    wbar = d.textlength(E.LOWER_THIRD[1], font=f2) + 40; d.rectangle((28, 1160, 28 + wbar, 1234), fill=(22, 105, 185)); d.text((48, 1168), E.LOWER_THIRD[1], font=f2, fill=(255, 255, 255))
 def sticker(img, ribbon):
-    ov = Image.new("RGBA", (W, 700), (0, 0, 0, 0)); d = ImageDraw.Draw(ov); f1 = font("Montserrat-Black", 120); f2 = font("Montserrat-Black", 236)
-    for txt, f, y in ((E.STICKER[0], f1, 40), (E.STICKER[1], f2, 200)):
+    ov = Image.new("RGBA", (W, 700), (0, 0, 0, 0)); d = ImageDraw.Draw(ov); f1 = font("Montserrat-Black", 110); f2 = font("Montserrat-Black", 186)
+    for txt, f, y in ((E.STICKER[0], f1, 60), (E.STICKER[1], f2, 210)):
         b = d.textbbox((0, 0), txt, font=f, stroke_width=14); d.text((W / 2 - (b[2] + b[0]) / 2, y - b[1] + 14), txt, font=f, fill=(0, 0, 0, 255), stroke_width=14, stroke_fill=(255, 255, 255, 255))
     if ribbon:
         rb = Image.new("RGBA", (520, 84), (214, 24, 32, 255)); rd = ImageDraw.Draw(rb); f3 = font("Montserrat-ExtraBold", 50)
@@ -201,7 +203,7 @@ def render(hook, a=None, b=None):
         s = next(x for x in P["shots"] if x["t0"] <= t < x["t1"]); k = s["kind"]; Er = None; cy = s["opts"].get("y", CAP_Y)
         if s is not cur:
             if rd: rd.close()
-            for r in bgr.values(): r.close()
+            for r in bgr.values(): r[0].close()
             cur = s; rd = None; bgr = {}; stick_bg = None
         if k == "ref":
             st = min(s["r0"] + (t - s["t0"]) * s["speed"], s["rb"] - 1 / FPS); f = int(st * FPS + 1e-6)
@@ -213,8 +215,10 @@ def render(hook, a=None, b=None):
                 else: img = stick_bg.filter(ImageFilter.GaussianBlur(24)); sticker(img, t - tw > 0.7); Er = None; cy = None
         elif k in ("lib", "gen"):
             p, t_in = path_of(s["src"])
-            if rd is None: rd = Reader(p, start=t_in)
-            img = rd.get(round((t - s["t0"]) * FPS))
+            z = s["opts"].get("z", 1.0); zw, zh = int(W * z / 2) * 2, int(H * z / 2) * 2
+            if rd is None: rd = Reader(p, start=t_in, size=(zw, zh))
+            img = rd.get(round((t - s["t0"]) * FPS * s["opts"].get("sp", 1.0)))
+            if z != 1.0: x0 = (zw - W) // 2; y0 = int((zh - H) * s["opts"].get("fy", 0.5)); img = img.crop((x0, y0, x0 + W, y0 + H))    # z = zoom, fy = which part to keep (1 = bottom)
         elif k == "doc":
             name = s["src"][4:]; l = L[name]; ct = t - (at[l["take"]] + l["s0"])          # in-point from the timeline: lips stay on the words
             if rd is None: rd = Reader(f"gen/doc/{name}.mp4", start=max(0, ct)); s["_base"] = round(max(0, ct) * FPS)
@@ -239,6 +243,7 @@ def render(hook, a=None, b=None):
                         med = sorted((q[1] + q[3]) / 2 for q in bx)[len(bx) // 2]; bx = [q for q in bx if abs((q[1] + q[3]) / 2 - med) < 80 and q[3] - q[1] < 260]
                     cover[key] = [min(q[0] for q in bx), min(q[1] for q in bx), max(q[2] for q in bx), max(q[3] for q in bx)] if bx else None
                 cv_ = cover[key]
+                if Er and (cv_ is None or abs((Er[1] + Er[3]) / 2 - (cv_[1] + cv_[3]) / 2) >= 60): cv_ = Er      # the original moved its label inside this shot: ours follows it for those frames
                 if cv_: cy = (cv_[1] + cv_[3]) / 2
             draw_caption(img, ch["t"], cx, cy, cv_)
         elif Er: blank(img, Er)
