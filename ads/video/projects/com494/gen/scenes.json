@@ -1,0 +1,130 @@
+[
+ {
+  "id": "g_entr",
+  "kind": "video",
+  "model": "veo3_lite",
+  "resolution": "1080p",
+  "duration": 8,
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. A grand storybook theme park entrance plaza on a bright December morning, decorated for Christmas: giant green wreaths with red bows, garland swags along the ornate station building, rows of red poinsettias, and a fairytale castle with blue-grey spires in the distance down the street. Many visitors in light jackets walk in toward the park. The camera walks slowly forward. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music."
+ },
+ {
+  "id": "g_tree",
+  "kind": "video",
+  "model": "veo3_lite",
+  "resolution": "1080p",
+  "duration": 8,
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. A theme park main street packed shoulder to shoulder with a dense Christmas-week crowd, seen from eye level inside the crowd. Green garland with red bows and ornaments is strung across the street between Victorian-style shop fronts, and a giant decorated Christmas tree with red and gold ornaments towers at the end of the street. Daylight, blue sky. Visitors in sweaters and a few Santa hats shuffle slowly forward. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music."
+ },
+ {
+  "id": "g_run",
+  "kind": "video",
+  "model": "veo3_lite",
+  "resolution": "1080p",
+  "duration": 8,
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Low-angle close-up from behind following a pair of plain white mesh running shoes with thick foam soles, on a woman's feet in ankle socks and jeans, walking slowly on smooth grey theme park concrete through a dense holiday crowd. Other visitors' legs and shoes all around, green garland and red bows on the lampposts out of focus in the background. Daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music."
+ },
+ {
+  "id": "g_bench_heel",
+  "kind": "video",
+  "model": "veo3_lite",
+  "resolution": "1080p",
+  "duration": 8,
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. A tired woman in her fifties in a red sweater and jeans sits on a wooden park bench in a busy theme park decorated for Christmas. She has one white sneaker off and rubs her sore heel with both hands, wincing. A blurred holiday crowd walks past behind her, green garland and red bows on the lampposts. Medium shot, she is in the upper two-thirds of the frame. Daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music."
+ },
+ {
+  "id": "g_bench_arch",
+  "kind": "video",
+  "model": "veo3_lite",
+  "resolution": "1080p",
+  "duration": 8,
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. A woman in her sixties in a green cardigan sits on a bench in a theme park at Christmas, one foot resting on her knee, sneaker off, pressing her thumbs into the arch of her socked foot with a pained expression. Far behind her, out of focus, a fairytale castle with wreaths and garland, and holiday crowds walking by. Medium shot, daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music."
+ },
+ {
+  "id": "g_queue",
+  "kind": "video",
+  "model": "veo3_lite",
+  "resolution": "1080p",
+  "duration": 8,
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. A long, tightly packed switchback standby queue of ordinary adults between metal railings at a theme park in Christmas week, garland and red bows along the railings. People stand still on hard grey concrete, barely moving, looking tired and checking the time; a woman in the foreground shifts her weight from one foot to the other. Eye-level shot from inside the line, overcast winter daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music."
+ },
+ {
+  "id": "g_feet_queue",
+  "kind": "video",
+  "model": "veo3_lite",
+  "resolution": "1080p",
+  "duration": 8,
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Low-angle close-up at ground level of several adults' feet in ordinary sneakers standing still in a queue on hard grey concrete between metal railings. The pair in the centre, plain grey cushioned running shoes, shifts weight uncomfortably from one foot to the other and lifts a heel to rest it. A strand of green holiday garland is tied along the bottom rail. Daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music."
+ },
+ {
+  "id": "g_shops",
+  "kind": "video",
+  "model": "veo3_lite",
+  "resolution": "1080p",
+  "duration": 8,
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Low-angle tracking close-up of a woman's feet in plain light-grey lightweight running shoes walking along a theme park main street sidewalk past festive shop windows glowing with Christmas trees, wreaths, ornaments and warm string lights. Reflections of the lights in the windows, late afternoon. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music."
+ },
+ {
+  "id": "g_cobble",
+  "kind": "video",
+  "model": "veo3_lite",
+  "resolution": "1080p",
+  "duration": 8,
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Low-angle close-up from behind of a woman's feet in thick-soled plain black running shoes walking across uneven textured cobblestone pavement in an old colonial-style square of a theme park, green holiday garland and red bows on the brick buildings and lampposts above. Her ankles visibly wobble side to side on the uneven stones with each step. Other visitors' legs pass by. Daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music."
+ },
+ {
+  "id": "g_crowd",
+  "kind": "video",
+  "model": "veo3_lite",
+  "resolution": "1080p",
+  "duration": 8,
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. A huge, dense holiday crowd fills a wide theme park walkway in Christmas week, seen from slightly above head height: families bundled in sweaters, scarves and a few Santa hats, strollers, people shoulder to shoulder barely moving. Green garland, wreaths and red bows on every lamppost. Overcast December daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music."
+ },
+ {
+  "id": "g_planter",
+  "kind": "video",
+  "model": "veo3_lite",
+  "resolution": "1080p",
+  "duration": 8,
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. A tired woman in her fifties in a navy jacket sits on a low stone planter wall full of red poinsettias in a crowded theme park at Christmas. She bends down and loosens the laces of her plain white sneakers, sighing with relief, while a holiday crowd streams past behind her. Medium shot, she is in the upper two-thirds of the frame. Daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music."
+ },
+ {
+  "id": "g_concrete",
+  "kind": "video",
+  "model": "veo3_lite",
+  "resolution": "1080p",
+  "duration": 8,
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Ground-level close-up of a pair of plain white air-cushioned sneakers on a woman's feet walking toward the camera on hard, sun-bleached grey theme park concrete. Christmas wreaths and garland on the lampposts and a blurred holiday crowd behind. Daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music."
+ },
+ {
+  "id": "g_family",
+  "kind": "video",
+  "model": "veo3_lite",
+  "resolution": "1080p",
+  "duration": 8,
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Evening at a theme park in Christmas week. A happy family seen from the front walking toward the camera down a main street glowing with warm white string lights, garland and wreaths: a smiling woman in her late fifties in a cream sweater walking energetically and laughing, with her husband, her adult daughter and a grandchild holding her hand. A softly glowing fairytale castle covered in white icicle lights far behind them, out of focus. They walk at an easy, lively pace. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music."
+ },
+ {
+  "id": "g_castle",
+  "kind": "video",
+  "model": "veo3_lite",
+  "resolution": "1080p",
+  "duration": 8,
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Night at a theme park in Christmas week: a tall fairytale castle with blue-grey spires covered from top to bottom in shimmering white icicle lights, glowing against the dark sky, seen from the middle of a crowd on the main street with garland and warm string lights overhead. People hold up phones to film it. Slow gentle camera tilt up. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music."
+ },
+ {
+  "id": "g_fireworks",
+  "kind": "video",
+  "model": "veo3_lite",
+  "resolution": "1080p",
+  "duration": 8,
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Night at a theme park in Christmas week: red, green and gold fireworks burst in the sky above a main street strung with garland and warm white lights, seen from inside a happy crowd looking up; silhouettes of people and raised phones in the lower part of the frame. Festive, bright bursts light up the faces. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music."
+ },
+ {
+  "id": "g_swell",
+  "kind": "video",
+  "model": "veo3_lite",
+  "resolution": "1080p",
+  "duration": 8,
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Close-up of a woman sitting on a theme park bench in the afternoon, holiday garland on the railing behind her. She has pulled one foot out of a snug light-grey running shoe and holds her visibly puffy, slightly red socked foot in her hand, wiggling the toes with relief, the tight shoe beside her on the bench. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music."
+ }
+]

@@ -1,0 +1,32 @@
+{
+ "D_H1a": {
+  "task": "5aee584064cffa1945af74b132d186cd",
+  "key": "K_green",
+  "prompt": "Male podiatrist with salt-and-pepper hair and beard in an open white lab coat over a blue button-up shirt, seated on a stool, speaking straight to camera with warm, friendly urgency, small natural hand gesture; natural blinking and slight head movement; static camera, plain flat green screen background stays perfectly uniform and unchanged.",
+  "attempt": 0,
+  "url": "https://tempfile.aiquickdraw.com/k/5aee584064cffa1945af74b132d186cd_1_1796441368_5754.mp4",
+  "credits": 66.66
+ },
+ "D_H2a": {
+  "task": "89630561ad32078b1040673ed2873193",
+  "key": "K_green",
+  "prompt": "Male podiatrist with salt-and-pepper hair and beard in an open white lab coat over a blue button-up shirt, seated on a stool, speaking straight to camera, direct and conversational, small natural hand gesture; natural blinking and slight head movement; static camera, plain flat green screen background stays perfectly uniform and unchanged.",
+  "attempt": 0,
+  "url": "https://tempfile.aiquickdraw.com/k/89630561ad32078b1040673ed2873193_1_1796441613_3018.mp4",
+  "credits": 101.4
+ },
+ "D_H3a": {
+  "task": "316579670a39cc4709a912d317780b3f",
+  "key": "K_green",
+  "prompt": "Male podiatrist with salt-and-pepper hair and beard in an open white lab coat over a blue button-up shirt, seated on a stool, speaking straight to camera with a warning tone, shaking his head slightly; natural blinking and slight head movement; static camera, plain flat green screen background stays perfectly uniform and unchanged.",
+  "attempt": 0,
+  "url": "https://tempfile.aiquickdraw.com/k/316579670a39cc4709a912d317780b3f_1_1796441824_6631.mp4",
+  "credits": 85.64
+ },
+ "D_H1t": {
+  "task": "a16ca70c3f470992cf06910a4c7c9c2f",
+  "key": "K_doc",
+  "prompt": "Male podiatrist with salt-and-pepper hair and beard in an open white lab coat over a blue button-up shirt, seated on a stool, explaining to camera in a confident, friendly way with small natural hand gestures; natural blinking and slight head movement; static camera, clinic background unchanged.",
+  "attempt": 0
+ }
+}

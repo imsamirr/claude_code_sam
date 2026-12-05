@@ -1,0 +1,10 @@
+# COM494: COM320 Holiday Disney (v1)
+
+Iteration of the winner COM320_HO1 (avatar) for Christmas / New Year's week at Disney. Brief: Notion COM494 (Mica); comment: "Take the winning ad COM320_HO1(avatar) and adapt it to Christmas Season in Disney... Keep the same structure and doctor avatar". Reference study: `reference/REF_breakdown.md`.
+
+- Script: the brief's, word for word (`edit/vo_script.json`). End-card and sticker words: StefanBrain (chat_b8f94002e02d4c568555035a1b142cca), in `edit/edl494.py`. Claims flags: `delivery/claims_flags.md`.
+- Voice: ElevenLabs eleven_v3 "Eric" (closest pitch to the original doctor), speed 1.0; hooks as read, body pauses tightened + 5 % (`edit/make_vo.py`, `edit/timeline.py`).
+- Doctor: keyframes made from frames of the original (`gen/keys*.json`), lip-synced to this voiceover with Kie kling/ai-avatar-pro, one job at a time (`gen/make_doc.py`). Hook: keyed bottom-left over holiday b-roll; full screen on "So we tested", at the reveal and at the offer.
+- Picture (`edit/edl494.py`): spans of the original master (its caption is covered by ours in the same place), caption-free originals from the Drive folder "Youtube/Tiktok Content" where they exist (`edit/match_lib.py`), and generated holiday park scenes (`gen/scenes*.json`: no characters, logos or ride names prompted).
+- Edit: `edit/build.py` (hard cuts only, captions measured from the original: Montserrat Bold 76 px, white hugging box, 73 % / 23 %), `edit/endcard.py`, `edit/mix.py` (the original's own music bed, Demucs stem; -15 LUFS).
+- Rebuild: `edit/get` steps in order: reference from Drive (id in ../com391/edit/get_ref.py) -> `match_lib.py` needs `lib_tt/` (Drive "New Content/Youtube/Tiktok Content", pulled by file id from build/libindex.json) -> `ocr_ref.py 0 2`, `ocr_ref.py 1 2` -> `make_vo.py`, `timeline.py` -> `gen/make_doc.py`, `scripts/kie.py jobs gen/scenes.json gen/scenes` (+ signs.json, scenes2.json) -> `endcard.py` -> `build.py plan H1|H2|H3`, `build.py render H1 body`, `build.py render H<n> hook` -> `mix.py`.

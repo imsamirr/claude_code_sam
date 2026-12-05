@@ -1,0 +1,66 @@
+{
+ "_uploads": {
+  "gen/ref/f_17.6.jpg|204991|1796440373": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1796440373_f_17.6.jpg",
+  "gen/ref/f_151.5.jpg|199373|1796440376": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1796440376_f_151.5.jpg",
+  "gen/keys/K_doc.png|6043310|1796440450": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1796440450_K_doc.png"
+ },
+ "K_doc": {
+  "task": "5c13fa47c1b11778436b56a051d3117d",
+  "kind": "image",
+  "prompt": "Edit this photo: remove the white caption label with black text in front of the man's lap, and remove the name text and blue title bar on the left side of his chest; restore what is behind them naturally (his white lab coat, blue button-up shirt, hands resting on his navy trousers, black stool). Change nothing else: same man, same face, same salt-and-pepper hair and beard, same pose, same clinic office background, same framing and lighting. His mouth is closed in a relaxed, friendly neutral expression, eyes open looking into the camera. No text, captions, graphics, logos or watermark anywhere in the result.",
+  "state": "success",
+  "t": 1796440400.4403076,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_1ee24917abc7df0bab65ff1696f76b1f.png",
+  "credits": 18.0
+ },
+ "K_shoe": {
+  "task": "aa7b7c2ebed0afbcc712aeead1296e7e",
+  "kind": "image",
+  "prompt": "Edit this photo: remove the white caption label with black text near the bottom of the frame and restore what is behind it naturally (the man's white lab coat and navy trousers). Change nothing else: same man, same face, same salt-and-pepper hair and beard, same pose holding the same two black sneakers with purple knit dots, purple collar lining and white soles in his open hands, same clinic office background, same framing and lighting. His mouth is closed in a warm, confident smile, eyes open looking into the camera. No text, captions, graphics, logos or watermark anywhere in the result.",
+  "state": "success",
+  "t": 1796440403.75774,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_1636b2f06ebfb144ef2a7d0e3fe2b3b7.png",
+  "credits": 18.0
+ },
+ "_spend": [
+  {
+   "jobs": "gen/keys.json",
+   "before": 62200.89,
+   "after": 62164.89,
+   "used": 36.0,
+   "at": "2026-12-05 03:14:11"
+  },
+  {
+   "jobs": "gen/keys_green.json",
+   "before": 62128.89,
+   "after": 61550.89,
+   "used": 578.0,
+   "at": "2026-12-05 03:24:20"
+  },
+  {
+   "jobs": "gen/keys_green.json",
+   "before": 61550.89,
+   "after": 61532.89,
+   "used": 18.0,
+   "at": "2026-12-05 03:25:15"
+  }
+ ],
+ "K_green": {
+  "task": "3b64505faee3d8f5ec0a7c8d506f3ddb",
+  "kind": "image",
+  "prompt": "Edit this photo: replace the entire background (the clinic room, wall, posters, shelves, plants, exam table and floor) with a perfectly flat, uniform, evenly lit pure chroma-key green screen (#00B140), with no shadows, no gradient and no objects. Keep the man and the black stool he sits on exactly as they are: same face, same salt-and-pepper hair and beard, same open white lab coat over a blue button-up shirt, same navy trousers, same pose with hands resting on his thighs, same framing and size in the frame, same lighting on him. Clean, sharp edges around his hair, beard, coat and fingers, no green spill or green tint on him, his white coat stays pure white. No text, no logos, no watermark.",
+  "state": "success",
+  "t": 1796441006.395522,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_8198d93ce2eac34b7729cc4734912397.png",
+  "credits": 18.0
+ },
+ "K_green2": {
+  "task": "ec78bcf2384ab31a03ef4f42bf1fff62",
+  "kind": "image",
+  "prompt": "Studio green-screen photograph, vertical 9:16. The exact same man as in the reference image (same face, same salt-and-pepper short hair and beard, same open white lab coat over a blue button-up shirt, navy trousers), seated on a black stool in the same pose, hands resting on his thighs, same framing from the top of his head to his knees, looking into the camera with his mouth closed and a relaxed friendly expression. He is photographed in front of a seamless solid chroma-key green backdrop: every pixel that is not the man or the stool is the same flat pure green colour (#00B140), from edge to edge and top to bottom, with no room, no wall, no posters, no shelves, no plants, no furniture, no floor line, no shadows and no gradient. Soft even studio light on the man, crisp clean edges around hair, beard and coat, no green spill on him. No text, no logos.",
+  "state": "success",
+  "t": 1796441070.8193157,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_78f8fa0685bfc406d33745981406406c.png",
+  "credits": 18.0
+ }
+}

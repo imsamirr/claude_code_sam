@@ -1,0 +1,18 @@
+[
+ {
+  "id": "s_120",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "refs": [],
+  "prompt": "Photorealistic vertical 9:16 phone photo taken in a theme park in Christmas week. In the upper half of the frame, a digital standby wait-time sign on a dark blue post at the entrance of an attraction queue: a black LED panel that reads exactly 'STANDBY' in small white letters above '120' in large orange digits with 'MINUTES' under it. Green garland with red bows hangs around the sign. Below and behind it a long line of visitors in sweaters waits between metal railings. Overcast daylight. The only text in the image is on the sign: STANDBY, 120, MINUTES. No logos, no cartoon characters, no attraction name."
+ },
+ {
+  "id": "s_85",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "refs": [],
+  "prompt": "Photorealistic vertical 9:16 phone photo taken in a theme park in Christmas week. In the upper half of the frame, a digital standby wait-time sign mounted on a silver post at the entrance of an indoor attraction queue: a black LED panel that reads exactly 'STANDBY' in small white letters above '85' in large orange digits with 'MIN' beside it. A wreath with a red bow hangs on the wall next to it. Below it, visitors stand in a slow line on grey concrete. Daylight. The only text in the image is on the sign: STANDBY, 85, MIN. No logos, no cartoon characters, no attraction name."
+ }
+]

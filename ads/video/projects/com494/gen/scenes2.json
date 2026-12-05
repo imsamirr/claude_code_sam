@@ -1,0 +1,76 @@
+[
+ {
+  "id": "g_stand",
+  "kind": "video",
+  "model": "veo3_lite",
+  "resolution": "1080p",
+  "duration": 8,
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Ground-level close-up from the side of a woman's feet in plain white cushioned sneakers standing completely still on hard grey theme park concrete, in a crowd of other standing legs. She rocks slightly from heels to toes, tired of standing. A lamppost base wrapped in green garland and a red bow in the background. Overcast December daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music."
+ },
+ {
+  "id": "g_line2",
+  "kind": "video",
+  "model": "veo3_lite",
+  "resolution": "1080p",
+  "duration": 8,
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. High, wide view from a balcony over an enormous standby line at a theme park in Christmas week: hundreds of ordinary adults and families packed into a zig-zag queue between metal railings that stretches out of sight, barely moving. Garland, wreaths and red bows on the lampposts and buildings. Overcast daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music."
+ },
+ {
+  "id": "g_line3",
+  "kind": "video",
+  "model": "veo3_lite",
+  "resolution": "1080p",
+  "duration": 8,
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Eye-level view from the back of a very long, slow standby line at a theme park in Christmas week, seen from behind people's shoulders: the queue snakes far ahead between rope barriers toward a distant attraction building wrapped in garland and lights, nobody moving. Adults in sweaters and jackets, a man checks his watch. Late afternoon light. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music."
+ },
+ {
+  "id": "g_walk",
+  "kind": "video",
+  "model": "veo3_lite",
+  "resolution": "1080p",
+  "duration": 8,
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Tracking shot at knee height following the legs and feet of a middle-aged couple in everyday sneakers walking slowly through a dense theme park crowd in Christmas week, red poinsettia planters and garland-wrapped lampposts passing by. Smooth grey pavement. Daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music."
+ },
+ {
+  "id": "g_shuffle",
+  "kind": "video",
+  "model": "veo3_lite",
+  "resolution": "1080p",
+  "duration": 8,
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Ground-level close-up from the front of many adults' feet in sneakers shuffling forward a few small steps at a time in a packed queue on hard grey concrete, then stopping again. Rope barrier posts with small red bows at the edges of the frame. Daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music."
+ },
+ {
+  "id": "g_bench_heel",
+  "kind": "video",
+  "model": "veo3_lite",
+  "resolution": "1080p",
+  "duration": 8,
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. A tired woman in her fifties in a red knit sweater and jeans sits on a wooden park bench in a busy theme park decorated for Christmas. One of her white sneakers is off, and she holds her foot on her knee and rubs her sore heel with both hands, wincing. A blurred holiday crowd walks past behind her; green garland and red bows on the lampposts. Medium shot, daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music."
+ },
+ {
+  "id": "g_hsa",
+  "kind": "video",
+  "model": "veo3_lite",
+  "resolution": "1080p",
+  "duration": 8,
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Over-the-shoulder close-up of a woman in her fifties sitting on a sofa next to a small decorated Christmas tree, holding a smartphone in one hand and a plain green-and-white benefits debit card in the other, tapping the phone screen with her thumb to pay, then smiling. The phone screen is seen at an angle and shows only blurred, unreadable shapes. Warm living-room light. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music."
+ },
+ {
+  "id": "v_120",
+  "kind": "video",
+  "model": "veo3_lite",
+  "resolution": "1080p",
+  "duration": 8,
+  "first": "@s_120",
+  "prompt": "Handheld smartphone video of exactly this scene. The digital wait-time sign stays perfectly sharp, still and unchanged, the orange digits 120 do not change or flicker. Only the people in the line shift their weight and move slightly, the garland and bows sway a little in the breeze, very slight handheld camera shake. No new text, no logos, no characters. Quiet ambient crowd sound only, no speech, no music."
+ },
+ {
+  "id": "v_85",
+  "kind": "video",
+  "model": "veo3_lite",
+  "resolution": "1080p",
+  "duration": 8,
+  "first": "@s_85",
+  "prompt": "Handheld smartphone video of exactly this scene. The digital wait-time sign stays perfectly sharp, still and unchanged, the orange digits 85 do not change or flicker. Only the people in the line shift their weight and move slightly, the garland and bows sway a little in the breeze, very slight handheld camera shake. No new text, no logos, no characters. Quiet ambient crowd sound only, no speech, no music."
+ }
+]

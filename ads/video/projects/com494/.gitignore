@@ -1,0 +1,7 @@
+lib_tt/
+gen/**/*.mp4
+gen/**/*.png
+gen/**/*.jpg
+gen/**/*.wav
+edit/fonts/
+out/*.mp4

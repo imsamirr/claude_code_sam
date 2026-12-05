@@ -1,0 +1,256 @@
+{
+ "_uploads": {
+  "gen/scenes/s_120.png|8781358|1796441021": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796441021_s_120.png",
+  "gen/scenes/s_85.png|9151363|1796441022": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/scenes/1796441022_s_85.png"
+ },
+ "s_120": {
+  "task": "98a2c7e72a0785163b2deb8950d200a1",
+  "kind": "image",
+  "prompt": "Photorealistic vertical 9:16 phone photo taken in a theme park in Christmas week. In the upper half of the frame, a digital standby wait-time sign on a dark blue post at the entrance of an attraction queue: a black LED panel that reads exactly 'STANDBY' in small white letters above '120' in large orange digits with 'MINUTES' under it. Green garland with red bows hangs around the sign. Below and behind it a long line of visitors in sweaters waits between metal railings. Overcast daylight. The only text in the image is on the sign: STANDBY, 120, MINUTES. No logos, no cartoon characters, no attraction name.",
+  "state": "success",
+  "t": 1796440990.6029813,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_27baaab4fc044cda4bbda0ee61312cd7.png",
+  "credits": 18.0
+ },
+ "s_85": {
+  "task": "51dbfb61df9e8a50d210267f4e7dd439",
+  "kind": "image",
+  "prompt": "Photorealistic vertical 9:16 phone photo taken in a theme park in Christmas week. In the upper half of the frame, a digital standby wait-time sign mounted on a silver post at the entrance of an indoor attraction queue: a black LED panel that reads exactly 'STANDBY' in small white letters above '85' in large orange digits with 'MIN' beside it. A wreath with a red bow hangs on the wall next to it. Below it, visitors stand in a slow line on grey concrete. Daylight. The only text in the image is on the sign: STANDBY, 85, MIN. No logos, no cartoon characters, no attraction name.",
+  "state": "success",
+  "t": 1796440992.5793333,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_39767349ba50f8a1032375cf56d38412.png",
+  "credits": 18.0
+ },
+ "_spend": [
+  {
+   "jobs": "gen/signs.json",
+   "before": 62164.89,
+   "after": 62110.89,
+   "used": 54.0,
+   "at": "2026-12-05 03:23:42"
+  },
+  {
+   "jobs": "gen/scenes.json",
+   "before": 62110.89,
+   "after": 60964.19,
+   "used": 1146.7,
+   "at": "2026-12-05 03:33:50"
+  }
+ ],
+ "g_entr": {
+  "task": "a126852cb06771389c429aaa2cc369af",
+  "kind": "video",
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. A grand storybook theme park entrance plaza on a bright December morning, decorated for Christmas: giant green wreaths with red bows, garland swags along the ornate station building, rows of red poinsettias, and a fairytale castle with blue-grey spires in the distance down the street. Many visitors in light jackets walk in toward the park. The camera walks slowly forward. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music.",
+  "state": "success",
+  "t": 1796441023.8361013,
+  "url": "https://tempfile.aiquickdraw.com/v/d13a9876d79ffb68ccc1fc181fac00c7_0_1796441168.mp4",
+  "credits": 35.0
+ },
+ "g_tree": {
+  "task": "a35cec7b3605904029c1df6a928eb030",
+  "kind": "video",
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. A theme park main street packed shoulder to shoulder with a dense Christmas-week crowd, seen from eye level inside the crowd. Green garland with red bows and ornaments is strung across the street between Victorian-style shop fronts, and a giant decorated Christmas tree with red and gold ornaments towers at the end of the street. Daylight, blue sky. Visitors in sweaters and a few Santa hats shuffle slowly forward. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music.",
+  "state": "success",
+  "t": 1796441025.8418417,
+  "url": "https://tempfile.aiquickdraw.com/v/516a621c4e3576c6e45ee902e2e80a89_0_1796441174.mp4",
+  "credits": 35.0
+ },
+ "g_run": {
+  "task": "8872d449aea41b7087c07de2784b0488",
+  "kind": "video",
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Low-angle close-up from behind following a pair of plain white mesh running shoes with thick foam soles, on a woman's feet in ankle socks and jeans, walking slowly on smooth grey theme park concrete through a dense holiday crowd. Other visitors' legs and shoes all around, green garland and red bows on the lampposts out of focus in the background. Daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music.",
+  "state": "success",
+  "t": 1796441027.8211207,
+  "url": "https://tempfile.aiquickdraw.com/v/677be8fc40082afc44902a785e5483a9_0_1796441151.mp4",
+  "credits": 35.0
+ },
+ "g_bench_heel": {
+  "task": "81551753da5de1da843cebae184e955c",
+  "kind": "video",
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. A tired woman in her fifties in a red sweater and jeans sits on a wooden park bench in a busy theme park decorated for Christmas. She has one white sneaker off and rubs her sore heel with both hands, wincing. A blurred holiday crowd walks past behind her, green garland and red bows on the lampposts. Medium shot, she is in the upper two-thirds of the frame. Daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music.",
+  "state": "success",
+  "t": 1796441029.7767448,
+  "url": "https://tempfile.aiquickdraw.com/v/54f8095b3f795ca4441d0ee77b01b277_0_1796441627.mp4",
+  "credits": 35.0
+ },
+ "g_bench_arch": {
+  "task": "b5d2d35c438fe03b4b1804e27cddbbea",
+  "kind": "video",
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. A woman in her sixties in a green cardigan sits on a bench in a theme park at Christmas, one foot resting on her knee, sneaker off, pressing her thumbs into the arch of her socked foot with a pained expression. Far behind her, out of focus, a fairytale castle with wreaths and garland, and holiday crowds walking by. Medium shot, daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music.",
+  "state": "success",
+  "t": 1796441031.6737268,
+  "url": "https://tempfile.aiquickdraw.com/v/8131d6fa63efcf5920f1a5b2debad5fb_0_1796441195.mp4",
+  "credits": 35.0
+ },
+ "g_queue": {
+  "task": "2b04b65d1757b8535f6994c7e5bb2e27",
+  "kind": "video",
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. A long, tightly packed switchback standby queue of ordinary adults between metal railings at a theme park in Christmas week, garland and red bows along the railings. People stand still on hard grey concrete, barely moving, looking tired and checking the time; a woman in the foreground shifts her weight from one foot to the other. Eye-level shot from inside the line, overcast winter daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music.",
+  "state": "success",
+  "t": 1796441033.659539,
+  "url": "https://tempfile.aiquickdraw.com/v/568a22c395a684f9e31c96e50761720d_0_1796441171.mp4",
+  "credits": 35.0
+ },
+ "g_feet_queue": {
+  "task": "f70eb8c4f3b6f9cbb57b891470bdf44f",
+  "kind": "video",
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Low-angle close-up at ground level of several adults' feet in ordinary sneakers standing still in a queue on hard grey concrete between metal railings. The pair in the centre, plain grey cushioned running shoes, shifts weight uncomfortably from one foot to the other and lifts a heel to rest it. A strand of green holiday garland is tied along the bottom rail. Daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music.",
+  "state": "success",
+  "t": 1796441035.417468,
+  "url": "https://tempfile.aiquickdraw.com/v/c09d91a831667f941171afd4ea983cbf_0_1796441161.mp4",
+  "credits": 35.0
+ },
+ "g_shops": {
+  "task": "382ad11d549dede9d95d82d9f203fe8f",
+  "kind": "video",
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Low-angle tracking close-up of a woman's feet in plain light-grey lightweight running shoes walking along a theme park main street sidewalk past festive shop windows glowing with Christmas trees, wreaths, ornaments and warm string lights. Reflections of the lights in the windows, late afternoon. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music.",
+  "state": "success",
+  "t": 1796441037.3499022,
+  "url": "https://tempfile.aiquickdraw.com/v/1178789be46db9badd7263e845c6864b_0_1796441146.mp4",
+  "credits": 35.0
+ },
+ "g_cobble": {
+  "task": "d6a078938abd457787252349dd0be162",
+  "kind": "video",
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Low-angle close-up from behind of a woman's feet in thick-soled plain black running shoes walking across uneven textured cobblestone pavement in an old colonial-style square of a theme park, green holiday garland and red bows on the brick buildings and lampposts above. Her ankles visibly wobble side to side on the uneven stones with each step. Other visitors' legs pass by. Daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music.",
+  "state": "success",
+  "t": 1796441039.3077576,
+  "url": "https://tempfile.aiquickdraw.com/v/31a55f71f666c28184047df5e06e19d7_0_1796441158.mp4",
+  "credits": 35.0
+ },
+ "g_crowd": {
+  "task": "629b1fc8b7d2057b4b7979aa266804e2",
+  "kind": "video",
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. A huge, dense holiday crowd fills a wide theme park walkway in Christmas week, seen from slightly above head height: families bundled in sweaters, scarves and a few Santa hats, strollers, people shoulder to shoulder barely moving. Green garland, wreaths and red bows on every lamppost. Overcast December daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music.",
+  "state": "success",
+  "t": 1796441041.2418609,
+  "url": "https://tempfile.aiquickdraw.com/v/4f31bad7c2d4fdec867f5f1506322978_0_1796441165.mp4",
+  "credits": 35.0
+ },
+ "g_planter": {
+  "task": "47e2e721074c4781f019b17958e603ba",
+  "kind": "video",
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. A tired woman in her fifties in a navy jacket sits on a low stone planter wall full of red poinsettias in a crowded theme park at Christmas. She bends down and loosens the laces of her plain white sneakers, sighing with relief, while a holiday crowd streams past behind her. Medium shot, she is in the upper two-thirds of the frame. Daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music.",
+  "state": "success",
+  "t": 1796441043.1545792,
+  "url": "https://tempfile.aiquickdraw.com/v/1de144428276408b0a38d4e82e824186_0_1796441164.mp4",
+  "credits": 35.0
+ },
+ "g_concrete": {
+  "task": "390f9e3a7c7e452e16d640fa53595596",
+  "kind": "video",
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Ground-level close-up of a pair of plain white air-cushioned sneakers on a woman's feet walking toward the camera on hard, sun-bleached grey theme park concrete. Christmas wreaths and garland on the lampposts and a blurred holiday crowd behind. Daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music.",
+  "state": "success",
+  "t": 1796441045.127601,
+  "url": "https://tempfile.aiquickdraw.com/v/5fc2c4ad6f131120f50274924a636884_0_1796441154.mp4",
+  "credits": 35.0
+ },
+ "g_family": {
+  "task": "1ad0c59a92cbfbc3d6a294a415bab5a1",
+  "kind": "video",
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Evening at a theme park in Christmas week. A happy family seen from the front walking toward the camera down a main street glowing with warm white string lights, garland and wreaths: a smiling woman in her late fifties in a cream sweater walking energetically and laughing, with her husband, her adult daughter and a grandchild holding her hand. A softly glowing fairytale castle covered in white icicle lights far behind them, out of focus. They walk at an easy, lively pace. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music.",
+  "state": "success",
+  "t": 1796441047.0821545,
+  "url": "https://tempfile.aiquickdraw.com/v/4ec09dde2db8150a49bf35353fd39762_0_1796441172.mp4",
+  "credits": 35.0
+ },
+ "g_castle": {
+  "task": "736853607e3fd96cfaf198016d4d78cb",
+  "kind": "video",
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Night at a theme park in Christmas week: a tall fairytale castle with blue-grey spires covered from top to bottom in shimmering white icicle lights, glowing against the dark sky, seen from the middle of a crowd on the main street with garland and warm string lights overhead. People hold up phones to film it. Slow gentle camera tilt up. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music.",
+  "state": "success",
+  "t": 1796441049.093293,
+  "url": "https://tempfile.aiquickdraw.com/v/61c510efb1160585d097043e981c41ef_0_1796441177.mp4",
+  "credits": 35.0
+ },
+ "g_fireworks": {
+  "task": "c6005bf3fa1ccab76f32af9b3be15b67",
+  "kind": "video",
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Night at a theme park in Christmas week: red, green and gold fireworks burst in the sky above a main street strung with garland and warm white lights, seen from inside a happy crowd looking up; silhouettes of people and raised phones in the lower part of the frame. Festive, bright bursts light up the faces. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music.",
+  "state": "success",
+  "t": 1796441051.039003,
+  "url": "https://tempfile.aiquickdraw.com/v/4f5ce22ca91db168243d98dc799e6a5d_0_1796441161.mp4",
+  "credits": 35.0
+ },
+ "g_swell": {
+  "task": "6ba11e65e8e99750688f19f828695280",
+  "kind": "video",
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Close-up of a woman sitting on a theme park bench in the afternoon, holiday garland on the railing behind her. She has pulled one foot out of a snug light-grey running shoe and holds her visibly puffy, slightly red socked foot in her hand, wiggling the toes with relief, the tight shoe beside her on the bench. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music.",
+  "state": "success",
+  "t": 1796441053.0021482,
+  "url": "https://tempfile.aiquickdraw.com/v/485e228746d4991ce0d9cd95812021e6_0_1796441157.mp4",
+  "credits": 35.0
+ },
+ "g_stand": {
+  "task": "262deebcb9ecbb7fe992b2877d67bb40",
+  "kind": "video",
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Ground-level close-up from the side of a woman's feet in plain white cushioned sneakers standing completely still on hard grey theme park concrete, in a crowd of other standing legs. She rocks slightly from heels to toes, tired of standing. A lamppost base wrapped in green garland and a red bow in the background. Overcast December daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music.",
+  "state": "success",
+  "t": 1796441354.0729823,
+  "url": "https://tempfile.aiquickdraw.com/v/399eb315f3f07c6df8241e8aad91e0e5_0_1796441470.mp4",
+  "credits": 35.0
+ },
+ "g_line2": {
+  "task": "62a2c7ecbcf15fa18db440361b65fbb4",
+  "kind": "video",
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. High, wide view from a balcony over an enormous standby line at a theme park in Christmas week: hundreds of ordinary adults and families packed into a zig-zag queue between metal railings that stretches out of sight, barely moving. Garland, wreaths and red bows on the lampposts and buildings. Overcast daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music.",
+  "state": "success",
+  "t": 1796441355.9140036,
+  "url": "https://tempfile.aiquickdraw.com/v/236151aa599c02310e0aff53c3c4c5ec_0_1796441455.mp4",
+  "credits": 35.0
+ },
+ "g_line3": {
+  "task": "1815c913f3d89459b39d7d14654bb0a4",
+  "kind": "video",
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Eye-level view from the back of a very long, slow standby line at a theme park in Christmas week, seen from behind people's shoulders: the queue snakes far ahead between rope barriers toward a distant attraction building wrapped in garland and lights, nobody moving. Adults in sweaters and jackets, a man checks his watch. Late afternoon light. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music.",
+  "state": "success",
+  "t": 1796441357.792874,
+  "url": "https://tempfile.aiquickdraw.com/v/a4ddb51f2a1710528863c145da1e87af_0_1796441468.mp4",
+  "credits": 35.0
+ },
+ "g_walk": {
+  "task": "71ae3cc027994c260c3a34ef7a5643fd",
+  "kind": "video",
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Tracking shot at knee height following the legs and feet of a middle-aged couple in everyday sneakers walking slowly through a dense theme park crowd in Christmas week, red poinsettia planters and garland-wrapped lampposts passing by. Smooth grey pavement. Daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music.",
+  "state": "success",
+  "t": 1796441359.6911607,
+  "url": "https://tempfile.aiquickdraw.com/v/927d1856127edb1d27e6dc5c60c4c56f_0_1796441494.mp4",
+  "credits": 35.0
+ },
+ "g_shuffle": {
+  "task": "ca1304a626547430d2d31cc10ef2d9a4",
+  "kind": "video",
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Ground-level close-up from the front of many adults' feet in sneakers shuffling forward a few small steps at a time in a packed queue on hard grey concrete, then stopping again. Rope barrier posts with small red bows at the edges of the frame. Daylight. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music.",
+  "state": "success",
+  "t": 1796441361.5763156,
+  "url": "https://tempfile.aiquickdraw.com/v/6320153f4937bbb0f7889966a9db42cc_0_1796441469.mp4",
+  "credits": 35.0
+ },
+ "g_hsa": {
+  "task": "6d31a9cebd5d9f0a1cb062cb098ad8c5",
+  "kind": "video",
+  "prompt": "Vertical 9:16 smartphone video, handheld, real phone footage look, slight natural shake. Over-the-shoulder close-up of a woman in her fifties sitting on a sofa next to a small decorated Christmas tree, holding a smartphone in one hand and a plain green-and-white benefits debit card in the other, tapping the phone screen with her thumb to pay, then smiling. The phone screen is seen at an angle and shows only blurred, unreadable shapes. Warm living-room light. No text, no readable signs, no logos or brand marks, no cartoon characters, no costumed characters, no mouse ears, no watermark. Quiet ambient crowd sound only, no speech, no music.",
+  "state": "success",
+  "t": 1796441365.413185,
+  "url": "https://tempfile.aiquickdraw.com/v/b35d9fb34177bd91944640a3d50b1ef1_0_1796441473.mp4",
+  "credits": 35.0
+ },
+ "v_120": {
+  "task": "3c9f717cbd231b278cf397297e039482",
+  "kind": "video",
+  "prompt": "Handheld smartphone video of exactly this scene. The digital wait-time sign stays perfectly sharp, still and unchanged, the orange digits 120 do not change or flicker. Only the people in the line shift their weight and move slightly, the garland and bows sway a little in the breeze, very slight handheld camera shake. No new text, no logos, no characters. Quiet ambient crowd sound only, no speech, no music.",
+  "state": "success",
+  "t": 1796441369.9555743,
+  "url": "https://tempfile.aiquickdraw.com/v/031a5e62a04ef558435d2f5bd4f692fc_0_1796441514.mp4",
+  "credits": 35.0
+ },
+ "v_85": {
+  "task": "16b3ccec49ed4940f7d72cfff66cf208",
+  "kind": "video",
+  "prompt": "Handheld smartphone video of exactly this scene. The digital wait-time sign stays perfectly sharp, still and unchanged, the orange digits 85 do not change or flicker. Only the people in the line shift their weight and move slightly, the garland and bows sway a little in the breeze, very slight handheld camera shake. No new text, no logos, no characters. Quiet ambient crowd sound only, no speech, no music.",
+  "state": "success",
+  "t": 1796441373.7518723,
+  "url": "https://tempfile.aiquickdraw.com/v/cb246645da0139bacdf583a65472bc32_0_1796441519.mp4",
+  "credits": 35.0
+ }
+}
