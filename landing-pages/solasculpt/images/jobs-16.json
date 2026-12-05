@@ -1,0 +1,12 @@
+[
+ {
+  "name": "hero-kit3",
+  "aspect_ratio": "1:1",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/045d3146f40aa2f9e4b574ef94d4b2e87e65711d/landing-pages/solasculpt/images/solasculpt-hero-kit2.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/045d3146f40aa2f9e4b574ef94d4b2e87e65711d/landing-pages/solasculpt/images/solasculpt-m-device.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/045d3146f40aa2f9e4b574ef94d4b2e87e65711d/landing-pages/solasculpt/images/solasculpt-m-gel.jpg"
+  ],
+  "prompt": "Recreate the first reference image exactly: same products, same arrangement, same camera angle, same scale and positions (ivory-and-burgundy SOLASCULPT box behind, glossy jet-black SOLASCULPT device with silver trim and clear cup leaning in the centre foreground, spare clear cup front-left, ivory SOLASCULPT Microcurrent Gel tube with burgundy cap and sun design on the right). Change ONLY the background and lighting: a clean, seamless, plain very light grey studio background (flat, even colour around #EEEEEF), crisp studio lighting, tack-sharp focus on every product, high clarity and contrast. NO light rays, NO glow, NO haze, NO fog, NO bloom, NO soft-focus, NO blur, NO vignette. Keep all product text exactly as in the reference. Photorealistic premium e-commerce product photo, no extra text."
+ }
+]
