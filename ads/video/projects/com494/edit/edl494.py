@@ -20,7 +20,7 @@ HOOKS = {
   ("You didn't save", "green:D_H2a", {"bg": [("You didn't", "gen:g_tree@1.0")], "super": ["Disney this Christmas?"]}),
   ("just to spend", "gen:g_bench_heel@1.5", {"y": 800, "z": 1.14, "fy": 1.0}),
   ("When holiday wait", "gen:v_120@0.5", {}),
-  ("soft foam collapses", "lib:91@4.05", {"sp": 0.56}),
+  ("soft foam collapses", "lib:91@4.95", {"sp": 0.58}),
   ("and wrecks your", "lib:143@0.5", {}),
   ("We tested the", "doc:D_H2t", {"lt": True}),
   ("to see what", "lib:79@6.0", {}),
