@@ -35,8 +35,8 @@ if (E / "logo_seeds.json").exists(): LOGO = json.load(open(E / "logo_seeds.json"
 
 SHOTS = {
  "H1": [(0, S("7626962630917229845"), 7.5, {"keep": True}),                                   # Hoka on the table, hands
-        ("Skechers,", TT + "skechers/kylensuttner_7558181566627777822.mp4", 15.2, {"keep": True, "dt": 0.07}),                    # Skechers slip-on in hand
-        ("or On Clouds", S("7492152354947583278"), 7.0, {"keep": True, "dt": 0.25}),           # On Cloud out of the box
+        ("Skechers,", TT + "skechers/kylensuttner_7558181566627777822.mp4", 15.2, {"keep": True, "dt": 0.2}),                    # Skechers slip-on in hand
+        ("or On Clouds", S("7492152354947583278"), 7.0, {"keep": True, "dt": 0.72}),           # On Cloud out of the box
         ("STOP.", CROWD, 2.0, {}),
         ("those are the", PSP, 0.05, {}),                                                        # sitting, rubbing her sore leg
         ("ruin dream vacations", PSP, 33.7, {})],
@@ -46,11 +46,11 @@ SHOTS = {
         ("those are the", S("7626962630917229845"), 7.5, {}),
         ("ruin dream vacations", PSP, 33.7, {})],
  "H3": [(0, G("h3"), 0.3, {"keep": True}),                               # three women over 50 walking at the park
-        ("traveling to Disney", S("7503650485539294507"), 1.0, {}),
+        ("traveling to Disney", S("7503650485539294507"), 1.0, {"dt": 0.18}),
         ("STOP packing big", Y + "hf_20261004_055036_cf72207b-b3d2-4890-9015-e7fea55c1f88.mp4", 0.2, {}),
         ("shoes like Hokas,", S("7626962630917229845"), 12.3, {}),
         ("Nike,", Y + "nike.mp4", 4.2, {"keep": True}),
-        ("As a podiatrist,", Y + "hf_20261004_060355_087cf813-ed13-4e70-8819-0945f9aee0ce.mp4", 0.0, {"speed": 0.9}),
+        ("As a podiatrist,", Y + "hf_20261004_060355_087cf813-ed13-4e70-8819-0945f9aee0ce.mp4", 0.0, {"speed": 0.76}),
         ("ruin dream vacations", S("7469118292393938222"), 0.4, {})],
  "P1": [(0, D("D_P1"), 0, {"doc": "D_P1"}),
         ("You're on cobblestone", S("7380370386992516384"), 5.6, {}),
@@ -72,7 +72,7 @@ SHOTS = {
         ("not standing on", WDW, 37.5, {"speed": 0.78}),
         ("When you're walking", TT + "park/plussizeparkhoppers_7665146272474533134.mp4", 42.2, {"crop": (0.1, 0.0, 0.76, 0.76)}),
         ("your feet naturally", S("7661801701602610463"), 0.7, {"speed": 0.8}),
-        ("In these,", S("7601554564529114399"), 2.88, {"speed": 0.94}),
+        ("In these,", S("7601554564529114399"), 2.88, {"speed": 0.86}),
         ("with every single", G("on1"), 0.3, {}),
         ("crushing them against", TT + "oncloud/melissajadestyle_7481488524512906497.mp4", 113.2, {}),
         ("and leaving the", G("on2"), 0.3, {}),
@@ -82,7 +82,7 @@ SHOTS = {
         ("The first couple", MAY, 11.6, {}),
         ("you're walking on", S("7678836700084210975"), 1.88, {"speed": 0.88}),
         ("but that massive", Y + "hoka.mp4", 2.6, {}),
-        ("is engineered for", MAY, 41.6, {}),
+        ("is engineered for", MAY, 41.45, {}),
         ("not walking through", TT + "park/disneyforfoodies_7417554300882144542.mp4", 36.4, {}),
         ("On crowded walkways,", WDW, 8.1, {}),
         ("and stepping off", G("hk1"), 0.2, {}),
@@ -93,7 +93,7 @@ SHOTS = {
         ("On top of", TT + "hoka/juicyjuicingj_7334841983632182574.mp4", 22.2, {}),
         ("Lifting that thick", TT + "hoka/stylestaats_7457297801106558239.mp4", 10.96, {"speed": 0.6}),
         ("exhausts your shins", G("hk3"), 0.3, {}),
-        ("By hour six,", Y + "hf_20261004_065408_0ba31b27-899a-44dc-a76d-2f9cff3f4b05.mp4", 0.1, {}),
+        ("By hour six,", Y + "hf_20261004_065408_0ba31b27-899a-44dc-a76d-2f9cff3f4b05.mp4", 0.0, {"speed": 0.8}),
         ("ached worse than", Y + "generated_video (9).mp4", 0.1, {})],
  "P5": [(0, D("D_P5"), 0, {"doc": "D_P5", "super": ("Skech*rs", "($80)")}),
         ("They feel soft", OT + "Broll showing 180 degrees of Skechers shoes.mov", 1.6, {"logo": "SKX_180"}),
