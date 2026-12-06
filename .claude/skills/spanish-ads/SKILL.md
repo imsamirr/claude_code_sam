@@ -67,3 +67,6 @@ Review platform, Drive folder "(in review)", card to In Review, Notion comment: 
 
 ## When the user gives feedback
 Write it to `feedback/<date>_<CODE>_<slug>.md` in their words first, then the rule, then where in this skill it now lives. Change a step or a check so the mistake cannot recur. Their newest instruction wins over anything written here.
+
+## Weekly update
+Every Monday after the ad-account deep dive the dispatcher notes here which English winners are worth a Spanish version and how the live Spanish ads performed (`.claude/skills/dr-video-editing/references/weekly_update.md`). Rules in this skill change only from the user's notes.

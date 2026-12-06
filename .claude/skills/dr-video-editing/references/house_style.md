@@ -24,11 +24,13 @@ One accent per section change, nowhere else; never two in a row:
 - Default for new live-action ads (our editor's COM451, which the user called great editing, 2026-12-06): white lowercase bold sans, about 74 px at 1080 wide, black outline plus soft shadow, no box, 2–5 words, at most two lines, centred at ~72 % of the height (y ≈ 1385). If the project's `text376.py` has no outlined caption, add one (DejaVu Sans Bold, 6 px black stroke) and check it against `ads/video/research/editors/COM451_HO1/full_cap.jpg`. The task's reference video still decides when it shows a different system; the COM376 boxes (black bold in white rounded boxes, 83 px, y ≈ 1320) stay for iterations of ads built with them.
 - When the subject is low in frame (shoes, feet, the floor), the caption moves to the upper third (~27 %, `cap_y` ≈ 520) for that shot. Moving the text is preferred to reframing the picture.
 - One style from the first caption to the offer. The only coloured word is the brand name on the reveal (blue). Prices and rival names go in the caption itself ("$160 Hoka's").
+- 4:5 safe area (user on COM483, 2026-12-06: "within the safety zone of 4:5 within 9:16"; same note on COM469): every caption, hook text, label, sticker and end-card line sits between y = 285 and y = 1635 at 1080×1920. Check one frame per text element before delivery.
 - Captions follow the VO word timings exactly; no captions over the hook card or the end card.
 - Burned-in creator captions are removed: OCR scan (`textscan.py`), then crop-zoom ≤ 1.5× or inpaint.
 
 ## Hook text (user, 2026-11-30: "you are hiding the important scene with a massive hook caption… the user is watching the video, not reading")
-- The hook SCENE is the hook. Hook text is small and never covers the subject; it is on screen from 0:00 to 0:03 only, then scene + normal subtitles.
+- Size: readable at a glance on a phone and never over the subject. The user has sent hook text back both ways: too big when it hid the scene (2026-11-30) and too small on COM483 (2026-12-06: "The hook font size should be 1x bigger", shadow 30 % lighter). Aim for a cap height of about 60 px at 1080 wide in a compact 2–3 line block (the size of COM451's headline), a light shadow, and do not copy a reference whose hook text is smaller than that.
+- The hook SCENE is the hook. Hook text never covers the subject; it is on screen from 0:00 to 0:03 only, then scene + normal subtitles.
 - Its look (position, size, box or no box) is copied from the task's reference video, not from a house template. No reference → a compact 2-line label in the top safe area, ≤ 60 % of the frame width.
 - Exception, the presenter-over-b-roll hook (our editor's COM451; hook_learnings.md → "Presenter over b-roll"): a compact headline box in the top safe area (15–27 % of the height, three short lines, the condition or persona in red) may stay for the whole hook, up to ~8 s, because it covers nothing and the picture under it changes every 2–3 s. It leaves with the presenter. Any other hook text keeps the 3-second rule.
 - Never show the same words as hook text and as subtitle at once. While hook text is up, no subtitle (or use the subtitle only).
@@ -58,6 +60,7 @@ One accent per section change, nowhere else; never two in a row:
 - No recognisable shot twice in one ad; drop any shot that can't hold ~1.5 s.
 - Payoff shots show OUR shoes on her feet (not clogs, not a competitor).
 - Competitor teardown: the brand named in the VO is the brand on screen (never a Skechers in the New Balance section).
+- When a presenter names a rival shoe on camera, a background-free image of that shoe appears with its name and price, below the face and above the subtitle, never over the face (user on COM483, 2026-12-06). Skechers image without the logo.
 
 ## Aggressive DR (user, 2026-11-24 and 2026-11-30: "as aggressive as possible", "be an aggressive direct response video editor")
 - Hit hard: name the villain (brands, "the shoes in your closet"), fear of loss (independence, the Disney trip, the grandkids), hard reframes, blunt teardowns, urgency (deadline offers, FSA Dec 31), dramatized stories and Pixar dramas with twists.
@@ -75,6 +78,11 @@ One accent per section change, nowhere else; never two in a row:
 ## End card
 - Last shot: our shoes with the offer card (offer from the brief / current offer above, no end date unless the brief gives one) and the pulsing red arrow, held through the spoken CTA line plus 3–7 s (COM451: 10 s). The end card and the offer sticker just before it are the only places the offer appears as on-screen text.
 - Library "CTA animation.mp4" shows "45 days" and an old offer: do not use.
+
+## Voice (user on COM483, 2026-12-06: "The doctor sounds too much like AI … make him sound more real")
+- Before choosing a voice, measure the reference's or original's narrator: median pitch, pitch range, pace. Pick the closest match and an expressive setting. A deep announcer voice (COM483 v1: 95 Hz against the original doctor's 144 Hz) reads as AI. Voice cloning is not available on our key.
+- A new voice changes every word time: rebuild the shot timings and re-sync any lip-synced clips before rendering.
+- The delivery says the voice was chosen by measurement and not heard.
 
 ## Music
 - Voice-led ads: a quiet bed under the VO (−17 dB vs VO RMS for confessional pieces, −13 dB for energetic ones). Atria `ad_maker_video_ad_media_music_generate` (instrumental) works; ElevenLabs music is not enabled on our key.

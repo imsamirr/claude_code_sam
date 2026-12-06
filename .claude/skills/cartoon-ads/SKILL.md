@@ -31,6 +31,9 @@ Before filling it in, read `references/scene_recipes.md`: fifteen scene patterns
 Rules for filling it in, each from the user's review:
 - The picture shows the line, literally. If you cannot fill the last column, the shot is filler: change it.
 - One pain per shot, on the body part the line names. Foot pain is acted at the foot; hip pain is a hand on the hip and a struggle to stand. Never a general "in pain" pose that wanders between body parts.
+- Scene changes flow (user on COM485, 2026-12-06, five of ten notes: "Transition to this scene was really abrupt. Doesn't flow from previous scene", "the jumping scene previously disapears here so suddenly", "The way she transitions to the front was too sudden. Why not her walking and talking in the warehouse"). Each new shot keeps something from the one before it: the same place, the same person, or the same object carried across. A new place opens on a shot that shows where we are. A character gets from A to B by moving there on screen (walking and talking), never by a cut that puts her somewhere else. A close-up of feet or a prop follows a wider shot in which those feet or that prop were visible. A scene that cannot be joined this way is dropped; time passing is shown inside one shot (people walking by while day turns to night).
+- Background figures have a purpose the viewer can read; an unexplained hand, person or object in the background is removed (same round: "What is this scene with the hand in the background").
+- When the script blames or embarrasses someone, the people it concerns are in the shot with the expression the line implies (same round: the manager frustrated, the worker smiling nervously, the overstock behind them).
 - Ordinary logic holds. At home with sore feet the shoes are off. A cousin who has just flown in comes through the door with luggage. People sit beside a path, not on it. Someone who feels good walks straight and confident.
 - The person who brings the shoes is sure of them. The person in pain is the one who struggles up and tries them.
 - A feature line shows that feature and nothing else: toe box = a top view of the toe box (and bunions pushing against the narrow rival); grip = the real tread and someone walking through water on the floor; "as your feet swell" = the knit visibly giving.
@@ -80,3 +83,6 @@ Start from the user's notes, not from the old cut. Make a remark table (`edit/re
 
 ## When the user gives feedback
 Write it to `feedback/<date>_<CODE>_<slug>.md` in their words first, then the rule you take from it, then where in this skill the rule now lives. Change this skill so the mistake cannot recur: a new row in a gate or a new check, not a note at the bottom. Their newest instruction wins over anything written here.
+
+## Weekly update
+Every Monday after the ad-account deep dive the dispatcher updates this skill too (`.claude/skills/dr-video-editing/references/weekly_update.md`): cartoon and song ads competitors are scaling, how ours performed, and the week's notes. Account numbers live in `.claude/skills/dr-video-editing/references/performance_learnings.md`; iteration plans in `iteration_playbook.md` beside it.

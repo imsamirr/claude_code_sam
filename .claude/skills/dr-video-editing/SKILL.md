@@ -48,4 +48,5 @@ You are the creative strategist **and** the editor. The user (Samir) gives brief
 - **Daily board check (10 PM ET routine):** `references/board_workflow.md` → "Daily routine".
 
 ## Keep improving
+Every Monday after the ad-account deep dive the dispatcher updates all three video skills from it (`references/weekly_update.md`): account numbers into `performance_learnings.md`, winners and competitor ads watched into `editing_library.md`, the week's notes into rules, and an editing plan per iteration idea into `references/iteration_playbook.md`. Read `iteration_playbook.md` when your card is an iteration.
 Each finished task ends with a 3-line retro in `feedback/<date>_<CODE>_retro.md` (what the user's notes caught that you missed, what you would do differently). Every Monday the WearOrtho deep dive (Slack DM) lands; the next nightly run does the weekly self-study (board_workflow.md → dispatcher step 2): fold in the numbers, then WATCH our top winners and the competitors' winners frame by frame and log their editing in `editing_library.md`. Keep `CHANGELOG.md` dated.
