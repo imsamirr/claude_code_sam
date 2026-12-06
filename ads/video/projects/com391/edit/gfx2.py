@@ -65,16 +65,35 @@ def sticker(a):
     n, lab, st, _ = cv2.connectedComponentsWithStats(blk, 8)
     comps = sorted([st[i] for i in range(1, n) if st[i][3] > 250], key=lambda c: -c[4])[:2]
     if len(comps) == 2:
-        z = max(comps, key=lambda c: c[0]); zx, zy, zw, zh = [float(v) for v in z[:4]]            # the "0": OFF sits at a fixed place relative to it
-        x0, y0, x1, y1 = zx + 1.0755 * zw, zy + 0.793 * zh, zx + 1.9676 * zw, zy + 1.0 * zh; hh = y1 - y0; sc = zw / 278.0
+        z = max(comps, key=lambda c: c[0]); zx, zy, zw, zh = [float(v) for v in z[:4]]            # the "0": everything else sits at a fixed place relative to it
+        four = min(comps, key=lambda c: c[0]); sc = zw / 278.0
+        # the first digit: the original's "4" becomes the current offer's digit, same heavy black figure with the white outline
+        num = STICKER.split("\n")[0]
+        if num[0] != "4":
+            fm = (lab == [i for i in range(1, n) if st[i][0] == four[0] and st[i][1] == four[1] and st[i][4] == four[4]][0]).astype(np.uint8) * 255
+            ow = int(0.11 * zw) | 1; fm = cv2.dilate(fm, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * ow + 1, 2 * ow + 1)))
+            zmask = (lab == [i for i in range(1, n) if st[i][0] == z[0] and st[i][1] == z[1] and st[i][4] == z[4]][0]).astype(np.uint8) * 255
+            fm[cv2.dilate(zmask, np.ones((5, 5), np.uint8)) > 0] = 0                                # never touch the "0" itself
+            small = cv2.resize(a, (W // 4, H // 4), interpolation=cv2.INTER_AREA); sm = cv2.resize(fm, (W // 4, H // 4), interpolation=cv2.INTER_NEAREST)
+            fill = cv2.resize(cv2.GaussianBlur(cv2.inpaint(small, sm, 9, cv2.INPAINT_TELEA), (0, 0), 6), (W, H), interpolation=cv2.INTER_CUBIC)
+            soft = cv2.GaussianBlur(fm, (0, 0), 3)[..., None] / 255.0; a[:] = (a * (1 - soft) + fill * soft).astype(np.uint8)
+            img = Image.fromarray(a); d = ImageDraw.Draw(img); fx, fy, fw, fh = [float(v) for v in four[:4]]; s6 = 40
+            while True:
+                bb = d.textbbox((0, 0), num[0], font=font("Montserrat-Black", s6 + 2))
+                if bb[3] - bb[1] >= zh: break
+                s6 += 2
+            f6 = font("Montserrat-Black", s6); bb = d.textbbox((0, 0), num[0], font=f6); x6 = zx - 0.035 * zw - (bb[2] - bb[0]); stw = int(0.062 * zw)
+            d.text((x6 - bb[0], zy - bb[1]), num[0], font=f6, fill=(8, 8, 8), stroke_width=stw, stroke_fill=(255, 255, 255)); d.text((x6 - bb[0], zy - bb[1]), num[0], font=f6, fill=(8, 8, 8))
+            if sc > 1.08:
+                k = int(min(61, 8 * (sc - 1) * 10)) | 1; xa, ya, xb, yb = [int(min(max(0, v), 1900)) for v in (x6 - 2 * stw, zy - 2 * stw, zx, zy + zh + 2 * stw)]
+                o6 = np.array(img); o6[ya:yb, xa:xb] = cv2.GaussianBlur(o6[ya:yb, xa:xb], (k, k), 0); img = Image.fromarray(o6)
+            a[:] = np.array(img)
+        x0, y0, x1, y1 = zx + 1.0755 * zw, zy + 0.793 * zh, zx + 1.9676 * zw, zy + 1.0 * zh; hh = y1 - y0
         img = Image.fromarray(a); d = ImageDraw.Draw(img); m = 0.30 * hh
-        d.rounded_rectangle((x0 - m, y0 - 1.05 * m, x1 + m, y1 + 0.75 * m), 0.35 * hh, fill=(255, 255, 255))           # the sticker's own white, over "OFF"
-        l1, l2 = STICKER.split("\n")[0].split()[-1], STICKER.split("\n")[1]                                          # "DE" / "DESCUENTO"
-        s = 10
-        while font("Montserrat-Black", s + 1).getlength(l2) < (x1 - x0) + 0.9 * m: s += 1
-        f2 = font("Montserrat-Black", s); lh = s * 0.90; ytop = (y0 - 0.5 * m + y1 + 0.4 * m) / 2 - lh
-        for i, t in enumerate((l1, l2)):
-            bb = d.textbbox((0, 0), t, font=f2); d.text(((x0 + x1) / 2 - (bb[0] + bb[2]) / 2, ytop + i * lh - bb[1] + (lh - (bb[3] - bb[1])) / 2), t, font=f2, fill=(8, 8, 8))
+        d.rounded_rectangle((x0 - m, y0 - 0.5 * m, x1 + m, y1 + 0.5 * m), 0.35 * hh, fill=(255, 255, 255))           # the sticker's own white, over "OFF"
+        l2 = STICKER.split("\n")[1]; s = 10                                                                          # the small word under the percent sign
+        while font("Montserrat-Black", s + 1).getlength(l2) < (x1 - x0) + 1.0 * m: s += 1
+        f2 = font("Montserrat-Black", s); bb = d.textbbox((0, 0), l2, font=f2); d.text(((x0 + x1) / 2 - (bb[0] + bb[2]) / 2, (y0 + y1) / 2 - (bb[1] + bb[3]) / 2), l2, font=f2, fill=(8, 8, 8))
         o = np.array(img)
         if sc > 1.08:                                   # while the sticker zooms in it is motion-blurred: blur the new words the same way
             k = int(min(41, 6 * (sc - 1) * 10)) | 1; xa, ya, xb, yb = [int(max(0, v)) for v in (x0 - 2 * m, y0 - 2 * m, x1 + 2 * m, y1 + 2 * m)]
@@ -137,7 +156,11 @@ def end_card(a, f=99999):
     img = Image.fromarray(a); d = ImageDraw.Draw(img)
     if n_head > 400:
         al = min(1.0, n_head / 30000.0); hl = END_CARD["headline"].split(); l1, l2 = " ".join(hl[:-1]), hl[-1]
-        _ctext(img, l1, 540, 438, font("BebasNeue-Regular", 116), NAVY, al); _ctext(img, l2, 540, 540, font("BebasNeue-Regular", 132), NAVY, al)
+        s1 = 116
+        while font("BebasNeue-Regular", s1).getlength(l1) > 700: s1 -= 2
+        s2 = 132
+        while font("BebasNeue-Regular", s2).getlength(l2) > 700: s2 -= 2
+        _ctext(img, l1, 540, 438, font("BebasNeue-Regular", s1), NAVY, al); _ctext(img, l2, 540, 540, font("BebasNeue-Regular", s2), NAVY, al)
     if bar:
         x0, y0, x1, y1 = bar; d = ImageDraw.Draw(img); d.rounded_rectangle((x0 + 6, y0 + 6, x1 - 6, y1 - 6), 6, fill=tuple(int(v) for v in np.median(a[y0 + 3:y0 + 8, x0 + 40:x1 - 40].reshape(-1, 3), 0)))
         s = 64

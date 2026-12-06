@@ -33,18 +33,18 @@ ROWS = [  # id, EN start (s), Spanish, source, avatar on screen
  ("B29", 189.10, "Después de un día entero de pruebas y 22.000 pasos por un centro histórico, todos los que las probaron dijeron lo mismo.", "brief"),
  ("B30", 196.32, "No les dolían los pies. Cero dolor.", "brief"),   # v2: word for word (claims conflict reported, not rewritten)
  ("B31", 199.80, "Eso significa que puedes seguir disfrutando del parque hasta el final del día. Puedes seguir recorriendo todo lo que viniste a ver, en vez de quedarte en una banca mirando cómo los demás lo disfrutan.", "brief"),
- ("B32", 210.34, "Ahora mismo, ComfortWear tiene un 40 % de descuento, envío gratis y 30 días para probarlas.", "brief"),   # v2: word for word; offer out of date (current: Holiday Sale 60 %), reported
+ ("B32", 210.34, "Ahora mismo, por la venta navideña, ComfortWear tiene un 60 % de descuento, envío gratis y 30 días para probarlas.", "SB"),   # brief: "Ahora mismo, ComfortWear tiene un 40 % de descuento, envío gratis y 30 días para probarlas." Adjusted by StefanBrain to the Holiday Sale on the user's instruction (2026-12-06)
  ("B33", 216.10, "Tiempo de sobra para ponerlas a prueba en un viaje de verdad. Si no aguantan mejor que cualquier otro par que hayas llevado de viaje, devuélvelas.", "brief"),
- ("B34", 223.30, "Después de todo lo que probamos, creemos que nunca vas a empacar", "brief"),   # v2: the brief cuts off here ("...empacar o"); voiced as far as provided, reported
+ ("B34", 223.30, "Después de todo lo que probamos, creemos que nunca vas a empacar otra cosa.", "SB"),   # brief cuts off at "...empacar o"; completed by StefanBrain (user, 2026-12-06)
 ]
 
 # New hook openings (strategist: "Create 2 new variations opening with hook 2 and 3, with new broll. Keep the same body")
 HOOKS = {"H1": ROWS[0][2],
          "H2": "Tus tenis favoritos pueden sentirse increíbles al caminar. ¿Pero seguirán siendo cómodos después de una hora de pie en la fila de Space Mountain?",   # brief
-         "H3": "Si vas a Disney y estás esperando al Black Friday para comprarte unos tenis, mira esto antes de elegir."}   # v2: brief word for word (Black Friday is over: reported)
-# On-screen graphics: the brief gives no Spanish for them, so the words are StefanBrain's (chat_be96c9b4c9c34ac7a47a0fc99def52af), with the ORIGINAL's 40 % kept (v2: nothing but language changes)
-END_CARD = {"headline": "APROVECHA LAS OFERTAS", "bar": "40% DE DESCUENTO EN TODO", "badges": ["GARANTÍA\nDE REEMBOLSO\nEN 30 DÍAS", "ENVÍO\nGRATIS", "RECOMENDADO\nPOR DOCTORES"]}
-STICKER = "40% DE\nDESCUENTO"; LOWER_THIRD = ("Dr. Brown, DPM", "MÉDICO PODIATRA")
+         "H3": "Si vas a Disney y estás esperando a la venta navideña para comprarte unos tenis, mira esto antes de elegir."}   # brief said "al Black Friday"; adjusted by StefanBrain (user, 2026-12-06)
+# On-screen graphics: the brief gives no Spanish for them, so the words are StefanBrain's (chat_be96c9b4c9c34ac7a47a0fc99def52af), offer adjusted to the Holiday Sale 60 % on the user's instruction of 2026-12-06 (run_341ef0c4e072442a8bdf6ce6b9fe729c)
+END_CARD = {"headline": "APROVECHA LOS DESCUENTOS", "bar": "60% DE DESCUENTO EN TODO", "badges": ["GARANTÍA\nDE REEMBOLSO\nEN 30 DÍAS", "ENVÍO\nGRATIS", "RECOMENDADO\nPOR DOCTORES"]}
+STICKER = "60%\nDESCUENTO"; LOWER_THIRD = ("Dr. Brown, DPM", "MÉDICO PODIATRA")
 TAKES = {"H1": ["H1"], "H2": ["H2"], "H3": ["H3"], "A": ["B01", "B02"], "B03": ["B03"], "N": ["B04", "B05", "B06", "B07", "B08"], "O": ["B09", "B10"],
          "K": ["B11", "B12", "B13", "B14", "B15", "B16"], "R": ["B17", "B18", "B19", "B20"], "S": ["B21", "B22"], "B23": ["B23"],
          "C1": ["B24", "B25"], "C2": ["B26", "B27", "B28"], "C3": ["B29", "B30", "B31"], "F": ["B32", "B33", "B34"]}

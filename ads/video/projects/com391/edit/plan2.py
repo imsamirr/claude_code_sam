@@ -4,7 +4,7 @@ only sentences that still do not fit at a natural pace get their picture slowed.
 import json, os, re, sys, unicodedata
 sys.path.insert(0, os.path.dirname(__file__)); from rows import ROWS, HOOKS, TAKES
 from make_vo_es_num import NUM
-FPS = 30; SRC_END = 227.567; END_SRC = (227.567, 233.633)     # last caption leaves at frame 6827; the end card runs to the end of the file
+FPS = 30; SRC_END = 227.600; END_SRC = (227.600, 233.633)     # last caption leaves at frame 6827; the end card runs to the end of the file
 MAX_WPM = 185.0; MAX_TEMPO = 1.10; LEAD, TAIL = 0.05, 0.10
 norm = lambda x: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFD", x.lower()).encode("ascii", "ignore").decode())
 EN0 = {r[0]: r[1] for r in ROWS}; ORDER = [r[0] for r in ROWS]; EN0["H1"] = 0.0

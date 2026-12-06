@@ -53,7 +53,7 @@ def out_frame(f):      # where source frame f lands in the Spanish cut
     t = f / FPS
     for r in P["rows"]:
         if r["src0"] - 1e-6 <= t < r["src1"] - 1e-6: return (r["o0"] + (t - r["src0"]) * r["k"]) * FPS
-    return (P["end_card"] + t - 227.567) * FPS
+    return (P["end_card"] + t - 227.6) * FPS
 exp = [out_frame(c) for c in cuts]; hit = sum(any(abs(o - x) <= 2.5 for o in oc) for x in exp); extra = [o for o in oc if not any(abs(o - x) <= 2.5 for x in exp)]
 st = [(r["row"], r["src0"], r["src1"], r["k"]) for r in P["rows"] if r["k"] > 1.001]; added = P["dur"] - 233.633
 # 2 text layout

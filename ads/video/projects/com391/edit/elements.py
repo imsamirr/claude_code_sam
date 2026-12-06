@@ -115,6 +115,7 @@ for i, e in enumerate(els):
         l["box"] = [int(round(l["box_raw"][k] if l["box_raw"][k] is not None else l["tb"][k] + (-med[k] if k < 2 else med[k]))) for k in range(4)]
         l["seen"] = [v is not None for v in l["box_raw"]]; del l["box_raw"]
     out.append({"id": i, "F0": e["F0"], "F1": e["F1"], "shot": e["shot"], "text": e["text"], "lines": e["lines"]})
+out[-1]["F1"] = 6828          # the last caption stays up to the frame before the end card (the OCR pass stops at 6826)
 json.dump(out, open("build/elements.json", "w"), indent=0)
 print(len(out), "elements;", sum(len(e["lines"]) == 2 for e in out), "two-line;", sum(len(e["lines"]) > 2 for e in out), "3+ lines")
 gaps = [(round(a["F1"] / 30, 2), round(b["F0"] / 30, 2)) for a, b in zip(out, out[1:]) if b["F0"] - a["F1"] > 1]; print("gaps without a caption:", gaps)

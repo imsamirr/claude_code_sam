@@ -75,7 +75,7 @@ def render(part):
         a = src.get(f); skx(a, f / FPS)
         if 480 <= f <= 590: gfx2.lower_third(a)
         if 6356 <= f <= 6419: gfx2.sticker(a)
-        if f >= 6827: gfx2.end_card(a, f)
+        if f >= 6828: gfx2.end_card(a, f)
         img = Image.fromarray(a)
         for e in EL:                                  # every label that is up on this original frame
             if e["F0"] <= f < e["F1"]: gfx2.draw_caption(img, e, ES.get(e["id"], ""))
