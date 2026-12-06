@@ -1,1047 +1,711 @@
 1
-00:00:00,000 --> 00:00:00,966
-Tus tenis favoritos
+00:00:00,000 --> 00:00:01,924
+Tus tenis favoritos pueden sentirse
 
 2
-00:00:00,966 --> 00:00:01,947
-pueden sentirse
+00:00:01,924 --> 00:00:04,003
+increíbles al caminar
 
 3
-00:00:01,947 --> 00:00:02,928
-increíbles
+00:00:04,003 --> 00:00:05,600
+¿Pero seguirán siendo cómodos después
 
 4
-00:00:02,928 --> 00:00:03,985
-al caminar
+00:00:05,600 --> 00:00:06,677
+de una hora de pie
 
 5
-00:00:03,985 --> 00:00:04,532
-¿Pero seguirán
+00:00:06,677 --> 00:00:08,378
+en la fila de Space Mountain?
 
 6
-00:00:04,532 --> 00:00:05,305
-siendo cómodos
-
-7
-00:00:05,305 --> 00:00:06,211
-después de una hora
-
-8
-00:00:06,211 --> 00:00:06,607
-de pie
-
-9
-00:00:06,607 --> 00:00:07,456
-en la fila de Space
-
-10
-00:00:07,456 --> 00:00:08,139
-Mountain?
-
-11
-00:00:08,304 --> 00:00:09,081
+00:00:08,160 --> 00:00:09,045
 Cuando recorres
 
-12
-00:00:09,081 --> 00:00:10,496
-Epcot, Magic Kingdom
+7
+00:00:09,045 --> 00:00:09,682
+Epcot
 
-13
-00:00:10,496 --> 00:00:11,930
-o Animal Kingdom
+8
+00:00:09,682 --> 00:00:10,673
+Magic Kingdom o
 
-14
-00:00:11,930 --> 00:00:12,515
-no solo estás
+9
+00:00:10,673 --> 00:00:11,735
+Animal Kingdom, no
 
-15
-00:00:12,515 --> 00:00:13,404
-caminando
+10
+00:00:11,735 --> 00:00:12,904
+solo estás caminando
 
-16
-00:00:13,530 --> 00:00:14,647
+11
+00:00:12,904 --> 00:00:14,401
 Caminas por calles
 
+12
+00:00:14,401 --> 00:00:15,973
+empedradas, subes
+
+13
+00:00:15,973 --> 00:00:17,395
+escaleras, haces filas y
+
+14
+00:00:17,395 --> 00:00:19,416
+pasas por terrenos irregulares durante
+
+15
+00:00:19,416 --> 00:00:19,865
+ocho
+
+16
+00:00:19,865 --> 00:00:20,576
+nueve y a
+
 17
-00:00:14,647 --> 00:00:15,477
-empedradas
+00:00:20,576 --> 00:00:22,747
+veces hasta diez horas seguidas
 
 18
-00:00:15,477 --> 00:00:16,572
-subes escaleras
+00:00:22,747 --> 00:00:23,773
+Así que pusimos a prueba
 
 19
-00:00:16,572 --> 00:00:18,062
-haces filas y pasas
+00:00:23,773 --> 00:00:26,448
+los siete modelos de calzado más populares entre
 
 20
-00:00:18,062 --> 00:00:18,760
-por terrenos
+00:00:26,448 --> 00:00:28,410
+quienes viajan a Disney
 
 21
-00:00:18,760 --> 00:00:19,553
-irregulares durante
+00:00:28,410 --> 00:00:29,102
+Empezamos con
 
 22
-00:00:19,553 --> 00:00:20,873
-ocho, nueve
+00:00:29,102 --> 00:00:30,485
+las Nike Air Max
 
 23
-00:00:20,873 --> 00:00:22,760
-y a veces hasta diez
-
-24
-00:00:22,760 --> 00:00:23,983
-horas seguidas
-
-25
-00:00:24,105 --> 00:00:25,127
-Así que pusimos
-
-26
-00:00:25,127 --> 00:00:26,090
-a prueba los siete
-
-27
-00:00:26,090 --> 00:00:27,165
-modelos de calzado
-
-28
-00:00:27,165 --> 00:00:28,373
-más populares entre
-
-29
-00:00:28,373 --> 00:00:29,184
-quienes viajan
-
-30
-00:00:29,184 --> 00:00:29,763
-a Disney
-
-31
-00:00:29,919 --> 00:00:30,488
-Empezamos
-
-32
-00:00:30,488 --> 00:00:32,224
-con las Nike Air Max
-
-33
-00:00:32,224 --> 00:00:34,471
+00:00:30,485 --> 00:00:32,636
 que cuestan unos $130
 
+24
+00:00:32,636 --> 00:00:35,325
+Parecen la opción obvia, ¿verdad? Son cómodas
+
+25
+00:00:35,325 --> 00:00:37,013
+para estar en casa y se
+
+26
+00:00:37,013 --> 00:00:38,489
+ven lo suficientemente
+
+27
+00:00:38,489 --> 00:00:39,597
+bien para salir a cenar
+
+28
+00:00:39,597 --> 00:00:40,442
+Nike las
+
+29
+00:00:40,442 --> 00:00:41,640
+diseñó para pistas de
+
+30
+00:00:41,640 --> 00:00:42,450
+atletismo y
+
+31
+00:00:42,450 --> 00:00:43,506
+pisos de gimnasio
+
+32
+00:00:43,506 --> 00:00:45,585
+no para las calles empedradas de Disney
+
+33
+00:00:45,584 --> 00:00:47,483
+Son estrechas en la punta. Para
+
 34
-00:00:34,598 --> 00:00:35,658
-Parecen la opción
+00:00:47,483 --> 00:00:50,160
+correr 45 minutos, está bien. Para
 
 35
-00:00:35,658 --> 00:00:36,771
-obvia, ¿verdad?
+00:00:50,160 --> 00:00:53,518
+pasar todo el día recorriendo el parque, es otra historia
 
 36
-00:00:36,771 --> 00:00:37,470
-Son cómodas
-
-37
-00:00:37,470 --> 00:00:38,300
-para estar en casa
-
-38
-00:00:38,300 --> 00:00:38,715
-y se ven
-
-39
-00:00:38,715 --> 00:00:39,979
-lo suficientemente bien
-
-40
-00:00:39,979 --> 00:00:41,245
-para salir a cenar
-
-41
-00:00:41,372 --> 00:00:42,526
-Nike las diseñó
-
-42
-00:00:42,526 --> 00:00:43,790
-para pistas de atletismo
-
-43
-00:00:43,790 --> 00:00:45,168
-y pisos de gimnasio
-
-44
-00:00:45,168 --> 00:00:45,998
-no para las calles
-
-45
-00:00:45,998 --> 00:00:46,451
-empedradas
-
-46
-00:00:46,451 --> 00:00:47,170
-de Disney
-
-47
-00:00:47,296 --> 00:00:48,017
-Son estrechas
-
-48
-00:00:48,017 --> 00:00:49,111
-en la punta
-
-49
-00:00:49,111 --> 00:00:50,130
-Para correr 45
-
-50
-00:00:50,130 --> 00:00:51,790
-minutos, está bien
-
-51
-00:00:51,790 --> 00:00:52,526
-Para pasar todo
-
-52
-00:00:52,526 --> 00:00:53,470
-el día recorriendo
-
-53
-00:00:53,470 --> 00:00:54,583
-el parque, es otra
-
-54
-00:00:54,583 --> 00:00:55,227
-historia
-
-55
-00:00:55,353 --> 00:00:56,753
+00:00:53,518 --> 00:00:54,553
 A las cinco horas
 
-56
-00:00:56,753 --> 00:00:57,413
-las dos personas
+37
+00:00:54,553 --> 00:00:55,688
+las dos personas que
 
-57
-00:00:57,413 --> 00:00:58,205
-que las probaron
+38
+00:00:55,688 --> 00:00:57,156
+las probaron ya buscaban
 
-58
-00:00:58,205 --> 00:00:59,054
-ya buscaban dónde
+39
+00:00:57,156 --> 00:00:58,725
+dónde sentarse. Tenían
 
-59
-00:00:59,054 --> 00:01:00,149
-sentarse
+40
+00:00:58,725 --> 00:01:00,227
+los pies destrozados
 
-60
-00:01:00,149 --> 00:01:01,054
-Tenían los pies
+41
+00:01:00,227 --> 00:01:00,927
+Siguen
 
-61
-00:01:01,054 --> 00:01:02,139
-destrozados
+42
+00:01:00,927 --> 00:01:03,433
+las On Cloud, de $180
 
-62
-00:01:02,253 --> 00:01:03,671
-Siguen las On Cloud
-
-63
-00:01:03,671 --> 00:01:05,728
-de $180
-
-64
-00:01:05,728 --> 00:01:06,483
+43
+00:01:03,433 --> 00:01:04,243
 Son ligeras
 
-65
-00:01:06,483 --> 00:01:07,407
+44
+00:01:04,243 --> 00:01:05,017
 y se ven bien
 
-66
-00:01:07,407 --> 00:01:07,898
-pero fíjate
+45
+00:01:05,017 --> 00:01:07,191
+pero fíjate en la punta. Tiene forma
 
-67
-00:01:07,898 --> 00:01:08,973
-en la punta
+46
+00:01:07,191 --> 00:01:08,296
+triangular y deja poco
 
-68
-00:01:08,973 --> 00:01:09,445
-Tiene forma
+47
+00:01:08,296 --> 00:01:09,917
+espacio para los dedos
 
-69
-00:01:09,445 --> 00:01:10,766
-triangular y deja
+48
+00:01:09,917 --> 00:01:10,951
+Para la hora del
 
-70
-00:01:10,766 --> 00:01:11,521
-poco espacio
+49
+00:01:10,951 --> 00:01:12,151
+almuerzo, ya te aprietan
 
-71
-00:01:11,521 --> 00:01:12,579
-para los dedos
-
-72
-00:01:12,706 --> 00:01:13,200
-Para la hora
-
-73
-00:01:13,200 --> 00:01:14,143
-del almuerzo
-
-74
-00:01:14,143 --> 00:01:14,766
-ya te aprietan
-
-75
-00:01:14,766 --> 00:01:15,200
+50
+00:01:12,151 --> 00:01:13,017
 muchísimo
 
-76
-00:01:15,200 --> 00:01:16,671
+51
+00:01:13,017 --> 00:01:14,517
 Y todavía te queda
 
-77
-00:01:16,671 --> 00:01:17,275
+52
+00:01:14,517 --> 00:01:15,717
 otro parque
 
-78
-00:01:17,275 --> 00:01:18,113
-por recorrer
+53
+00:01:15,717 --> 00:01:16,617
+por
 
-79
-00:01:18,226 --> 00:01:19,286
-Después probamos
+54
+00:01:16,617 --> 00:01:17,917
+recorrer
 
-80
-00:01:19,286 --> 00:01:21,173
-las Hoka, las de suela
+55
+00:01:17,917 --> 00:01:18,863
+Después probamos las
 
-81
-00:01:21,173 --> 00:01:22,456
-gruesa, que cuestan
+56
+00:01:18,863 --> 00:01:20,840
+Hoka, las de suela gruesa
 
-82
-00:01:22,456 --> 00:01:24,720
-unos $165
+57
+00:01:20,840 --> 00:01:23,720
+que cuestan unos $165
 
-83
-00:01:24,720 --> 00:01:25,399
-La verdad
+58
+00:01:23,720 --> 00:01:25,311
+La verdad, durante las
 
-84
-00:01:25,399 --> 00:01:26,192
-durante las primeras
+59
+00:01:25,311 --> 00:01:26,085
+primeras dos horas se
 
-85
-00:01:26,192 --> 00:01:26,795
-dos horas
+60
+00:01:26,085 --> 00:01:27,589
+sintieron muy cómodas
 
-86
-00:01:26,795 --> 00:01:27,682
-se sintieron muy
+61
+00:01:27,589 --> 00:01:28,703
+Pero ahí está el truco con las
 
-87
-00:01:27,682 --> 00:01:28,477
-cómodas
+62
+00:01:28,703 --> 00:01:30,867
+Hoka. La espuma se siente bien
 
-88
-00:01:28,547 --> 00:01:29,437
-Pero ahí está
+63
+00:01:30,867 --> 00:01:33,218
+cuando el impacto va directo
 
-89
-00:01:29,437 --> 00:01:31,192
-el truco con las Hoka
+64
+00:01:33,218 --> 00:01:34,640
+hacia abajo, como al correr
 
-90
-00:01:31,192 --> 00:01:32,211
-La espuma se siente
+65
+00:01:34,640 --> 00:01:36,496
+sobre una superficie plana
 
-91
-00:01:32,211 --> 00:01:32,795
-bien cuando
-
-92
-00:01:32,795 --> 00:01:34,078
-el impacto va directo
-
-93
-00:01:34,078 --> 00:01:34,965
-hacia abajo
-
-94
-00:01:34,965 --> 00:01:35,852
-como al correr sobre
-
-95
-00:01:35,852 --> 00:01:36,663
-una superficie
-
-96
-00:01:36,663 --> 00:01:37,401
-plana
-
-97
-00:01:37,528 --> 00:01:38,890
+66
+00:01:36,496 --> 00:01:37,829
 Sobre los adoquines
 
-98
-00:01:38,890 --> 00:01:39,682
-el pie se inclina
+67
+00:01:37,829 --> 00:01:39,696
+el pie se inclina de un lado a otro
 
-99
-00:01:39,682 --> 00:01:40,154
-de un lado
+68
+00:01:39,696 --> 00:01:41,229
+con cada paso, y toda
 
-100
-00:01:40,154 --> 00:01:41,588
-a otro con cada paso
+69
+00:01:41,229 --> 00:01:42,563
+esa espuma apenas te
 
-101
-00:01:41,588 --> 00:01:42,701
-y toda esa espuma
+70
+00:01:42,563 --> 00:01:44,363
+da apoyo para ese movimiento
 
-102
-00:01:42,701 --> 00:01:43,777
-apenas te da apoyo
+71
+00:01:44,363 --> 00:01:46,480
+De hecho, tienes menos estabilidad
 
-103
-00:01:43,777 --> 00:01:44,892
-para ese movimiento
+72
+00:01:46,480 --> 00:01:48,729
+que con un zapato de suela más plana
 
-104
-00:01:45,018 --> 00:01:45,795
-De hecho
+73
+00:01:48,729 --> 00:01:49,596
+Además, pesan
 
-105
-00:01:45,795 --> 00:01:46,305
-tienes menos
+74
+00:01:49,596 --> 00:01:50,629
+casi el doble que
 
-106
-00:01:46,305 --> 00:01:47,041
-estabilidad
+75
+00:01:50,629 --> 00:01:51,996
+un zapato normal
 
-107
-00:01:47,041 --> 00:01:48,399
-que con un zapato de suela
-
-108
-00:01:48,399 --> 00:01:49,326
-más plana
-
-109
-00:01:49,452 --> 00:01:50,531
-Además, pesan casi
-
-110
-00:01:50,531 --> 00:01:51,078
-el doble
-
-111
-00:01:51,078 --> 00:01:52,475
-que un zapato normal
-
-112
-00:01:52,475 --> 00:01:53,399
+76
+00:01:51,996 --> 00:01:53,029
 A las siete horas
 
-113
-00:01:53,399 --> 00:01:54,286
+77
+00:01:53,029 --> 00:01:54,029
 ya tienes los pies
 
-114
-00:01:54,286 --> 00:01:55,135
-cansados
+78
+00:01:54,029 --> 00:01:55,796
+cansados y las piernas siguen
 
-115
-00:01:55,135 --> 00:01:56,078
-y las piernas siguen
+79
+00:01:55,796 --> 00:01:58,229
+cargando ese peso extra con cada
 
-116
-00:01:56,078 --> 00:01:57,022
-cargando ese peso
+80
+00:01:58,229 --> 00:01:59,796
+paso
 
-117
-00:01:57,022 --> 00:01:58,534
-extra con cada paso
+81
+00:01:59,796 --> 00:02:02,029
+Al final del día, quienes las probaron dijeron
 
-118
-00:01:58,660 --> 00:01:59,909
-Al final del día
+82
+00:02:02,029 --> 00:02:03,641
+que les dolían más las
 
-119
-00:01:59,909 --> 00:02:00,758
-quienes las probaron
+83
+00:02:03,641 --> 00:02:04,882
+rodillas que los pies
 
-120
-00:02:00,758 --> 00:02:01,437
-dijeron que les
+84
+00:02:04,882 --> 00:02:05,638
+Luego están las
 
-121
-00:02:01,437 --> 00:02:02,060
-dolían más
+85
+00:02:05,638 --> 00:02:07,061
+Brooks Ghost, de $140
 
-122
-00:02:02,060 --> 00:02:02,758
-las rodillas
-
-123
-00:02:02,758 --> 00:02:03,559
-que los pies
-
-124
-00:02:03,711 --> 00:02:04,318
-Luego están
-
-125
-00:02:04,318 --> 00:02:05,488
-las Brooks Ghost
-
-126
-00:02:05,488 --> 00:02:07,394
-de $140
-
-127
-00:02:07,394 --> 00:02:08,526
+86
+00:02:07,061 --> 00:02:09,107
 Tienen amortiguación
 
-128
-00:02:08,526 --> 00:02:09,450
+87
+00:02:09,107 --> 00:02:09,952
 y están diseñadas
 
-129
-00:02:09,450 --> 00:02:10,111
-para correr
+88
+00:02:09,952 --> 00:02:12,354
+para correr y caminar. Parecen una opción
 
-130
-00:02:10,111 --> 00:02:11,148
-y caminar
+89
+00:02:12,354 --> 00:02:14,444
+razonable, pero hay un detalle que
 
-131
-00:02:11,148 --> 00:02:12,111
-Parecen una opción
+90
+00:02:14,444 --> 00:02:16,000
+se suele pasar por alto
 
-132
-00:02:12,111 --> 00:02:12,997
-razonable
-
-133
-00:02:12,997 --> 00:02:13,903
-pero hay un detalle
-
-134
-00:02:13,903 --> 00:02:14,752
-que se suele pasar
-
-135
-00:02:14,752 --> 00:02:15,546
-por alto
-
-136
-00:02:15,673 --> 00:02:16,601
+91
+00:02:16,000 --> 00:02:17,169
 Un zapato puede
 
-137
-00:02:16,601 --> 00:02:17,620
-sentirse cómodo
+92
+00:02:17,169 --> 00:02:18,849
+sentirse cómodo al caminar y
 
-138
-00:02:17,620 --> 00:02:18,997
-al caminar y aun así
+93
+00:02:18,849 --> 00:02:20,602
+aun así molestarte cuando llevas
 
-139
-00:02:18,997 --> 00:02:19,771
-molestarte cuando
+94
+00:02:20,602 --> 00:02:22,428
+una hora de pie en una fila
 
-140
-00:02:19,771 --> 00:02:20,526
-llevas una hora
-
-141
-00:02:20,526 --> 00:02:21,811
-de pie en una fila
-
-142
-00:02:21,937 --> 00:02:22,790
+95
+00:02:22,428 --> 00:02:23,181
 En Disney haces
 
-143
-00:02:22,790 --> 00:02:24,035
-una hora de fila
+96
+00:02:23,181 --> 00:02:24,875
+una hora de fila, caminas
 
-144
-00:02:24,035 --> 00:02:24,601
-caminas hasta
+97
+00:02:24,875 --> 00:02:26,833
+hasta la siguiente atracción y vuelves
 
-145
-00:02:24,601 --> 00:02:25,696
-la siguiente atracción
+98
+00:02:26,833 --> 00:02:28,415
+a esperar de pie
 
-146
-00:02:25,696 --> 00:02:26,960
-y vuelves a esperar
+99
+00:02:28,415 --> 00:02:29,258
+También tienes que
 
-147
-00:02:26,960 --> 00:02:27,660
-de pie
+100
+00:02:29,258 --> 00:02:31,867
+fijarte en cómo se sienten cuando estás de pie
 
-148
-00:02:27,786 --> 00:02:28,469
-También tienes
+101
+00:02:31,867 --> 00:02:34,315
+sin moverte. La fila sigue igual de larga
 
-149
-00:02:28,469 --> 00:02:29,413
-que fijarte en cómo
+102
+00:02:34,315 --> 00:02:36,202
+cuando te empiezan a doler los pies
 
-150
-00:02:29,413 --> 00:02:30,507
-se sienten cuando estás
+103
+00:02:36,202 --> 00:02:36,836
+Siguen las
 
-151
-00:02:30,507 --> 00:02:31,865
-de pie sin moverte
+104
+00:02:36,836 --> 00:02:37,692
+Skechers, de
 
-152
-00:02:31,865 --> 00:02:33,035
-La fila sigue igual
+105
+00:02:37,692 --> 00:02:38,773
+$90
 
-153
-00:02:33,035 --> 00:02:33,677
-de larga cuando
-
-154
-00:02:33,677 --> 00:02:34,601
-te empiezan a doler
-
-155
-00:02:34,601 --> 00:02:35,219
-los pies
-
-156
-00:02:35,358 --> 00:02:36,418
-Siguen las Skechers
-
-157
-00:02:36,418 --> 00:02:38,078
-de $90
-
-158
-00:02:38,078 --> 00:02:39,399
+106
+00:02:38,773 --> 00:02:39,853
 Son económicas
 
-159
-00:02:39,399 --> 00:02:40,871
-ligeras y la espuma
+107
+00:02:39,853 --> 00:02:40,710
+ligeras y
 
-160
-00:02:40,871 --> 00:02:41,871
-viscoelástica
+108
+00:02:40,710 --> 00:02:42,088
+la espuma viscoelástica
 
-161
-00:02:41,871 --> 00:02:43,229
+109
+00:02:42,088 --> 00:02:43,206
 se siente increíble
 
-162
-00:02:43,229 --> 00:02:44,421
+110
+00:02:43,206 --> 00:02:44,696
 apenas te las pones
 
-163
-00:02:44,547 --> 00:02:45,475
+111
+00:02:44,696 --> 00:02:45,863
 Pero hay un problema
 
-164
-00:02:45,475 --> 00:02:46,399
-que casi nadie
+112
+00:02:45,863 --> 00:02:47,896
+que casi nadie considera antes
 
-165
-00:02:46,399 --> 00:02:47,380
-considera antes
-
-166
-00:02:47,380 --> 00:02:48,512
+113
+00:02:47,896 --> 00:02:48,963
 de ir a Disney
 
-167
-00:02:48,512 --> 00:02:49,739
-La espuma se aplasta
+114
+00:02:48,963 --> 00:02:50,763
+La espuma se aplasta con tu peso
 
-168
-00:02:49,739 --> 00:02:50,418
-con tu peso
+115
+00:02:50,763 --> 00:02:52,129
+a lo largo del día y
 
-169
-00:02:50,418 --> 00:02:51,343
-a lo largo del día
+116
+00:02:52,129 --> 00:02:53,863
+para cuando termina, acaba
 
-170
-00:02:51,343 --> 00:02:52,060
-y, para cuando
+117
+00:02:53,863 --> 00:02:55,196
+siendo una de las
 
-171
-00:02:52,060 --> 00:02:53,060
-termina, acaba
+118
+00:02:55,196 --> 00:02:55,863
+peores opciones
 
-172
-00:02:53,060 --> 00:02:53,493
-siendo
+119
+00:02:55,863 --> 00:02:57,329
+para el arco del
 
-173
-00:02:53,493 --> 00:02:55,097
-una de las peores opciones
+120
+00:02:57,329 --> 00:02:58,296
+pie
 
-174
-00:02:55,097 --> 00:02:56,305
-para el arco del pie
-
-175
-00:02:56,391 --> 00:02:57,319
+121
+00:02:58,296 --> 00:02:59,129
 Después probamos
 
-176
-00:02:57,319 --> 00:02:58,055
+122
+00:02:59,129 --> 00:02:59,896
 ComfortWear
 
-177
-00:02:58,055 --> 00:02:59,017
+123
+00:02:59,896 --> 00:03:00,929
 de $60
 
-178
-00:02:59,017 --> 00:03:00,432
+124
+00:03:00,929 --> 00:03:02,296
 Y ahí se acabó
 
-179
-00:03:00,432 --> 00:03:01,376
+125
+00:03:02,296 --> 00:03:03,929
 la competencia
 
-180
-00:03:01,444 --> 00:03:02,164
-ComfortWear
-
-181
-00:03:02,164 --> 00:03:03,598
-no diseña calzado
-
-182
-00:03:03,598 --> 00:03:04,938
-para deportistas
-
-183
-00:03:04,938 --> 00:03:05,504
-Lo diseña
-
-184
-00:03:05,504 --> 00:03:06,108
-para personas
-
-185
-00:03:06,108 --> 00:03:06,995
-que necesitan
-
-186
-00:03:06,995 --> 00:03:08,259
-que sus pies aguanten
-
-187
-00:03:08,259 --> 00:03:09,202
-el ritmo de todos
-
-188
-00:03:09,202 --> 00:03:09,959
-los días
-
-189
-00:03:10,086 --> 00:03:10,504
-Personal
-
-190
-00:03:10,504 --> 00:03:11,523
-de enfermería
-
-191
-00:03:11,523 --> 00:03:12,183
-profesionales
-
-192
-00:03:12,183 --> 00:03:13,617
-de la salud y viajeros
-
-193
-00:03:13,617 --> 00:03:14,485
-que quieren disfrutar
-
-194
-00:03:14,485 --> 00:03:15,070
-ese viaje
-
-195
-00:03:15,070 --> 00:03:16,649
-para el que tanto ahorraron
-
-196
-00:03:16,711 --> 00:03:17,299
-La suela
-
-197
-00:03:17,299 --> 00:03:18,828
-es lo bastante firme
-
-198
-00:03:18,828 --> 00:03:19,733
-para protegerte
-
-199
-00:03:19,733 --> 00:03:20,714
-de los adoquines
-
-200
-00:03:20,714 --> 00:03:22,337
-y lo bastante flexible
-
-201
-00:03:22,337 --> 00:03:23,337
-para que no sientas
-
-202
-00:03:23,337 --> 00:03:23,846
-que caminas
-
-203
-00:03:23,846 --> 00:03:25,377
-con botas de senderismo
-
-204
-00:03:25,503 --> 00:03:27,111
-La punta es amplia
-
-205
-00:03:27,111 --> 00:03:27,941
-así que los dedos
-
-206
-00:03:27,941 --> 00:03:28,582
-tienen espacio
-
-207
-00:03:28,582 --> 00:03:29,979
-para separarse y moverse
-
-208
-00:03:29,979 --> 00:03:31,318
-con naturalidad
-
-209
-00:03:31,318 --> 00:03:32,129
-Después de casi
-
-210
-00:03:32,129 --> 00:03:33,205
-cinco kilómetros
-
-211
-00:03:33,205 --> 00:03:34,016
-todavía no están
-
-212
-00:03:34,016 --> 00:03:34,603
-apretados
-
-213
-00:03:34,603 --> 00:03:35,658
-Y el soporte
-
-214
-00:03:35,658 --> 00:03:36,771
-del arco sigue ahí
-
-215
-00:03:36,771 --> 00:03:37,545
-después de las dos
-
-216
-00:03:37,545 --> 00:03:38,054
-de la tarde
-
-217
-00:03:38,054 --> 00:03:39,733
-Lo sigues sintiendo
-
-218
-00:03:39,733 --> 00:03:40,639
-nueve horas después
-
-219
-00:03:40,639 --> 00:03:41,620
-cuando regresas
-
-220
-00:03:41,620 --> 00:03:42,639
-de cenar caminando
-
-221
-00:03:42,639 --> 00:03:43,520
-junto al río
-
-222
-00:03:43,602 --> 00:03:44,492
-Después de un día
-
-223
-00:03:44,492 --> 00:03:45,549
-entero de pruebas
-
-224
-00:03:45,549 --> 00:03:47,058
-y 22.000 pasos
-
-225
-00:03:47,058 --> 00:03:48,568
-por un centro histórico, todos
-
-226
-00:03:48,568 --> 00:03:49,870
-los que las probaron dijeron
-
-227
-00:03:49,870 --> 00:03:50,514
-lo mismo
-
-228
-00:03:50,640 --> 00:03:51,492
-Aguantaron todo
-
-229
-00:03:51,492 --> 00:03:51,945
-el día
-
-230
-00:03:51,945 --> 00:03:53,853
-con una comodidad increíble
-
-231
-00:03:53,979 --> 00:03:54,681
-Eso significa
-
-232
-00:03:54,681 --> 00:03:55,643
-que puedes seguir
-
-233
-00:03:55,643 --> 00:03:56,266
-disfrutando
-
-234
-00:03:56,266 --> 00:03:57,002
-del parque hasta
-
-235
-00:03:57,002 --> 00:03:58,304
-el final del día
-
-236
-00:03:58,304 --> 00:03:58,737
-Puedes seguir
-
-237
-00:03:58,737 --> 00:03:59,568
-recorriendo todo
-
-238
-00:03:59,568 --> 00:04:00,794
-lo que viniste a ver
-
-239
-00:04:00,794 --> 00:04:01,530
-en vez de quedarte
-
-240
-00:04:01,530 --> 00:04:02,530
-en una banca mirando
-
-241
-00:04:02,530 --> 00:04:03,209
-cómo los demás
-
-242
-00:04:03,209 --> 00:04:04,178
-lo disfrutan
-
-243
-00:04:04,289 --> 00:04:05,104
-Ahora mismo
-
-244
-00:04:05,104 --> 00:04:05,538
-por la venta
-
-245
-00:04:05,538 --> 00:04:06,292
-navideña
-
-246
-00:04:06,292 --> 00:04:07,292
-ComfortWear tiene
-
-247
-00:04:07,292 --> 00:04:09,047
-60% de descuento
-
-248
-00:04:09,047 --> 00:04:09,953
-en todo el sitio
-
-249
-00:04:09,953 --> 00:04:11,858
-envío gratis y 30
-
-250
-00:04:11,858 --> 00:04:13,332
-días para probarlas
-
-251
-00:04:13,459 --> 00:04:14,274
-Tiempo de sobra
-
-252
-00:04:14,274 --> 00:04:15,274
-para ponerlas a prueba
-
-253
-00:04:15,274 --> 00:04:16,764
-en un viaje de verdad
-
-254
-00:04:16,764 --> 00:04:17,821
+126
+00:03:03,929 --> 00:03:07,078
+ComfortWear no diseña calzado para deportistas
+
+127
+00:03:07,078 --> 00:03:08,085
+Lo diseña para personas
+
+128
+00:03:08,085 --> 00:03:09,513
+que necesitan que sus
+
+129
+00:03:09,513 --> 00:03:10,856
+pies aguanten el ritmo
+
+130
+00:03:10,856 --> 00:03:11,905
+de todos los días
+
+131
+00:03:11,905 --> 00:03:12,660
+Personal de enfermería
+
+132
+00:03:12,660 --> 00:03:13,792
+profesionales de
+
+133
+00:03:13,792 --> 00:03:15,302
+la salud y viajeros que quieren
+
+134
+00:03:15,302 --> 00:03:17,017
+disfrutar ese viaje para
+
+135
+00:03:17,017 --> 00:03:18,218
+el que tanto ahorraron
+
+136
+00:03:18,217 --> 00:03:19,666
+La suela es lo bastante
+
+137
+00:03:19,666 --> 00:03:21,622
+firme para protegerte de los
+
+138
+00:03:21,622 --> 00:03:22,926
+adoquines y lo bastante
+
+139
+00:03:22,926 --> 00:03:24,737
+flexible para que no sientas que
+
+140
+00:03:24,737 --> 00:03:26,476
+caminas con botas de senderismo
+
+141
+00:03:26,476 --> 00:03:28,173
+La punta es amplia, así
+
+142
+00:03:28,173 --> 00:03:30,397
+que los dedos tienen espacio para separarse y
+
+143
+00:03:30,397 --> 00:03:31,609
+moverse con naturalidad
+
+144
+00:03:31,609 --> 00:03:33,105
+Después de casi cinco
+
+145
+00:03:33,105 --> 00:03:33,792
+kilómetros, todavía
+
+146
+00:03:33,792 --> 00:03:35,247
+no están apretados
+
+147
+00:03:35,248 --> 00:03:36,632
+Y el soporte del arco sigue
+
+148
+00:03:36,632 --> 00:03:38,982
+ahí después de las dos de la
+
+149
+00:03:38,982 --> 00:03:41,164
+tarde. Lo sigues sintiendo
+
+150
+00:03:41,164 --> 00:03:43,220
+nueve horas después, cuando regresas de cenar
+
+151
+00:03:43,220 --> 00:03:44,479
+caminando junto al río
+
+152
+00:03:44,479 --> 00:03:46,232
+Después de un día entero de
+
+153
+00:03:46,232 --> 00:03:48,161
+pruebas y 22.000 pasos
+
+154
+00:03:48,161 --> 00:03:49,633
+por un centro histórico
+
+155
+00:03:49,633 --> 00:03:52,088
+todos los que las probaron dijeron lo mismo
+
+156
+00:03:52,088 --> 00:03:53,355
+No les dolían los
+
+157
+00:03:53,355 --> 00:03:54,555
+pies. Cero
+
+158
+00:03:54,555 --> 00:03:55,621
+dolor
+
+159
+00:03:55,621 --> 00:03:57,346
+Eso significa que puedes seguir
+
+160
+00:03:57,346 --> 00:03:58,564
+disfrutando del parque
+
+161
+00:03:58,564 --> 00:04:00,052
+hasta el final del día
+
+162
+00:04:00,052 --> 00:04:02,014
+Puedes seguir recorriendo todo lo que
+
+163
+00:04:02,014 --> 00:04:03,232
+viniste a ver, en vez de
+
+164
+00:04:03,232 --> 00:04:04,415
+quedarte en una banca
+
+165
+00:04:04,415 --> 00:04:04,957
+mirando cómo
+
+166
+00:04:04,957 --> 00:04:06,208
+los demás lo disfrutan
+
+167
+00:04:06,208 --> 00:04:07,088
+Ahora mismo, ComfortWear
+
+168
+00:04:07,088 --> 00:04:08,220
+tiene un 40 % de
+
+169
+00:04:10,943 --> 00:04:12,661
+descuento, envío gratis y
+
+170
+00:04:12,661 --> 00:04:13,416
+30 días para probarlas
+
+171
+00:04:13,416 --> 00:04:14,791
+Tiempo de sobra para
+
+172
+00:04:14,791 --> 00:04:17,031
+ponerlas a prueba en un viaje de verdad
+
+173
+00:04:17,031 --> 00:04:18,249
 Si no aguantan mejor
 
-255
-00:04:17,821 --> 00:04:18,594
-que cualquier otro
+174
+00:04:18,249 --> 00:04:19,742
+que cualquier otro par
 
-256
-00:04:18,594 --> 00:04:19,387
-par que hayas
+175
+00:04:19,742 --> 00:04:20,882
+que hayas llevado de
 
-257
-00:04:19,387 --> 00:04:20,443
-llevado de viaje
+176
+00:04:20,882 --> 00:04:21,982
+viaje, devuélvelas
 
-258
-00:04:20,443 --> 00:04:21,220
-devuélvelas
+177
+00:04:21,982 --> 00:04:24,082
+Después de todo lo que probamos
 
-259
-00:04:21,346 --> 00:04:22,104
-Después de todo
-
-260
-00:04:22,104 --> 00:04:23,123
-lo que probamos
-
-261
-00:04:23,123 --> 00:04:23,877
-creemos que nunca
-
-262
-00:04:23,877 --> 00:04:25,588
-vas a empacar otra cosa
+178
+00:04:24,082 --> 00:04:26,249
+creemos que nunca vas a empacar
