@@ -8,25 +8,36 @@ Sources: our $20k+ spenders (ads/video/research/breakdowns/wearortho_W01-W26.md,
 - Master: H.264 CRF 17–19, AAC 192k, two-pass loudnorm to −15 LUFS / −1.5 dBTP (deliver.py). Also a 540p preview and an SRT.
 
 ## Pacing (user: "slow down the transition of the scenes")
-- About 5 VO words per shot. Median shot 1.5–1.9 s, no shot under 1.2 s unless it's a deliberate burst. Measure with `scripts/pacing.py`.
+- About 5 VO words per shot. Median shot 1.5–1.9 s. Measure with `scripts/pacing.py`.
+- Lists run as bursts: when the voice lists things (rival brands, places, symptoms), each item gets its own 0.4–1.0 s shot. Outside a list no shot is under 1.2 s. Our editor's COM451: median 1.65 s with 19 % of shots under 1 s, all of them in lists (study: `ads/video/research/editors/COM451_HO1_study_2026-12-06.md`).
 - Every shot is one continuous take of the source (engine `clean_inpoint` + `segments`): never a creator's jump cut inside a shot.
-- The cut lands in the pause before the word, with a 4-frame dissolve.
+- Hard cuts on the phrase: the picture changes on the noun or verb it shows, and the caption stays the same across the cut. No dissolves (engine `DISSOLVE = 0`). The user's "slow down" note is met by continuous takes and the median, not by dissolves (COM451: 96 % hard cuts; the 12-01 and 12-02 studies found the same in every winner).
+
+## Section accents (from our editor's COM451, 2026-12-06)
+One accent per section change, nowhere else; never two in a row:
+- Into the product reveal: a warm light flash of about 8 frames (engine `flash` on the first reveal shot), after a typed-on white caps title over a dim shot ("THE SAME ANSWER KEPT COMING UP"). That title is the one section title an ad may carry.
+- Into a new feature or the guarantee: 3–4 frames of zoom or whip blur across the cut.
+- Offer: freeze and blur the last shot (`blur`), scale the "60% OFF" sticker in from oversize over ~8 frames, then add the "FREE SHIPPING" ribbon; no caption while the sticker is up. Then the end card.
 - Hold longer (3 s+) on emotional beats: the confession, "you deserve to be heard", the payoff.
 
 ## Captions (COM376 system, `text376.py`)
-- Black bold text in white rounded boxes, 2–4 words, at y ≈ 1320 (moved over a cleaned band when a source had burned-in text). 83 px at 1080 wide or larger.
+- Default for new live-action ads (our editor's COM451, which the user called great editing, 2026-12-06): white lowercase bold sans, about 74 px at 1080 wide, black outline plus soft shadow, no box, 2–5 words, at most two lines, centred at ~72 % of the height (y ≈ 1385). If the project's `text376.py` has no outlined caption, add one (DejaVu Sans Bold, 6 px black stroke) and check it against `ads/video/research/editors/COM451_HO1/full_cap.jpg`. The task's reference video still decides when it shows a different system; the COM376 boxes (black bold in white rounded boxes, 83 px, y ≈ 1320) stay for iterations of ads built with them.
+- When the subject is low in frame (shoes, feet, the floor), the caption moves to the upper third (~27 %, `cap_y` ≈ 520) for that shot. Moving the text is preferred to reframing the picture.
+- One style from the first caption to the offer. The only coloured word is the brand name on the reveal (blue). Prices and rival names go in the caption itself ("$160 Hoka's").
 - Captions follow the VO word timings exactly; no captions over the hook card or the end card.
 - Burned-in creator captions are removed: OCR scan (`textscan.py`), then crop-zoom ≤ 1.5× or inpaint.
 
 ## Hook text (user, 2026-11-30: "you are hiding the important scene with a massive hook caption… the user is watching the video, not reading")
 - The hook SCENE is the hook. Hook text is small and never covers the subject; it is on screen from 0:00 to 0:03 only, then scene + normal subtitles.
 - Its look (position, size, box or no box) is copied from the task's reference video, not from a house template. No reference → a compact 2-line label in the top safe area, ≤ 60 % of the frame width.
+- Exception, the presenter-over-b-roll hook (our editor's COM451; hook_learnings.md → "Presenter over b-roll"): a compact headline box in the top safe area (15–27 % of the height, three short lines, the condition or persona in red) may stay for the whole hook, up to ~8 s, because it covers nothing and the picture under it changes every 2–3 s. It leaves with the presenter. Any other hook text keeps the 3-second rule.
 - Never show the same words as hook text and as subtitle at once. While hook text is up, no subtitle (or use the subtitle only).
 - Never open with a red line that asserts a negative personal attribute about the viewer (Meta personal-attribute policy).
 - Read references/hook_learnings.md (our 45 %+ hook-rate ads) before designing a hook.
 
 ## Top text / supers (user, 2026-11-30: "You keep adding features/captions at the top of the video that's repetitive to the subtitle")
-- Allowed ONLY for: (a) a numbered feature list ("1. ARCH SUPPORT", "2. WIDE TOE-BOX") and (b) a competitor brand name when the VO names it ("#1 HOKA"). Then show that product within the next 1–2 shots.
+- Prefer none: our editor's COM451 has no top labels at all; features are counted by the words "first / second / and third" in the caption and rival names sit in the caption.
+- If used, allowed ONLY for: (a) a numbered feature list ("1. ARCH SUPPORT", "2. WIDE TOE-BOX") and (b) a competitor brand name when the VO names it ("#1 HOKA"). Then show that product within the next 1–2 shots.
 - Everything else stays in the subtitle: claims, guarantee, offer, quotes, section titles, "meet ComfortWear". No exceptions without a note asking for it.
 - Never two at once; an emoji goes at the end of a line with a space before it.
 
@@ -38,9 +49,11 @@ Sources: our $20k+ spenders (ads/video/research/breakdowns/wearortho_W01-W26.md,
 - Show OUR shoe early when possible (winners reveal by 0:15–0:36; late reveals at 1:30–2:30 leak). In story VSLs where the brief places the reveal late, never show our shoe before the reveal line.
 - Real people over AI drama. Expert on camera (podiatrist, nurse) helps.
 - Literal B-roll: every shot shows the noun in its own VO words (grocery store → a grocery store, not back pain). A named competitor type shows that shoe's recognisable design; a named place shows the place (the Colosseum line shows the Colosseum).
+- Mark the footage instead of cutting to a card: red arrows on the part being named, a red X over a desaturated shot of the bad option, a green tick on ours, red "???" over a thinking face on the question line, an anatomy or pressure overlay tracked onto the walking shoe for the mechanism (COM451, 12 such marks in 154 s).
+- The reveal is an action, not a packshot: a hand pulls the shoe out of our bag or box on the brand's name.
 - If a shot needs explaining, replace it: anatomy reads as ONE foot from the side, comparisons show both shoes side by side, walking shows real steps.
 - Animation/mechanism inserts are a winning pattern in our account: plan them in every long-form edit (user, 2026-11-30).
-- Expert ads: keep the expert on screen while the picture changes, don't hold a static talking head and don't drop the expert for the whole body. Use a small picture-in-picture (~20% of frame height, bottom centre or bottom-left, below the caption band) over literal B-roll, or a split with the mechanism animation in the top 60% and the expert below. Evidence (weekly study 2026-12-01, editing_library.md): COM225 Spanish keeps the doctor as a cut-out over B-roll from 0:37 to 1:16 (hold 29.2%, p50 retention 17.5%, the best curve in the account, 1.73 ROAS); OCTWK4 ParkDay puts the podiatrist under the foot animation at 0:23–0:35 (hold 26.7%, 1.59). Counter-example: COM408 opens on one cluttered static expert frame for 6 s (32% hook, 10.7% hold).
+- Expert ads: keep the expert on screen while the picture changes, don't hold a static talking head and don't drop the expert for the whole body. In the hook the expert can be a large keyed cut-out (bottom-left, half the frame height) over full-screen b-roll that cuts every 2–3 s while her take runs unbroken, with her name and credential typed on as a lower third for the first ~2.5 s (COM451); she then drops out and returns full frame at the turns (the price objection, the value line). In the body use a small picture-in-picture (~20% of frame height, bottom centre or bottom-left, below the caption band) over literal B-roll, or a split with the mechanism animation in the top 60% and the expert below. Evidence (weekly study 2026-12-01, editing_library.md): COM225 Spanish keeps the doctor as a cut-out over B-roll from 0:37 to 1:16 (hold 29.2%, p50 retention 17.5%, the best curve in the account, 1.73 ROAS); OCTWK4 ParkDay puts the podiatrist under the foot animation at 0:23–0:35 (hold 26.7%, 1.59). Counter-example: COM408 opens on one cluttered static expert frame for 6 s (32% hook, 10.7% hold).
 - The foam-collapse line gets a hands-on proof shot: a thumb pressed into the worn rival foam and the same press on ours, both shoes in frame when possible. Real footage in live-action ads (request a pickup if the library has none; never a generated press shown as real); in cartoon dramas a character does it inside the story. Evidence (same study): three rising competitor ads stage it (Orthora m1966759870979131 at 2:15, Healthy Feet m5400400963519929 at 3:02 and 5:45, Healthy Feet m1881242109965910 at 0:34); the 11-29 deep dive found no foam-versus-ours press in any of our 9 top videos, a gap already listed on 11-22 (OCTWK4 presses a rival sole at 0:41, never ours beside it).
 - No recognisable shot twice in one ad; drop any shot that can't hold ~1.5 s.
 - Payoff shots show OUR shoes on her feet (not clogs, not a competitor).
@@ -60,7 +73,7 @@ Sources: our $20k+ spenders (ads/video/research/breakdowns/wearortho_W01-W26.md,
 - Real, named people's faces never presented as our narrator. TikTok creator clips need a licence before launch (asset_sources.csv lists them).
 
 ## End card
-- Last shot: our shoes with the offer card (offer from the brief / current offer above, no end date unless the brief gives one) and the pulsing red arrow, held ~3 s. The end card is the one place the offer appears as on-screen text.
+- Last shot: our shoes with the offer card (offer from the brief / current offer above, no end date unless the brief gives one) and the pulsing red arrow, held through the spoken CTA line plus 3–7 s (COM451: 10 s). The end card and the offer sticker just before it are the only places the offer appears as on-screen text.
 - Library "CTA animation.mp4" shows "45 days" and an old offer: do not use.
 
 ## Music

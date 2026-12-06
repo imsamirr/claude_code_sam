@@ -35,6 +35,14 @@ Source: Atria analytics, WearOrtho account (id a829d015648d481fb70eb471556cdb77)
 - Picture: a new scene every 3–4 s, each literally what the line says (parking lot at night, the manager's desk, laptop with floating comment bubbles "Buy Hokas", crouching to show the toe box). Product appears at ~1:50 (half-way), on feet, in the story's world.
 - COM338 is the dialogue version (collapse at work → fight with her husband about never going out → podiatrist visit → the shoe → the walk they finally take), 7 min, 52 % hook.
 
+## Presenter over b-roll (our editor's COM451 HO1, studied 2026-12-06; no hook rate yet)
+Study: `ads/video/research/editors/COM451_HO1_study_2026-12-06.md`, frames in `ads/video/research/editors/COM451_HO1/hook_5fps.jpg` and `full_hook.jpg`.
+- Three layers for the first ~8 s: full-screen b-roll that changes on each phrase (the condition being treated → our shoe walking → the pain moment), the expert keyed out bottom-left at half the frame height in one unbroken take, and a 3-line headline box at the top with the condition in red.
+- Her name and credential type on as a lower third in the first second and leave at ~2.5 s, when captions start.
+- Voice opener is the survey shape that already wins for us ("We asked 500 women with [condition] one simple question").
+- Then both the expert and the headline drop and the body is full-screen b-roll.
+- Use it when the brief has an expert narrator and a survey or test opener. The b-roll under her must be three different literal shots, never one held frame (COM408's static stack got 32 %).
+
 ## Rules I take from this
 - Design the hook as a 3-shot scene sequence of persona + place first; add text only if the reference has it, small, top third, ≤ 3 s (user rule), with different words from the voice.
 - For any "drama" brief (live or cartoon): first-person story with a sting in line one, a mentor, a trial told in time steps, and a redemption beat. Scenes every 3–4 s, literal.

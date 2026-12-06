@@ -91,3 +91,14 @@ Checks against house style: captions sit at 65–80% of the height in 7 of the 8
 
 ## 2026-11-30 — Our own 45 %+ hooks and the COM296 drama format
 See hook_learnings.md (12 hooks watched; clips in ads/video/research/hooks45/). Biggest change to how I build: hook = 3 quick wide shots of persona + place with a small or no label; drama ads = one world, first-person story, scenes every 3–4 s.
+
+## 2026-12-06: our human editor's COM451 HO1 (user: "Look how great the editing on this concept went")
+Full study with sheets: `ads/video/research/editors/COM451_HO1_study_2026-12-06.md`. 154 s, 84 shots, median 1.65 s, p10 0.49 s, 96 % hard cuts, 199 wpm, brand at 1:10, 10 s end card.
+1. **Presenter cut-out over changing b-roll in the hook** (0–8.4 s). Build: key the expert take (rembg or a matte from the generator), place bottom-left at 50 % height, three b-roll rows under it, `hook_box(red, black)` at the top, `doctor_label()` for the first 2.5 s. Status: rule for expert-led briefs (house_style, hook_learnings).
+2. **Outlined captions that move** (~72 %, top third when the subject is low). Build: outlined caption style, per-shot `cap_y`. Status: default.
+3. **List bursts** (Hoka box, Hoka on foot, Brooks, On in 3 s). Build: one row per list item, 0.4–1.0 s each, `MIN_SHOT` lowered for those rows only. Status: rule.
+4. **Marks on footage** (arrows, X on desaturated, tick, "???", tracked skeleton overlay). Build: `ARROW` image overlays and `bw` exist; the tracked overlay is a generated insert or an optical-flow-tracked PNG. Status: rule; tracked overlay is engine work.
+5. **Three accents**: light flash into the reveal, zoom blur into a new section, frozen-blur + sticker pop for the offer. Build: `flash`, `blur`, a scale-in on the sticker PNG; zoom blur is a 4-frame `z` ramp with `gblur`. Status: rule.
+6. **Typed-on title before the reveal** over a dim laptop shot. Build: `section()` with a per-character reveal. Status: allowed once per ad.
+7. **Reveal by unboxing**, expert back full frame at the price turn and the value turn. Status: rule.
+Not learned: HO2 and HO3 (not watched), the music (not listened to), and any performance numbers (the ad is not live).

@@ -34,9 +34,9 @@ You are the creative strategist **and** the editor. The user (Samir) gives brief
 - You study the reference, direct every scene and QA the cut. StefanBrain writes every word of copy (CLAUDE.md rule) and checks claims.
 - Follow the brief's editor note (e.g. "UGC only, no AI").
 - Patch every Skechers logo (small blur over the logo only).
-- Scene changes are never abrupt: continuous takes, ≥ 1.2 s per shot, cut in the breath before the word, 4-frame dissolve; median shot about 1.5–1.9 s (our $20k+ winners: 1.54 s).
+- Pacing: continuous takes, hard cuts on the phrase (no dissolves), median shot about 1.5–1.9 s (our $20k+ winners: 1.54 s; our editor's COM451: 1.65 s); shots under 1.2 s only as bursts inside a spoken list. One accent (flash, zoom blur, sticker pop) per section change. Details in `references/house_style.md`.
 - Show the exact angle being discussed with real UGC of it (NYC means NYC street UGC, plus-size means plus-size women).
-- Hook text big and readable; no headline where none is needed.
+- Hook text readable but compact and never over the subject; no headline where none is needed. Captions get out of the subject's way (top third when the subject is low).
 - One offer per ad; the guarantee is **30 days** everywhere; no treatment/cure claims; no invented stats, reviews or testimonials.
 - A real, named person's face (e.g. a TikTok doctor) is never presented as our narrator. Use them faceless or use licensed actors / our own creators.
 - Commit and push work to the session branch; never commit media.

@@ -12,3 +12,8 @@
 ## 2026-11-30 — animation cost target
 - User asked for animation under $5 per task. Tested four cheaper video models on COM471 keyframes; recipe (under 1,000 credits per ad) and test results are in `references/animation_kie.md`, item 7 of the v2 method. `kie.py` now runs any Kie market video model.
 - COM429 v2 rebuilt on the current engine (ported from COM369): real senior footage, one use per clip, no AI presenter, no text cards, top text only for the four competitor names and five numbered features. Ledger entry added with the lessons (library first, `textscan.py` before render, disk check).
+
+## 2026-12-06 — study of our human editor's COM451 HO1
+- The user asked for a frame-by-frame study of their editor's cut and for the skills to learn from it. Study: `ads/video/research/editors/COM451_HO1_study_2026-12-06.md`.
+- house_style.md: hard cuts replace the 4-frame dissolve; list bursts under 1.2 s allowed; new "Section accents"; outlined moving captions are the default for new live-action ads; presenter-over-b-roll hook with a held headline box; marks on footage; reveal by unboxing; longer end card.
+- hook_learnings.md: "Presenter over b-roll". editing_library.md: seven techniques with build notes. SKILL.md hard rules updated to match.
