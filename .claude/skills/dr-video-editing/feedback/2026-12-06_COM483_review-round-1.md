@@ -9,3 +9,4 @@ rule:
 3. This user reads the reference's hook text as too small: start at about twice the measured size and a light shadow.
 4. When a presenter names a competitor on camera, show a background-free image of that shoe beside the name; never over the presenter's face.
 scope: all long-form; rule 4 for expert / avatar ads
+practical (editor, v2): `drive_deliver.py` skips a file whose size matches the one in the folder; a re-timed SRT keeps the same byte size, so the old subtitle file stayed. Move the old SRTs out before uploading a new version. A new voice changes every word time: re-run the short-shot list and `qa_takes.py` before rendering (7 shots ran past their take). Avatar lip-sync for a full re-voice costs about 1,400 Kie credits again; all ten jobs passed first try when sent one at a time.
