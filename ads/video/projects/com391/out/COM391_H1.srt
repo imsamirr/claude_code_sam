@@ -692,8 +692,8 @@ viaje, devuélvelas
 
 174
 00:04:17,171 --> 00:04:19,271
-Después de todo lo que probamos, creemos
+Después de todo lo que probamos
 
 175
-00:04:19,271 --> 00:04:21,437
-que nunca vas a empacar otra cosa
+00:04:19,271 --> 00:04:21,537
+creemos que nunca vas a empacar otra cosa
