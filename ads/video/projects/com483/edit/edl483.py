@@ -181,10 +181,11 @@ def build_shots(hook):
             if "dt" in ex: s["dt"] = ex["dt"]
             if ex.get("keep") or ex.get("doc"): s["keep"] = True
             if ex.get("doc"): s["doc"] = ex["doc"]
-            if ex.get("doc") in ("D_P6", "D_P9", "D_P10"): s["cap_y"] = 1590     # he holds our shoe at chest height: subtitle sits below it
+            if ex.get("doc") in ("D_P6", "D_P9", "D_P10"): s["cap_y"] = 1560
+            if ex.get("doc") in ("D_P3", "D_P4", "D_P5"): s["cap_y"] = 1500      # subtitle sits under the competitor shoe image     # he holds our shoe at chest height: subtitle sits below it
             if ex.get("super"): s["super"] = ex["super"]
             if ex.get("logo"): s["logo_blur"] = LOGO.get(ex["logo"], {}); s["logo_ocr"] = True; s["logo_id"] = ex["logo"]
-            if sec == hook: s.update(pip="D_" + hook, label=LABEL[hook], cap_y=1580)
+            if sec == hook: s.update(pip="D_" + hook, label=LABEL[hook], cap_y=1560)
             if ex.get("end"): s.update(hook=END_CARD, hook_y=560, nocap=True, stickers=[{"img": "ARROW", "x": 540, "y": 900, "t0": 0.4, "sc": 1.0}])
             out.append(s)
     return out

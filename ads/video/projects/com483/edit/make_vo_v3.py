@@ -5,7 +5,7 @@ Out: vo3/<take>.wav (48k mono) + vo3/<take>.json {"sections": {sec: [{w,s,e}]}, 
 import json, os, re, difflib, subprocess, sys
 import numpy as np, requests
 from faster_whisper import WhisperModel
-VOICE = os.environ.get("VO_VOICE", "nPczCjzI2devNBz1zQrb")   # Matilda: middle-aged, warm professional (presenter = nurse 48-58)
+VOICE = os.environ.get("VO_VOICE", "cjVigY5qzO86Huf0OWal")   # v2: Eric (v1 was Brian, 95 Hz; the original doctor is ~144 Hz)   # Matilda: middle-aged, warm professional (presenter = nurse 48-58)
 SPEED = 1.0                      # natural ~170 wpm (old read was 200 wpm and flat)
 os.makedirs("vo3", exist_ok=True)
 wm = WhisperModel("small.en", device="cpu", compute_type="int8")
@@ -22,7 +22,7 @@ TAKES = {"bodyA": ["P1", "P2", "P3", "P4", "P5"], "bodyB": ["P6", "P7", "P8"], "
 
 def tts(text, out):
     r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE}", headers={"xi-api-key": os.environ["ElevenLabKey"]},
-                      json={"text": text, "model_id": "eleven_v3", "voice_settings": {"stability": 0.5, "similarity_boost": 0.8, "speed": SPEED}}, timeout=600)
+                      json={"text": text, "model_id": "eleven_v3", "voice_settings": {"stability": float(os.environ.get("VO_STAB", "0.0")), "similarity_boost": 0.8, "speed": SPEED}}, timeout=600)
     if r.status_code != 200: raise SystemExit(f"{r.status_code} {r.text[:300]}")
     open(out, "wb").write(r.content)
 

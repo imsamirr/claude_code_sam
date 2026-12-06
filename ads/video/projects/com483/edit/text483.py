@@ -9,12 +9,12 @@ from text376 import wrap, tl, td
 FD = "/home/user/claude_code_sam/ads/video/fonts/"
 def F(s, w="Montserrat-800"): return ImageFont.truetype(FD + w + ".ttf", s)
 
-def _lines(lines, f, tr, fill, stroke, sfill, lh=None, shadow=True, pad=24):
+def _lines(lines, f, tr, fill, stroke, sfill, lh=None, shadow=True, pad=24, shadow_a=170):
     ws = [tl(l, f, tr) for l in lines]; lh = lh or int(f.size * 1.16); W = int(max(ws)) + 2 * pad; H = lh * len(lines) + 2 * pad
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     if shadow:
         sh = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ds = ImageDraw.Draw(sh)
-        for i, (l, w) in enumerate(zip(lines, ws)): td(ds, (W - w) / 2 + 2, pad + i * lh + 4, l, f, (0, 0, 0, 170), tr, stroke + 2, (0, 0, 0, 170))
+        for i, (l, w) in enumerate(zip(lines, ws)): td(ds, (W - w) / 2 + 2, pad + i * lh + 4, l, f, (0, 0, 0, shadow_a), tr, stroke + 2, (0, 0, 0, shadow_a))
         im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(5)))
     d = ImageDraw.Draw(im)
     for i, (l, w) in enumerate(zip(lines, ws)): td(d, (W - w) / 2, pad + i * lh, l, f, fill, tr, stroke, sfill)
@@ -29,7 +29,13 @@ def caption(text):
 
 @lru_cache(maxsize=16)
 def hook_label(lines):
-    f = F(50, "Montserrat-900"); return _lines(tuple(lines), f, -0.5, (236, 28, 36), 4, (40, 0, 0), lh=58)
+    """v2 (user 2026-12-06): twice the v1 size, 30 % less shadow, kept inside the 4:5 safe area (max width 940 of 1080)"""
+    text = " ".join(lines); size = 100
+    while True:
+        f = F(size, "Montserrat-900"); ls = wrap(text, f, -0.5, 940)
+        if (len(ls) <= 4 and max(tl(l, f, -0.5) for l in ls) <= 940) or size <= 70: break
+        size -= 4
+    return _lines(tuple(ls), f, -0.5, (236, 28, 36), 6, (40, 0, 0), lh=int(size * 1.14), shadow_a=119)
 
 @lru_cache(maxsize=32)
 def brand(lines):
@@ -42,3 +48,13 @@ def feature(lines):
 def section(lines):
     lines = tuple(lines)
     return feature(lines) if lines[0][:2] in ("1.", "2.", "3.") else brand(lines)
+
+CUT = {"On Clouds": "on", "Hokas": "hoka", "Skech*rs": "skx"}
+@lru_cache(maxsize=8)
+def shoe_cut(name, width=600):
+    """background-free image of the named competitor shoe (gen/cut/<k>.png), with a soft drop shadow"""
+    im = Image.open(FD + "../projects/com483/gen/cut/" + CUT[name] + ".png").convert("RGBA")
+    im = im.resize((width, int(im.height * width / im.width)), Image.LANCZOS)
+    c = Image.new("RGBA", (im.width + 60, im.height + 60), (0, 0, 0, 0)); sh = Image.new("RGBA", c.size, (0, 0, 0, 0))
+    sh.paste((0, 0, 0, 110), (30, 42), im.split()[3]); c = Image.alpha_composite(c, sh.filter(ImageFilter.GaussianBlur(10))); c.alpha_composite(im, (30, 30))
+    return np.asarray(c, np.float32)

@@ -292,10 +292,16 @@ def overlays(fr, s, tl, gt, sec_heads):
     if s.get("hook"):
         a = T.hook_box(*s["hook"]); fxlib.blit(fr, a, W / 2, s.get("hook_y", 980), 1.0)
     if s.get("label") and gt < s.get("label_until", 3.0):          # small hook label, top safe area, first 3 s only
-        fxlib.blit(fr, T4.hook_label(tuple(s["label"])), W / 2, s.get("label_y", 215), 1.0, min(1.0, (s.get("label_until", 3.0) - gt) / 0.2))
+        lab = T4.hook_label(tuple(s["label"]))
+        fxlib.blit(fr, lab, W / 2, SAFE_TOP + 6 + lab.shape[0] / 2, 1.0, min(1.0, (s.get("label_until", 3.0) - gt) / 0.2))   # top edge inside the 4:5 safe area
     if s.get("doctor") and tl > 0.15: fxlib.blit(fr, T.doctor_label(), 380, 1030, 1.0)
     for st, en, lines in sec_heads:
-        if st <= gt < en: fxlib.blit(fr, T4.section(lines), W / 2, 250, 1.0)
+        if st <= gt < en:
+            if lines[0] in T4.CUT:        # competitor intro: name + price over the doctor's chest, the shoe (no background) under it; his face stays clear
+                k = fxlib.ease((gt - st) / 0.2)
+                fxlib.blit(fr, T4.section(lines), W / 2, 900, 1.0)
+                fxlib.blit(fr, T4.shoe_cut(lines[0]), W / 2, 1130, 0.85 + 0.15 * k, k)
+            else: fxlib.blit(fr, T4.section(lines), W / 2, SAFE_TOP + 95, 1.0)
     for g in s.get("stickers", []):
         if tl < g.get("t0", 0): continue
         if isinstance(g["img"], str) and g["img"] == "ARROW":      # pulsing red CTA arrow
@@ -303,6 +309,7 @@ def overlays(fr, s, tl, gt, sec_heads):
         fxlib.blit(fr, g["img"], g.get("x", W / 2), g.get("y", 900), g.get("sc", 1.0) * (0.8 + 0.2 * fxlib.ease((tl - g.get("t0", 0)) / 0.15)))
 
 CAP_Y = 1300
+SAFE_TOP, SAFE_BOT = 285, 1635        # 4:5 safe area inside 9:16 (1080x1350 centred)
 class Pip:
     """keyed avatar frames, read sequentially from gen/doc/<name>.mp4 (green screen), scaled to PW x PH"""
     PW, PH = 626, 1114
