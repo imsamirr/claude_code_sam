@@ -16,7 +16,7 @@ Earlier (2026-11-29): the voice "always needs to sound like a real person".
 
 **The standard.** Played side by side with the original, the Spanish version has the same shots in the same order with the same cuts, the same music, the same graphics, and text of the same style in the same places. Two things differ: the voice speaks Spanish and the text is in Spanish. Anything else that differs is a fault unless the task asks for it.
 
-**Words.** The Spanish is provided in the task (brief page, its comments, attachments). Use it word for word. Do not translate, tighten or improve it. If a line is missing, cut off, or names an offer or claim that conflicts with the repo `CLAUDE.md` claims list or the current offer, do not rewrite it: record it and report it. A missing line is the only case where new words are needed; they come from StefanBrain (repo `CLAUDE.md`) and are marked in the delivery.
+**Words.** The Spanish is provided in the task (brief page, its comments, attachments). Use it word for word. Do not translate, tighten or improve it. If a line is missing, cut off, or names an offer or claim that conflicts with the repo `CLAUDE.md` claims list or the current offer, do not rewrite it: record it and report it. Two exceptions, both written by StefanBrain (repo `CLAUDE.md`) with the smallest change to the provided wording, and both shown in the delivery as provided → as used: a line that names an offer that is no longer current is adjusted to the current offer (user, 2026-12-06, COM391: "translate it yourself to 60% off and holiday sale. Ill let you use Stefanbrain to adjust it"), and a line that is missing or cut off is completed. The end card and offer stickers carry the same current offer in the original's design.
 
 ## The build, step by step
 
