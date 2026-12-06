@@ -78,6 +78,59 @@ back to the hero. ComfortWear's proposed hero: "The Hour-4 Foam Collapse" → "B
 formats that are hot in other niches but untested in this one, and give each a stack. Concepts
 should pass the "squint test": if two ads look the same when you squint, they aren't different tests.
 
+## 3b. Creative strategy filters
+
+Source: `.claude/skills/video-ad-deep-dive/references/creative-strategy-playbook.md` (Denis Kim, Johnny Kam
+and Idan Frenkel, studied 2026-12-06). Apply it to every batch.
+
+- **Classify every request first.** Is it a **net-new concept**, an **iteration**, or a **horizontal
+  transfer**? At a plateau, iterations beat net-new.
+  - Iterations use one lever: A retell (format, narrator, story, audience), B recut (opening, the hook
+    as the first ~25% of the script, lead with the peak-hold section, a new editor), or C swap (face,
+    location, voice, EN↔ES).
+  - Horizontal transfers move a winner across execution, ICP, mechanism or market, one at a time.
+- **Awareness ladder.** Tag each concept: unaware / symptom / cause / alternative / product.
+  - Harvest first: ranking, teardown, timeline and product-aware ads.
+  - Climb one rung per bet.
+  - An unaware or drama concept must hand off within the ad, to the cause (Foam Collapse), then the
+    alternatives, then us. Drama without that hand-off has already failed at ComfortWear.
+- **Andromeda diversity.** A batch must add *market* diversity (a new angle, sub-mechanism or ICP) or
+  *executional* diversity (a new script structure, visual style or face). Two concepts with the same
+  argument in the same format count as one test. Say what each concept adds.
+- **Opportunity map.** Draw on all of DTC (~5–10 structures scaling now), then the category, then at
+  most 5 direct-competitor formats. Prefer a structure the account hasn't unlocked yet but that fits
+  the angle. Plan around the format's limits (animation can't carry a real testimonial).
+- **New markets/angles.**
+  - Confirm product truth from real features.
+  - Borrow angles that already work for competitors or adjacent products (insoles, compression
+    socks, clogs).
+  - Test about 3 angles at a time: the old winning format × up to 4 market-proven mechanisms, one
+    variable at a time.
+  - Reject look-alike angles that would pull the same buyers.
+  - Enter product- or mechanism-aware, never unaware.
+- **One angle per research doc.** Fill in Idan's fields:
+  - avatar, angle and story type, problem, symptoms
+  - UMP/UMS and the sophistication stage
+  - features → benefits, proof, offer
+  - failed alternatives, beliefs, transformation moments
+  - winning emotion, winning variables
+
+  Use verbatim customer words.
+- **Timeline / goal-gradient script.** For story formats, especially AI animation:
+  - Hook: "A [persona] who [pain] tried [product] for 30 days. Here's what happened."
+  - Day 1: payoff plus an objection handled
+  - the mechanism line
+  - Day 7: belief flip plus a failed alternative
+  - Day 15: benefit plus bonuses
+  - Day 30: transformation and belief reversal
+  - offer
+
+  Then run the checklist pass (goal gradient, proof, failed alternatives, winning variables,
+  mechanism, offer), tick off every symptom, belief, objection and transformation moment, and close
+  the escape routes.
+- **3 hooks × 1 body.** Brief hooks as different story frames: standard, friend recommends, stakes.
+  Add one hook that names the product type.
+
 ## 4. Brief (B)
 
 Each concept card holds:
@@ -100,12 +153,23 @@ Each concept card holds:
   breaks it.
 - **Evidence**: which account ads or tags support this stack, with numbers. Say "untested" if none.
 - **Kill signal**: what result after about $500–1,000 spend means stop.
+- **Strategy tags**:
+  - new concept, iteration (lever A/B/C plus its parent's full Atria ad name), or horizontal transfer
+    (which transfer)
+  - awareness rung
+  - the diversity it adds (market or executional)
+  - expected funnel position (TOF/MOF/BOF)
+  - what we learn even if it loses
 
 ## 5. Score, rank, deliver
 
 - Score each concept on the RMBC dimensions, 0–25 each: result specificity, mechanism novelty,
   proof believability, CTA clarity. Cut anything under 60.
 - Rank by evidence × timing × production ease.
+- **Weekly plan.** If asked for the plan for the week, give a bet-mix table by angle/market, ICP,
+  format and awareness stage, at about 60–70% iterations of proven winners, 20–30% horizontal or
+  new-market bets, and ~10% swings. Each bet gets a parent, hypothesis and kill signal. Every week
+  should produce winners or acquired intelligence.
 - Save the full cards to `ads/brands/<brand>/research/concepts_<YYYY-MM-DD>.md`, then commit and push.
 - In chat, give a compact ranked table plus the top 3–5 in detail. Use full Atria ad names when citing
   evidence.

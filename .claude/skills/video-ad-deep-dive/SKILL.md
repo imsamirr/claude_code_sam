@@ -1,6 +1,6 @@
 ---
 name: video-ad-deep-dive
-description: Weekly creative deep dive on any brand's Meta ad account through the Atria MCP. Pulls the top spenders (default over $5K in the last 7 or 14 days) and new launches from the last 7 days (default over $100 spend and 1.6+ ROAS). Reads every script word for word and reviews the videos frame by frame. Reports what's working, patterns in scenes/b-roll/mentions across winners, what's missing or leaking (landing page, ad text, offer, reveal timing, proof, hooks, fatigue), and iteration ideas named by full Atria ad name and concept code. Delivers in chat or as a Slack DM, and can set up a weekly scheduled task per brand. Use for "deep dive on <brand>'s ad account", "analyze our top ads", "what are the winners doing", "weekly creative report", "set up the Monday deep dive for <brand>", or a scheduled deep-dive run.
+description: Weekly creative deep dive on any brand's Meta ad account through the Atria MCP. Pulls the top spenders (default over $5K in the last 7 or 14 days) and new launches from the last 7 days (default over $100 spend and 1.6+ ROAS). Reads every script word for word and reviews the videos frame by frame. Reports what's working, patterns in scenes/b-roll/mentions across winners, what's missing or leaking (landing page, ad text, offer, reveal timing, proof, hooks, fatigue), and iteration ideas named by full Atria ad name and concept code. It then adds a creative-strategy layer: awareness stage per ad, Andromeda diversity and coverage gaps, incrementality (new-visitor %), ascension rate, iteration levers (retell, recut, swap), a horizontal-scaling grid, and next week's bet mix. Delivers in chat or as a Slack DM, and can set up a weekly scheduled task per brand. Use for "deep dive on <brand>'s ad account", "analyze our top ads", "what are the winners doing", "weekly creative report", "set up the Monday deep dive for <brand>", or a scheduled deep-dive run.
 ---
 
 # Video ad deep dive
@@ -13,6 +13,10 @@ Helpers in this skill's `scripts/` folder:
   and a body sheet (1 frame every 4s).
 - `transcribe.py <lang|auto> <video.mp4>…`: free local transcription. Use it only when Atria has no
   cached transcript.
+
+Strategy frameworks (Andromeda diversity, the awareness matrix, incrementality, ascension rate,
+iteration levers, horizontal scaling, the goal-gradient script, the weekly bet mix) are in
+`references/creative-strategy-playbook.md`. Read it every run.
 
 Put all downloads in the scratchpad, never in the repo. The scheduled-task version of this skill runs
 without the repo, so `references/routine-prompt-template.md` inlines everything it needs.
@@ -91,13 +95,42 @@ Read `references/analysis-checklist.md` and work through it for every ad. It cov
 Then compare winners against the weaker ads in the same set. A pattern counts only if it separates
 them. Name the exception when one breaks a pattern, and say the sample is small.
 
+**Strategy layer.** Read `references/creative-strategy-playbook.md`, then:
+1. **Tag every ad** (analysed ads, plus every ad over the new-launch minimum in the 14-day list) on:
+   - awareness stage: unaware / symptom / cause / alternative / product
+   - angle and sub-angle (mechanism)
+   - ICP stack
+   - script structure (teardown, ranking, survey "we asked N", timeline, drama → mechanism, skit,
+     song, yapper, testimonial)
+   - visual style (expert on location, creator UGC, AI animation, AI VO + b-roll, static)
+   - face or creator
+   - language
+   Use the concept code to group variants.
+2. **Diversity.** Spend share of the top format, top angle, top ICP and top awareness stage over
+   14 days. Flag anything over ~70%, and say whether market or executional diversity is the thin
+   one.
+3. **Incrementality.** First check `analytics_metric_list` (Atria) for new-visitor or new-customer
+   metrics, then Triple Whale if connected. Use new-visitor % where it exists: < 40% BOF, 40–60% MOF,
+   > 60% TOF. Otherwise use labelled proxies. Never present a proxy as the real metric.
+4. **Ascension rate.** Count, by concept family, format and angle, how many ads reached the
+   $5K / $15K / $50K / $100K lifetime spend tiers. Scale the tiers to the account (§4 of the
+   playbook). Use lifetime or 90-day spend if the window allows. Say which window you used.
+5. **Coverage gaps.** Compare the account's structures and stages with the opportunity map:
+   DTC-wide formats, then category, then at most 5 direct-competitor formats scaling now. Use the
+   focus competitors in `brand.json` and the saved-ads board; don't spend new credits just for this.
+6. **Diagnose each loser.** Wrong bet (good hook/hold, no spend or conversions) or weak execution
+   (weak hook/hold)?
+
 ## 4. Report
 
 Sections, in this order:
 1. **Ads analyzed**: a table with the **full Atria ad name** (never only a short code like "HF7"), Meta
-   ad ID, why it's included, spend, ROAS, CPA, hook and hold rates. State plainly when thresholds were
+   ad ID, why it's included, spend, ROAS, CPA, hook and hold rates, **awareness stage, script
+   structure, ICP**, and new-visitor % (or a labelled proxy). State plainly when thresholds were
    missed.
-2. **What's working**: patterns among the winners, each backed by specific ads and numbers.
+2. **What's working**: patterns among the winners, each backed by specific ads and numbers. Say
+   *why* in strategy terms: the stage it harvests, the mechanism it uses, and the pocket of users it
+   opens.
 3. **Scenes, b-roll and mentions**:
    - opening-shot table (expert in first 3s? → ROAS)
    - recurring b-roll
@@ -112,11 +145,33 @@ Sections, in this order:
    - weak hooks
    - credibility slips
    - fatigue
-5. **Iteration ideas, prioritized.** For each idea give the exact full ad name(s) and concept code it
-   builds on (the `COM###` / `OCTWK#_VID#` / `Kyro###` style part of the name), and what to keep vs
-   change.
-6. **What changed vs last time** (scheduled runs): find the previous report in the Slack DM and say
-   what's new, what faded, and which leaks are fixed or still open.
+   - for each loser: **wrong bet or weak execution**
+5. **Diversity and coverage map**:
+   - spend share by format, angle, ICP and awareness stage, with any over ~70% flagged
+   - the TOF/MOF/BOF split
+   - ascension rate by family and format
+   - the **unlocked vs not-yet-unlocked** structures against the opportunity map
+   - one line on where the account sits on the awareness ladder, and the next rung to climb
+6. **Iteration ideas, prioritized.** Each idea gives:
+   - the exact full ad name(s) and concept code it builds on (the `COM###` / `OCTWK#_VID#` /
+     `Kyro###` style part of the name)
+   - the **lever**: A retell (format, narrator, story, audience) / B recut (opening, hook, lead with
+     the peak, new editor) / C swap (face, location, voice, EN↔ES)
+   - the **one** variable that changes, and what stays fixed
+   - the hypothesis and the kill signal
+
+   Lead-with-the-peak ideas cite the retention point (p25/p50) that shows the peak.
+7. **Horizontal scaling grid** for the top 1–2 winners: execution × ICP × mechanism × market cells,
+   with 6–10 named ads to make. Mark which cells already exist in the account.
+8. **Next week's bet mix**:
+   - a table by angle/market, ICP, format and awareness stage, at about 60–70% iterations, 20–30%
+     horizontal or new-market, and ~10% swings
+   - each bet's parent ad, hypothesis and kill signal
+   - the coverage gap it closes
+   - what we'll learn even if it loses
+9. **What changed vs last time** (scheduled runs): find the previous report in the Slack DM and say
+   what's new, what faded, which leaks are fixed or still open, and **how last week's bets did**
+   (won, lost, or what we learned).
 
 **Delivery**
 - **Chat:** markdown as above. Offer to write briefs for the top ideas.

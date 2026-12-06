@@ -69,3 +69,27 @@ Count and describe:
 
 ## Fatigue
 - Week-over-week ROAS and CPM trends. Is the biggest spender also the weakest?
+
+## Strategy tags (see creative-strategy-playbook.md)
+- **Awareness stage**:
+  - unaware: story or drama, no problem named up front
+  - symptom: names the pain
+  - cause: explains why it happens, e.g. foam collapse
+  - alternative: compares other options, e.g. teardown or ranking
+  - product: names us or the offer
+- Does an unaware or symptom opening **hand off down the ladder** (to the cause, then the
+  alternatives, then us) before the viewers drop (compare against p50)? Drama without a mechanism
+  hand-off is a known ComfortWear failure.
+- **Angle / sub-angle (mechanism)**, **ICP stack**, **script structure**, **visual style**,
+  **face/creator**, **language**.
+- **Market sophistication**: does the ad lean on a claim the market has heard ("comfortable shoes"),
+  or a new mechanism framing?
+- **Funnel position**: new-visitor % (< 40 BOF, 40–60 MOF, > 60 TOF), or a labelled proxy.
+- **Peak section**: the part with the highest hold (the flattest stretch of the retention curve). It
+  becomes a lead-with-the-peak recut candidate.
+- **Failure type** (non-winners): wrong bet (good hook/hold, no conversions) or weak execution (weak
+  hook/hold).
+- **Escape routes**: which objections stay unanswered (looks, price, sizing, "orthopedic = ugly",
+  "I already have insoles")?
+- **Transformation moments and customer words**: are they shown or spoken in the customer's own
+  language, or in marketer language?

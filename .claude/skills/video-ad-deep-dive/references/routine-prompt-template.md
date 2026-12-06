@@ -38,9 +38,51 @@ Use the Atria MCP tools (load them with ToolSearch). The ad account is "<Atria a
   - on-screen captions
   - end card
 
+## Creative strategy lens (apply every run)
+- Tag every analysed ad, and every ad over the new-launch minimum in the 14-day list, with:
+  - awareness stage: unaware / symptom / cause / alternative / product
+  - angle and sub-angle (mechanism)
+  - ICP stack
+  - script structure: teardown, ranking, survey, timeline, drama→mechanism, skit, song, yapper,
+    testimonial
+  - visual style: expert on location, creator UGC, AI animation, AI VO + b-roll, static
+  - face, and language
+- **Andromeda diversity.** Meta's retrieval treats ads with the same argument in the same format as
+  one ad, so creative is the targeting. Report the 14-day spend share of the top format, angle, ICP
+  and awareness stage. Flag anything over ~70%, and say whether market diversity (angles,
+  mechanisms, ICPs) or executional diversity (structures, styles, faces) is thin.
+- **Awareness ladder.** The more aware the stage, the easier it is to win but the lower its spend
+  ceiling. Small brands harvest with product-aware, alternative-aware (ranking, teardown) and timeline
+  ads, then climb toward cause, symptom and unaware stages. Unaware or drama openings must hand off
+  to the mechanism, then the alternatives, then us.
+- **Incrementality.** Look for a new-visitor or new-customer metric (Atria's analytics_metric_list; Triple Whale if connected). Funnel: < 40% new visitors = BOF, 40–60% = MOF, > 60% = TOF. Value TOF ads even at 10–20% below target ROAS. If there's no metric, use proxies labelled as proxies.
+- **Ascension rate.** The share of ads per concept family, format and angle that reached $<tier1>/$<tier2>/$<tier3>/$<tier4> lifetime spend. When an ad fails, call it a wrong bet (good hook and hold but no conversions) or weak execution (weak hook or hold).
+- **Iteration levers.** Label every idea with one lever:
+  - A retell: new format, narrator, story or audience
+  - B recut: new opening, rewritten hook (first ~25%), lead with the peak-hold section, new editor
+  - C swap: recast the face, relocate, new voice, EN↔ES
+
+  Change one variable per idea.
+- **Horizontal scaling ("Battleship").** Spread a winner across execution, ICP, mechanism and market,
+  one transfer at a time. One winner should become 20–30 diverse ads.
+- **Timeline / goal-gradient script** for new formats. The hook is "A [persona] who [pain] tried
+  [product] for 30 days. Here's what happened." Then:
+  - Day 1: instant payoff plus an objection handled
+  - the mechanism line
+  - Day 7: a belief flip plus a failed alternative
+  - Day 15: the benefit plus bonus benefits
+  - Day 30: full transformation and belief reversal
+  - the offer
+
+  Brief it as 3 hooks × 1 body, with the hooks as different story frames: standard, friend
+  recommends, stakes.
+- Every week the only acceptable outcomes are winners or acquired intelligence.
+
 ## Report content
-1. Ad table using the FULL Atria ad names (never short codes alone), with spend, ROAS, CPA, hook and hold rates.
-2. What's working: patterns among winners.
+1. Ad table using the FULL Atria ad names (never short codes alone), with spend, ROAS, CPA, hook and
+   hold rates, plus awareness stage, script structure, ICP and new-visitor % (or a labelled proxy).
+2. What's working: patterns among winners, explained in strategy terms (the stage harvested, the
+   mechanism, the pocket of users).
 3. Patterns in scenes, b-roll and things said, across the frames.
 4. What's missing or leaking:
    - landing page and ad-text mismatch with the video's occasion/audience
@@ -49,8 +91,27 @@ Use the Atria MCP tools (load them with ToolSearch). The ad account is "<Atria a
    - missing proof/reviews
    - weak hooks
    - fatigue
-5. Prioritized iteration ideas, each naming the exact full Atria ad name and concept code it builds on.
-6. "What changed vs last week": new winners, faded winners, and leaks fixed or still open.
+   - each loser diagnosed as a wrong bet or weak execution
+5. Diversity and coverage map:
+   - spend shares, with anything over 70% flagged
+   - the TOF/MOF/BOF split
+   - ascension rate
+   - unlocked vs not-yet-unlocked structures (DTC-wide → category → at most 5 direct-competitor
+     formats)
+   - the next awareness rung to climb
+6. Prioritized iteration ideas. Each names:
+   - the exact full Atria ad name and concept code it builds on
+   - the lever (A/B/C)
+   - the one variable changed
+   - the hypothesis and kill signal
+7. Horizontal scaling grid for the top 1–2 winners: 6–10 named ads to make across execution, ICP,
+   mechanism and market.
+8. Next week's bet mix:
+   - a table by angle/market, ICP, format and awareness stage
+   - about 60–70% iterations, 20–30% horizontal or new-market, ~10% swings
+   - each bet's parent, hypothesis and kill signal, and what we learn if it loses
+9. "What changed vs last week": new winners, faded winners, leaks fixed or still open, and how last
+   week's bets did.
 
 ## Baseline
 Before writing the report, read the previous weekly report from the Slack DM with <first recipient name> (<first recipient id>): the most recent message starting with "<Brand> weekly creative deep dive" and its thread. Use it as the baseline for section 6.
