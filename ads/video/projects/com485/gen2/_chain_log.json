@@ -1,0 +1,44 @@
+{
+ "V_c_dive": {
+  "task": "8c542d49d36f260a62fa0374da912dde",
+  "prompt": "The camera pushes smoothly forward into the shoe in her hand until the shoe fills the frame and its side turns transparent, revealing the inside of the foot in the shoe: one continuous fly-in, no cut. Pixar-style 3D animation, smooth camera, nothing new appears.",
+  "credits": 101.0,
+  "url": "https://tempfile.aiquickdraw.com/k/8c542d49d36f260a62fa0374da912dde_1_1796599931_2442.mp4"
+ },
+ "V_c_arch": {
+  "task": "8b412a9f352a7ac4825fbbb695ba7af0",
+  "prompt": "The camera pushes slowly in toward the glowing purple arch-pillar under the middle of the foot as it lifts the long pink band character, which relaxes and smiles: one continuous move, no cut. Pixar-style 3D animation, smooth camera, nothing new appears.",
+  "credits": 101.0,
+  "url": "https://tempfile.aiquickdraw.com/k/8b412a9f352a7ac4825fbbb695ba7af0_1_1796600020_4156.mp4"
+ },
+ "V_c_toheel": {
+  "task": "96d5a99803d3655580ddee0433db94df",
+  "prompt": "The camera glides smoothly backward along the sole from the arch to the heel of the same foot, where the round heel-bone character rests in the soft cushioned cup: one continuous move, no cut. Pixar-style 3D animation, smooth camera, nothing new appears.",
+  "credits": 101.0,
+  "url": "https://tempfile.aiquickdraw.com/k/96d5a99803d3655580ddee0433db94df_1_1796599931_4576.mp4"
+ },
+ "V_c_heel": {
+  "task": "a76a4e1525fa37bac9c23e58e3dde81c",
+  "prompt": "The camera sinks slowly down to floor level under the heel as soft blue shock rings rise from the hard tile and fade inside the cushion: one continuous move, no cut. Pixar-style 3D animation, smooth camera, nothing new appears.",
+  "credits": 101.0,
+  "url": "https://tempfile.aiquickdraw.com/k/a76a4e1525fa37bac9c23e58e3dde81c_1_1796599919_5584.mp4"
+ },
+ "V_c_totoes": {
+  "task": "66932425da2421ae85117b9fe9b2b71d",
+  "prompt": "The camera glides smoothly forward along the sole from the heel to the front of the same foot, arriving at the five toe characters standing side by side in the wide toe box: one continuous move, no cut. Pixar-style 3D animation, smooth camera, nothing new appears.",
+  "credits": 101.0,
+  "url": "https://tempfile.aiquickdraw.com/k/66932425da2421ae85117b9fe9b2b71d_1_1796599962_9466.mp4"
+ },
+ "V_c_toes": {
+  "task": "f80bbe4012fab94166d42514bbbe4b54",
+  "prompt": "The camera rises smoothly up and over the front of the shoe to look down on the wide toe box, while the toe characters spread apart with room between them: one continuous move, no cut. Pixar-style 3D animation, smooth camera, nothing new appears.",
+  "credits": 101.0,
+  "url": "https://tempfile.aiquickdraw.com/k/f80bbe4012fab94166d42514bbbe4b54_1_1796599982_9797.mp4"
+ },
+ "V_c_knit": {
+  "task": "0460abe9d2547876b6ccab76ea0d4f95",
+  "prompt": "The camera pushes slowly in on the side of the grey-and-pink knit shoe until the knit fills the frame; pale-blue breeze swirls pass through the weave and the knit gently stretches outward: one continuous move, no cut. Pixar-style 3D animation, smooth camera, nothing new appears.",
+  "credits": 101.0,
+  "url": "https://tempfile.aiquickdraw.com/k/0460abe9d2547876b6ccab76ea0d4f95_1_1796599963_6888.mp4"
+ }
+}

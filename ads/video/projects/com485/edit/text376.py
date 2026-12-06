@@ -167,6 +167,7 @@ def endcard485(lines, button):
         for l in wrap(text, f, -0.5, 940):
             w = tl(l, f, -0.5); td(d, (W_ - w) / 2, y, l, f, col, -0.5); y += int(size * 1.22)
         y += 22
+    if not button: return np.asarray(im.crop((0, 0, W_, min(H_, y + 10))), np.float32)
     f = FM(46); w = tl(button, f, -0.5); bx = (W_ - w) / 2 - 44; y += 12
     d.rounded_rectangle((bx, y, bx + w + 88, y + 96), 48, fill=(122, 47, 224, 255)); td(d, bx + 44, y + 18, button, f, (255, 255, 255), -0.5)
     return np.asarray(im.crop((0, 0, W_, min(H_, y + 110))), np.float32)

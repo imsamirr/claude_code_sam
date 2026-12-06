@@ -7,7 +7,8 @@ import numpy as np
 from PIL import Image
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import engine4 as E, edl485 as D
-h = sys.argv[1] if len(sys.argv) > 1 else "H1"; fin = E.P / "out" / f"COM485_{h}_final.mp4"; QA = E.P / "build" / "qa"
+VER = "_v2"
+h = sys.argv[1] if len(sys.argv) > 1 else "H1"; fin = E.P / "out" / f"COM485_{h}_v2_final.mp4"; QA = E.P / "build" / "qa"
 audio, words, off, total = E.timeline_audio(h); shots = E.build([dict(x) for x in D.shots(h)], words, total)
 d = [s["n"] / E.FPS for s in shots]; body = d[:-1]
 R = {"hook": h, "shots": len(shots), "length_s": round(total, 1), "median_s": round(st.median(body), 2), "p10": round(float(np.percentile(body, 10)), 2), "p90": round(float(np.percentile(body, 90)), 2),
@@ -52,12 +53,12 @@ for n in range(0, len(shots), 40):
     for k, s in enumerate(shots[n:n + 40]): S.paste(grab(s["t0"] + min(0.5, s["n"] / E.FPS / 2)), ((k % 10) * 216, (k // 10) * 384))
     S.save(QA / f"shots_{h}_{n // 40}.jpg", quality=86)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(fin), "-vf", "fps=3,scale=144:256,tile=15x6", "-q:v", "5", str(QA / f"glitch3fps_{h}_%02d.jpg")])
-PROD = ["h1_master", "h1_tag", "h1_shoe", "r5_unbox", "r5_new", "r5_price", "m_pod", "m_spread", "n_knit", "n_swell", "n_hall", "n_sole", "n_wet", "n_grip", "v_feet", "v_point", "e_guar", "e_tap", "e_card", "h3_boxes"]
+PROD = ["h1_master", "h1_tag", "h1_shoe", "r5_unbox", "r5_new", "r5_price", "c_dive", "m_spread", "c_knit", "n_talk", "n_sole", "v_feet", "v_point", "e_guar", "e_tap2", "e_cloud", "h3_boxes"]
 ims = [Image.open(E.P / "../../../brands/comfortwear/reference/shoe_black_purple.png").convert("RGB").resize((270, 270)), Image.open(E.P / "../../../brands/comfortwear/reference/shoe_grey_pink.png").convert("RGB").resize((270, 270))]; seen = set()
 for s in shots:
     if s["_clip"] in PROD and s["_clip"] not in seen: seen.add(s["_clip"]); ims.append(grab(s["t0"] + min(1.0, s["n"] / E.FPS / 2), (270, 480)))
 S = Image.new("RGB", (270 * 8, 480 * 3), "white")
 for k, im in enumerate(ims): S.paste(im, ((k % 8) * 270, (k // 8) * 480))
 S.save(QA / f"product_{h}.jpg", quality=90); R["product_shots_on_sheet"] = len(ims) - 2
-R["our_shoe_subject_seconds"] = round(sum(s["n"] / E.FPS for s in shots if s["_clip"] in set(PROD) - {"h1_master", "n_hall", "n_wet", "e_tap", "m_pod", "v_point", "h3_boxes"}), 1)
+R["our_shoe_subject_seconds"] = round(sum(s["n"] / E.FPS for s in shots if s["_clip"] in set(PROD) - {"h1_master", "n_talk", "e_tap2", "v_point", "h3_boxes"}), 1)
 json.dump(R, open(E.P / "build" / f"checks_{h}.json", "w"), indent=1); print(json.dumps(R, indent=1))

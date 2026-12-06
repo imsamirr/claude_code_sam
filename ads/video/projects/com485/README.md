@@ -10,6 +10,9 @@ Review: https://claude.ai/artifact/SDqfxCRYqNgyitms2iK6ss#COM485-H1-v1 · Drive 
 - **Music:** Suno V4_5 instrumental at 122 BPM (the reference reads about 123), riding the story: up in the hook, down under the foot scenes and the review, up for the close.
 - Built under `.claude/skills/cartoon-ads/` after the user's Loom review of 2026-12-03 landed mid-build: gate files `edit/script_table.md`, `edit/scene_bible.md`, `edit/checks.md`; previews A (storyboard) and B (hook + first scene) went to the review platform before the full cut.
 
+## v2 (2026-12-06)
+Ten review notes fixed (edit/remarks_v2.md): 7 new scenes, the foot scenes rebuilt as continuous camera moves (first-frame/last-frame clips, `edit/tools/chain.py`), soft dissolves at every change of world, end card = White Blue + Black Purple on a cloud with the user's line. Masters: out/COM485_H{1,2,3}_v2_final.mp4, in the same Drive folder; v1 is in its "old versions" subfolder. v2 spend: about 1,900 credits (7 keyframes 56, 8 Veo/Kling scene clips about 1,130, 7 chain clips 707).
+
 ## Kie credits (no cap on cartoon ads since 2026-12-03)
 | Item | Count | Credits |
 |---|---|---|

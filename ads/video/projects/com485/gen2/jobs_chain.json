@@ -1,0 +1,44 @@
+[
+ {
+  "id": "V_c_dive",
+  "first": "K_m_pod",
+  "last": "K_m_arch",
+  "prompt": "The camera pushes smoothly forward into the shoe in her hand until the shoe fills the frame and its side turns transparent, revealing the inside of the foot in the shoe: one continuous fly-in, no cut. Pixar-style 3D animation, smooth camera, nothing new appears."
+ },
+ {
+  "id": "V_c_arch",
+  "first": "K_m_arch",
+  "last": "K_m_band",
+  "prompt": "The camera pushes slowly in toward the glowing purple arch-pillar under the middle of the foot as it lifts the long pink band character, which relaxes and smiles: one continuous move, no cut. Pixar-style 3D animation, smooth camera, nothing new appears."
+ },
+ {
+  "id": "V_c_toheel",
+  "first": "K_m_band",
+  "last": "K_m_heel",
+  "prompt": "The camera glides smoothly backward along the sole from the arch to the heel of the same foot, where the round heel-bone character rests in the soft cushioned cup: one continuous move, no cut. Pixar-style 3D animation, smooth camera, nothing new appears."
+ },
+ {
+  "id": "V_c_heel",
+  "first": "K_m_heel",
+  "last": "K_m_shock",
+  "prompt": "The camera sinks slowly down to floor level under the heel as soft blue shock rings rise from the hard tile and fade inside the cushion: one continuous move, no cut. Pixar-style 3D animation, smooth camera, nothing new appears."
+ },
+ {
+  "id": "V_c_totoes",
+  "first": "K_m_shock",
+  "last": "K_m_toes2",
+  "prompt": "The camera glides smoothly forward along the sole from the heel to the front of the same foot, arriving at the five toe characters standing side by side in the wide toe box: one continuous move, no cut. Pixar-style 3D animation, smooth camera, nothing new appears."
+ },
+ {
+  "id": "V_c_toes",
+  "first": "K_m_toes2",
+  "last": "K_m_spread",
+  "prompt": "The camera rises smoothly up and over the front of the shoe to look down on the wide toe box, while the toe characters spread apart with room between them: one continuous move, no cut. Pixar-style 3D animation, smooth camera, nothing new appears."
+ },
+ {
+  "id": "V_c_knit",
+  "first": "K_n_knit",
+  "last": "K_n_swell",
+  "prompt": "The camera pushes slowly in on the side of the grey-and-pink knit shoe until the knit fills the frame; pale-blue breeze swirls pass through the weave and the knit gently stretches outward: one continuous move, no cut. Pixar-style 3D animation, smooth camera, nothing new appears."
+ }
+]

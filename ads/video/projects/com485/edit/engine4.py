@@ -105,7 +105,7 @@ def clean_inpoint(s, src):
 def base_clip(s):
     fx = s.get("fx", {}); src = resolve(s["src"])
     s["ss"] = clean_inpoint(s, src)
-    key = hashlib.md5(json.dumps([src, s.get("ss", 0), s["n"], {k: fx.get(k) for k in ("fx", "fy", "z", "speed", "bw", "hflip", "crop", "rev", "blur")}], sort_keys=True).encode()).hexdigest()[:12]
+    key = hashlib.md5(json.dumps([src, Path(src).stat().st_mtime, s.get("ss", 0), s["n"], {k: fx.get(k) for k in ("fx", "fy", "z", "speed", "bw", "hflip", "crop", "rev", "blur")}], sort_keys=True).encode()).hexdigest()[:12]
     out = BUILD / f"{key}.mp4"
     if out.exists(): return out
     ch = []
@@ -118,7 +118,7 @@ def base_clip(s):
     if fx.get("bw"): ch.append("hue=s=0")
     if fx.get("blur"): ch.append(f"gblur=sigma={fx['blur']}")
     ch += ["tpad=stop_mode=clone:stop_duration=30", "format=yuv420p"]
-    dur = s["n"] / FPS / fx.get("speed", 1.0) + 1.0
+    dur = s["n"] / FPS * max(fx.get("speed", 1.0), 1 / fx.get("speed", 1.0)) + 1.0
     pre = ["-ss", str(s.get("ss", 0)), "-t", f"{dur + (0 if not fx.get('rev') else 0):.2f}"]
     r = subprocess.run(["ffmpeg", "-v", "error", "-y", *pre, "-i", src, "-vf", ",".join(ch), "-frames:v", str(s["n"]), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "15", str(out)], capture_output=True, text=True)
     if r.returncode or not out.exists(): raise RuntimeError(f"{s['src']}: {r.stderr[-300:]}")
@@ -379,8 +379,9 @@ def render(hook, only=None, preview=False, out=None):
         for k, fr in enumerate(frames(bases[s["i"]], s["n"])):
             tl = k / FPS; gt = (s["f0"] + k) / FPS
             fr = fx_frame(fr, s, tl)
-            if k < DISSOLVE and prev is not None:
-                al = (k + 1) / (DISSOLVE + 1); fr = (prev.astype(np.float32) * (1 - al) + fr.astype(np.float32) * al).astype(np.uint8)
+            X = s.get("xf", DISSOLVE)          # v2: a short soft dissolve where the ad changes world (user notes: "transition too sudden")
+            if k < X and prev is not None:
+                al = (k + 1) / (X + 1); fr = (prev.astype(np.float32) * (1 - al) + fr.astype(np.float32) * al).astype(np.uint8)
             if k == s["n"] - 1: prev = fr.copy()
             overlays(fr, s, tl, gt, heads)
             if not s.get("nocap") and not (s.get("hook") and gt >= s.get("hook_from", 0)) and not (s.get("label") and s.get("label_nocap") and gt < s.get("label_until", 3.0)):

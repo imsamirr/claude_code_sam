@@ -163,12 +163,12 @@ clearance price.
 sitewide with free shipping.
 
 42
-00:00:55,758 --> 00:00:57,398
-Podiatrist-recommended design
+00:00:55,758 --> 00:00:56,798
+Podiatrist-recommended
 
 43
-00:00:57,438 --> 00:00:58,518
-with an anatomical
+00:00:56,838 --> 00:00:58,518
+design with an anatomical
 
 44
 00:00:58,558 --> 00:00:59,638
