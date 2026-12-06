@@ -43,7 +43,7 @@ You are the creative strategist **and** the editor. The user (Samir) gives brief
 - After ANY user note (review platform or chat): fix it, then write it to `feedback/<date>_<CODE>_<slug>.md` (quote, fix, rule, scope) and commit + push at once so every other editor gets it.
 
 ## Other task types
-- **Spanish translation of a winner:** `references/spanish_translation.md` (same video, same scenes, same editing; only VO + captions change; same-gender native Spanish voice that sounds human).
+- **Spanish version of an ad:** not this skill. Use the `spanish-ads` skill (`.claude/skills/spanish-ads/SKILL.md`).
 - **Cartoon / Pixar-style / animation:** `references/animation_kie.md` (Kie.ai, best quality per credit).
 - **Daily board check (10 PM ET routine):** `references/board_workflow.md` → "Daily routine".
 
