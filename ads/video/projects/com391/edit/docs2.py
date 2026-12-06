@@ -31,14 +31,14 @@ for e in E:
 L += ["", f"## Cut list ({len(b) - 1} shots; in and out time of each)", ", ".join(f"{tc(b[i] / FPS)}-{tc(b[i + 1] / FPS)}" for i in range(len(b) - 1))]
 open("reference/ORIGINAL_breakdown.md", "w").write("\n".join(L) + "\n")
 # ---------- rows.md ----------
-L = ["# COM391: provided Spanish mapped to the original (H1)", "", "Spanish is the brief's, word for word (Notion brief page, Mica). k = how much that sentence's picture is slowed (1.00 = original speed). \"needs\" = Spanish words per second to fit the original span.", "",
+L = ["# COM391: provided Spanish mapped to the original (H1)", "", "Spanish is the brief's, word for word (Notion brief page, Mica), except three lines adjusted by StefanBrain on the user's instruction of 2026-12-06 (H3 hook, B32 offer line, B34 last line; see rows.py for provided -> voiced). k = how much that sentence's picture is slowed (1.00 = original speed). \"needs\" = Spanish words per second to fit the original span.", "",
      "| row | original span | s | Spanish (provided) | needs w/s | voice tempo | k | captions: English => Spanish |", "|---|---|---|---|---|---|---|---|"]
 for r in P["rows"]:
     n = len(r["es"].split()); sp = r["src1"] - r["src0"]
     L.append(f"| {r['row']} | {tc(r['src0'])}-{tc(r['src1'])} | {sp:.2f} | {r['es']} | {n / sp:.1f} | {r['tempo']:.2f} | {r['k']:.2f} | " + "; ".join(f"{x['en']} => {x['es']}" for i, x in enumerate(r["els"]) if i == 0 or r["els"][i - 1]["es"] != x["es"] or r["els"][i - 1]["en"] != x["en"]) + " |")
-L += ["", "Graphics (the brief gives no Spanish for these; words from StefanBrain, chat_be96c9b4c9c34ac7a47a0fc99def52af, with the original's 40 % kept):",
-      "- lower third bar: PODIATRIST PHYSICIAN => MÉDICO PODIATRA (\"Dr. Brown, DPM\" unchanged)", "- sticker: 40% OFF => 40% DE DESCUENTO; ribbon FREE SHIPPING* => ENVÍO GRATIS*",
-      "- end card: TAKE ADVANTAGE OF DISCOUNTS => APROVECHA LAS OFERTAS; 40% OFF SITEWIDE => 40% DE DESCUENTO EN TODO; MONEY-BACK 30 DAYS GUARANTEE => GARANTÍA DE REEMBOLSO EN 30 DÍAS; FREE SHIPPING => ENVÍO GRATIS; DOCTOR-RECOMMENDED => RECOMENDADO POR DOCTORES"]
+L += ["", "Graphics (the brief gives no Spanish for these; words from StefanBrain, chat_be96c9b4c9c34ac7a47a0fc99def52af, offer adjusted to the Holiday Sale 60 %):",
+      "- lower third bar: PODIATRIST PHYSICIAN => MÉDICO PODIATRA (\"Dr. Brown, DPM\" unchanged)", "- sticker: 40% OFF => 60% DESCUENTO; ribbon FREE SHIPPING* => ENVÍO GRATIS*",
+      "- end card: TAKE ADVANTAGE OF DISCOUNTS => APROVECHA LOS DESCUENTOS; 40% OFF SITEWIDE => 60% DE DESCUENTO EN TODO; MONEY-BACK 30 DAYS GUARANTEE => GARANTÍA DE REEMBOLSO EN 30 DÍAS; FREE SHIPPING => ENVÍO GRATIS; DOCTOR-RECOMMENDED => RECOMENDADO POR DOCTORES"]
 open("edit/rows.md", "w").write("\n".join(L) + "\n")
 # ---------- checks ----------
 # 1 cut list
