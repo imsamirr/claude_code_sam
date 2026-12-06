@@ -7,6 +7,13 @@ if it separates them.
 - Spend, ROAS, CPA, AOV, CPM, link CTR, click-to-purchase
 - Hook rate (thumbstop), hold rate, p25 / p50 / p75 / p95 play rates, average play time
 - Week-over-week ROAS (prior 7d → last 7d), frequency
+- Triple Whale (linked in Atria):
+  - `tw_ncpa` (NC CPA): compare with the account's NC CPA for the same window (90d baseline CA$81)
+  - `tw_new_customer_roas`, `tw_new_customer_orders`
+  - `tw_new_customers_percent` (NC %)
+  - `tw_pixel_new_visitor_percent` (NV %)
+
+  In prospecting, NV% < ~85% or NC % < ~80% is a warm-harvest flag.
 
 ## Hook (0–3s, from the hook sheet)
 - First frame: who or what is on screen? A real location, a person talking, a product, a graphic, or
@@ -84,7 +91,8 @@ Count and describe:
   **face/creator**, **language**.
 - **Market sophistication**: does the ad lean on a claim the market has heard ("comfortable shoes"),
   or a new mechanism framing?
-- **Funnel position**: new-visitor % (< 40 BOF, 40–60 MOF, > 60 TOF), or a labelled proxy.
+- **Incrementality**: NC CPA vs the account (≤ 85% incremental winner, ≥ 120% expensive), NC %,
+  NV %. The < 40 / 40–60 / > 60 NV% buckets only split prospecting from retargeting here.
 - **Peak section**: the part with the highest hold (the flattest stretch of the retention curve). It
   becomes a lead-with-the-peak recut candidate.
 - **Failure type** (non-winners): wrong bet (good hook/hold, no conversions) or weak execution (weak

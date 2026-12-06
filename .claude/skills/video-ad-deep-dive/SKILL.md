@@ -109,9 +109,23 @@ them. Name the exception when one breaks a pattern, and say the sample is small.
 2. **Diversity.** Spend share of the top format, top angle, top ICP and top awareness stage over
    14 days. Flag anything over ~70%, and say whether market or executional diversity is the thin
    one.
-3. **Incrementality.** First check `analytics_metric_list` (Atria) for new-visitor or new-customer
-   metrics, then Triple Whale if connected. Use new-visitor % where it exists: < 40% BOF, 40–60% MOF,
-   > 60% TOF. Otherwise use labelled proxies. Never present a proxy as the real metric.
+3. **Incrementality.** The Triple Whale pixel is linked in Atria.
+   - **Pull** `tw_ncpa, tw_new_customer_roas, tw_new_customer_orders, tw_new_customers_percent,
+     tw_pixel_new_visitor_percent` together with `spend`, using `analytics_ad_list` (per ad) or
+     `analytics_ad_account_breakdown_get` (per creative or group). Max 20 metric ids per call.
+     Confirm the ids with `analytics_metric_list kind=triplewhale` if a call rejects them.
+   - **Baseline and cross-tabs:** the ComfortWear Bet Board
+     (https://claude.ai/artifact/YDVvJYzT866HHELGLhxo9u), read with ArtifactData `datasets/creatives`
+     plus its file. Use the playbook §3 calibration:
+     - rank prospecting ads by **NC CPA vs the account's NC CPA** for the same window
+     - ≤ 85% = incremental winner (scale or iterate even below target ROAS)
+     - ≥ 120% = expensive
+     - in prospecting, flag NV% < ~85% or NC % < ~80% as warm harvest
+   - Denis's 40/60% cut-offs only separate prospecting from retargeting here: all of our prospecting
+     is above 60% NV.
+   - Group NC CPA by angle, ICP, structure and format: Σspend ÷ ΣNC orders.
+   - If the TW metrics fail to load, say so and fall back to labelled proxies. Never present a proxy
+     as the real metric.
 4. **Ascension rate.** Count, by concept family, format and angle, how many ads reached the
    $5K / $15K / $50K / $100K lifetime spend tiers. Scale the tiers to the account (§4 of the
    playbook). Use lifetime or 90-day spend if the window allows. Say which window you used.
@@ -126,7 +140,7 @@ them. Name the exception when one breaks a pattern, and say the sample is small.
 Sections, in this order:
 1. **Ads analyzed**: a table with the **full Atria ad name** (never only a short code like "HF7"), Meta
    ad ID, why it's included, spend, ROAS, CPA, hook and hold rates, **awareness stage, script
-   structure, ICP**, and new-visitor % (or a labelled proxy). State plainly when thresholds were
+   structure, ICP**, and **NC CPA (vs the account), NC ROAS, NC % and New Visitor %**. State plainly when thresholds were
    missed.
 2. **What's working**: patterns among the winners, each backed by specific ads and numbers. Say
    *why* in strategy terms: the stage it harvests, the mechanism it uses, and the pocket of users it

@@ -55,7 +55,11 @@ Use the Atria MCP tools (load them with ToolSearch). The ad account is "<Atria a
   ceiling. Small brands harvest with product-aware, alternative-aware (ranking, teardown) and timeline
   ads, then climb toward cause, symptom and unaware stages. Unaware or drama openings must hand off
   to the mechanism, then the alternatives, then us.
-- **Incrementality.** Look for a new-visitor or new-customer metric (Atria's analytics_metric_list; Triple Whale if connected). Funnel: < 40% new visitors = BOF, 40–60% = MOF, > 60% = TOF. Value TOF ads even at 10–20% below target ROAS. If there's no metric, use proxies labelled as proxies.
+- **Incrementality.** If the brand's Triple Whale pixel is linked in Atria, pull `tw_ncpa`, `tw_new_customer_roas`, `tw_new_customer_orders`, `tw_new_customers_percent` (NC %) and `tw_pixel_new_visitor_percent` (NV %) with analytics_ad_list or analytics_ad_account_breakdown_get.
+  - Rank prospecting ads by NC CPA against the account's NC CPA for the same window: ≤ 85% = incremental winner (scale even below target ROAS), ≥ 120% = expensive.
+  - Calibrate the NV/NC flags to the account's own distribution. Denis's < 40 / 40–60 / > 60% NV buckets may only split prospecting from retargeting.
+  - <Baseline: account NC CPA, NV %, NC % and dashboard link, if any.>
+  - If there's no metric, use labelled proxies.
 - **Ascension rate.** The share of ads per concept family, format and angle that reached $<tier1>/$<tier2>/$<tier3>/$<tier4> lifetime spend. When an ad fails, call it a wrong bet (good hook and hold but no conversions) or weak execution (weak hook or hold).
 - **Iteration levers.** Label every idea with one lever:
   - A retell: new format, narrator, story or audience

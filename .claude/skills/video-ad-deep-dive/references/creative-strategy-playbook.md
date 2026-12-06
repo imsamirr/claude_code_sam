@@ -43,6 +43,18 @@ occasion footage (COM320_HO1 style). The "500 plus-sized women" survey (COM284_H
 second structure. Every deep dive asks: what share of spend sits in the top format, top angle and
 top ICP?
 
+Baseline from the Bet Board, 90-day prospecting:
+
+| Dimension | Spend share (NC CPA) |
+|---|---|
+| **Angle** | Travel & walking days 51% ($79) · Work shifts 36% ($81). Together **87%**, so market diversity is the thin one. |
+| Format | B-roll + VO 39% ($83) · AI avatar presenter 34% ($73) · UGC 16% ($88) · AI skit/drama 2% ($107). YTD B-roll + VO was 59%. |
+| Structure | Comparison test 37% ($81) · Ranking/scorecard 17% ($72) · Expert 10% · Testimonial 9% |
+| ICP | Travelers 33% · Nurses 25% · Plus-size women 16% ($74) · Seniors 60+ 7% |
+
+New angles and ICPs outside travel and work shifts are the biggest diversity gap. The 60+
+balance/mobility angle is the cheapest source of new customers we already have.
+
 ## 2. The awareness matrix and its spend ceilings (Johnny Kam)
 
 | Stage | The viewer already knows… | Ease | Spend headroom | ComfortWear example |
@@ -67,32 +79,99 @@ Rules:
   spend sits in product- and alternative-aware ads, the account is near its ceiling, and the next
   bets must climb.
 
-## 3. Incrementality and the funnel (Denis Kim)
+## 3. Incrementality and the funnel (Denis Kim, calibrated to ComfortWear)
 
 Spend efficiency alone misleads. An ad with great ROAS that only reaches warm people is capped, and
-it starves the top of the funnel.
+it starves the top of the funnel. **When TOF dies, the account dies.** Prioritise ads that bring
+*new* customers, even at 10–20% below target ROAS.
 
-- Per ad, track **new-customer ROAS/CPA** *and* **new-visitor %** (share of landing sessions from new
-  visitors). First-click CPA is a proxy.
-  - **< 40% new visitors** = bottom of funnel (harvesting)
-  - **40–60%** = middle
-  - **> 60%** = top of funnel (creating customers)
-- **Prioritise TOF ads even at 10–20% below target ROAS.** Example: 0.8 ROAS at 48% new visitors beats
-  1.1 ROAS at 31%. **When TOF dies, the account dies.**
-- **Where the data lives.** Atria's metric list (`analytics_metric_list`) and Triple Whale
-  (new-customer metrics, pixel attribution) are the candidates. Check what exists before claiming a
-  number. If neither gives new-visitor % per ad, use proxies and *label them as proxies*:
-  - Meta "new vs returning" breakdowns, if Atria exposes them
-  - frequency below ~1.5 and a high CPM share in cold ad sets
-  - a static with retargeting-only copy is BOF by default
-- Slice the efficiency and incrementality numbers by **angle, sub-angle, ICP, creator/face, visual
-  format and script structure**, not only by ad.
+### Where the numbers live
+
+The Triple Whale pixel is linked inside Atria for the WearOrtho account. Pull these per ad with
+`analytics_ad_list` (`metrics=...`, max 20 ids) or per creative with
+`analytics_ad_account_breakdown_get` (`group_by` a creative or ad grouping). Use the same windows as
+the rest of the report.
+
+| Metric id | Name | Use |
+|---|---|---|
+| `tw_ncpa` | NCPA (new-customer CPA) | **Primary incrementality metric** in prospecting |
+| `tw_new_customer_roas` | NC ROAS | new-customer revenue ÷ spend |
+| `tw_new_customer_orders` | NC orders | volume; the base for NC CPA by group |
+| `tw_new_customers_percent` | **NC %** | new-customer purchases ÷ all pixel purchases |
+| `tw_pixel_new_visitor_percent` | New Visitor % | new visitors ÷ unique visitors |
+| `tw_pixel_cost_per_new_visitor` | Cost / New Visitor | cheap reach into new people (a TOF proxy for low-purchase ads) |
+| `tw_pixel_roas`, `tw_pixel_cpa` | Pixel ROAS / CPA | cross-check against Meta |
+
+The **ComfortWear Bet Board** dashboard (https://claude.ai/artifact/YDVvJYzT866HHELGLhxo9u) holds the
+same data per creative, tagged by angle, sub-angle, ICP, structure and format, for YTD and the last
+90 days. It's a snapshot, so check its date. Read it for baselines and cross-tabs before spending
+Atria calls. By group, NC CPA = Σspend ÷ ΣNC orders, and NV% is spend-weighted.
+
+### Calibration: Denis's cut-offs don't fit here
+
+Denis's buckets are under 40% new visitors = BOF, 40–60% = MOF, over 60% = TOF. They separate
+nothing in our prospecting, where everything is over 60%. Use the account's own distribution.
+
+ComfortWear baseline (Bet Board, last 90 days to 2026-12-03, prospecting, 395 creatives):
+
+| Metric | Value |
+|---|---|
+| Spend | CA$339K |
+| ROAS | 1.38 |
+| NC ROAS | 1.30 |
+| **NC CPA** | **CA$81** |
+| New Visitor % | 93% |
+| NV % for creatives over $3K | 92–97% |
+| NC % for creatives over $3K | ~85–93% |
+
+Retargeting: ROAS 3.22, NC ROAS 1.71, NC CPA $64, NV% ~21%. That's BOF by design.
+
+YTD prospecting: NC CPA $78, NV% 86.5%, with a p10 creative at ~54–69% NV.
+
+### Rules
+
+- **Rank prospecting ads by NC CPA against the account's NC CPA for the same window.**
+  - **Incremental winner:** NC CPA ≤ 85% of the account's (≤ ~$69 on the 90-day baseline). Scale or
+    iterate it, *even if* Meta ROAS is under target.
+    - e.g. COM284_HO1 at $54
+    - e.g. COM225_Kyro390 Spanish nurse ranking (HI16) at $64
+    - e.g. Kyro390v1_H5 nurse page at $64
+  - **At par:** within ±15%.
+  - **Expensive:** ≥ 120% (≥ ~$97). Fix it or cut it, even if its ROAS looks fine.
+    - e.g. COM408_HO1 at $121
+    - e.g. AUGWK1 TeacherTested at $95
+- **Warm-harvest flag in prospecting.** Flag NV% **below ~85%**, or **NC % below ~80%**. These are the
+  bottom ~10–25% of our YTD creatives: the ad converts people who already knew us. Statics often sit
+  here. For example, "Nurse text images v9 – 10 Reasons" spent $97K YTD at 70% NV. It's worth having,
+  but don't count it as new-market growth.
+- **NC % over 100%** in a derived figure means Meta purchases and pixel orders are being mixed.
+  Read `tw_new_customers_percent` directly rather than dividing NC orders by Meta purchases.
+- Report NC CPA and NC ROAS **by angle, sub-angle, ICP, structure, format and creator**, not only by
+  ad. Denis's point: winners hide inside cells.
+- **Group findings from the 90-day baseline** (re-check each run):
+  - Aging/balance/mobility: the cheapest new customers ($72 over 90d, $63 YTD) on 4% of spend.
+    Underfunded.
+  - Plus-size women: $74 on 16%.
+  - Ranking/scorecard structure: $72 vs $81 for comparison tests.
+  - AI skit/drama: $107 on 2%. It needs the mechanism hand-off.
 
 ## 4. Ascension rate: are our bets good?
 
 **Ascension rate** = the % of launched ads that reach each spend tier. Denis uses $5K, $15K, $50K and
 $100K. Scale the tiers to the account: about 1×, 3×, 10× and 20× the top-spender threshold
 (for ComfortWear, $5K / $15K / $50K / $100K lifetime spend).
+
+ComfortWear baseline (Bet Board, prospecting creatives):
+
+| Window | Creatives | ≥ $5K | ≥ $15K | ≥ $50K | ≥ $100K |
+|---|---|---|---|---|---|
+| Last 90 days | 395 | 3.0% (12) | 1.5% (6) | 0.3% (1) | 0 |
+| YTD | 1,576 | 2.7% (42) | 1.5% (23) | 0.4% (7) | 0.2% (3) |
+
+No creative reached $100K in the last 90 days. The YTD giants were Kyro_293 (ranking and comparison,
+B-roll + VO) and Kyro369v2 hook2. Track whether this week's launches move the 90-day ≥ $5K rate
+above 3%. Also track **NC-CPA ascension**: the share of ≥ $5K creatives with NC CPA at or below the
+account's.
 
 - Compute it by **concept family, format, angle, ICP and script structure**, using concept codes
   (COM###, Kyro###, OCTWK#_VID#, HI##).

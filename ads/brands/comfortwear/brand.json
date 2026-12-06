@@ -305,6 +305,39 @@
       "ComfoFeet": "m358314890708719 (+ m595476083646366)",
       "Nurse Babes": "m430308136825733",
       "QomfortCo": "m292298163958756 (added 2026-12-01; lifestyle comfort clogs/sandals/socks, use for styling, product-drop and offer formats)"
+    },
+    "incrementality": {
+      "source": "Triple Whale pixel linked in Atria (account a829d015648d481fb70eb471556cdb77)",
+      "metrics": [
+        "tw_ncpa",
+        "tw_new_customer_roas",
+        "tw_new_customer_orders",
+        "tw_new_customers_percent",
+        "tw_pixel_new_visitor_percent"
+      ],
+      "dashboard": "https://claude.ai/artifact/YDVvJYzT866HHELGLhxo9u (ComfortWear Bet Board; snapshot 2026-12-06, tagged by angle/sub-angle/ICP/structure/format)",
+      "baseline_90d_prospecting": {
+        "window": "2026-09-05..2026-12-03",
+        "spend_cad": 339054,
+        "roas": 1.38,
+        "nc_roas": 1.3,
+        "nc_cpa_cad": 81,
+        "new_visitor_pct": 93.1
+      },
+      "baseline_90d_retargeting": {
+        "roas": 3.22,
+        "nc_roas": 1.71,
+        "nc_cpa_cad": 64,
+        "new_visitor_pct": 20.6
+      },
+      "rules": "Rank prospecting by NC CPA vs account: <=85% incremental winner, >=120% expensive. Prospecting warm-harvest flag: NV% < ~85 or NC% < ~80. Denis's 40/60 NV% buckets only split prospecting vs retargeting here.",
+      "ascension_90d_prospecting": {
+        "creatives": 395,
+        ">=5K": "3.0%",
+        ">=15K": "1.5%",
+        ">=50K": "0.3%",
+        ">=100K": "0%"
+      }
     }
   },
   "program": {
