@@ -14,3 +14,6 @@ tl/*.wav
 vo/*.wav
 vo/*.mp3
 vo/alt/
+out/v1/
+out/**/*.mp4
+gen2/_chain_log.json
