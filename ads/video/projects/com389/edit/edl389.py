@@ -11,16 +11,16 @@ HOOKS = {
  "H1": [("H1|I spent", O + "Broll female traveller showing off shoes on top of a luggage.MOV", 0.3, {}),
         ("H1|for my two-week", E + "IMG_3841.MOV", 0.2, {}),
         ("H1|and my only", E + "IMG_4350.MOV", 1.0, {}),
-        ("H1|not buying", O + "Broll female showing off shoes while holding a luggage.MOV", 3.0, {})],
+        ("H1|not buying", O + "Broll female showing off shoes while holding a luggage.MOV", 2.2, {})],
  "H2": [("H2|I bought", O + "Broll close up view of the shoes while on top of a luggage__2.MOV", 0.4, dict(cap="top")),
-        ("H2|during their", "SITE:ptop", 0, dict(dt=-0.12)),
+        ("H2|during their", "SITE:ptop", 0, dict(dt=-0.12, cap_y=1040)),
         ("H2|for my trip", E + "IMG_4888.MOV", 0.2, {}),
         ("H2|and my only", E + "IMG_5077.MOV", 2.2, {}),
         ("H2|not ordering", M + "OSCS_Out of Packaging 02.mp4", 0.8, dict(cap="top"))],
  "H3": [("H3|If you", O + "Broll packing shoe.MOV", 0.3, dict(cap="top")),
         ("H3|walking", E + "IMG_4779.MOV", 0.5, {}),
-        ("H3|on cobblestones", E + "IMG_4129.MOV", 0.3, dict(cap="top", z=1.7, fy=1.0, fx=0.1)),
-        ("H3|do not pack", N1 + "Female_Disappointed old shoes 01.MOV", 1.0, dict(gray=1, mark="x", cap_y=1500)),
+        ("H3|on cobblestones", E + "IMG_5390.MOV", 2.0, dict(cap="top", z=1.25, fy=1.0)),
+        ("H3|do not pack", N1 + "Female_Disappointed old shoes 02.MOV", 6.0, {}),
         ("H3|Get these", O + "Broll female traveller showing off shoes at the airport.MOV", 0.6, {})],
 }
 BODY = [
@@ -35,10 +35,10 @@ BODY = [
  ("P1|foot pain", O + "Broll female in pain massaging foot .MOV", 1.6, dict(cap="top", burst=1)),
  ("P1|plantar", N2 + "Female_Plantar Faciitis pain 01.MOV", 4.0, dict(cap="top", burst=1)),
  ("P1|or swollen", O + "Broll massaging foot.MOV", 2.0, dict(cap="top", burst=1)),
- ("P1|after hours", E + "IMG_4602.MOV", 1.0, {}),
+ ("P1|after hours", E + "IMG_4615.MOV", 2.5, {}),
  ("P1|you need", O + "Broll taking out the shoes from the pack.MOV", 10.5, dict(cap="top")),
  ("P2|They are", L2 + "Larissa_Mom_Wide Toe Box 01.MOV", 6.5, dict(cap="top")),
- ("P2|all-day", L2 + "OSCS_Wide Toe Box 05.MOV", 1.0, dict(cap="top")),
+ ("P2|all-day", L2 + "Larissa_Mom_Wide Toe Box 02.MOV", 0.5, dict(cap="top")),
  ("P2|You get", L1 + "OSCS_Arch Support 02.mov", 0.4, dict(cap="top")),
  ("P2|targeted", L1 + "OSCS_Cushion 01.MOV", 5.0, dict(cap="top", burst=1)),
  ("P2|that absorbs", O + "Broll stepping on step.MOV", 6.0, dict(cap="top")),
@@ -56,7 +56,7 @@ BODY = [
  ("P3|grips", L4 + "OSCS_Slip resistant 01.mp4", 3.0, dict(cap="top")),
  ("P3|and wet", N1 + "Nurse_Stepping on wet ground.MOV", 1.2, dict(cap="top")),
  ("P3|Honestly", N2 + "OSCS_Comparison 01.MOV", 3.0, {}),
- ("P3|$170", N2 + "Female not satisfied with old shoes.MOV", 2.0, dict(gray=1, mark="x", cap_y=1500)),
+ ("P3|$170", N1 + "Female_Disappointed old shoes 01.MOV", 1.0, dict(gray=1, mark="x", cap_y=1500)),
  ("P3|that wobble", M + "Wearing old shoe 01.mov", 8.0, dict(cap="top")),
  ("P3|and roll", N1 + "Female_Foot pain 09.MOV", 0.3, {}),
  ("P4|I put", O + "Broll top view walking outside while the shoes on.mov", 6.0, dict(cap="top")),
@@ -65,8 +65,8 @@ BODY = [
  ("P4|cities", E + "IMG_5219.MOV", 0.2, dict(burst=1, even=1)),
  ("P4|and they still", O + "Broll showing arch on shoe heel to toe .MOV", 5.0, dict(cap="top")),
  ("P4|No more", S + "Broll senior walking in pain w_ a non-CW shoes on.mov", 3.0, dict(z=1.5, fy=0.62, fx=0.4)),
- ("P4|at three", E + "IMG_5390.MOV", 1.0, {}),
- ("P4|and no more", O + "Broll Unhappy face, discouraged.mov", 0.0, {}),
+ ("P4|at three", E + "IMG_5400.MOV", 0.2, {}),
+ ("P4|and no more", E + "IMG_4602.MOV", 0.3, {}),
  ("P4|watching", E + "IMG_5283.MOV", 2.0, {}),
  ("P4|what you", E + "IMG_5593.MOV", 0.4, {}),
  ("P4|My heels", O + "walking confidently down stairs in CW shoes.mov", 3.0, {}),
@@ -89,7 +89,7 @@ BODY = [
 ]
 # words StefanBrain wrote for the end card (chat_c24dc271a8fc488b9980bc17375886ba)
 END_CARD = dict(offer="Holiday Sale: 60% Off ($59.95)", guarantee="30-Day Money-Back Guarantee (Full Refund)", trust="Podiatrist-Recommended | 500,000+ Customers", cta="Tap Shop Now",
-                bg=L2 + "OSCS_Wide Toe Box 04.mov", bg_ss=0.3)
+                bg=O + "Broll placing shoes on a weighing scale.MOV", bg_ss=5.5)
 STICKER = dict(head="HOLIDAY SALE", big="60% OFF", ribbon="FREE SHIPPING", bg=L3 + "OSCS_Fabric 01.MOV", bg_ss=1.0)   # StefanBrain: sticker 1 "60% OFF", sticker 2 "FREE SHIPPING"
 GREEN = {"H1": ["$60", "regret"], "H2": ["$60", "regret"], "H3": ["cobblestones", "these"]}   # hook keywords in green, as in the base ad
 MUSIC_DB = -19.0

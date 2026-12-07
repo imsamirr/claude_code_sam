@@ -65,7 +65,7 @@ def site_strip(kind):
     if not out.exists():
         im = Image.open(P / "gen" / "site_product_tall.png").convert("RGB"); d = ImageDraw.Draw(im)
         d.rectangle((0, 2056, 1080, 2140), fill=(255, 255, 255)); d.rectangle((0, 2650, 1080, 2722), fill=(255, 255, 255))
-        im = im.crop((0, 372, 1080, 372 + 2020) if kind == "ptop" else (0, 760, 1080, 2840)); im.save(out)
+        im = im.crop((0, 372, 871, 1920)).resize((1080, 1920), Image.LANCZOS) if kind == "ptop" else im.crop((0, 1250, 900, 2850)).resize((1080, 1920), Image.LANCZOS); im.save(out)
     return out
 
 def render_shot(s, preview=False):
@@ -178,8 +178,8 @@ def end_layers():
     offer_a, _, offer_b = C["offer"].partition(": ")
     y = row(offer_a.upper(), 330, 78, (255, 255, 255), (150, 14, 30, 255))
     y = row(offer_b, y + 18, 104, (150, 14, 30), (255, 255, 255, 255))
-    y = row(C["guarantee"], y + 28, 46, (0, 0, 0), (255, 255, 255, 240), pady=14, rad=18)
-    row(C["trust"], y + 16, 38, (255, 255, 255), (20, 40, 90, 235), pady=12, rad=16)
+    y = row(C["guarantee"], y + 28, 56, (0, 0, 0), (255, 255, 255, 240), pady=14, rad=18)
+    row(C["trust"], y + 16, 46, (255, 255, 255), (20, 40, 90, 235), pady=12, rad=16)
     row(C["cta"], 1470, 74, (255, 255, 255), (232, 24, 32, 255), maxw=640, padx=60, pady=24, rad=60)
     ar = Image.new("RGBA", (200, 200), (0, 0, 0, 0)); da = ImageDraw.Draw(ar)
     da.polygon([(70, 10), (130, 10), (130, 100), (180, 100), (100, 190), (20, 100), (70, 100)], fill=(232, 24, 32, 255), outline=(255, 255, 255, 255), width=6)
