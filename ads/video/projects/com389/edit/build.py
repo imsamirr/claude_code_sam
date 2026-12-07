@@ -70,7 +70,7 @@ def site_strip(kind):
 
 def render_shot(s, preview=False):
     o = s["o"]; d = s["n"] / FPS
-    key = hashlib.md5(json.dumps([s["src"], s["ss"], s["n"], o, preview], sort_keys=True).encode()).hexdigest()[:12]
+    key = hashlib.md5(json.dumps(["v2", s["src"], s["ss"], s["n"], o, preview], sort_keys=True).encode()).hexdigest()[:12]
     out = SHOTS / f"{key}.mp4"
     if out.exists() and out.stat().st_size > 1000: return out
     enc = ["-an", "-c:v", "libx264", "-preset", "veryfast" if preview else "medium", "-crf", "20" if preview else "15", "-pix_fmt", "yuv420p", "-r", str(FPS), "-frames:v", str(s["n"]), str(out)]
@@ -85,7 +85,8 @@ def render_shot(s, preview=False):
         z = o.get("z", 1.0); fx, fy = o.get("fx", 0.5), o.get("fy", 0.5)
         spd = o.get("spd", 1.0)
         if avail * 1.0 / spd < d: spd = max(0.5, avail / d)          # clip shorter than the line: slow it (never freeze)
-        vf = [f"setpts=PTS/{spd:.4f}"] if abs(spd - 1) > 1e-3 else []
+        vf = ["trim=start_frame=2", "setpts=PTS-STARTPTS"]          # the first decoded frame after a seek can be a stale one: drop it (it showed as a one-frame flash)
+        vf += [f"setpts=PTS/{spd:.4f}"] if abs(spd - 1) > 1e-3 else []
         vf += [f"scale={round(W * z)}:{round(H * z)}:force_original_aspect_ratio=increase", f"crop={W}:{H}:(iw-{W})*{fx}:(ih-{H})*{fy}", f"fps={FPS}", "setsar=1"]
         if o.get("gray"): vf.append("hue=s=0.25,eq=brightness=-0.04")
         if s["src"] == "END": vf.append("eq=brightness=-0.06")
