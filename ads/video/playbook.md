@@ -27,7 +27,7 @@ The approved look (set A) is a **phone video that a real woman would post to her
 
 ---
 
-## 2. Format library (44 formats)
+## 2. Format library (48 formats)
 
 Each entry gives the template, real references (advertiser, Atria id, days running, length), a shot recipe and an example Comfort Wear caption. **The example captions only show each format's shape: every caption that ships is written by StefanBrain (user rule, 2026-11-18 / 11-19), and StefanBrain can pick the concepts too.** Days running are as of 2026-11-13. "Doctor-recommended" and "podiatrist-recommended" are approved since 2026-11-18; all Comfort Wear lines still avoid review counts or stars, and cure or treatment language.
 
@@ -279,6 +279,13 @@ Each entry gives the template, real references (advertiser, Atria id, days runni
   - **F36** (Archies pram walk): has **no song**. The bed sits about 40 dB under her voiceover, so the reference's sound is a voiceover over room tone.
   - Two F33 takes missed: one came out at -40 dB (near-silent hiss), the other was dark and in B minor. Specific chords + "clear, present, normal volume" in the prompt worked; avoid "muffled/phone-recorded".
 
+- **2026-12-07 update, the format grew a ✅ pill build-up:** Archies `m1647849123751901` (19.9 s, AU, 14 d, **rising, rank #51 of ~960 (best #45), up 176 places in 7 d**). A pregnant creator on a farm.
+  - 0-2.5 s: white-box title "POV: you haven't sat down since sunrise" over a top-down shot of her feet in the slides among goats.
+  - 2.5-10 s: voiceover with small white subtitles at the bottom over door / paddock / walking shots ("I spend half my life walking in and out of this door…").
+  - 10-15 s: the slide held over a wood floor while **three small ✅ pills pop in one after another at different spots around the shoe** ("✅ Real Arch Support" top-left, "✅ Physio Designed" right, "✅ SO Comfy" lower-left, later "✅ All Day Support").
+  - 15-20 s: slipping them on at the doormat, walking off; brand name in a white box.
+  - **Build for us (no VO):** POV title `box` 54 on clip 0, 3-4 script beats (§8), then the in-hand clip (Heather `1UC8gAyKvYUs6f1Q054uBnS4Cnsl1KZo_`, Susan "Bending showing shoe and sole" `1XeOCeCJonqL3oi3UAMkDsmM4mgRQl0l5`) with three `box` pills (see §7, W50) timed 0.7 s apart. Pill words must be approved claims or plain feature words; StefanBrain writes them. Personas: Tired Nurse, Classroom Pacer.
+
 ### F37. Credential title + red arrow at the shoe, expert holds it and explains (candidate, 2026-11-24)
 - **Example:** Thepickleballchiropractor with Cuurt `m2995570030794162` (partner ad, launched 2026-11-12, 27.7 s, rising: rank #139 of ~1,600, up 211 places in 14 d; a sibling `m1701094821667773` is at #124).
   - A chiropractor sits at a club bar with the shoes on the table, talking to camera.
@@ -297,6 +304,11 @@ Each entry gives the template, real references (advertiser, Atria id, days runni
   - sheldonww3 with Mason Gear `m1852606562752769`: 7.3 s, rising, rank #85 of ~1,300, up 112 places in 14 d. A tradesman in a helmet glances off camera → the sock pack in hand → socks pulled on over work boots. One caption the whole time: black serif in a white box.
   - Lizzie's Picks with Peak Footwear `m3526696044158623`: 15 s, rising, up 135 places in 14 d. "Anyone else stocking up on Peak Footwear while they're on major discount today?" in small white text over a city night shot → boots on rocks by a lake → on the couch → sole flex → fur lining.
   - Hollow `m2320821735381405`: 7.8 s. "who else grabbed Hollow's alpaca compression socks when they saw *the crazy deal* they're doing today? 😮" → "Buy 2 *Get 2 Now* 🤗".
+- **2026-12-07, the line has changed across the watchlist:** three brands launched the same new wording in one week, "If you waited until today… you won":
+  - Peak Footwear `m2147259815881543`: 9.1 s, 9 d, **rising, rank #57 of ~920, up 172 since launch**. Bold white serif "If you waited until today to get your Peak Footwear barefoot shoes" over a selfie with both soles pushed into the lens → black box "you absolutely won because did you see their Black Friday sale?!?!" over a POV of lacing the shoes on a rug → "Limited time! Shop now!".
+  - Mason Gear `m1659209838825526`: 9.6 s, 4 d, #85 of ~1,450. White box, the whole video: "If you waited until today gentlemen you won because the Mason Blue Collar Socks Are Heavily Discounted ⚒️👷" over grinder sparks → the pack on a windowsill → socks on feet.
+  - Free Living Tennessee with Hollow `m1502318068570116` (partner ad): 7.3 s, 2 d, #98 of ~1,660. Same white box, "If you waited until AFTER Black Friday, you absolutely won bc HOLLOW SOCKS are literal pocket change until they're sold out 👀", over a man dancing in holiday pyjamas in front of a wall of sock packs.
+  - Peak also runs "Did you know?… it's not a typo the Peak Snug Boots are literally Buy 1 Get 1 Free rn 😱🤯" (`m1134627169327236`, 14.3 s, 10 d, #67) in meme small-caps over a dashcam shot → three boots on a rock, with a red arrow at the boot.
 - **Rule conflict:** §1 keeps the offer out of the caption, so this format is **not** a candidate unless the user lifts that rule for a sale window. It's logged because it is the single most repeated sale hook across the watchlist and look-alikes this week. The **look** is reusable without the deal line: see §7, serif box.
 
 ### F39. "If ur card declines on ___ then we need to have a serious chat bc it's so affordable rn 😳" over one slow product orbit ⭐ user-flagged (2026-11-25)
@@ -345,6 +357,45 @@ Each entry gives the template, real references (advertiser, Atria id, days runni
 - **Example:** cole_schwartzz with Hollow `m1131496639653948` (partner ad, 28.2 s, **rising: rank #106 of ~1,500, up 212 in 14 d**). A creator at a desk holds the sock pack to the lens; a white rounded pill with a 🚨 at each end reads "Beware of Alpaca Socks" for the first 3 s. Then he unpacks them, stretches them and reads the box, talking the whole time. An orange arrow-tag "BUY 2 GET 2 FREE" comes in at 22 s (offer: not for us).
 - **Why it works:** a mock warning stops the scroll, and the "danger" turns out to be that you won't go back.
 - **Comfort Wear build (no VO):** 8-12 s. Shot 1: a shoe held to camera (`1UC8gAyKvYUs6f1Q054uBnS4Cnsl1KZo_`) with the pill `{"style": "box", "weight": "Bold", "size": 46, "text": "🚨 … 🚨", "y": 0.24}`. Then 2-3 script beats (§8) in `classic` 72 over the knit stretch, slip-on and walking. StefanBrain writes the warning and the beats, e.g. the "you'll never go back to ___" turn.
+
+### F45. "POV: Your mom is weirdly obsessed with ___…" follow-cam, overheard phone call (candidate, 2026-12-07)
+- **Example:** Archies `m1833522697791654` (28.3 s, US, 14 d, **rising: rank #71 of ~960, up 260 places in 14 d**). Brand ad, filmed as if by her grown child.
+  - The camera follows an older mom from behind through her house (fridge → living room → hallway → bathroom vanity) while she talks on the phone about the flip flops. She is in a red dress and coral flip flops; the feet are in most frames.
+  - Text: a small white no-box title mid-frame for the first 2.5 s, "POV: Your mom is weirdly obsessed with flip flops…", then one-to-three-word subtitles of her call in the same small white type ("OMG" / "have you hear of those Archies flip flops" / "arch support" / "they like literally cushiony" / "these tighter straps they stay on your" / "I've been walking in these all day long" / "they're priced really really great" / "they're fabulous").
+  - Meta copy: "Some finds you keep to yourself. Not this one… Go on, tell your bestie." Headline "100,000+ 5 Star Reviews".
+- **Why it works:** the buyer is seen from outside, by family, so the praise reads as overheard and not pitched. The mom is our Active Senior; the "POV: your mom" line also speaks to the adult daughter who buys gifts.
+- **Comfort Wear build (no VO):** 12-18 s, 3-4 from-behind or side-on walking clips of one creator at home.
+  - Title on clip 0: `{"style": "box", "size": 50, "width": 0.8, "y": 0.26}` (their no-box type is too small for our 72 px rule, so we box it).
+  - "What she's saying on the phone" as script beats (§8), `classic` 72 lower-middle, one short quote per clip, in quote marks.
+  - Footage: we have from-behind walks (Simone to the car `1ijh4GMQ7mVVDxj__ouEcBTRw-uJmJPue`, Jennifer waist-down follow `10rTjvuIj8WOx0cwLhI3yPHFEOtIZYFnb`) but **no senior on the phone followed through her house**. Ask Heather or Susan: "have someone follow you from behind around the kitchen and hallway for 20 s while you talk on the phone, shoes in frame".
+  - Personas: Active Senior (seen by her daughter), Tired Nurse ("POV: your coworker won't stop talking about her shoes"). StefanBrain writes the title and every quote; no price talk, no cure wording.
+
+### F46. "The only ___ gift nobody tried to swap." one top-down gift-wrap take (candidate, seasonal, blocked on footage, 2026-12-07)
+- **Example:** Archies `m1881922479486859` (23.6 s, AU, launched 2026-12-01, **rising: rank #56 of ~960 in 5 days**). One continuous top-down shot on a wood floor: the tagged coral pair, brown kraft paper rolled out, the pair placed and wrapped, a cream ribbon tied into a bow. One small white line the whole time, upper third: "The only Secret Santa gift nobody tried to swap." Music only.
+  - It is the lead of a five-cut set that all entered the top 80 within 5 days: 12.9 s `m3515828815274074` (#67), 10.9 s `m1537527181564967` (#73), 15.4 s `m2583709542108521` (#77), UK 22.7 s `m4686728134879466` (#78). Headline on all of them: "There's a Pair for Everyone on Your List".
+  - Creator gift cuts run beside it: `m2352527105544580` (20.8 s, #85, "when your friends say they want nothing, they want Archies") and `m4441576749488326` (22.7 s, "Here's a gift they will actually use… I have ended up with 11 pairs").
+- **Why it works:** the product is on screen before and after the wrap, the hands keep moving (watch time), and one line carries the whole idea. It sharpens F25 into a single take.
+- **Comfort Wear build:** one 10-15 s clip + one caption. `{"style": "classic", "size": 72, "y": 0.22}` or `shadow` 72; a length-variant cut at 6-8 s (speed 1.5).
+  - **Footage gap:** `footage.csv` has no wrapping clip. Ask for: "top-down, wood floor or table, the pair with its box, wrap it in plain paper and tie a ribbon, one take, 25 s, no talking".
+  - Their Meta copy carries a Christmas-delivery cutoff. **We never state shipping speed or a delivery date** (CLAUDE.md claims), so our Meta copy stays on the gift idea only.
+  - Personas: the daughter buying for the Active Senior, the nurse's spouse. StefanBrain writes the line.
+
+### F47. "Things ___ (unknowingly) made worse before I got ___…" fast label list (candidate with a claims limit, 2026-12-07)
+- **Example:** Mellow Sleep `m1490671869695656` (17.8 s, launched 2026-11-30, entered at rank #144 of ~20,600). A TikTok-Shop creator post run as an ad; post copy "had no idea side sleeping was so problematic 😭".
+  - 0-2.5 s: a bold italic serif header, top third, over the green body pillow on a bed: "Things side sleeping (unknowingly) made worse before I got the bodyalign+ ........".
+  - Then one two-word label per shot, same italic serif, mid-frame, about 1.5-2 s each: "TMJ pain" / "shoulder pain" / "tension headaches" / "sore neck" / "acid reflux" / "hip nerve pain" / "sore morning legs" / "dead arm" / "….& it's cooling". Every shot is her lying on, hugging or pressing the pillow.
+- **Why it works:** a list the viewer checks herself against, nine reasons in 15 seconds, and the product is in every frame.
+- **Claims limit for us:** their list is medical conditions, which would read as treatment claims on a shoe. Our list must be **moments and feelings, not conditions** (the 3 pm ache, the limp to the car, kicking shoes off at the door), and the last label a feature. StefanBrain writes it; send this limit in the brief.
+- **Comfort Wear build:** 12-16 s, 6-8 clips of 1.5-2 s, all `on_foot` / `shoes_visible` / in-hand.
+  - Header on clip 0: `{"style": "serif", "font": "serif", "weight": "Bold", "size": 72, "italic": true, "width": 0.8, "y": 0.18}`.
+  - Labels: `{"style": "serif", "font": "serif", "weight": "Bold", "size": 80, "italic": true, "y": 0.42, "clip": i}` (`italic` is new in build.py, 2026-12-07).
+  - Clips: Susan stone tile and stairs, kitchen coffee, park path; MISC B-ROLL grocery aisle, mopping, washing dishes, getting into a car.
+  - Personas: Tired Nurse ("Things 12-hour shifts made worse before…"), Classroom Pacer, Active Senior.
+
+### F48. "These are way too expensive" → "Yes… Yes… Yes… well, they used to be" objection flip (seen; the turn is an offer, 2026-12-07)
+- **Example:** Trent Project Man with Hollow `m2251294225793107` (partner ad, 26.9 s, 6 d, **rising: rank #38 of ~1,660, up 431 places since launch**, Hollow's best-ranked short video this week). A creator in a garage holds the sock pack to camera for the whole video, small white subtitles: "these are way too expensive" → "Yes, these socks are made of alpaca not wool" → "Yes, they do hold heat three times better than wool" → "temperature regulating…" → "and yes, they are the number one sock at Bass Pro" → "but they're too… well they used to be" → three packs fanned out, "running one of their biggest sales of the year… just don't pay full price".
+- **Why it works:** it opens on the buyer's own objection and concedes every feature as a "yes" before the turn.
+- **For us:** talking-head and VO-led, and the turn is a sale (§1). The reusable part is the shape: objection as the hook, three "Yes, …" beats over product-in-hand shots, then a turn. A non-offer turn exists in our approved claims (30-day money-back guarantee, HSA/FSA eligible); whether that lands is StefanBrain's call. Build as script captions (§8) over in-hand clips: hook `box` 50, beats `classic` 72.
 
 **Length variants for any format:** a 2 to 6 s single-shot loop (Shop Sunny Tails 6.5 s / 397 d; Mama Bear Oasis `m1381490440616057` 2.6 s / 83 d; Coco & Eve `m2097321387574561` 1 s / 31 d). Volume measured "long text stacked over a 6-second clip" at a median 27x in careers and "more text than the clip lets you read" at 9x in wellness, so dense story captions (F3, F13) can run on very short loops.
 
@@ -548,6 +599,13 @@ it's new; drop it when results say so.
 | W49 (Dec 3, batch run) | Black rounded box, white heavy condensed text ("Unpopular Opinion: Maybe your feet aren't the problem. Maybe it's your shoes.") | LambertCo × Peak Footwear `m1885684495805798` (launched 2026-11-24, 24 s) | `"style": "dark", "font": "condensed", "weight": "Bold", "size": 58, "width": 0.8, "radius": 16`; used in `V49_10` |
 | W49 (seen, not built) | White product cut-out card (rounded white tile with the shoe) pinned beside a talking creator, small white subtitle under it | Senior Times Daily (Cozely barefoot boot) `m1175314414954479` (launched 2026-11-27, rising) | needs an image-overlay caption type (`"style": "card"`, PNG + rounded white tile); until then a `box` label next to an in-hand shot |
 | W49 (seen, not for us) | One huge yellow all-caps word with black stroke, word-by-word (karaoke of a voiceover) | ComfoFeet Footwear `m1676614524261216` family | VO-led; our ads have no voiceover |
+| W50 (Dec 7, watchlist; built) | Bold italic serif, no box: a header line, then one two-word label per shot | Mellow Sleep `m1490671869695656` (launched 2026-11-30) — F47 | `"style": "serif", "font": "serif", "weight": "Bold", "size": 72-80, "italic": true` (new 2026-12-07: shears the drawn text, default 0.2; pass a number to change the slant; no-box styles only). Test-rendered over the reference frame |
+| W50 | ✅ pill build-up: three small white pills pop in one by one at different spots around the product in hand | Archies `m1647849123751901` (rising, #51) — F36 update | three captions on the in-hand clip: `"style": "box", "weight": "Bold", "size": 40, "text": "✅ …", "avoid_faces": false` at `"x": 0.32, "y": 0.16` / `"x": 0.70, "y": 0.42` / `"x": 0.30, "y": 0.56`, starts 0.7 s apart, all ending with the clip |
+| W50 | White box, bold black text with the key phrase in dark blue, lower third, one beat per shot | Viasox `m1727017835878039` (rising, #25) | `"style": "box", "weight": "Bold", "size": 46, "box_accent": "#1F3A8A", "y": 0.68`, key phrase in `*…*` |
+| W50 (seen, not built) | Red glow painted over the sore body part (swollen foot tinted red while a hand rubs it) | same Viasox ad, first 3 s | needs a soft-edged colour mask on a clip region (`"tint": {"box": […], "color": …}` in cut_clip); also a body-condition visual, so check claims before building |
+| W50 (seen, not built) | Wall-calendar whiteboard prop with days crossed off ("after two weeks") held by the creator | same Viasox ad, 16-19 s | a prop for F18 / F29; creator shoot request, not an engine feature |
+| W50 (seen, VO-led) | Word-pop karaoke: tiny white words with one word jumping to 3x size ("hour", "for", "found", "slipping"), cartoon balloon stickers on "puff up like balloons" | Not Your Grandma's `m1514368957413076` (nurse socks, rising) | VO-led; our ads have no voiceover. The balloon sticker would need an image-overlay caption type |
+| W50 (seen, offer-only) | Meme small-caps (Impact-style, white with black stroke) + red arrow at the product; bold white serif over a soles-to-lens selfie | Peak `m1134627169327236`, `m2147259815881543` | deal lines (§1). The serif look is already `"style": "serif", "weight": "Bold"`; the arrow is `"style": "arrow"` |
 
 ## 8. Script captions (user, Nov 14)
 
@@ -614,6 +672,7 @@ the user's picks. Mark promising ones "candidate" and say so in the summary.
 | Mason Gear (added 2026-11-24) | `m721808621025419` | Work socks for 12-hour shifts on concrete (our nurse/on-feet audience); creator partner ads, 7 s single-caption, ~1,300 ads |
 | Peak Footwear (added 2026-11-24) | `m214832425046409` | Wide-toe-box comfort shoes/boots via creator partners ("Lizzie's Picks", "fltofucita"); product in every frame, sole-flex and lining proof shots, ~770 ads |
 | Viasox (added 2026-11-30) | `m805189916549928` | Compression/diabetic socks for tired, swollen feet; ~14,300 ads run through dozens of persona creator pages (older women, nurses); belief-flip UGC with the product on feet in every frame |
+| Nurse Babes (added 2026-12-07) | `m430308136825733` | Slip-on stretch-knit comfort shoes sold to nurses (the closest product and audience match on the list); ~160 ads; caption-less feet-only demos: sole bend, slip-on, walk. Its copy makes treatment claims we must never echo |
 
 ### Watchlist log
 
@@ -683,6 +742,44 @@ the user's picks. Mark promising ones "candidate" and say so in the summary.
   2. F43 coping-posture labels (Tired Nurse): our nurse pain/massage/taking-off clips → Comfort Wear on-feet fix; serif labels.
   3. F44 🚨 warning pill (Plus-Size Disney walker or Teacher): shoe held to camera → stretch → slip-on → walk.
   4. Footage requests: (a) creator seated behind 4-6 pairs (F42 + F34 + F39), (b) low wide-lens soles-to-camera opener (Peak style).
+
+**2026-12-07 (weekly run, Monday routine): all seven brands + 3 look-alikes**
+
+Every ad below was downloaded and watched as a 2-fps frame strip, with on-screen text read at full size. Audio was not checked this run (no transcripts read), so music is not logged. Ranks are within each advertiser's own ad pool; "up N" is places gained since launch when the ad is younger than the window.
+
+- **Archies** (122 short videos launched since Nov 23; 64 rising). Sale cuts are gone; the account is now gift cuts plus on-your-feet creator cuts.
+  - **Gift-wrap single take** `m1881922479486859` (23.6 s, 5 d, **#56, rising**): "The only Secret Santa gift nobody tried to swap." over one top-down wrapping shot. Five cuts of it sit in their top 80 after 5 days → **F46 candidate** (blocked on a wrapping clip).
+  - **"POV: Your mom is weirdly obsessed with flip flops…"** `m1833522697791654` (28.3 s, 14 d, **#71, up 260 in 14 d**): follow-cam behind an older mom on the phone → **F45 candidate**. The first Archies winner with a senior on screen.
+  - **"POV: you haven't sat down since sunrise"** `m1647849123751901` (19.9 s, 14 d, **#51, up 176 in 7 d**): the F36 walk-along with a new ✅ pill build-up around the slide in hand → F36 updated, look logged in §7.
+  - Garage try-on `m1679027763751761` (16.8 s, NZ, 14 d, **#69, up 287 in 7 d**): a creator in a home gym holds three colours to the lens ("Have you guys heard of these before?"), white-box subtitles mid-frame, tries on white → tan → green, "10/10". It is F31 with a voiceover; the three-colours-to-lens opener needs our multi-pair clip.
+  - F34 colour fan relaunched as a 6.6 s DCO ad `m1835123451024573` (Dec 3, #295) with the same "My BEST purchase this year 😍😍" reply sticker and new copy: "One pair became the whole rack by the front door."
+  - Persona copy this week: pregnancy (`m1855716982370762`, 15.6 s, rising #156), mom of two with 11 pairs, "under $50" gift.
+- **Cuurt:** nothing new is rising (the rising filter returns one 100-day-old ad). Seven short launches since Nov 23, all "Buy 1 Get 1 FREE".
+  - jakipadel partner ad `m2098009380830152` (20.6 s, 10 d, #180, up 133): a padel creator's review, small bold italic subtitles, shoe turned in hand (side, sole, heel), the brand's drawstring bag, laces tied courtside. Standard F31 with VO.
+  - Brand cut `m1887396156014362` (9 s, #116): three colourways on a grey studio sweep, no text. Not our style.
+- **Hollow** (382 short launches since Nov 23, holiday "Buy 2, Get 2").
+  - Leader: Trent Project Man `m2251294225793107` (26.9 s, 6 d, **#38, up 431**): "these are way too expensive" → three "Yes, …" concessions → "well, they used to be" → **F48** (seen; the turn is a sale).
+  - Free Living Tennessee `m1502318068570116` (7.3 s, #98 on day 2): the new "If you waited until AFTER Black Friday, you absolutely won…" line → F38 family.
+  - Brand cut `m1922250269143484` (17.6 s, #101, up 316) is motion graphics (holiday shipping cutoff, socks with bows). Not our style, and a shipping-date message we don't make.
+- **Mason Gear** (37 short launches): `m1659209838825526` (9.6 s, 4 d, #85) is the same "If you waited until today gentlemen you won…" line in a white box over grinder sparks → socks on a windowsill → on feet. F38 family; the "12-hour shift on concrete" Meta copy is unchanged. Its second page, Mason Socks (`m791420450714670`), runs a caption-less unboxing `m39188962560751343` (22.6 s, **49 d, #1 of its ~270 ads**): packs pulled from the mailer, stretched, pulled on, standing. The copy names "tradesmen and nurses to warehouse workers".
+- **Mellow Sleep** (58 short launches; none rising in the filter, all "stable"):
+  - `m1490671869695656` (17.8 s, #144 of ~20,600): "Things side sleeping (unknowingly) made worse before I got the bodyalign+" with nine italic serif labels → **F47 candidate** (our list must be moments, not conditions); italic look built.
+  - `m1624409722191916` (12 s, 6 d, #90): one static bedroom shot of a couple under the comforter putting on sleep masks, with a seven-line "pov: our minds won't stop racing at bedtime. Our doctor was right he had us buy…" paragraph in small white type and two emoji. It is F32 (text you read) with a doctor line. "Doctor-recommended" is approved for us; a personal "my doctor told me" story is a different claim, so that stays with StefanBrain and the claims check.
+  - F43 `m1831673834738076` ("Are you hypermobile?") is still at #104 after 8 days.
+- **Peak Footwear** (31 short launches, BOGO): `m2147259815881543` (9.1 s, 9 d, **#57, up 172**) opens on the **soles-to-lens selfie again** (second winner with that shot after jonathanpatterson) under the "If you waited until today…" line; `m1134627169327236` (14.3 s, #67) is "Did you know?… it's not a typo…" over three boots on a rock with a red arrow. Both are F38 family. The opener shot is the take-away.
+- **Viasox** (170 short launches; Cyber Monday and "Buy 3, Get 5" bursts):
+  - `m1727017835878039` (30.8 s, CA, 5 d, **#25, up 191**): the best-built caption-only story on the list this week. A hand rubs a bare foot tinted red, "Those balloon ankles and swollen feet." → socks on, "14 mmHg compression" / "Only where you need it." → "Not those knee-high torture devices" (old socks thrown) → "I was skeptical about ankle only compression." → "But after two weeks" / "I haven't missed my knee-highs one bit" → a whiteboard calendar with days crossed off, "I bought 2 pairs. They sent me 5. This wasn't a mistake…" → phone and calculator, "That's $90 worth of free socks". One white box per beat in the lower third, key words in blue. The first 20 s are our §8 script-caption method on an older woman; the last 10 s are the offer.
+  - `m1839193640692428` (13.6 s, #36, up 248) is a motion-graphic sock card ("Cyber Monday savings alert"). Not our style.
+- **Look-alike added: Nurse Babes** (`m430308136825733`, ~160 ads; tracked in Atria, added to `brand.json`). `m1868088214216175` (17.1 s, **24 d, #8**): no caption and no face. A black stretch-knit slip-on with a pink sole: the sole shown to camera, bent in half by hand, the foot slid in, walking and turning on carpet. It is F40 on a shoe almost identical to ours, sold to nurses. Its Meta copy ("treat all foot conditions", "walking pain-free") is exactly what we may not say.
+- **Look-alikes seen, proposed, not added:**
+  - **Not Your Grandma's** (`m1004193119969609`, UK nurse compression socks, 20 ads): `m1514368957413076` (19.6 s, 17 d, **rising, #2 of 20**, ~24,000 reach). A nurse in blue scrubs: "by hour six my legs [are] begging for mercy" / "night shifts hit different" / "my ankles puff up like balloons" / "I've tried compression socks but they [are] so ugly" / "designs that [make] my patients smile". Word-pop subtitles and cartoon balloons. Small and UK-only, but the script is our Tired Nurse.
+  - **Wide Comfort Shoes** (`m165411256647523`, US, 23 ads): `m2414049452463030` (26.3 s square, 22 d, #7 of 23). Feet-only demo of a wide velcro shoe for swollen feet, small white subtitles: "Here's something most people don't know…" / "that opens completely at the top" / "so you can just slide your foot right in." / "The velcro straps adjust throughout the day". Product in every frame, Active Senior audience. It claims "walk without pain again" and "Over 10,000 seniors", which we don't.
+- **Read across the list:** (1) the sale line moved from "who else grabbed…" to "If you waited until today… you won" on three brands in one week; (2) Archies, the one brand not on a sale, is winning with a gift line and a "your mom" POV; (3) caption-less feet-only demos keep long runs on small shoe and sock accounts (Nurse Babes 24 d, Mason Socks 49 d).
+- **Comfort Wear builds to try next batch (StefanBrain writes every word; persona named in each brief):**
+  1. F47 label list (Tired Nurse): 6-8 on-foot clips from the newly tagged Susan and MISC B-ROLL sets, italic serif header and labels. Send the "moments, not conditions" limit.
+  2. F36 with the ✅ pill build-up (Classroom Pacer or Tired Nurse): POV title → beats → Heather or Susan in-hand clip with three pills.
+  3. F40 caption-less demo in the Nurse Babes order (sole to camera → bend → slip on → walk), from Susan "Bending showing shoe and sole" and Heather clips.
+  4. Footage requests: (a) top-down gift-wrap take (F46, time-sensitive: it only works before Christmas), (b) follow-cam behind Heather or Susan on the phone at home (F45), (c) still open: multi-pair display, soles-to-lens opener.
 
 ## 11. Weekly refresh — 2026-11-26 (W48 batch run)
 

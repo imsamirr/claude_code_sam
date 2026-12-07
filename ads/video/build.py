@@ -456,7 +456,8 @@ def render_caption(cap, out_png):
     Options: font (inter|classic|helvetica|serif|condensed), weight, size, width, align, x (centre 0..1,
     e.g. 0.27 for a narrow column left of the subject, Hug Sleep Pod), lower / upper (force case),
     bg / fg (box colours, e.g. yellow box "#FFE14D" + black text, hoop), *words in asterisks* drawn in
-    `accent` (default yellow #FFD84D: two-tone highlight, VIVAIA), condensed = tall all-caps look (Glowco)."""
+    `accent` (default yellow #FFD84D: two-tone highlight, VIVAIA), condensed = tall all-caps look (Glowco),
+    italic (true or a shear factor, default 0.2; no-box styles only: IG italic serif, Mellow Sleep)."""
     style = cap.get("style", "box")
     if style == "banner":
         return render_banner(cap, out_png)
@@ -508,6 +509,12 @@ def render_caption(cap, out_png):
         else:  # outline
             hl = ts.draw_line(canvas, x, y, line, "white", stroke=max(3, size // 12), stroke_fill="black",
                               accent=accent, on=hl)
+    if cap.get("italic") and style not in colors:
+        # slanted text for the IG italic-serif list look (Mellow Sleep m1490671869695656): our serif has
+        # no italic cut, so shear the drawn text (default 0.2 = about 11 degrees); box styles stay upright
+        k = float(cap["italic"]) if not isinstance(cap["italic"], bool) else 0.2
+        canvas = canvas.transform(canvas.size, Image.AFFINE, (1, k, -k * canvas.height / 2, 0, 1, 0),
+                                  resample=Image.BICUBIC)
     if style in ("shadow", "serif", "classic"):
         # soft drop shadow from the text's own alpha, like TikTok/IG's text shadow
         a = canvas.split()[3]
