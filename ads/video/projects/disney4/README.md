@@ -26,3 +26,11 @@ Drive folder https://drive.google.com/drive/folders/1AwVt-kfz6Sj2BSa1MoplW_3I4XZ
 
 ## Notion (2026-12-07)
 Tracked as **COM505**: brief https://app.notion.com/p/42f23caff44481df8ffaf43e6a56e2a3 , board card (In Review) https://app.notion.com/p/42f23caff44481c193aecc9fd0d7e35a . The Drive files keep the working name DISNEY4.
+
+## Three new hooks (2026-12-07)
+User: "give me 3 different hooks based on what has worked well for us in the past in our ad account… take a big swing… Keep everything the same, only modify the hook."
+- Copy: StefanBrain (`edit/hooks.json`), from the account's 45 %+ hook table. Each replaces only the opening sentence.
+- Voice: the body keeps the source recording; hook lines are ElevenLabs River, the closest of 19 voices by speaker embedding + pitch (`edit/voice_match.py`: similarity 0.46, 190 Hz vs 195 Hz; no voice was a close match). 190 wpm.
+- Build: `python edit/make_hook_vo.py`, `HOOK=H1 python edit/timeline.py`, `python gen/make_doc.py D_hook_H1`, `HOOK=H1 python edit/build.py render && HOOK=H1 python edit/deliver.py` -> out/COM505_H1_v1_final.mp4. The hook b-roll is the same two scenes, stretched to the new line's length.
+- v1 fix the same day: the source's frame 230 (first frame of the park-walk shot) still carries the old label; v1 showed it for one frame at 0:07.67. The shot now starts on frame 231, cuts sit on the frame grid, and `edit/qa_leftover.py` OCRs every frame around every cut. v1 was replaced in Drive under the same link.
+- Cost of the hooks: Kie 428 credits (3 lip-sync clips), ElevenLabs about 5,000 characters (voice tests + 3 lines).

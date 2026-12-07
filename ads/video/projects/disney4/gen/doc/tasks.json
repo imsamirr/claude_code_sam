@@ -68,5 +68,35 @@
   "s1": 124.25,
   "url": "https://tempfile.aiquickdraw.com/k/027750afd15b14c85f53ab3cd4349df2_1_1796655477_7341.mp4",
   "credits": 144.43
+ },
+ "D_hook_H1": {
+  "task": "bfbe574350c6b8f52a9acc8fb3dd63cf",
+  "key": "K_green",
+  "prompt": "Woman podiatrist with shoulder-length brown hair in an open white lab coat over a navy scrub top, speaking straight to camera, direct and conversational with warm urgency, slight head movement; natural blinking; hands stay out of frame; static camera, plain flat green screen background stays perfectly uniform and unchanged.",
+  "attempt": 0,
+  "s0": 0.0,
+  "s1": 7.208,
+  "url": "https://tempfile.aiquickdraw.com/k/bfbe574350c6b8f52a9acc8fb3dd63cf_1_1796678959_2456.mp4",
+  "credits": 145.6
+ },
+ "D_hook_H2": {
+  "task": "2a82f00c4ca3da1f8f7c91074f26720d",
+  "key": "K_green",
+  "prompt": "Woman podiatrist with shoulder-length brown hair in an open white lab coat over a navy scrub top, speaking straight to camera, direct and conversational with warm urgency, slight head movement; natural blinking; hands stay out of frame; static camera, plain flat green screen background stays perfectly uniform and unchanged.",
+  "attempt": 0,
+  "s0": 0.0,
+  "s1": 7.517,
+  "url": "https://tempfile.aiquickdraw.com/k/2a82f00c4ca3da1f8f7c91074f26720d_1_1796679412_2064.mp4",
+  "credits": 151.84
+ },
+ "D_hook_H3": {
+  "task": "b50236736baa9fc8004f66f9d9175e39",
+  "key": "K_green",
+  "prompt": "Woman podiatrist with shoulder-length brown hair in an open white lab coat over a navy scrub top, speaking straight to camera, direct and conversational with warm urgency, slight head movement; natural blinking; hands stay out of frame; static camera, plain flat green screen background stays perfectly uniform and unchanged.",
+  "attempt": 0,
+  "s0": 0.0,
+  "s1": 6.462,
+  "url": "https://tempfile.aiquickdraw.com/k/b50236736baa9fc8004f66f9d9175e39_1_1796679772_4593.mp4",
+  "credits": 130.53
  }
 }

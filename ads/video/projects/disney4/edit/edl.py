@@ -9,7 +9,7 @@ TOP = 520
 ROWS = [
  (0.00, 1.967, "lib", {"n": 1}), (1.967, 2.333, "lib", {"n": 2}), (2.333, 3.367, "lib", {"n": 3}), (3.367, 4.233, "lib", {"n": 4}),   # walking selfie (creator's own jump cuts kept as in the source)
  (4.233, 7.667, "src", {"paint": 1}),                                   # plus-size woman at the park gate
- (7.667, 9.833, "src", {"z": 1.34}),                                    # woman walking through the park
+ (7.70, 9.833, "src", {"z": 1.34}),                                     # woman walking through the park (its first source frame, 230, still carries the old label: start on 231)
  (9.833, 11.133, "lib", {"n": 7}),                                      # "your feet are going to hurt"
  (11.133, 12.333, "src", {"z": 1.34}),                                  # castle
  (12.333, 14.0, "lib", {"n": 11}),                                      # icing her foot on the couch

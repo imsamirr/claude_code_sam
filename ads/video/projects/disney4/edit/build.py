@@ -8,7 +8,10 @@ import numpy as np, cv2
 sys.path.insert(0, os.path.dirname(__file__)); import edl as E, text as TX, timeline as TL
 FPS, W, H = 30, 1080, 1920
 ALIGN = json.load(open("build/align.json")) if os.path.exists("build/align.json") else {}
-WORDS = json.load(open("build/words.json"))
+WORDS = json.load(open(TL.WORDS_F))
+HK = json.load(open("edit/hooks.json")).get(TL.HOOK)
+HEADLINE = (HK["headline"], HK["red"]) if HK else E.HEADLINE
+HOOK_END = TL.HD - 0.007; CARD_T0 = E.CARD_T0 + TL.SHIFT; TAG = f"_{TL.HOOK}" if TL.HOOK else ""
 
 class Reader:
     """sequential frame reader with a small seek tolerance"""
@@ -77,9 +80,10 @@ def plan():
     rows = []
     for r in E.ROWS:
         s0, s1, kind = r[0], r[1], r[2]; o = r[3] if len(r) > 3 else {}
-        t0, t1 = TL.src2out(s0), TL.src2out(s1)
+        t0, t1 = round(TL.src2out(s0) * FPS) / FPS, round(TL.src2out(s1) * FPS) / FPS      # cuts on the frame grid
+        if rows: t0 = rows[-1]["t1"]                                     # rows butt together even when a row skips its first source frame
         if t1 - t0 < 0.02: continue
-        rows.append({"s0": s0, "s1": s1, "t0": round(t0, 3), "t1": round(t1, 3), "kind": kind, "o": o})
+        rows.append({"s0": s0, "s1": s1, "t0": round(t0, 5), "t1": round(t1, 5), "kind": kind, "o": o})
     rows[-1]["t1"] = round(TL.OUT_END, 3)
     return rows
 def captions():
@@ -116,31 +120,32 @@ def captions():
 # ---------------- render ----------------
 def render(a=None, b=None, step=1, sheet=None):
     rows = plan(); caps = captions(); N = int(round(TL.OUT_END * FPS)); k0 = int((a or 0) * FPS); k1 = min(N, int(b * FPS)) if b else N
-    out = "build/video.mp4" if a is None else "build/test.mp4"; tiles = []
+    out = f"build/video{TAG}.mp4" if a is None else "build/test.mp4"; tiles = []
     ff = None if sheet else subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "17", "-preset", "medium", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
-    head = rgba2bgra(TX.headline(*E.HEADLINE)[0]); head_y = TX.headline(*E.HEADLINE)[2]
-    pip = Pip("D_hook", *E.PIP_SIZE); pips = {}
+    head = rgba2bgra(TX.headline(*HEADLINE)[0]); head_y = TX.headline(*HEADLINE)[2]
+    pip = Pip("D_hook" + TAG, *E.PIP_SIZE); pips = {}
     stick = rgba2bgra(TX.sticker(*E.STICKER)); rib = rgba2bgra(TX.ribbon(E.RIBBON)); ec = TX.endcard(E.END_CARD["headline"], E.END_CARD["bar"], E.END_CARD["badges"]); ecard = rgba2bgra(ec[0]); arrow = rgba2bgra(TX.arrow_down())
     xm = rgba2bgra(TX.xmark()); tk = rgba2bgra(TX.tick()); ar_s = rgba2bgra(TX.arrow_down(0.8))
     ri = 0; frozen = None
     for k in range(k0, k1, step):
         t = k / FPS
-        while ri < len(rows) - 1 and t >= rows[ri]["t1"] - 1e-6: ri += 1
+        while ri < len(rows) - 1 and t >= rows[ri]["t1"] - 1e-4: ri += 1
         r = rows[ri]; o = r["o"]; kind = r["kind"]; st = TL.out2src(t); fs = int(round(st * 30)); fs = min(fs, 4092); rel = t - r["t0"]
         if kind == "lib": fr = lib_frame(o["n"], fs)
         elif kind == "src":
+            fs = max(int(math.ceil(r["s0"] * 30 - 0.02)), min(fs, int(math.ceil(r["s1"] * 30 - 0.02)) - 1))     # never a frame of the neighbouring shot
             sf = src_frame(fs)
-            if o.get("paint"): sf = paint_out(sf, top=t < E.HOOK_END)
+            if o.get("paint"): sf = paint_out(sf, top=t < HOOK_END)
             if o.get("flat"):                                                 # flat-colour animation: refill the caption band from the row's own background
                 sf = sf.copy(); y0, y1 = int(1280 * .74), int(1280 * .88); sf[y0:y1, 40:680] = sf[y0:y1, 12:13]
             fr = fit(sf, o.get("z", 1.0), o.get("ax", 0.5), o.get("ay", 0.0))
         elif kind == "doc":
-            dk = int(round((t - o["d0"]) * FPS)); z = o.get("z", 1.0)
+            dk = int(round((t - o["d0"] - TL.SHIFT) * FPS)); z = o.get("z", 1.0)
             fr = fit(rd(f"gen/doc/{o['name']}.mp4").get(dk), z, 0.5, o.get("ay", 0.3))
         elif kind == "split":
             sf = src_frame(fs); fr = fit(sf)                                              # animation fills the frame; the old small doctor + caption are replaced
             y_cut = E.SPLIT_Y; bgc = fr[y_cut - 30:y_cut - 6, 40:1040].reshape(-1, 3).mean(0); fr[y_cut:] = bgc.astype(np.uint8)
-            name = o["name"]; pp = pips.setdefault(name, Pip(name, *E.SPLIT_PIP)); im = pp.frame(int(round((t - o["d0"]) * FPS)))
+            name = o["name"]; pp = pips.setdefault(name, Pip(name, *E.SPLIT_PIP)); im = pp.frame(int(round((t - o["d0"] - TL.SHIFT) * FPS)))
             if im is not None: blit_bgr(fr, im, (W - E.SPLIT_PIP[0]) // 2, H - E.SPLIT_PIP[1] + E.SPLIT_DROP)
         elif kind == "pack":
             if frozen is None:
@@ -165,7 +170,7 @@ def render(a=None, b=None, step=1, sheet=None):
             bob = int(10 * math.sin(rel * 9)) if mk["type"] == "arrow" else 0
             blit_bgr(fr, ov2, int(mk["x"] - ov2.shape[1] / 2), int(mk["y"] - ov2.shape[0] / 2) + bob, pop)
         # hook: presenter cut-out bottom-left + headline box + lower third
-        if t < E.HOOK_END:
+        if t < HOOK_END:
             im = pip.frame(k)
             if im is not None: blit_bgr(fr, im, E.PIP_X, H - E.PIP_SIZE[1] + E.PIP_DROP)
             blit_bgr(fr, head, 0, head_y)
@@ -179,16 +184,16 @@ def render(a=None, b=None, step=1, sheet=None):
             blit_bgr(fr, ov, int(W / 2 - ov.shape[1] / 2), int(E.STICKER_Y - ov.shape[0] / 2), min(1, u * 1.5))
             if rel > 0.55: blit_bgr(fr, rib, (W - rib.shape[1]) // 2, E.STICKER_Y + 290, min(1, (rel - 0.55) * 8))
         # end card over the last scenes
-        card_on = t >= E.CARD_T0
+        card_on = t >= CARD_T0
         if card_on:
-            u = min(1, (t - E.CARD_T0) / 0.5); fr = (fr * (1 - 0.45 * u)).astype(np.uint8)
+            u = min(1, (t - CARD_T0) / 0.5); fr = (fr * (1 - 0.45 * u)).astype(np.uint8)
             blit_bgr(fr, ecard, 0, ec[2] + int(40 * (1 - u)), u)
-            if u >= 1: blit_bgr(fr, arrow, W // 2 - 110, 1330 + int(22 * math.sin((t - E.CARD_T0) * 7)))
+            if u >= 1: blit_bgr(fr, arrow, W // 2 - 110, 1330 + int(22 * math.sin((t - CARD_T0) * 7)))
         # captions
         if t >= E.LT_END and not sticker_on and not card_on:
             c = next((c for c in caps if c["t0"] - 0.04 <= t < c["t1"]), None)
             if c:
-                cy = o.get("cy", E.CAP_Y) if t >= E.HOOK_END else E.CAP_Y_HOOK
+                cy = o.get("cy", E.CAP_Y) if t >= HOOK_END else E.CAP_Y_HOOK
                 im, x, y = TX.caption(c["lines"], cy, E.CAP_COLORS); blit_bgr(fr, rgba2bgra(im), x, y)
         if sheet:
             im = cv2.resize(fr, (270, 480), interpolation=cv2.INTER_AREA); cv2.rectangle(im, (0, 0), (92, 24), (0, 0, 0), -1); cv2.putText(im, f"{t:.1f}", (3, 18), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 255, 255), 2); tiles.append(im); continue
@@ -201,7 +206,7 @@ def render(a=None, b=None, step=1, sheet=None):
         print("sheets", (len(tiles) + 15) // 16); return
     ff.stdin.close(); ff.wait()
     if a is None:
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out, "-i", "build/audio.wav", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "build/master_raw.mp4"], check=True)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out, "-i", TL.AUDIO, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", f"build/master_raw{TAG}.mp4"], check=True)
     print("wrote", out)
 if __name__ == "__main__":
     if sys.argv[1] == "plan":

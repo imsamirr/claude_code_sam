@@ -1,0 +1,10 @@
+{"_note": "Hook copy by StefanBrain (chat_8a687eabb02b4889ae022e0709e4ee61, 2026-12-07). Each replaces only the opening sentence (source 0-7.67 s); the rest of the ad is unchanged.",
+ "H1": {"vo": "Nobody tells women over 200 pounds that the walking sneakers everyone recommends for Disney were never designed to support your weight.",
+        "say": "Nobody tells women over two hundred pounds that the walking sneakers everyone recommends for Disney were never designed to support your weight.",
+        "headline": ["PLUS-SIZE GUIDE:", "DISNEY WALKING", "SHOE MISTAKE"], "red": 2, "persona": "Persona 6 (plus-size) + Persona 7 (Disney walker); modelled on COM295 H2 (64 % hook)"},
+ "H2": {"vo": "If you're over 50 and packing Hokas or Brooks for Disney, you're about to make the most expensive footwear mistake of your vacation.",
+        "say": "If you're over fifty and packing Hoh-kuhs or Brooks for Disney, you're about to make the most expensive footwear mistake of your vacation.",
+        "headline": ["OVER 50 AT DISNEY", "HOKAS & BROOKS", "PACK DOWN FAST"], "red": 2, "persona": "Over-50 / retiree with a trip booked + Persona 7 + Persona 6; modelled on Jack Travel Retiree H1 (63 %) and Aubrey 807 (53 %)"},
+ "H3": {"vo": "If you're plus-size and heading to Disney, the shoe advice in theme park groups is going to ruin your vacation.",
+        "say": "If you're plus-size and heading to Disney, the shoe advice in theme park groups is going to ruin your vacation.",
+        "headline": ["DISNEY TRAVELERS", "FORUM SHOE TIPS", "WILL FAIL YOU"], "red": 2, "persona": "Persona 6 + Persona 7 (the Disney trip planner); modelled on COM296 (50 %)"}}

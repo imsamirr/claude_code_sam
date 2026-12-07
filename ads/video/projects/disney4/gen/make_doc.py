@@ -16,10 +16,14 @@ LINES = {  # name: (out t0, out t1, keyframe, acting)
 os.makedirs("gen/doc", exist_ok=True)
 TF = "gen/doc/tasks.json"; tasks = json.load(open(TF)) if os.path.exists(TF) else {}
 imgs = {}
+AUD = {}
+for h in ("H1", "H2", "H3"):                       # new hooks (edit/hooks.json): the cut-out avatar speaks the new opening line
+    if os.path.exists(f"build/hooks/{h}.json"):
+        LINES[f"D_hook_{h}"] = (0.0, json.load(open(f"build/hooks/{h}.json"))["dur"] + 0.25, "K_green", "speaking straight to camera, direct and conversational with warm urgency, slight head movement"); AUD[f"D_hook_{h}"] = f"build/audio_{h}.wav"
 for name, (s0, s1, key, act) in LINES.items():
     if sys.argv[1:] and name not in sys.argv[1:]: continue
     if os.path.exists(f"gen/doc/{name}.mp4"): continue
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{s0:.3f}", "-to", f"{s1:.3f}", "-i", "build/audio.wav", "-af", f"afade=t=in:d=0.03,afade=t=out:st={s1 - s0 - 0.06:.3f}:d=0.06", "-ar", "44100", f"gen/doc/{name}.wav"], check=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{s0:.3f}", "-to", f"{s1:.3f}", "-i", AUD.get(name, "build/audio.wav"), "-af", f"afade=t=in:d=0.03,afade=t=out:st={s1 - s0 - 0.06:.3f}:d=0.06", "-ar", "44100", f"gen/doc/{name}.wav"], check=True)
     if key not in imgs: imgs[key] = kie.upload(f"gen/keys/{key}.jpg", "comfortwear/disney4")
     bg = "plain flat green screen background stays perfectly uniform and unchanged" if key == "K_green" else "office background unchanged"
     prompt = WOMAN + f"{act}; natural blinking; hands stay out of frame; static camera, {bg}."
