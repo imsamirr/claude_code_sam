@@ -337,8 +337,10 @@
         ">=15K": "1.5%",
         ">=50K": "0.3%",
         ">=100K": "0%"
-      }
-    }
+      },
+      "scheduled_runs": "OFF (user, 2026-12-07): no tw_* pulls; the 90-day baselines are used as fixed reference text only."
+    },
+    "scope": "Last 7 days only (prior 7 days just for new-launch detection and week-over-week). No 14d/30d/90d ad-account pulls. (user, 2026-12-07: cost)"
   },
   "program": {
     "schedule": "Tue + Fri 5:50am America/New_York (routine 'Comfort Wear weekly statics', trig_01UPZqhi5EjEjs2g3yMjMd2F)",
