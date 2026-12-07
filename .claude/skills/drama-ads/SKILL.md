@@ -62,7 +62,7 @@ Read `../dr-video-editing/references/animation_kie.md` for the Kie API, models a
   - B. Voice first (one ElevenLabs voice per character), then lip-sync the keyframe to that audio (`kling/ai-avatar-pro`; send jobs one at a time, it failed in batches on COM483). Voices stay constant; body movement is limited, so use it for singles and close-ups.
   Likely mix: B for dialogue singles, Veo without speech for wides, walking, reactions and inserts.
 - **Non-speaking shots** end the motion prompt with "no speech" as in the cartoon pipeline.
-- **No credit cap** was set for this format; report credits per ad. Expect well above a cartoon ad (150–200 shots, most with lip-sync).
+- **Cost estimate given to the user on 2026-12-07 (unmeasured; replace with the first build's log).** Kie credits at about $0.005 each, from prices measured on earlier builds: keyframe 8–18, 8 s Veo clip 30–60, lip-sync about 20 per second of speech (COM483: 1,397 for 70 s; COM494: 811 for 40 s), re-rolls 40–55 % on top (COM480 v2). Two characters on one set, 2.5–4 min: 4,000–6,000 credits. Ensemble film, 4–6 min, 100–170 shots: 8,000–12,000. A revision round adds 30–50 %. No cap was set by the user; report credits per ad and per stage.
 
 ## Keep improving
 
