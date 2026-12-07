@@ -1,0 +1,9 @@
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.jpg
+*.png
+out/
+build/
+reference/tr/*/audio.mp3

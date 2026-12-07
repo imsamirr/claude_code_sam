@@ -1,0 +1,95 @@
+"""COM389 shot list (RTGv1_B6 travel iteration). Each shot: (anchor, src, in-point seconds, options).
+anchor = "<section>|<first words of the line the cut lands on>" (cut lands just before that word).
+Sources: E = owned Europe b-roll, O = owned traveller/product b-roll, L* = categorized library, SITE:* = live-site capture, END = end card.
+Options: cap="top" (caption in the upper third when the subject is low), fx/fy crop position 0-1, z zoom, gray + mark="x" (rival shoe), spd."""
+A = "../sciatica_v1/assets/"
+E, O = A + "misc/Others/Europe B-Roll/", A + "misc/Others/"
+L1, L2, L3, L4, L12 = (A + "lib/" + d + "/" for d in ("01_Cushion and Arch Support", "02_Wide Toe Box", "03_Adaptive Stretch Fabric", "04_Slip-resistant", "12_Animations"))
+N1, N2, M, S = A + "lib/NEW CLIPS 01/", A + "lib/NEW CLIPS 02/", A + "lib/10_Miscellaneous/", A + "misc/Seniors/"
+
+HOOKS = {
+ "H1": [("H1|I spent", O + "Broll female traveller showing off shoes on top of a luggage.MOV", 0.3, {}),
+        ("H1|for my two-week", E + "IMG_3841.MOV", 0.2, {}),
+        ("H1|and my only", E + "IMG_4350.MOV", 1.0, {}),
+        ("H1|not buying", O + "Broll female showing off shoes while holding a luggage.MOV", 3.0, {})],
+ "H2": [("H2|I bought", O + "Broll close up view of the shoes while on top of a luggage__2.MOV", 0.4, dict(cap="top")),
+        ("H2|during their", "SITE:ptop", 0, dict(dt=-0.12)),
+        ("H2|for my trip", E + "IMG_4888.MOV", 0.2, {}),
+        ("H2|and my only", E + "IMG_5077.MOV", 2.2, {}),
+        ("H2|not ordering", M + "OSCS_Out of Packaging 02.mp4", 0.8, dict(cap="top"))],
+ "H3": [("H3|If you", O + "Broll packing shoe.MOV", 0.3, dict(cap="top")),
+        ("H3|walking", E + "IMG_4779.MOV", 0.5, {}),
+        ("H3|on cobblestones", E + "IMG_4129.MOV", 0.3, dict(cap="top", z=1.7, fy=1.0, fx=0.1)),
+        ("H3|do not pack", N1 + "Female_Disappointed old shoes 01.MOV", 1.0, dict(gray=1, mark="x", cap_y=1500)),
+        ("H3|Get these", O + "Broll female traveller showing off shoes at the airport.MOV", 0.6, {})],
+}
+BODY = [
+ ("P1|I spent", E + "IMG_3773.MOV", 0.4, {}),
+ ("P1|walking twenty", E + "IMG_3823.MOV", 0.2, {}),
+ ("P1|across uneven", E + "IMG_4128.MOV", 0.8, dict(cap="top", z=1.2, fy=1.0)),
+ ("P1|and steep", E + "IMG_4658.MOV", 0.1, {}),
+ ("P1|and these", L1 + "Brianna_Arch Support_01.MOV", 1.0, {}),
+ ("P1|the most", O + "Broll female traveller showing off shoes while sitting on an airport bench.MOV", 0.3, {}),
+ ("P1|I have ever", O + "Broll female traveller showing off shoes on an airport bench.MOV", 0.3, {}),
+ ("P1|If you love", E + "IMG_4973.MOV", 1.5, {}),
+ ("P1|foot pain", O + "Broll female in pain massaging foot .MOV", 1.6, dict(cap="top", burst=1)),
+ ("P1|plantar", N2 + "Female_Plantar Faciitis pain 01.MOV", 4.0, dict(cap="top", burst=1)),
+ ("P1|or swollen", O + "Broll massaging foot.MOV", 2.0, dict(cap="top", burst=1)),
+ ("P1|after hours", E + "IMG_4602.MOV", 1.0, {}),
+ ("P1|you need", O + "Broll taking out the shoes from the pack.MOV", 10.5, dict(cap="top")),
+ ("P2|They are", L2 + "Larissa_Mom_Wide Toe Box 01.MOV", 6.5, dict(cap="top")),
+ ("P2|all-day", L2 + "OSCS_Wide Toe Box 05.MOV", 1.0, dict(cap="top")),
+ ("P2|You get", L1 + "OSCS_Arch Support 02.mov", 0.4, dict(cap="top")),
+ ("P2|targeted", L1 + "OSCS_Cushion 01.MOV", 5.0, dict(cap="top", burst=1)),
+ ("P2|that absorbs", O + "Broll stepping on step.MOV", 6.0, dict(cap="top")),
+ ("P2|and a wide", L2 + "OSCS_Wide Toe Box 03.mov", 8.0, dict(cap="top")),
+ ("P2|that gives", O + "top POV shot wiggling toes in CW shoes.mov", 1.0, dict(cap="top")),
+ ("P2|as your feet", E + "IMG_4962.MOV", 3.0, {}),
+ ("P2|No more", L12 + "Bunion Animation.mp4", 2.0, dict(cap="top", burst=1)),
+ ("P2|or burning", O + "Broll female in pain massaging foot showing skeleton of the foot(edited).mp4", 3.6, dict(cap_y=350)),
+ ("P2|by hour", E + "IMG_3954.MOV", 3.0, {}),
+ ("P3|They are", O + "Broll weighing CW shoes.MOV", 8.5, dict(cap="top")),
+ ("P3|so your legs", O + "walking confidently up stairs in CW shoes.mov", 6.0, {}),
+ ("P3|by lunchtime", E + "IMG_4365.MOV", 2.0, dict(cap_y=1470, dt=-0.2)),
+ ("P3|completely", L4 + "OSCS_Slip Resistant 03.MOV", 0.2, dict(cap="top")),
+ ("P3|and the slip-resistant", O + "Broll showing outsole of the shoes.MOV", 3.6, dict(cap="top")),
+ ("P3|grips", L4 + "OSCS_Slip resistant 01.mp4", 3.0, dict(cap="top")),
+ ("P3|and wet", N1 + "Nurse_Stepping on wet ground.MOV", 1.2, dict(cap="top")),
+ ("P3|Honestly", N2 + "OSCS_Comparison 01.MOV", 3.0, {}),
+ ("P3|$170", N2 + "Female not satisfied with old shoes.MOV", 2.0, dict(gray=1, mark="x", cap_y=1500)),
+ ("P3|that wobble", M + "Wearing old shoe 01.mov", 8.0, dict(cap="top")),
+ ("P3|and roll", N1 + "Female_Foot pain 09.MOV", 0.3, {}),
+ ("P4|I put", O + "Broll top view walking outside while the shoes on.mov", 6.0, dict(cap="top")),
+ ("P4|across", E + "IMG_3859.MOV", 2.0, dict(burst=1, even=1)),
+ ("P4|different", E + "IMG_4931.MOV", 3.0, dict(burst=1, even=1)),
+ ("P4|cities", E + "IMG_5219.MOV", 0.2, dict(burst=1, even=1)),
+ ("P4|and they still", O + "Broll showing arch on shoe heel to toe .MOV", 5.0, dict(cap="top")),
+ ("P4|No more", S + "Broll senior walking in pain w_ a non-CW shoes on.mov", 3.0, dict(z=1.5, fy=0.62, fx=0.4)),
+ ("P4|at three", E + "IMG_5390.MOV", 1.0, {}),
+ ("P4|and no more", O + "Broll Unhappy face, discouraged.mov", 0.0, {}),
+ ("P4|watching", E + "IMG_5283.MOV", 2.0, {}),
+ ("P4|what you", E + "IMG_5593.MOV", 0.4, {}),
+ ("P4|My heels", O + "walking confidently down stairs in CW shoes.mov", 3.0, {}),
+ ("P4|felt supported", E + "IMG_4352.MOV", 3.4, {}),
+ ("P4|In fact", E + "IMG_5328.MOV", 1.7, {}),
+ ("P4|ordered", M + "OSCS_Package Delivery.mp4", 1.6, dict(cap="top")),
+ ("P4|after seeing", E + "IMG_5603.MOV", 9.0, {}),
+ ("P5|Comfort Wear", M + "OSCS_Out of Packaging 01.mov", 0.8, dict(cap="top")),
+ ("P5|and a full", O + "Broll close up view of the shoes while on top of a luggage.MOV", 0.1, dict(cap="top")),
+ ("P5|so you can", O + "Broll female traveller putting on shoes.MOV", 6.0, {}),
+ ("P5|before you", O + "Broll packing ortho stretch in carryon.mp4", 6.0, dict(cap="top")),
+ ("P5|If you do", L3 + "Larissa_Mom_Thighten shoes 01.MOV", 0.4, dict(cap="top")),
+ ("P5|you get", O + "Broll female traveller doing thumbs up.MOV", 0.1, {}),
+ ("P5|Right now", "STICK", 0, {}),
+ ("P5|which brings", "SITE:pbuy", 0, {}),
+ ("P5|If you have", O + "Broll female traveller walking in the airport with holding the luggage.MOV", 0.2, {}),
+ ("P5|order now", O + "Broll female traveller putting on socks.MOV", 4.0, {}),
+ ("P5|with plenty", O + "Broll female traveller showing off shoes beside a luggage.MOV", 0.4, dict(cap="top")),
+ ("P5|Tap the", "END", 0, {}),
+]
+# words StefanBrain wrote for the end card (chat_c24dc271a8fc488b9980bc17375886ba)
+END_CARD = dict(offer="Holiday Sale: 60% Off ($59.95)", guarantee="30-Day Money-Back Guarantee (Full Refund)", trust="Podiatrist-Recommended | 500,000+ Customers", cta="Tap Shop Now",
+                bg=L2 + "OSCS_Wide Toe Box 04.mov", bg_ss=0.3)
+STICKER = dict(head="HOLIDAY SALE", big="60% OFF", ribbon="FREE SHIPPING", bg=L3 + "OSCS_Fabric 01.MOV", bg_ss=1.0)   # StefanBrain: sticker 1 "60% OFF", sticker 2 "FREE SHIPPING"
+GREEN = {"H1": ["$60", "regret"], "H2": ["$60", "regret"], "H3": ["cobblestones", "these"]}   # hook keywords in green, as in the base ad
+MUSIC_DB = -19.0

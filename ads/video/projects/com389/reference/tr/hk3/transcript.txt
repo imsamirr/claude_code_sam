@@ -1,0 +1,6 @@
+lang=en words=45
+[  0.00-  4.70] If you have a vacation plan where you will be walking 20,000 steps a day on cobblestones,
+[  4.84-  6.66] do not pack your normal running shoes.
+[  6.88-  7.70] Get these instead.
+[  7.96- 13.60] I spent two full weeks walking 20,000 steps a day across uneven cobblestones and steep
+[ 13.60- 13.88] museum
