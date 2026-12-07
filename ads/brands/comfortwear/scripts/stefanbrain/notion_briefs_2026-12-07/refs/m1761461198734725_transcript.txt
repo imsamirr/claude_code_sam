@@ -1,5 +1,5 @@
 # m1761461198734725 (COM509) | brand: not returned by Atria (spoken brand: "UBND" / "u-bend Kyoto Stick" slip-on shoes) | duration: 57.3s (ffprobe; Atria returned no duration) | source: Atria inspo_ad_transcript_get (status=ready)
-# note: Atria's first segment spans 0-21.94s, so the first ~20s may be music/visual-only with the line spoken near the end of that span; check against the video.
+# note: Atria's first segment spans 0-21.94s. A local faster-whisper cross-check (scratchpad refs_1207/m1761461198734725_local.txt) shows no VO before ~0:16: the 0-15s hook is on-screen text only over fall footage ("Here's what I wish every woman over 60 knew" / "Slippers can slide on a wet floor and take you down with them." / "$400 orthotics can leave you just as unsteady as before." / "Thick foam shoes like the Hoka Bondi? The higher you stand, the wobblier you get."). VO starts at ~0:16 "U-Bend Kyoto Step. Designed in Kyoto." On-screen spelling is "Oobend KyotoStep".
 [0] These are u-bend kyoto stick, designed in kyoto, thin and flat so your feet feel the
 [21.94] floor with a cushion inside, real rubber that grips wet tile.
 [26.76] The Japan knit stretches when your feet swell.

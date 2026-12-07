@@ -1,4 +1,4 @@
-# m1137796172498273 (COM518) | brand: not returned by Atria (spoken brand: "Kurt" / Kurt.com [as transcribed; possibly "Court"] tennis shoes) | duration: 78.9s (ffprobe; Atria returned no duration) | source: Atria inspo_ad_transcript_get (status=ready)
+# m1137796172498273 (COM518) | brand: not returned by Atria (on screen: CUURT / cuurt.com tennis shoes; Atria transcribes it as "Kurt") | duration: 78.9s (ffprobe; Atria returned no duration) | source: Atria inspo_ad_transcript_get (status=ready)
 # note: gaps at 28.2-29.33 (start of "Second, the heel ..." line is cut) and 55.17-58.54 where words are missing.
 [0] One of our customers told us his knees, hips, and IT band were wrecked, and he blamed his tennis shoes.
 [6.22] He might be right, so we rebuilt the tennis shoe.

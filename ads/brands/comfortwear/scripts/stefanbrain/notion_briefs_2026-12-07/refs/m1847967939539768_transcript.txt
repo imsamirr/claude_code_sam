@@ -1,4 +1,4 @@
-# m1847967939539768 (COM514) | brand: not returned by Atria (spoken brand: "HF Stride" hands-free barefoot shoes) | duration: 256.1s (ffprobe; Atria returned no duration) | source: Atria inspo_ad_transcript_get (status=ready)
+# m1847967939539768 (COM514) | brand: not returned by Atria (on screen: HIKE brand, product "HF Stride" hands-free barefoot shoes) | duration: 256.1s (ffprobe; Atria returned no duration) | source: Atria inspo_ad_transcript_get (status=ready)
 # note: speech starts at 4.72s (opening ~4.7s has no transcribed speech). Small gaps at 60.88-63.54, 110.27-113.04, 139.04-142.35, 227.26-230 where words are missing.
 [4.72] Number one, Hoka Bondi, four out of 10.
 [7.72] I know, so many women with knee pain swear by these.

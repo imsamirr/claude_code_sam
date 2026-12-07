@@ -1,0 +1,60 @@
+COM55_TOFv5_AR20 Senior: PERFORMANCE NOTES
+Currency CAD, Meta-reported ROAS.
+
+==========================================================================================
+1) ad_account_digest.md (built 2026-11-18). Source: research/stefanbrain_kb/ad_account_digest.md lines 212-235 (also repeated at 323-345 under "Rising: launched in the last 30 days and already winning")
+==========================================================================================
+Listed under BOTH "Top spenders, last 7 days" and "Rising: launched in the last 30 days and already winning".
+### INT_07.03.26_General Foot Pain Page_COM55_TOFv5_AR20 - Senior - 929 Iteration 2_Iteration_Ever green_AI+ExistingFootage_Iteration_Expert - Doctor_Louella_Julieta_IT4_v1
+VIDEO · prospecting · ACTIVE · spend 1,703 · ROAS 2.22 · purchases 42.0
+
+**Headline:** 2026's Best Shoes For Foot Pain Relief
+
+**Primary text:** 👣 All-day comfort that actually lasts
+🦶 Supportive cushioning that helps reduce foot fatigue
+🚶 Designed for people who spend hours on their feet
+⭐ Rated 4.9 stars by 500,000+ customers
+🛡️ Try them risk-free for 45 days
+
+Feel the difference or send them back.
+
+“I used to deal with foot pain every evening after work. Since wearing these, my feet feel noticeably better by the end of the day.”
+~ Daniella R. (⭐⭐⭐⭐⭐)
+
+“I walk a lot during the day and most shoes leave my feet sore. These are supportive and comfortable even after hours of walking.”
+~ Karen L. (⭐⭐⭐⭐⭐)
+
+“My feet used to ache constantly, especially when standing for long periods. These made everyday movement much easier.”
+~ Patricia M. (⭐⭐⭐⭐⭐)
+
+Your feet do the work.
+Give them the comfort they deserve.
+
+Tap ‘Shop Now’ to check these
+
+
+==========================================================================================
+2) Later notes (not from the digest, included for the trend after Nov 18)
+==========================================================================================
+-- research/wearortho_deepdive_learnings.md --
+24:| COM55_TOFv5_AR20 Senior | "Podiatrist Rates Safest Shoes For Seniors": /10 scorecard, ComfortWear scored at 0:36 | 2.08 → 2.33 → 2.37 → 1.49 → **1.06** | $5,714 (#1 spender), CPA $89; 14d $8,814 @ 1.21 | Fading. It broke as spend went from $1k to $3.1k to $5.7k |
+43:**Retargeting cuts of the prospecting winners** convert at 2.6–4.8 (COM336 4.81, COM284 3.72, COM320 3.08, COM376 2.68, COM55 2.60). The long prospecting videos build intent that closes later.
+57:- Expert-led, short, early-reveal formats were the only new winners in late November: COM408 (shoe in hand at 0:12) and COM55 (scored at 0:36).
+67:- Fast "X out of 10" ladders (COM55 and COM225) hold attention better than long monologues.
+95:| Guarantee 30 vs 45 days | Nov 15–17 reports said "45 everywhere"; **the rule became 30 everywhere** on Nov 23. 45 appears in COM55 (voiceover, text, end card), 807_Aubrey, COM225 ("45 días" with a 30-day end card), Kyro369v2, and the COM408/COM423 end-card badges | **Worse:** on about $21k/wk by Nov 29. VOC: "One ad says 30 days, another says 45 days. Which is it? Sounds shady." |
+102:| Fatigue at scale | COM320 down 4 weeks straight at flat spend; COM55, COM336, COM376 and COM284 broke when spend went up 2–3x | Original COM320 budget **moved** to the new ad |
+156:5. **Use the named-rival teardown with prices** (Skechers, Hoka, Nike, On, Brooks, Dansko), with one engineering flaw each, then the $60 swap. Prefer a fast "/10" ladder over a monologue (COM55, COM225).
+
+-- research/winning_patterns_for_briefs.md --
+45:| 11 | **Authority narrator (doctor/podiatrist character)** | COM55 senior "Expert - Doctor" **2.22 ROAS** (rising); "Podiatrist Rates Safest Shoes for Seniors" 1.89; COM628 1960s nurses + AI doctor "strong hook + hold" | Doctor/podiatrist character allowed (fictional), "doctor-recommended"/"podiatrist-recommended" approved |
+61:- Generic rankings/tier lists with no ComfortWear payoff ("generic", COM563); "I tried 10 shoe brands" UGC: hook 33%, **hold 7%** (COM555).
+
+-- research/video_editor_feedback.md --
+70:From the weekly deep dive (Claude-generated, posted under Samir's name on Nov 23 and Nov 30): the old 45-day guarantee is still in 807_Aubrey, COM55 Senior, COM225 Spanish (VO "45 días"), Kyro369v2, and the COM423/COM408 end cards. Re-record the line or recut, and set the end card to 30 DAYS. "Black Friday only" in COM423, OCTWK4 and COM408 goes stale on Dec 1. COM408 should carry one offer only (the HSA/FSA reason plus the sale price).
+
+-- scripts/stefanbrain/notion_briefs_2026-12-07/tasks.json (COM511 task comment) --
+COM55 Iteration, expensive shoes first
+2. COM55 Senior: open on the expensive shoes' scores. Builds on COM55_TOFv5_AR20 Senior ($62 this week).
+Lever: B recut, lead with the peak hold. The 0:19–0:38 block (Brooks, Vionic, Orthofeet scores) keeps 89% of viewers, p25 13.4% → p50 11.9%. One variable: the first 20 seconds. Doctor, script order after it and core emotion (a straight answer from a doctor) stay. Change 45 to 30 in the voiceover, badge, end card and ad text in the same pass.
+Hook: "Doctor rating four of the most expensive walking shoes for seniors, out of ten."
+Alternate: "My senior patients keep spending $160 on walking shoes, so let's rate them out of ten.”

@@ -1,0 +1,187 @@
+COM55 REFERENCE (base for COM511): COM55_TOFv5_AR20 Senior, "929 Iteration 2". Doctor rates walking shoes for seniors.
+Live ad name: INT_07.03.26_General Foot Pain Page_COM55_TOFv5_AR20 - Senior - 929 Iteration 2_Iteration_Ever green_AI+ExistingFootage_Iteration_Expert - Doctor_Louella_Julieta_IT4_v1
+
+READ THIS FIRST: no verbatim script or transcript of the COM55 / TOFv5_AR20 / 929 video exists in the repo.
+- The COM55 Notion page is editor instructions only (section 1). Its source video is "Hook_3.mp4" / ad 929, which has no transcript in the KB (no hit for 929, AR20 or Hook_3 in video_transcripts.md, source_transcripts.md or research/data/).
+- research/stefanbrain_kb/tracker_old_version_catalog.md:634 also has a "COM55", but it is an unrelated older-numbering row ("Flow - seniors static", Static). Ignore it.
+- The closest full script is COM41 "Top 5 Shoes Seniors" (section 2). It is the senior doctor-rating script whose ladder (Skechers, Hoka, New Balance, Brooks, Vionic, Orthofeet, then ComfortWear 10/10, under $60, 45-day guarantee) matches what the COM511 task note says the live COM55 contains ("0:19-0:38 block (Brooks, Vionic, Orthofeet scores)", "change 45 to 30 in the voiceover, badge, end card") and the deep-dive note ("Podiatrist Rates Safest Shoes For Seniors": /10 scorecard, ComfortWear scored at 0:36). Treat it as the probable copy, not a confirmed transcript. Order and scores in the live cut may differ. Get the actual video (Frame.io / Meta) to confirm.
+- Section 3 has COM604 "PodiatristRatedSafeShoesSeniors", an earlier (April) senior podiatrist-rating script, for context.
+
+==========================================================================================
+1) COM55 NOTION PAGE (editor instructions) + COM54 sibling + COM47 (CW_929 V2)
+Source: research/stefanbrain_kb/scripts_2026_apr_aug.md, lines 1229-1258 and 1047-1059
+==========================================================================================
+## COM54 — TOFv5_AR20 | Senior | 929 Iteration 1
+
+**Status:** Launched · **NN/IT:** Iteration · **Execution:** AI + Existing Footage · **Angle:** Iteration · **Creator type:** Expert / Doctor · **Product:** — · **Offer:** Ever green · **Month:** May · **Created:** 2026-05-21 · **Learnings:** —
+
+(Editor instructions only — no new script copy.) **PLEASE AVOID AI FOOTAGE DURING THE WHOLE AD!** Look for UGC footage from TikTok or Youtube. DON’T USE STOCK FOOTAGE EITHER. Video reference: Hook_3.mp4 (embedded on page)
+
+| Shot | Instruction |
+|---|---|
+| ITERATION 1 | Please just change the AI Creator, to another male doctor. <br><br> During the first 12 seconds, use the NEW creator, then you can use the same structure, with the old creator. |
+| ITERATION 2 | Please just change the AI Creator, **to another male doctor.** <br><br> During the first 12 seconds, use the NEW creator, then you can use the same structure, with the old creator. |
+| ITERATION 3 | Please just change the AI Creator, **to a female doctor.** <br><br> During the first 12 seconds, use the NEW creator, then you can use the same structure, with the old creator. |
+| ITERATION 4 | Please just change the AI Creator, **to another female doctor.** <br><br> During the first 12 seconds, use the NEW creator, then you can use the same structure, with the old creator. |
+
+---
+
+## COM55 — TOFv5_AR20 | Senior | 929 Iteration 2
+
+**Status:** Launched · **NN/IT:** Iteration · **Execution:** AI + Existing Footage · **Angle:** Iteration · **Creator type:** Expert / Doctor · **Product:** — · **Offer:** Ever green · **Month:** May · **Created:** 2026-05-22 · **Learnings:** —
+
+(Editor instructions only — no new script copy.) **PLEASE AVOID AI FOOTAGE DURING THE WHOLE AD!** Look for UGC footage from TikTok or Youtube. DON’T USE STOCK FOOTAGE EITHER. Video reference: Hook_3.mp4 (embedded on page)
+
+| Shot | Instruction |
+|---|---|
+| ITERATION 1 | Test the same footage and creator. <br><br> Add a ASMR voice-over |
+| ITERATION 2 | Test the similar footage in the background, but the same creator, but on the left. <br><br> Add a FEMALE voice-over |
+| ITERATION 3 | Test the similar footage in the background, but with another male creator, but on the left. <br><br> Add a MALE voice-over |
+| ITERATION 4 | Test the similar footage in the background, but with a female creator, but on the left. <br><br> Add a FEMALE voice-over |
+
+---
+
+
+## COM47 — CW_929 V2
+
+**Status:** Launched · **NN/IT:** Iteration · **Execution:** AI + Existing Footage · **Angle:** Authority Figure · **Creator type:** Expert / Doctor · **Product:** — · **Offer:** Memorial Day Sale · **Month:** May · **Created:** 2026-05-20 · **Learnings:** —
+
+(Editor instructions only — no new script copy.)
+
+| Shot | Script |
+|---|---|
+| ITERATION 1 | To this ad: Hook 3.mp4 - Mar 19, 2026 - Frame.io (https://next.frame.io/share/00452833-cbd7-44c7-ba5b-2c666099d2c9/view/c1da62a8-7bbd-4943-8e16-fd8e1e617050) <br><br> Add this zocle, only in the hook: https://drive.google.com/file/d/1WNYvhlUSrl8NVbftE5ZEV2Jqo7biwRgH/view?usp=drive_link |
+| ITERATION 2 | (identical to Iteration 1) |
+| ITERATION 3 | (identical to Iteration 1) |
+
+---
+
+==========================================================================================
+2) PROBABLE UNDERLYING SCRIPT: COM41 "Top 5 Shoes Seniors" (doctor rating table, 4 hook variations)
+Source: research/stefanbrain_kb/scripts_2026_apr_aug.md, lines 894-931
+==========================================================================================
+## COM41 — Top 5 Shoes Seniors
+
+**Status:** Launched · **NN/IT:** Net New · **Execution:** AI · **Angle:** Seniors · **Creator type:** Senior +65 · **Product:** — · **Offer:** No Offer · **Month:** May · **Created:** 2026-05-12 · **Learnings:** —
+
+I would like you to take this script and apply different AI avatars.
+
+Variation 1:  https://app.foreplay.co/share/ads/mnR5matWQh6Gi5fW1oCn?user=5NhB8d2wvkNB7FqJIMwdTrxpLxb2
+Man holding the shoes and rating
+
+Hook 1: Here are 6 shoes I would never recommend to my senior patients struggling with balance and foot problems
+
+| Shoe | Score | Line |
+|---|---|---|
+| **Skech*rs GoWalk** | **2/10** | No arch support. Your heel is going to hurt within a week. |
+| **Hoka Bondi** | **3/10** | The cushioning is so high it shifts your balance and puts strain directly on your knees. |
+| **NewBalance** | **3/10** | Too heavy for daily walking. Wears your hips and knees out faster than it should. |
+| **Bro0ks** | **4/10** | The arch compresses under your weight. Plantar fasciitis doesn't get better in these. |
+| **Vionic** | **4/10** | Toe box is too narrow. If you have bunions or arthritis, these make it worse. |
+| **Orth0feet** | **3/10** | Two hundred dollars and the arch is still in the wrong position for most feet. |
+| **ComfortWear Ortho Stretch** | **10/10** | **Why ten out of ten? It gets everything right for feet that have changed with age.** <br><br> **Firm arch support — not foam — holds all day instead of collapsing by noon. Wide toe box so your toes can spread naturally — critical for balance and for anyone dealing with bunions or arthritis. Lightweight so your legs don't tire on a short walk. Slip-resistant sole. And the material breathes so your feet don't swell and ache by the afternoon.** <br><br> **Over 500,000 women have already switched. Under $60 — 40% off right now — and the only shoe on this list with a 45-day money-back guarantee. Link is below.** |
+
+Variation 2: Make the editing SAME style as this reference:  https://app.foreplay.co/share/ads/Qv9SG26d4wPMrHLVz0i3?user=5NhB8d2wvkNB7FqJIMwdTrxpLxb2
+
+Hook 2: (No voiceover, just text): Podiatrist Rates Safest Shoes For Seniors
+
+(Same 7-row rating table as Variation 1, with "H0ka Bondi" spelled with a zero.)
+
+Variation 3: Make same hook as this one with AI avatar in the corner so that it transitions to the original body of the video:  https://app.foreplay.co/share/ads/mKywhIYGErlOTslK4Shi?user=5NhB8d2wvkNB7FqJIMwdTrxpLxb2
+
+Hook 3: We spent 6 months testing the 7 most popular shoes seniors are going to wear this summer. You won’t believe what we found.
+
+Variation 4: Make hook and AI character with scrubs and then transition to same way we have body of original ad.  https://app.foreplay.co/share/ads/Vj4854V92TIOsMFJbWER?user=5NhB8d2wvkNB7FqJIMwdTrxpLxb2
+
+Hook 4: Here are 6 shoes I would never recommend to my senior patients struggling with plantar fasciitis
+
+(Same 7-row rating table as Variation 1, with "H0ka Bondi" and "Orthofeet" spellings.)
+
+---
+
+Related hook from COM71 (scripts_2026_apr_aug.md line 1670), same format:
+Hook 5: No talking, just AI avatar in the corner with the caption “Podiatrist Rates Safest Shoes For Seniors”  (reference attached in comments)
+
+==========================================================================================
+3) EARLIER VARIANT: COM604 "PodiatristRatedSafeShoesSeniors" (April 2026 tracker)
+Source: research/stefanbrain_kb/tracker_old_version_scripts.md, lines 155-233
+==========================================================================================
+
+**Analysis:** almost there · **Learnings:** Hook rate is 39%.. Need more data, but CVR seems low · **Status:** Writing · **Type/Format:** New UGC / Authority · **Angle:** Senior · **Launch:** 2026-04-02
+
+_Explain the Idea:_ A podiatrist rates popular shoe brands on senior safety: non-slip grip, stability, ease of entry, and toe room. Each brand gets a quick score. ComfortWear revealed last as the 10/10 winner.
+
+_Hypothesis:_ A podiatrist-authority ranking will outperform standard senior testimonials because medical credibility bypasses skepticism and the ranking countdown sustains watch time. We'll know if thumb-stop exceeds 30% and CTR beats 0.9% on 55+ prospecting.
+
+### 🟠 Hook — Shots 1-3
+
+<b>Shot 1 — Authority Rating \| Shot Type: Talking Head</b>
+
+🎙️ <b>Script:</b> <i>"I've been treating foot problems for 15 years. Here are the top 4 safest shoes for anyone over 55 — rated by a podiatrist."</i>
+
+📝 <b>Text Overlay:</b> "PODIATRIST RATES" within second 1. Then: "Safest Shoes for 55+"
+
+<b>Shot 2 — Fall Statistic \| Shot Type: Talking Head (A/B)</b>
+
+🎙️ <b>Script:</b> <i>"Here are the top rated shoes for fall prevention for anyone over 65</i>
+
+📝 <b>Text Overlay:</b> "3 MILLION fall injuries/year" within second 1.
+
+<b>Shot 3 — Family Angle \| Shot Type: Talking Head (A/B)</b>
+
+🎙️ <b>Script:</b> <i>"If you have a parent who almost fell last year — please watch this. These are the shoes I recommend to my own family."</i>
+
+📝 <b>Text Overlay:</b> "For your parents" within second 1.
+
+### 🟡 Body — Shots 4-8
+
+<b>Shot 4 — Skechers 3/10</b>
+
+🎙️ <b>Script:</b> <i>"Skech\*rs Go Walk — 3 out of 10. Feels like a slipper. Almost zero arch support and sole too soft for hard floors."</i>
+
+📝 <b>Text Overlay:</b> "SKECH\*RS: 3/10"
+
+<b>Shot 5 — New Balance 5/10 (Valley of Death \~sec 20)</b>
+
+🎙️ <b>Script:</b> <i>"New Bal\*nce  — 5 out of 10. Good arch support. But heavy, laces are a problem if you can't bend over, and no grip on wet tile."</i>
+
+📝 <b>Text Overlay:</b> "NEW BAL\*NCE: 5/10"
+
+✂️ <b>Notes:</b> Valley of Death — highest score creates loop: can anything beat 5?
+
+<b>Shot 6 — Hoka 4/10</b>
+
+🎙️ <b>Script:</b> <i>"H0ka Bondi — 4 out of 10. All that cushioning raises your center of gravity. For balance concerns, you're actually less stable. And \$150."</i>
+
+📝 <b>Text Overlay:</b> "H0KA: 4/10" + "\$150"
+
+<b>Shot 7 — ComfortWear 9/10</b>
+
+🎙️ <b>Script:</b> <i>"ComfortWear Ortho Stretch — 9 out of 10. Non-slip grip that holds on tile, hardwood, and wet surfaces — on a bathroom tile floor, that's not a bonus feature, that's a safety feature. Wide toe box for swollen feet. And no laces. No accidental trips. No help needed."</i>
+
+👁️ <b>Visuals:</b> ComfortWear reveal. B-Roll: non-slip grip on tile, wide toe box, hands-free entry.
+
+📝 <b>Text Overlay:</b> "COMFORTWEAR: 9/10" bigger than others. Feature checklist.
+
+<b>Shot 8 — Lightweight + Arch</b>
+
+🎙️ <b>Script:</b> <i>"Plus lightweight — won't tire your legs. Premium arch support. Your feet and posture are balanced."</i>
+
+📝 <b>Text Overlay:</b> "Lightweight" + "Contoured Arch Support"
+
+### 🔴 CTA — Shots 9-10
+
+<b>Shot 9 — Social Proof + Price</b>
+
+🎙️ <b>Script:</b> <i>"Over 500,000 happy customers. Under \$60. 45-day money-back guarantee and free returns — truly no risk."</i>
+
+📝 <b>Text Overlay:</b> "500,000+" + "Under \$60" + "45-Day Guarantee" + "Free Returns"
+
+<b>Shot 10 — The Close</b>
+
+🎙️ <b>Script:</b> <i>"HSA and FSA eligible. If you care about safe footwear — for yourself or someone you love — this is the one I recommend. Link below."</i>
+
+📝 <b>Text Overlay:</b> "HSA/FSA ELIGIBLE" + comfortorthowear.com
+
+_Strategist's note:_ Warm and empowering — never fragile or pitying. Podiatrist framing gives instant credibility. Most important moment: Shot 7, the 10/10 reveal. Tone: Calm authority with warmth. Avoid: Fear-mongering. Frame safety as empowerment, not fragility. No clinical language. Dual persona targeting (self-buy + gift-buy). Tests whether ranking format transfers from nurse (COM599) to senior segment.
+
