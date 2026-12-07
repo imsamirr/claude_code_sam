@@ -72,3 +72,9 @@ Write it to `feedback/<date>_<CODE>_<slug>.md` in their words first, then the ru
 
 ## Weekly update
 Every Monday after the ad-account deep dive the dispatcher notes here which English winners are worth a Spanish version and how the live Spanish ads performed (`.claude/skills/dr-video-editing/references/weekly_update.md`). Rules in this skill change only from the user's notes.
+
+### Week ending 2026-12-06 (deep dive; written 2026-12-07)
+- Live Spanish: COM225 Spanish /10 ladder 1.73 → 1.46 ROAS, new-customer CPA $78. Its VO still says 45 días and it lands on the teachers page. A Spanish VO that says 45 días is a stale offer line: fix it in any re-edit (ledger 2026-12-07 stale-offer rule; offer audit in dr-video-editing house_style).
+- English winners worth a Spanish version: JULYWK3 NurseNotRunners (cheapest new customers, $40, 2.95; no presenter, so only VO and on-screen text change) and Kyro390v1_H5 nurse scorecard ($53, 1.95; the AI doctor's speech would need a Spanish lip-synced take). COM498 (COM55 Spanish) is already in Writing.
+- Iteration idea 5 in `.claude/skills/dr-video-editing/references/iteration_playbook.md` retells COM225 for kitchen, factory and housekeeping workers: that changes the persona and b-roll, which this skill's "the ad stays exactly the same" rule does not cover, so it needs the user's OK first.
+- This week's Spanish notes are the four 2026-12-06 files in feedback/ (COM391 offer lines, v2 rebuild, Spanish as its own skill); SKILL.md already cites COM391. No rule changes.

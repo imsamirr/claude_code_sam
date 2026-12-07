@@ -27,3 +27,10 @@
 - Ledger: four notes merged (reference study never trimmed; "remake this exact video" = same script, voice and shots; stale offer lines on old cards; Drive as the review link while the platform is full) plus the DISNEY4 retro. SKILL.md gained a "Remake or re-edit of a finished ad" task type.
 - board_workflow.md: the dispatcher session id is no longer hard-coded; the child brief now carries the user's exact words. New `ads/video/DISPATCHER_HANDOVER.md` for a fresh dispatcher thread (state of every card, scheduled tasks to rebind, open decisions).
 
+
+## 2026-12-07, weekly update
+- performance_learnings.md: latest week = week ending 2026-12-06. Patterns 1, 5, 6, 9, 10 extended with this week's evidence; pattern 7 changed ("one held shot of ~3 s" fitted the COM454_HO3 / COM408 static-stack failures; now the hook picture changes within 3 s, the headline may stay).
+- hook_learnings.md: Kyro390v1_H5 row filled from watching; COM454_HO3, COM55 and JULYWK3 rows added; the week's 45 %+ hooks listed with the finding that the four cheapest new-customer ads hooked 34–42 %.
+- editing_library.md: 2026-12-07 weekly study (6 of ours, 5 competitors watched; 6 techniques).
+- iteration_playbook.md: first entries (11 ideas and 4 bets from the 2026-12-07 deep dive).
+- house_style.md: hook picture changes by 3 s; offer audit before render on every iteration, remake and re-edit; no doctor names unless the brief or the user names them; iterations of parents without an end card get one. SKILL.md points to these.

@@ -26,3 +26,11 @@ Each line names the ads behind it. Full notes, tables and contact sheets: `ads/v
 - One pain per shot, one body part, with something to lean on; no effects in HIKE; old shoes are off when she rests. [J]
 - Offers are short (0 to 11 s) and shown as objects. [M]
 - Winners slip on continuity too (a suitcase colour, a window side), each for under 2.5 s; that is not a licence: the user caught ours.
+
+## Sung story that sells inside the song (weekly study 2026-12-07, Orthora m1154656567462004; editing_library.md)
+- 107 s, Pixar 3D, 7 cuts launched on Dec 4; median 1.33 s, all hard cuts. [M]
+- Frame 1 is the "before" at home (feet in an ice tray on the couch, the dog at her feet), not a place. [J]
+- The rival shoe is a prop that returns three times before ours appears: by the door, a sole close-up, a friend squeezing it. [J]
+- The mechanism is shown inside the story world (x-ray inside the rival shoe at ~48 %, then inside the advertiser's shoe, red → cool), not in a separate studio. [J]
+- The advertiser's shoe is unboxed at 61 %; a thumb presses its sole on camera. [J]
+- The offer is sung; there is no end card. Our house rule keeps the end card. [J]
