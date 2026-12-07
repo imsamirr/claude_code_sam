@@ -23,3 +23,6 @@ Drive folder https://drive.google.com/drive/folders/1AwVt-kfz6Sj2BSa1MoplW_3I4XZ
 - StefanBrain flagged the "Hokas, Brooks, or On Clouds are more foam than support" line (naming rivals); kept as spoken because the request is the same script and house_style.md names rivals. Its replacement: "Most cushioned sneakers are more foam than support."
 - StefanBrain's alternative headline: "PODIATRIST: / PARK FOOT PAIN / IS NOT NORMAL". Its lower third was "Dr. Sarah Evans, DPM / Podiatric Footwear Specialist"; used surname only with the credential line of COM451/COM494.
 - Cost: Kie 1,026 credits.
+
+## Notion (2026-12-07)
+Tracked as **COM505**: brief https://app.notion.com/p/42f23caff44481df8ffaf43e6a56e2a3 , board card (In Review) https://app.notion.com/p/42f23caff44481c193aecc9fd0d7e35a . The Drive files keep the working name DISNEY4.
