@@ -69,6 +69,10 @@ Two variants of the same map:
 
 Several of these lean on infidelity, nudity, swearing, body-shaming and before/after faces, and their claims go past what we may say. For ComfortWear: no profanity or sexual content unless the user asks; no "after" that implies pain cured or instant relief; the dramatisation is never presented as a real customer; no negative self-image pushed at the viewer (Meta personal-attributes rule: the story is about the character, never "you"). The structure carries without any of that (quia_nanny and quia_airport are both clean).
 
+## Second pass: frames and cuts
+
+Every cut of four ads as before/after frame pairs, full-resolution frames and frame-by-frame strips are in `frames/`; findings in `.claude/skills/drama-ads/references/frames_and_cuts.md`. Shot-length medians from that pass are 2.0–3.3 s, longer than the first-pass figures in the table above; the two detectors disagree and the truth lies between.
+
 ## Sources
 
 Atria `inspo_ad_get`, `inspo_ad_transcript_get`, advertiser searches (Koriderm m964998840030543, Skincare Tested / Quia m1202270389637144, Glow and Thrive Daily m102343266298098, Lymphatic Wellness Explained m115986671557833). Shot counts for 1–5 from `pacing.py`; for 6–10 from ffmpeg scene detection at 0.3, which undercounts cuts between similar close-ups.

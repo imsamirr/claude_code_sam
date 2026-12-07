@@ -16,3 +16,5 @@ Run on the rendered files, every hook version. Write the results in `edit/CHECKS
 12. **Claims and tone:** every claim is on the approved list; the guarantee is 30 days; one offer; no profanity or sexual content unless the task asked; nothing presents a character as a real customer; no line tells the viewer what is wrong with her.
 13. **Sound:** dialogue clear over music at phone volume; room tone under every scene; no cut-off words at cuts.
 14. **Copy source:** every spoken and written word traces to StefanBrain's script in `edit/script.md`.
+15. **Cut pairs:** run `ads/video/research/drama/cut_pairs.py`-style before/after sheets on the render and look at every pair: a hard cut, a change of size or angle, nothing popping in or out, the lead carried across each scene change, time cards on live picture.
+16. **Frame quality:** one full-resolution frame from every shot on a sheet: skin, hands, light direction, grade match within the scene; no shot that opens on a frozen pose.
