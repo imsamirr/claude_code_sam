@@ -1,0 +1,48 @@
+# m1475092781177313 (COM512) | brand: not returned by Atria (spoken brand: "Ouben" [likely UBND] "Kyoto Step" tabi-shape shoe) | duration: 225.4s (ffprobe; Atria returned no duration) | source: Atria inspo_ad_transcript_get (status=ready)
+# note: Atria segments have small gaps (26.08-28.21s and 106.78-112.7s) where speech appears to be missing from the transcript (e.g. the "researchers ..." study line is cut). Check the video for those lines.
+[0] everyone in america switched to foam shoes in the 1970s the japanese didn't explained like you're five
+[7.12] step one in the 1970s american shoes changed almost overnight foam soles arrived they were
+[14.08] cheap and within 20 years they were under nearly every foot in the country in kyoto the craftsmen
+[20.24] the maiko and the shrine keepers who wear tabi every day didn't take them step two japan has
+[28.21] They care about what they eat.
+[29.75] They care about how things are made.
+[31.51] So the shoemakers in Kyoto don't reject new things because they're new.
+[35.51] They ask a different question.
+[37.21] Does this make the shoe better or does it just make it cheaper?
+[40.75] Real rubber passed.
+[42.25] Flat passed.
+[43.75] Thin passed.
+[45.17] Foam didn't.
+[46.67] So while everyone else's shoes moved to foam, theirs stayed the old way.
+[50.67] Thin, flat, cut and sewn by hand.
+[53.47] Made to be worn for years rather than replaced.
+[56.29] but foam isn't the only thing wrong with the shoes in your closet that part matters more
+[60.53] than people think and we'll come back to it step three first why foam was the wrong call
+[66.45] foam is made so you feel nothing that's why they make mattresses out of it your feet have to feel
+[71.89] the floor to keep you upright every step they tell your body where the ground is foam is thick and
+[77.89] soft so that message never gets through your body is guessing that guessing is what bad balance is
+[84.54] your feet are full of tiny muscles their only job is to keep you balanced when the foot can't feel
+[90.14] the floor they have nothing to do and a muscle that does nothing gets weaker foam itself gets
+[95.9] worse too it packs down the more you walk on it so the shoe that felt soft in the store is flat
+[101.58] and worn a few months later poor balance is more dangerous than most people think researchers
+[112.7] the ones who couldn't were nearly twice as likely to die in the next seven years
+[117.02] nearly double and every year in foam those muscles get a little weaker here's the good news the
+[123.02] research is clear when people switch to a flatter wider more flexible shoe those tiny foot muscles
+[129.26] get stronger you can measure it and balance improves age only goes one way muscles can grow
+[135.74] back you don't need a gym you don't add anything to your day you just change what's on your feet
+[141.18] Thin, real rubber is the flat, flexible part.
+[144.16] It bends with your foot and it doesn't pack down.
+[146.9] With a soft, cushioned insole on top,
+[149.16] your foot feels the floor and stays comfortable at the same time.
+[153.04] The wider part is next.
+[154.78] Step four.
+[155.86] Now, back to the other thing wrong with the shoes in your closet.
+[159.24] Look at any running shoe.
+[160.9] It comes to a point at the front.
+[162.98] Your toes get pushed together so you're standing on a narrow base.
+[166.24] And after years of that, the toes stay pushed out of shape.
+[169.89] the tabi was shaped like a foot wide at the front so the toes spread out and you stand on a wide base
+[176.21] that's what keeps you steady ours keeps the tabi shape wide at the front so all five toes get the
+[181.89] room a wide front only works if the top doesn't squeeze so the top is a japan knit that stretches
+[188.37] like a sock when your feet swell by evening it stretches with them instead of squeezing
+[198.61] Step 5. Ouben is a small shoe brand in Kyoto. The shoe is called the Kyoto Step. It's made for older feet, not the barefoot shoes made for athletes. Real rubber sole, so it won't pack down in a few months the way foam does. Japan knit top, so it goes in the washing machine and comes out like new. Right now, it's 50% off, for a limited time. Nine colors. That's the current batch. The next one costs more to make, so it's going up.

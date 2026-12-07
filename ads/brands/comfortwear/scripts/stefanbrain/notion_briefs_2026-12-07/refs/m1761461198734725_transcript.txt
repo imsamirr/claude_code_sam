@@ -1,0 +1,13 @@
+# m1761461198734725 (COM509) | brand: not returned by Atria (spoken brand: "UBND" / "u-bend Kyoto Stick" slip-on shoes) | duration: 57.3s (ffprobe; Atria returned no duration) | source: Atria inspo_ad_transcript_get (status=ready)
+# note: Atria's first segment spans 0-21.94s, so the first ~20s may be music/visual-only with the line spoken near the end of that span; check against the video.
+[0] These are u-bend kyoto stick, designed in kyoto, thin and flat so your feet feel the
+[21.94] floor with a cushion inside, real rubber that grips wet tile.
+[26.76] The Japan knit stretches when your feet swell.
+[29.88] No bending, no laces, no losing your balance.
+[33.52] You just step in.
+[34.52] That's why this is a must-have for every senior, just like having the right pillow.
+[39.7] UBND has already helped over 50,000 people feel steadier at home.
+[44.96] Join them before it's too late.
+[46.94] And yes, it comes with a 30-day money-back guarantee and free shipping.
+[52.14] It's buy one, get one free.
+[54.14] Get yours today before this offer ends.

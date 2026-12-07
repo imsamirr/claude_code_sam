@@ -1,0 +1,13 @@
+YouTube Short for COM516: https://www.youtube.com/shorts/p_6PxN7mS8Q
+Download FAILED on 2026-12-07 after 2 attempts (yt-dlp, from the cloud container).
+
+Attempt 1: yt-dlp -f "mp4/best"
+  WARNING: Unable to download webpage: HTTP Error 429: Too Many Requests
+  WARNING: No supported JavaScript runtime could be found
+  ERROR: [youtube] p_6PxN7mS8Q: Sign in to confirm you're not a bot. Use --cookies-from-browser or --cookies for the authentication.
+
+Attempt 2: yt-dlp --js-runtimes node --extractor-args "youtube:player_client=android,web_safari,tv" -f "mp4/best"
+  ERROR: [youtube] p_6PxN7mS8Q: Sign in to confirm you're not a bot. Use --cookies-from-browser or --cookies for the authentication.
+
+Cause: YouTube bot-blocks this IP. No transcript, contact sheet or visual notes were produced.
+Options: download the Short on a local machine (or pass yt-dlp a cookies file) and drop the mp4 in, or watch it and paste the script manually.

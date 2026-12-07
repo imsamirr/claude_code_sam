@@ -1,0 +1,17 @@
+# m1137796172498273 (COM518) | brand: not returned by Atria (spoken brand: "Kurt" / Kurt.com [as transcribed; possibly "Court"] tennis shoes) | duration: 78.9s (ffprobe; Atria returned no duration) | source: Atria inspo_ad_transcript_get (status=ready)
+# note: gaps at 28.2-29.33 (start of "Second, the heel ..." line is cut) and 55.17-58.54 where words are missing.
+[0] One of our customers told us his knees, hips, and IT band were wrecked, and he blamed his tennis shoes.
+[6.22] He might be right, so we rebuilt the tennis shoe.
+[9.4] Here's what we changed.
+[10.5] Every tennis shoe on the market does three things wrong.
+[13.08] First, the toe box is always too narrow.
+[15.04] Your toes get squeezed together every session.
+[17.36] Your foot can't spread, can't stabilize, and it can't do its job as it's supposed to.
+[21.4] So we built a wider toe box.
+[23.18] Your toes spreads naturally, and your foot creates its own stable platform on every lateral cut.
+[29.33] on 95% of regular shoes is elevated, 8 to 12 millimeters higher than your forefoot. This tilts
+[34.87] your whole body forward and preloads your Achilles tendon before you even make the first step. So we
+[40.11] invented a zero drop design. Heel and forefoot stays level. Your body aligns properly. Your
+[45.71] calves stop being cooked. Third, the cushioning feels supportive but works against you. Thick foam
+[50.55] feels soft in the store but totally disconnects you from the cord. Your feet can't even feel the
+[58.54] You feel the ground? Your feet work with the ground and not against it. Wide toe box. Zero drop. Firm court cushioning. No crushed toes. No calf pain. No hard court hangover. And zero compromises. That's Kurt. And that's what we built. Get your pair at Kurt.com.
