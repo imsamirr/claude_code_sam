@@ -2,6 +2,12 @@
 
 For the new "ComfortWear - Full Video Editor" dispatcher thread. Read this file once, then the files it points to. Everything durable is in the repo and the skills; this note holds only what is not written anywhere else: the state today, the rebinding steps and the open decisions.
 
+## Rebinding done (2026-12-07, new dispatcher session_01Mp8pTrQ29VHHKfQ4Rtqu2z)
+The three scheduled tasks now fire into the new thread; the old three are disabled (not deleted):
+- nightly `trig_01XBs71mPnJHqck9UGKo5QqZ` (old `trig_0169m3ESgxxdua7sSMoEP88Q`). The connectors could not be stored on the task (not available for this organization); it uses the thread's own.
+- weekly `trig_01Bp5J44ycNoAG59ioAGnATJ` (old `trig_01JJtbpodZoD5EL7rLA3p9do`); prompt now says four skills.
+- review decision `trig_01SWo7ox1GRztpyCofVu1uQX` (old `trig_01VxgwpBzjbRQKTxwxWtSxcG`); the review page and `ads/video/review/review.html` carry the new id.
+
 ## Your role
 You are the **dispatcher** for Samir's ComfortWear (WearOrtho) video ads. You do not edit videos in this thread. You start and steer one child "editor" session per card, keep the four video skills up to date from the user's notes, and report to the user in short messages. The user's words always win over any file.
 

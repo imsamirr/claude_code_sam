@@ -157,7 +157,7 @@ textarea:focus,button:focus-visible{outline:2px solid var(--accent);outline-offs
   }
 
   // Approve / send-for-revision, one hook at a time. Each hook (H1, H2, H3) is its own row, so some can be approved while others are revised.
-  const TRIG = "trig_01VxgwpBzjbRQKTxwxWtSxcG";        // "Review platform decision (Claude)": wakes the dispatcher thread
+  const TRIG = "trig_01SWo7ox1GRztpyCofVu1uQX";        // "Review platform decision (Claude)": wakes the dispatcher thread
   const codeOf = (a) => String(a.code || a.id).split(" ")[0];
   const openOn = (a) => allNotes.filter(n => n.ad === a.id && n.status === "open").length;
   const live = () => cur && (ads.find(x => x.id === cur.id) || cur);
