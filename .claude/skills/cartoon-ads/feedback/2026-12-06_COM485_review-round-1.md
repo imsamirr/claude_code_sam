@@ -12,3 +12,4 @@
   8. End card: the product alone with one short offer line, no list of claims and no button, unless the user asks for them.
 - where it lives now: proposed for SKILL.md gate 7 (cuts) and checks.md (a "world change" row); not edited here because the dispatcher merges skill changes.
 - scope: all cartoon ads
+- merged 2026-12-07 by the dispatcher: SKILL.md gate 7 (four lines) and checks.md check 17.
