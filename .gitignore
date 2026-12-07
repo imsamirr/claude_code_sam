@@ -83,3 +83,9 @@ ads/video/projects/*/v1/
 ads/video/projects/*/gen/atria/
 ads/video/projects/*/edit/vo3/take1/
 ads/video/projects/*/edit/vo3/*_heard.txt
+ads/video/projects/*/lib/
+ads/video/projects/disney4/gen/ref/
+ads/video/projects/disney4/gen/keys/*.png
+ads/video/projects/disney4/gen/keys/*.jpg
+ads/video/projects/disney4/gen/doc/*.mp4
+ads/video/projects/disney4/gen/doc/*.wav

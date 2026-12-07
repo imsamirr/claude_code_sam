@@ -1,0 +1,40 @@
+{
+ "_uploads": {
+  "gen/ref/f_16.6.jpg|114023|1796651304": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1796651304_f_16.6.jpg",
+  "gen/keys/K_doc.png|6017414|1796652187": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1796652187_K_doc.png"
+ },
+ "K_doc": {
+  "task": "8942c17072a134086bfb5a100adf65ad",
+  "kind": "image",
+  "prompt": "Edit this photo: remove the white caption label with text in front of the woman's chest and restore what is behind it naturally (her open white lab coat over a navy scrub top). Change nothing else: same woman, same face, same shoulder-length brown hair, same pose, same doctor's office background, same framing and lighting. Her mouth is closed in a relaxed, friendly neutral expression, eyes open looking into the camera. No text, captions, graphics, logos or watermark anywhere in the result.",
+  "state": "success",
+  "t": 1796652126.500584,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_6c374a0ec48da7dbe439e273f3b35df4.png",
+  "credits": 18.0
+ },
+ "_spend": [
+  {
+   "jobs": "gen/keys.json",
+   "before": 48684.97,
+   "after": 48666.97,
+   "used": 18.0,
+   "at": "2026-12-07 14:03:07"
+  },
+  {
+   "jobs": "gen/keys_green.json",
+   "before": 48666.97,
+   "after": 48648.97,
+   "used": 18.0,
+   "at": "2026-12-07 14:04:35"
+  }
+ ],
+ "K_green": {
+  "task": "ca281781e9d2066c1a85cbb393988822",
+  "kind": "image",
+  "prompt": "Studio green-screen photograph, vertical 9:16. The exact same woman as in the reference image (same face, same shoulder-length brown hair, same open white lab coat over a navy scrub top), same pose and same framing from just above her head down to her waist, shoulders fully inside the frame, looking into the camera with her mouth closed and a relaxed friendly expression. She is photographed in front of a seamless solid chroma-key green backdrop: every pixel that is not the woman is the same flat pure green colour (#00B140), from edge to edge and top to bottom, with no room, no wall, no shelves, no posters, no chair, no desk, no furniture, no shadows and no gradient. Soft even studio light on her, crisp clean edges around hair and coat, no green spill on her. No text, no logos.",
+  "state": "success",
+  "t": 1796652197.2485585,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_425b9d974d78928838553188a3c64883.png",
+  "credits": 18.0
+ }
+}

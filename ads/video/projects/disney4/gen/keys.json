@@ -1,0 +1,4 @@
+[
+{"id":"K_doc","kind":"image","model":"nano-banana-pro","res":"2K","refs":["gen/ref/f_16.6.jpg"],
+ "prompt":"Edit this photo: remove the white caption label with text in front of the woman's chest and restore what is behind it naturally (her open white lab coat over a navy scrub top). Change nothing else: same woman, same face, same shoulder-length brown hair, same pose, same doctor's office background, same framing and lighting. Her mouth is closed in a relaxed, friendly neutral expression, eyes open looking into the camera. No text, captions, graphics, logos or watermark anywhere in the result."}
+]

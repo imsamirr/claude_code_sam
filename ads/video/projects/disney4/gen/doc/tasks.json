@@ -1,0 +1,50 @@
+{
+ "D_hook": {
+  "task": "cce4e9255c4ecb3eb956227362fa18f0",
+  "key": "K_green",
+  "prompt": "Woman podiatrist with shoulder-length brown hair in an open white lab coat over a navy scrub top, speaking straight to camera, direct and conversational with warm urgency, slight head movement; natural blinking; hands stay out of frame; static camera, plain flat green screen background stays perfectly uniform and unchanged.",
+  "attempt": 0,
+  "s0": 0.0,
+  "s1": 16.25,
+  "url": "https://tempfile.aiquickdraw.com/k/cce4e9255c4ecb3eb956227362fa18f0_1_1796653044_3598.mp4",
+  "credits": 328.25
+ },
+ "D_a": {
+  "task": "08ec512f435c109f92073b950d4990f3",
+  "key": "K_doc",
+  "prompt": "Woman podiatrist with shoulder-length brown hair in an open white lab coat over a navy scrub top, speaking straight to camera, firm and confident, shaking her head slightly at first; natural blinking; hands stay out of frame; static camera, office background unchanged.",
+  "attempt": 0,
+  "s0": 16.25,
+  "s1": 22.97,
+  "url": "https://tempfile.aiquickdraw.com/k/08ec512f435c109f92073b950d4990f3_1_1796653368_3555.mp4",
+  "credits": 135.74
+ },
+ "D_b": {
+  "task": "caf5e64a86275742c3767826c430548a",
+  "key": "K_green",
+  "prompt": "Woman podiatrist with shoulder-length brown hair in an open white lab coat over a navy scrub top, explaining to camera in a calm, confident way; natural blinking; hands stay out of frame; static camera, plain flat green screen background stays perfectly uniform and unchanged.",
+  "attempt": 0,
+  "s0": 22.9,
+  "s1": 24.75,
+  "url": "https://tempfile.aiquickdraw.com/k/caf5e64a86275742c3767826c430548a_1_1796653582_4659.mp4",
+  "credits": 37.37
+ },
+ "D_c": {
+  "task": "b4345fd7ab3d7df9ad7ce51238306c6b",
+  "key": "K_green",
+  "prompt": "Woman podiatrist with shoulder-length brown hair in an open white lab coat over a navy scrub top, explaining to camera in a calm, confident way with slight head movement; natural blinking; hands stay out of frame; static camera, plain flat green screen background stays perfectly uniform and unchanged.",
+  "attempt": 0,
+  "s0": 27.3,
+  "s1": 36.15,
+  "url": "https://tempfile.aiquickdraw.com/k/b4345fd7ab3d7df9ad7ce51238306c6b_1_1796654030_4962.mp4",
+  "credits": 178.77
+ },
+ "D_d": {
+  "task": "cadfd34595b490abe2f9f6bd81eb3f87",
+  "key": "K_doc",
+  "prompt": "Woman podiatrist with shoulder-length brown hair in an open white lab coat over a navy scrub top, speaking straight to camera, encouraging and upbeat; natural blinking; hands stay out of frame; static camera, office background unchanged.",
+  "attempt": 0,
+  "s0": 64.9,
+  "s1": 71.45
+ }
+}
