@@ -37,3 +37,5 @@ No ad copy is written here; hook lines and scripts stay with StefanBrain.
 - `git pull --rebase`, commit, push to `claude/sleepy-goodall-a21k60`.
 - `send_message` to every child editor that is working on a card: one paragraph with the rules that changed and the file to re-read.
 - Report in the thread, short: how the account did, what other brands are doing that we are not, which notes repeated, what changed in which skill, the iteration ideas now planned, Atria credits used, anything blocked.
+
+Usage: follow `usage_budget.md`. Watching winners and competitor ads is reference study and is done in full; keep to the Atria call budget and tell the user the credits spent.

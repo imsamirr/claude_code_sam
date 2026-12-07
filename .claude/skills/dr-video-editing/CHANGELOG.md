@@ -21,3 +21,9 @@
 
 ## 2026-12-07 — drama ads
 - The user sent five drama ads to study (Koriderm, Quia, Lymphoria) and asked for more examples. Ten ads studied: `ads/video/research/drama/DRAMA_ADS_STUDY_2026-12-07.md`. New skill `.claude/skills/drama-ads/` (beat map, rules, gates, checks, examples); routed from SKILL.md, board_workflow.md and weekly_update.md. Production route is a plan until the first build.
+
+## 2026-12-07 — usage budget, remake rules, dispatcher handover
+- The user's model limit nearly ran out and they asked how to use less while keeping quality. New `references/usage_budget.md`, linked from all four video skills: the reference study is never shortened (user: "always analyze the reference video to see what type of quality we are aiming for in terms of editing and animation/scene selections"); work-in-progress checks use scripts and small contact sheets; revisions re-check what changed; the final master pass stays complete; shorter briefs and reports.
+- Ledger: four notes merged (reference study never trimmed; "remake this exact video" = same script, voice and shots; stale offer lines on old cards; Drive as the review link while the platform is full) plus the DISNEY4 retro. SKILL.md gained a "Remake or re-edit of a finished ad" task type.
+- board_workflow.md: the dispatcher session id is no longer hard-coded; the child brief now carries the user's exact words. New `ads/video/DISPATCHER_HANDOVER.md` for a fresh dispatcher thread (state of every card, scheduled tasks to rebind, open decisions).
+

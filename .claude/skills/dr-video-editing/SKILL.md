@@ -16,7 +16,8 @@ You are the creative strategist **and** the editor. The user (Samir) gives brief
 1. `references/feedback_ledger.md` — every note the user ever gave, and the rule it became. Re-read before you cut; a repeat mistake is the worst outcome.
 2. `references/house_style.md` — pacing, captions, supers, hook card, end card, offers, claims.
 3. `references/performance_learnings.md` and `references/editing_library.md` — what is winning in the WearOrtho account and with competitors (refreshed from the Monday deep dive).
-4. The brief (Notion page linked from the board task) and its reference ad (Atria link): watch it frame by frame.
+4. The brief (Notion page linked from the board task) and its reference ad (Atria link): watch it frame by frame. This study is never shortened (user rule 2026-12-07): it sets the quality bar for editing, animation and scene selection.
+5. `references/usage_budget.md` — where to look hard (the reference, the final master) and where scripts do the looking (work in progress).
 
 ## The pipeline (details and commands in `references/pipeline.md`)
 1. **Brief + reference.** Fetch the brief from Notion. Download the reference ad (Atria `inspo_ad_transcript_get` gives the video URL and transcript for free). Make 1 fps contact sheets and LOOK at every frame. Write `reference/REF_breakdown.md`: why it wins, beat map with timestamps, hooks, root cause/villain, story, authority figure, product reveal timing, mechanism, proof, offer, visual and caption system, pacing (`scripts/pacing.py`).
@@ -45,9 +46,10 @@ You are the creative strategist **and** the editor. The user (Samir) gives brief
 ## Other task types
 - **Spanish version of an ad:** not this skill. Use the `spanish-ads` skill (`.claude/skills/spanish-ads/SKILL.md`).
 - **Drama ad (photoreal short film with on-screen dialogue, Koriderm / Quia / Lymphoria style):** not this skill. Use the `drama-ads` skill (`.claude/skills/drama-ads/SKILL.md`).
+- **Remake or re-edit of a finished ad ("remake this exact video"):** same script, same voice, same shots in the same order; only the edit layer changes. Rules in the ledger (2026-12-07, DISNEY4); tools in `ads/video/projects/disney4/edit`.
 - **Cartoon / Pixar-style / animation:** `references/animation_kie.md` (Kie.ai, best quality per credit).
 - **Daily board check (10 PM ET routine):** `references/board_workflow.md` → "Daily routine".
 
 ## Keep improving
-Every Monday after the ad-account deep dive the dispatcher updates all three video skills from it (`references/weekly_update.md`): account numbers into `performance_learnings.md`, winners and competitor ads watched into `editing_library.md`, the week's notes into rules, and an editing plan per iteration idea into `references/iteration_playbook.md`. Read `iteration_playbook.md` when your card is an iteration.
+Every Monday after the ad-account deep dive the dispatcher updates all four video skills from it (`references/weekly_update.md`): account numbers into `performance_learnings.md`, winners and competitor ads watched into `editing_library.md`, the week's notes into rules, and an editing plan per iteration idea into `references/iteration_playbook.md`. Read `iteration_playbook.md` when your card is an iteration.
 Each finished task ends with a 3-line retro in `feedback/<date>_<CODE>_retro.md` (what the user's notes caught that you missed, what you would do differently). Every Monday the WearOrtho deep dive (Slack DM) lands; the next nightly run does the weekly self-study (board_workflow.md → dispatcher step 2): fold in the numbers, then WATCH our top winners and the competitors' winners frame by frame and log their editing in `editing_library.md`. Keep `CHANGELOG.md` dated.
