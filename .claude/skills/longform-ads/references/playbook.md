@@ -5,7 +5,7 @@ Format: basic static image + a VERY long primary text (2k–45k characters). Thi
 **Sources studied (Nov 2026)**
 - **Atria saved ads:** ~95 long-copy statics fetched from the saved library, with 67 full breakdowns. Run-days, status and impression rank are used as the winner signal.
 - **Google Doc "LFS – Top Brands Ad Copy":** 30 variations, about 78k words, from roughly 20 brands. It contains no run data.
-- **Weekly market studies:** `ads/brands/comfortwear/research/learning/market_study_<date>.md`, with every ad logged in `hook_loop_bank.csv`. The first is 2026-11-16: 39 ads, 22 brands. The second is 2026-11-23: 27 ads, 19 brands, plus a 7-day re-check of every logged ad. Rules added from these studies are dated and cite their ad ids.
+- **Weekly market studies:** `ads/brands/comfortwear/research/learning/market_study_<date>.md`, with every ad logged in `hook_loop_bank.csv`. The first is 2026-11-16: 39 ads, 22 brands. The second is 2026-11-23: 27 ads, 19 brands, plus a 7-day re-check of every logged ad. Later studies: 2026-11-30 (51 ads) and 2026-12-07 (77 ads, about 45 brands, 110 rows re-checked). Rules added from these studies are dated and cite their ad ids.
 - **How to weigh market evidence (2026-11-23):** an ad's impression rank in its first week is not proof. 7 of the 11-16 study's rank-1 launches were dead within 10 days (Volosso m29887040324237298 at 5 days, EverWell m2271699710358426 at 3, PhotoStick m1521996796617216 at 5, Whisp m4531125787106064 at 6, Koprez m1545555414044869 at 10, Inflammation Fix m2485271655333553 at 6, Sculptara m1732794365132737 at 3). Count an ad as evidence only once it has run **14+ days**, or when the same advertiser's earlier ads ran 60+ days in that format. Rules below that rest only on launch rank are marked *unproven*.
 
 Per-ad breakdowns, with quotes, % maps and loops, are in `breakdowns/`:
@@ -61,6 +61,10 @@ Medians across ~95 ads. Very long ads (30k+) stretch the story half and keep the
 
 **The prophesied timeline (2026-11-23, launches only, 3 advertisers; updated 2026-11-30).** *Re-check 2026-11-30:* Elvera m28161283220215359 died at 3 days and the urologist m1618765572775417 at 0 days (its body lives on a sibling id at rank 5). Only the Jessica Bennett body m1448257453488454 is alive (#1/333 at 12 days). The version with long-run proof puts the prediction **in line 1, addressed to the reader** (hook 27: Nuflos m1730621005026187, 10.1k, 154 days). Use the messenger's prediction as a beat, not the spine. Before the purchase, the messenger predicts the slow or quiet start ("for about ten days, nothing obvious"). The narrator then lives it "just like she said", and the guarantee length is framed around the same timeline. This pre-empts "it didn't work in week one". Seen in Elvera m28161283220215359, the Auniva urologist m1618765572775417 (where the timeline is used 3 times: story, guarantee, P.P.S.) and m1448257453488454. For shoes: the messenger says what the first shift will and won't feel like, and the 30-day guarantee becomes "four weeks of real shifts".
 
+**Results before the mechanism (2026-12-07).** Two bodies with run proof reverse the table's order of mechanism → brand → results. Metabolae's "Please don't buy" body runs a dated results log at ~5–60% and the disqualifiers only at 70–82% (m1757522315517439, 6.3k, alive at 68 days). Koprez's 7.1k footwear-adjacent static does the same: he tries it because of the guarantee, the result lands, and only then does he read why (m2542112076283008, 24 days, rank 5 of 1,029). Use it with a brand-first hook (hook 31 or 32). For shoes the log is shift by shift and honest: firm on day one, no instant relief.
+
+**A slow, pain-free opening can work (2026-12-07; one body, so a test).** HIKE's White House florist static spends its first 18% on place detail before any pain (m2282934529162188, 15.5k, 23 days, rank 6 of 480). The narrator's world earns the trust that the worst moment usually earns.
+
 ### Template variants you'll see
 | Template | Where the brand lands | Best examples (run days) |
 |---|---|---|
@@ -75,7 +79,7 @@ Medians across ~95 ads. Very long ads (30k+) stretch the story half and keep the
 
 ---
 
-## 2. Hooks: the formulas that recur (14 core types, plus 15–30 from the weekly market studies)
+## 2. Hooks: the formulas that recur (14 core types, plus 15–35 from the weekly market studies)
 
 The common move: **the reader's assumed-safe behavior is the cause of the disaster**.
 
@@ -124,7 +128,36 @@ Also seen this week, launches only:
 - **Investor or founder anti-sell, "N reasons you should NEVER buy":** each reason disqualifies a buyer and slips in one feature. SelenePets' *investor* version is alive at 60 days (m3469804943191293); its founder version lasted 32. The Nuflos founder versions are launches (m1625813628608052).
 - **A rival teardown:** "after cutting open a $175 [rival]…" (ComfoFeet). We use categories, not names.
 
-**Retire these (saturated in the 11-30 week):**
+**Added from the 2026-12-07 market study** (`ads/brands/comfortwear/research/learning/market_study_2026-12-07.md`). Types 31–33 have long-runner proof; 34–35 are launches.
+
+31. **One-line anti-sell:** "Please don't buy [product]. They said it would [benefit], but they did not warn me [a bigger benefit]." One line on a normal body, brand at 0–2%, then a dated results log before the mechanism (§1). Metabolae m1757522315517439, **alive at 68 days**; Koprez m2542112076283008 (7.1k static), **24 days, rank 5 of 1,029**. Copied this week by Primal Edge m1129939946333084, Everly m1126093880196464 and Nature's Paw m2520747351786291 (launches). The proven voice is a customer, not a founder. The "complaint" must be a true, modest benefit.
+32. **Post-purchase panic diary:** "I ordered [brand] on a Sunday night… and then I panicked." Brand in line 1; the body tells the buyer what each day of the first week is like. Petmizer m1804981020477477, 6.9k, **191 days, rank 1 of 247**; sibling ids at 166–168 days. (Seen in search rows; fetch the body before modelling it.) For us it carries the honest first week: firm, not soft; ordered from the size chart.
+33. **Dated symptom log:** "I can name the month every one of them showed up… It's all in the notes app on my phone." The list is the hook and the payoff ("Nothing new in the note."). Cuurt m1854713415972486, 4.3k, **54 days**. See loop 23.
+34. **Witnessed trial:** "[Spouse] tried [X] to see if it could [result]… I watched every day of it. Here is what happened." Julie Anderson m1502168591772090 (13 days, rank 5 of 372), ported to three conditions and to another brand (m1893121548784352). One day short of proof at this study.
+35. **Out-of-character oath:** a 77-year-old who has never sworn says one mild word, and a small domestic detail proves it (HIKE m1689502079454477; launch). A soft cousin of hook 6 for a 60+ narrator.
+
+Also seen on 12-07:
+- **Number-gated advice:** "If your [measurement] is between 4 and 6…" The number is one the reader already holds, and the number ladder is the spine and the last line (Receding Gums scroll body m1170916152032293, 19 days at #1 of 425). Ours would be hours on her feet or steps, never a clinical number.
+- **Foreign-practice insider:** "In Germany, we don't tell a 62-year-old… it's his age" (Cuurt m2031401187578953, 6.9k, 38 days). The expert abroad is at 4+ advertisers this month, so it is crowding.
+- **Review as line 1** (a one-star review that turns out to be about a counterfeit): launches only (SmoothSpine m1651938526948071). Related proof at another advertiser: HaloClear's review-contradiction static, 154 days.
+- **Caption-to-photo opener:** "This is my belt." The first lines annotate the image as evidence. 5 of 19 fetched bodies and 7+ more advertisers this week; launches.
+- **Doctor reversal as the cold open,** then the story rewinds (m1432511795534956; launch).
+
+**Evidence updates (2026-12-07):**
+- **Hook 30 (matched pair) now has long-run proof:** HIKE m1067875769161186, "two women, both 74", #1 of 1,404 at 126 days.
+- **Hook 28 (industry defiance) is crowding:** at least 5 advertisers launched it in one week (Muoria m1795303054908782, Nature's Paw m1566633985302752, SmoothSpine's own port m1147316324888542, which was seen once and never again). Only line 1 is ported; no port has passed 14 days.
+- **Hook 20 is the workhorse and is crowding in 50+ health:** all three Auniva #1s and Noobru's #1 open with it this week. Keep the type, freshen the setting.
+
+**Retire these (updated 2026-12-07; counts are bodies in that week's set):**
+- "What changed?" at the re-check, the replacement for "keep doing it" (4 of 19)
+- a 2–3 a.m. timestamp (13+), the recliner (4), crying in a parked car (6)
+- "nobody ever told me" (7), "first time in N years" (7)
+- "not sold on Amazon / the Amazon one is fake" (6), "small batches" (5)
+- in footwear: the "cast for your feet" analogy (6 ads, 3 advertisers), a stranger asking about her shoes (3), the care-home brochure on the table (2)
+
+The receipt or bulletin trope is tired, not dead: it sits in a body with 36 + 12 days (Jessica Bennett m1506300948035839) and three HIKE bodies.
+
+**Also retired (saturated in the 11-30 week):**
 - "Whatever you're doing, keep doing it" (5 of 13 health statics)
 - the brand written on the back of a receipt or card (3)
 - a woman doctor "about my age" (2)
@@ -135,7 +168,7 @@ Also seen in videos: a deliberate rule-break as proof (a doughnut before a fasti
 **Hook iteration on a fixed body is how winners scale** (2026-11-16 evidence). Jessica Whitney's "Linda Marsh" body ran 132–140 days with 3 openers. Volosso's "ER nurse" body ran 284–306 days with 3+ openers. In each case only lines 1–2 change and the body stays byte-for-byte the same. For a proven LF body, test new hooks on the same body before writing a new story. *2026-11-30:* Healyn launched one body as a **15k / 25k / 28.5k × 3-opener grid on the same day, and every cell ran 68–71 days**. Estella launched 15–20 new openers on one scroll background in a day (11-27).
 
 Hook mechanics:
-- Line 1 is ≤15 words.
+- Line 1 is ≤15 words by default. *Softened 2026-12-07:* it is a habit, not what the runners prove. Travel Insider's statics open with 40–58-word paragraphs and are alive at 104–114 days (m1583803093299338, m1598258301679845), and four rank-1 launches on large pages open with 27–44 words. A longer first line is fine when it is one complete scene.
 - Lines 2–5 are fragments that raise a question.
 - An explicit promise ("by the end…", "the truth turned up on a shelf in our garage") opens the master loop.
 
@@ -163,6 +196,9 @@ Hook mechanics:
 20. **Relapse as proof** (2026-11-30). One day back in the old pair brings the pain back, and that is when she believes (Sculptara m1176479048243072). Unlike loop 7, the relapse proves the *new* product works.
 21. **Too-late narrator + proxy payoff** (2026-11-30). She missed her own dated event; a friend who started in time gets the result. The urgency is lead time ("start 3–4 weeks before the trip"), not a sale (Niptic m2381308359291498). For us: "order early", never shipping speed.
 22. **Self-test refrain** (2026-11-30). The reader does a 10-second physical check now (SelenePets: touch the inside of the bowl), and the same check returns as the diagnosis, the failed fix, the proof and the CTA. The educational version m1064678959754606 is **alive at 77 days**. It is hook 14 stretched into a whole-ad spine. Ours is the thumb pressed into the heel of the pair she wore today.
+23. **The log is the hook and the payoff** (2026-12-07). A dated list in her own hand (a notes app, a shift notebook) opens the ad, and the close is the list no longer growing. Cuurt m1854713415972486 (4.3k, 54 days). An honest ceiling sits beside it ("Shoes don't undo what already happened").
+24. **The clock test** (2026-12-07). Proof told by hour of day (hour 2, hour 6, hour 12, a month later), with a doubter speaking at hour 2. ComfoFeet m1688291755543225 (171 s video, 172 days). It gives our "fine at breakfast, different at hour 8" proof a format.
+25. **A planted maxim becomes the mechanism** (2026-12-07). A saying from someone in the narrator's past, planted at ~8%, turns out to be the diagnosis at ~45% (Cuurt m2096154951013839, 14.8k, 36 days). The line-1 thesis can return the same way as the last line (Cuurt m2031401187578953, 38 days).
 
 ---
 
@@ -260,6 +296,20 @@ Then the copy gives a **3–5 point criteria list**. "Five things. All five. At 
 
 **Measured position (2026-11-30):** the stories sit at 55–71%, so the ~60% norm holds. The article-LP advertorials **never name** the product (SmoothSpine, Tiffany Mccomb), and their pages have 109–254-day runners. "Never named" is a proven pattern when an article LP sells.
 
+**Bridges added 2026-12-07:**
+
+| Bridge type | How it reads | Evidence |
+|---|---|---|
+| **Described before named** | The reader knows the product's features for a third of the ad as "the shoe the staff wore" before any name | HIKE m2282934529162188 (15.5k, 23 days, rank 6 of 480); in all 4 bodies of that skeleton |
+| **Lost and found** | She used it years ago, the maker closed, and a stranger is wearing it today; the purchase is a reunion | same ad |
+| **Offer spoken by a character** | A sister or friend reads the discount aloud and orders two; the narrator never sells. A sharper form of the seeded gift | HIKE ×4 bodies (one at 23 days); Cuurt "one for him and one for you" (36 days) |
+| **Brand-first, third lasting case** | The one-line anti-sell and the post-purchase diary put the brand in line 1 (hooks 31–32) | Metabolae 68 days; Koprez 24 days; Petmizer 191 days |
+| **Bundle justified by a cycle** | The second or third unit matches a measured period (a lab cycle, the guarantee window) | Auniva #1s m2238202413784386, m1146236111099603 (launches) |
+| **Analogy from the listener's own trade** | The expert explains the cause through the narrator's job | same two ads (launches) |
+| **Self-measured guarantee** | "Count on day one, count on day sixty" | Sculptara, Aerion, Nature's Paw (launches) |
+
+**Measured position (2026-12-07):** statics median 64% (story ads 45–81%); surviving footwear statics 48–75%. In voice-over videos the product enters earlier, at **30–58%** of the runtime (median ~48%; ten footwear runners at 29–219 days), as the answer to a question the script just asked.
+
 **Measured position (2026-11-23, 21 new statics):** the median is 56% (range 1–77%). The 2–3k offer-led presells name the brand in the first 6%; every story ad lands at 45–77%. This is consistent with the ~60% norm.
 
 **Measured position (2026-11-16, 19 new statics):** median 59%, range 2–92%, so the ~60% norm holds. In footwear and foot pain, though, the brand is **late (≥85%) or unnamed** more often than not. A founder or messenger can name it early: YouthRite at 2%, rank 1, and Steadfast at 30%, rank 1.
@@ -298,7 +348,7 @@ Every strong ad includes most of these:
 ## 8. Style rules
 
 - **Lines:** one sentence per line is dominant. 1–3 sentence paragraphs at most. Fragments for rhythm: "Flat. Wrong." "Normal. Unavoidable."
-- **Reading level:** grade 3–6.
+- **Reading level:** grade 3–6. *2026-12-07:* footwear's surviving statics sit at grade 2–4 (HIKE, Cuurt). One exception with proof: Travel Insider's travel stories run at grade 8–10 in 40–80-word paragraphs for 104–114 days.
 - **Dialogue carries the mechanism.** The expert *says* it; the copy never lectures. Quotes are often reported without quote marks.
 - **Repetition:** anaphora in the villain and CTA sections ("Not… Not… Not…", "Everything the dentist said. Everything the box said."). One-word callback lines: "Geography." "Years." "Eleven years."
 - **Profanity:** only as a hook pattern-interrupt, never throughout.
@@ -330,9 +380,16 @@ Every strong ad includes most of these:
   - *For long cuts:* Healyn's 15k, 25k and 28.5k cuts of one body all ran 68–71 days.
   - *Against, in footwear:* Sculptara's whole 9–21k batch died within 7 days, and its rebuilt 19–21k bodies rank below its 11–17k bodies (19–39 vs 2–4 of 49).
   - *Ad-id survival at 7–14 days in our bank* is <5k 75%, 5–12k 33%, 12–18k 7% and 18k+ 24%. But at least 8 "dead" long ids have the same body live on a sibling id (§10.16), so read bodies, not ids.
-  - **In footwear, nothing over ~12k has survived past 3 weeks this month.** Orthora's 1.8–7k blog stories are alive and climbing at 18 days.
+  - ~~In footwear, nothing over ~12k has survived past 3 weeks this month.~~ *Withdrawn 2026-12-07; see the 12-07 entry below.* Orthora's 1.8–7k blog stories were alive at 18 days (they ended at about 24).
 
   The 18k line is a warning, not a cap. When a story has that much real material, test a long cut against a short cut on the same day. The default sweet spot stays 5–14k. For a proven body, the 15–20k long cut is a standard test in every batch, not an exception.
+
+- **2026-12-07, the footwear line is withdrawn:**
+  - **Long footwear statics do survive.** Cuurt's Active Court Community page holds 12.6k, 13.5k and 13.7k at 50–55 days (m1037192322676083, m1444993761107735, m2579691852551144), 14.8k at 36 days (m2096154951013839) and 9.4–11.8k at 51–56 days. HIKE's 15.5k florist static is at 23 days, rank 6 of 480 (m2282934529162188). Cuurt's main page has a 17.1k story at 24 days.
+  - **Short cuts run beside them:** Cuurt 4.3k at 54 days and a 5.2k body at 128–147 days on six ids.
+  - **What still dies is the narrator, not the length:** Sculptara's expert-lecture bodies (11–21k), three waves, nothing past 7 days. See §10.20.
+  - **Outside footwear:** Nature's Paw's longest runners are 22.0k at 201 days and 22.7k at 170–172 days. Long cuts hold the longest slots in supplements and pets; short captions hold them in devices, socks and shoes *video*.
+  - **Ad-id survival in our bank on 12-07** (108 statics): under 5k 43%, 5–12k 21%, 12–18k 23%, 18k+ 11%. Read bodies, not ids.
 
 ---
 
@@ -346,7 +403,7 @@ Every strong ad includes most of these:
 6. **Disguised first-person narrators beat founder/brand voice with spec sheets.** KIN ran 11d vs Repellix 133d and KittySupps 210d. The Nuzzle customer story ran 107d vs the founder version at 85d.
 7. **Originals outlive their spin-offs.** Elvera's original ran 198d vs ≤66d for its variants. Radiancy ran 214d vs 57d for the Ploise clone. Iterate hooks and narrators, but expect the control to keep winning.
 8. **Aggressive "industry scam / furious" angles spike and burn.** The OrthoFit exposé reached rank #1 but ran only 28d. Medication-refusal and anti-doctor copy died in under 10 days (beetroot 4d). *Nuance (2026-11-16):* profanity used **as a hook only** doesn't burn by itself. Naturva's "I'm kind of pissed…" static ran 204 days, and Julia Bennett's "F*CK FLARE UPS (respectfully)" ran 238 days. What burns is the anti-doctor or anti-medication stance, not the swearing. *Sharpened 2026-11-30:* defying an **industry** can last too. SmoothSpine's "I'm about to piss off every chiropractor… I don't care" ran **232–254 days** (m846488104657512), with a concrete family rock bottom and no instruction to stop treatment. What burns is telling the reader to stop or avoid medical care. North Ridge's profane anti-system bodies lasted only 31–71 days, against 111–142 days for its calmer statics. The safe form adds "keep your appointment; try this alongside it".
-9. **Continuity errors correlate with dead ads.** The Airbnb ad named the narrator "Stephanie" while her husband calls her "Jenna" (5d). Koprez had a clinician POV in a patient P.S. (0d). Elvera's brother died at 58, then became a father who died at 63.
+9. **Continuity errors correlate with dead ads** *(hygiene, not a predictor; 2026-12-07: SmoothSpine's 232-day ad has a second ad pasted under it and Metabolae's 68-day ad ends with its editor's notes).* The Airbnb ad named the narrator "Stephanie" while her husband calls her "Jenna" (5d). Koprez had a clinician POV in a patient P.S. (0d). Elvera's brother died at 58, then became a father who died at 63.
 10. **Market and offer fit matter as much as copy.** Identical hearing-aid copy ran 193d in the US ($249, Medicare) and 34d in Canada ($300).
 11. **(2026-11-16) Long runners recycle the body.** They re-hook it (see §2), relaunch it after a pause (Volosso's RV body after 294 days), and re-cut it as a music-only scroll video. Naturva's 17k static ran 197 days and the same body as a 795 s video ran 188. Estella's "wasn't really gout" runs as statics (117–124d) and as a video that is #1 of 551 at 106 days.
 12. **(2026-11-16) In footwear specifically, long-copy statics are fragile.**
@@ -356,7 +413,7 @@ Every strong ad includes most of these:
 
     - *2026-11-30:* Hike's fall-prevention page did run 8.9k and 14.6k statics for **42–45 days** in June. Footwear's longest runners are short: Stepprs 436 chars / 42 s at **488 days**, Orthora 636 chars at **223 days**, BWS 137 s + 899 chars at **220 days**, HIKE 139 s + 569 chars at **164 days**.
 
-    Competitors are moving to 300–600 s voice-over story videos instead (Orthora's 125 s "after every shift" video has run 188 days, active). No footwear competitor runs scrolling text, so that format is open for us.
+    Competitors are moving to 300–600 s voice-over story videos instead (Orthora's 125 s "after every shift" video has run 188 days, active). No footwear competitor runs scrolling text as a program, so that format is open for us (*2026-12-07:* one ComfoFeet test, m4476869422551529, 185 s on a fake TV stage, ran 15 days).
 13. **(2026-11-16) Died fast, as counter-evidence.**
     - Orthora's senior-home / knee video (3 variants, 0 days) and its tier lists (0–1 day).
     - Koprez's stories told by a third party (a coworker, a mother-in-law), at 4–6 days, while its first-person sufferer stories survive.
@@ -376,6 +433,7 @@ Every strong ad includes most of these:
 18. **(2026-11-30) Footwear video says "support causes falls".** HIKE ("more support was never the cure, it was the cause", m1704145494388259), ComfoFeet ("cushioning is not stability", m2393009624846654) and SmoothSpine m1118934044247617 all tell older buyers this.
     - **The counter-story has run proof:** "I believe in [the trend], but [its common form] did nothing" ran 124–126 days on the traditionalmedpub page, and "zero drop destroyed me at 62" is live (m2864079457300175).
     - **Our stories need a belief-split beat at ~40–50%:** mushy foam and a pinched toe box are not the same as structure that holds plus a rocker.
+    - *2026-12-07:* "support is the cause" is not a launch trend. It is HIKE's #1 ad at 126 days (m1067875769161186) and ComfoFeet's at 219 days (m2313734859148907). But **the split is by buyer.** For balance and falls at 65+ the market says support is the cause. For standing all day, heavier bodies, travel and work it sells *our* mechanism: "memory foam goes flat under your weight… a firm insole that holds its shape" (ComfoFeet m1688291755543225, 172 days), "It's not a size problem. It's a sinking problem." (Orthora, 12-01). Use the belief-split beat only on balance and independence angles.
     - The messenger's criteria then disqualify the soft kind, so we never argue for "more support" in the abstract.
 19. **(2026-11-30) Died fast, as counter-evidence:**
     - Sculptara's 11-15 plantar-fasciitis batch (9–21k, ≤7 days)
@@ -383,6 +441,23 @@ Every strong ad includes most of these:
     - the square and slow scroll launches of 11-17/19 (3–5 days)
     - Cuurt's driveway-camera witness story (18 days)
     - HIKE's 612 s story video (5 days)
+20. **(2026-12-07) In footwear, the narrator decides whether a long static lives.** Every footwear static past 21 days (Cuurt 4.3–14.8k at 36–147 days; HIKE 15.5k at 23 days) has:
+    - a lay narrator or a witness, never an expert lecturing in the first person
+    - a peer messenger
+    - the product described before it is named
+    - the offer reasoned inside the story, or no offer at all (Cuurt m2031401187578953, 38 days)
+    - an honest ceiling near the close
+    - no death or fall statistics
+
+    Sculptara's expert-lecture bodies have now died in three waves (≤7 days each). This replaces the "nothing over ~12k" reading of rules 12 and 15. Orthora's four blog stories ended at about 24 days (last seen 12-05, then out of the ranked pool), and Orthora has moved those beats into 150–310 s videos.
+21. **(2026-12-07) The short-caption voice-over video is footwear's deepest lane.** HIKE 363 s / 369 chars at 126 days (#1 of 1,404); ComfoFeet 195 s at 219 days and 171 s at 172 days; Bronoir 127 days; Stepprs 42 s at 495 days. Build notes are in `scroll_videos.md` (2026-12-07 section).
+22. **(2026-12-07) Stories that last run on being counted out, not on pain.** Travel Insider's statics (104–114 days) turn on someone deciding she is too old for the trip, then a public scene that proves otherwise. Cuurt's turn on quitting the game. HIKE's florist turns on belonging. Fear-of-death bodies are the ones dying in days.
+23. **(2026-12-07) Died fast, as counter-evidence:**
+    - Sculptara's third rebuild (m1153564937051102 and m1176479048243072, 4–5 days)
+    - first-id ports of long runners: the barefoot reversal m2864079457300175 (1 day), SmoothSpine's balance-clinic port (0 days)
+    - a profane anti-doctor opener next to a calm #1 on the same page (Blood Pressure Journal, 2 days)
+    - a named-rival teardown video (ComfoFeet m1497625035615129, 1 day) and another 3D cartoon (TryRestural, 3 days)
+    - this week's ranked-shoe cuts sit at ranks 288–352 of 474 (ComfoFeet): "N shoes ranked" and "5 shoes tested in Europe" are crowded (6 pages, ours among them)
 
 ## 11. The modular system the best brands use
 
@@ -406,6 +481,12 @@ All four rank in the top 4% of the brand's 400 ads. To copy it:
 - the too-late narrator with a proxy (loop 21)
 
 Three hold ranks 1–3 of 39 at 3 days (launch evidence). The same page's 0.5–1.5k **objection cards** ("still researching?", "add up what you've spent") ran **134–153 days** beside its stories. When bolting front halves onto one back half, vary the device, not just the persona, and run short objection cards beside the stories.
+
+*2026-12-07:* the whole Niptic page went dark on 11-30 (no ad seen since), so this pattern is still launch evidence.
+
+**HIKE pattern (2026-12-07): one back half, an insider world per front half, and a short cut made from the long one.** HIKE's fall page runs one skeleton through a White House florist (15.5k, 23 days, rank 6 of 480, m2282934529162188), a school secretary (14.6k, 10 days, rank 4), a mail carrier (13.4k, launch) and a 7.1k short cut (m1689502079454477, launch), all descended from a film that is #1 at 40 days. The fixed parts are the four features described before any name, the brand in a peer's mouth at 58–65%, a relative who reads the offer aloud, a three-line mirror and a tally close. Each front half is a different *world* with its own detail, which is what keeps one back half from reading as the same ad.
+
+**Nature's Paw pattern (2026-12-07; launch for the grid).** Three hook types launched the same day at three lengths (anti-sell 9.0k, defiance 17.5k, history 6.2k) share a mechanism idea and no text. The page's proof is long stories at 170–201 days.
 
 ---
 
@@ -461,6 +542,16 @@ Added 2026-11-30, seen in this week's ads:
 - named fake MDs
 - persona pages that switch professions
 - named rival teardowns
+
+Added 2026-12-07:
+- "cancel the appointment" and "take their orthotics out" lines
+- cure claims for sciatica, arthritis, neuropathy and bunions
+- instant-comfort lines ("comfortable the first minute", "zero break-in")
+- size-range and width promises
+- "not on Amazon", "small batches" and sold-out scarcity; free-shipping and ships-in-days lines
+- a fabricated history for a real institution (a White House staff secret)
+- a survey frame we don't have ("we asked 500…") and named rivals with invented scores
+- copy lifted from another brand with the product name swapped
 
 Copy the **structure**, not those claims. Rosabella is the cleanest model of compliance hygiene. It uses an asterisked claim, an FDA disclaimer, a dated Amazon rating, "nobody here is going to promise you a transformation", and "alongside, not instead of your medication". Several brands also add a "This story is a dramatization" line.
 

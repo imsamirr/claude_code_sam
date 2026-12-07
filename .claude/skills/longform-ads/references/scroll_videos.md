@@ -37,7 +37,7 @@ Source: `ads/brands/comfortwear/research/learning/market_study_2026-11-16.md`. F
 3. **In Mode B, the primary text is the full story,** not a 1–3 sentence caption.
 4. **Music only.** None of the scroll winners has a voice-over. Keep ElevenLabs voice for Mode A tests only.
 5. **The background only has to be calm and on-topic.** The hook object is good (our rule), but Estella reaches #1 with one ingredient still reused across stories. A still of the narrator's world (Naturva) works too. For us, that means a still of the shoes in the story's setting is acceptable.
-6. **Gap:** no footwear competitor runs scrolling-text videos. Orthora, Hike and Oobend run 300–600 s voice-over or 3D-cartoon story videos instead.
+6. **Gap:** no footwear competitor runs scrolling-text videos. *(2026-12-07: one ComfoFeet test, m4476869422551529, ran 15 days; still no program.)* Orthora, Hike and Oobend run 300–600 s voice-over or 3D-cartoon story videos instead.
 
 ## Market study 2026-11-23: pace band, square format, and a "chapter one" mode
 
@@ -86,6 +86,42 @@ Source: `ads/brands/comfortwear/research/learning/market_study_2026-11-30.md`. F
    - Footwear's longest video runners are 2–3-minute voice-over stories with captions under 900 chars: HIKE m2113133805898508 (139 s / 569 chars, 164 days), BWS m1298639168874132 (137 s / 899 chars, 220 days).
    - Outside footwear: Metabolae (4–6 min / 437 chars, 64–73 days) and SmoothSpine (75–160 days).
    - This is the Mode A shape (a written-for-video script, a short caption) at 2–3 minutes. Keep one such control beside the scroll cells.
+
+## Market study 2026-12-07: skins are not equal, a voiced scroll has proof, and the footwear voice-over build sheet
+
+Source: `ads/brands/comfortwear/research/learning/market_study_2026-12-07.md`. Frames were checked with ffmpeg; music vs voice with faster-whisper.
+
+| Ad | Run data | Background / text | Audio | Pace | Length |
+|---|---|---|---|---|---|
+| Estella m3736136016541332 | **#1 of 924 at 127 days**; its 11-15 batch (17–29k) alive at 20–21 days | ingredient still; white sans | music | ~4.0 words/s | 469 s / 11.0k |
+| Kathy Miller m28568188379470484 / m2141614603393713 | **58 days**, ranks 5 and 4 of 68 | **typewriter**; black serif / monospace | music | 4.0 / 4.3 | 413 s / 9.5k; 900 s / 22.7k |
+| Receding Gums m1170916152032293 | **19 days, #1 of 425**; relaunched 12-06 | **typewriter**; black serif, 30–40 words on screen | music | 2.76 | 758 s / 12.2k |
+| Psoriasis Reset m2545959452536698 | **26 days, rank 3 of 1,563** | **wood-framed chalkboard**; chalk handwriting, short centered lines | music | 2.72 | 708 s / 11.3k |
+| Mucus Free Reset m3491586704358671, m1390284214168593 | 14–26 days, ranks 4–20 of 945 | dark medical still; white rounded sans | music | 2.5–2.9 | 510–1,704 s |
+| World Prepared m1122682037238913 | 14 days, #1 of 69 | dark still; **an all-caps headline is the first block of the scroll**; text fades out through a gradient at the bottom edge | music | 2.8 | 668 s / 10.3k |
+| Jessica Bennett (Auniva) m1506300948035839 and earlier ids | **36 days, then 12 days** at ranks 8 and 12 of 268 | dimmed hook-object still (a plate of food); ~90 words on screen | **full voice-over** | ~3.2 | 1,737 s / 28.8k |
+| Dead: Receding Gums ruled notebook m2730788924022066 (the same 12.2k body as the #1 typewriter); Mucus Free green chalkboard m1089390710782215; North Ridge voiced m1128182903359169 (fading) | 7, 5 and 11 days | n/a | n/a | n/a | n/a |
+| Launches: Kathy Miller pace grid m1695377368791890 (the 22.6k body at 1,311 s, 3,019 s and 3,297 s; text scrolls inside a street-billboard frame); silent scrolls with no audio track and one at 5.4 words/s (Orgatics); a typed page with a read-along highlight (m2157726538177986); a clay song over the proven caption (m1954453639256345) | 1–5 days | n/a | n/a | 1.1–5.4 | n/a |
+
+**What this changes:**
+1. **Treat each paper skin separately; typewriter first.** It has proof at two advertisers (58 days; 19 days at #1) and won a same-body test against the ruled notebook (7 days). A wood-framed chalkboard is second (26 days). Drop the notebook from the test list for now. Render as before: `"text_color": "ink"` on a typewriter page; for a chalkboard use white or yellow text on a dark slate image.
+2. **A voiced Mode B cut is now a fair test cell,** no longer only an exception. One 28.8k body has 36 + 12 days as a full voice-over scroll at ~3.2 words/s. The 9–10k limit on voiced bodies is our ElevenLabs cap, not a market finding. Music-only is still the majority and the default.
+3. **Open the scroll with the headline as a title block.** Put the ad's headline in caps as the first paragraph of the script, so it is readable at second 0 (just above the roller on a typewriter page, lower-middle on a still). No script change is needed. The bottom fade mask is not implemented in `scroll_video.py`; skip it.
+4. **Run a skin test and a pace test on one body the same day** (Kathy Miller and the gums page both do). All long-run scrolls still sit at **2.5–4.5 words/s**; the 1.1 and 5.4 cells are launches.
+5. **Chapter very long bodies** with rule lines and numbered sub-heads so a fast scroll still shows structure (Kathy Miller's 22.6k body).
+6. **Plain still + white text is the commodity look in health** (one network runs hundreds of ids). It still works (127 days), but a first footwear scroll program should not look like it.
+7. **One caption, many videos.** Kathy Miller's caption now sits under a typewriter scroll, an AI drama, a pace grid and a song. Diana's Diaries runs one 5.7k caption under six 3-minute talking heads for **140 days**, ranks 1–3 of 66. Change the video and keep the caption.
+
+**The footwear voice-over lane (item 6 of the 11-30 section), build sheet from the runners:**
+- **Proof:** HIKE m1067875769161186 (363 s, 369-char caption, **126 days, #1 of 1,404**); ComfoFeet m2313734859148907 (195 s, **219 days**) and m1688291755543225 (171 s, **172 days**; its mechanism is ours: foam goes flat under body weight, an insole that holds its shape); Bronoir m1700243207761064 (127 days); Koprez m1789141772364566 (205 s, 29 days, #1 of 1,029).
+- **Hook:** a cause or a list, said flat in the first 5 seconds. None opens on the product. A matched pair works ("two women, both 74").
+- **Product at 30–58% of the runtime** (median ~48%), as the answer to a question the script just asked. Features map one for one to the failures just named.
+- **Proof device:** a small test told by the clock (hour 2, hour 6, hour 12, a month later) with one doubter speaking at hour 2.
+- **Picture:** B-roll plus voice-over (7 of 9). A clinician or narrator is on screen for 3–5 seconds, then leaves. The first frame is odd while the words stay plain. A red headline strap for the first 3 seconds is common.
+- **Pace:** 2.8–3.6 words/s. **Close:** the last 7–12%: percent off, the guarantee, a size check. HIKE's #1 adds three spoken objections after the offer.
+- **Caption:** 290–700 characters: the problem as a question, 3–4 ticks, the guarantee, the link. It never retells the film.
+- **A third lane with proof:** a long film with a long caption (HIKE's fall page, 481–649 s with 7–10k captions at ranks 1–3 of 480, 15–40 days; Bronoir 273–415 s with 3.7–5.7k captions, 90–133 days).
+- **Don't copy:** fall and death statistics, invented doctors, fake TV stages, rivals named with made-up scores, survey frames we don't have.
 
 ## Pipeline: `ads/scroll_video.py`
 

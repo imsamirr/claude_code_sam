@@ -209,3 +209,32 @@ StefanBrain writes every word. Each idea names its angle, how it traces to the h
 - **LF32 (2 a.m., holding the wall)** shares its scene with 3 advertisers this week (Sculptara, SmoothSpine, Hike). Give it a different physical detail.
 - **LF34 (long cut):** in footwear nothing over ~12k has survived past 3 weeks this month. Keep it as a test cell and pair it with an MS24 short cut.
 - **Drop these tropes:** "whatever you're doing, keep doing it"; the brand written on the back of a receipt; a woman doctor "about my age".
+
+## From market study 2026-12-07
+Source: `market_study_2026-12-07.md` (77 competitor ads, about 45 brands; Atria re-checks of 110 rows).
+
+**Offer:** Christmas Sale, Dec 6–31: 60% off, plus 2 free gifts when you buy 2 pairs.
+
+StefanBrain writes every word. Each idea names its angle, how it traces to the hero mechanism (CREATIVE_LEARNINGS D: soft foam compresses within hours, so by afternoon the arch collapses and the heel takes every step) and the reference whose structure it models. Introduce the product with the reference's own device and name only the features that answer that script's enemy.
+
+| ID | Format | Angle | Trace to the hero mechanism | Reference modelled (run evidence) |
+|---|---|---|---|---|
+| MS26 | static, 12–15k long cut beside a 4–5k cut | On her feet all day in a job with its own world (hotel housekeeping, school cafeteria, unit desk) | The veterans know which shoes are flat by hour 6: the foam collapse seen from inside | HIKE florist m2282934529162188 (15.5k, 23 d, rank 6/480): features described before the name, peer messenger, offer reasoned by a character. Cuurt front desk m1414029917597662 (9.4k, 54 d). Lay narrator, no statistics. |
+| MS27 | static, 4–5k | "Every shoe quits by afternoon", or bunion pressure by afternoon | Her own dated list shows the pain arriving at the same point each day, when the foam is flat | Cuurt notes-app log m1854713415972486 (4.3k, 54 d). The log is the hook and the payoff; honest ceiling near the close. |
+| MS28 | 2–3 min voice-over video, caption ≤600 chars | Plus-size or heavier women who stand all day | More weight flattens foam faster; a test told at hour 2, 6 and 12 with one doubter at hour 2 | ComfoFeet m1688291755543225 (171 s, 172 d); HIKE m1067875769161186 (126 d, #1/1,404). Product at ~45–50%; B-roll + voice-over; odd first frame. No survey we don't have; no rival scores. |
+| MS29 | scroll video grid | Same as the best LF25–LF34 body | Unchanged body | Kathy Miller typewriter m28568188379470484 (58 d); Receding Gums typewriter m1170916152032293 (19 d, #1/425); World Prepared pinned headline m1122682037238913 (14 d); Jessica Bennett voiced scroll m1506300948035839 (36 + 12 d). Cells: typewriter ~2.8 w/s, typewriter ~4, one voiced cut ~3 w/s (body ≤9–10k). Skip the notebook skin. |
+| MS30 | static, 5–8k | Nurse at hour 8, or a retail lead in December | A shift-by-shift log shows the afternoon holding; only then does she learn why (foam vs an arch that holds) | Metabolae one-line anti-sell m1757522315517439 (68 d); Koprez m2542112076283008 (7.1k, 24 d, rank 5/1,029). Brand in line 1; results before mechanism. The "complaint" must be a true, modest benefit; firm on day one. |
+| MS31 | static, 6–7k | The skeptical buyer between ordering and the first week | Firm on day one because the arch holds its shape; what each day of week one does and doesn't feel like | Petmizer post-purchase diary m1804981020477477 (191 d, rank 1/247). Fetch and break down the body before briefing. |
+| MS32 | static, 7–10k | Europe travel at 60+: counted out of the trip | Day 2 is where soft shoes fail on cobblestones; hers hold | Travel Insider m1583803093299338 / m1598258301679845 (104–114 d): trip as a cost ledger, public redemption scene, pairs bought for companions in the plot (carries "buy 2 pairs"). A story, not a "5 shoes tested" ranking. |
+| MS33 | hook for a static or for MS28 | Nurse hour 8, or two sisters at a park day | Same age, same shift, same floor; the only difference is what the foam did by afternoon | HIKE matched pair m1067875769161186 (126 d, #1/1,404) |
+| MS34 | 60–90 s video or 2–4k static, Christmas | The gift for the woman who stands all day | She finishes Christmas Day standing because the arch didn't flatten | ComfoFeet m1035201359596135 (89 s, 36 d): the receiver testifies, then gives. OrthoShoe Solutions m1141661108542370 (60 d): second pair to a named coworker. No delivery-by-Christmas line. |
+| MS35 | hook cell for LF40's re-hook | The proven body's angle | The number is one she already holds (hours on her feet, steps), and the advice changes at the hour the foam gives out | Receding Gums number-gated body m1170916152032293 (19 d, #1/425) |
+
+**Notes for the 12-10 batch (LF35–LF44):**
+- **Long cuts are allowed again in footwear** when the narrator is a lay person or a witness: Cuurt 12.6–14.8k at 36–55 days, HIKE 15.5k at 23 days. Expert-lecture bodies still die (Sculptara, three waves).
+- **LF35 and any ranking format:** ranked-shoe and "tested in Europe" videos were launched by three competitors in five days. Keep the witness story forward and the ranking light.
+- **LF39 (retired podiatrist on the phone):** she asks and checks; she doesn't lecture.
+- **LF40 (re-hook):** add a dated-log opener, a matched pair or MS35 to the three planned openers.
+- **Brief StefanBrain away from:** "What changed?" at the re-check; a 2–3 a.m. timestamp; the recliner; crying in a parked car; "nobody ever told me"; "first time in N years"; the cast analogy; a stranger asking about her shoes; the care-home brochure; the name written on a receipt or bulletin.
+- **Belief-split beat:** only for balance and independence angles at 65+. For the afternoon symptom, let swelling be true too: the upper gives as feet swell, and the foam collapse is why the arch and heel hurt.
+- **Our own page:** the Senior Step Show film m1208920141807265 has three lines for a claims check (a "first morning" relief line, "Made For Wide & Narrow Feet", the wheelchair close).

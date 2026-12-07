@@ -119,3 +119,46 @@ Evidence: `ads/brands/comfortwear/research/learning/market_study_2026-11-30.md`.
 
 **scroll_video.py** (ads/ and skill scripts/)
 - New `"text_color": "ink"` for paper skins: dark serif (DejaVu Serif, or env `SCROLL_SERIF_FONT`) with no outline. Checked by rendering a text layer. White and yellow are unchanged.
+
+## 2026-12-07: fourth weekly market study
+Evidence: `ads/brands/comfortwear/research/learning/market_study_2026-12-07.md`. 77 competitor ads from about 45 brands are in `hook_loop_bank.csv`, and 110 earlier rows were re-checked by id. The Meta Ad Library returned 403, so the study is Atria only.
+
+**SKILL.md**
+- **§2.3 footwear length, rewritten.** The 11-30 caveat ("no footwear long copy over ~12k has survived past 3 weeks") is withdrawn. Why: Cuurt's Active Court page holds 12.6–14.8k stories at 36–55 days (m1037192322676083, m2579691852551144, m2096154951013839) and HIKE's 15.5k story is at 23 days, rank 6 of 480 (m2282934529162188). What dies is the expert-lecture narrator (Sculptara, three waves, ≤7 days). Each concept now gets a 4–7k short cut (Cuurt 4.3k at 54 days; 5.2k at 128–147 days), and a 12–15k long cut is a normal cell for a lay or witness story.
+- **§2.3 witness format:** evidence note added (Cuurt's witness and lay-narrator stories, 36–147 days).
+- **References line:** the playbook now lists 35 hook formulas.
+
+**playbook.md** (mirrored into `ads/research/long-form-copy/PLAYBOOK.md`)
+- **§1:** two structure variants. Results before the mechanism (Metabolae m1757522315517439, 68 days; Koprez m2542112076283008, 24 days). A slow, pain-free opening as a test (HIKE m2282934529162188, 23 days).
+- **§2, hooks 31–35:**
+  - 31, one-line anti-sell (Metabolae 68 days; Koprez 24 days)
+  - 32, post-purchase panic diary (Petmizer m1804981020477477, 191 days)
+  - 33, dated symptom log (Cuurt m1854713415972486, 54 days)
+  - 34, witnessed trial (Auniva, 13 days; unproven)
+  - 35, out-of-character oath (HIKE; launch)
+  - Also: number-gated advice, the foreign-practice insider, review as line 1, the caption-to-photo opener.
+  - Evidence updates: hook 30 now proven (HIKE m1067875769161186, 126 days, #1 of 1,404); hook 28 crowding (5 advertisers in a week, no port past 14 days); hook 20 crowding.
+  - Retire list refreshed ("What changed?", 2–3 a.m. timestamps, the recliner, the parked car, "not on Amazon", the cast analogy and more). The receipt trope is marked tired, not dead.
+  - "Line 1 ≤ 15 words" softened to a default (Travel Insider, 40–58-word openers at 104–114 days).
+- **§3, loops 23–25:** the log as hook and payoff (Cuurt, 54 days); the clock test (ComfoFeet m1688291755543225, 172 days); a planted maxim becomes the mechanism (Cuurt m2096154951013839, 36 days).
+- **§5:** 12-07 bridges: described before named, lost and found, the offer spoken by a character (HIKE, 23 days), brand-first forms that last, a bundle justified by a cycle, the analogy from the listener's trade, a self-measured guarantee. Measured position: statics median 64%; voice-over videos 30–58%.
+- **§8:** reading level note (footwear survivors at grade 2–4; Travel Insider's grade 8–10 exception at 104–114 days).
+- **§9:** the footwear length line is withdrawn, with the Cuurt and HIKE evidence and Nature's Paw's 22k bodies at 170–201 days.
+- **§10:**
+  - **Rule 9:** continuity errors marked as hygiene, not a predictor (SmoothSpine 232 days and Metabolae 68 days both carry paste errors).
+  - **Rule 12:** the scroll-text gap note updated (one 15-day ComfoFeet test).
+  - **Rule 18:** "support is the cause" has 126–219-day proof; the split is by buyer, so the belief-split beat is for balance angles only.
+  - **New rules 20–23:** the narrator decides whether a long footwear static lives; the short-caption voice-over video is footwear's deepest lane; lasting stories run on being counted out; this week's fast deaths.
+- **§11:** the HIKE pattern (one back half, an insider world per front half, a short cut from the long one) and the Nature's Paw grid. The Niptic pattern is marked as still launch evidence (its page went dark on 11-30).
+- **§13:** compliance additions (cancel-the-appointment lines, cure claims, instant comfort, size promises, stock and shipping lines, invented surveys, cross-brand lifted copy).
+
+**scroll_videos.md**
+- **New 12-07 section:**
+  - Typewriter first (58 days; 19 days at #1; beat the ruled notebook on the same body). Wood chalkboard second (26 days).
+  - A voiced Mode B cut is a fair test cell (Jessica Bennett body, 36 + 12 days).
+  - The headline in caps as the scroll's first block (World Prepared, 14 days, #1 of 69).
+  - Same-day skin and pace tests; chapter rules for very long bodies; one caption under many videos (Diana's Diaries, 140 days).
+  - A build sheet for the footwear short-caption voice-over lane (HIKE 126 days, ComfoFeet 172–219 days).
+- **11-16 gap note:** updated for the one ComfoFeet scroll test.
+
+**No script changes.** The bottom fade mask seen in one scroll is not implemented.
