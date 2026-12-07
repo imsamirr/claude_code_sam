@@ -1,0 +1,69 @@
+---
+name: drama-ads
+description: Make and revise drama ads for ComfortWear (WearOrtho): photoreal, AI-generated short films (2.5 to 6 minutes) where characters speak to each other on screen and the shoe is handed over inside the story. Use for any Notion Creative Board task whose reference or brief is a drama, skit, mini-movie or "story with dialogue" ad (Koriderm, Quia, Lymphoria style), for revisions of one, and whenever the user gives feedback on a drama ad. Not for cartoon or narrated story ads (cartoon-ads) or expert/UGC long-form (dr-video-editing).
+---
+
+# Drama ads (ComfortWear)
+
+Started 2026-12-07 at the user's request ("I want you to also study how to make drama ads"). Source: a study of ten ads, `ads/video/research/drama/DRAMA_ADS_STUDY_2026-12-07.md`, with contact sheets. **No drama ad has been built or reviewed here yet.** Everything under "Production" is a plan to be proven on the first build; replace it with what that build measures and what the user says. User notes go in `feedback/` and outrank everything in this file.
+
+**What a drama ad is.** A film, not an ad with a story on top. Named characters speak to each other, lip-synced, in one consistent photoreal world; there is no narrator and no headline; the viewer learns about the shoe when a character does. If the script can be read aloud by one voice over pictures, it is not this format: send it to `cartoon-ads` or `dr-video-editing`.
+
+**Who does what.** You study the reference, plan the story beats, cast, sets and shots, build, and check. Every spoken word, caption, time card and offer line is written by StefanBrain (repo `CLAUDE.md`): give it the persona, the beat map below as facts about the format, the reference transcript, the offer, the approved claims and the length; do not hand it sample lines. Read the Notion task, the Brief page and its comments first.
+
+## The shape (read `references/beat_map.md` before planning)
+
+1. Cold open on a public wound: dialogue inside 2 seconds, a named character, witnesses in frame.
+2. Someone close makes it worse.
+3. The usual fixes fail; one price or one dismissive line is said out loud.
+4. A peer who was in the same place gives ONE reason in everyday words, shows it with her hands, and hands over the product.
+5. Use over time, with time cards.
+6. The same people from the opening react; someone asks what she is wearing.
+7. The lead turns to camera: the insult, the reason, the offer, the guarantee.
+8. A callback tag.
+
+The product first appears between 45 % and 65 % of the runtime. Before that, nothing sounds like an ad. Where the task's reference differs from this map, the reference wins.
+
+## Rules
+
+- **The opening is a scene.** No hook headline, no top text, no logo, no voiceover. Three hooks = three different opening scenes (or three first lines over re-cut coverage of the same scene), each leading into the same body.
+- **One world.** One look, one grade, one period for the whole film. Four to eight recurring characters; each keeps the same face, hair, build, outfit per scene, and voice from first shot to last. A character the viewer met in the opening is the one who reacts in beat 6.
+- **Shoot it like television.** Each scene: an establishing wide, then singles or over-the-shoulders line by line, a witness reaction, an insert of the object. One line of dialogue is one shot. Hard cuts only. Target median shot 1.5–2.5 s; a new place every 30–50 s. The 180-degree line holds: a character who faces right in her single faces right for the whole scene.
+- **The reason is one idea, said by a friend, with hands.** For a shoe: the peer takes the lead's old shoe and ours and shows one thing (the bend, the arch, the toe room, the flattened foam), then the lead puts ours on in that scene. Two or three shots of a mechanism animation may be cut in; then back to faces. Feature lists belong to other formats.
+- **The payoff is social and modest.** The same people see her doing the thing she sat out. What the script claims about the shoe stays inside the approved claims in `CLAUDE.md`: no cure or treatment, no instant relief, no "pain gone" after-state, no invented numbers, no real named doctors. The guarantee is 30 days.
+- **It is a dramatisation.** Never present a character as a real customer or her lines as a review. No real person's likeness, no existing film or studio's characters. The story is about the character; no line tells the viewer what is wrong with her own body (Meta personal attributes).
+- **Clean by default.** The references use affairs, nudity, swearing and body-shaming. Ours do not unless the user asks for it on that task. The wound comes from the persona research (being left behind on the trip, sitting out the dance, the grandchild asking why she can't come), not from sex or cruelty about looks.
+- **Captions:** one style for the whole film, small, in the lower third inside the 4:5 safe area (y 285–1635 on 1080x1920), 2–6 words, cut with the speech. Time cards are the only other added text. Take the caption style from the task's reference; with no reference, white bold with a dark outline.
+- **Product:** our real shoe from the product photos, same colour on the same character throughout, first seen in a character's hands, label or silhouette readable in at least one close insert, on the lead's feet in every shot after she puts them on. A clean pack shot only in the closing seconds. A rival shoe is the real recognisable model only if the script names the brand; otherwise a type with no logo.
+- **Sound:** a distinct voice per character that fits the face and age; room tone under every scene; music low under dialogue and up at beats 1, 6 and 7.
+
+## The build, gate by gate
+
+Commit the file for each gate before starting the next (project folder `ads/video/projects/<code>/`).
+
+1. **Reference breakdown** → `reference/REF_breakdown.md`: shot list of the task's reference (time, speaker, line, shot size, place), the beat percentages, caption style, shot-length numbers. No reference: say which study ad you follow (default quia_nanny for a clean ensemble story, quia_airport for a two-character build).
+2. **Story and script** → `edit/script.md`: persona named; the beats as facts sent to StefanBrain; StefanBrain's script as returned (scene headings, speaker, line, action). Check claims and send breaches back in the same chat.
+3. **Cast and world bible** → `edit/bible.md`: each character (age, build, hair, outfit per scene, voice description, which shoe and colour), each set as a floor plan in words, the look (lens, light, grade). Character sheets and one master frame per set in `gen/sheets/`.
+4. **Shot list** → `edit/shots.md`: one row per shot: scene, speaker, line, shot size, who else is in frame, screen direction, what moves, length. Check every consecutive pair against the bible.
+5. **Storyboard preview** → one keyframe per shot, laid out in order with the line under each; deliver as `<CODE>-H1-v<N>-storyboard` and comment on the Notion task. Fix keyframes before paying for motion.
+6. **Scenes** → clips with speech (see Production), one per shot or per two-line exchange. Look at every clip and listen to every line.
+7. **Edit** → dialogue cut first to the audio, then inserts, time cards, captions, music, the closing pack shot. Three hook versions.
+8. **Checks** → `references/checks.md`, all of it, on the rendered files. Then deliver to Drive and the Notion task as the board workflow says, and report what was spent.
+
+## Production (plan, unproven)
+
+Read `../dr-video-editing/references/animation_kie.md` for the Kie API, models and prices, and `../cartoon-ads/references/production.md` for keyframe and continuity practice; the differences for drama:
+
+- **Keyframes:** Nano Banana Pro with the character sheets, the set's master frame and the product photo as references; photoreal, 9:16.
+- **Talking shots, two routes; test both on one exchange before committing the film to either, and record the result here:**
+  - A. Veo 3.1 from the keyframe with the line in the prompt, so picture and voice are generated together. Risk: the voice drifts between clips of the same character, and words can be changed or dropped. Check every clip's speech against the script.
+  - B. Voice first (one ElevenLabs voice per character), then lip-sync the keyframe to that audio (`kling/ai-avatar-pro`; send jobs one at a time, it failed in batches on COM483). Voices stay constant; body movement is limited, so use it for singles and close-ups.
+  Likely mix: B for dialogue singles, Veo without speech for wides, walking, reactions and inserts.
+- **Non-speaking shots** end the motion prompt with "no speech" as in the cartoon pipeline.
+- **No credit cap** was set for this format; report credits per ad. Expect well above a cartoon ad (150–200 shots, most with lip-sync).
+
+## Keep improving
+
+- After any user note: fix it, write `feedback/<date>_<CODE>_<slug>.md` (quote, fix, rule, scope), fold the rule into this file, commit and push.
+- After each build: a retro in `feedback/` (what the two talking-shot routes actually did, credits, what the checks caught), and correct "Production".
+- Weekly update (`../dr-video-editing/references/weekly_update.md`): watch the newest and top-ranked drama ads from the advertisers in `references/examples.md`, add what is new to `references/beat_map.md` and `references/examples.md`, and record how any drama ad of ours performed.

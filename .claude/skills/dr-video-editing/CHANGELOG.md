@@ -18,3 +18,6 @@
 - house_style.md: hard cuts replace the 4-frame dissolve; list bursts under 1.2 s allowed; new "Section accents"; outlined moving captions are the default for new live-action ads; presenter-over-b-roll hook with a held headline box; marks on footage; reveal by unboxing; longer end card.
 - hook_learnings.md: "Presenter over b-roll". editing_library.md: seven techniques with build notes. SKILL.md hard rules updated to match.
 - Same day, second pass (user: "I want you to update your skills"): merged the COM483 round-1 notes (voice by measurement, 4:5 safe area for all text, hook text size, rival shoe cut-outs) and the COM451 study into the ledger and house style; cartoon-ads gained the scene-joins rules and check 16 from the ten COM485 notes; new `references/weekly_update.md` and `references/iteration_playbook.md` for the Monday update after the deep dive.
+
+## 2026-12-07 — drama ads
+- The user sent five drama ads to study (Koriderm, Quia, Lymphoria) and asked for more examples. Ten ads studied: `ads/video/research/drama/DRAMA_ADS_STUDY_2026-12-07.md`. New skill `.claude/skills/drama-ads/` (beat map, rules, gates, checks, examples); routed from SKILL.md, board_workflow.md and weekly_update.md. Production route is a plan until the first build.

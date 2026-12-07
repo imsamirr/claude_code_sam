@@ -19,7 +19,7 @@ If there is no deep-dive message dated today, say so in the report, do steps 3 a
 - Budget about 25 Atria calls; free transcript reads first. Sheets go in `ads/video/research/weekly/<week ending date>/`.
 
 ## 3. The user's notes of the week
-Read every feedback file dated in the last 7 days in all three skills (`dr-video-editing/feedback/` and its `archive/`, `cartoon-ads/feedback/`, `spanish-ads/feedback/`) and the review platform's notes (ArtifactData `notes`). Count them by kind (transitions, text, scene choice, glitches, voice, claims, product accuracy). Any kind that came up on two or more ads this week, or that came up again after a rule already existed, gets a stronger rule or a new check, not another reminder.
+Read every feedback file dated in the last 7 days in all four skills (`dr-video-editing/feedback/` and its `archive/`, `cartoon-ads/feedback/`, `drama-ads/feedback/`, `spanish-ads/feedback/`) and the review platform's notes (ArtifactData `notes`). Count them by kind (transitions, text, scene choice, glitches, voice, claims, product accuracy). Any kind that came up on two or more ads this week, or that came up again after a rule already existed, gets a stronger rule or a new check, not another reminder.
 
 ## 4. Write
 - `references/performance_learnings.md`: replace "Latest week"; move anything seen three weeks running into "Durable patterns"; delete a durable pattern the numbers now contradict, saying why.
@@ -28,6 +28,7 @@ Read every feedback file dated in the last 7 days in all three skills (`dr-video
 - `references/hook_learnings.md`: add any ad of ours that crossed 45 % hook rate, and any hook that lost it.
 - `references/house_style.md` and `SKILL.md`: change a rule only with evidence (an ad and its numbers, or a user quote). A user note always outranks a number.
 - `cartoon-ads` (`references/winners.md`, `scene_recipes.md`, `SKILL.md`, `references/checks.md`): competitor cartoon and song ads watched this week, how our cartoon ads performed, the week's cartoon notes.
+- `drama-ads` (`references/examples.md`, `references/beat_map.md`, `SKILL.md`): the newest and top-ranked drama ads from the advertisers listed in `examples.md`, how any drama ad of ours performed, the week's drama notes.
 - `spanish-ads/SKILL.md`: which English winners are worth a Spanish version this week and how the live Spanish ads performed; rule changes only from notes.
 - `CHANGELOG.md` in each skill touched: date, what changed, the evidence.
 No ad copy is written here; hook lines and scripts stay with StefanBrain.

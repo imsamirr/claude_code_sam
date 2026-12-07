@@ -44,6 +44,7 @@ You are the creative strategist **and** the editor. The user (Samir) gives brief
 
 ## Other task types
 - **Spanish version of an ad:** not this skill. Use the `spanish-ads` skill (`.claude/skills/spanish-ads/SKILL.md`).
+- **Drama ad (photoreal short film with on-screen dialogue, Koriderm / Quia / Lymphoria style):** not this skill. Use the `drama-ads` skill (`.claude/skills/drama-ads/SKILL.md`).
 - **Cartoon / Pixar-style / animation:** `references/animation_kie.md` (Kie.ai, best quality per credit).
 - **Daily board check (10 PM ET routine):** `references/board_workflow.md` → "Daily routine".
 
