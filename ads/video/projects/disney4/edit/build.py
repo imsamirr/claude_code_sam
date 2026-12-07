@@ -46,7 +46,7 @@ def cap_box_mask(sf):
     return m
 def paint_out(sf, top=False):
     m = cap_box_mask(sf)
-    if top: m[int(1280 * .745):int(1280 * .865), 380:640] = 255          # hook shot: the whole caption band right of the presenter (the box animates between captions)
+    if top: m[int(1280 * .745):int(1280 * .865), 90:640] = 255          # hook shot: the whole caption band (the box animates between captions); the presenter cut-out covers most of it
     if not m.any(): return sf
     return cv2.inpaint(sf, m, 5, cv2.INPAINT_TELEA)
 

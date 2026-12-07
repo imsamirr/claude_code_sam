@@ -17,7 +17,7 @@ ROWS = [
  (15.033, 16.433, "src", {"z": 1.34}),                                  # bench
  (16.433, 18.70, "doc", {"name": "D_a", "d0": 16.25}), (18.70, 21.30, "doc", {"name": "D_a", "d0": 16.25, "z": 1.12}), (21.30, 22.967, "doc", {"name": "D_a", "d0": 16.25}),
  (22.967, 24.70, "split", {"name": "D_b", "d0": 22.90, "cy": 1150}),
- (24.70, 27.40, "src", {"z": 1.34}),                                    # "20,000 steps"
+ (24.70, 27.40, "src", {"z": 1.34, "cy": 1570}),                                    # "20,000 steps"
  (27.40, 36.067, "split", {"name": "D_c", "d0": 27.30, "cy": 1150}),
  (36.067, 40.633, "src", {"z": 1.34}),                                 # feet on the carpet, day one
  (40.633, 42.767, "src", {"z": 1.34}),                                  # thumb in the flat foam
@@ -65,7 +65,7 @@ CAP_FIX = {"20 ,000": "20,000", "plus -size": "plus-size", "everyone lands": "ev
 import text as _T
 CAP_COLORS = {"comfortwear": _T.BLUE}
 HOOK_END = 7.66; LT_END = 2.6
-PIP_SIZE = (760, 1351); PIP_X = -70; PIP_DROP = 150          # presenter cut-out bottom-left, about half the frame height
+PIP_SIZE = (860, 1529); PIP_X = -80; PIP_DROP = 300          # presenter cut-out bottom-left, about half the frame height
 CAP_Y = 1385; CAP_Y_HOOK = 1545
 SPLIT_Y = 1262; SPLIT_PIP = (560, 996); SPLIT_DROP = 130
 STICKER_Y = 1190; STICKER_S = 0.8

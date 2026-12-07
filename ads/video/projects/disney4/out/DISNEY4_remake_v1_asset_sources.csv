@@ -1,0 +1,58 @@
+start,end,kind,source
+0.00,1.97,lib,ORIGINAL: Drive New Content/2025/Larissa content /Outdoor clips /IMG_0625.MOV
+1.97,2.33,lib,ORIGINAL: Drive New Content/2025/Larissa content /Outdoor clips /IMG_0625.MOV
+2.33,3.37,lib,ORIGINAL: Drive New Content/2025/Larissa content /Outdoor clips /IMG_0625.MOV
+3.37,4.23,lib,ORIGINAL: Drive New Content/2025/Larissa content /Outdoor clips /IMG_0625.MOV
+4.23,7.67,src,SOURCE FILE (old caption painted over)
+7.67,9.83,src,"SOURCE FILE (old caption cropped out, 1.34x)"
+9.83,11.13,lib,ORIGINAL: Drive New Content/2025/Larissa content /IMG_6411.MOV
+11.13,12.33,src,"SOURCE FILE (old caption cropped out, 1.34x)"
+12.33,14.00,lib,ORIGINAL: Drive New Content/2025/Larissa content /IMG_6410.MOV
+14.00,15.03,lib,ORIGINAL: Drive New Content/2025/Larissa content /597/IMG_9157.MOV
+15.03,16.43,src,"SOURCE FILE (old caption cropped out, 1.34x)"
+16.43,18.70,doc,"GENERATED: podiatrist avatar full screen (D_a, kling/ai-avatar-pro)"
+18.70,21.30,doc,"GENERATED: podiatrist avatar full screen (D_a, kling/ai-avatar-pro)"
+21.30,22.97,doc,"GENERATED: podiatrist avatar full screen (D_a, kling/ai-avatar-pro)"
+22.97,24.70,split,SOURCE FILE animation + GENERATED avatar keyed under it (D_b)
+24.70,27.40,src,"SOURCE FILE (old caption cropped out, 1.34x)"
+27.40,36.07,split,SOURCE FILE animation + GENERATED avatar keyed under it (D_c)
+36.07,40.63,src,"SOURCE FILE (old caption cropped out, 1.34x)"
+40.63,42.77,src,"SOURCE FILE (old caption cropped out, 1.34x)"
+42.77,45.73,src,"SOURCE FILE (old caption cropped out, 1.34x)"
+45.73,49.70,lib,ORIGINAL: Drive New Content/MISC B-ROLL/Nurses/Broll female showing thumbs down on a non-CW .MOV
+49.70,50.60,lib,ORIGINAL: Drive New Content/MISC B-ROLL/Nurses/Broll female showing thumbs down on a non-CW .MOV
+50.60,51.70,lib,ORIGINAL: Drive New Content/2025/Larissa content /Outdoor clips /IMG_0623.MOV
+51.70,53.20,lib,ORIGINAL: Drive New Content/2025/Larissa content /Outdoor clips /IMG_0623.MOV
+53.20,55.23,src,"SOURCE FILE (old caption cropped out, 1.34x)"
+55.23,60.07,src,"SOURCE FILE (old caption cropped out, 1.34x)"
+60.07,62.00,lib,ORIGINAL: Drive New Content/2025/Larissa content /IMG_6410.MOV
+62.00,65.00,lib,ORIGINAL: Drive New Content/MISC B-ROLL/Others/Broll massaging foot.MOV
+65.00,71.40,doc,"GENERATED: podiatrist avatar full screen (D_d, kling/ai-avatar-pro)"
+71.40,75.03,lib,ORIGINAL: Drive New Content/MISC B-ROLL/BROLL showing expensive runners in the closet going unused.MOV
+75.03,76.50,src,"SOURCE FILE (old caption cropped out, 1.34x)"
+76.50,76.73,src,"SOURCE FILE (old caption cropped out, 1.34x)"
+76.73,78.77,src,"SOURCE FILE (old caption cropped out, 1.34x)"
+78.77,80.93,src,SOURCE FILE (old caption painted over)
+80.93,82.93,lib,ORIGINAL: Drive New Content/MISC B-ROLL/Others/Broll massaging foot.MOV
+82.93,84.93,lib,ORIGINAL: Drive New Content/2024/November 2024/comfort wear 10 reason nurses/arch support(1).MOV
+84.93,87.27,lib,ORIGINAL: Drive New Content/2024/December 2024/Tara menopause foot pain/Zach 88/IMG_6849(1).MOV
+87.27,89.90,lib,ORIGINAL: Drive New Content/MISC B-ROLL/Others/Broll showing stride cushion.mp4
+89.90,92.50,lib,ORIGINAL: Drive New Content/2024/December 2024/Tara menopause foot pain/Zach 88/IMG_6848.MOV
+92.50,95.13,lib,ORIGINAL: Drive New Content/2025/Larissa content /showing shoe features.MOV
+95.13,95.47,lib,ORIGINAL: Drive New Content/2025/Larissa content /Outdoor clips /IMG_0632.MOV
+95.47,99.07,lib,ORIGINAL: Drive New Content/2025/Larissa content /Outdoor clips /IMG_0632.MOV
+99.07,102.07,lib,ORIGINAL: Drive New Content/2025/Larissa content /Outdoor clips /IMG_0631.MOV
+102.07,104.53,src,"SOURCE FILE (old caption cropped out, 1.34x)"
+104.53,106.43,lib,ORIGINAL: Drive New Content/2025/Larissa content /shoe transition.MOV
+106.43,109.63,lib,ORIGINAL: Drive New Content/2025/Larissa content /IMG_7244.MOV
+109.63,110.80,lib,ORIGINAL: Drive New Content/2025/Larissa content /IMG_5087.MOV
+110.80,113.20,lib,ORIGINAL: Drive New Content/2025/Larissa content /IMG_5087.MOV
+113.20,114.63,doc,"GENERATED: podiatrist avatar full screen (D_e, kling/ai-avatar-pro)"
+114.63,117.14,pack,SOURCE FILE packshot (frozen) + offer sticker
+117.14,119.97,doc,"GENERATED: podiatrist avatar full screen (D_f, kling/ai-avatar-pro)"
+119.97,124.17,doc,"GENERATED: podiatrist avatar full screen (D_f, kling/ai-avatar-pro)"
+124.17,124.47,lib,ORIGINAL: Drive New Content/MISC B-ROLL/Others/Broll packing ortho stretch in carryon.mp4
+124.47,125.27,lib,ORIGINAL: Drive New Content/MISC B-ROLL/Others/Broll packing ortho stretch in carryon.mp4
+125.27,127.47,lib,ORIGINAL: Drive New Content/MISC B-ROLL/Others/Broll packing ortho stretch in carryon.mp4
+127.47,130.34,src,"SOURCE FILE (old caption cropped out, 1.34x)"
+130.34,133.29,src,"SOURCE FILE (old caption cropped out, 1.34x)"
