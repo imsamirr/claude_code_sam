@@ -59,13 +59,17 @@ def dur_of(p):
     return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p], capture_output=True, text=True).stdout or 0)
 
 def site_strip(kind):
-    """1080-wide strip of the live product page (gen/site_product_tall.png): ptop = gallery + title + price, pbuy = price down to
-    add-to-cart and "Holiday Sale discount applied". The two ship-date rows are painted out (no shipping-speed claims on screen)."""
+    """1080-wide strip of the live site. home = home page from the logo down (the Holiday Sale hero; the countdown bar above it is left out).
+    pbuy = product page from the price down to add-to-cart and "Holiday Sale discount applied"; its two ship-date rows are painted out."""
     out = P / "build" / f"site_{kind}.png"
     if not out.exists():
-        im = Image.open(P / "gen" / "site_product_tall.png").convert("RGB"); d = ImageDraw.Draw(im)
-        d.rectangle((0, 2056, 1080, 2140), fill=(255, 255, 255)); d.rectangle((0, 2650, 1080, 2722), fill=(255, 255, 255))
-        im = im.crop((0, 372, 871, 1920)).resize((1080, 1920), Image.LANCZOS) if kind == "ptop" else im.crop((0, 1250, 900, 2850)).resize((1080, 1920), Image.LANCZOS); im.save(out)
+        if kind == "home":
+            im = Image.open(P / "gen" / "site_home_tall.png").convert("RGB").crop((0, 116, 1080, 116 + 1920 + 110))
+        else:
+            im = Image.open(P / "gen" / "site_product_tall.png").convert("RGB"); d = ImageDraw.Draw(im)
+            d.rectangle((0, 2056, 1080, 2140), fill=(255, 255, 255)); d.rectangle((0, 2650, 1080, 2722), fill=(255, 255, 255))
+            im = im.crop((0, 1250, 900, 2850)).resize((1080, 1920), Image.LANCZOS)
+        im.save(out)
     return out
 
 def render_shot(s, preview=False):
@@ -144,16 +148,13 @@ def cap_image(text, green=()):
     for i, w in enumerate(ws):
         x0 = (Wd - w) / 2 - CAP["padx"]; y0 = 20 + i * pitch
         d.rounded_rectangle((x0, y0, x0 + w + 2 * CAP["padx"], y0 + bh), CAP["rad"], fill=(255, 255, 255, 255))
-    glow = Image.new("RGBA", (Wd, Ht), (0, 0, 0, 0)); dg = ImageDraw.Draw(glow); todo = []
+    # user 2026-12-07: the green glow made "$60" and "regret" hard to read -> clean solid green on the white box, no glow
     for i, (l, w) in enumerate(zip(lines, ws)):
         x = (Wd - w) / 2; y = 20 + i * pitch + CAP["pady"] - 2
         for t in l:
             g = any(norm(t) == norm(k) for k in green)
-            if g: dg.text((x, y), t, font=f, fill=(43, 255, 43, 255), stroke_width=5, stroke_fill=(43, 255, 43, 255))
-            todo.append((x, y, t, (22, 200, 40) if g else (0, 0, 0)))
+            d.text((x, y), t, font=f, fill=(0, 158, 52) if g else (0, 0, 0))
             x += _D.textlength(t + " ", font=f)
-    im = Image.alpha_composite(im, glow.filter(ImageFilter.GaussianBlur(7))); d = ImageDraw.Draw(im)
-    for x, y, t, col in todo: d.text((x, y), t, font=f, fill=col)
     return np.asarray(im, np.float32)
 
 def xmark(size=520):

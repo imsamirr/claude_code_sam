@@ -7,17 +7,17 @@ E, O = A + "misc/Others/Europe B-Roll/", A + "misc/Others/"
 L1, L2, L3, L4, L12 = (A + "lib/" + d + "/" for d in ("01_Cushion and Arch Support", "02_Wide Toe Box", "03_Adaptive Stretch Fabric", "04_Slip-resistant", "12_Animations"))
 N1, N2, M, S = A + "lib/NEW CLIPS 01/", A + "lib/NEW CLIPS 02/", A + "lib/10_Miscellaneous/", A + "misc/Seniors/"
 
-HOOKS = {
- "H1": [("H1|I spent", O + "Broll female traveller showing off shoes on top of a luggage.MOV", 0.3, {}),
-        ("H1|for my two-week", E + "IMG_3841.MOV", 0.2, {}),
+HOOKS = {   # v2 (user, 2026-12-07): scene order of our strongest 90-day hooks (research/hooks90): wide real crowd in the place first, then a landmark, then the person, then the shoe
+ "H1": [("H1|I spent", E + "IMG_5322.MOV", 0.1, {}),
+        ("H1|for my two-week", E + "IMG_4459.MOV", 0.2, {}),
         ("H1|and my only", E + "IMG_4350.MOV", 1.0, {}),
-        ("H1|not buying", O + "Broll female showing off shoes while holding a luggage.MOV", 2.2, {})],
- "H2": [("H2|I bought", O + "Broll close up view of the shoes while on top of a luggage__2.MOV", 0.4, dict(cap="top")),
-        ("H2|during their", "SITE:ptop", 0, dict(dt=-0.12, cap_y=1040)),
+        ("H1|not buying", O + "Broll female traveller showing off shoes on top of a luggage.MOV", 0.3, {})],
+ "H2": [("H2|I bought", E + "IMG_5077.MOV", 2.2, {}),
+        ("H2|during their", "SITE:home", 0, dict(dt=-0.12, cap_y=1570)),
         ("H2|for my trip", E + "IMG_4888.MOV", 0.2, {}),
-        ("H2|and my only", E + "IMG_5077.MOV", 2.2, {}),
+        ("H2|and my only", E + "IMG_4932.MOV", 0.5, {}),
         ("H2|not ordering", M + "OSCS_Out of Packaging 02.mp4", 0.8, dict(cap="top"))],
- "H3": [("H3|If you", O + "Broll packing shoe.MOV", 0.3, dict(cap="top")),
+ "H3": [("H3|If you", E + "IMG_5321.MOV", 0.5, {}),
         ("H3|walking", E + "IMG_4779.MOV", 0.5, {}),
         ("H3|on cobblestones", E + "IMG_5390.MOV", 2.0, dict(cap="top", z=1.25, fy=1.0)),
         ("H3|do not pack", N1 + "Female_Disappointed old shoes 02.MOV", 6.0, {}),
