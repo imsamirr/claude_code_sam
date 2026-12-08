@@ -300,8 +300,8 @@ def build(k):
             t = WORDS["banner_line1"]; dr.text((360, 197), t, font=font("Montserrat-900", fit(t, "Montserrat-900", 34, 676)), fill=(235, 30, 35, 255), anchor="mm", stroke_width=2, stroke_fill=(40, 10, 10, 255))
         def d_b2(dr, im):
             t = WORDS["banner_line2"]; dr.text((360, 248), t, font=font("Montserrat-800", fit(t, "Montserrat-800", 30, 640)), fill=(255, 255, 255, 255), anchor="mm", stroke_width=2, stroke_fill=(30, 30, 30, 255))
-        P.append(DynPatch(k, "banner1", 441, 831, 600, (14, 172, 706, 222), ("color", (230, 35, 35), 90), d_b1, erase="inpaint", dil=3))
-        P.append(DynPatch(k, "banner2", 441, 831, 600, (40, 226, 680, 270), ("bright", 200), d_b2, erase="inpaint", dil=3))
+        P.append(DynPatch(k, "banner1", 441, 833, 600, (14, 172, 706, 222), ("color", (230, 35, 35), 90), d_b1, erase="inpaint", dil=3))
+        P.append(DynPatch(k, "banner2", 441, 833, 600, (40, 226, 680, 270), ("bright", 200), d_b2, erase="inpaint", dil=3))
         # '60% OFF' sticker (zooms in ~3822-3830, holds to ~3874): only OFF changes
         def d_off(dr, im):
             t = WORDS["sticker_word"]; s_ = fit(t, "Montserrat-900", 30, 150)
