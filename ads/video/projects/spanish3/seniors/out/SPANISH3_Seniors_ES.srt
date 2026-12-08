@@ -332,7 +332,8 @@ Además,
 
 75
 00:01:38,133 --> 00:01:39,967
-su suela antideslizante da
+su suela
+antideslizante da
 
 76
 00:01:40,000 --> 00:01:41,200
@@ -432,33 +433,25 @@ descuento en todo el sitio.
 Tienes
 
 98
-00:02:09,633 --> 00:02:10,967
-garantía de
-prueba por
+00:02:09,633 --> 00:02:11,767
+garantía de prueba
+por 30 días.
 
 99
-00:02:10,967 --> 00:02:11,100
-30
-
-100
-00:02:11,100 --> 00:02:11,767
-días.
-
-101
 00:02:11,767 --> 00:02:13,900
 Que los use diario un mes
 entero en sus caminatas
 
-102
+100
 00:02:13,900 --> 00:02:15,167
 más largas.
 
-103
+101
 00:02:15,167 --> 00:02:17,267
 Si no siente alivio
 total, devuélvelos
 
-104
+102
 00:02:17,267 --> 00:02:18,933
 para un reembolso
 completo.
