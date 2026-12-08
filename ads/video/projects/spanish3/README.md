@@ -53,3 +53,6 @@ ElevenLabs eleven_v3: about 14,000 characters (15 voice tests + 88 sentences + 5
 ## Blockers
 - Review platform asset store full (1.0 GB of 1.0 GB): the review copies (ads/video/review/media/SPANISH3-*-ES-v1.mp4) could not be uploaded; nothing was deleted there.
 - comfortorthowear.com bot check: offer not confirmed on the live site.
+
+## 1080x1920 versions (user note 2026-12-08: "kind of blurry, can you upscale it?")
+The originals are 720x1280 at 1.4-2.2 Mbps. `run_1080.sh` (render.py with UPSCALE=1.5) enlarges the finished frame (Lanczos + light unsharp) and draws the Spanish captions at 1080; same mix. Files `*/out/SPANISH3_*_ES_final_1080.mp4`, in the same Drive folder beside the 720 masters. Spot-checked on 5 frames per ad; the full checks (OCR, cut list) were run on the 720 masters only. Graphics (end cards, stickers, banners) are enlarged with the picture, not redrawn.
