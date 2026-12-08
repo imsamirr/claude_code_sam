@@ -140,7 +140,7 @@ for i, e in enumerate(out):
     nxt = min([x["f0"] for x in out[i + 1:] if abs(x["tbox"][1] - e["tbox"][1]) < 120] or [10 ** 9])
     e["f0"] = max(e["f0"] - 2, prv, 0); e["f1"] = min(e["f1"] + 2, nxt)
 # a caption still showing while the next shot dissolves in (OCR loses it in the blend): it lasts until the cut that ends the dissolve
-HOLD = {"com454_ho3": [(2303, 2325)], "seniors": [(4116, 4173)]}.get(k, [])
+HOLD = {"com454_ho3": [(2303, 2325)], "seniors": [(4116, 4173)], "traveling": [(4861, 4888)]}.get(k, [])
 for e in out:
     for a, b in HOLD:
         if abs(e["f0"] - a) <= 2: e["f1"] = b

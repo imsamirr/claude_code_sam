@@ -111,6 +111,10 @@ def erase(img, e):
     st = e["style"]
     if st == "whitebox": return img
     x0, y0, x1, y1 = e["tbox"]; x0 = max(0, x0 - 6); y0 = max(0, y0 - 6); x1 = min(W, x1 + 6); y1 = min(H, y1 + 6)
+    if k == "traveling":
+        # captions there reveal word by word and always sit in one band: clear the whole band (letter pixels only), so the next
+        # word or line that appears a frame early never shows
+        x0, y0, x1, y1 = 8, min(y0, 895), 712, max(y1, 1075)
     roi = img[y0:y1, x0:x1]
     m = (roi.min(2) > 175).astype(np.uint8)                 # the white letters
     if st == "outline":
