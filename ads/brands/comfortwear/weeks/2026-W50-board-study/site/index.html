@@ -1,0 +1,205 @@
+<title>Statics Board Study</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: study summary (lens table, format verdicts) → concept cards with approve/note → gallery of the 45 studied ads. */
+:root{
+  --bg:#eef1ef; --card:#ffffff; --ink:#18211d; --muted:#5d6a63; --line:#d6ddd9;
+  --pine:#1f5a44; --pine-soft:#e3efe9; --red:#c3242f; --red-soft:#fbe7e8; --gold:#8a6612; --gold-soft:#f6edd6;
+  --display:"Archivo","Helvetica Neue",Arial,sans-serif; --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#121715; --card:#1b2220; --ink:#e8eeeb; --muted:#9aa8a1; --line:#2c3632;
+  --pine:#5fbf96; --pine-soft:#1d3029; --red:#ff6b74; --red-soft:#3a1d20; --gold:#e0b64a; --gold-soft:#33291a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121715; --card:#1b2220; --ink:#e8eeeb; --muted:#9aa8a1; --line:#2c3632;
+  --pine:#5fbf96; --pine-soft:#1d3029; --red:#ff6b74; --red-soft:#3a1d20; --gold:#e0b64a; --gold-soft:#33291a; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--body);margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px 64px}
+h1{font:800 clamp(28px,4.4vw,42px)/1.05 var(--display);letter-spacing:-.01em;margin:0 0 8px;text-wrap:balance}
+h2{font:800 clamp(20px,2.6vw,26px)/1.15 var(--display);margin:40px 0 6px}
+.lede{color:var(--muted);max-width:72ch;margin:0}
+.sec-sub{color:var(--muted);margin:0 0 16px;max-width:72ch}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 14px}
+.tile b{display:block;font:800 24px/1 var(--display);font-variant-numeric:tabular-nums}
+.tile span{font-size:12px;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+.tile.ok b{color:var(--pine)}
+.lenses{display:grid;gap:12px}
+.lens{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;grid-template-columns:150px repeat(3,minmax(0,1fr));gap:14px}
+.lens h3{font:800 17px/1.2 var(--display);margin:0}
+.lens .col p{margin:4px 0 0;font-size:14px}
+.k{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.lens .move{background:var(--pine-soft);border-radius:8px;padding:8px 10px}
+@media (max-width:820px){.lens{grid-template-columns:1fr}}
+.verdicts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.v{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.v b{display:block;font-weight:600}
+.v p{margin:4px 0 0;font-size:14px;color:var(--muted)}
+.tag{display:inline-block;font:600 11px var(--body);letter-spacing:.05em;text-transform:uppercase;border-radius:999px;padding:2px 8px;margin-bottom:6px}
+.make{background:var(--pine-soft);color:var(--pine)} .adapt{background:var(--gold-soft);color:var(--gold)} .skipt{background:var(--red-soft);color:var(--red)}
+.notice{background:var(--red-soft);border:1px solid var(--red);border-radius:10px;padding:10px 14px;margin:12px 0}
+.status{font-size:13px;color:var(--muted)}
+.concepts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.card.approved{border:2px solid var(--pine);box-shadow:0 0 0 3px var(--pine-soft)}
+.card.skipped{opacity:.55}
+.chead{display:flex;gap:10px;align-items:baseline}
+.rank{font:800 22px/1 var(--display);color:var(--red);font-variant-numeric:tabular-nums}
+.ctitle{font:800 18px/1.2 var(--display);margin:0;text-wrap:balance}
+.srcs{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.srcs button{border:1px solid var(--line);padding:0;border-radius:6px;overflow:hidden;background:var(--line);cursor:zoom-in;width:56px;height:70px}
+.srcs img{width:100%;height:100%;object-fit:cover;display:block}
+.srcs span{font-size:12px;color:var(--muted)}
+dl{margin:0;display:grid;grid-template-columns:88px 1fr;gap:4px 10px;font-size:14px}
+dt{color:var(--muted)} dd{margin:0}
+.copy{background:var(--bg);border-radius:8px;padding:10px 12px;margin:0;list-style:none;font-size:14px;display:flex;flex-direction:column;gap:4px}
+.copy li:first-child,.copy li:nth-child(2){font-weight:600}
+textarea{width:100%;min-height:54px;resize:vertical;border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:14px/1.4 var(--body);background:var(--bg);color:var(--ink);box-sizing:border-box}
+textarea:focus,button:focus-visible{outline:2px solid var(--pine);outline-offset:2px}
+.actions{display:flex;gap:8px}
+.btn{border:0;border-radius:8px;padding:9px 14px;font:600 14px var(--body);cursor:pointer}
+.approve{background:var(--pine);color:#fff;flex:1}
+.approved .approve{background:var(--ink);color:var(--bg)}
+.skip{background:transparent;border:1px solid var(--line);color:var(--muted)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.saved{font-size:12px;color:var(--muted);min-height:1em}
+details{margin-top:40px}
+summary{cursor:pointer;font:800 clamp(20px,2.6vw,26px)/1.15 var(--display)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:14px}
+.g{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:12px}
+.g button{display:block;width:100%;padding:0;border:0;background:var(--line);cursor:zoom-in;aspect-ratio:4/5}
+.g img{width:100%;height:100%;object-fit:cover;display:block}
+.g div{padding:6px 8px}
+.g b{display:block;font-size:13px}
+.g .src{color:var(--muted)}
+dialog{border:0;padding:0;background:transparent;max-width:min(92vw,720px)}
+dialog::backdrop{background:rgba(0,0,0,.75)}
+dialog img{display:block;max-width:100%;max-height:88vh;border-radius:10px}
+</style>
+
+<div class="wrap">
+  <h1>Statics Board Study</h1>
+  <p class="lede">StefanBrain studied your saved Atria board "Statics 12.07.26 Saved" and the newest statics from Hike, ComfoFeet, Stepprs and Hollow. It looked at the background, how the product is shown, the copy, the pain point and the offer in each one. Below is what it found and 8 concepts for the Ortho Stretch Cushion Shoe. Approve the ones you want built and add a note; only approved ones get made.</p>
+  <div class="stats">
+    <div class="tile"><b>22</b><span>From your board</span></div>
+    <div class="tile"><b>23</b><span>Competitor statics</span></div>
+    <div class="tile ok"><b id="tApproved">0</b><span>Concepts approved</span></div>
+  </div>
+
+  <h2>What stood out, lens by lens</h2>
+  <p class="sec-sub">Your board vs. the footwear competitors, and what StefanBrain says Comfort Wear should do.</p>
+  <div class="lenses">
+    <div class="lens"><h3>Background</h3>
+      <div class="col"><span class="k">Your board</span><p>Real places and real screens that don't look like ads: a warehouse, a store aisle, a steamy mirror, a whiteboard, a cart screen, a Reddit post.</p></div>
+      <div class="col"><span class="k">Competitors</span><p>Clean studio colors (cream, sage, blush, caramel) and sometimes a real floor: Hike's wood hallway and wet tile, Stepprs' taped sign on a gray wall.</p></div>
+      <div class="col move"><span class="k">Our move</span><p>Use the board's real settings (breakroom table, open shoe box, wood floor, sticky note) with a bright, clean shot of the shoe.</p></div></div>
+    <div class="lens"><h3>Product</h3>
+      <div class="col"><span class="k">Your board</span><p>Often shrinks or hides the product, or makes the free gift the star (Sult's bottle). Products are held in real hands.</p></div>
+      <div class="col"><span class="k">Competitors</span><p>The shoe is always the hero: toe-on to show room, three-quarter with detail circles, colour fans, on a plus-size foot, bad slippers next to the good shoe.</p></div>
+      <div class="col move"><span class="k">Our move</span><p>Keep the shoe the hero on a light background; women 55+ need to see the toe room, sole and style before they buy.</p></div></div>
+    <div class="lens"><h3>Copy</h3>
+      <div class="col"><span class="k">Your board</span><p>Disarming lines: Smooche's "It's not cheap…" repeated, "STOP. Read this first.", "Most women don't realize…", apologies, the gift listicle.</p></div>
+      <div class="col"><span class="k">Competitors</span><p>Blunt and specific: "Slippers cause falls", "Engineered for Heavier Women", "Feel steady on every floor", named body parts and surfaces.</p></div>
+      <div class="col move"><span class="k">Our move</span><p>The board's structures with the competitors' plain, specific language. No fake urgency.</p></div></div>
+    <div class="lens"><h3>Pain point</h3>
+      <div class="col"><span class="k">Your board</span><p>Explains the hidden cause and takes the blame off the buyer; puts a time on the pain ("7pm &amp; bloated").</p></div>
+      <div class="col"><span class="k">Competitors</span><p>Names the exact feeling: "burning arches", "morning heel pain", knees on walks, falls on tile.</p></div>
+      <div class="col move"><span class="k">Our move</span><p>Name the moment (2 PM on hospital tile, first steps in the morning) and show why it happens.</p></div></div>
+    <div class="lens"><h3>Offer</h3>
+      <div class="col"><span class="k">Your board</span><p>Packages it cleverly: cart lines at $0.00, the free gift as hero, value explained before the price.</p></div>
+      <div class="col"><span class="k">Competitors</span><p>Big % off, BOGO, the guarantee as a headline ("or you don't pay") and lots of countdowns and "only 250 pairs".</p></div>
+      <div class="col move"><span class="k">Our move</span><p>Board-style packaging plus the 30-day guarantee up top, with our real offer only: 60% off, $59.95, free gifts, free shipping, HSA/FSA.</p></div></div>
+  </div>
+
+  <h2>Formats you used to skip</h2>
+  <p class="sec-sub">Your board has a few formats you skipped before. StefanBrain's verdict on each:</p>
+  <div class="verdicts">
+    <div class="v"><span class="tag make">Make</span><b>Cart screen (Grüns)</b><p>Pure direct response. Lays out the offer line by line so older buyers see no surprises.</p></div>
+    <div class="v"><span class="tag make">Make</span><b>STOP sticky note (Uromend)</b><p>A louder version of the handwritten sign you already approved.</p></div>
+    <div class="v"><span class="tag make">Make</span><b>Gift listicle (Audien)</b><p>Reaches adult children buying for Mom this season.</p></div>
+    <div class="v"><span class="tag adapt">Adapt</span><b>Letters (Koriderm, Histrips)</b><p>Only with the shoe in hand, never on a plain colour field, and no overstock story.</p></div>
+    <div class="v"><span class="tag skipt">Skip</span><b>Reddit post (Smooche)</b><p>Would be an invented customer post, and your 55+ buyers rarely use Reddit.</p></div>
+  </div>
+
+  <h2>8 concepts to approve</h2>
+  <p class="sec-sub">Ranked by StefanBrain. All copy is StefanBrain's, checked against your claims rules. Tap a source thumbnail to see the ad it came from. <span class="status" id="status">Loading your decisions…</span></p>
+  <div id="notice" class="notice" hidden></div>
+  <div id="concepts" class="concepts"></div>
+
+  <details>
+    <summary>All 45 statics studied</summary>
+    <div id="gallery" class="gallery"></div>
+  </details>
+</div>
+
+<dialog id="zoom"><img id="zoomImg" alt=""></dialog>
+
+<script>
+(function(){
+  const $=s=>document.querySelector(s);
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  let items=[], studied={}, decisions={}, coll=null; const queue={}, timers={};
+
+  function tally(){ $("#tApproved").textContent=items.filter(i=>(decisions[i.id]||{}).status==="approved").length; }
+  function card(c){
+    const srcs=c.src.map(id=>{const s=studied[id]||{brand:id}; return `<button type="button" data-zoom="img/${esc(id)}.jpg" aria-label="Enlarge ${esc(s.brand)} source ad"><img loading="lazy" src="img/${esc(id)}.jpg" alt="${esc(s.brand)}"></button>`;}).join("");
+    const names=[...new Set(c.src.map(id=>(studied[id]||{}).brand))].join(" + ");
+    return `<article class="card" id="c-${c.id}" data-id="${c.id}">
+      <div class="chead"><span class="rank">#${c.rank}</span><h3 class="ctitle">${esc(c.title)}</h3></div>
+      <div class="srcs">${srcs}<span>From ${esc(names)}</span></div>
+      <dl><dt>Persona</dt><dd>${esc(c.persona)}</dd><dt>Background</dt><dd>${esc(c.bg)}</dd><dt>Product</dt><dd>${esc(c.product)}</dd><dt>Pain point</dt><dd>${esc(c.pain)}</dd><dt>Offer</dt><dd>${esc(c.offer)}</dd></dl>
+      <div><span class="k">On-image copy (StefanBrain)</span><ul class="copy">${c.copy.map(l=>`<li>${esc(l)}</li>`).join("")}</ul></div>
+      <label class="k" for="note-${c.id}">Your note</label>
+      <textarea id="note-${c.id}" placeholder="e.g. Use Black/Purple, make the price bigger"></textarea>
+      <div class="actions"><button class="btn approve" type="button">Approve</button><button class="btn skip" type="button">Skip</button></div>
+      <div class="saved" aria-live="polite"></div>
+    </article>`;
+  }
+  function paint(id){
+    const el=document.getElementById("c-"+id); if(!el) return; const d=decisions[id]||{};
+    el.classList.toggle("approved",d.status==="approved"); el.classList.toggle("skipped",d.status==="skipped");
+    el.querySelector(".approve").textContent=d.status==="approved"?"Approved ✓ (undo)":"Approve";
+    el.querySelector(".skip").textContent=d.status==="skipped"?"Skipped (undo)":"Skip";
+    const ta=el.querySelector("textarea"); if(document.activeElement!==ta&&typeof d.note==="string"&&ta.value!==d.note) ta.value=d.note;
+  }
+  function write(id,data){
+    if(!coll) return; const s=document.querySelector(`#c-${id} .saved`); s.textContent="Saving…";
+    queue[id]=(queue[id]||Promise.resolve()).then(()=>coll.doc(id).set(data)).then(()=>{s.textContent="Saved";},e=>{s.textContent="Couldn't save: "+(e&&e.code==="permission_denied"?"you need edit access":"try again");});
+  }
+  function decide(id,st){
+    const cur=decisions[id]||{}; const next=cur.status===st?"":st;
+    const data={status:next,note:$("#note-"+id).value,decidedAt:new Date().toISOString()};
+    decisions[id]=data; paint(id); tally(); write(id,data);
+  }
+  document.addEventListener("click",e=>{
+    const z=e.target.closest("[data-zoom]"); if(z){ $("#zoomImg").src=z.dataset.zoom; $("#zoom").showModal(); return; }
+    const c=e.target.closest(".card"); if(!c||!coll) return;
+    if(e.target.closest(".approve")) decide(c.dataset.id,"approved");
+    else if(e.target.closest(".skip")) decide(c.dataset.id,"skipped");
+  });
+  $("#zoom").addEventListener("click",()=>$("#zoom").close());
+  document.addEventListener("input",e=>{
+    if(!e.target.matches("textarea")||!coll) return; const id=e.target.closest(".card").dataset.id;
+    clearTimeout(timers[id]); timers[id]=setTimeout(()=>{const cur=decisions[id]||{status:""}; if((cur.note||"")===e.target.value) return; const data={status:cur.status||"",note:e.target.value,decidedAt:new Date().toISOString()}; decisions[id]=data; write(id,data);},900);
+  });
+  function lock(msg){ const n=$("#notice"); n.textContent=msg; n.hidden=false; document.querySelectorAll(".approve,.skip,textarea").forEach(b=>b.disabled=true); }
+
+  Promise.all([fetch("concepts.json").then(r=>r.json()),fetch("studied.json").then(r=>r.json())]).then(([cs,st])=>{
+    st.forEach(s=>studied[s.id]=s); items=cs;
+    $("#concepts").innerHTML=cs.map(card).join("");
+    $("#gallery").innerHTML=st.map(s=>`<div class="g"><button type="button" data-zoom="${esc(s.img)}" aria-label="Enlarge ${esc(s.brand)} ad"><img loading="lazy" src="${esc(s.img)}" alt="${esc(s.brand)}: ${esc(s.what)}"></button><div><b>${esc(s.brand)}</b><span class="src">${esc(s.src)}</span><br>${esc(s.what)}</div></div>`).join("");
+    cs.forEach(c=>paint(c.id)); tally();
+    const to=setTimeout(()=>$("#status").textContent="Can't reach saved decisions yet.",10000);
+    (window.claude?window.claude.use("db"):Promise.resolve(null)).then(db=>{
+      if(!db){ clearTimeout(to); $("#status").textContent="View only"; lock("Approvals can't be saved here. Open this page signed in to claude.ai to approve and add notes."); return; }
+      coll=db.collection("decisions");
+      coll.onSnapshot(snap=>{
+        if(!snap.metadata.fromCache){ clearTimeout(to); $("#status").textContent="Decisions save live."; }
+        snap.docs.forEach(d=>{const v=d.data()||{}; decisions[d.id]={status:typeof v.status==="string"?v.status:"",note:typeof v.note==="string"?v.note:""}; paint(d.id);}); tally();
+      },()=>{ clearTimeout(to); $("#status").textContent="Couldn't load saved decisions."; });
+    });
+  }).catch(()=>{ $("#concepts").innerHTML='<p>Couldn\'t load the concepts. Reload the page.</p>'; });
+})();
+</script>
