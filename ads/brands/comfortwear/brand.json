@@ -2570,6 +2570,38 @@
     "board_W12": {
       "file": "weeks/2026-W49-approval-board/refs/W12.jpg",
       "use_for": "APPROVAL BOARD ref (user-approved 2026-12-03): Hollow Socks — 'The X that do it all' feature list. Recreate the layout; never their brand, product or claims."
+    },
+    "study_m2037525886957510": {
+      "file": "weeks/2026-W50-board-study/refs/m2037525886957510.jpg",
+      "use_for": "BOARD STUDY ref (user approved BS_S1 2026-12-08): “It's not cheap” value reversal. Recreate the layout; never their brand, product or claims."
+    },
+    "study_m2248173942434955": {
+      "file": "weeks/2026-W50-board-study/comp/m2248173942434955.jpg",
+      "use_for": "BOARD STUDY ref (user approved BS_S2 2026-12-08): Shoe on a wood floor with 4 feature callouts. Recreate the layout; never their brand, product or claims."
+    },
+    "study_m2277683522802788": {
+      "file": "weeks/2026-W50-board-study/comp/m2277683522802788.jpg",
+      "use_for": "BOARD STUDY ref (user approved BS_S3 2026-12-08): Plus-size hero with 30-day guarantee headline. Recreate the layout; never their brand, product or claims."
+    },
+    "study_m4904303489817931": {
+      "file": "weeks/2026-W50-board-study/refs/m4904303489817931.jpg",
+      "use_for": "BOARD STUDY ref (user approved BS_S4 2026-12-08): Nurse 12-hour shift: problem vs. solution. Recreate the layout; never their brand, product or claims."
+    },
+    "study_m2394596604419164": {
+      "file": "weeks/2026-W50-board-study/comp/m2394596604419164.jpg",
+      "use_for": "BOARD STUDY ref (user approved BS_S5 2026-12-08): Slippers vs. our shoe. Recreate the layout; never their brand, product or claims."
+    },
+    "study_m1766017875533380": {
+      "file": "weeks/2026-W50-board-study/refs/m1766017875533380.jpg",
+      "use_for": "BOARD STUDY ref (user approved BS_S6 2026-12-08): Cart screen with free gifts at $0.00. Recreate the layout; never their brand, product or claims."
+    },
+    "study_m1120245610861121": {
+      "file": "weeks/2026-W50-board-study/refs/m1120245610861121.jpg",
+      "use_for": "BOARD STUDY ref (user approved BS_S7 2026-12-08): STOP sticky note: running shoes vs. ours. Recreate the layout; never their brand, product or claims."
+    },
+    "study_m29272146219091065": {
+      "file": "weeks/2026-W50-board-study/refs/m29272146219091065.jpg",
+      "use_for": "BOARD STUDY ref (user approved BS_S8 2026-12-08): “5 reasons Mom will actually wear these” gift listicle. Recreate the layout; never their brand, product or claims."
     }
   },
   "benchmarks_note": "User 2026-10-13: 'the quality is not good, use these statics as references; you should know the benchmark'. Every concept sets 'benchmark' to the closest key; generate.py attaches that image as a style/quality reference.",
