@@ -46,6 +46,13 @@ def cap_lines(f):
         if not n or h < 14 or h > 115 or s < 0.6 or skipped(t, (x0, y0, x1, y1)): continue
         if like(n, v) or like_words(txt, t): L.append([x0, y0, x1, y1, txt])
     if not L: return []
+    # boxes on the same text line (OCR sometimes splits a line into words) become one line
+    L.sort(key=lambda l: l[0]); M = []
+    for l in L:
+        j = next((i for i, m in enumerate(M) if min(m[3], l[3]) - max(m[1], l[1]) > 0.6 * min(m[3] - m[1], l[3] - l[1]) and l[0] - m[2] < 60), None)
+        if j is None: M.append(list(l))
+        else: m = M[j]; M[j] = [min(m[0], l[0]), min(m[1], l[1]), max(m[2], l[2]), max(m[3], l[3]), m[4] + " " + l[4]]
+    L = M
     # keep the biggest cluster of lines stacked within 75 px of each other
     L.sort(key=lambda l: l[1]); groups = [[L[0]]]
     for l in L[1:]:
