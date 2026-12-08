@@ -15,7 +15,7 @@ def tempo(x, sr):
     fps = sr / hop; lo, hi = int(fps * 60 / 180), int(fps * 60 / 60)
     k = lo + int(np.argmax(ac[lo:hi])); return round(60 * fps / k, 1), round(float(ac[k] / ac[0]), 3)
 for p in sys.argv[1:]:
-    segs, info = M.transcribe(p, word_timestamps=True, language="en")
+    segs, info = M.transcribe(pcm(p, 16000)[0], word_timestamps=True, language="en")
     W = [w for s in segs for w in s.words]
     x, sr = pcm(p); dur = len(x) / sr
     gaps = [(round(a.end, 1), round(b.start - a.end, 1)) for a, b in zip(W, W[1:])]
