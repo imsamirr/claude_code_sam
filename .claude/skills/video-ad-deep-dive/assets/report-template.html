@@ -93,15 +93,16 @@ td .good{color:var(--good);font-weight:600} td .bad{color:var(--bad);font-weight
 .pill.bad{background:var(--bad-soft);color:var(--bad);border-color:transparent}
 .pill.warn{background:var(--warn-soft);color:var(--warn);border-color:transparent}
 .bars{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.bars .bt{font-weight:650;font-size:14px;margin-bottom:2px}
 .bars .cap{font-size:13px;color:var(--text-2);margin-bottom:8px}
-.bar{display:grid;grid-template-columns:minmax(90px,34%) 1fr 56px;gap:10px;align-items:center;margin:6px 0;font-size:13.5px}
+.bar{display:grid;grid-template-columns:minmax(90px,34%) 1fr 72px;gap:10px;align-items:center;margin:6px 0;font-size:13.5px}
 .bar .lab{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .bar .trk{height:12px;background:var(--track);border-radius:4px;position:relative}
 .bar .fil{height:12px;background:var(--bar);border-radius:0 4px 4px 0}
 .bar .fil.flag{background:var(--bar-flag)}
 .bar .ref{position:absolute;top:-3px;width:2px;height:18px;background:var(--text-3)}
 .bar .val{text-align:right;font-variant-numeric:tabular-nums}
-.bar .val .base{display:block;font-size:11px;color:var(--text-3)}
+.bar .val .base{display:block;white-space:nowrap;font-size:11px;color:var(--text-3)}
 .barsgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
 .legend{font-size:12px;color:var(--text-3);margin-top:6px}
 footer{margin-top:40px;color:var(--text-3);font-size:12px}
@@ -111,7 +112,7 @@ footer{margin-top:40px;color:var(--text-3);font-size:12px}
 @media (max-width:560px){
   header h1{font-size:21px}
   .cards{grid-template-columns:1fr}
-  .bar{grid-template-columns:minmax(80px,38%) 1fr 48px}
+  .bar{grid-template-columns:minmax(80px,36%) 1fr 66px}
 }
 @media print{section details{display:block} .tools,nav.toc{display:none}}
 </style>
@@ -224,8 +225,9 @@ footer{margin-top:40px;color:var(--text-3);font-size:12px}
     return wrap;
   }
 
-  function renderBars(b){
+  function renderBars(b,inGroup){
     var box=el("div","bars");
+    if(b.title && inGroup) box.appendChild(el("div","bt",b.title));
     if(b.caption) box.appendChild(el("div","cap",b.caption));
     var flagAt=b.flag_over!=null?b.flag_over:null, max=b.max||100;
     (b.items||[]).forEach(function(it){
@@ -271,7 +273,7 @@ footer{margin-top:40px;color:var(--text-3);font-size:12px}
     if(b.type==="bullets"){ var ul=el("ul","bul"); (b.items||[]).forEach(function(i){ ul.appendChild(rich(el("li"),i)); }); w.appendChild(ul); }
     else if(b.type==="table") w.appendChild(renderTable(b));
     else if(b.type==="bars") w.appendChild(renderBars(b));
-    else if(b.type==="bars_group"){ var gg=el("div","barsgrid"); (b.charts||[]).forEach(function(c){ gg.appendChild(renderBars(c)); }); w.appendChild(gg); }
+    else if(b.type==="bars_group"){ var gg=el("div","barsgrid"); (b.charts||[]).forEach(function(c){ gg.appendChild(renderBars(c,true)); }); w.appendChild(gg); }
     else if(b.type==="cards") w.appendChild(renderCards(b));
     else { var tx=el("div","text"); String(b.text||"").split(/\n\n+/).forEach(function(p){ tx.appendChild(rich(el("p"),p)); }); w.appendChild(tx); }
     return w;
