@@ -36,11 +36,11 @@ ese dinero.
 zapatos para tus
 
 9
-00:00:15,100 --> 00:00:16,300
+00:00:15,100 --> 00:00:16,367
 turnos de 12 horas.
 
 10
-00:00:18,933 --> 00:00:20,433
+00:00:18,867 --> 00:00:20,433
 Soy la doctora Sarah Adams,
 podiatra, y este es el par con el que
 
@@ -67,13 +67,13 @@ Primero,
 el soporte de
 
 16
-00:00:25,700 --> 00:00:27,700
+00:00:25,700 --> 00:00:27,767
 arco viene en la
-estructura del zapato,
+estructura del zapato, así
 
 17
-00:00:27,700 --> 00:00:28,900
-así que no se vence a mitad
+00:00:27,633 --> 00:00:28,900
+que no se vence a mitad
 
 18
 00:00:28,900 --> 00:00:30,033
@@ -90,32 +90,32 @@ barato.
 Segundo,
 
 21
-00:00:31,800 --> 00:00:33,833
+00:00:31,800 --> 00:00:33,900
 tiene una puntera
-ancha y espaciosa
+ancha y espaciosa para
 
 22
-00:00:33,833 --> 00:00:35,600
-para que tus dedos se
+00:00:33,767 --> 00:00:35,667
+que tus dedos se
 acomoden naturalmente
 
 23
-00:00:35,600 --> 00:00:36,833
+00:00:35,533 --> 00:00:36,900
 sin
 apretarse.
 
 24
-00:00:36,833 --> 00:00:37,533
+00:00:36,767 --> 00:00:37,533
 Y tercero,
 
 25
-00:00:37,533 --> 00:00:39,233
+00:00:37,533 --> 00:00:39,300
 el tejido elástico
-se adapta a
+se adapta a tus
 
 26
-00:00:39,233 --> 00:00:40,267
-tus pies cuando se hinchan
+00:00:39,167 --> 00:00:40,267
+pies cuando se hinchan
 
 27
 00:00:40,267 --> 00:00:41,467
@@ -134,12 +134,12 @@ Es ligero,
 antideslizante y
 
 31
-00:00:44,067 --> 00:00:45,867
+00:00:44,067 --> 00:00:45,933
 te da soporte desde
 el primer paso hasta
 
 32
-00:00:45,867 --> 00:00:47,100
+00:00:45,800 --> 00:00:47,133
 terminar
 tu turno.
 
@@ -149,12 +149,12 @@ Más de 500,000
 trabajadores de la salud y
 
 34
-00:00:49,433 --> 00:00:50,833
+00:00:49,433 --> 00:00:50,900
 personas que
 trabajan de pie
 
 35
-00:00:50,833 --> 00:00:52,467
+00:00:50,767 --> 00:00:52,467
 confían en
 ComfortWear para
 
@@ -164,12 +164,12 @@ pasar sus
 turnos sin
 
 37
-00:00:53,733 --> 00:00:55,767
+00:00:53,733 --> 00:00:55,833
 dolor de talón ni
 ardor en el arco.
 
 38
-00:00:55,767 --> 00:00:56,400
+00:00:55,700 --> 00:00:56,400
 Ahora mismo,
 
 39
@@ -181,11 +181,11 @@ ComfortWear
 ofrece hasta 60% de
 
 41
-00:00:58,667 --> 00:00:59,067
+00:00:58,667 --> 00:00:59,133
 descuento por
 
 42
-00:01:00,267 --> 00:01:01,367
+00:01:00,200 --> 00:01:01,400
 fin de año:
 Ortho Stretch
 
@@ -206,7 +206,7 @@ Además,
 tienes 30 días de
 
 47
-00:01:05,467 --> 00:01:06,700
+00:01:05,467 --> 00:01:06,733
 garantía total.
 
 48
@@ -235,11 +235,11 @@ Recuerda: fondos FSA no
 usados desaparecen a
 
 54
-00:01:13,767 --> 00:01:15,067
+00:01:13,767 --> 00:01:15,133
 medianoche el 31 de diciembre.
 
 55
-00:01:15,067 --> 00:01:16,767
+00:01:15,000 --> 00:01:16,767
 No desperdicies
 los beneficios que
 
