@@ -21,6 +21,7 @@ One accent per section change, nowhere else; never two in a row:
 - Hold longer (3 s+) on emotional beats: the confession, "you deserve to be heard", the payoff.
 
 ## Captions (COM376 system, `text376.py`)
+- Highlighted words are a solid colour with clear contrast on their box: no glow, blur or overlay behind text, even when the reference has one; check them at phone size (user on COM389, 2026-12-07: "The overlay is making it hard to see the words").
 - Default for new live-action ads (our editor's COM451, which the user called great editing, 2026-12-06): white lowercase bold sans, about 74 px at 1080 wide, black outline plus soft shadow, no box, 2–5 words, at most two lines, centred at ~72 % of the height (y ≈ 1385). If the project's `text376.py` has no outlined caption, add one (DejaVu Sans Bold, 6 px black stroke) and check it against `ads/video/research/editors/COM451_HO1/full_cap.jpg`. The task's reference video still decides when it shows a different system; the COM376 boxes (black bold in white rounded boxes, 83 px, y ≈ 1320) stay for iterations of ads built with them.
 - When the subject is low in frame (shoes, feet, the floor), the caption moves to the upper third (~27 %, `cap_y` ≈ 520) for that shot. Moving the text is preferred to reframing the picture.
 - One style from the first caption to the offer. The only coloured word is the brand name on the reveal (blue). Prices and rival names go in the caption itself ("$160 Hoka's").
@@ -29,6 +30,7 @@ One accent per section change, nowhere else; never two in a row:
 - Burned-in creator captions are removed: OCR scan (`textscan.py`), then crop-zoom ≤ 1.5× or inpaint.
 
 ## Hook text (user, 2026-11-30: "you are hiding the important scene with a massive hook caption… the user is watching the video, not reading")
+- Hook scenes: before choosing them, rank our last 90 days of videos by hook rate (spend $1k+) and copy the scene order of the top ads of the same angle; this outranks the base ad's own opener (user on COM389, 2026-12-07; table in ads/video/research/hooks90/).
 - Size: readable at a glance on a phone and never over the subject. The user has sent hook text back both ways: too big when it hid the scene (2026-11-30) and too small on COM483 (2026-12-06: "The hook font size should be 1x bigger", shadow 30 % lighter). Aim for a cap height of about 60 px at 1080 wide in a compact 2–3 line block (the size of COM451's headline), a light shadow, and do not copy a reference whose hook text is smaller than that.
 - The hook SCENE is the hook. Hook text never covers the subject; it is on screen from 0:00 to 0:03 only, then scene + normal subtitles.
 - The picture changes by 3 s whatever the text does: no hook shot over 3 s, no static stack of page recording + headline + keyed presenter. Evidence (weekly study 2026-12-07): COM454_HO3 held one static stack for 15.5 s (36 % hook, 7.5 % left at 0:22); COM408 6 s (32 %). JULYWK3 kept its headline ~6 s but changed the shot four times (42 % hook, the cheapest new customers of the week); the 3-second text rule above still applies to our cuts.
@@ -69,6 +71,7 @@ One accent per section change, nowhere else; never two in a row:
 - The hard edge: a fact presented as real must be real. No invented stats/studies/percentages, no fake reviews or named "customers" presented as real, no "cures/treats" claims. Dramatized or fictional characters are fine when it's clearly a story. Meta rejects asserting the viewer's personal attributes ("you're overweight"), so frame it as "if you're plus-size…" or a character's story.
 
 ## Offer, claims, compliance
+- A line that names the sale shows the home page's sale hero, captured live that day with the countdown bar out of frame; the product page is for a line that names the price (user on COM389, 2026-12-07).
 - One offer per ad. Guarantee = 30 days everywhere (never 45). Free shipping where the brief says so.
 - Current sitewide offer (user, 2026-11-30): "HOLIDAY SALE 60% OFF + FREE SHIPPING" / "Get 60% OFF Sitewide + Free Shipping". No "Black Friday", no end date. Write "500,000+".
 - No treatment or cure claims ("zero pain", "plantar fasciitis doesn't get better"), no invented rankings ("#1 recommended"), no invented stats, no invented reviews. "Doctor-recommended" / "podiatrist-recommended" are approved claims.

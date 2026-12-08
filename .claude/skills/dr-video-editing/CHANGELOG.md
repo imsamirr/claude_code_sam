@@ -34,3 +34,6 @@
 - editing_library.md: 2026-12-07 weekly study (6 of ours, 5 competitors watched; 6 techniques).
 - iteration_playbook.md: first entries (11 ideas and 4 bets from the 2026-12-07 deep dive).
 - house_style.md: hook picture changes by 3 s; offer audit before render on every iteration, remake and re-edit; no doctor names unless the brief or the user names them; iterations of parents without an end card get one. SKILL.md points to these.
+
+## 2026-12-08 — nightly merge
+- Ledger: seven notes merged (review copies always on the artifact; hook scenes from the 90-day hook ranking; no glow behind highlighted words; home page for a sale line; three swing hooks on a remake; Spanish translated through StefanBrain when no words are provided; COM389 retro). house_style.md: three lines (captions, hook text, offer). spanish-ads/SKILL.md "Words" now covers tasks with no Spanish provided.
