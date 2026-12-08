@@ -293,7 +293,7 @@ def build(k):
                 if y0 + len(L) * sz * 1.21 <= 1118 or sz < 20: break
                 sz -= 1
             for i, t in enumerate(L): dr.text((124, y0 + i * sz * 1.21), t, font=font(INTER_B, sz), fill=(0, 0, 0, 255), anchor="lt")
-        P.append(PlatePatch(k, "bubble", 0, 200, 100, [((118, 812, 525, 1118), ("dark", 175), 1)], d_bub, plate=(255, 255, 255)))
+        P.append(PlatePatch(k, "bubble", 0, 189, 100, [((118, 812, 525, 1118), ("dark", 175), 1)], d_bub, plate=(255, 255, 255)))
         # top banner (frames ~440-830): red heavy caps line + white caps line, both with a dark outline, over the video
         def d_b1(dr, im):
             t = WORDS["banner_line1"]; dr.text((360, 197), t, font=font("Montserrat-900", fit(t, "Montserrat-900", 34, 676)), fill=(235, 30, 35, 255), anchor="mm", stroke_width=2, stroke_fill=(40, 10, 10, 255))

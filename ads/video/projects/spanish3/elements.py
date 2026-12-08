@@ -12,8 +12,8 @@ W, H = 720, 1280
 CFG = {
     # skip: list of (t0, t1, y0, y1) regions whose text is a graphic, not a caption; end: captions stop here (end card)
     "com454_ho3": {"skip": [(0, 16.4, 0, 640), (16, 20, 680, 830), (59, 60.3, 300, 860), (62.6, 63.6, 150, 300), (67.5, 71.5, 320, 440)], "end": 77.0, "style": "whitebox"},
-    "seniors": {"skip": [(0, 6.28, 790, 1130), (53.3, 54.7, 400, 860), (14, 28, 160, 280), (127.3, 129.3, 780, 960), (129.8, 132.2, 800, 1010)], "end": 138.9, "style": "whitebox"},
-    "traveling": {"skip": [(150.6, 153.3, 380, 860)], "end": 162.8, "style": "outline"},
+    "seniors": {"skip": [(0, 6.28, 790, 1130), (53.3, 54.5, 400, 800), (14, 28, 160, 280), (127.3, 129.3, 780, 960), (129.8, 132.2, 800, 1010)], "end": 138.9, "style": "whitebox"},
+    "traveling": {"skip": [(150.6, 153.3, 380, 860), (0, 999, 0, 760)], "end": 162.8, "style": "outline"},
 }[k]
 norm = lambda x: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFD", x.lower()).encode("ascii", "ignore").decode())
 o = {}
@@ -43,7 +43,7 @@ def cap_lines(f):
     L = []
     for x0, y0, x1, y1, txt, s in o.get(f, []):
         n = norm(txt); h = y1 - y0
-        if not n or h < 14 or h > 70 or s < 0.6 or skipped(t, (x0, y0, x1, y1)): continue
+        if not n or h < 14 or h > 115 or s < 0.6 or skipped(t, (x0, y0, x1, y1)): continue
         if like(n, v) or like_words(txt, t): L.append([x0, y0, x1, y1, txt])
     if not L: return []
     # keep the biggest cluster of lines stacked within 75 px of each other
@@ -133,7 +133,7 @@ for i, e in enumerate(out):
     nxt = min([x["f0"] for x in out[i + 1:] if abs(x["tbox"][1] - e["tbox"][1]) < 120] or [10 ** 9])
     e["f0"] = max(e["f0"] - 2, prv, 0); e["f1"] = min(e["f1"] + 2, nxt)
 # a caption still showing while the next shot dissolves in (OCR loses it in the blend): it lasts until the cut that ends the dissolve
-HOLD = {"com454_ho3": [(2303, 2325)]}.get(k, [])
+HOLD = {"com454_ho3": [(2303, 2325)], "seniors": [(4116, 4173)]}.get(k, [])
 for e in out:
     for a, b in HOLD:
         if abs(e["f0"] - a) <= 2: e["f1"] = b

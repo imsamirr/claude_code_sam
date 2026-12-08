@@ -113,6 +113,11 @@ def erase(img, e):
     x0, y0, x1, y1 = e["tbox"]; x0 = max(0, x0 - 6); y0 = max(0, y0 - 6); x1 = min(W, x1 + 6); y1 = min(H, y1 + 6)
     roi = img[y0:y1, x0:x1]
     m = (roi.min(2) > 175).astype(np.uint8)                 # the white letters
+    if st == "outline":
+        # only white pixels next to the letters' dark outline: a white coat or sky in the same box is left alone
+        dark = (roi.max(2) < 90).astype(np.uint8)
+        m = m & cv2.dilate(dark, np.ones((9, 9), np.uint8))
+        m = m | (cv2.dilate(m, np.ones((5, 5), np.uint8)) & dark)
     m = cv2.dilate(m, np.ones((5, 5), np.uint8), iterations=1 if st == "darkbox" else 2)
     if st == "darkbox":
         fill = np.median(roi[(m == 0)], axis=0) if (m == 0).any() else np.array([40, 40, 40])
