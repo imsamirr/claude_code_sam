@@ -1,0 +1,150 @@
+"""Steps 5-6 (spanish-ads): the Spanish picture = the original frames, with each English caption replaced by its Spanish words in the
+same place and style, and the graphics patched by gfx.py. Picture timing is the original's (no frame added or dropped).
+    python render.py <k> [--preview t0 t1]  -> <k>/out/<NAME>_ES_final.mp4 (+ .srt), <k>/build/es_elements.json
+Spanish words go to the English caption that was on screen at the same relative point of the sentence (Spanish word time inside its
+sentence's voice, mapped onto the English sentence span). Each Spanish caption keeps the English one's line count, centre, font, colour
+and box; it grows sideways when longer and the font shrinks only if it would not fit the frame (listed in es_elements.json)."""
+import json, sys, os, re, subprocess, bisect
+import numpy as np, cv2
+from PIL import Image, ImageDraw, ImageFont
+k = sys.argv[1]; W, H, FPS = 720, 1280, 30
+FONTS = "/home/user/claude_code_sam/ads/video/fonts"
+NAME = {"com454_ho3": "COM454_HO3", "seniors": "Seniors", "traveling": "Traveling"}[k]
+STY = {  # font, fill, stroke colour, stroke width, box colour
+    "whitebox": dict(font="Montserrat-800", fill=(0, 0, 0), stroke=None, sw=0),
+    "darkbox": dict(font="Montserrat-600", fill=(255, 255, 255), stroke=None, sw=0),
+    "outline": dict(font="TikTokSans-700", fill=(255, 255, 255), stroke=(40, 40, 40), sw=2),
+}
+def style_of(e):
+    if k == "traveling": return "outline"
+    if k == "com454_ho3" and e["f1"] <= 16.3 * FPS: return "darkbox"
+    return "whitebox"
+_f = {}
+def font(n, s):
+    if (n, s) not in _f: _f[(n, s)] = ImageFont.truetype(f"{FONTS}/{n}.ttf", s)
+    return _f[(n, s)]
+def tw(txt, n, s): return font(n, s).getlength(txt)
+els = json.load(open(f"{k}/build/elements.json")); sents = {s["id"]: s for s in json.load(open(f"{k}/build/sentences.json"))}
+vo = json.load(open(f"{k}/build/vo/vo.json")); es = json.load(open(f"{k}/build/es.json"))
+# ---- font size per style: the size at which the English caption text renders as wide as it is in the original
+size = {}
+for st in STY:
+    r = [(l["tb"][2] - l["tb"][0]) / tw(l["text"], STY[st]["font"], 40) * 40 for e in els if style_of(e) == st for l in e["lines"] if len(l["text"]) >= 8]
+    if r: size[st] = int(round(float(np.median(r))))
+# ---- deal the Spanish words onto the English caption elements
+by_sent = {}
+for e in els: by_sent.setdefault(e["sent"], []).append(e)
+for sid, E in by_sent.items():
+    E.sort(key=lambda e: e["f0"]); s = sents[sid]; V = vo[sid]; d = V["dur"]
+    for e in E: e["es_words"] = []
+    for w in V["words"]:
+        r = ((w["s"] + w["e"]) / 2) / d                        # relative point of the Spanish sentence
+        t = (s["s"] + r * (s["e"] - s["s"])) * FPS            # same relative point of the English sentence, in frames
+        e = min(E, key=lambda e: 0 if e["f0"] <= t < e["f1"] else min(abs(t - e["f0"]), abs(t - e["f1"])))
+        e["es_words"].append(w["w"])
+    # a caption that got no word keeps the previous one's words on screen (nothing blank where English had text)
+    prev = None
+    for e in E:
+        if not e["es_words"] and prev: e["es_words"] = list(prev["es_words"]); e["repeat"] = True
+        prev = e
+    for e in E:
+        if not e["es_words"]:
+            nx = next((x for x in E if x["es_words"]), None); e["es_words"] = list(nx["es_words"]) if nx else []
+missing = [e["id"] for e in els if "es_words" not in e]
+for e in els:
+    if "es_words" not in e: e["es_words"] = []
+def breaklines(words, n, fn, s):
+    if n <= 1 or len(words) < 2: return [" ".join(words)]
+    best = None
+    for i in range(1, len(words)):
+        L = [" ".join(words[:i]), " ".join(words[i:])]
+        m = max(tw(x, fn, s) for x in L)
+        if best is None or m < best[0]: best = (m, L)
+    return best[1]
+resized = []
+for e in els:
+    st = style_of(e); S = STY[st]; s0 = size[st]; n = len(e["lines"])
+    cx = (e["tbox"][0] + e["tbox"][2]) / 2
+    maxw = 2 * min(cx, W - cx) - 24 if st != "darkbox" else W - 24
+    s = s0
+    while True:
+        L = breaklines(e["es_words"], n, S["font"], s)
+        if max(tw(x, S["font"], s) for x in L) <= maxw - 2 * (16 if st == "whitebox" else 4) or s < 0.6 * s0: break
+        s -= 1
+    if s < s0: resized.append((e["id"], s0, s))
+    e["es_lines"] = L; e["es_size"] = s; e["style"] = st; e["es_text"] = " ".join(e["es_words"])
+json.dump(els, open(f"{k}/build/es_elements.json", "w"), ensure_ascii=False, indent=0)
+# ---- sprites
+def sprite(e):
+    st = e["style"]; S = STY[st]; fn = font(S["font"], e["es_size"])
+    x0, y0, x1, y1 = e["tbox"]; n = len(e["lines"])
+    centres = [((l["tb"][1] + l["tb"][3]) / 2) for l in e["lines"]]
+    if len(e["es_lines"]) < n: centres = [sum(centres) / n]
+    cx = (x0 + x1) / 2
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0)); dr = ImageDraw.Draw(img)
+    widths = [fn.getlength(x) for x in e["es_lines"]]
+    if st == "whitebox":
+        bx0, by0, bx1, by1 = e["box"]; padx = max(10, e["tbox"][0] - bx0 + 4)
+        need = max(widths) + 2 * padx; ow = bx1 - bx0
+        nw = max(ow, need); nx0 = max(2, cx - nw / 2); nx1 = min(W - 2, nx0 + nw)
+        dr.rounded_rectangle([nx0, by0, nx1, by1], radius=max(4, int((by1 - by0) / n * 0.18)), fill=(255, 255, 255, 255))
+        # also cover the old box exactly (it may be offset from the text centre)
+        dr.rounded_rectangle([bx0, by0, bx1, by1], radius=max(4, int((by1 - by0) / n * 0.18)), fill=(255, 255, 255, 255))
+    if st == "darkbox":
+        bx0, by0, bx1, by1 = e["dbox"]; nw = max(widths) + 2 * 8
+        nx0 = cx - nw / 2; nx1 = cx + nw / 2
+        e["dbox_new"] = [int(min(nx0, bx0)), by0, int(max(nx1, bx1)), by1]
+    for c, line, w_ in zip(centres, e["es_lines"], widths):
+        dr.text((cx - w_ / 2, c), line, font=fn, fill=S["fill"] + (255,), anchor="lm",
+                stroke_width=S["sw"], stroke_fill=(S["stroke"] + (255,)) if S["stroke"] else None)
+    a = np.array(img); ys, xs = np.where(a[..., 3] > 0)
+    if len(ys) == 0: return None
+    y0_, y1_, x0_, x1_ = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1
+    return (x0_, y0_, a[y0_:y1_, x0_:x1_].astype(np.float32))
+def erase(img, e):
+    """remove the English text pixels that a Spanish sprite might not cover"""
+    st = e["style"]
+    if st == "whitebox": return img
+    x0, y0, x1, y1 = e["tbox"]; x0 = max(0, x0 - 6); y0 = max(0, y0 - 6); x1 = min(W, x1 + 6); y1 = min(H, y1 + 6)
+    roi = img[y0:y1, x0:x1]
+    m = (roi.min(2) > 175).astype(np.uint8)                 # the white letters
+    m = cv2.dilate(m, np.ones((5, 5), np.uint8), iterations=1 if st == "darkbox" else 2)
+    if st == "darkbox":
+        fill = np.median(roi[(m == 0)], axis=0) if (m == 0).any() else np.array([40, 40, 40])
+        roi2 = roi.copy(); roi2[m > 0] = fill; img[y0:y1, x0:x1] = cv2.GaussianBlur(roi2, (3, 3), 0) * (m[..., None] > 0) + roi * (m[..., None] == 0)
+    else:
+        img[y0:y1, x0:x1] = cv2.inpaint(np.ascontiguousarray(roi), m, 4, cv2.INPAINT_TELEA)
+    return img
+def comp(img, sp):
+    x, y, a = sp; h, w = a.shape[:2]; al = a[..., 3:4] / 255.0
+    img[y:y + h, x:x + w] = (img[y:y + h, x:x + w] * (1 - al) + a[..., :3] * al).astype(np.uint8)
+import gfx
+G = gfx.load(k)
+# darkbox geometry (COM454 hook): the dark label is measured on its middle frame in gfx
+for e in els:
+    if e["style"] == "darkbox": e["dbox"] = gfx.darkbox(k, e)
+SP = {e["id"]: sprite(e) for e in els}
+starts = sorted((e["f0"], i) for i, e in enumerate(els))
+pv = "--preview" in sys.argv
+t0, t1 = (float(sys.argv[sys.argv.index("--preview") + 1]), float(sys.argv[sys.argv.index("--preview") + 2])) if pv else (0, 1e9)
+os.makedirs(f"{k}/out", exist_ok=True)
+outp = f"{k}/build/preview_{int(t0)}_{int(t1)}.mp4" if pv else f"{k}/build/picture.mp4"
+dec = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", str(t0), "-i", f"{k}/reference/ORIGINAL_EN.mp4"] + (["-t", str(t1 - t0)] if pv else []) +
+                       ["-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                        "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-pix_fmt", "yuv420p", outp], stdin=subprocess.PIPE)
+f = int(round(t0 * FPS))
+while True:
+    b = dec.stdout.read(W * H * 3)
+    if len(b) < W * H * 3: break
+    img = np.frombuffer(b, np.uint8).reshape(H, W, 3).copy()
+    act = [e for e in els if e["f0"] <= f < e["f1"]]
+    for e in act: img = erase(img, e)
+    img = gfx.apply(G, img, f, before_captions=True)
+    for e in act:
+        if e["style"] == "darkbox": img = gfx.darkbox_draw(img, e)
+        if SP[e["id"]] is not None: comp(img, SP[e["id"]])
+    img = gfx.apply(G, img, f, before_captions=False)
+    enc.stdin.write(img.tobytes()); f += 1
+enc.stdin.close(); enc.wait()
+print(k, "frames", f, "resized", resized, "missing", missing)
