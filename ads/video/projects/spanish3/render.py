@@ -91,9 +91,14 @@ def sprite(e):
         # also cover the old box exactly (it may be offset from the text centre)
         dr.rounded_rectangle([bx0, by0, bx1, by1], radius=max(4, int((by1 - by0) / n * 0.18)), fill=(255, 255, 255, 255))
     if st == "darkbox":
-        bx0, by0, bx1, by1 = e["dbox"]; nw = max(widths) + 2 * 8
-        nx0 = cx - nw / 2; nx1 = cx + nw / 2
-        e["dbox_new"] = [int(min(nx0, bx0)), by0, int(max(nx1, bx1)), by1]
+        # each line sits in its own translucent dark label; where the Spanish line is wider, the label is extended (only the
+        # added part is drawn, so the original label is not darkened twice)
+        ext = Image.new("L", (W, H), 0); de = ImageDraw.Draw(ext); old = Image.new("L", (W, H), 0); do = ImageDraw.Draw(old)
+        for l, line, w_ in zip(e["lines"], e["es_lines"], widths):
+            lx0, ly0, lx1, ly1 = l["tb"]; do.rounded_rectangle([lx0 - 8, ly0 - 5, lx1 + 8, ly1 + 5], radius=8, fill=255)
+            de.rounded_rectangle([cx - w_ / 2 - 8, ly0 - 5, cx + w_ / 2 + 8, ly1 + 5], radius=8, fill=255)
+        a_ext = (np.array(ext) > 0) & ~(np.array(old) > 0)
+        arr = np.array(img); arr[a_ext] = (20, 20, 20, 175); img = Image.fromarray(arr); dr = ImageDraw.Draw(img)
     for c, line, w_ in zip(centres, e["es_lines"], widths):
         dr.text((cx - w_ / 2, c), line, font=fn, fill=S["fill"] + (255,), anchor="lm",
                 stroke_width=S["sw"], stroke_fill=(S["stroke"] + (255,)) if S["stroke"] else None)
@@ -120,9 +125,6 @@ def comp(img, sp):
     img[y:y + h, x:x + w] = (img[y:y + h, x:x + w] * (1 - al) + a[..., :3] * al).astype(np.uint8)
 import gfx
 G = gfx.load(k)
-# darkbox geometry (COM454 hook): the dark label is measured on its middle frame in gfx
-for e in els:
-    if e["style"] == "darkbox": e["dbox"] = gfx.darkbox(k, e)
 SP = {e["id"]: sprite(e) for e in els}
 starts = sorted((e["f0"], i) for i, e in enumerate(els))
 pv = "--preview" in sys.argv
@@ -142,9 +144,9 @@ while True:
     for e in act: img = erase(img, e)
     img = gfx.apply(G, img, f, before_captions=True)
     for e in act:
-        if e["style"] == "darkbox": img = gfx.darkbox_draw(img, e)
         if SP[e["id"]] is not None: comp(img, SP[e["id"]])
     img = gfx.apply(G, img, f, before_captions=False)
     enc.stdin.write(img.tobytes()); f += 1
 enc.stdin.close(); enc.wait()
+json.dump({p.name if hasattr(p, "name") else type(p).__name__: {str(a): b for a, b in p.log.items()} for p in G if hasattr(p, "log")}, open(f"{k}/build/gfx_log.json", "w"))
 print(k, "frames", f, "resized", resized, "missing", missing)

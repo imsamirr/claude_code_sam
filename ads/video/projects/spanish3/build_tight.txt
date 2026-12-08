@@ -1,0 +1,56 @@
+COM01 (max 19 words; English: "This is the best HSA and FSA hack for nurses before funds expire on December 31st.") now: Este es el mejor truco de HSA y FSA para enfermeras antes de que los fondos venzan el 31 de diciembre.
+COM07 (max 17 words; English: "Second, it has a roomy wide toe box, so your toes can spread out naturally instead of getting pinched.") now: Segundo, tiene una puntera ancha y espaciosa, para que tus dedos se acomoden de forma natural sin apretarse.
+COM09 (max 15 words; English: "It is lightweight, slip resistant, and supportive from your first step to the end of your shift.") now: Es ligero, antideslizante y te da soporte desde el primer paso hasta el final del turno.
+COM11 (max 22 words; English: "Right now, ComfortWear is running their end-of-year promotion with up to 60% off, bringing the Ortho Stretch under $60 with free shipping.") now: Ahora mismo, ComfortWear tiene su venta de fin de año con hasta 60% de descuento, dejando el Ortho Stretch a menos de 60 dólares con envío gratis.
+COM12 (max 7 words; English: "Plus, you get a full 30-day wear test guarantee.") now: Además, tienes una garantía completa de 30 días para probarlos.
+COM14 (max 12 words; English: "Remember, unspent FSA funds disappear at midnight on December 31st.") now: Recuerda que los fondos de FSA que no uses desaparecen a medianoche el 31 de diciembre.
+COM15 (max 6 words; English: "Do not let your hard-earned benefits go to waste.") now: No desperdicies los beneficios que tanto te costó ganar.
+SEN01 (max 8 words; English: "What shoes should I get my 68 year old mom?") now: ¿Qué zapatos le compro a mi mamá de 68 años?
+SEN03 (max 19 words; English: "I'd look for three non-negotiables, a wide toe box, firm arch support that will not collapse under weight and a soft stretch upper.") now: Yo buscaría tres cosas indispensables: puntera ancha, soporte de arco firme que no se venza con el peso y un tejido suave y elástico.
+SEN04 (max 3 words; English: "ComfortWear has all three.") now: ComfortWear tiene las tres.
+SEN05 (max 12 words; English: "And right now, ComfortWear is running their holiday sale, 60% off site-wide.") now: Y ahora mismo, ComfortWear tiene su venta navideña con 60% de descuento en todo el sitio.
+SEN07 (max 10 words; English: "When an older woman carries extra weight, standard shoes become a painful trap.") now: Cuando una mujer mayor tiene sobrepeso, los zapatos normales se vuelven una trampa dolorosa.
+SEN09 (max 9 words; English: "So tight shoes squeeze her toes and crush her arches.") now: Los zapatos apretados le oprimen los dedos y le aplastan el arco.
+SEN10 (max 12 words; English: "The first thing she does when getting home is kick them off and rub her sore heels.") now: Lo primero que hace al llegar a casa es quitárselos y sobarse los talones adoloridos.
+SEN11 (max 9 words; English: "That is why so many people use this sale to grab two pairs.") now: Por eso tanta gente aprovecha esta oferta para llevarse dos pares.
+SEN14 (max 6 words; English: "That is two pairs at 60% off.") now: Son dos pares con 60% de descuento.
+SEN15 (max 7 words; English: "ComfortWear was actually designed for nurses and teachers.") now: ComfortWear fue diseñado de hecho para enfermeras y maestras.
+SEN17 (max 6 words; English: "My own sister is an elementary school teacher.") now: Mi propia hermana es maestra de primaria.
+SEN19 (max 5 words; English: "That is why ComfortWear works so well.") now: Por eso ComfortWear funciona tan bien.
+SEN20 (max 27 words; English: "Instead of squishy running foam that packs flat under your weight before lunch, the structural arch support stays firm all day, taking pressure off her knees and lower back.") now: En vez de espuma blanda que se aplasta antes del almuerzo, su soporte de arco estructural se mantiene firme todo el día, quitándole presión a las rodillas y a la espalda baja.
+SEN21 (max 15 words; English: "The wide toe box gives her toes room to spread out naturally instead of being crammed together.") now: La puntera ancha le da espacio a los dedos para acomodarse libremente en vez de estar apretados.
+SEN23 (max 13 words; English: "Plus the outsole is slip resistant, giving her steady traction on wet sidewalks, tile or supermarket floors.") now: Además, la suela es antideslizante, dándole pisadas firmes sobre aceras mojadas, baldosas o pisos de supermercado.
+SEN24 (max 18 words; English: "And the flexible stretch collar means she can easily slip them on and off without painfully bending down to tie tight laces.") now: Y el cuello elástico permite ponérselos y quitárselos fácilmente, sin tener que agacharse con dolor a atar cordones apretados.
+SEN25 (max 19 words; English: "For morning walks, grocery runs, holiday travel or just standing in the kitchen without burning heels, ComfortWear gives her pain-free mobility back.") now: Para caminatas matutinas, compras del súper, viajes o simplemente estar en la cocina sin ardor en los talones, ComfortWear le devuelve la movilidad sin dolor.
+SEN26 (max 18 words; English: "So whether you are treating yourself or getting a head start on gifts for your mom, your sister or your wife, do not wait.") now: Ya sea para consentirte o adelantarte con los regalos para tu mamá, tu hermana o tu esposa, no lo dejes pasar.
+SEN27 (max 11 words; English: "ComfortWear's holiday sale is live right now, 60% off site-wide.") now: La venta navideña de ComfortWear ya empezó: 60% de descuento en todo el sitio.
+SEN28 (max 7 words; English: "Plus you get a 30 day wear test guarantee.") now: Además, tienes una garantía de 30 días para probarlos.
+SEN29 (max 12 words; English: "Let her wear them every day for a full month on her longest walks.") now: Deja que los use a diario durante un mes entero en sus caminatas más largas.
+SEN30 (max 11 words; English: "If her feet do not feel completely relieved, just send them back for a full refund.") now: Si no siente un alivio total en sus pies, solo devuélvelos para un reembolso completo.
+TRA02 (max 15 words; English: "Price doesn't equal how comfortable or durable a shoe will be during trips to Europe.") now: El precio no define qué tan cómodo o resistente será un zapato en tus viajes a Europa.
+TRA03 (max 1 words; English: "Here's the truth.") now: La pura verdad.
+TRA05 (max 11 words; English: "So a group of travel nurses who go international tested them all.") now: Por eso, un grupo de enfermeras de viaje internacional los probó todos.
+TRA08 (max 5 words; English: "Wet streets in Edinburgh and London.") now: Calles mojadas en Edimburgo y Londres.
+TRA09 (max 3 words; English: "Long walks in Italy.") now: Largas caminatas en Italia.
+TRA10 (max 2 words; English: "Uphill steps in Lisbon.") now: Cuestas empinadas en Lisboa.
+TRA12 (max 4 words; English: "First, durability on cobblestones.") now: Primero: resistencia en los adoquines.
+TRA15 (max 28 words; English: "Most of the big brand shoes people buy for traveling have a soft foam that feels great in the store, but flattens out by hour four on cobblestones.") now: La mayoría de los zapatos de marca para viajar tienen espuma blanda que se siente increíble en la tienda, pero a la cuarta hora sobre adoquines se aplasta por completo.
+TRA16 (max 16 words; English: "You need a reinforced arch support that stays firm for at least 12 hours a day.") now: Necesitas un soporte de arco reforzado que se mantenga firme por lo menos 12 horas al día.
+TRA17 (max 20 words; English: "Some of the most expensive shoes I tested, Hokas, On Clouds, Brooks, New Balance, were already breaking down by day two.") now: Varios de los zapatos más caros que probé, como Hokas, On Clouds, Brooks o New Balance, ya se estaban venciendo al segundo día.
+TRA18 (max 3 words; English: "Second, the narrow toe box.") now: Segundo: la puntera estrecha.
+TRA21 (max 15 words; English: "You need a wide toe box and breathable stretch material so that the shoe can expand with your feet.") now: Necesitas una puntera ancha y material elástico y transpirable para que el zapato se expanda con tus pies.
+TRA23 (max 4 words; English: "Third, a non-slip grip for wet surfaces.") now: Tercero: agarre antideslizante para superficies mojadas.
+TRA24 (max 16 words; English: "Lisbon cobblestones are wet, so you need a shoe that can keep you on your feet and not cause any slips or falls.") now: Los adoquines de Lisboa son resbalosos, así que necesitas un zapato que te mantenga firme y no cause resbalones ni caídas.
+TRA25 (max 12 words; English: "For women that are 60-plus, slipping on vacation is not an option.") now: Para mujeres de más de 60 años, resbalarse en vacaciones no es una opción.
+TRA27 (max 1 words; English: "ComfortWear.") now: ComfortWear.
+TRA28 (max 5 words; English: "This is where things got interesting.") now: Aquí las cosas se pusieron interesantes.
+TRA29 (max 12 words; English: "These are designed for people who need to be comfortable on their feet for hours on cobblestones.") now: Están diseñados para quienes necesitan estar cómodos de pie durante horas sobre adoquines.
+TRA30 (max 24 words; English: "They have a special sole that's firm enough to protect you from cobblestones and a non-slip grip to protect you from wet surfaces, but flexible enough that you don't feel clunky.") now: Tienen una suela especial bastante firme para protegerte de los adoquines y un agarre antideslizante para superficies mojadas, pero con la flexibilidad necesaria para no sentirse toscos.
+TRA32 (max 3 words; English: "And here's the smart part.") now: Y aquí está lo inteligente.
+TRA33 (max 14 words; English: "They look nice enough for restaurants, but are comfortable enough for eight hours of exploring.") now: Tienen buen estilo para salir a cenar y son comodísimos para ocho horas explorando la ciudad.
+TRA34 (max 18 words; English: "After a full day of testing, 22,000 steps through cobblestone streets, our testers all said the same thing.") now: Tras un día entero de prueba y 22,000 pasos sobre calles empedradas, todas nuestras evaluadoras coincidieron en lo mismo.
+TRA35 (max 4 words; English: "Their feet didn't hurt.") now: No les dolían los pies.
+TRA37 (max 9 words; English: "That means seeing more of the places you've dreamed about visiting.") now: Eso significa conocer más de los lugares que siempre soñaste visitar.
+TRA38 (max 13 words; English: "Right now, they're on sale for Black Friday with 60% off and free shipping.") now: Ahora mismo, están en oferta por la venta navideña con 60% de descuento y envío gratis.
+TRA39 (max 9 words; English: "Try them for 30 days, perfect timing if you're planning a trip to Europe.") now: Pruébalos durante 30 días, justo a tiempo si estás planeando un viaje a Europa.
+TRA40 (max 7 words; English: "If they don't make travel more comfortable, send them back.") now: Si no hacen tu viaje más cómodo, devuélvelos.

@@ -25,6 +25,14 @@ def text_mask(img, rect, rule, dil=2):
     elif rule[0] == "color": r = np.abs(roi - np.array(rule[1])).max(2) < rule[2]
     elif rule[0] == "notcolor": r = np.abs(roi - np.array(rule[1])).max(2) > rule[2]
     elif rule[0] == "all": r = np.ones(roi.shape[:2], bool)
+    elif rule[0] == "bright_in":   # bright pixels lying inside a coloured shape (text on a band/ticket)
+        col = (np.abs(roi - np.array(rule[2])).max(2) < rule[3]).astype(np.uint8)
+        col = cv2.morphologyEx(col, cv2.MORPH_CLOSE, np.ones((rule[4], rule[4]), np.uint8))
+        r = (roi.min(2) > rule[1]) & (col > 0)
+    elif rule[0] == "redband":     # the bright red of the SALE bands, not the burgundy shoe (r < 185)
+        r = (roi[..., 0] > 185) & (roi[..., 0] - roi[..., 1] > 90) & (roi[..., 0] - roi[..., 2] > 90)
+    elif rule[0] == "circle":
+        yy, xx = np.mgrid[y0:y1, x0:x1]; r = (xx - rule[1]) ** 2 + (yy - rule[2]) ** 2 <= rule[3] ** 2
     m[y0:y1, x0:x1] = r.astype(np.uint8)
     if dil: m = cv2.dilate(m, np.ones((3, 3), np.uint8), iterations=dil)
     return m
