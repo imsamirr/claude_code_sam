@@ -276,6 +276,10 @@
         "id": "U0CKK682GKY"
       }
     ],
+    "delivery": {
+      "format": "artifact",
+      "note": "Weekly report = a new Artifact page each week (report-template.html + build_report.py), then a short Slack DM to each recipient with the summary and link. Artifacts are private to the publishing account, so Samir shares each page with Mica. (user, 2026-12-08: \"On your weekly reports, can you provide me an artifact instead with the data\")"
+    },
     "schedule": "Mon 7:43am America/Toronto (scheduled task 'WearOrtho weekly creative deep dive', trig_01UpF6xwkG3g2yKYVtQ4LznX)",
     "weekly_board": {
       "added": "2026-12-01",

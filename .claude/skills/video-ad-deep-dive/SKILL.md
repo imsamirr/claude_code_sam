@@ -1,6 +1,6 @@
 ---
 name: video-ad-deep-dive
-description: Weekly creative deep dive on any brand's Meta ad account through the Atria MCP. Pulls the top spenders (default over $5K in the last 7 or 14 days) and new launches from the last 7 days (default over $100 spend and 1.6+ ROAS). Reads every script word for word and reviews the videos frame by frame. Reports what's working, patterns in scenes/b-roll/mentions across winners, what's missing or leaking (landing page, ad text, offer, reveal timing, proof, hooks, fatigue), and iteration ideas named by full Atria ad name and concept code. It then adds a creative-strategy layer: awareness stage per ad, Andromeda diversity and coverage gaps, incrementality (new-visitor %), ascension rate, iteration levers (retell, recut, swap), a horizontal-scaling grid, and next week's bet mix. Delivers in chat or as a Slack DM, and can set up a weekly scheduled task per brand. Use for "deep dive on <brand>'s ad account", "analyze our top ads", "what are the winners doing", "weekly creative report", "set up the Monday deep dive for <brand>", or a scheduled deep-dive run.
+description: Weekly creative deep dive on any brand's Meta ad account through the Atria MCP, with creative strategy applied by default. Focuses on the last 7 days: top spenders (default over $5K in 7 days) and new launches (default over $100 spend and 1.6+ ROAS). Reads every script word for word and reviews the videos frame by frame. Reports what's working, patterns in scenes/b-roll/mentions, what's missing or leaking (landing page, ad text, offer, reveal timing, proof, hooks, fatigue), and iteration ideas named by concept code. Then the strategy layer: awareness stage per ad, Andromeda diversity and coverage gaps, new-customer efficiency against fixed baselines, wrong bet vs weak execution, iteration levers (retell, recut, swap), a horizontal-scaling grid, and next week's bet mix. Delivers the report as an Artifact page with the data (tables, spend-share charts, idea cards) plus a short Slack DM with the link, or in chat. Can set up a weekly scheduled task per brand. Use for "deep dive on <brand>'s ad account", "analyze our top ads", "what are the winners doing", "weekly creative report", "set up the Monday deep dive for <brand>", or a scheduled deep-dive run.
 ---
 
 # Video ad deep dive
@@ -14,12 +14,68 @@ Helpers in this skill's `scripts/` folder:
 - `transcribe.py <lang|auto> <video.mp4>…`: free local transcription. Use it only when Atria has no
   cached transcript.
 
+- `build_report.py <assets/report-template.html> <data.json> <out.html>`: builds the report page
+  (§4). The data format is in `references/report-data-schema.md`.
+
 Strategy frameworks (Andromeda diversity, the awareness matrix, incrementality, ascension rate,
 iteration levers, horizontal scaling, the goal-gradient script, the weekly bet mix) are in
 `references/creative-strategy-playbook.md`. Read it every run.
 
-Put all downloads in the scratchpad, never in the repo. The scheduled-task version of this skill runs
-without the repo, so `references/routine-prompt-template.md` inlines everything it needs.
+Put all downloads in the scratchpad, never in the repo. Scheduled runs check out the repo's default
+branch, not the branch these files live on, so they `git show` the files they need from that branch.
+`references/routine-prompt-template.md` says which ones.
+
+## Creative-strategy principles (always on)
+
+These shape every judgement in this skill, not only the strategy sections. The playbook has the detail.
+
+1. **Creative is the targeting (Andromeda).** Meta retrieves by what an ad says and shows. Ads with the
+   same argument in the same format count as one. Judge a new ad by the pocket of users it opens, not
+   by whether it beats its parent.
+2. **Diversity has two axes.**
+   - Market: angles, mechanisms, ICPs, awareness stages. Thin market diversity caps scale.
+   - Executional: structures, visual styles, faces, languages. Thin executional diversity causes
+     fatigue.
+
+   Always say which one is thin.
+3. **Climb the awareness ladder one rung at a time.** Product- and alternative-aware ads (ranking,
+   teardown, timeline) win fastest but have the lowest spend ceiling.
+   - New angles enter product- or mechanism-aware.
+   - Unaware and drama openings must hand off inside the ad: cause, then the alternatives, then us.
+4. **Efficiency at acquiring new customers beats ROAS alone.** Favour concepts, ICPs and structures
+   with the cheapest new-customer CPA in the brand's fixed baselines, and flag warm-harvest ads that
+   look good on ROAS only.
+5. **Every loser is a wrong bet or weak execution.**
+   - Wrong bet: good hook and hold, no conversions. Change the angle.
+   - Weak execution: weak hook or hold. Recut or recast.
+6. **One variable per iteration, with a named lever:** A retell, B recut, or C swap. Lead-with-the-peak
+   recuts cite the retention point.
+7. **Scale horizontally.** Spread each winner across execution × ICP × mechanism × market, one
+   transfer at a time, and aim for 20–30 diverse ads per winner.
+8. **Weekly bet mix:** 60–70% iterations, 20–30% horizontal or new-market, ~10% swings. Every bet has
+   a parent, a hypothesis, a kill signal, and what we learn if it loses. The only acceptable weekly
+   outcomes are winners or acquired intelligence.
+9. **Opportunity map before ideas.** Go from DTC-wide structures scaling now, to the category, to at
+   most 5 direct-competitor formats. Prefer a structure we haven't unlocked that fits the angle.
+10. **Research and scripts.**
+    - One angle per research doc, written in customers' verbatim words.
+    - Timeline (goal-gradient) scripts run Day 1 → 7 → 15 → 30.
+    - Brief them as 3 hooks × 1 body, and close every escape route (objection).
+
+## Cost and scope defaults
+
+- **Window: the last 7 days.** The prior 7 days are used only to spot new launches and for
+  week-over-week trends.
+- **Off by default:**
+  - 14/30/90-day or lifetime ad-account pulls
+  - Triple Whale (`tw_*`) pulls
+  - reading dashboards
+
+  Use the fixed baselines in `brand.json` → `video_deep_dive.incrementality` (and the playbook's
+  tables) as reference, labelled "N-day baseline". Never present them as this week's numbers.
+- Turn any of these on only when `brand.json` → `video_deep_dive.scope` allows it or the user asks
+  in this conversation.
+- Keep frame review to the ads that qualify (§1). Tag the rest from names, ad text and metrics only.
 
 ## 0. Onboarding a brand (first run, or when `video_deep_dive` is missing)
 
@@ -27,13 +83,19 @@ without the repo, so `references/routine-prompt-template.md` inlines everything 
    `get_ad_account_summary` for last_14d. Some brands have a dead duplicate account (e.g. "WearOrtho V2"
    has no spend). Record the Atria `id`, the Meta `ad_account_id`, currency and timezone.
 2. Ask the user, in one AskUserQuestion call or one short message, for anything not already given:
-   - **Top-spender threshold.** Default: over $5,000 in the last 7 or 14 days. Scale it to the
-     account's spend: about 5–8% of 14-day spend is a sensible default if the user has no number.
+   - **Top-spender threshold.** Default: over $5,000 in the last 7 days. Scale it to the account's
+     spend: about 10–15% of 7-day spend is a sensible default if the user has no number.
    - **New-launch rule.** Default: launched in the last 7 days, spend over $100, ROAS 1.6+ (inclusive).
    - **Expert or authority figure, and product name**, to track in frames (e.g. "podiatrist" and
      "ComfortWear shoe"; "dentist" and "DentalPULSE pod").
-   - **Delivery**: chat only, or Slack. For Slack, take names and resolve them with `slack_search_users`.
-     Never guess an ID. If a name isn't found, say so and ask; don't substitute a lookalike.
+   - **Delivery**: an Artifact report page (default), plus a short Slack DM with the link, or chat only.
+     For Slack, take names and resolve them with `slack_search_users`. Never guess an ID. If a name
+     isn't found, say so and ask; don't substitute a lookalike. Artifacts are private to their owner,
+     so tell the user to share each week's page with the other recipients, or give them access.
+   - **Baselines** (optional, once): if the brand has a Triple Whale-linked dashboard or a one-off
+     90-day pull is approved, record the account's new-customer CPA and its cheapest/most expensive
+     concepts, angles, ICPs and structures in `video_deep_dive.incrementality`. Weekly runs then use
+     these as fixed reference instead of pulling.
    - **Schedule** (optional): weekday and time, with timezone. Default Monday 7:43 AM in the account's
      timezone.
 3. Save the answers in `brand.json` → `video_deep_dive` (same shape as `ads/brands/comfortwear`), then
@@ -44,9 +106,10 @@ without the repo, so `references/routine-prompt-template.md` inlines everything 
 Use the Atria MCP. Windows are UTC days; presets end yesterday. Ask for these metrics:
 `spend,roas,purchases,cost_per_purchase,aov,ctr_link,cpm,thumbstop_ratio,hold_rate,video_play_avg_time,frequency`.
 
-1. `get_ad_account_summary` for last_7d and last_14d: spend, ROAS, CPA.
-2. **Top spenders.** Run `list_ad_account_ads` with `sort_by=spend` for last_7d and last_14d (limit 25).
-   Keep every ad over the threshold in either window.
+1. `get_ad_account_summary` for last_7d, plus the prior 7 days (`period=custom`, days 8–14 back) for
+   week-over-week: spend, ROAS, CPA.
+2. **Top spenders.** Run `list_ad_account_ads` with `sort_by=spend` for last_7d (limit 25). Keep every ad
+   over the threshold.
 3. **New launches.** Atria has no launch date, so infer it:
    - List last_7d by spend (offset 0, then 25, until spend falls below the minimum).
    - List the prior 7 days: `period=custom`, days 8–14 back.
@@ -56,8 +119,8 @@ Use the Atria MCP. Windows are UTC days; presets end yesterday. Ask for these me
      once today's data is in. Report both numbers.
    - Keep new ads with spend > min and ROAS ≥ the bar (inclusive).
    - If none qualify, say so plainly, then analyze the 2–3 closest near-misses, labelled as near-misses.
-4. **Comparison ads (1–2).** Add the most efficient video ad at meaningful spend (about 3–4% of 14-day
-   spend), and any sharp fader (big week-over-week ROAS drop). They sharpen the patterns.
+4. **Comparison ads (1–2).** Add the most efficient video ad at meaningful spend (about 1.5–2% of
+   7-day spend), and any sharp fader (big week-over-week ROAS drop). They sharpen the patterns.
 5. **Week-over-week ROAS** for each winner: prior 7d vs last 7d.
 6. Static/image ads have no frames or script. Analyze them briefly (image, headline, ad text) and note
    how retargeting statics compare.
@@ -96,39 +159,42 @@ Then compare winners against the weaker ads in the same set. A pattern counts on
 them. Name the exception when one breaks a pattern, and say the sample is small.
 
 **Strategy layer.** Read `references/creative-strategy-playbook.md`, then:
-1. **Tag every ad** (analysed ads, plus every ad over the new-launch minimum in the 14-day list) on:
+1. **Tag every ad** (analysed ads, plus every ad over the new-launch minimum in the 7-day list) on:
    - awareness stage: unaware / symptom / cause / alternative / product
    - angle and sub-angle (mechanism)
    - ICP stack
-   - script structure (teardown, ranking, survey "we asked N", timeline, drama → mechanism, skit,
-     song, yapper, testimonial)
-   - visual style (expert on location, creator UGC, AI animation, AI VO + b-roll, static)
+   - script structure (teardown/comparison test, ranking/scorecard, survey "we asked N", timeline,
+     drama → mechanism, skit, song, yapper, testimonial, myth-bust)
+   - visual style (expert on location, AI avatar presenter, creator UGC, AI animation, b-roll + VO,
+     static)
    - face or creator
    - language
-   Use the concept code to group variants.
-2. **Diversity.** Spend share of the top format, top angle, top ICP and top awareness stage over
-   14 days. Flag anything over ~70%, and say whether market or executional diversity is the thin
-   one.
-3. **Incrementality.** The Triple Whale pixel is linked in Atria.
-   - **Pull** `tw_ncpa, tw_new_customer_roas, tw_new_customer_orders, tw_new_customers_percent,
-     tw_pixel_new_visitor_percent` together with `spend`, using `analytics_ad_list` (per ad) or
-     `analytics_ad_account_breakdown_get` (per creative or group). Max 20 metric ids per call.
-     Confirm the ids with `analytics_metric_list kind=triplewhale` if a call rejects them.
-   - **Baseline and cross-tabs:** the ComfortWear Bet Board
-     (https://claude.ai/artifact/YDVvJYzT866HHELGLhxo9u), read with ArtifactData `datasets/creatives`
-     plus its file. Use the playbook §3 calibration:
-     - rank prospecting ads by **NC CPA vs the account's NC CPA** for the same window
-     - ≤ 85% = incremental winner (scale or iterate even below target ROAS)
+
+   Use the concept code to group variants. Ads you didn't frame-review are tagged from their name, ad
+   text and headline; mark those tags "from name".
+2. **Diversity.** Report the last-7-day spend share by format, angle, ICP and awareness stage. Compare
+   it with the fixed baseline shares in the playbook §1 or `brand.json`. Flag anything over ~70%, and
+   say whether market or executional diversity is the thin one.
+3. **New-customer efficiency (fixed baselines; no Triple Whale pulls by default).**
+   - Use the baselines in `brand.json` → `video_deep_dive.incrementality`: the account's new-customer
+     CPA, and the cheapest and most expensive concepts, angles, ICPs and structures. Use them to
+     prioritise:
+     - iterate and scale parents in the cheap cells
+     - route horizontal bets into underfunded cheap cells
+     - be wary of scaling the expensive ones on ROAS alone
+   - Label them "<N>-day baseline (to <date>)". Never present them as this week's numbers.
+   - If ROAS is strong but the concept sits in an expensive new-customer cell, or it's clearly
+     retargeting-style (offer-only, returning-customer language), call it a likely warm harvest.
+   - **Only when `scope` allows it or the user asks**, pull `tw_ncpa, tw_new_customer_roas,
+     tw_new_customer_orders, tw_new_customers_percent, tw_pixel_new_visitor_percent` with `spend`
+     (`analytics_ad_list` or `analytics_ad_account_breakdown_get`, max 20 metric ids per call), then
+     apply the playbook §3 calibration:
+     - ≤ 85% of the account's NC CPA = incremental winner
      - ≥ 120% = expensive
-     - in prospecting, flag NV% < ~85% or NC % < ~80% as warm harvest
-   - Denis's 40/60% cut-offs only separate prospecting from retargeting here: all of our prospecting
-     is above 60% NV.
-   - Group NC CPA by angle, ICP, structure and format: Σspend ÷ ΣNC orders.
-   - If the TW metrics fail to load, say so and fall back to labelled proxies. Never present a proxy
-     as the real metric.
-4. **Ascension rate.** Count, by concept family, format and angle, how many ads reached the
-   $5K / $15K / $50K / $100K lifetime spend tiers. Scale the tiers to the account (§4 of the
-   playbook). Use lifetime or 90-day spend if the window allows. Say which window you used.
+     - in prospecting, NV% < ~85% or NC % < ~80% = warm harvest
+4. **Ascension rate.** Use the baseline table in the playbook §4 or `brand.json`; don't pull lifetime
+   spend weekly. In the report, note any ad that crossed a tier this week: 7-day spend over the first
+   tier, or a concept family whose new variant joined its winners.
 5. **Coverage gaps.** Compare the account's structures and stages with the opportunity map:
    DTC-wide formats, then category, then at most 5 direct-competitor formats scaling now. Use the
    focus competitors in `brand.json` and the saved-ads board; don't spend new credits just for this.
@@ -140,8 +206,9 @@ them. Name the exception when one breaks a pattern, and say the sample is small.
 Sections, in this order:
 1. **Ads analyzed**: a table with the **full Atria ad name** (never only a short code like "HF7"), Meta
    ad ID, why it's included, spend, ROAS, CPA, hook and hold rates, **awareness stage, script
-   structure, ICP**, and **NC CPA (vs the account), NC ROAS, NC % and New Visitor %**. State plainly when thresholds were
-   missed.
+   structure, ICP**, week-over-week ROAS, and the concept's **baseline new-customer cell** (cheap /
+   average / expensive, labelled as baseline). Add NC CPA, NC % and NV % columns only on runs that
+   pulled them. State plainly when thresholds were missed.
 2. **What's working**: patterns among the winners, each backed by specific ads and numbers. Say
    *why* in strategy terms: the stage it harvests, the mechanism it uses, and the pocket of users it
    opens.
@@ -161,9 +228,10 @@ Sections, in this order:
    - fatigue
    - for each loser: **wrong bet or weak execution**
 5. **Diversity and coverage map**:
-   - spend share by format, angle, ICP and awareness stage, with any over ~70% flagged
+   - last-7-day spend share by format, angle, ICP and awareness stage, against the baseline shares,
+     with any over ~70% flagged
    - the TOF/MOF/BOF split
-   - ascension rate by family and format
+   - ads that crossed an ascension tier this week
    - the **unlocked vs not-yet-unlocked** structures against the opportunity map
    - one line on where the account sits on the awareness ladder, and the next rung to climb
 6. **Iteration ideas, prioritized.** Each idea gives:
@@ -183,17 +251,41 @@ Sections, in this order:
    - each bet's parent ad, hypothesis and kill signal
    - the coverage gap it closes
    - what we'll learn even if it loses
-9. **What changed vs last time** (scheduled runs): find the previous report in the Slack DM and say
-   what's new, what faded, which leaks are fixed or still open, and **how last week's bets did**
-   (won, lost, or what we learned).
+9. **What changed vs last time** (scheduled runs): find last week's report and say what's new, what
+   faded, which leaks are fixed or still open, and **how last week's bets did** (won, lost, or what
+   we learned). It's the most recent Slack DM to the first recipient starting with
+   `<Brand> weekly creative deep dive`; it has the artifact link. Read the page with the Artifact
+   tool (`action: "read"`) and parse its `report-data` JSON. Older reports are full Slack threads;
+   read those with `slack_read_thread`.
 
-**Delivery**
-- **Chat:** markdown as above. Offer to write briefs for the top ideas.
-- **Slack:** `slack_send_message` to each recipient ID in `video_deep_dive.slack_recipients`.
-  - The first message starts with `<Brand> weekly creative deep dive – week ending <date>` and gives a
-    short summary.
-  - Post each section as a threaded reply (`thread_ts`). Messages cap at about 5,000 characters.
-  - Send only to the configured recipients.
+**Delivery** (default: artifact + Slack link)
+1. **Write the data.** Write the report as JSON per `references/report-data-schema.md`, in its
+   section order and block types. Put the substance in the page: every table row, idea, concept, bet
+   and full Atria link.
+2. **Build the page:**
+   `python3 -I scripts/build_report.py assets/report-template.html <scratch>/report.json <scratch>/<brand>-deep-dive-<week_ending>.html`.
+   Fix any reported data problems and rebuild.
+3. **Publish** with the Artifact tool:
+   - `file_path` = the built page (a new page each week, so past weeks stay viewable)
+   - `icon: "chart"`
+   - `description`: "<Brand> creative deep dive, week ending <date>"
+
+   Keep the returned URL. If publishing fails, say so in the Slack message and fall back to the old
+   threaded Slack report, so the week isn't lost.
+4. **Slack:** `slack_send_message` to each recipient in `video_deep_dive.slack_recipients`, as one
+   message each, with no thread. It starts with `<Brand> weekly creative deep dive – week ending <date>`,
+   then:
+   - 5–8 summary bullets: account numbers, winners, new launches, the biggest leak, the diversity and
+     awareness headline, the bet-mix headline
+   - the artifact link
+   - the Atria credits line
+
+   Send only to the configured recipients.
+5. The artifact is private to the account that published it. Say so the first time, so the owner
+   can share it with the other recipients.
+
+- **Chat:** build and publish the same page and give the link, plus the summary bullets in chat.
+  Offer to write briefs for the top ideas.
 
 Never create, pause or edit ads, and never spend Atria credits without explicit approval.
 

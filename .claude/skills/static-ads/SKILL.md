@@ -148,6 +148,13 @@ formats. `"group": "iteration"`.
 
 ### Rules for every batch
 
+- **Creative strategy** (`.claude/skills/video-ad-deep-dive/references/creative-strategy-playbook.md`;
+  read §1, §2, §6 and §7 each run):
+  - Each concept carries an awareness stage and adds diversity. Two concepts with the same argument
+    in the same format count as one, so cut one.
+  - Iterations name their lever (A retell / B recut / C swap) and change one variable.
+  - Favour the account's cheap-new-customer cells (`brand.json` → `video_deep_dive.incrementality`
+    baselines) when choosing personas and angles.
 - **Mix**: follow `program.mix` exactly (count it before rendering).
 - **Unique**: no two concepts share persona + angle. Mix formats: lifestyle photo, product + callouts,
   split/before-after, ranked list/scorecard, native comment/review/post, phone UI (texts, notes, cart,

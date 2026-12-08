@@ -7,7 +7,7 @@ if it separates them.
 - Spend, ROAS, CPA, AOV, CPM, link CTR, click-to-purchase
 - Hook rate (thumbstop), hold rate, p25 / p50 / p75 / p95 play rates, average play time
 - Week-over-week ROAS (prior 7d → last 7d), frequency
-- Triple Whale (linked in Atria):
+- Triple Whale (linked in Atria). **Off by default** for cost; pull only when `scope` allows or the user asks:
   - `tw_ncpa` (NC CPA): compare with the account's NC CPA for the same window (90d baseline CA$81)
   - `tw_new_customer_roas`, `tw_new_customer_orders`
   - `tw_new_customers_percent` (NC %)
@@ -91,8 +91,10 @@ Count and describe:
   **face/creator**, **language**.
 - **Market sophistication**: does the ad lean on a claim the market has heard ("comfortable shoes"),
   or a new mechanism framing?
-- **Incrementality**: NC CPA vs the account (≤ 85% incremental winner, ≥ 120% expensive), NC %,
-  NV %. The < 40 / 40–60 / > 60 NV% buckets only split prospecting from retargeting here.
+- **New-customer cell**: is the concept, angle, ICP or structure in a cheap, average or expensive
+  cell of the fixed baseline? If TW was pulled: NC CPA vs the account (≤ 85% incremental winner,
+  ≥ 120% expensive), NC %, NV %. The < 40 / 40–60 / > 60 NV% buckets only split prospecting from
+  retargeting here.
 - **Peak section**: the part with the highest hold (the flattest stretch of the retention curve). It
   becomes a lead-with-the-peak recut candidate.
 - **Failure type** (non-winners): wrong bet (good hook/hold, no conversions) or weak execution (weak
