@@ -76,6 +76,9 @@ These shape every judgement in this skill, not only the strategy sections. The p
 - Turn any of these on only when `brand.json` → `video_deep_dive.scope` allows it or the user asks
   in this conversation.
 - Keep frame review to the ads that qualify (§1). Tag the rest from names, ad text and metrics only.
+- **Scheduled runs use a coordinator plus helpers (§6).** Most of a long run's cost is the session
+  re-reading its own growing context: the 12-07 run reached ~530K tokens and cost ~$62. Keep the
+  coordinator small, give each heavy job to a fresh helper agent, and merge the parts into one report.
 
 ## 0. Onboarding a brand (first run, or when `video_deep_dive` is missing)
 
@@ -307,3 +310,31 @@ Never create, pause or edit ads, and never spend Atria credits without explicit 
 4. Record the schedule and trigger ID in `video_deep_dive.schedule`, then commit and push.
 5. To change a live task's prompt later, use `update_trigger` with the full new prompt. Connectors
    survive prompt updates; check with `get_trigger`.
+
+## 6. Running a weekly run cheaply (coordinator + helpers, one report)
+
+One scheduled task, one artifact and one Slack DM. Inside the run:
+1. **The coordinator** (the scheduled session):
+   - fetches the skill files and the brand's role files (`ads/brands/<brand>/deep-dive-routine/*.md`)
+   - pulls the 7-day and prior-7-day ad lists itself into `W/ads_7d.json`, and picks the ads (§1)
+   - reads last week's report into `W/prev_report.json`
+
+   It never views frames, transcripts or library ads itself.
+2. **Helpers** (Agent tool, each in a fresh context), launched in parallel where they're independent:
+   - video reviewers: 1–2 ads each, at most ~6 videos in total
+   - the angle researcher
+   - the picks/board builder
+
+   Then the account analyst (sections 1–6 and 10) and the concepts writer. Each one reads
+   `shared.md` plus its role file, writes its notes or report part to `W/`, and replies in ≤ 6 lines.
+3. **The coordinator** writes `W/head.json`:
+   - kpis, summary bullets (from the helpers' replies), flags, footer, `section_order`
+   - then runs
+     `python3 -I scripts/merge_report.py W/report.json W/head.json W/part_*.json`
+   - then runs `build_report.py`, publishes, and sends the Slack DM (§4)
+
+   A failed helper becomes a flag on the page, not a failed week.
+
+The role files carry the brand-specific detail (competitors, claims, copy rule, baselines). The
+scheduled prompt only orchestrates. ComfortWear's are in `ads/brands/comfortwear/deep-dive-routine/`.
+
