@@ -1,0 +1,29 @@
+Task from the user (their words): "I need you to learn how to translate from english to native-speaking spanish person. You will need to translate the captions in these videos and also make the voiceover sound really natural, but spanish." / "Besides translating and the voiceover, please keep everything else the same (editing, b-roll scenes, transitions, etc.)"
+
+Please write the Spanish for three finished ComfortWear (Ortho Stretch Cushion Shoe) video ads. No Spanish was provided, so the Spanish is yours.
+
+Facts you can't see:
+- Audience: US Spanish speakers (US-Latino), native everyday Spanish as a real person would say it, not word-for-word. Personas: COM454_HO3 = nurses / healthcare workers using HSA/FSA funds before Dec 31; Seniors = adult children buying for a mom 60+ who carries extra weight and has swelling feet (also for themselves); Traveling = women 60+ planning a Europe trip (travel nurses tested the shoes).
+- The picture and timing of each ad stay exactly as they are. Each line below has its time span in the original; the Spanish voiceover of that line has to fit its span at a natural pace (about 185 words per minute at most), so Spanish should not run much longer than the English. The on-screen captions are the voiceover words, shown 2-6 words at a time, so the caption text = your voiceover line.
+- Two presenters speak on camera in English (Seniors: male doctor character; Traveling: male doctor character in a picture-in-picture). COM454's presenter is a female podiatrist character, "Dr. Sarah Adams". They are characters; their mouths stay English.
+- Current offer (Dec 2026): Holiday / Christmas Sale, 60% off, free shipping, 30-day money-back guarantee. Approved claims: 30-day money-back guarantee, 500,000+, HSA/FSA eligible, doctor-recommended, podiatrist-recommended. Never: "orthopedic approved", cure/treatment claims, instant relief, shipping speed.
+- Stale offer: Traveling line TRA38 says "on sale for Black Friday" and its end card says "BLACK FRIDAY / sale is here / 60% OFF + 2 FREE GIFTS" with a "45 DAYS" money-back seal. Please adjust only those to the current Holiday sale with the smallest change (keep 60% and free shipping; guarantee 30 days; I can't confirm the 2 free gifts, so leave them out unless you know they are current). COM454's website screenshot has a bar "SALE UP TO 40% OFF" (stale, current is 60%). Everything else: translate the meaning as it is. If you see a claims problem in the English, don't fix it silently; tell me in the notes and translate as is.
+- Keep brand/product names: ComfortWear, Ortho Stretch, HSA, FSA, and competitor names (Skechers, Hokas, On Clouds, Brooks, New Balance). Place names in their usual Spanish form.
+
+On-screen graphics (not voiceover) that need Spanish, with their space:
+COM454_HO3:
+ G1 title box, 0-16 s, two lines, ~20 characters per line: "BEST HSA/FSA HACK FOR NURSES"
+ G2 lower third under the name "Dr. Adams, DPM": "PODIATRIST PHYSICIAN" (one short line)
+ G3 sticker 1:02: "FREE SHIPPING" (2 short words, stacked)
+ G4 website announcement bar (tiny, one line): "SALE UP TO 40% OFF" (stale)
+ G5 end card: "CHRISTMAS SALE" (two big words stacked), "60% OFF" badge with "HSA/FSA Eligible" under it, a ribbon repeating "SALE", a round seal "30 DAYS MONEY BACK GUARANTEE", a small badge "FREE SHIPPING / FOR ALL ORDERS"
+Seniors:
+ G6 TikTok-style comment reply bubble, 0-7 s: "Reply to @sarah_m84's comment" + "What shoes should I get my 68-year-old mom? She is carrying extra weight and her feet swell every single afternoon." (5-6 short lines)
+ G7 top banner 0:14-0:27, one line each, ~30 characters: "HOLIDAY SALE: 60% OFF SITE-WIDE" / "THE PERFECT GIFT FOR SORE FEET"
+ G8 sticker "60% OFF" (big number, tiny "OFF"), seal "30 DAYS MONEY-BACK GUARANTEE"
+ G9 end card: same as G5
+Traveling:
+ G10 sticker "60% OFF" and a corner ribbon "FREE SHIPPING"
+ G11 end card (stale): "BLACK FRIDAY" (two big words stacked), "sale is here" (tiny tag), "60% OFF + 2 FREE GIFTS", ribbon of "SALE", seal "45 DAYS MONEY BACK GUARANTEE", badge "FREE SHIPPING / FOR ALL ORDERS"
+
+Voiceover lines (id [start-end s, length] English):

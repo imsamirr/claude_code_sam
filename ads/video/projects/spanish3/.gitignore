@@ -1,0 +1,12 @@
+# media and bulky intermediates stay out of git (masters go to Drive)
+*/reference/*.mp4
+*/build/stems/
+*/build/vo/*.mp3
+*/build/vo/*.wav
+*/build/voicetest/*.mp3
+*/build/sheets/
+*/build/gfx/
+*/build/*.mp4
+*/build/*.wav
+*/out/*.mp4
+*.log
