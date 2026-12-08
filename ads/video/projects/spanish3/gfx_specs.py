@@ -305,6 +305,10 @@ def build(k):
         def d_off(dr, im):
             t = WORDS["sticker_word"]; s_ = fit(t, "Montserrat-900", 30, 150)
             dr.text((618, 912), t, font=font("Montserrat-900", s_), fill=(10, 10, 10, 255), anchor="mm", stroke_width=4, stroke_fill=(255, 255, 255, 255))
+        def d_off2(dr, im):
+            t = WORDS["sticker_word"]; s_ = fit(t, "Montserrat-900", 50, 205)
+            dr.text((552, 710), t, font=font("Montserrat-900", s_), fill=(10, 10, 10, 255), anchor="mm", stroke_width=5, stroke_fill=(255, 255, 255, 255))
+        P.append(DynPatch(k, "sticker_off2", 1598, 1638, 1620, (440, 668, 668, 752), ("dark", 80), d_off2, erase="inpaint", track=True, dil=3))
         P.append(DynPatch(k, "sticker_off", 3820, 3878, 3850, (570, 888, 672, 934), ("dark", 80), d_off, erase="inpaint", track=True, dil=3))
         # gold money-back seal (pops in ~3894, holds to ~3956): redrawn whole, tracked frame by frame
         seal = PlatePatch(k, "seal", 3890, 3960, 3920, [((470, 805, 698, 1003), ("circle", 583, 905, 99), 1), ((470, 880, 698, 932), ("all",), 0)], gold_seal((583, 905), 98, (470, 881, 697, 930)), plate="smooth")

@@ -18,7 +18,7 @@ STY = {  # font, fill, stroke colour, stroke width, box colour
 def style_of(e):
     if k == "traveling": return "outline"
     if k == "com454_ho3" and e["f1"] <= 16.3 * FPS: return "darkbox"
-    return "whitebox"
+    return e.get("style_det", "whitebox")
 _f = {}
 def font(n, s):
     if (n, s) not in _f: _f[(n, s)] = ImageFont.truetype(f"{FONTS}/{n}.ttf", s)

@@ -12,7 +12,7 @@ W, H = 720, 1280
 CFG = {
     # skip: list of (t0, t1, y0, y1) regions whose text is a graphic, not a caption; end: captions stop here (end card)
     "com454_ho3": {"skip": [(0, 16.4, 0, 640), (16, 20, 680, 830), (59, 60.3, 300, 860), (62.6, 63.6, 150, 300), (67.5, 71.5, 320, 440)], "end": 77.0, "style": "whitebox"},
-    "seniors": {"skip": [(0, 6.7, 790, 1130), (14, 28, 160, 280), (127.3, 129.3, 780, 960), (129.8, 132.2, 800, 1010)], "end": 138.9, "style": "whitebox"},
+    "seniors": {"skip": [(0, 6.28, 790, 1130), (53.3, 54.7, 400, 860), (14, 28, 160, 280), (127.3, 129.3, 780, 960), (129.8, 132.2, 800, 1010)], "end": 138.9, "style": "whitebox"},
     "traveling": {"skip": [(150.6, 153.3, 380, 860)], "end": 162.8, "style": "outline"},
 }[k]
 norm = lambda x: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFD", x.lower()).encode("ascii", "ignore").decode())
@@ -100,6 +100,14 @@ for e in out:
     tb = tbox(e); e["tbox"] = tb
     m = fr[e["mid"]]
     e["box"] = white_box(m, tb) if CFG["style"] == "whitebox" else None
+    if CFG["style"] == "whitebox":
+        # white label or outline-only text: the rows just above the first line and below the last line, over the middle half of each line
+        l0, l1 = e["lines"][0]["tb"], e["lines"][-1]["tb"]
+        def white(y, l):
+            x0, x1 = int(l[0] + (l[2] - l[0]) * 0.25), int(l[0] + (l[2] - l[0]) * 0.75); y = int(min(H - 1, max(0, y)))
+            return (m[y, x0:x1].min(1) > 215).mean()
+        e["style_det"] = "whitebox" if max(white(l0[1] - 4, l0), white(l1[3] + 4, l1)) > 0.7 else "outline"
+    else: e["style_det"] = CFG["style"]
     ref = m[tb[1]:tb[3], tb[0]:tb[2]].astype(float)
     same = lambda f: f in fr and 0 <= f < NF and np.abs(fr[f][tb[1]:tb[3], tb[0]:tb[2]].astype(float) - ref).mean() < 12
     for j in range(1, STEP):                  # frames before the first OCR'd one that still show this caption
@@ -116,6 +124,14 @@ for i, e in enumerate(out):
     e["id"] = f"E{i + 1:03d}"; t = (e["f0"] + e["f1"]) / 60
     e["sent"] = min(sents, key=lambda s: 0 if s["s"] - 0.3 <= t <= s["e"] + 0.3 else min(abs(t - s["s"]), abs(t - s["e"])))["id"]
     del e["mid"]
+# caption style per element: a white label grows above and below the text; outline captions (no label) do not
+# OCR every STEP frames can miss a caption's first or last frame or two (pops, dissolves): extend each by up to 2 frames,
+# never into the next or previous caption at the same place
+out.sort(key=lambda e: e["f0"])
+for i, e in enumerate(out):
+    prv = max([x["f1"] for x in out[:i] if abs(x["tbox"][1] - e["tbox"][1]) < 120] or [0])
+    nxt = min([x["f0"] for x in out[i + 1:] if abs(x["tbox"][1] - e["tbox"][1]) < 120] or [10 ** 9])
+    e["f0"] = max(e["f0"] - 2, prv, 0); e["f1"] = min(e["f1"] + 2, nxt)
 # a caption still showing while the next shot dissolves in (OCR loses it in the blend): it lasts until the cut that ends the dissolve
 HOLD = {"com454_ho3": [(2303, 2325)]}.get(k, [])
 for e in out:
