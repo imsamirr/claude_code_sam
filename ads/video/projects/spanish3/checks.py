@@ -42,6 +42,12 @@ L = [f"# {NAME} Spanish: checks (spanish-ads step 7), measured on {os.path.basen
      f"| 7 | Whole cut beside the original | sheets as in 2; differences are only the voice and the text (graphics listed in the delivery) | see sheets |",
      "", f"Timing: {len(st)} of {len(TL)} sentences sped up (atempo up to {max(r['tempo'] for r in TL):.2f}); the latest a Spanish sentence starts after its English one: {late:.2f} s; picture not slowed anywhere.", ""]
 if low: L += ["## Sentences whisper heard differently (check 4)", ""] + [f"- {i} ({m:.2f}): heard \"{h}\"" for i, (m, h) in sorted(low.items())] + [""]
-if q: L += ["## OCR hits (check 3)", ""] + [f"- {t:.2f} s, y {y}: {txt}" for t, txt, y in q] + [""]
+FOOT = {"com454_ho3": "0-16.3 s: the ComfortWear product-page screenshot behind the presenter (website text, footage); 66-71 s: FSA card and paper calendar (footage); 73-75 s: 'DECEMBER 31' block (footage)",
+        "seniors": "71-72 s: classroom whiteboard writing (footage)", "traveling": "shoe boxes, shop signs and brand logos in the b-roll (footage)"}[k]
+if q:
+    import collections
+    g = collections.OrderedDict()
+    for t, txt, y in q: g.setdefault((re.sub(r"\s+", " ", txt), y // 60), []).append(t)
+    L += ["## OCR hits (check 3), grouped", "", f"Expected footage text: {FOOT}.", ""] + [f"- {v[0]:.1f}-{v[-1]:.1f} s ({len(v)}x), y≈{yy * 60}: {txt}" for (txt, yy), v in g.items()] + [""]
 open(f"{k}/edit/checks.md", "w").write("\n".join(L))
 print(k, "checks written;", c1, "; LUFS", round(le, 1), round(ls, 1), "; OCR hits", None if q is None else len(q))
