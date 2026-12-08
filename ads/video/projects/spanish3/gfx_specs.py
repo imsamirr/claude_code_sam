@@ -82,17 +82,22 @@ class Ribbon:
     def apply(self, img, f):
         band = text_mask(img, self.rect, self.band_rule, 0)
         if band.sum() < 200: return img
-        band = cv2.morphologyEx(band, cv2.MORPH_CLOSE, np.ones((21, 21), np.uint8))
+        band = cv2.morphologyEx(band, cv2.MORPH_CLOSE, np.ones((35, 35), np.uint8))
         let = text_mask(img, self.rect, self.letter_rule, 0) & band
         let = cv2.dilate(let, np.ones((3, 3), np.uint8), iterations=2) & band
         img[let > 0] = self.band_fill
         spr = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         ax = self.anchor[0] + self.vel[0] * (f - self.fref); ay = self.anchor[1] + self.vel[1] * (f - self.fref)
-        th = math.radians(-self.angle); dx, dy = math.cos(th) * self.spacing, math.sin(th) * self.spacing
+        th = math.radians(-self.angle)
+        # follow the band where it is on this frame (it slides in during the intro): centre line fitted through the band pixels
+        ys, xs = np.where(band > 0)
+        if len(xs) > 500 and xs.max() - xs.min() > 150:
+            b_, a_ = np.polyfit(xs, ys, 1); th = math.atan(b_); ay = a_ + b_ * ax
+        ang = -math.degrees(th); dx, dy = math.cos(th) * self.spacing, math.sin(th) * self.spacing
         for i in range(-12, 13):
             cx, cy = ax + i * dx, ay + i * dy
             if -100 < cx < W + 100 and self.rect[1] - 80 < cy < self.rect[3] + 80:
-                rot_text(spr, self.word, self.fn, self.s, self.fill, (cx, cy), self.angle)
+                rot_text(spr, self.word, self.fn, self.s, self.fill, (cx, cy), ang)
         a = np.array(spr).astype(np.float32); al = a[..., 3:4] / 255.0 * (band[..., None] > 0)
         x0, y0, x1, y1 = self.rect
         r = img[y0:y1, x0:x1].astype(np.float32)
