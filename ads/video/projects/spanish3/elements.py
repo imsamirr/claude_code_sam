@@ -11,7 +11,7 @@ k = sys.argv[1]
 W, H = 720, 1280
 CFG = {
     # skip: list of (t0, t1, y0, y1) regions whose text is a graphic, not a caption; end: captions stop here (end card)
-    "com454_ho3": {"skip": [(0, 16.4, 0, 640), (16, 20, 680, 830), (59, 60.3, 300, 860), (62.6, 63.6, 150, 300)], "end": 77.0, "style": "whitebox"},
+    "com454_ho3": {"skip": [(0, 16.4, 0, 640), (16, 20, 680, 830), (59, 60.3, 300, 860), (62.6, 63.6, 150, 300), (67.5, 71.5, 320, 440)], "end": 77.0, "style": "whitebox"},
     "seniors": {"skip": [(0, 6.7, 790, 1130), (14, 28, 160, 280), (127.3, 129.3, 780, 960), (129.8, 132.2, 800, 1010)], "end": 138.9, "style": "whitebox"},
     "traveling": {"skip": [(150.6, 153.3, 380, 860)], "end": 162.8, "style": "outline"},
 }[k]
@@ -53,7 +53,7 @@ def cap_lines(f):
         else: groups.append([l])
     g = max(groups, key=lambda g: sum(len(norm(l[4])) for l in g))
     hm = max(l[3] - l[1] for l in g)
-    return [l for l in g if l[3] - l[1] >= 0.7 * hm]     # page text caught next to a caption is smaller: not part of it
+    return [l for l in g if l[3] - l[1] >= 0.5 * hm]     # page text caught next to a caption is smaller: not part of it
 els = []; cur = None
 for f in sorted(o):
     if f / 30 >= CFG["end"]: break
