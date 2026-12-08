@@ -25,4 +25,4 @@ Every task starts with the full study of its reference video, at the depth the s
 
 ## Dispatcher
 - The dispatcher thread stays small: it relays, routes and keeps the skills. When it has been summarised more than twice, write a fresh `ads/video/DISPATCHER_HANDOVER.md` and tell the user it is time for a new thread.
-- Editors inherit the dispatcher's model unless the user names one.
+- Editors and study sessions run on Fable 5.2 at medium effort (user, 2026-12-08: "You can use Fable 5.2 (medium) as we want to perfect this", then "For all moving forward for now"). Set `model: "claude-fable-5-2"` and `effort: "medium"` on every `create_session`; change it only when the user names another model.

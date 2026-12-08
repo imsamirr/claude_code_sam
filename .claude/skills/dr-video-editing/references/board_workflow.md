@@ -51,7 +51,7 @@ Scheduled task "Daily video edit board check (Claude)" fires into the dispatcher
 3. Queries the board (SQL above) and the review platform's open notes.
 4. Checks its child editors: `list_sessions` with `children: true` (titles "<CODE> – editor"). Never start a second editor for a card that already has a working/blocked child; a child that is idle and done is reused with `send_message` for that card's revisions.
 5. For each card that needs work (To Do, Under Revision, open notes on an In Review ad, Ready to Launch), starts ONE child editor with `create_session`:
-   - `title`: "<CODE> – editor", `tags`: ["comfortwear-editor"], `source_url`: "https://github.com/imsamirr/claude_code_sam", `source_revision`: "claude/sleepy-goodall-a21k60" (model and environment inherited).
+   - `title`: "<CODE> – editor", `tags`: ["comfortwear-editor"], `source_url`: "https://github.com/imsamirr/claude_code_sam", `source_revision`: "claude/sleepy-goodall-a21k60" `model`: "claude-fable-5-2", `effort`: "medium" (user, 2026-12-08; see usage_budget.md), environment inherited.
    - `prompt`: the child template below, filled in.
    Start at most 3 new editors per night (credit budget: Kie, Atria, ElevenLabs are shared), oldest due date first; Ready to Launch uploads and revisions before new edits.
 6. Reports in the thread: children started/reused (with links), what each is doing, anything blocked.
