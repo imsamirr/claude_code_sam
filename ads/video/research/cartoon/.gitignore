@@ -1,0 +1,10 @@
+# contact sheets and downloaded ads are media: never committed
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.mov
+*.webm
+*.m4a
+*.mp3
+*.wav
