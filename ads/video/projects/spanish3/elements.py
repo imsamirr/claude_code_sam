@@ -116,5 +116,10 @@ for i, e in enumerate(out):
     e["id"] = f"E{i + 1:03d}"; t = (e["f0"] + e["f1"]) / 60
     e["sent"] = min(sents, key=lambda s: 0 if s["s"] - 0.3 <= t <= s["e"] + 0.3 else min(abs(t - s["s"]), abs(t - s["e"])))["id"]
     del e["mid"]
+# a caption still showing while the next shot dissolves in (OCR loses it in the blend): it lasts until the cut that ends the dissolve
+HOLD = {"com454_ho3": [(2303, 2325)]}.get(k, [])
+for e in out:
+    for a, b in HOLD:
+        if abs(e["f0"] - a) <= 2: e["f1"] = b
 json.dump(out, open(f"{k}/build/elements.json", "w"), indent=0)
 print(k, len(out), "elements;", sum(len(e["lines"]) == 2 for e in out), "two-line")
