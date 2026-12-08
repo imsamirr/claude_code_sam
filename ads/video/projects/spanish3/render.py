@@ -134,15 +134,37 @@ def comp(img, sp):
     img[y:y + h, x:x + w] = (img[y:y + h, x:x + w] * (1 - al) + a[..., :3] * al).astype(np.uint8)
 import gfx
 G = gfx.load(k)
-SP = {e["id"]: sprite(e) for e in els}
+# UPSCALE (env, e.g. 1.5 -> 1080x1920): the finished 720 frame is enlarged (Lanczos + light unsharp) and the Spanish captions are
+# drawn at the output resolution on top, so the caption type is truly sharp; footage and graphics are enlarged, not re-created.
+UP = float(os.environ.get("UPSCALE", "1"))
+def sprite_hi(e):
+    global W, H
+    import copy
+    e2 = copy.deepcopy(e); sc = lambda v: [x * UP for x in v]
+    e2["tbox"] = sc(e["tbox"]); e2["es_size"] = int(round(e["es_size"] * UP))
+    if e.get("box"): e2["box"] = sc(e["box"])
+    for l in e2["lines"]: l["tb"] = sc(l["tb"])
+    sw0 = {st: STY[st]["sw"] for st in STY}
+    for st in STY: STY[st]["sw"] = int(round(STY[st]["sw"] * UP))
+    W0, H0 = W, H; W, H = int(W * UP), int(H * UP)
+    try: return sprite(e2)
+    finally:
+        W, H = W0, H0
+        for st in STY: STY[st]["sw"] = sw0[st]
+SP = {e["id"]: (sprite_hi(e) if UP != 1 else sprite(e)) for e in els}
+OW, OH = int(W * UP), int(H * UP)
+def enlarge(img):
+    big = cv2.resize(img, (OW, OH), interpolation=cv2.INTER_LANCZOS4)
+    blur = cv2.GaussianBlur(big, (0, 0), 1.2)
+    return cv2.addWeighted(big, 1.45, blur, -0.45, 0)
 starts = sorted((e["f0"], i) for i, e in enumerate(els))
 pv = "--preview" in sys.argv
 t0, t1 = (float(sys.argv[sys.argv.index("--preview") + 1]), float(sys.argv[sys.argv.index("--preview") + 2])) if pv else (0, 1e9)
 os.makedirs(f"{k}/out", exist_ok=True)
-outp = f"{k}/build/preview_{int(t0)}_{int(t1)}.mp4" if pv else f"{k}/build/picture.mp4"
+outp = f"{k}/build/preview_{int(t0)}_{int(t1)}.mp4" if pv else f"{k}/build/picture.mp4" if float(os.environ.get("UPSCALE", "1")) == 1 else f"{k}/build/picture_1080.mp4"
 dec = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", str(t0), "-i", f"{k}/reference/ORIGINAL_EN.mp4"] + (["-t", str(t1 - t0)] if pv else []) +
                        ["-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
-enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{int(W * float(os.environ.get('UPSCALE', '1')))}x{int(H * float(os.environ.get('UPSCALE', '1')))}", "-r", str(FPS), "-i", "-",
                         "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-pix_fmt", "yuv420p", outp], stdin=subprocess.PIPE)
 f = int(round(t0 * FPS))
 while True:
@@ -152,9 +174,17 @@ while True:
     act = [e for e in els if e["f0"] <= f < e["f1"]]
     for e in act: img = erase(img, e)
     img = gfx.apply(G, img, f, before_captions=True)
-    for e in act:
-        if SP[e["id"]] is not None: comp(img, SP[e["id"]])
-    img = gfx.apply(G, img, f, before_captions=False)
+    if UP == 1:
+        for e in act:
+            if SP[e["id"]] is not None: comp(img, SP[e["id"]])
+        img = gfx.apply(G, img, f, before_captions=False)
+    else:
+        for e in act:           # darkbox label extensions and nothing else at 720: the hi-res sprite carries box + text
+            pass
+        img = gfx.apply(G, img, f, before_captions=False)
+        img = enlarge(img)
+        for e in act:
+            if SP[e["id"]] is not None: comp(img, SP[e["id"]])
     enc.stdin.write(img.tobytes()); f += 1
 enc.stdin.close(); enc.wait()
 json.dump({p.name if hasattr(p, "name") else type(p).__name__: {str(a): b for a, b in p.log.items()} for p in G if hasattr(p, "log")}, open(f"{k}/build/gfx_log.json", "w"))

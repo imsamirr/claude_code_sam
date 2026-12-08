@@ -10,3 +10,6 @@
 */build/*.wav
 */out/*.mp4
 *.log
+*/build/qa/
+*/build/elements_prev.json
+*/build/elements_v4.json
