@@ -362,7 +362,7 @@
      "type": "step",
      "settings": {
       "image": "shopify://shop_images/na-h1.jpg",
-      "video_url": "",
+      "video_url": "https://cdn.shopify.com/s/files/1/0707/9300/3226/files/na-h1.mp4?v=1796859138",
       "text": "Slide under mattress, 10-20 inches from your head"
      }
     },
@@ -370,7 +370,7 @@
      "type": "step",
      "settings": {
       "image": "shopify://shop_images/na-h2.jpg",
-      "video_url": "",
+      "video_url": "https://cdn.shopify.com/s/files/1/0707/9300/3226/files/na-h2.mp4?v=1796859138",
       "text": "Natural lure draws mites onto the internal glue pad"
      }
     },
@@ -378,7 +378,7 @@
      "type": "step",
      "settings": {
       "image": "shopify://shop_images/na-h3.jpg",
-      "video_url": "",
+      "video_url": "https://cdn.shopify.com/s/files/1/0707/9300/3226/files/na-h3.mp4?v=1796859138",
       "text": "After 3 months, toss in the trash and replace"
      }
     }
