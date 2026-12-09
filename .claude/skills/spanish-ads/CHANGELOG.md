@@ -13,3 +13,4 @@
 
 ## 2026-12-09 (user note)
 - Voice must sound Latin American, never from Spain; audience is viewers from Latin America. Step 3, check 5, Words and Tools updated. Source: feedback/2026-12-09_ALL_latin-american-voice-not-spain.md
+- Anyone speaking on camera must mouth the Spanish (user: "crucial"): mouth-only lip-sync of the original shot, done last; check 9. Source: feedback/2026-12-09_ALL_avatar-mouths-spanish.md
