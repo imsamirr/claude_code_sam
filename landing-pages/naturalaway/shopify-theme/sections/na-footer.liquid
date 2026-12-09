@@ -1,0 +1,20 @@
+<footer class="ftr">
+  <div class="wrap narrow center">
+    <div class="logo big"><svg viewBox="0 0 34 30" width="40" height="36" aria-hidden="true"><path d="M17 29V15" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/><path d="M17 17C7 17 3 11 3 4c8 0 14 4 14 13z" fill="currentColor"/><path d="M17 13c0-7 5-12 14-12 0 8-5 13-14 12z" fill="#3BA9E0"/></svg><span>Natural<b>Away</b></span></div>
+    <p class="ftr-tag">{{ section.settings.tagline }}</p>
+    <nav class="ftr-links">
+      {%- for block in section.blocks -%}<a href="{{ block.settings.url }}">{{ block.settings.label }}</a>{%- endfor -%}
+    </nav>
+    <form class="news" method="post" action="/contact#news">
+      <input type="hidden" name="form_type" value="customer"><input type="hidden" name="utf8" value="✓"><input type="hidden" name="contact[tags]" value="newsletter">
+      <h3>{{ section.settings.news_head }}</h3><p>{{ section.settings.news_sub }}</p>
+      <input type="email" name="contact[email]" required aria-label="Email" placeholder="Email">
+      <button class="btn btn-y btn-full" type="submit">{{ section.settings.news_btn }}</button>
+    </form>
+    <p class="fine">{{ section.settings.disclaimer }}</p>
+    <p class="fine">© {{ 'now' | date: '%Y' }} NaturalAway</p>
+  </div>
+</footer>
+{% schema %}
+{"name": "Footer", "settings": [{"type": "textarea", "id": "tagline", "label": "Tagline"}, {"type": "text", "id": "news_head", "label": "Newsletter heading"}, {"type": "text", "id": "news_sub", "label": "Newsletter text"}, {"type": "text", "id": "news_btn", "label": "Newsletter button"}, {"type": "textarea", "id": "disclaimer", "label": "Disclaimer"}], "blocks": [{"type": "link", "name": "Link", "settings": [{"type": "text", "id": "label", "label": "Label"}, {"type": "url", "id": "url", "label": "Link"}]}]}
+{% endschema %}

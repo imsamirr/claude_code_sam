@@ -1,0 +1,12 @@
+<section class="sec faq" id="faq">
+  <div class="wrap narrow">
+    <h2 class="h2">{{ section.settings.heading }}</h2>
+    {%- for block in section.blocks -%}
+    <details class="acc q"{% if forloop.first %} open{% endif %}><summary>{{ block.settings.question }}<span class="chev" aria-hidden="true"></span></summary><div class="acc-b">{{ block.settings.answer }}</div></details>
+    {%- endfor -%}
+    <div class="center"><a class="btn btn-y" href="#na-cta">{{ section.settings.cta }}</a></div>
+  </div>
+</section>
+{% schema %}
+{"name": "FAQ", "settings": [{"type": "text", "id": "heading", "label": "Heading"}, {"type": "text", "id": "cta", "label": "Button"}], "blocks": [{"type": "question", "name": "Question", "settings": [{"type": "text", "id": "question", "label": "Question"}, {"type": "richtext", "id": "answer", "label": "Answer"}]}]}
+{% endschema %}

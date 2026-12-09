@@ -1,0 +1,116 @@
+{%- liquid
+  assign p = section.settings.product | default: product | default: all_products['naturalaway-dust-mite-catcher']
+  assign def = section.settings.default_tile | plus: 0
+  assign labels = section.settings.tile_labels | split: '|'
+-%}
+<section class="buy" id="buy">
+  <div class="wrap buy-grid">
+    <div class="gal" data-gallery>
+      <div class="gal-main" data-gal-main>
+        {%- for block in section.blocks -%}{%- if block.type == 'image' and block.settings.image != blank -%}
+          <div class="gal-slide"><img src="{{ block.settings.image | image_url: width: 1200 }}" alt="{{ block.settings.alt | escape }}" width="1200" height="1200" {% unless forloop.first %}loading="lazy"{% endunless %}></div>
+        {%- endif -%}{%- endfor -%}
+      </div>
+      <div class="gal-thumbs" data-gal-thumbs>
+        {%- assign ti = 0 -%}
+        {%- for block in section.blocks -%}{%- if block.type == 'image' and block.settings.image != blank -%}
+          <button type="button" class="gal-thumb{% if ti == 0 %} on{% endif %}" data-i="{{ ti }}" aria-label="Show image {{ ti | plus: 1 }}"><img src="{{ block.settings.image | image_url: width: 160 }}" alt="" width="80" height="80" loading="lazy"></button>
+          {%- assign ti = ti | plus: 1 -%}
+        {%- endif -%}{%- endfor -%}
+      </div>
+    </div>
+    <div class="buy-info">
+      <a class="rating" href="#reviews"><span>{{ section.settings.rating_label }}</span><span class="stars" aria-hidden="true">★★★★★</span></a>
+      <h1 class="buy-title">{{ section.settings.title | default: p.title }}</h1>
+      <p class="buy-sub">{{ section.settings.subline }}</p>
+      <ul class="buy-bullets">
+        {%- for block in section.blocks -%}{%- if block.type == 'bullet' -%}
+          <li><span class="ic ic-{{ block.settings.icon }}" aria-hidden="true"></span>{{ block.settings.text }}</li>
+        {%- endif -%}{%- endfor -%}
+      </ul>
+      <div class="step" id="na-cta"><span class="step-n">1</span><span>{{ section.settings.step_label }}</span><span class="step-note">{{ section.settings.step_note }}</span></div>
+      <form class="atc" data-na-atc data-error="{{ section.settings.error_label | escape }}" action="{{ routes.cart_add_url }}" method="post">
+        <div class="tiles" role="radiogroup" aria-label="{{ section.settings.step_label | escape }}">
+          {%- for v in p.variants -%}
+            {%- liquid
+              assign n = v.option1 | split: ' ' | first | plus: 0
+              if n == 0
+                assign n = 1
+              endif
+              assign each = v.price | divided_by: n
+              assign pct = 0
+              if v.compare_at_price > v.price
+                assign pct = v.compare_at_price | minus: v.price | times: 100 | divided_by: v.compare_at_price
+              endif
+              assign i = forloop.index
+              assign li = forloop.index0
+            -%}
+            <label class="tile{% if i == def %} on{% endif %}">
+              <input type="radio" name="id" value="{{ v.id }}" {% if i == def %}checked{% endif %}
+                data-price="{{ v.price | money }}" data-compare="{% if v.compare_at_price > v.price %}{{ v.compare_at_price | money }}{% endif %}"
+                data-each="{{ each | money }}" data-pct="{{ pct }}" data-save="{% if v.compare_at_price > v.price %}{{ v.compare_at_price | minus: v.price | money }}{% endif %}">
+              {%- if i == section.settings.popular_tile %}<span class="tile-badge">{{ section.settings.badge_popular }}</span>{% endif -%}
+              {%- if i == section.settings.value_tile %}<span class="tile-badge alt">{{ section.settings.badge_value }}</span>{% endif -%}
+              <span class="tile-t">{{ v.option1 }}</span>
+              <span class="tile-p">{{ each | money }} <small>{{ section.settings.per_card_suffix }}</small></span>
+              <span class="tile-l">{{ labels[li] }}</span>
+            </label>
+          {%- endfor -%}
+        </div>
+        <div class="price-row">
+          <span class="price-lead" data-price-lead data-tpl="{{ section.settings.price_lead | escape }}"></span>
+          <span class="price-nums"><b data-price></b> <s data-compare></s> <span class="pct" data-pct></span></span>
+        </div>
+        <p class="stock"><span class="dot" aria-hidden="true"></span>{{ section.settings.stock_line }}</p>
+        <button type="submit" class="btn btn-y btn-full" data-sticky-anchor>{{ section.settings.cta }}</button>
+        <p class="atc-status" data-atc-status role="status"></p>
+      </form>
+      <div class="notice"><strong>{{ section.settings.notice_bold }}</strong> {{ section.settings.notice_text }}</div>
+      <ul class="trust">
+        <li><span class="ic big ic-shield" aria-hidden="true"></span>{{ section.settings.trust_1 }}</li>
+        <li><span class="ic big ic-leaf" aria-hidden="true"></span>{{ section.settings.trust_2 }}</li>
+        <li><span class="ic big ic-clock" aria-hidden="true"></span>{{ section.settings.trust_3 }}</li>
+      </ul>
+      <div class="accs">
+        {%- for block in section.blocks -%}{%- if block.type == 'accordion' -%}
+          <details class="acc"><summary>{{ block.settings.title }}<span class="pm" aria-hidden="true"></span></summary><div class="acc-b">{{ block.settings.body }}</div></details>
+        {%- endif -%}{%- endfor -%}
+      </div>
+    </div>
+  </div>
+  <div class="sticky" id="sticky-atc" hidden>
+    <div class="sticky-in"><span class="sticky-t">{{ section.settings.sticky_text }}</span><a class="btn btn-y" href="#na-cta">{{ section.settings.sticky_btn }}</a></div>
+  </div>
+</section>
+{% schema %}
+{"name":"Buy box","settings":[
+{"type":"product","id":"product","label":"Product"},
+{"type":"text","id":"rating_label","label":"Rating label"},
+{"type":"text","id":"title","label":"Title (blank = product title)"},
+{"type":"text","id":"subline","label":"Subline"},
+{"type":"text","id":"step_label","label":"Bundle step label"},
+{"type":"text","id":"step_note","label":"Bundle step note","default":"1 card = 3 months"},
+{"type":"text","id":"tile_labels","label":"Tile labels, separated by |"},
+{"type":"range","id":"default_tile","label":"Preselected tile","min":1,"max":4,"step":1,"default":3},
+{"type":"range","id":"popular_tile","label":"Tile with first badge","min":0,"max":4,"step":1,"default":3},
+{"type":"range","id":"value_tile","label":"Tile with second badge","min":0,"max":4,"step":1,"default":4},
+{"type":"text","id":"badge_popular","label":"First badge"},
+{"type":"text","id":"badge_value","label":"Second badge"},
+{"type":"text","id":"per_card_suffix","label":"Per-card suffix","default":"/card"},
+{"type":"text","id":"price_lead","label":"Price lead ([price] = per-card price)"},
+{"type":"text","id":"stock_line","label":"Line under price"},
+{"type":"text","id":"cta","label":"Button label"},
+{"type":"text","id":"error_label","label":"Add to cart error","default":"Could not add to cart. Please try again."},
+{"type":"text","id":"notice_bold","label":"Notice bold lead"},
+{"type":"text","id":"notice_text","label":"Notice text"},
+{"type":"text","id":"trust_1","label":"Trust caption 1"},
+{"type":"text","id":"trust_2","label":"Trust caption 2"},
+{"type":"text","id":"trust_3","label":"Trust caption 3"},
+{"type":"text","id":"sticky_text","label":"Sticky bar text"},
+{"type":"text","id":"sticky_btn","label":"Sticky bar button"}
+],"blocks":[
+{"type":"image","name":"Gallery image","settings":[{"type":"image_picker","id":"image","label":"Image"},{"type":"text","id":"alt","label":"Alt text"}]},
+{"type":"bullet","name":"Bullet","settings":[{"type":"select","id":"icon","label":"Icon","options":[{"value":"moon","label":"Moon"},{"value":"leaf","label":"Leaf"},{"value":"shield","label":"Shield"},{"value":"clock","label":"Clock"},{"value":"eye","label":"Eye"},{"value":"check","label":"Check"}],"default":"check"},{"type":"text","id":"text","label":"Text"}]},
+{"type":"accordion","name":"Accordion","settings":[{"type":"text","id":"title","label":"Title"},{"type":"richtext","id":"body","label":"Body"}]}
+]}
+{% endschema %}

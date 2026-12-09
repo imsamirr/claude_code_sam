@@ -1,0 +1,24 @@
+{%- capture hl -%}{{ section.settings.heading | replace: '[', '<em>' | replace: ']', '</em>' }}{%- endcapture -%}
+<section class="sec sec-blue how" id="how">
+  <div class="wrap">
+    <p class="kicker">{{ section.settings.kicker }}</p>
+    <h2 class="h2">{{ hl }}</h2>
+    <ol class="steps">
+      {%- for block in section.blocks -%}
+      <li class="hstep">
+        <div class="hstep-m"><span class="hstep-n">{{ forloop.index }}</span>
+          {%- if block.settings.video_url != blank -%}
+            <video src="{{ block.settings.video_url }}" {% if block.settings.image != blank %}poster="{{ block.settings.image | image_url: width: 700 }}"{% endif %} muted loop playsinline autoplay preload="metadata"></video>
+          {%- elsif block.settings.image != blank -%}
+            <img src="{{ block.settings.image | image_url: width: 700 }}" alt="" width="700" height="700" loading="lazy">
+          {%- endif -%}
+        </div>
+        <p>{{ block.settings.text }}</p>
+      </li>
+      {%- endfor -%}
+    </ol>
+  </div>
+</section>
+{% schema %}
+{"name": "How it works", "settings": [{"type": "text", "id": "kicker", "label": "Kicker"}, {"type": "text", "id": "heading", "label": "Heading"}], "blocks": [{"type": "step", "name": "Step", "settings": [{"type": "image_picker", "id": "image", "label": "Image / poster"}, {"type": "url", "id": "video_url", "label": "Looping video (MP4 file URL)"}, {"type": "text", "id": "text", "label": "Caption"}]}]}
+{% endschema %}

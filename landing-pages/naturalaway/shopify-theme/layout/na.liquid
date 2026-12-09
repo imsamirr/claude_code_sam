@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="{{ request.locale.iso_code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#08673B">
+  <link rel="canonical" href="{{ canonical_url }}">
+  {%- liquid
+    assign na_product = all_products['naturalaway-dust-mite-catcher']
+    if request.page_type == 'index' and na_product != blank
+      assign na_title = na_product.metafields.global.title_tag | default: na_product.title
+      assign na_desc = na_product.metafields.global.description_tag | default: na_product.description | strip_html | strip_newlines | truncate: 155
+    else
+      assign na_title = page_title
+      assign na_desc = page_description
+    endif
+  -%}
+  <title>{{ na_title }}</title>
+  {%- if na_desc != blank %}<meta name="description" content="{{ na_desc | escape }}">{% endif %}
+  <link rel="icon" type="image/png" href="{{ 'na-favicon.png' | file_url }}">
+  <meta property="og:site_name" content="NaturalAway">
+  <meta property="og:title" content="{{ na_title | escape }}">
+  <meta property="og:url" content="{{ canonical_url }}">
+  {%- if na_desc != blank %}<meta property="og:description" content="{{ na_desc | escape }}">{% endif %}
+  {%- if na_product.featured_image %}<meta property="og:image" content="https:{{ na_product.featured_image | image_url: width: 1200 }}">{% endif %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&display=swap">
+  {{ 'na.css' | asset_url | stylesheet_tag }}
+  <script>window.NACart = { moneyFormat: {{ shop.money_format | json }} };</script>
+  <script src="{{ 'na.js' | asset_url }}" defer></script>
+  {{ content_for_header }}
+</head>
+<body class="na">
+  <a class="vh" href="#MainContent">Skip to content</a>
+  {% section 'na-header' %}
+  <main id="MainContent">
+    {{ content_for_layout }}
+  </main>
+  {% section 'na-footer' %}
+  {% section 'na-cart-drawer' %}
+</body>
+</html>

@@ -1,0 +1,23 @@
+<section class="sec reviews" id="reviews">
+  <div class="wrap narrow">
+    <h2 class="h2">{{ section.settings.heading }}</h2>
+    <p class="rev-sum"><span class="stars" aria-hidden="true">★★★★★</span> <a href="#reviews">{{ section.settings.sub }}</a></p>
+    {%- if section.settings.show_photos -%}
+    <div class="rev-photos">
+      {%- for block in section.blocks -%}{%- if block.settings.image != blank -%}<img src="{{ block.settings.image | image_url: width: 300 }}" alt="" width="150" height="150" loading="lazy">{%- endif -%}{%- endfor -%}
+    </div>
+    {%- endif -%}
+    {%- for block in section.blocks -%}
+    <article class="rev">
+      <div class="rev-top"><span class="stars" aria-hidden="true">{% for s in (1..block.settings.stars) %}★{% endfor %}</span><span class="rev-date">{{ block.settings.date }}</span></div>
+      <p class="rev-name"><span class="avatar" aria-hidden="true"></span>{{ block.settings.name }}{% if block.settings.verified != blank %} <span class="ver">{{ block.settings.verified }}</span>{% endif %}</p>
+      <h3>{{ block.settings.title }}</h3>
+      <p>{{ block.settings.text }}</p>
+      {%- if block.settings.image != blank %}<img class="rev-img" src="{{ block.settings.image | image_url: width: 300 }}" alt="" width="120" height="120" loading="lazy">{% endif -%}
+    </article>
+    {%- endfor -%}
+  </div>
+</section>
+{% schema %}
+{"name": "Reviews", "settings": [{"type": "text", "id": "heading", "label": "Heading"}, {"type": "text", "id": "sub", "label": "Rating summary"}, {"type": "checkbox", "id": "show_photos", "label": "Show photo strip", "default": true}], "blocks": [{"type": "review", "name": "Review", "settings": [{"type": "text", "id": "name", "label": "Name"}, {"type": "text", "id": "verified", "label": "Verified label"}, {"type": "text", "id": "date", "label": "Date"}, {"type": "range", "id": "stars", "label": "Stars", "min": 1, "max": 5, "step": 1, "default": 5}, {"type": "text", "id": "title", "label": "Title"}, {"type": "textarea", "id": "text", "label": "Text"}, {"type": "image_picker", "id": "image", "label": "Photo"}]}]}
+{% endschema %}

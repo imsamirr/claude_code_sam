@@ -1,0 +1,32 @@
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <span class="tb tb1">{{ section.settings.topbar_1 }}</span>
+    <span class="tb tb2">{{ section.settings.topbar_2 }}</span>
+    <span class="tb tb3"><span class="stars" aria-hidden="true">★★★★★</span> {{ section.settings.topbar_3 }}</span>
+  </div>
+</div>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="hdr-menu" href="#faq">{{ section.settings.menu_label }}</a>
+    <a class="logo" href="{{ routes.root_url }}" aria-label="NaturalAway home">
+      <svg viewBox="0 0 34 30" width="30" height="27" aria-hidden="true"><path d="M17 29V15" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/><path d="M17 17C7 17 3 11 3 4c8 0 14 4 14 13z" fill="currentColor"/><path d="M17 13c0-7 5-12 14-12 0 8-5 13-14 12z" fill="#3BA9E0"/></svg>
+      <span>Natural<b>Away</b></span>
+    </a>
+    <button type="button" class="hdr-cart" data-open-cart aria-label="Open cart">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M5 9h14l-1.4 10H6.4L5 9z"/><path d="M9 9V7a3 3 0 016 0v2"/></svg>
+      <span class="cart-count" data-cart-count>{{ cart.item_count }}</span>
+    </button>
+  </div>
+</header>
+{%- if section.settings.announce != blank -%}
+<div class="announce"><div class="wrap">{{ section.settings.announce }}</div></div>
+{%- endif -%}
+{% schema %}
+{"name":"Header","settings":[
+{"type":"text","id":"topbar_1","label":"Top bar item 1","default":"90-day money-back"},
+{"type":"text","id":"topbar_2","label":"Top bar item 2","default":"One-time purchase"},
+{"type":"text","id":"topbar_3","label":"Top bar item 3 (after stars)","default":"Rated 4.7"},
+{"type":"text","id":"menu_label","label":"Menu link label","default":"FAQ"},
+{"type":"text","id":"announce","label":"Announcement strip"}
+]}
+{% endschema %}

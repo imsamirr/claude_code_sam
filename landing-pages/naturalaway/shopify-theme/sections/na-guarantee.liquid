@@ -1,0 +1,14 @@
+{%- capture hl -%}{{ section.settings.heading | replace: '[', '<em>' | replace: ']', '</em>' }}{%- endcapture -%}
+<section class="guar">
+  {%- if section.settings.image != blank %}<img class="guar-img" src="{{ section.settings.image | image_url: width: 1400 }}" alt="" width="1400" height="1050" loading="lazy">{% endif -%}
+  <div class="guar-box"><div class="wrap">
+    <h2 class="h2 left">{{ hl }}</h2>
+    <p>{{ section.settings.p1 }}</p>
+    <p><strong>{{ section.settings.p2 }}</strong></p>
+    <p>{{ section.settings.p3 }}</p>
+    <a class="btn btn-y" href="#na-cta">{{ section.settings.cta }}</a>
+  </div></div>
+</section>
+{% schema %}
+{"name": "Guarantee", "settings": [{"type": "image_picker", "id": "image", "label": "Image"}, {"type": "text", "id": "heading", "label": "Heading ([..] = highlight)"}, {"type": "textarea", "id": "p1", "label": "Paragraph 1"}, {"type": "textarea", "id": "p2", "label": "Paragraph 2 (bold)"}, {"type": "textarea", "id": "p3", "label": "Paragraph 3"}, {"type": "text", "id": "cta", "label": "Button"}]}
+{% endschema %}

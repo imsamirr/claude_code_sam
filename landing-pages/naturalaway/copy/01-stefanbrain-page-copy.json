@@ -1,0 +1,282 @@
+{
+  "topbar_1": "90-day money-back guarantee",
+  "topbar_2": "No sprays, scents or fumes",
+  "topbar_3": "One-time purchase only",
+  "announce": "Save up to $169 on whole-home bundles. One-time purchase.",
+  "rating_label": "Rated 4.7 Excellent | 1M+ Sold",
+  "buy_subline": "Slide under your mattress to lure and trap dust mites 24/7. No sprays, fumes, or loud covers.",
+  "buy_bullets": [
+    "Lures and traps mites inside an adhesive pad",
+    "Zero chemical sprays, scents, or messy powders",
+    "No hot, crinkly plastic mattress encasements",
+    "Takes 10 seconds and works for 3 full months"
+  ],
+  "step_label": "Select your room bundle",
+  "tile_labels": [
+    "1 bed or studio",
+    "2 queen beds",
+    "Full family home",
+    "Large home & pets"
+  ],
+  "badge_popular": "Most Popular",
+  "badge_value": "Best Value",
+  "per_card_suffix": "/card",
+  "price_lead": "Only [price] per card today",
+  "stock_line": "In stock. One-time order, no subscription.",
+  "cta": "Add to Cart",
+  "notice_bold": "Strictly a one-time purchase.",
+  "notice_text": "You will never be charged recurring fees. Reorder only when you want fresh cards.",
+  "trust_1": "90-day money-back window",
+  "trust_2": "Zero hidden subscriptions",
+  "trust_3": "Safe around kids and pets",
+  "acc": [
+    {
+      "title": "Product details and benefits",
+      "body": "Each catcher is a slim, soft fabric card in an individual pouch. Inside, a plant lure (neryl formate, a scent signal mites follow) draws mites toward an inner food bait and adhesive pad. It also contains tannin-rich fruit extracts to help neutralize mite allergen proteins in house dust. There are zero insecticides, fumes, or scents. It works quietly 24/7 for up to 3 months with no plugs, sprays, or noisy plastic sheets, making it an easy low-effort addition to your regular laundry routine."
+    },
+    {
+      "title": "How to use and where to place",
+      "body": "Tear open the pouch and slide the card under your fitted sheet or beneath your mattress in about 10 seconds. Place it 10 to 20 inches from where your head rests. This position gives mites an appealing destination away from your face without pulling them across your sleeping space. You can also place cards under sofa cushions, cold-wash comforters, pet beds, guest beds, or near stuffed animal shelves. Leave it undisturbed for 3 months, then discard in regular household trash and slide in a fresh card."
+    },
+    {
+      "title": "How many cards do I need?",
+      "body": "Use 1 card for a twin bed, daybed, or crib-side placement. Use 2 cards for a queen or king bed, placing one card on each sleeper's side about 10 to 20 inches from where your head rests. For living spaces, place 1 card under each main sofa cushion or inside your dog's favorite bed. If you have a guest room or storage bins with spare bedding, place 1 card under the mattress to keep it fresh before family visits. Each card lasts 3 months, so a 12-card bundle easily covers an entire home for half a year."
+    },
+    {
+      "title": "What you will and won't see",
+      "body": "Dust mites are microscopic (about 0.3 mm) and near-transparent. Our food bait contains a dye that darkens mites as they feed inside the card. At month 3, you can optionally cut the card open, shine a phone light from behind, and zoom in with your camera to see dark specks. However, specks are not guaranteed in every home, especially with smaller colonies. Even if you do not see specks, the adhesive pad and fruit tannins continue trapping mites and allergen debris."
+    },
+    {
+      "title": "Our 90-day money-back policy",
+      "body": "Try NaturalAway in your home for a full 3-month cycle. If you do not wake up feeling clearer, breathing easier, and sleeping more comfortably, simply send our support team a quick email. We will refund every cent of your purchase immediately. You do not have to mail messy, used cards back to us or jump through complicated return hoops. We want you to try this completely risk-free because we know how exhausting the dust mite battle can be."
+    }
+  ],
+  "compare_head": "Why [NaturalAway Catchers] beat the exhausting routine",
+  "compare_sub": "Traditional options demand endless spraying, hot crinkly plastic, or loud fans. Here is how our silent card compares.",
+  "compare_cols": [
+    "Chemical Sprays",
+    "Zip-Up Covers",
+    "Air Purifiers"
+  ],
+  "compare_rows": [
+    {
+      "label": "Pulls mites into a sealed trap",
+      "us": true,
+      "sprays": false,
+      "covers": false,
+      "purifiers": false
+    },
+    {
+      "label": "Zero harsh fumes or scents",
+      "us": true,
+      "sprays": false,
+      "covers": true,
+      "purifiers": true
+    },
+    {
+      "label": "No crinkly, hot plastic surface",
+      "us": true,
+      "sprays": true,
+      "covers": false,
+      "purifiers": true
+    },
+    {
+      "label": "Protects sofas and pet beds",
+      "us": true,
+      "sprays": true,
+      "covers": false,
+      "purifiers": false
+    },
+    {
+      "label": "Completely silent with no motor",
+      "us": true,
+      "sprays": true,
+      "covers": true,
+      "purifiers": false
+    },
+    {
+      "label": "One 10-second placement lasts 90d",
+      "us": true,
+      "sprays": false,
+      "covers": true,
+      "purifiers": false
+    },
+    {
+      "label": "90-day refund without return",
+      "us": true,
+      "sprays": false,
+      "covers": false,
+      "purifiers": false
+    }
+  ],
+  "reasons_head": "Why homes are switching to our cards",
+  "reasons_sub": "A low-effort way to reduce dust mite buildup where washing and plastic covers fall short.",
+  "reasons": [
+    {
+      "title": "End the exhausting second job",
+      "ticks": [
+        "No endless daily vacuuming or laundry cycles",
+        "Works alongside your regular sheet washing",
+        "Takes 10 seconds to slide in and forget"
+      ]
+    },
+    {
+      "title": "Reaches what you cannot hot-wash",
+      "ticks": [
+        "Protects living room sofas and loveseats",
+        "Ideal for dry-clean or cold-wash comforters",
+        "Safeguards pet beds and guest room mattresses"
+      ]
+    },
+    {
+      "title": "Skip the crinkly plastic covers",
+      "ticks": [
+        "No sweating on stiff, noisy encasements",
+        "Soft fabric pad rests flat under bedding",
+        "Zero crinkle sounds when you toss and turn"
+      ]
+    },
+    {
+      "title": "Traps mites where they gather",
+      "ticks": [
+        "Natural lure draws mites into the pad",
+        "Locks mites, debris, and droppings inside",
+        "Continuous capture 24 hours a day"
+      ]
+    },
+    {
+      "title": "Zero sprays around your sleep",
+      "ticks": [
+        "No chemical fumes or artificial scents",
+        "Safe for kids, babies, and household pets",
+        "Ideal for closed-window heating seasons"
+      ]
+    }
+  ],
+  "how_kicker": "How it works",
+  "how_head": "Ten seconds to set up. Three months of quiet capture.",
+  "how_steps": [
+    "Slide under mattress, 10-20 inches from your head",
+    "Natural lure draws mites onto the internal glue pad",
+    "After 3 months, toss in the trash and replace"
+  ],
+  "why_head": "Why we created NaturalAway",
+  "why_p1": "We know the frustration of waking up stuffy and drained, only to clear up by noon. When windows stay shut with the heat running, dust mites build up fast, leaving one partner tossing and sneezing while the other tries to sleep.",
+  "why_p2": "You wash sheets weekly, but the mattress underneath keeps refilling them. We created a gentle, low-effort catcher that quietly draws mites away from your face without sprays or noisy plastic covers, so you can finally rest easy.",
+  "why_link": "See bundle options",
+  "guarantee_head": "Our [90-Day Comfort] Guarantee",
+  "guarantee_p1": "Try our catcher cards for a full 3-month cycle. If you are not waking up feeling clearer and more rested, we will refund every penny.",
+  "guarantee_p2": "No need to mail used cards back. A simple email to our friendly team is all it takes.",
+  "guarantee_p3": "We believe you should not have to pay for something that does not make a genuine difference in your home. Take a full 90 days to test them out on our dime.",
+  "guarantee_cta": "Try Risk-Free Today",
+  "places_head": "Protection for all the soft spots you cannot hot-wash",
+  "places_tiles": [
+    "Living room sofas and rugs",
+    "Your dog's favorite pet bed",
+    "Kids' beds and plush toys",
+    "Guest rooms between visits"
+  ],
+  "places_cta": "Shop Room Bundles",
+  "places_note": "One card lasts 3 full months",
+  "research_head": "Backed by published laboratory research",
+  "research_cards": [
+    {
+      "title": "Natural Gathering Lure",
+      "body": "Uses neryl formate, a plant-derived scent compound that dust mites naturally produce to signal others to gather together, drawing them out of deep fibers and into the card."
+    },
+    {
+      "title": "Tannin Fruit Extracts",
+      "body": "Infused with natural fruit tannins, plant compounds shown in published tests to bind and neutralize major dust mite digestive allergen proteins (Der p 1 and Der f 1) in dust."
+    },
+    {
+      "title": "99% Laboratory Capture",
+      "body": "In independent controlled trials, 1,206 of 1,210 dust mites ended up trapped on the card (over 99%). The natural lure successfully drew mites from up to 20 inches away."
+    },
+    {
+      "title": "1M+ Cards & 4.7 Rating",
+      "body": "Over one million cards have been deployed in homes. With a 4.7 Excellent average rating, sleepers consistently report waking up clearer without harsh chemical sprays."
+    }
+  ],
+  "research_footnotes": [
+    "Skelton et al., Journal of Medical Entomology (2010) identified neryl formate as an aggregation pheromone for dust mites in laboratory trials. This published study did not test or endorse this specific commercial product.",
+    "Woodfolk et al., JACI (1994) showed 3% tannic acid reduced Der p 1 by 74% and Der f 1 by 92% in house dust. These microscopic digestive proteins cause reactions. The published study did not test this product."
+  ],
+  "stats": [
+    {
+      "figure": "92%",
+      "label": "reported sleeping more deeply"
+    },
+    {
+      "figure": "89%",
+      "label": "reported waking clear-headed"
+    },
+    {
+      "figure": "95%",
+      "label": "reported breathing better at night"
+    }
+  ],
+  "stats_note": "Based on a post-purchase survey of verified users after 30 days of placement. Individual results vary.",
+  "faq_head": "Frequently Asked Questions",
+  "faq": [
+    {
+      "q": "Won't the lure attract dust mites toward my pillow?",
+      "a": "No. The card is placed 10 to 20 inches away from your head under the mattress or fitted sheet. Dust mites naturally wander toward food and moisture. The lure provides an irresistible target destination away from your face, drawing them down into the card where they are permanently trapped, rather than lingering near where you breathe."
+    },
+    {
+      "q": "Do I still need to wash my bedding and use mattress covers?",
+      "a": "Yes. Think of our cards as the missing low-effort piece of your routine, not a replacement for basic hygiene. Hot washing cleans the surface sheets you sleep on, while our cards work inside the mattress where washers cannot reach. If you dislike hot, crinkly plastic covers, these cards offer a silent, breathable alternative that traps mites 24/7."
+    },
+    {
+      "q": "Can I use it on sofas, pet beds, and children's rooms?",
+      "a": "Yes. Dust mites thrive in any soft, warm fabric where skin cells collect. Slide a card under couch cushions, inside your dog's bed, under crib-side mattresses, or near kids' toy shelves with stuffed animals. It gives you a clean way to protect delicate items and furniture that cannot be tossed into a hot washing machine."
+    },
+    {
+      "q": "Is this a subscription or a one-time purchase?",
+      "a": "This is strictly a one-time purchase. We do not automatically bill your card or enroll you in surprise recurring deliveries. When your 3 months are up and you decide you want fresh cards, you simply return to our store and place a new order on your own terms."
+    },
+    {
+      "q": "How do I know the catcher is actually working?",
+      "a": "Most customers report waking up feeling clearer and breathing easier within a few weeks as the card quietly reduces mite numbers. Inside the card, our food bait darkens mites that feed on it. After 3 months, you can cut the pouch open, illuminate it from behind with a phone flashlight, and inspect it with your camera zoom."
+    },
+    {
+      "q": "What if I cut open the card and see nothing?",
+      "a": "Dust mites are microscopic (about 0.3 mm) and nearly transparent, so visible specks depend on colony density and lighting. Not seeing dark specks does not mean it failed. The adhesive pad continues trapping microscopic mites and debris, and the plant tannins actively neutralize allergen proteins in the dust. You are fully protected by our 90-day guarantee."
+    },
+    {
+      "q": "Is it completely safe around children and household pets?",
+      "a": "Yes. The card contains zero pesticides, insecticides, synthetic fumes, or artificial scents. The active attractant is a natural food-grade lure, and the capture mechanism is a non-toxic glue pad enclosed in a fabric pouch. It is entirely safe to place in nursery cribs, kids' beds, and pet sleeping areas."
+    },
+    {
+      "q": "How many catcher cards do I need for my home?",
+      "a": "We recommend 1 card for single or twin beds, and 2 cards for queen or king beds (one on each sleeping side, 10 to 20 inches from your pillow). We also recommend adding 1 card per living room sofa and 1 per pet bed. Our 12-card bundle is our most popular choice because it easily covers a standard three-bedroom home for 6 months."
+    },
+    {
+      "q": "Does this product work on bed bugs or ticks?",
+      "a": "No. Our catcher is engineered specifically for microscopic house dust mites. It uses a targeted pheromone lure and food bait tailored exclusively to dust mite biology. It will not attract or trap bed bugs, ticks, fleas, or other household insects. Dust mites do not bite, but their droppings cause stuffiness."
+    },
+    {
+      "q": "How does the 90-day money-back guarantee work?",
+      "a": "We give you a full 90 days to test the cards across an entire 3-month cycle. If you are not waking up feeling more refreshed and breathing clearer, just send our customer care team an email. We will issue a complete refund promptly. You do not need to ship used cards back to us. There is zero risk to try it."
+    }
+  ],
+  "reviews_head": "Real feedback from rested sleepers",
+  "reviews_sub": "Verified customers share how their mornings changed.",
+  "final_head": "Wake up clear-headed and refreshed every morning",
+  "final_sub": "Stop losing your mornings to stuffiness. Slide a card under your mattress today and enjoy 90 days of quiet, spray-free relief.",
+  "final_cta": "Claim Your Bundle",
+  "footer_tagline": "NaturalAway creates simple, non-toxic household solutions to help families sleep and breathe easily every single day.",
+  "newsletter_head": "Join our clean-home community",
+  "newsletter_sub": "Receive gentle seasonal home tips and exclusive bundle discounts.",
+  "newsletter_btn": "Sign Up",
+  "footer_disclaimer": "Designed exclusively for house dust mites. Not intended for bed bugs or ticks. Dust mites do not bite. Results vary by household environment. This product is an allergen-reduction aid, not a medical treatment for any diagnosed condition.",
+  "sticky_text": "Non-Toxic Dust Mite Catcher",
+  "sticky_btn": "Add to Cart",
+  "cart_title": "Your Cart",
+  "cart_empty": "Your cart is currently empty.",
+  "cart_checkout": "Secure Checkout",
+  "cart_guarantee": "Backed by our 90-day money-back guarantee",
+  "cart_savings_label": "You Save",
+  "cart_continue": "Continue Shopping",
+  "seo_title": "Non-Toxic Dust Mite Catcher | NaturalAway",
+  "seo_description": "Lure and trap house dust mites deep inside mattresses and sofas for 3 months. No sprays, fumes, or crinkly plastic covers. 90-day money-back guarantee."
+}

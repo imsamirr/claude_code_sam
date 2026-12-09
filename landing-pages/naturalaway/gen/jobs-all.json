@@ -1,0 +1,204 @@
+[
+ {
+  "name": "na-g2",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the deep forest green NaturalAway fabric card (palm-sized rounded rectangle, stitched green edge, small yellow tab, white leaf logo 'NaturalAway', yellow dust-mite circle icon, yellow ribbon label) and its green box with yellow top band. Keep the product design, colours and printed text identical to the reference. Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. Close view of a hand lifting the corner of a white fitted sheet on a mattress and sliding one NaturalAway green fabric card flat underneath, near the head of the bed. Bright airy bedroom with pale blue and white bedding.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/f3902b97670c1b04b309853ec00422ee21353cb8/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-g3",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the deep forest green NaturalAway fabric card (palm-sized rounded rectangle, stitched green edge, small yellow tab, white leaf logo 'NaturalAway', yellow dust-mite circle icon, yellow ribbon label) and its green box with yellow top band. Keep the product design, colours and printed text identical to the reference. Clean 3D product illustration on a pale sky-blue (#EDF9FF) background: an exploded view of the NaturalAway card floating in separated layers stacked vertically: top green woven fabric cover with the logo, a white fine mesh layer, a sunflower-yellow adhesive pad with a few tiny dark specks on it, a white mesh layer, and the green fabric back. Soft shadows, premium, no text labels, no captions.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/f3902b97670c1b04b309853ec00422ee21353cb8/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-g4",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the deep forest green NaturalAway fabric card (palm-sized rounded rectangle, stitched green edge, small yellow tab, white leaf logo 'NaturalAway', yellow dust-mite circle icon, yellow ribbon label) and its green box with yellow top band. Keep the product design, colours and printed text identical to the reference. Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. A hand tucking one NaturalAway green fabric card under a seat cushion of a light grey fabric sofa in a cosy living room, a folded knitted throw on the armrest.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/f3902b97670c1b04b309853ec00422ee21353cb8/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-g5",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the deep forest green NaturalAway fabric card (palm-sized rounded rectangle, stitched green edge, small yellow tab, white leaf logo 'NaturalAway', yellow dust-mite circle icon, yellow ribbon label) and its green box with yellow top band. Keep the product design, colours and printed text identical to the reference. Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. In a dim bedroom, two hands hold a small square white adhesive pad insert, lit from behind by a phone flashlight so it glows warm; scattered tiny dark specks are visible on the glowing pad. The opened green NaturalAway card lies on the white duvet beside it.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/f3902b97670c1b04b309853ec00422ee21353cb8/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-g6",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the deep forest green NaturalAway fabric card (palm-sized rounded rectangle, stitched green edge, small yellow tab, white leaf logo 'NaturalAway', yellow dust-mite circle icon, yellow ribbon label) and its green box with yellow top band. Keep the product design, colours and printed text identical to the reference. Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. Top-down view of the NaturalAway green box open on a white linen bedspread with four green fabric cards laid out in a neat row beside it and one torn-open plain white sealed pouch.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/f3902b97670c1b04b309853ec00422ee21353cb8/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-g7",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the deep forest green NaturalAway fabric card (palm-sized rounded rectangle, stitched green edge, small yellow tab, white leaf logo 'NaturalAway', yellow dust-mite circle icon, yellow ribbon label) and its green box with yellow top band. Keep the product design, colours and printed text identical to the reference. Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. A golden retriever lying on a round beige dog bed in a sunlit living room while a hand slips one NaturalAway green fabric card under the dog bed cushion.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/f3902b97670c1b04b309853ec00422ee21353cb8/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-g8",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the deep forest green NaturalAway fabric card (palm-sized rounded rectangle, stitched green edge, small yellow tab, white leaf logo 'NaturalAway', yellow dust-mite circle icon, yellow ribbon label) and its green box with yellow top band. Keep the product design, colours and printed text identical to the reference. Clean product photograph on a pale sky-blue (#EDF9FF) seamless background: a single NaturalAway green fabric card held between the thumb and fingers of a woman's hand, showing how thin and flexible it is, the card slightly bent. Soft daylight.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/f3902b97670c1b04b309853ec00422ee21353cb8/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-r1",
+  "aspect_ratio": "4:3",
+  "prompt": "Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. A woman in her fifties in a light bedroom in the morning, sitting up in bed with a relaxed smile and a mug of coffee, white and pale blue bedding, sunlight through curtains. No product visible.",
+  "refs": []
+ },
+ {
+  "name": "na-r2",
+  "aspect_ratio": "4:3",
+  "prompt": "Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. A lived-in living room: a deep fabric sofa with a thick quilted comforter thrown over it and big cushions, an upholstered headboard visible through an open bedroom door. Warm afternoon light. No people.",
+  "refs": []
+ },
+ {
+  "name": "na-r3",
+  "aspect_ratio": "4:3",
+  "prompt": "Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. A woman in her forties with an annoyed expression wrestling a shiny, crinkly white zip-up plastic mattress encasement onto a mattress, the cover bunched up and wrinkled, bedroom in mild disarray.",
+  "refs": []
+ },
+ {
+  "name": "na-r4",
+  "aspect_ratio": "4:3",
+  "prompt": "Use the reference image for the exact product: the deep forest green NaturalAway fabric card (palm-sized rounded rectangle, stitched green edge, small yellow tab, white leaf logo 'NaturalAway', yellow dust-mite circle icon, yellow ribbon label) and its green box with yellow top band. Keep the product design, colours and printed text identical to the reference. Macro 3D illustration: the corner of the NaturalAway green fabric card cut away to reveal the sunflower-yellow adhesive pad inside with several tiny pale translucent microscopic dust mites stuck on it, soft pale blue background, scientific but friendly look, no text.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/f3902b97670c1b04b309853ec00422ee21353cb8/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-r5",
+  "aspect_ratio": "4:3",
+  "prompt": "Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. A young child asleep in bed hugging a stuffed bunny, with a small dog curled at the foot of the bed, soft morning light, pastel bedding. Peaceful. No product visible.",
+  "refs": []
+ },
+ {
+  "name": "na-h1",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the deep forest green NaturalAway fabric card (palm-sized rounded rectangle, stitched green edge, small yellow tab, white leaf logo 'NaturalAway', yellow dust-mite circle icon, yellow ribbon label) and its green box with yellow top band. Keep the product design, colours and printed text identical to the reference. Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. Hands tearing open a plain white sealed pouch at the notch and pulling out one NaturalAway green fabric card, over a made bed with white bedding.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/f3902b97670c1b04b309853ec00422ee21353cb8/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-h2",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the deep forest green NaturalAway fabric card (palm-sized rounded rectangle, stitched green edge, small yellow tab, white leaf logo 'NaturalAway', yellow dust-mite circle icon, yellow ribbon label) and its green box with yellow top band. Keep the product design, colours and printed text identical to the reference. Soft 3D illustration, cross-section of a bed at night in calm blue and green tones: a NaturalAway green fabric card lies flat under the fitted sheet on top of a mattress shown in cutaway; faint concentric rings radiate from the card and a few tiny pale dust mites inside the mattress foam are crawling toward the card. A person's silhouette sleeps peacefully above. No text.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/f3902b97670c1b04b309853ec00422ee21353cb8/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-h3",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the deep forest green NaturalAway fabric card (palm-sized rounded rectangle, stitched green edge, small yellow tab, white leaf logo 'NaturalAway', yellow dust-mite circle icon, yellow ribbon label) and its green box with yellow top band. Keep the product design, colours and printed text identical to the reference. Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. A hand dropping a used NaturalAway green fabric card into a small bathroom waste bin while the other hand holds a fresh card still half inside its white pouch.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/f3902b97670c1b04b309853ec00422ee21353cb8/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-why",
+  "aspect_ratio": "4:5",
+  "prompt": "Use the reference image for the exact product: the deep forest green NaturalAway fabric card (palm-sized rounded rectangle, stitched green edge, small yellow tab, white leaf logo 'NaturalAway', yellow dust-mite circle icon, yellow ribbon label) and its green box with yellow top band. Keep the product design, colours and printed text identical to the reference. Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. A friendly woman in her forties and a man in his sixties standing together in a bright kitchen, both laughing, each holding a NaturalAway green box toward the camera. Casual clothes in soft green and white.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/f3902b97670c1b04b309853ec00422ee21353cb8/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-guar",
+  "aspect_ratio": "4:3",
+  "prompt": "Use the reference image for the exact product: the deep forest green NaturalAway fabric card (palm-sized rounded rectangle, stitched green edge, small yellow tab, white leaf logo 'NaturalAway', yellow dust-mite circle icon, yellow ribbon label) and its green box with yellow top band. Keep the product design, colours and printed text identical to the reference. Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. A mother and her two young children laughing on a big bed with white and pale blue bedding in morning light; the NaturalAway green box sits on the bedside table.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/f3902b97670c1b04b309853ec00422ee21353cb8/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-p1",
+  "aspect_ratio": "1:1",
+  "prompt": "Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. A cosy family sofa with cushions and a blanket in a living room, afternoon light, a paperback left open on the seat. No people, no product.",
+  "refs": []
+ },
+ {
+  "name": "na-p2",
+  "aspect_ratio": "1:1",
+  "prompt": "Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. A scruffy terrier dog scratching behind its ear while sitting on its plush dog bed in a hallway. No product.",
+  "refs": []
+ },
+ {
+  "name": "na-p3",
+  "aspect_ratio": "1:1",
+  "prompt": "Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. A child's bed piled with well-loved stuffed animals and plush toys, pastel bedroom, fairy lights. No people, no product.",
+  "refs": []
+ },
+ {
+  "name": "na-p4",
+  "aspect_ratio": "1:1",
+  "prompt": "Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. A tidy guest bedroom with a freshly made double bed, folded towels on the duvet, a small suitcase by the door. No people, no product.",
+  "refs": []
+ },
+ {
+  "name": "na-c1",
+  "aspect_ratio": "1:1",
+  "prompt": "Product photo on white background: a generic unbranded white plastic trigger spray bottle with a plain blank label. No text, no logos.",
+  "refs": []
+ },
+ {
+  "name": "na-c2",
+  "aspect_ratio": "1:1",
+  "prompt": "Product photo on white background: a folded shiny white zip-up plastic mattress encasement cover with a visible zipper, unbranded. No text, no logos.",
+  "refs": []
+ },
+ {
+  "name": "na-c3",
+  "aspect_ratio": "1:1",
+  "prompt": "Product photo on white background: a generic unbranded white cylindrical home air purifier. No text, no logos.",
+  "refs": []
+ },
+ {
+  "name": "na-u1",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the deep forest green NaturalAway fabric card (palm-sized rounded rectangle, stitched green edge, small yellow tab, white leaf logo 'NaturalAway', yellow dust-mite circle icon, yellow ribbon label) and its green box with yellow top band. Keep the product design, colours and printed text identical to the reference. Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. Selfie-style photo of a smiling woman in her forties in her living room holding up the NaturalAway green box in one hand and one green fabric card in the other.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/f3902b97670c1b04b309853ec00422ee21353cb8/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-u2",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the deep forest green NaturalAway fabric card (palm-sized rounded rectangle, stitched green edge, small yellow tab, white leaf logo 'NaturalAway', yellow dust-mite circle icon, yellow ribbon label) and its green box with yellow top band. Keep the product design, colours and printed text identical to the reference. Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. A man in his fifties in his kitchen looking at a NaturalAway green fabric card he is holding, the open green box in his other hand.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/f3902b97670c1b04b309853ec00422ee21353cb8/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-u3",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the deep forest green NaturalAway fabric card (palm-sized rounded rectangle, stitched green edge, small yellow tab, white leaf logo 'NaturalAway', yellow dust-mite circle icon, yellow ribbon label) and its green box with yellow top band. Keep the product design, colours and printed text identical to the reference. Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. A grandmother with grey curly hair sitting on the edge of her bed holding two NaturalAway green fabric cards, the green box on the nightstand behind her.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/f3902b97670c1b04b309853ec00422ee21353cb8/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-u4",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the deep forest green NaturalAway fabric card (palm-sized rounded rectangle, stitched green edge, small yellow tab, white leaf logo 'NaturalAway', yellow dust-mite circle icon, yellow ribbon label) and its green box with yellow top band. Keep the product design, colours and printed text identical to the reference. Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. A mum taking a selfie in her child's bedroom holding one NaturalAway green fabric card and the green box, a toddler playing on the floor in the background.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/f3902b97670c1b04b309853ec00422ee21353cb8/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ }
+]

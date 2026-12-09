@@ -1,0 +1,14 @@
+<section class="sec sec-blue why">
+  <div class="wrap why-grid">
+    {%- if section.settings.image != blank %}<img class="why-img" src="{{ section.settings.image | image_url: width: 1000 }}" alt="" width="1000" height="1250" loading="lazy">{% endif -%}
+    <div>
+      <h2 class="h2 left">{{ section.settings.heading }}</h2>
+      <p>{{ section.settings.p1 }}</p>
+      <p>{{ section.settings.p2 }}</p>
+      <a class="arrow-link" href="#na-cta"><span aria-hidden="true">›</span>{{ section.settings.link }}</a>
+    </div>
+  </div>
+</section>
+{% schema %}
+{"name": "Why we built it", "settings": [{"type": "image_picker", "id": "image", "label": "Image"}, {"type": "text", "id": "heading", "label": "Heading"}, {"type": "textarea", "id": "p1", "label": "Paragraph 1"}, {"type": "textarea", "id": "p2", "label": "Paragraph 2"}, {"type": "text", "id": "link", "label": "Link label"}]}
+{% endschema %}
