@@ -258,6 +258,11 @@ MFIX.update({
  "b05_slip": "The hand pulls the heel tab and the heel slides down smoothly into the black shoe until the foot is fully in; the hand lets go and the foot presses flat on the mat.",
  "b06_toes": "Seen through the window, the swollen toes press and squirm tightly against the sides, staying inside the shoe. The shoe stays whole and closed; nothing comes out of it.",
 })
+
+# ---- clip pass 2
+KFIX["b16_go"] = ("Medium-wide shot from behind in the corridor of " + UNIT + " in bright morning light: " + SARAH + " seen from behind, whole body from head to shoes, walking away from the camera down the shiny cream floor with a brisk upright stride, coffee cup in one hand. She is the only person in the corridor.", [CSS, AB])
+MFIX["b16_go"] = "Sarah walks briskly away from the camera down the corridor with real steps. She stays the same person in teal scrubs; nobody else appears."
+KFIX["b09_flat2"] = ("Exactly the same picture as the reference image, same shoe, same foot, same framing and background, with one big change: the whole white foam midsole of the shoe is now crushed paper-thin and pancake-flat against the floor, only a thin sliver of foam left between the foot and the floor, bulging out sideways, and the foot and the shoe's upper sit much lower, almost touching the floor.", ["@K_b09_flat"])
 KLING = {"h1_out", "h2_floor", "h2_in", "b01_doors", "b03_floor", "b07_top", "b16_go", "b08_rush", "b11_hours", "b15_noon", "b17_ship", "h1_foot", "b02_off", "b05_hoka", "b05_slip", "b06_toes", "b07_room", "b09_flat", "b10_insole", "b12_heel", "b13_cush", "b16_pf", "h3_sick"}   # close shots: Kling 3.0 holds a close shoe / face where Veo deforms or refuses
 SID = [s[1] for s in S]; assert len(SID) == len(set(SID))
 SHEETS = [
