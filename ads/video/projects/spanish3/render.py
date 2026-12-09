@@ -13,7 +13,7 @@ NAME = {"com454_ho3": "COM454_HO3", "seniors": "Seniors", "traveling": "Travelin
 STY = {  # font, fill, stroke colour, stroke width, box colour
     "whitebox": dict(font="Montserrat-800", fill=(0, 0, 0), stroke=None, sw=0),
     "darkbox": dict(font="Montserrat-600", fill=(255, 255, 255), stroke=None, sw=0),
-    "outline": dict(font="TikTokSans-700", fill=(255, 255, 255), stroke=(40, 40, 40), sw=2),
+    "outline": dict(font="TikTokSans-700", fill=(255, 255, 255), stroke=(20, 20, 20), sw=3),
 }
 def style_of(e):
     if k == "traveling": return "outline"
@@ -71,7 +71,14 @@ for e in els:
         L = breaklines(e["es_words"], n, S["font"], s)
         if max(tw(x, S["font"], s) for x in L) <= maxw - 2 * (16 if st == "whitebox" else 4) or s < 0.6 * s0: break
         s -= 1
-    if s < s0: resized.append((e["id"], s0, s))
+    if st == "outline" and e["es_words"]:
+        # outline captions have no label to hide what was under the English: the Spanish takes the English caption's width
+        # (size within 0.85-1.3x), so it sits over the same picture area
+        tgt = max(l["tb"][2] - l["tb"][0] for l in e["lines"]); cur_w = max(tw(x, S["font"], s) for x in L)
+        s2 = int(min(max(s * tgt / max(cur_w, 1), 0.85 * s0), 1.3 * s0))
+        while s2 > 10 and max(tw(x, S["font"], s2) for x in breaklines(e["es_words"], n, S["font"], s2)) > maxw - 8: s2 -= 1
+        s = s2; L = breaklines(e["es_words"], n, S["font"], s)
+    if s < 0.85 * s0: resized.append((e["id"], s0, s))
     e["es_lines"] = L; e["es_size"] = s; e["style"] = st; e["es_text"] = " ".join(e["es_words"])
 json.dump(els, open(f"{k}/build/es_elements.json", "w"), ensure_ascii=False, indent=0)
 # ---- sprites
@@ -102,6 +109,14 @@ def sprite(e):
             de.rounded_rectangle([cx - w_ / 2 - 8, ly0 - 5, cx + w_ / 2 + 8, ly1 + 5], radius=8, fill=255)
         a_ext = (np.array(ext) > 0) & ~(np.array(old) > 0)
         arr = np.array(img); arr[a_ext] = (20, 20, 20, 175); img = Image.fromarray(arr); dr = ImageDraw.Draw(img)
+    if st == "outline":
+        # the original's captions sit on a soft dark shadow: same here (it also keeps the text readable on any footage)
+        g = Image.new("L", img.size, 0); dg = ImageDraw.Draw(g); u = W / 720
+        for c, line, w_ in zip(centres, e["es_lines"], widths):
+            dg.text((cx - w_ / 2 + 2 * u, c + 3 * u), line, font=fn, fill=255, anchor="lm", stroke_width=int(round(5 * u)), stroke_fill=255)
+        ga = cv2.GaussianBlur(np.array(g), (0, 0), 5 * u).astype(np.float32) * 0.75
+        arr = np.zeros((img.size[1], img.size[0], 4), np.uint8); arr[..., :3] = 12; arr[..., 3] = np.clip(ga, 0, 255).astype(np.uint8)
+        img = Image.fromarray(arr); dr = ImageDraw.Draw(img)
     for c, line, w_ in zip(centres, e["es_lines"], widths):
         dr.text((cx - w_ / 2, c), line, font=fn, fill=S["fill"] + (255,), anchor="lm",
                 stroke_width=S["sw"], stroke_fill=(S["stroke"] + (255,)) if S["stroke"] else None)

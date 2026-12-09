@@ -17,13 +17,15 @@ Y0, Y1, F0, F1 = CFG["y0"], CFG["y1"], CFG["f0"], CFG["f1"]; BH = Y1 - Y0; N = F
 els = [e for e in json.load(open(f"{k}/build/elements.json")) if e.get("style_det", "outline") == "outline" and e["f0"] < F1 and e["f1"] > F0]
 D = f"{k}/build/cb"; os.makedirs(D, exist_ok=True)
 def mm(name, shape, mode): return np.lib.format.open_memmap(f"{D}/{name}.npy", mode=mode, dtype=np.uint8, shape=shape) if mode == "w+" else np.load(f"{D}/{name}.npy", mmap_mode=mode)
-def letter_mask(band):
-    m = np.zeros(band.shape[:2], np.uint8); roi = band[:, 8:712]
-    white = (roi.min(2) > 175).astype(np.uint8); dark = (roi.max(2) < 90).astype(np.uint8)
+def letter_mask(band, boxes):
+    """white letter fill next to its dark outline, the outline and its soft shadow; only inside the caption boxes (so a white
+    coat edge elsewhere in the band is never touched)"""
+    m = np.zeros(band.shape[:2], np.uint8); area = np.zeros(band.shape[:2], np.uint8)
+    for x0, y0, x1, y1 in boxes: area[max(0, int(y0) - Y0 - 18):max(0, int(y1) - Y0 + 20), max(0, int(x0) - 18):int(x1) + 18] = 1
+    white = (band.min(2) > 175).astype(np.uint8); dark = (band.max(2) < 90).astype(np.uint8)
     w = white & cv2.dilate(dark, np.ones((9, 9), np.uint8))
-    w = w | (cv2.dilate(w, np.ones((5, 5), np.uint8)) & dark)
-    m[:, 8:712] = cv2.dilate(w, np.ones((5, 5), np.uint8), iterations=2)
-    return m
+    w = w | (cv2.dilate(w, np.ones((9, 9), np.uint8)) & (band.max(2) < 125).astype(np.uint8))
+    return cv2.dilate(w, np.ones((5, 5), np.uint8), iterations=2) & area
 def prep():
     B = mm("B", (N, BH, W, 3), "w+"); M = mm("M", (N, BH, W), "w+"); T = mm("T", (N, BH, W, 3), "w+")
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-i", f"{k}/reference/ORIGINAL_EN.mp4", "-vf", f"select='between(n\\,{F0}\\,{F1 - 1})',crop={W}:{BH}:0:{Y0}", "-vsync", "0", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
@@ -32,7 +34,8 @@ def prep():
     for i in range(N):
         b = np.frombuffer(p.stdout.read(W * BH * 3), np.uint8).reshape(BH, W, 3); B[i] = b
         if el_of[i] >= 0:
-            m = letter_mask(b); M[i] = m; T[i] = cv2.inpaint(np.ascontiguousarray(b), m, 4, cv2.INPAINT_TELEA)
+            f = i + F0; boxes = [l["tb"] for e in els if e["f0"] - 3 <= f < e["f1"] + 3 for l in e["lines"]]
+            m = letter_mask(b, boxes); M[i] = m; T[i] = cv2.inpaint(np.ascontiguousarray(b), m, 4, cv2.INPAINT_TELEA)
         else: M[i] = 0; T[i] = b
     B.flush(); M.flush(); T.flush(); np.save(f"{D}/el_of.npy", el_of)
 SH = [(0, -18), (0, 18), (-18, 0), (18, 0), (0, -30), (0, 30), (-30, 0), (30, 0), (0, -44), (0, 44), (-44, 0), (44, 0)]
@@ -46,30 +49,35 @@ def work(rng):
         if el_of[i] < 0: O[i] = B[i]; continue
         cur = B[i].astype(np.float32); m = M[i] > 0; tel = T[i].astype(np.float32); g0 = cv2.cvtColor(T[i], cv2.COLOR_RGB2GRAY)
         # candidate source frames: nearest frames of other captions / no caption, before and after
-        si = int(seg_of[i]); cands = [segs[q][1] - 1 for q in range(si - 1, max(-1, si - 4), -1)] + [segs[q][0] for q in range(si + 1, min(len(segs), si + 4))]
-        cands = sorted(set(cands), key=lambda j: abs(j - i))[:6]
+        si = int(seg_of[i]); cands = [segs[q][1] - 1 for q in range(si - 1, max(-1, si - 9), -1)] + [segs[q][0] for q in range(si + 1, min(len(segs), si + 9))]
+        cands = sorted(set(cands), key=lambda j: abs(j - i))[:14]
         out = tel.copy(); todo = m.copy(); valid_cur = (~m).astype(np.float32)
+        xx, yy = np.meshgrid(np.arange(W, dtype=np.float32), np.arange(BH, dtype=np.float32))
         for j in cands:
             if not todo.any(): break
             g1 = cv2.cvtColor(T[j], cv2.COLOR_RGB2GRAY)
             fl = cv2.calcOpticalFlowFarneback(g0, g1, None, 0.5, 3, 21, 3, 5, 1.1, 0)
-            fl = cv2.GaussianBlur(fl, (0, 0), 6)
-            xx, yy = np.meshgrid(np.arange(W, dtype=np.float32), np.arange(BH, dtype=np.float32))
-            mx, my = xx + fl[..., 0], yy + fl[..., 1]
-            src = cv2.remap(B[j], mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE).astype(np.float32)
-            sm = cv2.remap(M[j], mx, my, cv2.INTER_NEAREST, borderMode=cv2.BORDER_CONSTANT, borderValue=1) > 0
-            both = valid_cur * (~sm)
-            d = np.abs(cur - src).mean(2) * both
-            agree = cv2.GaussianBlur(d, (0, 0), 7) / np.maximum(cv2.GaussianBlur(both, (0, 0), 7), 1e-3)
-            sup = cv2.GaussianBlur(both, (0, 0), 7)
-            ok = todo & (~sm) & (agree < 9.0) & (sup > 0.2)
-            if ok.any():
-                lo = cv2.GaussianBlur(tel - src, (0, 0), 5)          # lighting follows this frame
-                out[ok] = np.clip(src + lo, 0, 255)[ok]; todo &= ~ok
+            # three guesses of where this pixel is in the other frame: same place (a presenter layer that barely moves),
+            # local flow, and heavily smoothed flow (camera motion); each is accepted only where it agrees around the letters
+            for flow in (None, cv2.GaussianBlur(fl, (0, 0), 3), cv2.GaussianBlur(fl, (0, 0), 12)):
+                if not todo.any(): break
+                if flow is None: src = B[j].astype(np.float32); sm = M[j] > 0
+                else:
+                    mx, my = xx + flow[..., 0], yy + flow[..., 1]
+                    src = cv2.remap(B[j], mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE).astype(np.float32)
+                    sm = cv2.remap(M[j], mx, my, cv2.INTER_NEAREST, borderMode=cv2.BORDER_CONSTANT, borderValue=1) > 0
+                both = valid_cur * (~sm)
+                d = np.abs(cur - src).mean(2) * both
+                agree = cv2.GaussianBlur(d, (0, 0), 10) / np.maximum(cv2.GaussianBlur(both, (0, 0), 10), 1e-3)
+                sup = cv2.GaussianBlur(both, (0, 0), 10)
+                ok = todo & (~sm) & (agree < 12.0) & (sup > 0.06)
+                if ok.any():
+                    lo = cv2.GaussianBlur(tel - src, (0, 0), 5)          # lighting follows this frame
+                    out[ok] = np.clip(src + lo, 0, 255)[ok]; todo &= ~ok
         nt = int(todo.sum())
         if nt:
             # spatial rest: Telea colour + fine texture copied from neighbouring unmasked picture
-            hp = cur - cv2.GaussianBlur(cur, (0, 0), 2.0); rest = todo.copy()
+            hp = np.clip(cur - cv2.GaussianBlur(cur, (0, 0), 1.5), -10, 10); rest = todo.copy()   # fine grain only, never edges
             for dx, dy in SH:
                 if not rest.any(): break
                 Mt = np.float32([[1, 0, dx], [0, 1, dy]])

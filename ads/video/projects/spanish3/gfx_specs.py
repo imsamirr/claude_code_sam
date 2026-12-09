@@ -247,6 +247,9 @@ def gold_seal(c, r, banner):
         dr.rectangle([bx0 + 14, by0 + 3, bx1 - 14, by1 - 3], outline=(240, 196, 70, 255), width=2)
         t = WORDS["seal_center"]; dr.text(((bx0 + bx1) / 2, (by0 + by1) / 2), t, font=font("Montserrat-900", fit(t, "Montserrat-900", 34, bx1 - bx0 - 40)), fill=(255, 255, 255, 255), anchor="mm")
     return d
+def pill_word(dr, c, w, h, t):
+    dr.rounded_rectangle([c[0] - w / 2, c[1] - h / 2, c[0] + w / 2, c[1] + h / 2], radius=h * 0.42, fill=(255, 255, 255, 255))
+    dr.text(c, t, font=font("Montserrat-900", fit(t, "Montserrat-900", int(h * 0.62), w - h * 0.5)), fill=(10, 10, 10, 255), anchor="mm")
 def build(k):
     P = []
     if k == "com454_ho3":
@@ -266,9 +269,8 @@ def build(k):
         P.append(DynPatch(k, "lt_title", 494, 590, 540, (28, 768, 492, 810), ("bright", 185), d_lt, erase="inpaint", reveal=True, dil=3))
         # '60% OFF' sticker (zooms in 1772-1780, holds to 1807): only the word OFF changes
         def d_off(dr, im):
-            t = WORDS["sticker_word"]; s = fit(t, "Montserrat-900", 60, 205)
-            dr.text((563, 711), t, font=font("Montserrat-900", s), fill=(10, 10, 10, 255), anchor="mm", stroke_width=5, stroke_fill=(255, 255, 255, 255))
-        P.append(DynPatch(k, "sticker_off", 1770, 1810, 1795, (455, 668, 680, 755), ("dark", 80), d_off, erase="inpaint", track=True, dil=8))
+            pill_word(dr, (563, 711), 236, 92, WORDS["sticker_word"])
+        P.append(DynPatch(k, "sticker_off", 1770, 1810, 1795, (455, 668, 680, 755), ("dark", 80), d_off, erase="inpaint", track=True, dil=4))
         # FREE SHIPPING sticker (slides in 1882-1888, holds to 1907): white on red burst
         def d_fs(dr, im):
             L = WORDS["free_shipping_sticker"]
@@ -309,13 +311,11 @@ def build(k):
         P.append(DynPatch(k, "banner2", 441, 833, 600, (40, 226, 680, 270), ("bright", 200), d_b2, erase="inpaint", dil=6))
         # '60% OFF' sticker (zooms in ~3822-3830, holds to ~3874): only OFF changes
         def d_off(dr, im):
-            t = WORDS["sticker_word"]; s_ = fit(t, "Montserrat-900", 30, 150)
-            dr.text((618, 912), t, font=font("Montserrat-900", s_), fill=(10, 10, 10, 255), anchor="mm", stroke_width=4, stroke_fill=(255, 255, 255, 255))
+            pill_word(dr, (618, 912), 112, 50, WORDS["sticker_word"])
         def d_off2(dr, im):
-            t = WORDS["sticker_word"]; s_ = fit(t, "Montserrat-900", 50, 205)
-            dr.text((552, 710), t, font=font("Montserrat-900", s_), fill=(10, 10, 10, 255), anchor="mm", stroke_width=5, stroke_fill=(255, 255, 255, 255))
-        P.append(DynPatch(k, "sticker_off2", 1598, 1638, 1620, (440, 668, 668, 752), ("dark", 80), d_off2, erase="inpaint", track=True, dil=8))
-        P.append(DynPatch(k, "sticker_off", 3820, 3878, 3850, (570, 888, 672, 934), ("dark", 80), d_off, erase="inpaint", track=True, dil=8))
+            pill_word(dr, (552, 710), 240, 90, WORDS["sticker_word"])
+        P.append(DynPatch(k, "sticker_off2", 1598, 1638, 1620, (440, 668, 668, 752), ("dark", 80), d_off2, erase="inpaint", track=True, dil=4))
+        P.append(DynPatch(k, "sticker_off", 3820, 3878, 3850, (570, 888, 672, 934), ("dark", 80), d_off, erase="inpaint", track=True, dil=4))
         # gold money-back seal (pops in ~3894, holds to ~3956): redrawn whole, tracked frame by frame
         seal = PlatePatch(k, "seal", 3890, 3960, 3920, [((470, 805, 698, 1003), ("circle", 583, 905, 99), 1), ((470, 880, 698, 932), ("all",), 0)], gold_seal((583, 905), 98, (470, 881, 697, 930)), plate="smooth")
         P.append(CardIntro(k, 3890, 3960, 3920, [seal]))
@@ -328,9 +328,8 @@ def build(k):
     if k == "traveling":
         # '60% OFF' sticker (4520-4596): only OFF changes; the corner ribbon 'FREE SHIPPING*' slides on at ~4570
         def d_off(dr, im):
-            t = WORDS["sticker_word"]; s_ = fit(t, "Montserrat-900", 50, 200)
-            dr.text((565, 712), t, font=font("Montserrat-900", s_), fill=(10, 10, 10, 255), anchor="mm", stroke_width=5, stroke_fill=(255, 255, 255, 255))
-        P.append(DynPatch(k, "sticker_off", 4520, 4597, 4550, (462, 672, 668, 752), ("dark", 80), d_off, erase="inpaint", track=True, dil=8, before=True))
+            pill_word(dr, (565, 712), 226, 92, WORDS["sticker_word"])
+        P.append(DynPatch(k, "sticker_off", 4520, 4597, 4550, (462, 672, 668, 752), ("dark", 80), d_off, erase="inpaint", track=True, dil=4, before=True))
         def d_cr(dr, im): rot_text(im, WORDS["corner_ribbon"], "Montserrat-800", 30, (255, 255, 255, 255), (550, 585), -42.7)
         P.append(DynPatch(k, "corner_ribbon", 4566, 4597, 4585, (420, 455, 690, 780), ("bright_in", 200, (215, 30, 35), 80, 25), d_cr, erase=(205, 28, 32), track=True, dil=2))
         # end card (intro 4886-4930, holds to the end): BLACK FRIDAY -> the current Holiday sale (StefanBrain's words), 45 -> 30 days
