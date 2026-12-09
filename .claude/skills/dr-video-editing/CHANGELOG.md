@@ -37,3 +37,6 @@
 
 ## 2026-12-08 — nightly merge
 - Ledger: seven notes merged (review copies always on the artifact; hook scenes from the 90-day hook ranking; no glow behind highlighted words; home page for a sale line; three swing hooks on a remake; Spanish translated through StefanBrain when no words are provided; COM389 retro). house_style.md: three lines (captions, hook text, offer). spanish-ads/SKILL.md "Words" now covers tasks with no Spanish provided.
+
+## 2026-12-09 — nightly merge
+- Ledger: three notes merged (review platform has room again; SPANISH3 approved with the visible-blur note; editors on Fable 5.2 medium).
