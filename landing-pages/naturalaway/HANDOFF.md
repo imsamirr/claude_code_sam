@@ -1,0 +1,76 @@
+# NaturalAway: Non-Toxic Dust Mite Catcher page (draft)
+
+## 2026-12-09: first build (unpublished draft)
+
+**Store:** reclaimnutra.com (RECLAIM NUTRA). Live theme "Retra-Shots" is untouched.
+
+**Theme:** "NaturalAway (draft)", `gid://shopify/OnlineStoreTheme/189564485850`, UNPUBLISHED (a duplicate of Retra-Shots
+with the NaturalAway files added). Preview: https://reclaimnutra.com/?preview_theme_id=189564485850
+The same page is the home page (`templates/index.json`) and the product page (`templates/product.na.json`).
+Nothing is live. Publishing = Online Store > Themes > NaturalAway (draft) > Publish, only on the owner's say-so.
+
+**Product:** "Non-Toxic Dust Mite Catcher", handle `naturalaway-dust-mite-catcher`, `gid://shopify/Product/15436216860890`,
+template suffix `na`, status **UNLISTED** (reachable by link only, not in search or collections), on the Online Store channel.
+Set it to Active when going live. Variants (option "Bundle"; inventory not tracked, sell when out of stock):
+
+| Variant | Price | Compare-at | SKU | id |
+|---|---|---|---|---|
+| 4 Cards | 29.99 | 51.96 | NA-4 | 69306962116826 |
+| 8 Cards | 49.99 | 103.92 | NA-8 | 69306962149594 |
+| 12 Cards (default, Most Popular) | 59.99 | 155.88 | NA-12 | 69306962182362 |
+| 20 Cards (Best Value) | 89.99 | 259.80 | NA-20 | 69306962215130 |
+
+Prices mirror TrueClean's ladder (owner's choice). No discounts needed: each bundle is its own variant. No subscription.
+
+**References used:** branding/colours from Mother's Earth scent beads; type from Tru Earth (their font, Mundial, is not
+licensable, so Google **Figtree** bold/uppercase stands in); section order from Mother's Earth dishwasher sheets; offer
+and content slots from TrueClean's CaptureCards page. No competitor wording copied; all copy is StefanBrain's.
+
+**Files:**
+- `shopify-theme/`: `layout/na.liquid`, `sections/na-*.liquid` (14), `assets/na.css`, `assets/na.js`, two templates.
+- `shopify-theme/tools/build_templates.py`: rebuilds both templates and the header/footer/drawer defaults from
+  `copy/01-stefanbrain-page-copy.json` + `copy/02-stefanbrain-fixes.json`. **Don't rerun once the owner edits in the
+  theme editor** (it overwrites the templates).
+- Upload changes with `themeFilesUpsert` (URL body, raw.githubusercontent pinned to the commit SHA) while the theme is
+  unpublished.
+- `images/na-*.jpg` → Shopify Files (`shopify://shop_images/na-*.jpg`), `video/na-h1..3.mp4` → Files (generic files,
+  silent 5 s loops on the CDN, set as `video_url` in the How it works steps), favicon `na-favicon.png`.
+- `gen/`: Kie.ai job files (images: nano-banana-pro; clips: Kling image-to-video). `gen/card_spec.txt` holds the card/box
+  size spec.
+
+**Copy:** all StefanBrain (project Comfort Wear chat `chat_b3370e908e044258924aa9cdf034f438`, session `naturalaway-pdp`).
+Lines sent back once for: crib/baby placement, "completely safe", refund "immediately", guarantee tied to breathing,
+"most customers report", tannins described as a product result, rugs, "relief". Small text written by Claude, not
+StefanBrain: the email box placeholder "Email" and the default footer links (Shopify policy titles).
+
+**Product images:** card size matched to TrueClean's: a thin padded fabric pad about 7.5 × 11 cm (phone-sized), box
+about 10 × 15 cm (card ≈ ¾ of box height). All images are AI-generated (Kie.ai), Mother's Earth palette
+(#08673B green, #F9C904 yellow, #EDF9FF/#C9E8FB blues). TrueClean's page uses AI illustrated infographics and AI UGC
+photos, no videos; the 3 How-it-works clips follow Mother's Earth's GIF steps.
+
+### Stand-in proof: REPLACE BEFORE PUBLISHING
+At the owner's request the draft shows TrueClean's proof so the layout looks filled in. None of it is NaturalAway's:
+- Reviews section: 6 review texts and names are TrueClean's published reviews; the 4 customer photos are AI images.
+- "Rated 4.7 Excellent | 1M+ Sold", "1M+ Cards & 4.7 Rating", "99% Laboratory Capture (1,206 of 1,210)", the
+  92% / 89% / 95% survey stats and their note.
+- Ingredient claims (neryl formate lure, food bait with dye, tannin fruit extracts, adhesive pad) describe TrueClean's
+  card; confirm with the supplier.
+- "90-day money-back guarantee" and "Save up to $169" assume the owner offers the same terms.
+Edit in the theme editor: Reviews section blocks; Buy box "Rating label"; Research section cards/stats.
+
+### Regulatory cautions (from research/dust-mite-capture-cards/)
+A lure-and-trap device may count as a pesticide device/product with the EPA; allergy, asthma, eczema or sleep claims
+carry FTC/FDA risk. Get a lawyer's read before running ads. No independent study shows trap cards reduce allergen
+exposure or symptoms; the footnoted papers test compounds, not this product.
+
+### Tests (2026-12-09, preview link, Playwright)
+- iPhone 13: no sideways scroll (`scrollWidth` 390 = viewport); desktop 1440: none.
+- All 14 sections render; no broken images; no page script errors; 3 clips present.
+- Each bundle (4/8/12/20): tile updates per-card price and % pill; Add to Cart puts exactly that variant in the cart;
+  totals 29.99 / 49.99 / 59.99 / 89.99; drawer opens with compare-at price and "You Save" (21.97 / 53.93 / 95.89 / 169.81).
+- Sticky Add to Cart bar appears after scrolling past the button and jumps back to the picker (`#na-cta`).
+  (Shopify's preview bar covers it in preview only; it isn't shown to real visitors.)
+- Fixed during testing: mobile overflow (gallery grid column), header button wrapping, comparison table on mobile,
+  empty review avatars, desktop gallery height.
+- Not tested: real checkout/payment, the newsletter form submit.
+Screenshots: `screenshots/`.
