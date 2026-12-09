@@ -12,7 +12,9 @@
   "gen/K_bench.png|9440753|1796821302": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821302_K_bench.png",
   "gen/K_flat.png|9229451|1796821313": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821313_K_flat.png",
   "gen/K_ortho.png|7102298|1796821314": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821314_K_ortho.png",
-  "gen/K_foam.png|8858823|1796821315": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821315_K_foam.png"
+  "gen/K_foam.png|8858823|1796821315": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821315_K_foam.png",
+  "gen/K_cctv1.png|7366621|1796823752": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796823752_K_cctv1.png",
+  "gen/K_cctv2.png|8025418|1796823743": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796823743_K_cctv2.png"
  },
  "K_flat": {
   "task": "12875c25dd94c940c63301651b2be84a",
@@ -55,6 +57,20 @@
    "after": 43299.6,
    "used": 328.0,
    "at": "2026-12-09 13:05:40"
+  },
+  {
+   "jobs": "gen/jobs_k2.json",
+   "before": 38780.6,
+   "after": 38744.6,
+   "used": 36.0,
+   "at": "2026-12-09 13:42:32"
+  },
+  {
+   "jobs": "gen/jobs_v2.json",
+   "before": 38744.6,
+   "after": 38674.6,
+   "used": 70.0,
+   "at": "2026-12-09 13:45:11"
   }
  ],
  "V_bench": {
@@ -91,6 +107,42 @@
   "state": "success",
   "t": 1796821352.6317046,
   "url": "https://tempfile.aiquickdraw.com/v/a325c07df5ba0c2be4ab748f941c31bb_0_1796821531.mp4",
+  "credits": 35.0
+ },
+ "K_cctv1": {
+  "task": "54f844e6c1b24cc75dd475ace62c07b3",
+  "kind": "image",
+  "prompt": "A real frame from a fixed outdoor security camera (CCTV) mounted high on a building wall, looking steeply down at a narrow old European cobblestone street in daylight. Wide-angle lens with slight barrel distortion, slightly washed-out colours, visible compression artefacts and mild sensor noise, a little soft. A 62-year-old woman tourist with short grey hair, beige cardigan, cross-body bag, walking trousers and thick-soled white running shoes walks alone across the uneven, rounded cobblestones in the middle of the frame, seen full body from above and behind at a three-quarter angle. A closed shop shutter, a drainpipe and a parked scooter at the edges. No people nearby. No text, no timestamp, no logos, no watermark. Vertical frame.",
+  "state": "success",
+  "t": 1796823703.8778694,
+  "url": "https://tempfile.aiquickdraw.com/7cd6136f/73ae6093c69ce4adc910ab85463d48ec.png",
+  "credits": 18.0
+ },
+ "K_cctv2": {
+  "task": "b0e4aed36a9a5afec0ed58c59a2f07dc",
+  "kind": "image",
+  "prompt": "A real frame from a fixed doorbell-style security camera with a fisheye lens, mounted beside a cafe doorway, looking out over a small sloping cobblestone piazza in an old Italian town, daylight. Slightly washed-out colours, compression artefacts, mild sensor noise, strong wide-angle distortion at the edges. A 64-year-old woman tourist with grey-blonde hair, light blue cardigan, scarf, tote bag and thick-soled white running shoes walks downhill across the uneven, rounded cobblestones toward the camera, full body visible in the centre of the frame. Empty cafe tables at the edge. No text, no timestamp, no logos, no watermark. Vertical frame.",
+  "state": "success",
+  "t": 1796823705.8233573,
+  "url": "https://tempfile.aiquickdraw.com/d4f32da7/00b0a1fecb6763cc56e34d0fd0563953.png",
+  "credits": 18.0
+ },
+ "V_cctv1": {
+  "task": "140ce4f1dc8b497b0e4b4dd873fb5de3",
+  "kind": "video",
+  "prompt": "Fixed security camera footage, the camera never moves. The woman walks two steps across the uneven cobblestones, then her foot lands on the edge of a raised stone, her ankle rolls sharply sideways, she loses her balance, stumbles and goes down hard onto her hands and knees on the cobblestones, her bag swinging off her shoulder. She stays down, then slowly starts to push herself up. Realistic body weight and physics, CCTV look, no camera movement, no text, no music, faint street sound.",
+  "state": "success",
+  "t": 1796823755.4267058,
+  "url": "https://tempfile.aiquickdraw.com/v/946af0ec5b2d12ad1825dad2a5a4039b_0_1796823897.mp4",
+  "credits": 35.0
+ },
+ "V_cctv2": {
+  "task": "44ea14d0bc0a51edbc19f15492d2b304",
+  "kind": "video",
+  "prompt": "Fixed fisheye security camera footage, the camera never moves. The woman walks downhill across the uneven cobblestones toward the camera; after two steps her thick-soled shoe lands half on a raised stone, her ankle tips sideways, she wobbles with her arms out, loses her balance and falls down onto her side and hands on the cobblestones, dropping her tote bag. She stays down for a moment. Realistic body weight and physics, CCTV look, no camera movement, no text, no music, faint street sound.",
+  "state": "success",
+  "t": 1796823758.9448507,
+  "url": "https://tempfile.aiquickdraw.com/v/b6414754e4c583eb7184b8bed9f92048_0_1796823901.mp4",
   "credits": 35.0
  }
 }

@@ -44,7 +44,7 @@ def dur_of(p): return float(subprocess.run(["ffprobe", "-v", "error", "-show_ent
 
 def render_shot(s, preview):
     o = s["o"]; d = s["n"] / FPS
-    key = hashlib.md5(json.dumps(["v1", s["src"], s["ss"], s["n"], {k: v for k, v in o.items() if k in ("fx", "fy", "z", "blur", "end", "spd")}, preview], sort_keys=True).encode()).hexdigest()[:12]
+    key = hashlib.md5(json.dumps(["v1", s["src"], s["ss"], s["n"], {k: v for k, v in o.items() if k in ("fx", "fy", "z", "blur", "end", "spd", "cctv")}, preview], sort_keys=True).encode()).hexdigest()[:12]
     out = SHOTS / f"{key}.mp4"
     if out.exists() and out.stat().st_size > 1000: return out
     enc = ["-an", "-c:v", "libx264", "-preset", "veryfast" if preview else "medium", "-crf", "21" if preview else "15", "-pix_fmt", "yuv420p", "-r", str(FPS), "-frames:v", str(s["n"]), str(out)]
@@ -57,6 +57,7 @@ def render_shot(s, preview):
         z = o.get("z", 1.0); fx, fy = o.get("fx", 0.5), o.get("fy", 0.5)
         vf = ["trim=start_frame=2", "setpts=PTS-STARTPTS"] + ([f"setpts=PTS/{spd:.4f}"] if abs(spd - 1) > 1e-3 else [])
         vf += [f"scale={round(W * z)}:{round(H * z)}:force_original_aspect_ratio=increase", f"crop={W}:{H}:(iw-{W})*{fx}:(ih-{H})*{fy}", f"fps={FPS}", "setsar=1"]
+        if o.get("cctv"): vf.append("eq=saturation=0.72:contrast=1.06,noise=alls=7:allf=t")
         if o.get("blur"): vf.append("gblur=sigma=22,eq=brightness=-0.10")
         if o.get("end"): vf.append("gblur=sigma=10,eq=brightness=-0.22")
         vf.append("tpad=stop_mode=clone:stop_duration=2")
@@ -169,6 +170,12 @@ def overlays(hook, shots, words, total):
     for s in shots:
         o = s["o"]; t0, t1 = s["f0"] / FPS, s["f1"] / FPS
         if o.get("text"): static(t0, t1, boxed(o["text"], 44), o["ty"])
+        if o.get("cctv"):
+            def cam(t, lab=o["cctv"], a=t0):
+                f = F(30); sec = 41 + (t - a); txt = f"{lab}   2026-09-14  14:32:{int(sec):02d}"; im = Image.new("RGBA", (int(_D.textlength(txt, font=f)) + 60, 50), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+                if int((t - a) * 2) % 2 == 0: d.ellipse((6, 14, 28, 36), fill=(226, 22, 28, 255))
+                d.text((40, 6), txt, font=f, fill=(255, 255, 255, 235), stroke_width=2, stroke_fill=(0, 0, 0, 200)); return im, 60, 215
+            ov.append((t0, t1, cam))
         if o.get("card"): static(t0, t1, outlined(o["card"], 70), H / 2)
         if o.get("redx"):
             x = redx()

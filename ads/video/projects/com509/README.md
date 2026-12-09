@@ -1,4 +1,4 @@
-# COM509: The 1 shoe for 20,000 steps on European cobblestone (v1)
+# COM509: The 1 shoe for 20,000 steps on European cobblestone (v2)
 
 Brief: Notion COM509 (Samir). Reference: Oobend KyotoStep, Atria m1761461198734725 (reference/REF_breakdown.md). Three hooks, one body, 1:06.
 
@@ -9,3 +9,8 @@ Brief: Notion COM509 (Samir). Reference: Oobend KyotoStep, Atria m17614611987347
 - Picture: owned library for every shot with our shoe (edit/edl509.py, delivery/COM509_asset_sources.csv). Four AI scenes without our shoe for the silent part (gen/jobs_k.json, jobs_v.json; Kie 400 credits). UGC grid cut: no verified European-trip reviews. Podiatrist cutaway: library "Dr. Jesse BROLL/Just smiling to the camera 2", badge, no name.
 - Gaps to tell the strategist: no footage of our shoe on cobblestones; no Dr. Rachel footage; travel landing-page URL not confirmed.
 - Rebuild: `library_pull.py pull misc "Others/Europe B-Roll"`, `pull lib` 01, 03, 04, `com389/edit/pull_named.py` for Others / 02 / 05 / 10 / Dr. Jesse (regexes in build/pull.log's commit message), `kie.py jobs gen/jobs_k.json gen`, then `jobs_v.json`, `node gen/site_shot.js`, `python edit/make_vo_v3.py body` (from edit/), music from the Atria task, `python edit/build.py render H1` (H2, H3).
+
+## v2 (2026-12-09, user note in chat: "the hook does not seem extreme enough ... woman falling and its a CCTV")
+- Hook 0:00-0:03 is now a CCTV-style fall on a cobblestone street (gen/V_cctv1, timestamp drawn in build.py); the fountain shot follows for 1.2 s. A doorbell-camera fall (gen/V_cctv2) plays under wrong fix 3 before the foam close-up and the red X.
+- This overrides the brief's "no fall footage" line (the user's note is newer). Both clips are AI-generated (gen/jobs_k2.json, jobs_v2.json), no product in them. Kie +70 credits (470 in total).
+- Body after the black card unchanged. v1 rows on the review platform are superseded; Drive holds v2 only (v1 files are in the Drive trash).

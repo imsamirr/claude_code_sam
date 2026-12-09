@@ -10,11 +10,13 @@ HOOK_TEXT = {
 }
 # silent opener: (id, src, in, dur, opts). text = lines held for the whole shot (black on white box), ty = centre y of the text block
 SILENT = [
-    ("S1", E + "IMG_4128.MOV", 0.8, 1.7, dict(amb=1)),
-    ("S2", "gen/V_bench.mp4", 0.3, 2.5, dict(amb=1)),
+    # v2 (user, 2026-12-09: "the hook does not seem extreme enough ... woman falling and its a CCTV"): the hook is a CCTV-style fall, as in the reference
+    ("S1", "gen/V_cctv1.mp4", 0.4, 3.0, dict(amb=1, cctv="CAM 03  VIA DEL CORSO")),
+    ("S2", "gen/V_bench.mp4", 0.3, 1.2, dict(amb=1)),
     ("F1", "gen/V_flat.mp4", 0.0, 3.7, dict(amb=1, ty=560, text=["Flat fashion sneakers have no support,", "making you feel every stone by noon."])),
     ("F2", "gen/V_ortho.mp4", 0.4, 3.6, dict(amb=1, ty=430, text=["$300+ custom orthotics are stiff", "and leave you just as unsteady."])),
-    ("F3", "gen/V_foam.mp4", 0.0, 5.0, dict(amb=1, ty=560, redx=2.6, text=["Thick foam from Hoka, Brooks, or Skech*rs", "squishes on uneven cobblestones,", "tipping your ankle inward", "and throwing you off balance."])),
+    ("F3a", "gen/V_cctv2.mp4", 1.9, 2.7, dict(amb=1, ty=520, cctv="DOOR CAM", text=["Thick foam from Hoka, Brooks, or Skech*rs", "squishes on uneven cobblestones,", "tipping your ankle inward", "and throwing you off balance."])),
+    ("F3b", "gen/V_foam.mp4", 0.0, 2.3, dict(amb=1, ty=520, redx=0.5, text=["Thick foam from Hoka, Brooks, or Skech*rs", "squishes on uneven cobblestones,", "tipping your ankle inward", "and throwing you off balance."])),
     ("CARD", "BLACK", 0, 1.2, dict(card="THERE'S A BETTER WAY.")),
 ]
 HOOK_SUB_UNTIL = 4.2          # the sentence under the hook stays through S2; the red block leaves at 3.0
