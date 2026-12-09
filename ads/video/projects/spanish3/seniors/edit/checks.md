@@ -2,7 +2,7 @@
 
 | # | Check | Result | Pass |
 |---|---|---|---|
-| 1 | Cut list beside the original | original 96 cuts / 4470 frames; Spanish 101 cuts / 4470 frames; 96 of the original cuts found at the same frame (±1); extra cut points [465, 836, 2668, 3876]. No span stretched: the picture is the original frame for frame. | yes |
+| 1 | Cut list beside the original | original 96 cuts / 4470 frames; Spanish 100 cuts / 4470 frames; 96 of the original cuts found at the same frame (±1); extra cut points [836, 2668, 3876]. No span stretched: the picture is the original frame for frame. | yes |
 | 2 | Text elements beside the original | side-by-side sheets build/qa/sheet_en_*.jpg / sheet_es_*.jpg; every caption keeps its English position, line count and timing (es_elements.json); resized: see render log | see sheets |
 | 3 | OCR of the finished cut for leftover English (every 5th frame) | 7 hits, listed below | see list |
 | 4 | Whisper transcription of each Spanish sentence vs StefanBrain's words | median word match 1.00; below 0.85: 8 (listed below; most are numbers and HSA/FSA read out as words) | see list |
