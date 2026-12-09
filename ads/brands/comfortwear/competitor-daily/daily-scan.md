@@ -14,8 +14,9 @@ short Slack DM to Samir only (U04PZNV9FV0). Keep it cheap: text only, no video f
 | Orthora Footwear | m825781737288711 |
 
 ## Steps
-1. **Already reported.** Read the Slack DM with Samir (slack_read_channel, channel_id U04PZNV9FV0, limit
-   30, concise). Collect the Atria ad ids (`app.tryatria.com/ad/<id>`) from messages from the last 14
+1. **Already reported.** Read the Slack DM with Samir (slack_read_channel, channel_id U04PZNV9FV0,
+   concise, limit 15, `oldest` = the Unix timestamp of today − 14 days). If the result is still too big,
+   use slack_search_public_and_private for "Competitor launch scan" in that DM instead. Collect the Atria ad ids (`app.tryatria.com/ad/<id>`) from messages from the last 14
    days that start with "Competitor launch scan". Don't report those ads again, unless one jumped
    sharply in rank (then mark it "↑ still climbing", in one line, with no re-study).
 2. **Pull.** One `inspo_ad_search` per brand (Atria MCP, load with ToolSearch):
@@ -32,9 +33,12 @@ short Slack DM to Samir only (U04PZNV9FV0). Keep it cheap: text only, no video f
    cutting many variants = a bet it's scaling). Collapse variants of one concept into one entry and give
    the variant count.
 4. **Study each shortlisted ad.**
-   - Videos: `get_library_ad_transcript`. If it isn't cached, you may use `transcribe_library_ad` for at
-     most 3 ads a day (credits).
-   - All ads: `inspo_ad_tagging_get` for the hook, persona, angle and USP.
+   - Videos: `inspo_ad_transcript_get`, **one call at a time** (parallel calls hit "Too Many
+     Requests"; retry a failure once). If there's no transcript, you may use
+     `inspo_ad_transcript_generate` for at most 3 ads a day. Every Atria call costs about 1 credit,
+     reads included.
+   - `inspo_ad_tagging_get` for the hook, persona, angle and USP: one batched call if the tool
+     accepts several ids. If it returns "analysis_failed", work from the copy and transcript.
    - Work out:
      - the angle: persona × occasion × condition
      - the hook: its first line, quoted
