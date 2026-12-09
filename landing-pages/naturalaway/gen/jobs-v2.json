@@ -1,0 +1,138 @@
+[
+ {
+  "name": "na-g2",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the NaturalAway box (deep forest green with a sunflower-yellow top band) and the NaturalAway card. Keep the product design, colours and printed text identical to the reference. TRUE SCALE IS CRITICAL: each card is a thin soft padded cotton fabric pad only about 7.5 x 11 cm (3 x 4.3 inches) - roughly the size of a smartphone, smaller than an adult's open hand, about 3 mm thick and flexible - and the box is about 10 x 15 cm, about the size of a paperback-book cover, small and light in one hand. Never show oversized cards or a large box. Show real product details: matte cotton weave, thin stitched edge, slight natural creases, the white dotted mesh back where visible. Look like a real unretouched photo, natural skin and textures, no CGI or plastic look. Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. Close view of a hand lifting the corner of a white fitted sheet on a mattress and sliding one NaturalAway green fabric card flat underneath, near the head of the bed. Bright airy bedroom with pale blue and white bedding.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-g3",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the NaturalAway box (deep forest green with a sunflower-yellow top band) and the NaturalAway card. Keep the product design, colours and printed text identical to the reference. TRUE SCALE IS CRITICAL: each card is a thin soft padded cotton fabric pad only about 7.5 x 11 cm (3 x 4.3 inches) - roughly the size of a smartphone, smaller than an adult's open hand, about 3 mm thick and flexible - and the box is about 10 x 15 cm, about the size of a paperback-book cover, small and light in one hand. Never show oversized cards or a large box. Show real product details: matte cotton weave, thin stitched edge, slight natural creases, the white dotted mesh back where visible. Look like a real unretouched photo, natural skin and textures, no CGI or plastic look. Clean 3D product illustration on a pale sky-blue (#EDF9FF) background: an exploded view of the NaturalAway card floating in separated layers stacked vertically: top green woven fabric cover with the logo, a white fine mesh layer, a sunflower-yellow adhesive pad with a few tiny dark specks on it, a white mesh layer, and the green fabric back. Soft shadows, premium, no text labels, no captions.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-g4",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the NaturalAway box (deep forest green with a sunflower-yellow top band) and the NaturalAway card. Keep the product design, colours and printed text identical to the reference. TRUE SCALE IS CRITICAL: each card is a thin soft padded cotton fabric pad only about 7.5 x 11 cm (3 x 4.3 inches) - roughly the size of a smartphone, smaller than an adult's open hand, about 3 mm thick and flexible - and the box is about 10 x 15 cm, about the size of a paperback-book cover, small and light in one hand. Never show oversized cards or a large box. Show real product details: matte cotton weave, thin stitched edge, slight natural creases, the white dotted mesh back where visible. Look like a real unretouched photo, natural skin and textures, no CGI or plastic look. Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. A hand tucking one NaturalAway green fabric card under a seat cushion of a light grey fabric sofa in a cosy living room, a folded knitted throw on the armrest.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-g5",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the NaturalAway box (deep forest green with a sunflower-yellow top band) and the NaturalAway card. Keep the product design, colours and printed text identical to the reference. TRUE SCALE IS CRITICAL: each card is a thin soft padded cotton fabric pad only about 7.5 x 11 cm (3 x 4.3 inches) - roughly the size of a smartphone, smaller than an adult's open hand, about 3 mm thick and flexible - and the box is about 10 x 15 cm, about the size of a paperback-book cover, small and light in one hand. Never show oversized cards or a large box. Show real product details: matte cotton weave, thin stitched edge, slight natural creases, the white dotted mesh back where visible. Look like a real unretouched photo, natural skin and textures, no CGI or plastic look. Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. In a dim bedroom, two hands hold a small square white adhesive pad insert, lit from behind by a phone flashlight so it glows warm; scattered tiny dark specks are visible on the glowing pad. The opened green NaturalAway card lies on the white duvet beside it.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-g6",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the NaturalAway box (deep forest green with a sunflower-yellow top band) and the NaturalAway card. Keep the product design, colours and printed text identical to the reference. TRUE SCALE IS CRITICAL: each card is a thin soft padded cotton fabric pad only about 7.5 x 11 cm (3 x 4.3 inches) - roughly the size of a smartphone, smaller than an adult's open hand, about 3 mm thick and flexible - and the box is about 10 x 15 cm, about the size of a paperback-book cover, small and light in one hand. Never show oversized cards or a large box. Show real product details: matte cotton weave, thin stitched edge, slight natural creases, the white dotted mesh back where visible. Look like a real unretouched photo, natural skin and textures, no CGI or plastic look. Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. Top-down view of the NaturalAway green box open on a white linen bedspread with four green fabric cards laid out in a neat row beside it and one torn-open plain white sealed pouch.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-g7",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the NaturalAway box (deep forest green with a sunflower-yellow top band) and the NaturalAway card. Keep the product design, colours and printed text identical to the reference. TRUE SCALE IS CRITICAL: each card is a thin soft padded cotton fabric pad only about 7.5 x 11 cm (3 x 4.3 inches) - roughly the size of a smartphone, smaller than an adult's open hand, about 3 mm thick and flexible - and the box is about 10 x 15 cm, about the size of a paperback-book cover, small and light in one hand. Never show oversized cards or a large box. Show real product details: matte cotton weave, thin stitched edge, slight natural creases, the white dotted mesh back where visible. Look like a real unretouched photo, natural skin and textures, no CGI or plastic look. Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. A golden retriever lying on a round beige dog bed in a sunlit living room while a hand slips one NaturalAway green fabric card under the dog bed cushion.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-g8",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the NaturalAway box (deep forest green with a sunflower-yellow top band) and the NaturalAway card. Keep the product design, colours and printed text identical to the reference. TRUE SCALE IS CRITICAL: each card is a thin soft padded cotton fabric pad only about 7.5 x 11 cm (3 x 4.3 inches) - roughly the size of a smartphone, smaller than an adult's open hand, about 3 mm thick and flexible - and the box is about 10 x 15 cm, about the size of a paperback-book cover, small and light in one hand. Never show oversized cards or a large box. Show real product details: matte cotton weave, thin stitched edge, slight natural creases, the white dotted mesh back where visible. Look like a real unretouched photo, natural skin and textures, no CGI or plastic look. Clean product photograph on a pale sky-blue (#EDF9FF) seamless background: a single NaturalAway green fabric card held between the thumb and fingers of a woman's hand, showing how thin and flexible it is, the card slightly bent. Soft daylight.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-r4",
+  "aspect_ratio": "4:3",
+  "prompt": "Use the reference image for the exact product: the NaturalAway box (deep forest green with a sunflower-yellow top band) and the NaturalAway card. Keep the product design, colours and printed text identical to the reference. TRUE SCALE IS CRITICAL: each card is a thin soft padded cotton fabric pad only about 7.5 x 11 cm (3 x 4.3 inches) - roughly the size of a smartphone, smaller than an adult's open hand, about 3 mm thick and flexible - and the box is about 10 x 15 cm, about the size of a paperback-book cover, small and light in one hand. Never show oversized cards or a large box. Show real product details: matte cotton weave, thin stitched edge, slight natural creases, the white dotted mesh back where visible. Look like a real unretouched photo, natural skin and textures, no CGI or plastic look. Macro 3D illustration: the corner of the NaturalAway green fabric card cut away to reveal the sunflower-yellow adhesive pad inside with several tiny pale translucent microscopic dust mites stuck on it, soft pale blue background, scientific but friendly look, no text.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-h1",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the NaturalAway box (deep forest green with a sunflower-yellow top band) and the NaturalAway card. Keep the product design, colours and printed text identical to the reference. TRUE SCALE IS CRITICAL: each card is a thin soft padded cotton fabric pad only about 7.5 x 11 cm (3 x 4.3 inches) - roughly the size of a smartphone, smaller than an adult's open hand, about 3 mm thick and flexible - and the box is about 10 x 15 cm, about the size of a paperback-book cover, small and light in one hand. Never show oversized cards or a large box. Show real product details: matte cotton weave, thin stitched edge, slight natural creases, the white dotted mesh back where visible. Look like a real unretouched photo, natural skin and textures, no CGI or plastic look. Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. Hands tearing open a plain white sealed pouch at the notch and pulling out one NaturalAway green fabric card, over a made bed with white bedding.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-h2",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the NaturalAway box (deep forest green with a sunflower-yellow top band) and the NaturalAway card. Keep the product design, colours and printed text identical to the reference. TRUE SCALE IS CRITICAL: each card is a thin soft padded cotton fabric pad only about 7.5 x 11 cm (3 x 4.3 inches) - roughly the size of a smartphone, smaller than an adult's open hand, about 3 mm thick and flexible - and the box is about 10 x 15 cm, about the size of a paperback-book cover, small and light in one hand. Never show oversized cards or a large box. Show real product details: matte cotton weave, thin stitched edge, slight natural creases, the white dotted mesh back where visible. Look like a real unretouched photo, natural skin and textures, no CGI or plastic look. Soft 3D illustration, cross-section of a bed at night in calm blue and green tones: a NaturalAway green fabric card lies flat under the fitted sheet on top of a mattress shown in cutaway; faint concentric rings radiate from the card and a few tiny pale dust mites inside the mattress foam are crawling toward the card. A person's silhouette sleeps peacefully above. No text.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-h3",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the NaturalAway box (deep forest green with a sunflower-yellow top band) and the NaturalAway card. Keep the product design, colours and printed text identical to the reference. TRUE SCALE IS CRITICAL: each card is a thin soft padded cotton fabric pad only about 7.5 x 11 cm (3 x 4.3 inches) - roughly the size of a smartphone, smaller than an adult's open hand, about 3 mm thick and flexible - and the box is about 10 x 15 cm, about the size of a paperback-book cover, small and light in one hand. Never show oversized cards or a large box. Show real product details: matte cotton weave, thin stitched edge, slight natural creases, the white dotted mesh back where visible. Look like a real unretouched photo, natural skin and textures, no CGI or plastic look. Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. A hand dropping a used NaturalAway green fabric card into a small bathroom waste bin while the other hand holds a fresh card still half inside its white pouch.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-why",
+  "aspect_ratio": "4:5",
+  "prompt": "Use the reference image for the exact product: the NaturalAway box (deep forest green with a sunflower-yellow top band) and the NaturalAway card. Keep the product design, colours and printed text identical to the reference. TRUE SCALE IS CRITICAL: each card is a thin soft padded cotton fabric pad only about 7.5 x 11 cm (3 x 4.3 inches) - roughly the size of a smartphone, smaller than an adult's open hand, about 3 mm thick and flexible - and the box is about 10 x 15 cm, about the size of a paperback-book cover, small and light in one hand. Never show oversized cards or a large box. Show real product details: matte cotton weave, thin stitched edge, slight natural creases, the white dotted mesh back where visible. Look like a real unretouched photo, natural skin and textures, no CGI or plastic look. Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. A friendly woman in her forties and a man in his sixties standing together in a bright kitchen, both laughing, each holding a NaturalAway green box toward the camera. Casual clothes in soft green and white.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-guar",
+  "aspect_ratio": "4:3",
+  "prompt": "Use the reference image for the exact product: the NaturalAway box (deep forest green with a sunflower-yellow top band) and the NaturalAway card. Keep the product design, colours and printed text identical to the reference. TRUE SCALE IS CRITICAL: each card is a thin soft padded cotton fabric pad only about 7.5 x 11 cm (3 x 4.3 inches) - roughly the size of a smartphone, smaller than an adult's open hand, about 3 mm thick and flexible - and the box is about 10 x 15 cm, about the size of a paperback-book cover, small and light in one hand. Never show oversized cards or a large box. Show real product details: matte cotton weave, thin stitched edge, slight natural creases, the white dotted mesh back where visible. Look like a real unretouched photo, natural skin and textures, no CGI or plastic look. Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. A mother and her two young children laughing on a big bed with white and pale blue bedding in morning light; the NaturalAway green box sits on the bedside table.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-u1",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the NaturalAway box (deep forest green with a sunflower-yellow top band) and the NaturalAway card. Keep the product design, colours and printed text identical to the reference. TRUE SCALE IS CRITICAL: each card is a thin soft padded cotton fabric pad only about 7.5 x 11 cm (3 x 4.3 inches) - roughly the size of a smartphone, smaller than an adult's open hand, about 3 mm thick and flexible - and the box is about 10 x 15 cm, about the size of a paperback-book cover, small and light in one hand. Never show oversized cards or a large box. Show real product details: matte cotton weave, thin stitched edge, slight natural creases, the white dotted mesh back where visible. Look like a real unretouched photo, natural skin and textures, no CGI or plastic look. Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. Selfie-style photo of a smiling woman in her forties in her living room holding up the NaturalAway green box in one hand and one green fabric card in the other.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-u2",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the NaturalAway box (deep forest green with a sunflower-yellow top band) and the NaturalAway card. Keep the product design, colours and printed text identical to the reference. TRUE SCALE IS CRITICAL: each card is a thin soft padded cotton fabric pad only about 7.5 x 11 cm (3 x 4.3 inches) - roughly the size of a smartphone, smaller than an adult's open hand, about 3 mm thick and flexible - and the box is about 10 x 15 cm, about the size of a paperback-book cover, small and light in one hand. Never show oversized cards or a large box. Show real product details: matte cotton weave, thin stitched edge, slight natural creases, the white dotted mesh back where visible. Look like a real unretouched photo, natural skin and textures, no CGI or plastic look. Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. A man in his fifties in his kitchen looking at a NaturalAway green fabric card he is holding, the open green box in his other hand.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-u3",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the NaturalAway box (deep forest green with a sunflower-yellow top band) and the NaturalAway card. Keep the product design, colours and printed text identical to the reference. TRUE SCALE IS CRITICAL: each card is a thin soft padded cotton fabric pad only about 7.5 x 11 cm (3 x 4.3 inches) - roughly the size of a smartphone, smaller than an adult's open hand, about 3 mm thick and flexible - and the box is about 10 x 15 cm, about the size of a paperback-book cover, small and light in one hand. Never show oversized cards or a large box. Show real product details: matte cotton weave, thin stitched edge, slight natural creases, the white dotted mesh back where visible. Look like a real unretouched photo, natural skin and textures, no CGI or plastic look. Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. A grandmother with grey curly hair sitting on the edge of her bed holding two NaturalAway green fabric cards, the green box on the nightstand behind her.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-u4",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the NaturalAway box (deep forest green with a sunflower-yellow top band) and the NaturalAway card. Keep the product design, colours and printed text identical to the reference. TRUE SCALE IS CRITICAL: each card is a thin soft padded cotton fabric pad only about 7.5 x 11 cm (3 x 4.3 inches) - roughly the size of a smartphone, smaller than an adult's open hand, about 3 mm thick and flexible - and the box is about 10 x 15 cm, about the size of a paperback-book cover, small and light in one hand. Never show oversized cards or a large box. Show real product details: matte cotton weave, thin stitched edge, slight natural creases, the white dotted mesh back where visible. Look like a real unretouched photo, natural skin and textures, no CGI or plastic look. Candid photo taken on a phone, natural window light, ordinary real home, slightly imperfect framing, not glossy, no text overlays, no captions. A mum taking a selfie in her child's bedroom holding one NaturalAway green fabric card and the green box, a toddler playing on the floor in the background.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ }
+]

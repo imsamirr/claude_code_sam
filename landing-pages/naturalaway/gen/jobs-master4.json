@@ -1,0 +1,20 @@
+[
+ {
+  "name": "master4-a",
+  "aspect_ratio": "1:1",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/7fffbb4e74ad83bc41951b8bb1e5554e5b8fc99a/landing-pages/naturalaway/images/_master3-b.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/7fffbb4e74ad83bc41951b8bb1e5554e5b8fc99a/landing-pages/naturalaway/images/_master2-a.jpg"
+  ],
+  "prompt": "Recreate the product photo from reference 1 with exactly the same box, the same cards (same size relative to the box, same thin padded cotton with tight zig-zag serged green edge, same printing) and the same pale sky-blue (#EDF9FF) background and soft daylight, but rearranged so the whole box front is fully visible and nothing covers its text: the box upright on the left; to its right, not overlapping the box, one card standing upright showing the printed front, and one card lying flat in front showing the white dotted mesh back. Box text exactly as in reference 2: leaf icon and 'NaturalAway', 'Non-Toxic Dust Mite Catcher', 'For beds, sofas & pet beds', yellow pill '4 Cards', 'Lasts up to 3 months per card'. Each card is about three quarters of the box height. Photorealistic real product photograph, real fabric texture and stitching, no CGI gloss, all text spelled exactly, no other text."
+ },
+ {
+  "name": "master4-b",
+  "aspect_ratio": "1:1",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/7fffbb4e74ad83bc41951b8bb1e5554e5b8fc99a/landing-pages/naturalaway/images/_master3-b.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/7fffbb4e74ad83bc41951b8bb1e5554e5b8fc99a/landing-pages/naturalaway/images/_master2-a.jpg"
+  ],
+  "prompt": "Recreate the product photo from reference 1 with exactly the same box, the same cards (same size relative to the box, same thin padded cotton with tight zig-zag serged green edge, same printing) and the same pale sky-blue (#EDF9FF) background and soft daylight, but rearranged so the whole box front is fully visible and nothing covers its text: the box upright on the left; to its right, not overlapping the box, one card standing upright showing the printed front, and one card lying flat in front showing the white dotted mesh back. Box text exactly as in reference 2: leaf icon and 'NaturalAway', 'Non-Toxic Dust Mite Catcher', 'For beds, sofas & pet beds', yellow pill '4 Cards', 'Lasts up to 3 months per card'. Each card is about three quarters of the box height. Photorealistic real product photograph, real fabric texture and stitching, no CGI gloss, all text spelled exactly, no other text."
+ }
+]

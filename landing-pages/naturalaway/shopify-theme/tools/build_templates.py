@@ -103,7 +103,22 @@ def groups():
                       "savings_label": C["cart_savings_label"], "checkout": C["cart_checkout"], "guarantee": C["cart_guarantee"]}},
     }
 
+def patch_defaults():
+    """Static sections ({% section %} in the layout) take their text from schema defaults until the owner edits them."""
+    import re
+    for name, sec in groups().items():
+        f = os.path.join(HERE, '..', 'sections', name + '.liquid')
+        src = open(f).read()
+        m = re.search(r'{% schema %}(.*?){% endschema %}', src, re.S)
+        sch = json.loads(m.group(1))
+        for st in sch.get('settings', []):
+            if st.get('id') in sec['settings'] and st['type'] in ('text', 'textarea', 'richtext'):
+                st['default'] = sec['settings'][st['id']]
+        src = src[:m.start(1)] + '\n' + json.dumps(sch, ensure_ascii=False) + '\n' + src[m.end(1):]
+        open(f, 'w').write(src)
+
 if __name__ == '__main__':
+    patch_defaults()
     out = os.path.join(HERE, '..', 'templates'); os.makedirs(out, exist_ok=True)
     p = page()
     for name in ('index.json', 'product.na.json'):

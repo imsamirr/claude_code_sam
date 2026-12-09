@@ -3,7 +3,7 @@
     <div class="logo big"><svg viewBox="0 0 34 30" width="40" height="36" aria-hidden="true"><path d="M17 29V15" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/><path d="M17 17C7 17 3 11 3 4c8 0 14 4 14 13z" fill="currentColor"/><path d="M17 13c0-7 5-12 14-12 0 8-5 13-14 12z" fill="#3BA9E0"/></svg><span>Natural<b>Away</b></span></div>
     <p class="ftr-tag">{{ section.settings.tagline }}</p>
     <nav class="ftr-links">
-      {%- for block in section.blocks -%}<a href="{{ block.settings.url }}">{{ block.settings.label }}</a>{%- endfor -%}
+      {%- for block in section.blocks -%}<a href="{{ block.settings.url }}">{{ block.settings.label }}</a>{%- else -%}{%- for pol in shop.policies -%}<a href="{{ pol.url }}">{{ pol.title }}</a>{%- endfor -%}{%- endfor -%}
     </nav>
     <form class="news" method="post" action="/contact#news">
       <input type="hidden" name="form_type" value="customer"><input type="hidden" name="utf8" value="✓"><input type="hidden" name="contact[tags]" value="newsletter">
@@ -16,5 +16,5 @@
   </div>
 </footer>
 {% schema %}
-{"name": "Footer", "settings": [{"type": "textarea", "id": "tagline", "label": "Tagline"}, {"type": "text", "id": "news_head", "label": "Newsletter heading"}, {"type": "text", "id": "news_sub", "label": "Newsletter text"}, {"type": "text", "id": "news_btn", "label": "Newsletter button"}, {"type": "textarea", "id": "disclaimer", "label": "Disclaimer"}], "blocks": [{"type": "link", "name": "Link", "settings": [{"type": "text", "id": "label", "label": "Label"}, {"type": "url", "id": "url", "label": "Link"}]}]}
+{"name": "Footer", "settings": [{"type": "textarea", "id": "tagline", "label": "Tagline", "default": "NaturalAway creates simple, non-toxic household solutions to help families sleep and breathe easily every single day."}, {"type": "text", "id": "news_head", "label": "Newsletter heading", "default": "Join our clean-home community"}, {"type": "text", "id": "news_sub", "label": "Newsletter text", "default": "Receive gentle seasonal home tips and exclusive bundle discounts."}, {"type": "text", "id": "news_btn", "label": "Newsletter button", "default": "Sign Up"}, {"type": "textarea", "id": "disclaimer", "label": "Disclaimer", "default": "Designed exclusively for house dust mites. Not intended for bed bugs or ticks. Dust mites do not bite. Results vary by household environment. This product is an allergen-reduction aid, not a medical treatment for any diagnosed condition."}], "blocks": [{"type": "link", "name": "Link", "settings": [{"type": "text", "id": "label", "label": "Label"}, {"type": "url", "id": "url", "label": "Link"}]}]}
 {% endschema %}

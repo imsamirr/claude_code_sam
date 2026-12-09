@@ -1,0 +1,42 @@
+[
+ {
+  "name": "na-g2",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the NaturalAway box and the NaturalAway card. Copy the card exactly as in the reference: deep forest green cotton front printed with the white leaf logo 'NaturalAway', the round yellow mite icon and the yellow ribbon label, thin green stitched edge, white dotted mesh back. Copy the box exactly as in the reference with exactly the same printed words and nothing else printed on it. Scale: one card is about the size of a smartphone and fits inside an adult palm; the box is a little bigger than a card. Do not write any measurements or extra words anywhere. Real unretouched phone photo, natural light, natural textures. Close view of an adult hand lifting the corner of a white fitted sheet near the pillows and sliding one small green NaturalAway card flat onto the mattress underneath. The card is small next to the pillow and hand. Bright airy bedroom, pale blue and white bedding.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-g4",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the NaturalAway box and the NaturalAway card. Copy the card exactly as in the reference: deep forest green cotton front printed with the white leaf logo 'NaturalAway', the round yellow mite icon and the yellow ribbon label, thin green stitched edge, white dotted mesh back. Copy the box exactly as in the reference with exactly the same printed words and nothing else printed on it. Scale: one card is about the size of a smartphone and fits inside an adult palm; the box is a little bigger than a card. Do not write any measurements or extra words anywhere. Real unretouched phone photo, natural light, natural textures. A hand tucking one small green NaturalAway card, printed front facing up, under the seat cushion of a light grey fabric sofa in a living room. The box sits on the sofa arm. Soft daylight.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-h3",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the NaturalAway box and the NaturalAway card. Copy the card exactly as in the reference: deep forest green cotton front printed with the white leaf logo 'NaturalAway', the round yellow mite icon and the yellow ribbon label, thin green stitched edge, white dotted mesh back. Copy the box exactly as in the reference with exactly the same printed words and nothing else printed on it. Scale: one card is about the size of a smartphone and fits inside an adult palm; the box is a little bigger than a card. Do not write any measurements or extra words anywhere. Real unretouched phone photo, natural light, natural textures. Bathroom-style scene by a small kitchen bin: one hand drops a used green NaturalAway card into an open pedal bin while the other hand holds a fresh card half out of its plain white foil pouch. The box stands on the counter, its front facing camera.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-u1",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image for the exact product: the NaturalAway box and the NaturalAway card. Copy the card exactly as in the reference: deep forest green cotton front printed with the white leaf logo 'NaturalAway', the round yellow mite icon and the yellow ribbon label, thin green stitched edge, white dotted mesh back. Copy the box exactly as in the reference with exactly the same printed words and nothing else printed on it. Scale: one card is about the size of a smartphone and fits inside an adult palm; the box is a little bigger than a card. Do not write any measurements or extra words anywhere. Real unretouched phone photo, natural light, natural textures. Selfie-style photo of a smiling woman in her forties in her living room holding up the NaturalAway box in one hand and one small green card (printed front facing camera) in the other hand; the card is clearly smaller than the box and smaller than her hand.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ },
+ {
+  "name": "na-h2",
+  "aspect_ratio": "1:1",
+  "prompt": "Use the reference image only for the look of the green NaturalAway card. Clean flat editorial illustration, soft night-time blue and green palette, simple shapes, no text at all. Cross-section of a mattress at night: a person sleeping on top near the pillow; at the far side of the mattress, about an arm's length from the head, a small green card (about the size of a phone compared with the mattress) lies under the fitted sheet with soft yellow rings pulsing out from it; tiny pale dust mites inside the mattress foam crawl toward the card. The card is small: the mattress is many times wider than the card. No words, no labels, no letters.",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ]
+ }
+]

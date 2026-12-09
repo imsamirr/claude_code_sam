@@ -1,0 +1,71 @@
+{
+ "na-header": {
+  "type": "na-header",
+  "settings": {
+   "topbar_1": "90-day money-back guarantee",
+   "topbar_2": "No sprays, scents or fumes",
+   "topbar_3": "One-time purchase only",
+   "menu_label": "Shop Bundles",
+   "announce": "Save up to $169 on whole-home bundles. One-time purchase."
+  }
+ },
+ "na-footer": {
+  "type": "na-footer",
+  "settings": {
+   "tagline": "NaturalAway creates simple, non-toxic household solutions to help families sleep and breathe easily every single day.",
+   "news_head": "Join our clean-home community",
+   "news_sub": "Receive gentle seasonal home tips and exclusive bundle discounts.",
+   "news_btn": "Sign Up",
+   "disclaimer": "Designed exclusively for house dust mites. Not intended for bed bugs or ticks. Dust mites do not bite. Results vary by household environment. This product is an allergen-reduction aid, not a medical treatment for any diagnosed condition."
+  },
+  "blocks": {
+   "l1": {
+    "type": "link",
+    "settings": {
+     "label": "Contact",
+     "url": "/pages/contact"
+    }
+   },
+   "l2": {
+    "type": "link",
+    "settings": {
+     "label": "Refund policy",
+     "url": "/policies/refund-policy"
+    }
+   },
+   "l3": {
+    "type": "link",
+    "settings": {
+     "label": "Privacy policy",
+     "url": "/policies/privacy-policy"
+    }
+   },
+   "l4": {
+    "type": "link",
+    "settings": {
+     "label": "Terms of service",
+     "url": "/policies/terms-of-service"
+    }
+   }
+  },
+  "block_order": [
+   "l1",
+   "l2",
+   "l3",
+   "l4"
+  ]
+ },
+ "na-cart-drawer": {
+  "type": "na-cart-drawer",
+  "settings": {
+   "title": "Your Cart",
+   "empty": "Your cart is currently empty.",
+   "continue": "Continue Shopping",
+   "remove": "Remove",
+   "total": "Total",
+   "savings_label": "You Save",
+   "checkout": "Secure Checkout",
+   "guarantee": "Backed by our 90-day money-back guarantee"
+  }
+ }
+}
