@@ -1,0 +1,96 @@
+{
+ "K_bench": {
+  "task": "d7c7f09c7ee44b8aa6394c69cf38c6cc",
+  "kind": "image",
+  "prompt": "Photorealistic vertical smartphone photo, candid travel snapshot, warm afternoon light. A 62-year-old American woman tourist with short grey-blonde hair, light beige cardigan, scarf and walking trousers sits alone on the stone ledge of an old fountain in a cobblestone piazza in Rome. She has slipped one plain white flat canvas sneaker off and is rubbing the arch of her foot with a tired, disappointed expression, looking down. In the background, out of focus, a small tour group walks away across the cobblestones toward a baroque church. She is in the upper two thirds of the frame, full body visible. No text, no logos, no watermark. Looks like a real photo taken by a friend.",
+  "state": "success",
+  "t": 1796821267.0089397,
+  "url": "https://tempfile.aiquickdraw.com/e8415753/becf4fc05a624017c8120b6fa77bd463.png",
+  "credits": 18.0
+ },
+ "_uploads": {
+  "gen/K_bench.png|9440753|1796821302": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821302_K_bench.png",
+  "gen/K_flat.png|9229451|1796821313": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821313_K_flat.png",
+  "gen/K_ortho.png|7102298|1796821314": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821314_K_ortho.png",
+  "gen/K_foam.png|8858823|1796821315": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821315_K_foam.png"
+ },
+ "K_flat": {
+  "task": "12875c25dd94c940c63301651b2be84a",
+  "kind": "image",
+  "prompt": "Photorealistic vertical smartphone photo, low ground-level side angle, natural daylight. Close-up of a mature woman's feet and ankles in thin, completely flat plain white canvas fashion sneakers with a very thin rubber sole, no logo, mid-step on dry, uneven, rounded old European cobblestones; the thin sole visibly bends over a raised stone. Beige walking trousers. Blurred historic street behind. No text, no logos, no watermark. Looks like real user-generated content.",
+  "state": "success",
+  "t": 1796821268.9234354,
+  "url": "https://tempfile.aiquickdraw.com/a3c53e9a/51a1cda697e4074e8fd0a02e527b8c49.png",
+  "credits": 18.0
+ },
+ "K_ortho": {
+  "task": "f70d00e5fdff71fbf0208c65c344427b",
+  "kind": "image",
+  "prompt": "Photorealistic vertical smartphone photo taken from above, soft hotel-room window light. A 60-year-old woman's hands hold a rigid, hard-shell custom orthotic insole (tan leather top, hard black plastic arch shell) halfway out of a plain grey lace-up walking sneaker with no logo; a second different plain white sneaker with no logo waits beside it on a white hotel bed, next to an open suitcase and a folded paper city map. No text, no logos, no watermark. Looks like real user-generated content.",
+  "state": "success",
+  "t": 1796821270.880556,
+  "url": "https://tempfile.aiquickdraw.com/5ca04464/b7586801a760ba55db1d63838ea993c5.png",
+  "credits": 18.0
+ },
+ "K_foam": {
+  "task": "530ce2a794934828ede5d02fb28fe04a",
+  "kind": "image",
+  "prompt": "Photorealistic vertical smartphone photo, low ground-level rear three-quarter angle, natural daylight. Close-up of a mature woman's foot in a plain white maximal-cushion running shoe with a very thick, tall, soft marshmallow-like white foam midsole and no logo or branding anywhere, standing on dry, uneven, rounded old European cobblestones. The heel has landed half on a raised stone: the thick foam is visibly squashed lower on the inner side and the ankle is tilted inward. Beige trousers. Blurred old stone street behind. No text, no logos, no watermark. Looks like real user-generated content.",
+  "state": "success",
+  "t": 1796821272.7768195,
+  "url": "https://tempfile.aiquickdraw.com/93498263/a636e056a8a420e9f0de49f157a8784c.png",
+  "credits": 18.0
+ },
+ "_spend": [
+  {
+   "jobs": "gen/jobs_k.json",
+   "before": 43743.6,
+   "after": 43671.6,
+   "used": 72.0,
+   "at": "2026-12-09 13:01:55"
+  },
+  {
+   "jobs": "gen/jobs_v.json",
+   "before": 43627.6,
+   "after": 43299.6,
+   "used": 328.0,
+   "at": "2026-12-09 13:05:40"
+  }
+ ],
+ "V_bench": {
+  "task": "5aaa60bae55b2f9245ff95386f682ff4",
+  "kind": "video",
+  "prompt": "Realistic handheld smartphone video, camera almost still. The woman keeps rubbing the arch of her foot, sighs and glances up toward the tour group walking away across the piazza, then looks back down at her foot. Nobody falls. Natural light, quiet street ambience, no text, no talking, no music.",
+  "state": "success",
+  "t": 1796821338.4986868,
+  "url": "https://tempfile.aiquickdraw.com/v/71f42365801d7652a183e326ea76f474_0_1796821461.mp4",
+  "credits": 35.0
+ },
+ "V_flat": {
+  "task": "fcb3b249f7fae736caac5cd4361238ba",
+  "kind": "video",
+  "prompt": "Realistic low ground-level smartphone video, camera still. The woman walks slowly across the uneven dry cobblestones in the thin flat white canvas sneakers; with each step the thin sole bends over the raised stones. Steady normal walking, nobody stumbles or falls. Natural light, footsteps on stone, no text, no talking, no music.",
+  "state": "success",
+  "t": 1796821343.8674333,
+  "url": "https://tempfile.aiquickdraw.com/v/de645c80eae9dce0609628646cd91547_0_1796821487.mp4",
+  "credits": 35.0
+ },
+ "V_ortho": {
+  "task": "d1b7cf36d836c1967b78dce754300446",
+  "kind": "video",
+  "prompt": "Realistic handheld smartphone video from above. The hands pull the rigid orthotic insole out of the grey sneaker, carry it over and push it awkwardly into the white sneaker; it does not fit easily and she has to wiggle it in. Natural light, quiet room sound, no text, no talking, no music.",
+  "state": "success",
+  "t": 1796821348.9401426,
+  "url": "https://tempfile.aiquickdraw.com/v/361261f58395b2dab7419cd875b81937_0_1796821493.mp4",
+  "credits": 35.0
+ },
+ "V_foam": {
+  "task": "a75f8ffc6d19a48c04f7ad757c39c6cc",
+  "kind": "video",
+  "prompt": "Realistic low ground-level smartphone video, camera still. The woman takes slow steps in place across the uneven dry cobblestones; each time the heel of the thick-foam shoe lands on a raised stone the soft foam squashes unevenly and the ankle wobbles slightly inward, then she steadies. Nobody falls. Natural light, footsteps on stone, no text, no talking, no music.",
+  "state": "success",
+  "t": 1796821352.6317046,
+  "url": "https://tempfile.aiquickdraw.com/v/a325c07df5ba0c2be4ab748f941c31bb_0_1796821531.mp4",
+  "credits": 35.0
+ }
+}
