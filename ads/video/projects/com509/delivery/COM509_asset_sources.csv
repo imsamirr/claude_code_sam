@@ -1,0 +1,28 @@
+shot,t,dur,source_type,file,in_s,rights
+S1,0.0,1.7,owned Drive library,misc/Others/Europe B-Roll/IMG_4128.MOV,0.8,owned
+S2,1.7,2.5,"AI-generated (Kie nano-banana-pro + Veo 3.1 Lite), no product",gen/V_bench.mp4,0.3,owned
+F1,4.2,3.7,"AI-generated (Kie nano-banana-pro + Veo 3.1 Lite), no product",gen/V_flat.mp4,0.0,owned
+F2,7.9,3.6,"AI-generated (Kie nano-banana-pro + Veo 3.1 Lite), no product",gen/V_ortho.mp4,0.4,owned
+F3,11.5,5.0,"AI-generated (Kie nano-banana-pro + Veo 3.1 Lite), no product",gen/V_foam.mp4,0.0,owned
+CARD,16.5,1.3,generated card,BLACK,0,owned
+P1|These are,17.8,2.17,owned Drive library,misc/Others/Broll close up view of the shoes while on top of a luggage.MOV,0.1,owned
+P1|podiatrist-recommended,19.96,3.13,owned Drive library,misc/Dr. Jesse BROLL/Just smiling to the camera 2.MP4,2.0,owned
+"P2|Inside,",23.1,2.3,owned Drive library,lib/01_Cushion and Arch Support/OSCS_Arch Support 02.mov,0.4,owned
+P2|won't collapse,25.39,1.57,owned Drive library,lib/01_Cushion and Arch Support/OSCS_Arch Support 04.MOV,3.0,owned
+P2|with a cushioned,26.98,2.73,owned Drive library,lib/01_Cushion and Arch Support/OSCS_Cushion 01.MOV,5.0,owned
+P3|A slip-resistant,29.69,2.23,owned Drive library,lib/04_Slip-resistant/OSCS_Slip Resistant 03.MOV,2.4,owned
+P3|to keep,31.94,2.43,owned Drive library,misc/Others/walking confidently down stairs in CW shoes.mov,3.0,owned
+P4|When your,34.37,3.03,owned Drive library,lib/03_Adaptive Stretch Fabric/Larissa_Mom_Fabric 01.MOV,1.0,owned
+P4|while the,37.39,1.57,owned Drive library,lib/02_Wide Toe Box/OSCS_Wide Toe Box 03.mov,8.0,owned
+P4|lets your,38.98,1.8,owned Drive library,misc/Others/top POV shot wiggling toes in CW shoes.mov,1.0,owned
+P5|They're an,40.77,2.03,owned Drive library,misc/Others/Europe B-Roll/IMG_4888.MOV,4.2,owned
+P5|just like,42.79,2.7,owned Drive library,misc/Others/Broll packing ortho stretch in carryon.mp4,6.0,owned
+P6|With zero,45.5,1.67,owned Drive library,misc/Others/Broll taking out the shoes from the pack.MOV,10.5,owned
+P6|you just,47.17,2.0,owned Drive library,misc/Others/Broll showing easy slip on of the shoes.MOV,1.0,owned
+P7|Every pair,49.17,1.67,owned Drive library,lib/10_Miscellaneous/OSCS_Out of Packaging 01.mov,0.8,owned
+P7|and a full,50.85,2.7,owned Drive library,misc/Others/Broll female traveller doing thumbs up.MOV,0.1,owned
+"P8|Right now,",53.54,2.97,owned Drive library,misc/Others/Broll close up view of the shoes while on top of a luggage__2.MOV,0.4,owned
+P8|plus HSA,56.5,3.5,owned Drive library,misc/Others/Broll close up view of the shoes while on top of a luggage__2.MOV,2.6,owned
+P9|Tap below,60.0,5.97,owned Drive library,misc/Others/Broll female traveller showing off shoes on top of a luggage.MOV,0.3,owned
+P8,,,live site capture 2026-12-09,"gen/site_home_tall.png, gen/site_product_tall.png",,own website
+music,,,Atria instrumental (task 3587983a027346acb20522c558a38b6a),build/music.wav,,licensed via Atria

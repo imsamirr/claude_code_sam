@@ -93,7 +93,14 @@ def outlined(text, size=66, maxw=860, fill=(255, 255, 255)):
     for i, l in enumerate(lines): d.text(((w - _D.textlength(l, font=f)) / 2, 20 + i * lh), l, font=f, fill=fill + (255,), stroke_width=st, stroke_fill=(0, 0, 0, 255))
     return im
 
-def chunks(ws):
+def chunks(ws, sec=None):
+    if sec in getattr(EDL, "CAPS", {}):
+        res, i = [], 0
+        for n in EDL.CAPS[sec]:
+            c = ws[i:i + n]; i += n; txt = re.sub(r"[.,:]$", "", " ".join(w["w"] for w in c)).replace(",", "")
+            if txt.lower() not in EDL.SKIP: res.append(dict(text=txt, s=c[0]["s"], e=c[-1]["e"]))
+        assert i == len(ws), sec
+        return res
     out, cur = [], []
     for i, w in enumerate(ws):
         cur.append(i); txt = " ".join(ws[k]["w"] for k in cur)
@@ -117,9 +124,9 @@ def redx(size=520):
 
 def site_card(kind):
     if kind == "home":      # the Holiday Sale hero's headline only: the free-gift offer under it and the countdown bar above it stay out of frame
-        im = Image.open(P / "gen" / "site_home_tall.png").convert("RGB").crop((0, 196, 1080, 372))
+        im = Image.open(P / "gen" / "site_home_tall.png").convert("RGB").crop((0, 400, 1080, 745))
     else:                   # product page: HSA/FSA line and the add-to-cart price; ship-date rows are outside the crop
-        im = Image.open(P / "gen" / "site_product_tall.png").convert("RGB").crop((0, 1208, 1080, 1326))
+        im = Image.open(P / "gen" / "site_product_tall.png").convert("RGB").crop((0, 2440, 1080, 2655))
     im = im.resize((980, round(im.height * 980 / 1080)), Image.LANCZOS)
     card = Image.new("RGBA", (im.width + 24, im.height + 24), (0, 0, 0, 0)); d = ImageDraw.Draw(card); d.rounded_rectangle((0, 0, card.width - 1, card.height - 1), 26, fill=(255, 255, 255, 255))
     mask = Image.new("L", im.size, 0); ImageDraw.Draw(mask).rounded_rectangle((0, 0, im.width - 1, im.height - 1), 18, fill=255); card.paste(im, (12, 12), mask)
@@ -137,7 +144,7 @@ def end_card(t):
     def ctr(txt, y, size, fill, a=255):
         f = F(size); w = _D.textlength(txt, font=f); d.text(((W - w) / 2, y), txt, font=f, fill=fill + (a,), stroke_width=3, stroke_fill=(0, 0, 0, a)); return y + size + 18
     # red sale plate
-    f = F(84); w = _D.textlength(L[0], font=f); d.rounded_rectangle(((W - w) / 2 - 36, 420, (W + w) / 2 + 36, 420 + 132), 26, fill=(190, 18, 36, 255)); d.text(((W - w) / 2, 438), L[0], font=f, fill=(255, 255, 255, 255))
+    f = F(70); w = _D.textlength(L[0], font=f); d.rounded_rectangle(((W - w) / 2 - 36, 420, (W + w) / 2 + 36, 420 + 124), 26, fill=(190, 18, 36, 255)); d.text(((W - w) / 2, 442), L[0], font=f, fill=(255, 255, 255, 255))
     y = ctr(L[1], 580, 62, (255, 255, 255))
     y = 720
     for i, l in enumerate(L[2:5]):
@@ -155,11 +162,13 @@ def overlays(hook, shots, words, total):
     """list of (t0, t1, fn(t)->(rgba, x, y))"""
     ov = []; put = lambda im, cy: (im, (W - im.width) // 2, int(cy - im.height / 2))
     def static(t0, t1, im, cy): ov.append((t0, t1, lambda t, r=put(im, cy): r))
-    hk = boxed(EDL.HOOK_TEXT[hook], 62, fill=(226, 22, 28), pad=(22, 8)); static(0, 3.0, hk, 300 + hk.height / 2)
-    static(0, EDL.HOOK_SUB_UNTIL, boxed(EDL.SUB, 44), 1400)
+    hs = 62
+    while max(_D.textlength(l, font=F(hs)) for l in EDL.HOOK_TEXT[hook]) > 800: hs -= 2      # longest line stays inside ~78 % of the width
+    hk = boxed(EDL.HOOK_TEXT[hook], hs, fill=(226, 22, 28), pad=(22, 8)); static(0, 3.0, hk, 300 + hk.height / 2)
+    static(0, EDL.HOOK_SUB_UNTIL, boxed(EDL.SUB, 48), 1518)
     for s in shots:
         o = s["o"]; t0, t1 = s["f0"] / FPS, s["f1"] / FPS
-        if o.get("text"): static(t0, t1, boxed(o["text"], 46), o["ty"])
+        if o.get("text"): static(t0, t1, boxed(o["text"], 44), o["ty"])
         if o.get("card"): static(t0, t1, outlined(o["card"], 70), H / 2)
         if o.get("redx"):
             x = redx()
@@ -168,19 +177,19 @@ def overlays(hook, shots, words, total):
             ov.append((t0 + o["redx"], t1, fx))
         if o.get("label") and not o.get("same"):
             j = shots.index(s); e = shots[j + 1]["f1"] / FPS if shots[j + 1]["o"].get("same") else t1
-            static(t0, e, boxed([o["label"]], 50, pad=(26, 14)), 380)
+            static(t0, e, boxed([o["label"]], 50, pad=(26, 14)), 335)
         if o.get("site"): c = site_card(o["site"]); static(t0, t1, c, 900)
-        if o.get("badge"): static(t0, t1, badge(), 380)
+        if o.get("badge"): static(t0, t1, badge(), 340)
         if o.get("end"): ov.append((t0, total, lambda t, a=t0: (end_card(t - a), 0, 0)))
     # captions for the voiced part (white, outlined); none under the end card or the site cards' label line
     caps = []
     endt = next(s["f0"] / FPS for s in shots if s["o"].get("end"))
     for sec, ws in words.items():
-        for c in chunks(ws):
+        for c in chunks(ws, sec):
             if c["s"] >= endt - 0.05: continue
             caps.append(c)
     for k, c in enumerate(caps):
-        e = min(caps[k + 1]["s"], c["e"] + 0.35) if k + 1 < len(caps) else c["e"] + 0.2
+        e = min(caps[k + 1]["s"], c["e"] + 0.18) if k + 1 < len(caps) else c["e"] + 0.2
         sh = max((s for s in shots if s["f0"] / FPS <= c["s"] + 0.05), key=lambda s: s["f0"]); cy = sh["o"].get("cy", 1340)
         if sh["o"].get("site"): cy = 1340
         static(c["s"], e, outlined(c["text"]), cy); c["e2"] = e
@@ -203,7 +212,7 @@ def audio(hook, shots, a, total, preview):
     if music.exists():                                                 # music: fuller in the silent opener, ducked under the voice
         vol = f"volume='if(lt(t,{VO0 - 0.3}),0.42,0.13)':eval=frame"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(wav), "-i", str(music), "-filter_complex",
-                        f"[1:a]aresample={SR},{vol},afade=t=in:d=0.3,afade=t=out:st={total - 1.2:.2f}:d=1.2[m];[0:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-15:TP=-1.5:LRA=11,aresample={SR}[o]",
+                        f"[1:a]aresample={SR},{vol},afade=t=in:d=0.3,afade=t=out:st={total - 1.2:.2f}:d=1.2[m];[0:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-15:TP=-1.5:LRA=11,volume=-1dB,aresample={SR}[o]",
                         "-map", "[o]", "-t", f"{total:.3f}", str(out)], check=True)
     else:
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(wav), "-af", f"loudnorm=I=-15:TP=-1.5:LRA=11,aresample={SR}", "-t", f"{total:.3f}", str(out)], check=True)

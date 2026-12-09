@@ -2,7 +2,7 @@
 Persona: European / Cobblestone Traveler (women 55-65+). Reference: Oobend KyotoStep (reference/REF_breakdown.md)."""
 A = "../sciatica_v1/assets/"
 O, E, L = A + "misc/Others/", A + "misc/Others/Europe B-Roll/", A + "lib/"
-SUB = ["Here's what I wish every woman over 60", "knew before walking on European cobblestone."]
+SUB = ["Here's what I wish every woman", "over 60 knew before walking", "on European cobblestone."]
 HOOK_TEXT = {
     "H1": ["THIS 1 THING", "RESTORES YOUR BALANCE", "IN EUROPE"],
     "H2": ["THIS SHOE", "STEADIES YOUR BALANCE", "ON COBBLESTONE"],
@@ -11,10 +11,10 @@ HOOK_TEXT = {
 # silent opener: (id, src, in, dur, opts). text = lines held for the whole shot (black on white box), ty = centre y of the text block
 SILENT = [
     ("S1", E + "IMG_4128.MOV", 0.8, 1.7, dict(amb=1)),
-    ("S2", "gen/V_bench.mp4", 0.6, 2.5, dict(amb=1)),
-    ("F1", "gen/V_flat.mp4", 0.5, 3.7, dict(amb=1, ty=560, text=["Flat fashion sneakers have no support,", "making you feel every stone by noon."])),
-    ("F2", "gen/V_ortho.mp4", 0.8, 3.6, dict(amb=1, ty=1420, text=["$300+ custom orthotics are stiff", "and leave you just as unsteady."])),
-    ("F3", "gen/V_foam.mp4", 0.6, 5.0, dict(amb=1, ty=560, redx=2.6, text=["Thick foam from Hoka, Brooks, or Skech*rs", "squishes on uneven cobblestones,", "tipping your ankle inward", "and throwing you off balance."])),
+    ("S2", "gen/V_bench.mp4", 0.3, 2.5, dict(amb=1)),
+    ("F1", "gen/V_flat.mp4", 0.0, 3.7, dict(amb=1, ty=560, text=["Flat fashion sneakers have no support,", "making you feel every stone by noon."])),
+    ("F2", "gen/V_ortho.mp4", 0.4, 3.6, dict(amb=1, ty=430, text=["$300+ custom orthotics are stiff", "and leave you just as unsteady."])),
+    ("F3", "gen/V_foam.mp4", 0.0, 5.0, dict(amb=1, ty=560, redx=2.6, text=["Thick foam from Hoka, Brooks, or Skech*rs", "squishes on uneven cobblestones,", "tipping your ankle inward", "and throwing you off balance."])),
     ("CARD", "BLACK", 0, 1.2, dict(card="THERE'S A BETTER WAY.")),
 ]
 HOOK_SUB_UNTIL = 4.2          # the sentence under the hook stays through S2; the red block leaves at 3.0
@@ -34,11 +34,14 @@ BODY = [
     ("P5|just like", O + "Broll packing ortho stretch in carryon.mp4", 6.0, dict()),
     ("P6|With zero", O + "Broll taking out the shoes from the pack.MOV", 10.5, dict()),
     ("P6|you just", O + "Broll showing easy slip on of the shoes.MOV", 1.0, dict()),
-    ("P7|Every pair", L + "10_Miscellaneous/OSCS_Package Delivery.mp4", 1.6, dict(label="FREE SHIPPING INCLUDED")),
-    ("P7|and a full", O + "Broll female traveller doing thumbs up.MOV", 0.1, dict(label="FULL 30-DAY MONEY-BACK GUARANTEE")),
-    ("P8|Right now,", O + "Broll close up view of the shoes while on top of a luggage__2.MOV", 0.4, dict(blur=1, label="HOLIDAY SALE: 60% OFF ($59.95)", site="home")),
-    ("P8|plus HSA", O + "Broll close up view of the shoes while on top of a luggage__2.MOV", 2.6, dict(blur=1, label="HOLIDAY SALE: 60% OFF ($59.95)", site="hsa", same=1)),
+    ("P7|Every pair", L + "10_Miscellaneous/OSCS_Out of Packaging 01.mov", 0.8, dict(label="FREE SHIPPING INCLUDED")),
+    ("P7|and a full", O + "Broll female traveller doing thumbs up.MOV", 0.1, dict(z=1.3, fy=0.0, label="FULL 30-DAY MONEY-BACK GUARANTEE")),
+    ("P8|Right now,", O + "Broll close up view of the shoes while on top of a luggage__2.MOV", 0.4, dict(blur=1, site="home")),
+    ("P8|plus HSA", O + "Broll close up view of the shoes while on top of a luggage__2.MOV", 2.6, dict(blur=1, label="HOLIDAY SALE: 60% OFF ($59.95)", site="hsa")),
     ("P9|Tap below", O + "Broll female traveller showing off shoes on top of a luggage.MOV", 0.3, dict(end=1)),
 ]
 END_LINES = ["HOLIDAY SALE: 60% OFF", "Now $59.95 (Reg. $150)", "Full 30-Day Money-Back Guarantee", "Free Shipping", "HSA / FSA Eligible", "ORDER BEFORE YOU FLY", "Tap \"Shop Now\" Below"]
 END_HOLD = 3.6
+# caption line breaks by word count where the automatic split reads badly; SKIP = words shown by a badge instead of a caption
+CAPS = {"P1": [4, 3, 1, 3], "P4": [4, 4, 5, 5], "P5": [3, 2, 3, 4], "P6": [4, 3, 4], "P7": [3, 3, 3, 3]}
+SKIP = {"podiatrist-recommended"}
