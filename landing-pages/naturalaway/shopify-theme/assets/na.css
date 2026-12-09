@@ -98,3 +98,7 @@ img,video{max-width:100%;height:auto;display:block}a{color:inherit}h1,h2,h3,p,ul
 .guar{display:grid;grid-template-columns:1fr 1fr}.guar-img{height:100%;max-height:none}.guar-box{display:flex;align-items:center}.ftr{padding-bottom:60px}.topbar{font-size:14px}
 }
 @media(max-width:520px){.tb2{display:none}.hstep p{font-size:16.5px}}
+/* mobile overflow fixes */
+.buy-grid>*,.gal,.gal-main,.gal-thumbs,.buy-info{min-width:0}
+.step{flex-wrap:wrap}
+@media (max-width:859px){.topbar-in{justify-content:center}.tb2,.tb3{display:none}}
