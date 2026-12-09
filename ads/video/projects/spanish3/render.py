@@ -83,6 +83,9 @@ def sprite(e):
     cx = (x0 + x1) / 2
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0)); dr = ImageDraw.Draw(img)
     widths = [fn.getlength(x) for x in e["es_lines"]]
+    if st == "darkbox":      # a label never leaves the frame: slide it in from the edge it would cross
+        half = max(widths) / 2 + 12 * (W / 720)
+        cx = min(max(cx, half + 6), W - half - 6)
     if st == "whitebox":
         bx0, by0, bx1, by1 = e["box"]; padx = max(10, e["tbox"][0] - bx0 + 4)
         need = max(widths) + 2 * padx; ow = bx1 - bx0
@@ -124,8 +127,11 @@ def erase(img, e):
         m = m | (cv2.dilate(m, np.ones((5, 5), np.uint8)) & dark)
     m = cv2.dilate(m, np.ones((5, 5), np.uint8), iterations=1 if st == "darkbox" else 2)
     if st == "darkbox":
-        fill = np.median(roi[(m == 0)], axis=0) if (m == 0).any() else np.array([40, 40, 40])
-        roi2 = roi.copy(); roi2[m > 0] = fill; img[y0:y1, x0:x1] = cv2.GaussianBlur(roi2, (3, 3), 0) * (m[..., None] > 0) + roi * (m[..., None] == 0)
+        for l in e["lines"]:
+            lx0, ly0, lx1, ly1 = [int(v) for v in l["tb"]]; lx0 = max(0, lx0 - 6); ly0 = max(0, ly0 - 4); lx1 = min(W, lx1 + 6); ly1 = min(H, ly1 + 4)
+            r = np.ascontiguousarray(img[ly0:ly1, lx0:lx1]); mm_ = (r.min(2) > 95).astype(np.uint8)
+            mm_ = cv2.dilate(mm_, np.ones((3, 3), np.uint8), iterations=2)
+            img[ly0:ly1, lx0:lx1] = cv2.inpaint(r, mm_, 3, cv2.INPAINT_TELEA)
     else:
         img[y0:y1, x0:x1] = cv2.inpaint(np.ascontiguousarray(roi), m, 4, cv2.INPAINT_TELEA)
     return img
@@ -151,7 +157,11 @@ def sprite_hi(e):
     finally:
         W, H = W0, H0
         for st in STY: STY[st]["sw"] = sw0[st]
-SP = {e["id"]: (sprite_hi(e) if UP != 1 else sprite(e)) for e in els}
+SP = {e["id"]: sprite(e) for e in els}
+SPH = {e["id"]: sprite_hi(e) for e in els} if UP != 1 else None
+CB = None
+if os.path.exists(f"{k}/build/clean_band.npy"):
+    CB = np.load(f"{k}/build/clean_band.npy", mmap_mode="r"); CBJ = json.load(open(f"{k}/build/clean_band.json"))
 OW, OH = int(W * UP), int(H * UP)
 def enlarge(img):
     big = cv2.resize(img, (OW, OH), interpolation=cv2.INTER_LANCZOS4)
@@ -161,31 +171,39 @@ starts = sorted((e["f0"], i) for i, e in enumerate(els))
 pv = "--preview" in sys.argv
 t0, t1 = (float(sys.argv[sys.argv.index("--preview") + 1]), float(sys.argv[sys.argv.index("--preview") + 2])) if pv else (0, 1e9)
 os.makedirs(f"{k}/out", exist_ok=True)
-outp = f"{k}/build/preview_{int(t0)}_{int(t1)}.mp4" if pv else f"{k}/build/picture.mp4" if float(os.environ.get("UPSCALE", "1")) == 1 else f"{k}/build/picture_1080.mp4"
+outp = f"{k}/build/preview_{int(t0)}_{int(t1)}.mp4" if pv else f"{k}/build/picture.mp4"
+outp2 = f"{k}/build/preview1080_{int(t0)}_{int(t1)}.mp4" if pv else f"{k}/build/picture_1080.mp4"
 dec = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", str(t0), "-i", f"{k}/reference/ORIGINAL_EN.mp4"] + (["-t", str(t1 - t0)] if pv else []) +
                        ["-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
-enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{int(W * float(os.environ.get('UPSCALE', '1')))}x{int(H * float(os.environ.get('UPSCALE', '1')))}", "-r", str(FPS), "-i", "-",
-                        "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-pix_fmt", "yuv420p", outp], stdin=subprocess.PIPE)
+def encoder(w, h, path):
+    return subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{w}x{h}", "-r", str(FPS), "-i", "-",
+                             "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-pix_fmt", "yuv420p", path], stdin=subprocess.PIPE)
+enc = encoder(W, H, outp)
+if UP != 1: enc2 = encoder(OW, OH, outp2)
 f = int(round(t0 * FPS))
 while True:
     b = dec.stdout.read(W * H * 3)
     if len(b) < W * H * 3: break
     img = np.frombuffer(b, np.uint8).reshape(H, W, 3).copy()
     act = [e for e in els if e["f0"] <= f < e["f1"]]
-    for e in act: img = erase(img, e)
-    img = gfx.apply(G, img, f, before_captions=True)
-    if UP == 1:
+    if CB is not None and CBJ["f0"] <= f < CBJ["f1"] and any(e["style"] == "outline" for e in act):
+        img[CBJ["y0"]:CBJ["y1"]] = CB[f - CBJ["f0"]]            # outline captions: real picture from other frames (cleanband.py)
         for e in act:
-            if SP[e["id"]] is not None: comp(img, SP[e["id"]])
-        img = gfx.apply(G, img, f, before_captions=False)
+            if e["style"] != "outline": img = erase(img, e)
     else:
-        for e in act:           # darkbox label extensions and nothing else at 720: the hi-res sprite carries box + text
-            pass
-        img = gfx.apply(G, img, f, before_captions=False)
-        img = enlarge(img)
+        for e in act: img = erase(img, e)
+    img = gfx.apply(G, img, f, before_captions=True)
+    img = gfx.apply(G, img, f, before_captions=False) if UP != 1 else img
+    if UP != 1:
+        big = enlarge(img)
         for e in act:
-            if SP[e["id"]] is not None: comp(img, SP[e["id"]])
+            if SPH[e["id"]] is not None: comp(big, SPH[e["id"]])
+        enc2.stdin.write(big.tobytes())
+    for e in act:
+        if SP[e["id"]] is not None: comp(img, SP[e["id"]])
+    if UP == 1: img = gfx.apply(G, img, f, before_captions=False)
     enc.stdin.write(img.tobytes()); f += 1
 enc.stdin.close(); enc.wait()
+if UP != 1: enc2.stdin.close(); enc2.wait()
 json.dump({p.name if hasattr(p, "name") else type(p).__name__: {str(a): b for a, b in p.log.items()} for p in G if hasattr(p, "log")}, open(f"{k}/build/gfx_log.json", "w"))
 print(k, "frames", f, "resized", resized, "missing", missing)
