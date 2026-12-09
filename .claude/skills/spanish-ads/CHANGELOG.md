@@ -1,4 +1,12 @@
 # spanish-ads changelog
 
+## 2026-12-09, SPANISH3 folded in (user: "You can update your skills because that was great")
+- Step 2: when StefanBrain writes the Spanish, measure the first draft against the spans and send overlong lines back with word budgets before recording.
+- Step 6: new rule "no visible blur or patch where English was removed" (user note on the Traveling Spanish ad), with the cover method per kind of text (labels, outline captions via a clean plate from other frames, flat graphics, glows, sticker words, animated intros, footage text).
+- Step 7: check 8, every covered region looked at at full size and in motion.
+- Step 8: 1080x1920 masters by default (user: "kind of blurry. Can you upscale it?"); the Drive 360p preview note.
+- Tools: `ads/video/projects/spanish3` is the pipeline for finished-MP4 jobs; voice choice by measurement.
+- No existing user rule removed.
+
 ## 2026-12-07, weekly update
 - SKILL.md weekly notes: COM225 Spanish faded to 1.46 (45 días still in its VO, teachers landing page); JULYWK3 and Kyro390v1_H5 proposed for Spanish versions; the COM225 persona retell flagged as outside this skill's "same ad" rule. No rule changes.

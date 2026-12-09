@@ -1,0 +1,10 @@
+date: 2026-12-08
+task: SPANISH3 (Spanish versions of COM454_HO3, Seniors, Traveling); Notion https://app.notion.com/p/43023caff444811da4dcc0005091a9e3
+source: user, chat in the dispatcher thread (relayed to the editor with the words marked verified)
+quote: "Yes, approved the spanish versions. Great job. You can update your skills because that was great. Only 1 issue was the blur effect that you left on the Traveling Spanish ad where we can visibly see the blur"
+cause: Traveling's captions are outline text drawn straight on the footage. v1 removed the English letters with a per-frame spatial inpaint (Telea), which leaves a soft smudge wherever the Spanish caption does not cover the same pixels. I had reported one leftover frame of English but not the smudges; no check looked at the covered regions at full size.
+also found on the same pass: COM454 hook (ghost of the English under the Spanish on the dark labels, one label clipped at the left frame edge, a dark smear in the lower-third box), a ragged white edge around "DESCUENTO" on the 60 % stickers (all three ads), smudges behind the Seniors banner and the Seniors hook captions.
+fix (v2 of all three): cleanband.py builds a clean plate for outline captions from other frames (presenter layer across cuts, b-roll inside the shot, accepted only where it agrees), with a grain-matched spatial fill for the rest; Spanish outline captions get the original's soft shadow and the English caption's width; dark labels are inpainted inside the label and kept in frame; sticker word on a clean white pill; banner redrawn with its glow; lower-third box inpainted.
+what is still not perfect: where a short Spanish caption replaces a much wider English one over moving b-roll and no other frame shows that picture, a faint soft area can remain. A GPU video-inpainting model would be the next step; none is set up here.
+rule: no visible blur, smudge, ghost or patch where English was removed; it is a fault like leftover English. Lives in SKILL.md step 6 (cover method per kind of text) and step 7 check 8 (every covered region at full size, in motion).
+scope: spanish

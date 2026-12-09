@@ -35,6 +35,7 @@ Find the exact original named in the task (Drive, Atria, or our own project fold
 
 ### 2. Map the provided Spanish to the original → `edit/rows.md`
 One row per original sentence: the English, its time span, the provided Spanish, and every text element that sits in that span with its Spanish wording. Every English text element has a Spanish row; none is added and none is dropped. Compute the Spanish words per second each row needs to fit its span.
+When StefanBrain writes the Spanish (none provided): record the voice once, measure each sentence against the room before the next English sentence, and send every line that does not fit at a natural pace back to StefanBrain in the same chat with a word budget per line (room x the voice's words per second). On SPANISH3 the first draft ran 20-28 % longer than the picture; one tightening round made every sentence fit with no picture slowed. `rows.md` shows the first draft beside the line used; the delivery lists where the meaning shifted.
 
 ### 3. Voice → `edit/voice.md`
 Same gender as the original, a native Spanish speaker (US-Latino unless the task says otherwise), close in age and tone. Test at least three voices on the first two sentences, pick the most human one and write why. You cannot hear: say in the delivery that the voice is not confirmed by ear.
@@ -48,6 +49,13 @@ Unchanged: same shots, in-points, cuts, transitions, speed (apart from step 4), 
 ### 6. Text
 Each Spanish text element takes the original element's position, font, size, colour, box, case, alignment, line count and timing. When the Spanish is longer, keep the style and position and reduce the size only as far as needed to fit the same box or line count; list those elements. The English text must be completely gone: where the original has burned-in text, cover or remove it so no English shows, without a box that is visibly bigger than the original's. Graphics with text (lower thirds, stickers, end card) are rebuilt in Spanish in the same design.
 
+**No visible blur or patch where English was removed** (user, 2026-12-08, SPANISH3: "Only 1 issue was the blur effect that you left on the Traveling Spanish ad where we can visibly see the blur"). A smudge left by inpainting is a fault, exactly like leftover English. How each kind of text is covered:
+- Captions on a label (white or dark box): the Spanish label covers the English label; inside a dark translucent label, inpaint the letters only (the label is flat, so nothing shows). Keep the label inside the frame.
+- Captions drawn straight on the footage (outline text, no label): build a clean plate first (`spanish3/cleanband.py`): fill the letters with real picture from nearby frames that show a different caption (a presenter layer continues across cuts; b-roll only inside its shot), accept a source only where it agrees with this frame around the letters, and only then fall back to a spatial fill with the neighbouring grain copied in. Give the Spanish caption the original's soft shadow and the English caption's width so it sits over the same picture.
+- Graphics on a flat or soft ground (title boxes, tickets, cards): solid or smoothed plate in the ground's own colour. Graphics with a glow (banners): redraw the glow under the Spanish. Small words inside a sticker ("OFF"): a clean shape in the sticker's own style (white pill), never a ragged inpaint.
+- Animated intros (end cards that fade, zoom, slide or spin in): track each piece and replace it with the same motion and opacity.
+- Text printed in the footage itself (website screenshots, cards, calendars, shoe boxes) is footage: leave it, exclude its region from caption detection, and report it.
+
 ### 7. Checks → `edit/checks.md`
 | # | Check | Pass |
 |---|---|---|
@@ -58,14 +66,17 @@ Each Spanish text element takes the original element's position, font, size, col
 | 5 | Voice gender and tone beside the original | Same gender; stated as not confirmed by ear |
 | 6 | Music and loudness beside the original | Same bed, same balance |
 | 7 | Whole cut watched beside the original once more | Nothing differs but voice and text |
+| 8 | Every place where English was removed, looked at at full size and in motion: crops of the covered region at output resolution for every caption style and every graphic, original beside Spanish, on at least 3 consecutive frames each and on every shot where the caption sits on moving footage (`spanish3/qa_cover.py`) | No smudge, blur, ghost of the English, ragged edge or clipped label visible; anything that cannot be made clean is listed in the delivery, not shipped silently |
 
 ### 8. Delivery
+Masters are 1080x1920 even when the original is smaller (user, 2026-12-08: "kind of blurry. Can you upscale it?"): enlarge the finished frame and draw the Spanish captions at the output resolution (`render.py` with `UPSCALE=1.5` writes the 720 and the 1080 master in one pass); say what the source resolution was. Drive's player shows 360p until Google has processed an upload: tell the user to download to judge quality.
 Review platform, Drive folder "(in review)", card to In Review, Notion comment: the review link, the voice chosen, stretched spans, text elements resized, lines that differ from the provided Spanish and why, claims or offer conflicts found in the provided words, words not confirmed by ear. Mechanics (review rows, Drive scripts, board stages) are in `.claude/skills/dr-video-editing/references/board_workflow.md` and `review_platform.md`.
 
 ## Tools
 - Original cut with our engine (`ads/video/projects/<code>/edit` exists): copy that project, keep its shot list and in-points, replace the voice script and the text strings.
 - Only a finished MP4 exists: `ads/video/projects/com391/edit` is a working example (`transcribe_ref.py`, `ocr_ref.py`, `rows.py`, `build.py`, `make_vo_es.py`, `mix.py`, `qa_english.py`). Separate the voice from the music with Demucs and keep the music stem.
-- Voiceover: ElevenLabs `eleven_v3` with `language_code: "es"`.
+- Only a finished MP4 exists, several ads or no Spanish provided: `ads/video/projects/spanish3` is the current pipeline, one set of scripts for any ad (README.md there lists the order): `ocr_ref.py` + `elements.py` (every caption with its words, lines, box, style and frames; footage text excluded by region), StefanBrain brief (`build_brief*.txt`, answers in `stefanbrain/`), `voicetest.py` (voices chosen by pitch and transcription), `make_vo.py` (one take per sentence), `mix.py`, `cleanband.py`, `gfx.py` + `gfx_specs.py` (static, tracked and animated graphics, ribbons, end-card intros), `render.py`, `qa_english.py`, `qa_cover.py`, `checks.py`. Its retro (`feedback/2026-12-08_SPANISH3_retro.md`) lists the traps.
+- Voiceover: ElevenLabs `eleven_v3` with `language_code: "es"`. The key cannot read the voice library, so only stock voices can be tried; choose by measurement (median pitch and pitch movement against the original, whisper word match) and say it is not confirmed by ear.
 
 ## When the user gives feedback
 Write it to `feedback/<date>_<CODE>_<slug>.md` in their words first, then the rule, then where in this skill it now lives. Change a step or a check so the mistake cannot recur. Their newest instruction wins over anything written here.
