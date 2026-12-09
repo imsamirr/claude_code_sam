@@ -109,7 +109,13 @@
   "chat": "chat_ed3d2daf905e4e538ae545bafc33fd4e",
   "app_url": "https://stefanbrain.com/chat/ed3d2daf-905e-4e53-8ae5-45bafc33fd4e",
   "run": "run_e35b29bb8a024e28b6d714aa370605a6",
-  "final": "v2"
+  "final": "v2",
+  "v3_rewrite": {
+   "why": "Samir 12-09: script didn't make sense; recreate plus-size Disney (COM284) in ELI5 timeline format",
+   "chat": "chat_ac5736d079164f44a28d30293022549d",
+   "app_url": "https://stefanbrain.com/chat/ac5736d0-7916-4f44-a28d-30293022549d",
+   "run": "run_1a28f8d07882466087381c20f92a7f0c"
+  }
  },
  "COM514": {
   "page_id": "42f23caff44480068c25fd2f2387d384",
