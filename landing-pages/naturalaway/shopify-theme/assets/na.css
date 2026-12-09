@@ -115,3 +115,4 @@ img,video{max-width:100%;height:auto;display:block}a{color:inherit}h1,h2,h3,p,ul
  .cmp-t .us{min-width:0}
  .cmp-logo{font-size:12px}
 }
+@media (min-width:860px){.gal-main{align-self:start}}
