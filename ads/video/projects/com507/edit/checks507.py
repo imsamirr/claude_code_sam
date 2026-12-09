@@ -6,9 +6,9 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import engine4 as E, edl485 as D
-VER = "_v2"
-h = sys.argv[1] if len(sys.argv) > 1 else "H1"; fin = E.P / "out" / f"COM485_{h}_v2_final.mp4"; QA = E.P / "build" / "qa"
+import engine4 as E, edl507 as D
+VER = ""
+h = sys.argv[1] if len(sys.argv) > 1 else "H1"; fin = E.P / "out" / f"COM507_{h}_final.mp4"; QA = E.P / "build" / "qa"
 audio, words, off, total = E.timeline_audio(h); shots = E.build([dict(x) for x in D.shots(h)], words, total)
 d = [s["n"] / E.FPS for s in shots]; body = d[:-1]
 R = {"hook": h, "shots": len(shots), "length_s": round(total, 1), "median_s": round(st.median(body), 2), "p10": round(float(np.percentile(body, 10)), 2), "p90": round(float(np.percentile(body, 90)), 2),

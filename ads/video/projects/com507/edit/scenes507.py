@@ -45,7 +45,7 @@ S = [
  ("UNIT", "h1_done", "H1 One of these nurses finished her 12-hour shift,", [CSS, AB],
   "Medium-wide shot at the nurses' station in " + UNIT + ". " + SARAH + " stands behind the end of the desk, whole body visible, stretching both arms up in a relieved happy end-of-shift stretch with a big smile. The wall clock shows a quarter to seven. Evening light.",
   "She finishes her stretch, drops her arms, picks up her tote bag from the desk and slings it on her shoulder with a satisfied smile.", "L"),
- ("DOOR", "h1_out", "H1 finished her 12-hour shift,", [CSS, AB],
+ ("DOOR", "h1_out", "H1 12-hour shift,", [CSS, AB],
   "Wide shot outside the glass sliding doors of a miniature hospital at dusk, warm sunset light, lit windows. " + SARAH + " walks out through the doors toward the camera with an easy upright stride, tote bag on her shoulder, smiling, whole body and both shoes visible.",
   "She walks out of the doors toward the camera with a light, easy stride and gives a small wave back over her shoulder.", "L"),
  ("BED", "h1_call", "H1 the other had to call in sick the next morning", [CSL],
@@ -125,7 +125,7 @@ S = [
   "Inside the cutaway the swollen toes press and squirm against the narrow sides of the toe box with no room to move.", "L"),
  ("UNIT", "b07_top", "L07 Sarah's shoe has a roomy toe box and a stretch-knit upper", [AB],
   "Top-down view looking straight down at two feet in " + OURS + " standing on cream hospital linoleum, teal scrub trouser hems and knees at the bottom edge of the frame; the rounded wide toe boxes point up the frame and the knit texture is clear.",
-  "The toes wiggle and spread up and down under the stretchy black knit of both shoes, the knit visibly flexing with them.", "L"),
+  "She rocks gently and flexes the front of both feet inside the shoes; the stretchy black knit over the front of each shoe ripples and gives. Both shoes stay completely closed and whole.", "L"),
  ("UNIT", "b07_room", "L07 that gives her toes room to spread.", [AB],
   CUT + ": an all-black knit ComfortWear sneaker with a thick black rocker sole, and inside its wide rounded toe box five relaxed clay toes lie side by side with clear space between them. Teal trouser hem above.",
   "Inside the cutaway the five toes spread apart and wiggle freely with room on every side.", "L"),
@@ -156,9 +156,12 @@ S = [
  ("UNIT", "b12_heel", "L12 straight into her heels.", [PROP],
   CUT + ": the heel end of a white-and-blue Hoka Bondi running shoe with the blue word HOKA on its side; its foam midsole is packed completely flat and thin under the heel, so the clay heel sits almost directly on the hard floor. Lilac trouser hem above.",
   "The heel lifts and lands hard on the flat packed foam again and again; the foam does not give and the heel jolts with every landing.", "L"),
- ("UNIT", "b13_cush", "L13 Sarah's shoe is built with a cushioned heel, which softens every step on hard tile,", [AB],
+ ("UNIT", "b13_cush", "L13 Sarah's shoe is built with a cushioned heel,", [AB],
   CUT + ": the heel end of an all-black knit ComfortWear sneaker with its thick black rocker midsole; under the clay heel sits a thick soft cushion pad drawn in cross-section in light blue. Teal trouser hem above.",
   "The heel lands and the light-blue cushion pad compresses softly and springs back, then again with the next step, gently absorbing each landing.", "L"),
+ ("UNIT", "b13_soft", "L13 which softens every step on hard tile,", [AB],
+  "Low close-up at floor level in a miniature hospital corridor, seen from the side: two feet in " + OURS + " under teal scrub trouser hems walking from left to right on hard shiny cream tile, one heel just landing; the black shoes fill the middle of the frame.",
+  "The two feet in black shoes take smooth, soft, even steps from left to right across the tile; the camera travels with them.", "T"),
  ("UNIT", "b14_stride", "L13 and her heels stayed comfortable.", [CSS, AB],
   "Low medium shot in the corridor of " + UNIT + ". " + SARAH + " walks toward the camera with a smooth easy stride, smiling, a tablet in one hand; her whole body is visible and both black shoes are clear on the shiny tile.",
   "She walks toward the camera with a smooth, relaxed, confident stride.", "L"),
@@ -183,10 +186,14 @@ S = [
  ("BREAK", "b17_hold", "L16 Give your feet the right shoe for the holidays.", [CSS, AB],
   "Medium shot in " + BREAK + " decorated for the holidays with a small green garland and warm string lights along the cork board. " + SARAHC + " stands smiling at the camera holding up one of " + OURS + " in her right hand at chest height, the shoe seen from the side.",
   "She lifts the black shoe a little higher beside her face, turns it slightly to show its side, and smiles warmly.", "L"),
- ("STUDIO", "b17_line", "L16 ComfortWear is 60% off sitewide with free shipping until December 31st.", [AB, GP],
+ ("STUDIO", "b17_line", "L16 ComfortWear is 60% off sitewide", [AB, GP],
   "Product shot on " + STUDIO + " with a few small pine sprigs and warm string lights behind: two ComfortWear shoes stand side by side seen from the side, " + OURS + " on the left and " + OURSG + " on the right, each about a third of the frame wide. A red gift tag on a string lies in front of them.",
   "A clay hand sets the red gift tag upright in front of the two shoes; the string lights twinkle softly.", "L",
   'a red paper gift tag with bold white letters reading exactly "60% OFF"'),
+ ("STUDIO", "b17_ship", "L16 with free shipping until December 31st.", [AB],
+  "Product shot on " + STUDIO + " with small pine sprigs and warm string lights behind: an open kraft cardboard shipping box with one of " + OURS + " resting inside on tissue paper, the shoe clearly visible above the rim, and beside the box a small desk tear-off calendar.",
+  "A clay hand lowers the lid half onto the box and pats it; the string lights twinkle softly and the calendar page flutters slightly.", "L",
+  'a kraft box with a white label reading exactly "FREE SHIPPING" in bold dark letters, and a small desk calendar whose page reads exactly "DEC 31"'),
  ("STUDIO", "b18_seal", "L17 Every pair comes with a 30-day money-back guarantee,", [AB],
   "Product shot on " + STUDIO + ": one of " + OURS + " seen from the side, and leaning against it a cream certificate card with a gold rosette seal. Warm light, small pine sprig.",
   "A clay hand slides the certificate card a little closer to the shoe and pats it; the gold seal catches the light.", "L",
@@ -205,7 +212,53 @@ S = [
   "Clean product shot on " + STUDIO + " with warm string lights softly out of focus behind: " + OURS + " on the left and " + OURSG + " on the right standing side by side seen from the side in the middle of the frame, with empty space above them.",
   "The string lights twinkle softly; the two shoes stand still.", "P"),
 ]
-KLING = {"h1_foot", "b02_off", "b05_hoka", "b05_slip", "b06_toes", "b07_room", "b09_flat", "b10_insole", "b12_heel", "b13_cush", "b16_pf", "h3_sick"}   # close shots: Kling 3.0 holds a close shoe / face where Veo deforms or refuses
+
+# ---- storyboard pass 1 (gate 5): keyframes re-written after the first look (what was wrong is in edit/takes.md)
+KFIX = {
+ "h3_tile": ("Low shot at floor level in a miniature hospital corridor with a hard shiny cream tile floor: exactly two clay nurses walk side by side away from the camera, seen from behind from the waist down, one in blue scrub trousers and one in pink scrub trousers, both in plain white clogs; their legs and feet are complete and the floor reflects them. Nothing else in the corridor.", []),
+ "h3_shoes": ("Close-up filling the whole vertical frame from top to bottom: a wooden bench in a hospital locker room with grey metal lockers behind it and a rubber mat below it. Two pairs of shoes sit side by side on the bench, toes toward the camera, same size: on the LEFT a pair of " + HOKA + "; on the RIGHT a pair of " + OURS + ". A clay hand with a teal sleeve reaches in from the right toward the black pair. No black bars, the scene fills the entire frame.", [PROP]),
+ "b05_slip": ("Close-up from the side in a hospital locker room, grey lockers softly behind, rubber mat on the floor: one clay foot in a grey sock is half inside ONE all-black knit slip-on sneaker (" + OURS + ") standing on the mat, while a clay hand holds the pull tab at the heel of that shoe between finger and thumb; teal scrub trouser hem and forearm visible. There is exactly one shoe in the picture and no other shoes anywhere.", [AB]),
+ "b06_toes": (CUT + ": a white-and-blue thick-soled Hoka Bondi running shoe with the blue word HOKA on its side, and through a neat oval window cut in the side of its narrow toe box the clay toes are visible, swollen, pink-red and squashed tightly together against the sides. Lilac scrub trouser hem above. No hands, no laces being pulled, nothing else in the picture except the floor and a soft corridor background.", [PROP]),
+ "b07_top": ("First-person view looking straight down at my own two feet standing on cream hospital linoleum: two legs in teal scrub trousers come down from the bottom edge of the frame and end in a pair of " + OURS + " seen from above, with ankles visibly inside the shoes, the wide rounded toe boxes pointing up the frame, knit texture clear. No hands.", [AB]),
+ "b07_room": (CUT + ": an all-black knit ComfortWear sneaker with a thick black rocker sole, fully closed like a sneaker, and through exactly ONE neat oval window cut in the side of its wide rounded toe box (the rest of the knit upper is whole and closed, with no other holes) five relaxed clay toes are visible lying side by side with clear space between them. Teal scrub trouser hem above. Nothing else in the picture except the floor and a soft corridor background.", [AB]),
+ "b08_steps": ("Low close-up at floor level in a miniature hospital corridor, one continuous picture: exactly two pairs of walking feet seen from the side on hard cream linoleum. In the foreground on the RIGHT, two feet in all-black knit ComfortWear sneakers under teal scrub trouser hems, mid-stride. Behind them on the LEFT, two feet in white-and-blue Hoka Bondi running shoes under lilac scrub trouser hems, mid-stride. Four shoes in total.", [PROP]),
+ "b10_insole": ("Large close-up side view on " + STUDIO + " of ONE contoured black foam arch-support insole with a blue underside filling most of the frame width, with a clearly raised sculpted arch in the middle; a single bare clay foot with a teal scrub trouser hem at the ankle, seen from the side, is lowering onto it, the arch of the foot directly above the raised arch of the insole.", []),
+}
+
+# ---- clip pass 1 (gate 6): re-rolls after the frame-by-frame scan (edit/takes.md)
+SKIN = "warm brown-skinned"
+KFIX.update({
+ "b07_room": (KFIX["b07_room"][0].replace("five relaxed clay toes", "five relaxed " + SKIN + " clay toes"), [AB]),
+ "b10_insole": (KFIX["b10_insole"][0].replace("a single bare clay foot", "a single bare " + SKIN + " clay foot").replace("Large close-up side view on", "Plain soft light-grey backdrop with nothing behind. Large close-up side view on"), []),
+ "b12_heel": (CUT + ": the heel end of the exact Hoka Bondi running shoe from the prop sheet (clean hand-sculpted clay, white with light-blue accents, the word HOKA in clear blue capital letters on its side with an open letter O), and through a neat window cut in the side of its midsole the foam under the heel is visible packed completely flat and thin, so the clay heel sits almost directly on the hard floor. Lilac scrub trouser hem above. Clean clay look, no dirt.", [PROP]),
+ "b17_ship": ("Product shot on " + STUDIO + " with a plain soft backdrop, small pine sprigs and warm string lights behind: an open kraft cardboard shipping box with one of " + OURS + " resting inside on tissue paper, the shoe clearly visible above the rim, and beside the box a small desk tear-off calendar. No hands, no people, no wall signs.", [AB]),
+ "b09_flat2": ("Exactly the same picture as the reference image, same shoe, same foot, same framing and background, with one change: the thick white foam midsole under the foot is now squashed completely flat and thin, less than half its former height, bulging slightly at the sides, and the foot sits lower, close to the floor.", ["@K_b09_flat"]),
+})
+MFIX = {
+ "b07_room": "Seen through the window, the toes relax and gently spread a little apart, staying inside the shoe. The shoe stays flat on the floor, closed and whole; nothing comes out of the shoe.",
+ "b08_rush": "Lisa on the left walks quickly toward the left edge of the frame with real steps; Sarah on the right walks quickly to the door on the right. The doors and the corridor do not change.",
+ "b11_hours": "Sarah on the right walks briskly forward along the corridor with real steps; Lisa on the left trudges slowly and tiredly forward along the left side. The wall clock and the doors do not change.",
+ "b15_noon": "Sitting at the table, she pushes one running shoe off her heel with the toe of her other foot and lets it drop to the floor, showing a white sock, then slumps back in the chair with relief. The wall clock does not change.",
+ "b17_ship": "The warm string lights twinkle softly, the tissue paper in the box rustles slightly and the calendar page flutters a little. Nothing else moves; no hands appear.",
+ "b10_insole": "The foot settles onto the insole and presses down with weight; the raised arch of the insole holds firm under the arch of the foot and does not flatten.",
+}
+CHAIN = [("b09_flat", "b09_flat", "b09_flat2", "The foot presses down with full body weight and the thick white foam midsole slowly squashes down flatter and flatter until it is thin and packed flat, and stays flat. Locked-off camera. Stop-motion claymation.")]
+
+# ---- clip pass 1, first half of the ad (edit/takes.md)
+KFIX.update({
+ "b03_floor": ("High wide shot looking down the long corridor of " + UNIT + ": a hard glossy cream linoleum floor stretching far away with reflections of the ceiling lights, pale-green walls, handrails and doors on both sides, nothing else in the corridor. In the distance, seen from behind, " + LISAC + " on the LEFT and " + SARAHC + " on the RIGHT walk away side by side, small in the frame, bare-headed, not touching.", [CSL, CSS]),
+ "b05_slip": ("Stop-motion clay close-up from the side in a hospital locker room, grey lockers softly behind, rubber mat on the floor: ONE all-black knit slip-on sneaker (" + OURS + ") stands on the mat; a " + SKIN + " clay foot in a grey sock is only halfway into it, the toes inside the shoe and the whole heel still clearly above and outside the shoe's collar, while a " + SKIN + " clay hand holds the pull tab at the back of the shoe between finger and thumb; teal scrub trouser hem and forearm visible. Exactly one shoe in the picture.", [AB, CSS]),
+})
+MFIX.update({
+ "h1_out": "She walks out of the doors toward the camera with a light, easy stride. The building, the sign and her shoes do not change.",
+ "h2_floor": "Both pairs of feet take steady walking steps along the hard shiny floor toward the camera. Only the legs and feet are in frame the whole time; nothing else appears.",
+ "h2_in": "She walks briskly and lightly from left to right across the frame toward the glass doors with real steps, coffee cup in hand. The building does not change.",
+ "b01_doors": "The camera glides slowly forward through the open doorway toward the nurses' station. The doors stay open, the wall clock does not change, nothing else moves.",
+ "b03_floor": "The two small nurses walk away down the long corridor side by side with real steps. Nothing else changes.",
+ "b05_slip": "The hand pulls the heel tab and the heel slides down smoothly into the black shoe until the foot is fully in; the hand lets go and the foot presses flat on the mat.",
+ "b06_toes": "Seen through the window, the swollen toes press and squirm tightly against the sides, staying inside the shoe. The shoe stays whole and closed; nothing comes out of it.",
+})
+KLING = {"h1_out", "h2_floor", "h2_in", "b01_doors", "b03_floor", "b07_top", "b16_go", "b08_rush", "b11_hours", "b15_noon", "b17_ship", "h1_foot", "b02_off", "b05_hoka", "b05_slip", "b06_toes", "b07_room", "b09_flat", "b10_insole", "b12_heel", "b13_cush", "b16_pf", "h3_sick"}   # close shots: Kling 3.0 holds a close shoe / face where Veo deforms or refuses
 SID = [s[1] for s in S]; assert len(SID) == len(set(SID))
 SHEETS = [
  {"id": "cs_sarah", "kind": "image", "model": "nano-banana-pro", "res": "2K", "aspect": "16:9", "refs": [AB],
@@ -221,6 +274,8 @@ if __name__ == "__main__":
     P = Path(__file__).resolve().parent.parent; G = P / "gen"; G.mkdir(exist_ok=True); kf, vid = [], []
     for s in S:
         st, sid, line, refs, k, m, cam = s[:7]; txt = s[7] if len(s) > 7 else None
+        if sid in KFIX: k, refs = KFIX[sid]
+        if sid in MFIX: m = MFIX[sid]
         hoka = "HOKA" in k or "Hoka" in k
         tail = ("The only lettering anywhere in the picture is " + txt + ", spelled exactly, sharp and legible; no other text, no watermarks. ") if txt else \
                ("The only lettering anywhere in the picture is the word HOKA on the running shoes; no other text, no captions, no watermarks. " if hoka else NOTEXT)
@@ -229,6 +284,9 @@ if __name__ == "__main__":
             vid.append({"id": "V_" + sid, "kind": "video", "model": "kling-3.0/video", "first": "@K_" + sid, "prompt": m + CAM[cam] + " Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
                         "input": {"image_urls": ["@first"], "mode": "pro", "sound": False, "duration": "5", "aspect_ratio": "9:16", "multi_shots": False}})
         else: vid.append({"id": "V_" + sid, "kind": "video", "model": "veo3_lite", "duration": 8, "resolution": "720p", "first": "@K_" + sid, "prompt": m + CAM[cam] + MT})
+    kf.append({"id": "K_b09_flat2", "kind": "image", "model": "nano-banana-2", "res": "2K", "prompt": KFIX["b09_flat2"][0], "refs": KFIX["b09_flat2"][1]})
+    vid = [v for v in vid if v["id"] not in {"V_" + c[0] for c in CHAIN}]
+    json.dump([{"id": "V_" + c, "first": "K_" + a_, "last": "K_" + b_, "prompt": m_} for c, a_, b_, m_ in CHAIN], open(G / "jobs_chain.json", "w"), indent=1)
     json.dump(SHEETS, open(G / "jobs_sheet.json", "w"), indent=1); json.dump(kf, open(G / "jobs_kf.json", "w"), indent=1); json.dump(vid, open(G / "jobs_vid.json", "w"), indent=1)
     rows = ["# COM507 script table (gate 2)\n", "| Line (words over the shot) | What the viewer must SEE | Where | Shot id |", "|---|---|---|---|"]
     for s in S: rows.append(f"| {s[2]} | {s[4].split('. ', 1)[-1][:260] if s[4].startswith(('Medium', 'Wide', 'Close', 'Low', 'Top', 'High', 'View', 'Very', 'Large', 'Product', 'Clean', 'Same')) else s[4][:260]} | {s[0]} | {s[1]} |")

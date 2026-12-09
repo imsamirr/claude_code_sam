@@ -12,10 +12,14 @@ MUSIC_DB, SUPER_MAX = -15.0, 3.2
 F = 0.9
 PUSH = (1.0, 1.07)
 SET = {x[1]: x[0] for x in _sc.S}; LINE = {x[1]: x[2] for x in _sc.S}
-CAP_LOW = {"b06_toes": 1500, "b07_room": 1500, "b09_flat": 1500, "b12_heel": 1500, "b13_cush": 1500, "b10_insole": 1520, "b04_pair": 1480, "h2_floor": 1480, "b08_steps": 1500,
+CAP_LOW = {"b06_toes": 1500, "b07_room": 1500, "b09_flat": 1500, "b12_heel": 1500, "b13_cush": 1500, "b13_soft": 1500, "b10_insole": 1520, "b04_pair": 1480, "h2_floor": 1480, "b08_steps": 1500,
            "b05_hoka": 1500, "b05_slip": 1500, "b07_top": 1520, "b02_off": 1500, "h1_foot": 1500, "b16_pf": 1500, "b16_go": 1500, "h3_shoes": 1500, "h3_tile": 1480,
-           "b17_line": 1540, "b18_seal": 1540, "b18_card": 1540}
-EXTRA = {}          # per clip: in-point "ss", "end", "xf", "dt"
+           "b17_line": 1540, "b17_ship": 1560, "b18_seal": 1540, "b18_card": 1540}
+EXTRA = {   # clean windows from the frame-by-frame scan of every clip (edit/takes.md); seconds
+ "h1_done": {"ss": 0.1, "end": 1.9}, "h1_foot": {"end": 3.4}, "h3_busy": {"end": 3.4}, "h3_shoes": {"end": 3.0}, "h3_twelve": {"end": 5.8}, "h3_sick": {"end": 3.0},
+ "b03_same": {"end": 2.6}, "b05_hoka": {"end": 4.5}, "b05_stand": {"ss": 4.1}, "b06_cart": {"end": 5.2}, "b09_lean": {"end": 4.5}, "b10_walk": {"end": 3.6},
+ "b12_limp": {"end": 3.1}, "b13_cush": {"end": 3.3}, "b14_stride": {"end": 3.5}, "b15_car": {"end": 3.9}, "b16_call": {"end": 3.9}, "b16_pf": {"end": 2.7},
+ "b16_clock": {"end": 3.9}, "b17_line": {"ss": 4.4}, "b18_seal": {"end": 3.9}, "b18_both": {"end": 5.1}, "end": {"end": 3.9}}          # per clip: in-point "ss", "end", "xf", "dt"
 def _plan():
     H, PL, prev_set = {}, {}, None
     for st, sid, line in [(x[0], x[1], x[2]) for x in _sc.S]:
