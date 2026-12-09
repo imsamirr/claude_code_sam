@@ -10,3 +10,6 @@
 
 ## 2026-12-07, weekly update
 - SKILL.md weekly notes: COM225 Spanish faded to 1.46 (45 días still in its VO, teachers landing page); JULYWK3 and Kyro390v1_H5 proposed for Spanish versions; the COM225 persona retell flagged as outside this skill's "same ad" rule. No rule changes.
+
+## 2026-12-09 (user note)
+- Voice must sound Latin American, never from Spain; audience is viewers from Latin America. Step 3, check 5, Words and Tools updated. Source: feedback/2026-12-09_ALL_latin-american-voice-not-spain.md
