@@ -56,3 +56,10 @@ ElevenLabs eleven_v3: about 14,000 characters (15 voice tests + 88 sentences + 5
 
 ## 1080x1920 versions (user note 2026-12-08: "kind of blurry, can you upscale it?")
 The originals are 720x1280 at 1.4-2.2 Mbps. `run_1080.sh` (render.py with UPSCALE=1.5) enlarges the finished frame (Lanczos + light unsharp) and draws the Spanish captions at 1080; same mix. Files `*/out/SPANISH3_*_ES_final_1080.mp4`, in the same Drive folder beside the 720 masters. Spot-checked on 5 frames per ad; the full checks (OCR, cut list) were run on the 720 masters only. Graphics (end cards, stickers, banners) are enlarged with the picture, not redrawn.
+
+## v2 (user note 2026-12-08: "Only 1 issue was the blur effect that you left on the Traveling Spanish ad where we can visibly see the blur")
+All three re-rendered (`run_v2.sh`: 720 + 1080 in one pass) and replaced in Drive under the same names; review copies `SPANISH3-*-ES-v2`.
+- Outline captions (Traveling, Seniors hook): `cleanband.py` clean plate from other frames (Traveling: 26 % of the letter pixels came from other frames, the rest grain-matched spatial fill), Spanish with the original's soft shadow and the English caption's width.
+- COM454 hook dark labels: letters inpainted inside the label (no English ghost), label kept inside the frame; lower-third box inpainted.
+- "DESCUENTO" on the 60 % stickers: clean white pill. Seniors banner: redrawn with its dark glow.
+- Check 8 (`qa_cover.py`): no caption on footage scores as a soft patch in any of the three; worst six of Traveling looked at at full size, clean. A faint soft area can remain where a short Spanish caption replaces a much wider English one over moving b-roll.
