@@ -1,0 +1,9 @@
+# media is never committed (masters and SRTs are in Drive; clips regenerate from gen/*.json)
+gen/*.png
+gen/*.mp4
+out/
+reference/*.jpg
+reference/*.mp4
+tl/*.wav
+vo/*.wav
+vo/*.mp3

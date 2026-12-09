@@ -1,0 +1,33 @@
+[
+ {
+  "id": "cs_sarah",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "16:9",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_all_black.png"
+  ],
+  "prompt": "Stop-motion claymation character model sheet on a plain light-grey background, hand-sculpted plasticine with soft matte clay texture and faint fingerprint marks, original character design. One character shown four times: full body from the front, full body three-quarter view, full body from the side, and one head close-up with a warm smile. The character: a clay woman in her early forties with warm brown skin, dark curly hair in a high bun and a calm friendly face, teal hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture. Capable, calm, friendly. No text, no labels, no logos."
+ },
+ {
+  "id": "cs_lisa",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "16:9",
+  "refs": [],
+  "prompt": "Stop-motion claymation character model sheet on a plain light-grey background, hand-sculpted plasticine with soft matte clay texture and faint fingerprint marks, original character design. One character shown four times: full body from the front, full body three-quarter view, full body from the side, and one head close-up with a tired half-smile. The character: a clay woman in her late thirties with fair skin, freckles and a strawberry-blonde ponytail, lilac hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet Hoka Bondi running shoes (white mesh upper with light-blue accents, traditional white laces, a very thick oversized white foam midsole, and the word HOKA in blue capital letters on the side of the shoe). Kind, hard-working, tired. The only lettering is the word HOKA on the side of each shoe; no other text, no labels."
+ },
+ {
+  "id": "prop_shoes",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "9:16",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_all_black.png"
+  ],
+  "prompt": "Stop-motion claymation prop sheet, vertical 9:16, plain light-grey background, hand-sculpted plasticine with a soft matte clay texture. Two shoes of the same size, each seen from the side. TOP half: one of Hoka Bondi running shoes (white mesh upper with light-blue accents, traditional white laces, a very thick oversized white foam midsole, and the word HOKA in blue capital letters on the side of the shoe). BOTTOM half: one of the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture. The only lettering is the word HOKA on the side of the top shoe; no other text, no labels."
+ }
+]

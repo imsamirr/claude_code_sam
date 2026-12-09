@@ -1,0 +1,1178 @@
+{
+ "_uploads": {
+  "../../../brands/comfortwear/reference/shoe_all_black.png|1033172|1796650993": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796650993_shoe_all_black.png",
+  "gen/cs_sarah.png|5032009|1796821146": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821146_cs_sarah.png",
+  "gen/cs_lisa.png|4959510|1796821128": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821128_cs_lisa.png",
+  "gen/prop_shoes.png|5600442|1796821147": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821147_prop_shoes.png",
+  "../../../brands/comfortwear/reference/shoe_grey_pink.png|937917|1796650993": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796650993_shoe_grey_pink.png",
+  "gen/K_h1_call.png|1395522|1796821258": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821258_K_h1_call.png",
+  "gen/K_h2_two.png|1514968|1796821259": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821259_K_h2_two.png",
+  "gen/K_b02_room.png|1556612|1796821274": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821274_K_b02_room.png",
+  "gen/K_b05_lace.png|1725613|1796821279": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821279_K_b05_lace.png",
+  "gen/K_b16_call.png|1302199|1796821323": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821323_K_b16_call.png",
+  "gen/K_h1_done.png|1602302|1796821256": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821256_K_h1_done.png",
+  "gen/K_h1_out.png|1622220|1796821257": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821257_K_h1_out.png",
+  "gen/K_h1_foot.png|6215238|1796821363": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821363_K_h1_foot.png",
+  "gen/K_h2_floor.png|1576770|1796821352": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821352_K_h2_floor.png",
+  "gen/K_h2_bed.png|1590549|1796821260": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821260_K_h2_bed.png",
+  "gen/K_h2_in.png|1628029|1796821261": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821261_K_h2_in.png",
+  "gen/K_h3_busy.png|1555677|1796821262": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821262_K_h3_busy.png",
+  "gen/K_h3_tile.png|1667989|1796821535": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821535_K_h3_tile.png",
+  "gen/K_h3_shoes.png|1776514|1796821469": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821469_K_h3_shoes.png",
+  "gen/K_h3_twelve.png|1529445|1796821266": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821266_K_h3_twelve.png",
+  "gen/K_h3_sick.png|6031052|1796821271": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821271_K_h3_sick.png",
+  "gen/K_b01_doors.png|1522972|1796821272": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821272_K_b01_doors.png",
+  "gen/K_b01_chart.png|1471734|1796821273": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821273_K_b01_chart.png",
+  "gen/K_b02_off.png|5989558|1796821364": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821364_K_b02_off.png",
+  "gen/K_b03_same.png|1513066|1796821275": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821275_K_b03_same.png",
+  "gen/K_b03_floor.png|1430505|1796821277": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821277_K_b03_floor.png",
+  "gen/K_b04_pair.png|1580622|1796821278": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821278_K_b04_pair.png",
+  "gen/K_b05_hoka.png|6313356|1796821395": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821395_K_b05_hoka.png",
+  "gen/K_b05_slip.png|7386878|1796821456": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821456_K_b05_slip.png",
+  "gen/K_b05_stand.png|1706219|1796821367": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821367_K_b05_stand.png",
+  "gen/K_b06_cart.png|1580895|1796821280": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821280_K_b06_cart.png",
+  "gen/K_b06_toes.png|5987935|1796821500": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821500_K_b06_toes.png",
+  "gen/K_b07_top.png|1683713|1796821457": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821457_K_b07_top.png",
+  "gen/K_b07_room.png|6270795|1796821545": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821545_K_b07_room.png",
+  "gen/K_b08_rush.png|1533649|1796821285": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821285_K_b08_rush.png",
+  "gen/K_b08_steps.png|1643848|1796821473": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821473_K_b08_steps.png",
+  "gen/K_b09_flat.png|6427145|1796821288": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821288_K_b09_flat.png",
+  "gen/K_b09_lean.png|1517812|1796821289": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821289_K_b09_lean.png",
+  "gen/K_b10_insole.png|6214490|1796821474": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821474_K_b10_insole.png",
+  "gen/K_b10_walk.png|1503759|1796821292": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821292_K_b10_walk.png",
+  "gen/K_b11_hours.png|1543507|1796821293": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821293_K_b11_hours.png",
+  "gen/K_b12_limp.png|1564633|1796821294": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821294_K_b12_limp.png",
+  "gen/K_b12_heel.png|6650426|1796821296": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821296_K_b12_heel.png",
+  "gen/K_b13_cush.png|7009529|1796821298": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821298_K_b13_cush.png",
+  "gen/K_b14_stride.png|1533198|1796821299": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821299_K_b14_stride.png",
+  "gen/K_b15_noon.png|1577101|1796821300": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821300_K_b15_noon.png",
+  "gen/K_b15_car.png|1667387|1796821301": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821301_K_b15_car.png",
+  "gen/K_b16_pf.png|6207643|1796821386": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821386_K_b16_pf.png",
+  "gen/K_b16_clock.png|1551076|1796821303": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821303_K_b16_clock.png",
+  "gen/K_b16_go.png|1425989|1796821304": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821304_K_b16_go.png",
+  "gen/K_b17_hold.png|1593212|1796821305": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821305_K_b17_hold.png",
+  "gen/K_b17_line.png|6792967|1796821307": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821307_K_b17_line.png",
+  "gen/K_b18_seal.png|7178912|1796821308": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821308_K_b18_seal.png",
+  "gen/K_b18_card.png|6621273|1796821309": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821309_K_b18_card.png",
+  "gen/K_b18_gift.png|1606131|1796821310": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821310_K_b18_gift.png",
+  "gen/K_b18_both.png|1543941|1796821312": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821312_K_b18_both.png",
+  "gen/K_end.png|6956927|1796821313": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821313_K_end.png",
+  "gen/K_b17_ship.png|6726123|1796821598": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821598_K_b17_ship.png",
+  "gen/K_b03_floor.png|5765774|1796822648": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796822648_K_b03_floor.png",
+  "gen/K_b05_slip.png|6510632|1796822622": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796822622_K_b05_slip.png",
+  "gen/K_b07_room.png|6920450|1796822507": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796822507_K_b07_room.png",
+  "gen/K_b10_insole.png|6947288|1796822527": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796822527_K_b10_insole.png",
+  "gen/K_b12_heel.png|5990283|1796822497": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796822497_K_b12_heel.png",
+  "gen/K_b13_soft.png|1671120|1796822498": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796822498_K_b13_soft.png",
+  "gen/K_b17_ship.png|7168434|1796822518": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796822518_K_b17_ship.png",
+  "gen/K_b16_go.png|5758615|1796822935": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796822935_K_b16_go.png"
+ },
+ "cs_sarah": {
+  "task": "f07a0050c410e1907889d2ef33173e19",
+  "kind": "image",
+  "prompt": "Stop-motion claymation character model sheet on a plain light-grey background, hand-sculpted plasticine with soft matte clay texture and faint fingerprint marks, original character design. One character shown four times: full body from the front, full body three-quarter view, full body from the side, and one head close-up with a warm smile. The character: a clay woman in her early forties with warm brown skin, dark curly hair in a high bun and a calm friendly face, teal hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture. Capable, calm, friendly. No text, no labels, no logos.",
+  "state": "success",
+  "t": 1796821095.486377,
+  "url": "https://tempfile.aiquickdraw.com/2b3a312f/f4afff1ae1194b7ccd9741589bafc2b1.png",
+  "credits": 18.0
+ },
+ "cs_lisa": {
+  "task": "3eb558224f0d67c2a8d8d5fa5e1813e9",
+  "kind": "image",
+  "prompt": "Stop-motion claymation character model sheet on a plain light-grey background, hand-sculpted plasticine with soft matte clay texture and faint fingerprint marks, original character design. One character shown four times: full body from the front, full body three-quarter view, full body from the side, and one head close-up with a tired half-smile. The character: a clay woman in her late thirties with fair skin, freckles and a strawberry-blonde ponytail, lilac hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet Hoka Bondi running shoes (white mesh upper with light-blue accents, traditional white laces, a very thick oversized white foam midsole, and the word HOKA in blue capital letters on the side of the shoe). Kind, hard-working, tired. The only lettering is the word HOKA on the side of each shoe; no other text, no labels.",
+  "state": "success",
+  "t": 1796821097.2121649,
+  "url": "https://tempfile.aiquickdraw.com/7cc18c8b/ee307067abdf6f3c2c48a2c9c55e18b9.png",
+  "credits": 18.0
+ },
+ "prop_shoes": {
+  "task": "15f62a7b20767b3cf70f5081d6d453d9",
+  "kind": "image",
+  "prompt": "Stop-motion claymation prop sheet, vertical 9:16, plain light-grey background, hand-sculpted plasticine with a soft matte clay texture. Two shoes of the same size, each seen from the side. TOP half: one of Hoka Bondi running shoes (white mesh upper with light-blue accents, traditional white laces, a very thick oversized white foam midsole, and the word HOKA in blue capital letters on the side of the shoe). BOTTOM half: one of the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture. The only lettering is the word HOKA on the side of the top shoe; no other text, no labels.",
+  "state": "success",
+  "t": 1796821099.1246893,
+  "url": "https://tempfile.aiquickdraw.com/d09c41f0/5945758985d6830681ed76f127977d3f.png",
+  "credits": 18.0
+ },
+ "_spend": [
+  {
+   "jobs": "gen/jobs_sheet.json",
+   "before": 44201.6,
+   "after": 44147.6,
+   "used": 54.0,
+   "at": "2026-12-09 12:59:07"
+  },
+  {
+   "jobs": "gen/jobs_kf.json",
+   "before": 44147.6,
+   "after": 43671.6,
+   "used": 476.0,
+   "at": "2026-12-09 13:02:03"
+  },
+  {
+   "jobs": "gen/jobs_kf.json",
+   "before": 43671.6,
+   "after": 43399.6,
+   "used": 272.0,
+   "at": "2026-12-09 13:03:16"
+  },
+  {
+   "jobs": "gen/jobs_kf.json",
+   "before": 43399.6,
+   "after": 43319.6,
+   "used": 80.0,
+   "at": "2026-12-09 13:05:00"
+  },
+  {
+   "jobs": "gen/jobs_kf.json",
+   "before": 43319.6,
+   "after": 43299.6,
+   "used": 20.0,
+   "at": "2026-12-09 13:05:45"
+  },
+  {
+   "jobs": "gen/jobs_vid.json",
+   "before": 43299.6,
+   "after": 40875.6,
+   "used": 2424.0,
+   "at": "2026-12-09 13:11:25"
+  },
+  {
+   "jobs": "gen/jobs_vid.json",
+   "before": 40875.6,
+   "after": 40845.6,
+   "used": 30.0,
+   "at": "2026-12-09 13:13:06"
+  },
+  {
+   "jobs": "gen/jobs_vid.json",
+   "before": 40845.6,
+   "after": 40643.6,
+   "used": 202.0,
+   "at": "2026-12-09 13:20:59"
+  },
+  {
+   "jobs": "gen/jobs_kf.json",
+   "before": 40643.6,
+   "after": 40587.6,
+   "used": 56.0,
+   "at": "2026-12-09 13:22:07"
+  },
+  {
+   "jobs": "gen/jobs_kf.json",
+   "before": 40587.6,
+   "after": 40575.6,
+   "used": 12.0,
+   "at": "2026-12-09 13:23:09"
+  },
+  {
+   "jobs": "gen/jobs_kf.json",
+   "before": 40575.6,
+   "after": 40551.6,
+   "used": 24.0,
+   "at": "2026-12-09 13:24:09"
+  },
+  {
+   "jobs": "gen/jobs_vid.json",
+   "before": 40551.6,
+   "after": 39006.6,
+   "used": 1545.0,
+   "at": "2026-12-09 13:27:38"
+  },
+  {
+   "jobs": "gen/jobs_kf.json",
+   "before": 39006.6,
+   "after": 38982.6,
+   "used": 24.0,
+   "at": "2026-12-09 13:29:05"
+  },
+  {
+   "jobs": "gen/jobs_vid.json",
+   "before": 38982.6,
+   "after": 38780.6,
+   "used": 202.0,
+   "at": "2026-12-09 13:31:51"
+  }
+ ],
+ "K_h1_done": {
+  "task": "2d50d2aa35017390fe1ed60e14df0171",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. Medium-wide shot at the nurses' station in a miniature hospital medical-surgical unit: a curved pale-wood nurses' station desk with two computer monitors and a desk lamp, a round wall clock above it, pale-green walls, a long corridor with a shiny cream linoleum floor, patient-room doors with small call lights above them, and handrails along the wall. Sarah (from the Sarah character sheet: a clay woman in her early forties with warm brown skin, dark curly hair in a high bun and a calm friendly face, teal hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture) stands behind the end of the desk, whole body visible, stretching both arms up in a relieved happy end-of-shift stretch with a big smile. The wall clock shows a quarter to seven. Evening light.",
+  "state": "success",
+  "t": 1796821160.0090919,
+  "url": "https://tempfile.aiquickdraw.com/e8982b74/be52087d444a757636be8c42fd21e1a6.png",
+  "credits": 8.0
+ },
+ "K_h1_out": {
+  "task": "6aca5fd7755e2eaaba6ae2b64327feb0",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. Wide shot outside the glass sliding doors of a miniature hospital at dusk, warm sunset light, lit windows. Sarah (from the Sarah character sheet: a clay woman in her early forties with warm brown skin, dark curly hair in a high bun and a calm friendly face, teal hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture) walks out through the doors toward the camera with an easy upright stride, tote bag on her shoulder, smiling, whole body and both shoes visible.",
+  "state": "success",
+  "t": 1796821161.7750018,
+  "url": "https://tempfile.aiquickdraw.com/cecb06d3/8d442a962a0d6dd9008cd92da43962f1.png",
+  "credits": 8.0
+ },
+ "K_h1_call": {
+  "task": "f6e9296287b0b58eae3b2307ce4c0208",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. Medium shot in a small cosy miniature bedroom before sunrise: a bed with a pale-yellow quilt, a bedside table with a glowing lamp and a digital alarm clock, a window with dark-blue early-morning sky. Lisa (from the Lisa character sheet: a clay woman in her late thirties with fair skin, freckles and a strawberry-blonde ponytail, lilac hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, in white ankle socks with no shoes on) sits slumped on the edge of the bed holding a mobile phone to her ear with her right hand, forearm visible, her face tired and defeated. Her white-and-blue running shoes lie tipped over on the floor beside the bed. The alarm clock glows.",
+  "state": "success",
+  "t": 1796821165.137406,
+  "url": "https://tempfile.aiquickdraw.com/a2/f6e9296287b0b58eae3b2307ce4c0208_1796821254319.png",
+  "credits": 8.0
+ },
+ "K_h2_two": {
+  "task": "d89e1d8ee3f3bf2a5a68b4206c6dce84",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. The only lettering anywhere in the picture is the word HOKA on the running shoes; no other text, no captions, no watermarks. Wide shot down the corridor of a miniature hospital medical-surgical unit: a curved pale-wood nurses' station desk with two computer monitors and a desk lamp, a round wall clock above it, pale-green walls, a long corridor with a shiny cream linoleum floor, patient-room doors with small call lights above them, and handrails along the wall. Lisa (from the Lisa character sheet: a clay woman in her late thirties with fair skin, freckles and a strawberry-blonde ponytail, lilac hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet Hoka Bondi running shoes (white mesh upper with light-blue accents, traditional white laces, a very thick oversized white foam midsole, and the word HOKA in blue capital letters on the side of the shoe)) on the LEFT and Sarah (from the Sarah character sheet: a clay woman in her early forties with warm brown skin, dark curly hair in a high bun and a calm friendly face, teal hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture) on the RIGHT walk side by side toward the camera, each carrying a clipboard, whole bodies and all four shoes visible on the shiny floor.",
+  "state": "success",
+  "t": 1796821167.074513,
+  "url": "https://tempfile.aiquickdraw.com/67d14f78/6e553299fc9e17d2b646d2e0ad748ed4.png",
+  "credits": 8.0
+ },
+ "K_h2_bed": {
+  "task": "f9ce828ea3fcd4368b4883fddf12c4ad",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. Medium-wide shot in a small cosy miniature bedroom before sunrise: a bed with a pale-yellow quilt, a bedside table with a glowing lamp and a digital alarm clock, a window with dark-blue early-morning sky. Lisa (from the Lisa character sheet: a clay woman in her late thirties with fair skin, freckles and a strawberry-blonde ponytail, lilac hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, in white ankle socks with no shoes on) is half-standing beside the bed, one hand pressing on the bedside table for support, trying to put weight on her feet, her face wincing. Her white-and-blue running shoes lie on the floor by the bed.",
+  "state": "success",
+  "t": 1796821168.955661,
+  "url": "https://tempfile.aiquickdraw.com/26a153bf/ea6bd5c79cab10f0762a1a88ae0fa672.png",
+  "credits": 8.0
+ },
+ "K_h2_in": {
+  "task": "8b5bf0d2456504f42bdf907334b5e4a8",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. Wide shot at the miniature front entrance of a hospital in bright early-morning sunlight: glass sliding doors, a canopy, potted shrubs, clean paving. Sarah (from the Sarah character sheet: a clay woman in her early forties with warm brown skin, dark curly hair in a high bun and a calm friendly face, teal hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture) strides briskly toward the glass doors from the left, coffee cup in hand, upright and energetic, whole body and both black shoes visible, seen from the side.",
+  "state": "success",
+  "t": 1796821170.873922,
+  "url": "https://tempfile.aiquickdraw.com/a9b9ffdb/a4477e5597eb61b15b65d1ee0987939a.png",
+  "credits": 8.0
+ },
+ "K_h3_busy": {
+  "task": "748a13ebc7e46b598843bce6224db024",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. Wide shot of a busy corridor in a miniature hospital medical-surgical unit: a curved pale-wood nurses' station desk with two computer monitors and a desk lamp, a round wall clock above it, pale-green walls, a long corridor with a shiny cream linoleum floor, patient-room doors with small call lights above them, and handrails along the wall. Four clay nurses in different coloured scrubs hurry in both directions; in the centre Sarah (from the Sarah character sheet: a clay woman in her early forties with warm brown skin, dark curly hair in a high bun and a calm friendly face, teal hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest) pushes a medication cart toward the camera. Whole bodies visible, a call light glows above a door.",
+  "state": "success",
+  "t": 1796821172.8943067,
+  "url": "https://tempfile.aiquickdraw.com/51d66a58/b5da2ffe5a640ed6c5cebb30b7dcc81d.png",
+  "credits": 8.0
+ },
+ "K_h3_tile": {
+  "task": "5245e25764c6bac4f9571ad7de6a1d93",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. Low shot at floor level in a miniature hospital corridor with a hard shiny cream tile floor: exactly two clay nurses walk side by side away from the camera, seen from behind from the waist down, one in blue scrub trousers and one in pink scrub trousers, both in plain white clogs; their legs and feet are complete and the floor reflects them. Nothing else in the corridor.",
+  "state": "success",
+  "t": 1796821514.4958107,
+  "url": "https://tempfile.aiquickdraw.com/fdf43e4d/6546633343cc84918960c685892ed8a8.png",
+  "credits": 8.0
+ },
+ "K_h3_shoes": {
+  "task": "15c640772619a19eb20173df88cf4894",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. The only lettering anywhere in the picture is the word HOKA on the running shoes; no other text, no captions, no watermarks. Close-up filling the whole vertical frame from top to bottom: a wooden bench in a hospital locker room with grey metal lockers behind it and a rubber mat below it. Two pairs of shoes sit side by side on the bench, toes toward the camera, same size: on the LEFT a pair of Hoka Bondi running shoes (white mesh upper with light-blue accents, traditional white laces, a very thick oversized white foam midsole, and the word HOKA in blue capital letters on the side of the shoe); on the RIGHT a pair of the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture. A clay hand with a teal sleeve reaches in from the right toward the black pair. No black bars, the scene fills the entire frame.",
+  "state": "success",
+  "t": 1796821433.4302588,
+  "url": "https://tempfile.aiquickdraw.com/82da0894/af28a1031ac7b2efe5867fd9357f8c6b.png",
+  "credits": 8.0
+ },
+ "K_h3_twelve": {
+  "task": "1502a79d9056289cb079914ebbafc9bb",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. Medium shot in a miniature hospital medical-surgical unit: a curved pale-wood nurses' station desk with two computer monitors and a desk lamp, a round wall clock above it, pale-green walls, a long corridor with a shiny cream linoleum floor, patient-room doors with small call lights above them, and handrails along the wall. Sarah (from the Sarah character sheet: a clay woman in her early forties with warm brown skin, dark curly hair in a high bun and a calm friendly face, teal hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture) walks past the nurses' station with a tablet under her arm, upright and smiling, the round wall clock behind her showing a quarter to seven; whole body and both shoes visible.",
+  "state": "success",
+  "t": 1796821179.8991947,
+  "url": "https://tempfile.aiquickdraw.com/b82d61f8/7c5854b133a6f3fd2226e5d9e0b5cac4.png",
+  "credits": 8.0
+ },
+ "K_h3_sick": {
+  "task": "55895d77af5135a987afac30fc4e3bc9",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. Close medium shot in a small cosy miniature bedroom before sunrise: a bed with a pale-yellow quilt, a bedside table with a glowing lamp and a digital alarm clock, a window with dark-blue early-morning sky. Lisa (from the Lisa character sheet: a clay woman in her late thirties with fair skin, freckles and a strawberry-blonde ponytail, lilac hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest) lies propped on pillows under the pale-yellow quilt, holding a mobile phone to her ear with one hand, forearm visible, eyes closed in a tired grimace.",
+  "state": "success",
+  "t": 1796821181.6495206,
+  "url": "https://tempfile.aiquickdraw.com/9c2fb93e/17b4a3140fb70b679389ea74ccaa67f5.png",
+  "credits": 12.0
+ },
+ "K_b01_doors": {
+  "task": "e2894f725bc7532357b8f8d2cfd1b386",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. View from just inside a pair of open double doors looking into a miniature hospital medical-surgical unit: a curved pale-wood nurses' station desk with two computer monitors and a desk lamp, a round wall clock above it, pale-green walls, a long corridor with a shiny cream linoleum floor, patient-room doors with small call lights above them, and handrails along the wall. In the centre, the round wall clock above the nurses' station clearly shows a quarter to seven. Two clay nurses are small in the background. Warm evening light.",
+  "state": "success",
+  "t": 1796821183.5319803,
+  "url": "https://tempfile.aiquickdraw.com/9f7c60dc/326c48cd690a5920ab5a35cd3db30a58.png",
+  "credits": 8.0
+ },
+ "K_b01_chart": {
+  "task": "e967d342cbff8455d5d73ee9eadc083a",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. Medium shot at the nurses' station in a miniature hospital medical-surgical unit: a curved pale-wood nurses' station desk with two computer monitors and a desk lamp, a round wall clock above it, pale-green walls, a long corridor with a shiny cream linoleum floor, patient-room doors with small call lights above them, and handrails along the wall. Sarah (from the Sarah character sheet: a clay woman in her early forties with warm brown skin, dark curly hair in a high bun and a calm friendly face, teal hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture) stands comfortably at the end of the desk typing on a computer keyboard, relaxed and smiling, whole body visible from the side including both black shoes planted on the floor.",
+  "state": "success",
+  "t": 1796821185.2882247,
+  "url": "https://tempfile.aiquickdraw.com/58dfc08f/f5ade1d70a6bba5793a5b821595fe62b.png",
+  "credits": 8.0
+ },
+ "K_b02_room": {
+  "task": "d44da8242b6cc127fada6034479a3c69",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. Wide shot through the open door into a small miniature hospital staff breakroom: a green vinyl sofa on the left wall, a small round table with two vinyl chairs, a kitchenette counter with a coffee maker and a microwave, a round wall clock, a cork board, and a cream linoleum floor. Lisa (from the Lisa character sheet: a clay woman in her late thirties with fair skin, freckles and a strawberry-blonde ponytail, lilac hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, in white ankle socks with no shoes on) sits slumped on the green sofa with one socked foot pulled up on her knee, her white-and-blue running shoes kicked off and lying on the floor in front of the sofa. Her face is tired.",
+  "state": "success",
+  "t": 1796821187.033475,
+  "url": "https://tempfile.aiquickdraw.com/a58779c3/950b5faa5f87cac2975318e0db2bd626.png",
+  "credits": 8.0
+ },
+ "K_b03_same": {
+  "task": "564293de14c3a9adf8f83d667a0ca145",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. The only lettering anywhere in the picture is the word HOKA on the running shoes; no other text, no captions, no watermarks. Wide shot at the nurses' station in a miniature hospital medical-surgical unit: a curved pale-wood nurses' station desk with two computer monitors and a desk lamp, a round wall clock above it, pale-green walls, a long corridor with a shiny cream linoleum floor, patient-room doors with small call lights above them, and handrails along the wall in bright daytime light. Lisa (from the Lisa character sheet: a clay woman in her late thirties with fair skin, freckles and a strawberry-blonde ponytail, lilac hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet Hoka Bondi running shoes (white mesh upper with light-blue accents, traditional white laces, a very thick oversized white foam midsole, and the word HOKA in blue capital letters on the side of the shoe)) on the LEFT and Sarah (from the Sarah character sheet: a clay woman in her early forties with warm brown skin, dark curly hair in a high bun and a calm friendly face, teal hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture) on the RIGHT stand side by side at the desk, each taking a patient chart from a rack, whole bodies and all four shoes visible.",
+  "state": "success",
+  "t": 1796821188.9648805,
+  "url": "https://tempfile.aiquickdraw.com/19e959fb/05adcd028314fa1591e49588e046e251.png",
+  "credits": 8.0
+ },
+ "K_b03_floor": {
+  "task": "be8427ce3a4967887d933408d25aaaae",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. High wide shot looking down the long corridor of a miniature hospital medical-surgical unit: a curved pale-wood nurses' station desk with two computer monitors and a desk lamp, a round wall clock above it, pale-green walls, a long corridor with a shiny cream linoleum floor, patient-room doors with small call lights above them, and handrails along the wall: a hard glossy cream linoleum floor stretching far away with reflections of the ceiling lights, pale-green walls, handrails and doors on both sides, nothing else in the corridor. In the distance, seen from behind, Lisa (from the Lisa character sheet: a clay woman in her late thirties with fair skin, freckles and a strawberry-blonde ponytail, lilac hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest) on the LEFT and Sarah (from the Sarah character sheet: a clay woman in her early forties with warm brown skin, dark curly hair in a high bun and a calm friendly face, teal hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest) on the RIGHT walk away side by side, small in the frame, bare-headed, not touching.",
+  "state": "success",
+  "t": 1796822592.1527557,
+  "url": "https://tempfile.aiquickdraw.com/0155b197/3220113bdf83f4e8cb456a98bd191f1f.png",
+  "credits": 12.0
+ },
+ "K_b04_pair": {
+  "task": "377352d5502538bef17b80c83fe4d331",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. The only lettering anywhere in the picture is the word HOKA on the running shoes; no other text, no captions, no watermarks. Close-up at floor level on hard cream hospital linoleum: two pairs of feet stand side by side facing the camera. On the LEFT, lilac scrub trouser hems and a pair of Hoka Bondi running shoes (white mesh upper with light-blue accents, traditional white laces, a very thick oversized white foam midsole, and the word HOKA in blue capital letters on the side of the shoe). On the RIGHT, teal scrub trouser hems and a pair of the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture. Same size, same light.",
+  "state": "success",
+  "t": 1796821192.4230888,
+  "url": "https://tempfile.aiquickdraw.com/75646cc2/9aa44a281fec1128193bb0bb27339f1b.png",
+  "credits": 8.0
+ },
+ "K_b05_lace": {
+  "task": "aa1311a6bb26ad075ba88497b6b465b5",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. The only lettering anywhere in the picture is the word HOKA on the running shoes; no other text, no captions, no watermarks. Wide shot in a miniature hospital staff locker room early in the morning: a wooden bench in front of a row of grey metal lockers, a window showing a dark-blue dawn sky, warm ceiling lamp light, a rubber floor mat. On the LEFT end of the bench Lisa (from the Lisa character sheet: a clay woman in her late thirties with fair skin, freckles and a strawberry-blonde ponytail, lilac hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet Hoka Bondi running shoes (white mesh upper with light-blue accents, traditional white laces, a very thick oversized white foam midsole, and the word HOKA in blue capital letters on the side of the shoe)) sits bent forward tying the white laces of her left running shoe with both hands. On the RIGHT end of the bench Sarah (from the Sarah character sheet: a clay woman in her early forties with warm brown skin, dark curly hair in a high bun and a calm friendly face, teal hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest) sits in socks, a pair of all-black knit sneakers on the mat in front of her. Whole bodies visible.",
+  "state": "success",
+  "t": 1796821194.1610785,
+  "url": "https://tempfile.aiquickdraw.com/eac948e7/b09da99a912ffd91e127895e1d96dfe7.png",
+  "credits": 8.0
+ },
+ "K_b06_cart": {
+  "task": "6be3c82ca21936e35ad84169680d43dd",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. The only lettering anywhere in the picture is the word HOKA on the running shoes; no other text, no captions, no watermarks. Medium-wide shot in the corridor of a miniature hospital medical-surgical unit: a curved pale-wood nurses' station desk with two computer monitors and a desk lamp, a round wall clock above it, pale-green walls, a long corridor with a shiny cream linoleum floor, patient-room doors with small call lights above them, and handrails along the wall in morning light. Lisa (from the Lisa character sheet: a clay woman in her late thirties with fair skin, freckles and a strawberry-blonde ponytail, lilac hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet Hoka Bondi running shoes (white mesh upper with light-blue accents, traditional white laces, a very thick oversized white foam midsole, and the word HOKA in blue capital letters on the side of the shoe)) pushes a heavy medication cart from left to right, leaning on it, her face wincing, whole body and both white running shoes visible.",
+  "state": "success",
+  "t": 1796821195.887554,
+  "url": "https://tempfile.aiquickdraw.com/7fa773d7/1bf70a42f2b0119247fa4e66128d30bb.png",
+  "credits": 8.0
+ },
+ "K_b06_toes": {
+  "task": "d33059ebc19333307c3c0ce8d8db75fe",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. The only lettering anywhere in the picture is the word HOKA on the running shoes; no other text, no captions, no watermarks. an extreme close-up side view at floor level on shiny cream hospital linoleum of ONE clay foot in a shoe; the side wall of the shoe is cut away like a clean window so the inside is visible in cross-section: a white-and-blue thick-soled Hoka Bondi running shoe with the blue word HOKA on its side, and through a neat oval window cut in the side of its narrow toe box the clay toes are visible, swollen, pink-red and squashed tightly together against the sides. Lilac scrub trouser hem above. No hands, no laces being pulled, nothing else in the picture except the floor and a soft corridor background.",
+  "state": "success",
+  "t": 1796821437.235639,
+  "url": "https://tempfile.aiquickdraw.com/e8cdf727/6def71cbf8d17b8a51b741a6abc91855.png",
+  "credits": 12.0
+ },
+ "K_b07_top": {
+  "task": "8eb02894b31b9f37b4c75fd5c9b90de7",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. First-person view looking straight down at my own two feet standing on cream hospital linoleum: two legs in teal scrub trousers come down from the bottom edge of the frame and end in a pair of the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture seen from above, with ankles visibly inside the shoes, the wide rounded toe boxes pointing up the frame, knit texture clear. No hands.",
+  "state": "success",
+  "t": 1796821439.1810763,
+  "url": "https://tempfile.aiquickdraw.com/0a1f4321/a43bd53242f5a594abf73596881106d0.png",
+  "credits": 8.0
+ },
+ "K_b07_room": {
+  "task": "04f890f8c4b2abfaa85d288ca82efbaa",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. an extreme close-up side view at floor level on shiny cream hospital linoleum of ONE clay foot in a shoe; the side wall of the shoe is cut away like a clean window so the inside is visible in cross-section: an all-black knit ComfortWear sneaker with a thick black rocker sole, fully closed like a sneaker, and through exactly ONE neat oval window cut in the side of its wide rounded toe box (the rest of the knit upper is whole and closed, with no other holes) five relaxed warm brown-skinned clay toes are visible lying side by side with clear space between them. Teal scrub trouser hem above. Nothing else in the picture except the floor and a soft corridor background.",
+  "state": "success",
+  "t": 1796822465.770618,
+  "url": "https://tempfile.aiquickdraw.com/42b78ce0/c91f087d55e4a9ea9ce1f342fb13077d.png",
+  "credits": 12.0
+ },
+ "K_b08_rush": {
+  "task": "bdb0f71717502739063ee0b28bfa75c1",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. The only lettering anywhere in the picture is the word HOKA on the running shoes; no other text, no captions, no watermarks. Wide shot of the corridor in a miniature hospital medical-surgical unit: a curved pale-wood nurses' station desk with two computer monitors and a desk lamp, a round wall clock above it, pale-green walls, a long corridor with a shiny cream linoleum floor, patient-room doors with small call lights above them, and handrails along the wall with three patient-room doors. Lisa (from the Lisa character sheet: a clay woman in her late thirties with fair skin, freckles and a strawberry-blonde ponytail, lilac hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet Hoka Bondi running shoes (white mesh upper with light-blue accents, traditional white laces, a very thick oversized white foam midsole, and the word HOKA in blue capital letters on the side of the shoe)) hurries out of a doorway on the LEFT carrying an IV bag while Sarah (from the Sarah character sheet: a clay woman in her early forties with warm brown skin, dark curly hair in a high bun and a calm friendly face, teal hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture) hurries toward a door on the RIGHT carrying a blanket; whole bodies visible, call lights glowing above two doors.",
+  "state": "success",
+  "t": 1796821203.4310794,
+  "url": "https://tempfile.aiquickdraw.com/16795ee2/8d602893527c6677e80b371ef702a7fe.png",
+  "credits": 8.0
+ },
+ "K_b08_steps": {
+  "task": "b5b19c344f6946374ce990c2a4b5ea4f",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. The only lettering anywhere in the picture is the word HOKA on the running shoes; no other text, no captions, no watermarks. Low close-up at floor level in a miniature hospital corridor, one continuous picture: exactly two pairs of walking feet seen from the side on hard cream linoleum. In the foreground on the RIGHT, two feet in all-black knit ComfortWear sneakers under teal scrub trouser hems, mid-stride. Behind them on the LEFT, two feet in white-and-blue Hoka Bondi running shoes under lilac scrub trouser hems, mid-stride. Four shoes in total.",
+  "state": "success",
+  "t": 1796821443.0151784,
+  "url": "https://tempfile.aiquickdraw.com/60f417bf/9ae76748876beaa9194bb285b04a68b4.png",
+  "credits": 8.0
+ },
+ "K_b09_flat": {
+  "task": "5c0a752e6d943aab3df9c7c8f4d02f5b",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. The only lettering anywhere in the picture is the word HOKA on the running shoes; no other text, no captions, no watermarks. an extreme close-up side view at floor level on shiny cream hospital linoleum of ONE clay foot in a shoe; the side wall of the shoe is cut away like a clean window so the inside is visible in cross-section: a white-and-blue Hoka Bondi running shoe with the blue word HOKA on its side; its very thick white foam midsole is drawn in cross-section as soft spongy foam, tall and puffy. The clay heel rests on top of the foam. Lilac trouser hem above.",
+  "state": "success",
+  "t": 1796821207.2291682,
+  "url": "https://tempfile.aiquickdraw.com/0ff0e7c6/efccd76cc61fd21dfc448fb0ae0d7f5c.png",
+  "credits": 12.0
+ },
+ "K_b09_lean": {
+  "task": "e3191ae466dc4d83ddce5eab63b8053e",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. The only lettering anywhere in the picture is the word HOKA on the running shoes; no other text, no captions, no watermarks. Medium shot in the corridor of a miniature hospital medical-surgical unit: a curved pale-wood nurses' station desk with two computer monitors and a desk lamp, a round wall clock above it, pale-green walls, a long corridor with a shiny cream linoleum floor, patient-room doors with small call lights above them, and handrails along the wall. Lisa (from the Lisa character sheet: a clay woman in her late thirties with fair skin, freckles and a strawberry-blonde ponytail, lilac hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet Hoka Bondi running shoes (white mesh upper with light-blue accents, traditional white laces, a very thick oversized white foam midsole, and the word HOKA in blue capital letters on the side of the shoe)) has stopped and leans one hand on the wall handrail, lifting her left foot slightly off the floor, looking down at it with a pained frown; the round wall clock behind her shows one o'clock. Whole body visible.",
+  "state": "success",
+  "t": 1796821209.131126,
+  "url": "https://tempfile.aiquickdraw.com/0e362180/b1eb6267eaa0d17acb5984c362af3780.png",
+  "credits": 8.0
+ },
+ "K_b10_insole": {
+  "task": "b301edecdac93d033930639a701a523d",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. Plain soft light-grey backdrop with nothing behind. Large close-up side view on a plain warm light-grey miniature studio tabletop with a soft backdrop of ONE contoured black foam arch-support insole with a blue underside filling most of the frame width, with a clearly raised sculpted arch in the middle; a single bare warm brown-skinned clay foot with a teal scrub trouser hem at the ankle, seen from the side, is lowering onto it, the arch of the foot directly above the raised arch of the insole.",
+  "state": "success",
+  "t": 1796822467.712997,
+  "url": "https://tempfile.aiquickdraw.com/14df7114/fd57158a2681566aad82f018361cbc64.png",
+  "credits": 12.0
+ },
+ "K_b10_walk": {
+  "task": "1b5b35192f9b25800d959c7d1f3fef6c",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. Medium-wide shot in the corridor of a miniature hospital medical-surgical unit: a curved pale-wood nurses' station desk with two computer monitors and a desk lamp, a round wall clock above it, pale-green walls, a long corridor with a shiny cream linoleum floor, patient-room doors with small call lights above them, and handrails along the wall. Sarah (from the Sarah character sheet: a clay woman in her early forties with warm brown skin, dark curly hair in a high bun and a calm friendly face, teal hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture) walks from left to right carrying a tray with small paper cups, upright and steady with an easy smile, whole body and both black shoes visible.",
+  "state": "success",
+  "t": 1796821212.7388268,
+  "url": "https://tempfile.aiquickdraw.com/470ef3d3/8333b62d269c8eba247dbdafa74c669a.png",
+  "credits": 8.0
+ },
+ "K_b11_hours": {
+  "task": "5fb28556dfec1cfe6b4e3ac28067277f",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. The only lettering anywhere in the picture is the word HOKA on the running shoes; no other text, no captions, no watermarks. Wide shot of the corridor in a miniature hospital medical-surgical unit: a curved pale-wood nurses' station desk with two computer monitors and a desk lamp, a round wall clock above it, pale-green walls, a long corridor with a shiny cream linoleum floor, patient-room doors with small call lights above them, and handrails along the wall in late-afternoon light, the round wall clock showing three o'clock, three call lights glowing above patient doors. Lisa (from the Lisa character sheet: a clay woman in her late thirties with fair skin, freckles and a strawberry-blonde ponytail, lilac hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet Hoka Bondi running shoes (white mesh upper with light-blue accents, traditional white laces, a very thick oversized white foam midsole, and the word HOKA in blue capital letters on the side of the shoe)) on the LEFT trudges away from the camera while Sarah (from the Sarah character sheet: a clay woman in her early forties with warm brown skin, dark curly hair in a high bun and a calm friendly face, teal hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture) on the RIGHT walks toward a glowing call light; whole bodies visible on the long hard floor.",
+  "state": "success",
+  "t": 1796821214.6141834,
+  "url": "https://tempfile.aiquickdraw.com/b9d5a8b9/44342c38d16299e53b4c771241b9278d.png",
+  "credits": 8.0
+ },
+ "K_b12_limp": {
+  "task": "57224ed735fd54de0282f1c10c6508fb",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. The only lettering anywhere in the picture is the word HOKA on the running shoes; no other text, no captions, no watermarks. Medium-wide shot in the corridor of a miniature hospital medical-surgical unit: a curved pale-wood nurses' station desk with two computer monitors and a desk lamp, a round wall clock above it, pale-green walls, a long corridor with a shiny cream linoleum floor, patient-room doors with small call lights above them, and handrails along the wall. Lisa (from the Lisa character sheet: a clay woman in her late thirties with fair skin, freckles and a strawberry-blonde ponytail, lilac hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet Hoka Bondi running shoes (white mesh upper with light-blue accents, traditional white laces, a very thick oversized white foam midsole, and the word HOKA in blue capital letters on the side of the shoe)) hurries from right to left with a clear limp, one hand on the wall handrail, grimacing with each step, whole body and both white running shoes visible.",
+  "state": "success",
+  "t": 1796821216.5482874,
+  "url": "https://tempfile.aiquickdraw.com/4f60b49e/220fa93c23c783b8ef59a1696955ab90.png",
+  "credits": 8.0
+ },
+ "K_b12_heel": {
+  "task": "7ec7f6fd8ae5b559aa0421efd523c7b1",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. The only lettering anywhere in the picture is the word HOKA on the running shoes; no other text, no captions, no watermarks. an extreme close-up side view at floor level on shiny cream hospital linoleum of ONE clay foot in a shoe; the side wall of the shoe is cut away like a clean window so the inside is visible in cross-section: the heel end of the exact Hoka Bondi running shoe from the prop sheet (clean hand-sculpted clay, white with light-blue accents, the word HOKA in clear blue capital letters on its side with an open letter O), and through a neat window cut in the side of its midsole the foam under the heel is visible packed completely flat and thin, so the clay heel sits almost directly on the hard floor. Lilac scrub trouser hem above. Clean clay look, no dirt.",
+  "state": "success",
+  "t": 1796822469.58779,
+  "url": "https://tempfile.aiquickdraw.com/294b9f53/1b762f2001e9282a4cda8b3920cccef8.png",
+  "credits": 12.0
+ },
+ "K_b13_cush": {
+  "task": "fec2d890d1ae8d232f2408d2e37e64c6",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. an extreme close-up side view at floor level on shiny cream hospital linoleum of ONE clay foot in a shoe; the side wall of the shoe is cut away like a clean window so the inside is visible in cross-section: the heel end of an all-black knit ComfortWear sneaker with its thick black rocker midsole; under the clay heel sits a thick soft cushion pad drawn in cross-section in light blue. Teal trouser hem above.",
+  "state": "success",
+  "t": 1796821220.3908458,
+  "url": "https://tempfile.aiquickdraw.com/9352430b/f569c729e60b8018f8d9a3beb7b6a4f3.png",
+  "credits": 12.0
+ },
+ "K_b14_stride": {
+  "task": "ebdca781c005bb8a74e765f75546a470",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. Low medium shot in the corridor of a miniature hospital medical-surgical unit: a curved pale-wood nurses' station desk with two computer monitors and a desk lamp, a round wall clock above it, pale-green walls, a long corridor with a shiny cream linoleum floor, patient-room doors with small call lights above them, and handrails along the wall. Sarah (from the Sarah character sheet: a clay woman in her early forties with warm brown skin, dark curly hair in a high bun and a calm friendly face, teal hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture) walks toward the camera with a smooth easy stride, smiling, a tablet in one hand; her whole body is visible and both black shoes are clear on the shiny tile.",
+  "state": "success",
+  "t": 1796821222.3424773,
+  "url": "https://tempfile.aiquickdraw.com/74dde8e9/96ccd1d1c67216500e183ea989f79015.png",
+  "credits": 8.0
+ },
+ "K_b15_noon": {
+  "task": "bd669cec6cee7ef77646cad77899a51b",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. The only lettering anywhere in the picture is the word HOKA on the running shoes; no other text, no captions, no watermarks. Medium-wide shot in a small miniature hospital staff breakroom: a green vinyl sofa on the left wall, a small round table with two vinyl chairs, a kitchenette counter with a coffee maker and a microwave, a round wall clock, a cork board, and a cream linoleum floor, the wall clock showing twelve o'clock. Lisa (from the Lisa character sheet: a clay woman in her late thirties with fair skin, freckles and a strawberry-blonde ponytail, lilac hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet Hoka Bondi running shoes (white mesh upper with light-blue accents, traditional white laces, a very thick oversized white foam midsole, and the word HOKA in blue capital letters on the side of the shoe)) drops heavily onto a vinyl chair at the small round table, already pushing one white running shoe off her heel with the toe of the other foot, face exhausted. Whole body visible.",
+  "state": "success",
+  "t": 1796821224.2357569,
+  "url": "https://tempfile.aiquickdraw.com/b1165763/caf9a8f11ff1f4a2d8464e936099513b.png",
+  "credits": 8.0
+ },
+ "K_b15_car": {
+  "task": "72119e56a842f8df01d65a46ce62f00b",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. The only lettering anywhere in the picture is the word HOKA on the running shoes; no other text, no captions, no watermarks. Wide shot in a miniature hospital staff parking lot at dusk: orange-pink sunset sky, the hospital building with lit windows behind, tall lamp posts glowing, a small blue hatchback car parked on the right. Lisa (from the Lisa character sheet: a clay woman in her late thirties with fair skin, freckles and a strawberry-blonde ponytail, lilac hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet Hoka Bondi running shoes (white mesh upper with light-blue accents, traditional white laces, a very thick oversized white foam midsole, and the word HOKA in blue capital letters on the side of the shoe)) limps slowly from the left toward the small blue car, bag on her shoulder, shoulders hunched, one hand reaching out toward the car roof for support; whole body and both white running shoes visible.",
+  "state": "success",
+  "t": 1796821225.9362137,
+  "url": "https://tempfile.aiquickdraw.com/210945cf/ad4a50889e50ec0fca290b63ad3ddd08.png",
+  "credits": 8.0
+ },
+ "K_b16_call": {
+  "task": "077136db938198f8608be18341e26084",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. Medium shot in a small cosy miniature bedroom before sunrise: a bed with a pale-yellow quilt, a bedside table with a glowing lamp and a digital alarm clock, a window with dark-blue early-morning sky, the alarm clock glowing. Lisa (from the Lisa character sheet: a clay woman in her late thirties with fair skin, freckles and a strawberry-blonde ponytail, lilac hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, in white ankle socks with no shoes on) sits on the edge of the bed in the lamp light with a mobile phone at her ear in her left hand, forearm visible, her right hand resting on her raised foot, her face defeated. Her white-and-blue running shoes lie on the floor.",
+  "state": "success",
+  "t": 1796821227.8351896,
+  "url": "https://tempfile.aiquickdraw.com/a2/077136db938198f8608be18341e26084_1796821306439.png",
+  "credits": 8.0
+ },
+ "K_b16_clock": {
+  "task": "bc25007659d7041d979da590bcec50f6",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. Medium shot just inside the glass entrance of a miniature hospital in bright morning sun. Sarah (from the Sarah character sheet: a clay woman in her early forties with warm brown skin, dark curly hair in a high bun and a calm friendly face, teal hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture) holds her badge up to a wall-mounted badge reader with a small green light, smiling and fresh, coffee cup in her other hand, whole body and both black shoes visible.",
+  "state": "success",
+  "t": 1796821229.7415304,
+  "url": "https://tempfile.aiquickdraw.com/9f741548/4a3e8913e1fa2e4d2e7167a989b4eaf5.png",
+  "credits": 8.0
+ },
+ "K_b16_go": {
+  "task": "50660b945ec1b609c9ba2b62739e31e1",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. Medium-wide shot from behind in the corridor of a miniature hospital medical-surgical unit: a curved pale-wood nurses' station desk with two computer monitors and a desk lamp, a round wall clock above it, pale-green walls, a long corridor with a shiny cream linoleum floor, patient-room doors with small call lights above them, and handrails along the wall in bright morning light: Sarah (from the Sarah character sheet: a clay woman in her early forties with warm brown skin, dark curly hair in a high bun and a calm friendly face, teal hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture) seen from behind, whole body from head to shoes, walking away from the camera down the shiny cream floor with a brisk upright stride, coffee cup in one hand. She is the only person in the corridor.",
+  "state": "success",
+  "t": 1796822905.3131309,
+  "url": "https://tempfile.aiquickdraw.com/668e7580/e5ae5bca3e027aed66f494a74c172ed9.png",
+  "credits": 12.0
+ },
+ "K_b17_hold": {
+  "task": "79fc16530c7aa298f7b6ee7251e7e88c",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. Medium shot in a small miniature hospital staff breakroom: a green vinyl sofa on the left wall, a small round table with two vinyl chairs, a kitchenette counter with a coffee maker and a microwave, a round wall clock, a cork board, and a cream linoleum floor decorated for the holidays with a small green garland and warm string lights along the cork board. Sarah (from the Sarah character sheet: a clay woman in her early forties with warm brown skin, dark curly hair in a high bun and a calm friendly face, teal hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest) stands smiling at the camera holding up one of the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture in her right hand at chest height, the shoe seen from the side.",
+  "state": "success",
+  "t": 1796821233.4907186,
+  "url": "https://tempfile.aiquickdraw.com/34d65f52/39a489818eb83aca1e2287803f1bbf39.png",
+  "credits": 8.0
+ },
+ "K_b17_line": {
+  "task": "82045340a4dd72bb12dd83f018ca8339",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. The only lettering anywhere in the picture is a red paper gift tag with bold white letters reading exactly \"60% OFF\", spelled exactly, sharp and legible; no other text, no watermarks. Product shot on a plain warm light-grey miniature studio tabletop with a soft backdrop with a few small pine sprigs and warm string lights behind: two ComfortWear shoes stand side by side seen from the side, the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture on the left and the exact shoe from the product reference (a light-grey stretch-knit sock-style slip-on sneaker with a pink collar lining, grey bungee laces with a small black toggle, a grid of small pink squares on the side panel, a pull tab at the heel, and a thick white curved rocker midsole with a light-grey outsole), sculpted in clay on the right, each about a third of the frame wide. A red gift tag on a string lies in front of them.",
+  "state": "success",
+  "t": 1796821236.6698592,
+  "url": "https://tempfile.aiquickdraw.com/d3584440/ae8918dcc7a316babb2c2f774cb13ac3.png",
+  "credits": 12.0
+ },
+ "K_b18_seal": {
+  "task": "e9709df4a5aeb7b2abad422804698dc4",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. The only lettering anywhere in the picture is a cream certificate card reading exactly \"30-DAY MONEY-BACK GUARANTEE\" in bold dark letters, spelled exactly, sharp and legible; no other text, no watermarks. Product shot on a plain warm light-grey miniature studio tabletop with a soft backdrop: one of the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture seen from the side, and leaning against it a cream certificate card with a gold rosette seal. Warm light, small pine sprig.",
+  "state": "success",
+  "t": 1796821238.5954497,
+  "url": "https://tempfile.aiquickdraw.com/03567ed5/3f02ee7495b598dfcc87f5d8b182145f.png",
+  "credits": 12.0
+ },
+ "K_b18_card": {
+  "task": "bc4d6894bd5009b4000021a2ae7e890c",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. The only lettering anywhere in the picture is a blue benefits card reading exactly \"HSA / FSA\" in bold white letters, with no numbers, spelled exactly, sharp and legible; no other text, no watermarks. Product shot on a plain warm light-grey miniature studio tabletop with a soft backdrop: one of the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture seen from the side, and in front of it a clay hand with a teal sleeve holds a blue plastic benefits card square to the camera. Warm light.",
+  "state": "success",
+  "t": 1796821240.4621956,
+  "url": "https://tempfile.aiquickdraw.com/acc9a0a7/6794b5110788f3b894b09b7da22489de.png",
+  "credits": 12.0
+ },
+ "K_b18_gift": {
+  "task": "5a638d7c99e19a6d06b94d008fa80fcf",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. Medium-wide shot in a small miniature hospital staff breakroom: a green vinyl sofa on the left wall, a small round table with two vinyl chairs, a kitchenette counter with a coffee maker and a microwave, a round wall clock, a cork board, and a cream linoleum floor decorated with a small green garland and warm string lights. Lisa (from the Lisa character sheet: a clay woman in her late thirties with fair skin, freckles and a strawberry-blonde ponytail, lilac hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest) sits on the green sofa on the LEFT, and Sarah (from the Sarah character sheet: a clay woman in her early forties with warm brown skin, dark curly hair in a high bun and a calm friendly face, teal hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture) stands on the RIGHT handing her a kraft shoe box tied with a red ribbon; Lisa looks up surprised and touched. Whole bodies visible.",
+  "state": "success",
+  "t": 1796821242.1857762,
+  "url": "https://tempfile.aiquickdraw.com/8edcf1f0/b7a21150b86fdb00b2bbc4103650d16e.png",
+  "credits": 8.0
+ },
+ "K_b18_both": {
+  "task": "d07a653924ae9e5f464fc4213d0222ab",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. Wide shot down the corridor of a miniature hospital medical-surgical unit: a curved pale-wood nurses' station desk with two computer monitors and a desk lamp, a round wall clock above it, pale-green walls, a long corridor with a shiny cream linoleum floor, patient-room doors with small call lights above them, and handrails along the wall in bright morning light. Lisa (from the Lisa character sheet: a clay woman in her late thirties with fair skin, freckles and a strawberry-blonde ponytail, lilac hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest) on the LEFT, now wearing on her feet the exact shoe from the product reference (a light-grey stretch-knit sock-style slip-on sneaker with a pink collar lining, grey bungee laces with a small black toggle, a grid of small pink squares on the side panel, a pull tab at the heel, and a thick white curved rocker midsole with a light-grey outsole), sculpted in clay, and Sarah (from the Sarah character sheet: a clay woman in her early forties with warm brown skin, dark curly hair in a high bun and a calm friendly face, teal hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture) on the RIGHT walk side by side toward the camera, both upright, relaxed and laughing together; whole bodies and all four shoes visible.",
+  "state": "success",
+  "t": 1796821244.1219766,
+  "url": "https://tempfile.aiquickdraw.com/b698bc30/05766b2c19dbe004ec4b3bd11841e9b3.png",
+  "credits": 8.0
+ },
+ "K_end": {
+  "task": "c36560de3ae579227a93424a4a8b3fb7",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. Clean product shot on a plain warm light-grey miniature studio tabletop with a soft backdrop with warm string lights softly out of focus behind: the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture on the left and the exact shoe from the product reference (a light-grey stretch-knit sock-style slip-on sneaker with a pink collar lining, grey bungee laces with a small black toggle, a grid of small pink squares on the side panel, a pull tab at the heel, and a thick white curved rocker midsole with a light-grey outsole), sculpted in clay on the right standing side by side seen from the side in the middle of the frame, with empty space above them.",
+  "state": "success",
+  "t": 1796821246.0193033,
+  "url": "https://tempfile.aiquickdraw.com/bd5e7724/a416b22a86e4a96b5cd5e4f3552d00bb.png",
+  "credits": 12.0
+ },
+ "K_h1_foot": {
+  "task": "962e1bde202e63b59732bcc9a57ba8ec",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. Same bedroom, same light, same outfit as the reference picture; the camera is now close and low. Close-up of Lisa's socked foot resting on her other knee while her left hand grips the heel and arch of that foot; her lilac scrub trousers and the edge of the bed are visible, her wincing face soft in the background.",
+  "state": "success",
+  "t": 1796821325.505613,
+  "url": "https://tempfile.aiquickdraw.com/9901a53f/763b2be0e0b29418d25617cfa3a6e67c.png",
+  "credits": 12.0
+ },
+ "K_h2_floor": {
+  "task": "a2a21cb7a8f7d1ca09df42998aecac9a",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. The only lettering anywhere in the picture is the word HOKA on the running shoes; no other text, no captions, no watermarks. Same corridor and light as the reference picture; the camera is now at floor level. Low close-up of two pairs of feet walking side by side on the shiny hard cream linoleum: on the LEFT lilac scrub trousers and Hoka Bondi running shoes (white mesh upper with light-blue accents, traditional white laces, a very thick oversized white foam midsole, and the word HOKA in blue capital letters on the side of the shoe), on the RIGHT teal scrub trousers and the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture. The floor reflects them.",
+  "state": "success",
+  "t": 1796821328.523195,
+  "url": "https://tempfile.aiquickdraw.com/4d284a9c/a9d7b08c16fa22b72770bbbe3baa577c.png",
+  "credits": 8.0
+ },
+ "K_b02_off": {
+  "task": "da419edf66180bce2e5027b279cce445",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. The only lettering anywhere in the picture is the word HOKA on the running shoes; no other text, no captions, no watermarks. Same breakroom, same light, same outfit as the reference picture; the camera is now low and close. Close-up of the two white-and-blue Hoka Bondi running shoes (white mesh upper with light-blue accents, traditional white laces, a very thick oversized white foam midsole, and the word HOKA in blue capital letters on the side of the shoe) lying tipped over on the linoleum in front of the green sofa, and behind them Lisa's two socked feet, one being rubbed by her hand.",
+  "state": "success",
+  "t": 1796821331.4706547,
+  "url": "https://tempfile.aiquickdraw.com/af6b961f/fc15c6b385ea9f1a7a534d094ea75779.png",
+  "credits": 12.0
+ },
+ "K_b05_hoka": {
+  "task": "c87293d78ccc2a2348c141999e367eba",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. The only lettering anywhere in the picture is the word HOKA on the running shoes; no other text, no captions, no watermarks. Same locker room and light as the reference picture; the camera is now close and low. Close-up from the side of Lisa's foot in one of her Hoka Bondi running shoes (white mesh upper with light-blue accents, traditional white laces, a very thick oversized white foam midsole, and the word HOKA in blue capital letters on the side of the shoe), the blue HOKA word on the side of the shoe large and readable, her two clay hands pulling the white laces tight; lilac trouser hem visible.",
+  "state": "success",
+  "t": 1796821334.4763994,
+  "url": "https://tempfile.aiquickdraw.com/0cd68dc4/0f6e5112a7b64af7b9e4d75f54f93770.png",
+  "credits": 12.0
+ },
+ "K_b05_slip": {
+  "task": "a6e5aaee1d3c47153dd5a05f16c036bf",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. Stop-motion clay close-up from the side in a hospital locker room, grey lockers softly behind, rubber mat on the floor: ONE all-black knit slip-on sneaker (the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture) stands on the mat; a warm brown-skinned clay foot in a grey sock is only halfway into it, the toes inside the shoe and the whole heel still clearly above and outside the shoe's collar, while a warm brown-skinned clay hand holds the pull tab at the back of the shoe between finger and thumb; teal scrub trouser hem and forearm visible. Exactly one shoe in the picture.",
+  "state": "success",
+  "t": 1796822594.0761802,
+  "url": "https://tempfile.aiquickdraw.com/49b8a6e3/ef93178900318e48aec7ece4eb68cd99.png",
+  "credits": 12.0
+ },
+ "K_b05_stand": {
+  "task": "4aa66d3de64917794b708717b67a39fb",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. Same locker room and light as the reference picture. Medium shot of Sarah (from the Sarah character sheet: a clay woman in her early forties with warm brown skin, dark curly hair in a high bun and a calm friendly face, teal hospital scrubs, a stethoscope around her neck and a badge reel clipped at her chest, and on her feet the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture) standing up in front of the bench, looking down at her two black shoes with a pleased smile, whole body visible, lockers behind.",
+  "state": "success",
+  "t": 1796821338.297916,
+  "url": "https://tempfile.aiquickdraw.com/48a61a53/141f0053084e7f064518b6521d1c45ad.png",
+  "credits": 8.0
+ },
+ "K_b16_pf": {
+  "task": "aa95920a0ebe0ca029d8b0db6376ab04",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. Same bedroom, same light, same outfit as the reference picture; the camera is now close. Close-up from the side of Lisa's bare-socked foot held in both of her hands, her thumbs pressing along the sole from the heel to the arch; lilac trouser hem and the edge of the quilt visible.",
+  "state": "success",
+  "t": 1796821341.7270463,
+  "url": "https://tempfile.aiquickdraw.com/03943a01/c50a7132cdeb0dfafd1281527616c584.png",
+  "credits": 12.0
+ },
+ "V_h1_done": {
+  "task": "89c095058645dd893bfe18485c102e9a",
+  "kind": "video",
+  "prompt": "She finishes her stretch, drops her arms, picks up her tote bag from the desk and slings it on her shoulder with a satisfied smile. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821549.23331,
+  "url": "https://tempfile.aiquickdraw.com/v/89c095058645dd893bfe18485c102e9a_0_1796821615.mp4",
+  "credits": 30.0
+ },
+ "V_h1_out": {
+  "task": "bc3b7be3d2ded8a39813fe0db8cdcf2a",
+  "kind": "video",
+  "prompt": "She walks out of the doors toward the camera with a light, easy stride. The building, the sign and her shoes do not change. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "state": "success",
+  "t": 1796822658.2110567,
+  "url": "https://tempfile.aiquickdraw.com/k/bc3b7be3d2ded8a39813fe0db8cdcf2a_1_1796822781_1016.mp4",
+  "credits": 101.0
+ },
+ "V_h1_call": {
+  "task": "4f84ec5d3f895abee4989b0279386abb",
+  "kind": "video",
+  "prompt": "She talks weakly into the phone, shakes her head slowly, and her shoulders sink; she glances down at her feet. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821554.27888,
+  "url": "https://tempfile.aiquickdraw.com/v/4f84ec5d3f895abee4989b0279386abb_0_1796821624.mp4",
+  "credits": 30.0
+ },
+ "V_h1_foot": {
+  "task": "0941e78761a5d03c19c360dec005021f",
+  "kind": "video",
+  "prompt": "Her hand squeezes and rubs the heel of her foot; she winces and her toes curl. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "state": "success",
+  "t": 1796821558.7659204,
+  "url": "https://tempfile.aiquickdraw.com/k/0941e78761a5d03c19c360dec005021f_1_1796821736_5628.mp4",
+  "credits": 101.0
+ },
+ "V_h2_two": {
+  "task": "6ce9855b901c49713634319530b32976",
+  "kind": "video",
+  "prompt": "The two nurses walk side by side toward the camera at a brisk working pace; Sarah on the right walks upright and easy, Lisa on the left walks a little stiffly. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821560.7232075,
+  "url": "https://tempfile.aiquickdraw.com/v/6ce9855b901c49713634319530b32976_0_1796821650.mp4",
+  "credits": 30.0
+ },
+ "V_h2_floor": {
+  "task": "cb960051ca033e50ec82a0a50d0fec6c",
+  "kind": "video",
+  "prompt": "Both pairs of feet take steady walking steps along the hard shiny floor toward the camera. Only the legs and feet are in frame the whole time; nothing else appears. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "state": "success",
+  "t": 1796822660.7166727,
+  "url": "https://tempfile.aiquickdraw.com/k/cb960051ca033e50ec82a0a50d0fec6c_1_1796822773_6761.mp4",
+  "credits": 101.0
+ },
+ "V_h2_bed": {
+  "task": "2b529aa41b51b4ed6ee7532d6395278e",
+  "kind": "video",
+  "prompt": "She tries to stand and take a step, winces sharply, and sinks back down to sit on the edge of the bed, rubbing her thigh in frustration. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821566.8785777,
+  "url": "https://tempfile.aiquickdraw.com/v/2b529aa41b51b4ed6ee7532d6395278e_0_1796821632.mp4",
+  "credits": 30.0
+ },
+ "V_h2_in": {
+  "task": "af09edb5f61e44507900ea19e3aeb935",
+  "kind": "video",
+  "prompt": "She walks briskly and lightly from left to right across the frame toward the glass doors with real steps, coffee cup in hand. The building does not change. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "state": "success",
+  "t": 1796822663.176294,
+  "url": "https://tempfile.aiquickdraw.com/k/af09edb5f61e44507900ea19e3aeb935_1_1796822807_6379.mp4",
+  "credits": 101.0
+ },
+ "K_b17_ship": {
+  "task": "d403782fae6c23d85fb843aa7cab9e43",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. The only lettering anywhere in the picture is a kraft box with a white label reading exactly \"FREE SHIPPING\" in bold dark letters, and a small desk calendar whose page reads exactly \"DEC 31\", spelled exactly, sharp and legible; no other text, no watermarks. Product shot on a plain warm light-grey miniature studio tabletop with a soft backdrop with a plain soft backdrop, small pine sprigs and warm string lights behind: an open kraft cardboard shipping box with one of the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture resting inside on tissue paper, the shoe clearly visible above the rim, and beside the box a small desk tear-off calendar. No hands, no people, no wall signs.",
+  "state": "success",
+  "t": 1796822473.4987695,
+  "url": "https://tempfile.aiquickdraw.com/d43378dc/b878315eef5394dbf446c4af6476d755.png",
+  "credits": 12.0
+ },
+ "V_h3_busy": {
+  "task": "8af8edba49985a27898987f1b4eec526",
+  "kind": "video",
+  "prompt": "The nurses hurry past in both directions; Sarah pushes the cart steadily toward the camera, glancing at a door as she passes. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821573.4416854,
+  "url": "https://tempfile.aiquickdraw.com/v/8af8edba49985a27898987f1b4eec526_0_1796821635.mp4",
+  "credits": 30.0
+ },
+ "V_h3_tile": {
+  "task": "cf419bec607e762f541a1fca8fe34558",
+  "kind": "video",
+  "prompt": "The feet walk quickly across the hard tile from left to right; reflections move on the floor. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821576.5561464,
+  "url": "https://tempfile.aiquickdraw.com/v/cf419bec607e762f541a1fca8fe34558_0_1796821641.mp4",
+  "credits": 30.0
+ },
+ "V_h3_shoes": {
+  "task": "20ea1845f1f7ffdd68ca6cf973921fe4",
+  "kind": "video",
+  "prompt": "The hand picks up the black pair of shoes by the heel tabs and lifts them out of frame; the white running shoes stay on the bench. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821579.8129966,
+  "url": "https://tempfile.aiquickdraw.com/v/20ea1845f1f7ffdd68ca6cf973921fe4_0_1796821656.mp4",
+  "credits": 30.0
+ },
+ "V_h3_twelve": {
+  "task": "ad8897d38d08ce578e597c5e7cfb5d8f",
+  "kind": "video",
+  "prompt": "She walks past the station with a light step, taps the desk twice cheerfully as she passes, and keeps going. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821582.8013859,
+  "url": "https://tempfile.aiquickdraw.com/v/ad8897d38d08ce578e597c5e7cfb5d8f_0_1796821651.mp4",
+  "credits": 30.0
+ },
+ "V_h3_sick": {
+  "task": "f8cd9de6c2b6726e9c21ec87e08ba459",
+  "kind": "video",
+  "prompt": "She speaks a few tired words into the phone, sighs, and lets her head fall back on the pillow. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "state": "success",
+  "t": 1796821587.5504098,
+  "url": "https://tempfile.aiquickdraw.com/k/f8cd9de6c2b6726e9c21ec87e08ba459_1_1796821742_3740.mp4",
+  "credits": 101.0
+ },
+ "V_b01_doors": {
+  "task": "0f2a52085dc6709823574088b6c9f2c8",
+  "kind": "video",
+  "prompt": "The camera glides slowly forward through the open doorway toward the nurses' station. The doors stay open, the wall clock does not change, nothing else moves. Very slow gentle push-in. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "state": "success",
+  "t": 1796822665.5657678,
+  "url": "https://tempfile.aiquickdraw.com/k/0f2a52085dc6709823574088b6c9f2c8_1_1796822788_6534.mp4",
+  "credits": 101.0
+ },
+ "V_b01_chart": {
+  "task": "707ec052a32064bf1766535dd79cd5c3",
+  "kind": "video",
+  "prompt": "She types the last note with a few keystrokes, presses the final key with a little flourish and smiles, shifting her weight comfortably from one foot to the other. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821595.6404257,
+  "url": "https://tempfile.aiquickdraw.com/v/707ec052a32064bf1766535dd79cd5c3_0_1796821676.mp4",
+  "credits": 30.0
+ },
+ "V_b02_room": {
+  "task": "3dd2ee661da16e439e13993ba6d340c8",
+  "kind": "video",
+  "prompt": "She slumps deeper into the sofa and slowly rubs the sole of her socked foot with both hands, exhaling. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821597.5592015,
+  "url": "https://tempfile.aiquickdraw.com/v/3dd2ee661da16e439e13993ba6d340c8_0_1796821662.mp4",
+  "credits": 30.0
+ },
+ "V_b02_off": {
+  "task": "24e5dec9846086c12d0b7b2a4b770b84",
+  "kind": "video",
+  "prompt": "Her hand kneads the arch of her socked foot; her toes flex stiffly; the shoes lie still on the floor. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "state": "success",
+  "t": 1796821601.9681873,
+  "url": "https://tempfile.aiquickdraw.com/k/24e5dec9846086c12d0b7b2a4b770b84_1_1796821767_9863.mp4",
+  "credits": 101.0
+ },
+ "V_b03_same": {
+  "task": "cbb6f6e213b24edd7b6acec5ccae3caa",
+  "kind": "video",
+  "prompt": "Both nurses take a chart from the rack at the same time, turn, and walk off down the corridor together. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821605.77054,
+  "url": "https://tempfile.aiquickdraw.com/v/cbb6f6e213b24edd7b6acec5ccae3caa_0_1796821677.mp4",
+  "credits": 30.0
+ },
+ "V_b03_floor": {
+  "task": "5e372b79c70f866b58d5f713d29b0777",
+  "kind": "video",
+  "prompt": "The two small nurses walk away down the long corridor side by side with real steps. Nothing else changes. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "state": "success",
+  "t": 1796822671.8290834,
+  "url": "https://tempfile.aiquickdraw.com/k/5e372b79c70f866b58d5f713d29b0777_1_1796822807_3473.mp4",
+  "credits": 101.0
+ },
+ "V_b04_pair": {
+  "task": "6ffdf60a7f956d982a74c020f67671dd",
+  "kind": "video",
+  "prompt": "The left feet shift uncomfortably and rock onto their outer edges; the right feet stand relaxed and still, then one black shoe taps the floor once. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821613.0868738,
+  "url": "https://tempfile.aiquickdraw.com/v/6ffdf60a7f956d982a74c020f67671dd_0_1796821747.mp4",
+  "credits": 30.0
+ },
+ "V_b05_lace": {
+  "task": "f599926fe26c0734400629cfbea491e1",
+  "kind": "video",
+  "prompt": "Lisa pulls her laces tight and ties a bow with both hands; Sarah beside her stretches her arms and reaches down toward her black shoes. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821614.9838781,
+  "url": "https://tempfile.aiquickdraw.com/v/f599926fe26c0734400629cfbea491e1_0_1796821680.mp4",
+  "credits": 30.0
+ },
+ "V_b05_hoka": {
+  "task": "194d9b3b623843edb3eb17b2e540c2df",
+  "kind": "video",
+  "prompt": "The two hands pull the laces tight and finish the bow; the thick foam sole presses slightly into the mat. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "state": "success",
+  "t": 1796821619.373779,
+  "url": "https://tempfile.aiquickdraw.com/k/194d9b3b623843edb3eb17b2e540c2df_1_1796821826_3457.mp4",
+  "credits": 101.0
+ },
+ "V_b05_slip": {
+  "task": "71d32b2108924c624604a961ed52e003",
+  "kind": "video",
+  "prompt": "The hand pulls the heel tab and the heel slides down smoothly into the black shoe until the foot is fully in; the hand lets go and the foot presses flat on the mat. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "state": "success",
+  "t": 1796822676.177716,
+  "url": "https://tempfile.aiquickdraw.com/k/71d32b2108924c624604a961ed52e003_1_1796822836_4469.mp4",
+  "credits": 101.0
+ },
+ "V_b05_stand": {
+  "task": "0809b4100211019eeec436f429919a80",
+  "kind": "video",
+  "prompt": "She rocks from heel to toe once in her black shoes, nods, and smiles. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821626.9026303,
+  "url": "https://tempfile.aiquickdraw.com/v/0809b4100211019eeec436f429919a80_0_1796821684.mp4",
+  "credits": 30.0
+ },
+ "V_b06_cart": {
+  "task": "7a2d1f338587e90aa2b39e75e838c14d",
+  "kind": "video",
+  "prompt": "She pushes the cart forward with effort, wincing, and shifts her weight off one foot as she walks. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821630.3468263,
+  "url": "https://tempfile.aiquickdraw.com/v/7a2d1f338587e90aa2b39e75e838c14d_0_1796821700.mp4",
+  "credits": 30.0
+ },
+ "V_b06_toes": {
+  "task": "6027c611cfe55c5f2a85bb254f7ee0fd",
+  "kind": "video",
+  "prompt": "Seen through the window, the swollen toes press and squirm tightly against the sides, staying inside the shoe. The shoe stays whole and closed; nothing comes out of it. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "state": "success",
+  "t": 1796822678.5804935,
+  "url": "https://tempfile.aiquickdraw.com/k/6027c611cfe55c5f2a85bb254f7ee0fd_1_1796822803_5134.mp4",
+  "credits": 101.0
+ },
+ "V_b07_top": {
+  "task": "80c0d8ff65f910c1892737f3aa0484cf",
+  "kind": "video",
+  "prompt": "She rocks gently and flexes the front of both feet inside the shoes; the stretchy black knit over the front of each shoe ripples and gives. Both shoes stay completely closed and whole. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "state": "success",
+  "t": 1796822277.9733825,
+  "url": "https://tempfile.aiquickdraw.com/k/80c0d8ff65f910c1892737f3aa0484cf_1_1796822452_1641.mp4",
+  "credits": 101.0
+ },
+ "V_b07_room": {
+  "task": "09bbea6b18616576e11fe8a2c3968820",
+  "kind": "video",
+  "prompt": "Seen through the window, the toes relax and gently spread a little apart, staying inside the shoe. The shoe stays flat on the floor, closed and whole; nothing comes out of the shoe. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "state": "success",
+  "t": 1796822683.3947425,
+  "url": "https://tempfile.aiquickdraw.com/k/09bbea6b18616576e11fe8a2c3968820_1_1796822806_7245.mp4",
+  "credits": 101.0
+ },
+ "V_b08_rush": {
+  "task": "358088bf6ce6cdaec270a8d7fdcc2207",
+  "kind": "video",
+  "prompt": "Lisa on the left walks quickly toward the left edge of the frame with real steps; Sarah on the right walks quickly to the door on the right. The doors and the corridor do not change. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "state": "success",
+  "t": 1796822685.8123996,
+  "url": "https://tempfile.aiquickdraw.com/k/358088bf6ce6cdaec270a8d7fdcc2207_1_1796822821_8310.mp4",
+  "credits": 101.0
+ },
+ "V_b08_steps": {
+  "task": "67c6f24c1995ce0c09edbaf55bdff8d2",
+  "kind": "video",
+  "prompt": "Both pairs of feet take many quick steps across the floor, the camera travelling with them. The camera follows smoothly. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821653.2879891,
+  "url": "https://tempfile.aiquickdraw.com/v/67c6f24c1995ce0c09edbaf55bdff8d2_0_1796821749.mp4",
+  "credits": 30.0
+ },
+ "V_b09_flat": {
+  "task": "a242c0bc658e1d66708cd194883c64ba",
+  "kind": "video",
+  "prompt": "The foot presses down with full body weight and the thick white foam midsole squashes down flatter and flatter until it is a thin packed-flat layer, and it stays flat. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "state": "success",
+  "t": 1796821658.5129511,
+  "url": "https://tempfile.aiquickdraw.com/k/a242c0bc658e1d66708cd194883c64ba_1_1796821866_3177.mp4",
+  "credits": 101.0
+ },
+ "V_b09_lean": {
+  "task": "6186ea7b65706d3386dac1ccb71a594d",
+  "kind": "video",
+  "prompt": "She leans on the handrail, lifts her sore foot and circles the ankle, wincing, then gingerly sets it down. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821661.4650688,
+  "url": "https://tempfile.aiquickdraw.com/v/6186ea7b65706d3386dac1ccb71a594d_0_1796821752.mp4",
+  "credits": 30.0
+ },
+ "V_b10_insole": {
+  "task": "45c06fa344393da701009c71c23c946a",
+  "kind": "video",
+  "prompt": "The foot settles onto the insole and presses down with weight; the raised arch of the insole holds firm under the arch of the foot and does not flatten. Very slow gentle push-in. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "state": "success",
+  "t": 1796822690.1168315,
+  "url": "https://tempfile.aiquickdraw.com/k/45c06fa344393da701009c71c23c946a_1_1796822824_7644.mp4",
+  "credits": 101.0
+ },
+ "V_b10_walk": {
+  "task": "f5fe1115c6499bd02d2bcdd6cb5e853f",
+  "kind": "video",
+  "prompt": "She walks steadily across the frame with a smooth even stride, balancing the tray easily. The camera follows smoothly. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821669.6192317,
+  "url": "https://tempfile.aiquickdraw.com/v/f5fe1115c6499bd02d2bcdd6cb5e853f_0_1796821738.mp4",
+  "credits": 30.0
+ },
+ "V_b11_hours": {
+  "task": "cfe952bb75f32991754c814893c7dafe",
+  "kind": "video",
+  "prompt": "Sarah on the right walks briskly forward along the corridor with real steps; Lisa on the left trudges slowly and tiredly forward along the left side. The wall clock and the doors do not change. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "state": "success",
+  "t": 1796822692.5701966,
+  "url": "https://tempfile.aiquickdraw.com/k/cfe952bb75f32991754c814893c7dafe_1_1796822847_4291.mp4",
+  "credits": 101.0
+ },
+ "V_b12_limp": {
+  "task": "87d1220fc153b92e8b575dda1051ccd1",
+  "kind": "video",
+  "prompt": "She hurries along with a limp, wincing each time a heel lands, steadying herself on the handrail. The camera follows smoothly. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821676.391589,
+  "url": "https://tempfile.aiquickdraw.com/v/87d1220fc153b92e8b575dda1051ccd1_0_1796821750.mp4",
+  "credits": 30.0
+ },
+ "V_b12_heel": {
+  "task": "a00cc5299ff9d3e4adffcf7f285d71a6",
+  "kind": "video",
+  "prompt": "The heel lifts and lands hard on the flat packed foam again and again; the foam does not give and the heel jolts with every landing. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "state": "success",
+  "t": 1796822698.2704697,
+  "url": "https://tempfile.aiquickdraw.com/k/a00cc5299ff9d3e4adffcf7f285d71a6_1_1796822822_8566.mp4",
+  "credits": 101.0
+ },
+ "V_b13_cush": {
+  "task": "a9aae27206a3e42439cbd7c220eae87b",
+  "kind": "video",
+  "prompt": "The heel lands and the light-blue cushion pad compresses softly and springs back, then again with the next step, gently absorbing each landing. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "state": "success",
+  "t": 1796821685.6916478,
+  "url": "https://tempfile.aiquickdraw.com/k/a9aae27206a3e42439cbd7c220eae87b_1_1796821872_5619.mp4",
+  "credits": 101.0
+ },
+ "V_b14_stride": {
+  "task": "ecf50414a2e9d33e096b0f5a41d0dbe9",
+  "kind": "video",
+  "prompt": "She walks toward the camera with a smooth, relaxed, confident stride. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821688.8663313,
+  "url": "https://tempfile.aiquickdraw.com/v/ecf50414a2e9d33e096b0f5a41d0dbe9_0_1796821779.mp4",
+  "credits": 30.0
+ },
+ "V_b15_noon": {
+  "task": "bdb0b33f188fbec3cb88459f5466472a",
+  "kind": "video",
+  "prompt": "Sitting at the table, she pushes one running shoe off her heel with the toe of her other foot and lets it drop to the floor, showing a white sock, then slumps back in the chair with relief. The wall clock does not change. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "state": "success",
+  "t": 1796822703.948316,
+  "url": "https://tempfile.aiquickdraw.com/k/bdb0b33f188fbec3cb88459f5466472a_1_1796822848_2340.mp4",
+  "credits": 101.0
+ },
+ "V_b15_car": {
+  "task": "5c0e9d1fe91da58a06d1724b96ae3ab5",
+  "kind": "video",
+  "prompt": "She limps the last few steps to the car, wincing, and leans one hand on the car roof to take the weight off her feet. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821695.2558212,
+  "url": "https://tempfile.aiquickdraw.com/v/5c0e9d1fe91da58a06d1724b96ae3ab5_0_1796821779.mp4",
+  "credits": 30.0
+ },
+ "V_b16_call": {
+  "task": "ae4eb7c6e89705840837155c3a2e5deb",
+  "kind": "video",
+  "prompt": "She speaks apologetically into the phone, nods sadly, lowers the phone and looks down at her foot. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821697.1285875,
+  "url": "https://tempfile.aiquickdraw.com/v/ae4eb7c6e89705840837155c3a2e5deb_0_1796821787.mp4",
+  "credits": 30.0
+ },
+ "V_b16_pf": {
+  "task": "bc2467e29fe8561b2327b62bf1a93278",
+  "kind": "video",
+  "prompt": "Her thumbs press slowly along the sole from heel to arch; the foot flinches and she eases off. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "state": "success",
+  "t": 1796821701.7060354,
+  "url": "https://tempfile.aiquickdraw.com/k/bc2467e29fe8561b2327b62bf1a93278_1_1796821867_9016.mp4",
+  "credits": 101.0
+ },
+ "V_b16_clock": {
+  "task": "53bb350bd5e6b9363b9d671dbde7c12d",
+  "kind": "video",
+  "prompt": "She taps her badge on the reader, the small light blinks green, and she walks on into the hospital with a spring in her step. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821704.7246366,
+  "url": "https://tempfile.aiquickdraw.com/v/53bb350bd5e6b9363b9d671dbde7c12d_0_1796821787.mp4",
+  "credits": 30.0
+ },
+ "V_b16_go": {
+  "task": "08c9d401a00a9a8fac5effbb6de21eae",
+  "kind": "video",
+  "prompt": "Sarah walks briskly away from the camera down the corridor with real steps. She stays the same person in teal scrubs; nobody else appears. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "state": "success",
+  "t": 1796822948.5715487,
+  "url": "https://tempfile.aiquickdraw.com/k/08c9d401a00a9a8fac5effbb6de21eae_1_1796823103_2001.mp4",
+  "credits": 101.0
+ },
+ "V_b17_hold": {
+  "task": "7d3fe7c4baed6380917b87614858074f",
+  "kind": "video",
+  "prompt": "She lifts the black shoe a little higher beside her face, turns it slightly to show its side, and smiles warmly. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821712.9802876,
+  "url": "https://tempfile.aiquickdraw.com/v/7d3fe7c4baed6380917b87614858074f_0_1796821780.mp4",
+  "credits": 30.0
+ },
+ "V_b17_line": {
+  "task": "c9b029eb13ce0a28387fec5953fa909b",
+  "kind": "video",
+  "prompt": "A clay hand sets the red gift tag upright in front of the two shoes; the string lights twinkle softly. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821716.7799094,
+  "url": "https://tempfile.aiquickdraw.com/v/c9b029eb13ce0a28387fec5953fa909b_0_1796821793.mp4",
+  "credits": 30.0
+ },
+ "V_b18_seal": {
+  "task": "8c4f2be60aea0d68e68e956f2ff53026",
+  "kind": "video",
+  "prompt": "A clay hand slides the certificate card a little closer to the shoe and pats it; the gold seal catches the light. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821720.4468572,
+  "url": "https://tempfile.aiquickdraw.com/v/8c4f2be60aea0d68e68e956f2ff53026_0_1796821801.mp4",
+  "credits": 30.0
+ },
+ "V_b18_card": {
+  "task": "cd964f93b42e064558e1c0c886490f9e",
+  "kind": "video",
+  "prompt": "The hand tilts the blue card slightly toward the camera and holds it steady next to the shoe. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821723.9762022,
+  "url": "https://tempfile.aiquickdraw.com/v/cd964f93b42e064558e1c0c886490f9e_0_1796821807.mp4",
+  "credits": 30.0
+ },
+ "V_b18_gift": {
+  "task": "ffb56c20c34dcc32606ff59ce42e4717",
+  "kind": "video",
+  "prompt": "Sarah hands the ribboned box to Lisa, who takes it with both hands, lifts the lid a little and breaks into a big grateful smile. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821726.9953156,
+  "url": "https://tempfile.aiquickdraw.com/v/ffb56c20c34dcc32606ff59ce42e4717_0_1796821822.mp4",
+  "credits": 30.0
+ },
+ "V_b18_both": {
+  "task": "3bf0a93b9c46432cc92132b9b3405426",
+  "kind": "video",
+  "prompt": "The two nurses walk side by side toward the camera with easy confident strides, laughing together. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821729.9389224,
+  "url": "https://tempfile.aiquickdraw.com/v/3bf0a93b9c46432cc92132b9b3405426_0_1796821806.mp4",
+  "credits": 30.0
+ },
+ "V_end": {
+  "task": "2b441e8345fff96e33d560658266259d",
+  "kind": "video",
+  "prompt": "The string lights twinkle softly; the two shoes stand still. Very slow gentle push-in. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796821733.374343,
+  "url": "https://tempfile.aiquickdraw.com/v/2b441e8345fff96e33d560658266259d_0_1796821813.mp4",
+  "credits": 30.0
+ },
+ "V_b17_ship": {
+  "task": "eb08ab67fd0b3d9da15b8ff8c98d6c3b",
+  "kind": "video",
+  "prompt": "The warm string lights twinkle softly, the tissue paper in the box rustles slightly and the calendar page flutters a little. Nothing else moves; no hands appear. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "state": "success",
+  "t": 1796822708.071374,
+  "url": "https://tempfile.aiquickdraw.com/k/eb08ab67fd0b3d9da15b8ff8c98d6c3b_1_1796822841_5127.mp4",
+  "credits": 101.0
+ },
+ "K_b13_soft": {
+  "task": "b0d7d13d8304b4fe6b5c868b33e6baa1",
+  "kind": "image",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. No text, no letters, no captions, no watermarks. Low close-up at floor level in a miniature hospital corridor, seen from the side: two feet in the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture under teal scrub trouser hems walking from left to right on hard shiny cream tile, one heel just landing; the black shoes fill the middle of the frame.",
+  "state": "success",
+  "t": 1796822471.5458746,
+  "url": "https://tempfile.aiquickdraw.com/6a7491ed/bda32fcff18943f977f983995b39e53d.png",
+  "credits": 8.0
+ },
+ "K_b09_flat2": {
+  "task": "749580f310ba78d71942ce8efba51f48",
+  "kind": "image",
+  "prompt": "Exactly the same picture as the reference image, same shoe, same foot, same framing and background, with one big change: the whole white foam midsole of the shoe is now crushed paper-thin and pancake-flat against the floor, only a thin sliver of foam left between the foot and the floor, bulging out sideways, and the foot and the shoe's upper sit much lower, almost touching the floor.",
+  "state": "success",
+  "t": 1796822907.2382193,
+  "url": "https://tempfile.aiquickdraw.com/5a19c0b9/61ce4717103eab714e5ca66d6a36868e.png",
+  "credits": 12.0
+ },
+ "V_b13_soft": {
+  "task": "c729eb2b7e8429048e5201e5ef01f7cd",
+  "kind": "video",
+  "prompt": "The two feet in black shoes take smooth, soft, even steps from left to right across the tile; the camera travels with them. The camera follows smoothly. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1796822701.552246,
+  "url": "https://tempfile.aiquickdraw.com/v/c729eb2b7e8429048e5201e5ef01f7cd_0_1796822766.mp4",
+  "credits": 30.0
+ }
+}

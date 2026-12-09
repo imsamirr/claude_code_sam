@@ -1,0 +1,655 @@
+[
+ {
+  "id": "V_h1_done",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_h1_done",
+  "prompt": "She finishes her stretch, drops her arms, picks up her tote bag from the desk and slings it on her shoulder with a satisfied smile. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_h1_out",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_h1_out",
+  "prompt": "She walks out of the doors toward the camera with a light, easy stride. The building, the sign and her shoes do not change. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_h1_call",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_h1_call",
+  "prompt": "She talks weakly into the phone, shakes her head slowly, and her shoulders sink; she glances down at her feet. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_h1_foot",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_h1_foot",
+  "prompt": "Her hand squeezes and rubs the heel of her foot; she winces and her toes curl. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_h2_two",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_h2_two",
+  "prompt": "The two nurses walk side by side toward the camera at a brisk working pace; Sarah on the right walks upright and easy, Lisa on the left walks a little stiffly. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_h2_floor",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_h2_floor",
+  "prompt": "Both pairs of feet take steady walking steps along the hard shiny floor toward the camera. Only the legs and feet are in frame the whole time; nothing else appears. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_h2_bed",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_h2_bed",
+  "prompt": "She tries to stand and take a step, winces sharply, and sinks back down to sit on the edge of the bed, rubbing her thigh in frustration. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_h2_in",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_h2_in",
+  "prompt": "She walks briskly and lightly from left to right across the frame toward the glass doors with real steps, coffee cup in hand. The building does not change. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_h3_busy",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_h3_busy",
+  "prompt": "The nurses hurry past in both directions; Sarah pushes the cart steadily toward the camera, glancing at a door as she passes. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_h3_tile",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_h3_tile",
+  "prompt": "The feet walk quickly across the hard tile from left to right; reflections move on the floor. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_h3_shoes",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_h3_shoes",
+  "prompt": "The hand picks up the black pair of shoes by the heel tabs and lifts them out of frame; the white running shoes stay on the bench. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_h3_twelve",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_h3_twelve",
+  "prompt": "She walks past the station with a light step, taps the desk twice cheerfully as she passes, and keeps going. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_h3_sick",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_h3_sick",
+  "prompt": "She speaks a few tired words into the phone, sighs, and lets her head fall back on the pillow. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b01_doors",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_b01_doors",
+  "prompt": "The camera glides slowly forward through the open doorway toward the nurses' station. The doors stay open, the wall clock does not change, nothing else moves. Very slow gentle push-in. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b01_chart",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_b01_chart",
+  "prompt": "She types the last note with a few keystrokes, presses the final key with a little flourish and smiles, shifting her weight comfortably from one foot to the other. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_b02_room",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_b02_room",
+  "prompt": "She slumps deeper into the sofa and slowly rubs the sole of her socked foot with both hands, exhaling. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_b02_off",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_b02_off",
+  "prompt": "Her hand kneads the arch of her socked foot; her toes flex stiffly; the shoes lie still on the floor. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b03_same",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_b03_same",
+  "prompt": "Both nurses take a chart from the rack at the same time, turn, and walk off down the corridor together. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_b03_floor",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_b03_floor",
+  "prompt": "The two small nurses walk away down the long corridor side by side with real steps. Nothing else changes. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b04_pair",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_b04_pair",
+  "prompt": "The left feet shift uncomfortably and rock onto their outer edges; the right feet stand relaxed and still, then one black shoe taps the floor once. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_b05_lace",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_b05_lace",
+  "prompt": "Lisa pulls her laces tight and ties a bow with both hands; Sarah beside her stretches her arms and reaches down toward her black shoes. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_b05_hoka",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_b05_hoka",
+  "prompt": "The two hands pull the laces tight and finish the bow; the thick foam sole presses slightly into the mat. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b05_slip",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_b05_slip",
+  "prompt": "The hand pulls the heel tab and the heel slides down smoothly into the black shoe until the foot is fully in; the hand lets go and the foot presses flat on the mat. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b05_stand",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_b05_stand",
+  "prompt": "She rocks from heel to toe once in her black shoes, nods, and smiles. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_b06_cart",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_b06_cart",
+  "prompt": "She pushes the cart forward with effort, wincing, and shifts her weight off one foot as she walks. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_b06_toes",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_b06_toes",
+  "prompt": "Seen through the window, the swollen toes press and squirm tightly against the sides, staying inside the shoe. The shoe stays whole and closed; nothing comes out of it. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b07_top",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_b07_top",
+  "prompt": "She rocks gently and flexes the front of both feet inside the shoes; the stretchy black knit over the front of each shoe ripples and gives. Both shoes stay completely closed and whole. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b07_room",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_b07_room",
+  "prompt": "Seen through the window, the toes relax and gently spread a little apart, staying inside the shoe. The shoe stays flat on the floor, closed and whole; nothing comes out of the shoe. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b08_rush",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_b08_rush",
+  "prompt": "Lisa on the left walks quickly toward the left edge of the frame with real steps; Sarah on the right walks quickly to the door on the right. The doors and the corridor do not change. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b08_steps",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_b08_steps",
+  "prompt": "Both pairs of feet take many quick steps across the floor, the camera travelling with them. The camera follows smoothly. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_b09_lean",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_b09_lean",
+  "prompt": "She leans on the handrail, lifts her sore foot and circles the ankle, wincing, then gingerly sets it down. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_b10_insole",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_b10_insole",
+  "prompt": "The foot settles onto the insole and presses down with weight; the raised arch of the insole holds firm under the arch of the foot and does not flatten. Very slow gentle push-in. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b10_walk",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_b10_walk",
+  "prompt": "She walks steadily across the frame with a smooth even stride, balancing the tray easily. The camera follows smoothly. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_b11_hours",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_b11_hours",
+  "prompt": "Sarah on the right walks briskly forward along the corridor with real steps; Lisa on the left trudges slowly and tiredly forward along the left side. The wall clock and the doors do not change. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b12_limp",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_b12_limp",
+  "prompt": "She hurries along with a limp, wincing each time a heel lands, steadying herself on the handrail. The camera follows smoothly. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_b12_heel",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_b12_heel",
+  "prompt": "The heel lifts and lands hard on the flat packed foam again and again; the foam does not give and the heel jolts with every landing. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b13_cush",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_b13_cush",
+  "prompt": "The heel lands and the light-blue cushion pad compresses softly and springs back, then again with the next step, gently absorbing each landing. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b13_soft",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_b13_soft",
+  "prompt": "The two feet in black shoes take smooth, soft, even steps from left to right across the tile; the camera travels with them. The camera follows smoothly. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_b14_stride",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_b14_stride",
+  "prompt": "She walks toward the camera with a smooth, relaxed, confident stride. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_b15_noon",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_b15_noon",
+  "prompt": "Sitting at the table, she pushes one running shoe off her heel with the toe of her other foot and lets it drop to the floor, showing a white sock, then slumps back in the chair with relief. The wall clock does not change. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b15_car",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_b15_car",
+  "prompt": "She limps the last few steps to the car, wincing, and leans one hand on the car roof to take the weight off her feet. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_b16_call",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_b16_call",
+  "prompt": "She speaks apologetically into the phone, nods sadly, lowers the phone and looks down at her foot. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_b16_pf",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_b16_pf",
+  "prompt": "Her thumbs press slowly along the sole from heel to arch; the foot flinches and she eases off. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b16_clock",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_b16_clock",
+  "prompt": "She taps her badge on the reader, the small light blinks green, and she walks on into the hospital with a spring in her step. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_b16_go",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_b16_go",
+  "prompt": "Sarah walks briskly away from the camera down the corridor with real steps. She stays the same person in teal scrubs; nobody else appears. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b17_hold",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_b17_hold",
+  "prompt": "She lifts the black shoe a little higher beside her face, turns it slightly to show its side, and smiles warmly. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_b17_line",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_b17_line",
+  "prompt": "A clay hand sets the red gift tag upright in front of the two shoes; the string lights twinkle softly. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_b17_ship",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "@K_b17_ship",
+  "prompt": "The warm string lights twinkle softly, the tissue paper in the box rustles slightly and the calendar page flutters a little. Nothing else moves; no hands appear. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b18_seal",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_b18_seal",
+  "prompt": "A clay hand slides the certificate card a little closer to the shoe and pats it; the gold seal catches the light. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_b18_card",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_b18_card",
+  "prompt": "The hand tilts the blue card slightly toward the camera and holds it steady next to the shoe. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_b18_gift",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_b18_gift",
+  "prompt": "Sarah hands the ribboned box to Lisa, who takes it with both hands, lifts the lid a little and breaks into a big grateful smile. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_b18_both",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_b18_both",
+  "prompt": "The two nurses walk side by side toward the camera with easy confident strides, laughing together. Locked-off camera, no camera movement. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ },
+ {
+  "id": "V_end",
+  "kind": "video",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "first": "@K_end",
+  "prompt": "The string lights twinkle softly; the two shoes stand still. Very slow gentle push-in. Stop-motion claymation animation, keep characters, outfits, shoes and set exactly as in the first frame, natural gentle motion, nothing new appears, no on-screen text, no subtitles, quiet ambient sound only, no speech, no voices."
+ }
+]
