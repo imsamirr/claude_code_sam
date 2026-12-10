@@ -40,6 +40,9 @@ One accent per section change, nowhere else; never two in a row:
 - Never open with a red line that asserts a negative personal attribute about the viewer (Meta personal-attribute policy).
 - Read references/hook_learnings.md (our 45 %+ hook-rate ads) before designing a hook.
 
+- Hook built after a reference: match the reference hook's intensity and camera type. If it opens on a shock clip (a fall, CCTV, doorbell camera), ours does too; a calm scene on the same topic is not a match (user, 2026-12-09, COM509: "the hook does not seem extreme enough").
+- The reference decides the format: an animated reference means an animated ad, whatever the brief's editor note says (user, 2026-12-09, COM507).
+
 ## Top text / supers (user, 2026-11-30: "You keep adding features/captions at the top of the video that's repetitive to the subtitle")
 - Prefer none: our editor's COM451 has no top labels at all; features are counted by the words "first / second / and third" in the caption and rival names sit in the caption.
 - If used, allowed ONLY for: (a) a numbered feature list ("1. ARCH SUPPORT", "2. WIDE TOE-BOX") and (b) a competitor brand name when the VO names it ("#1 HOKA"). Then show that product within the next 1–2 shots.

@@ -40,3 +40,6 @@
 
 ## 2026-12-09 — nightly merge
 - Ledger: three notes merged (review platform has room again; SPANISH3 approved with the visible-blur note; editors on Fable 5.2 medium).
+
+## 2026-12-10 — nightly merge
+- Ledger: COM509 hook-not-extreme-enough, COM507 animation-like-the-reference, pointer to the two Spanish rules of 2026-12-09, COM509 retro. House style (hook text section): match the reference hook's intensity and camera type; the reference decides the format.
