@@ -1,0 +1,62 @@
+{
+ "MITE1_A": {
+  "style": "Real extreme macro photograph made with a focus-stacking macro rig at about 10x magnification, natural texture, true scale: each mite is about a third of a millimetre long, so a single fabric thread looks like a thick rope next to it. Slightly cool, clinical light, realistic, unpleasant and unsettling but not gory: no blood, no wounds. ",
+  "prompt": "Close-up of the woven threads of an old, slightly yellowed white cotton pillowcase, crawling with dozens of house dust mites wedged between the threads, among flakes of shed human skin and tiny dark brown droppings. Crowded and disgusting, like the inside of a pillow no one has replaced in ten years. House dust mites drawn accurately: Dermatophagoides, tiny oval translucent cream-white bodies with faint fine wrinkles, eight short stubby hairy legs, a small pointed mouthpart at the front, no eyes, no antennae, no wings, NOT spiders, NOT ticks, NOT bugs with segments. No text, labels, captions, arrows, scale bars, watermarks, logos or borders anywhere in the image.",
+  "size": "3:4"
+ },
+ "MITE1_B": {
+  "style": "Real extreme macro photograph made with a focus-stacking macro rig at about 10x magnification, natural texture, true scale: each mite is about a third of a millimetre long, so a single fabric thread looks like a thick rope next to it. Slightly cool, clinical light, realistic, unpleasant and unsettling but not gory: no blood, no wounds. ",
+  "prompt": "The quilted top layer of a mattress where a fitted sheet has been peeled back at the corner: in the foreground a swarm of house dust mites crawls across the stitching and fabric, among shed skin flakes, lint and dark droppings, the sheet's elastic edge blurred at the top. House dust mites drawn accurately: Dermatophagoides, tiny oval translucent cream-white bodies with faint fine wrinkles, eight short stubby hairy legs, a small pointed mouthpart at the front, no eyes, no antennae, no wings, NOT spiders, NOT ticks, NOT bugs with segments. No text, labels, captions, arrows, scale bars, watermarks, logos or borders anywhere in the image.",
+  "size": "3:4"
+ },
+ "MITE1_C": {
+  "style": "Real extreme macro photograph made with a focus-stacking macro rig at about 10x magnification, natural texture, true scale: each mite is about a third of a millimetre long, so a single fabric thread looks like a thick rope next to it. Slightly cool, clinical light, realistic, unpleasant and unsettling but not gory: no blood, no wounds. ",
+  "prompt": "Grey jersey bedsheet fabric seen up close, with a dense colony of house dust mites clustered in the creases, some climbing over each other, skin flakes and dust like snow around them, a single human hair crossing the frame like a cable. House dust mites drawn accurately: Dermatophagoides, tiny oval translucent cream-white bodies with faint fine wrinkles, eight short stubby hairy legs, a small pointed mouthpart at the front, no eyes, no antennae, no wings, NOT spiders, NOT ticks, NOT bugs with segments. No text, labels, captions, arrows, scale bars, watermarks, logos or borders anywhere in the image.",
+  "size": "3:4"
+ },
+ "MITE2_A": {
+  "style": "",
+  "prompt": "Scientific anatomical illustration of a single house dust mite, top-down dorsal view, centred on a plain off-white background, in the style of a detailed natural-history textbook plate: precise linework with soft watercolour shading, the oval translucent body, the gnathosoma mouthparts at the front, four pairs of short jointed legs with fine hairs (setae), and faint internal organs and gut visible through the body. House dust mites drawn accurately: Dermatophagoides, tiny oval translucent cream-white bodies with faint fine wrinkles, eight short stubby hairy legs, a small pointed mouthpart at the front, no eyes, no antennae, no wings, NOT spiders, NOT ticks, NOT bugs with segments. No text, labels, captions, arrows, scale bars, watermarks, logos or borders anywhere in the image.",
+  "size": "3:4"
+ },
+ "MITE2_B": {
+  "style": "",
+  "prompt": "Modern 3D medical-style anatomy render of a house dust mite, three-quarter side view on a dark navy background, the body partly cut away like a cross-section to show the gut with dark food particles (digested skin flakes), the mouthparts, and the jointed hairy legs; clean studio lighting like a premium science documentary graphic. House dust mites drawn accurately: Dermatophagoides, tiny oval translucent cream-white bodies with faint fine wrinkles, eight short stubby hairy legs, a small pointed mouthpart at the front, no eyes, no antennae, no wings, NOT spiders, NOT ticks, NOT bugs with segments. No text, labels, captions, arrows, scale bars, watermarks, logos or borders anywhere in the image.",
+  "size": "3:4"
+ },
+ "MITE2_C": {
+  "style": "",
+  "prompt": "Vintage 19th-century scientific engraving plate of a house dust mite seen from below (ventral view), fine cross-hatched ink lines on aged cream paper, showing the eight legs, mouthparts and body plates in careful detail, with two smaller drawings of the same mite from the side and of a single leg arranged on the page. House dust mites drawn accurately: Dermatophagoides, tiny oval translucent cream-white bodies with faint fine wrinkles, eight short stubby hairy legs, a small pointed mouthpart at the front, no eyes, no antennae, no wings, NOT spiders, NOT ticks, NOT bugs with segments. No text, labels, captions, arrows, scale bars, watermarks, logos or borders anywhere in the image.",
+  "size": "3:4"
+ },
+ "MITE3_A": {
+  "size": "3:4",
+  "style": "",
+  "prompt": "Realistic night photo in a dim bedroom: a woman asleep on her back, one bare forearm lying on top of a white cotton sheet, her face out of frame; at true scale nothing is visible on the sheet. A large circular microscope-style magnified inset with a thin dark rim overlaps the lower half of the image, showing that patch of sheet beside her wrist at about 50x magnification: house dust mites crawling through the sheet fibres right next to the skin, among shed skin flakes. In the inset the mites are tiny next to the edge of her wrist. Believable, like a science-documentary still. House dust mites drawn accurately: Dermatophagoides, tiny oval translucent cream-white bodies with faint fine wrinkles, eight short stubby hairy legs, a small pointed mouthpart at the front, no eyes, no antennae, no wings, NOT spiders, NOT ticks, NOT bugs with segments. No text, labels, captions, arrows, scale bars, watermarks, logos or borders anywhere in the image."
+ },
+ "MITE3_B": {
+  "size": "3:4",
+  "style": "",
+  "prompt": "Realistic night photo from above: a man asleep on his side, stubbled jaw and neck sunk into a white pillowcase, lit by a faint blue phone glow, eyes closed. At true scale the pillowcase looks clean. A large circular microscope-style magnified inset with a thin dark rim sits in the lower third, showing the pillowcase weave right under his jaw at about 50x magnification: house dust mites crawling between the threads among skin flakes and dark droppings. Believable, like a science-documentary still. House dust mites drawn accurately: Dermatophagoides, tiny oval translucent cream-white bodies with faint fine wrinkles, eight short stubby hairy legs, a small pointed mouthpart at the front, no eyes, no antennae, no wings, NOT spiders, NOT ticks, NOT bugs with segments. No text, labels, captions, arrows, scale bars, watermarks, logos or borders anywhere in the image."
+ },
+ "MITE3_C": {
+  "style": "",
+  "prompt": "Realistic photo of a woman asleep on her side in bed at night, shot from above in dim light, face mostly hidden by her hair and the duvet; a large circular magnifier-style inset in the lower half of the image shows an extreme macro of the pillowcase right under her cheek, crowded with house dust mites and skin flakes. Clean, believable, like a science-documentary still. House dust mites drawn accurately: Dermatophagoides, tiny oval translucent cream-white bodies with faint fine wrinkles, eight short stubby hairy legs, a small pointed mouthpart at the front, no eyes, no antennae, no wings, NOT spiders, NOT ticks, NOT bugs with segments. No text, labels, captions, arrows, scale bars, watermarks, logos or borders anywhere in the image.",
+  "size": "3:4"
+ },
+ "MITE4_A": {
+  "style": "",
+  "prompt": "Colourised scanning electron microscope (SEM) image of a single house dust mite standing on tangled fabric fibres, extreme detail of its wrinkled cuticle, hairs and leg joints, false colours in muted amber and teal on a black background, the grainy look of a real lab micrograph. House dust mites drawn accurately: Dermatophagoides, tiny oval translucent cream-white bodies with faint fine wrinkles, eight short stubby hairy legs, a small pointed mouthpart at the front, no eyes, no antennae, no wings, NOT spiders, NOT ticks, NOT bugs with segments. No text, labels, captions, arrows, scale bars, watermarks, logos or borders anywhere in the image.",
+  "size": "3:4"
+ },
+ "MITE4_B": {
+  "style": "",
+  "prompt": "Black-and-white scanning electron microscope (SEM) image of a cluster of house dust mites among flakes of shed human skin and fibres from bed dust, deep focus, real lab micrograph grain and charging glare at the edges. House dust mites drawn accurately: Dermatophagoides, tiny oval translucent cream-white bodies with faint fine wrinkles, eight short stubby hairy legs, a small pointed mouthpart at the front, no eyes, no antennae, no wings, NOT spiders, NOT ticks, NOT bugs with segments. No text, labels, captions, arrows, scale bars, watermarks, logos or borders anywhere in the image.",
+  "size": "3:4"
+ },
+ "MITE4_C": {
+  "style": "",
+  "prompt": "Photo taken with a phone held up to the eyepiece of a student microscope: a round bright field of view on a black surround showing a slide of dust vacuumed from a bed, with several translucent house dust mites, skin flakes, fibres and dark droppings, slightly soft focus at the edges like a real through-the-eyepiece phone shot. House dust mites drawn accurately: Dermatophagoides, tiny oval translucent cream-white bodies with faint fine wrinkles, eight short stubby hairy legs, a small pointed mouthpart at the front, no eyes, no antennae, no wings, NOT spiders, NOT ticks, NOT bugs with segments. No text, labels, captions, arrows, scale bars, watermarks, logos or borders anywhere in the image.",
+  "size": "3:4"
+ }
+}

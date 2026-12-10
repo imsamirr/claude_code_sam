@@ -6,6 +6,8 @@ usually no product. Specs live in ads/brands/<brand>/output/longform/images/spec
 
     {"LF01_A": {"prompt": "...", "size": "3:4", "overlay": null}, ...}
 
+An optional "style" replaces the phone-snapshot prefix (e.g. "" for macro, microscope or illustration shots).
+
 An optional "overlay" draws exact text on top with PIL (for example iMessage bubbles), so text
 the story depends on is never left to the image model.
 
@@ -56,9 +58,9 @@ def ref_url(key, path):
     return _ref_urls[path]
 
 
-def kie(key, prompt, size, refs=(), res="1K"):
+def kie(key, prompt, size, refs=(), res="1K", style=STYLE):
     h = {"Authorization": f"Bearer {key}", "Content-Type": "application/json"}
-    inp = {"prompt": STYLE + prompt + (REF_NOTE if refs else ""), "aspect_ratio": size, "resolution": res}
+    inp = {"prompt": style + prompt + (REF_NOTE if refs else ""), "aspect_ratio": size, "resolution": res}
     if refs:
         inp["image_input"] = list(refs)
     r = requests.post(f"{API}/createTask", headers=h, timeout=60, json={"model": MODEL, "input": inp}).json()
@@ -150,7 +152,7 @@ def render(key, out, brand, rules, sid, s):
         refs = [ref_url(key, str(out.parents[2] / cw.get("file", s["ref"])))]
     for attempt in range(3):
         try:
-            raw.write_bytes(kie(key, prompt, s.get("size", "3:4"), refs))
+            raw.write_bytes(kie(key, prompt, s.get("size", "3:4"), refs, style=s.get("style", STYLE)))
             break
         except Exception as e:  # transient Kie failures: retry twice
             print(f"{sid}: attempt {attempt + 1} failed: {e}", flush=True)
