@@ -1,0 +1,106 @@
+[
+ {
+  "name": "t1-hero",
+  "refs": [
+   "https://cdn.shopify.com/s/files/1/0960/0453/8733/files/cc2-011-final-offer-hero-current.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ],
+  "prompt": "The first reference shows only the COMPOSITION, camera angle and style to recreate; ignore its brand, colours and every word on it. The second reference is OUR product: copy the NaturalAway card exactly (deep forest green #08673B cotton front with thin green stitched edge, white leaf logo 'NaturalAway', round yellow mite icon, small yellow ribbon label; white dotted mesh back) and the NaturalAway box exactly, with the same printed words and nothing else. A card is about the size of a smartphone. Never show the word TrueClean, sparkles logo or teal colour. Recreate the first reference scene: a soft minimal studio-render room with a rounded arched niche in the back wall glowing with light, a small white miniature bed on the right, the NaturalAway box standing on the left and two NaturalAway cards leaning upright in front (one showing the green front, one showing the white mesh back). Room colours: pale sky blue walls (#C9E8FB, #EDF9FF) with a warm soft light in the arch, light floor, deep green and sunflower yellow only on the product. Calm, premium, photoreal. Do not add any headline, caption, number or extra words anywhere in the image.",
+  "aspect_ratio": "1:1"
+ },
+ {
+  "name": "t2-trio",
+  "refs": [
+   "https://cdn.shopify.com/s/files/1/0960/0453/8733/files/cc2-pdp-card-front-back-current.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ],
+  "prompt": "The first reference shows only the COMPOSITION, camera angle and style to recreate; ignore its brand, colours and every word on it. The second reference is OUR product: copy the NaturalAway card exactly (deep forest green #08673B cotton front with thin green stitched edge, white leaf logo 'NaturalAway', round yellow mite icon, small yellow ribbon label; white dotted mesh back) and the NaturalAway box exactly, with the same printed words and nothing else. A card is about the size of a smartphone. Never show the word TrueClean, sparkles logo or teal colour. Recreate the first reference layout on a clean white seamless background: two NaturalAway cards standing upright slightly overlapping (front facing camera, second behind it), and a third card lying flat in the lower right, angled. Show the fine cotton weave, the thin stitched green edge and the tiny yellow tab clearly. Soft studio shadow, photoreal product photography. Do not add any headline, caption, number or extra words anywhere in the image.",
+  "aspect_ratio": "1:1"
+ },
+ {
+  "name": "c1-cut",
+  "aspect_ratio": "4:3",
+  "refs": [
+   "https://cdn.shopify.com/s/files/1/0960/0453/8733/files/cc2-005-phone-proof-current.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ],
+  "prompt": "The first reference shows only the COMPOSITION, camera angle and style to recreate; ignore its brand, colours and every word on it. The second reference is OUR product: copy the NaturalAway card exactly (deep forest green #08673B cotton front with thin green stitched edge, white leaf logo 'NaturalAway', round yellow mite icon, small yellow ribbon label; white dotted mesh back) and the NaturalAway box exactly, with the same printed words and nothing else. A card is about the size of a smartphone. Never show the word TrueClean, sparkles logo or teal colour. Photo: one hand holds a NaturalAway card on a plain light background while the other hand cuts along its stitched edge with small green-handled scissors. Close up, bright soft light, photoreal. Do not add any headline, caption, number or extra words anywhere in the image."
+ },
+ {
+  "name": "c2-sheet",
+  "aspect_ratio": "4:3",
+  "refs": [
+   "https://cdn.shopify.com/s/files/1/0960/0453/8733/files/cc2-005-phone-proof-current.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ],
+  "prompt": "The first reference shows only the COMPOSITION, camera angle and style to recreate; ignore its brand, colours and every word on it. The second reference is OUR product: copy the NaturalAway card exactly (deep forest green #08673B cotton front with thin green stitched edge, white leaf logo 'NaturalAway', round yellow mite icon, small yellow ribbon label; white dotted mesh back) and the NaturalAway box exactly, with the same printed words and nothing else. A card is about the size of a smartphone. Never show the word TrueClean, sparkles logo or teal colour. Photo: two hands pull a thin translucent beige adhesive catch sheet out of the opened NaturalAway card (the green card is cut open along one edge). Plain light background, close up, photoreal. Do not add any headline, caption, number or extra words anywhere in the image."
+ },
+ {
+  "name": "c3-light",
+  "aspect_ratio": "4:3",
+  "refs": [
+   "https://cdn.shopify.com/s/files/1/0960/0453/8733/files/cc2-005-phone-proof-current.jpg"
+  ],
+  "prompt": "Recreate the composition of the reference photo (third panel): fingers hold a small square of thin translucent beige adhesive sheet in front of a smartphone flashlight in a dim room, so the sheet glows warm and a cluster of tiny dark specks and dust is clearly visible on it. Close up, photoreal, no logos, no text, no words."
+ },
+ {
+  "name": "c4-zoom",
+  "aspect_ratio": "4:3",
+  "refs": [
+   "https://cdn.shopify.com/s/files/1/0960/0453/8733/files/cc2-005-phone-proof-current.jpg"
+  ],
+  "prompt": "Recreate the composition of the reference photo (fourth panel): a smartphone held in landscape showing its camera app zoomed in on a backlit translucent beige adhesive sheet covered in many tiny dark specks, warm light glowing behind. Generic phone with no brand. Close up, photoreal, no logos, no readable words."
+ },
+ {
+  "name": "m1-lure",
+  "refs": [
+   "https://cdn.shopify.com/s/files/1/0960/0453/8733/files/cc2-004-mechanism-trap-not-repel-current.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ],
+  "prompt": "The first reference shows only the COMPOSITION, camera angle and style to recreate; ignore its brand, colours and every word on it. The second reference is OUR product: copy the NaturalAway card exactly (deep forest green #08673B cotton front with thin green stitched edge, white leaf logo 'NaturalAway', round yellow mite icon, small yellow ribbon label; white dotted mesh back) and the NaturalAway box exactly, with the same printed words and nothing else. A card is about the size of a smartphone. Never show the word TrueClean, sparkles logo or teal colour. Recreate the top-left panel of the first reference as a single square image on a white background: one NaturalAway card standing upright in the centre with faint pale blue scent ripple rings spreading out from it and several small realistic tan dust mites walking toward it from both sides; a round magnified inset circle at the right edge with a thin white border showing a close-up of a dust mite on the card's green fabric. Clean 3D product illustration style. Do not add any headline, caption, number or extra words anywhere in the image.",
+  "aspect_ratio": "1:1"
+ },
+ {
+  "name": "m2-grip",
+  "refs": [
+   "https://cdn.shopify.com/s/files/1/0960/0453/8733/files/cc2-004-mechanism-trap-not-repel-current.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ],
+  "prompt": "The first reference shows only the COMPOSITION, camera angle and style to recreate; ignore its brand, colours and every word on it. The second reference is OUR product: copy the NaturalAway card exactly (deep forest green #08673B cotton front with thin green stitched edge, white leaf logo 'NaturalAway', round yellow mite icon, small yellow ribbon label; white dotted mesh back) and the NaturalAway box exactly, with the same printed words and nothing else. A card is about the size of a smartphone. Never show the word TrueClean, sparkles logo or teal colour. Recreate the top-right panel of the first reference as a single square image on a white background: one NaturalAway card standing upright with several small tan dust mites stuck on its front surface; a round magnified inset circle at the right edge with a thin white border showing two dust mites stuck in the fibres. Clean 3D product illustration style. Do not add any headline, caption, number or extra words anywhere in the image.",
+  "aspect_ratio": "1:1"
+ },
+ {
+  "name": "m3-locked",
+  "refs": [
+   "https://cdn.shopify.com/s/files/1/0960/0453/8733/files/cc2-004-mechanism-trap-not-repel-current.jpg"
+  ],
+  "prompt": "Recreate the bottom-left panel of the reference as a single square image on a white background, but the card is deep forest green (#08673B) with a thin green stitched edge and a tiny yellow tab, no logo, showing its fabric covered with many tiny grey and dark specks (dead mites and droppings) held in the weave; a round magnified inset circle at the right edge with a thin white border showing the dark specks up close. Clean 3D product illustration style. No logos, no text, no words.",
+  "aspect_ratio": "1:1"
+ },
+ {
+  "name": "m4-visible",
+  "refs": [
+   "https://cdn.shopify.com/s/files/1/0960/0453/8733/files/cc2-004-mechanism-trap-not-repel-current.jpg"
+  ],
+  "prompt": "Recreate the bottom-right panel of the reference as a single square image on a white background, but the card is deep forest green (#08673B) with a thin green stitched edge and a tiny yellow tab, no logo, showing many clearly visible dark round dots (dyed mites) across the fabric; a round magnified inset circle at the right edge with a thin white border showing the dark dyed dots up close. Clean 3D product illustration style. No logos, no text, no words.",
+  "aspect_ratio": "1:1"
+ },
+ {
+  "name": "l1-layers",
+  "refs": [
+   "https://cdn.shopify.com/s/files/1/0960/0453/8733/files/cc2-013-layers-cutaway-current.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ],
+  "prompt": "The first reference shows only the COMPOSITION, camera angle and style to recreate; ignore its brand, colours and every word on it. The second reference is OUR product: copy the NaturalAway card exactly (deep forest green #08673B cotton front with thin green stitched edge, white leaf logo 'NaturalAway', round yellow mite icon, small yellow ribbon label; white dotted mesh back) and the NaturalAway box exactly, with the same printed words and nothing else. A card is about the size of a smartphone. Never show the word TrueClean, sparkles logo or teal colour. Recreate the first reference composition: an exploded vertical stack of the card's layers floating above a white quilted mattress, slightly tilted: top a NaturalAway green fabric front, then a white mesh layer, then a sunflower-yellow adhesive layer with several dust mites stuck on it, then another white mesh layer, then the green bottom with stitched edge. The NaturalAway box stands at the lower left. A few realistic dust mites on the mattress. Warm soft cream-to-pale-blue background. Keep the TOP 22 percent of the image and the RIGHT 33 percent of the image empty plain background for text to be added later. Photoreal 3D render. Do not add any headline, caption, number or extra words anywhere in the image.",
+  "aspect_ratio": "1:1"
+ },
+ {
+  "name": "i1-install",
+  "refs": [
+   "https://cdn.shopify.com/s/files/1/0960/0453/8733/files/cc2-006-ten-second-install-current.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ],
+  "prompt": "The first reference shows only the COMPOSITION, camera angle and style to recreate; ignore its brand, colours and every word on it. The second reference is OUR product: copy the NaturalAway card exactly (deep forest green #08673B cotton front with thin green stitched edge, white leaf logo 'NaturalAway', round yellow mite icon, small yellow ribbon label; white dotted mesh back) and the NaturalAway box exactly, with the same printed words and nothing else. A card is about the size of a smartphone. Never show the word TrueClean, sparkles logo or teal colour. Recreate the first reference photo: a white bed with a plump white pillow; a hand slides one NaturalAway card flat onto the white sheet under the edge of the pillow. Bright airy bedroom, soft daylight, very light pale blue tint in the background. Keep the TOP 28 percent of the image soft and plain for a headline to be added later. Photoreal, natural. Do not add any headline, caption, number or extra words anywhere in the image.",
+  "aspect_ratio": "1:1"
+ }
+]

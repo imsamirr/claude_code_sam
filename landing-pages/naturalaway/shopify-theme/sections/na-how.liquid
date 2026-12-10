@@ -1,24 +1,56 @@
-{%- capture hl -%}{{ section.settings.heading | replace: '[', '<em>' | replace: ']', '</em>' }}{%- endcapture -%}
-<section class="sec sec-blue how" id="how">
+{%- liquid
+  assign hl = section.settings.heading | replace: '[', '<em>' | replace: ']', '</em>'
+  assign sh = section.settings.subhead | replace: '[', '<em>' | replace: ']', '</em>'
+  assign uh = section.settings.under_head | replace: '[', '<em>' | replace: ']', '</em>'
+-%}
+<section class="sec how2" id="how">
   <div class="wrap">
-    <p class="kicker">{{ section.settings.kicker }}</p>
-    <h2 class="h2">{{ hl }}</h2>
-    <ol class="steps">
-      {%- for block in section.blocks -%}
-      <li class="hstep">
-        <div class="hstep-m"><span class="hstep-n">{{ forloop.index }}</span>
-          {%- if block.settings.video_url != blank -%}
-            <video src="{{ block.settings.video_url }}" {% if block.settings.image != blank %}poster="{{ block.settings.image | image_url: width: 700 }}"{% endif %} muted loop playsinline autoplay preload="metadata"></video>
-          {%- elsif block.settings.image != blank -%}
-            <img src="{{ block.settings.image | image_url: width: 700 }}" alt="" width="700" height="700" loading="lazy">
-          {%- endif -%}
-        </div>
+    <div class="how2-head">
+      {%- if section.settings.kicker != blank %}<span class="how2-pill">{{ section.settings.kicker }}</span>{% endif -%}
+      <h2 class="h2">{{ hl }}</h2>
+      {%- if section.settings.intro != blank %}<p class="how2-p">{{ section.settings.intro }}</p>{% endif -%}
+      {%- if section.settings.subhead != blank %}<h3 class="how2-sub">{{ sh }}</h3>{% endif -%}
+    </div>
+    <div class="how2-cards">
+      {%- for block in section.blocks -%}{%- if block.type == 'step' -%}
+      <div class="how2-card">
+        <div class="how2-ct"><span class="how2-n">{{ forloop.index }}</span><h4>{{ block.settings.title }}</h4></div>
+        {%- if block.settings.video_url != blank -%}
+          <video src="{{ block.settings.video_url }}" {% if block.settings.image != blank %}poster="{{ block.settings.image | image_url: width: 800 }}"{% endif %} muted loop playsinline autoplay preload="metadata"></video>
+        {%- elsif block.settings.image != blank -%}
+          <img src="{{ block.settings.image | image_url: width: 800 }}" alt="{{ block.settings.title | escape }}" width="800" height="800" loading="lazy">
+        {%- endif -%}
         <p>{{ block.settings.text }}</p>
-      </li>
-      {%- endfor -%}
-    </ol>
+      </div>
+      {%- endif -%}{%- endfor -%}
+    </div>
+    {%- if section.settings.under_head != blank -%}
+    <div class="how2-head how2-under">
+      <h3 class="how2-sub big">{{ uh }}</h3>
+      {%- if section.settings.under_intro != blank %}<p class="how2-p">{{ section.settings.under_intro }}</p>{% endif -%}
+    </div>
+    <div class="how2-duo">
+      {%- assign ui = 0 -%}
+      {%- for block in section.blocks -%}{%- if block.type == 'point' -%}
+      {%- assign ui = ui | plus: 1 -%}
+      <div class="how2-pt">
+        <span class="how2-ic ic-{% if ui == 1 %}lure{% else %}lock{% endif %}" aria-hidden="true"></span>
+        <div><h4>{{ block.settings.title }}</h4><p>{{ block.settings.text }}</p></div>
+      </div>
+      {%- endif -%}{%- endfor -%}
+    </div>
+    {%- endif -%}
   </div>
 </section>
 {% schema %}
-{"name": "How it works", "settings": [{"type": "text", "id": "kicker", "label": "Kicker"}, {"type": "text", "id": "heading", "label": "Heading"}], "blocks": [{"type": "step", "name": "Step", "settings": [{"type": "image_picker", "id": "image", "label": "Image / poster"}, {"type": "url", "id": "video_url", "label": "Looping video (MP4 file URL)"}, {"type": "text", "id": "text", "label": "Caption"}]}]}
+{"name": "How it works", "settings": [
+{"type": "text", "id": "kicker", "label": "Pill"},
+{"type": "text", "id": "heading", "label": "Heading ([..] = colour)"},
+{"type": "textarea", "id": "intro", "label": "Intro"},
+{"type": "text", "id": "subhead", "label": "Subheading ([..] = colour)"},
+{"type": "text", "id": "under_head", "label": "Lower heading ([..] = colour)"},
+{"type": "textarea", "id": "under_intro", "label": "Lower intro"}],
+"blocks": [
+{"type": "step", "name": "Step card", "settings": [{"type": "text", "id": "title", "label": "Title"}, {"type": "image_picker", "id": "image", "label": "Image / poster"}, {"type": "url", "id": "video_url", "label": "Looping video (optional)"}, {"type": "textarea", "id": "text", "label": "Text"}]},
+{"type": "point", "name": "Lower card", "settings": [{"type": "text", "id": "title", "label": "Title"}, {"type": "textarea", "id": "text", "label": "Text"}]}]}
 {% endschema %}

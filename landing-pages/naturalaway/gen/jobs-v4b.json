@@ -1,0 +1,18 @@
+[
+ {
+  "name": "m3-locked",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ],
+  "prompt": "Use the reference image only for the exact NaturalAway card design: deep forest green (#08673B) cotton front with a thin green stitched edge, white leaf logo 'NaturalAway', round yellow mite icon and small yellow ribbon label, a tiny yellow tab at the bottom edge. The card is a vertical rounded rectangle about the size of a smartphone. Square image on a clean white studio background: one NaturalAway card standing upright in the centre, slightly angled, soft shadow. On the right edge a round magnified inset circle with a thin white border and soft shadow. Clean photoreal 3D product illustration. No text other than the printed logo on the card, no captions, no numbers. The card's green fabric is dusted with many tiny grey flakes and small dark specks (dead mites and droppings) held in the weave, spread across the whole front. The inset circle shows a macro close-up of those grey flakes and dark specks caught in green fibres.",
+  "aspect_ratio": "1:1"
+ },
+ {
+  "name": "m4-visible",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ],
+  "prompt": "Use the reference image only for the exact NaturalAway card design: deep forest green (#08673B) cotton front with a thin green stitched edge, white leaf logo 'NaturalAway', round yellow mite icon and small yellow ribbon label, a tiny yellow tab at the bottom edge. The card is a vertical rounded rectangle about the size of a smartphone. Square image on a clean white studio background: one NaturalAway card standing upright in the centre, slightly angled, soft shadow. On the right edge a round magnified inset circle with a thin white border and soft shadow. Clean photoreal 3D product illustration. No text other than the printed logo on the card, no captions, no numbers. Across the card's front are many clearly visible small dark navy-black dots (mites darkened by dye) held in the fabric, much darker and more visible than plain dust. The inset circle shows a macro close-up of several of these dark round dyed mites in the green fibres.",
+  "aspect_ratio": "1:1"
+ }
+]

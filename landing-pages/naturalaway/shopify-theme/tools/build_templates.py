@@ -9,6 +9,9 @@ C = json.load(open(os.path.join(ROOT, 'copy', '01-stefanbrain-page-copy.json')))
 fx = os.path.join(ROOT, 'copy', '02-stefanbrain-fixes.json')
 if os.path.exists(fx):
     C.update(json.load(open(fx)))
+R = json.load(open(os.path.join(ROOT, 'copy', 'r2.json')))  # round 2 (03 + 04 fixes), owner's review of the draft
+import re
+NUM = lambda t: re.sub(r'^\s*\d+\.\s*', '', t)
 VIDEOS = {}
 vf = os.path.join(ROOT, 'gen', 'video-urls.json')
 if os.path.exists(vf):
@@ -40,32 +43,34 @@ def mark(v):  # compare cell: True/False -> checkbox
     return bool(v)
 
 def page():
-    gallery_alt = ["NaturalAway Non-Toxic Dust Mite Catcher box and card", "Card under a fitted sheet", "Layers inside the card",
-                   "Card under a sofa cushion", "Checking a used card with a phone light", "Box and four cards on a bed",
-                   "Card beside a dog bed", "Card held in a hand"]
-    icons = ["moon", "leaf", "shield", "clock"]
-    buy = [("image", {"image": IMG(f"g{i}"), "alt": gallery_alt[i-1]}) for i in range(1, 9)]
-    buy += [("bullet", {"icon": icons[i], "text": t}) for i, t in enumerate(C["buy_bullets"])]
+    gallery_alt = ["NaturalAway box and cards", "NaturalAway cards, front and mesh back", R["img_badge"]["headline"],
+                   R["img_check"]["title"], R["img_mechanism"]["title_line2"], R["img_layers"]["title"], R["img_install"]["headline_line1"]]
+    buy = [("image", {"image": IMG(f"t{i}"), "alt": gallery_alt[i-1]}) for i in range(1, 8)]
+    buy += [("bullet", {"icon": "check", "text": t}) for t in R["headline_benefits"]]
     buy += [("accordion", {"title": a["title"], "body": P(a["body"])}) for a in C["acc"]]
     S = {}
     S["buy"] = section("na-buybox", {
-        "product": HANDLE, "rating_label": C["rating_label"], "title": "Non-Toxic Dust Mite Catcher", "subline": C["buy_subline"],
-        "step_label": C["step_label"], "step_note": C.get("step_note", ""), "tile_labels": " | ".join(C["tile_labels"]),
+        "product": HANDLE, "rating_label": R["rating_label"], "title": "Non-Toxic Dust Mite Catcher", "subline": R["subline"],
+        "step_label": R["supply_label"], "step_note": "", "tile_labels": "|".join(t["sub"] for t in R["tiers"]),
+        "tile_bands": "|".join(t["band"] for t in R["tiers"]), "opt_image": IMG("g1"), "chips": "|".join(R["icon_chips"]),
         "default_tile": 3, "popular_tile": 3, "value_tile": 4, "badge_popular": C["badge_popular"], "badge_value": C["badge_value"],
-        "per_card_suffix": C["per_card_suffix"], "price_lead": C["price_lead"], "stock_line": C["stock_line"], "cta": C["cta"],
+        "per_card_suffix": C["per_card_suffix"], "price_lead": R["save_line"], "stock_line": C["stock_line"], "cta": R["cta"],
         "error_label": C.get("error_label", ""), "notice_bold": C["notice_bold"], "notice_text": C["notice_text"],
         "trust_1": C["trust_1"], "trust_2": C["trust_2"], "trust_3": C["trust_3"],
         "sticky_text": C["sticky_text"], "sticky_btn": C["sticky_btn"]}, buy)
     rows = [("row", {"label": r["label"], "us_text": "", "col_1": mark(r["sprays"]), "text_1": "", "col_2": mark(r["covers"]),
-                     "text_2": "", "col_3": mark(r["purifiers"]), "text_3": ""}) for r in C["compare_rows"]]
-    S["compare"] = section("na-compare", {"heading": C["compare_head"], "sub": C["compare_sub"],
-        "img_1": IMG("c1"), "name_1": C["compare_cols"][0], "img_2": IMG("c2"), "name_2": C["compare_cols"][1],
-        "img_3": IMG("c3"), "name_3": C["compare_cols"][2]}, rows)
+                     "text_2": "", "col_3": mark(r["purifiers"]), "text_3": ""}) for r in R["rows"]]
+    S["compare"] = section("na-compare", {"heading": C["compare_head"], "sub": C["compare_sub"], "us_img": IMG("g1"),
+        "img_1": IMG("c1"), "name_1": R["col_names"][0], "img_2": IMG("c2"), "name_2": R["col_names"][1],
+        "img_3": IMG("c3"), "name_3": R["col_names"][2]}, rows)
     S["reasons"] = section("na-reasons", {"heading": C["reasons_head"], "sub": C["reasons_sub"]},
         [("card", {"image": IMG(f"r{i}"), "title": r["title"], "tick_1": r["ticks"][0], "tick_2": r["ticks"][1], "tick_3": r["ticks"][2]})
          for i, r in enumerate(C["reasons"], 1)])
-    S["how"] = section("na-how", {"kicker": C["how_kicker"], "heading": C["how_head"]},
-        [("step", {"image": IMG(f"h{i}"), "video_url": VIDEOS.get(f"na-h{i}", ""), "text": t}) for i, t in enumerate(C["how_steps"], 1)])
+    step_img = ["t7", "t5", "t4"]
+    S["how"] = section("na-how", {"kicker": R["kicker"], "heading": R["head"], "intro": R["intro"], "subhead": R["subhead"],
+        "under_head": R["under_head"], "under_intro": R["under_intro"]},
+        [("step", {"title": NUM(st["title"]), "image": IMG(step_img[i]), "video_url": "", "text": st["text"]}) for i, st in enumerate(R["steps"])] +
+        [("point", {"title": u["title"], "text": u["text"]}) for u in R["under_cards"]])
     S["why"] = section("na-why", {"image": IMG("why"), "heading": C["why_head"], "p1": C["why_p1"], "p2": C["why_p2"], "link": C["why_link"]})
     S["places"] = section("na-places", {"heading": C["places_head"], "cta": C["places_cta"], "note": C["places_note"]},
         [("tile", {"image": IMG(f"p{i}"), "label": t}) for i, t in enumerate(C["places_tiles"], 1)])

@@ -1,0 +1,172 @@
+{
+ "img_badge": {
+  "headline": "Continuous Protection",
+  "ring_big": "90 DAYS",
+  "ring_small": "per card"
+ },
+ "img_check": {
+  "title": "Check Your Card at Month 3",
+  "steps": [
+   "1. Cut the card open",
+   "2. Pull out catch sheet",
+   "3. Light it from behind",
+   "4. Zoom in with camera"
+  ]
+ },
+ "img_mechanism": {
+  "title_line1": "Inside the Card",
+  "title_line2": "How It Traps Mites",
+  "panels": [
+   "1. Plant lure draws mites in",
+   "2. Adhesive locks them tight",
+   "3. Traps corpses and droppings",
+   "4. Bait dye reveals dark specks"
+  ]
+ },
+ "img_layers": {
+  "title": "Multi-Layer Design",
+  "subline": "Quietly lures and holds mites without chemicals",
+  "layers": [
+   {
+    "label": "Fabric Outer",
+    "text": "Breathable soft cover lets natural lure flow"
+   },
+   {
+    "label": "Scent Lure",
+    "text": "Plant-based scent draws mites into the pad"
+   },
+   {
+    "label": "Adhesive Pad",
+    "text": "Binds mites, corpses, and droppings firmly"
+   },
+   {
+    "label": "Clean Core",
+    "text": "Zero chemical sprays, fumes, or pesticides"
+   }
+  ]
+ },
+ "img_install": {
+  "headline_line1": "Slide and Forget",
+  "headline_line2": "Easy Mattress Placement",
+  "callouts": [
+   "Under mattress",
+   "Below pillow",
+   "Lasts 3 months"
+  ]
+ },
+ "subline": "Slide one under your mattress. Quietly draw dust mites out of your bedding and see what you trapped.",
+ "headline_benefits": [
+  "Targets the mites regular washing misses",
+  "Pulls mites out of deep bedding 24/7",
+  "Inspect the visible proof on the card"
+ ],
+ "icon_chips": [
+  "Slide & forget",
+  "Deep mattress reach",
+  "Zero sprays or fumes",
+  "See what it catches",
+  "Works as you sleep",
+  "1 card = 3 months"
+ ],
+ "rating_label": "Rated 4.7 Excellent (1M+ Cards Sold)",
+ "supply_label": "Choose your pack: 1 card = 3 months",
+ "tiers": [
+  {
+   "sub": "Studio or 1 bedroom",
+   "band": "Essential protection for 1 to 2 beds"
+  },
+  {
+   "sub": "2 bedrooms or 1 bed + sofa",
+   "band": "Protects 2 beds plus your main couch"
+  },
+  {
+   "sub": "Whole home (3 beds + couch)",
+   "band": "Our most popular multi-room setup"
+  },
+  {
+   "sub": "Large home, sofa & pet beds",
+   "band": "Lowest price per card across all rooms"
+  }
+ ],
+ "save_line": "You save [amount] today",
+ "cta": "Add to Cart",
+ "col_names": [
+  "Sprays",
+  "Covers",
+  "Purifiers"
+ ],
+ "rows": [
+  {
+   "label": "Pulls mites from bed",
+   "us": true,
+   "sprays": false,
+   "covers": false,
+   "purifiers": false
+  },
+  {
+   "label": "Traps debris inside bed",
+   "us": true,
+   "sprays": false,
+   "covers": false,
+   "purifiers": false
+  },
+  {
+   "label": "Zero sprays or fumes",
+   "us": true,
+   "sprays": false,
+   "covers": true,
+   "purifiers": true
+  },
+  {
+   "label": "No hot crinkly plastic",
+   "us": true,
+   "sprays": true,
+   "covers": false,
+   "purifiers": true
+  },
+  {
+   "label": "Silent 24/7 operation",
+   "us": true,
+   "sprays": false,
+   "covers": true,
+   "purifiers": false
+  },
+  {
+   "label": "Visible trapped proof",
+   "us": true,
+   "sprays": false,
+   "covers": false,
+   "purifiers": false
+  }
+ ],
+ "kicker": "The Fix",
+ "head": "What if you [pulled mites out] instead of chasing them?",
+ "intro": "Our cards sit quietly under your mattress, drawing dust mites toward a sealed adhesive pad. They work 24/7 without chemical sprays, unpleasant fumes, or extra daily laundry routines.",
+ "subhead": "Slide it in. [Let it work.]",
+ "steps": [
+  {
+   "title": "1. Slide It Under Bedding",
+   "text": "Slide the card directly under your mattress or fitted sheet, 10 to 20 inches from your head. Setup takes just 10 seconds."
+  },
+  {
+   "title": "2. Traps Around the Clock",
+   "text": "A natural plant lure draws mites out of deep bedding toward the card. An internal adhesive pad firmly locks mites, corpses, and droppings inside."
+  },
+  {
+   "title": "3. Check Results, Then Swap",
+   "text": "A bait dye darkens mites inside. At month 3, inspect the pad under a phone light with your camera, toss it in the trash, and slide in a fresh card."
+  }
+ ],
+ "under_head": "What is happening [under your mattress]",
+ "under_intro": "Our cards provide continuous capture directly where dust mites gather: deep inside mattresses, sofa cushions, and upholstered furniture that washers cannot reach.",
+ "under_cards": [
+  {
+   "title": "Lure & Capture",
+   "text": "A plant-derived scent lure draws mites out of deep fabric layers toward the card. The internal adhesive sheet securely grips them as they move across the surface."
+  },
+  {
+   "title": "Lock & Inspect 24/7",
+   "text": "Captured mites, corpses, and droppings stay locked inside. An internal bait dye darkens mites so you can backlight the pad at month 3 and see what was gathered."
+  }
+ ]
+}

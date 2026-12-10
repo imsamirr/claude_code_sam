@@ -5,17 +5,21 @@
     // gallery
     var main=$('[data-gal-main]'),thumbs=$$('.gal-thumb');
     if(main){
-      thumbs.forEach(function(t){t.addEventListener('click',function(){main.scrollTo({left:main.clientWidth*(+t.dataset.i),behavior:'smooth'})})});
-      var tick;main.addEventListener('scroll',function(){clearTimeout(tick);tick=setTimeout(function(){var i=Math.round(main.scrollLeft/main.clientWidth);thumbs.forEach(function(t,k){t.classList.toggle('on',k===i)})},60)},{passive:true});
+      var n=main.children.length,cur=0;
+      function go(i){i=(i+n)%n;main.scrollTo({left:main.clientWidth*i,behavior:'smooth'})}
+      thumbs.forEach(function(t){t.addEventListener('click',function(){go(+t.dataset.i)})});
+      var pv=$('[data-gal-prev]'),nx=$('[data-gal-next]');
+      if(pv)pv.addEventListener('click',function(){go(cur-1)});if(nx)nx.addEventListener('click',function(){go(cur+1)});
+      var tick;main.addEventListener('scroll',function(){clearTimeout(tick);tick=setTimeout(function(){cur=Math.round(main.scrollLeft/main.clientWidth);thumbs.forEach(function(t,k){t.classList.toggle('on',k===cur);if(k===cur){var tp=t.parentNode;tp.scrollTo({left:t.offsetLeft-tp.offsetLeft-tp.clientWidth/2+t.clientWidth/2,behavior:'smooth'})}})},60)},{passive:true});
     }
     // bundle tiles
     var form=$('[data-na-atc]');
     function sync(){
       var r=$('input[name="id"]:checked',form);if(!r)return;
-      $$('.tile',form).forEach(function(l){l.classList.toggle('on',l.contains(r))});
+      $$('.opt',form).forEach(function(l){l.classList.toggle('on',l.contains(r))});
       $('[data-price]',form).textContent=r.dataset.price;$('[data-compare]',form).textContent=r.dataset.compare||'';
       $('[data-pct]',form).textContent=(+r.dataset.pct>0)?(r.dataset.pct+'%'):'';
-      var lead=$('[data-price-lead]',form);lead.textContent=(lead.dataset.tpl||'').replace('[price]',r.dataset.each);
+      var lead=$('[data-price-lead]',form);lead.textContent=r.dataset.save?(lead.dataset.tpl||'').replace('[price]',r.dataset.each).replace('[amount]',r.dataset.save):'';
     }
     if(form){
       form.addEventListener('change',sync);sync();

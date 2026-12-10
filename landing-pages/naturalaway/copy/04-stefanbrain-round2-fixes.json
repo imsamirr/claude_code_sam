@@ -1,0 +1,20 @@
+{
+  "headline_benefits": ["Targets the mites regular washing misses", "Pulls mites out of deep bedding 24/7", "Inspect the visible proof on the card"],
+  "img_mechanism": {"title_line1": "Inside the Card", "title_line2": "How It Traps Mites", "panels": ["1. Plant lure draws mites in", "2. Adhesive locks them tight", "3. Traps corpses and droppings", "4. Bait dye reveals dark specks"]},
+  "img_layers": {"title": "Multi-Layer Design", "subline": "Quietly lures and holds mites without chemicals", "layers": [
+    {"label": "Fabric Outer", "text": "Breathable soft cover lets natural lure flow"},
+    {"label": "Scent Lure", "text": "Plant-based scent draws mites into the pad"},
+    {"label": "Adhesive Pad", "text": "Binds mites, corpses, and droppings firmly"},
+    {"label": "Clean Core", "text": "Zero chemical sprays, fumes, or pesticides"}]},
+  "steps": [
+    {"title": "1. Slide It Under Bedding", "text": "Slide the card directly under your mattress or fitted sheet, 10 to 20 inches from your head. Setup takes just 10 seconds."},
+    {"title": "2. Traps Around the Clock", "text": "A natural plant lure draws mites out of deep bedding toward the card. An internal adhesive pad firmly locks mites, corpses, and droppings inside."},
+    {"title": "3. Check Results, Then Swap", "text": "A bait dye darkens mites inside. At month 3, inspect the pad under a phone light with your camera, toss it in the trash, and slide in a fresh card."}],
+  "rows": [
+    {"label": "Pulls mites from bed", "us": true, "sprays": false, "covers": false, "purifiers": false},
+    {"label": "Traps debris inside bed", "us": true, "sprays": false, "covers": false, "purifiers": false},
+    {"label": "Zero sprays or fumes", "us": true, "sprays": false, "covers": true, "purifiers": true},
+    {"label": "No hot crinkly plastic", "us": true, "sprays": true, "covers": false, "purifiers": true},
+    {"label": "Silent 24/7 operation", "us": true, "sprays": false, "covers": true, "purifiers": false},
+    {"label": "Visible trapped proof", "us": true, "sprays": false, "covers": false, "purifiers": false}]
+}

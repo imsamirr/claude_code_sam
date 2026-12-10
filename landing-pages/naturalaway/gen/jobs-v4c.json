@@ -1,0 +1,38 @@
+[
+ {
+  "name": "i1-install-b",
+  "refs": [
+   "https://cdn.shopify.com/s/files/1/0960/0453/8733/files/cc2-006-ten-second-install-current.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ],
+  "prompt": "The first reference shows only the COMPOSITION, camera angle and style to recreate; ignore its brand, colours and every word on it. The second reference is OUR product: copy the NaturalAway card exactly (deep forest green #08673B cotton front with thin green stitched edge, white leaf logo 'NaturalAway', round yellow mite icon, small yellow ribbon label; white dotted mesh back) and the NaturalAway box exactly, with the same printed words and nothing else. A card is about the size of a smartphone. Never show the word TrueClean, sparkles logo or teal colour. Recreate the first reference photo: a white bed with a plump white pillow; a hand slides one NaturalAway card flat onto the white sheet under the edge of the pillow. Bright airy bedroom, soft daylight, very light pale blue tint in the background. Keep the TOP 28 percent of the image soft and plain for a headline to be added later. Photoreal, natural. Do not add any headline, caption, number or extra words anywhere in the image. Every printed word must be spelled exactly and crisply: the card ribbon reads exactly 'NON-TOXIC' and 'DUST MITE CATCHER'; the box reads exactly 'NaturalAway', 'Non-Toxic Dust Mite Catcher', 'For beds, sofas & pet beds', '4 Cards', 'Lasts up to 3 months per card'.",
+  "aspect_ratio": "1:1"
+ },
+ {
+  "name": "i1-install-c",
+  "refs": [
+   "https://cdn.shopify.com/s/files/1/0960/0453/8733/files/cc2-006-ten-second-install-current.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ],
+  "prompt": "The first reference shows only the COMPOSITION, camera angle and style to recreate; ignore its brand, colours and every word on it. The second reference is OUR product: copy the NaturalAway card exactly (deep forest green #08673B cotton front with thin green stitched edge, white leaf logo 'NaturalAway', round yellow mite icon, small yellow ribbon label; white dotted mesh back) and the NaturalAway box exactly, with the same printed words and nothing else. A card is about the size of a smartphone. Never show the word TrueClean, sparkles logo or teal colour. Recreate the first reference photo: a white bed with a plump white pillow; a hand slides one NaturalAway card flat onto the white sheet under the edge of the pillow. Bright airy bedroom, soft daylight, very light pale blue tint in the background. Keep the TOP 28 percent of the image soft and plain for a headline to be added later. Photoreal, natural. Do not add any headline, caption, number or extra words anywhere in the image. Every printed word must be spelled exactly and crisply: the card ribbon reads exactly 'NON-TOXIC' and 'DUST MITE CATCHER'; the box reads exactly 'NaturalAway', 'Non-Toxic Dust Mite Catcher', 'For beds, sofas & pet beds', '4 Cards', 'Lasts up to 3 months per card'.",
+  "aspect_ratio": "1:1"
+ },
+ {
+  "name": "l1-layers-b",
+  "refs": [
+   "https://cdn.shopify.com/s/files/1/0960/0453/8733/files/cc2-013-layers-cutaway-current.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ],
+  "prompt": "The first reference shows only the COMPOSITION, camera angle and style to recreate; ignore its brand, colours and every word on it. The second reference is OUR product: copy the NaturalAway card exactly (deep forest green #08673B cotton front with thin green stitched edge, white leaf logo 'NaturalAway', round yellow mite icon, small yellow ribbon label; white dotted mesh back) and the NaturalAway box exactly, with the same printed words and nothing else. A card is about the size of a smartphone. Never show the word TrueClean, sparkles logo or teal colour. Recreate the first reference composition: an exploded vertical stack of the card's layers floating above a white quilted mattress, slightly tilted: top a NaturalAway green fabric front, then a white mesh layer, then a sunflower-yellow adhesive layer with several dust mites stuck on it, then another white mesh layer, then the green bottom with stitched edge. The NaturalAway box stands at the lower left. A few realistic dust mites on the mattress. Warm soft cream-to-pale-blue background. Keep the TOP 22 percent of the image and the RIGHT 33 percent of the image empty plain background for text to be added later. Photoreal 3D render. Do not add any headline, caption, number or extra words anywhere in the image. Every printed word must be spelled exactly and crisply: the card ribbon reads exactly 'NON-TOXIC' and 'DUST MITE CATCHER'; the box reads exactly 'NaturalAway', 'Non-Toxic Dust Mite Catcher', 'For beds, sofas & pet beds', '4 Cards', 'Lasts up to 3 months per card'.",
+  "aspect_ratio": "1:1"
+ },
+ {
+  "name": "l1-layers-c",
+  "refs": [
+   "https://cdn.shopify.com/s/files/1/0960/0453/8733/files/cc2-013-layers-cutaway-current.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/4e9a3c03b3f858d627a46b68e7de923e8b72a429/landing-pages/naturalaway/images/na-g1.jpg"
+  ],
+  "prompt": "The first reference shows only the COMPOSITION, camera angle and style to recreate; ignore its brand, colours and every word on it. The second reference is OUR product: copy the NaturalAway card exactly (deep forest green #08673B cotton front with thin green stitched edge, white leaf logo 'NaturalAway', round yellow mite icon, small yellow ribbon label; white dotted mesh back) and the NaturalAway box exactly, with the same printed words and nothing else. A card is about the size of a smartphone. Never show the word TrueClean, sparkles logo or teal colour. Recreate the first reference composition: an exploded vertical stack of the card's layers floating above a white quilted mattress, slightly tilted: top a NaturalAway green fabric front, then a white mesh layer, then a sunflower-yellow adhesive layer with several dust mites stuck on it, then another white mesh layer, then the green bottom with stitched edge. The NaturalAway box stands at the lower left. A few realistic dust mites on the mattress. Warm soft cream-to-pale-blue background. Keep the TOP 22 percent of the image and the RIGHT 33 percent of the image empty plain background for text to be added later. Photoreal 3D render. Do not add any headline, caption, number or extra words anywhere in the image. Every printed word must be spelled exactly and crisply: the card ribbon reads exactly 'NON-TOXIC' and 'DUST MITE CATCHER'; the box reads exactly 'NaturalAway', 'Non-Toxic Dust Mite Catcher', 'For beds, sofas & pet beds', '4 Cards', 'Lasts up to 3 months per card'.",
+  "aspect_ratio": "1:1"
+ }
+]
