@@ -59,7 +59,7 @@
   "size": "3:4"
  },
  "LF04_C": {
-  "prompt": "Phone photo of a child's single bed (not a crib) with a plain blue quilt: a woman's hand lifting the foot of the mattress and sliding the green card underneath, flat on the slats. The only product visible is ONE thin padded deep-green fabric card (about the size of a phone, rounded corners, green zig-zag stitched edge) exactly like the card in the reference image, with its small white leaf wordmark and yellow ribbon label; no box unless asked. A wall calendar in the background with no readable text. Daylight.",
+  "prompt": "Phone photo of a child's single bed (not a crib): the blue quilt is folded back and a woman's hand lifts the corner of a plain white fitted sheet; the mattress underneath is inside a plain white zippered allergy encasement, and the green card lies flat on top of the encasement about halfway down from the pillow, half covered by the lifted sheet. The only product visible is ONE thin padded deep-green fabric card (about the size of a phone, rounded corners, green zig-zag stitched edge) exactly like the card in the reference image, with its small white leaf wordmark and yellow ribbon label; no box unless asked. A wall calendar in the background with no readable text. Daylight.",
   "size": "3:4",
   "ref": "reference/na-g1.jpg"
  },
@@ -144,7 +144,7 @@
   "size": "3:4"
  },
  "LF09_C": {
-  "prompt": "Phone photo of a bed being made in a small apartment: the green card lies on top of a quilted mattress cover under the corner of a lifted fitted sheet, below the pillow. The only product visible is ONE thin padded deep-green fabric card (about the size of a phone, rounded corners, green zig-zag stitched edge) exactly like the card in the reference image, with its small white leaf wordmark and yellow ribbon label; no box unless asked. A cleaner's caddy with plain unbranded spray bottles on the floor. Evening lamp light.",
+  "prompt": "Phone photo of a bed being made in a small apartment: the green card lies on top of a quilted mattress cover under the corner of a lifted fitted sheet, below the pillow. The only product visible is ONE thin padded deep-green fabric card (about the size of a phone, rounded corners, green zig-zag stitched edge) exactly like the card in the reference image, with its small white leaf wordmark and yellow ribbon label; no box unless asked. A cleaner's caddy with plain unbranded spray bottles on the floor. Evening lamp light. The card shows only the small white leaf symbol; no readable words anywhere on the card.",
   "size": "3:4",
   "ref": "reference/na-g1.jpg"
  },

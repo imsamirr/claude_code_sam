@@ -1,0 +1,4 @@
+Stories are final, thank you. Two headline fixes only (Meta headline field, up to ~40 characters); please return the full JSON for LF04, LF04S, LF05 and LF05S with only the headline fields changed:
+
+1. LF04/LF04S use "The 10-Second Mattress Catch Card", the same headline as LF01 in another batch. Please give LF04 its own headline.
+2. LF05/LF05S "Traps What Lives Inside The Mattress": the card sits on top of the mattress under the fitted sheet, so we can't claim it reaches or traps what's inside the mattress. Please give a headline without that claim.
