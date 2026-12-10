@@ -1,0 +1,17 @@
+Thanks. The doctor-first stance and the modest "dozens of specks" are right. A few fixes before these can run; please rewrite LF09 and LF10 and return the full JSON for both.
+
+1. Efficacy claims to remove: "a food scent lure ... is the only way to catch them at that depth" (LF09 P.S.), "the only physical way to catch them where they actually live" (LF10 P.S.), "It catches the reservoir at the source so they are not multiplying in the mattress stuffing" (LF10), and the mite-depth figures ("two to four inches", "three to four inches deep"), which aren't sourced. We can't claim superiority, a population effect or how deep the lure reaches.
+
+2. LF10 P.P.P.S.: "Toby woke up... No red nose, no cranky tears. Having the right tools in your home changes everything." This credits the card with a child's health outcome. Remove it. Keep Toby's card under the mattress only, and give his part of the story no health result.
+
+3. Lure wording: "plant-based scent lure", not "food scent"/"food lure" (a food bait isn't confirmed). Drop "completely" before non-toxic/silent.
+
+4. LF09 buys a zippered encasement and hates it. Make clear whether it's still on the bed. If it is, a card under the fitted sheet sits outside it and can't draw anything from inside the mattress. "I already have a zippered cover" is also the competitor's most-liked comment, so answer it honestly.
+
+5. Offer math: the P.P.S. says the 12-pack covers bed, guest bed and sofa "for the next six months". At 1 card per 3 months, 12 cards across 3 spots is 12 months, and across 4 spots (the page's 3 beds + couch) it's 9 months. Use a number that adds up, or no duration.
+
+6. Repetition across the batch: these two share one skeleton with each other and with LF01/LF02 from another chat. A friend hands over the card; "First: non-toxic. Second: silent. Third: ten seconds"; "That green card did not cure my..."; "There they were. Tiny dark specks"; the same offer block and 3 P.S. The competitor (TrueClean) runs the same messenger + phone-light device. Give each story its own discovery route, proof moment and close.
+
+7. Also add a short cut of each story, 4,000-7,000 characters, with ids LF09S and LF10S. The full versions stay at 8-13k.
+
+8. Objections from the competitor's comments, to answer where they fit naturally: "I just bought a new mattress", "I don't want to attract them toward my pillow", "how do I know it's working?"
