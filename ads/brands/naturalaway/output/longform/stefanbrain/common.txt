@@ -1,0 +1,8 @@
+We graded every story against our direct-response scorecard (ship at 16/20) and a claims check. Rules that apply to all of them:
+- The belief to build: mites gather in the top layer of the bed, where skin flakes land, and cleaning and covers don't catch that layer. The card sits right there. Several stories instead say mites live "deep in the foam core / fibers / batting" and that the lure draws them out of there. That is a reach/depth claim we can't make, and it contradicts where the card sits. The lure attracting mites that come to the card is fine; pulling them out of deep layers, away from the face, or reaching where "nothing else can" is not.
+- No removal or reduction outcome ("not living in my mattress anymore", following a "reduce the reservoir" line with the card), no counts of what you see ("dozens"), and don't promise the reader will see specks: keep the month-3 check modest.
+- Placement: under the fitted sheet (on top of a zippered encasement if there is one) or under the mattress, 10-20 inches from the head; sofas and pet beds are fine; never a crib, toddler bed or pillowcase.
+- No health outcome credited to the card, stated or implied (no symptom line leading into the card with the symptom loop left open).
+- Objections every story should answer: "I already have a zippered cover", "I just bought a new mattress", "can it go near the pillow / is it safe", "how do I know it's working".
+- The scorecard also wants the failed fixes' prices set against the card price, and the close to show value (cost per spot or per month), with one CTA. No guarantee and no deadline exist, so leave both out.
+Please return the full JSON for every concept listed (full stories and short cuts), with real line breaks in primary_text.
