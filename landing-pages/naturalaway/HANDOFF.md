@@ -134,3 +134,19 @@ Owner asked for: a gallery carousel on desktop and mobile, TrueClean's gallery i
 - Later the same day: the 4-card tile is hidden (`hide_tiles` = "1"; theme editor: Buy box > Hide tiles). The page shows 3 packs;
   Buy 6, Get 6 FREE stays preselected. The 4-card variant still exists on the product (buyable by direct link only).
   Theme version a4ba06e, awaiting publish.
+
+## 2026-12-10: whole store rebranded to NaturalAway
+
+- **Pages:** 8 other-brand pages unpublished (how-it-works, shipping-ordering, track, reviews, refunds-replacements,
+  cancellation-policy, sea-buckthorn-oil-pdp, uti-support-hp). The 4 duplicate policy pages (privacy-policy, terms-conditions,
+  refund-policy, shipping) unpublished + redirected to /policies/*; /pages/returns now → /policies/refund-policy.
+  Track Order and Contact pages got StefanBrain copy (chat 3870be75…, session naturalaway-store-pages).
+- **Main menu:** Product Page, Track Order (/pages/track-order), Contact Us.
+- **Theme shell (Dawn files used by contact, cart, search, 404, account, password, gift card):** scheme-1 had white text on white
+  (everything invisible), now ink #0B4A2C / green buttons; header scheme ink; announcement scheme green; logo
+  shopify://shop_images/naturalaway-logo.png, favicon na-favicon.png; announcement "Free Shipping for orders $50+" only
+  (the "97,000+ customers" and guarantee slides disabled); `shop.name` replaced by 'NaturalAway' in footer, header, theme/password
+  layouts, meta-tags, main-article, gift card. Theme version 77723a0 (awaiting publish with the offer changes).
+- **Not possible via API (owner does in admin):** the 5 legal policies (no write_legal_policies scope; paste-ready files in
+  `store-policies/`), store name (still RECLAIM NUTRA), checkout logo/colours. See `store-policies/README.md`.
+- **Still other-brand:** active products (e.g. Retra-Shots camera) show in search/collections; the NaturalAway product is UNLISTED.
