@@ -31,11 +31,15 @@
           </div>
         {%- when 'reason' -%}
           {%- assign rn = rn | plus: 1 -%}
+          {%- assign pi = forloop.index0 | minus: 1 -%}{%- assign prev = section.blocks[pi] -%}
+          {%- if forloop.first or prev.type != 'reason' -%}<div class="adv-reasons">{%- endif -%}
           <div class="adv-reason" {{ block.shopify_attributes }}>
             {%- if s.image != blank %}<div class="adv-reason-img"><img src="{{ s.image | image_url: width: 700 }}" alt="{{ s.title | escape }}" loading="lazy"><span>{{ rn }}</span></div>{% endif -%}
             <h3>{{ s.title }}</h3>
             <div class="adv-reason-p">{{ s.text }}</div>
           </div>
+          {%- assign nxt = section.blocks[forloop.index] -%}
+          {%- if forloop.last or nxt.type != 'reason' -%}</div>{%- endif -%}
         {%- when 'tiles' -%}
           <div class="adv-tiles" {{ block.shopify_attributes }}>
             {%- assign icons = 'search,drop,calendar,shield' | split: ',' -%}

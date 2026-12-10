@@ -76,17 +76,17 @@ def BOX(style, html, title='', date=False): return ('box', {'style': style, 'tit
 
 
 S = c['shared']
-UGC = ['na-adv-a-ugc1', 'na-u1', 'na-u2', 'na-adv-a-ugc2', 'na-u3', 'na-u4']
-REASON_IMG = ['na-adv-a-r1', 'na-g5', 'na-adv-a-r3', 'na-adv-a-r4', 'na-g2', 'na-t3']
-TESTI_IMG = ['na-why', 'na-u2', 'na-u4', 'na-adv-a-ugc2', 'na-u3', 'na-adv-a-ugc1']
+UGC = [f'na-adv2-ugc{i}' for i in range(1, 7)]
+REASON_IMG = ['na-adv2-r1', 'na-adv2-r2', 'na-adv2-r3', 'na-adv-a-r4', 'na-adv2-r5', 'na-adv2-r6']
+TESTI_IMG = ['na-adv2-ugc3', 'na-adv2-ugc6', 'na-adv2-ugc5', 'na-adv2-ugc4', 'na-adv2-ugc1', 'na-adv2-ugc2']
 REVIEW_IMG = ['na-r1', 'na-r2', 'na-r3', 'na-r4', 'na-r5', 'na-g6']
 
 
 def build(key):
     pg, top = Page(), c[key]
     h = top['hero']
-    labels = h.get('image_labels', ['', ''])
-    hero_img = 'na-adv-a-hero' if key == 'listicle' else 'na-adv-b-hero'
+    labels = ['', '']  # TrueClean's hero has no Before/After pills
+    hero_img = 'na-adv2-hero-a' if key == 'listicle' else 'na-adv2-hero-b'
     # 1. hero
     if key == 'listicle':
         pg.adv('white', H(h['h1'], 'h1'), I(hero_img, *labels), T(p(h['p1'], h['p2'], h['p3'])),
@@ -102,7 +102,7 @@ def build(key):
     pg.adv('white', ('tiles', {f'tile_{i}': t for i, t in enumerate(ps['icon_tiles'], 1)}))
     # 3. real cause
     cs = top['cause']
-    cause_img = 'na-adv-a-cause' if key == 'listicle' else 'na-adv-b-cause'
+    cause_img = 'na-adv2-cause-a' if key == 'listicle' else 'na-adv2-cause-b'
     blocks = [E(cs['eyebrow']), H(cs['h2']), T(p(cs['p1'], cs.get('p2', ''))), I(cause_img),
               L('dot', cs['bullets'], cs['box_title'])]
     pg.adv('white', *blocks)
@@ -113,7 +113,7 @@ def build(key):
            T(p(f['after_1'], f['after_2'])))
     # 5. fix
     fi = S['fix']
-    pg.adv('white', E(fi['eyebrow']), H(fi['h2']), I('na-adv-a-mech'), T(p(fi['p1'], fi['p2'])), L('steps', fi['steps']))
+    pg.adv('white', E(fi['eyebrow']), H(fi['h2']), I('na-adv2-mech'), T(p(fi['p1'], fi['p2'])), L('steps', fi['steps']))
     # 6. reasons
     r = S['reasons']
     pg.adv('cream', E(r['eyebrow']), H(r['h2']),
@@ -131,7 +131,7 @@ def build(key):
     pg.sections[pg.order[-1]]['disabled'] = True
     # 10. how to use
     hw = S['how']
-    pg.adv('white', E(hw['eyebrow']), H(hw['h2']), T(p(hw['p1'], hw['p2'])), I('na-t7'),
+    pg.adv('white', E(hw['eyebrow']), H(hw['h2']), T(p(hw['p1'], hw['p2'])), I('na-adv2-install'),
            ('list', {'style': 'check', 'title': hw['box_title'].replace('\n', ' '), 'items': ul(hw['checklist'])}))
     # 11. reviews: hidden until real reviews are added
     rv = S['reviews']
@@ -141,7 +141,7 @@ def build(key):
     pg.sections[pg.order[-1]]['disabled'] = True
     # 12. risk-free + notice + Amazon line
     rk, no, bx = S['risk'], S['notice'], S['buybox_extra']
-    pg.adv('white', E(rk['eyebrow']), H(rk['h2']), BOX('warning', p(rk['warning'])), T(p(rk['p1'], rk['p2'])), I('na-adv-a-guar'),
+    pg.adv('white', E(rk['eyebrow']), H(rk['h2']), BOX('warning', p(rk['warning'])), T(p(rk['p1'], rk['p2'])), I('na-adv2-guar'),
            BOX('notice', p(no['p1'], no['p2']), no['title'], True), BOX('amazon', p(bx['amazon_line'])))
     # 13. buy box (same settings as the home page) + guarantee box
     pg.sections['buy'] = json.loads(json.dumps(idx['sections']['buy']))
