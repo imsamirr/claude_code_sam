@@ -1,0 +1,61 @@
+{%- liquid
+  assign hl = section.settings.heading | replace: '[', '<em>' | replace: ']', '</em>'
+-%}
+<section class="sec prob" id="problem">
+  <div class="wrap">
+    <div class="prob-head">
+      {%- if section.settings.kicker != blank %}<span class="prob-pill">{{ section.settings.kicker }}</span>{% endif -%}
+      <h2 class="h2">{{ hl }}</h2>
+      {%- if section.settings.intro != blank %}<p class="prob-p">{{ section.settings.intro }}</p>{% endif -%}
+    </div>
+    {%- if section.settings.hero_video != blank or section.settings.hero_image != blank -%}
+    <div class="prob-hero">
+      {%- if section.settings.hero_video != blank -%}
+        <video src="{{ section.settings.hero_video }}" {% if section.settings.hero_image != blank %}poster="{{ section.settings.hero_image | image_url: width: 1000 }}"{% endif %} muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video>
+      {%- else -%}
+        <img src="{{ section.settings.hero_image | image_url: width: 1000 }}" alt="" width="1000" height="1000" loading="lazy">
+      {%- endif -%}
+    </div>
+    {%- endif -%}
+    {%- if section.settings.stat != blank %}<p class="prob-stat">{{ section.settings.stat }}{% if section.settings.stat_foot != blank %}<sup>{{ section.settings.stat_foot }}</sup>{% endif %}</p>{% endif -%}
+    <div class="prob-cards">
+      {%- for block in section.blocks -%}
+      <div class="prob-card">
+        <div class="prob-m">
+          {%- if block.settings.video_url != blank -%}
+            <video src="{{ block.settings.video_url }}" {% if block.settings.image != blank %}poster="{{ block.settings.image | image_url: width: 600 }}"{% endif %} muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video>
+          {%- elsif block.settings.image != blank -%}
+            <img src="{{ block.settings.image | image_url: width: 600 }}" alt="" width="600" height="600" loading="lazy">
+          {%- endif -%}
+        </div>
+        <div class="prob-t">
+          <h3>{{ block.settings.title }}</h3>
+          <p>{{ block.settings.text }}{% if block.settings.foot != blank %}<sup>{{ block.settings.foot }}</sup>{% endif %}</p>
+        </div>
+      </div>
+      {%- endfor -%}
+    </div>
+    {%- if section.settings.bridge != blank %}<p class="prob-bridge">{{ section.settings.bridge }}</p>{% endif -%}
+    <div class="prob-notes">
+      {%- if section.settings.doctor != blank %}<p class="prob-doc">{{ section.settings.doctor }}</p>{% endif -%}
+      {%- if section.settings.foot_1 != blank %}<p><sup>1</sup> {{ section.settings.foot_1 }}</p>{% endif -%}
+      {%- if section.settings.foot_2 != blank %}<p><sup>2</sup> {{ section.settings.foot_2 }}</p>{% endif -%}
+    </div>
+  </div>
+</section>
+{% schema %}
+{"name": "The problem", "settings": [
+{"type": "text", "id": "kicker", "label": "Pill"},
+{"type": "text", "id": "heading", "label": "Heading ([..] = colour)"},
+{"type": "textarea", "id": "intro", "label": "Intro"},
+{"type": "image_picker", "id": "hero_image", "label": "Top image / poster"},
+{"type": "url", "id": "hero_video", "label": "Top looping video (MP4 URL)"},
+{"type": "text", "id": "stat", "label": "Stat line"},
+{"type": "text", "id": "stat_foot", "label": "Stat footnote number"},
+{"type": "text", "id": "bridge", "label": "Bridge line"},
+{"type": "text", "id": "doctor", "label": "Doctor note"},
+{"type": "text", "id": "foot_1", "label": "Footnote 1"},
+{"type": "text", "id": "foot_2", "label": "Footnote 2"}],
+"blocks": [{"type": "card", "name": "Card", "settings": [{"type": "image_picker", "id": "image", "label": "Image / poster"}, {"type": "url", "id": "video_url", "label": "Looping video (MP4 URL)"}, {"type": "text", "id": "title", "label": "Title"}, {"type": "textarea", "id": "text", "label": "Text"}, {"type": "text", "id": "foot", "label": "Footnote number"}]}],
+"presets": [{"name": "The problem"}]}
+{% endschema %}

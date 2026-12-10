@@ -11,6 +11,17 @@ if os.path.exists(fx):
     C.update(json.load(open(fx)))
 R = json.load(open(os.path.join(ROOT, 'copy', 'r2.json')))  # round 2 (03 + 04 fixes), owner's review of the draft
 import re
+PB = json.load(open(os.path.join(ROOT, 'copy', '05-stefanbrain-problem.json')))  # "The problem" section
+_pf = os.path.join(ROOT, 'copy', '06-stefanbrain-problem-fixes.json')
+if os.path.exists(_pf):
+    _fx = json.load(open(_pf))
+    for k, v in _fx.items():
+        if k == 'cards' and isinstance(v, dict):  # {"1": {...}} partial card updates
+            for i, cv in v.items():
+                PB['cards'][int(i)].update(cv)
+        else:
+            PB[k] = v
+MARK = lambda t: re.sub(r'\s*\[\d+(?:,\s*\d+)*\]\s*$', '', t).strip()  # page adds the footnote marks
 NUM = lambda t: re.sub(r'^\s*\d+\.\s*', '', t)
 VIDEOS = {}
 vf = os.path.join(ROOT, 'gen', 'video-urls.json')
@@ -66,6 +77,12 @@ def page():
     S["reasons"] = section("na-reasons", {"heading": C["reasons_head"], "sub": C["reasons_sub"]},
         [("card", {"image": IMG(f"r{i}"), "title": r["title"], "tick_1": r["ticks"][0], "tick_2": r["ticks"][1], "tick_3": r["ticks"][2]})
          for i, r in enumerate(C["reasons"], 1)])
+    S["problem"] = section("na-problem", {"kicker": PB["kicker"], "heading": PB["head"], "intro": PB["intro"],
+        "hero_image": IMG("x0"), "hero_video": VIDEOS.get("na-x0", ""), "stat": MARK(PB["stat"]), "stat_foot": (re.findall(r'\[(\d+)\]\s*$', PB["stat"]) or [""])[0],
+        "bridge": PB["bridge"], "doctor": PB["doctor_note"],
+        "foot_1": NUM(PB["footnotes"][0]), "foot_2": NUM(PB["footnotes"][1])},
+        [("card", {"image": IMG(f"x{i}"), "video_url": VIDEOS.get(f"na-x{i}", ""), "title": c["title"], "text": MARK(c["text"]),
+                   "foot": str(c.get("foot", ""))}) for i, c in enumerate(PB["cards"], 1)])
     step_img = ["t7", "t5", "t4"]
     S["how"] = section("na-how", {"kicker": R["kicker"], "heading": R["head"], "intro": R["intro"], "subhead": R["subhead"],
         "under_head": R["under_head"], "under_intro": R["under_intro"]},
@@ -87,7 +104,7 @@ def page():
         [("review", {"name": n, "verified": C.get("review_verified", ""), "date": "", "stars": 5, "title": t, "text": x,
                      **({"image": IMG(im)} if im else {})}) for n, t, x, im in REVIEWS])
     S["final"] = section("na-final", {"heading": C["final_head"], "sub": C["final_sub"], "cta": C["final_cta"]})
-    order = ["buy", "compare", "reasons", "how", "why", "places", "research", "guarantee", "faq", "reviews", "final"]
+    order = ["buy", "compare", "reasons", "problem", "how", "why", "places", "research", "guarantee", "faq", "reviews", "final"]
     return {"layout": "na", "sections": S, "order": order}
 
 def groups():

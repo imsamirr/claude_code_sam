@@ -1,0 +1,15 @@
+{
+  "kicker": "The Problem",
+  "head": "What dust mites [actually do] to your body",
+  "intro": "Dust mites live deep inside mattresses and pillows, feeding on shed skin. Their microscopic droppings break down into fine particles that enter the air whenever you move in bed.",
+  "stat": "46% of US homes have dust mite levels high enough to trigger allergic reactions.[2]",
+  "cards": [
+    {"title": "Morning Congestion", "text": "Inhaling mite particles can lead to sneezing, a runny or blocked nose, and itchy, red, or watery eyes upon waking.[1]", "foot": 1},
+    {"title": "Chest Tightness & Coughs", "text": "Dust mites are a major indoor asthma trigger, often causing coughing, wheezing, and nighttime breathing trouble.[2]", "foot": 2},
+    {"title": "Dry, Itchy Skin Flare-Ups", "text": "Direct contact with mite allergens in bedding or sofa fabrics can aggravate eczema and cause dry, itchy skin flares.[1]", "foot": 1},
+    {"title": "Disrupted Nighttime Sleep", "text": "Allergen levels are highest right in your bed, often worsening stuffiness at night and interrupting sound sleep.[1]", "foot": 1}
+  ],
+  "bridge": "Because mites live deep inside fabric, removing them takes a targeted approach.",
+  "footnotes": ["1. Mayo Clinic, Dust mite allergy: symptoms, causes, and complications.", "2. National Institute of Environmental Health Sciences (NIEHS), Dust Mites and Indoor Allergens study."],
+  "doctor_note": "If you have persistent allergies or asthma, consult a qualified physician."
+}

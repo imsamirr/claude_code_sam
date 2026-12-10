@@ -325,6 +325,70 @@
     "card_5"
    ]
   },
+  "problem": {
+   "type": "na-problem",
+   "settings": {
+    "kicker": "The Problem",
+    "heading": "What dust mites [actually do] to your body",
+    "intro": "Dust mites live deep inside mattresses and pillows. Allergens are more likely to be in the air while sleeping or cleaning, leading to frequent exposure in bed.",
+    "hero_image": "shopify://shop_images/na-x0.jpg",
+    "hero_video": "",
+    "stat": "46% of US homes have dust mite levels high enough to trigger allergic reactions.",
+    "stat_foot": "2",
+    "bridge": "Because mites live deep inside fabric, removing them takes a targeted approach.",
+    "doctor": "If you have persistent allergies or asthma, consult a qualified physician.",
+    "foot_1": "Mayo Clinic, Dust mite allergy: symptoms, causes, and complications.",
+    "foot_2": "National Institute of Environmental Health Sciences (NIEHS), Dust Mites and Indoor Allergens study."
+   },
+   "blocks": {
+    "card_1": {
+     "type": "card",
+     "settings": {
+      "image": "shopify://shop_images/na-x1.jpg",
+      "video_url": "",
+      "title": "Morning Congestion",
+      "text": "Inhaling mite allergens causes hay-fever-like signs such as sneezing, a runny or stuffy nose, and red, watery eyes.",
+      "foot": "1"
+     }
+    },
+    "card_2": {
+     "type": "card",
+     "settings": {
+      "image": "shopify://shop_images/na-x2.jpg",
+      "video_url": "",
+      "title": "Chest Tightness & Coughs",
+      "text": "Dust mites are among the most important indoor asthma triggers, linked to wheezing, coughs, and trouble breathing.",
+      "foot": "1,2"
+     }
+    },
+    "card_3": {
+     "type": "card",
+     "settings": {
+      "image": "shopify://shop_images/na-x3.jpg",
+      "video_url": "",
+      "title": "Dry, Itchy Skin Flare-Ups",
+      "text": "Ongoing exposure to dust mite allergens in the home can aggravate eczema and cause a flare-up of dry, itchy skin.",
+      "foot": "1"
+     }
+    },
+    "card_4": {
+     "type": "card",
+     "settings": {
+      "image": "shopify://shop_images/na-x4.jpg",
+      "video_url": "",
+      "title": "Trouble Sleeping",
+      "text": "Symptoms tend to be worse while sleeping when allergens are in the air. Trouble sleeping is listed among symptoms.",
+      "foot": "1"
+     }
+    }
+   },
+   "block_order": [
+    "card_1",
+    "card_2",
+    "card_3",
+    "card_4"
+   ]
+  },
   "how": {
    "type": "na-how",
    "settings": {
@@ -716,6 +780,7 @@
   "buy",
   "compare",
   "reasons",
+  "problem",
   "how",
   "why",
   "places",

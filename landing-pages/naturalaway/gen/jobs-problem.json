@@ -1,0 +1,27 @@
+[
+ {
+  "name": "p0-bed",
+  "prompt": "Soft rounded 3D cartoon illustration, friendly and expressive characters, smooth simple shapes, gentle soft lighting, clean uncluttered scene. Colour palette: pale sky blue background (#EDF9FF to #C9E8FB), white bedding, deep forest green (#08673B) and sunflower yellow (#F9C904) accents. Dust mites drawn as tiny cute-but-pesky cartoon bugs: round beige bodies, eight short legs, small dark eyes, not scary or gory. No text, no words, no letters, no logos, no brand names anywhere. Square composition with the main character centred and some space around them. A cosy bed seen as a cutaway cross-section: a person sleeps peacefully on top under a white duvet, and inside the cut-open mattress and pillow dozens of tiny cartoon dust mites crawl around among fluffy fibres and dust specks, as if the bed were their hidden city.",
+  "aspect_ratio": "1:1"
+ },
+ {
+  "name": "p1-sneeze",
+  "prompt": "Soft rounded 3D cartoon illustration, friendly and expressive characters, smooth simple shapes, gentle soft lighting, clean uncluttered scene. Colour palette: pale sky blue background (#EDF9FF to #C9E8FB), white bedding, deep forest green (#08673B) and sunflower yellow (#F9C904) accents. Dust mites drawn as tiny cute-but-pesky cartoon bugs: round beige bodies, eight short legs, small dark eyes, not scary or gory. No text, no words, no letters, no logos, no brand names anywhere. Square composition with the main character centred and some space around them. Morning: a woman in her thirties sits up in bed in green pyjamas, mid-sneeze into a tissue, nose a little red, eyes watery and squeezed shut, hair messy. A few tiny cartoon dust mites float in the air around her pillow. Soft morning window light.",
+  "aspect_ratio": "1:1"
+ },
+ {
+  "name": "p2-breath",
+  "prompt": "Soft rounded 3D cartoon illustration, friendly and expressive characters, smooth simple shapes, gentle soft lighting, clean uncluttered scene. Colour palette: pale sky blue background (#EDF9FF to #C9E8FB), white bedding, deep forest green (#08673B) and sunflower yellow (#F9C904) accents. Dust mites drawn as tiny cute-but-pesky cartoon bugs: round beige bodies, eight short legs, small dark eyes, not scary or gory. No text, no words, no letters, no logos, no brand names anywhere. Square composition with the main character centred and some space around them. Night: a man in his forties sits on the edge of his bed with one hand on his chest, breathing heavily and coughing, looking tired and uncomfortable. A plain unbranded blue inhaler on the bedside table. A few tiny cartoon dust mites on the blanket beside him. Calm blue night-time light from a lamp.",
+  "aspect_ratio": "1:1"
+ },
+ {
+  "name": "p3-itch",
+  "prompt": "Soft rounded 3D cartoon illustration, friendly and expressive characters, smooth simple shapes, gentle soft lighting, clean uncluttered scene. Colour palette: pale sky blue background (#EDF9FF to #C9E8FB), white bedding, deep forest green (#08673B) and sunflower yellow (#F9C904) accents. Dust mites drawn as tiny cute-but-pesky cartoon bugs: round beige bodies, eight short legs, small dark eyes, not scary or gory. No text, no words, no letters, no logos, no brand names anywhere. Square composition with the main character centred and some space around them. A woman in her twenties sits on a soft grey sofa scratching her forearm, with mild pink irritated patches on the skin, frowning in annoyance. Several tiny cartoon dust mites peek out from the sofa cushion seams next to her.",
+  "aspect_ratio": "1:1"
+ },
+ {
+  "name": "p4-sleep",
+  "prompt": "Soft rounded 3D cartoon illustration, friendly and expressive characters, smooth simple shapes, gentle soft lighting, clean uncluttered scene. Colour palette: pale sky blue background (#EDF9FF to #C9E8FB), white bedding, deep forest green (#08673B) and sunflower yellow (#F9C904) accents. Dust mites drawn as tiny cute-but-pesky cartoon bugs: round beige bodies, eight short legs, small dark eyes, not scary or gory. No text, no words, no letters, no logos, no brand names anywhere. Square composition with the main character centred and some space around them. 3 AM: a tired man lies wide awake in a messy bed, staring at the ceiling with dark circles under his eyes, the duvet tangled around his legs. A simple round analogue alarm clock on the nightstand shows three o'clock. A few tiny cartoon dust mites walk across his pillow. Moonlight through the window.",
+  "aspect_ratio": "1:1"
+ }
+]

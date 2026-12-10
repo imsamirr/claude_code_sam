@@ -1,0 +1,9 @@
+{
+  "intro": "Dust mites live deep inside mattresses and pillows. Allergens are more likely to be in the air while sleeping or cleaning, leading to frequent exposure in bed.",
+  "cards": [
+    {"title": "Morning Congestion", "text": "Inhaling mite allergens causes hay-fever-like signs such as sneezing, a runny or stuffy nose, and red, watery eyes.", "foot": 1},
+    {"title": "Chest Tightness & Coughs", "text": "Dust mites are among the most important indoor asthma triggers, linked to wheezing, coughs, and trouble breathing.", "foot": "1,2"},
+    {"title": "Dry, Itchy Skin Flare-Ups", "text": "Ongoing exposure to dust mite allergens in the home can aggravate eczema and cause a flare-up of dry, itchy skin.", "foot": 1},
+    {"title": "Trouble Sleeping", "text": "Symptoms tend to be worse while sleeping when allergens are in the air. Trouble sleeping is listed among symptoms.", "foot": 1}
+  ]
+}
