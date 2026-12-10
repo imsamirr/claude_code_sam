@@ -1,0 +1,172 @@
+{
+ "LF01_A": {
+  "prompt": "Taken by a woman in her early 40s on her own phone at night, from where she sits in an old brown corduroy recliner in an unfinished Michigan basement: a fleece blanket over her knees in the foreground, a mini-fridge and a laundry basket nearby, a single bare bulb, a red digital clock on a shelf reading 1:42. IMPORTANT: winter, she wears flannel pajamas and thick socks; no faces visible.",
+  "size": "3:4"
+ },
+ "LF01_B": {
+  "prompt": "Taken in a small laundry room in a Midwest house in winter: a washing machine lid open with steam rising, a heap of white bedsheets in a plastic basket, a box of detergent, a crumpled receipt on the dryer. Ordinary overhead light, slightly overexposed window with snow outside.",
+  "size": "3:4"
+ },
+ "LF01_C": {
+  "prompt": "Close phone photo of a hand lifting the corner of a white fitted sheet on a queen bed; under the sheet is a white quilted zippered mattress encasement, and the green card lies flat on top of the encasement about a forearm's length below the pillow. The only product visible is ONE thin padded deep-green fabric card (about the size of a phone, rounded corners, green zig-zag stitched edge) exactly like the card in the reference image, with its small white leaf wordmark and yellow ribbon label; no box unless asked. Daytime, plain bedroom, a pharmacy lanyard on the nightstand.",
+  "size": "3:4",
+  "ref": "reference/na-g1.jpg"
+ },
+ "LF01_D": {
+  "prompt": "Taken in the morning from the bedroom doorway: a made-up queen bed with plain grey bedding and two pillows, the basement recliner is not in this room; on the nightstand a cup of coffee and hospital scrubs folded on a chair. Winter light through blinds, snow on the window ledge. IMPORTANT: no people, no text.",
+  "size": "3:4"
+ },
+ "LF02_A": {
+  "prompt": "Taken on a Saturday morning in a humid Gulf Coast house: a living room rug with a disassembled canister vacuum (plain grey, no logos), its hose and brush heads spread out, sheets draped over a dining chair, a pair of yellow dishwashing gloves on the floor, a box fan running. A man's legs in grey sweatpants at the edge of the frame. Ordinary daylight, sticky-looking air.",
+  "size": "3:4"
+ },
+ "LF02_B": {
+  "prompt": "Close photo inside a kitchen freezer: two pillows stuffed into black contractor trash bags squeezed between frozen vegetable bags and ice trays. Harsh freezer light.",
+  "size": "3:4"
+ },
+ "LF02_C": {
+  "prompt": "Phone photo of a man's hand slipping the green card under a white fitted sheet on top of a quilted zippered mattress cover, about fourteen inches below a pillow. The only product visible is ONE thin padded deep-green fabric card (about the size of a phone, rounded corners, green zig-zag stitched edge) exactly like the card in the reference image, with its small white leaf wordmark and yellow ribbon label; no box unless asked. A teacher's grading folder and red pen on the bed. Plain daylight.",
+  "size": "3:4",
+  "ref": "reference/na-g1.jpg"
+ },
+ "LF02_D": {
+  "prompt": "Taken on a Saturday morning: a fishing rod and tackle box by the back door of a house, a cooler, flip-flops, sunlight on a screened porch; the vacuum sits unplugged and folded in the corner. IMPORTANT: no people, no text, no logos.",
+  "size": "3:4"
+ },
+ "LF03_A": {
+  "prompt": "Phone photo of an old high school report card and a college transcript lying on a desk next to three empty iced cold brew cups and a laptop, in a small city apartment at night; desk lamp light. IMPORTANT: no readable text on the papers (blurred handwriting only), no logos on cups.",
+  "size": "3:4"
+ },
+ "LF03_B": {
+  "prompt": "Phone photo of a forearm-style allergy skin prick test panel on a woman's inner forearm in an exam room: a grid of small pen marks, one raised red welt much bigger than the rest. Paper on the exam table, ordinary clinic light. IMPORTANT: no readable text, no blood.",
+  "size": "3:4"
+ },
+ "LF03_C": {
+  "prompt": "Phone photo looking down at a single bed in a city apartment: the fitted sheet is peeled back at one corner showing a quilted white mattress pad on top of a zippered encasement, and the green card lies flat on it below the pillow line. The only product visible is ONE thin padded deep-green fabric card (about the size of a phone, rounded corners, green zig-zag stitched edge) exactly like the card in the reference image, with its small white leaf wordmark and yellow ribbon label; no box unless asked. A sister's jacket and a dog leash lie on the bed edge. Afternoon light.",
+  "size": "3:4",
+  "ref": "reference/na-g1.jpg"
+ },
+ "LF03_D": {
+  "prompt": "Taken from behind a young woman (late 20s, no face visible) sitting at an office desk in a law office in the morning, legal files stacked neatly, a fresh coffee, a window with city buildings. Ordinary office light. IMPORTANT: no readable text, no logos.",
+  "size": "3:4"
+ },
+ "LF04_A": {
+  "prompt": "Phone photo taken by a mum at 4:15 in the afternoon: a five-year-old boy (seen from behind, no face) sitting on a living room rug building garages out of wooden blocks with toy cars. Winter afternoon light, small-town house, cluttered toys.",
+  "size": "3:4"
+ },
+ "LF04_B": {
+  "prompt": "Phone photo of an attic: a clear plastic storage bin full of stuffed animals, a green plush dinosaur pressed against the lid, under a bare bulb, roof beams and boxes around. IMPORTANT: no characters or licensed toys, plain generic plush.",
+  "size": "3:4"
+ },
+ "LF04_C": {
+  "prompt": "Phone photo of a child's single bed (not a crib) with a plain blue quilt: a woman's hand lifting the foot of the mattress and sliding the green card underneath, flat on the slats. The only product visible is ONE thin padded deep-green fabric card (about the size of a phone, rounded corners, green zig-zag stitched edge) exactly like the card in the reference image, with its small white leaf wordmark and yellow ribbon label; no box unless asked. A wall calendar in the background with no readable text. Daylight.",
+  "size": "3:4",
+  "ref": "reference/na-g1.jpg"
+ },
+ "LF04_D": {
+  "prompt": "Phone photo of a child's bedside table at bedtime: a small lamp on, a washed green plush dinosaur sitting upright like a night-watchman, a picture book; the edge of the plain blue quilt. IMPORTANT: no child visible, no medicine, no text.",
+  "size": "3:4"
+ },
+ "LF05_A": {
+  "prompt": "Phone photo taken by a woman at 3 AM from the bedroom doorway, looking down the hall into a dim living room: a man (back to camera) asleep on a sofa under a throw blanket, a pillow crushed under his head, the TV off. Suburban house, cold blue night light.",
+  "size": "3:4"
+ },
+ "LF05_B": {
+  "prompt": "Phone photo of a garage floor: a crumpled clear plastic zippered mattress cover in a heap next to a recycling bin and a lawnmower. Overhead garage light.",
+  "size": "3:4"
+ },
+ "LF05_C": {
+  "prompt": "Phone photo of a king bed being made: a woman's hands slide the green card under a white fitted sheet about halfway down from the pillows. The only product visible is ONE thin padded deep-green fabric card (about the size of a phone, rounded corners, green zig-zag stitched edge) exactly like the card in the reference image, with its small white leaf wordmark and yellow ribbon label; no box unless asked. Two phones charging on nightstands, a wedding photo frame turned so no faces show. Daylight.",
+  "size": "3:4",
+  "ref": "reference/na-g1.jpg"
+ },
+ "LF05_D": {
+  "prompt": "Phone photo of a kitchen on a weekday morning: two coffee mugs and two plates of toast on a small table for two, a man's work bag by the door, sunlight on the counter. IMPORTANT: no faces, no text.",
+  "size": "3:4"
+ },
+ "LF06_A": {
+  "prompt": "Phone photo taken on a rainy autumn night in the rural Pacific Northwest, from a truck's driver seat in a dispatch yard: rain on the windshield, a delivery van parked ahead, sodium lights. IMPORTANT: steering wheel centre pad smooth and blank, no logos on vehicles.",
+  "size": "3:4"
+ },
+ "LF06_B": {
+  "prompt": "Phone photo of an outdoor garbage can behind a garage with its lid open: a dense yellowed memory-foam contour pillow dropped inside on top of trash bags, rain puddles, wet gravel. Overcast daylight.",
+  "size": "3:4"
+ },
+ "LF06_C": {
+  "prompt": "Phone photo in a garage workshop: a workbench under a fluorescent shop light, a utility knife, and the green card lying flat next to a phone. The only product visible is ONE thin padded deep-green fabric card (about the size of a phone, rounded corners, green zig-zag stitched edge) exactly like the card in the reference image, with its small white leaf wordmark and yellow ribbon label; no box unless asked. Rain beating on the window, tools on a pegboard.",
+  "size": "3:4",
+  "ref": "reference/na-g1.jpg"
+ },
+ "LF06_D": {
+  "prompt": "Phone photo of an old queen pillow-top mattress being made with fresh flannel sheets and a new plain pillow, a man's work jacket on the bedpost, grey rainy light through the window. IMPORTANT: no people, no text.",
+  "size": "3:4"
+ },
+ "LF07_A": {
+  "prompt": "Phone photo of a home office desk at night: a laptop showing a plain spreadsheet with rows of numbers (no readable brand names), a thick stack of paper receipts clipped together, a calculator, a pen, a mug. Desk lamp light, Mid-Atlantic townhouse.",
+  "size": "3:4"
+ },
+ "LF07_B": {
+  "prompt": "Phone photo of a bedroom corner crowded with machines: a large plain white dehumidifier, two plain white air purifiers and a box fan, all running, cords across the floor. IMPORTANT: no logos or brand names on any device.",
+  "size": "3:4"
+ },
+ "LF07_C": {
+  "prompt": "Phone photo of a hand holding the green card above a neat bed, a folded receipt and a pen on the duvet. The only product visible is ONE thin padded deep-green fabric card (about the size of a phone, rounded corners, green zig-zag stitched edge) exactly like the card in the reference image, with its small white leaf wordmark and yellow ribbon label; no box unless asked. Ordinary daylight.",
+  "size": "3:4",
+  "ref": "reference/na-g1.jpg"
+ },
+ "LF07_D": {
+  "prompt": "Phone photo of the same home office desk in daylight: the receipt stack now in a closed folder, the machines gone from the background, a plant on the windowsill. IMPORTANT: no readable text, no people.",
+  "size": "3:4"
+ },
+ "LF08_A": {
+  "prompt": "Phone photo of an older house in coastal Georgia in winter: a humid screened porch, peeling paint, Spanish moss on the oak outside, a hygrometer on a side table showing a high number (simple dial, no brand). Grey humid daylight.",
+  "size": "3:4"
+ },
+ "LF08_B": {
+  "prompt": "Phone photo of a hotel room bed, neatly made with white sheets, a rolling suitcase and a conference lanyard on the desk, city lights in the window. IMPORTANT: no logos, no brand names, plain hotel decor.",
+  "size": "3:4"
+ },
+ "LF08_C": {
+  "prompt": "Phone photo of a man (early 30s, no face, just forearms) sliding the green card under the fitted sheet of a bed in an old-house bedroom with high ceilings and a creaky wood floor. The only product visible is ONE thin padded deep-green fabric card (about the size of a phone, rounded corners, green zig-zag stitched edge) exactly like the card in the reference image, with its small white leaf wordmark and yellow ribbon label; no box unless asked. Humid grey light.",
+  "size": "3:4",
+  "ref": "reference/na-g1.jpg"
+ },
+ "LF08_D": {
+  "prompt": "Phone photo of a home office desk in an older house: a laptop on a video call screen (blurred, no faces), a glass of iced tea, a window with oak trees. IMPORTANT: no readable text.",
+  "size": "3:4"
+ },
+ "LF09_A": {
+  "prompt": "Phone photo at 2:40 AM in an old city apartment bathroom: a cast-iron tub, the hot tap running with steam, a towel on the edge, a clanking radiator under a frosted window. Dim light from the hallway. IMPORTANT: no people visible.",
+  "size": "3:4"
+ },
+ "LF09_B": {
+  "prompt": "Phone photo at a lakeside family cookout in July heat: a picnic table with paper plates and lemonade, and a woman's arms (no face) in a long-sleeve buttoned cardigan pulling the cuffs down over her knuckles while everyone else nearby wears tank tops. Bright summer light.",
+  "size": "3:4"
+ },
+ "LF09_C": {
+  "prompt": "Phone photo of a bed being made in a small apartment: the green card lies on top of a quilted mattress cover under the corner of a lifted fitted sheet, below the pillow. The only product visible is ONE thin padded deep-green fabric card (about the size of a phone, rounded corners, green zig-zag stitched edge) exactly like the card in the reference image, with its small white leaf wordmark and yellow ribbon label; no box unless asked. A cleaner's caddy with plain unbranded spray bottles on the floor. Evening lamp light.",
+  "size": "3:4",
+  "ref": "reference/na-g1.jpg"
+ },
+ "LF09_D": {
+  "prompt": "Phone photo of a bedroom chair with a short-sleeve cotton top laid out for the morning next to a book and a mug of tea; winter light through the curtains. IMPORTANT: no people, no medicine, no text.",
+  "size": "3:4"
+ },
+ "LF10_A": {
+  "prompt": "Phone photo at 7:15 on a December morning in a grandmother's kitchen: butter knife on a plate of toast, a kettle on the stove, a small radio, frost on the window with hemlock trees and snow outside. Warm ordinary kitchen light. IMPORTANT: no people visible.",
+  "size": "3:4"
+ },
+ "LF10_B": {
+  "prompt": "Phone photo of a spare bedroom with a single bed and a patchwork quilt, a child's plain stuffed bear on the pillow, a nightlight. Winter morning light. IMPORTANT: no child visible, no characters on toys.",
+  "size": "3:4"
+ },
+ "LF10_C": {
+  "prompt": "Phone photo at a den desk under a halogen reading lamp: reading glasses, a handheld magnifying glass, sewing shears, and the green card lying flat. The only product visible is ONE thin padded deep-green fabric card (about the size of a phone, rounded corners, green zig-zag stitched edge) exactly like the card in the reference image, with its small white leaf wordmark and yellow ribbon label; no box unless asked. Library books stacked nearby.",
+  "size": "3:4",
+  "ref": "reference/na-g1.jpg"
+ },
+ "LF10_D": {
+  "prompt": "Phone photo of a kitchen table set for two on a winter morning: a grown-up's mug and a child's cup, a plate of pancakes with cinnamon, a small Christmas tree in the corner. IMPORTANT: no people, no text.",
+  "size": "3:4"
+ }
+}

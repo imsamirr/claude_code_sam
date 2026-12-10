@@ -1,0 +1,5 @@
+Much better: the month-3 check is modest now, the efficacy lines and the sale deadline are gone, and the 4-pack math is right. Two last fixes for LF07, LF07S, LF08 and LF08S; please return the full JSON for all four.
+
+1. Placement decision from the owner today: with a zippered encasement, the card goes ON TOP of the cover, under the fitted sheet. Never inside the cover. LF07 says "slide the card inside the zippered encasement directly against the mattress foam, not on the outside. If you put it outside..." and LF07S's P.S. says the same. Please flip both to the on-top placement.
+
+2. Unsourced timing: "Within weeks, dust mites migrate right back into the fresh padding" (LF07, LF07S). Keep the new-mattress logic (people shed skin into any bed) without a timeline.
