@@ -62,7 +62,7 @@ def page():
     S = {}
     S["buy"] = section("na-buybox", {
         "product": HANDLE, "rating_label": R["rating_label"], "title": "Non-Toxic Dust Mite Catcher", "subline": R["subline"],
-        "step_label": R["supply_label"], "step_note": "", "tile_labels": "|".join(t["sub"] for t in R["tiers"]),
+        "step_label": R["supply_label"], "step_note": "", "tile_titles": "4 Cards|Buy 4, Get 4 FREE|Buy 6, Get 6 FREE|Buy 10, Get 10 FREE", "tile_labels": "|".join(t["sub"] for t in R["tiers"]),
         "tile_bands": "|".join(t["band"] for t in R["tiers"]), "opt_image": IMG("g1"), "chips": "|".join(R["icon_chips"]),
         "default_tile": 3, "popular_tile": 3, "value_tile": 4, "badge_popular": C["badge_popular"], "badge_value": C["badge_value"],
         "per_card_suffix": C["per_card_suffix"], "price_lead": R["save_line"], "stock_line": C["stock_line"], "cta": R["cta"],

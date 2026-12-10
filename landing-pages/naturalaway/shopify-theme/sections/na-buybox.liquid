@@ -2,6 +2,7 @@
   assign p = section.settings.product | default: product | default: all_products['naturalaway-dust-mite-catcher']
   assign def = section.settings.default_tile | plus: 0
   assign labels = section.settings.tile_labels | split: '|'
+  assign titles = section.settings.tile_titles | split: '|'
   assign bands = section.settings.tile_bands | split: '|'
 -%}
 <section class="buy" id="buy">
@@ -63,7 +64,7 @@
               {%- if i == section.settings.value_tile %}<span class="opt-badge alt">{{ section.settings.badge_value }}</span>{% endif -%}
               <span class="opt-top">
                 <span class="opt-radio" aria-hidden="true"></span>
-                <span class="opt-txt"><span class="opt-t">{{ v.option1 }}</span><span class="opt-sub">{{ labels[li] }}</span></span>
+                <span class="opt-txt"><span class="opt-t">{% if titles[li] != blank %}{{ titles[li] }}{% else %}{{ v.option1 }}{% endif %}</span><span class="opt-sub">{{ labels[li] }}</span></span>
                 <span class="opt-pr"><b>{{ each | money }}<small>{{ section.settings.per_card_suffix }}</small></b>{% if each_was > 0 %}<s>{{ each_was | money }}</s>{% endif %}</span>
               </span>
               <span class="opt-band">
@@ -113,6 +114,7 @@
 {"type":"text","id":"subline","label":"Subline"},
 {"type":"text","id":"step_label","label":"Bundle step label"},
 {"type":"text","id":"step_note","label":"Bundle step note","default":"1 card = 3 months"},
+{"type":"text","id":"tile_titles","label":"Tile titles, separated by | (blank = variant name)"},
 {"type":"text","id":"tile_labels","label":"Tile labels, separated by |"},
 {"type":"text","id":"tile_bands","label":"Band lines under each option, separated by |"},
 {"type":"image_picker","id":"opt_image","label":"Option band thumbnail"},
