@@ -102,3 +102,11 @@ Owner asked for: a gallery carousel on desktop and mobile, TrueClean's gallery i
   - The arrows and thumbnails stay in sync.
   - Each bundle adds its own variant: totals 2999/4999/5999/8999; drawer savings $21.97/$53.93/$95.89/$169.81.
   - Sticky bar shows and scrolls back to the picker.
+
+## 2026-12-10 — Round 3 (header + benefit icons)
+- **Header:** announcement bar "Free Shipping for orders $50+" (owner's wording). The store already has free Standard Shipping for orders of $50+ in North America.
+  - Under it: burger menu (left), logo (centre), cart (right).
+  - The menu slides in from the left with Product Page (/products/naturalaway-dust-mite-catcher), Track Order (/pages/track-order) and Contact Us (/pages/contact). Menu link blocks added in the theme editor replace these defaults.
+  - The 3-item top bar, the "Shop Bundles" button and the green strip are removed.
+- **Benefits under the title:** each line now has its own icon instead of a check (washing machine, bed + clock, magnifier); the icon is set per Bullet block.
+- **Tested:** iPhone 13 + desktop: no sideways scroll, no JS errors; the menu opens, shows the 3 links and closes.
