@@ -154,3 +154,16 @@ Owner asked for: a gallery carousel on desktop and mobile, TrueClean's gallery i
   **Published** with the offer and store-shell changes (theme version 9735079). Checked live: both / and
   /products/naturalaway-dust-mite-catcher show "Dust Mite Catcher - Non-Toxic Cards" and the 3 Buy X, Get X FREE packs.
   Going forward: edit both templates, or keep product.na.json a copy of index.json.
+
+## 2026-12-10: savings %, cart upsells, payment badges
+- **Tiles:** a red "Save [pct]%" now shows after the struck-through price in each tile band. Edit it in Buy box > "Savings % on tiles"; leave it blank to turn it off. StefanBrain wrote the label.
+- **New variant:** "6 Cards" (gid://shopify/ProductVariant/69315669491930, SKU NA-6), $39.99, compare-at $77.94. These are Claude's placeholder prices, set between the 4-card and 8-card prices; the owner can change them in admin. The variant is hidden from the picker with `hide_tiles: "1,5"` in index.json and product.na.json.
+- **Cart drawer upsells:** shown under the cart lines.
+  - Heading: "82% of customers added more" (the owner's wording).
+  - 4-Pack: variant 69306962116826, line "Up to 1 year of coverage".
+  - 6-Pack: variant 69315669491930, line "Up to 18 months of coverage".
+  - Button: "+ Add". The pack lines and button label are StefanBrain's.
+  - Clicking adds the pack via /cart/add.js and re-renders the drawer (na.js).
+  - All settings are under Theme settings > Cart drawer > Upsells.
+- **Payment badges** sit under Secure Checkout: `shop.enabled_payment_types` drawn with `payment_type_svg_tag`, with "Safe & Secure Checkout" above them (StefanBrain).
+- Live theme commit 37abf15, not yet published.
