@@ -131,3 +131,6 @@ Owner asked for: a gallery carousel on desktop and mobile, TrueClean's gallery i
 - The owner had edited `templates/index.json` in the theme editor (title, rating line, 250,000 cards, gallery order,
   research footnotes removed, Reasons section hidden). The repo templates were synced to the live versions; only `tile_titles` was added.
 - Committed to the theme as version f4906b7; awaiting the owner's go-ahead to publish.
+- Later the same day: the 4-card tile is hidden (`hide_tiles` = "1"; theme editor: Buy box > Hide tiles). The page shows 3 packs;
+  Buy 6, Get 6 FREE stays preselected. The 4-card variant still exists on the product (buyable by direct link only).
+  Theme version a4ba06e, awaiting publish.

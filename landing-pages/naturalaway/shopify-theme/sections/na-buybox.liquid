@@ -3,6 +3,7 @@
   assign def = section.settings.default_tile | plus: 0
   assign labels = section.settings.tile_labels | split: '|'
   assign titles = section.settings.tile_titles | split: '|'
+  assign hidden = section.settings.hide_tiles | remove: ' ' | prepend: ',' | append: ','
   assign bands = section.settings.tile_bands | split: '|'
 -%}
 <section class="buy" id="buy">
@@ -55,6 +56,10 @@
               endif
               assign i = forloop.index
               assign li = forloop.index0
+              assign hkey = ',' | append: i | append: ','
+              if hidden contains hkey
+                continue
+              endif
             -%}
             <label class="opt{% if i == def %} on{% endif %}">
               <input type="radio" name="id" value="{{ v.id }}" {% if i == def %}checked{% endif %}
@@ -115,6 +120,7 @@
 {"type":"text","id":"step_label","label":"Bundle step label"},
 {"type":"text","id":"step_note","label":"Bundle step note","default":"1 card = 3 months"},
 {"type":"text","id":"tile_titles","label":"Tile titles, separated by | (blank = variant name)"},
+{"type":"text","id":"hide_tiles","label":"Hide tiles (numbers, comma-separated, e.g. 1)","info":"Hidden packs can still be bought by direct link."},
 {"type":"text","id":"tile_labels","label":"Tile labels, separated by |"},
 {"type":"text","id":"tile_bands","label":"Band lines under each option, separated by |"},
 {"type":"image_picker","id":"opt_image","label":"Option band thumbnail"},
