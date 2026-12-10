@@ -1,0 +1,31 @@
+# Ad 1: "Stop Cleaning Around Me" (The Talking Dust Mite)
+
+- **Modeled on:** Reference 4 (TrueClean: "Stop Cleaning Around Dust Mites", 1:43)
+- **Target Persona:** The Frustrated Morning Sneezer (adult waking up stuffy, sneezing through their first cup of coffee, exhausted by hot washes, chemical sprays, and vacuums that never reach where dust mites actually live)
+- **Headline:** Stop Cleaning Around Dust Mites *(31 chars)*
+- **CTA Button:** Shop Now
+
+### Meta Primary Text
+If a dust mite could talk, it might ask you to keep cleaning around it.
+
+This one is hiding deep in the mattress fibers. NaturalAway cards use a plant-derived lure to draw mites up out of the fibers and lock them onto an adhesive layer that holds them. Replace the card, and what it caught leaves the bed with it.
+
+No sprays. No electricity. Just follow the pack directions and let the cards work.
+
+See the mechanism behind the card. Backed by a 90-day money-back guarantee: https://reclaimnutra.com/products/naturalaway-dust-mite-catcher
+
+### Video Script (Run Time: ~1:45)
+**Format:** 9:16 Vertical Video (Reels / Feed)  
+**Audio Style:** Snarky, confident villain voiceover delivered by an animated 3D microscopic dust mite, paired with subtle bedroom sound effects (sheets rustling, spray bottle hiss, vacuum motor).
+
+| Time | Visual / On-Screen Text | Spoken Voiceover (Dust Mite POV) |
+| :--- | :--- | :--- |
+| **00:00 - 00:06** | **[VISUAL]** 3D macro render of an animated dust mite sitting on mattress fibers looking directly at a sleeping woman tossing and turning. Camera pulls in close on the mite.<br><br>**[ON-SCREEN TEXT]** "That 3 AM blocked nose? That's me." | That blocked nose at 3 a.m.? That is me. I am the dust mite living six inches from your face every night. This is how you pull me out for good. |
+| **00:07 - 00:20** | **[VISUAL]** Fast montage of futile cleaning routines: woman tossing sheets into hot laundry; spraying an aerosol can over a bare mattress and coughing from the odor; pushing a heavy vacuum back and forth across the mattress.<br><br>**[ON-SCREEN TEXT]** Hot washes. Chemical sprays. Vacuums. | You washed your sheets in hot water this morning. I was still here by the time you made the bed. You sprayed your mattress with that allergy spray, and now your bedroom smells like chemicals and you are still waking up congested. You ran the vacuum over the mattress last weekend because someone online told you that works. It does not. |
+| **00:21 - 00:28** | **[VISUAL]** Deep 3D cross-section of foam mattress layers showing thousands of animated mites moving through internal fibers while vacuum passes uselessly above.<br><br>**[ON-SCREEN TEXT]** Buried deep in foam and fabric fibers | There are thousands of us in here right now. We are buried so deep in the foam and fabric of your mattress, no wash, spray, or vacuum will ever reach us. |
+| **00:29 - 00:43** | **[VISUAL]** Woman in bed rubbing scratchy throat before feet touch the floor. Cuts to kitchen: sneezing while holding morning coffee, then looking exhausted in the bathroom mirror.<br><br>**[ON-SCREEN TEXT]** Blocked nose every morning? It is not just "getting older" | You are waking up with a blocked nose every single morning. You have not breathed clearly through the night in longer than you can remember. Your throat is scratchy before your feet hit the floor, and by the time you are up, you are sneezing through your first cup of coffee. You are starting to think something is wrong with you: new allergies, getting older, maybe it is hormonal. |
+| **00:44 - 01:03** | **[VISUAL]** Scientific 3D render showing shed skin flakes falling through sheets into deep mattress foam, with colonies of mites feeding. Sleeping woman inhales allergen particles shown via red glowing bronchial visual.<br><br>**[ON-SCREEN TEXT]** The real colony: deep inside the mattress | Here is something nobody tells you: your sheets are only the surface. The real colony, thousands to millions of us, is living deep inside the mattress and the pillow. Feeding on the skin you shed every night, inches from your face for eight hours straight. That is why everything you clean on the surface never works. I am still here every night when you lie back down. If you want me gone, stop cleaning around me and start pulling me out of the place I am actually living. |
+| **01:04 - 01:17** | **[VISUAL]** Thin, padded green NaturalAway card placed under mattress. Green scent waves pulse outward, drawing mites up out of fibers onto an adhesive layer where they get locked down. Hand drops used card in trash.<br><br>**[ON-SCREEN TEXT]** NaturalAway: Plant-derived lure + adhesive lock layer | Get NaturalAway cards. A plant-derived lure draws me up out of the deep fibers I am hiding in, in lab testing from up to 50 centimeters away. An adhesive layer locks me onto the card so I cannot crawl back into the mattress. And when you replace the card, you take every mite it caught out of your bed for good instead of washing around us and hoping for the best. |
+| **01:18 - 01:28** | **[VISUAL]** Demonstration of placement: sliding card under mattress, under fitted sheet, and under pillow (never in pillowcase). Hand tosses chemical spray in bin.<br><br>**[ON-SCREEN TEXT]** Works day and night for 3 months. No sprays. No electricity. | Works day and night, every night, for up to three months per card. No sprays, no chemicals, no electricity, no effort. Just slide the cards under your mattress, fitted sheet, or pillow, and let them work. |
+| **01:29 - 01:37** | **[VISUAL]** Real-life shot at month 3: hands opening card, checking pad under flashlight showing captured specks. Graphic overlays show 50,000+ homes and 99% lab capture.<br><br>**[ON-SCREEN TEXT]** Over 50,000 homes / Up to 99% captured in lab testing | Over 50,000 homes are already pulling us out of the mattress instead of cleaning around us. In lab testing, NaturalAway captured up to 99% of dust mites. |
+| **01:38 - 01:45** | **[VISUAL]** Product bundle display: 4-card pack and whole-home packs with 90-day money-back guarantee badge and "Up to 65% off" callout. Animated mite waves goodbye.<br><br>**[ON-SCREEN TEXT]** 90-Day Money-Back Guarantee / Up to 65% Off / Tap Below | There is a full 90-day money-back guarantee. Get up to 65% off at the link below. It is time for me to go. |
