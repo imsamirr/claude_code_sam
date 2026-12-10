@@ -121,3 +121,13 @@ Owner asked for: a gallery carousel on desktop and mobile, TrueClean's gallery i
   - The loops are uploaded to Files as generic files and their URLs are in gen/video-urls.json.
   - The sneezing cartoon also shows an inhaler on the nightstand (carried over from the style reference).
 - **Tested:** iPhone 13 + desktop: no sideways scroll, no JS errors, all 5 videos load and play.
+
+## 2026-12-10: offer wording (Buy X, Get X FREE)
+
+- The NaturalAway theme is now the store's **live (MAIN)** theme. Changes go theme_bash → theme_commit → publish (owner's yes).
+- Bundle tiles now read: 4 Cards | Buy 4, Get 4 FREE | Buy 6, Get 6 FREE | Buy 10, Get 10 FREE (owner's wording).
+  New buy box setting `tile_titles` (theme editor: Buy box > Tile titles); blank falls back to the variant name.
+  Variants are unchanged (4/8/12/20 Cards), so the cart and checkout still show the card count, and per-card prices still work.
+- The owner had edited `templates/index.json` in the theme editor (title, rating line, 250,000 cards, gallery order,
+  research footnotes removed, Reasons section hidden). The repo templates were synced to the live versions; only `tile_titles` was added.
+- Committed to the theme as version f4906b7; awaiting the owner's go-ahead to publish.
