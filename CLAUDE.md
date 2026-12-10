@@ -42,21 +42,27 @@ Approved: 30-day money-back guarantee, 500,000+, HSA/FSA eligible, doctor-recomm
 doctors or invented doctor counts, extra-wide or fits-everyone promises, instant relief, shipping speed.
 Unconfirmed (don't state): B-width last, EU tooling, no half sizes.
 
-# Media generation rule: VidLab by default
+# Media generation rule: Revana, then Kie.ai, then VidLab
 
-**User rule (2026-12-10): "From now on, use VidLab by default for any image, video, voice-over or music I ask you for."**
-VidLab (one API for video, image, voice and music models) is the default generator for every session and editor.
-Skill: `.claude/skills/vidlab/SKILL.md` (installed from https://vidlab.ai/SKILL.md; read it before the first call).
+**User rule (2026-12-10, replaces the same day's "VidLab by default"): "Use Revana as default until credits are
+over, then jump to Kie.Ai, and then Vidlab. When its time to change this flow, I will let you know."**
+This order holds for every session and editor until the user changes it.
 
-- This replaces the generation defaults named in the video skills (Kie.ai for images and clips, ElevenLabs for
-  voice, Suno for songs, Atria for music or clips). Their craft rules (prompts, checks, house style, claims,
-  StefanBrain for every word) are unchanged; only where the file is generated changes. A task or a user note
-  that names another tool for a job still wins for that job.
-- Key: the user asked for it to be read from `VIDLAB_API_KEY`. The environment currently stores it as `VidlabAPI`,
-  so read `${VIDLAB_API_KEY:-$VidlabAPI}`. Never print it, write it to a file or commit it. If neither is set,
-  ask the user (they set it in the environment's settings; never in chat).
-- Before a paid call: list the models, quote the exact request, set `max_cost_usd`, one job per idempotency key,
-  download outputs at once (links last 6 hours). Report VidLab dollars spent in every delivery, like credits.
-- Balance empty, no model of the needed kind (for example an empty lip-sync list), or VidLab unreachable: do not
-  switch to another generator silently. Say so to the dispatcher/user and wait for their choice.
-- Do not build an app, website or integration for VidLab; call the API directly.
+1. **Revana** (connector, tools `mcp__Revana__*`; balance $55.00 on 2026-12-10). Check `get_balance` first.
+   Follow its own rules: quote before generating, one idempotency key per job, batches for several shots.
+2. **Kie.ai** when Revana's balance cannot cover the job (env `KIE_AI`, `ads/video/scripts/kie.py`; models and
+   settings as the video skills describe them).
+3. **VidLab** when Kie's credits are over too (`.claude/skills/vidlab/SKILL.md`; key in `VIDLAB_API_KEY`, stored
+   in the environment as `VidlabAPI`: read `${VIDLAB_API_KEY:-$VidlabAPI}`; balance $0.00 on 2026-12-10).
+
+- "Credits are over" means the balance cannot pay for the job in hand. Say in the delivery which generator made
+  what, what was spent on each, and when a job moved down the order and why.
+- A kind of file the generator in turn cannot make at all (Revana makes video; check its model list for
+  anything else) goes to the next one in the order. Dispatcher's reading, not the user's words: voice-over
+  stays on ElevenLabs and songs on Suno via Kie as the video skills have them, since the user's order names
+  none of the three for voice.
+- A generator that is unreachable or refuses is reported, not skipped silently: only an empty balance moves a
+  job down the order.
+- The craft rules in the video skills (prompts, checks, house style, claims, StefanBrain for every word) are
+  unchanged. A task or user note that names a tool for a job wins for that job.
+- Never print, write or commit a key. Do not build an app, website or integration for any of these.
