@@ -56,5 +56,13 @@
   "stefanbrain_title": "Hard Stone Tile At-Home Continuous Walk",
   "stefanbrain_shots": [
     "Shot 1 (10.5s): Continuous single take: camera looking down at woman's feet in black pants wearing navy Ortho Stretch Cushion Shoes as she walks across hard stone tile and hardwood in her home, stopping by the kitchen counter, our shoes on her feet the entire time."
-  ]
+  ],
+  "qa": {
+    "shoe_seconds": 7.0,
+    "content_seconds": 9.8,
+    "shoe_share": 0.71,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-10"
+  }
 }

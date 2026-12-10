@@ -18,13 +18,13 @@
   "sources": {
     "c0": "drive:1HfT6MsGNJh0KCYV7RSrxMmLrqQkQohBl",
     "c1": "drive:1jv0OrowWv_-eFyvUekBkYKTd4kd7-4ZX",
-    "c2": "drive:1PGVdqlmAId-8OcgD2iyNcEPPDSpoDFuT",
+    "c2": "drive:1G5nKh4UyFbtREdx3AxumBtsG1O6Nk9Pa",
     "c3": "drive:16fajmcGkT24qYe_JIh5kMyj_m5RFNsA-"
   },
   "source_notes": {
     "c0": "MISC B-ROLL/Nurses/Broll nurse holding \"fatigue\" note while yawning.mp4",
     "c1": "MISC B-ROLL/Nurses/Broll female showing non-CW shoe sole .MOV (flimsy old insoles)",
-    "c2": "MISC B-ROLL/Nurses/Broll nurse showing shoes while holding it.MOV",
+    "c2": "MISC B-ROLL/Nurses/Broll nurse showing shoes.mov",
     "c3": "2026/Olivia/951.../BROLL/ROTATING ANKLES_3.mov (feet in scrub pants on tile)"
   },
   "clips": [
@@ -40,8 +40,9 @@
     },
     {
       "src": "c2",
-      "in": 1.0,
-      "out": 5.5
+      "in": 0.3,
+      "out": 4.8,
+      "shift_y": 0.06
     },
     {
       "src": "c3",
@@ -56,7 +57,7 @@
       "weight": "Bold",
       "size": 54,
       "width": 0.86,
-      "y": 0.24,
+      "y": 0.8,
       "avoid_faces": true,
       "clip": 0,
       "text": "Rating viral work shoes for 12-hour hospital shifts 🩺📊"
@@ -76,12 +77,13 @@
       "style": "dark",
       "font": "condensed",
       "weight": "Bold",
-      "size": 54,
-      "width": 0.86,
-      "y": 0.24,
-      "avoid_faces": true,
+      "size": 50,
+      "width": 0.46,
+      "y": 0.72,
+      "avoid_faces": false,
       "clip": 2,
-      "text": "*Comfort Wear: 10/10* (podiatrist-recommended arch + wide toe box) ☁️"
+      "text": "*Comfort Wear: 10/10* (podiatrist-recommended arch + wide toe box) ☁️",
+      "x": 0.25
     },
     {
       "style": "dark",
@@ -111,5 +113,14 @@
     "Shot 3 (4.5s): Hero shot: creator holding Comfort Wear shoe up close to camera, tapping the firm arch bridge and opening the wide toe box.",
     "Shot 4 (4.0s): Payoff shot: feet in grey scrub pants walking and rotating ankles on hospital tile, camera tracking our shoes on her feet."
   ],
-  "footage_note": "Shot 2 asked for a squishy runner bending; closest unused real clip is a creator flopping flimsy old insoles (no competitor logo). Payoff: feet in scrub pants walking on tile (no unused hospital corridor with our shoe)."
+  "footage_note": "Shot 2 asked for a squishy runner bending; closest unused real clip is a creator flopping flimsy old insoles (no competitor logo). Payoff: feet in scrub pants walking on tile (no unused hospital corridor with our shoe).",
+  "qa": {
+    "shoe_seconds": 8.7,
+    "content_seconds": 13.6,
+    "shoe_share": 0.64,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-10",
+    "note": "qa.py flags the top of the forehead in the hero clip at y 0.12 (4:5 top is 0.148); face itself is inside the 4:5 area."
+  }
 }

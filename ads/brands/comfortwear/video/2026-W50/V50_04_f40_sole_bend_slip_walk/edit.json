@@ -52,7 +52,7 @@
   "captions": [
     {
       "clips": [
-        0,
+        1,
         3
       ],
       "text": "*Hands-on physical test:* reinforced arch support and slip-resistant tread 🩺👟",
@@ -60,10 +60,10 @@
       "font": "serif",
       "weight": "Bold",
       "italic": true,
-      "size": 72,
+      "size": 80,
       "width": 0.92,
-      "y": 0.18,
-      "avoid_faces": true
+      "y": 0.17,
+      "avoid_faces": false
     }
   ],
   "persona": "Persona 1: The Shift Survivor (nurse)",
@@ -81,5 +81,13 @@
     "Shot 2 (3.0s): Bend and flex: hands holding the shoe, bending the forefoot while demonstrating firm arch shank resistance that refuses to fold in half.",
     "Shot 3 (3.0s): Slip on: nurse doing easy slip on, stepping smoothly into the shoe using elastic no-tie laces without bending down.",
     "Shot 4 (3.5s): Walk and mobility: nurse in CW shoes doing tiptoe, hop, and walk in place on hospital tile, camera tracking our shoes on her feet."
-  ]
+  ],
+  "qa": {
+    "shoe_seconds": 13.3,
+    "content_seconds": 13.3,
+    "shoe_share": 1.0,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-10"
+  }
 }

@@ -18,13 +18,13 @@
   "sources": {
     "c0": "drive:1ON1UQyjDZTNavuvj1nAVYJd_QR-v0OZ1",
     "c1": "drive:11AlXlmZA2dFRAFN3RCFibfZXnGCQ6a5H",
-    "c2": "drive:1G5nKh4UyFbtREdx3AxumBtsG1O6Nk9Pa",
+    "c2": "drive:1F82ELjD76yN1HZzys-1aTRDLN_CIJF-q",
     "c3": "drive:1VwtOomrjrD5s9sSarIcvydjwWQQ1CqEr"
   },
   "source_notes": {
     "c0": "MISC B-ROLL/Nurses/Broll female in pain while sitting in a chair.MOV",
     "c1": "MISC B-ROLL/Nurses/Broll nurse dismayed taking off the insole of a non-CW shoes. .MOV",
-    "c2": "MISC B-ROLL/Nurses/Broll nurse showing shoes.mov",
+    "c2": "MISC B-ROLL/Nurses/Broll nurse happily showing CW shoes.MOV",
     "c3": "2026/Olivia/951.../BROLL/FLEXING THE SHOES_4.mov (feet in scrub pants on tile)"
   },
   "clips": [
@@ -40,8 +40,9 @@
     },
     {
       "src": "c2",
-      "in": 2.0,
-      "out": 6.5
+      "in": 0.5,
+      "out": 5.0,
+      "shift_y": 0.06
     },
     {
       "src": "c3",
@@ -76,12 +77,13 @@
       "style": "box",
       "weight": "Bold",
       "size": 46,
-      "width": 0.84,
+      "width": 0.44,
       "box_accent": "#1F3A8A",
       "clip": 2,
       "text": "Upgrade to *podiatrist-recommended arch support* and wide toe box 🩺",
-      "y": 0.22,
-      "avoid_faces": true
+      "x": 0.25,
+      "y": 0.72,
+      "avoid_faces": false
     },
     {
       "style": "box",
@@ -111,5 +113,14 @@
     "Shot 3 (4.5s): Hero shot: creator holding Comfort Wear shoe in hand, rotating to display the structured arch contour and roomy wide toe box.",
     "Shot 4 (4.0s): Payoff shot: feet in grey scrub pants stepping on hospital tile, camera tracking our shoes on her feet."
   ],
-  "footage_note": "Payoff: feet in scrub pants stepping on tile (no unused hospital lobby clip with our shoe)."
+  "footage_note": "Payoff: feet in scrub pants stepping on tile (no unused hospital lobby clip with our shoe).",
+  "qa": {
+    "shoe_seconds": 8.7,
+    "content_seconds": 13.6,
+    "shoe_share": 0.64,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-10",
+    "note": "qa.py flags the top of the forehead in the hero clip at y 0.12 (4:5 top is 0.148); face itself is inside the 4:5 area."
+  }
 }

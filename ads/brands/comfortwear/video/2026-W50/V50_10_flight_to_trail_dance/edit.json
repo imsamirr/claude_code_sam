@@ -36,7 +36,8 @@
     {
       "src": "c1",
       "in": 1.5,
-      "out": 5.0
+      "out": 5.0,
+      "shift_y": 0.12
     },
     {
       "src": "c2",
@@ -107,5 +108,13 @@
     "Shot 3 (3.5s): Hero shot: hands turning the black/purple pair outdoors over green grass, highlighting the breathable upper and flexible cushioned sole.",
     "Shot 4 (4.0s): Payoff shot: Jennifer Adcock doing a happy little dance on a Hawaii trail, full body, our black/purple shoes clearly visible on her feet, before walking away with a thumbs up."
   ],
-  "footage_note": "Shot 3 asked for hands flexing the knit on a hotel balcony; that clip is used, so the closest real one is hands turning the black/purple pair outdoors in daylight."
+  "footage_note": "Shot 3 asked for hands flexing the knit on a hotel balcony; that clip is used, so the closest real one is hands turning the black/purple pair outdoors in daylight.",
+  "qa": {
+    "shoe_seconds": 11.9,
+    "content_seconds": 15.3,
+    "shoe_share": 0.78,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-10"
+  }
 }

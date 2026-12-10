@@ -28,7 +28,8 @@
       "src": "c0",
       "in": 0.0,
       "out": 7.5,
-      "speed": 0.8
+      "speed": 0.8,
+      "shift_y": 0.2
     },
     {
       "src": "c1",
@@ -46,8 +47,8 @@
       "style": "outline",
       "weight": "Black",
       "size": 72,
-      "width": 0.96,
-      "y": 0.22,
+      "width": 0.98,
+      "y": 0.16,
       "avoid_faces": false
     }
   ],
@@ -65,5 +66,13 @@
     "Shot 1 (7.5s): Sara's slow camera move around one black-and-purple pair resting on a wooden table, warm living room softly blurred behind, showcasing the contoured arch bridge and slip-resistant sole profile.",
     "Shot 2 (3.5s): Payoff shot: POV walk looking down at our shoes, grey scrub pants, on hospital tile, camera tracking our shoes on her feet."
   ],
-  "footage_note": "No multi-pair display clip exists in the library (checked again W50); closest real version: slow move around one pair. Payoff IMG_3782 named by StefanBrain is already used (W47), so the payoff is a POV walk in scrub pants on tile with our shoes."
+  "footage_note": "No multi-pair display clip exists in the library (checked again W50); closest real version: slow move around one pair. Payoff IMG_3782 named by StefanBrain is already used (W47), so the payoff is a POV walk in scrub pants on tile with our shoes.",
+  "qa": {
+    "shoe_seconds": 13.0,
+    "content_seconds": 13.0,
+    "shoe_share": 1.0,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-10"
+  }
 }

@@ -16,21 +16,20 @@
     "start": 0.0
   },
   "sources": {
-    "c0": "drive:1YQWJUB-ZOG8e7j3bxm7tx5cDdNlj1FrO",
+    "c0": "drive:1n9gX9fQCuURZkmpvTBKXpl_DGpN0fssd",
     "c1": "drive:1xVPox0G4KOi8ZhOMuUcI5RfZng-aForC",
     "c2": "drive:1huYNoZ8OwMHsJVed7lQ2mGMUvOV_uFCS"
   },
   "source_notes": {
-    "c0": "2026/Sara/Sara B-rolls/IMG_8348.MOV (blue scrubs selfie with the pair)",
+    "c0": "2026/Sara/Sara B-rolls/Flowers 2.MOV (blue scrubs, holding the pair up outdoors)",
     "c1": "MISC B-ROLL/Nurses/Broll nurse happily showing off CW shoes while holding it.MOV",
     "c2": "2026/Olivia/951.../BROLL/LATERAL SUPPORT_1.mov (feet in scrub pants on tile)"
   },
   "clips": [
     {
       "src": "c0",
-      "in": 0.0,
-      "out": 4.1,
-      "speed": 0.9
+      "in": 5.0,
+      "out": 8.5
     },
     {
       "src": "c1",
@@ -51,7 +50,7 @@
       "style": "reply_bubble",
       "size": 40,
       "width": 0.7,
-      "y": 0.18,
+      "y": 0.56,
       "avoid_faces": false
     },
     {
@@ -62,7 +61,7 @@
       "box_accent": "#1F3A8A",
       "clip": 0,
       "text": "Replying to @shiftnurse_claire77: *Built-in arch will not collapse* 🩺",
-      "y": 0.82,
+      "y": 0.78,
       "avoid_faces": false
     },
     {
@@ -102,5 +101,13 @@
     "Shot 1 (3.5s): Sara in blue scrubs, selfie at home holding the black/purple pair up to camera with TikTok reply sticker: '@shiftnurse_claire77: Do these actually hold up for back-to-back 12s or does the arch flatten out?'.",
     "Shot 2 (4.0s): Hero shot in hand: a nurse in light-blue scrubs smiling and holding the black/mint pair up and turning it to show durable construction.",
     "Shot 3 (4.0s): Payoff shot: feet in grey scrub pants stepping on hospital tile, camera low tracking our shoes on her feet."
-  ]
+  ],
+  "qa": {
+    "shoe_seconds": 11.1,
+    "content_seconds": 11.1,
+    "shoe_share": 1.0,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-10"
+  }
 }

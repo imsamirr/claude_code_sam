@@ -40,7 +40,7 @@
     {
       "src": "c2",
       "in": 1.0,
-      "out": 4.6
+      "out": 3.7
     }
   ],
   "captions": [
@@ -90,5 +90,13 @@
     "Shot 2 (4.0s): Hero shot in hand: blonde in a pink blazer holds the maroon shoe in front of her face, arch side (product;in_hand;face;arch;maroon), pointing to the reinforced arch bridge and deep heel cup.",
     "Shot 3 (4.0s): Payoff shot: POV walk looking down, navy scrub pants and our navy pair, across a hospital parking lot, camera tracking our shoes on her feet."
   ],
-  "footage_note": "No hospital-corridor clip with our shoe exists unused; payoff is a POV walk in navy scrub pants across the hospital parking lot."
+  "footage_note": "No hospital-corridor clip with our shoe exists unused; payoff is a POV walk in navy scrub pants across the hospital parking lot.",
+  "qa": {
+    "shoe_seconds": 9.8,
+    "content_seconds": 9.8,
+    "shoe_share": 1.0,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-10"
+  }
 }
