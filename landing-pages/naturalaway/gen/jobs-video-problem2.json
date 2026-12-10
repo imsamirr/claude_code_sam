@@ -1,0 +1,14 @@
+[
+ {
+  "name": "na-x1",
+  "image": "https://raw.githubusercontent.com/imsamirr/claude_code_sam/23e82fd3d4a180915c2eae01dad0a7d182ddd72d/landing-pages/naturalaway/images/na-x1.jpg",
+  "duration": "5",
+  "prompt": "The woman sneezes into the tissue, her head jerking forward, then sniffles and lowers the tissue. The tiny cartoon dust mites on the bed wiggle. Static camera, gentle cartoon animation, same style throughout. No text, no new objects, no scene change."
+ },
+ {
+  "name": "na-x3",
+  "image": "https://raw.githubusercontent.com/imsamirr/claude_code_sam/23e82fd3d4a180915c2eae01dad0a7d182ddd72d/landing-pages/naturalaway/images/na-x3.jpg",
+  "duration": "5",
+  "prompt": "The woman keeps scratching her forearm with a bothered face, then rubs it. The tiny cartoon dust mites peek in and out of the sofa cushion seams. Static camera, gentle cartoon animation, same style throughout. No text, no new objects, no scene change."
+ }
+]
