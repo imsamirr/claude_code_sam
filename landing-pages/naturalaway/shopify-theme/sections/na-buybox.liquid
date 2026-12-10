@@ -75,7 +75,7 @@
               <span class="opt-band">
                 {%- if thumb != blank %}<img src="{{ thumb | image_url: width: 96 }}" alt="" width="40" height="40" loading="lazy">{% endif -%}
                 <span class="opt-band-t">{{ bands[li] }}</span>
-                <span class="opt-band-p">{{ v.price | money }}{% if v.compare_at_price > v.price %} <s>{{ v.compare_at_price | money }}</s>{% endif %}</span>
+                <span class="opt-band-p">{{ v.price | money }}{% if v.compare_at_price > v.price %} <s>{{ v.compare_at_price | money }}</s>{% endif %}{% if pct > 0 and section.settings.band_pct != blank %} <span class="opt-band-pct">{{ section.settings.band_pct | replace: '[pct]', pct }}</span>{% endif %}</span>
               </span>
             </label>
           {%- endfor -%}
@@ -120,7 +120,7 @@
 {"type":"text","id":"step_label","label":"Bundle step label"},
 {"type":"text","id":"step_note","label":"Bundle step note","default":"1 card = 3 months"},
 {"type":"text","id":"tile_titles","label":"Tile titles, separated by | (blank = variant name)"},
-{"type":"text","id":"hide_tiles","label":"Hide tiles (numbers, comma-separated, e.g. 1)","info":"Hidden packs can still be bought by direct link."},
+{"type":"text","id":"band_pct","label":"Savings % on tiles ([pct] = number, blank = off)","default":"Save [pct]%"},{"type":"text","id":"hide_tiles","label":"Hide tiles (numbers, comma-separated, e.g. 1)","info":"Hidden packs can still be bought by direct link."},
 {"type":"text","id":"tile_labels","label":"Tile labels, separated by |"},
 {"type":"text","id":"tile_bands","label":"Band lines under each option, separated by |"},
 {"type":"image_picker","id":"opt_image","label":"Option band thumbnail"},

@@ -31,17 +31,53 @@
             <button type="button" class="c-rm" data-qty="0">{{ section.settings.remove }}</button></div>
         </div>
         {%- endfor -%}
+        {%- assign up = all_products[section.settings.upsell_handle] -%}
+        {%- if section.settings.upsell_on and up != blank -%}
+        <div class="c-up">
+          {%- if section.settings.upsell_heading != blank %}<p class="c-up-h">{{ section.settings.upsell_heading }}</p>{% endif -%}
+          {%- for k in (1..2) -%}
+            {%- liquid
+              if k == 1
+                assign uid = section.settings.upsell_1_id | plus: 0
+                assign uname = section.settings.upsell_1_name
+                assign usub = section.settings.upsell_1_sub
+              else
+                assign uid = section.settings.upsell_2_id | plus: 0
+                assign uname = section.settings.upsell_2_name
+                assign usub = section.settings.upsell_2_sub
+              endif
+              assign uv = nil
+              for v in up.variants
+                if v.id == uid
+                  assign uv = v
+                endif
+              endfor
+            -%}
+            {%- if uv != nil and uv.available -%}
+            <div class="c-up-card">
+              <img src="{{ uv.image | default: up.featured_image | image_url: width: 160 }}" alt="" width="56" height="56" loading="lazy">
+              <div><p class="c-up-n">{{ uname | default: uv.title }}</p>{% if usub != blank %}<p class="c-up-s">{{ usub }}</p>{% endif %}
+                <p class="c-up-p"><b>{{ uv.price | money }}</b>{% if uv.compare_at_price > uv.price %}<s>{{ uv.compare_at_price | money }}</s>{% endif %}</p></div>
+              <button type="button" class="c-up-add" data-up-add="{{ uv.id }}">{{ section.settings.upsell_add }}</button>
+            </div>
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+        {%- endif -%}
       {%- endif -%}
     </div>
     {%- if cart.item_count > 0 -%}
     <div class="c-foot">
       <div class="c-total"><span>{{ section.settings.total }}</span><span>{% if savings > 0 %}<span class="c-save">{{ section.settings.savings_label }} {{ savings | money }}</span> {% endif %}<b>{{ cart.total_price | money }}</b></span></div>
       <a class="btn btn-y btn-full" href="{{ routes.cart_url }}/checkout">{{ section.settings.checkout }}</a>
+      {%- if section.settings.pay_on -%}
+      <div class="c-pay">{% if section.settings.pay_label != blank %}<p class="c-pay-t">{{ section.settings.pay_label }}</p>{% endif %}<div class="c-pay-ic">{%- for type in shop.enabled_payment_types -%}{{ type | payment_type_svg_tag: class: 'c-pay-svg' }}{%- endfor -%}</div></div>
+      {%- endif -%}
       <p class="c-note"><span class="ic ic-shield" aria-hidden="true"></span>{{ section.settings.guarantee }}</p>
     </div>
     {%- endif -%}
   </div>
 </div>
 {% schema %}
-{"name": "Cart drawer", "settings": [{"type": "text", "id": "title", "label": "Title", "default": "Your Cart"}, {"type": "text", "id": "empty", "label": "Empty text", "default": "Your cart is currently empty."}, {"type": "text", "id": "continue", "label": "Continue button", "default": "Continue Shopping"}, {"type": "text", "id": "remove", "label": "Remove label", "default": "Remove"}, {"type": "text", "id": "total", "label": "Total label", "default": "Total"}, {"type": "text", "id": "savings_label", "label": "Savings label", "default": "You Save"}, {"type": "text", "id": "checkout", "label": "Checkout button", "default": "Secure Checkout"}, {"type": "text", "id": "guarantee", "label": "Guarantee line", "default": "Backed by our 90-day money-back guarantee"}]}
+{"name": "Cart drawer", "settings": [{"type": "text", "id": "title", "label": "Title", "default": "Your Cart"}, {"type": "text", "id": "empty", "label": "Empty text", "default": "Your cart is currently empty."}, {"type": "text", "id": "continue", "label": "Continue button", "default": "Continue Shopping"}, {"type": "text", "id": "remove", "label": "Remove label", "default": "Remove"}, {"type": "text", "id": "total", "label": "Total label", "default": "Total"}, {"type": "text", "id": "savings_label", "label": "Savings label", "default": "You Save"}, {"type": "text", "id": "checkout", "label": "Checkout button", "default": "Secure Checkout"}, {"type": "text", "id": "guarantee", "label": "Guarantee line", "default": "Backed by our 90-day money-back guarantee"}, {"type": "header", "content": "Upsells"}, {"type": "checkbox", "id": "upsell_on", "label": "Show upsells", "default": true}, {"type": "text", "id": "upsell_heading", "label": "Upsell heading", "default": "82% of customers added more"}, {"type": "text", "id": "upsell_handle", "label": "Upsell product handle", "default": "naturalaway-dust-mite-catcher"}, {"type": "text", "id": "upsell_1_id", "label": "Upsell 1 variant id", "default": "69306962116826"}, {"type": "text", "id": "upsell_1_name", "label": "Upsell 1 name", "default": "4-Pack"}, {"type": "text", "id": "upsell_1_sub", "label": "Upsell 1 line", "default": "Up to 1 year of coverage"}, {"type": "text", "id": "upsell_2_id", "label": "Upsell 2 variant id", "default": "69315669491930"}, {"type": "text", "id": "upsell_2_name", "label": "Upsell 2 name", "default": "6-Pack"}, {"type": "text", "id": "upsell_2_sub", "label": "Upsell 2 line", "default": "Up to 18 months of coverage"}, {"type": "text", "id": "upsell_add", "label": "Add button", "default": "+ Add"}, {"type": "header", "content": "Payment badges"}, {"type": "checkbox", "id": "pay_on", "label": "Show payment badges", "default": true}, {"type": "text", "id": "pay_label", "label": "Line above badges", "default": "Safe & Secure Checkout"}]}
 {% endschema %}

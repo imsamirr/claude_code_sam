@@ -53,6 +53,8 @@
       var t=e.target;
       if(t.closest('[data-open-cart]')){e.preventDefault();refresh().then(openCart);return}
       if(t.closest('[data-close-cart]')){closeCart();return}
+      var u=t.closest('[data-up-add]');
+      if(u){u.disabled=true;fetch('/cart/add.js',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({items:[{id:+u.dataset.upAdd,quantity:1}]})}).then(refresh,function(){u.disabled=false});return}
       var q=t.closest('[data-qty]');
       if(q){var line=q.closest('.c-line');if(!line)return;
         fetch('/cart/change.js',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({id:line.dataset.key,quantity:+q.dataset.qty})}).then(refresh)}
