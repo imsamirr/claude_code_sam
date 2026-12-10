@@ -190,3 +190,5 @@ img,video{max-width:100%;height:auto;display:block}a{color:inherit}h1,h2,h3,p,ul
 .how2-ic.ic-lure{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23033E22' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 19c0-8 6-14 15-14 0 9-6 15-14 15M5 19l7-7'/%3E%3C/svg%3E")}
 .how2-ic.ic-lock{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23033E22' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='5' y='11' width='14' height='10' rx='2'/%3E%3Cpath d='M8 11V8a4 4 0 0 1 8 0v3'/%3E%3C/svg%3E")}
 @media (min-width:860px){.how2-cards{max-width:none;grid-template-columns:repeat(3,1fr)}.how2-duo{max-width:900px;grid-template-columns:1fr 1fr}}
+.step-note:empty{display:none}
+@media (max-width:859px){.cmp-t thead th:first-child{width:31%}.cmp-t thead .us{padding-left:0;padding-right:0}.cmp-logo{font-size:10.5px;letter-spacing:-.03em}.cmp-t tbody th{padding:12px 4px 12px 8px}}
