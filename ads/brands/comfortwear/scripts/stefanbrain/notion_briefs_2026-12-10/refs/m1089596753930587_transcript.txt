@@ -1,0 +1,50 @@
+https://app.tryatria.com/ad/m1089596753930587
+Source: Atria inspo_ad_transcript_get (status ready). Timestamps in seconds. Speaker labels added from video review in m1089596753930587_visual.md (A = friend who is limping, B = friend who changed shoes).
+[5.81-7.91] Okay, how are you not limping right now?
+[8.11-9.71] We just played three hours.
+[9.93-10.97] I know, right?
+[11.27-13.91] No, seriously, my knees are done.
+[14.35-16.13] You're acting like we played 20 minutes.
+[16.94-20.62] I mean, I changed something a couple months ago.
+[21.70-23.04] Honestly, it's been night and day.
+[23.74-26.10] Okay, what, did you get a cortisone shot or something?
+[26.46-29.68] Are you doing PT three times a week now?
+[30.36-32.42] No, nothing like that.
+[35.65-58.20] Then what? Come on, tell me. I've tried everything. Braces, tape, icing my knees after every match, those gel insoles, all of it. I believe you. I tried most of that too. So what actually worked? Honestly, my shoes. Your shoes.
+[58.51-66.01] I know how that sounds, but hear me out. Most court shoes are shaped like a triangle, narrow at the front, squeezing your toes together the whole match.
+[66.21-69.95] That's actually why my pinky toe used to be raw by the end of every session.
+[70.65-75.51] Wait, that happens to me too. I genuinely thought that was just normal.
+[77.26-80.45] It's not. Here, look.
+[86.10-92.74] oh that's actually not narrow at all wait so that's it that's the whole secret that's it wide
+[92.74-99.30] toe box zero drop firm enough to actually feel the court okay but is this some random brand
+[99.30-105.22] because i've bought wide shoes before and they still pinched check the actual shape before you
+[105.22-110.66] buy not just the label mine are curt but that's the thing to look for regardless shape not just a
+[113.65-117.81] Send me the link. I'm done with the raw toe and the icing
+
+## SPEAKER-ATTRIBUTED DIALOGUE (from captions-on-shot in the 2s/5s contact sheets + dialogue logic; '~' = time inferred inside a merged Atria segment). A = skeptic friend (visor, lilac tank, pink shoes, sore knees). B = messenger friend (towel, white tank, wears the hero shoe). End card ~118s: 'cuurt / wide toe box / zero drop / firm court cushioning / BUY 1 GET 1 FREE'.
+[5.8s] A: Okay, how are you not limping right now?
+[8.1s] A: We just played three hours.
+[9.9s] B: I know, right?
+[11.3s] A: No, seriously, my knees are done.
+[14.4s] A: You're acting like we played 20 minutes.
+[16.9s] B: I mean, I changed something a couple months ago.
+[21.7s] B: Honestly, it's been night and day.
+[23.7s] A: Okay, what, did you get a cortisone shot or something?
+[26.5s] A: Are you doing PT three times a week now?
+[30.4s] B: No, nothing like that.
+[35.7s] A: Then what? Come on, tell me. I've tried everything. Braces, tape, icing my knees after every match, those gel insoles, all of it.
+[~48s] B: I believe you. I tried most of that too.
+[~51s] A: So what actually worked?
+[~53s] B: Honestly, my shoes.
+[~56s] A: Your shoes.
+[58.5s] B: I know how that sounds, but hear me out. Most court shoes are shaped like a triangle, narrow at the front, squeezing your toes together the whole match.
+[66.2s] B: That's actually why my pinky toe used to be raw by the end of every session.
+[70.7s] A: Wait, that happens to me too. I genuinely thought that was just normal.
+[77.3s] B: It's not. Here, look. [slips off her shoe and hands it over, ~78-85s]
+[86.1s] A: Oh, that's actually not narrow at all. Wait, so that's it? That's the whole secret?
+[~91s] B: That's it. Wide toe box, zero drop, firm enough to actually feel the court.
+[~96s] A: Okay, but is this some random brand? Because I've bought wide shoes before and they still pinched.
+[~102s] B: Check the actual shape before you buy, not just the label. Mine are Cuurt, but that's the thing to look for regardless. Shape, not just a size number.
+[~112s] A: Okay.
+[113.7s] A: Send me the link. I'm done with the raw toe and the icing.
+Lines: 25; speaker turns (runs): 19; words A=133, B=124, total=257.

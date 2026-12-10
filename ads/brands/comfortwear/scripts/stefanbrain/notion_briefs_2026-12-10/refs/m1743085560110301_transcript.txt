@@ -1,0 +1,47 @@
+https://app.tryatria.com/ad/m1743085560110301
+Source: Atria inspo_ad_transcript_get returned status not_transcribed (no video_url); video URL taken from inspo_ad_get (https://cdn.tryatria.com/adfiles/m1743085560110301_UUgkn7FpNpk.mp4). Local faster-whisper small.en transcript (no VAD), corrected word for word against the burned-in captions (read at 2 fps). Advertiser: Cuurt. Ad copy title "Best Tennis Shoes 2026", 172.3 s, live since 2026-10-03 (68 days on 2026-12-10). Landing page: https://cuurt.com/pages/landing-page-cuurt-muuv-shoes-tennis
+Times are m:ss from the caption change. One line = one caption phrase group as delivered. Narrator: male, spoken (not sung), first person. End card: a second, lower male voice.
+
+[0:00.0] There's a board in the clubhouse with everybody's name on it.
+[0:05.0] Mine's not on it.
+[0:08.0] 2 years now. I took it off myself, so nobody would have to.
+[0:13.5] I've been telling people I play for fun these days.
+[0:17.0] That's the sentence men my age use when we've given something up.
+[0:22.0] First set, I'm fine.
+[0:24.5] First set, I'm the same man I was.
+[0:27.0] Second set, my calves go,
+[0:29.5] and it's like somebody unplugged me.
+[0:32.0] He hits it wide and I look at it.
+[0:34.0] I don't run. I just look at it,
+[0:36.5] and I let it go.
+[0:39.0] So I stopped entering.
+[0:42.0] Told them I was busy Thursdays.
+[0:44.5] I hit socially now. Doubles. Nice and easy.
+[0:48.5] 49 years I played this game.
+[0:51.0] Now I'm the guy who brings the balls.
+[0:53.5] I did the arithmetic. 61. Knees. Back.
+[0:58.0] Everyone gets old.
+[1:01.0] Then one night I put my shoe on the table and looked at it from the side.
+[1:06.0] The back of it sits higher than the front. 10 millimetres.
+[1:09.5] Every match. 2 hours a time. Since I was 12.
+[1:14.5] Ray's been beating me since 1989.
+[1:17.5] Ray turns up at my door with a box under his arm.
+[1:24.5] He says, I'm not going to make a speech.
+[1:28.0] He says, put them on Thursday, and don't tell me it's your age.
+[1:32.5] Thursday one, I got through 2 sets and my calves stayed quiet.
+[1:37.5] Thursday 2, I chased one I'd been letting go for a year.
+[1:42.5] Thursday 3, I woke up on Friday and walked down the stairs like a person.
+[1:47.0] Thursday 4, Ray stopped smiling so much.
+[1:50.0] I put my name back on the board.
+[1:54.5] Wrote it myself, in the clubhouse, with the pen on the string.
+[1:59.5] Lost the first one. Won the next 2.
+[2:01.5] I'm not 25. I was never getting 25 back.
+[2:06.5] But I'm on the board, and I earned it, standing up straight.
+[2:13.5] It was never my age.
+[2:18.5] It was never my knees.
+[2:23.5] I'd been leaning forward for 49 years.
+[2:30.0] Somebody should have told me.
+[2:31.0-2:43.5] (no new words: music under product beauty shots; caption "have told me." holds)
+[2:44.0] (second male voice) CUURT. Level from heel to toe.
+[2:46.5] Buy 1 pair, get the second free.
+[2:49.5] 30 days on your own court.
