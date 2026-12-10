@@ -1,0 +1,3 @@
+Both pass the scorecard (LF07 18/20, LF08 17/20). Last fixes, then please return the full JSON for LF07, LF07S, LF08 and LF08S:
+- LF07 and LF08: "about $7.50 per spot" is wrong. $7.50 is per card, and one card covers one spot for 3 months, so a 4-pack covers one spot for a year ($29.99), or $2.50 a month.
+- LF08: "For the first time since moving into this house, the dread of coming home is gone... lie down in bed at night without feeling like my own home is fighting me" comes right after the card check, so it credits a symptom outcome to the card. Tie that outcome to her doctor's treatment, or keep the card's payoff to what it physically does. The first line ("My doctor diagnosed my dust mite allergy three years ago.") has no tension; the loop only arrives on line 2.

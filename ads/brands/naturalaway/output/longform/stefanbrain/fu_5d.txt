@@ -1,0 +1,2 @@
+Both pass the scorecard (LF09 18/20, LF10 18/20). One fix, then please return the full JSON for LF09, LF09S, LF10 and LF10S (LF10 unchanged is fine):
+- LF09: "The doctor also gave me a practical instruction: reduce the physical dust mite buildup in the bed." The products that follow, the card included, are framed as doing that, which implies the card reduces the mite population. Keep the card as a catch/check tool, an add-on to the doctor's plan.

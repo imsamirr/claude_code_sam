@@ -1,0 +1,2 @@
+Both pass the scorecard (LF04 19/20, LF05 19/20). One fix, then please return the full JSON for LF04, LF04S, LF05 and LF05S (LF05 unchanged is fine):
+- LF04: "so it is safe to use in a child's bedroom" is a safety claim in a child setting. We can only say non-toxic, no sprays or fumes, and the placement rules (never a crib or toddler bed).
