@@ -4,9 +4,9 @@
 
 **Persona:** The Turning Point / Veteran Sufferer
 
-**Why this concept:** Angle: The veteran sufferer and retired school librarian who endured 35 years of chronic morning misery and finally had her turning point through medical immunotherapy, adding NaturalAway as the physical mattress trap her doctor's routine couldn't reach. Narrative beats: emotional payoff of buttering toast without tissues, 35-year history of tissues in every drawer, watching her 4-year-old grandson suffer, seeing an allergist, doctor-supervised immunotherapy drops and prescription spray as the true medical breakthrough. Allergist explains the environmental blind spot: air purifiers only catch airborne dust, washing only cleans sheets, but mites live deep in mattress foam. Messenger: former librarian researches textile preservation archives and finds non-toxic lure traps. Month-3 proof: cutting open the card, inspecting under desk lamp with magnifying glass, seeing dark specks on adhesive via bait dye. Answers competitor objections: new mattresses (skin sheds from day one, trap in place from the start), pillow attraction (mites already live near head). Strict compliance: zero health/symptom claims for the card, Toby has no health outcome, card is explicitly an add-on physical trap alongside the doctor's plan.
+**Why this concept:** Angle: The veteran sufferer and retired school librarian who endured 35 years of chronic morning misery and finally had her turning point through medical immunotherapy, adding NaturalAway as the physical trap for the top bedding layer. Fast hook opens with 35-year sink ritual. Doctor-supervised immunotherapy drops and prescription spray are the true medical turning point. Failed fixes value frame: $600 spent on air purifiers set against the card's $2.50/month per bed value. Messenger: daughter Sarah finds non-toxic bedding traps. Month-3 proof: modest inspection under desk lamp showing dark specks via bait dye. Answers all 4 objections: zippered covers (card goes on top under fitted sheet), new mattresses (skin sheds from day one), pillow safety (mites already gather near head), and how to know it works (bait dye visual check). Toby's loop closed with zero health outcome credited to the card. Zero health claims for the card.
 
-**Format:** static image + long primary text (9,478 characters, brand named at 58%)
+**Format:** static image + long primary text (8,119 characters, brand named at 47%)
 **Headline:** Why her mornings changed at 64
 **CTA:** Learn More
 **Landing page:** https://reclaimnutra.com/products/naturalaway-dust-mite-catcher (product page not live yet)
@@ -22,20 +22,223 @@ Prompts: images/specs.json
 
 ## PRIMARY TEXT
 
-At 7:15 on a Thursday morning in December, I was standing in my kitchen buttering toast while the kettle came to a boil.\n\nOutside, the first light of winter was hitting the snow on the hemlock trees in the backyard.\n\nIn the spare bedroom down the hall, my four-year-old grandson Toby was still fast asleep under his quilts.\n\nI had the radio on low, humming along to some old holiday tune, when I suddenly froze with the butter knife in my hand.\n\nI looked at the kitchen counter next to the bread box.\n\nThere was no crumpled wad of paper towels.\n\nThere was no open box of tissues sitting beside my coffee mug.\n\nMy eyes were not streaming. My throat did not feel like I had swallowed a handful of dry sand.\n\nFor thirty-five years of my adult life, that scene would have been impossible.\n\nFor thirty-five years, my mornings started the exact same way.\n\nI would wake up around 6:00 a.m. feeling like a heavy, damp wool blanket had been thrown over my face in the night.\n\nI would sit on the edge of the bed for ten minutes just trying to get air through my nostrils.\n\nThen I would shuffle into the bathroom, lean both hands against the porcelain sink, and blow my nose until the skin around my nostrils was cracked, red, and stinging.\n\nI spent thirty-two years working as an elementary school librarian in suburban Boston.\n\nI could write a three-hundred-page book about how this allergy affected my life.\n\nI kept a box of tissues in the bottom right drawer of the circulation desk, one in the glove compartment of my Buick, and one on every bedside table in the house.\n\nEvery November, when the school turned on the heating system, my coworkers would ask the same well-meaning question:\n\n"Margaret, do you have that cold that's going around?"\n\nIt wasn't a cold. It was my life from October until May.\n\nTwo years ago, I retired.\n\nMy daughter Sarah works night shifts as a dispatch supervisor, so I started keeping Toby two nights a week.\n\nWhen Toby slept in the guest room, I watched him tossing and turning at night, rubbing his face into the blankets. Seeing another generation deal with bed congestion made me realize I could not keep ignoring the problem.\n\nIn February, I finally made an appointment with Dr. Vance, a board-certified allergist in Newton.\n\nDr. Vance did a full skin prick test on my back.\n\nThe dust mite panel flared up into an angry, swollen red circle within ten minutes.\n\nDr. Vance was plain-spoken and clear.\n\nHe said: "Margaret, your immune system has been in a chronic state of alarm for decades because of dust mites."\n\nHe started me on a serious, doctor-supervised medical plan: sublingual immunotherapy drops that I take under my tongue every morning to desensitize my immune system, along with a daily prescription steroid nasal spray.\n\nIt was not an overnight fix.\n\nImmunotherapy takes months of patience while your body slowly learns not to treat microscopic proteins like an invading enemy.\n\nIt took about seven or eight months of daily drops and sprays before my immune system finally settled down.\n\nThat medical plan from my allergist was the true turning point in my life.\n\nThat is why I can stand in my kitchen in December and butter toast without a box of tissues in my hand. That medical desensitization is what gave me my mornings back.\n\nDr. Vance also gave me a stern lecture about my house.\n\nHe told me: "The immunotherapy retrains your immune cells. But you cannot expect medicine to do its job if you are sleeping on top of an active allergen reservoir every night."\n\nDust mites are not like bedbugs or fleas.\n\nWhat they do is live on the millions of dead skin flakes that every human sheds while sleeping.\n\nMattresses, pillows, and sofa cushions are warm, dark, and filled with food. The mites burrow deep into the stuffing, where they multiply and leave behind droppings and shed fragments that trigger allergic reactions every time you breathe in.\n\nI went home determined to clean every square inch of my house.\n\nI washed all of Toby's bedding and my own sheets every single Saturday in 140-degree water.\n\nI bought two three-hundred-dollar HEPA air purifiers, one for my bedroom and one for the spare room.\n\nI dusted the baseboards with damp microfiber cloths.\n\nYet my allergist pointed out the one dirty secret that most allergy sufferers never realize:\n\nAir purifiers only filter particles that are actively floating through the air.\n\nDust mites do not fly. They are heavy, microscopic creatures that live buried deep inside mattress batting and dense foam cushions.\n\nAnd washing sheets only cleans the removable fabric on top.\n\nNeither an air purifier nor a washing machine can reach deep into the core of your mattress.\n\nEvery time you sit on the bed or roll over at night, the weight of your body compresses the mattress like an accordion bellows, pumping invisible particles right up through the weave and into your breathing zone.\n\nThat was the missing piece of the puzzle.\n\nBeing a retired librarian, I spend my free time digging into research. I started looking into how textile curators and historic fabric archives protect delicate antique tapestries and historic mattresses from pest degradation without using harsh chemical sprays.\n\nI found papers describing non-toxic lure traps that use plant-based attractants paired with adhesive sheets to catch pests inside fabric layers.\n\nThat search led me to NaturalAway.\n\nI ordered a package to examine the construction.\n\nIt is a thin, padded green fabric card, roughly 7.5 by 11 centimeters, about the size of my reading glasses case.\n\nInside the green fabric is a plant-based scent lure that attracts dust mites, and an adhesive pad that physically traps them when they crawl in. It includes a bait dye that darkens what it catches so you can verify it later.\n\nIt is non-toxic.\n\nNo chemical sprays, no pesticide powders, no fumes. I would never use a chemical bug spray on a bed where my four-year-old grandson sleeps.\n\nIt is silent. Nothing to plug in, no motor, no cords.\n\nAnd setup took ten seconds.\n\nYou slide it under the mattress or fitted sheet, about 10 to 20 inches from your head, right where body warmth and shed skin flakes gather.\n\nI slid one under my queen mattress, and one under the single mattress in Toby's room.\n\nMy daughter Sarah asked me: "Mom, Toby's guest bed has a fairly new mattress. Does a newer mattress really need one?"\n\nI told her that a newer mattress still gets the same shed skin cells and body warmth every night you sleep on it. Sliding a card under the mattress or fitted sheet puts a physical trap in place from the start.\n\nSarah also asked if the lure would pull mites toward the pillow.\n\nThe answer is that dust mites already live near the head of the bed. That is where human body warmth, exhalations, and skin flakes concentrate. The card simply traps the mites that are already living in that zone.\n\nThe card did not cure my allergy.\n\nMy health turnaround happened because I saw Dr. Vance and stayed committed to my immunotherapy and prescription sprays.\n\nWhat the card did was fill the one blind spot my cleaning routine could never touch.\n\nIt gave me an active physical trap sitting deep inside the mattress fibers, drawing mites onto an adhesive sheet where they cannot escape.\n\nLast week, right at the three-month mark, I went to replace the cards.\n\nI took my old card to my library desk in the den, under an adjustable halogen reading lamp.\n\nI took my sewing shears and snipped open the outer fabric edge.\n\nI pulled out the internal white catch sheet and examined it under my handheld magnifying glass.\n\nUnder the direct beam of the lamp, the bait dye was unmistakable.\n\nScattered across the sticky surface was a distinct collection of tiny dark specks held fast in the glue.\n\nThose specks were not living in my mattress anymore. They were stuck to an adhesive sheet that I dropped into the trash can.\n\nFor the first time in thirty-five years, I felt like I had closed the loop.\n\nMy doctor handles my immune system. My washing machine handles the sheets. And this little green card handles the deep mattress fibers that nothing else can reach.\n\nHere is the current offer running right now:\n\nA 4-pack of cards is $29.99 (was $51.96).\n\nAn 8-pack is $49.99 (normally $103.92).\n\nThe 12-pack is their Most Popular option for a whole home (3 beds plus a living room couch) for $59.99 (was $155.88).\n\nAnd the 20-pack is $89.99 (normally $259.80) for larger homes, multiple couches, and pet beds.\n\nOrders of $50 or more receive free shipping.\n\nYou can order directly from their store here:\nhttps://reclaimnutra.com/products/naturalaway-dust-mite-catcher\n\nIf you are already doing everything your doctor tells you, washing your bedding, and running air purifiers, do not overlook the one place your routine cannot reach.\n\nP.S. Air purifiers are great for floating dust, but dust mites do not fly. They live deep inside mattress foam and cushion batting. A plant-based scent lure that attracts them onto an adhesive pad provides a physical trap where they actually live.\n\nP.P.S. If you have guests staying over for the holidays, slide a card under the guest mattress now. The 12-pack at $59.99 covers three bedrooms plus the living room couch for 9 months of physical trapping. Here is the link again:\nhttps://reclaimnutra.com/products/naturalaway-dust-mite-catcher
+For thirty-five years, my morning started with twenty minutes leaning over the bathroom sink with a box of tissues, blowing my nose until the skin was raw and bleeding.
+
+I would wake up around 6:00 a.m. feeling like a heavy, damp wool blanket had been pressed against my face all night.
+
+My eyes would stream. My throat felt like I had swallowed a spoonful of dry sand.
+
+I spent thirty-two years working as an elementary school librarian in suburban Boston.
+
+I kept a box of tissues in the bottom right drawer of the library circulation desk, one in the glove compartment of my Buick, and one on every bedside table in the house.
+
+Every November, when the school turned on the heating system, teachers would ask if I had that winter bug going around.
+
+It was not a bug. It was my life from October until May.
+
+Two years ago, I retired.
+
+My daughter Sarah works night shifts as a dispatch supervisor, so I keep my four-year-old grandson Toby two nights a week in the spare bedroom.
+
+In February, after decades of assuming this was just how my body was built, I finally made an appointment with Dr. Vance, a board-certified allergist in Newton.
+
+Dr. Vance did a skin prick test on my back.
+
+The dust mite panel flared into an angry, swollen red circle within ten minutes.
+
+Dr. Vance was direct.
+
+He said: "Margaret, your immune system has been in a chronic state of alarm for decades because of dust mites."
+
+He put me on a doctor-supervised medical plan: daily sublingual immunotherapy drops that I take under my tongue every morning to desensitize my immune system, along with a daily prescription steroid nasal spray.
+
+It was not an overnight fix.
+
+Immunotherapy takes months of patience while your body slowly learns not to treat microscopic proteins like an invading enemy.
+
+It took seven or eight months of daily drops and sprays before my immune system finally settled down.
+
+That medical plan from my allergist was the true turning point in my life.
+
+That is why I can stand in my kitchen in December, butter toast, and drink tea without a box of tissues in my hand. That medical desensitization is what gave me my mornings back.
+
+Dr. Vance also gave me a clear explanation about the house.
+
+He told me: "The immunotherapy retrains your immune cells. But you still have to manage the physical bedding where skin flakes land every night."
+
+Dust mites are not like bedbugs or fleas. They live on dead skin flakes.
+
+A single adult sheds roughly a million microscopic skin cells every night. Those flakes fall directly into the top layer of your mattress, your pillows, and your couch cushions.
+
+The dust mites gather right in that warm top layer of bedding where the food lands, leaving behind microscopic droppings and shed fragments that trigger allergic reactions every time you breathe in.
+
+I went home determined to clean every inch of my house.
+
+I washed Toby's bedding and my own sheets every single Saturday in 140-degree water.
+
+Then I spent three hundred dollars on a high-efficiency HEPA air purifier for my bedroom, and another three hundred dollars on one for the spare room. That was six hundred dollars on air purifiers.
+
+Yet my allergist pointed out the blind spot:
+
+Air purifiers only filter particles that are actively floating through the air.
+
+Dust mites do not fly. They live in the top fabric layer of bedding and upholstery.
+
+And washing sheets only cleans the removable fabric you take off. The moment clean sheets go back on, you shed fresh skin flakes right through the weave into the top layer of the mattress.
+
+Neither an air purifier nor a washing machine catches the mites gathering in that top mattress layer.
+
+My daughter Sarah was the one who found the answer.
+
+She had been looking for physical, non-toxic bedding traps and ordered a package of NaturalAway cards for our house.
+
+When she handed me the green card, I examined it carefully.
+
+It is a thin, padded green fabric card, roughly 7.5 by 11 centimeters, about the size of a glasses case.
+
+Inside the green fabric is a plant-based scent lure that attracts dust mites, and an adhesive pad that physically holds them when they crawl in. It includes a bait dye that darkens what it catches so you can verify it later.
+
+It is non-toxic.
+
+No chemical sprays, no pesticide powders, no fumes. I would never use a chemical pesticide on a bed where my four-year-old grandson sleeps.
+
+It is silent. Nothing to plug in, no motor humming, no cords on the floor.
+
+And setup took ten seconds.
+
+You slide it under the fitted sheet or under the mattress, about 10 to 20 inches from your head, right where body warmth and shed skin flakes gather.
+
+I slid one under my queen mattress, and one under the single mattress in the spare room where Toby sleeps.
+
+Sarah asked me two questions that a lot of people have.
+
+First: "Mom, Toby's guest bed has a fairly new mattress. Does a newer mattress really need one?"
+
+I told her that a newer mattress still gets the same shed skin cells and body warmth every night you sleep on it. Sliding a card under the fitted sheet puts a physical trap in place right from the start.
+
+Second: "Will the lure pull mites toward the pillow?"
+
+No. Dust mites already gather 10 to 20 inches from your head because that is where body warmth and shed skin flakes land every night. The card does not draw mites across the room. It simply catches what crawls into that top sleeping zone.
+
+Another common question is: "What if I already have a zippered mattress encasement?"
+
+If you use a zippered cover on your bed, the card goes right on top of the encasement, underneath your fitted sheet. Never inside the cover. That way it sits directly where skin flakes and warmth settle on the surface.
+
+The card did not cure my allergy.
+
+My health turnaround happened because I saw Dr. Vance and stayed committed to my immunotherapy and prescription sprays.
+
+What the card did was fill the physical blind spot in my cleaning routine that washing and air purifiers could not touch.
+
+It gave me an active physical trap sitting right in the top layer of the bed, holding mites on an adhesive pad when they crawl in.
+
+Last week, right at the three-month mark, I went to replace the cards.
+
+I took my old card to my library desk under an adjustable halogen reading lamp.
+
+I used sewing shears to snip open the fabric edge and pulled out the internal white catch sheet.
+
+Under the direct beam of the lamp, the bait dye was unmistakable.
+
+Scattered across the sticky surface was a distinct collection of tiny dark specks held fast in the glue.
+
+Seeing that simple physical confirmation on the pad showed me the trap had worked exactly as intended.
+
+Think about the cost comparison.
+
+I spent six hundred dollars on two HEPA air purifiers that could only catch airborne dust.
+
+By comparison, a 4-pack of NaturalAway cards is $29.99 (was $51.96).
+
+That is less than $7.50 a card. Each card lasts three months, which comes out to less than $2.50 a month per bed.
+
+An 8-pack is $49.99 (was $103.92).
+
+The 12-pack is their Most Popular option for a whole home (3 beds plus a living room couch) for $59.99 (was $155.88). That covers three bedrooms plus the living room couch for 9 months of physical trapping (or three beds for a full year).
+
+And the 20-pack is $89.99 (was $259.80) for larger homes, multiple couches, and pet beds.
+
+Orders of $50 or more receive free shipping.
+
+If you are already doing everything your doctor tells you, washing your bedding, and running air purifiers, do not overlook the top layer of your mattress where skin flakes land.
+
+Tap below to order your cards:
+https://reclaimnutra.com/products/naturalaway-dust-mite-catcher
+
+P.S. Air purifiers catch floating dust, but dust mites live in the top fabric layer of bedding. A plant-based scent lure that attracts them onto an adhesive pad provides a physical trap where they actually gather.
+
+P.P.S. If you have guests staying over for the holidays, slide a card under the guest mattress now. The 12-pack at $59.99 covers three bedrooms plus the living room couch for 9 months. Here is the link again:
+https://reclaimnutra.com/products/naturalaway-dust-mite-catcher
 
 ---
 
 ## Alternate hooks
 
-**H2:** At 7:15 on a Thursday morning, I stood by the stove buttering toast and realized there was no box of tissues on the counter for the first time in thirty-five years.
+**H2:** For thirty-five years, my morning started with twenty minutes leaning over the bathroom sink with a box of tissues, blowing my nose until it was raw.
 **H3:** For thirty-two years as an elementary school librarian, I kept a box of tissues in the bottom drawer of the circulation desk and told everyone it was just a winter cold.
-**H4:** Watching my four-year-old grandson rub his face into his blankets at night made me realize I could not keep ignoring our beds.
+**H4:** At sixty-four years old, I finally found out why every November felt like an endless head cold.
 
 ---
 
-## SHORT CUT (LF10S, 5,587 characters, brand at 60%)
+## SHORT CUT (LF10S, 4,248 characters, brand at 47%)
 
 **Headline:** Why her mornings changed at 64
 
-At 7:15 on a cold December morning in suburban Boston, I stood in my kitchen buttering toast while the kettle whistled on the stove.\n\nOutside, the first light of winter was hitting the snow on the hemlock trees.\n\nDown the hall in the spare bedroom, my four-year-old grandson Toby was still fast asleep under his quilts.\n\nI looked down at the counter next to my coffee mug and realized something that stopped me in my tracks.\n\nFor the first time in thirty-five years, there was no box of tissues beside me.\n\nMy eyes were not streaming. My throat did not feel like I had swallowed a handful of dry sand.\n\nFor over three decades as an elementary school librarian, my mornings were an ordeal.\n\nI would wake up around 6:00 a.m. feeling like a heavy wool blanket had been thrown over my face. I would sit on the edge of the mattress for ten minutes just trying to get air through my nostrils, then spend the next half hour blowing my nose over the bathroom sink until the skin was cracked and bleeding.\n\nI kept a box of tissues in the bottom right drawer of the library circulation desk, one in the glove compartment of my Buick, and one on every bedside table in the house.\n\nEvery November, when the school turned on the heating system, teachers would ask if I had that winter bug going around. It was not a bug. It was my life from October until May.\n\nTwo years ago, I retired and started keeping Toby two nights a week while his mother worked evening shifts.\n\nWhen Toby slept in the guest room, I watched him tossing and turning at night, rubbing his nose into the blankets. Seeing another generation start down that same miserable road made me realize I could not keep ignoring it.\n\nIn February, I finally made an appointment with Dr. Vance, a board-certified allergist in Newton.\n\nA skin prick test confirmed a severe reaction to dust mites.\n\nDr. Vance put me on a doctor-supervised medical plan: daily sublingual immunotherapy drops to desensitize my immune system, along with a daily prescription steroid nasal spray.\n\nIt took seven months of patience, but that medical treatment was the true turning point in my life. It retrained my immune response and gave me my mornings back.\n\nDr. Vance also warned me about the house:\n\n"Immunotherapy trains your immune cells, but you cannot sleep on an active allergen reservoir every night."\n\nDust mites are not like bedbugs. They feed on the million dead skin cells humans shed every single night. The mites burrow deep inside warm mattress batting and foam, multiplying and leaving behind droppings and shed fragments that trigger histamine flare-ups.\n\nI went home and washed all our bedding in 140-degree water every week. I bought two HEPA air purifiers.\n\nYet air purifiers only catch particles floating in the air. Dust mites do not fly. And washing only cleans the removable sheets on top.\n\nNeither an air purifier nor a washing machine can reach deep into the core of your mattress. Every time you sit down or roll over, the mattress compresses like an accordion bellows, pumping invisible particles right up toward your face.\n\nAs a retired librarian, I started looking into how textile archives protect antique fabrics from pests without toxic sprays. I found research on physical lure traps that use plant-based attractants paired with adhesive sheets.\n\nThat led me to NaturalAway.\n\nIt is a thin green fabric card, roughly 7.5 by 11 centimeters.\n\nInside is a plant-based scent lure that attracts dust mites, and an adhesive pad that physically traps them when they crawl in. It includes a bait dye that darkens what it catches so you can verify it later.\n\nIt is non-toxic, with no chemical sprays or pesticides. It is silent, with no cords or plugs.\n\nYou slide it under the mattress or fitted sheet, 10 to 20 inches from your head.\n\nPeople ask if the lure will draw mites toward the pillow. It does not. Dust mites already live near the head of the bed because that is where body warmth, humidity, and skin flakes concentrate. The card simply traps what is already dwelling in that zone.\n\nMy daughter asked if Toby's newer guest bed needed one. The answer is yes. Even on a newer mattress, skin cells and body warmth gather in the bedding every night. Putting a catcher under the mattress or fitted sheet puts a physical trap in place from day one.\n\nThe card did not cure my allergy. My doctor's immunotherapy did that. But the card filled the physical blind spot in my cleaning routine by trapping mites inside the mattress that washing and purifiers could never touch.\n\nAt three months, I cut open the card at my library desk and checked the catch sheet under a reading lamp with a magnifying glass.\n\nThe bait dye made the result clear: a collection of tiny dark specks trapped flat against the adhesive. They were sealed on a glue sheet that went straight into the kitchen trash.\n\nHere is the current offer running right now:\n\nA 4-pack of cards is $29.99 (was $51.96).\n\nAn 8-pack is $49.99 (normally $103.92).\n\nThe 12-pack is their Most Popular whole-home package (3 beds plus a couch) for $59.99 (was $155.88).\n\nAnd the 20-pack is $89.99 (was $259.80).\n\nOrders of $50 or more receive free shipping.\n\nYou can order directly from their store here:\nhttps://reclaimnutra.com/products/naturalaway-dust-mite-catcher\n\nP.S. Air purifiers catch floating dust, but dust mites live deep inside mattress batting. A plant-based scent lure paired with an adhesive pad traps them where they dwell. The 12-pack at $59.99 covers three beds plus the couch for 9 months.
+For thirty-five years, my morning started with twenty minutes leaning over the bathroom sink with a box of tissues, blowing my nose until the skin was raw and bleeding.
+
+I would wake up around 6:00 a.m. feeling like a heavy wool blanket had been pressed against my face.
+
+For over three decades as an elementary school librarian in suburban Boston, I kept a box of tissues in my desk drawer, one in the glove compartment of my Buick, and one on every bedside table in the house. Every November, coworkers would ask if I had that winter bug going around. It was not a bug. It was my life.
+
+Two years ago, I retired and started keeping my four-year-old grandson Toby two nights a week while his mother worked evening shifts.
+
+In February, I finally saw an allergist, Dr. Vance.
+
+A skin prick test confirmed a severe reaction to dust mites. Dr. Vance put me on a doctor-supervised medical plan: daily sublingual immunotherapy drops to desensitize my immune system, along with a daily prescription steroid nasal spray.
+
+It took seven months of patience, but that medical treatment was the true turning point in my life. It retrained my immune response and gave me my mornings back.
+
+Dr. Vance also warned me about the bedding:
+
+"Immunotherapy trains your immune cells, but you cannot sleep on an active allergen reservoir every night."
+
+Dust mites are not like bedbugs or fleas. They feed on the dead skin cells humans shed while sleeping. They gather in the warm top layer of your mattress, leaving behind droppings and shed fragments that trigger histamine flare-ups.
+
+I washed bedding in 140-degree water weekly, and spent six hundred dollars on two HEPA air purifiers.
+
+Yet air purifiers only catch particles floating in the air. Dust mites do not fly. And washing only cleans the removable sheets on top. The moment fresh sheets go back on, shed skin flakes fall right through the weave into the top layer of the mattress.
+
+My daughter Sarah found the answer when looking for non-toxic bedding traps: NaturalAway.
+
+It is a thin green fabric card, roughly 7.5 by 11 centimeters.
+
+Inside is a plant-based scent lure that attracts dust mites, and an adhesive pad that physically holds them when they crawl in. A bait dye darkens what it catches so you can verify it later.
+
+It is non-toxic, with no chemical sprays or pesticides. It is silent, with no cords or plugs.
+
+You slide it under the fitted sheet or under the mattress, 10 to 20 inches from your head.
+
+People ask if the lure will draw mites toward the pillow. It does not. Dust mites already gather near the head of the bed because that is where warmth and shed skin flakes concentrate. The card simply catches what crawls into that top zone.
+
+If you have a zippered mattress encasement, the card goes on top of the cover, under your fitted sheet. Never inside the cover. It sits right where skin flakes settle.
+
+And if you have a newer mattress, skin cells and warmth land in the bedding starting on night one. A card under the fitted sheet puts a physical trap in place from day one.
+
+The card did not cure my allergy. My doctor's immunotherapy did that. But the card filled the physical blind spot in my cleaning routine by trapping mites in the top mattress layer that washing and purifiers cannot touch.
+
+At three months, I cut open the card at my desk and checked the catch sheet under a reading lamp. The bait dye made the result clear: a scattering of tiny dark specks stuck flat to the adhesive.
+
+I spent six hundred dollars on air purifiers that could only catch airborne dust.
+
+By comparison, a 4-pack of NaturalAway cards is $29.99 (was $51.96). That is less than $7.50 a card, or about $2.50 a month per bed.
+
+An 8-pack is $49.99 (was $103.92).
+
+The 12-pack is their Most Popular whole-home package (3 beds plus a couch) for $59.99 (was $155.88).
+
+And the 20-pack is $89.99 (was $259.80). Orders of $50 or more receive free shipping.
+
+Tap below to order your cards:
+https://reclaimnutra.com/products/naturalaway-dust-mite-catcher
+
+P.S. Air purifiers catch floating dust, but dust mites live in the top fabric layer of bedding. A plant-based scent lure paired with an adhesive pad traps them where they gather. The 12-pack at $59.99 covers three beds plus the couch for 9 months.

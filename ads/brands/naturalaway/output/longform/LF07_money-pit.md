@@ -4,9 +4,9 @@
 
 **Persona:** The Exhausted Spender (mid-40s bookkeeper, Mid-Atlantic townhouse, tracked every receipt across thousands spent on purifiers, dehumidifiers, mattresses, and couch replacements before discovering the physical mattress blind spot)
 
-**Why this concept:** Directly targets the sufferer who has already spent thousands on industrial dehumidifiers, HEPA purifiers, new mattresses, and crinkly plastic covers without solving the deep mattress core. Validates their financial fatigue, respects their medical care, answers objections on new mattresses and zippered covers, and positions the card as an inexpensive physical catch-trap for the one unreachable zone.
+**Why this concept:** Directly targets the sufferer who has already spent thousands on industrial dehumidifiers, HEPA purifiers, new mattresses, and crinkly plastic covers without solving the top-layer mattress reality. Validates their financial fatigue, respects their medical care, answers objections on new mattresses, zippered covers, pillow safety, and monitoring, and positions the card as an inexpensive physical catch-trap right where skin flakes land.
 
-**Format:** static image + long primary text (11,999 characters, brand named at 51%)
+**Format:** static image + long primary text (12,164 characters, brand named at 47%)
 **Headline:** The $6,418 Receipt on My Desk
 **CTA:** Learn More
 **Landing page:** https://reclaimnutra.com/products/naturalaway-dust-mite-catcher (product page not live yet)
@@ -50,7 +50,7 @@ Did it change what happened when I pulled the duvet up at ten at night? Not one 
 
 Line item four: $1,350.00 for a new hybrid mattress.
 
-A lot of people ask: "Why would I need anything else if I just bought a brand-new mattress?"
+A lot of people ask: "Why would I need anything else if I just bought a new mattress?"
 
 I thought the exact same thing. I convinced myself our five-year-old mattress had turned into an allergen trap. My husband and I spent a rainy Saturday wrestling the old mattress down a narrow flight of stairs, dragging it across the gravel, and leaving it on the curb for bulk trash day. The new mattress arrived in a cardboard box, wrapped in thick industrial plastic.
 
@@ -58,7 +58,7 @@ We let it expand, and for the first few weeks, I thought I had solved the entire
 
 Two months later, the exact same nighttime irritation returned.
 
-Here is the frustrating reality of buying a new mattress: night after night, human beings shed microscopic skin flakes into the bed. Dust mites follow the shed skin flakes right back into the fresh padding. A brand-new mattress only stays empty until you start sleeping on it.
+Here is the frustrating reality of buying a new mattress: night after night, human beings shed microscopic skin flakes into the bed. Dust mites follow the shed skin flakes right back into the fresh padding. A brand-new mattress only stays empty until you start sleeping on it, because mites gather where the food lands.
 
 Line item five: $128.00 for two zippered mattress encasements.
 
@@ -74,7 +74,7 @@ Line item six: $1,650.00 for a new living room couch.
 
 Our old microfiber sofa had become unmanageable. After forty minutes of watching TV on a Sunday evening, my eyes would burn. I convinced myself that buying a firm sofa with tight upholstery would fix it.
 
-It felt fine for about eight months. Then the exact same heavy sensation settled right back into the cushions.
+It felt fine for about eight months. Then skin flakes accumulated on the cushions, and the exact same heavy sensation settled right back into the seat.
 
 Add in the weekly routine.
 
@@ -88,37 +88,19 @@ I closed the screen and told my husband:
 
 "I am seriously done buying things."
 
-I felt defeated. I had spent thousands of dollars on appliances, furniture, and heavy hardware, and none of it had changed the physical reality of my home.
+I felt defeated. My allergist had already prescribed me a fluticasone propionate nasal spray and sublingual allergy drops, which handled my medical care and retrained my immune response over the months. But my home environment still felt like a constant battleground.
 
-The turning point for my health did not come from an appliance or furniture. It came from a board-certified allergist at the medical center in Columbia.
+When I talked to my doctor at my follow-up visit, she explained the core physical reality that made everything on my spreadsheet click into place:
 
-She ran a full skin-prick panel on my forearms, and within fifteen minutes pointed to a large red welt.
+Dust mites do not drift around the open air like fruit flies. An air purifier only filters particles that happen to float into the air currents. It does nothing to what settles on the bed.
 
-House dust mites.
-
-She put me on a structured medical regimen: a prescription fluticasone propionate nasal spray and sublingual allergy drops to gradually train my immune system.
-
-That medical care is what addressed my body and began retraining my immune response over the following months.
-
-Chronic reactions belong in an allergist's office, not on home improvement forums.
-
-While we were talking, my doctor explained the physical reality of the dust mite habitat, and that was the moment everything on my spreadsheet clicked into place.
-
-Dust mites do not drift around the open room like fruit flies. They do not live on bare flooring.
-
-They live inside fibrous padding, where humans shed skin cells and body heat creates micro-humidity.
+Dust mites gather in the top layer of the bed, right where skin flakes land.
 
 The average adult sheds about a gram of microscopic dead skin flakes every single day. Most of that shedding happens where you spend seven or eight stationary hours: directly in your bed, and on the sofa where you sit in the evening.
 
-Dust mites nest inside the interior foam, batting, and padding layers of the mattress.
+Washing your sheets in hot water cleans the linen on Sunday morning. But human beings shed skin flakes on Sunday night, Monday night, and Tuesday night. Between washes, skin flakes land on the bed, and dust mites gather right in that top layer to feed.
 
-When you run an air purifier, you filter the air currents floating through the room. A fan cannot pull particles out from inside a dense foam mattress.
-
-When you wash sheets in hot water, you clean the surface fabric. The internal padding of the mattress remains untouched.
-
-When you vacuum the top of the bed, you pull suction from the top fraction of an inch. It does nothing to the interior layers where mites actually nest.
-
-I had spent over six thousand dollars filtering the air, cooling the room, and replacing surface items, while the internal cores of our mattress and couch sat there untouched.
+And what about a zippered cover? People assume a zippered cover solves the issue. But a zippered cover seals the mattress underneath. Dead skin flakes land on top of the cover, right on the fitted sheet where you sleep. Dust mites gather right there on top of the encasement. A zippered cover cannot catch what settles on top of it.
 
 The introduction to NaturalAway happened in late October at the laundromat on Route 40.
 
@@ -128,7 +110,7 @@ She leaned over the folding counter and chuckled.
 
 "Hon, you are going to wash those blankets until there is no cotton left," she said.
 
-I told her about the dust mite allergy, the new mattress, and how frustrated I was.
+I told her about my dust mite allergy, the new mattress, and how frustrated I was.
 
 Mrs. Gable nodded, grabbed a dry-cleaning claim slip, and wrote a name on the back with a blue ballpoint pen.
 
@@ -136,13 +118,13 @@ Mrs. Gable nodded, grabbed a dry-cleaning claim slip, and wrote a name on the ba
 
 I took the slip home and looked up the name: the NaturalAway Non-Toxic Dust Mite Catcher.
 
-I was skeptical. A small green fabric card for thirty dollars seemed almost too simple after spending thousands on commercial equipment. But the physical logic made sense.
+I was skeptical. A small green fabric card for thirty dollars seemed almost too simple after spending over six thousand dollars on equipment. But the physical logic made sense.
 
-Instead of trying to blow air across the room or spray chemicals onto the bed, the card acts as a silent physical trap placed directly in the mattress zone.
+Dust mites gather in the top layer of the bed where skin flakes land. The card sits right there.
 
 It is a thin, padded green fabric card, about 7.5 by 11 centimeters, roughly the size of a phone, and flat.
 
-Inside the green fabric pad is a plant-based scent lure. The scent attracts dust mites out from the foam and fabric layers where they nest.
+Inside the green fabric pad is a plant-based scent lure. The scent attracts dust mites that come to the card.
 
 As they crawl inside the card, they step onto an internal adhesive pad that holds them, their cast skins, and their droppings in place.
 
@@ -152,6 +134,14 @@ There are no chemical sprays. There are no fumes, no toxic pesticides, no powder
 
 There is no motor, no fan, no cord, and zero electricity draw. It is silent.
 
+People often ask: "Can it go near the pillow, and is it safe?"
+
+Because it uses a plant-based scent lure with no toxic chemicals, it is safe to use in your sleeping environment. You slide it 10 to 20 inches down from where your head rests, under the fitted sheet (or on top of a zippered encasement if you use one), directly where skin flakes land. It is safe for adult beds, couches, and pet beds, though you should never place it inside a pillowcase, and never use it in an infant crib or toddler bed.
+
+Another common question is: "How do I know it is working if it does not make a sound?"
+
+The card is passive. It does not have an app or a glowing sensor light. It simply sits in the bedding, capturing what steps onto the adhesive pad.
+
 Setup took ten seconds.
 
 I lifted the corner of our fitted sheet and slid the card between the sheet and the mattress, about fifteen inches down from where my pillow rests, right under where my torso lies at night.
@@ -160,7 +150,7 @@ Then I set a calendar alert on my phone for ninety days out: January 28th.
 
 One card works continuously for three full months.
 
-During those three months, I did not have to empty a water tank. I did not have to listen to a compressor hum. It just sat silently under the bed.
+During those three months, I did not have to empty a water tank. I did not have to listen to a compressor hum. It just sat silently in the bedding.
 
 When my ninety-day calendar alert went off, I went upstairs to check it.
 
@@ -174,25 +164,25 @@ I did not see an insect invasion or a horror movie.
 
 What I saw under the light was a light scattering of faint, tiny dark specks caught in the dye across the sticky pad.
 
-It was modest, quiet physical proof that mites had walked onto the sheet and remained trapped there.
+It was modest, quiet personal evidence that dust mites had walked onto the sheet and remained trapped there.
 
-I folded the sheet up, dropped it into the kitchen trash bin, took a fresh green card from the box, and slid it back under the mattress.
+I folded the sheet up, dropped it into the kitchen trash bin, took a fresh green card from the box, and slid it back under the fitted sheet.
 
 NaturalAway did not replace my doctor's prescription drops. It did not replace washing my bedsheets. It does not make health promises.
 
-What it does is provide a simple physical trap that sits where my $6,400 worth of appliances and furniture could never reach: right inside the mattress zone where dust mites nest, holding them on an adhesive pad.
+What it does is provide a simple physical trap that sits right in the top layer of the bed where dust mites gather to feed, catching what lands on the adhesive pad.
 
 On my expense spreadsheet, a 4-pack of NaturalAway cards costs $29.99.
 
 Compare that to:
 - $389.00 for a noisy dehumidifier that drove up my electric bill by $118.00 a month.
 - $299.99 for an air purifier plus $79.00 filter replacements.
-- $1,350.00 for a new mattress that gathered dust again within months.
+- $1,350.00 for a new mattress that gathered skin flakes again within weeks.
 - $128.00 for plastic encasements that crackled like trash bags and trapped body heat.
 
-For thirty dollars, it covers one bed for an entire year, or two beds for six months.
+A 4-pack costs $29.99. That covers one bed for an entire year (one card every three months). That works out to under $2.50 a month, or about $7.50 per spot.
 
-For anyone who has already spent hundreds or thousands of dollars trying to manage a home environment, an expensive machine humming all night is not the only answer.
+For anyone who has already spent over six thousand dollars on appliances trying to manage a home environment, an expensive machine humming all night is not the answer.
 
 NaturalAway is available in several bundle sizes depending on your home:
 
@@ -206,9 +196,9 @@ Orders of $50 or more qualify for free shipping.
 You can order directly from their official store here:
 https://reclaimnutra.com/products/naturalaway-dust-mite-catcher
 
-Throwing away furniture or boiling sheets until they fall apart is not sustainable. Keep up with professional medical guidance, keep your home clean, and let this small green card cover the one place your vacuum and purifier cannot reach.
+Throwing away furniture or boiling sheets until they fall apart is not sustainable. Keep up with professional medical guidance, keep your home clean, and place a simple physical catch-pad right where skin flakes land.
 
-P.S. If you use a zippered encasement on your mattress, here is an important placement rule: slide the card on top of the zippered cover, directly under the fitted sheet. Never put it inside the encasement. Placing it on top of the cover under the fitted sheet catches what crawls through the bedding where skin flakes land. If you do not use an encasement, simply slide it under your fitted sheet or under the mattress, 10 to 20 inches down from the pillow. Never put it inside a pillowcase, and never use it in an infant crib or toddler bed.
+P.S. If you use a zippered encasement on your mattress, here is the placement rule: slide the card on top of the zippered cover, directly under the fitted sheet. Never put it inside the encasement. Placing it on top of the cover under the fitted sheet catches what gathers in the bedding where skin flakes land. If you do not use an encasement, simply slide it under your fitted sheet or under the mattress, 10 to 20 inches down from the pillow. Never put it inside a pillowcase, and never use it in an infant crib or toddler bed.
 
 P.P.S. You can view the multi-card bundles and get the $29.99 pricing directly at the official link here:
 https://reclaimnutra.com/products/naturalaway-dust-mite-catcher
@@ -223,7 +213,7 @@ https://reclaimnutra.com/products/naturalaway-dust-mite-catcher
 
 ---
 
-## SHORT CUT (LF07S, 5,477 characters, brand at 46%)
+## SHORT CUT (LF07S, 6,276 characters, brand at 42%)
 
 **Headline:** The $6,418 Receipt on My Desk
 
@@ -231,19 +221,21 @@ Row 41 of my household expense spreadsheet is labeled "Environmental."
 
 The total at the bottom is $6,418.33.
 
-I am a bookkeeper by trade. Every line item in that row represents eighteen months of trying to buy my way out of an invisible problem in my Maryland townhouse.
+I am a bookkeeper by trade. Every line item represents eighteen months of trying to buy my way out of dust mite flare-ups in my Maryland townhouse.
 
 Line item one: $389.00 for a 50-pint dehumidifier for the upstairs landing that drove up my electric bill by $118.00 a month and groaned like an idling truck outside my bedroom door.
 
-Line items two and three: two HEPA air purifiers at $299.99 each, plus $79.00 filter cartridges every four months. The room air smelled crisper, but nighttime irritation remained.
+Line items two and three: two HEPA air purifiers at $299.99 each, plus $79.00 filter cartridges every four months. The room air smelled crisper, but it did not stop dust mites from gathering where I slept.
 
 Line item four: $1,350.00 for a new hybrid mattress.
 
-A lot of people ask: "Why would I need anything else if I just bought a brand-new mattress?"
+A lot of people ask: "Why would I need anything else if I just bought a new mattress?"
 
-I thought the exact same thing. We hauled the old mattress to the curb in the rain, let the new one expand, and felt optimistic. Two months later, the exact same irritation returned. Human beings shed dead skin flakes every single night, and dust mites follow the shed skin flakes right into the fresh padding. A new mattress only stays empty until you sleep on it.
+I thought the exact same thing. We hauled the old mattress to the curb in the rain, let the new one expand, and felt optimistic. Two months later, the exact same irritation returned. Human beings shed dead skin flakes every single night, and dust mites follow the shed skin flakes right into the fresh padding. A new mattress only stays empty until you sleep on it, because mites gather where the food lands.
 
-Line item five: $128.00 for two zippered mattress encasements. Sleeping on them felt and sounded like lying on a plastic contractor garbage bag. Every turn made a screeching crinkle, and the waterproof backing trapped body heat until I woke up sweating on freezing winter nights. I ripped them off after three weeks.
+Line item five: $128.00 for two zippered mattress encasements. Sleeping on them felt and sounded like lying on a plastic contractor garbage bag. Every turn made a screeching crinkle, and the waterproof backing trapped body heat until I woke up sweating on freezing winter nights.
+
+People often say: "I already have a zippered cover, so the mattress is sealed." A zippered encasement seals the mattress underneath, but dead skin flakes land on top of the cover, right onto the fitted sheet where you sleep. Dust mites gather right there on top of the encasement. A zippered cover cannot catch what settles on top of it.
 
 Line item six: $1,650.00 for a new living room couch that felt fine for eight months before the same heavy sensation returned.
 
@@ -251,29 +243,33 @@ Add in boiling our sheets on sanitize at 140 degrees every Sunday morning until 
 
 By August, looking at that $6,418.33 total, I told my husband: "I am seriously done buying things."
 
-The turning point for my health came from a board-certified allergist in Columbia. A skin-prick panel confirmed house dust mites, and she put me on prescription fluticasone propionate nasal spray and sublingual allergy drops. That medical care is what addressed my immune response over the following months.
+My allergist handled my medical care with prescription fluticasone propionate nasal spray and sublingual allergy drops. But she also explained why my spending had failed: dust mites do not drift in the open room. Air purifiers only blow air across the bedroom. Dust mites gather in the top layer of the bed, right where dead skin flakes land. Washing sheets cleans the linen on laundry day, but skin flakes shed every single night between washes.
 
-She also explained why my spending had failed: dust mites do not drift in the open room. They nest inside dense mattress foam and upholstery padding where skin cells collect. Air purifiers only filter floating particles. Vacuums only pull suction from the top fraction of an inch of fabric. Washing sheets only cleans the removable linen. The internal padding remains untouched.
-
-My introduction to NaturalAway happened at the Route 40 laundromat. The manager, Mrs. Gable, watched me hauling heavy duvets to boil for the third Sunday in a row. She wrote a name on the back of a claim slip: "My daughter is a pediatric nurse in Baltimore. She stopped boiling bedding and uses these small fabric catcher cards under her mattress."
+My introduction to NaturalAway happened at the Route 40 laundromat. The manager, Mrs. Gable, watched me hauling heavy duvets to boil for the third Sunday in a row. She wrote a name on a claim slip: "My daughter is a pediatric nurse in Baltimore. She stopped boiling bedding and uses these small fabric catcher cards under her mattress."
 
 The product is the NaturalAway Non-Toxic Dust Mite Catcher.
 
+Dust mites gather in the top layer of the bed where skin flakes land. The card sits right there.
+
 It is a thin, padded green fabric card, about 7.5 by 11 centimeters, roughly phone-sized, and flat.
 
-Inside is a plant-based scent lure that attracts dust mites out from foam padding. As they crawl inside the sleeve, an internal adhesive pad holds them, their cast skins, and their droppings in place. A built-in bait dye darkens what gets caught so you can see it under light.
+Inside is a plant-based scent lure that attracts dust mites that come to the card. As they crawl inside the sleeve, an internal adhesive pad holds them, their cast skins, and their droppings in place. A built-in bait dye darkens what gets caught so you can see it under light.
 
 No chemical sprays, no fumes, no toxic pesticides, no powders, and no ozone. It is silent and requires zero electricity.
+
+People ask: "Can it go near the pillow, and is it safe?" Because it uses a plant-based scent lure with no toxic chemicals, it is safe in sleeping areas. You slide it 10 to 20 inches down from where your head rests, under the fitted sheet (on top of an encasement if you use one), directly where skin flakes land. It is safe for adult beds, couches, and pet beds, though never for pillowcases, infant cribs, or toddler beds.
+
+And: "How do I know it is working if it is silent?" The card is passive. It has no fan or light. It sits in the bedding, capturing what steps onto the adhesive pad.
 
 Setup took ten seconds. I slid the card between my mattress and fitted sheet, about fifteen inches down from my pillow under where my torso rests.
 
 One card works continuously for three full months.
 
-At ninety days, I cut along the outer fabric seam with kitchen scissors, pulled out the adhesive sheet, and held my phone flashlight behind it. I did not see an insect invasion. What I saw was a light scattering of faint dark specks caught in the dye across the sticky pad. It was quiet, modest physical proof that mites had walked onto the sheet and remained trapped.
+At ninety days, I cut along the outer fabric seam with kitchen scissors, pulled out the adhesive sheet, and held my phone flashlight behind it. I did not see an insect invasion. What I saw was a light scattering of faint, tiny dark specks caught in the dye across the sticky pad. It was quiet, modest personal evidence that dust mites had walked onto the sheet and remained trapped.
 
-NaturalAway did not replace my doctor's prescription drops or washing my sheets. What it did was provide a simple physical trap that sits where appliances cannot reach: right inside the mattress zone where dust mites nest.
+NaturalAway did not replace my doctor's prescription drops or washing my sheets. What it did was provide a simple physical trap that sits right in the top layer of the bed where dust mites gather to feed.
 
-On my spreadsheet, a 4-pack costs $29.99. That covers one bed for an entire year (one card every 3 months), or two beds for six months.
+On my spreadsheet, a 4-pack costs $29.99. That covers one bed for an entire year (one card every three months). That works out to under $2.50 a month, or about $7.50 per spot.
 
 Available bundles:
 - 4 cards: $29.99 (was $51.96). Covers one bed for a full year.
@@ -286,9 +282,9 @@ Orders of $50 or more qualify for free shipping.
 Official store:
 https://reclaimnutra.com/products/naturalaway-dust-mite-catcher
 
-Keep up with your doctor, keep your home clean, and let this small green card cover the one place your vacuum and purifier cannot reach.
+Keep up with your doctor, keep your home clean, and place a simple physical catch-pad right where skin flakes land.
 
-P.S. If you use a zippered encasement on your mattress, slide the card on top of the cover, directly under the fitted sheet. Never put it inside the encasement. On top of the cover, it catches what crawls through the bedding where skin flakes shed. If you do not use an encasement, simply slide it under your fitted sheet or mattress, 10 to 20 inches down from the pillow. Never put it inside a pillowcase, and never use it in an infant crib or toddler bed.
+P.S. If you use a zippered encasement on your mattress, slide the card on top of the cover, directly under the fitted sheet. Never put it inside the encasement. On top of the cover, it catches what gathers in the bedding where skin flakes shed. If you do not use an encasement, simply slide it under your fitted sheet or mattress, 10 to 20 inches down from the pillow. Never put it inside a pillowcase, and never use it in an infant crib or toddler bed.
 
 P.P.S. Multi-card bundle pricing is available at the official link here:
 https://reclaimnutra.com/products/naturalaway-dust-mite-catcher
