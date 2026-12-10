@@ -166,4 +166,4 @@ Owner asked for: a gallery carousel on desktop and mobile, TrueClean's gallery i
   - Clicking adds the pack via /cart/add.js and re-renders the drawer (na.js).
   - All settings are under Theme settings > Cart drawer > Upsells.
 - **Payment badges** sit under Secure Checkout: `shop.enabled_payment_types` drawn with `payment_type_svg_tag`, with "Safe & Secure Checkout" above them (StefanBrain).
-- Live theme commit 37abf15, not yet published.
+- Live theme commit 37abf15, published 2026-12-10. Tested on the live site (iPhone 13): both cards render, adding the 6-Pack re-rendered the drawer (6 + 12 cards, total $99.98, save $133.84), and 9 payment icons show (2 rows).
