@@ -1,7 +1,7 @@
 # COM471 "Pixar Europe Travel" v3 (2026-12-05)
 
 Pixar-style 3D first-person story (Margaret, 61, Rome and Florence), three hooks on one body, 1:55, 1080x1920, 71 shots. Rebuilt from v2 on `.claude/skills/cartoon-ads` after the user's notes.
-Review: https://claude.ai/artifact/SDqfxCRYqNgyitms2iK6ss#COM471-H1-v3 · Drive: "COM471 - Pixar Europe Travel (in review)".
+Review: https://claude.ai/artifact/SDqfxCRYqNgyitms2iK6ss#COM471-H1-v3 · Drive (final, approved 2026-12-10 via Ready to Launch): "COM471 - Pixar Europe Travel" https://drive.google.com/drive/folders/1XZ5Oxf0AbBrmlr_9ldFqYcphlvDH2D4-
 
 - Copy: StefanBrain's v2 script, unchanged (`../pixar3/v2/PIXAR_V2_COPY.md`, `edit/vo_script.json`); end-card lines are StefanBrain's. Voice: ElevenLabs eleven_v3, Matilda, new take. Music: the v2 Suno bed.
 - Gates: `edit/checks_v2.md` (the 14 checks on v2) → `edit/remarks_v3.md` (28 remarks) → `edit/script_table.md`, `edit/scene_bible.md` (from `edit/scenes471v3.py`) → sheets and 76 keyframes (`gen3/jobs_*.json`) → 76 clips, one per shot → `edit/edl471v3.py` + `edit/ov471v3.json` (in and out points from watching each clip) → `edit/checks.md` (14 pass).
