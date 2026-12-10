@@ -1,0 +1,3 @@
+Much better: the couch payoff is gone, the offer math is right, and both stories now have their own route to the card. One last fix for LF05 and LF05S; please return the full JSON for LF04, LF04S, LF05 and LF05S (LF04 unchanged is fine).
+
+LF05: "near the chest area, so it draws them down and away from your breathing zone" claims the lure moves mites away from the face, which we can't claim. Answer the pillow objection with placement only (10-20 inches down from the head, never in or near the pillowcase). Also check LF05S for the same line.

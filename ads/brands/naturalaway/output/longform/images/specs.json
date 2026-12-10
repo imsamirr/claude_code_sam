@@ -4,7 +4,7 @@
   "size": "3:4"
  },
  "LF01_B": {
-  "prompt": "Taken in a small laundry room in a Midwest house in winter: a washing machine lid open with steam rising, a heap of white bedsheets in a plastic basket, a box of detergent, a crumpled receipt on the dryer. Ordinary overhead light, slightly overexposed window with snow outside.",
+  "prompt": "Taken in a small laundry room in a Midwest house in winter: a top-loading washing machine with its lid open and steam rising, a heap of white bedsheets in a plastic laundry basket, a crumpled receipt on the dryer. Shelves hold plain white unlabeled bottles only. IMPORTANT: no boxes, no labels, no printed words or brand names anywhere. Ordinary overhead light, slightly overexposed window with snow outside.",
   "size": "3:4"
  },
  "LF01_C": {
@@ -76,7 +76,7 @@
   "size": "3:4"
  },
  "LF05_C": {
-  "prompt": "Phone photo of a king bed being made: a woman's hands slide the green card under a white fitted sheet about halfway down from the pillows. The only product visible is ONE thin padded deep-green fabric card (about the size of a phone, rounded corners, green zig-zag stitched edge) exactly like the card in the reference image, with its small white leaf wordmark and yellow ribbon label; no box unless asked. Two phones charging on nightstands, a wedding photo frame turned so no faces show. Daylight.",
+  "prompt": "Close phone photo looking down at the corner of a king bed: a white fitted sheet has been pulled back at the corner, and the green card lies flat on the bare quilted mattress top right at the edge of the pulled-back sheet, about to be covered; a woman's hand holds the sheet corner. The only product visible is ONE thin padded deep-green fabric card (about the size of a phone, rounded corners, green zig-zag stitched edge) exactly like the card in the reference image, with its small white leaf wordmark and yellow ribbon label; no box unless asked. Two phones charging on nightstands, a wedding photo frame turned so no faces show. Daylight.",
   "size": "3:4",
   "ref": "reference/na-g1.jpg"
  },
@@ -102,7 +102,7 @@
   "size": "3:4"
  },
  "LF07_A": {
-  "prompt": "Phone photo of a home office desk at night: a laptop showing a plain spreadsheet with rows of numbers (no readable brand names), a thick stack of paper receipts clipped together, a calculator, a pen, a mug. Desk lamp light, Mid-Atlantic townhouse.",
+  "prompt": "Phone photo of a home office desk at night in a Mid-Atlantic townhouse: a thick stack of paper receipts clipped together, a printed sheet of handwritten columns of dollar amounts (illegible handwriting, no printed words), a calculator, a pen, a mug, a closed laptop. Desk lamp light. IMPORTANT: no screens showing any software, no logos, no readable text.",
   "size": "3:4"
  },
  "LF07_B": {
