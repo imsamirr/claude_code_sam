@@ -1,0 +1,86 @@
+{%- comment -%} Advertorial / listicle content block: one narrow column of stacked blocks. {%- endcomment -%}
+<section class="adv adv-bg-{{ section.settings.bg }}"{% if section.settings.anchor != blank %} id="{{ section.settings.anchor }}"{% endif %}>
+  <div class="adv-col">
+    {%- assign rn = 0 -%}
+    {%- for block in section.blocks -%}
+      {%- assign s = block.settings -%}
+      {%- case block.type -%}
+        {%- when 'eyebrow' -%}
+          <p class="adv-eye" {{ block.shopify_attributes }}>{{ s.text }}</p>
+        {%- when 'heading' -%}
+          {%- if s.level == 'h1' -%}<h1 class="adv-h1 adv-{{ s.align }}" {{ block.shopify_attributes }}>{{ s.text }}</h1>{%- else -%}<h2 class="adv-h2 adv-{{ s.align }}" {{ block.shopify_attributes }}>{{ s.text }}</h2>{%- endif -%}
+        {%- when 'text' -%}
+          <div class="adv-text adv-{{ s.align }}" {{ block.shopify_attributes }}>{{ s.text }}</div>
+        {%- when 'image' -%}
+          {%- if s.image != blank -%}
+          <figure class="adv-img" {{ block.shopify_attributes }}>
+            <img src="{{ s.image | image_url: width: 1000 }}" alt="{{ s.image.alt | escape }}" width="{{ s.image.width }}" height="{{ s.image.height }}" loading="lazy">
+            {%- if s.label_l != blank %}<span class="adv-pill l">{{ s.label_l }}</span>{% endif -%}
+            {%- if s.label_r != blank %}<span class="adv-pill r">{{ s.label_r }}</span>{% endif -%}
+          </figure>
+          {%- endif -%}
+        {%- when 'pair' -%}
+          <div class="adv-pair" {{ block.shopify_attributes }}>
+            {%- if s.image_1 != blank %}<img src="{{ s.image_1 | image_url: width: 600 }}" alt="{{ s.image_1.alt | escape }}" loading="lazy">{% endif -%}
+            {%- if s.image_2 != blank %}<img src="{{ s.image_2 | image_url: width: 600 }}" alt="{{ s.image_2.alt | escape }}" loading="lazy">{% endif -%}
+          </div>
+        {%- when 'list' -%}
+          <div class="adv-list adv-list-{{ s.style }}" {{ block.shopify_attributes }}>
+            {%- if s.title != blank %}<p class="adv-list-t">{{ s.title }}</p>{% endif -%}
+            {{ s.items }}
+          </div>
+        {%- when 'reason' -%}
+          {%- assign rn = rn | plus: 1 -%}
+          <div class="adv-reason" {{ block.shopify_attributes }}>
+            {%- if s.image != blank %}<div class="adv-reason-img"><img src="{{ s.image | image_url: width: 700 }}" alt="{{ s.title | escape }}" loading="lazy"><span>{{ rn }}</span></div>{% endif -%}
+            <h3>{{ s.title }}</h3>
+            <div class="adv-reason-p">{{ s.text }}</div>
+          </div>
+        {%- when 'tiles' -%}
+          <div class="adv-tiles" {{ block.shopify_attributes }}>
+            {%- assign icons = 'search,drop,calendar,shield' | split: ',' -%}
+            {%- for k in (1..4) -%}{%- assign key = 'tile_' | append: k -%}{%- if s[key] != blank -%}
+              <div class="adv-tile"><span class="adv-ti adv-ti-{{ icons[forloop.index0] }}" aria-hidden="true"></span>{{ s[key] }}</div>
+            {%- endif -%}{%- endfor -%}
+          </div>
+        {%- when 'box' -%}
+          <div class="adv-box adv-box-{{ s.style }}" {{ block.shopify_attributes }}>
+            {%- if s.style == 'warning' or s.style == 'notice' -%}<span class="adv-box-ic" aria-hidden="true">{% if s.style == 'warning' %}!{% else %}⚠{% endif %}</span>{%- endif -%}
+            {%- if s.style == 'guarantee' -%}<span class="ic ic-shield adv-box-sh" aria-hidden="true"></span>{%- endif -%}
+            <div>
+              {%- if s.title != blank -%}<p class="adv-box-t">{{ s.title }}{% if s.style == 'notice' and s.show_date %} · {{ 'now' | date: '%B %-d, %Y' | upcase }}{% endif %}</p>{%- endif -%}
+              <div class="adv-box-p">{{ s.text }}</div>
+            </div>
+          </div>
+        {%- when 'stats' -%}
+          <div class="adv-stats" {{ block.shopify_attributes }}>
+            {%- for k in (1..3) -%}{%- assign v = 'value_' | append: k -%}{%- assign l = 'label_' | append: k -%}{%- if s[v] != blank -%}
+              <div><b>{{ s[v] }}</b><span>{{ s[l] }}</span></div>
+            {%- endif -%}{%- endfor -%}
+          </div>
+          {%- if s.note != blank %}<p class="adv-note">{{ s.note }}</p>{% endif -%}
+        {%- when 'button' -%}
+          <a class="btn btn-y btn-full adv-btn" href="{{ s.link | default: '#buy' }}" {{ block.shopify_attributes }}>{{ s.label }}</a>
+      {%- endcase -%}
+    {%- endfor -%}
+  </div>
+</section>
+{% schema %}
+{"name": "Advertorial block", "settings": [
+ {"type": "select", "id": "bg", "label": "Background", "default": "white", "options": [{"value": "white", "label": "White"}, {"value": "cream", "label": "Cream"}, {"value": "mint", "label": "Mint"}, {"value": "sky", "label": "Light blue"}]},
+ {"type": "text", "id": "anchor", "label": "Anchor id (optional)"}],
+ "blocks": [
+ {"type": "eyebrow", "name": "Eyebrow", "settings": [{"type": "text", "id": "text", "label": "Text"}]},
+ {"type": "heading", "name": "Heading", "settings": [{"type": "text", "id": "text", "label": "Text"}, {"type": "select", "id": "level", "label": "Level", "default": "h2", "options": [{"value": "h1", "label": "H1"}, {"value": "h2", "label": "H2"}]}, {"type": "select", "id": "align", "label": "Align", "default": "left", "options": [{"value": "left", "label": "Left"}, {"value": "center", "label": "Center"}]}]},
+ {"type": "text", "name": "Text", "settings": [{"type": "richtext", "id": "text", "label": "Text"}, {"type": "select", "id": "align", "label": "Align", "default": "left", "options": [{"value": "left", "label": "Left"}, {"value": "center", "label": "Center"}]}]},
+ {"type": "image", "name": "Image", "settings": [{"type": "image_picker", "id": "image", "label": "Image"}, {"type": "text", "id": "label_l", "label": "Left label (e.g. Before)"}, {"type": "text", "id": "label_r", "label": "Right label (e.g. After)"}]},
+ {"type": "pair", "name": "Two images", "settings": [{"type": "image_picker", "id": "image_1", "label": "Left image"}, {"type": "image_picker", "id": "image_2", "label": "Right image"}]},
+ {"type": "list", "name": "List box", "settings": [{"type": "select", "id": "style", "label": "Style", "default": "x", "options": [{"value": "x", "label": "Red X, yellow box"}, {"value": "xw", "label": "Red X, white box"}, {"value": "dot", "label": "Green dots, mint box"}, {"value": "steps", "label": "Numbered dark steps"}, {"value": "check", "label": "Checklist, mint box"}]}, {"type": "text", "id": "title", "label": "Title"}, {"type": "richtext", "id": "items", "label": "Items (bulleted list)"}]},
+ {"type": "reason", "name": "Numbered reason", "settings": [{"type": "image_picker", "id": "image", "label": "Image"}, {"type": "text", "id": "title", "label": "Title"}, {"type": "richtext", "id": "text", "label": "Text"}]},
+ {"type": "tiles", "name": "Icon tiles", "settings": [{"type": "text", "id": "tile_1", "label": "Tile 1 (magnifier)"}, {"type": "text", "id": "tile_2", "label": "Tile 2 (drop)"}, {"type": "text", "id": "tile_3", "label": "Tile 3 (calendar)"}, {"type": "text", "id": "tile_4", "label": "Tile 4 (shield)"}]},
+ {"type": "box", "name": "Callout box", "settings": [{"type": "select", "id": "style", "label": "Style", "default": "warning", "options": [{"value": "warning", "label": "Warning (yellow)"}, {"value": "notice", "label": "Notice (red)"}, {"value": "guarantee", "label": "Guarantee (mint)"}, {"value": "amazon", "label": "Small alert (pink)"}]}, {"type": "text", "id": "title", "label": "Title"}, {"type": "checkbox", "id": "show_date", "label": "Add today's date to the title", "default": false}, {"type": "richtext", "id": "text", "label": "Text"}]},
+ {"type": "stats", "name": "Stats row", "settings": [{"type": "text", "id": "value_1", "label": "Value 1"}, {"type": "text", "id": "label_1", "label": "Label 1"}, {"type": "text", "id": "value_2", "label": "Value 2"}, {"type": "text", "id": "label_2", "label": "Label 2"}, {"type": "text", "id": "value_3", "label": "Value 3"}, {"type": "text", "id": "label_3", "label": "Label 3"}, {"type": "text", "id": "note", "label": "Footnote"}]},
+ {"type": "button", "name": "Button", "settings": [{"type": "text", "id": "label", "label": "Label"}, {"type": "text", "id": "link", "label": "Link", "default": "#buy"}]}
+ ],
+ "presets": [{"name": "Advertorial block"}]}
+{% endschema %}

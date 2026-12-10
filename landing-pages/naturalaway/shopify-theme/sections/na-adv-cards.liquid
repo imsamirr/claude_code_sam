@@ -1,0 +1,57 @@
+{%- comment -%} Advertorial swipe row: photo strip, photo testimonials or review cards. Cards with no text show the photo only. {%- endcomment -%}
+{%- liquid
+  assign st = section.settings.style
+-%}
+<section class="adv adv-cards adv-bg-{{ section.settings.bg }} adv-cards-{{ st }}"{% if section.settings.anchor != blank %} id="{{ section.settings.anchor }}"{% endif %}>
+  <div class="adv-col">
+    {%- if section.settings.eyebrow != blank %}<p class="adv-eye adv-center">{{ section.settings.eyebrow }}</p>{% endif -%}
+    {%- if section.settings.heading != blank %}<h2 class="adv-h2 adv-center">{{ section.settings.heading }}</h2>{% endif -%}
+    {%- if section.settings.sub != blank %}<p class="adv-sub">{{ section.settings.sub }}</p>{% endif -%}
+    {%- if section.settings.rating != blank %}<p class="adv-rating"><span class="adv-stars">★★★★★</span> {{ section.settings.rating }}</p>{% endif -%}
+  </div>
+  <div class="adv-car" data-car>
+    <div class="adv-track" data-car-track>
+      {%- for block in section.blocks -%}
+        {%- assign s = block.settings -%}
+        {%- assign has_text = false -%}{%- if s.quote != blank -%}{%- assign has_text = true -%}{%- endif -%}
+        {%- if s.image == blank and has_text -%}
+          <div class="adv-card adv-qcard" {{ block.shopify_attributes }}>
+            <span class="adv-stars">★★★★★</span><p>{{ s.quote }}</p>{% if s.name != blank %}<span class="adv-by">{{ s.name }}</span>{% endif %}
+          </div>
+        {%- elsif s.image != blank -%}
+          <div class="adv-card{% if has_text %} adv-tcard{% else %} adv-pcard{% endif %}" {{ block.shopify_attributes }}>
+            <img src="{{ s.image | image_url: width: 700 }}" alt="{{ s.image.alt | escape }}" loading="lazy">
+            {%- if has_text -%}
+            <div class="adv-card-b">
+              <span class="adv-stars">★★★★★</span>
+              {%- if s.title != blank %}<h3>{{ s.title }}</h3>{% endif -%}
+              <p>{{ s.quote }}</p>
+              {%- if s.name != blank %}<span class="adv-by">{{ s.name }}{% if s.verified %} <em>✓ Verified</em>{% endif %}</span>{% endif -%}
+            </div>
+            {%- endif -%}
+          </div>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+    <div class="adv-nav"><button type="button" data-car-prev aria-label="Previous">‹</button><span>{{ section.settings.swipe }}</span><button type="button" data-car-next aria-label="Next">›</button></div>
+    <div class="adv-bar" aria-hidden="true"><i data-car-bar></i></div>
+  </div>
+</section>
+{% schema %}
+{"name": "Advertorial cards", "settings": [
+ {"type": "select", "id": "style", "label": "Style", "default": "strip", "options": [{"value": "strip", "label": "Photo strip (small square cards)"}, {"value": "testi", "label": "Photo testimonials (big cards)"}, {"value": "review", "label": "Review cards"}]},
+ {"type": "select", "id": "bg", "label": "Background", "default": "white", "options": [{"value": "white", "label": "White"}, {"value": "cream", "label": "Cream"}, {"value": "mint", "label": "Mint"}, {"value": "sky", "label": "Light blue"}]},
+ {"type": "text", "id": "eyebrow", "label": "Eyebrow"},
+ {"type": "text", "id": "heading", "label": "Heading"},
+ {"type": "text", "id": "sub", "label": "Sub line"},
+ {"type": "text", "id": "rating", "label": "Rating line (shown after 5 stars; only add a real rating)"},
+ {"type": "text", "id": "swipe", "label": "Swipe label", "default": "Swipe to see more"},
+ {"type": "text", "id": "anchor", "label": "Anchor id (optional)"}],
+ "blocks": [{"type": "card", "name": "Card", "settings": [
+  {"type": "image_picker", "id": "image", "label": "Photo"},
+  {"type": "text", "id": "title", "label": "Review title"},
+  {"type": "textarea", "id": "quote", "label": "Quote (real customer words only; blank = photo only)"},
+  {"type": "text", "id": "name", "label": "Name"},
+  {"type": "checkbox", "id": "verified", "label": "Show ✓ Verified", "default": false}]}],
+ "presets": [{"name": "Advertorial cards"}]}
+{% endschema %}

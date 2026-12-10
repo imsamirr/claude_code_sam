@@ -1,0 +1,126 @@
+[
+ {
+  "name": "a-hero",
+  "refs": [
+   "https://truecleanhome.com/cdn/shop/files/cc2-001-stuffy-mornings.jpg"
+  ],
+  "aspect_ratio": "1:1",
+  "prompt": "The first reference shows only the COMPOSITION, camera angle, lighting and style to recreate; ignore its brand, colours, people's exact faces and every word on it, and do not copy it pixel for pixel: make a new photo with a new person and a new room. A single square photo split vertically down the middle by a thin white line. Left half (morning, before): a woman in her late 40s sitting up in bed in a dim warm bedroom, blowing her nose into a tissue, tired, tissues and a mug on the nightstand. Right half (later, after): the same woman in the same bed in bright morning light, stretching her arms up with a relaxed smile. White bedding, cozy realistic bedroom. Candid, natural, slightly imperfect real-life photo, soft natural light, not glossy, not posed like an ad. Do not add any headline, caption, label, number or extra words anywhere in the image."
+ },
+ {
+  "name": "a-cause",
+  "refs": [
+   "https://truecleanhome.com/cdn/shop/files/tc-ab-proof-mattress-cross-section.jpg"
+  ],
+  "aspect_ratio": "1:1",
+  "prompt": "The first reference shows only the COMPOSITION, camera angle, lighting and style to recreate; ignore its brand, colours, people's exact faces and every word on it, and do not copy it pixel for pixel: make a new photo with a new person and a new room. A macro cutaway cross-section of a mattress: quilted white cover on top, then layers of foam and fibres, with many tiny dust mites and dust specks hidden deep inside the foam pores and fibres, lit with soft cool blue and warm amber light. Scientific, realistic macro photography look, shallow depth of field. No product in the image. No text."
+ },
+ {
+  "name": "a-failed",
+  "refs": [
+   "https://truecleanhome.com/cdn/shop/files/cc2-prob-failed.jpg"
+  ],
+  "aspect_ratio": "1:1",
+  "prompt": "The first reference shows only the COMPOSITION, camera angle, lighting and style to recreate; ignore its brand, colours, people's exact faces and every word on it, and do not copy it pixel for pixel: make a new photo with a new person and a new room. A frustrated, tired woman in her 50s sitting on the edge of her bed with her head resting on her hand, surrounded by things that did not work: a plastic-wrapped mattress protector, generic unbranded spray bottles, an air purifier, a vacuum cleaner on the floor, crumpled tissues, unbranded allergy boxes on the nightstand. Warm lamp light, realistic messy bedroom. No brand names on anything. Candid, natural, slightly imperfect real-life photo, soft natural light, not glossy, not posed like an ad. Do not add any headline, caption, label, number or extra words anywhere in the image."
+ },
+ {
+  "name": "a-mech",
+  "refs": [
+   "https://truecleanhome.com/cdn/shop/files/tc-ab-proof-main-lure-mechanism.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/3ebc19bd2715d655bfe1cad0a5412f7f822a3fa0/landing-pages/naturalaway/images/na-g1.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/3ebc19bd2715d655bfe1cad0a5412f7f822a3fa0/landing-pages/naturalaway/images/na-u1.jpg"
+  ],
+  "aspect_ratio": "1:1",
+  "prompt": "The first reference shows only the COMPOSITION, camera angle, lighting and style to recreate; ignore its brand, colours, people's exact faces and every word on it, and do not copy it pixel for pixel: make a new photo with a new person and a new room. The other references are OUR product: copy the NaturalAway card and box exactly. The card must match the SIZE, THICKNESS and CONSTRUCTION of the plain fabric cards in the second reference photo, but with NaturalAway's branding and colours from the first reference: a thin, slightly padded soft cotton fabric pad about 7.5 x 11 cm (3 x 4.3 inches, roughly the footprint of a smartphone, small enough to hold in one palm), about 3-4 mm thick, rounded corners, with a tight zig-zag overlock serged edge stitched in matching green thread (a thin flat stitched border, NOT a thick rolled or piped binding, NOT a potholder), one tiny yellow stitch tab at the bottom centre. Front: deep forest green (#08673B) matte cotton with fine visible weave and slight natural creases, printed in white: small leaf icon and 'NaturalAway', a round yellow line icon of a dust mite inside a circle with a slash, a small yellow ribbon label 'NON-TOXIC DUST MITE CATCHER'. Back: white open mesh fabric with a dot pattern framed by the green serged edge.\nThe carton is a slim upright retail box about 10 x 15 cm and 3 cm deep (clearly bigger than one card, cards fit inside it), deep forest green with a sunflower-yellow band at the top; front in white rounded sans-serif: leaf icon and 'NaturalAway', 'Non-Toxic Dust Mite Catcher', 'For beds, sofas & pet beds', a small picture of the card, yellow pill '4 Cards', tiny 'Lasts up to 3 months per card'. Never show the word TrueClean, a sparkles logo or teal colour. Scene: a NaturalAway card lying flat on a wooden bed base just under the edge of a white mattress, glowing with a soft warm light around its edge, with faint glowing wisps rising from the card into the mattress and tiny dark specks being drawn down from the mattress toward the card. Dark moody bedroom, cinematic, photoreal render. No text."
+ },
+ {
+  "name": "a-r1",
+  "refs": [
+   "https://truecleanhome.com/cdn/shop/files/tc-ab-proof-reason-lure-variation.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/3ebc19bd2715d655bfe1cad0a5412f7f822a3fa0/landing-pages/naturalaway/images/na-g1.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/3ebc19bd2715d655bfe1cad0a5412f7f822a3fa0/landing-pages/naturalaway/images/na-u1.jpg"
+  ],
+  "aspect_ratio": "1:1",
+  "prompt": "The first reference shows only the COMPOSITION, camera angle, lighting and style to recreate; ignore its brand, colours, people's exact faces and every word on it, and do not copy it pixel for pixel: make a new photo with a new person and a new room. The other references are OUR product: copy the NaturalAway card and box exactly. The card must match the SIZE, THICKNESS and CONSTRUCTION of the plain fabric cards in the second reference photo, but with NaturalAway's branding and colours from the first reference: a thin, slightly padded soft cotton fabric pad about 7.5 x 11 cm (3 x 4.3 inches, roughly the footprint of a smartphone, small enough to hold in one palm), about 3-4 mm thick, rounded corners, with a tight zig-zag overlock serged edge stitched in matching green thread (a thin flat stitched border, NOT a thick rolled or piped binding, NOT a potholder), one tiny yellow stitch tab at the bottom centre. Front: deep forest green (#08673B) matte cotton with fine visible weave and slight natural creases, printed in white: small leaf icon and 'NaturalAway', a round yellow line icon of a dust mite inside a circle with a slash, a small yellow ribbon label 'NON-TOXIC DUST MITE CATCHER'. Back: white open mesh fabric with a dot pattern framed by the green serged edge.\nThe carton is a slim upright retail box about 10 x 15 cm and 3 cm deep (clearly bigger than one card, cards fit inside it), deep forest green with a sunflower-yellow band at the top; front in white rounded sans-serif: leaf icon and 'NaturalAway', 'Non-Toxic Dust Mite Catcher', 'For beds, sofas & pet beds', a small picture of the card, yellow pill '4 Cards', tiny 'Lasts up to 3 months per card'. Never show the word TrueClean, a sparkles logo or teal colour. Scene: a NaturalAway card lying flat on a light wooden surface under the corner of a white pillow and quilted mattress, with soft glowing circular ripples around the card and faint wisps of light drawing tiny specks out of the fabric toward it. Bright, clean, photoreal render. No text."
+ },
+ {
+  "name": "a-r3",
+  "refs": [
+   "https://truecleanhome.com/cdn/shop/files/tc-ab-proof-insecticide-air.jpg"
+  ],
+  "aspect_ratio": "1:1",
+  "prompt": "The first reference shows only the COMPOSITION, camera angle, lighting and style to recreate; ignore its brand, colours, people's exact faces and every word on it, and do not copy it pixel for pixel: make a new photo with a new person and a new room. A plain unbranded spray bottle spraying a cloud of chemical mist over a bed with grey bedding in a dim bedroom, the mist hanging in the air above the pillow. Moody, realistic photo. No brand names, no product card. Candid, natural, slightly imperfect real-life photo, soft natural light, not glossy, not posed like an ad. Do not add any headline, caption, label, number or extra words anywhere in the image."
+ },
+ {
+  "name": "a-r4",
+  "refs": [
+   "https://truecleanhome.com/cdn/shop/files/tc-ab-proof-clear-air-kid.jpg"
+  ],
+  "aspect_ratio": "1:1",
+  "prompt": "The first reference shows only the COMPOSITION, camera angle, lighting and style to recreate; ignore its brand, colours, people's exact faces and every word on it, and do not copy it pixel for pixel: make a new photo with a new person and a new room. A young boy about 7 sleeping peacefully on his side in a bright white bed, soft morning light from a window, a houseplant, calm airy bedroom. Candid, natural, slightly imperfect real-life photo, soft natural light, not glossy, not posed like an ad. Do not add any headline, caption, label, number or extra words anywhere in the image."
+ },
+ {
+  "name": "a-split1",
+  "refs": [
+   "https://truecleanhome.com/cdn/shop/files/trueclean-breathing-split-without-card-20260715.jpg"
+  ],
+  "aspect_ratio": "4:3",
+  "prompt": "The first reference shows only the COMPOSITION, camera angle, lighting and style to recreate; ignore its brand, colours, people's exact faces and every word on it, and do not copy it pixel for pixel: make a new photo with a new person and a new room. An older woman with grey hair sleeping restlessly on her side on a pillow; the mattress below her is shown as a cutaway with many tiny dust mites and dust specks inside the foam. Dim cool light. Realistic render. No text."
+ },
+ {
+  "name": "a-split2",
+  "refs": [
+   "https://truecleanhome.com/cdn/shop/files/trueclean-breathing-split-with-capturecards-20260715.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/3ebc19bd2715d655bfe1cad0a5412f7f822a3fa0/landing-pages/naturalaway/images/na-g1.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/3ebc19bd2715d655bfe1cad0a5412f7f822a3fa0/landing-pages/naturalaway/images/na-u1.jpg"
+  ],
+  "aspect_ratio": "4:3",
+  "prompt": "The first reference shows only the COMPOSITION, camera angle, lighting and style to recreate; ignore its brand, colours, people's exact faces and every word on it, and do not copy it pixel for pixel: make a new photo with a new person and a new room. The other references are OUR product: copy the NaturalAway card and box exactly. The card must match the SIZE, THICKNESS and CONSTRUCTION of the plain fabric cards in the second reference photo, but with NaturalAway's branding and colours from the first reference: a thin, slightly padded soft cotton fabric pad about 7.5 x 11 cm (3 x 4.3 inches, roughly the footprint of a smartphone, small enough to hold in one palm), about 3-4 mm thick, rounded corners, with a tight zig-zag overlock serged edge stitched in matching green thread (a thin flat stitched border, NOT a thick rolled or piped binding, NOT a potholder), one tiny yellow stitch tab at the bottom centre. Front: deep forest green (#08673B) matte cotton with fine visible weave and slight natural creases, printed in white: small leaf icon and 'NaturalAway', a round yellow line icon of a dust mite inside a circle with a slash, a small yellow ribbon label 'NON-TOXIC DUST MITE CATCHER'. Back: white open mesh fabric with a dot pattern framed by the green serged edge.\nThe carton is a slim upright retail box about 10 x 15 cm and 3 cm deep (clearly bigger than one card, cards fit inside it), deep forest green with a sunflower-yellow band at the top; front in white rounded sans-serif: leaf icon and 'NaturalAway', 'Non-Toxic Dust Mite Catcher', 'For beds, sofas & pet beds', a small picture of the card, yellow pill '4 Cards', tiny 'Lasts up to 3 months per card'. Never show the word TrueClean, a sparkles logo or teal colour. The same kind of scene: an older woman with grey hair sleeping calmly on her side; the mattress below her is shown as a cutaway with a NaturalAway card lying inside under the cover and the foam around it clean. Warm soft light. Realistic render. No text."
+ },
+ {
+  "name": "a-ugc1",
+  "refs": [
+   "https://truecleanhome.com/cdn/shop/files/cc2-social-1-woman-box.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/3ebc19bd2715d655bfe1cad0a5412f7f822a3fa0/landing-pages/naturalaway/images/na-g1.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/3ebc19bd2715d655bfe1cad0a5412f7f822a3fa0/landing-pages/naturalaway/images/na-u1.jpg"
+  ],
+  "aspect_ratio": "1:1",
+  "prompt": "The first reference shows only the COMPOSITION, camera angle, lighting and style to recreate; ignore its brand, colours, people's exact faces and every word on it, and do not copy it pixel for pixel: make a new photo with a new person and a new room. The other references are OUR product: copy the NaturalAway card and box exactly. The card must match the SIZE, THICKNESS and CONSTRUCTION of the plain fabric cards in the second reference photo, but with NaturalAway's branding and colours from the first reference: a thin, slightly padded soft cotton fabric pad about 7.5 x 11 cm (3 x 4.3 inches, roughly the footprint of a smartphone, small enough to hold in one palm), about 3-4 mm thick, rounded corners, with a tight zig-zag overlock serged edge stitched in matching green thread (a thin flat stitched border, NOT a thick rolled or piped binding, NOT a potholder), one tiny yellow stitch tab at the bottom centre. Front: deep forest green (#08673B) matte cotton with fine visible weave and slight natural creases, printed in white: small leaf icon and 'NaturalAway', a round yellow line icon of a dust mite inside a circle with a slash, a small yellow ribbon label 'NON-TOXIC DUST MITE CATCHER'. Back: white open mesh fabric with a dot pattern framed by the green serged edge.\nThe carton is a slim upright retail box about 10 x 15 cm and 3 cm deep (clearly bigger than one card, cards fit inside it), deep forest green with a sunflower-yellow band at the top; front in white rounded sans-serif: leaf icon and 'NaturalAway', 'Non-Toxic Dust Mite Catcher', 'For beds, sofas & pet beds', a small picture of the card, yellow pill '4 Cards', tiny 'Lasts up to 3 months per card'. Never show the word TrueClean, a sparkles logo or teal colour. A woman in her 40s with brown hair in a sweater, standing in her bedroom, holding up a NaturalAway box toward the camera with a small smile, selfie-style phone photo. Candid, natural, slightly imperfect real-life photo, soft natural light, not glossy, not posed like an ad. Do not add any headline, caption, label, number or extra words anywhere in the image."
+ },
+ {
+  "name": "a-ugc2",
+  "refs": [
+   "https://truecleanhome.com/cdn/shop/files/cc2-social-2-man-kitchen.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/3ebc19bd2715d655bfe1cad0a5412f7f822a3fa0/landing-pages/naturalaway/images/na-g1.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/3ebc19bd2715d655bfe1cad0a5412f7f822a3fa0/landing-pages/naturalaway/images/na-u1.jpg"
+  ],
+  "aspect_ratio": "1:1",
+  "prompt": "The first reference shows only the COMPOSITION, camera angle, lighting and style to recreate; ignore its brand, colours, people's exact faces and every word on it, and do not copy it pixel for pixel: make a new photo with a new person and a new room. The other references are OUR product: copy the NaturalAway card and box exactly. The card must match the SIZE, THICKNESS and CONSTRUCTION of the plain fabric cards in the second reference photo, but with NaturalAway's branding and colours from the first reference: a thin, slightly padded soft cotton fabric pad about 7.5 x 11 cm (3 x 4.3 inches, roughly the footprint of a smartphone, small enough to hold in one palm), about 3-4 mm thick, rounded corners, with a tight zig-zag overlock serged edge stitched in matching green thread (a thin flat stitched border, NOT a thick rolled or piped binding, NOT a potholder), one tiny yellow stitch tab at the bottom centre. Front: deep forest green (#08673B) matte cotton with fine visible weave and slight natural creases, printed in white: small leaf icon and 'NaturalAway', a round yellow line icon of a dust mite inside a circle with a slash, a small yellow ribbon label 'NON-TOXIC DUST MITE CATCHER'. Back: white open mesh fabric with a dot pattern framed by the green serged edge.\nThe carton is a slim upright retail box about 10 x 15 cm and 3 cm deep (clearly bigger than one card, cards fit inside it), deep forest green with a sunflower-yellow band at the top; front in white rounded sans-serif: leaf icon and 'NaturalAway', 'Non-Toxic Dust Mite Catcher', 'For beds, sofas & pet beds', a small picture of the card, yellow pill '4 Cards', tiny 'Lasts up to 3 months per card'. Never show the word TrueClean, a sparkles logo or teal colour. A man in his 50s in a casual shirt in his kitchen holding a NaturalAway card in one hand and the box in the other, smiling, phone photo taken by a friend. Candid, natural, slightly imperfect real-life photo, soft natural light, not glossy, not posed like an ad. Do not add any headline, caption, label, number or extra words anywhere in the image."
+ },
+ {
+  "name": "a-guar",
+  "refs": [
+   "https://truecleanhome.com/cdn/shop/files/tc-ab-proof-guarantee-gold-badge.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/3ebc19bd2715d655bfe1cad0a5412f7f822a3fa0/landing-pages/naturalaway/images/na-g1.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/3ebc19bd2715d655bfe1cad0a5412f7f822a3fa0/landing-pages/naturalaway/images/na-u1.jpg"
+  ],
+  "aspect_ratio": "3:2",
+  "prompt": "The first reference shows only the COMPOSITION, camera angle, lighting and style to recreate; ignore its brand, colours, people's exact faces and every word on it, and do not copy it pixel for pixel: make a new photo with a new person and a new room. The other references are OUR product: copy the NaturalAway card and box exactly. The card must match the SIZE, THICKNESS and CONSTRUCTION of the plain fabric cards in the second reference photo, but with NaturalAway's branding and colours from the first reference: a thin, slightly padded soft cotton fabric pad about 7.5 x 11 cm (3 x 4.3 inches, roughly the footprint of a smartphone, small enough to hold in one palm), about 3-4 mm thick, rounded corners, with a tight zig-zag overlock serged edge stitched in matching green thread (a thin flat stitched border, NOT a thick rolled or piped binding, NOT a potholder), one tiny yellow stitch tab at the bottom centre. Front: deep forest green (#08673B) matte cotton with fine visible weave and slight natural creases, printed in white: small leaf icon and 'NaturalAway', a round yellow line icon of a dust mite inside a circle with a slash, a small yellow ribbon label 'NON-TOXIC DUST MITE CATCHER'. Back: white open mesh fabric with a dot pattern framed by the green serged edge.\nThe carton is a slim upright retail box about 10 x 15 cm and 3 cm deep (clearly bigger than one card, cards fit inside it), deep forest green with a sunflower-yellow band at the top; front in white rounded sans-serif: leaf icon and 'NaturalAway', 'Non-Toxic Dust Mite Catcher', 'For beds, sofas & pet beds', a small picture of the card, yellow pill '4 Cards', tiny 'Lasts up to 3 months per card'. Never show the word TrueClean, a sparkles logo or teal colour. Product still life on a soft cream background: the NaturalAway box standing on the left, two NaturalAway cards (one front, one mesh back) leaning in the middle, one card lying flat in front, and a round embossed gold seal medallion on the right with the engraved words '90 DAY' large and 'GUARANTEE' small, a eucalyptus sprig behind. Premium soft studio light. No other text."
+ },
+ {
+  "name": "b-hero",
+  "refs": [
+   "https://truecleanhome.com/cdn/shop/files/cc-njt-bw-row-hero-image-url.jpg"
+  ],
+  "aspect_ratio": "1:1",
+  "prompt": "The first reference shows only the COMPOSITION, camera angle, lighting and style to recreate; ignore its brand, colours, people's exact faces and every word on it, and do not copy it pixel for pixel: make a new photo with a new person and a new room. A single square photo split vertically down the middle by a thin white line. Left half (before): a woman in her early 50s sitting on the edge of her bed in the morning, slumped and exhausted, rubbing her eyes, puffy face, dim light. Right half (after): the same woman in the same bedroom in bright morning light, sitting up with energy, smiling, opening the curtains. Candid, natural, slightly imperfect real-life photo, soft natural light, not glossy, not posed like an ad. Do not add any headline, caption, label, number or extra words anywhere in the image."
+ },
+ {
+  "name": "b-cause",
+  "refs": [
+   "https://truecleanhome.com/cdn/shop/files/cc2-prob-closeup.jpg"
+  ],
+  "aspect_ratio": "1:1",
+  "prompt": "The first reference shows only the COMPOSITION, camera angle, lighting and style to recreate; ignore its brand, colours, people's exact faces and every word on it, and do not copy it pixel for pixel: make a new photo with a new person and a new room. Extreme macro close-up of tangled white mattress and pillow fibres with a cluster of tiny translucent dust mites and dust specks living deep among the fibres, shallow depth of field, soft light. Scientific macro photo. No text."
+ }
+]

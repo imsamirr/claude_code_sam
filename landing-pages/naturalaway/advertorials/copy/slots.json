@@ -1,0 +1,27 @@
+{
+ "shared": {
+  "proof_strip": {"heading": "~35 chars", "sub": "~30 chars", "quote_card": "leave empty: owner adds a real customer quote", "icon_tiles": ["4 tiles, ~18 chars each"]},
+  "failing": {"eyebrow": "~20", "h2": "~55", "intro": "~170 (one phrase in **bold**)", "box_title": "~35", "fails": [{"name": "~18", "why": "~110"}], "after_1": "~170 (bold phrases with **)", "after_2": "~170 (bold phrases)"},
+  "fix": {"eyebrow": "~10", "h2": "~60", "p1": "~90", "p2": "~230", "steps": ["3 steps, ~75 chars each"]},
+  "reasons": {"eyebrow": "~15", "h2": "~55", "items": [{"title": "~35", "text": "~120"}]},
+  "proof": {"eyebrow": "~10", "h2": "~45", "p1": "~150", "p2": "~160", "p3": "~170", "stats": "none: we have no survey or lab data; write the section without numbers"},
+  "built": {"eyebrow": "~15", "h2_quote": "~85", "p1": "~330", "p2": "~230"},
+  "testimonials": {"heading": "~45", "note": "the quotes are left for the owner's real customers; just the heading"},
+  "how": {"eyebrow": "~12", "h2": "~45", "p1": "~90", "p2": "~120", "box_title": "~45 (two short lines)", "checklist": ["7 items, ~35 chars each"]},
+  "reviews": {"eyebrow": "~8", "h2": "~30", "note": "rating line and review cards left for the owner's real reviews"},
+  "risk": {"eyebrow": "~10", "h2": "~45", "warning": "~160 (starts 'Warning:')", "p1": "~200", "p2": "~170"},
+  "notice": {"title": "~30 (date added automatically)", "p1": "~260", "p2": "~45"},
+  "buybox_extra": {"amazon_line": "~45", "guarantee_box": "~110"},
+  "faq": [{"q": "~60", "a": "~300"}]
+ },
+ "listicle": {
+  "seo_title": "~60",
+  "hero": {"h1": "~55", "image_labels": ["Before", "After"], "p1": "~150 (bold phrases)", "p2": "~150", "p3": "~60", "tried": ["5 items, ~35 chars each"], "bold_line": "~45", "p4": "~170"},
+  "cause": {"eyebrow": "~15", "h2": "~70", "p1": "~200", "box_title": "~30", "bullets": ["3 bullets, ~75 chars, one bold phrase each"]}
+ },
+ "not_just_tired": {
+  "seo_title": "~60",
+  "hero": {"h1": "~65", "image_labels": ["Before", "After"], "p1": "~60", "p2": "~160", "tried": ["5 items, ~35 chars each"], "bold_line": "~55", "p3": "~170", "p4": "~25 (three short words)", "p5": "~80"},
+  "cause": {"eyebrow": "~15", "h2": "~60", "p1": "~200", "p2": "~220", "box_title": "~30", "bullets": ["3 bullets, ~75 chars, one bold phrase each"]}
+ }
+}
