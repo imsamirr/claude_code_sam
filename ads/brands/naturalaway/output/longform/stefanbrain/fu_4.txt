@@ -1,0 +1,23 @@
+Thanks. The receipts spreadsheet and the "fine everywhere except this house" setup are strong, and the 4-pack math (one bed for a year) is right. A few fixes before these can run; please rewrite LF07 and LF08 and return the full JSON for both.
+
+1. Efficacy claims to remove:
+- LF07: "physically traps them on an adhesive pad so they cannot multiply inside your bed" and "it reaches inside the deep, dark core of the mattress".
+- LF08: "it reached inside the dense foam core of my mattress and armchair, lured the dust mites onto a sticky pad, and physically removed them from my sleeping environment" and "put a physical trap where the problem actually nests".
+- The depth figures ("two, four, and six inches deep") aren't sourced.
+We can't claim a population effect, removal from the home, or how far the lure reaches. Say what the card physically is and does, not what it achieves.
+
+2. The month-3 check over-promises. LF08 shows "hundreds of tiny, distinct dark specks", and both P.P.S. lines promise every reader they'll see dark specks / "visible confirmation of what was living inside your mattress". The competitor's buyers complain they can't see anything on their cards. Keep what the narrator saw modest and personal, and don't promise the reader a result.
+
+3. "get the $29.99 pricing before the current sale ends" (LF07): the offer has no end date, so no deadline language.
+
+4. LF07 buys zippered encasements and hates them. Make clear whether they stayed on. If they did, a card under the fitted sheet sits outside the encasement and can't draw anything from inside the mattress. "I already have a zippered cover" is the competitor's most-liked comment, so answer it honestly.
+
+5. LF08: the humidity science ("below 40 percent, dust mite populations naturally collapse because their bodies dry out") reads as a precise fact. Keep it general unless you have a source, and don't let it become a claim for the card.
+
+6. Drop "completely" before flat/non-toxic/silent.
+
+7. Repetition across the batch: LF07 and LF08 share one close: the friend hands over the card, the 90-day phone-light check, "did not replace my doctor... does not make health/medical promises", "What it does/did is solve the physical blind spot", "Compare that to:" price lists, the same bundle block, and the same P.S. (placement) / P.P.S. (check) / P.P.P.S. (link). The other chats' stories use the same skeleton, and the competitor (TrueClean) uses the messenger + phone-light check as its signature device. Give each story its own discovery route, proof moment and close.
+
+8. Also add a short cut of each story, 4,000-7,000 characters, with ids LF07S and LF08S. The full versions stay at 8-13k.
+
+9. Objections from the competitor's comments, to answer where they fit naturally: "I just bought a new mattress" (fits LF07 well), "I don't want to attract them toward my pillow", "how do I know it's working?"
