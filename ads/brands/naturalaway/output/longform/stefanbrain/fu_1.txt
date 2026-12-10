@@ -1,0 +1,17 @@
+Thanks. Both stories handle the claims well (doctor's plan, card as add-on, right offer and placement). Some fixes before they can run; please rewrite LF01 and LF02 and return the full JSON for both.
+
+1. Logic hole: both narrators own zippered mattress encasements, but the card goes under the fitted sheet, i.e. OUTSIDE the encasement, while the story says it pulls mites from the mattress core/foam. Once a mattress is encased, nothing inside can crawl out to the card. "I already have a zippered cover" is also the most-liked comment on the competitor's ads. Make it coherent and answer that objection honestly in-story. How is your call.
+
+2. The month-3 reveal over-promises. "Hundreds of tiny dark specks... mite bodies" / "made my jaw drop" reads as a typical result, and the competitor's buyers complain they can't see anything on the card. Keep what this narrator saw modest and personal, don't name the specks as mite bodies with certainty, and don't imply every reader will see the same.
+
+3. Lure wording: say "plant-based scent lure", not "food scent lure"/"food lure" (a food bait isn't confirmed). Drop "completely" before non-toxic/silent/safe.
+
+4. The two stories share one skeleton: a coworker slides the card across a table from a sleeve, the same skeptic line, the same "dust mites are microscopic" phone-torch reveal, the same spec bullets, offer block, doctor disclaimer and pillowcase/crib P.S. Eight more stories are coming in this batch, so each one needs its own messenger/discovery route, its own proof moment and its own close. The competitor (TrueClean) also runs this exact device (a messenger hands it over with one reframe line, then a phone-light check), so ours should feel different. LF02's card "behind his driver's license" also doesn't fit a 7.5 x 11 cm pad.
+
+5. The disclaimer lines in the narrator's voice ("NaturalAway is not medicine, and it makes no health claims", "makes zero health claims") read like legal copy. Keep the add-on-to-the-doctor stance but in the narrator's own words.
+
+6. Payoffs: LF01's arc is avoiding her own bed (recliner, sofa); LF02's is the lost weekends. Pay those off without health outcomes (no better sleep or breathing credited to the card).
+
+7. Also add a short cut of each story, 4,000-7,000 characters, as extra concepts with ids LF01S and LF02S (the competitor's only long-copy ad still running after 116 days has a ~2.7k caption, while their 9-18k stories rank low). The full-length versions stay at 8-13k.
+
+8. Other objections from the competitor's comments, to answer where they fit naturally: "I just bought a new mattress", "I don't want to attract them toward my pillow", "how do I know it's working?"
