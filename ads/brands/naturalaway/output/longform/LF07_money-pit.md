@@ -6,7 +6,8 @@
 
 **Why this concept:** Directly targets the sufferer who has already spent thousands on industrial dehumidifiers, HEPA purifiers, new mattresses, and crinkly plastic covers without solving the top-layer mattress reality. Validates their financial fatigue, respects their medical care, answers objections on new mattresses, zippered covers, pillow safety, and monitoring, and positions the card as an inexpensive physical catch-trap right where skin flakes land.
 
-**Format:** static image + long primary text (12,164 characters, brand named at 47%)
+**Scorecard:** 18/20 (ship bar 16, no 0 on items 1-4); graded twice, StefanBrain fixed every flagged line
+**Format:** static image + long primary text (12,099 characters, brand named at 47%)
 **Headline:** The $6,418 Receipt on My Desk
 **CTA:** Learn More
 **Landing page:** https://reclaimnutra.com/products/naturalaway-dust-mite-catcher (product page not live yet)
@@ -22,17 +23,19 @@ Prompts: images/specs.json
 
 ## PRIMARY TEXT
 
-Row 41 of my household expense spreadsheet is labeled "Environmental."
+My doctor confirmed my dust mite allergy two years ago.
+
+Row 41 of my household expense spreadsheet is labeled "Dust Mite Protocol."
 
 The total at the bottom is $6,418.33.
 
-I am a bookkeeper by trade. I do not lose receipts, and I do not round numbers up to make a story sound dramatic. Every line item in that row represents eighteen months of trying to buy my way out of an invisible problem in my Maryland townhouse.
+I am a bookkeeper by trade. I do not lose receipts, and I do not round numbers up to make a story sound dramatic. Every line item in that row represents eighteen months of trying to buy my way out of dust mite flare-ups in my Maryland townhouse.
 
-If you looked at my bank statements between March of last year and September of this year, you would have thought I was preparing an industrial cleanroom.
+If you looked at my bank statements between March of last year and September of this year, you would have thought I was outfitting an industrial cleanroom.
 
 Line item one: $389.00 for a 50-pint commercial dehumidifier for the second-floor landing.
 
-Every forum online insisted that keeping humidity under 45 percent was the magic threshold. The machine pulled gallons of water from the air. I had to haul the heavy plastic tank to the bathtub twice a day, sloshing grey water onto my slippers before my first cup of coffee.
+Every forum online insisted that keeping humidity low was the secret. The machine pulled gallons of water from the air. I had to haul the heavy plastic tank to the bathtub twice a day, sloshing grey water onto my slippers before my first cup of coffee.
 
 My monthly electric bill jumped by $118.00.
 
@@ -46,25 +49,25 @@ Then came the recurring charges: $79.00 every four months for replacement filter
 
 Did the room air smell crisper? Sure.
 
-Did it change what happened when I pulled the duvet up at ten at night? Not one bit.
+Did it stop dust mites from gathering where I slept? Not one bit.
 
-Line item four: $1,350.00 for a new hybrid mattress.
+Line item four: $1,350.00 for a brand-new hybrid mattress.
 
 A lot of people ask: "Why would I need anything else if I just bought a new mattress?"
 
-I thought the exact same thing. I convinced myself our five-year-old mattress had turned into an allergen trap. My husband and I spent a rainy Saturday wrestling the old mattress down a narrow flight of stairs, dragging it across the gravel, and leaving it on the curb for bulk trash day. The new mattress arrived in a cardboard box, wrapped in thick industrial plastic.
+I thought the exact same thing. I convinced myself our old mattress had accumulated years of allergens. My husband and I spent a rainy Saturday wrestling the old mattress down a narrow flight of stairs, dragging it across the gravel, and leaving it on the curb for bulk trash day. The new mattress arrived in a cardboard box, wrapped in thick industrial plastic.
 
-We let it expand, and for the first few weeks, I thought I had solved the entire problem.
+We let it expand, and for the first few weeks, I felt optimistic.
 
 Two months later, the exact same nighttime irritation returned.
 
-Here is the frustrating reality of buying a new mattress: night after night, human beings shed microscopic skin flakes into the bed. Dust mites follow the shed skin flakes right back into the fresh padding. A brand-new mattress only stays empty until you start sleeping on it, because mites gather where the food lands.
+Here is the frustrating reality of buying a new mattress: night after night, human beings shed microscopic skin flakes into the bed. Dust mites follow the shed skin flakes right back into the fresh padding. A new mattress only stays empty until you start sleeping on it, because mites gather where the food lands.
 
 Line item five: $128.00 for two zippered mattress encasements.
 
 That was the most frustrating purchase on the entire spreadsheet.
 
-The packaging promised an impenetrable barrier with microscopic pore sizing. What it left out was that it felt and sounded like sleeping directly on a plastic contractor garbage bag.
+The packaging promised an impenetrable barrier. What it left out was that it felt and sounded like sleeping directly on a plastic contractor garbage bag.
 
 Every time I shifted in bed, it made a sharp, crinkling screech that woke my husband. The waterproof backing trapped body heat. On freezing December nights, I woke up drenched in sweat because the bed could not breathe.
 
@@ -180,7 +183,7 @@ Compare that to:
 - $1,350.00 for a new mattress that gathered skin flakes again within weeks.
 - $128.00 for plastic encasements that crackled like trash bags and trapped body heat.
 
-A 4-pack costs $29.99. That covers one bed for an entire year (one card every three months). That works out to under $2.50 a month, or about $7.50 per spot.
+A 4-pack costs $29.99. That covers one bed for an entire year (one card every three months). That works out to under $2.50 a month.
 
 For anyone who has already spent over six thousand dollars on appliances trying to manage a home environment, an expensive machine humming all night is not the answer.
 
@@ -207,17 +210,19 @@ https://reclaimnutra.com/products/naturalaway-dust-mite-catcher
 
 ## Alternate hooks
 
-**H2:** Row 41 on my household expense spreadsheet is labeled 'Environmental.' The running total at the bottom is $6,418.33.
-**H3:** I spent eighteen months turning my townhouse into an appliance showroom before I realized air purifiers cannot vacuum inside a mattress.
+**H2:** My doctor confirmed my dust mite allergy two years ago. Row 41 of my household expense spreadsheet is labeled 'Dust Mite Protocol.' The running total at the bottom is $6,418.33.
+**H3:** I spent eighteen months turning my townhouse into an appliance showroom before my allergist explained that air purifiers cannot catch what settles into the bed.
 **H4:** After dumping my second dehumidifier tank of the day and looking at my $118 electric bill jump, I told my husband I was officially done buying things.
 
 ---
 
-## SHORT CUT (LF07S, 6,276 characters, brand at 42%)
+## SHORT CUT (LF07S, 6,313 characters, brand at 42%)
 
 **Headline:** The $6,418 Receipt on My Desk
 
-Row 41 of my household expense spreadsheet is labeled "Environmental."
+My doctor confirmed my dust mite allergy two years ago.
+
+Row 41 of my household expense spreadsheet is labeled "Dust Mite Protocol."
 
 The total at the bottom is $6,418.33.
 
@@ -269,7 +274,7 @@ At ninety days, I cut along the outer fabric seam with kitchen scissors, pulled 
 
 NaturalAway did not replace my doctor's prescription drops or washing my sheets. What it did was provide a simple physical trap that sits right in the top layer of the bed where dust mites gather to feed.
 
-On my spreadsheet, a 4-pack costs $29.99. That covers one bed for an entire year (one card every three months). That works out to under $2.50 a month, or about $7.50 per spot.
+On my spreadsheet, a 4-pack costs $29.99. That covers one bed for an entire year (one card every three months). That works out to under $2.50 a month.
 
 Available bundles:
 - 4 cards: $29.99 (was $51.96). Covers one bed for a full year.

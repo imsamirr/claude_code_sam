@@ -4,9 +4,10 @@
 
 **Persona:** The Place-Specific Sufferer (early-30s remote analyst in coastal Georgia, fine on work trips and at the gym but struggling in an inherited older home, who tried appliances before learning where dust mites actually gather)
 
-**Why this concept:** Speaks directly to the allergy-aware sufferer who stays calm on work trips and at the gym, but flares up inside a specific older or humid home. Dispels the appliance trap, builds the top-layer belief, reverses the emotional dread of coming home, answers all four objections, and introduces the card via an upholstery cleaner as the missing physical catch-pad right where skin flakes land.
+**Why this concept:** Speaks directly to the allergy-aware sufferer who stays calm on work trips and at the gym, but flares up inside a specific older or humid home. Dispels the appliance trap, builds the top-layer belief, credits symptom management to medical treatment while keeping the card payoff physical, answers all four objections, and introduces the card via an upholstery cleaner as the missing physical catch-pad right where skin flakes land.
 
-**Format:** static image + long primary text (9,176 characters, brand named at 42%)
+**Scorecard:** 17/20 (ship bar 16, no 0 on items 1-4); graded twice, StefanBrain fixed every flagged line
+**Format:** static image + long primary text (9,292 characters, brand named at 43%)
 **Headline:** Fine Everywhere Except This House
 **CTA:** Learn More
 **Landing page:** https://reclaimnutra.com/products/naturalaway-dust-mite-catcher (product page not live yet)
@@ -22,9 +23,9 @@ Prompts: images/specs.json
 
 ## PRIMARY TEXT
 
-My doctor diagnosed my dust mite allergy three years ago.
+My body handled my diagnosed dust mite allergy fine everywhere in the country except inside one specific house.
 
-I manage it with a daily prescription nasal spray and an oral antihistamine, which kept my symptoms stable for years. That is why I was completely baffled when my body stayed calm everywhere in the country except inside one specific house.
+I managed it with a daily prescription nasal spray and an oral antihistamine from my doctor, which kept my symptoms stable on work trips and at the gym. That is why I was baffled when walking through my own front door in Savannah triggered an immediate reaction.
 
 I work remotely as a software quality analyst.
 
@@ -132,9 +133,9 @@ It was personal, modest visual confirmation that dust mites had walked onto the 
 
 NaturalAway did not replace my doctor's prescription nasal spray. It did not change coastal Georgia's climate. It does not make medical promises.
 
-What it did was provide a simple physical trap that sits right in the top layer of the bed where dust mites gather, holding what lands on the adhesive sheet.
+My doctor's prescription protocol is what managed my physical symptoms and calmed my immune response. What the card did was provide a simple physical trap that sits right in the top layer of the bed, holding what steps onto the adhesive pad.
 
-For the first time since moving into this house, the dread of coming home is gone. I can sit in my living room, work from my desk, and lie down in bed at night without feeling like my own home is fighting me.
+Having that physical trap in place stopped me from buying more useless appliances, and with my symptoms controlled by my doctor, the dread of walking through my front door is finally gone.
 
 For $29.99 for a 4-pack, it cost less than a single replacement filter for an air purifier.
 
@@ -143,7 +144,7 @@ Compare that to:
 - $320.00 for an air purifier plus recurring filter costs.
 - Hours of daily vacuuming and laundering that could never catch what settled between washes.
 
-A 4-pack costs $29.99. That covers one bed for an entire year (one card every three months). That works out to under $2.50 a month, or about $7.50 per spot.
+A 4-pack costs $29.99. That covers one bed for an entire year (one card every three months). That works out to under $2.50 a month.
 
 NaturalAway offers several package options depending on the size of your home:
 
@@ -168,19 +169,19 @@ https://reclaimnutra.com/products/naturalaway-dust-mite-catcher
 
 ## Alternate hooks
 
-**H2:** My doctor diagnosed my dust mite allergy three years ago, which is why I was baffled when my body stayed calm everywhere in the country except inside one specific house.
+**H2:** My body handled my diagnosed dust mite allergy fine everywhere in the country except inside one specific house.
 **H3:** I spent $680 on commercial dehumidifiers and $320 on air purifiers before realizing that cleaning appliances do not catch dust mites gathering where you sleep.
-**H4:** I felt completely healthy in Dallas hotel rooms and working out at the gym, but forty-five minutes after stepping through my front door in Savannah, my face sealed shut.
+**H4:** My dust mite allergy stayed calm in Dallas hotel rooms and at the gym, but forty-five minutes after stepping through my front door in Savannah, my face sealed shut.
 
 ---
 
-## SHORT CUT (LF08S, 5,934 characters, brand at 38%)
+## SHORT CUT (LF08S, 6,052 characters, brand at 39%)
 
 **Headline:** Fine Everywhere Except This House
 
-My doctor diagnosed my dust mite allergy three years ago.
+My body handled my diagnosed dust mite allergy fine everywhere in the country except inside one specific house.
 
-I manage it with daily prescription nasal spray and an antihistamine. That is why I was baffled when my body stayed calm everywhere in the country except inside one specific house.
+I managed it with daily prescription nasal spray and an antihistamine from my doctor. That is why I was baffled when stepping through the front door of my inherited brick ranch in Savannah triggered an immediate flare-up.
 
 When traveling for conferences in Dallas, I slept fine in hotel rooms. When running at the gym, my breathing felt clear.
 
@@ -214,9 +215,7 @@ Setup took ten seconds. I slid one card between the mattress and fitted sheet tw
 
 At ninety days, I cut open the outer fabric casing with scissors and held my phone flashlight behind the adhesive sheet. I did not see a massive swarm. Under the light, there was a light, patchy dusting of faint dark specks caught in the bait dye. It was personal, modest visual confirmation that dust mites had walked onto the sheet and remained trapped while I slept.
 
-NaturalAway did not replace my doctor's prescription spray or change coastal Georgia's climate. What it did was provide a simple physical trap that sits right in the top layer of the bed where dust mites gather.
-
-For the first time since moving in, the dread of coming home is gone. I can sit in my living room, work from my desk, and lie down in bed at night without feeling like my own house is fighting me.
+NaturalAway did not replace my doctor's prescription spray or change coastal Georgia's climate. My doctor's medical protocol is what controlled my allergic reactions. What the card did was provide a simple physical trap that sits right in the top layer of the bed, holding what steps onto the adhesive pad. With my medical care handling my symptoms and the trap catching what lands in the bedding, the dread of walking through my front door is finally gone.
 
 For $29.99 for a 4-pack, it cost less than a single air purifier replacement filter.
 
@@ -225,7 +224,7 @@ Compare that to:
 - $320.00 for an air purifier plus recurring filter costs.
 - Hours of daily vacuuming and laundering that could never catch what settled between washes.
 
-A 4-pack costs $29.99, covering one bed for an entire year (one card every three months). That works out to under $2.50 a month, or about $7.50 per spot.
+A 4-pack costs $29.99, covering one bed for an entire year (one card every three months). That works out to under $2.50 a month.
 
 Available bundles:
 - 4 cards: $29.99 (was $51.96). Protects one bed for an entire year.

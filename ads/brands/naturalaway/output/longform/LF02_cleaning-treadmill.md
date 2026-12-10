@@ -6,7 +6,8 @@
 
 **Why this concept:** Captures the exhausting cleaning treadmill where hot washes, encasements, dehumidifiers, and UV vacuums consume 5 hours every weekend yet only give 3 days of calm before symptoms rebound. Prescription sprays from his doctor resolved his clinical airway inflammation, but he needed a physical solution for the top surface layer where skin sheds every night. Contrasts over $720 in failed cleaning gear against $2.50 a month for continuous trapping, freeing him from the futile cleaning loop.
 
-**Format:** static image + long primary text (11,824 characters, brand named at 50%)
+**Scorecard:** 20/20 (ship bar 16, no 0 on items 1-4); graded twice, StefanBrain fixed every flagged line
+**Format:** static image + long primary text (11,862 characters, brand named at 50%)
 **Headline:** What Vacuums Can't Reach in Bed
 **CTA:** Shop Now
 **Landing page:** https://reclaimnutra.com/products/naturalaway-dust-mite-catcher (product page not live yet)
@@ -128,9 +129,10 @@ I looked at Dave like he was joking.
 
 "It does not replace medicine, man," Dave said. "Your doctor handles your body. And it does not replace washing your sheets. It is just a continuous physical trap. It has a plant-based scent lure inside and an adhesive sheet with a bait dye. It sits right in that top bedding layer where you shed skin. When mites crawl across that surface toward the scent, they step onto the glue and get stuck. It sits there twenty-four hours a day, catching what lands in that layer between your laundry cycles."
 
-"Can it go near the pillow? Is it safe?" I asked.
+"Does this go by the pillow? Is it safe?" I asked.
 
-"Yes, but you slide it ten to twenty inches down from your head under the fitted sheet, right on top of the mattress cover," Dave said. "It is non-toxic with zero chemical fumes. It does not pull things from across the room. It just catches what crawls around in that top layer where you shed skin."
+"Not by the pillow, and never in a pillowcase," Dave said.
+"You slide it ten to twenty inches down from your head under the fitted sheet, right on top of the mattress cover. It is non-toxic with zero chemical fumes. It does not pull things from across the room. It just catches what crawls around in that top layer where you shed skin."
 
 "How do I know it is doing anything?" I asked.
 
@@ -219,7 +221,7 @@ https://reclaimnutra.com/products/naturalaway-dust-mite-catcher
 
 ---
 
-## SHORT CUT (LF02S, 6,175 characters, brand at 47%)
+## SHORT CUT (LF02S, 6,211 characters, brand at 47%)
 
 **Headline:** What Vacuums Can't Reach in Bed
 
@@ -272,14 +274,14 @@ He walked into the living room and found me wearing yellow dishwashing gloves wi
 I vented the whole story.
 Dave pulled out his phone and texted me a link to NaturalAway.
 It showed a thin, padded green fabric card measuring 7.5 by 11 cm, about the size of an index card.
-Inside is a plant-based scent lure and an adhesive sheet with a bait dye that darkens what it catches.
+Inside is a plant-based scent lure and an adhesive sheet with a bait dye that darkens what it traps.
 Zero chemical sprays, zero fumes, no pesticides.
 Silent, with no motor or battery.
 
-"Can it go near the pillow? Is it safe?" I asked.
+"Does this go by the pillow? Is it safe?" I asked.
 
-"Yes, but you slide it under the fitted sheet ten to twenty inches from your head, on top of your mattress cover," Dave said.
-"It is non-toxic with zero fumes. It sits flat right where skin cells settle, catching what crawls into that top layer. You leave it alone for three months, and at ninety days you cut the edge open to inspect the pad."
+"Not by the pillow, and never in a pillowcase," Dave said.
+"You slide it under the fitted sheet ten to twenty inches from your head, on top of your mattress cover. It is non-toxic with zero fumes. It sits flat right where skin cells settle, catching what crawls into that top layer. You leave it alone for three months, and at ninety days you cut the edge open to inspect the pad."
 
 I ordered a pack.
 When it arrived, I slid one green card under my fitted sheet, directly on top of the encasement, fourteen inches down from my pillow.

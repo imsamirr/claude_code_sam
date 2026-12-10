@@ -6,7 +6,8 @@
 
 **Why this concept:** Written for an already-diagnosed reader. Connects the emotional cost of lost school years with the mechanical reality that mites gather on the top bedding layer where fresh skin lands above a zippered encasement. Positions medical treatment as the sole health turning point and the card as an active physical trap for that un-washable surface layer.
 
-**Format:** static image + long primary text (11,335 characters, brand named at 63%)
+**Scorecard:** 17/20 (ship bar 16, no 0 on items 1-4); graded twice, StefanBrain fixed every flagged line
+**Format:** static image + long primary text (11,296 characters, brand named at 63%)
 **Headline:** The Silent Trap For Bedding Layers
 **CTA:** Shop Now
 **Landing page:** https://reclaimnutra.com/products/naturalaway-dust-mite-catcher (product page not live yet)
@@ -77,8 +78,7 @@ He looked straight at my back.
 
 Almost every square on my skin was flat and pale.
 Birch and cats were completely fine.
-The square marked Dermatophagoides pteronyssinus was a different story.
-It had flared into an angry, raised red welt the size of a fifty-cent piece.
+The square marked Dermatophagoides pteronyssinus was an angry, raised red welt the size of a fifty-cent piece.
 It was burning hot.
 Dust mites.
 An off-the-charts reaction.
@@ -130,14 +130,14 @@ On night two, you sleep on it and your skin sheds onto it.
 Within a few months, that new mattress has the exact same accumulation of skin flakes on the top surface.
 Buying a new mattress just spends fifteen hundred dollars to restart the same clock.
 
-In November, my older sister Rachel came over to my apartment to help me take down some curtains.
+In September, my older sister Rachel came over to my apartment to help me take down some curtains.
 She has had a diagnosed dust mite allergy for years and has two rescue dogs.
 She saw me stripping my bed for my second hot wash of the week and handed me a thin, padded green fabric card from her tote bag.
 It was about the size of a smartphone, 7.5 by 11 centimeters.
 It was flat and silent, with no wires, no batteries, and no chemical smell: the NaturalAway Non-Toxic Dust Mite Catcher.
 
 Inside the green fabric is a plant-based scent lure and an adhesive pad.
-Mites that crawl across the bedding surface toward the lure step onto the adhesive pad and get held fast.
+Mites that crawl across the bedding surface toward the lure step onto the adhesive pad inside and get held fast.
 A bait dye darkens what it catches.
 Zero pesticide sprays, zero toxic fumes, and nothing to plug in.
 
@@ -168,10 +168,7 @@ I washed my sheets on Sundays in hot water.
 On December 8th, I took the card out.
 I carried it to the kitchen counter and snipped along the outer seam with scissors.
 I pulled out the clear adhesive catch sheet, laid my phone flat on the counter with the flashlight shining up, and placed the sticky sheet over the lens.
-Under the light, there were small, dark specks caught across the adhesive pad.
-The bait dye had darkened what touched the glue.
-The card doesn't promise you will see large bugs, and you shouldn't expect an extreme display.
-What you see are small dark specks held in the adhesive, showing that the pad caught what was gathering on that top bedding layer.
+Under the light, there were small, dark specks caught across the adhesive pad. The bait dye had darkened what touched the glue. The card does not promise an extreme display, and nobody should expect large bugs. On my card, there were small dark specks held in the adhesive, showing physical proof of what had gathered on that top bedding layer.
 
 This green card did not treat my allergy.
 It did not replace my doctor, my prescription drops, or my nasal spray.
@@ -214,7 +211,7 @@ https://reclaimnutra.com/products/naturalaway-dust-mite-catcher
 
 ---
 
-## SHORT CUT (LF03S, 4,805 characters, brand at 53%)
+## SHORT CUT (LF03S, 4,777 characters, brand at 53%)
 
 **Headline:** The Silent Bedding Trap
 
@@ -247,10 +244,10 @@ Where do you actually sleep?
 You sleep on the mattress pad and fitted sheet sitting right on top of that cover.
 You still shed dead skin cells every night directly onto those surface layers.
 Dust mites gather wherever shed skin lands, so the bedding layers right under your body still collect buildup on top of the cover.
-Washing sheets on Sunday helps for twenty-four hours, but skin flakes land again by Tuesday night.
+Washing sheets on Sunday helps for a day, but skin flakes land again by Tuesday night.
 And buying a new fifteen-hundred-dollar mattress doesn't solve it either: skin begins collecting on the new fabric from night two, collecting the same buildup within months.
 
-In November, my sister Rachel gave me a thin, padded green fabric card from her bag: the NaturalAway Non-Toxic Dust Mite Catcher.
+In September, my sister Rachel gave me a thin, padded green fabric card from her bag: the NaturalAway Non-Toxic Dust Mite Catcher.
 Inside the fabric is a plant-based scent lure and an adhesive pad.
 Mites that crawl across the bedding surface toward the lure step onto the adhesive pad and get held fast.
 A bait dye darkens what it catches.
@@ -262,8 +259,7 @@ I asked if it was safe near my pillow.
 
 Setup took ten seconds. It was flat and silent.
 Ninety days later, I snipped the fabric seam with scissors, pulled out the clear adhesive sheet, and held it over my phone flashlight.
-Under the light, there were small, dark specks caught against the adhesive pad.
-It doesn't show large bugs or promise an extreme display, but it shows physical proof that the pad caught what was gathering on that top bedding layer.
+Under the light, there were small, dark specks caught against the adhesive pad. It does not promise an extreme display, but on my card, there were small dark specks held in the adhesive from that top bedding layer.
 
 This card did not treat my allergy or replace my doctor's prescription drops.
 The medicine treated my body.

@@ -4,9 +4,10 @@
 
 **Persona:** The sufferer nobody believed
 
-**Why this concept:** Written for an already-diagnosed reader. Connects with working-class skepticism, details the insult of being told to see a shrink and the $3,200 failed surgery, addresses both new-mattress and zippered-cover objections, and contrasts those heavy costs against the $29.99 trap with a modest month-3 check.
+**Why this concept:** Written for an already-diagnosed reader. Opens straight into the tension of being dismissed, details the medical discovery of dust mite allergy, addresses both new-mattress and zippered-cover objections, and contrasts bedroom upkeep costs against the $29.99 trap with a modest month-3 check.
 
-**Format:** static image + long primary text (9,139 characters, brand named at 67%)
+**Scorecard:** 17/20 (ship bar 16, no 0 on items 1-4); graded twice, StefanBrain fixed every flagged line
+**Format:** static image + long primary text (9,036 characters, brand named at 67%)
 **Headline:** What Was Inside My 10-Year Pillow
 **CTA:** Shop Now
 **Landing page:** https://reclaimnutra.com/products/naturalaway-dust-mite-catcher (product page not live yet)
@@ -22,9 +23,8 @@ Prompts: images/specs.json
 
 ## PRIMARY TEXT
 
-If you deal with a diagnosed dust mite allergy, you know how frustrating it is when people think you just have a little seasonal sniffle.
+For seven years, doctors completely missed my dust mite allergy and treated me like a hypochondriac.
 
-For seven years, doctors completely missed mine.
 I'm a delivery route supervisor in Kelso. I manage sixteen drivers and logistics schedules.
 Every night around 10 PM, within twenty minutes of lying flat, both of my nasal passages slammed shut like iron doors.
 I had to breathe through my mouth all night.
@@ -140,25 +140,23 @@ It stays on the mattress surface, completely away from your pillow, with zero ch
 I asked Dale how you know it works if it doesn't make sound or spray anything.
 "At month three, you inspect the pad," he said.
 "You snip the green fabric edge, pull out the clear adhesive sheet, and hold a work light or phone flashlight behind it.
-The bait dye darkens what touches the glue, so you can see the small dark specks held on the adhesive."
+The bait dye darkens what touches the glue, so you can inspect the pad for specks."
 
 I ordered a 4-pack on their site.
 I slipped one under my fitted sheet on September 5th.
 Setup took about ten seconds. It was flat and silent.
 On December 5th, I pulled the card out, took a utility blade to the fabric edge on my workbench, and held the adhesive sheet over my phone light.
-Under the light, there were small, dark specks caught flat on the adhesive pad.
-It doesn't show giant bugs and it doesn't promise an extreme display.
-What you see are small dark specks held in the adhesive, showing physical proof that the pad caught what was gathering on that top bedding layer.
+Under the light, my pad had small, dark specks caught flat against the adhesive. It does not promise an extreme display, and nobody should expect giant bugs. On my card, there were small dark specks held in the adhesive, showing physical proof of what had gathered on that top bedding layer.
 
-Compare the math:
-I spent $3,200 out of pocket on nasal surgery that did nothing for dust mites.
-A new mattress would have cost $1,500 just to collect skin flakes again four months later.
+Compare the bedroom math:
+An eighty-dollar zippered cover only seals what is underneath.
+A new mattress would have cost fifteen hundred dollars just to collect fresh skin flakes again four months later.
 A 4-pack of NaturalAway cards is $29.99 (was $51.96).
 That is $7.50 a card.
 Each card works for three full months.
 That works out to less than $2.50 a month to put an active physical trap on the top mattress layer where skin settles.
 The 12-pack is $59.99 (was $155.88).
-That covers three beds plus a living room couch for nine full months of continuous protection.
+That covers three beds plus a living room couch for nine full months of trap coverage.
 The 20-pack is $89.99 for larger homes.
 Shipping is free on orders over $50.
 
@@ -179,26 +177,33 @@ https://reclaimnutra.com/products/naturalaway-dust-mite-catcher
 
 ## Alternate hooks
 
-**H2:** A GP literally told me to see a psychiatrist for nighttime panic attacks before a pulmonologist asked about my pillow.
-**H3:** I paid $3,200 for nasal surgery that helped zero percent, all because of an eight-year-old mattress.
-**H4:** After seven years, three lung specialists, and endless tests, the problem wasn't in my chest. It was in my bed.
+**H2:** A GP literally told me to see a psychiatrist for nighttime panic attacks before a doctor asked about my bedroom.
+**H3:** For seven years, doctors completely missed my dust mite allergy and treated me like a hypochondriac.
+**H4:** A new mattress stays clean for maybe four months before fresh skin flakes create the exact same buildup.
 
 ---
 
-## SHORT CUT (LF06S, 3,650 characters, brand at 40%)
+## SHORT CUT (LF06S, 4,502 characters, brand at 51%)
 
-**Headline:** Why My $3,200 Surgery Failed
+**Headline:** The Mattress Blind Spot
 
-If you deal with a diagnosed dust mite allergy, you know the frustration of being told to just take a generic pill and wash your sheets.
+For seven years, doctors completely missed my dust mite allergy and treated me like a hypochondriac.
 
-For seven years, doctors completely missed mine.
-Within twenty minutes of lying flat, my nose clamped shut like iron doors.
-I woke up at 3 AM with a raw throat and my chest tight.
-My GP asked if I should see a psychiatrist for nocturnal panic attacks.
-Then an ENT surgeon charged me $3,200 out of pocket for a septoplasty that helped zero percent. Five months later, I was blocked again.
+I manage sixteen freight drivers in Kelso, but every night within twenty minutes of lying flat, my nose clamped shut like iron doors.
+I woke up at 3 AM with a raw throat and my chest tight, feeling like someone laid a bag of concrete across my ribs.
+By morning, I felt like a walking corpse.
+My family doctor ran blood work and an EKG, but everything came back normal.
+Then he looked at me and asked if I should see a psychiatrist for nocturnal panic attacks.
+I wasn't having panic attacks; I literally couldn't get air through my nose when I laid down on my bed.
 
-The breakthrough came when Dr. Chen, a pulmonologist, ran an allergy skin prick test and found a severe dust mite allergy.
-She traced it to a ten-year-old memory foam pillow, which cannot be washed and collects years of microscopic waste.
+In 2022, an ENT surgeon charged me $3,200 out of pocket for a septoplasty to straighten my septum and reduce my turbinates.
+I spent two weeks sitting in a recliner bleeding into gauze.
+Five months after that painful surgery, my nose was completely blocked again. It helped zero percent.
+
+The breakthrough came when Dr. Chen, a pulmonologist up at St. John's, ran an allergy skin prick test and found a severe dust mite allergy.
+She traced the hot spot to a ten-year-old memory foam pillow I'd used every night since 2014.
+Dust mites feed on shed skin cells in bedding, leaving behind digestive proteins that trigger airway inflammation.
+Memory foam cannot be washed, so I had been pressing my face into years of microscopic waste.
 Dr. Chen prescribed a daily budesonide nasal rinse, an inhaler, and told me to throw that pillow in the trash.
 The medical treatment treated my airway inflammation and gave me my breathing back.
 The doctor and the medicine solved my health problem.
@@ -206,7 +211,10 @@ The doctor and the medicine solved my health problem.
 THEN I HAD TO FIGURE OUT WHAT TO DO ABOUT THE MATTRESS.
 
 A new fifteen-hundred-dollar mattress doesn't solve it: dead skin flakes land on the new fabric from night two, collecting the same buildup within four months.
-And an eighty-dollar zippered cover only seals what is underneath. Dead skin still falls on top of the sheets and mattress pad every night.
+Buying a new mattress just spends fifteen hundred dollars to restart a four-month clock.
+And an eighty-dollar zippered cover only seals what is underneath.
+Your skin still falls on top of the sheets and mattress pad every night.
+Dust mites thrive on that top surface layer where fresh skin lands, so an encasement leaves the top layer completely unprotected.
 
 My buddy Dale, who runs an HVAC and air-cleaning outfit in Longview, told me about the NaturalAway Non-Toxic Dust Mite Catcher.
 It is a thin, padded green card with a plant-based scent lure and an adhesive pad.
@@ -219,19 +227,18 @@ I asked if it was safe near my pillow.
 "The placement is very specific: you slide it under the fitted sheet ten to twenty inches down from your head, near your ribs, on the mattress surface. It stays completely away from your pillow, with zero chemicals."
 
 At month three, you inspect the pad: snip the fabric edge, pull out the clear adhesive sheet, and hold a light behind it.
-The bait dye darkens what touches the glue, so you can see small dark specks held on the adhesive.
-I checked mine at ninety days and saw small, dark specks caught across the adhesive pad, physical proof that it caught what was gathering on that top bedding layer.
+The bait dye darkens what touches the glue, so you can inspect the pad for specks. I checked mine at ninety days and saw small, dark specks caught across my adhesive pad, showing physical proof of what had gathered on that top bedding layer.
 
 This card did not treat my allergy or replace Dr. Chen's prescription rinse.
 The prescription treated my body.
 What the card did was provide a physical trap for the top layer of the bed that washing and covers miss.
 
-Compare the math:
-I spent $3,200 out of pocket on surgery that did nothing for dust mites.
-A new mattress costs $1,500 just to restart the same clock.
+Compare the bedroom math:
+An eighty-dollar cover only seals what is underneath.
+A new mattress costs fifteen hundred dollars just to restart the same clock.
 A 4-pack of NaturalAway cards is $29.99 (was $51.96).
 That is $7.50 a card, or less than $2.50 a month to put an active physical trap on the top mattress layer.
-The 12-pack is $59.99 (was $155.88), covering three beds plus a couch for nine full months.
+The 12-pack is $59.99 (was $155.88), covering three beds plus a couch for nine full months of trap coverage.
 Free shipping on orders over $50.
 
 You can find them here:

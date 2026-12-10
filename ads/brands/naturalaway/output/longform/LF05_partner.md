@@ -4,9 +4,10 @@
 
 **Persona:** The partner in the bed (the couple, married 9 years)
 
-**Why this concept:** Witness story exploring relationship friction, defensive arguments over cleanliness, and couch exiles caused by 3:15 AM sneezing marathons. The husband's prescription spray completely resolves the sneezing and couch exile. Positions the card strictly as an add-on for the top fabric layer where skin flakes fall, answering the new mattress, cover, pillow safety, and visibility objections with failed fixes set against card value.
+**Why this concept:** Witness story exploring relationship friction, defensive arguments over cleanliness, and couch exiles caused by 3:15 AM sneezing marathons. The husband's prescription spray completely resolves the sneezing and couch exile. Positions the card strictly as an add-on for the top fabric layer where skin flakes fall, answering the new mattress, cover, pillow placement, and visibility objections with failed fixes set against card value.
 
-**Format:** static image + long primary text (9,931 characters, brand named at 54%)
+**Scorecard:** 19/20 (ship bar 16, no 0 on items 1-4); graded twice, StefanBrain fixed every flagged line
+**Format:** static image + long primary text (9,908 characters, brand named at 54%)
 **Headline:** The Silent Catch Card For Your Bed
 **CTA:** Shop Now
 **Landing page:** https://reclaimnutra.com/products/naturalaway-dust-mite-catcher (product page not live yet)
@@ -81,7 +82,7 @@ Mark slept eight solid hours without clearing his throat once.
 
 When we stayed in a hotel for my cousin's wedding in August, he was completely fine.
 
-Yet the minute we came back home to our suburban house, climbed the stairs, and lay down on our pillow-top mattress, his nose clamped shut within twenty minutes.
+Yet the minute we came back home to our suburban house, climbed the stairs, and lay down on our pillow-top mattress, his nose slammed shut within twenty minutes.
 
 In November, Mark finally saw an allergist.
 
@@ -165,9 +166,9 @@ Silent and non-toxic.
 
 Mark asked Greg the two questions I had immediately.
 
-First: "Can you put it near the pillows, and is it safe?"
+First: "Can you put it near the pillows?"
 
-Greg said: "Never in or near a pillowcase. You place it ten to twenty inches down from the head of the bed, flat under the fitted sheet. It has no chemicals or fumes, so it is safe for the bedroom, but keep it on the bed surface away from the pillows."
+Greg said: "Never in or near a pillowcase. You place it ten to twenty inches down from the head of the bed, flat under the fitted sheet. It is non-toxic with no chemical sprays or fumes, but keep it on the bed surface and never in a pillowcase."
 
 Second: "How do you know it works if they are microscopic?"
 
@@ -261,7 +262,7 @@ https://reclaimnutra.com/products/naturalaway-dust-mite-catcher
 
 ---
 
-## SHORT CUT (LF05S, 5,687 characters, brand at 51%)
+## SHORT CUT (LF05S, 5,699 characters, brand at 51%)
 
 **Headline:** The Silent Catch Card For Your Bed
 
@@ -273,7 +274,7 @@ His nasal passages would clamp shut like a vice.
 
 By 3:45 AM, he would give up, grab his pillow and a thin fleece throw, creep downstairs, and sleep on our six-foot living room sofa with his bare feet hanging over the armrest.
 
-We have been married nine years, and this nightly routine was slowly turning our mornings into a battlefield.
+We have been married nine years, and this nightly routine was slowly poisoning our mornings.
 
 I work from home doing bookkeeping, and I take pride in keeping our house spotless.
 
@@ -339,9 +340,9 @@ Silent and non-toxic.
 
 Mark asked Greg the two questions I had immediately:
 
-"Can you put it near the pillows, and is it safe?"
+"Can you put it near the pillows?"
 
-No, the instructions say to slide it ten to twenty inches down from the head of the bed, flat under the fitted sheet. Never in or near a pillowcase.
+No, the instructions say to slide it ten to twenty inches down from the head of the bed, flat under the fitted sheet. It is non-toxic with no sprays or fumes, and never in or near a pillowcase.
 
 "How do you know it works?"
 

@@ -6,7 +6,8 @@
 
 **Why this concept:** Angle: The veteran sufferer and retired school librarian who endured 35 years of chronic morning misery and finally had her turning point through medical immunotherapy, adding NaturalAway as the physical trap for the top bedding layer. Fast hook opens with 35-year sink ritual. Doctor-supervised immunotherapy drops and prescription spray are the true medical turning point. Failed fixes value frame: $600 spent on air purifiers set against the card's $2.50/month per bed value. Messenger: daughter Sarah finds non-toxic bedding traps. Month-3 proof: modest inspection under desk lamp showing dark specks via bait dye. Answers all 4 objections: zippered covers (card goes on top under fitted sheet), new mattresses (skin sheds from day one), pillow safety (mites already gather near head), and how to know it works (bait dye visual check). Toby's loop closed with zero health outcome credited to the card. Zero health claims for the card.
 
-**Format:** static image + long primary text (8,119 characters, brand named at 47%)
+**Scorecard:** 18/20 (ship bar 16, no 0 on items 1-4); graded twice, StefanBrain fixed every flagged line
+**Format:** static image + long primary text (8,113 characters, brand named at 47%)
 **Headline:** Why her mornings changed at 64
 **CTA:** Learn More
 **Landing page:** https://reclaimnutra.com/products/naturalaway-dust-mite-catcher (product page not live yet)
@@ -114,7 +115,7 @@ Sarah asked me two questions that a lot of people have.
 
 First: "Mom, Toby's guest bed has a fairly new mattress. Does a newer mattress really need one?"
 
-I told her that a newer mattress still gets the same shed skin cells and body warmth every night you sleep on it. Sliding a card under the fitted sheet puts a physical trap in place right from the start.
+I told her that a newer mattress still gets the same shed skin cells and body warmth every night you sleep on it. Sliding a card under the fitted sheet puts a physical trap in place from the start.
 
 Second: "Will the lure pull mites toward the pillow?"
 
@@ -180,7 +181,7 @@ https://reclaimnutra.com/products/naturalaway-dust-mite-catcher
 
 ---
 
-## SHORT CUT (LF10S, 4,248 characters, brand at 47%)
+## SHORT CUT (LF10S, 4,268 characters, brand at 47%)
 
 **Headline:** Why her mornings changed at 64
 
@@ -200,7 +201,7 @@ It took seven months of patience, but that medical treatment was the true turnin
 
 Dr. Vance also warned me about the bedding:
 
-"Immunotherapy trains your immune cells, but you cannot sleep on an active allergen reservoir every night."
+"Immunotherapy trains your immune cells, but you still have to manage the physical bedding where skin flakes land every night."
 
 Dust mites are not like bedbugs or fleas. They feed on the dead skin cells humans shed while sleeping. They gather in the warm top layer of your mattress, leaving behind droppings and shed fragments that trigger histamine flare-ups.
 

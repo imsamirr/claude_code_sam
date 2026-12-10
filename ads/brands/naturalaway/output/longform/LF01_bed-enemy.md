@@ -6,7 +6,8 @@
 
 **Why this concept:** Explores the contrast between breathing fine at work and instantly reacting the second her head hits the bed. Forced onto the sofa and basement recliner out of dread, she consults an allergist to stabilize her symptoms with prescription sprays, but realizes laundry, purifiers, and a $180 encasement do not protect the top sheet layer where dead skin actually falls. The card provides a non-toxic physical trap on top of the mattress cover beneath the fitted sheet for about $2.50 a month, ending her avoidance of the bed.
 
-**Format:** static image + long primary text (11,361 characters, brand named at 48%)
+**Scorecard:** 18/20 (ship bar 16, no 0 on items 1-4); graded twice, StefanBrain fixed every flagged line
+**Format:** static image + long primary text (11,364 characters, brand named at 48%)
 **Headline:** The 10-Second Mattress Catch Card
 **CTA:** Shop Now
 **Landing page:** https://reclaimnutra.com/products/naturalaway-dust-mite-catcher (product page not live yet)
@@ -108,7 +109,7 @@ Dust mites from your blankets, pillows, and the room air migrate right to that t
 The encasement creates a barrier underneath, but on top of it, you have built a brand-new gathering layer right beneath your fitted sheet, inches from your face.
 
 And for people who say, "I just bought a new mattress, so I don't need to worry": the clock starts on night one.
-A new mattress has zero dead skin the day it arrives.
+A new mattress has zero dead skin in it on the day it arrives.
 As you sleep on it, skin flakes settle into the surface quilting, and mites gather there to feed.
 Worse, you cannot put a zippered encasement on a living room couch, which is where I had been spending half my nights.
 
@@ -142,9 +143,9 @@ No pesticides.
 Silent, with no cords or batteries.
 
 Because I work in pharmacy, my guard went up immediately.
-"Sarah, can this go near the pillow? Is it safe?"
+"Sarah, does this go by the pillow? Is it safe?"
 
-"Yes, but you do not put it under your pillow," she said.
+"Not by the pillow, and never in a pillowcase," she said.
 "You slide it under the fitted sheet, ten to twenty inches down from where your head rests. It sits flat on top of your mattress cover where the skin cells settle. It is non-toxic with zero chemical fumes. It does not pull things across the room. It just catches what crawls into that top surface layer."
 
 "And how do I know it is doing anything?" I asked. "It has no motor."
@@ -197,7 +198,7 @@ That was nearly $400, and it still left the top surface of the bed completely un
 A 4-pack of NaturalAway cards is $29.99.
 Each card lasts 3 full months.
 That works out to about $2.50 a month per bed.
-For less than the price of a single coffee a month, you have continuous physical containment right where you sleep.
+For less than the price of a single coffee a month, you have a continuous physical trap right where you sleep.
 
 I ordered the 12-pack whole-home bundle from their website.
 I kept one on my side of the bed.
@@ -242,7 +243,7 @@ https://reclaimnutra.com/products/naturalaway-dust-mite-catcher
 
 ---
 
-## SHORT CUT (LF01S, 5,603 characters, brand at 42%)
+## SHORT CUT (LF01S, 5,637 characters, brand at 42%)
 
 **Headline:** The 10-Second Mattress Catch Card
 
@@ -288,15 +289,15 @@ She walked down the basement stairs at eleven at night and found me propped up i
 Sarah had been using NaturalAway cards on her beds at home.
 She pulled an unopened green card from her bag.
 It was a thin, padded green fabric card, about 7.5 by 11 cm, roughly the size of a phone.
-Inside is a plant-based scent lure and an adhesive sheet with a bait dye that darkens what it catches.
+Inside is a plant-based scent lure and an adhesive sheet with a bait dye that darkens what it traps.
 Zero chemical sprays, zero fumes, no pesticides.
 Silent, with nothing to plug in.
 
 I was skeptical.
-"Can this go near the pillow? Is it safe?"
+"Does this go by the pillow? Is it safe?"
 
-"Yes, but you slide it under the fitted sheet ten to twenty inches down from your head, on top of your mattress cover," Sarah said.
-"It is non-toxic with zero fumes. It sits flat right where skin cells settle, catching what crawls into that top layer. It has no motor, so you leave it alone for three months. At ninety days, you cut the edge open and inspect the pad."
+"Not by the pillow, and never in a pillowcase," Sarah said.
+"You slide it under the fitted sheet ten to twenty inches down from your head, on top of your mattress cover. It is non-toxic with zero fumes. It sits flat right where skin cells settle, catching what crawls into that top layer. It has no motor, so you leave it alone for three months. At ninety days, you cut the edge open and inspect the pad."
 
 That night, I slid the green card under my fitted sheet, directly on top of the zippered encasement, fifteen inches down from my pillow.
 Setup took ten seconds.

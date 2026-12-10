@@ -4,9 +4,10 @@
 
 **Persona:** The parent at the bedside (working mum of a 5-year-old boy)
 
-**Why this concept:** Witness story capturing maternal helplessness, bedtime distress, clinic waiting lists, and cleaning burnout. Strictly separates the child's medical care (pediatric ENT prescription spray) from mattress hygiene. Builds the core belief that mites gather in the top layer of the bed where skin flakes land, directly answering the zippered cover, new mattress, pillow safety, and visibility objections, with failed fixes set against card value.
+**Why this concept:** Witness story capturing maternal helplessness, bedtime distress, clinic waiting lists, and cleaning burnout. Strictly separates the child's medical care (pediatric ENT prescription spray) from mattress hygiene. Builds the core belief that mites gather in the top layer of the bed where skin flakes land, directly answering the zippered cover, new mattress, pillow placement, and visibility objections, with failed fixes set against card value.
 
-**Format:** static image + long primary text (12,279 characters, brand named at 54%)
+**Scorecard:** 19/20 (ship bar 16, no 0 on items 1-4); graded twice, StefanBrain fixed every flagged line
+**Format:** static image + long primary text (12,230 characters, brand named at 54%)
 **Headline:** The Under-Sheet Bed Catch Card
 **CTA:** Shop Now
 **Landing page:** https://reclaimnutra.com/products/naturalaway-dust-mite-catcher (product page not live yet)
@@ -229,9 +230,9 @@ I looked at her screen with skepticism.
 
 I asked her the questions that any parent would ask right there.
 
-First: "Can you put it near his pillow, and is it safe?"
+First: "Can you put it near his pillow?"
 
-Jenna shook her head: "Never in or near a pillowcase. The directions say to place it ten to twenty inches down from the head of the bed, flat under the fitted sheet. It has no chemical pesticides or fumes, so it is safe to use in a child's bedroom, but never in a crib or toddler bed."
+Jenna shook her head: "Never in or near a pillowcase. The directions say to place it ten to twenty inches down from the head of the bed, flat under the fitted sheet. It is non-toxic with no chemical sprays or fumes, but never in a crib or toddler bed."
 
 Second: "How do you know it works if they are microscopic?"
 
@@ -359,7 +360,7 @@ https://reclaimnutra.com/products/naturalaway-dust-mite-catcher
 
 ---
 
-## SHORT CUT (LF04S, 6,132 characters, brand at 53%)
+## SHORT CUT (LF04S, 6,161 characters, brand at 53%)
 
 **Headline:** The Under-Sheet Bed Catch Card
 
@@ -449,9 +450,9 @@ Silent and non-toxic.
 
 Jenna answered my two biggest questions right away:
 
-"Can you put it near his pillow, and is it safe?"
+"Can you put it near his pillow?"
 
-No, the instructions say to place it ten to twenty inches down from the head of the bed, flat under the fitted sheet on top of the mattress cover. Never in or near a pillowcase, and never in a crib or toddler bed.
+No, the instructions say to place it ten to twenty inches down from the head of the bed, flat under the fitted sheet on top of the mattress cover. It is non-toxic with no sprays or fumes, but never in or near a pillowcase, and never in a crib or toddler bed.
 
 "How do you know it works?"
 

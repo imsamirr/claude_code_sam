@@ -4,9 +4,10 @@
 
 **Persona:** The Eczema Sufferer
 
-**Why this concept:** Angle: The eczema sufferer who cleans houses in winter, trapped in an endless cycle of scalding showers and bloody sheets. Voice-of-customer journey: itch worst in bed, waking in blood, scalding showers for temporary nerve shock, long sleeves in summer. Medical relief came from dermatologist (steroids, barrier creams), but she needed a physical add-on for the top mattress layer where skin flakes settle and 140F washing cannot reach. Failed fixes value frame: $60 crinkly encasement and $180 vacuum set against the card's $2.50/month per bed value. Messenger: brother Joe in upholstery explains fabric weaves hold particles. Honest inspection: month-3 check under vanity light shows tiny dark specks via bait dye. Answers all 4 objections: zippered covers (card goes on top of cover under fitted sheet, never inside), new mattresses (skin sheds from day one, trap in place from the start), pillow safety (mites already gather near head), and how to know it works (bait dye visual check). Re-engages opening imagery in close. Zero health claims for the card, strictly an add-on physical trap.
+**Why this concept:** Angle: The eczema sufferer who cleans houses in winter, trapped in an endless cycle of scalding showers and bloody sheets. Voice-of-customer journey: itch worst in bed, waking in blood, scalding showers for temporary nerve shock, long sleeves in summer. Medical relief came from dermatologist (steroids, barrier creams), but she needed a physical add-on for the top mattress layer where skin flakes settle and 140F washing cannot reach. Failed fixes value frame: $60 crinkly encasement and $180 vacuum set against the card's $2.50/month per bed value. Messenger: brother Joe in upholstery explains fabric weaves hold particles. Honest inspection: month-3 check under vanity light shows tiny dark specks via bait dye. Answers all 4 objections: zippered covers (card goes on top of cover under fitted sheet, never inside), new mattresses (skin sheds from day one, trap in place from the start), pillow safety (mites already gather near head), and how to know it works (bait dye visual check). Re-engages opening imagery in close. Zero health claims for the card, strictly an add-on catch and check tool alongside the doctor's plan.
 
-**Format:** static image + long primary text (10,389 characters, brand named at 56%)
+**Scorecard:** 18/20 (ship bar 16, no 0 on items 1-4); graded twice, StefanBrain fixed every flagged line
+**Format:** static image + long primary text (10,540 characters, brand named at 56%)
 **Headline:** Why her itch was worst in bed
 **CTA:** Learn More
 **Landing page:** https://reclaimnutra.com/products/naturalaway-dust-mite-catcher (product page not live yet)
@@ -29,6 +30,8 @@ The radiator by the window was clanking and hissing in the cold.
 I had the bathroom faucet turned all the way to hot, letting the water run scalding over both of my forearms.
 
 It burned. It turned my skin bright crimson.
+
+Anyone watching through the door would have thought I had lost my mind.
 
 The heat was the only thing that could shock the nerve endings into shutting up for five minutes.
 
@@ -98,7 +101,7 @@ The doctor gave me prescription steroid ointment to calm the inflammation, a thi
 
 Those prescriptions are what treat my medical condition. They are what calm the flare-ups on my skin.
 
-The doctor also gave me a practical instruction: reduce the physical dust mite buildup in the bed.
+The doctor told me that while her prescriptions would manage my skin, I still had to deal with the reality of what settles into my bedding every night.
 
 So I went home and started buying things.
 
@@ -162,9 +165,9 @@ It is not medicine. It does not treat my skin.
 
 My eczema is managed by my dermatologist's prescription ointments, my barrier creams, and my lukewarm showers. The card did not replace my doctor.
 
-What the card did was handle the physical blind spot in my bedding that washing and vacuuming could not touch.
+What the card did was give me a physical catch-and-check tool for the top layer of the bed that washing and vacuuming could not monitor.
 
-It gave me an active physical trap sitting right in the top layer of the bed, catching mites on an adhesive pad when they crawl in.
+It gave me an add-on physical trap sitting right in the top layer of the bed, holding mites on an adhesive pad when they crawl in.
 
 At the three-month mark, I wanted to see if the pad had caught anything.
 
@@ -218,7 +221,7 @@ https://reclaimnutra.com/products/naturalaway-dust-mite-catcher
 
 ---
 
-## SHORT CUT (LF09S, 4,489 characters, brand at 49%)
+## SHORT CUT (LF09S, 4,548 characters, brand at 49%)
 
 **Headline:** Why her itch was worst in bed
 
@@ -240,7 +243,7 @@ She explained that eczema is a broken skin barrier. Dust mites are not like bedb
 
 My doctor prescribed steroid ointment and barrier balms. That is what treats my medical condition.
 
-She also told me to reduce the physical dust mite buildup in my bed.
+She told me that alongside my skin routine, I still had to deal with what settles into my bedding every night.
 
 I spent sixty dollars on a zippered mattress encasement, but it crinkled like a plastic trash bag, trapped my body heat, and made me sweat, which made my eczema twice as bad. I threw it out.
 
@@ -262,7 +265,7 @@ People ask if it draws mites toward your pillow. It does not. Mites already cong
 
 If you use a zippered mattress encasement, the card goes on top of the cover, directly under your fitted sheet. Never inside the cover. It sits right where skin flakes and warmth settle.
 
-The green card did not cure my eczema. My prescription creams handle my skin. But the card gave me a physical trap in the top layer of the bed that washing and vacuums cannot touch.
+The green card did not cure my eczema. My prescription creams handle my skin. But the card gave me an add-on catch-and-check tool in the top layer of the bed that washing and vacuums cannot monitor.
 
 At three months, I cut open the card's fabric seam with kitchen shears and looked at the catch sheet under my bathroom vanity lights.
 
