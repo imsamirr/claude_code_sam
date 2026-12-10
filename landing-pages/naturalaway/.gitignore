@@ -3,3 +3,4 @@ gen/master/
 *.log
 gen/v4/
 gen/problem/
+gen/video-problem/

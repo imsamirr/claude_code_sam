@@ -1,0 +1,20 @@
+[
+ {
+  "name": "na-x0",
+  "image": "https://raw.githubusercontent.com/imsamirr/claude_code_sam/30e1e82bb710c129de14fb832c28b3205c03744c/landing-pages/naturalaway/images/na-x0.jpg",
+  "duration": "5",
+  "prompt": "The sleeper breathes slowly and peacefully. Inside the cut-open mattress and pillow the tiny cartoon dust mites wiggle and crawl around busily among the fibres. Static camera, gentle cartoon animation, same style throughout. No text, no new objects, no scene change."
+ },
+ {
+  "name": "na-x2",
+  "image": "https://raw.githubusercontent.com/imsamirr/claude_code_sam/30e1e82bb710c129de14fb832c28b3205c03744c/landing-pages/naturalaway/images/na-x2.jpg",
+  "duration": "5",
+  "prompt": "The man coughs twice, his shoulders lifting, hand pressed on his chest, then takes a slow heavy breath. The tiny cartoon dust mites on the blanket shuffle slightly. Static camera, gentle cartoon animation, same style throughout. No text, no new objects, no scene change."
+ },
+ {
+  "name": "na-x4",
+  "image": "https://raw.githubusercontent.com/imsamirr/claude_code_sam/30e1e82bb710c129de14fb832c28b3205c03744c/landing-pages/naturalaway/images/na-x4.jpg",
+  "duration": "5",
+  "prompt": "The tired man blinks slowly and shifts restlessly under the duvet, staring at the ceiling. The tiny cartoon dust mites walk across his pillow. Static camera, gentle cartoon animation, same style throughout. No text, no new objects, no scene change."
+ }
+]

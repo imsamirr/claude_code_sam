@@ -1,0 +1,18 @@
+[
+ {
+  "name": "p1-sneeze",
+  "aspect_ratio": "1:1",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/30e1e82bb710c129de14fb832c28b3205c03744c/landing-pages/naturalaway/images/na-x2.jpg"
+  ],
+  "prompt": "Make a new illustration in exactly the same soft 3D cartoon style, colours, lighting and background as the reference image. No text, no words, no logos. A woman in green pyjamas sits up in bed in the morning and sneezes into a white tissue, eyes shut. A few tiny cute cartoon dust mites near her pillow."
+ },
+ {
+  "name": "p3-itch",
+  "aspect_ratio": "1:1",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/30e1e82bb710c129de14fb832c28b3205c03744c/landing-pages/naturalaway/images/na-x2.jpg"
+  ],
+  "prompt": "Make a new illustration in exactly the same soft 3D cartoon style, colours, lighting and background as the reference image. No text, no words, no logos. A woman sits on a grey sofa scratching her arm, looking bothered. A few tiny cute cartoon dust mites peek out of the sofa cushion."
+ }
+]
