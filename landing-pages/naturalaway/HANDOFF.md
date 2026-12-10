@@ -110,3 +110,14 @@ Owner asked for: a gallery carousel on desktop and mobile, TrueClean's gallery i
   - The 3-item top bar, the "Shop Bundles" button and the green strip are removed.
 - **Benefits under the title:** each line now has its own icon instead of a check (washing machine, bed + clock, magnifier); the icon is set per Bullet block.
 - **Tested:** iPhone 13 + desktop: no sideways scroll, no JS errors; the menu opens, shows the 3 links and closes.
+
+## 2026-12-10 — "The Problem" section (health effects of dust mites)
+- **Section and copy:** `sections/na-problem.liquid`, placed between Reasons and How it works. Copy: StefanBrain (`copy/05-stefanbrain-problem.json` + fixes `06`). Four lines were sent back for going beyond the sources.
+- **Sources** (footnotes on the page):
+  - Mayo Clinic, Dust mite allergy: symptoms, eczema flare-ups, worse while sleeping.
+  - NIEHS: among the most important indoor asthma triggers; 46% of US homes have dust mite allergen high enough for allergic reactions.
+- **Claims rule:** the section only describes what dust mites do; nothing says the card prevents or relieves symptoms. A "consult a qualified physician" line sits above the footnotes.
+- **Visuals:** 5 soft-3D cartoons (Kie.ai, `gen/jobs-problem*.json`): images/na-x0..x4.jpg, used as posters. Animated as 5 s silent loops with Kling (`gen/jobs-video-problem*.json`), compressed to ~50 KB each (`video/na-x0..x4.mp4`).
+  - The loops are uploaded to Files as generic files and their URLs are in gen/video-urls.json.
+  - The sneezing cartoon also shows an inhaler on the nightstand (carried over from the style reference).
+- **Tested:** iPhone 13 + desktop: no sideways scroll, no JS errors, all 5 videos load and play.
