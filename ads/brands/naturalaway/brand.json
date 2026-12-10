@@ -1,48 +1,45 @@
 {
- "name": "NaturalAway",
- "product": "Non-Toxic Dust Mite Catcher: a thin padded fabric card (about 7.5 x 11 cm) that slides under the mattress or fitted sheet; plant-based scent lure, internal adhesive pad, bait dye; one card lasts 3 months",
- "website": "https://reclaimnutra.com/products/naturalaway-dust-mite-catcher",
- "store_status": "draft theme, product unlisted (2026-12-10)",
- "offers": [
-  {
-   "name": "bundle ladder (no end date)",
-   "lines": [
-    "4 cards $29.99 (was $51.96)",
-    "8 cards $49.99 (was $103.92)",
-    "12 cards $59.99 (was $155.88), Most Popular",
-    "20 cards $89.99 (was $259.80), Best Value"
-   ],
-   "shipping": "Free shipping on orders $50+ (owner's wording)"
-  }
- ],
- "confirmed_claims": [
-  "slide under mattress or fitted sheet, about 10 seconds",
-  "1 card = 3 months",
-  "plant-based scent lure + adhesive pad + bait dye (as on the page; supplier to confirm)",
-  "no sprays, fumes or pesticides",
-  "check the card at month 3 under a phone light"
- ],
- "claims_to_avoid": [
-  "any symptom, sleep, asthma, eczema, brain fog, mental health or relief claim",
-  "cure/treatment",
-  "mites bite",
-  "mite counts or lab capture %",
-  "star ratings, review or customer counts (stand-in TrueClean proof on the draft page)",
-  "money-back guarantee (length unconfirmed)",
-  "replaces covers, washing or doctors",
-  "you will see the mites",
-  "baby crib / pillow placement",
-  "shipping speed"
- ],
- "stefanbrain": {
-  "project_id": "proj_59a994cdb82b45a4b43afb8ba51c357a",
-  "session_prefix": "naturalaway",
-  "note": "No NaturalAway project yet; page copy was written in the Comfort Wear project (chat chat_b3370e908e044258924aa9cdf034f438)"
- },
- "regulatory_note": "Lure-and-trap card may be an EPA pesticide/device; get a regulatory lawyer's read before running ads (research/dust-mite-capture-cards on claude/busy-babbage-wyr5qd).",
- "placement_rules": [
-  "Under the mattress or under the fitted sheet, 10-20 inches from the head; sofas and pet beds too.",
-  "With a zippered mattress encasement: the card goes ON TOP of the cover, under the fitted sheet (owner decision 2026-12-10). Never inside the cover.",
-  "Never in a crib, toddler bed or pillowcase."
- ]
+  "name": "NaturalAway",
+  "product": "Non-Toxic Dust Mite Catcher: a thin padded fabric card (about 7.5 x 11 cm) that slides under the mattress or fitted sheet; plant-based scent lure, internal adhesive pad, bait dye; one card lasts 3 months",
+  "website": "https://reclaimnutra.com/products/naturalaway-dust-mite-catcher",
+  "store_status": "draft theme, product unlisted (2026-12-10)",
+  "offers": [
+    {
+      "name": "bundle ladder (no end date)",
+      "lines": [
+        "4 cards $29.99 (was $51.96)",
+        "8 cards $49.99 (was $103.92)",
+        "12 cards $59.99 (was $155.88), Most Popular",
+        "20 cards $89.99 (was $259.80), Best Value"
+      ],
+      "shipping": "Free shipping on orders $50+ (owner's wording)"
+    }
+  ],
+  "confirmed_claims": [
+    "slide under mattress or fitted sheet, about 10 seconds",
+    "1 card = 3 months",
+    "plant-based scent lure + adhesive pad + bait dye (as on the page; supplier to confirm)",
+    "no sprays, fumes or pesticides",
+    "check the card at month 3 under a phone light"
+  ],
+  "claims_to_avoid": [
+    "TrueClean's own figures presented as NaturalAway's (30,000 homes, 10M sold, 99% lab, 93/95/89% survey, patented, 90-day guarantee) until NaturalAway supplies its own",
+    "cure/treatment of a disease",
+    "mites bite",
+    "crib/toddler bed or inside a pillowcase",
+    "shipping speed",
+    "competitor brand names (unbranded categories)"
+  ],
+  "stefanbrain": {
+    "project_id": "proj_59a994cdb82b45a4b43afb8ba51c357a",
+    "session_prefix": "naturalaway",
+    "note": "No NaturalAway project yet; page copy was written in the Comfort Wear project (chat chat_b3370e908e044258924aa9cdf034f438)"
+  },
+  "regulatory_note": "Lure-and-trap card may be an EPA pesticide/device; get a regulatory lawyer's read before running ads (research/dust-mite-capture-cards on claude/busy-babbage-wyr5qd).",
+  "placement_rules": [
+    "Under the mattress, under the fitted sheet or under the pillow (owner decision 2026-12-10, as TrueClean does); sofas and pet beds too.",
+    "With a zippered mattress encasement: the card goes ON TOP of the cover, under the fitted sheet. Never inside the cover.",
+    "Never in a crib, toddler bed or inside a pillowcase."
+  ],
+  "claims_note": "Owner decision 2026-12-10: NaturalAway may make the same claims TrueClean makes: mechanism and depth (lure draws mites up out of the mattress/pillow fibers, away from the face; what it catches leaves the bed when you replace the card), placement under the mattress and under the pillow (never inside a pillowcase or in a crib), results/benefit language (breathing better, waking up clear, sleeping deeper), cleaning/covers/vacuums don't reach them, 'up to 65% off' (true on the 20-card tier). Brand-specific proof (customer/home counts, units sold, lab capture %, survey %, patent, guarantee length) must be NaturalAway's own: use placeholders until the owner supplies them. Legal/EPA review still recommended before launch."
 }
