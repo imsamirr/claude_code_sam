@@ -30,7 +30,7 @@
       <p class="buy-sub">{{ section.settings.subline }}</p>
       <ul class="buy-bens">
         {%- for block in section.blocks -%}{%- if block.type == 'bullet' -%}
-          <li><span class="ben-ck" aria-hidden="true"></span>{{ block.settings.text }}</li>
+          <li><span class="ben-ic bi-{{ block.settings.icon }}" aria-hidden="true"></span>{{ block.settings.text }}</li>
         {%- endif -%}{%- endfor -%}
       </ul>
       <div class="step" id="na-cta"><span class="step-n">1</span><span>{{ section.settings.step_label }}</span><span class="step-note">{{ section.settings.step_note }}</span></div>
@@ -136,7 +136,7 @@
 {"type":"text","id":"sticky_btn","label":"Sticky bar button"}
 ],"blocks":[
 {"type":"image","name":"Gallery image","settings":[{"type":"image_picker","id":"image","label":"Image"},{"type":"text","id":"alt","label":"Alt text"}]},
-{"type":"bullet","name":"Bullet","settings":[{"type":"select","id":"icon","label":"Icon","options":[{"value":"moon","label":"Moon"},{"value":"leaf","label":"Leaf"},{"value":"shield","label":"Shield"},{"value":"clock","label":"Clock"},{"value":"eye","label":"Eye"},{"value":"check","label":"Check"}],"default":"check"},{"type":"text","id":"text","label":"Text"}]},
+{"type":"bullet","name":"Bullet","settings":[{"type":"select","id":"icon","label":"Icon","options":[{"value":"wash","label":"Washing machine"},{"value":"bed","label":"Bed + clock"},{"value":"moon","label":"Moon"},{"value":"leaf","label":"Leaf"},{"value":"shield","label":"Shield"},{"value":"clock","label":"Clock"},{"value":"eye","label":"Eye"},{"value":"check","label":"Check"}],"default":"check"},{"type":"text","id":"text","label":"Text"}]},
 {"type":"accordion","name":"Accordion","settings":[{"type":"text","id":"title","label":"Title"},{"type":"richtext","id":"body","label":"Body"}]}
 ]}
 {% endschema %}

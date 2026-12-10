@@ -2,11 +2,7 @@
  "na-header": {
   "type": "na-header",
   "settings": {
-   "topbar_1": "90-day money-back guarantee",
-   "topbar_2": "No sprays, scents or fumes",
-   "topbar_3": "One-time purchase only",
-   "menu_label": "Shop Bundles",
-   "announce": "Save up to $169 on whole-home bundles. One-time purchase."
+   "announce": "Free Shipping for orders $50+"
   }
  },
  "na-footer": {

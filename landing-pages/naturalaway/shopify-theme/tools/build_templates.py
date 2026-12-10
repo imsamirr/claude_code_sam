@@ -46,7 +46,7 @@ def page():
     gallery_alt = ["NaturalAway box and cards", "NaturalAway cards, front and mesh back", R["img_badge"]["headline"],
                    R["img_check"]["title"], R["img_mechanism"]["title_line2"], R["img_layers"]["title"], R["img_install"]["headline_line1"]]
     buy = [("image", {"image": IMG(f"t{i}"), "alt": gallery_alt[i-1]}) for i in range(1, 8)]
-    buy += [("bullet", {"icon": "check", "text": t}) for t in R["headline_benefits"]]
+    buy += [("bullet", {"icon": ic, "text": t}) for ic, t in zip(["wash", "bed", "eye"], R["headline_benefits"])]
     buy += [("accordion", {"title": a["title"], "body": P(a["body"])}) for a in C["acc"]]
     S = {}
     S["buy"] = section("na-buybox", {
@@ -94,8 +94,7 @@ def groups():
     """Settings for the sections rendered statically from the layout ({% section %}); stored in settings_data-free form
     as section defaults is not possible, so they are written to a snippet of JSON the deploy step merges."""
     return {
-        "na-header": {"type": "na-header", "settings": {"topbar_1": C["topbar_1"], "topbar_2": C["topbar_2"], "topbar_3": C["topbar_3"],
-                      "menu_label": C.get("menu_label", ""), "announce": C["announce"]}},
+        "na-header": {"type": "na-header", "settings": {"announce": "Free Shipping for orders $50+"}},  # owner's own wording (2026-12-10)
         "na-footer": {"type": "na-footer", "settings": {"tagline": C["footer_tagline"], "news_head": C["newsletter_head"],
                       "news_sub": C["newsletter_sub"], "news_btn": C["newsletter_btn"], "disclaimer": C["footer_disclaimer"]},
                       "blocks": {"l1": {"type": "link", "settings": {"label": "Contact", "url": "/pages/contact"}},

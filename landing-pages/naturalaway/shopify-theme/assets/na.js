@@ -42,6 +42,12 @@
       function upd(){var max=tr.scrollWidth-tr.clientWidth;var p=max>0?tr.scrollLeft/max:1;bar.style.width=(20+80*p)+'%'}
       tr.addEventListener('scroll',upd,{passive:true});upd();
     });
+    // menu
+    var menu=$('#na-menu'),mo=$('[data-menu-open]');
+    function setMenu(open){if(!menu)return;menu.hidden=!open;if(mo)mo.setAttribute('aria-expanded',open?'true':'false');document.documentElement.style.overflow=open?'hidden':''}
+    if(mo)mo.addEventListener('click',function(){setMenu(true)});
+    if(menu){menu.addEventListener('click',function(e){if(e.target.closest('[data-menu-close]')||e.target.closest('a'))setMenu(false)})}
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
     // cart
     document.addEventListener('click',function(e){
       var t=e.target;

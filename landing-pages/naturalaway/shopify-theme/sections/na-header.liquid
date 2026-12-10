@@ -1,13 +1,11 @@
-<div class="topbar">
-  <div class="wrap topbar-in">
-    <span class="tb tb1">{{ section.settings.topbar_1 }}</span>
-    <span class="tb tb2">{{ section.settings.topbar_2 }}</span>
-    <span class="tb tb3"><span class="stars" aria-hidden="true">★★★★★</span> {{ section.settings.topbar_3 }}</span>
-  </div>
-</div>
+{%- if section.settings.announce != blank -%}
+<div class="announce"><div class="wrap">{{ section.settings.announce }}</div></div>
+{%- endif -%}
 <header class="hdr">
   <div class="wrap hdr-in">
-    <a class="hdr-menu" href="#na-cta">{{ section.settings.menu_label }}</a>
+    <button type="button" class="hdr-burger" data-menu-open aria-label="Open menu" aria-controls="na-menu" aria-expanded="false">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
     <a class="logo" href="{{ routes.root_url }}" aria-label="NaturalAway home">
       <svg viewBox="0 0 34 30" width="30" height="27" aria-hidden="true"><path d="M17 29V15" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/><path d="M17 17C7 17 3 11 3 4c8 0 14 4 14 13z" fill="currentColor"/><path d="M17 13c0-7 5-12 14-12 0 8-5 13-14 12z" fill="#3BA9E0"/></svg>
       <span>Natural<b>Away</b></span>
@@ -18,9 +16,23 @@
     </button>
   </div>
 </header>
-{%- if section.settings.announce != blank -%}
-<div class="announce"><div class="wrap">{{ section.settings.announce }}</div></div>
-{%- endif -%}
+<div class="menu" id="na-menu" hidden>
+  <div class="menu-bg" data-menu-close></div>
+  <nav class="menu-panel" aria-label="Menu">
+    <button type="button" class="menu-x" data-menu-close aria-label="Close menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <ul>
+      {%- if section.blocks.size > 0 -%}
+        {%- for block in section.blocks -%}<li><a href="{{ block.settings.url }}">{{ block.settings.label }}</a></li>{%- endfor -%}
+      {%- else -%}
+        <li><a href="/products/naturalaway-dust-mite-catcher">Product Page</a></li>
+        <li><a href="/pages/track-order">Track Order</a></li>
+        <li><a href="/pages/contact">Contact Us</a></li>
+      {%- endif -%}
+    </ul>
+  </nav>
+</div>
 {% schema %}
-{"name": "Header", "settings": [{"type": "text", "id": "topbar_1", "label": "Top bar item 1", "default": "90-day money-back guarantee"}, {"type": "text", "id": "topbar_2", "label": "Top bar item 2", "default": "No sprays, scents or fumes"}, {"type": "text", "id": "topbar_3", "label": "Top bar item 3 (after stars)", "default": "One-time purchase only"}, {"type": "text", "id": "menu_label", "label": "Menu link label", "default": "Shop Bundles"}, {"type": "text", "id": "announce", "label": "Announcement strip", "default": "Save up to $169 on whole-home bundles. One-time purchase."}]}
+{"name": "Header", "settings": [{"type": "text", "id": "announce", "label": "Announcement bar", "default": "Free Shipping for orders $50+"}], "blocks": [{"type": "link", "name": "Menu link", "settings": [{"type": "text", "id": "label", "label": "Label"}, {"type": "url", "id": "url", "label": "Link"}]}]}
 {% endschema %}

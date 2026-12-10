@@ -85,21 +85,21 @@
     "bullet_8": {
      "type": "bullet",
      "settings": {
-      "icon": "check",
+      "icon": "wash",
       "text": "Targets the mites regular washing misses"
      }
     },
     "bullet_9": {
      "type": "bullet",
      "settings": {
-      "icon": "check",
+      "icon": "bed",
       "text": "Pulls mites out of deep bedding 24/7"
      }
     },
     "bullet_10": {
      "type": "bullet",
      "settings": {
-      "icon": "check",
+      "icon": "eye",
       "text": "Inspect the visible proof on the card"
      }
     },
