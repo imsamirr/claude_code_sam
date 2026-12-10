@@ -185,3 +185,22 @@ Remakes of TrueClean's two top traffic pages (structure matched, words by Stefan
 - Testimonial and review sections are **disabled** until real reviews exist (they hold photos only).
 - Status: committed to the live theme as version c016d4d, **awaiting theme publish**. Pages are published but render the default page template until the theme is published.
 - Flags: before/after hero photos imply symptom relief; FAQ card counts (2 per twin, 3–4 per queen/king) contradict the buy-box accordion (1 per twin, 2 per queen/king); risk section says "no need to mail used cards back" twice; the tired angle is a claims risk.
+
+### 2026-12-10 (later): advertorial round 2, closer to TrueClean
+
+The user asked for: a more realistic, smaller hero; review/customer photos like TrueClean's; mattress macro and lure images
+like theirs; the 6-reasons section like theirs; smaller catchers in photos; a fresh study of the reference pages.
+
+- Study (desktop 1440): TrueClean's page is one 588px column (bands 632px). Hero and cause images are wide 588x340, the
+  mechanism and failed images square, install 588x460, guarantee 588x360, founder 588x391. The 6 reasons are a 3-column grid of
+  mint cards on desktop and 1 column on mobile. The checklist is a two-column mint callout. The hero has no Before/After pills.
+- Done: `.adv-col` 720 → 632px; reasons wrapped in `.adv-reasons` (3 columns ≥700px); two-column checklist ≥700px;
+  hero pills removed (build script `labels = ['', '']`).
+- 18 new images `images/na-adv2-*.jpg` (Kie, jobs in `advertorials/gen2/jobs.json`, made by `make_jobs.py` plus 4 reruns):
+  hero-a/b (16:9, realistic), cause-a/b (16:9 macro cross-sections), mech (glowing card, cyan arrows), r1 r2 r3 r5 r6
+  (reasons; r4 keeps na-adv-a-r4), ugc1–6 (customer-style photos for the strip; also used in the disabled testimonial row),
+  install (4:3), guar (16:9 with 90 DAY GUARANTEE seal). Prompts pin the card at ~7 x 10 cm, smaller than a hand.
+  Uploaded to Shopify Files (MediaImage 47380921123034…47380921680090).
+- Still not done (needs real data): TrueClean's quote cards in the strip, their 92/95/89% stats and the review grid. We have no
+  real reviews or survey numbers, so those stay out or disabled.
+- Status: theme version 5a1c154 committed on the live theme, **awaiting publish**.
