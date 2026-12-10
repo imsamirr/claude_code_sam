@@ -74,3 +74,31 @@ exposure or symptoms; the footnoted papers test compounds, not this product.
   empty review avatars, desktop gallery height.
 - Not tested: real checkout/payment, the newsletter form submit.
 Screenshots: `screenshots/`.
+
+## 2026-12-10 — Round 2 (owner review of the draft)
+
+Owner asked for: a gallery carousel on desktop and mobile, TrueClean's gallery images remade in our brand, Klik-style stacked bundle cards, a centred product + logo header in the mobile comparison with simpler rows, a How it works section built like TrueClean's, and stronger benefit lines under the title.
+
+- **Copy:** StefanBrain, same chat. `copy/03-stefanbrain-round2.json`, with fixes in `copy/04-stefanbrain-round2-fixes.json` (merged into `copy/r2.json`). Lines sent back:
+  - "Wake up clear without morning stuffiness": symptom claim, and too close to TrueClean.
+  - "Food dye": we only know it's a bait dye.
+  - The "zero scents" layer contradicted the scent lure.
+  - "Tear open the pouch": no pouch is confirmed.
+  - Sprays were ticked for "Silent 24/7".
+- **Gallery** (`images/na-t1..t7.jpg`, in TrueClean's order): hero room, card trio, 90-day badge, 4-step check, 4-panel mechanism, layer cutaway, install.
+  - The visuals are from Kie.ai (`gen/jobs-v4*.json`; the picked takes are in `gen/v4-pick.json`; the 2K PNGs are kept locally and gitignored).
+  - All words are StefanBrain's, set in Figtree by `tools/compose_gallery.py`. No text is AI-rendered, apart from the box and card print.
+  - One mechanism panel was rejected because the model reproduced TrueClean's whole image.
+  - The product's media now = t1..t7; the old g1..g8 files are still in Files.
+- **Buy box:**
+  - Carousel with arrows and a horizontal thumbnail row on both breakpoints.
+  - 3 check benefits and 6 icon chips.
+  - Stacked option cards: radio, title, sub-line, per-card price with the struck per-card price, and a tinted band line with the total and struck total. MOST POPULAR / BEST VALUE corner tags.
+  - "You save $X today" under the options.
+- **Comparison:** the box + cards image and the logo sit centred in our column; the rows are StefanBrain's shorter ones.
+- **How it works** (`na-how` rebuilt): mint background, pill, two-tone heading and intro, subhead, 3 bordered step cards (images t7/t5/t4), lower heading and 2 icon cards. The video clips are no longer used; the setting is still there.
+- **Tests** (preview, iPhone 13 + 1440 desktop):
+  - Page width = viewport; no broken images; no page JS errors.
+  - The arrows and thumbnails stay in sync.
+  - Each bundle adds its own variant: totals 2999/4999/5999/8999; drawer savings $21.97/$53.93/$95.89/$169.81.
+  - Sticky bar shows and scrolls back to the picker.

@@ -192,3 +192,4 @@ img,video{max-width:100%;height:auto;display:block}a{color:inherit}h1,h2,h3,p,ul
 @media (min-width:860px){.how2-cards{max-width:none;grid-template-columns:repeat(3,1fr)}.how2-duo{max-width:900px;grid-template-columns:1fr 1fr}}
 .step-note:empty{display:none}
 @media (max-width:859px){.cmp-t thead th:first-child{width:31%}.cmp-t thead .us{padding-left:0;padding-right:0}.cmp-logo{font-size:10.5px;letter-spacing:-.03em}.cmp-t tbody th{padding:12px 4px 12px 8px}}
+@media (max-width:859px){.cmp-logo{font-size:9.5px}}
