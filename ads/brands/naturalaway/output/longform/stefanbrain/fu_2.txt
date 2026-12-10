@@ -1,0 +1,13 @@
+Thanks. The doctor-first stance and the modest "dozens of tiny dark specks" are right, and the stolen-years and dismissed journeys come through. A few fixes before these can run; please rewrite LF03 and LF06 and return the full JSON for both.
+
+1. Logic hole in both: the narrator has a zippered encasement on the mattress, then puts the card on top of it (LF03: between the mattress pad and sheet) or between the encased mattress and the box spring (LF06). The story then says the card trapped what lived "deep inside the foam". Once a mattress is zipped in, nothing inside can reach a card outside it. "I already have a zippered cover" is also the most-liked comment on the competitor's ads, so make it coherent and answer it honestly. How is your call.
+
+2. Lure wording: "plant-based scent lure", not "plant-based food scent lure" (a food bait isn't confirmed). Drop "completely" before flat/silent/non-toxic.
+
+3. Repetition across the batch: LF03 and LF06 close almost word for word alike, and match the other chats' drafts. Both have the 90-day calendar mark, the phone light under the sheet, "dozens of tiny dark specks... things that had been crawling through my mattress foam back in September", "This green card did not treat my allergy... What it DID do", the same price list, and "Or don't. Your mattress/bed, your call." The competitor (TrueClean) also uses the messenger + phone-light check as its signature device. Give each story its own discovery route, proof moment and close (the check can stay in one, not all).
+
+4. LF06 P.S. says "the entire problem was sitting inside my ten-year-old memory foam pillow" and then links the card. The card doesn't go in or on pillows, so that link implies something it doesn't do. LF03's P.S. pairs "breathing in an invisible allergen reservoir" with the link in the same way. Keep the allergist advice; don't let the link sit on a health or pillow promise.
+
+5. Also add a short cut of each story, 4,000-7,000 characters, with ids LF03S and LF06S. The full versions stay at 8-13k.
+
+6. Objections from the competitor's comments, to answer where they fit naturally: "I just bought a new mattress", "I don't want to attract them toward my pillow", "how do I know it's working?"
