@@ -1,0 +1,13 @@
+{
+ "name": "NaturalAway",
+ "product": "Non-Toxic Dust Mite Catcher: a thin padded fabric card (about 7.5 x 11 cm) that slides under the mattress or fitted sheet; plant-based scent lure, internal adhesive pad, bait dye; one card lasts 3 months",
+ "website": "https://reclaimnutra.com/products/naturalaway-dust-mite-catcher",
+ "store_status": "draft theme, product unlisted (2026-12-10)",
+ "offers": [
+  {"name": "bundle ladder (no end date)", "lines": ["4 cards $29.99 (was $51.96)", "8 cards $49.99 (was $103.92)", "12 cards $59.99 (was $155.88), Most Popular", "20 cards $89.99 (was $259.80), Best Value"], "shipping": "Free shipping on orders $50+ (owner's wording)"}
+ ],
+ "confirmed_claims": ["slide under mattress or fitted sheet, about 10 seconds", "1 card = 3 months", "plant-based scent lure + adhesive pad + bait dye (as on the page; supplier to confirm)", "no sprays, fumes or pesticides", "check the card at month 3 under a phone light"],
+ "claims_to_avoid": ["any symptom, sleep, asthma, eczema, brain fog, mental health or relief claim", "cure/treatment", "mites bite", "mite counts or lab capture %", "star ratings, review or customer counts (stand-in TrueClean proof on the draft page)", "money-back guarantee (length unconfirmed)", "replaces covers, washing or doctors", "you will see the mites", "baby crib / pillow placement", "shipping speed"],
+ "stefanbrain": {"project_id": "proj_59a994cdb82b45a4b43afb8ba51c357a", "session_prefix": "naturalaway", "note": "No NaturalAway project yet; page copy was written in the Comfort Wear project (chat chat_b3370e908e044258924aa9cdf034f438)"},
+ "regulatory_note": "Lure-and-trap card may be an EPA pesticide/device; get a regulatory lawyer's read before running ads (research/dust-mite-capture-cards on claude/busy-babbage-wyr5qd)."
+}
