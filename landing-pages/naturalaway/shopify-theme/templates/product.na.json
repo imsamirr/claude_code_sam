@@ -3,38 +3,14 @@
  "sections": {
   "buy": {
    "type": "na-buybox",
-   "settings": {
-    "product": "naturalaway-dust-mite-catcher",
-    "rating_label": "Rated 4.7 Excellent (1M+ Cards Sold)",
-    "title": "Non-Toxic Dust Mite Catcher",
-    "subline": "Slide one under your mattress. Quietly draw dust mites out of your bedding and see what you trapped.",
-    "step_label": "Choose your pack: 1 card = 3 months",
-    "step_note": "",
-    "hide_tiles": "1",
-    "tile_titles": "4 Cards|Buy 4, Get 4 FREE|Buy 6, Get 6 FREE|Buy 10, Get 10 FREE",
-    "tile_labels": "Studio or 1 bedroom|2 bedrooms or 1 bed + sofa|Whole home (3 beds + couch)|Large home, sofa & pet beds",
-    "tile_bands": "Essential protection for 1 to 2 beds|Protects 2 beds plus your main couch|Our most popular multi-room setup|Lowest price per card across all rooms",
-    "opt_image": "shopify://shop_images/na-g1.jpg",
-    "chips": "Slide & forget|Deep mattress reach|Zero sprays or fumes|See what it catches|Works as you sleep|1 card = 3 months",
-    "default_tile": 3,
-    "popular_tile": 3,
-    "value_tile": 4,
-    "badge_popular": "Most Popular",
-    "badge_value": "Best Value",
-    "per_card_suffix": "/card",
-    "price_lead": "You save [amount] today",
-    "stock_line": "In stock. One-time order, no subscription.",
-    "cta": "Add to Cart",
-    "error_label": "Could not add to cart. Please refresh and try again.",
-    "notice_bold": "Strictly a one-time purchase.",
-    "notice_text": "You will never be charged recurring fees. Reorder only when you want fresh cards.",
-    "trust_1": "90-day money-back window",
-    "trust_2": "Zero hidden subscriptions",
-    "trust_3": "Safe around kids and pets",
-    "sticky_text": "Non-Toxic Dust Mite Catcher",
-    "sticky_btn": "Add to Cart"
-   },
    "blocks": {
+    "image_6": {
+     "type": "image",
+     "settings": {
+      "image": "shopify://shop_images/na-t6.jpg",
+      "alt": "Multi-Layer Design"
+     }
+    },
     "image_1": {
      "type": "image",
      "settings": {
@@ -49,11 +25,18 @@
       "alt": "NaturalAway cards, front and mesh back"
      }
     },
-    "image_3": {
+    "image_5": {
      "type": "image",
      "settings": {
-      "image": "shopify://shop_images/na-t3.jpg",
-      "alt": "Continuous Protection"
+      "image": "shopify://shop_images/na-t5.jpg",
+      "alt": "How It Traps Mites"
+     }
+    },
+    "image_7": {
+     "type": "image",
+     "settings": {
+      "image": "shopify://shop_images/na-t7.jpg",
+      "alt": "Slide and Forget"
      }
     },
     "image_4": {
@@ -63,25 +46,11 @@
       "alt": "Check Your Card at Month 3"
      }
     },
-    "image_5": {
+    "image_3": {
      "type": "image",
      "settings": {
-      "image": "shopify://shop_images/na-t5.jpg",
-      "alt": "How It Traps Mites"
-     }
-    },
-    "image_6": {
-     "type": "image",
-     "settings": {
-      "image": "shopify://shop_images/na-t6.jpg",
-      "alt": "Multi-Layer Design"
-     }
-    },
-    "image_7": {
-     "type": "image",
-     "settings": {
-      "image": "shopify://shop_images/na-t7.jpg",
-      "alt": "Slide and Forget"
+      "image": "shopify://shop_images/na-t3.jpg",
+      "alt": "Continuous Protection"
      }
     },
     "bullet_8": {
@@ -142,13 +111,13 @@
     }
    },
    "block_order": [
+    "image_6",
     "image_1",
     "image_2",
-    "image_3",
-    "image_4",
     "image_5",
-    "image_6",
     "image_7",
+    "image_4",
+    "image_3",
     "bullet_8",
     "bullet_9",
     "bullet_10",
@@ -157,21 +126,41 @@
     "accordion_13",
     "accordion_14",
     "accordion_15"
-   ]
+   ],
+   "settings": {
+    "product": "naturalaway-dust-mite-catcher",
+    "rating_label": "Rated 4.7 Excellent",
+    "title": "Dust Mite Catcher - Non-Toxic Cards",
+    "subline": "Slide one under your mattress. Quietly draw dust mites out of your bedding and see what you trapped.",
+    "step_label": "Choose your pack: 1 card = 3 months",
+    "step_note": "",
+    "hide_tiles": "1",
+    "tile_titles": "4 Cards|Buy 4, Get 4 FREE|Buy 6, Get 6 FREE|Buy 10, Get 10 FREE",
+    "tile_labels": "Studio or 1 bedroom|2 bedrooms or 1 bed + sofa|Whole home (3 beds + couch)|Large home, sofa & pet beds",
+    "tile_bands": "Essential protection for 1 to 2 beds|Protects 2 beds plus your main couch|Our most popular multi-room setup|Lowest price per card across all rooms",
+    "opt_image": "shopify://shop_images/na-g1.jpg",
+    "chips": "Slide & forget|Deep mattress reach|Zero sprays or fumes|See what it catches|Works as you sleep|1 card = 3 months",
+    "default_tile": 3,
+    "popular_tile": 3,
+    "value_tile": 4,
+    "badge_popular": "Most Popular",
+    "badge_value": "Best Value",
+    "per_card_suffix": "/card",
+    "price_lead": "You save [amount] today",
+    "stock_line": "In stock. One-time order, no subscription.",
+    "cta": "Add to Cart",
+    "error_label": "Could not add to cart. Please refresh and try again.",
+    "notice_bold": "Strictly a one-time purchase.",
+    "notice_text": "You will never be charged recurring fees. Reorder only when you want fresh cards.",
+    "trust_1": "90-day money-back window",
+    "trust_2": "Zero hidden subscriptions",
+    "trust_3": "Safe around kids and pets",
+    "sticky_text": "Non-Toxic Dust Mite Catcher",
+    "sticky_btn": "Add to Cart"
+   }
   },
   "compare": {
    "type": "na-compare",
-   "settings": {
-    "heading": "Why [NaturalAway Catchers] beat the exhausting routine",
-    "sub": "Traditional options demand endless spraying, hot crinkly plastic, or loud fans. Here is how our silent card compares.",
-    "us_img": "shopify://shop_images/na-g1.jpg",
-    "img_1": "shopify://shop_images/na-c1.jpg",
-    "name_1": "Sprays",
-    "img_2": "shopify://shop_images/na-c2.jpg",
-    "name_2": "Covers",
-    "img_3": "shopify://shop_images/na-c3.jpg",
-    "name_3": "Purifiers"
-   },
    "blocks": {
     "row_1": {
      "type": "row",
@@ -259,14 +248,21 @@
     "row_4",
     "row_5",
     "row_6"
-   ]
+   ],
+   "settings": {
+    "heading": "Why [our non-toxic cards] beat the dust mite worry",
+    "sub": "Traditional options demand endless spraying, hot crinkly plastic, or loud fans. Here is how our silent card compares.",
+    "us_img": "shopify://shop_images/na-g1.jpg",
+    "img_1": "shopify://shop_images/na-c1.jpg",
+    "name_1": "Sprays",
+    "img_2": "shopify://shop_images/na-c2.jpg",
+    "name_2": "Covers",
+    "img_3": "shopify://shop_images/na-c3.jpg",
+    "name_3": "Purifiers"
+   }
   },
   "reasons": {
    "type": "na-reasons",
-   "settings": {
-    "heading": "Why homes are switching to our cards",
-    "sub": "A low-effort way to reduce dust mite buildup where washing and plastic covers fall short."
-   },
    "blocks": {
     "card_1": {
      "type": "card",
@@ -325,23 +321,15 @@
     "card_3",
     "card_4",
     "card_5"
-   ]
+   ],
+   "disabled": true,
+   "settings": {
+    "heading": "Why homes are switching to our cards",
+    "sub": "A low-effort way to reduce dust mite buildup where washing and plastic covers fall short."
+   }
   },
   "problem": {
    "type": "na-problem",
-   "settings": {
-    "kicker": "The Problem",
-    "heading": "What dust mites [actually do] to your body",
-    "intro": "Dust mites live deep inside mattresses and pillows. Allergens are more likely to be in the air while sleeping or cleaning, leading to frequent exposure in bed.",
-    "hero_image": "shopify://shop_images/na-x0.jpg",
-    "hero_video": "https://cdn.shopify.com/s/files/1/0707/9300/3226/files/na-x0.mp4?v=1796865449",
-    "stat": "46% of US homes have dust mite levels high enough to trigger allergic reactions.",
-    "stat_foot": "2",
-    "bridge": "Because mites live deep inside fabric, removing them takes a targeted approach.",
-    "doctor": "If you have persistent allergies or asthma, consult a qualified physician.",
-    "foot_1": "Mayo Clinic, Dust mite allergy: symptoms, causes, and complications.",
-    "foot_2": "National Institute of Environmental Health Sciences (NIEHS), Dust Mites and Indoor Allergens study."
-   },
    "blocks": {
     "card_1": {
      "type": "card",
@@ -389,18 +377,23 @@
     "card_2",
     "card_3",
     "card_4"
-   ]
+   ],
+   "settings": {
+    "kicker": "The Problem",
+    "heading": "What dust mites [actually do] to your body",
+    "intro": "Dust mites live deep inside mattresses and pillows. Allergens are more likely to be in the air while sleeping or cleaning, leading to frequent exposure in bed.",
+    "hero_image": "shopify://shop_images/na-x0.jpg",
+    "hero_video": "https://cdn.shopify.com/s/files/1/0707/9300/3226/files/na-x0.mp4?v=1796865449",
+    "stat": "46% of US homes have dust mite levels high enough to trigger allergic reactions.",
+    "stat_foot": "2",
+    "bridge": "Because mites live deep inside fabric, removing them takes a targeted approach.",
+    "doctor": "If you have persistent allergies or asthma, consult a qualified physician.",
+    "foot_1": "Mayo Clinic, Dust mite allergy: symptoms, causes, and complications.",
+    "foot_2": "National Institute of Environmental Health Sciences (NIEHS), Dust Mites and Indoor Allergens study."
+   }
   },
   "how": {
    "type": "na-how",
-   "settings": {
-    "kicker": "The Fix",
-    "heading": "What if you [pulled mites out] instead of chasing them?",
-    "intro": "Our cards sit quietly under your mattress, drawing dust mites toward a sealed adhesive pad. They work 24/7 without chemical sprays, unpleasant fumes, or extra daily laundry routines.",
-    "subhead": "Slide it in. [Let it work.]",
-    "under_head": "What is happening [under your mattress]",
-    "under_intro": "Our cards provide continuous capture directly where dust mites gather: deep inside mattresses, sofa cushions, and upholstered furniture that washers cannot reach."
-   },
    "blocks": {
     "step_1": {
      "type": "step",
@@ -450,7 +443,15 @@
     "step_3",
     "point_4",
     "point_5"
-   ]
+   ],
+   "settings": {
+    "kicker": "The Fix",
+    "heading": "What if you [pulled mites out] instead of chasing them?",
+    "intro": "Our cards sit quietly under your mattress, drawing dust mites toward a sealed adhesive pad. They work 24/7 without chemical sprays, unpleasant fumes, or extra daily laundry routines.",
+    "subhead": "Slide it in. [Let it work.]",
+    "under_head": "What is happening [under your mattress]",
+    "under_intro": "Our cards provide continuous capture directly where dust mites gather: deep inside mattresses, sofa cushions, and upholstered furniture that washers cannot reach."
+   }
   },
   "why": {
    "type": "na-why",
@@ -464,11 +465,6 @@
   },
   "places": {
    "type": "na-places",
-   "settings": {
-    "heading": "Protection for all the soft spots you cannot hot-wash",
-    "cta": "Shop Room Bundles",
-    "note": "One card lasts 3 full months"
-   },
    "blocks": {
     "tile_1": {
      "type": "tile",
@@ -504,16 +500,15 @@
     "tile_2",
     "tile_3",
     "tile_4"
-   ]
+   ],
+   "settings": {
+    "heading": "Protection for all the soft spots you cannot hot-wash",
+    "cta": "Shop Room Bundles",
+    "note": "One card lasts 3 full months"
+   }
   },
   "research": {
    "type": "na-research",
-   "settings": {
-    "heading": "Backed by published laboratory research",
-    "stats_note": "Based on a post-purchase survey of verified users after 30 days of placement. Individual results vary.",
-    "foot_1": "Skelton et al., Journal of Medical Entomology (2010) identified neryl formate as an aggregation pheromone for dust mites in laboratory trials. This published study did not test or endorse this specific commercial product.",
-    "foot_2": "Woodfolk et al., JACI (1994) showed 3% tannic acid reduced Der p 1 by 74% and Der f 1 by 92% in house dust. These microscopic digestive proteins cause reactions. The published study did not test this product."
-   },
    "blocks": {
     "card_1": {
      "type": "card",
@@ -543,8 +538,8 @@
      "type": "card",
      "settings": {
       "icon": "star",
-      "title": "1M+ Cards & 4.7 Rating",
-      "body": "Over one million cards have been deployed in homes. With a 4.7 Excellent average rating, sleepers consistently report waking up clearer without harsh chemical sprays."
+      "title": "250,000 Cards & 4.7 Rating",
+      "body": "Over 250,000 cards have been deployed in homes. With a 4.7 Excellent average rating, sleepers consistently report waking up clearer without harsh chemical sprays."
      }
     },
     "stat_5": {
@@ -577,7 +572,13 @@
     "stat_5",
     "stat_6",
     "stat_7"
-   ]
+   ],
+   "settings": {
+    "heading": "Backed by published laboratory research",
+    "stats_note": "",
+    "foot_1": "",
+    "foot_2": ""
+   }
   },
   "guarantee": {
    "type": "na-guarantee",
@@ -592,10 +593,6 @@
   },
   "faq": {
    "type": "na-faq",
-   "settings": {
-    "heading": "Frequently Asked Questions",
-    "cta": "Still Have Questions?"
-   },
    "blocks": {
     "question_1": {
      "type": "question",
@@ -679,15 +676,14 @@
     "question_8",
     "question_9",
     "question_10"
-   ]
+   ],
+   "settings": {
+    "heading": "Frequently Asked Questions",
+    "cta": "Still Have Questions?"
+   }
   },
   "reviews": {
    "type": "na-reviews",
-   "settings": {
-    "heading": "Real feedback from rested sleepers",
-    "sub": "Verified customers share how their mornings changed.",
-    "show_photos": true
-   },
    "blocks": {
     "review_1": {
      "type": "review",
@@ -767,7 +763,12 @@
     "review_4",
     "review_5",
     "review_6"
-   ]
+   ],
+   "settings": {
+    "heading": "Real feedback from rested sleepers",
+    "sub": "Verified customers share how their mornings changed.",
+    "show_photos": true
+   }
   },
   "final": {
    "type": "na-final",

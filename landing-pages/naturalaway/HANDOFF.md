@@ -150,3 +150,7 @@ Owner asked for: a gallery carousel on desktop and mobile, TrueClean's gallery i
 - **Not possible via API (owner does in admin):** the 5 legal policies (no write_legal_policies scope; paste-ready files in
   `store-policies/`), store name (still RECLAIM NUTRA), checkout logo/colours. See `store-policies/README.md`.
 - **Still other-brand:** active products (e.g. Retra-Shots camera) show in search/collections; the NaturalAway product is UNLISTED.
+- Product page template synced to the homepage (owner's theme-editor edits had only been made on index.json).
+  **Published** with the offer and store-shell changes (theme version 9735079). Checked live: both / and
+  /products/naturalaway-dust-mite-catcher show "Dust Mite Catcher - Non-Toxic Cards" and the 3 Buy X, Get X FREE packs.
+  Going forward: edit both templates, or keep product.na.json a copy of index.json.
