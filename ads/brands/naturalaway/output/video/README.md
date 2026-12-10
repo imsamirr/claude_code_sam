@@ -15,6 +15,7 @@ Claims: owner-confirmed set in brand.json (50,000+ homes, 500,000+ cards sold, 9
 | V07 | New angle: allergies caused by dust mites | Wake Up Clear: The 10-Second Bed Fix | Shop Now | ~0:55 | Allergic sleeper |
 | V08 | New angle: pest control guy ranks fixes | Pest Tech Ranks 4 Dust Mite Fixes | Learn More | ~1:00 | Skeptical homeowner |
 | V09 | New angle: Amish homesteader ranks fixes (non-toxic) | Non-Toxic Dust Mite Solution Ranked | Shop Now | ~1:00 | Clean-living household |
+| V10 | TrueClean air-purifier UGC ("#1 cause of allergies", Swipes share o2SyjjUB) | Air Purifiers Miss Your Mattress | Shop Now | ~1:40 | Disillusioned air purifier buyer |
 
 Owner calls before shooting:
 - V02 presents "the bedding industry switched everyone to synthetic foam" and "the same system sells you the pills" as fact (copied from the copper-scandal structure).
