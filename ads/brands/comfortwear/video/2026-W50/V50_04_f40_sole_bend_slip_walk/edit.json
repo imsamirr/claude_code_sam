@@ -1,0 +1,85 @@
+{
+  "id": "V50_04_f40_sole_bend_slip_walk",
+  "version": 1,
+  "created": "2026-12-10",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "Physical demonstration of outsole traction, structural arch shank resistance, hands-free slip-on entry, and on-foot hospital floor agility",
+  "format": "F40 touch demo, Nurse Babes order (sole → bend → slip on → walk)",
+  "caption_style": "NEW W50 look: bold italic serif header, no box (Mellow Sleep m1490671869695656), 72 px",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/soft_acoustic_80bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:10j4SACRzOu3K90_Pqvgh9GIV819kdv96",
+    "c1": "drive:1EgxUaqII_ccJ27CuolUPXYcVOFbYp9Fc",
+    "c2": "drive:1Br1GYoIldyjq56eyzliSGiYAabqdwI7U",
+    "c3": "drive:1AaPJqkGPcZb5_2DRABlOQ-r_G4ChJ_HQ"
+  },
+  "source_notes": {
+    "c0": "MISC B-ROLL/Retail Workers/Broll female showing outsole of the CW shoes.MOV",
+    "c1": "2026/Olivia/951.../BROLL/WIDE TOE BOX_2.mov (hands bend the shoe)",
+    "c2": "MISC B-ROLL/Nurses/Broll Easy to slip on.MOV",
+    "c3": "MISC B-ROLL/Nurses/Broll nurse in CW shoes doing tiptoe, hop, walk in place .MOV"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 0.0,
+      "out": 2.9
+    },
+    {
+      "src": "c1",
+      "in": 0.5,
+      "out": 4.0
+    },
+    {
+      "src": "c2",
+      "in": 1.0,
+      "out": 5.0
+    },
+    {
+      "src": "c3",
+      "in": 4.5,
+      "out": 8.5
+    }
+  ],
+  "captions": [
+    {
+      "clips": [
+        0,
+        3
+      ],
+      "text": "*Hands-on physical test:* reinforced arch support and slip-resistant tread 🩺👟",
+      "style": "serif",
+      "font": "serif",
+      "weight": "Bold",
+      "italic": true,
+      "size": 72,
+      "width": 0.92,
+      "y": 0.18,
+      "avoid_faces": true
+    }
+  ],
+  "persona": "Persona 1: The Shift Survivor (nurse)",
+  "based_on": "RTGv1_B6 | 203_Iteration_UGC_OrthoStretch_H1 V1 - Copy (top, $1,130 spend, ROAS 2.65, 7d to 2026-12-09). StefanBrain concept SF04: keeps its angle; new format/hook/story.",
+  "primary_text": "Most lightweight sneakers bend completely in half at the arch, offering zero structural support when you stand on solid hospital concrete for twelve hours. When footwear lacks rigid arch contour, constant pressure sends fatigue straight into your heels and lower back. The Ortho Stretch Cushion Shoe features a reinforced arch bridge that resists bending, a shock-absorbing heel cushion cup, and slip-resistant rubber soles designed for wet hospital floors. Elastic no-tie laces allow effortless slip-on entry before early-morning shifts. Take advantage of discounts, 40% off sitewide. Try them risk-free on your next shift with our 30-day money-back guarantee, full refund if not completely satisfied. Tap Shop Now.",
+  "headline": "Nurse Shift Support | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+  "copy_source": "stefanbrain",
+  "stefanbrain_chat": "chat_58c1eabda0984548b723a764cad039e1",
+  "stefanbrain_concept": "SF04",
+  "stefanbrain_title": "Nurse Babes Physical Touch Demo",
+  "stefanbrain_shots": [
+    "Shot 1 (3.0s): Sole to camera: female showing outsole of the CW shoes, tilting the shoe to display the grooved slip-resistant rubber tread and firm arch bridge directly to the camera.",
+    "Shot 2 (3.0s): Bend and flex: hands holding the shoe, bending the forefoot while demonstrating firm arch shank resistance that refuses to fold in half.",
+    "Shot 3 (3.0s): Slip on: nurse doing easy slip on, stepping smoothly into the shoe using elastic no-tie laces without bending down.",
+    "Shot 4 (3.5s): Walk and mobility: nurse in CW shoes doing tiptoe, hop, and walk in place on hospital tile, camera tracking our shoes on her feet."
+  ]
+}

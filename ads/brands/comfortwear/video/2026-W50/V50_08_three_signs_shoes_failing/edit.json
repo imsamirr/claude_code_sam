@@ -1,0 +1,115 @@
+{
+  "id": "V50_08_three_signs_shoes_failing",
+  "version": 1,
+  "created": "2026-12-10",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "3 signs your current work shoes are failing your arches on concrete floors, and why reinforced arch support stops the mid-shift wall",
+  "format": "3 signs your shift shoes are failing (script captions)",
+  "caption_style": "White box, bold black text, key phrase in dark blue (Viasox), one beat per shot",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/upbeat_pop_vlog_105bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:1ON1UQyjDZTNavuvj1nAVYJd_QR-v0OZ1",
+    "c1": "drive:11AlXlmZA2dFRAFN3RCFibfZXnGCQ6a5H",
+    "c2": "drive:1G5nKh4UyFbtREdx3AxumBtsG1O6Nk9Pa",
+    "c3": "drive:1VwtOomrjrD5s9sSarIcvydjwWQQ1CqEr"
+  },
+  "source_notes": {
+    "c0": "MISC B-ROLL/Nurses/Broll female in pain while sitting in a chair.MOV",
+    "c1": "MISC B-ROLL/Nurses/Broll nurse dismayed taking off the insole of a non-CW shoes. .MOV",
+    "c2": "MISC B-ROLL/Nurses/Broll nurse showing shoes.mov",
+    "c3": "2026/Olivia/951.../BROLL/FLEXING THE SHOES_4.mov (feet in scrub pants on tile)"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 6.0,
+      "out": 9.0
+    },
+    {
+      "src": "c1",
+      "in": 1.0,
+      "out": 4.0
+    },
+    {
+      "src": "c2",
+      "in": 2.0,
+      "out": 6.5
+    },
+    {
+      "src": "c3",
+      "in": 0.0,
+      "out": 4.2
+    }
+  ],
+  "captions": [
+    {
+      "style": "box",
+      "weight": "Bold",
+      "size": 46,
+      "width": 0.84,
+      "box_accent": "#1F3A8A",
+      "clip": 0,
+      "text": "3 signs your shoes are failing your arches on shift 🚨",
+      "y": 0.22,
+      "avoid_faces": true
+    },
+    {
+      "style": "box",
+      "weight": "Bold",
+      "size": 46,
+      "width": 0.84,
+      "box_accent": "#1F3A8A",
+      "clip": 1,
+      "text": "Sign 1: Sore heels by hour 4 (foam bottomed out) 🛑",
+      "y": 0.22,
+      "avoid_faces": true
+    },
+    {
+      "style": "box",
+      "weight": "Bold",
+      "size": 46,
+      "width": 0.84,
+      "box_accent": "#1F3A8A",
+      "clip": 2,
+      "text": "Upgrade to *podiatrist-recommended arch support* and wide toe box 🩺",
+      "y": 0.22,
+      "avoid_faces": true
+    },
+    {
+      "style": "box",
+      "weight": "Bold",
+      "size": 46,
+      "width": 0.84,
+      "box_accent": "#1F3A8A",
+      "clip": 3,
+      "text": "Clock out after 12 hours with supported arches every step 🙌👟",
+      "y": 0.22,
+      "avoid_faces": true
+    }
+  ],
+  "persona": "Persona 2: The Double-Shift Caregiver (healthcare worker on her feet all shift)",
+  "based_on": "TOFv1_HF2 | 807_Aubrey_New UGC_Ortho_Stretch_Shoe_Don't Waste Spent Money_9X16 HOOK 03 (top, $1,986 spend, ROAS 1.73, 7d to 2026-12-09). StefanBrain concept SF08: keeps its angle; new format/hook/story.",
+  "primary_text": "If your heels throb halfway through your shift, your toes feel cramped by afternoon, or you limp to your car at clock-out, your shoes are failing your arches. Standard sneakers lack the structural reinforcement needed for 12 hours on concrete. Comfort Wear provides built-in podiatrist-recommended arch support that will not bottom out, an anatomical wide toe box that gives your toes room to splay naturally, and slip-resistant rubber tread. Experience all-shift stamina from first rounds to clock-out. Take advantage of discounts, 40% off sitewide. Backed by our full 30-day money-back guarantee, full refund if not completely satisfied. Tap Shop Now.",
+  "headline": "Shift Shoe Diagnostic | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/pages/here-are-7-reasons-why-this-is-the-best-gift-for-healthcare-workers",
+  "copy_source": "stefanbrain",
+  "stefanbrain_chat": "chat_58c1eabda0984548b723a764cad039e1",
+  "stefanbrain_concept": "SF08",
+  "stefanbrain_title": "3 Signs Your Shift Shoes Are Failing Diagnostic",
+  "stefanbrain_shots": [
+    "Shot 1 (3.0s): Healthcare worker sitting on break room bench massaging her sore heel through socks after hours standing (source from TikTok).",
+    "Shot 2 (3.0s): Close-up of flattened insole pulled from worn running sneaker, showing compressed heel foam (source from TikTok).",
+    "Shot 3 (4.5s): Hero shot: creator holding Comfort Wear shoe in hand, rotating to display the structured arch contour and roomy wide toe box.",
+    "Shot 4 (4.0s): Payoff shot: worker in scrub pants walking smoothly through hospital lobby toward the exit, camera tracking our shoes on her feet."
+  ],
+  "footage_note": "Payoff: feet in scrub pants stepping on tile (no unused hospital lobby clip with our shoe)."
+}

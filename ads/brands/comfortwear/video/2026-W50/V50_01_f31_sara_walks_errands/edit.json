@@ -1,0 +1,167 @@
+{
+  "id": "V50_01_f31_sara_walks_errands",
+  "version": 1,
+  "created": "2026-12-10",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "Ditching $300 custom orthotics and stiff sneakers for all-day walking support that lasts from morning exercise to evening errands",
+  "format": "F31 Cuurt creator review ⭐",
+  "caption_style": "F31: yellow text, thin dark outline, one line per shot, ✅ checklist, 👍 (Cuurt)",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/cuurt_lofi_89bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:1DVD_Rwq-zgtEsNQAb8c60KedgIJ4nbzm",
+    "c1": "drive:11F1k_Xy7YSQbE5IyfWBSE9-gw13rFMKQ",
+    "c2": "drive:144A1qu9WYvQBmAY72mVjVpsLJtOSgKbC",
+    "c3": "drive:19J5BHXUz2aASHr-pI1cms_DoegJlhrL8",
+    "c4": "drive:1P5aVvlsAdi-ahCF3LiEGSsYwaMFcHAkH",
+    "c5": "drive:1Mn_M5LzMPgmodAkEZ18trxFcq11hmePl"
+  },
+  "source_notes": {
+    "c0": "2026/Sara/Sara B-rolls/557_body 4a.mov",
+    "c1": "2026/Sara/Sara B-rolls/557_broll lifestyle 1c.MOV",
+    "c2": "2026/Sara/Sara B-rolls/557_broll closeup 1b.MOV",
+    "c3": "2026/Sara/Sara B-rolls/557_body 5.mov",
+    "c4": "2026/Sara/Sara B-rolls/557_body 6 visual 2a.MOV",
+    "c5": "2026/Sara/Sara B-rolls/557_body 7 visual 1.mov"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 0.0,
+      "out": 4.3
+    },
+    {
+      "src": "c1",
+      "in": 0.3,
+      "out": 4.8
+    },
+    {
+      "src": "c2",
+      "in": 0.0,
+      "out": 4.0
+    },
+    {
+      "src": "c3",
+      "in": 0.0,
+      "out": 3.4,
+      "speed": 0.8
+    },
+    {
+      "src": "c4",
+      "in": 0.0,
+      "out": 4.6
+    },
+    {
+      "src": "c5",
+      "in": 2.4,
+      "out": 7.6,
+      "zoom": 1.5,
+      "focus_y": 0.8
+    }
+  ],
+  "captions": [
+    {
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.94,
+      "x": 0.5,
+      "y": 0.2,
+      "fade": 0,
+      "font": "condensed",
+      "avoid_faces": true,
+      "text": "*POV: you finally found walking shoes that don't need $300 inserts 👟✨*",
+      "clip": 0
+    },
+    {
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.94,
+      "x": 0.5,
+      "y": 0.2,
+      "fade": 0,
+      "font": "condensed",
+      "avoid_faces": true,
+      "text": "*Switched 30 days ago. Daily morning walks and non-stop errands.*",
+      "clip": 1
+    },
+    {
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.94,
+      "x": 0.5,
+      "y": 0.2,
+      "fade": 0,
+      "font": "condensed",
+      "avoid_faces": true,
+      "text": "*Stiff sneakers used to leave my heels throbbing by midday 😮‍💨*",
+      "clip": 2
+    },
+    {
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.94,
+      "x": 0.5,
+      "y": 0.2,
+      "fade": 0,
+      "font": "condensed",
+      "avoid_faces": true,
+      "text": "*Built-in podiatrist-recommended arch that never bends flat 🩺*",
+      "clip": 3
+    },
+    {
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.94,
+      "x": 0.5,
+      "y": 0.2,
+      "fade": 0,
+      "font": "condensed",
+      "avoid_faces": true,
+      "text": "*✅ Wide anatomical toe box*\n*✅ 4-way stretch knit*\n*✅ Slip-on elastic laces*",
+      "clip": 4
+    },
+    {
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.94,
+      "x": 0.5,
+      "y": 0.2,
+      "fade": 0,
+      "font": "condensed",
+      "avoid_faces": true,
+      "text": "*10/10 recommend for women on their feet all day long 👍👟*",
+      "clip": 5
+    }
+  ],
+  "persona": "Persona 9: The Daily Mile Reclaimer (morning walks, errands; 40s creator from the 557 set)",
+  "based_on": "RTGv1_B6 | 203_Iteration_UGC_OrthoStretch_H1 V1 - Copy (top, $1,130 spend, ROAS 2.65, 7d to 2026-12-09). StefanBrain concept SF01: keeps its angle; new format/hook/story.",
+  "primary_text": "Stiff walking shoes and rigid $300 custom orthotics often feel like walking on hard plastic. When flat sneakers lack proper arch contour, every step on hard pavement sends impact straight into your heels and knees. The Ortho Stretch Cushion Shoe delivers built-in podiatrist-recommended arch support that will not collapse under daily wear, a deep heel cushion cup to absorb shock, and an anatomical wide toe box that lets your toes spread naturally. The flexible 4-way stretch knit upper eliminates friction. Take advantage of discounts, 40% off sitewide. Try them completely risk-free with our 30-day money-back guarantee, full refund if you do not love them. Tap Shop Now.",
+  "headline": "All-Day Walking Comfort | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+  "copy_source": "stefanbrain",
+  "stefanbrain_chat": "chat_58c1eabda0984548b723a764cad039e1",
+  "stefanbrain_concept": "SF01",
+  "stefanbrain_title": "Sara Home-to-Active Cuurt Review",
+  "stefanbrain_shots": [
+    "Shot 1 (4.0s): Sara (40s, curly red hair) on sofa smiling, holding black/purple pair up to camera, pointing out cushioned heel and arch profile.",
+    "Shot 2 (4.5s): Sara riding exercise bike in the shoes, camera tracking her feet pedaling smoothly.",
+    "Shot 3 (4.0s): Hero shot: Sara holding shoe in her hands over green grass, close-up showing breathable stretch knit and durable tread.",
+    "Shot 4 (4.5s): Sara sitting on front-door bench slipping them on effortlessly with elastic no-tie laces.",
+    "Shot 5 (4.5s): Close-up orbit of the black/purple pair on wooden table, showcasing firm arch contour and deep heel cup.",
+    "Shot 6 (4.5s): Payoff shot: Sara walking briskly away down sidewalk in daylight, camera low tracking our shoes on her feet."
+  ]
+}

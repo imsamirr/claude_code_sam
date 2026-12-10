@@ -1,0 +1,69 @@
+{
+  "id": "V50_03_f39_card_declines_orthotics",
+  "version": 1,
+  "created": "2026-12-10",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "Running shoe graveyard vs shift-proof durability: custom orthotics and expensive running sneakers fail on hospital concrete, while podiatrist-recommended stretch shoes support arches all shift",
+  "format": "F39 Mellow Sleep \"card declines\" meme over one slow product shot ⭐",
+  "caption_style": "Heavy meme stroke: white Black-weight text with black outline (F39 Mellow Sleep), 72 px",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/upbeat_pop_vlog_105bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:1r3vOeU5kRiQqKlrYAGy0XZbRf4sM1mb4",
+    "c1": "drive:1olJIpL7j4ZVyYxzeAlru0azD_HJSpx1O"
+  },
+  "source_notes": {
+    "c0": "2026/Sara/Sara B-rolls/557_body 6 visual 2c.MOV",
+    "c1": "2026/Olivia/951_Aubrey.../ShoesFor12HourShifts/BROLL/SLIP-RESISTANT_3.mov (POV, grey scrub pants, tile floor)"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 0.0,
+      "out": 7.5,
+      "speed": 0.8
+    },
+    {
+      "src": "c1",
+      "in": 0.0,
+      "out": 4.2
+    }
+  ],
+  "captions": [
+    {
+      "clips": [
+        0,
+        1
+      ],
+      "text": "When your card declines on custom medical orthotics so you try the *cushioned stretch shoes* your charge nurse swears by for 12-hour shifts 😭🩺🙌",
+      "style": "outline",
+      "weight": "Black",
+      "size": 72,
+      "width": 0.96,
+      "y": 0.22,
+      "avoid_faces": false
+    }
+  ],
+  "persona": "Persona 1: The Shift Survivor (nurse, 12-hour shifts; tried custom orthotics)",
+  "based_on": "TOFv1_HF2 | 807_Aubrey_New UGC_Ortho_Stretch_Shoe_Don't Waste Spent Money_9X16 HOOK 03 (top, $1,986 spend, ROAS 1.73, 7d to 2026-12-09). StefanBrain concept SF03: keeps its angle; new format/hook/story.",
+  "primary_text": "Stiff running sneakers and rigid custom orthotics often fail on unforgiving hospital concrete, leaving your arches strained before your shift is half over. Running shoes are designed for forward sprints on soft tracks, not twelve straight hours of standing and pacing. The Ortho Stretch Cushion Shoe delivers reinforced arch support that will not collapse under continuous shift pressure, an anatomical wide toe box that lets your toes spread naturally, and slip-resistant rubber soles for hospital spill zones. Clock out after back-to-back shifts with supported feet. Take advantage of discounts, 40% off sitewide right now. Try them on your upcoming shifts with our 30-day money-back guarantee, full refund if your feet do not thank you. Tap Shop Now.",
+  "headline": "12-Hour Shift Shoes | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/pages/here-are-7-reasons-why-this-is-the-best-gift-for-healthcare-workers",
+  "copy_source": "stefanbrain",
+  "stefanbrain_chat": "chat_58c1eabda0984548b723a764cad039e1",
+  "stefanbrain_concept": "SF03",
+  "stefanbrain_title": "Card Declines On Custom Orthotics Meme",
+  "stefanbrain_shots": [
+    "Shot 1 (7.5s): Sara's slow camera move around one black-and-purple pair resting on a wooden table, warm living room softly blurred behind, showcasing the contoured arch bridge and slip-resistant sole profile.",
+    "Shot 2 (3.5s): Payoff shot: nurse in navy scrubs walking toward camera down a bright hospital-style corridor wearing the burgundy pair (IMG_3782), smiling with an energized stride, our shoes clearly on her feet."
+  ],
+  "footage_note": "No multi-pair display clip exists in the library (checked again W50); closest real version: slow move around one pair. Payoff IMG_3782 named by StefanBrain is already used (W47), so the payoff is a POV walk in scrub pants on tile with our shoes."
+}

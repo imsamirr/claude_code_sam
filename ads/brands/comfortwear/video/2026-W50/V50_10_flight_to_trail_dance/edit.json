@@ -1,0 +1,111 @@
+{
+  "id": "V50_10_flight_to_trail_dance",
+  "version": 1,
+  "created": "2026-12-10",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "Enduring long airport sprints, cramped flights, and 50,000 vacation steps with featherlight arch support that transitions seamlessly from terminal to outdoor trail",
+  "format": "Long flight to vacation trail walk-along (script captions)",
+  "caption_style": "Translucent glass box, one line per shot",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/upbeat_pop_vlog_105bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:1rAtOSPtpaZlx5qlsbmm4G6SPipIaKy7d",
+    "c1": "drive:1W8Itk81RbqTIR0VGdIK6f4RzifYoq4LL",
+    "c2": "drive:1S5ToQwddoaZl6olvDx2BvypiIzeDYF8f",
+    "c3": "drive:1Dpi6xMqxo3nLPR2OEr4iu1OOG7aWKGDf"
+  },
+  "source_notes": {
+    "c0": "2025/Jennifer Adcock/travel/rubbing heel 2.MOV (gate, old shoes)",
+    "c1": "2025/Jennifer Adcock/travel/airport walking ortho 4.MOV",
+    "c2": "MISC B-ROLL/Others/Broll close up view of the purple shoes outdoor while holding it.MOV",
+    "c3": "2025/Jennifer Adcock/travel/happy dance.MOV"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 1.0,
+      "out": 4.0
+    },
+    {
+      "src": "c1",
+      "in": 1.5,
+      "out": 5.0
+    },
+    {
+      "src": "c2",
+      "in": 20.0,
+      "out": 24.0
+    },
+    {
+      "src": "c3",
+      "in": 0.0,
+      "out": 5.9
+    }
+  ],
+  "captions": [
+    {
+      "style": "glass",
+      "weight": "SemiBold",
+      "size": 46,
+      "width": 0.84,
+      "y": 0.22,
+      "avoid_faces": true,
+      "clip": 0,
+      "text": "Rushing through airport terminals in stiff sneakers used to ruin vacations 🏃‍♀️✈️"
+    },
+    {
+      "style": "glass",
+      "weight": "SemiBold",
+      "size": 46,
+      "width": 0.84,
+      "y": 0.22,
+      "avoid_faces": true,
+      "clip": 1,
+      "text": "Switched to *featherlight stretch shoes* with built-in arch support ☁️"
+    },
+    {
+      "style": "glass",
+      "weight": "SemiBold",
+      "size": 46,
+      "width": 0.84,
+      "y": 0.22,
+      "avoid_faces": true,
+      "clip": 2,
+      "text": "Flexible knit breathes easily and slips on without laces 🧳"
+    },
+    {
+      "style": "glass",
+      "weight": "SemiBold",
+      "size": 46,
+      "width": 0.84,
+      "y": 0.22,
+      "avoid_faces": true,
+      "clip": 3,
+      "text": "Passed 50,000 vacation steps and still dancing on the trail 🌺👟"
+    }
+  ],
+  "persona": "Persona 8: The Bucket-List Traveler (long flights, 50,000+ vacation steps)",
+  "based_on": "COM423_HO1 (top, $1,711 spend, ROAS 1.62, 7d to 2026-12-09). StefanBrain concept SF10: keeps its angle; new format/hook/story.",
+  "primary_text": "Long international flights and frantic airport terminal sprints will punish your feet if you travel in flat lifestyle sneakers. Stiff soles cause heel fatigue before you even reach your destination, while bulky athletic shoes take up precious suitcase space. The Ortho Stretch Cushion Shoe delivers built-in podiatrist-recommended arch support that holds firm through 50,000-step vacations, responsive heel cushioning to absorb terminal floor shock, and a breathable 4-way stretch knit that packs flat. Elastic no-tie laces make TSA airport security lines completely effortless. Take advantage of discounts, 40% off sitewide. Travel in total comfort with our 30-day money-back guarantee, full refund if your feet do not thank you. Tap Shop Now.",
+  "headline": "All-Day Travel Comfort | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/pages/10-reasons-why-these-shoes-are-your-perfect-travel-companion-this-summer",
+  "copy_source": "stefanbrain",
+  "stefanbrain_chat": "chat_58c1eabda0984548b723a764cad039e1",
+  "stefanbrain_concept": "SF10",
+  "stefanbrain_title": "Long Flight to Vacation Trail Walk-Along",
+  "stefanbrain_shots": [
+    "Shot 1 (3.0s): Problem beat in old shoes: woman slumped tired at the gate rubbing her aching heel after a long terminal walk (source from TikTok).",
+    "Shot 2 (4.0s): Hero shot: Jennifer Adcock walking through the airport terminal toward camera with rolling suitcase, smiling, black/purple pair clearly visible on her feet.",
+    "Shot 3 (3.5s): Hero shot: hands flexing the knit shoe on a hotel balcony in bright natural daylight, highlighting the breathable upper and flexible cushioned sole.",
+    "Shot 4 (4.0s): Payoff shot: Jennifer Adcock doing a happy little dance on a Hawaii trail, full body, our black/purple shoes clearly visible on her feet, before walking away with a thumbs up."
+  ],
+  "footage_note": "Shot 3 asked for hands flexing the knit on a hotel balcony; that clip is used, so the closest real one is hands turning the black/purple pair outdoors in daylight."
+}
