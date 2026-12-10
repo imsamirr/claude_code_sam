@@ -1,0 +1,20 @@
+Thanks. Leo's story and the couple's story are both moving, and the doctor-first stance is right. A few fixes before these can run; please rewrite LF04 and LF05 and return the full JSON for both.
+
+1. Health outcomes implied for the card:
+- LF04: "Leo stayed on his daily pediatric spray... His breathing remained stable. He slept through the night." This sits in the card's 90 days, so it reads as the card's result.
+- LF05: "Mark hasn't slept on the living room sofa in two months. We have our mornings back." This credits the card with his symptoms easing.
+Pay off each arc (a child's bedtime, a couple's shared bed) without a health or sleep result credited to the card.
+
+2. Efficacy claims to remove: "physically trap dust mites deep inside the unreachable center/core of a mattress", "It closed the physical dead zone", "It took the battle out of our house", "They weren't being pumped up through the foam / into Mark's face". We can't claim removal, a population effect or how far the lure reaches. Say what the card physically is and does.
+
+3. Lure wording: "plant-based scent lure", not "food-grade scent lure" or "mimics the food attractants" (a food bait isn't confirmed). Drop "completely" before silent/hidden/non-toxic.
+
+4. Placement decision from the owner today: with a zippered mattress encasement, the card goes ON TOP of the cover, under the fitted sheet. Never inside the cover. LF04 has zippered covers and slides the card under the mattress, so put it under the fitted sheet on top of the cover. "I already have a zippered cover" is the competitor's most-liked comment, so answer it with that placement. Don't add numbers on how fast mites build up on top of a cover.
+
+5. Offer math: "the 12-pack covers three beds plus the living room couch for three full months". At 1 card per 3 months, 12 cards across 4 spots is 9 months. Also no deadline language ("while the promotion is running", "while the discount is still active"): the offer has no end date.
+
+6. Repetition across the batch: LF04 and LF05 share one close word for word ("To be clear about what this product is and what it is not... Those belong to doctors and hygiene. What NaturalAway did was solve...", the same price block, the same link lines). The other chats' stories used the same messenger + 90-day phone-light skeleton, and the competitor (TrueClean) uses that as its signature device. Give each story its own discovery route, proof moment and close.
+
+7. Also add a short cut of each story, 4,000-7,000 characters, with ids LF04S and LF05S. The full versions stay at 8-13k.
+
+8. Objections from the competitor's comments, to answer where they fit naturally: "I just bought a new mattress", "I don't want to attract them toward my pillow", "how do I know it's working?"

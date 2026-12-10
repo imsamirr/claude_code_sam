@@ -1,0 +1,5 @@
+Much better: the child outcome, the "only way" lines and the offer math are fixed, and the 9-month math in LF10 is right. Two last fixes for LF09, LF09S, LF10 and LF10S; please return the full JSON for all four.
+
+1. Placement decision from the owner today: with a zippered encasement, the card goes ON TOP of the cover, under the fitted sheet. Never inside the cover. LF09 and LF09S currently say "slide the card inside the zipper, directly against the mattress foam... If you put it outside the plastic cover, the plastic barrier blocks it." Please flip that to the on-top placement, without numbers on how fast mites build up on top of a cover.
+
+2. LF09: "Putting a catcher under a new mattress right away traps mites early before an established reservoir..." is an efficacy/prevention claim. Answer the new-mattress objection without a prevention claim.

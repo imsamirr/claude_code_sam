@@ -1,0 +1,5 @@
+Much better. Each story now has its own route to the card, and the cover objection is answered. Two last fixes for LF01, LF01S, LF02 and LF02S; please return the full JSON for all four.
+
+1. Placement decision from the owner today: with a zippered encasement, the card goes ON TOP of the cover, under the fitted sheet. Never inside the cover. LF01 and LF02 both slip a card "inside the zippered cover on the guest mattress directly against the foam", and Dave says "or you can slide one inside the zippered cover". Remove those. Keep the on-top placement you already used for the narrator's own bed.
+
+2. Unsourced numbers: "within weeks / within three weeks, mites colonize that top layer" and "Dust mites live four, six, eight inches deep" / "four to eight inches deep". Keep the logic (skin falls on top of the cover, and that's where the card sits) without precise timings or depths.
