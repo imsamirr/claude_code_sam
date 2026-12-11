@@ -172,11 +172,11 @@ Instead of artificial marketing urgency ("Order in the next 10 minutes!"), the u
 - In m1141616685092157: "Seriously, I have to share this with you, because dental care at our age, it's just, it's no joke. It prevents all sorts of more complicated problems down the road, and so right now really is the perfect time to make this investment in your health."
 - In m956789843974038: "Seriously, I had to share this with you, because dental care at our age, it's no joke, and it was giving me more and more anxiety."
 
-### 3. The Knockoff Warning (The Ultimate Low-Pressure Conversion Driver)
-Every long-form TaoClean winner closes with a warning against buying cheap knockoffs on Amazon. This move performs three critical psychological tasks:
-1. It explains why a specific link is provided (not to earn a commission, but to protect the buyer from fakes).
-2. It reinforces that the authentic item has proprietary technology that cheap copies lack.
-3. It creates instant trust because genuine people constantly warn each other about Amazon fakes.
+### 3. The Official Link Recommendation (The Low-Pressure Conversion Driver)
+TaoClean closes with a warning to ensure the viewer orders directly from the official website. This move performs three critical psychological tasks:
+1. It explains why a specific link is provided (to make sure the viewer lands directly on the brand's verified store).
+2. It reinforces that the authentic item carries the real warranty and money-back guarantee.
+3. It creates instant trust because genuine people always tell their friends where to find the real deal.
 
 - In m1141616685092157:
   > "I'm going to put the link below just to make sure it is the official TaoClean site, because I've seen the complaints with knock-offs..."
@@ -202,7 +202,7 @@ Every long-form TaoClean winner closes with a warning against buying cheap knock
 ### Key Takeaway for ComfortWear
 The short cuts (m1144, m1053) are useful for retargeting, but they cannot convert cold, skeptical older buyers with chronic pain. When a 58-year-old nurse with severe plantar fasciitis has already bought Hokas, custom inserts, and Birkenstocks, a 60-second ad listing shoe specs will be instantly dismissed as another online gimmick.
 
-The 4-to-5-minute yapper ad works on cold traffic because it mirrors her private exhaustion. She watches because the creator describes her exact morning pain, validates her skepticism, and reveals the hidden mechanical flaw in running shoes.
+The 4-to-5-minute yapper ad works on cold traffic because it mirrors her private exhaustion. She watches because the creator describes her exact shift pain, validates her skepticism, and reveals the hidden mechanical flaw in running shoes.
 
 ---
 
@@ -212,10 +212,10 @@ To write winning ComfortWear yapper ads, we map TaoClean's psychological levers 
 
 ### 1. Emotional Core Translation
 - **TaoClean Emotion:** Apologizing for yellow teeth; mortified in the hygienist chair; terror of gum graft surgery.
-- **ComfortWear Equivalent:** Morning dread and physical embarrassment.
-  - Waking up and dreading putting feet on the floor. Stepping onto cold hardwood and grabbing the nightstand or dresser because the heel feels like stepping on broken glass.
-  - The shame of limping out to the parking lot after a shift, having to decline family walks at Disney or vacations, or apologizing to coworkers because you need to sit down.
-  - Fear of invasive medical interventions: cortisone shots in the heel that wear off in three weeks, or doctors talking about surgical plantar fascia release.
+- **ComfortWear Equivalent:** Daily exhaustion, morning dread, and physical embarrassment.
+  - Bracing against the nightstand or dresser first thing in the morning because putting bare heels on the floor feels like stepping on broken glass.
+  - The shame of limping out to the parking lot after a shift, having to decline family walks at botanical gardens or vacations, or apologizing to coworkers because you need to sit down.
+  - The fear of invasive medical interventions: cortisone shots in the heel that wear off in three weeks, or doctors talking about surgical plantar fascia release.
 
 ### 2. The Failed Fixes Graveyard
 - **TaoClean Failed Fixes:** $300 Target electric toothbrush, whitening strips that caused sensitivity, oil pulling, special toothpaste.
@@ -227,7 +227,7 @@ To write winning ComfortWear yapper ads, we map TaoClean's psychological levers 
 ### 3. The Absolution & Enemy Reframe
 - **TaoClean Enemy:** 8,000 strokes per minute cannot lift plaque; white brush heads hide bacteria; moisture feeds mold.
 - **ComfortWear Enemy:** Soft EVA running foam is engineered for runners, not people standing for 12 hours.
-  - Soft squishy foam compresses under body weight within two hours. By hour three, the foam has flattened into a hard pancake.
+  - Soft squishy foam compresses under body weight within two hours. By mid-shift, the foam has flattened into a hard pancake.
   - By 2 p.m., the arch has collapsed and the heel bone takes the entire shock of every step directly on concrete.
   - Absolution: "It wasn't your feet failing you. You were wearing shoes built for someone running a 5K, not someone standing on hospital tile for 12 hours."
 
@@ -235,25 +235,25 @@ To write winning ComfortWear yapper ads, we map TaoClean's psychological levers 
 - **TaoClean Discovery:** Off-the-record hygienist lowering her voice; Bible study friend Heather at coffee.
 - **ComfortWear Discovery:**
   - Off-the-record podiatrist: A foot specialist during a visit who looks at the expensive running shoes and says, "Forget the name-brand runners with the giant logos in our lobby display. Look up a shoe called ComfortWear."
-  - Senior nurse peer: The 61-year-old charge nurse on floor 4 who works three 12-hour shifts a week and never limps to her car. In the breakroom at 3 a.m., she points down at her shoes.
+  - Senior nurse peer: The 61-year-old charge nurse on floor 3 who works three 12-hour shifts a week and never limps to her car. In the breakroom at 3 a.m., she points down at her shoes.
   - Vacation friend: A friend on day three of a cruise or theme park trip who is still walking while everyone else is soaking their feet in ice.
 
 ### 5. Subtle Product Introduction & Hero Feature
-- **TaoClean Intro:** 40,000 sonic strokes vs 8,000 + UV base.
-- **ComfortWear Intro:** One mechanical hero contrast.
-  - The Anatomical Arch Support Insole that stays firm under full body weight, paired with a cushioned heel.
+- **TaoClean Intro:** One hero contrast (40,000 sonic strokes vs 8,000) plus one or two extras.
+- **ComfortWear Intro:** One mechanical hero contrast, plus at most two story-tied features.
+  - The Hero: Podiatrist-recommended anatomical arch insole that stays firm and holds its shape under full body weight, paired with a cushioned heel.
   - Contrast: Standard running foam compresses to nothing in 2 hours; ComfortWear keeps its arch support at hour 2, hour 6, and hour 12.
-  - Stretch-knit roomy toe box that lets toes spread naturally and doesn't squeeze bunions or swollen afternoon feet.
-  - Easy on with elastic no-tie laces and a pull tab.
+  - Story-tied extra for nurses (Script 1): Roomy stretch-knit toe box that lets toes spread naturally and doesn't pinch when feet swell toward the end of a long shift.
+  - Story-tied extra for retirees / morning routines (Script 2): Elastic no-tie laces with a heel pull tab for easy slip-on comfort.
 
 ### 6. The Subtle CTA & Protection Close
-- **TaoClean Close:** "I checked the site for you... 55 off deal is back... beware Amazon knockoffs."
+- **TaoClean Close:** "I checked the site for you... 55 off deal is back... use the official link."
 - **ComfortWear Close:**
   - "I went back to their site to check because I wanted to order a second pair in Burgundy..."
   - The Holiday Offer: 60% off sitewide plus free shipping through Dec 31.
-  - The Guarantee: 30-day money-back guarantee. "Wear them on your actual 12-hour shifts for a full month. If your heels still throb when you step out of bed, send them back for a full refund."
+  - The Guarantee: 30-day money-back guarantee. "Wear them on your actual 12-hour shifts or your daily walks for a full month. If your feet still ache, send them back for a full refund."
   - HSA/FSA Eligibility: "If you have leftover HSA or FSA healthcare funds before December 31, they qualify, so you can use pre-tax dollars."
-  - The Knockoff Warning: "Make sure you use the link below to get to the official ComfortWear site. There are cheap lookalikes online with flat cardboard insoles that compress in ten minutes. Get the authentic ones."
+  - The Official Site Direction: "Make sure you use the link below so you land directly on the official ComfortWear site. That's where you get the genuine shoe backed by the full 30-day guarantee."
 
 ## Script 1: The 12-Hour Shift Car Confessional
 
@@ -262,12 +262,12 @@ To write winning ComfortWear yapper ads, we map TaoClean's psychological levers 
 - **Angle:** The 2 p.m. Foam Failure (Why running shoes fail nurses on concrete hospital floors).
 - **Casting:** Woman, 52 to 58, authentic registered nurse demeanor, wearing navy scrubs with hospital badge lanyard. Exhausted but warm, relatable, expressive eyes.
 - **Setting:** Driver's seat of a parked car in a hospital parking lot, natural daylight, looking straight into a handheld phone.
-- **B-roll:** Real hospital tile walkways, feet in compression socks stepping out of bed, close-up of worn-out competitor running shoes showing compressed EVA midsole, physical ComfortWear shoe held in hands inside car, firm thumb press on anatomical insole, stretch-knit toe box flexing, no-tie laces pull tab demo, HSA/FSA checkout card.
+- **B-roll:** Real hospital tile walkways, feet in compression socks stepping gingerly, close-up of worn-out competitor running shoes showing compressed EVA midsole, physical ComfortWear shoe held in hands inside car in All Black, firm thumb press on anatomical insole, stretch-knit toe box flexing, HSA/FSA checkout card.
 - **Music:** Soft, subtle, acoustic plucked guitar or gentle warm lo-fi in the background, mixed very low under voice.
 - **Landing Page:** Nurse / Healthcare landing page featuring the 60% off holiday banner, 30-day money-back guarantee, and HSA/FSA payment instructions.
 
 ### Three Hooks
-- **Hook 1 (Selected):** "If you are a nurse over 50 and your heels are on fire by hour four of your shift, I need you to hear this before you blow another $160 on running shoes."
+- **Hook 1 (Selected):** "If you're a nurse over 50 and your heels are on fire by hour four of your shift, you need to hear this before you blow another $160 on running shoes."
   *In-scene headline:* **WHY RUNNING SHOES FAIL NURSES ON 12-HOUR SHIFTS**
 - **Hook 2:** "I just clocked out of a 12-hour shift on floor three, and for the first time in six years, I didn't cry in my car on the drive home."
   *In-scene headline:* **FIRST SHIFT WITHOUT HEEL PAIN IN 6 YEARS**
@@ -280,31 +280,31 @@ To write winning ComfortWear yapper ads, we map TaoClean's psychological levers 
 
 | Script | Visual |
 | :--- | :--- |
-| **In-scene headline: WHY RUNNING SHOES FAIL NURSES ON 12-HOUR SHIFTS**<br><br>I literally just clocked out of a 12-hour shift, and if you are on your feet all day on hard hospital floors, you need to hear this before you blow another dime on running shoes. Because up until two months ago, walking from the hospital doors to my car in this parking lot was pure torture. | Nurse in navy scrubs sitting in driver's seat of car, unhooking her lanyard and speaking directly into phone camera at arm's length. Natural daylight. |
-| I would sit right here in this seat, yank my shoes off, and just rub my heels while waiting for the throbbing to stop. The burning along the bottom of my foot was so bad that by hour five of my shift, I was counting down every single step. | She points down toward floorboard where shoes usually sit, wincing with honest recall. Quick cutaway to hospital tile hallway. |
+| **In-scene headline: WHY RUNNING SHOES FAIL NURSES ON 12-HOUR SHIFTS**<br><br>I literally just clocked out of a 12-hour shift, and if you're on your feet all day on hard hospital floors, you need to hear this before you blow another dime on running shoes. Because up until about a month ago, walking from the hospital doors to my car in this parking lot was pure torture. | Nurse in navy scrubs sitting in driver's seat of car, unhooking her lanyard and speaking directly into phone camera at arm's length. Natural daylight. |
+| I'd sit right here in this seat, yank my shoes off, and just rub my heels while waiting for the throbbing to stop. The burning along the bottom of my foot was so bad that by hour five of my shift, I was counting down every single step. | She points down toward floorboard where shoes usually sit, wincing with honest recall. Quick cutaway to hospital tile hallway. |
 | And before you ask, yes, I bought all of them. I spent $165 on the big chunky running shoes with the giant foam soles that everyone wears. I tried $300 custom hard orthotics from a specialist that felt like walking on literal cobblestones. I rolled my feet on frozen water bottles every single night and squeezed into suffocating compression socks. Nothing stopped the 2 p.m. heel burn. | Fast cuts of competitor shoe pile in home closet, frozen water bottle under a foot, and thick compression socks. Back to nurse in car. |
-| **In-scene headline: SOFT FOAM COLLAPSES UNDER BODY WEIGHT**<br><br>Then last month, Barb, our charge nurse on floor three who has been nursing for thirty years and never seems to limp, caught me leaning against the nurses station at 3 a.m. trying to take weight off my left foot. She kind of lowers her voice and she goes, Brenda, stop buying running shoes. | Creator in car leans slightly closer to camera, mimicking Barb's voice. Text callout appears briefly on screen. |
-| She explained that running shoes are engineered for someone jogging for 45 minutes, not a woman standing on rock-hard hospital tile for 12 straight hours. The soft squishy foam compresses flat under body weight by mid-morning. So by 2 p.m., your arch completely collapses and your heel takes every single step directly on the concrete floor. You are basically walking barefoot on tile. | Cutaway showing side profile of a standard running shoe midsole being compressed flat under weight, then bouncing back with no structural arch support. |
-| Barb pulls out her phone right there in the breakroom and tells me, look up ComfortWear. Podiatrist-recommended, built specifically for women standing on their feet all day. I ordered them right from the breakroom. | Creator pulls up a pair of ComfortWear Ortho Stretch Cushion Shoes in All Black from passenger seat. |
-| **In-scene headline: PODIATRIST-RECOMMENDED ARCH SUPPORT THAT HOLDS**<br><br>I put them on for my first shift two weeks ago. The difference is night and day. This anatomical arch-support insole is firm. It actually holds its shape under full body weight, hour after hour, while this cushioned heel absorbs the pounding from these concrete floors. | Close-up of creator pressing her thumb firmly into the insole inside the shoe, demonstrating that the arch does not collapse. Cut to heel cushioning test. |
-| Plus, look at this toe box. It is roomy with a stretch-knit upper, so when your feet naturally swell toward the end of a long shift, nothing is pinching your toes or rubbing against bunions. And you just slip them on with this heel pull tab and these elastic no-tie laces. | Demonstration of stretching the knit upper across the forefoot, then pointing out the elastic no-tie laces and slip-resistant tread on bottom. |
+| **In-scene headline: SOFT FOAM COLLAPSES UNDER BODY WEIGHT**<br><br>Then a few weeks back, Barb, our charge nurse on floor three who's been nursing for thirty years and never seems to limp, caught me leaning against the nurses station at 3 a.m. trying to take weight off my left foot. She kind of lowers her voice and she goes, Brenda, stop buying running shoes. | Creator in car leans slightly closer to camera, mimicking Barb's voice. Text callout appears briefly on screen. |
+| She explained that running shoes are engineered for someone jogging for 45 minutes, not a woman standing on rock-hard hospital tile for 12 straight hours. The soft squishy foam compresses flat under body weight by mid-morning. So by 2 p.m., your arch completely collapses and your heel takes every single step directly on the concrete floor. You're basically walking barefoot on tile. | Cutaway showing side profile of a standard running shoe midsole being compressed flat under weight, then bouncing back with no structural arch support. |
+| Barb pulls out her phone right there in the breakroom and tells me, look up ComfortWear. Podiatrist-recommended, built specifically for women standing on their feet all day. I ordered them right from the breakroom. When they arrived, I put them on for my first shift two weeks ago. | Creator pulls up a pair of ComfortWear Ortho Stretch Cushion Shoes in All Black from passenger seat. |
+| **In-scene headline: PODIATRIST-RECOMMENDED ARCH SUPPORT THAT HOLDS**<br><br>The difference is night and day. This anatomical arch-support insole is firm. It actually holds its shape under your full body weight, hour after hour, while the cushioned heel takes the pounding from these concrete floors. | Close-up of creator pressing her thumb firmly into the insole inside the shoe, demonstrating that the arch does not collapse. Cut to heel cushioning demonstration. |
+| Plus, look at this front toe box. It's roomy with a stretch-knit upper, so when your feet naturally swell toward the end of a long shift, nothing's pinching your toes or rubbing against the sides. | Demonstration of stretching the knit upper across the forefoot, showing the generous width and flex. |
 | Yesterday was my fourth 12-hour shift this week. I walked out to my car, put my key in the ignition, and suddenly realized I hadn't thought about my feet once all afternoon. That feeling of relief is indescribable. | Creator smiles with genuine emotion, placing both hands on steering wheel. |
-| **In-scene headline: 60% OFF + 30-DAY MONEY-BACK GUARANTEE**<br><br>I went back to their site this morning because I am ordering another pair in Burgundy, and they are running a holiday special right now for 60% off sitewide plus free shipping through December 31. They also back them with an exact 30-day money-back guarantee. Wear them on your real hospital shifts for a month. If your heels still hurt, you get a full refund. | Creator holds up phone showing the official comfortorthowear.com store page with the 60% off banner and 30-day money-back guarantee seal. |
-| One quick tip: they are HSA and FSA eligible, so if you have healthcare funds you need to spend before the end of the year, you can use those pre-tax dollars. Tap the link below to get to the official ComfortWear site so you do not end up with cheap Amazon copies that have flat insoles. Grab a pair before the holiday sale ends on December 31. | Creator points down toward link button on screen, holding the shoe up next to her face. Meta safe-zone text overlay: HSA/FSA ELIGIBLE. |
+| **In-scene headline: 60% OFF + 30-DAY MONEY-BACK GUARANTEE**<br><br>I went back to their site this morning because I'm ordering another pair in Burgundy, and they're running a holiday special right now for 60% off sitewide plus free shipping through December 31. They also back them with a 30-day money-back guarantee. Wear them on your real hospital shifts for a month. If your feet still ache, you get a full refund. | Creator holds up phone showing the official comfortorthowear.com store page with the 60% off banner and 30-day money-back guarantee seal. |
+| One quick tip: they're HSA and FSA eligible, so if you've got healthcare funds you need to spend before the end of the year, you can use those pre-tax dollars. Tap the link below so you land right on the official ComfortWear site. Grab a pair before the holiday sale ends on December 31. | Creator points down toward link button on screen, holding the shoe up next to her face. Meta safe-zone text overlay: HSA/FSA ELIGIBLE. |
 
 ## Script 2: The Morning Dread & Family Walk Confessional
 
 ### Strategist's Note
 - **Reference Model:** Modeled on the warm living-room confessional of reference m1992801218036630 and the clinical absolution of m1141616685092157.
-- **Angle:** The Morning Hardwood Dread (Why squishy shoes make morning heel pain worse).
+- **Angle:** The Morning Hardwood Dread (Why squishy shoes make heel pain worse).
 - **Casting:** Woman, 58 to 65, natural graying hair, warm and expressive face, wearing a cozy knit cardigan over a soft tee. Feels like a beloved aunt or grandmother.
 - **Setting:** Sitting comfortably cross-legged on a living room sofa, warm lamp behind her, cup of tea on coffee table. Handheld selfie camera or low tripod.
-- **B-roll:** Feet stepping gingerly out of bed onto hardwood floor, hand bracing on nightstand, closet shelf full of failed orthopedic clogs and running shoes, hands examining ComfortWear shoe in Black Purple colorway, thumb pressing firm arch, flexing roomy toe box, walking comfortably on park pathway with granddaughter.
+- **B-roll:** Feet stepping gingerly out of bed onto hardwood floor, hand bracing on nightstand, closet shelf full of failed orthopedic clogs and running shoes, hands examining ComfortWear shoe in Light Grey colorway, thumb pressing firm arch, slipping shoe on effortlessly with heel pull tab, walking comfortably on park pathway with granddaughter.
 - **Music:** Warm, emotional fingerpicked acoustic guitar, subtle and quiet.
 - **Landing Page:** Plantar Fasciitis / Daily Walking landing page featuring 60% off holiday discount, 30-day money-back guarantee, and HSA/FSA callout.
 
 ### Three Hooks
-- **Hook 1 (Selected):** "If you are a woman over 55 and the first thing you feel when your feet hit the floor in the morning is a sharp stab in your heel, you need to hear what my doctor whispered to me."
+- **Hook 1 (Selected):** "If you're a woman over 55 and the first thing you feel when your feet hit the floor in the morning is a sharp stab in your heel, you need to hear what my doctor whispered to me."
   *In-scene headline:* **WHY YOUR MORNING HEEL PAIN KEEPS GETTING WORSE**
 - **Hook 2:** "I spent three years thinking my feet were just getting old, until my podiatrist told me the $150 shoes I bought were actually making my heels worse."
   *In-scene headline:* **THE $150 MISTAKE MAKING YOUR HEEL PAIN WORSE**
@@ -317,14 +317,14 @@ To write winning ComfortWear yapper ads, we map TaoClean's psychological levers 
 
 | Script | Visual |
 | :--- | :--- |
-| **In-scene headline: WHY YOUR MORNING HEEL PAIN KEEPS GETTING WORSE**<br><br>If you are a woman over 55 and the very first thing you do when you wake up is brace yourself against the nightstand because putting your bare feet on the floor feels like stepping on broken glass, please listen to this. Because for almost three years, that was my exact morning routine. | Creator sitting on comfortable sofa with a mug of tea on table, speaking warmly into camera at arm's length. Natural indoor lighting. |
-| It got so bad last spring that during our family trip to the botanical gardens with my grandkids, I spent half the afternoon sitting on a wooden bench while everyone else walked ahead, pretending I just wanted to read my book. I was completely mortified. I felt like I was eighty years old before my time. | Cutaway to woman sitting alone on a park bench watching family walk ahead, looking down at her swollen ankles. Back to creator on sofa. |
+| **In-scene headline: WHY YOUR MORNING HEEL PAIN KEEPS GETTING WORSE**<br><br>If you're a woman over 55 and the very first thing you do when you wake up is brace yourself against the nightstand because putting your feet on the floor feels like stepping on broken glass, please listen to this. Because for almost three years, that was my exact morning routine. | Creator sitting on comfortable sofa with a mug of tea on table, speaking warmly into camera at arm's length. Natural indoor lighting. |
+| It got so bad last spring that during our family trip to the botanical gardens with my grandkids, I spent half the afternoon sitting on a wooden bench while everyone else walked ahead, pretending I just wanted to read my book. I was completely mortified. I felt like I was eighty years old before my time. | Cutaway to woman sitting alone on a park bench watching family walk ahead, looking down at her tired feet. Back to creator on sofa. |
 | And trust me, I tried everything. I bought the famous $160 running shoes with the giant marshmallow soles. I bought expensive gel inserts from the drugstore, I bought supportive house slippers, and I did the towel stretches every night before bed. It felt a little softer for about thirty minutes, but by afternoon my heels were throbbing all over again. | B-roll of closet floor showing discarded memory foam clogs and oversized running shoes. Creator picks up an old shoe and presses the squishy sole flat between two fingers. |
 | **In-scene headline: SQUISHY MEMORY FOAM COLLAPSES YOUR ARCH**<br><br>Finally, I was in to see a podiatrist about the stabbing pain in my left heel. He looks at my shoes, shakes his head, and says something that completely caught me off guard. He goes, Susan, squishy memory foam is the absolute worst thing you can put under an aching arch. | Creator looks directly into camera, recalling the doctor's exact words with expressive disbelief. Text callout on screen. |
-| He told me that when foam is soft like a pillow, your body weight presses it completely flat within an hour. Your arch gets zero resistance, so it collapses downward with every single step, stretching that tight band of tissue under your foot until it is inflamed and screaming. He told me, you do not need more squish. You need a firm, anatomical arch that actually stays up. | Cutaway diagram or graphic showing an arch collapsing on soft flat foam versus being properly supported by a firm anatomical contour. |
-| Then he wrote down a name on a piece of paper and told me to look them up online: ComfortWear. He said half of his patients over 55 wear them for daily walking. | Creator reaches to the side and brings a pair of ComfortWear Ortho Stretch Cushion Shoes in Light Grey into the frame. |
-| **In-scene headline: FIRM ANATOMICAL ARCH + CUSHIONED HEEL**<br><br>I ordered a pair right when I got home. When I opened the box and felt inside, I immediately understood what he meant. This anatomical arch-support insole is firm. When I press down with my thumb, it does not collapse. It holds its shape. And underneath the heel, you have this cushioned shock-absorbing pad that protects your heel bone from hard hardwood floors. | Close-up of creator's hands pressing hard on the arch contour inside the shoe, showing it remains completely rigid, then flexing the cushioned heel. |
-| And look at the front. The toe box is wide and roomy with a flexible stretch-knit upper. If you have bunions or swollen feet by 4 p.m. like I do, your toes actually have room to relax without being squeezed into a narrow point. Plus, there are no laces to tie. You just grab this heel pull tab and slide your foot right in. | Close-up of the stretch-knit fabric flexing gently over the forefoot, then showing the elastic no-tie laces and the slip-resistant rubber tread on the bottom. |
-| Two weeks into wearing these around the house and on my daily walks, the moment of truth arrived. I woke up on a Tuesday morning, swung my legs out of bed, and walked straight across the cold hardwood floor into the kitchen to start the coffee pot. I did not touch the nightstand once. I stood by the counter and almost started crying because there was zero stabbing in my heel. | Creator smiles warmly, hands over her heart, reliving the genuine emotional relief of that morning. |
-| **In-scene headline: 60% OFF HOLIDAY SALE + 30-DAY GUARANTEE**<br><br>I checked their website yesterday because I wanted to order another pair in Burgundy for my sister, and they are having their holiday sale right now with 60% off sitewide and free shipping through December 31. They also give you an exact 30-day money-back guarantee. You can wear them on your morning walks for a whole month. If your feet are not thrilled, you get every penny back. | Creator holds up her tablet or phone showing the official ComfortWear holiday promotion with the 60% off badge and full 30-day refund guarantee. |
-| One important thing: they are HSA and FSA eligible, so you can use your pre-tax healthcare dollars before year-end. Please make sure to click the official link below so you order from the real ComfortWear site. Do not buy the cheap lookalikes on Amazon that use cheap flat foam insoles. Take care of your feet and take advantage of the 60% off before December 31. | Creator smiles, holding the shoe in one hand and pointing downward with the other. On-screen text: 60% OFF + FREE SHIPPING ENDS DEC 31. |
+| He told me that when foam is soft like a pillow, your body weight presses it completely flat within an hour. Your arch gets zero resistance, so it collapses downward with every single step, stretching that tight band of tissue under your foot until it's inflamed and screaming. He told me, you don't need more squish. You need a firm, anatomical arch that actually stays up. | Cutaway diagram or graphic showing an arch collapsing on soft flat foam versus being properly supported by a firm anatomical contour. |
+| Then he wrote down a name on a piece of paper and told me to look them up online: ComfortWear. He said it's the shoe he personally recommends to patients who deal with everyday heel pain. | Creator reaches to the side and brings a pair of ComfortWear Ortho Stretch Cushion Shoes in Light Grey into the frame. |
+| **In-scene headline: FIRM ANATOMICAL ARCH + NO-TIE LACES**<br><br>The second I felt inside, I got why he told me to get them. This anatomical arch insole is firm and structured. When I press down with my thumb, it doesn't give or sink in. It stays up, so your arch isn't collapsing with every single step. And under the heel, there's a cushioned pad that softens every landing on hardwood floors. | Close-up of creator's hands pressing hard on the arch contour inside the shoe, showing it remains completely firm, then flexing the cushioned heel. |
+| Best of all, there are no laces to tie. You just pull this little heel tab and slide your foot right in without struggling or bending over double. | Close-up of creator pulling the heel tab, demonstrating how easily the foot slides in with the elastic no-tie laces. |
+| Two weeks into wearing these, we went back to the botanical gardens with my grandkids. I slipped these on, and we spent three straight hours walking every single trail. My daughter actually stopped and looked at me, like, Mom, aren't you going to sit down? I hadn't even thought about a bench once. Walking back to the car with my feet feeling completely fine, I almost started crying right there on the path. | Creator smiles warmly, hands over her heart, reliving the genuine emotional relief of being able to walk with her family again. |
+| **In-scene headline: 60% OFF HOLIDAY SALE + 30-DAY GUARANTEE**<br><br>I checked their website yesterday because I'm ordering another pair in Burgundy for my sister, and they're having their holiday sale right now with 60% off sitewide and free shipping through December 31. They also give you a 30-day money-back guarantee. You can wear them on your daily walks for a whole month. If your feet aren't thrilled, you get every penny back. | Creator holds up her tablet or phone showing the official ComfortWear holiday promotion with the 60% off badge and 30-day money-back guarantee seal. |
+| One important thing: they're HSA and FSA eligible, so you can use your pre-tax healthcare dollars before year-end. Please make sure to click the link below so you land right on the official ComfortWear site. Take care of your feet and take advantage of the 60% off before December 31. | Creator smiles, holding the shoe in one hand and pointing downward with the other. On-screen text: 60% OFF + FREE SHIPPING ENDS DEC 31. |
