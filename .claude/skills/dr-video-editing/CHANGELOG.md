@@ -43,3 +43,6 @@
 
 ## 2026-12-10 — nightly merge
 - Ledger: COM509 hook-not-extreme-enough, COM507 animation-like-the-reference, pointer to the two Spanish rules of 2026-12-09, COM509 retro. House style (hook text section): match the reference hook's intensity and camera type; the reference decides the format.
+
+## 2026-12-11 — nightly merge
+- Ledger: generator order Revana → Kie.ai → VidLab (user, 2026-12-10), replacing the same day's VidLab-by-default; rule text is in the repo CLAUDE.md.
