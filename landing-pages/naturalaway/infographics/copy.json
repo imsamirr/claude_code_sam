@@ -1,0 +1,191 @@
+{
+ "g1": {
+  "rows": [
+   {
+    "icon": "leaf",
+    "lines": [
+     "Plant-based lure",
+     "draws mites in"
+    ]
+   },
+   {
+    "icon": "calendar",
+    "lines": [
+     "Lasts 3 months",
+     "per single card"
+    ]
+   },
+   {
+    "icon": "kidpet",
+    "lines": [
+     "Safe around",
+     "kids and pets"
+    ]
+   },
+   {
+    "icon": "nospray",
+    "lines": [
+     "Zero sprays",
+     "fumes or powders"
+    ]
+   },
+   {
+    "icon": "magnifier",
+    "lines": [
+     "Bait dye reveals",
+     "captured specks"
+    ]
+   },
+   {
+    "icon": "shield",
+    "lines": [
+     "90-day guarantee",
+     "no return needed"
+    ]
+   }
+  ]
+ },
+ "g2": {
+  "headline": [
+   "Three Simple Steps",
+   "To A Cleaner Bed"
+  ],
+  "steps": [
+   {
+    "label": "SLIDE",
+    "lines": [
+     "Place under mattress",
+     "or fitted sheet"
+    ]
+   },
+   {
+    "label": "TRAP",
+    "lines": [
+     "Quietly holds mites",
+     "around the clock"
+    ]
+   },
+   {
+    "label": "CHECK",
+    "lines": [
+     "Backlight with phone",
+     "then swap fresh card"
+    ]
+   }
+  ]
+ },
+ "g3": {
+  "headline": [
+   "Inside The Card:",
+   "How Trapping Works"
+  ],
+  "panels": [
+   [
+    "Plant-derived lure",
+    "draws mites out of fabric"
+   ],
+   [
+    "Sticky inner pad",
+    "locks mites firmly inside"
+   ],
+   [
+    "Droppings and debris",
+    "stay sealed in the core"
+   ],
+   [
+    "Bait dye darkens catch",
+    "for easy phone inspection"
+   ]
+  ]
+ },
+ "g4": {
+  "headline": [
+   "Where To Place",
+   "Your Catcher Card"
+  ],
+  "sub": "Slide into soft spots across your home",
+  "places": [
+   {
+    "label": "Mattress",
+    "img": "mattress"
+   },
+   {
+    "label": "Fitted sheet",
+    "img": "sheet"
+   },
+   {
+    "label": "Under pillow",
+    "img": "pillows"
+   },
+   {
+    "label": "Sofa cushion",
+    "img": "sofa"
+   },
+   {
+    "label": "Pet bed",
+    "img": "petbed"
+   },
+   {
+    "label": "Guest bed",
+    "img": "guest"
+   }
+  ]
+ },
+ "g5": {
+  "headline": "Why NaturalAway Is The Smarter Choice",
+  "sub": "A cleaner way to protect beds",
+  "columns": [
+   "NaturalAway",
+   "Washing & Vacuums",
+   "Chemical Sprays",
+   "Air Purifiers"
+  ],
+  "rows": [
+   {
+    "label": "Reaches inside mattress",
+    "cells": [
+     "✓",
+     "Surface only",
+     "Surface only",
+     "Air only"
+    ]
+   },
+   {
+    "label": "Traps allergen debris",
+    "cells": [
+     "✓",
+     "Rinses surface",
+     "Leaves in fabric",
+     "Airborne only"
+    ]
+   },
+   {
+    "label": "Zero sprays or fumes",
+    "cells": [
+     "✓",
+     "✓",
+     "Chemical fumes",
+     "✓"
+    ]
+   },
+   {
+    "label": "Works on couches & beds",
+    "cells": [
+     "✓",
+     "Hard to wash",
+     "Damp residue",
+     "Air only"
+    ]
+   },
+   {
+    "label": "Lasts 3 full months",
+    "cells": [
+     "✓",
+     "Daily chores",
+     "Needs repeat",
+     "Needs filter"
+    ]
+   }
+  ]
+ }
+}

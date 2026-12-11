@@ -224,3 +224,14 @@ like theirs; the 6-reasons section like theirs; smaller catchers in photos; a fr
   na-adv.liquid 03da280f…), theme commit 42870c2 (with round 2, 5a1c154).
 - Testimonial row (t1-t6) and review row stay disabled until there are real reviews.
 - Screenshots: screenshots/adv4-images.jpg, adv4-breathing-pair.jpg, adv4-mites-catchers-mobile.webp.
+
+## 2026-12-11: five product infographics (TrueClean gallery remakes)
+
+- Files: `images/na-info1..5.jpg`, 900x900 like the references: 1 product + 6 benefits, 2 three steps, 3 how it traps
+  (2x2 with macro insets), 4 where to place (6 circles), 5 comparison table.
+- Words: StefanBrain (chat_b3370e908e044258924aa9cdf034f438), saved as `infographics/sb_raw.json`, mapped to
+  `infographics/copy.json`. Brief excluded lab/% claims and medicine comparisons (the reference's "99% capture rate" and
+  "Pills & Shots" column were not carried over; the third alternative is air purifiers).
+- Visuals: Kie.ai (`infographics/jobs*.json`, outputs gitignored), our product refs only; text set in Figtree by
+  `infographics/render.js` (`node render.js [g1..g5]`), brand colours #08673B / #033E22 / #F9C904, cream #FBF6EC.
+- Not uploaded to Shopify or placed on any page yet.
