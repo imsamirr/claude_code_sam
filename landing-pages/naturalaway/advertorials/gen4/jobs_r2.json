@@ -1,0 +1,12 @@
+[
+ {
+  "name": "split2",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/db07111bea3a3dac41d031839ede0a435a9505e3/landing-pages/naturalaway/images/na-adv4-split1.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/3ebc19bd2715d655bfe1cad0a5412f7f822a3fa0/landing-pages/naturalaway/images/na-g1.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/3ebc19bd2715d655bfe1cad0a5412f7f822a3fa0/landing-pages/naturalaway/images/na-t2.jpg"
+  ],
+  "aspect_ratio": "4:3",
+  "prompt": "Edit the FIRST reference image: keep exactly the same woman, pose, face, bedroom, lamp, blanket, camera angle, lighting and the same cutaway of the pillow and mattress. Change only this: the cutaway interior is now clean light-cream foam and fibre with just a few small mites left, and one small NaturalAway card (copied from the second and third references) sits inside the mattress cutaway, face visible; thin glowing cyan streams pull the few remaining mites into the card; replace the red glow on her nose with a soft cool-blue stream of clean air flowing into her nose; her face looks calm and rested. The card is small (about the width of her hand). No captions, labels, arrows with words or watermarks anywhere. Product: copy OUR NaturalAway product from the two references exactly. The card is a thin, slightly padded soft fabric pad with rounded corners, a zig-zag serged edge in green thread and small yellow stitch tabs at top and bottom; deep forest green (#08673B); front: white leaf icon and 'NaturalAway', a yellow circle icon of a dust mite with a slash, a small yellow ribbon label 'NON-TOXIC DUST MITE CATCHER'; back: white dotted mesh framed by the green edge. The box is deep forest green with a sunflower-yellow band at the top, white leaf icon and 'NaturalAway', the title 'Non-Toxic Dust Mite Catcher', 'For beds, sofas & pet beds', a small picture of the card and a yellow '4 Cards' pill. Real-world size: the card is about 7 x 10 cm (a bit smaller than a smartphone; held up it is about as long as the person's palm plus half the fingers); the box is about 1.5 times as tall as a card and slightly wider. Keep all product text crisp and spelled exactly; no other brand. "
+ }
+]
