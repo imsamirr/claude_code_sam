@@ -204,3 +204,22 @@ like theirs; the 6-reasons section like theirs; smaller catchers in photos; a fr
 - Still not done (needs real data): TrueClean's quote cards in the strip, their 92/95/89% stats and the review grid. We have no
   real reviews or survey numbers, so those stay out or disabled.
 - Status: theme version 5a1c154 committed on the live theme, **awaiting publish**.
+
+## 2026-12-11: advertorial round 4 (images redone to match TrueClean's shots)
+
+- User: "many images still have an issue with quality and size… I need these exact images but for our product".
+- Diagnosis of rounds 1-3: loose composition prompts drifted; the "card smaller than a hand" rule made cards/boxes
+  wrong (in TrueClean's photos the card is about as wide as the box, ~palm size); one weak product ref garbled boxes;
+  "film grain" wording lowered quality; round 3 used TrueClean photos as refs and produced near-copies (discarded).
+- Round 4 (`advertorials/gen4/`): each TrueClean shot described in text (people, pose, room, framing), refs = only our
+  product photos (na-g1, na-t2), sharp modern-phone look, exact card/box design and real-world size in every prompt.
+  29 images (hero-a/b, cause-a/b, failed, mech, ugc1-6, t1-6, r1-6, split1/2, founder, install, guar).
+  Reruns: split1 (cutaway with visible mites), install (smaller cards), t1 (box off-design), r1 (missing), and split2 made
+  as an edit of split1 so the before/after pair is the same woman and room (jobs_r1.json, jobs_r2.json).
+- Files: images/na-adv4-*.jpg (1200px), uploaded with fileCreate (MediaImage 47382443950298…47382444867802).
+- Section na-adv image block has a new "Crop to height" setting (crop_h): hero/cause 340, install 460, guar 360,
+  like TrueClean's cropped frames.
+- Live theme 189564485850: templates patched with a tested sed patch (md5 reasons f7f95a1d…, tired ef68b6da…,
+  na-adv.liquid 03da280f…), theme commit 42870c2 — together with round 2 (5a1c154) AWAITING PUBLISH.
+- Testimonial row (t1-t6) and review row stay disabled until there are real reviews.
+- Screenshots: screenshots/adv4-images.jpg, adv4-breathing-pair.jpg, adv4-mites-catchers-mobile.webp.
