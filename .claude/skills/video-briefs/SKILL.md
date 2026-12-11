@@ -1,6 +1,6 @@
 ---
 name: video-briefs
-description: Write ComfortWear (or any brand's) video ad scripts/briefs from Notion Creative Strategy Tracker tasks or a reference ad, with StefanBrain writing every word. Covers reading the task + its Atria reference (comment on the page), getting the transcript cheaply, briefing StefanBrain, the review checklist that catches what it gets wrong, the Notion page format, filling the tracker columns, and the WearOrtho ad-account and Atria learnings. Use for "work on these briefs", "write the script for these Notion tasks", "write this script for ComfortWear" + an Atria link, "give me 3 hooks", "how can we apply this angle", "adapt this reference", or any ComfortWear script/hook request.
+description: Write ComfortWear (or any brand's) video ad scripts/briefs from Notion Creative Strategy Tracker tasks or a reference ad, with StefanBrain writing every word. Covers reading the task + its Atria reference (comment on the page), getting the transcript cheaply, briefing StefanBrain, the review checklist that catches what it gets wrong, the Notion page format, filling the tracker columns, and the WearOrtho ad-account and Atria learnings. Use for "work on these briefs", "write the script for these Notion tasks", "write this script for ComfortWear" + an Atria link, "give me 3 hooks", "how can we apply this angle", "adapt this reference", or any ComfortWear script/hook request. For yapper ads (one creator talking straight to camera like an organic video), use the yapper-briefs skill instead; it builds on this one.
 ---
 
 # Video briefs (ComfortWear first; reusable for other brands)
@@ -10,7 +10,14 @@ references, pull the data, brief StefanBrain, review its draft and send fixes ba
 You never write or rewrite copy yourself, not even "small" wording fixes: either send them back to
 StefanBrain or list them for the editor in the page's yellow notes box. No `[ ]` brackets in any copy.
 
+**Yapper or not?** If the reference or concept is one creator talking straight to a handheld phone, telling her
+own story like an organic video, switch to the **`yapper-briefs`** skill. It uses this skill's facts, offer,
+claim rules, scripts and Notion steps, but has its own teardown card, outline-first workflow and review checks.
+This skill covers everything else: mini-VSLs, podiatrist explainers, comparisons, song ads, skits and animation.
+
 Read first, every time:
+- `ads/brands/comfortwear/research/stefangeorgi_x_best_practices_2026-12-11.md`: Stefan Georgi's own
+  workflow (outline first, stem hooks, the Double 80/20). Summarised in section 3d.
 - `ads/brands/comfortwear/research/winning_patterns_for_briefs.md`: what wins in the account, the brief rules.
 - `ads/brands/comfortwear/research/wearortho_deepdive_learnings.md`: the weekly account-review learnings.
 - `ads/creative_playbook/CREATIVE_LEARNINGS.md`: Stefan Georgi + Jamil Rashid; the enemy mechanism (section D).
@@ -187,6 +194,41 @@ Pass the relevant ones to StefanBrain as facts and check drafts against them:
 - **Casting literal to the persona** (e.g. plus-size woman, 40s, ~250 lbs; a nurse woman, never a man).
   Animation and AI-avatar work goes to Real; Michael is the main ComfortWear editor.
 
+## 3d. Stefan Georgi's own practices (all formats; sources in `research/stefangeorgi_x_best_practices_2026-12-11.md`)
+
+1. **Outline first for any story-led script** (skits, founder stories, customer stories, conversational
+   guides). Ask StefanBrain for the beats first: opening, what happens, the turn, the product and the one
+   thing it changes, the close. Approve them, then ask for the full brief. A broken story can't be fixed
+   line by line. Straight explainers and ranked comparisons can go in one ask.
+2. **Every line needs a reason to be said.** Why does this come up now? How does this speaker know it? A
+   character explaining what they wouldn't know, or answering a question nobody asked, gets sent back.
+3. **A recommendation isn't a pitch.** When a character recommends the shoe, keep it to the one thing that
+   changed. Product detail belongs to the presenter or to the speaker's own research, never to a friend's tip.
+4. **Use only the beats the material supports.** Skip a beat rather than invent an experience, a credential
+   or a result to fill it.
+5. **Strip conflicting voice instructions.** When the reference sets the voice, send our rules file as facts
+   only, and don't add a second style. Stefan: remove instructions "that make the result sound unlike your
+   reference".
+6. **Read it aloud before review.** Listen for sudden questions, the same thing explained twice, big
+   metaphors, phrases the speaker would never say, and a hook that doesn't lead into the body.
+7. **Hooks come from situations, not wording.** For hook batches, use stem hooks (section "One-off requests").
+   To iterate a winner, ask for **20 new situations with the same core emotion** (new characters, settings,
+   events; a few sentences each), pick, then outline.
+8. **Microvariants:** for scripts going to production, add 5–7 alternate openings for the same body on top
+   of the 3 hooks.
+9. **Batch mix (Double 80/20):** about 80% proven formats and 20% experimental. Within the proven share, about
+   80% validated angles and 20% new or retested angles. Test new angles at the ad level before asking for
+   new landers. Before calling an angle dead, check its execution: the hooks, the creator, the edit, which
+   formats were tried and how many times.
+10. **Copy is about 30% of a winner.** The editor, the creator's delivery, the opening shot and caption,
+    pacing, music and the demo make up the rest. Put them in the Strategist's Note, and review cuts when they
+    come back.
+11. **Judge hooks by hook rate** (3-second views ÷ impressions). If the hook holds but the ad doesn't sell,
+    look past the hook: the body, the offer or the page.
+12. **Carry accepted fixes forward.** In multi-concept chats, tell StefanBrain to apply the corrections it
+    already accepted (contractions, "30-day money-back guarantee", no hands-free wording, feature count) to
+    the next concept, so the same fixes aren't sent every time.
+
 ## 4. Review checklist (StefanBrain reliably slips on these)
 
 Send substantive fixes back in the same chat ("keep everything else as is, return the full revised
@@ -203,6 +245,9 @@ brief"); put small ones in the editor notes. Check for:
   - Nothing contradicts the script's own enemy (rocker vs a "don't tilt" enemy; "cloud-soft" vs a
     soft-foam enemy).
   - Run a phrase count against the last batch, so one batch doesn't reuse another's product lines.
+- **Reason to be said / read-aloud (section 3d):** a speaker knowing what they wouldn't, an unprompted
+  explanation, a friend's tip that turns into a feature list, the same point twice, a timeline that doesn't
+  add up, a payoff that implies healing instead of a moment in the shoes.
 - **Drift from the reference:** extra beats, feature dumps, lecture-mode explanations, longer than the
   reference, the survey/open loop set up in the hook but never paid off.
 - **Hands-free wording** ("slide right in without bending down", "step in", "tongue tab") → "no laces to
@@ -253,6 +298,13 @@ Per task: link, concept, how it's built (one line). The columns set. The decisio
 - "Give me N hooks": ask StefanBrain with the account hook winners and the body's first line; return each
   hook with its in-scene headline and the winner it's modeled on; recommend one; flag script lines
   that break the rules (unsourced stats, offer elements, claims).
+- "New concepts / a hook bank" (stem hooks, Stefan's workflow): ask StefanBrain for 30 or more stem hooks,
+  each an underlying idea tied to an outside trigger (a recognisable moment, object or situation), with
+  speaker, situation and the story it leads into. Judge the situation before the wording: can you picture
+  it, is it a different story from the others, is the product link clear? If the batch repeats one pain
+  point, follow up with: "Revisit the product page and customer testimonials, show me the situations we've
+  missed, keep the strong ones and replace the repetitive ones." Pick the stems first, then the format for
+  each (yapper → `yapper-briefs`; narrator, song, skit → this skill).
 - "How can we apply this angle": transcript first, then StefanBrain for adaptations + outline + hooks;
   add your own analysis of what makes the reference work (hook device, open loop, villain, structure) and
   what we can't borrow (mechanisms our shoe can't claim).
