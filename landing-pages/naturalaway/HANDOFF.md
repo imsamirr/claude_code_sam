@@ -220,6 +220,7 @@ like theirs; the 6-reasons section like theirs; smaller catchers in photos; a fr
 - Section na-adv image block has a new "Crop to height" setting (crop_h): hero/cause 340, install 460, guar 360,
   like TrueClean's cropped frames.
 - Live theme 189564485850: templates patched with a tested sed patch (md5 reasons f7f95a1d…, tired ef68b6da…,
-  na-adv.liquid 03da280f…), theme commit 42870c2 — together with round 2 (5a1c154) AWAITING PUBLISH.
+- 2026-12-11: PUBLISHED on the user's yes. Live check (tools/check_advertorials_live.js): both pages, iPhone 13 + 1440 desktop: no sideways scroll, 21 na-adv4 images each, none broken, no old images, hero 346x340 mobile / 588x340 desktop, no JS errors, Add to Cart adds to the cart.
+  na-adv.liquid 03da280f…), theme commit 42870c2 (with round 2, 5a1c154).
 - Testimonial row (t1-t6) and review row stay disabled until there are real reviews.
 - Screenshots: screenshots/adv4-images.jpg, adv4-breathing-pair.jpg, adv4-mites-catchers-mobile.webp.
