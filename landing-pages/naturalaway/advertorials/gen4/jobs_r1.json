@@ -1,0 +1,35 @@
+[
+ {
+  "name": "split1",
+  "refs": [],
+  "aspect_ratio": "4:3",
+  "prompt": "Photoreal 3D cutaway medical-style illustration, side view: a woman in her 60s with short grey hair and a grey-blue t-shirt sleeps on her side, head on a white pillow, under a grey blanket, in a dim bedroom lit by a warm table lamp at the far left. The front half of the pillow and of the thick mattress below is cut away like a cross-section, revealing the inside packed densely with hundreds of clearly visible, large, detailed tan-brown dust mites with eight legs, clumped in the fibres and foam; a cloud of fine dust particles rises from the pillow toward her nose; a faint glowing red outline of her nasal airway and throat shows on her face; metal coil springs visible along the bottom of the mattress cutaway. Warm dim night lighting, high detail, sharp. No captions, labels, arrows with words or watermarks anywhere. "
+ },
+ {
+  "name": "install",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/3ebc19bd2715d655bfe1cad0a5412f7f822a3fa0/landing-pages/naturalaway/images/na-g1.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/3ebc19bd2715d655bfe1cad0a5412f7f822a3fa0/landing-pages/naturalaway/images/na-t2.jpg"
+  ],
+  "aspect_ratio": "1:1",
+  "prompt": "Bright close-up of a thick white quilted mattress on a bed, its side edge running diagonally across the frame; an adult hand at the lower right slides one small NaturalAway card, front side up, under the mattress edge; the card is small, about the size of the hand's palm only (roughly 7 x 10 cm), a thin flat pad, not a pouch or pillow; two more small cards lie flat side by side on top of the mattress near the white pillows at the upper left, each looking small relative to the bed (each card covers less than one quilting square and a half). The card fronts show the leaf icon, small 'NaturalAway' wordmark, the yellow slashed-mite circle and the small yellow ribbon label, all printed small and neat. Soft daylight, white and airy. Photorealistic, sharp, well exposed, high detail, like a modern smartphone photo taken by a real customer; natural skin texture, natural colours, no film grain, no blur, no glossy ad look. Product: copy OUR NaturalAway product from the two references exactly. The card is a thin, slightly padded soft fabric pad with rounded corners, a zig-zag serged edge in green thread and small yellow stitch tabs at top and bottom; deep forest green (#08673B); front: white leaf icon and 'NaturalAway', a yellow circle icon of a dust mite with a slash, a small yellow ribbon label 'NON-TOXIC DUST MITE CATCHER'; back: white dotted mesh framed by the green edge. The box is deep forest green with a sunflower-yellow band at the top, white leaf icon and 'NaturalAway', the title 'Non-Toxic Dust Mite Catcher', 'For beds, sofas & pet beds', a small picture of the card and a yellow '4 Cards' pill. Real-world size: the card is about 7 x 10 cm (a bit smaller than a smartphone; held up it is about as long as the person's palm plus half the fingers); the box is about 1.5 times as tall as a card and slightly wider. Keep all product text crisp and spelled exactly; no other brand. "
+ },
+ {
+  "name": "t1",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/3ebc19bd2715d655bfe1cad0a5412f7f822a3fa0/landing-pages/naturalaway/images/na-g1.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/3ebc19bd2715d655bfe1cad0a5412f7f822a3fa0/landing-pages/naturalaway/images/na-t2.jpg"
+  ],
+  "aspect_ratio": "1:1",
+  "prompt": "A smiling woman in her 70s with short white hair and glasses, in a pink floral blouse, sits in a dark grey recliner and holds two cards fanned in her right hand and the NaturalAway box (plain forest green with the yellow top band exactly like the reference box; no flowers or other pictures on it) upright in her left hand; cosy living room, window and framed landscape behind. Photorealistic, sharp, well exposed, high detail, like a modern smartphone photo taken by a real customer; natural skin texture, natural colours, no film grain, no blur, no glossy ad look. Product: copy OUR NaturalAway product from the two references exactly. The card is a thin, slightly padded soft fabric pad with rounded corners, a zig-zag serged edge in green thread and small yellow stitch tabs at top and bottom; deep forest green (#08673B); front: white leaf icon and 'NaturalAway', a yellow circle icon of a dust mite with a slash, a small yellow ribbon label 'NON-TOXIC DUST MITE CATCHER'; back: white dotted mesh framed by the green edge. The box is deep forest green with a sunflower-yellow band at the top, white leaf icon and 'NaturalAway', the title 'Non-Toxic Dust Mite Catcher', 'For beds, sofas & pet beds', a small picture of the card and a yellow '4 Cards' pill. Real-world size: the card is about 7 x 10 cm (a bit smaller than a smartphone; held up it is about as long as the person's palm plus half the fingers); the box is about 1.5 times as tall as a card and slightly wider. Keep all product text crisp and spelled exactly; no other brand. No captions, labels, arrows with words or watermarks anywhere. "
+ },
+ {
+  "name": "r1",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/3ebc19bd2715d655bfe1cad0a5412f7f822a3fa0/landing-pages/naturalaway/images/na-g1.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/3ebc19bd2715d655bfe1cad0a5412f7f822a3fa0/landing-pages/naturalaway/images/na-t2.jpg"
+  ],
+  "aspect_ratio": "1:1",
+  "prompt": "Bright clean product illustration-photo: the corner of a thick white quilted mattress topper is lifted, revealing a white fibre interior with tiny mites; underneath on a light oak surface lies one NaturalAway card face up, with soft glowing cyan concentric rings around it and many thin glowing white strands rising from the card up into the fibres, mites being drawn down along them. Product: copy OUR NaturalAway product from the two references exactly. The card is a thin, slightly padded soft fabric pad with rounded corners, a zig-zag serged edge in green thread and small yellow stitch tabs at top and bottom; deep forest green (#08673B); front: white leaf icon and 'NaturalAway', a yellow circle icon of a dust mite with a slash, a small yellow ribbon label 'NON-TOXIC DUST MITE CATCHER'; back: white dotted mesh framed by the green edge. The box is deep forest green with a sunflower-yellow band at the top, white leaf icon and 'NaturalAway', the title 'Non-Toxic Dust Mite Catcher', 'For beds, sofas & pet beds', a small picture of the card and a yellow '4 Cards' pill. Real-world size: the card is about 7 x 10 cm (a bit smaller than a smartphone; held up it is about as long as the person's palm plus half the fingers); the box is about 1.5 times as tall as a card and slightly wider. Keep all product text crisp and spelled exactly; no other brand. No captions, labels, arrows with words or watermarks anywhere. "
+ }
+]

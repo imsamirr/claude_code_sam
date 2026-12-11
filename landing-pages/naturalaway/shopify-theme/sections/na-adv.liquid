@@ -14,7 +14,7 @@
         {%- when 'image' -%}
           {%- if s.image != blank -%}
           <figure class="adv-img" {{ block.shopify_attributes }}>
-            <img src="{{ s.image | image_url: width: 1000 }}" alt="{{ s.image.alt | escape }}" width="{{ s.image.width }}" height="{{ s.image.height }}" loading="lazy">
+            <img src="{{ s.image | image_url: width: 1000 }}" alt="{{ s.image.alt | escape }}" width="{{ s.image.width }}" height="{{ s.image.height }}" loading="lazy"{% if s.crop_h > 0 %} style="height:{{ s.crop_h }}px;object-fit:cover"{% endif %}>
             {%- if s.label_l != blank %}<span class="adv-pill l">{{ s.label_l }}</span>{% endif -%}
             {%- if s.label_r != blank %}<span class="adv-pill r">{{ s.label_r }}</span>{% endif -%}
           </figure>
@@ -77,7 +77,7 @@
  {"type": "eyebrow", "name": "Eyebrow", "settings": [{"type": "text", "id": "text", "label": "Text"}]},
  {"type": "heading", "name": "Heading", "settings": [{"type": "text", "id": "text", "label": "Text"}, {"type": "select", "id": "level", "label": "Level", "default": "h2", "options": [{"value": "h1", "label": "H1"}, {"value": "h2", "label": "H2"}]}, {"type": "select", "id": "align", "label": "Align", "default": "left", "options": [{"value": "left", "label": "Left"}, {"value": "center", "label": "Center"}]}]},
  {"type": "text", "name": "Text", "settings": [{"type": "richtext", "id": "text", "label": "Text"}, {"type": "select", "id": "align", "label": "Align", "default": "left", "options": [{"value": "left", "label": "Left"}, {"value": "center", "label": "Center"}]}]},
- {"type": "image", "name": "Image", "settings": [{"type": "image_picker", "id": "image", "label": "Image"}, {"type": "text", "id": "label_l", "label": "Left label (e.g. Before)"}, {"type": "text", "id": "label_r", "label": "Right label (e.g. After)"}]},
+ {"type": "image", "name": "Image", "settings": [{"type": "image_picker", "id": "image", "label": "Image"}, {"type": "text", "id": "label_l", "label": "Left label (e.g. Before)"}, {"type": "text", "id": "label_r", "label": "Right label (e.g. After)"}, {"type": "range", "id": "crop_h", "label": "Crop to height (0 = full image)", "min": 0, "max": 700, "step": 10, "unit": "px", "default": 0}]},
  {"type": "pair", "name": "Two images", "settings": [{"type": "image_picker", "id": "image_1", "label": "Left image"}, {"type": "image_picker", "id": "image_2", "label": "Right image"}]},
  {"type": "list", "name": "List box", "settings": [{"type": "select", "id": "style", "label": "Style", "default": "x", "options": [{"value": "x", "label": "Red X, yellow box"}, {"value": "xw", "label": "Red X, white box"}, {"value": "dot", "label": "Green dots, mint box"}, {"value": "steps", "label": "Numbered dark steps"}, {"value": "check", "label": "Checklist, mint box"}]}, {"type": "text", "id": "title", "label": "Title"}, {"type": "richtext", "id": "items", "label": "Items (bulleted list)"}]},
  {"type": "reason", "name": "Numbered reason", "settings": [{"type": "image_picker", "id": "image", "label": "Image"}, {"type": "text", "id": "title", "label": "Title"}, {"type": "richtext", "id": "text", "label": "Text"}]},
