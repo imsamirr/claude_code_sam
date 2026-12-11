@@ -1,0 +1,4 @@
+Two fixes on Ad 5 ("New Allergies Since Perimenopause?"), then please send back the full final Ad 5 only (persona, headline, CTA, primary text, script table):
+1. 00:18 "Covers work their way back out through the seams." came from a mishearing in the reference transcript (it doesn't say what it means), and it clashes with our placement, where the card goes on top of a zippered cover. Please replace it.
+2. 00:33 "You did not just develop a new allergy. You got more sensitive to something that was already in there." states a medical fact we can't support. Please reword so it isn't presented as a medical statement (on-screen text too).
+Everything else can stay.
