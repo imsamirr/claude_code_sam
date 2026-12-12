@@ -25,4 +25,4 @@ Every task starts with the full study of its reference video, at the depth the s
 
 ## Dispatcher
 - The dispatcher thread stays small: it relays, routes and keeps the skills. When it has been summarised more than twice, write a fresh `ads/video/DISPATCHER_HANDOVER.md` and tell the user it is time for a new thread.
-- Editors and study sessions run on Fable 5.2 at medium effort (user, 2026-12-08: "You can use Fable 5.2 (medium) as we want to perfect this", then "For all moving forward for now"). Set `model: "claude-fable-5-2"` and `effort: "medium"` on every `create_session`; change it only when the user names another model.
+- Editors and study sessions run on Opus 5.5 (`claude-opus-5-5`) at medium effort (user, 2026-12-12: "We will transition all video editing to Opus moving forward"; replaces the 2026-12-08 Fable 5.2 rule). Effort stays medium as before until the user names another level.
