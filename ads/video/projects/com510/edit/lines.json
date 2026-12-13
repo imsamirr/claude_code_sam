@@ -2,310 +2,466 @@
  {
   "id": "H1",
   "who": "Sarah",
-  "text": "I'm not taking your report. There's no way this is your third twelve in a row."
+  "text": "I'm not taking your report. There's no way this is your third twelve in a row.",
+  "vo_dur": 4.24,
+  "setup": "S_OTS",
+  "clip_dur": 4.8
  },
  {
   "id": "H2",
   "who": "Sarah",
-  "text": "You're telling me you just worked three back-to-back twelve-hour shifts? I don't believe you. I'm not taking your report. There's no way."
+  "text": "You're telling me you just worked three back-to-back twelve-hour shifts? I don't believe you. I'm not taking your report. There's no way.",
+  "vo_dur": 7.92,
+  "setup": "S_MCU",
+  "clip_dur": 8.5
  },
  {
   "id": "H3",
   "who": "Sarah",
-  "text": "I'm refusing this shift handoff. Nobody finishes three straight twelves standing up straight like that without leaning on a wall. You're lying to me."
+  "text": "I'm refusing this shift handoff. Nobody finishes three straight twelves standing up straight like that without leaning on a wall. You're lying to me.",
+  "vo_dur": 8.16,
+  "setup": "S_CU",
+  "clip_dur": 8.8
  },
  {
   "id": "01",
   "who": "Maya",
   "text": "It is.",
-  "dir": "Maya stands comfortably at the nurses' station counter holding her clipboard, looking alert, smiling faintly, and completely relaxed on her feet."
+  "dir": "Maya stands comfortably at the nurses' station counter holding her clipboard, looking alert, smiling faintly, and completely relaxed on her feet.",
+  "vo_dur": 1.12,
+  "setup": "M_OTS",
+  "clip_dur": 4.0
  },
  {
   "id": "02",
   "who": "Sarah",
   "text": "You're not on your third twelve.",
-  "dir": "Sarah sits slumped in her desk chair, squinting up at Maya in total skepticism over the rim of her coffee mug."
+  "dir": "Sarah sits slumped in her desk chair, squinting up at Maya in total skepticism over the rim of her coffee mug.",
+  "vo_dur": 1.52,
+  "setup": "S_MCU",
+  "clip_dur": 4.0
  },
  {
   "id": "03",
   "who": "Maya",
   "text": "I've been here since seven last night. I worked Monday, Tuesday, and tonight. I'm off for the next two days.",
-  "dir": "Maya points down at the unit assignment sheet on the counter, steady and calm."
+  "dir": "Maya points down at the unit assignment sheet on the counter, steady and calm.",
+  "vo_dur": 6.72,
+  "setup": "M_MCU",
+  "clip_dur": 7.3
  },
  {
   "id": "04",
   "who": "Sarah",
   "text": "Look at you. You're standing straight. You're not leaning on anything. Nobody looks like that after three twelves.",
-  "dir": "Sarah gestures at Maya from head to toe, shaking her head in genuine annoyance."
+  "dir": "Sarah gestures at Maya from head to toe, shaking her head in genuine annoyance.",
+  "vo_dur": 6.4,
+  "setup": "S_OTS",
+  "clip_dur": 7.0
  },
  {
   "id": "05",
   "who": "Maya",
   "text": "Because I fixed it.",
-  "dir": "Maya shrugs casually, resting one hand on the desk without shifting weight or wincing."
+  "dir": "Maya shrugs casually, resting one hand on the desk without shifting weight or wincing.",
+  "vo_dur": 1.04,
+  "setup": "M_CU",
+  "clip_dur": 4.0
  },
  {
   "id": "06",
   "who": "Sarah",
   "text": "You can't just fix that.",
-  "dir": "Sarah leans forward, grimacing as she reaches down to rub her own aching ankle."
+  "dir": "Sarah leans forward, grimacing as she reaches down to rub her own aching ankle.",
+  "vo_dur": 1.92,
+  "setup": "S_CU",
+  "clip_dur": 4.0
  },
  {
   "id": "07",
   "who": "Maya",
   "text": "Apparently you can. Listen, I want to get home. Take my report.",
-  "dir": "Maya extends the clipboard across the counter toward Sarah."
+  "dir": "Maya extends the clipboard across the counter toward Sarah.",
+  "vo_dur": 4.08,
+  "setup": "M_OTS",
+  "clip_dur": 4.7
  },
  {
   "id": "08",
   "who": "Sarah",
   "text": "Last time I did three in a row, I was stuck in bed for two days with burning heels.",
-  "dir": "Sarah leans back, keeping her arms folded, flatly refusing to reach for the clipboard."
+  "dir": "Sarah leans back, keeping her arms folded, flatly refusing to reach for the clipboard.",
+  "vo_dur": 4.48,
+  "setup": "S_MCU",
+  "clip_dur": 5.1
  },
  {
   "id": "09",
   "who": "Maya",
   "text": "I remember. Can you just take report?",
-  "dir": "Maya glances at the station wall clock, maintaining a calm, patient smile."
+  "dir": "Maya glances at the station wall clock, maintaining a calm, patient smile.",
+  "vo_dur": 2.56,
+  "setup": "M_MCU",
+  "clip_dur": 4.0
  },
  {
   "id": "10",
   "who": "Sarah",
   "text": "Not until you explain.",
-  "dir": "Sarah holds her ground, eyebrow raised, completely serious."
+  "dir": "Sarah holds her ground, eyebrow raised, completely serious.",
+  "vo_dur": 1.36,
+  "setup": "S_CU",
+  "clip_dur": 4.0
  },
  {
   "id": "11",
   "who": "Maya",
   "text": "I don't owe you an explanation. We're coworkers, Sarah. Take report.",
-  "dir": "Maya delivers a dry, knowing smirk, keeping the clipboard held out."
+  "dir": "Maya delivers a dry, knowing smirk, keeping the clipboard held out.",
+  "vo_dur": 4.56,
+  "setup": "M_OTS",
+  "clip_dur": 5.2
  },
  {
   "id": "12",
   "who": "Sarah",
   "text": "Lower your voice.",
-  "dir": "Sarah quickly looks down the corridor toward patient rooms."
+  "dir": "Sarah quickly looks down the corridor toward patient rooms.",
+  "vo_dur": 1.2,
+  "setup": "S_MCU",
+  "clip_dur": 4.0
  },
  {
   "id": "13",
   "who": "Maya",
   "text": "This is my normal voice.",
-  "dir": "Maya answers deadpan, completely unbothered."
+  "dir": "Maya answers deadpan, completely unbothered.",
+  "vo_dur": 1.44,
+  "setup": "M_CU",
+  "clip_dur": 4.0
  },
  {
   "id": "14",
   "who": "Sarah",
   "text": "Denise! Can you come here for a second?",
-  "dir": "Sarah swivels in her chair and calls toward the charge nurse office behind the desk."
+  "dir": "Sarah swivels in her chair and calls toward the charge nurse office behind the desk.",
+  "vo_dur": 2.08,
+  "setup": "S_OTS",
+  "clip_dur": 4.0
  },
  {
   "id": "15",
   "who": "Denise",
   "text": "What is going on out here?",
-  "dir": "Denise steps out holding reading glasses and a patient chart, looking between both nurses."
+  "dir": "Denise steps out holding reading glasses and a patient chart, looking between both nurses.",
+  "vo_dur": 1.68,
+  "setup": "D_DOOR",
+  "clip_dur": 4.0
  },
  {
   "id": "16",
   "who": "Sarah",
   "text": "Look at her. She claims this is her third twelve. She's lying.",
-  "dir": "Sarah points an accusatory finger at Maya."
+  "dir": "Sarah points an accusatory finger at Maya.",
+  "vo_dur": 4.24,
+  "setup": "S_MCU",
+  "clip_dur": 4.8
  },
  {
   "id": "17",
   "who": "Denise",
   "text": "Girl, you don't even look tired. What did you do? Compression socks?",
-  "dir": "Denise walks up to the counter, inspecting Maya's posture and face with genuine healthcare curiosity."
+  "dir": "Denise walks up to the counter, inspecting Maya's posture and face with genuine healthcare curiosity.",
+  "vo_dur": 3.92,
+  "setup": "D_MED",
+  "clip_dur": 4.5
  },
  {
   "id": "18",
   "who": "Maya",
   "text": "No.",
-  "dir": "Maya shakes her head."
+  "dir": "Maya shakes her head.",
+  "vo_dur": 0.96,
+  "setup": "M_CU",
+  "clip_dur": 4.0
  },
  {
   "id": "19",
   "who": "Denise",
   "text": "Epsom salt baths?",
-  "dir": "Denise tilts her head, guessing the next home remedy."
+  "dir": "Denise tilts her head, guessing the next home remedy.",
+  "vo_dur": 1.36,
+  "setup": "D_CU",
+  "clip_dur": 4.0
  },
  {
   "id": "20",
   "who": "Maya",
   "text": "No, ma'am.",
-  "dir": "Maya smiles politely."
+  "dir": "Maya smiles politely.",
+  "vo_dur": 1.2,
+  "setup": "M_MCU",
+  "clip_dur": 4.0
  },
  {
   "id": "21",
   "who": "Sarah",
   "text": "My sister spent two hundred dollars on custom insoles, and she still comes home in tears from the pain.",
-  "dir": "Sarah throws both hands up, speaking with intense relatable nurse frustration."
+  "dir": "Sarah throws both hands up, speaking with intense relatable nurse frustration.",
+  "vo_dur": 5.52,
+  "setup": "S_OTS",
+  "clip_dur": 6.1
  },
  {
   "id": "22",
   "who": "Maya",
   "text": "I tried all of that. My locker looked like a shoe store. Expensive running sneakers, clunky clogs, none of it worked.",
-  "dir": "Maya waves toward the hallway locker room, validating every failed fix."
+  "dir": "Maya waves toward the hallway locker room, validating every failed fix.",
+  "vo_dur": 7.36,
+  "setup": "M_OTS",
+  "clip_dur": 8.0
  },
  {
   "id": "23",
   "who": "Denise",
   "text": "Then what changed?",
-  "dir": "Denise rests both hands on the station desk, completely hooked."
+  "dir": "Denise rests both hands on the station desk, completely hooked.",
+  "vo_dur": 1.12,
+  "setup": "D_CU",
+  "clip_dur": 4.0
  },
  {
   "id": "24",
   "who": "Maya",
   "text": "Just take my report.",
-  "dir": "Maya holds the clipboard out again, teasing them with a wry smile."
+  "dir": "Maya holds the clipboard out again, teasing them with a wry smile.",
+  "vo_dur": 1.2,
+  "setup": "M_MCU",
+  "clip_dur": 4.0
  },
  {
   "id": "25",
   "who": "Sarah",
   "text": "Excuse me? Tell us the truth, Maya. I want to go home eventually too.",
-  "dir": "Sarah leans over the counter, demanding the answer."
+  "dir": "Sarah leans over the counter, demanding the answer.",
+  "vo_dur": 4.8,
+  "setup": "S_CU",
+  "clip_dur": 5.4
  },
  {
   "id": "26",
   "who": "Maya",
   "text": "My work shoes.",
-  "dir": "Tight close-up on Maya delivering the calm, deadpan reveal. In-scene headline badge: `BUILT FOR STANDING, NOT RUNNING`."
+  "dir": "Tight close-up on Maya delivering the calm, deadpan reveal. In-scene headline badge: `BUILT FOR STANDING, NOT RUNNING`.",
+  "vo_dur": 1.36,
+  "setup": "M_ECU",
+  "clip_dur": 4.0
  },
  {
   "id": "27",
   "who": "Sarah",
   "text": "Your what?",
-  "dir": "Cut to Sarah staring back, completely flat and bewildered."
+  "dir": "Cut to Sarah staring back, completely flat and bewildered.",
+  "vo_dur": 1.36,
+  "setup": "S_MCU",
+  "clip_dur": 4.0
  },
  {
   "id": "28",
   "who": "Maya",
   "text": "My work shoes.",
-  "dir": "Medium shot. Maya gestures down toward her black footwear on the hard hospital floor."
+  "dir": "Medium shot. Maya gestures down toward her black footwear on the hard hospital floor.",
+  "vo_dur": 1.2,
+  "setup": "M_FULL",
+  "clip_dur": 4.0
  },
  {
   "id": "29",
   "who": "Sarah",
   "text": "You held up this entire shift change over work shoes?",
-  "dir": "Sarah blinks in utter disbelief, looking at Denise."
+  "dir": "Sarah blinks in utter disbelief, looking at Denise.",
+  "vo_dur": 2.96,
+  "setup": "S_OTS",
+  "clip_dur": 4.0
  },
  {
   "id": "30",
   "who": "Maya",
   "text": "I spent a fortune on compression socks, insoles, and expensive sneakers. And every single shift, I was standing twelve hours on hard floors in shoes designed for running, not standing.",
-  "dir": "Maya speaks with firm conviction, pointing to the hard hospital tile beneath their feet."
+  "dir": "Maya speaks with firm conviction, pointing to the hard hospital tile beneath their feet.",
+  "vo_dur": 10.8,
+  "setup": "M_OTS",
+  "clip_dur": 11.4
  },
  {
   "id": "31",
   "who": "Maya",
   "text": "By hour eight, the soft foam inside those expensive sneakers squished completely flat under my body weight. And the narrow toe boxes jammed my toes together all shift.",
-  "dir": "Maya brings her hands together to demonstrate cramped, pinched toes versus a wide foot shape."
+  "dir": "Maya brings her hands together to demonstrate cramped, pinched toes versus a wide foot shape.",
+  "vo_dur": 10.56,
+  "setup": "M_CU",
+  "clip_dur": 11.2
  },
  {
   "id": "32",
   "who": "Maya",
   "text": "Then I found these. ComfortWear. Real anatomical arch support that doesn't collapse under your weight, and a roomy stretch-knit toe box so your toes aren't squeezed together. They're built for twelve-hour shifts.",
-  "dir": "Maya steps back slightly, showing her All Black ComfortWear shoes on the station floor."
+  "dir": "Maya steps back slightly, showing her All Black ComfortWear shoes on the station floor.",
+  "vo_dur": 13.2,
+  "setup": "M_MCU",
+  "clip_dur": 13.8
  },
  {
   "id": "33",
   "who": "Sarah",
   "text": "Wait, actually built for twelve-hour shifts?",
-  "dir": "Sarah leans over the side of her desk to inspect Maya's shoes."
+  "dir": "Sarah leans over the side of her desk to inspect Maya's shoes.",
+  "vo_dur": 2.64,
+  "setup": "S_CU",
+  "clip_dur": 4.0
  },
  {
   "id": "34",
   "who": "Maya",
   "text": "That's what they're made for. That's why I gave them a shot. I just bought a second pair.",
-  "dir": "Maya shifts her weight easily, demonstrating effortless stability."
+  "dir": "Maya shifts her weight easily, demonstrating effortless stability.",
+  "vo_dur": 5.2,
+  "setup": "M_OTS",
+  "clip_dur": 5.8
  },
  {
   "id": "35",
   "who": "Denise",
   "text": "Can you pull up the website?",
-  "dir": "Denise turns toward Lisa at the computer terminal."
+  "dir": "Denise turns toward Lisa at the computer terminal.",
+  "vo_dur": 1.28,
+  "setup": "D_MED",
+  "clip_dur": 4.0
  },
  {
   "id": "36",
   "who": "Maya",
   "text": "It's comfortorthowear.com. Look at them.",
-  "dir": "Maya points toward Lisa's monitor."
+  "dir": "Maya points toward Lisa's monitor.",
+  "vo_dur": 3.12,
+  "setup": "M_CU",
+  "clip_dur": 4.0
  },
  {
   "id": "37",
   "who": "Denise",
   "text": "They look ridiculously comfortable.",
-  "dir": "Denise looks at the shoes and nods with deep approval. In-scene headline badge: `BUILT FOR 12-HOUR SHIFTS`."
+  "dir": "Denise looks at the shoes and nods with deep approval. In-scene headline badge: `BUILT FOR 12-HOUR SHIFTS`.",
+  "vo_dur": 2.48,
+  "setup": "D_CU",
+  "clip_dur": 4.0
  },
  {
   "id": "38",
   "who": "Maya",
   "text": "That's the whole point.",
-  "dir": "Maya beams with calm vindication."
+  "dir": "Maya beams with calm vindication.",
+  "vo_dur": 1.12,
+  "setup": "M_MCU",
+  "clip_dur": 4.0
  },
  {
   "id": "39",
   "who": "Sarah",
   "text": "How long have you been wearing them?",
-  "dir": "Sarah's skepticism gives way to genuine hope."
+  "dir": "Sarah's skepticism gives way to genuine hope.",
+  "vo_dur": 1.44,
+  "setup": "S_MCU",
+  "clip_dur": 4.0
  },
  {
   "id": "40",
   "who": "Maya",
   "text": "Four months now. After my first few shifts, the difference was night and day. The arch support holds up through hour twelve, so I'm not dragging myself out to the car at seven in the morning.",
-  "dir": "Maya speaks with quiet, sincere peer honesty, gesturing down toward the floor."
+  "dir": "Maya speaks with quiet, sincere peer honesty, gesturing down toward the floor.",
+  "vo_dur": 10.64,
+  "setup": "M_OTS",
+  "clip_dur": 11.2
  },
  {
   "id": "41",
   "who": "Sarah",
   "text": "Hold on. I've got a hundred-and-sixty-five-dollar pair of running sneakers on right now. The big chunky ones. And I still can't finish three twelves without throbbing feet.",
-  "dir": "Sarah looks down at her own clunky running sneakers under the desk, exasperated."
+  "dir": "Sarah looks down at her own clunky running sneakers under the desk, exasperated.",
+  "vo_dur": 9.68,
+  "setup": "S_OTS",
+  "clip_dur": 10.3
  },
  {
   "id": "42",
   "who": "Maya",
   "text": "I'm not telling you what to do with your running sneakers. I'm telling you to look at what you're standing on twelve hours a day. First.",
-  "dir": "Maya speaks with clear peer authority, offering direct and practical advice."
+  "dir": "Maya speaks with clear peer authority, offering direct and practical advice.",
+  "vo_dur": 7.2,
+  "setup": "M_CU",
+  "clip_dur": 7.8
  },
  {
   "id": "43",
   "who": "Sarah",
   "text": "What are they called?",
-  "dir": "Sarah reaches for a notepad and pen on the desk."
+  "dir": "Sarah reaches for a notepad and pen on the desk.",
+  "vo_dur": 1.44,
+  "setup": "S_CU",
+  "clip_dur": 4.0
  },
  {
   "id": "44",
   "who": "Maya",
   "text": "ComfortWear.",
-  "dir": "Maya pronounces the brand name clearly."
+  "dir": "Maya pronounces the brand name clearly.",
+  "vo_dur": 1.12,
+  "setup": "M_MCU",
+  "clip_dur": 4.0
  },
  {
   "id": "45",
   "who": "Denise",
   "text": "Write that down, Lisa.",
-  "dir": "Denise points to Lisa's keyboard."
+  "dir": "Denise points to Lisa's keyboard.",
+  "vo_dur": 1.28,
+  "setup": "D_MED",
+  "clip_dur": 4.0
  },
  {
   "id": "46",
   "who": "Lisa",
   "text": "I've already got them right here. Look at all these bedside nurse reviews.",
-  "dir": "Lisa turns her monitor slightly, showing customer reviews on comfortorthowear.com."
+  "dir": "Lisa turns her monitor slightly, showing customer reviews on comfortorthowear.com.",
+  "vo_dur": 3.92,
+  "setup": "L_MCU",
+  "clip_dur": 4.5
  },
  {
   "id": "47",
   "who": "Denise",
   "text": "Look at that. Podiatrist-recommended.",
-  "dir": "Denise leans over Lisa's shoulder, reading the podiatrist endorsement on screen."
+  "dir": "Denise leans over Lisa's shoulder, reading the podiatrist endorsement on screen.",
+  "vo_dur": 2.48,
+  "setup": "D_CU",
+  "clip_dur": 4.0
  },
  {
   "id": "48",
   "who": "Maya",
   "text": "Now, can I give my report? Seven years buying compression socks and expensive sneakers, and nobody told me to rethink the work shoe. Firm arch support, cushioned heel, and you can use your HSA card. Right now they're sixty percent off with a full thirty-day money-back guarantee.",
-  "dir": "Maya gives a knowing smile, holding the clipboard out one last time. In-scene headline badge: `60% OFF HOLIDAY SALE \\| 30-DAY GUARANTEE`."
+  "dir": "Maya gives a knowing smile, holding the clipboard out one last time. In-scene headline badge: `60% OFF HOLIDAY SALE \\| 30-DAY GUARANTEE`.",
+  "vo_dur": 18.64,
+  "setup": "M_OTS",
+  "clip_dur": 19.2
  },
  {
   "id": "49",
   "who": "Denise",
   "text": "Take her report, Sarah. Lisa, order mine before that sale ends. Let's both get a pair.",
-  "dir": "Denise taps Sarah's desk, signaling end of debate. Maya hands over the clipboard to Sarah, who accepts it with a grin. Maya turns and walks smoothly down the hospital corridor, completely pain-free."
+  "dir": "Denise taps Sarah's desk, signaling end of debate. Maya hands over the clipboard to Sarah, who accepts it with a grin. Maya turns and walks smoothly down the hospital corridor, completely pain-free.",
+  "vo_dur": 5.92,
+  "setup": "D_MED",
+  "clip_dur": 6.5
  }
 ]
