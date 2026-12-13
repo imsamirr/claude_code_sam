@@ -1,0 +1,173 @@
+{
+ "_uploads": {
+  "bkeys/g5_grocery_toe.jpg|249568|1797135074": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/clips/1797135074_g5_grocery_toe.jpg",
+  "bkeys/g7_morning_kitchen.jpg|235037|1797135074": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/clips/1797135074_g7_morning_kitchen.jpg",
+  "bkeys/g8_grocery_knee.jpg|264327|1797135074": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/clips/1797135074_g8_grocery_knee.jpg",
+  "bkeys/g9_stand_ours.jpg|214246|1797135074": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/clips/1797135074_g9_stand_ours.jpg",
+  "bkeys/g10_kitchen_ours.jpg|207393|1797135074": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/clips/1797135074_g10_kitchen_ours.jpg",
+  "bkeys/g11_swollen_feet.jpg|258247|1797135074": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/clips/1797135074_g11_swollen_feet.jpg",
+  "bkeys/g12_couch_getup.jpg|263009|1797135074": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/clips/1797135074_g12_couch_getup.jpg",
+  "clips/k13_clog_slip_kf.png|1304979|1797135619": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/clips/1797135619_k13_clog_slip_kf.png",
+  "clips/k14_clog_wobble_kf.png|1402610|1797135648": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/clips/1797135648_k14_clog_wobble_kf.png",
+  "clips/k15_curb_kf.png|1859115|1797135630": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/clips/1797135630_k15_curb_kf.png",
+  "clips/k16_shoe_wall_kf.png|1966886|1797135630": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/clips/1797135630_k16_shoe_wall_kf.png"
+ },
+ "g5_grocery_toe": {
+  "task": "4dcf04f8b1bb26abea32580aa8e4e183",
+  "kind": "video",
+  "prompt": "She pushes the cart a step, stops, winces and looks down at her shoe, shifting her weight off one foot. Handheld phone camera, nobody else appears. No text, no captions.",
+  "state": "success",
+  "t": 1797135155.3222532,
+  "url": "https://tempfile.aiquickdraw.com/v/4dcf04f8b1bb26abea32580aa8e4e183_0_1797135218.mp4",
+  "credits": 30.0
+ },
+ "g7_morning_kitchen": {
+  "task": "62795ec3ea264160a7b319d5bbd93200",
+  "kind": "video",
+  "prompt": "She sips her coffee and walks a slow step across the kitchen in her clogs, relaxed. Locked-off camera. No text, no captions.",
+  "state": "success",
+  "t": 1797135158.1844966,
+  "url": "https://tempfile.aiquickdraw.com/v/62795ec3ea264160a7b319d5bbd93200_0_1797135265.mp4",
+  "credits": 30.0
+ },
+ "g8_grocery_knee": {
+  "task": "8fcc201f091902b390e0fb68c76f8838",
+  "kind": "video",
+  "prompt": "She leans on the cart handle and rubs her knee with a pained face, then straightens slowly. Handheld phone camera, nobody else appears. No text, no captions.",
+  "state": "success",
+  "t": 1797135161.003381,
+  "url": "https://tempfile.aiquickdraw.com/v/8fcc201f091902b390e0fb68c76f8838_0_1797135221.mp4",
+  "credits": 30.0
+ },
+ "g9_stand_ours": {
+  "task": "9d250dcc131d5fe99ed55c2bc18833fb",
+  "kind": "video",
+  "prompt": "She stands steady after getting up from the armchair, shifts her weight, smiles and takes one confident step forward. Locked-off camera, her shoes stay unchanged. No text, no captions.",
+  "state": "success",
+  "t": 1797135163.8549433,
+  "url": "https://tempfile.aiquickdraw.com/v/9d250dcc131d5fe99ed55c2bc18833fb_0_1797135230.mp4",
+  "credits": 30.0
+ },
+ "g10_kitchen_ours": {
+  "task": "79e06d129c10139f2726d119f8e66232",
+  "kind": "video",
+  "prompt": "She keeps chopping vegetables at the counter, shifting her weight comfortably from one foot to the other. Locked-off camera, her shoes stay unchanged. No text, no captions.",
+  "state": "success",
+  "t": 1797135166.9869149,
+  "url": "https://tempfile.aiquickdraw.com/v/79e06d129c10139f2726d119f8e66232_0_1797135223.mp4",
+  "credits": 30.0
+ },
+ "g11_swollen_feet": {
+  "task": "f8792b40d1a5e052992b192475138060",
+  "kind": "video",
+  "prompt": "Her hands gently massage the top of her swollen foot. Locked-off close-up, no camera movement. No text, no captions.",
+  "state": "success",
+  "t": 1797135170.5084708,
+  "url": "https://tempfile.aiquickdraw.com/v/f8792b40d1a5e052992b192475138060_0_1797135233.mp4",
+  "credits": 30.0
+ },
+ "g12_couch_getup": {
+  "task": "d6e8fcce3c63ed887b63d241d8f5923f",
+  "kind": "video",
+  "prompt": "She pushes on her knee and the couch arm and slowly, painfully rises to standing, wincing. Locked-off camera. No text, no captions.",
+  "state": "success",
+  "t": 1797135173.4921582,
+  "url": "https://tempfile.aiquickdraw.com/v/d6e8fcce3c63ed887b63d241d8f5923f_0_1797135241.mp4",
+  "credits": 30.0
+ },
+ "_spend": [
+  {
+   "jobs": "kie_jobs.json",
+   "before": 28255.4,
+   "after": 26544.4,
+   "used": 1711.0,
+   "at": "2026-12-13 04:14:27"
+  },
+  {
+   "jobs": "kie_jobs2.json",
+   "before": 25809.4,
+   "after": 25785.4,
+   "used": 24.0,
+   "at": "2026-12-13 04:20:48"
+  },
+  {
+   "jobs": "kie_jobs2.json",
+   "before": 25785.4,
+   "after": 25665.4,
+   "used": 120.0,
+   "at": "2026-12-13 04:22:52"
+  }
+ ],
+ "k13_clog_slip_kf": {
+  "task": "803e2d7de93dc22af818fc26a38d45e3",
+  "kind": "image",
+  "prompt": "Photoreal vertical smartphone video frame, 9:16, natural home light, candid UGC look, realistic skin and bodies, no text, no logos anywhere. Close-up at ankle height from the side: a woman's bare foot inside a beige rubber clog with round ventilation holes on top and the heel strap folded forward (Crocs-style, no logo); her heel has lifted out of the back of the clog and her toes are clenched to hold it on, wooden floor.",
+  "state": "success",
+  "t": 1797135489.1670198,
+  "url": "https://tempfile.aiquickdraw.com/b0028ead/2e242b367f58fcae68c40e94f3db1911.png",
+  "credits": 8.0
+ },
+ "k14_clog_wobble_kf": {
+  "task": "749a80b6541fa8568d0cf635ea86a5ff",
+  "kind": "image",
+  "prompt": "Photoreal vertical smartphone video frame, 9:16, natural home light, candid UGC look, realistic skin and bodies, no text, no logos anywhere. a heavier plus-size woman in her early 60s with short grey-blonde hair, wearing a light blue sweater and navy pants, wearing beige rubber clogs with ventilation holes (Crocs-style, no logo), walking carefully across a shiny tile kitchen floor, arms slightly out for balance, unsteady, full body.",
+  "state": "success",
+  "t": 1797135605.204318,
+  "url": "https://tempfile.aiquickdraw.com/a2/749a80b6541fa8568d0cf635ea86a5ff_1797135642567.png",
+  "credits": 8.0
+ },
+ "k15_curb_kf": {
+  "task": "c7b7b13ba46379dd1ff3707b260b0335",
+  "kind": "image",
+  "prompt": "Photoreal vertical smartphone video frame, 9:16, natural home light, candid UGC look, realistic skin and bodies, no text, no logos anywhere. a heavier plus-size woman in her early 60s with short grey-blonde hair, wearing a light blue sweater and navy pants, wearing white chunky sneakers, stepping down off a sidewalk curb on a suburban street, wincing and holding her knee, mid-step.",
+  "state": "success",
+  "t": 1797135607.0781615,
+  "url": "https://tempfile.aiquickdraw.com/a2/c7b7b13ba46379dd1ff3707b260b0335_1797135623802.png",
+  "credits": 8.0
+ },
+ "k16_shoe_wall_kf": {
+  "task": "3dde6786190368dd7a8e7f2e6ca72092",
+  "kind": "image",
+  "prompt": "Photoreal vertical smartphone video frame, 9:16, inside a bright shoe store: a tall wall display of many popular athletic walking sneakers in white, grey and navy, thick cushioned soles, plus foam clogs on a lower shelf; no readable brand logos or text anywhere.",
+  "state": "success",
+  "t": 1797135608.9928927,
+  "url": "https://tempfile.aiquickdraw.com/a2/3dde6786190368dd7a8e7f2e6ca72092_1797135623153.png",
+  "credits": 8.0
+ },
+ "k13_clog_slip": {
+  "task": "f982c6a7324b24db77427e03e621f453",
+  "kind": "video",
+  "prompt": "She takes a slow step; her heel slides up and out of the backless clog and her toes clench to keep it on. Low locked-off camera, no text.",
+  "state": "success",
+  "t": 1797135650.7762504,
+  "url": "https://tempfile.aiquickdraw.com/v/f982c6a7324b24db77427e03e621f453_0_1797135714.mp4",
+  "credits": 30.0
+ },
+ "k14_clog_wobble": {
+  "task": "f6a1f45b2412c221a01cf5b5ed218c83",
+  "kind": "video",
+  "prompt": "She walks slowly and unsteadily across the tile floor in her clogs, wobbling slightly and steadying herself with one hand on the counter. Locked-off camera, no text.",
+  "state": "success",
+  "t": 1797135653.65351,
+  "url": "https://tempfile.aiquickdraw.com/v/f6a1f45b2412c221a01cf5b5ed218c83_0_1797135722.mp4",
+  "credits": 30.0
+ },
+ "k15_curb": {
+  "task": "a5bfbbc4b79cd063550c8b31099d009c",
+  "kind": "video",
+  "prompt": "She steps down off the curb, her knee buckles slightly and she grabs it with a wince, then steadies herself. Handheld phone camera, nobody else appears, no text.",
+  "state": "success",
+  "t": 1797135656.8916452,
+  "url": "https://tempfile.aiquickdraw.com/v/a5bfbbc4b79cd063550c8b31099d009c_0_1797135762.mp4",
+  "credits": 30.0
+ },
+ "k16_shoe_wall": {
+  "task": "deb272280a4b21c854f64fcb84eb74eb",
+  "kind": "video",
+  "prompt": "Slow handheld pan along the wall of sneakers on the store shelves. No people, no text.",
+  "state": "success",
+  "t": 1797135659.9865987,
+  "url": "https://tempfile.aiquickdraw.com/v/deb272280a4b21c854f64fcb84eb74eb_0_1797135732.mp4",
+  "credits": 30.0
+ }
+}

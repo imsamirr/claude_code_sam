@@ -1,0 +1,11 @@
+*.mp3
+*.wav
+*.mp4
+*.mov
+*.MOV
+*.png
+*.jpg
+*.webp
+lib/
+build/shots/
+out/

@@ -1,0 +1,110 @@
+{
+ "order": [
+  "g1_knee_shock",
+  "g2_foam_squish",
+  "g3_memfoam",
+  "g4_swollen_evening",
+  "g5_grocery_toe",
+  "g6_clog_slip",
+  "g7_morning_kitchen",
+  "g8_grocery_knee",
+  "g9_stand_ours",
+  "g10_kitchen_ours",
+  "g11_swollen_feet",
+  "g12_couch_getup"
+ ],
+ "items": [
+  {
+   "model": "nano-banana-2",
+   "prompt": "Clean 3D medical animation still, 9:16, dark blue-grey studio background, translucent glowing anatomy, high detail, no text, no labels. Side view of one human leg skeleton inside a translucent body, the heel striking the ground; a red shock wave rises from the heel bone up the shin and the knee joint glows bright red.",
+   "aspect_ratio": "9:16",
+   "resolution": "1K"
+  },
+  {
+   "model": "nano-banana-2",
+   "prompt": "Clean 3D medical animation still, 9:16, dark blue-grey studio background, translucent glowing anatomy, high detail, no text, no labels. Cutaway side view of a tall, very thick soft white running-shoe midsole under a translucent heel bone; the foam is visibly compressed flat under the heel with red pressure glow; no brand marks.",
+   "aspect_ratio": "9:16",
+   "resolution": "1K"
+  },
+  {
+   "model": "nano-banana-2",
+   "prompt": "Clean 3D medical animation still, 9:16, dark blue-grey studio background, translucent glowing anatomy, high detail, no text, no labels. Cutaway of a soft memory-foam shoe insole seen from the side, a deep uneven dent sinking under the heel and ball of the foot, red pressure glow in the dent, the arch area flat with no support.",
+   "aspect_ratio": "9:16",
+   "resolution": "1K"
+  },
+  {
+   "model": "nano-banana-2",
+   "prompt": "Photoreal vertical smartphone video frame, 9:16, natural home light, candid UGC look, realistic skin and bodies, no text, no logos. a heavier plus-size woman in her early 60s with short grey-blonde hair, wearing a light blue sweater and navy pants, sitting on a beige couch in the evening under warm lamp light, her swollen ankles resting on a footstool, she rubs her right knee with a tired face.",
+   "aspect_ratio": "9:16",
+   "resolution": "1K"
+  },
+  {
+   "model": "nano-banana-2",
+   "prompt": "Photoreal vertical smartphone video frame, 9:16, natural home light, candid UGC look, realistic skin and bodies, no text, no logos. a heavier plus-size woman in her early 60s with short grey-blonde hair, wearing a light blue sweater and navy pants, in a supermarket aisle holding a shopping cart, she stops and looks down at her white sneaker with a wince, shelves of groceries around her.",
+   "aspect_ratio": "9:16",
+   "resolution": "1K"
+  },
+  {
+   "model": "nano-banana-2",
+   "prompt": "Photoreal vertical smartphone video frame, 9:16, natural home light, candid UGC look, realistic skin and bodies, no text, no logos. Close-up at floor level of a woman's foot walking on a wooden floor in a plain beige foam clog (no logo); her heel lifts out of the backless clog and her toes clench to hold it on.",
+   "aspect_ratio": "9:16",
+   "resolution": "1K"
+  },
+  {
+   "model": "nano-banana-2",
+   "prompt": "Photoreal vertical smartphone video frame, 9:16, natural home light, candid UGC look, realistic skin and bodies, no text, no logos. a heavier plus-size woman in her early 60s with short grey-blonde hair, wearing a light blue sweater and navy pants wearing a light bathrobe and plain beige foam clogs, standing in a bright kitchen in the morning sipping coffee, relaxed.",
+   "aspect_ratio": "9:16",
+   "resolution": "1K"
+  },
+  {
+   "model": "nano-banana-2",
+   "prompt": "Photoreal vertical smartphone video frame, 9:16, natural home light, candid UGC look, realistic skin and bodies, no text, no logos. a heavier plus-size woman in her early 60s with short grey-blonde hair, wearing a light blue sweater and navy pants, in a supermarket aisle leaning on her shopping cart with one hand and rubbing her knee with the other, pained face.",
+   "aspect_ratio": "9:16",
+   "resolution": "1K"
+  },
+  {
+   "model": "nano-banana-2",
+   "prompt": "Photoreal vertical smartphone video frame, 9:16, natural home light, candid UGC look, realistic skin and bodies, no text, no logos. a heavier plus-size woman in her early 60s with short grey-blonde hair, wearing a light blue sweater and navy pants, wearing the exact light-grey shoes from the reference picture (light-grey knit sock-style upper, grid of white squares on the side, grey bungee laces with toggle, white wavy midsole), standing up from a living-room armchair steadily with a calm smile, full body, shoes clearly visible.",
+   "aspect_ratio": "9:16",
+   "resolution": "1K",
+   "reference_images": [
+    "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_10c806f503b62c2d1f2bf948/our_light_grey.jpg"
+   ]
+  },
+  {
+   "model": "nano-banana-2",
+   "prompt": "Photoreal vertical smartphone video frame, 9:16, natural home light, candid UGC look, realistic skin and bodies, no text, no logos. a heavier plus-size woman in her early 60s with short grey-blonde hair, wearing a light blue sweater and navy pants, wearing the exact light-grey shoes from the reference picture (light-grey knit sock-style upper, grid of white squares on the side, grey bungee laces with toggle, white wavy midsole), standing at a kitchen counter chopping vegetables, full body from the side, shoes clearly visible on a tile floor.",
+   "aspect_ratio": "9:16",
+   "resolution": "1K",
+   "reference_images": [
+    "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_10c806f503b62c2d1f2bf948/our_light_grey.jpg"
+   ]
+  },
+  {
+   "model": "nano-banana-2",
+   "prompt": "Photoreal vertical smartphone video frame, 9:16, natural home light, candid UGC look, realistic skin and bodies, no text, no logos. Close-up of a woman's swollen bare feet and ankles resting on a rug at the end of the day, sock marks on the ankles, her hands gently rubbing the top of one foot.",
+   "aspect_ratio": "9:16",
+   "resolution": "1K"
+  },
+  {
+   "model": "nano-banana-2",
+   "prompt": "Photoreal vertical smartphone video frame, 9:16, natural home light, candid UGC look, realistic skin and bodies, no text, no logos. a heavier plus-size woman in her early 60s with short grey-blonde hair, wearing a light blue sweater and navy pants, trying to get up from a low couch, pushing on her knee with one hand and the armrest with the other, wincing with effort.",
+   "aspect_ratio": "9:16",
+   "resolution": "1K"
+  }
+ ],
+ "ids": {
+  "g1_knee_shock": "gen_ec3f3bf80f3141c9becd",
+  "g2_foam_squish": "gen_cab699f3cef04bdf828f",
+  "g3_memfoam": "gen_2ac758f4fbfc45869ced",
+  "g4_swollen_evening": "gen_1528548e297748b88e38",
+  "g5_grocery_toe": "gen_1c214ff597e748f5a726",
+  "g6_clog_slip": "gen_a8cce5b7ccf54904939f",
+  "g7_morning_kitchen": "gen_0a393133408c4c4d974d",
+  "g8_grocery_knee": "gen_66b71d7de84f40e09f46",
+  "g9_stand_ours": "gen_f9fea7f04ac7480bb1cf",
+  "g10_kitchen_ours": "gen_795c8597f05446fbbfc4",
+  "g11_swollen_feet": "gen_8c7c7b64789a4fa19d21",
+  "g12_couch_getup": "gen_b303c2ff4aa04a7bb786"
+ }
+}

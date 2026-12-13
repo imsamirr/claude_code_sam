@@ -1,0 +1,65 @@
+[
+ {
+  "id": "g5_grocery_toe",
+  "kind": "video",
+  "prompt": "She pushes the cart a step, stops, winces and looks down at her shoe, shifting her weight off one foot. Handheld phone camera, nobody else appears. No text, no captions.",
+  "first": "bkeys/g5_grocery_toe.jpg",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "g7_morning_kitchen",
+  "kind": "video",
+  "prompt": "She sips her coffee and walks a slow step across the kitchen in her clogs, relaxed. Locked-off camera. No text, no captions.",
+  "first": "bkeys/g7_morning_kitchen.jpg",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "g8_grocery_knee",
+  "kind": "video",
+  "prompt": "She leans on the cart handle and rubs her knee with a pained face, then straightens slowly. Handheld phone camera, nobody else appears. No text, no captions.",
+  "first": "bkeys/g8_grocery_knee.jpg",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "g9_stand_ours",
+  "kind": "video",
+  "prompt": "She stands steady after getting up from the armchair, shifts her weight, smiles and takes one confident step forward. Locked-off camera, her shoes stay unchanged. No text, no captions.",
+  "first": "bkeys/g9_stand_ours.jpg",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "g10_kitchen_ours",
+  "kind": "video",
+  "prompt": "She keeps chopping vegetables at the counter, shifting her weight comfortably from one foot to the other. Locked-off camera, her shoes stay unchanged. No text, no captions.",
+  "first": "bkeys/g10_kitchen_ours.jpg",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "g11_swollen_feet",
+  "kind": "video",
+  "prompt": "Her hands gently massage the top of her swollen foot. Locked-off close-up, no camera movement. No text, no captions.",
+  "first": "bkeys/g11_swollen_feet.jpg",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "g12_couch_getup",
+  "kind": "video",
+  "prompt": "She pushes on her knee and the couch arm and slowly, painfully rises to standing, wincing. Locked-off camera. No text, no captions.",
+  "first": "bkeys/g12_couch_getup.jpg",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ }
+]

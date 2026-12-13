@@ -1,0 +1,105 @@
+{
+ "order": [
+  "g1_knee_shock",
+  "g2_foam_squish",
+  "g3_memfoam",
+  "g4_swollen_evening",
+  "g5_grocery_toe",
+  "g7_morning_kitchen",
+  "g8_grocery_knee",
+  "g9_stand_ours",
+  "g10_kitchen_ours",
+  "g11_swollen_feet",
+  "g12_couch_getup"
+ ],
+ "items": [
+  {
+   "model": "minimax-h3-lite",
+   "prompt": "The leg steps forward and the heel strikes the ground; a red pulse of light travels from the heel up the shin and the knee glows brighter red. Slow, smooth medical animation, locked-off camera.",
+   "first_frame": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2VjM2YzYmY4MGYzMTQxYzliZWNkIiwiZXhwIjoxNzk5NzI3MDE5fQ.4iwPlONcb2_aWAEkO1o-CKn1D0C8YFOPfZMm7zy4bmE",
+   "duration": 6,
+   "resolution": "768p",
+   "aspect_ratio": "9:16"
+  },
+  {
+   "model": "minimax-h3-lite",
+   "prompt": "The heel bone presses down and the thick white foam sole squashes flatter under it, red pressure glow spreading in the foam, then the heel lifts slightly and presses again. Smooth medical animation, locked-off camera.",
+   "first_frame": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2NhYjY5OWYzY2VmMDRiZGY4MjhmIiwiZXhwIjoxNzk5NzI3MDIzfQ.uf59kYQrmonAEJOsNnS9b6uT_4cFxLRT6fcYwnxoWC8",
+   "duration": 6,
+   "resolution": "768p",
+   "aspect_ratio": "9:16"
+  },
+  {
+   "model": "minimax-h3-lite",
+   "prompt": "The foot presses down onto the soft insole and the dents under the heel and ball of the foot sink deeper, red glow growing; the arch stays flat. Smooth medical animation, locked-off camera.",
+   "first_frame": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzJhYzc1OGY0ZmJmYzQ1ODY5Y2VkIiwiZXhwIjoxNzk5NzI3MDIzfQ.aZu90MrttfgffEZbSbiAZf5xqk13TDKYL-q4HiOJx0o",
+   "duration": 6,
+   "resolution": "768p",
+   "aspect_ratio": "9:16"
+  },
+  {
+   "model": "minimax-h3-lite",
+   "prompt": "She slowly rubs her knee and sighs, shifting her swollen feet on the footstool. Locked-off camera, warm evening lamp light, no one else appears.",
+   "first_frame": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzE1Mjg1NDhlMjk3NzQ4Yjg4ZTM4IiwiZXhwIjoxNzk5NzI3MDIzfQ.ODzb0mva1ziepI0LA5NZ0QqmibMgvlA4kQNRqT5O0kk",
+   "duration": 6,
+   "resolution": "768p",
+   "aspect_ratio": "9:16"
+  },
+  {
+   "model": "minimax-h3-lite",
+   "prompt": "She pushes the cart a step, stops, winces and looks down at her shoe, shifting her weight off one foot. Handheld phone camera, nobody else appears.",
+   "first_frame": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzFjMjE0ZmY1OTdlNzQ4ZjVhNzI2IiwiZXhwIjoxNzk5NzI3MDIzfQ.KCYbvRPlszgiKP-3StFB3M5UE8movxfbXcMi1ea0rUY",
+   "duration": 6,
+   "resolution": "768p",
+   "aspect_ratio": "9:16"
+  },
+  {
+   "model": "minimax-h3-lite",
+   "prompt": "She sips her coffee and walks a slow step across the kitchen in her clogs, relaxed. Locked-off camera.",
+   "first_frame": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzBhMzkzMTMzNDA4YzRjNGQ5NzRkIiwiZXhwIjoxNzk5NzI3MDIzfQ.F-CInSe3bUvztlBSmbXNuGcPyT2bB_B5muQQFDREUx4",
+   "duration": 6,
+   "resolution": "768p",
+   "aspect_ratio": "9:16"
+  },
+  {
+   "model": "minimax-h3-lite",
+   "prompt": "She leans on the cart handle and rubs her knee with a pained face, then straightens slowly. Handheld phone camera, nobody else appears.",
+   "first_frame": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzY2YjcxZDdkZTg0ZjQwZTA5ZjQ2IiwiZXhwIjoxNzk5NzI3MDIzfQ.LFvMjTHG9B0H7YIG7mxsNhyd4H5ukcSsBD5uZLZcpSI",
+   "duration": 6,
+   "resolution": "768p",
+   "aspect_ratio": "9:16"
+  },
+  {
+   "model": "minimax-h3-lite",
+   "prompt": "She stands steady after getting up from the armchair, shifts her weight, smiles and takes one confident step forward. Locked-off camera, her shoes stay unchanged.",
+   "first_frame": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2Y5ZmVhN2YwNGFjNzQ4MGJiMWNmIiwiZXhwIjoxNzk5NzI3MDI5fQ.smjN3asOjbVOQSvJD92WOUkwjIKZ7KP373uOhAPPa0k",
+   "duration": 6,
+   "resolution": "768p",
+   "aspect_ratio": "9:16"
+  },
+  {
+   "model": "minimax-h3-lite",
+   "prompt": "She keeps chopping vegetables at the counter, shifting her weight comfortably from one foot to the other. Locked-off camera, her shoes stay unchanged.",
+   "first_frame": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzc5NWM4NTk3ZjA1NDQ2ZmJiZmM0IiwiZXhwIjoxNzk5NzI3MDIzfQ.gHyuSPl1UuDKuHd9eoj5XLImZBOEGXoLBn9c1uX9a2U",
+   "duration": 6,
+   "resolution": "768p",
+   "aspect_ratio": "9:16"
+  },
+  {
+   "model": "minimax-h3-lite",
+   "prompt": "Her hands gently massage the top of her swollen foot. Locked-off close-up, no camera movement.",
+   "first_frame": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzhjN2M3YjY0Nzg5YTRmYTE5ZDIxIiwiZXhwIjoxNzk5NzI3MDQ4fQ.oXQUjKy9xPguIM4_tSM-kL39YdRdIxpG_q2dmYras2E",
+   "duration": 6,
+   "resolution": "768p",
+   "aspect_ratio": "9:16"
+  },
+  {
+   "model": "minimax-h3-lite",
+   "prompt": "She pushes on her knee and the couch arm and slowly, painfully rises to standing, wincing. Locked-off camera.",
+   "first_frame": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2IzMDNjMmZmNGFhMDRhN2JiNzg2IiwiZXhwIjoxNzk5NzI3MDIzfQ.V-smCPFarp6Z83ckVKqq7DP2sVAzgam72QsdYODhjyk",
+   "duration": 6,
+   "resolution": "768p",
+   "aspect_ratio": "9:16"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "order": [
+  "d1",
+  "d11",
+  "d12",
+  "d15",
+  "d16",
+  "d3",
+  "d6",
+  "d8",
+  "dH1",
+  "dH2",
+  "dH3"
+ ],
+ "items": [
+  {
+   "model": "omnihuman-2.0",
+   "prompt": "She talks warmly and naturally to the camera like a podiatrist explaining to a patient, small natural head movements and blinks, holding the shoe steady at chest height with both hands, the shoe stays in frame and keeps its exact shape.",
+   "first_frame": "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_f8c5ba238502902eb2bba107/K1_hoka.jpg",
+   "reference_audio": [
+    "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_0cd4ee5232ff94316edd70af/d1.mp3"
+   ]
+  },
+  {
+   "model": "omnihuman-2.0",
+   "prompt": "She talks warmly and naturally to the camera like a podiatrist explaining to a patient, small natural head movements and blinks, holding the shoe steady at chest height with both hands, the shoe stays in frame and keeps its exact shape.",
+   "first_frame": "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_8b9b2f823d7617f72e3c9757/K5_ours.jpg",
+   "reference_audio": [
+    "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_9c29c0b051f213933040472e/d11.mp3"
+   ]
+  },
+  {
+   "model": "omnihuman-2.0",
+   "prompt": "She talks warmly and naturally to the camera like a podiatrist explaining to a patient, small natural head movements and blinks, holding the shoe steady at chest height with both hands, the shoe stays in frame and keeps its exact shape.",
+   "first_frame": "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_8b9b2f823d7617f72e3c9757/K5_ours.jpg",
+   "reference_audio": [
+    "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_f4416dba3f547c17f12fee9a/d12.mp3"
+   ]
+  },
+  {
+   "model": "omnihuman-2.0",
+   "prompt": "She talks warmly and naturally to the camera like a podiatrist explaining to a patient, small natural head movements and blinks, hands out of frame.",
+   "first_frame": "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_6b0ae75aedc4d3a42164d463/K0_doc.jpg",
+   "reference_audio": [
+    "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_d6255b5f4d46cb4d69ac8fd0/d15.mp3"
+   ]
+  },
+  {
+   "model": "omnihuman-2.0",
+   "prompt": "She talks warmly and naturally to the camera like a podiatrist explaining to a patient, small natural head movements and blinks, holding the shoe steady at chest height with both hands, the shoe stays in frame and keeps its exact shape.",
+   "first_frame": "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_8b9b2f823d7617f72e3c9757/K5_ours.jpg",
+   "reference_audio": [
+    "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_570fd224324191444b42b87b/d16.mp3"
+   ]
+  },
+  {
+   "model": "omnihuman-2.0",
+   "prompt": "She talks warmly and naturally to the camera like a podiatrist explaining to a patient, small natural head movements and blinks, holding the shoe steady at chest height with both hands, the shoe stays in frame and keeps its exact shape.",
+   "first_frame": "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_f44b7c30213a2c4ee32a4597/K2_skechers.jpg",
+   "reference_audio": [
+    "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_b00bc4ed199c425e80d64d3b/d3.mp3"
+   ]
+  },
+  {
+   "model": "omnihuman-2.0",
+   "prompt": "She talks warmly and naturally to the camera like a podiatrist explaining to a patient, small natural head movements and blinks, holding the shoe steady at chest height with both hands, the shoe stays in frame and keeps its exact shape.",
+   "first_frame": "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_56ad6abe38755590c88142dc/K3_nb.jpg",
+   "reference_audio": [
+    "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_7b673c0275c671345ddb35d2/d6.mp3"
+   ]
+  },
+  {
+   "model": "omnihuman-2.0",
+   "prompt": "She talks warmly and naturally to the camera like a podiatrist explaining to a patient, small natural head movements and blinks, holding the shoe steady at chest height with both hands, the shoe stays in frame and keeps its exact shape.",
+   "first_frame": "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_d3baae63739da67a7f7673c1/K4_crocs.jpg",
+   "reference_audio": [
+    "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_152e8da37c5235bc091a244e/d8.mp3"
+   ]
+  },
+  {
+   "model": "omnihuman-2.0",
+   "prompt": "She talks warmly and naturally to the camera like a podiatrist explaining to a patient, small natural head movements and blinks, hands out of frame.",
+   "first_frame": "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_6b0ae75aedc4d3a42164d463/K0_doc.jpg",
+   "reference_audio": [
+    "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_d59ef11f0c718f4ab9b343c5/dH1.mp3"
+   ]
+  },
+  {
+   "model": "omnihuman-2.0",
+   "prompt": "She talks warmly and naturally to the camera like a podiatrist explaining to a patient, small natural head movements and blinks, hands out of frame.",
+   "first_frame": "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_6b0ae75aedc4d3a42164d463/K0_doc.jpg",
+   "reference_audio": [
+    "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_5bc7f76e1e145176152d2529/dH2.mp3"
+   ]
+  },
+  {
+   "model": "omnihuman-2.0",
+   "prompt": "She talks warmly and naturally to the camera like a podiatrist explaining to a patient, small natural head movements and blinks, hands out of frame.",
+   "first_frame": "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_6b0ae75aedc4d3a42164d463/K0_doc.jpg",
+   "reference_audio": [
+    "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_b0986b957eaf106ebeae57d9/dH3.mp3"
+   ]
+  }
+ ],
+ "urls": {
+  "audio": {
+   "d1": "upl_0cd4ee5232ff94316edd70af/d1.mp3",
+   "d11": "upl_9c29c0b051f213933040472e/d11.mp3",
+   "d12": "upl_f4416dba3f547c17f12fee9a/d12.mp3",
+   "d15": "upl_d6255b5f4d46cb4d69ac8fd0/d15.mp3",
+   "d16": "upl_570fd224324191444b42b87b/d16.mp3",
+   "d3": "upl_b00bc4ed199c425e80d64d3b/d3.mp3",
+   "d6": "upl_7b673c0275c671345ddb35d2/d6.mp3",
+   "d8": "upl_152e8da37c5235bc091a244e/d8.mp3",
+   "dH1": "upl_d59ef11f0c718f4ab9b343c5/dH1.mp3",
+   "dH2": "upl_5bc7f76e1e145176152d2529/dH2.mp3",
+   "dH3": "upl_b0986b957eaf106ebeae57d9/dH3.mp3"
+  },
+  "keys": {
+   "K0_doc": "upl_6b0ae75aedc4d3a42164d463/K0_doc.jpg",
+   "K1_hoka": "upl_f8c5ba238502902eb2bba107/K1_hoka.jpg",
+   "K2_skechers": "upl_f44b7c30213a2c4ee32a4597/K2_skechers.jpg",
+   "K3_nb": "upl_56ad6abe38755590c88142dc/K3_nb.jpg",
+   "K4_crocs": "upl_d3baae63739da67a7f7673c1/K4_crocs.jpg",
+   "K5_ours": "upl_8b9b2f823d7617f72e3c9757/K5_ours.jpg"
+  }
+ },
+ "ids": {
+  "d1": "gen_0f4c79199e14409e997f",
+  "d11": "gen_bd9b8c0541674ece9804",
+  "d12": "gen_d162906972604f0891e2",
+  "d15": "gen_78a251f00a0b4851bfd9",
+  "d16": "gen_cac8c6848be449c4bbc7",
+  "d3": "gen_ab58d8ef68534a6ea9c5",
+  "d6": "gen_d050caa1ce504d22ab7a",
+  "d8": "gen_bef929ea2fca47ad9025",
+  "dH1": "gen_bf9476bdfa8441eeb69c",
+  "dH2": "gen_75142c7fbad94ed7999a",
+  "dH3": "gen_aa9af5faeee84b4c990c"
+ }
+}

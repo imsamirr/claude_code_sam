@@ -1,0 +1,57 @@
+{
+ "keys": [
+  "K1_hoka",
+  "K2_skechers",
+  "K3_nb",
+  "K4_crocs",
+  "K5_ours"
+ ],
+ "items": [
+  {
+   "model": "nano-banana-pro",
+   "prompt": "Photoreal vertical smartphone video frame, 9:16. The exact same woman, same navy scrubs with the clip-on mic, same exam room, same light and the same selfie framing as in the first reference picture. She now holds one white Hoka Bondi running shoe (the real Hoka Bondi design: very thick tall rounded foam midsole, white mesh upper, small HOKA logo on the side) up toward the camera with both hands at chest height, the shoe in side profile, level, close to the lens so it fills about half the frame width and sits in the middle of the frame just below her chin; her whole face stays visible above it. She looks into the camera with a friendly, engaged expression, mouth closed. Natural iPhone look, realistic hands with five fingers each. No text overlays, no captions.",
+   "aspect_ratio": "9:16",
+   "resolution": "2K",
+   "reference_images": [
+    "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_6b0ae75aedc4d3a42164d463/K0_doc.jpg"
+   ]
+  },
+  {
+   "model": "nano-banana-pro",
+   "prompt": "Photoreal vertical smartphone video frame, 9:16. The exact same woman, same navy scrubs with the clip-on mic, same exam room, same light and the same selfie framing as in the first reference picture. She now holds one navy-blue Skechers GOwalk-style knit slip-on walking shoe (the real Skechers design: navy stretch-knit upper, no laces, soft white foam midsole) up toward the camera with both hands at chest height, the shoe in side profile, level, close to the lens so it fills about half the frame width and sits in the middle of the frame just below her chin; her whole face stays visible above it. She looks into the camera with a friendly, engaged expression, mouth closed. Natural iPhone look, realistic hands with five fingers each. No text overlays, no captions.",
+   "aspect_ratio": "9:16",
+   "resolution": "2K",
+   "reference_images": [
+    "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_6b0ae75aedc4d3a42164d463/K0_doc.jpg"
+   ]
+  },
+  {
+   "model": "nano-banana-pro",
+   "prompt": "Photoreal vertical smartphone video frame, 9:16. The exact same woman, same navy scrubs with the clip-on mic, same exam room, same light and the same selfie framing as in the first reference picture. She now holds one grey New Balance walking sneaker (the real New Balance design: grey suede and mesh upper, white laces, the big N logo on the side, chunky white midsole with a slightly raised heel) up toward the camera with both hands at chest height, the shoe in side profile, level, close to the lens so it fills about half the frame width and sits in the middle of the frame just below her chin; her whole face stays visible above it. She looks into the camera with a friendly, engaged expression, mouth closed. Natural iPhone look, realistic hands with five fingers each. No text overlays, no captions.",
+   "aspect_ratio": "9:16",
+   "resolution": "2K",
+   "reference_images": [
+    "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_6b0ae75aedc4d3a42164d463/K0_doc.jpg"
+   ]
+  },
+  {
+   "model": "nano-banana-pro",
+   "prompt": "Photoreal vertical smartphone video frame, 9:16. The exact same woman, same navy scrubs with the clip-on mic, same exam room, same light and the same selfie framing as in the first reference picture. She now holds one beige Crocs Classic Clog (the real Crocs design: bone-coloured moulded foam clog with round ventilation holes on top and a pivoting heel strap) up toward the camera with both hands at chest height, the shoe in side profile, level, close to the lens so it fills about half the frame width and sits in the middle of the frame just below her chin; her whole face stays visible above it. She looks into the camera with a friendly, engaged expression, mouth closed. Natural iPhone look, realistic hands with five fingers each. No text overlays, no captions.",
+   "aspect_ratio": "9:16",
+   "resolution": "2K",
+   "reference_images": [
+    "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_6b0ae75aedc4d3a42164d463/K0_doc.jpg"
+   ]
+  },
+  {
+   "model": "nano-banana-pro",
+   "prompt": "Photoreal vertical smartphone video frame, 9:16. The exact same woman, same navy scrubs with the clip-on mic, same exam room, same light and the same selfie framing as in the first reference picture. She now holds one light-grey ComfortWear Ortho Stretch shoe, exactly the shoe in the second reference picture (light-grey stretch-knit sock-style upper with pull tab, grid of small white squares on the side panel, grey elastic bungee laces with a round toggle, white rocker midsole with a wavy side profile, grey lug outsole); keep every detail of that shoe unchanged up toward the camera with both hands at chest height, the shoe in side profile, level, close to the lens so it fills about half the frame width and sits in the middle of the frame just below her chin; her whole face stays visible above it. She looks into the camera with a friendly, engaged expression, mouth closed. Natural iPhone look, realistic hands with five fingers each. No text overlays, no captions.",
+   "aspect_ratio": "9:16",
+   "resolution": "2K",
+   "reference_images": [
+    "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_6b0ae75aedc4d3a42164d463/K0_doc.jpg",
+    "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_10c806f503b62c2d1f2bf948/our_light_grey.jpg"
+   ]
+  }
+ ]
+}

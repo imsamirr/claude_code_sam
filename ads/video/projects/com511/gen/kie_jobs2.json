@@ -1,0 +1,58 @@
+[
+ {
+  "id": "k13_clog_slip_kf",
+  "kind": "image",
+  "prompt": "Photoreal vertical smartphone video frame, 9:16, natural home light, candid UGC look, realistic skin and bodies, no text, no logos anywhere. Close-up at ankle height from the side: a woman's bare foot inside a beige rubber clog with round ventilation holes on top and the heel strap folded forward (Crocs-style, no logo); her heel has lifted out of the back of the clog and her toes are clenched to hold it on, wooden floor."
+ },
+ {
+  "id": "k13_clog_slip",
+  "kind": "video",
+  "first": "@k13_clog_slip_kf",
+  "prompt": "She takes a slow step; her heel slides up and out of the backless clog and her toes clench to keep it on. Low locked-off camera, no text.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "k14_clog_wobble_kf",
+  "kind": "image",
+  "prompt": "Photoreal vertical smartphone video frame, 9:16, natural home light, candid UGC look, realistic skin and bodies, no text, no logos anywhere. a heavier plus-size woman in her early 60s with short grey-blonde hair, wearing a light blue sweater and navy pants, wearing beige rubber clogs with ventilation holes (Crocs-style, no logo), walking carefully across a shiny tile kitchen floor, arms slightly out for balance, unsteady, full body."
+ },
+ {
+  "id": "k14_clog_wobble",
+  "kind": "video",
+  "first": "@k14_clog_wobble_kf",
+  "prompt": "She walks slowly and unsteadily across the tile floor in her clogs, wobbling slightly and steadying herself with one hand on the counter. Locked-off camera, no text.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "k15_curb_kf",
+  "kind": "image",
+  "prompt": "Photoreal vertical smartphone video frame, 9:16, natural home light, candid UGC look, realistic skin and bodies, no text, no logos anywhere. a heavier plus-size woman in her early 60s with short grey-blonde hair, wearing a light blue sweater and navy pants, wearing white chunky sneakers, stepping down off a sidewalk curb on a suburban street, wincing and holding her knee, mid-step."
+ },
+ {
+  "id": "k15_curb",
+  "kind": "video",
+  "first": "@k15_curb_kf",
+  "prompt": "She steps down off the curb, her knee buckles slightly and she grabs it with a wince, then steadies herself. Handheld phone camera, nobody else appears, no text.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "k16_shoe_wall_kf",
+  "kind": "image",
+  "prompt": "Photoreal vertical smartphone video frame, 9:16, inside a bright shoe store: a tall wall display of many popular athletic walking sneakers in white, grey and navy, thick cushioned soles, plus foam clogs on a lower shelf; no readable brand logos or text anywhere."
+ },
+ {
+  "id": "k16_shoe_wall",
+  "kind": "video",
+  "first": "@k16_shoe_wall_kf",
+  "prompt": "Slow handheld pan along the wall of sneakers on the store shelves. No people, no text.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ }
+]
