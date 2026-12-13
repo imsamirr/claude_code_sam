@@ -419,5 +419,17 @@
   "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzNlZWM4ZTQxZjk5MjQwNGJhOGIyIiwiZXhwIjoxNzk5NzI3MjA0fQ.8dhCbCraziYS0AAF-hvXO8Dt1ZTXT76XqoP_uQiG8HQ",
   "usd": 0.03,
   "t": "2026-12-13T04:14:02"
+ },
+ "V_h2_ask": {
+  "id": "gen_3abcf994ce2642c68f43",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzNhYmNmOTk0Y2UyNjQyYzY4ZjQzIiwiZXhwIjoxNzk5NzI3MzI0fQ.4Ee8JP3CS0IgkCK2j-_Pbmz0JNOGnYPBGhGd0jr0MkQ",
+  "usd": 0.3,
+  "t": "2026-12-13T04:15:32"
+ },
+ "V_h3_gate": {
+  "id": "gen_cac947aea9d74816b017",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2NhYzk0N2FlYTlkNzQ4MTZiMDE3IiwiZXhwIjoxNzk5NzI3MzI0fQ.e3yGSu11IMKiSCdv6MsVoITkP3OwcoyV72H0CqPkDLg",
+  "usd": 0.3,
+  "t": "2026-12-13T04:15:33"
  }
 }

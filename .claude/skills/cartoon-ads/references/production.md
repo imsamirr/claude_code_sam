@@ -18,6 +18,10 @@
 - Two runs of kie.py on one folder at once are safe (the log merges), but check that a prompt edit landed before paying for a re-roll.
 - Song: Suno through Kie (`edit/song.py` in com480 or com478 is a working example); voiceover: ElevenLabs `eleven_v3`, speed about 1.0, no tempo filter.
 
+- Kling 3.0 pro (Kie and Revana) often cuts to a closer framing near 2.8 s of a 5 s clip even with multi_shots false (8 of 13 clips on COM508). Scan for it; use the two halves as two angles of one line, never across the jump.
+- Skin tones: write "fair, lightly tanned" or "deep brown", never "olive" (rendered green on COM508).
+- Revana (first in the generator order) is one balance shared by every editor: check get_balance right before each batch and send the hooks first.
+
 ## Edit
 - `ads/video/projects/com480/edit/checks480v2.py` measures checks 1, 2, 6 and 13 of `checks.md` on a master; copy it into the project. Run the 3 fps glitch scan and the product sheet on the FINAL render, after the last reframing pass.
 - A render that dies mid-way still leaves a playable, short master: assert the master's length against the timeline before delivering (com471 `edit/checks471.py`).

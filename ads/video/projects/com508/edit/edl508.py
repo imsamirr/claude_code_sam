@@ -13,8 +13,9 @@ F = 0.9
 PUSH = (1.0, 1.07)
 SET = {x[1]: x[0] for x in _sc.S}; LINE = {x[1]: x[2] for x in _sc.S}
 CAP_LOW = {"h2_hoka": 1500, "h2_ours": 1500, "h3_icefoot": 1500, "b01_bucket": 1500, "b03_pair": 1500, "b04_tie": 1500, "b04_slip": 1500, "b05_feet": 1500, "b06_cut": 1500, "b07_top": 1520, "b07_cut": 1500,
-           "b08_pov": 1480, "b09_flat": 1500, "b10_insole": 1500, "b11_heel": 1500, "b12_cush": 1500, "b12_roll": 1500, "b16_tag": 1560, "b16_ship": 1560, "b16_seal": 1560, "b16_card": 1560}
-EXTRA = {}          # per clip: in-point "ss", "end", "xf", "dt" (filled from the clip scan, edit/takes.md)
+           "b08_pov": 1480, "b09_flat": 1500, "b10_insole": 1500, "b11_heel": 1500, "b12_cush": 1500, "b12_roll": 1500, "b16_tag": 1560, "b16_ship": 1560, "b16_seal": 1300, "b16_card": 1620}
+EXTRA = {"b16_seal": {"zoom": (1.0, 1.08)}, "h1_bench": {"end": 3.0}, "h3_ice": {"end": 3.5}, "b01_fire": {"end": 1.8}, "b03_pair": {"end": 3.0}, "b04_tie": {"end": 2.6}, "b06_cut": {"end": 2.6}, "b09_flat": {"end": 2.6}, "b09_arch": {"end": 5.0}, "b11_walk": {"end": 3.4}, "b11_heel": {"end": 1.9}, "b04_lace": {"end": 6.0}, "b06_jen": {"end": 6.0}, "b11_knee": {"end": 6.0}, "b10_insole": {"end": 2.6}, "b12_cush": {"end": 2.6}, "b16_tag": {"end": 2.6}, "b16_ship": {"end": 2.6}, "b16_card": {"end": 2.6}}          # per clip: in-point "ss", "end", "xf", "dt" (filled from the clip scan, edit/takes.md)
+SPLIT = {"h2_ask": ("Disney, which", 3.0, {}), "h1_walk": ("did three", 3.0, {}), "b06_cut": ("jamming her", 2.85, {}), "b10_insole": ("stays solid", 2.85, {}), "b12_cush": ("softened each", 2.85, {}), "b16_card": ("HSA/FSA eligible.", 2.85, {})}
 def _plan():
     H, PL, prev_set = {}, {}, None
     for st, sid, line in [(x[0], x[1], x[2]) for x in _sc.S]:
@@ -23,6 +24,7 @@ def _plan():
         if sid == "end": PL["L17"].append(("below.", "end", 0.2, {"card": True, "dt": 0.75, "xf": 6})); continue
         if prev_set is not None and st != prev_set and not (first and sec.startswith("H")): ex.setdefault("xf", 5)   # a change of place is a short soft dissolve, never a bare hard cut (COM485 round 1)
         tgt.setdefault(sec, []).append((None if first else " ".join(words.split()[:2]), sid, ss, ex)); prev_set = st
+        if sid in SPLIT: ph2, ss2, ex2 = SPLIT[sid]; tgt[sec].append((ph2, sid, ss2, {**dict(ex2), "end": 99}))     # a second window of the same clip as its own angle (the clip cuts to a new framing mid-way)
     return H, PL
 HOOKS, PLAN = _plan()
 END_LINES = (("HOLIDAY SALE:", 104, (255, 255, 255), "b"), ("60% OFF SITEWIDE", 84, (255, 255, 255), "b"))     # StefanBrain's offer line (COM508 chat), split over two rows

@@ -6,3 +6,5 @@ out/
 gen/*.jpg
 gen/*.png
 gen/*.mp4
+song/*.mp3
+song/*.wav

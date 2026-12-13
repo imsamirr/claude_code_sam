@@ -150,7 +150,7 @@ S = [
  ("WALK", "b11_heel", "L11 Jen's crushed foam", [PROP],
   CUT.replace("an extreme", "An extreme") + " on concrete in golden light: the heel end of a white-and-blue Hoka Bondi running shoe whose white foam is crushed flat and thin; a " + JSK + " heel sits right above the concrete.",
   "The heel strikes down hard on the thin flat foam and the whole shoe jolts against the concrete.", "k"),
- ("WALK", "b11_knee", "L11 affecting her knees", [CSJ, "@K_b11_walk"],
+ ("WALK", "b11_knee", "L11 took the full impact", [CSJ, "@K_b11_walk"],
   "Same walkway and light as the reference picture. Medium shot of " + JEN + " stopped on the walkway, bending, one hand on her knee and the other pressing her lower back, wincing.",
   "She bends and rubs her knee, then straightens with a wince and presses her lower back.", "v"),
  ("WALK", "b11_sit", "L11 Halfway there, Jen", [CSJ, CSS, "@K_b11_walk"],

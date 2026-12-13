@@ -441,5 +441,14 @@
    "aspect_ratio": "9:16",
    "multi_shots": false
   }
+ },
+ {
+  "id": "V_b02_two",
+  "kind": "video",
+  "first": "@K_b02_two",
+  "prompt": "They walk side by side toward the camera at an easy pace, chatting. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
  }
 ]

@@ -30,216 +30,344 @@
   "gen/K_b14_last.png|10043374|1797135152": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797135152_K_b14_last.png",
   "gen/K_b15_box.png|8314857|1797134771": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797134771_K_b15_box.png",
   "gen/K_b16_tag.png|7103797|1797134772": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797134772_K_b16_tag.png",
-  "gen/K_b16_ship.png|7536923|1797134773": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797134773_K_b16_ship.png"
+  "gen/K_b16_ship.png|7536923|1797134773": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797134773_K_b16_ship.png",
+  "gen/K_b16_seal.png|6908022|1797134794": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797134794_K_b16_seal.png",
+  "gen/K_b16_card.png|7164566|1797134796": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797134796_K_b16_card.png",
+  "gen/K_b17_both.png|7176472|1797134797": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797134797_K_b17_both.png",
+  "gen/K_end.png|7408404|1797134798": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797134798_K_end.png",
+  "gen/K_b02_two.png|7879757|1797134678": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797134678_K_b02_two.png"
  },
  "V_b04_lace": {
   "task": "8264ee97186a09e77d2057e56db66a93",
   "kind": "video",
   "prompt": "Jen pulls her laces tight with effort; Sarah in the background lifts one shoe to put it on. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135172.008203
+  "state": "success",
+  "t": 1797135172.008203,
+  "url": "https://tempfile.aiquickdraw.com/v/8264ee97186a09e77d2057e56db66a93_0_1797135244.mp4",
+  "credits": 30.0
  },
  "V_b04_tie": {
   "task": "bc80453896d4645abfe1589680ab4fe3",
   "kind": "video",
   "prompt": "The hands pull the laces tight and tie a firm double knot; the shoe stays the same. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135176.4073017
+  "state": "success",
+  "t": 1797135176.4073017,
+  "url": "https://tempfile.aiquickdraw.com/k/bc80453896d4645abfe1589680ab4fe3_1_1797135341_7180.mp4",
+  "credits": 101.0
  },
  "V_b04_slip": {
   "task": "2b9d266ab2579006eae1a6736579742c",
   "kind": "video",
   "prompt": "The hand pulls the heel tab and the heel slides smoothly into the shoe until the foot is fully in; the hand lets go. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135180.717962
+  "state": "success",
+  "t": 1797135180.717962,
+  "url": "https://tempfile.aiquickdraw.com/k/2b9d266ab2579006eae1a6736579742c_1_1797135336_9093.mp4",
+  "credits": 101.0
  },
  "V_b04_stand": {
   "task": "addc367de07506600baeee00e243313f",
   "kind": "video",
   "prompt": "Sarah rises from the bed and bounces lightly on her toes with a big grin. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135184.542962
+  "state": "success",
+  "t": 1797135184.542962,
+  "url": "https://tempfile.aiquickdraw.com/v/addc367de07506600baeee00e243313f_0_1797135256.mp4",
+  "credits": 30.0
  },
  "V_b05_queue": {
   "task": "c6bfe4aba4c1a280004938bb858ca44a",
   "kind": "video",
   "prompt": "The line shuffles forward one small step; the two women fan themselves in the heat. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135188.6046958
+  "state": "success",
+  "t": 1797135188.6046958,
+  "url": "https://tempfile.aiquickdraw.com/v/c6bfe4aba4c1a280004938bb858ca44a_0_1797135258.mp4",
+  "credits": 30.0
  },
  "V_b05_feet": {
   "task": "3eae74d8d97971db10ef8dc531f3afe2",
   "kind": "video",
   "prompt": "Both pairs of feet shift their weight from foot to foot; heat shimmer ripples over the concrete. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135192.9753306
+  "state": "success",
+  "t": 1797135192.9753306,
+  "url": "https://tempfile.aiquickdraw.com/k/3eae74d8d97971db10ef8dc531f3afe2_1_1797135359_7706.mp4",
+  "credits": 101.0
  },
  "V_b06_jen": {
   "task": "0a891cf7b3beb6e5a6a43e34b8778b8c",
   "kind": "video",
   "prompt": "She winces, lifts one foot off the ground and flexes it, then sets it down carefully. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135196.7683253
+  "state": "success",
+  "t": 1797135196.7683253,
+  "url": "https://tempfile.aiquickdraw.com/v/0a891cf7b3beb6e5a6a43e34b8778b8c_0_1797135259.mp4",
+  "credits": 30.0
  },
  "V_b06_cut": {
   "task": "68fde4f6cf181edae6f1ce1e8ab1a8c1",
   "kind": "video",
   "prompt": "Seen through the window, the toes squirm and press against the narrow sides and the red bunion pushes against the wall; the shoe stays whole. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135201.9802895
+  "state": "success",
+  "t": 1797135201.9802895,
+  "url": "https://tempfile.aiquickdraw.com/k/68fde4f6cf181edae6f1ce1e8ab1a8c1_1_1797135367_6828.mp4",
+  "credits": 101.0
  },
  "V_b07_top": {
   "task": "39b3f8f2d980cbdad8ce463d0d8a2a3a",
   "kind": "video",
   "prompt": "The stretch knit over the toe boxes flexes gently and rises a little as the toes move inside; the feet stay planted. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135206.5913718
+  "state": "success",
+  "t": 1797135206.5913718,
+  "url": "https://tempfile.aiquickdraw.com/k/39b3f8f2d980cbdad8ce463d0d8a2a3a_1_1797135371_9532.mp4",
+  "credits": 101.0
  },
  "V_b07_cut": {
   "task": "0f3ef55f7820777c71c6eac9e7106060",
   "kind": "video",
   "prompt": "Seen through the window, the toes spread and wiggle freely inside the roomy toe box; the shoe stays whole. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135210.8580778
+  "state": "success",
+  "t": 1797135210.8580778,
+  "url": "https://tempfile.aiquickdraw.com/k/0f3ef55f7820777c71c6eac9e7106060_1_1797135301_1312.mp4",
+  "credits": 101.0
  },
  "V_b08_watch": {
   "task": "f4dd10665cc6a1e66a5cf280a62282b1",
   "kind": "video",
   "prompt": "She lifts her wrist and glances at the watch, the screen glows; her other hand keeps fanning. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135214.461038
+  "state": "success",
+  "t": 1797135214.461038,
+  "url": "https://tempfile.aiquickdraw.com/v/f4dd10665cc6a1e66a5cf280a62282b1_0_1797135493.mp4",
+  "credits": 30.0
  },
  "V_b08_pov": {
   "task": "aca8950449939c87fc6329b66bd11494",
   "kind": "video",
   "prompt": "Both pairs of feet walk forward over the cobblestones; the camera follows smoothly at ground level. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135218.8364801
+  "state": "success",
+  "t": 1797135218.8364801,
+  "url": "https://tempfile.aiquickdraw.com/v/aca8950449939c87fc6329b66bd11494_0_1797135290.mp4",
+  "credits": 30.0
  },
  "V_b08_jen": {
   "task": "7c7fed431d8b86d9e03f07e0b5854b3d",
   "kind": "video",
   "prompt": "She walks slowly with heavy, tired steps from left to right, her shoulders sagging. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135223.069463
+  "state": "success",
+  "t": 1797135223.069463,
+  "url": "https://tempfile.aiquickdraw.com/v/7c7fed431d8b86d9e03f07e0b5854b3d_0_1797135294.mp4",
+  "credits": 30.0
  },
  "V_b09_flat": {
   "task": "17369572c764c2863b1479fcc62b8095",
   "kind": "video",
   "prompt": "The foot presses down with full body weight and the thick white foam midsole squashes down flatter and flatter until it is thin and packed flat, and stays flat. Locked-off camera. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135227.9654047
+  "state": "success",
+  "t": 1797135227.9654047,
+  "url": "https://tempfile.aiquickdraw.com/k/17369572c764c2863b1479fcc62b8095_1_1797135308_3274.mp4",
+  "credits": 101.0
  },
  "V_b10_insole": {
   "task": "ec07a5549115623a1e18a93e540acf05",
   "kind": "video",
   "prompt": "The foot presses down with full weight; the raised arch of the insole holds firm and stays up under the arch of the foot. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135232.3664014
+  "state": "success",
+  "t": 1797135232.3664014,
+  "url": "https://tempfile.aiquickdraw.com/k/ec07a5549115623a1e18a93e540acf05_1_1797135408_1467.mp4",
+  "credits": 101.0
  },
  "V_b10_step": {
   "task": "8e00754e4d90eac5d2d46980e14125eb",
   "kind": "video",
   "prompt": "She walks confidently from left to right over the cobblestones with firm, steady steps, smiling. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135236.5530818
+  "state": "success",
+  "t": 1797135236.5530818,
+  "url": "https://tempfile.aiquickdraw.com/v/8e00754e4d90eac5d2d46980e14125eb_0_1797135313.mp4",
+  "credits": 30.0
  },
  "V_b11_walk": {
   "task": "bd37e6fbcf8ab63cd8a3c8defad05ec9",
   "kind": "video",
   "prompt": "They walk away toward the tram; Sarah walks easily, Jen slows and limps further behind. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135240.3631444
+  "state": "success",
+  "t": 1797135240.3631444,
+  "url": "https://tempfile.aiquickdraw.com/v/bd37e6fbcf8ab63cd8a3c8defad05ec9_0_1797135312.mp4",
+  "credits": 30.0
  },
  "V_b11_heel": {
   "task": "bef8cae1b60440e64882b40a92d1dac7",
   "kind": "video",
   "prompt": "The heel strikes down hard on the thin flat foam and the whole shoe jolts against the concrete. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135244.173402
+  "state": "success",
+  "t": 1797135244.173402,
+  "url": "https://tempfile.aiquickdraw.com/k/bef8cae1b60440e64882b40a92d1dac7_1_1797135335_5877.mp4",
+  "credits": 101.0
  },
  "V_b09_arch": {
   "task": "2fa631047740eb4d4353149160293145",
   "kind": "video",
   "prompt": "She presses her hand under the arch of her foot through the shoe and winces, then sets the foot down gingerly. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135245.3773224
+  "state": "success",
+  "t": 1797135245.3773224,
+  "url": "https://tempfile.aiquickdraw.com/v/2fa631047740eb4d4353149160293145_0_1797135316.mp4",
+  "credits": 30.0
  },
  "V_b11_knee": {
   "task": "6bedd5ec0d1437a161b9bd3d18ed1144",
   "kind": "video",
   "prompt": "She bends and rubs her knee, then straightens with a wince and presses her lower back. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135247.9702356
+  "state": "success",
+  "t": 1797135247.9702356,
+  "url": "https://tempfile.aiquickdraw.com/v/6bedd5ec0d1437a161b9bd3d18ed1144_0_1797135317.mp4",
+  "credits": 30.0
  },
  "V_b11_sit": {
   "task": "bf4889ef5367c7733b6b5a5e3aa57219",
   "kind": "video",
   "prompt": "Jen sits down heavily on the bench and lets out a breath; Sarah turns back toward her. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135251.5849798
+  "state": "success",
+  "t": 1797135251.5849798,
+  "url": "https://tempfile.aiquickdraw.com/v/bf4889ef5367c7733b6b5a5e3aa57219_0_1797135314.mp4",
+  "credits": 30.0
  },
  "V_b12_cush": {
   "task": "bea77e501882459357dd832ce268534e",
   "kind": "video",
   "prompt": "The heel lands and the cushion under it compresses softly and springs back; the shoe stays whole. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135256.2401
+  "state": "success",
+  "t": 1797135256.2401,
+  "url": "https://tempfile.aiquickdraw.com/k/bea77e501882459357dd832ce268534e_1_1797135379_5357.mp4",
+  "credits": 101.0
  },
  "V_b12_roll": {
   "task": "687a7cbd8d40dcd3634dfa69ef0c3750",
   "kind": "video",
   "prompt": "The shoe rolls smoothly forward on its curved rocker sole from the heel through to the toe and pushes off. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135260.4616685
+  "state": "success",
+  "t": 1797135260.4616685,
+  "url": "https://tempfile.aiquickdraw.com/k/687a7cbd8d40dcd3634dfa69ef0c3750_1_1797135371_4396.mp4",
+  "credits": 101.0
  },
  "V_b12_stride": {
   "task": "c784539d4d0c57d5405570460439bf49",
   "kind": "video",
   "prompt": "She walks toward the camera with an easy, relaxed stride, smiling. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135264.1838784
+  "state": "success",
+  "t": 1797135264.1838784,
+  "url": "https://tempfile.aiquickdraw.com/v/c784539d4d0c57d5405570460439bf49_0_1797135339.mp4",
+  "credits": 30.0
  },
  "V_b13_bench": {
   "task": "876ef4a677b9ff2e1c1310100dcc992c",
   "kind": "video",
   "prompt": "She waves weakly as if waving a friend on, then drops her hand; people walk past. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135267.8904824
+  "state": "success",
+  "t": 1797135267.8904824,
+  "url": "https://tempfile.aiquickdraw.com/v/876ef4a677b9ff2e1c1310100dcc992c_0_1797135337.mp4",
+  "credits": 30.0
  },
  "V_b13_text": {
   "task": "649e51d7fe14d8337d3ee86bbc66be50",
   "kind": "video",
   "prompt": "She types on the phone, sighs and lowers it to her lap. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135271.123894
+  "state": "success",
+  "t": 1797135271.123894,
+  "url": "https://tempfile.aiquickdraw.com/v/649e51d7fe14d8337d3ee86bbc66be50_0_1797135535.mp4",
+  "credits": 30.0
  },
  "V_b14_day3": {
   "task": "51819671590f5c4b4cbb4ee63f8a5a36",
   "kind": "video",
   "prompt": "She walks toward the camera with a bouncy stride and takes a bite of cotton candy, smiling. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135275.5999568
+  "state": "success",
+  "t": 1797135275.5999568,
+  "url": "https://tempfile.aiquickdraw.com/v/51819671590f5c4b4cbb4ee63f8a5a36_0_1797135538.mp4",
+  "credits": 30.0
  },
  "V_b14_last": {
   "task": "91d9fc9bb67a5165ba62ee77345842fa",
   "kind": "video",
   "prompt": "A giant golden firework bursts and rains down sparkles; she claps and cheers. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135279.4398198
+  "state": "success",
+  "t": 1797135279.4398198,
+  "url": "https://tempfile.aiquickdraw.com/v/91d9fc9bb67a5165ba62ee77345842fa_0_1797135360.mp4",
+  "credits": 30.0
  },
  "V_b15_box": {
   "task": "2c9549b7565faa6f2e64a74c1f2b9a9e",
   "kind": "video",
   "prompt": "Sarah hands the box over and Jen takes it with a warm smile and looks inside. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135282.8590565
+  "state": "success",
+  "t": 1797135282.8590565,
+  "url": "https://tempfile.aiquickdraw.com/v/2c9549b7565faa6f2e64a74c1f2b9a9e_0_1797135545.mp4",
+  "credits": 30.0
  },
  "V_b16_tag": {
   "task": "1b9ae6bab8acb30b76aad81f7caf2027",
   "kind": "video",
   "prompt": "The string lights twinkle softly and the tag sways slightly; the shoes do not change. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797135287.5475554
+  "state": "success",
+  "t": 1797135287.5475554,
+  "url": "https://tempfile.aiquickdraw.com/k/1b9ae6bab8acb30b76aad81f7caf2027_1_1797135431_2186.mp4",
+  "credits": 101.0
+ },
+ "V_b16_ship": {
+  "task": "7291a18404738034b50a1e0db51d0836",
+  "kind": "video",
+  "prompt": "The string lights twinkle and the tissue paper rustles slightly; nothing else moves. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797135292.1287904,
+  "url": "https://tempfile.aiquickdraw.com/k/7291a18404738034b50a1e0db51d0836_1_1797135415_3670.mp4",
+  "credits": 101.0
+ },
+ "V_b16_seal": {
+  "task": "cd3684a26ad4ba301721cc597cf1131a",
+  "kind": "video",
+  "prompt": "The string lights twinkle and the gold seal glints; nothing else moves. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797135296.6705692,
+  "url": "https://tempfile.aiquickdraw.com/k/cd3684a26ad4ba301721cc597cf1131a_1_1797135409_9366.mp4",
+  "credits": 101.0
+ },
+ "V_b16_card": {
+  "task": "097322be946d50516f43b431fb555206",
+  "kind": "video",
+  "prompt": "The string lights twinkle and the card catches a soft glint; nothing else moves. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797135300.7876844,
+  "url": "https://tempfile.aiquickdraw.com/k/097322be946d50516f43b431fb555206_1_1797135445_2288.mp4",
+  "credits": 101.0
+ },
+ "V_b17_both": {
+  "task": "a3a0811c94108fe62177eb3bc419d0e0",
+  "kind": "video",
+  "prompt": "They walk arm in arm toward the camera with light, happy steps, laughing. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797135304.3918424,
+  "url": "https://tempfile.aiquickdraw.com/v/a3a0811c94108fe62177eb3bc419d0e0_0_1797135374.mp4",
+  "credits": 30.0
+ },
+ "V_end": {
+  "task": "55bda3ff446d1662f24673bad84662ac",
+  "kind": "video",
+  "prompt": "The string lights twinkle and soft palm-leaf shadows sway slowly behind; the shoes do not change. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797135308.3208919,
+  "url": "https://tempfile.aiquickdraw.com/k/55bda3ff446d1662f24673bad84662ac_1_1797135431_8178.mp4",
+  "credits": 101.0
+ },
+ "_spend": [
+  {
+   "jobs": "gen/jobs_kie.json",
+   "before": 28105.4,
+   "after": 25809.4,
+   "used": 2296.0,
+   "at": "2026-12-13 04:19:15"
+  }
+ ],
+ "V_b02_two": {
+  "task": "db72f7c6bea8d62527300cd1593790fa",
+  "kind": "video",
+  "prompt": "They walk side by side toward the camera at an easy pace, chatting. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797135336.8187687,
+  "url": "https://tempfile.aiquickdraw.com/v/db72f7c6bea8d62527300cd1593790fa_0_1797135435.mp4",
+  "credits": 30.0
  }
 }
