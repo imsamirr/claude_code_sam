@@ -52,7 +52,7 @@ These shape every judgement in this skill, not only the strategy sections. The p
    recuts cite the retention point.
 7. **Scale horizontally.** Spread each winner across execution × ICP × mechanism × market, one
    transfer at a time, and aim for 20–30 diverse ads per winner.
-8. **Weekly bet mix:** 60–70% iterations, 20–30% horizontal or new-market, ~10% swings. Every bet has
+8. **Weekly bet mix:** 70% iterations of winners (ads over $5K), 30% net new (new angles, ICPs, formats, swings); user rule 2026-12-13. Every bet has
    a parent, a hypothesis, a kill signal, and what we learn if it loses. The only acceptable weekly
    outcomes are winners or acquired intelligence.
 9. **Opportunity map before ideas.** Go from DTC-wide structures scaling now, to the category, to at
@@ -249,8 +249,8 @@ Sections, in this order:
 7. **Horizontal scaling grid** for the top 1–2 winners: execution × ICP × mechanism × market cells,
    with 6–10 named ads to make. Mark which cells already exist in the account.
 8. **Next week's bet mix**:
-   - a table by angle/market, ICP, format and awareness stage, at about 60–70% iterations, 20–30%
-     horizontal or new-market, and ~10% swings
+   - a table by angle/market, ICP, format and awareness stage, at 70% iterations of winners and
+     30% net new (user rule, 2026-12-13)
    - each bet's parent ad, hypothesis and kill signal
    - the coverage gap it closes
    - what we'll learn even if it loses

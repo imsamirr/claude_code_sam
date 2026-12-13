@@ -11,6 +11,11 @@ Sources, studied 2026-12-06:
 - **Idan Frenkel**: a 2h51m live build of a winning AI-animation ad. On the research doc, choosing a
   format gap, the goal-gradient script, the checklist pass and the 3-hooks × 1-body brief.
 
+Links (re-confirmed 2026-12-13): Matthew Volkwyn interviews "IM8's Lead Strategist Scaled to $10M In Ad Spend"
+(youtube.com/watch?v=ief1qT7Noyw) and "Ex-Resilia Strategist Reveals How To Scale Ad Spend In 2027"
+(youtube.com/watch?v=M3qTXb813MI); X posts by @_deniskim (2131145084569563589), @johnnykam20
+(2131828291971764541) and @Idan_Frenkel8 (2129284048635998702).
+
 Their dollar figures describe their accounts. Use them as shapes, not targets for ours.
 
 ---
@@ -331,9 +336,9 @@ what it will teach.
 **Weekly plan** (report section 9 and the Monday plan):
 1. **Bet mix table.** Next week's tests by *angle/market*, by *ICP*, by *format/script structure* and by
    *awareness stage*, with % of tests and est. budget. Target mix:
-   - about **60–70% iterations** of proven winners (levers A/B/C, horizontal transfers)
-   - about **20–30% horizontal or new-market bets**
-   - about **10% swings**: an unlocked format, or climbing a rung
+   - **70% iterations** of proven winners: ads over $5K spend (levers A/B/C, horizontal transfers)
+   - **30% net new**: new angles/markets, new ICPs, unlocked formats and swings (climbing a rung)
+   - (user rule, 2026-12-13: "70% iterations of our winners and 30% net new concepts")
 2. **Each bet names** the parent ad, the variable, the hypothesis, and the kill signal (for example,
    hook rate under 25% after 5K impressions, or no purchase by 2× CPA).
 3. **Coverage gaps it closes**: the formats, ICPs and stages we're missing.

@@ -23,7 +23,7 @@ Don't call Atria again for data that's already in these files.
 - **Horizontal grid** for the top 1–2 winners: 6–10 named ads across execution × ICP × mechanism ×
   market, marking cells that already exist.
 - **Bet mix:** about 10 bets.
-  - 60–70% iterations, 20–30% horizontal or new-market, ~10% swings.
+  - 70% iterations of winners (ads over $5K), 30% net new (new angles, ICPs, formats, swings). User rule, 2026-12-13.
   - At least one bet goes into an underfunded cheap cell (e.g. 60+ balance).
   - Each bet: parent, hypothesis, kill signal, the gap it closes, and what we learn if it loses.
 

@@ -167,8 +167,8 @@ Each concept card holds:
   proof believability, CTA clarity. Cut anything under 60.
 - Rank by evidence × timing × production ease.
 - **Weekly plan.** If asked for the plan for the week, give a bet-mix table by angle/market, ICP,
-  format and awareness stage, at about 60–70% iterations of proven winners, 20–30% horizontal or
-  new-market bets, and ~10% swings. Each bet gets a parent, hypothesis and kill signal. Every week
+  format and awareness stage, at **70% iterations of proven winners (ads over $5K) and 30% net new**
+  (new angles, ICPs, formats and swings) — user rule, 2026-12-13. Each bet gets a parent, hypothesis and kill signal. Every week
   should produce winners or acquired intelligence.
 - Save the full cards to `ads/brands/<brand>/research/concepts_<YYYY-MM-DD>.md`, then commit and push.
 - In chat, give a compact ranked table plus the top 3–5 in detail. Use full Atria ad names when citing
