@@ -5,7 +5,7 @@ description: Make and revise drama ads for ComfortWear (WearOrtho): photoreal, A
 
 # Drama ads (ComfortWear)
 
-Started 2026-12-07 at the user's request ("I want you to also study how to make drama ads"). Source: a study of ten ads, `ads/video/research/drama/DRAMA_ADS_STUDY_2026-12-07.md`, with contact sheets. **No drama ad has been built or reviewed here yet.** Everything under "Production" is a plan to be proven on the first build; replace it with what that build measures and what the user says. User notes go in `feedback/` and outrank everything in this file.
+Started 2026-12-07 at the user's request ("I want you to also study how to make drama ads"). Source: a study of ten ads, `ads/video/research/drama/DRAMA_ADS_STUDY_2026-12-07.md`, with contact sheets. The first build (COM510, 2026-12-13) proved the Production section below; no user review of a drama ad yet. User notes go in `feedback/` and outrank everything in this file.
 
 **What a drama ad is.** A film, not an ad with a story on top. Named characters speak to each other, lip-synced, in one consistent photoreal world; there is no narrator and no headline; the viewer learns about the shoe when a character does. If the script can be read aloud by one voice over pictures, it is not this format: send it to `cartoon-ads` or `dr-video-editing`.
 
@@ -54,17 +54,16 @@ Commit the file for each gate before starting the next (project folder `ads/vide
 7. **Edit** → dialogue cut first to the audio, then inserts, time cards, captions, music, the closing pack shot. Three hook versions.
 8. **Checks** → `references/checks.md`, all of it, on the rendered files. Then deliver to Drive and the Notion task as the board workflow says, and report what was spent.
 
-## Production (plan, unproven)
+## Production (proven on COM510, 2026-12-13; retro in `feedback/2026-12-13_COM510_first-build-retro.md`)
 
-Read `../dr-video-editing/references/animation_kie.md` for the Kie API, models and prices, and `../cartoon-ads/references/production.md` for keyframe and continuity practice; the differences for drama:
+Generators follow the repo `CLAUDE.md` order (Revana first). Everything below ran on Revana; `../dr-video-editing/references/animation_kie.md` is the Kie fallback.
 
-- **Keyframes:** Nano Banana Pro with the character sheets, the set's master frame and the product photo as references; photoreal, 9:16.
-- **Talking shots, two routes; test both on one exchange before committing the film to either, and record the result here:**
-  - A. Veo 3.1 from the keyframe with the line in the prompt, so picture and voice are generated together. Risk: the voice drifts between clips of the same character, and words can be changed or dropped. Check every clip's speech against the script.
-  - B. Voice first (one ElevenLabs voice per character), then lip-sync the keyframe to that audio (`kling/ai-avatar-pro`; send jobs one at a time, it failed in batches on COM483). Voices stay constant; body movement is limited, so use it for singles and close-ups.
-  Likely mix: B for dialogue singles, Veo without speech for wides, walking, reactions and inserts.
-- **Non-speaking shots** end the motion prompt with "no speech" as in the cartoon pipeline.
-- **Cost estimate given to the user on 2026-12-07 (unmeasured; replace with the first build's log).** Kie credits at about $0.005 each, from prices measured on earlier builds: keyframe 8–18, 8 s Veo clip 30–60, lip-sync about 20 per second of speech (COM483: 1,397 for 70 s; COM494: 811 for 40 s), re-rolls 40–55 % on top (COM480 v2). Two characters on one set, 2.5–4 min: 4,000–6,000 credits. Ensemble film, 4–6 min, 100–170 shots: 8,000–12,000. A revision round adds 30–50 %. No cap was set by the user; report credits per ad and per stage.
+- **Keyframes:** Revana `nano-banana-pro` 2K 9:16, $0.04 each. Make the character sheets and one set master first, then one approved over-the-shoulder frame; every later keyframe takes the character sheet + that OTS frame (or the set master) as references. Ask for one shot size tighter than wanted: "medium" came back knees-up. Keep prop text out of focus in the prompt.
+- **Talking shots = Route B, one clip per camera setup.** Both routes said every word right in the test (Veo 3.1 Lite and Seedance 2.0 Mini with the line in the prompt; ElevenLabs + OmniHuman), but only B keeps one voice per character. ElevenLabs v3 one voice per character → ASR every take against the script (`edit/tools/vo_check.py`) → join all lines of one setup into one track (0.4 s lead, 1.6 s gaps, pad to ≥ 4 s) → upload → Revana `omnihuman-2.0` from that setup's keyframe ($0.09/s, 716x1284). Measured lag clip vs track 0.00 s, so a line's offset in the track is its clip timecode; faces held over 76 s. Gaps give free listening footage.
+- **Inserts and reactions:** Revana `seedance-2.0-mini` 720p, $0.05/s, 4–8 s, prompt ends "no speech, no text". It can make its own internal cuts: scene-detect every clip (`ffmpeg -vf "select='gt(scene,0.3)',showinfo"`) and never lay a cutaway across one.
+- **Edit:** dialogue track from the clean ElevenLabs files; picture cut from the setup clips at each line's offset (cut 0.12 s before the speaker starts); listener reactions and inserts laid over running lines; captions from ASR word times mapped onto the script's own words. Engine: `ads/video/projects/com510/edit/{edl,render}.py`. If loudnorm feeds another amix, pad it first (`apad`) or its last 3 s are dropped.
+- **Measured cost (COM510, 3:38, 4 characters, 52 lines, 111 shots):** Revana $33.61 ($27.63 OmniHuman, $3.90 Seedance Mini, $1.08 keyframes, $1.00 route test), ElevenLabs ≈ 4,650 characters, StefanBrain 2 turns. No re-rolls were needed. Budget a revision round at +30–50 %.
+- Revana `get_videos` returns finished pictures inline; poll image jobs in small groups.
 
 ## Keep improving
 
