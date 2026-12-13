@@ -1,0 +1,8 @@
+vo/*.wav
+vo/*.mp3
+tl/*.wav
+build/
+out/
+gen/*.jpg
+gen/*.png
+gen/*.mp4

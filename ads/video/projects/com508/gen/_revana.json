@@ -1,0 +1,423 @@
+{
+ "cs_sarah": {
+  "id": "gen_7951d541344240d891e4",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzc5NTFkNTQxMzQ0MjQwZDg5MWU0IiwiZXhwIjoxNzk5NzI2MTgzfQ.9dX8K-YgaCYCy69I1y98a_tbxhNYv6-tfxY37kWD5fs",
+  "usd": 0.04
+ },
+ "cs_jen": {
+  "id": "gen_6cbf5b1f7b574855b8fb",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzZjYmY1YjFmN2I1NzQ4NTViOGZiIiwiZXhwIjoxNzk5NzI2MTc0fQ.p2esrN_v445U0C4tCTgYoxujn45rIkTLKwvGsDIbQQM",
+  "usd": 0.04
+ },
+ "prop_shoes": {
+  "id": "gen_383e577bb1ac4d68907e",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzM4M2U1NzdiYjFhYzRkNjg5MDdlIiwiZXhwIjoxNzk5NzI2MTgzfQ.LD6EbfjDC-Rwe_q1Wba8JNgDusdfsik6mPYHTwj2PGw",
+  "usd": 0.04
+ },
+ "GP": {
+  "id": "upload",
+  "url": "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_56f3576ecbd5496f0cf46caf/shoe_grey_pink.png",
+  "usd": 0
+ },
+ "NB": {
+  "id": "upload",
+  "url": "https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_01d0c0e72e209899ed972612/shoe_navy_blue.png",
+  "usd": 0
+ },
+ "K_h1_walk": {
+  "id": "gen_7ddb256fd4ea47cab69b",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzdkZGIyNTZmZDRlYTQ3Y2FiNjliIiwiZXhwIjoxNzk5NzI2NjE4fQ.LP5feTKcbRx-XVUDupzZiIA49_oj-Pz6f5fRveE2sSY",
+  "usd": 0.03,
+  "t": "2026-12-13T04:03:58"
+ },
+ "K_h1_bench": {
+  "id": "gen_19cf08173b024cb9a96f",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzE5Y2YwODE3M2IwMjRjYjlhOTZmIiwiZXhwIjoxNzk5NzI2NjIzfQ.u6JkfRJok9wJYWoHYBCVRXADzMmkBl-T2pxj-WzBNNI",
+  "usd": 0.03,
+  "t": "2026-12-13T04:04:00"
+ },
+ "K_h1_pack": {
+  "id": "gen_a41c786012d7404f88c8",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2E0MWM3ODYwMTJkNzQwNGY4OGM4IiwiZXhwIjoxNzk5NzI2NjIzfQ.eYW1A4ltdOqp3_UpXSVD6xzbTbXj5TmxEV_tK20-BjA",
+  "usd": 0.03,
+  "t": "2026-12-13T04:04:01"
+ },
+ "K_h2_ask": {
+  "id": "gen_ae3061165a1e4c08a243",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2FlMzA2MTE2NWExZTRjMDhhMjQzIiwiZXhwIjoxNzk5NzI2NjIzfQ.Vqvyz980WH_4fstH0zejfTe0aXRrB8F-3WRx9bqoU6E",
+  "usd": 0.03,
+  "t": "2026-12-13T04:04:03"
+ },
+ "K_h3_gate": {
+  "id": "gen_b7340d09a3a74098b223",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2I3MzQwZDA5YTNhNzQwOThiMjIzIiwiZXhwIjoxNzk5NzI2NjIzfQ.dtCSl1zZ6oTeHDUa4BNDWXq13HPXPGrPkAxtMTQMwUg",
+  "usd": 0.03,
+  "t": "2026-12-13T04:04:04"
+ },
+ "K_h3_fire": {
+  "id": "gen_c7aaea8752e54690a2a0",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2M3YWFlYTg3NTJlNTQ2OTBhMmEwIiwiZXhwIjoxNzk5NzI2NjQ2fQ.CbsplaeCQNq5Tt_mH86CE3Ya2ytfJpXULIUugxPVci4",
+  "usd": 0.03,
+  "t": "2026-12-13T04:04:17"
+ },
+ "K_h3_ice": {
+  "id": "gen_2100d872c3c446cdbfe2",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzIxMDBkODcyYzNjNDQ2Y2RiZmUyIiwiZXhwIjoxNzk5NzI2NjQ2fQ.4bQZCpL4t2Z23v77Qy_i8LTcxa9s8yepetSiMPu4IAM",
+  "usd": 0.03,
+  "t": "2026-12-13T04:04:18"
+ },
+ "K_b01_fire": {
+  "id": "gen_ce228335f5ed44f6bec7",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2NlMjI4MzM1ZjVlZDQ0ZjZiZWM3IiwiZXhwIjoxNzk5NzI2NjQ2fQ.i-alwedhQmt2sUPqGN8S0Q3njC47jFM6jl4RXV4TeKA",
+  "usd": 0.03,
+  "t": "2026-12-13T04:04:19"
+ },
+ "K_b01_room": {
+  "id": "gen_a48cc5329f66435883c0",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2E0OGNjNTMyOWY2NjQzNTg4M2MwIiwiZXhwIjoxNzk5NzI2NjQ2fQ.X2pul3Kk6zhAWax_EextQH_ZEMr_Hg2vkBb1CxRMQVg",
+  "usd": 0.03,
+  "t": "2026-12-13T04:04:21"
+ },
+ "K_b02_two": {
+  "id": "gen_40fa7e83e5b4423eac72",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzQwZmE3ZTgzZTViNDQyM2VhYzcyIiwiZXhwIjoxNzk5NzI2NjYyfQ.IHmHcg4lh0BdIhD_VZ-NUxns4ahAwb4bQQtY2NLcZqc",
+  "usd": 0.03,
+  "t": "2026-12-13T04:04:36"
+ },
+ "K_b02_heat": {
+  "id": "gen_9ffcf802fe0249b6839f",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzlmZmNmODAyZmUwMjQ5YjY4MzlmIiwiZXhwIjoxNzk5NzI2NjYyfQ.U9vAMGRP_5JVi309pwMsiNEi1MnGHulzpBXe7vIB-sU",
+  "usd": 0.03,
+  "t": "2026-12-13T04:04:38"
+ },
+ "K_b03_pair": {
+  "id": "gen_ac1b53a7aa6f4033a633",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2FjMWI1M2E3YWE2ZjQwMzNhNjMzIiwiZXhwIjoxNzk5NzI2OTI4fQ.ldXXJT08aXy49Q-wAzjJR5yqSg4dzu_0WNGJjl1Jmyk",
+  "usd": 0.03,
+  "t": "2026-12-13T04:09:05"
+ },
+ "K_b04_lace": {
+  "id": "gen_05b45212c15646e7b108",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzA1YjQ1MjEyYzE1NjQ2ZTdiMTA4IiwiZXhwIjoxNzk5NzI2NjYyfQ.I4tvGpZlFjDuuFOmCz35f4Yk1ofU9IpDrUQQt0I_RZ8",
+  "usd": 0.03,
+  "t": "2026-12-13T04:04:41"
+ },
+ "K_b05_queue": {
+  "id": "gen_f65157b111cb4b6c83ff",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2Y2NTE1N2IxMTFjYjRiNmM4M2ZmIiwiZXhwIjoxNzk5NzI2NjgzfQ.4YNWOfot-78IxhQH6Y-j9vhpojJkBhFJIFbVYJ2q-Qo",
+  "usd": 0.03,
+  "t": "2026-12-13T04:04:55"
+ },
+ "K_b06_cut": {
+  "id": "gen_e5de15af581f40779c56",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2U1ZGUxNWFmNTgxZjQwNzc5YzU2IiwiZXhwIjoxNzk5NzI2NjgzfQ.hLjc49HxQRYsEVjObcjIom9QrfE2tb8_TJ2ZtaMZs_g",
+  "usd": 0.03,
+  "t": "2026-12-13T04:04:57"
+ },
+ "K_b07_top": {
+  "id": "gen_7c7d3fbae3f54e408cc9",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzdjN2QzZmJhZTNmNTRlNDA4Y2M5IiwiZXhwIjoxNzk5NzI2NjgzfQ.mbVf6blE9Q-irJVDV-MyGJQmSjnqvJw4Z8EZjUNmWj8",
+  "usd": 0.03,
+  "t": "2026-12-13T04:04:58"
+ },
+ "K_b07_cut": {
+  "id": "gen_ce0e65a5011c4eda9ae3",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2NlMGU2NWE1MDExYzRlZGE5YWUzIiwiZXhwIjoxNzk5NzI2OTI4fQ.tN27I7YZ57SLle5KIDDlI5FMSrtSSkjPeBHbZW9nitA",
+  "usd": 0.03,
+  "t": "2026-12-13T04:09:07"
+ },
+ "K_b08_watch": {
+  "id": "gen_7ab11006573d45a4b05d",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzdhYjExMDA2NTczZDQ1YTRiMDVkIiwiZXhwIjoxNzk5NzI2OTI4fQ.Q3VubZF39FD7GeloyMGpl_tn_x79jcAk2a-OVE4YMIU",
+  "usd": 0.03,
+  "t": "2026-12-13T04:09:08"
+ },
+ "K_b08_pov": {
+  "id": "gen_21ab889e75d3468f9d91",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzIxYWI4ODllNzVkMzQ2OGY5ZDkxIiwiZXhwIjoxNzk5NzI2OTI4fQ.ybPr4lBoOl9mfbzB02KnhR_7allq-vV_pugg36SVpm0",
+  "usd": 0.03,
+  "t": "2026-12-13T04:09:10"
+ },
+ "K_b08_jen": {
+  "id": "gen_5efb399e567b4147ae4a",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzVlZmIzOTllNTY3YjQxNDdhZTRhIiwiZXhwIjoxNzk5NzI2NzAxfQ.7sRiSgYaOQ4XqZFeyAnFeDwZYgXY8NhWeYuhhAg6Ftk",
+  "usd": 0.03,
+  "t": "2026-12-13T04:05:17"
+ },
+ "K_b09_flat": {
+  "id": "gen_7c9dba2f5256470abe9f",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzdjOWRiYTJmNTI1NjQ3MGFiZTlmIiwiZXhwIjoxNzk5NzI2OTUxfQ.A3rqKrCnhVk7LnFYvjqElr5c45Gbtw3KqJlWcfXvn_o",
+  "usd": 0.03,
+  "t": "2026-12-13T04:09:22"
+ },
+ "K_b10_insole": {
+  "id": "gen_667585ba9cdc431cbd40",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzY2NzU4NWJhOWNkYzQzMWNiZDQwIiwiZXhwIjoxNzk5NzI2OTUxfQ.gFiwOJjkYdx3bOSAOPCXfypKLfEJpD_HL86cyWh1hFE",
+  "usd": 0.03,
+  "t": "2026-12-13T04:09:24"
+ },
+ "K_b10_step": {
+  "id": "gen_50f1da1f98ae4519b564",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzUwZjFkYTFmOThhZTQ1MTliNTY0IiwiZXhwIjoxNzk5NzI2NzIwfQ.x_p4p34u2hmCI5B-kNYE7TW5joCaXy-ZaDZEg4_z9CM",
+  "usd": 0.03,
+  "t": "2026-12-13T04:05:33"
+ },
+ "K_b11_walk": {
+  "id": "gen_b9747eac3e8f482eb014",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2I5NzQ3ZWFjM2U4ZjQ4MmViMDE0IiwiZXhwIjoxNzk5NzI2NzIwfQ.f-XdxiBhxlC9lqKxUTbwcYR8kURYNUWCNu3i635kshA",
+  "usd": 0.03,
+  "t": "2026-12-13T04:05:34"
+ },
+ "K_b11_heel": {
+  "id": "gen_f08d7137e20f42b189b1",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2YwOGQ3MTM3ZTIwZjQyYjE4OWIxIiwiZXhwIjoxNzk5NzI2NzIwfQ.oJNKem96OxwDEqe85KzIvUnKttDvavwI8SopozHdivw",
+  "usd": 0.03,
+  "t": "2026-12-13T04:05:36"
+ },
+ "K_b12_cush": {
+  "id": "gen_03786bcdd725446b8732",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzAzNzg2YmNkZDcyNTQ0NmI4NzMyIiwiZXhwIjoxNzk5NzI2OTUxfQ.aH-ZYLs3bHjwYT608EUv9LcX-FHXhmslY8PyHrFA6OU",
+  "usd": 0.03,
+  "t": "2026-12-13T04:09:25"
+ },
+ "K_b12_roll": {
+  "id": "gen_51c974f6daae4d9b9508",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzUxYzk3NGY2ZGFhZTRkOWI5NTA4IiwiZXhwIjoxNzk5NzI2NzM3fQ.mxQYMRrCpIW98CwQONrKiSwfk7typR7fXbNT8_kSwZM",
+  "usd": 0.03,
+  "t": "2026-12-13T04:05:51"
+ },
+ "K_b13_bench": {
+  "id": "gen_853d20e66ca34ef99464",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzg1M2QyMGU2NmNhMzRlZjk5NDY0IiwiZXhwIjoxNzk5NzI2NzM3fQ.-uKeEQfQTBoQXrVE4rK4-9lm36kgK1rIig8lMEhUF5Y",
+  "usd": 0.03,
+  "t": "2026-12-13T04:05:52"
+ },
+ "K_b13_text": {
+  "id": "gen_fab9eb760f0f4551afe7",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2ZhYjllYjc2MGYwZjQ1NTFhZmU3IiwiZXhwIjoxNzk5NzI2NzM3fQ.WjoZe0wXAiLvoE_Kg7X5E4y1qef-50U1Dvaom-p38Bw",
+  "usd": 0.03,
+  "t": "2026-12-13T04:05:53"
+ },
+ "K_b14_day3": {
+  "id": "gen_c02ae1828f364a65878d",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2MwMmFlMTgyOGYzNjRhNjU4NzhkIiwiZXhwIjoxNzk5NzI2NzU1fQ.GXpznrDws7cj9hlCzKe-gOXzhL7hPtmfRzGGqzy3ibk",
+  "usd": 0.03,
+  "t": "2026-12-13T04:06:08"
+ },
+ "K_b15_box": {
+  "id": "gen_38f4ed39a16347a9a044",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzM4ZjRlZDM5YTE2MzQ3YTlhMDQ0IiwiZXhwIjoxNzk5NzI2NzU1fQ.ybCuo3fk_9vcyJ6phMx6fBgl6B64eYMYbJzye4CZ28E",
+  "usd": 0.03,
+  "t": "2026-12-13T04:06:10"
+ },
+ "K_b16_tag": {
+  "id": "gen_bb1070b6804a4dc8998d",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2JiMTA3MGI2ODA0YTRkYzg5OThkIiwiZXhwIjoxNzk5NzI2NzU1fQ.EEx_Ks5Z-fo0iR-3pTCRSjKLy8KOyV24svELVMngyAw",
+  "usd": 0.03,
+  "t": "2026-12-13T04:06:11"
+ },
+ "K_b16_ship": {
+  "id": "gen_88db35340d3143dea077",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzg4ZGIzNTM0MGQzMTQzZGVhMDc3IiwiZXhwIjoxNzk5NzI2NzU1fQ.Pgr3KKZw0lFqCJZdPotvPQKOB368Zi6lOhjkfS_5MOs",
+  "usd": 0.03,
+  "t": "2026-12-13T04:06:12"
+ },
+ "K_b16_seal": {
+  "id": "gen_4ad70e705cc949c9b6f6",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzRhZDcwZTcwNWNjOTQ5YzliNmY2IiwiZXhwIjoxNzk5NzI2NzczfQ.I73V17p4oCSb6UsLjC4AZxt3BUswVW48kIg-QUrXu44",
+  "usd": 0.03,
+  "t": "2026-12-13T04:06:33"
+ },
+ "K_b16_card": {
+  "id": "gen_724f553a04534e2aade5",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzcyNGY1NTNhMDQ1MzRlMmFhZGU1IiwiZXhwIjoxNzk5NzI2NzczfQ.5TE4XnY1yuOUC6JYdr1nF1zTxl-i9y_Tc5-SqZ8U4MA",
+  "usd": 0.03,
+  "t": "2026-12-13T04:06:35"
+ },
+ "K_b17_both": {
+  "id": "gen_d1973f76c3b540158fef",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2QxOTczZjc2YzNiNTQwMTU4ZmVmIiwiZXhwIjoxNzk5NzI2NzczfQ.ioO1h6hUPTzu-rRRZtKxXAwvnlbeLABuuJNuVmRWghw",
+  "usd": 0.03,
+  "t": "2026-12-13T04:06:36"
+ },
+ "K_end": {
+  "id": "gen_0bb5e96a9f094c4eb0a3",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzBiYjVlOTZhOWYwOTRjNGViMGEzIiwiZXhwIjoxNzk5NzI2NzczfQ.6B3J2PAFmuSoUcVf11-vyXqDR9dLthbxuzZhX3ewNeM",
+  "usd": 0.03,
+  "t": "2026-12-13T04:06:37"
+ },
+ "K_h2_hoka": {
+  "id": "gen_0dc5553845f24d71ada2",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzBkYzU1NTM4NDVmMjRkNzFhZGEyIiwiZXhwIjoxNzk5NzI2OTUxfQ.I7RJXB4sW7c4u_9caKPXPJ-0xz8-Og9HPfd_CndALi4",
+  "usd": 0.03,
+  "t": "2026-12-13T04:09:26"
+ },
+ "K_h2_ours": {
+  "id": "gen_2c9a7fd51eb64794a037",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzJjOWE3ZmQ1MWViNjQ3OTRhMDM3IiwiZXhwIjoxNzk5NzI2OTY4fQ.R-Xy4mQGvqsM6yfH4nNU2tTu8G7TU9j2_QAZO0h711c",
+  "usd": 0.03,
+  "t": "2026-12-13T04:09:39"
+ },
+ "K_h3_icefoot": {
+  "id": "gen_fc3726a56ecd44d0a8d8",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2ZjMzcyNmE1NmVjZDQ0ZDBhOGQ4IiwiZXhwIjoxNzk5NzI2OTY4fQ.l7m6ASY6I6Fbhfpqzxv81byxWOW3yvUy6H-3Y9XMGIA",
+  "usd": 0.03,
+  "t": "2026-12-13T04:09:41"
+ },
+ "K_b01_face": {
+  "id": "gen_fe781b15560249e58300",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2ZlNzgxYjE1NTYwMjQ5ZTU4MzAwIiwiZXhwIjoxNzk5NzI2OTY4fQ.sqan9NX0maqSwda-46ywJ6-SrHtUbJopf8VW8Iwt0jM",
+  "usd": 0.03,
+  "t": "2026-12-13T04:09:42"
+ },
+ "K_b01_bucket": {
+  "id": "gen_4409872aba214d94b1a4",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzQ0MDk4NzJhYmEyMTRkOTRiMWE0IiwiZXhwIjoxNzk5NzI2OTY4fQ.j9SxNZfRyJAz1QXM4zxgdjJDBO0UCVhcOCOSYHMlRkQ",
+  "usd": 0.03,
+  "t": "2026-12-13T04:09:43"
+ },
+ "K_b04_tie": {
+  "id": "gen_0e27b989b138435b8a24",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzBlMjdiOTg5YjEzODQzNWI4YTI0IiwiZXhwIjoxNzk5NzI3MTMwfQ.ahyGyDexrGh0SiYRuFEZI_wtbpyqY9CeaVfzKGs4L7U",
+  "usd": 0.03,
+  "t": "2026-12-13T04:12:28"
+ },
+ "K_b04_slip": {
+  "id": "gen_c7468a8cfcc741998d8b",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2M3NDY4YThjZmNjNzQxOTk4ZDhiIiwiZXhwIjoxNzk5NzI2OTg0fQ.FkQQAumapFy4z-eOMsExGs3cnpi6Nc69J6Cmg_P8uBQ",
+  "usd": 0.03,
+  "t": "2026-12-13T04:10:00"
+ },
+ "K_b04_stand": {
+  "id": "gen_2d04e2aa80d04259874f",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzJkMDRlMmFhODBkMDQyNTk4NzRmIiwiZXhwIjoxNzk5NzI2OTg0fQ.IPsJUpyLiilY-hL1xqVmHI5usSxFDafIgxpDRHsyLY4",
+  "usd": 0.03,
+  "t": "2026-12-13T04:10:01"
+ },
+ "K_b05_feet": {
+  "id": "gen_a8f3f23e705b4fb1aa28",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2E4ZjNmMjNlNzA1YjRmYjFhYTI4IiwiZXhwIjoxNzk5NzI3MTMwfQ.5CzV7o--2MwqwVD4waoUBrR8WGACRjJtbVFh78q0_Fw",
+  "usd": 0.03,
+  "t": "2026-12-13T04:12:30"
+ },
+ "K_b06_jen": {
+  "id": "gen_27b77382a2514c07a41f",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzI3Yjc3MzgyYTI1MTRjMDdhNDFmIiwiZXhwIjoxNzk5NzI3MDA0fQ.RB9w2N78UTuGtUQx_0yPOwtr9oINxJWvwZOtKhZeuMs",
+  "usd": 0.03,
+  "t": "2026-12-13T04:10:15"
+ },
+ "K_b11_knee": {
+  "id": "gen_ccd135f1cde74f30967f",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2NjZDEzNWYxY2RlNzRmMzA5NjdmIiwiZXhwIjoxNzk5NzI3MDA0fQ.jZ_Jl9KjLda3aT7S7Gl36rgxUFK_XVUv-wz1TNtuQKw",
+  "usd": 0.03,
+  "t": "2026-12-13T04:10:17"
+ },
+ "K_b11_sit": {
+  "id": "gen_a30e55b29b9b4f57b28d",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2EzMGU1NWIyOWI5YjRmNTdiMjhkIiwiZXhwIjoxNzk5NzI3MDA0fQ.3X0pz_NMeuhBh66pLzjbfPtdDRmyLhtb2JeGBi47O_A",
+  "usd": 0.03,
+  "t": "2026-12-13T04:10:18"
+ },
+ "K_b12_stride": {
+  "id": "gen_71bf82460a2b4b2a8d92",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzcxYmY4MjQ2MGEyYjRiMmE4ZDkyIiwiZXhwIjoxNzk5NzI3MDA0fQ.jwhr9dNa-F6eKTuZY-2gKz9lCuOI0mCel8HWbAauu5Y",
+  "usd": 0.03,
+  "t": "2026-12-13T04:10:19"
+ },
+ "K_b14_last": {
+  "id": "gen_4e411f08953c472db68d",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzRlNDExZjA4OTUzYzQ3MmRiNjhkIiwiZXhwIjoxNzk5NzI3MTMxfQ.yPgpUp1stXZNIlwlHkVY02igZa35N1bikJNuRSpgp6M",
+  "usd": 0.03,
+  "t": "2026-12-13T04:12:31"
+ },
+ "V_h1_walk": {
+  "id": "gen_9aea09208be94b03a82d",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzlhZWEwOTIwOGJlOTRiMDNhODJkIiwiZXhwIjoxNzk5NzI3MjA0fQ.w0AYOUQy1WueJzPhQOo6IrteG-Xijav2_mYS1_5v8Qw",
+  "usd": 0.3,
+  "t": "2026-12-13T04:13:51"
+ },
+ "V_h1_bench": {
+  "id": "gen_533ac84ee7f240ffbeba",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzUzM2FjODRlZTdmMjQwZmZiZWJhIiwiZXhwIjoxNzk5NzI3MjA0fQ.37nABpNcW8mWniW55Mu7jOWLcV1GsSpD2O25yAiCn4o",
+  "usd": 0.3,
+  "t": "2026-12-13T04:13:52"
+ },
+ "V_h1_pack": {
+  "id": "gen_613a3e9e69ad4600bd69",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzYxM2EzZTllNjlhZDQ2MDBiZDY5IiwiZXhwIjoxNzk5NzI3MjA0fQ.gsPFm0G6kPRGA73Si7M83BwBIbylnryb2bV2cahlcO4",
+  "usd": 0.3,
+  "t": "2026-12-13T04:13:53"
+ },
+ "V_h2_hoka": {
+  "id": "gen_aaebdbfabee045ebacf9",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2FhZWJkYmZhYmVlMDQ1ZWJhY2Y5IiwiZXhwIjoxNzk5NzI3MjA0fQ.yuQuMiNXckrWclK67eLGZhOq0BwZ_AO8rzBR1aTctds",
+  "usd": 0.36,
+  "t": "2026-12-13T04:13:53"
+ },
+ "V_h2_ours": {
+  "id": "gen_fecf73d84ddf45debb6d",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2ZlY2Y3M2Q4NGRkZjQ1ZGViYjZkIiwiZXhwIjoxNzk5NzI3MjA0fQ.5_vgcdUCpPdzpJRmVa6KTYMCkv6zdtryG6fkOGV4xvY",
+  "usd": 0.36,
+  "t": "2026-12-13T04:13:54"
+ },
+ "V_h3_fire": {
+  "id": "gen_0ca9c041baa54dcabda1",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzBjYTljMDQxYmFhNTRkY2FiZGExIiwiZXhwIjoxNzk5NzI3MjA0fQ._2LORzcVTHZ5rsGSHcRAFwQgVlkJI_zAue5sSZDM0Co",
+  "usd": 0.3,
+  "t": "2026-12-13T04:13:55"
+ },
+ "V_h3_ice": {
+  "id": "gen_7d8d04883f964893962f",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzdkOGQwNDg4M2Y5NjQ4OTM5NjJmIiwiZXhwIjoxNzk5NzI3MjA0fQ.EBZAb-VdrH4YS926YvJwfeOb5dvbaUtDuIcwTnHYUm8",
+  "usd": 0.3,
+  "t": "2026-12-13T04:13:56"
+ },
+ "V_h3_icefoot": {
+  "id": "gen_ac948ed9fdb44b88966a",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuX2FjOTQ4ZWQ5ZmRiNDRiODg5NjZhIiwiZXhwIjoxNzk5NzI3MjA0fQ.VBlZU5AHcK5a7XLJIXQoks2vNAbEdPoEw1pSrHuIkYE",
+  "usd": 0.36,
+  "t": "2026-12-13T04:13:57"
+ },
+ "V_b01_fire": {
+  "id": "gen_181637476cb042d9b278",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzE4MTYzNzQ3NmNiMDQyZDliMjc4IiwiZXhwIjoxNzk5NzI3MjA0fQ.hVt9EqAW_SVK5LV_voLV5Bkbp0mf73rxB5n_BMGC41U",
+  "usd": 0.3,
+  "t": "2026-12-13T04:13:57"
+ },
+ "V_b01_face": {
+  "id": "gen_9bf2d92751324c299de1",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzliZjJkOTI3NTEzMjRjMjk5ZGUxIiwiZXhwIjoxNzk5NzI3MjA0fQ.pbnIjnivdGw_xicYX7YmXFoiT9i1_mq6yJupDis0d08",
+  "usd": 0.2,
+  "t": "2026-12-13T04:13:58"
+ },
+ "V_b01_room": {
+  "id": "gen_72aebc2a44f445cb8494",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzcyYWViYzJhNDRmNDQ1Y2I4NDk0IiwiZXhwIjoxNzk5NzI3MjA0fQ.r6CUTLJt_gM_HTTz65w9Ox6HPM6Rm5QAQEgNpykH5Es",
+  "usd": 0.3,
+  "t": "2026-12-13T04:13:59"
+ },
+ "V_b01_bucket": {
+  "id": "gen_8714d1e670024676a07b",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzg3MTRkMWU2NzAwMjQ2NzZhMDdiIiwiZXhwIjoxNzk5NzI3MjA0fQ.DaFvOxKkimpSq2yfa7TZ6CffVHMGGV-MmclAuAGrV0k",
+  "usd": 0.36,
+  "t": "2026-12-13T04:14:00"
+ },
+ "V_b02_heat": {
+  "id": "gen_5144020ce23b4fc5ba7b",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzUxNDQwMjBjZTIzYjRmYzViYTdiIiwiZXhwIjoxNzk5NzI3MjA0fQ.qeP7pW5NQX9jtKrd1xevshFC2rGkW3jpip0DvYlHWsA",
+  "usd": 0.3,
+  "t": "2026-12-13T04:14:00"
+ },
+ "V_b03_pair": {
+  "id": "gen_010814e460924eb1b5e7",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzAxMDgxNGU0NjA5MjRlYjFiNWU3IiwiZXhwIjoxNzk5NzI3MjA0fQ.83sNwLXFuwPYlApHctg_6CJ26rfeJZv3JEZtlVJNwEw",
+  "usd": 0.36,
+  "t": "2026-12-13T04:14:01"
+ },
+ "K_b09_arch": {
+  "id": "gen_3eec8e41f992404ba8b2",
+  "url": "https://revana.si/api/mcp/dl?t=eyJhIjoiZ18xMDA0OTEyNDg3NDA3ODA4NDkzMzgiLCJqIjoiZ2VuXzNlZWM4ZTQxZjk5MjQwNGJhOGIyIiwiZXhwIjoxNzk5NzI3MjA0fQ.8dhCbCraziYS0AAF-hvXO8Dt1ZTXT76XqoP_uQiG8HQ",
+  "usd": 0.03,
+  "t": "2026-12-13T04:14:02"
+ }
+}

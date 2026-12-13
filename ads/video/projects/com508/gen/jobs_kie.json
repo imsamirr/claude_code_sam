@@ -1,0 +1,445 @@
+[
+ {
+  "id": "V_b04_lace",
+  "kind": "video",
+  "first": "@K_b04_lace",
+  "prompt": "Jen pulls her laces tight with effort; Sarah in the background lifts one shoe to put it on. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b04_tie",
+  "kind": "video",
+  "first": "@K_b04_tie",
+  "prompt": "The hands pull the laces tight and tie a firm double knot; the shoe stays the same. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "kling-3.0/video",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b04_slip",
+  "kind": "video",
+  "first": "@K_b04_slip",
+  "prompt": "The hand pulls the heel tab and the heel slides smoothly into the shoe until the foot is fully in; the hand lets go. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "kling-3.0/video",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b04_stand",
+  "kind": "video",
+  "first": "@K_b04_stand",
+  "prompt": "Sarah rises from the bed and bounces lightly on her toes with a big grin. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b05_queue",
+  "kind": "video",
+  "first": "@K_b05_queue",
+  "prompt": "The line shuffles forward one small step; the two women fan themselves in the heat. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b05_feet",
+  "kind": "video",
+  "first": "@K_b05_feet",
+  "prompt": "Both pairs of feet shift their weight from foot to foot; heat shimmer ripples over the concrete. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "kling-3.0/video",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b06_jen",
+  "kind": "video",
+  "first": "@K_b06_jen",
+  "prompt": "She winces, lifts one foot off the ground and flexes it, then sets it down carefully. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b06_cut",
+  "kind": "video",
+  "first": "@K_b06_cut",
+  "prompt": "Seen through the window, the toes squirm and press against the narrow sides and the red bunion pushes against the wall; the shoe stays whole. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "kling-3.0/video",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b07_top",
+  "kind": "video",
+  "first": "@K_b07_top",
+  "prompt": "The stretch knit over the toe boxes flexes gently and rises a little as the toes move inside; the feet stay planted. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "kling-3.0/video",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b07_cut",
+  "kind": "video",
+  "first": "@K_b07_cut",
+  "prompt": "Seen through the window, the toes spread and wiggle freely inside the roomy toe box; the shoe stays whole. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "kling-3.0/video",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b08_watch",
+  "kind": "video",
+  "first": "@K_b08_watch",
+  "prompt": "She lifts her wrist and glances at the watch, the screen glows; her other hand keeps fanning. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b08_pov",
+  "kind": "video",
+  "first": "@K_b08_pov",
+  "prompt": "Both pairs of feet walk forward over the cobblestones; the camera follows smoothly at ground level. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b08_jen",
+  "kind": "video",
+  "first": "@K_b08_jen",
+  "prompt": "She walks slowly with heavy, tired steps from left to right, her shoulders sagging. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b09_flat",
+  "kind": "video",
+  "first": "@K_b09_flat",
+  "prompt": "The foot presses down with full body weight and the thick white foam midsole squashes down flatter and flatter until it is thin and packed flat, and stays flat. Locked-off camera. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "kling-3.0/video",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b09_arch",
+  "kind": "video",
+  "first": "@K_b09_arch",
+  "prompt": "She presses her hand under the arch of her foot through the shoe and winces, then sets the foot down gingerly. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b10_insole",
+  "kind": "video",
+  "first": "@K_b10_insole",
+  "prompt": "The foot presses down with full weight; the raised arch of the insole holds firm and stays up under the arch of the foot. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "kling-3.0/video",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b10_step",
+  "kind": "video",
+  "first": "@K_b10_step",
+  "prompt": "She walks confidently from left to right over the cobblestones with firm, steady steps, smiling. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b11_walk",
+  "kind": "video",
+  "first": "@K_b11_walk",
+  "prompt": "They walk away toward the tram; Sarah walks easily, Jen slows and limps further behind. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b11_heel",
+  "kind": "video",
+  "first": "@K_b11_heel",
+  "prompt": "The heel strikes down hard on the thin flat foam and the whole shoe jolts against the concrete. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "kling-3.0/video",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b11_knee",
+  "kind": "video",
+  "first": "@K_b11_knee",
+  "prompt": "She bends and rubs her knee, then straightens with a wince and presses her lower back. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b11_sit",
+  "kind": "video",
+  "first": "@K_b11_sit",
+  "prompt": "Jen sits down heavily on the bench and lets out a breath; Sarah turns back toward her. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b12_cush",
+  "kind": "video",
+  "first": "@K_b12_cush",
+  "prompt": "The heel lands and the cushion under it compresses softly and springs back; the shoe stays whole. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "kling-3.0/video",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b12_roll",
+  "kind": "video",
+  "first": "@K_b12_roll",
+  "prompt": "The shoe rolls smoothly forward on its curved rocker sole from the heel through to the toe and pushes off. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "kling-3.0/video",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b12_stride",
+  "kind": "video",
+  "first": "@K_b12_stride",
+  "prompt": "She walks toward the camera with an easy, relaxed stride, smiling. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b13_bench",
+  "kind": "video",
+  "first": "@K_b13_bench",
+  "prompt": "She waves weakly as if waving a friend on, then drops her hand; people walk past. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b13_text",
+  "kind": "video",
+  "first": "@K_b13_text",
+  "prompt": "She types on the phone, sighs and lowers it to her lap. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b14_day3",
+  "kind": "video",
+  "first": "@K_b14_day3",
+  "prompt": "She walks toward the camera with a bouncy stride and takes a bite of cotton candy, smiling. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b14_last",
+  "kind": "video",
+  "first": "@K_b14_last",
+  "prompt": "A giant golden firework bursts and rains down sparkles; she claps and cheers. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b15_box",
+  "kind": "video",
+  "first": "@K_b15_box",
+  "prompt": "Sarah hands the box over and Jen takes it with a warm smile and looks inside. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b16_tag",
+  "kind": "video",
+  "first": "@K_b16_tag",
+  "prompt": "The string lights twinkle softly and the tag sways slightly; the shoes do not change. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "kling-3.0/video",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b16_ship",
+  "kind": "video",
+  "first": "@K_b16_ship",
+  "prompt": "The string lights twinkle and the tissue paper rustles slightly; nothing else moves. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "kling-3.0/video",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b16_seal",
+  "kind": "video",
+  "first": "@K_b16_seal",
+  "prompt": "The string lights twinkle and the gold seal glints; nothing else moves. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "kling-3.0/video",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b16_card",
+  "kind": "video",
+  "first": "@K_b16_card",
+  "prompt": "The string lights twinkle and the card catches a soft glint; nothing else moves. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "kling-3.0/video",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b17_both",
+  "kind": "video",
+  "first": "@K_b17_both",
+  "prompt": "They walk arm in arm toward the camera with light, happy steps, laughing. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_end",
+  "kind": "video",
+  "first": "@K_end",
+  "prompt": "The string lights twinkle and soft palm-leaf shadows sway slowly behind; the shoes do not change. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "kling-3.0/video",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ }
+]

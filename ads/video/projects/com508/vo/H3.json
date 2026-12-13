@@ -1,0 +1,200 @@
+{
+"dur": 9.851,
+"words": [
+{
+"sec": "H3",
+"w": "Two",
+"s": 0.0,
+"e": 0.16
+},
+{
+"sec": "H3",
+"w": "plus-size",
+"s": 0.16,
+"e": 0.46
+},
+{
+"sec": "H3",
+"w": "friends",
+"s": 0.76,
+"e": 1.16
+},
+{
+"sec": "H3",
+"w": "went",
+"s": 1.16,
+"e": 1.4
+},
+{
+"sec": "H3",
+"w": "to",
+"s": 1.4,
+"e": 1.58
+},
+{
+"sec": "H3",
+"w": "Disney:",
+"s": 1.58,
+"e": 1.86
+},
+{
+"sec": "H3",
+"w": "one",
+"s": 2.24,
+"e": 2.46
+},
+{
+"sec": "H3",
+"w": "was",
+"s": 2.46,
+"e": 2.64
+},
+{
+"sec": "H3",
+"w": "there",
+"s": 2.64,
+"e": 2.9
+},
+{
+"sec": "H3",
+"w": "for",
+"s": 2.9,
+"e": 3.12
+},
+{
+"sec": "H3",
+"w": "every",
+"s": 3.12,
+"e": 3.5
+},
+{
+"sec": "H3",
+"w": "single",
+"s": 3.5,
+"e": 3.8
+},
+{
+"sec": "H3",
+"w": "firework",
+"s": 3.8,
+"e": 4.34
+},
+{
+"sec": "H3",
+"w": "night,",
+"s": 4.34,
+"e": 4.68
+},
+{
+"sec": "H3",
+"w": "and",
+"s": 5.06,
+"e": 5.3
+},
+{
+"sec": "H3",
+"w": "the",
+"s": 5.3,
+"e": 5.4
+},
+{
+"sec": "H3",
+"w": "other",
+"s": 5.4,
+"e": 5.56
+},
+{
+"sec": "H3",
+"w": "spent",
+"s": 5.56,
+"e": 5.8
+},
+{
+"sec": "H3",
+"w": "the",
+"s": 5.8,
+"e": 5.96
+},
+{
+"sec": "H3",
+"w": "vacation",
+"s": 5.96,
+"e": 6.32
+},
+{
+"sec": "H3",
+"w": "stuck",
+"s": 6.32,
+"e": 6.74
+},
+{
+"sec": "H3",
+"w": "at",
+"s": 6.74,
+"e": 6.88
+},
+{
+"sec": "H3",
+"w": "the",
+"s": 6.88,
+"e": 6.98
+},
+{
+"sec": "H3",
+"w": "resort",
+"s": 6.98,
+"e": 7.3
+},
+{
+"sec": "H3",
+"w": "icing",
+"s": 7.54,
+"e": 7.76
+},
+{
+"sec": "H3",
+"w": "her",
+"s": 7.76,
+"e": 8.0
+},
+{
+"sec": "H3",
+"w": "feet",
+"s": 8.0,
+"e": 8.36
+},
+{
+"sec": "H3",
+"w": "due",
+"s": 8.36,
+"e": 8.9
+},
+{
+"sec": "H3",
+"w": "to",
+"s": 8.9,
+"e": 9.06
+},
+{
+"sec": "H3",
+"w": "her",
+"s": 9.06,
+"e": 9.18
+},
+{
+"sec": "H3",
+"w": "foot",
+"s": 9.18,
+"e": 9.42
+},
+{
+"sec": "H3",
+"w": "pain.",
+"s": 9.42,
+"e": 9.68
+}
+],
+"unaligned": 1,
+"gaps": [],
+"heard": "Two plus size friends went to Disney. One was there for every single firework night and the other spent the vacation stuck at the resort, icing her feet due to her foot pain."
+}

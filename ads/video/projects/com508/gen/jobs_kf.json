@@ -1,0 +1,402 @@
+[
+ {
+  "id": "K_h1_walk",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide shot on the sunny main avenue of a generic theme park: candy-coloured shopfronts with striped awnings, tall palm trees, a big white Ferris wheel and a looping roller coaster in the distance, a balloon cart, pale concrete pavement, cartoon visitors strolling. Generic invented park: no castle, no mouse ears, no costumed characters, no logos. Sarah (Sarah sheet: plus-size, auburn side braid, white visor, coral tee, denim capris, mint crossbody bag, wearing the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole)) walks briskly toward the camera down the middle of the avenue with a bright happy smile, arms swinging, whole body and both shoes visible, the Ferris wheel behind her.",
+  "refs": [
+   "cs_sarah",
+   "GP"
+  ]
+ },
+ {
+  "id": "K_h1_bench",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoes; no other text, no captions, no watermarks. Medium shot on the sunny main avenue of a generic theme park: candy-coloured shopfronts with striped awnings, tall palm trees, a big white Ferris wheel and a looping roller coaster in the distance, a balloon cart, pale concrete pavement, cartoon visitors strolling. Generic invented park: no castle, no mouse ears, no costumed characters, no logos. Jen (Jen sheet: plus-size, deep brown skin, curly black hair, a wide-brimmed straw sun hat, turquoise sleeveless blouse, khaki capri shorts and a small purple backpack, wearing Hoka Bondi running shoes (white mesh, light-blue accents, laces, very thick white foam midsole, blue HOKA word on the side)) sits slumped on a green park bench at the side of the avenue, exhausted, her right foot pulled up across her left knee, both hands gripping that shoe, her face wincing. Visitors walk past in the background.",
+  "refs": [
+   "cs_jen"
+  ]
+ },
+ {
+  "id": "K_h1_pack",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot in a resort hotel room: two beds with tropical leaf-print bedspreads (Jen's bed on the LEFT, Sarah's on the RIGHT), a nightstand with a lamp, beige carpet, a big window with palm trees and a distant Ferris wheel outside in the evening, lamp on. Jen (Jen sheet, no hat, no backpack, in white socks) sits on the edge of the LEFT bed, sadly zipping an open turquoise suitcase shut beside her; her white-and-blue running shoes lie on the carpet.",
+  "refs": [
+   "cs_jen"
+  ]
+ },
+ {
+  "id": "K_h2_ask",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoes; no other text, no captions, no watermarks. Medium-wide shot on the sunny main avenue of a generic theme park: candy-coloured shopfronts with striped awnings, tall palm trees, a big white Ferris wheel and a looping roller coaster in the distance, a balloon cart, pale concrete pavement, cartoon visitors strolling. Generic invented park: no castle, no mouse ears, no costumed characters, no logos. Jen (Jen sheet: plus-size, deep brown skin, curly black hair, a wide-brimmed straw sun hat, turquoise sleeveless blouse, khaki capri shorts and a small purple backpack, wearing Hoka Bondi running shoes (white mesh, light-blue accents, laces, very thick white foam midsole, blue HOKA word on the side)) on the LEFT and Sarah (Sarah sheet: plus-size, auburn side braid, white visor, coral tee, denim capris, mint crossbody bag, wearing the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole)) on the RIGHT sit side by side on a green park bench, whole bodies and all four shoes visible, both looking a little to the right of the camera with friendly faces; a bare hand holds a small black handheld microphone in from the right edge of the frame.",
+  "refs": [
+   "cs_jen",
+   "cs_sarah"
+  ]
+ },
+ {
+  "id": "K_h2_hoka",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoes; no other text, no captions, no watermarks. Same bench and light as the reference picture; the camera is now close and low. Close-up of Jen's foot (deep brown skin, khaki capri hem) lifted toward the camera in one Hoka Bondi running shoe (white mesh with light-blue accents, the word HOKA in blue capitals on the side); its thick white foam midsole is visibly squashed and creased; her finger points at the creased foam.",
+  "refs": [
+   "cs_jen",
+   "prop_shoes",
+   "@K_h2_ask"
+  ]
+ },
+ {
+  "id": "K_h2_ours",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Same bench and light as the reference picture; the camera is now close and low. Close-up of Sarah's foot (fair lightly tanned skin, denim capri hem) stretched out toward the camera in the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole), shown proudly from the side, clean and new.",
+  "refs": [
+   "cs_sarah",
+   "GP",
+   "@K_h2_ask"
+  ]
+ },
+ {
+  "id": "K_h3_gate",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoes; no other text, no captions, no watermarks. Wide shot of the colourful arched entrance plaza of the sunny main avenue of a generic theme park: candy-coloured shopfronts with striped awnings, tall palm trees, a big white Ferris wheel and a looping roller coaster in the distance, a balloon cart, pale concrete pavement, cartoon visitors strolling. Generic invented park: no castle, no mouse ears, no costumed characters, no logos. in the morning: Jen (Jen sheet: plus-size, deep brown skin, curly black hair, a wide-brimmed straw sun hat, turquoise sleeveless blouse, khaki capri shorts and a small purple backpack, wearing Hoka Bondi running shoes (white mesh, light-blue accents, laces, very thick white foam midsole, blue HOKA word on the side)) on the LEFT and Sarah (Sarah sheet: plus-size, auburn side braid, white visor, coral tee, denim capris, mint crossbody bag, wearing the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole)) on the RIGHT walk side by side toward the camera through the plaza, excited, whole bodies visible.",
+  "refs": [
+   "cs_jen",
+   "cs_sarah"
+  ]
+ },
+ {
+  "id": "K_h3_fire",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide shot in the same theme park's round central plaza at night: a lit fountain, the Ferris wheel glowing in coloured lights behind, a crowd of cartoon visitors looking up, colourful fireworks bursting in a dark-blue sky. Generic invented park: no castle, no mouse ears, no costumed characters, no logos. Sarah (Sarah sheet: plus-size, auburn side braid, white visor, coral tee, denim capris, mint crossbody bag, wearing the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole)) stands in the crowd facing the camera, whole body visible, clapping and laughing, her face lit by the coloured firework light.",
+  "refs": [
+   "cs_sarah"
+  ]
+ },
+ {
+  "id": "K_h3_ice",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide shot in a resort hotel room: two beds with tropical leaf-print bedspreads (Jen's bed on the LEFT, Sarah's on the RIGHT), a nightstand with a lamp, beige carpet, a big window with palm trees and a distant Ferris wheel outside in daytime, curtains half drawn. Jen (Jen sheet, no hat, no backpack, barefoot) lies propped on pillows on the LEFT bed, a blue gel ice pack resting on her bare feet, looking glumly toward the window where the distant Ferris wheel turns; her running shoes lie on the carpet.",
+  "refs": [
+   "cs_jen"
+  ]
+ },
+ {
+  "id": "K_h3_icefoot",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Same room and light as the reference picture; the camera is now close. Close-up of Jen's bare swollen feet (deep brown skin) on the tropical-print bedspread, her hand pressing a blue gel ice pack against her heel; her khaki capri hem visible.",
+  "refs": [
+   "cs_jen",
+   "@K_h3_ice"
+  ]
+ },
+ {
+  "id": "K_b01_fire",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot in the same theme park's round central plaza at night: a lit fountain, the Ferris wheel glowing in coloured lights behind, a crowd of cartoon visitors looking up, colourful fireworks bursting in a dark-blue sky. Generic invented park: no castle, no mouse ears, no costumed characters, no logos. Sarah (Sarah sheet: plus-size, auburn side braid, white visor, coral tee, denim capris, mint crossbody bag, wearing the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole)) stands among the crowd, seen three-quarter from behind, whole body and both shoes visible, looking up at the fireworks with her arms half raised.",
+  "refs": [
+   "cs_sarah"
+  ]
+ },
+ {
+  "id": "K_b01_face",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Same plaza and light as the reference picture. Medium close-up of Sarah's face and shoulders, laughing with delight, lit by colourful firework light, pointing up at the sky with one hand.",
+  "refs": [
+   "cs_sarah",
+   "@K_b01_fire"
+  ]
+ },
+ {
+  "id": "K_b01_room",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide shot in a resort hotel room: two beds with tropical leaf-print bedspreads (Jen's bed on the LEFT, Sarah's on the RIGHT), a nightstand with a lamp, beige carpet, a big window with palm trees and a distant Ferris wheel outside at night, lamp on. Jen (Jen sheet, no hat, no backpack, barefoot) sits on the edge of the LEFT bed, her bare swollen feet resting across an upside-down silver ice bucket on the carpet, a few ice cubes scattered; her white-and-blue running shoes lie tipped over nearby; tiny fireworks glow far away through the window.",
+  "refs": [
+   "cs_jen"
+  ]
+ },
+ {
+  "id": "K_b01_bucket",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Same room and light as the reference picture; the camera is now low and close. Close-up of two bare swollen feet (deep brown skin) resting across an upside-down silver ice bucket on beige carpet, ice cubes scattered, khaki capri hems visible.",
+  "refs": [
+   "cs_jen",
+   "@K_b01_room"
+  ]
+ },
+ {
+  "id": "K_b02_two",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoes; no other text, no captions, no watermarks. Wide shot on the sunny main avenue of a generic theme park: candy-coloured shopfronts with striped awnings, tall palm trees, a big white Ferris wheel and a looping roller coaster in the distance, a balloon cart, pale concrete pavement, cartoon visitors strolling. Generic invented park: no castle, no mouse ears, no costumed characters, no logos. in the morning: Jen (Jen sheet: plus-size, deep brown skin, curly black hair, a wide-brimmed straw sun hat, turquoise sleeveless blouse, khaki capri shorts and a small purple backpack, wearing Hoka Bondi running shoes (white mesh, light-blue accents, laces, very thick white foam midsole, blue HOKA word on the side)) on the LEFT and Sarah (Sarah sheet: plus-size, auburn side braid, white visor, coral tee, denim capris, mint crossbody bag, wearing the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole)) on the RIGHT walk side by side toward the camera, whole bodies and all four shoes visible.",
+  "refs": [
+   "cs_jen",
+   "cs_sarah"
+  ]
+ },
+ {
+  "id": "K_b02_heat",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. High wide shot over a crowded sunny walkway of the sunny main avenue of a generic theme park: candy-coloured shopfronts with striped awnings, tall palm trees, a big white Ferris wheel and a looping roller coaster in the distance, a balloon cart, pale concrete pavement, cartoon visitors strolling. Generic invented park: no castle, no mouse ears, no costumed characters, no logos. a blazing sun with a lens flare, heat shimmer rising off the pale concrete, visitors fanning themselves; in the middle, small in the frame, Jen in her straw hat and turquoise top (LEFT) and Sarah in her white visor and coral tee (RIGHT) walk side by side.",
+  "refs": [
+   "cs_jen",
+   "cs_sarah"
+  ]
+ },
+ {
+  "id": "K_b03_pair",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoes; no other text, no captions, no watermarks. Low shot at floor level in the open doorway of the same resort hotel room in morning light: beige carpet ending at a tiled threshold, a bright open-air corridor with palm trees beyond: two pairs of feet stand side by side on the threshold, toes toward the camera. On the LEFT deep brown legs with khaki capri hems in Hoka Bondi running shoes (white mesh, light-blue accents, laces, very thick white foam midsole, blue HOKA word on the side). On the RIGHT fair lightly tanned legs with denim capri hems in the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole). Same size, same light.",
+  "refs": [
+   "prop_shoes",
+   "GP"
+  ]
+ },
+ {
+  "id": "K_b04_lace",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoes; no other text, no captions, no watermarks. Medium-wide shot in a resort hotel room: two beds with tropical leaf-print bedspreads (Jen's bed on the LEFT, Sarah's on the RIGHT), a nightstand with a lamp, beige carpet, a big window with palm trees and a distant Ferris wheel outside in morning light: Jen (Jen sheet: plus-size, deep brown skin, curly black hair, a wide-brimmed straw sun hat, turquoise sleeveless blouse, khaki capri shorts and a small purple backpack, wearing Hoka Bondi running shoes (white mesh, light-blue accents, laces, very thick white foam midsole, blue HOKA word on the side)) sits on the edge of the LEFT bed bending over, tying the laces of her running shoes tight; in the background on the RIGHT bed Sarah (Sarah sheet: plus-size, auburn side braid, white visor, coral tee, denim capris, mint crossbody bag, in white socks) holds her grey-and-pink knit shoes in her lap.",
+  "refs": [
+   "cs_jen",
+   "cs_sarah"
+  ]
+ },
+ {
+  "id": "K_b04_tie",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoes; no other text, no captions, no watermarks. Same room and light as the reference picture; the camera is now close and low. Close-up of two deep brown hands tugging the white laces tight on one Hoka Bondi running shoe (white mesh with light-blue accents, the word HOKA in blue capitals on the side) on her foot on the beige carpet. Only Jen's hands, leg and shoe; no other person in the picture.",
+  "refs": [
+   "prop_shoes",
+   "@K_b04_lace"
+  ]
+ },
+ {
+  "id": "K_b04_slip",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Same room and light as the reference picture; the camera is now close and low. Close-up from the side: ONE the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole) on the beige carpet; an fair lightly tanned foot in a white sock is halfway in, the heel still above the collar, while an fair lightly tanned hand holds the pull tab at the back between finger and thumb; denim capri hem visible. Exactly one shoe in the picture.",
+  "refs": [
+   "GP",
+   "@K_b04_lace"
+  ]
+ },
+ {
+  "id": "K_b04_stand",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Same room and light as the reference picture. Medium shot: Sarah (Sarah sheet: plus-size, auburn side braid, white visor, coral tee, denim capris, mint crossbody bag, wearing the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole)) stands up from the RIGHT bed in her shoes, smiling, bouncing lightly on her toes; Jen sits on the LEFT bed, softly out of focus.",
+  "refs": [
+   "cs_sarah",
+   "cs_jen",
+   "@K_b04_lace"
+  ]
+ },
+ {
+  "id": "K_b05_queue",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoes; no other text, no captions, no watermarks. Wide shot of a long outdoor switchback queue for a ride at the theme park in blazing midday sun: silver metal queue rails, pale baking concrete, palm trees, a colourful rocket-ship ride behind, people packed in line. Generic invented park: no castle, no mouse ears, no costumed characters, no logos. Jen (Jen sheet: plus-size, deep brown skin, curly black hair, a wide-brimmed straw sun hat, turquoise sleeveless blouse, khaki capri shorts and a small purple backpack, wearing Hoka Bondi running shoes (white mesh, light-blue accents, laces, very thick white foam midsole, blue HOKA word on the side)) on the LEFT and Sarah (Sarah sheet: plus-size, auburn side braid, white visor, coral tee, denim capris, mint crossbody bag, wearing the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole)) on the RIGHT stand next to each other in the line, whole bodies visible, fanning themselves with folded paper park maps, squinting in the sun.",
+  "refs": [
+   "cs_jen",
+   "cs_sarah"
+  ]
+ },
+ {
+  "id": "K_b05_feet",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoes; no other text, no captions, no watermarks. Same queue and light as the reference picture; the camera is now at ground level. Low close-up of two pairs of feet standing still on hot pale concrete beside a silver queue rail: on the LEFT deep brown ankles, a little puffy, in Hoka Bondi running shoes (white mesh, light-blue accents, laces, very thick white foam midsole, blue HOKA word on the side); on the RIGHT fair lightly tanned ankles in the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole). Heat shimmer above the concrete. One single continuous picture from one camera, not two panels.",
+  "refs": [
+   "prop_shoes",
+   "GP",
+   "@K_b05_queue"
+  ]
+ },
+ {
+  "id": "K_b06_jen",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoes; no other text, no captions, no watermarks. Same queue and light as the reference picture. Medium shot of Jen (Jen sheet: plus-size, deep brown skin, curly black hair, a wide-brimmed straw sun hat, turquoise sleeveless blouse, khaki capri shorts and a small purple backpack, wearing Hoka Bondi running shoes (white mesh, light-blue accents, laces, very thick white foam midsole, blue HOKA word on the side)) standing in the line, wincing, looking down at her feet and lifting one foot slightly off the ground.",
+  "refs": [
+   "cs_jen",
+   "@K_b05_queue"
+  ]
+ },
+ {
+  "id": "K_b06_cut",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoes; no other text, no captions, no watermarks. An extreme close-up side view at ground level of ONE foot in a shoe; the side wall of the shoe is cut away like a clean window so the inside is visible in cross-section on hot pale concrete: a white-and-blue Hoka Bondi running shoe with the blue HOKA word on the uncut part of the side; inside, deep brown toes are squeezed tightly together in the narrow toe box, the big-toe joint bunion swollen red and pressing hard against the side wall.",
+  "refs": [
+   "prop_shoes"
+  ]
+ },
+ {
+  "id": "K_b07_top",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Top-down view looking straight down at two feet in the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole) standing on pale concrete, denim capri knees at the top edge; the knit toe boxes look roomy and rounded.",
+  "refs": [
+   "GP",
+   "cs_sarah"
+  ]
+ },
+ {
+  "id": "K_b07_cut",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. An extreme close-up side view at ground level of ONE foot in a shoe; the side wall of the shoe is cut away like a clean window so the inside is visible in cross-section on hot pale concrete: the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole); inside, fair lightly tanned toes lie relaxed and spread naturally with room on every side in the wide toe box.",
+  "refs": [
+   "GP"
+  ]
+ },
+ {
+  "id": "K_b08_watch",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering is \"15,420 steps\" and \"2:15 PM\" on the watch screen; no other text. Close-up in a cobblestone old-town street inside the theme park: pastel storybook shopfronts, flower boxes, lanterns, warm sun. Generic invented park: no castle, no mouse ears, no costumed characters, no logos. ONE deep brown forearm and hand (Jen's, turquoise sleeveless top edge at the frame side) raised in front of the camera, wearing a simple black smartwatch whose screen reads \"15,420 steps\" and \"2:15 PM\"; no face in the picture; cobblestones and shopfronts blurred behind.",
+  "refs": [
+   "cs_jen"
+  ]
+ },
+ {
+  "id": "K_b08_pov",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoes; no other text, no captions, no watermarks. Low shot close to the ground following two pairs of feet walking side by side away from smooth concrete onto bumpy cobblestones in a cobblestone old-town street inside the theme park: pastel storybook shopfronts, flower boxes, lanterns, warm sun. Generic invented park: no castle, no mouse ears, no costumed characters, no logos. on the LEFT deep brown legs in Hoka Bondi running shoes (white mesh, light-blue accents, laces, very thick white foam midsole, blue HOKA word on the side), on the RIGHT fair lightly tanned legs in the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole).",
+  "refs": [
+   "prop_shoes",
+   "GP"
+  ]
+ },
+ {
+  "id": "K_b08_jen",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoes; no other text, no captions, no watermarks. Medium-wide side view in a cobblestone old-town street inside the theme park: pastel storybook shopfronts, flower boxes, lanterns, warm sun. Generic invented park: no castle, no mouse ears, no costumed characters, no logos. Jen (Jen sheet: plus-size, deep brown skin, curly black hair, a wide-brimmed straw sun hat, turquoise sleeveless blouse, khaki capri shorts and a small purple backpack, wearing Hoka Bondi running shoes (white mesh, light-blue accents, laces, very thick white foam midsole, blue HOKA word on the side)) trudges heavily along the cobblestones, shoulders sagging, sweating, one hand on her hip, whole body and shoes visible.",
+  "refs": [
+   "cs_jen"
+  ]
+ },
+ {
+  "id": "K_b09_flat",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoes; no other text, no captions, no watermarks. An extreme close-up side view at ground level of ONE foot in a shoe; the side wall of the shoe is cut away like a clean window so the inside is visible in cross-section on cobblestones: a white-and-blue Hoka Bondi running shoe with the blue HOKA word on the uncut part of the side, and its very thick tall white foam midsole under a smooth simple cartoon deep brown foot (plain skin, no bones, no muscles, no anatomy visible).",
+  "refs": [
+   "prop_shoes"
+  ]
+ },
+ {
+  "id": "K_b09_arch",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoes; no other text, no captions, no watermarks. Medium close-up in a cobblestone old-town street inside the theme park: pastel storybook shopfronts, flower boxes, lanterns, warm sun. Generic invented park: no castle, no mouse ears, no costumed characters, no logos. Jen (Jen sheet: plus-size, deep brown skin, curly black hair, a wide-brimmed straw sun hat, turquoise sleeveless blouse, khaki capri shorts and a small purple backpack, wearing Hoka Bondi running shoes (white mesh, light-blue accents, laces, very thick white foam midsole, blue HOKA word on the side)) has stopped on the cobblestones, one foot lifted a little, bending to press her hand on the middle of that shoe under her arch, grimacing in pain; the shoe and its HOKA word clearly visible.",
+  "refs": [
+   "cs_jen"
+  ]
+ },
+ {
+  "id": "K_b10_insole",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. An extreme close-up side view at ground level of ONE foot in a shoe; the side wall of the shoe is cut away like a clean window so the inside is visible in cross-section on cobblestones: the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole); through the window we see a thick contoured pink anatomical insole lying on top of the white sole, with a clearly raised firm hump under the middle of the foot, and a smooth simple cartoon fair lightly tanned foot resting on it with the arch fully supported; no bones visible.",
+  "refs": [
+   "GP"
+  ]
+ },
+ {
+  "id": "K_b10_step",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide side view in a cobblestone old-town street inside the theme park: pastel storybook shopfronts, flower boxes, lanterns, warm sun. Generic invented park: no castle, no mouse ears, no costumed characters, no logos. Sarah (Sarah sheet: plus-size, auburn side braid, white visor, coral tee, denim capris, mint crossbody bag, wearing the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole)) walks upright and steady along the cobblestones, smiling, whole body and both shoes visible.",
+  "refs": [
+   "cs_sarah",
+   "GP"
+  ]
+ },
+ {
+  "id": "K_b11_walk",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoes; no other text, no captions, no watermarks. Wide shot on the theme park's long straight concrete exit walkway in late-afternoon golden light: lamp posts and benches along the side, palm trees, an open-air striped parking tram far away at the end. Generic invented park: no castle, no mouse ears, no costumed characters, no logos. seen from behind: Sarah (Sarah sheet: plus-size, auburn side braid, white visor, coral tee, denim capris, mint crossbody bag, wearing the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole)) on the RIGHT walks ahead toward the distant tram, Jen (Jen sheet: plus-size, deep brown skin, curly black hair, a wide-brimmed straw sun hat, turquoise sleeveless blouse, khaki capri shorts and a small purple backpack, wearing Hoka Bondi running shoes (white mesh, light-blue accents, laces, very thick white foam midsole, blue HOKA word on the side)) on the LEFT lags a few steps behind, limping slightly; long shadows.",
+  "refs": [
+   "cs_jen",
+   "cs_sarah"
+  ]
+ },
+ {
+  "id": "K_b11_heel",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. An extreme close-up side view at ground level of ONE foot in a shoe; the side wall of the shoe is cut away like a clean window so the inside is visible in cross-section on concrete in golden light: the heel end of a white-and-blue Hoka Bondi running shoe whose white foam is crushed flat and thin; a deep brown heel sits right above the concrete.",
+  "refs": [
+   "prop_shoes"
+  ]
+ },
+ {
+  "id": "K_b11_knee",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoes; no other text, no captions, no watermarks. Same walkway and light as the reference picture. Medium shot of Jen (Jen sheet: plus-size, deep brown skin, curly black hair, a wide-brimmed straw sun hat, turquoise sleeveless blouse, khaki capri shorts and a small purple backpack, wearing Hoka Bondi running shoes (white mesh, light-blue accents, laces, very thick white foam midsole, blue HOKA word on the side)) stopped on the walkway, bending, one hand on her knee and the other pressing her lower back, wincing.",
+  "refs": [
+   "cs_jen",
+   "@K_b11_walk"
+  ]
+ },
+ {
+  "id": "K_b11_sit",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoes; no other text, no captions, no watermarks. Same walkway and light as the reference picture. Medium-wide shot: Jen (Jen sheet: plus-size, deep brown skin, curly black hair, a wide-brimmed straw sun hat, turquoise sleeveless blouse, khaki capri shorts and a small purple backpack, wearing Hoka Bondi running shoes (white mesh, light-blue accents, laces, very thick white foam midsole, blue HOKA word on the side)) lowers herself onto a bench at the LEFT side of the walkway, exhausted; a few steps ahead on the RIGHT Sarah (Sarah sheet: plus-size, auburn side braid, white visor, coral tee, denim capris, mint crossbody bag, wearing the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole)) turns back toward her with concern.",
+  "refs": [
+   "cs_jen",
+   "cs_sarah",
+   "@K_b11_walk"
+  ]
+ },
+ {
+  "id": "K_b12_cush",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. An extreme close-up side view at ground level of ONE foot in a shoe; the side wall of the shoe is cut away like a clean window so the inside is visible in cross-section on concrete in golden light: the heel end of the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole); inside, a thick soft cushion under the fair lightly tanned heel.",
+  "refs": [
+   "GP"
+  ]
+ },
+ {
+  "id": "K_b12_roll",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Low side close-up on the walkway in golden light of ONE foot in the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole) mid-step on the concrete, denim capri hem visible, the curved rocker sole clearly shown.",
+  "refs": [
+   "GP",
+   "cs_sarah"
+  ]
+ },
+ {
+  "id": "K_b12_stride",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Same walkway and light as the reference picture. Medium-wide shot of Sarah (Sarah sheet: plus-size, auburn side braid, white visor, coral tee, denim capris, mint crossbody bag, wearing the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole)) walking easily toward the camera, smiling, arms swinging, whole body visible.",
+  "refs": [
+   "cs_sarah",
+   "@K_b11_walk"
+  ]
+ },
+ {
+  "id": "K_b13_bench",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoes; no other text, no captions, no watermarks. Wide shot on the sunny main avenue of a generic theme park: candy-coloured shopfronts with striped awnings, tall palm trees, a big white Ferris wheel and a looping roller coaster in the distance, a balloon cart, pale concrete pavement, cartoon visitors strolling. Generic invented park: no castle, no mouse ears, no costumed characters, no logos. at midday: Jen (Jen sheet: plus-size, deep brown skin, curly black hair, a wide-brimmed straw sun hat, turquoise sleeveless blouse, khaki capri shorts and a small purple backpack, wearing Hoka Bondi running shoes (white mesh, light-blue accents, laces, very thick white foam midsole, blue HOKA word on the side)) sits slumped on a green park bench on the LEFT, waving weakly with one hand toward the right; crowds walk past her.",
+  "refs": [
+   "cs_jen"
+  ]
+ },
+ {
+  "id": "K_b13_text",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot in a resort hotel room: two beds with tropical leaf-print bedspreads (Jen's bed on the LEFT, Sarah's on the RIGHT), a nightstand with a lamp, beige carpet, a big window with palm trees and a distant Ferris wheel outside in the evening, lamp on. Jen (Jen sheet, no hat, no backpack, in white socks) sits on the LEFT bed typing on her phone (screen facing away), a sad, resigned face; an open turquoise suitcase beside her.",
+  "refs": [
+   "cs_jen"
+  ]
+ },
+ {
+  "id": "K_b14_day3",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide shot on the sunny main avenue of a generic theme park: candy-coloured shopfronts with striped awnings, tall palm trees, a big white Ferris wheel and a looping roller coaster in the distance, a balloon cart, pale concrete pavement, cartoon visitors strolling. Generic invented park: no castle, no mouse ears, no costumed characters, no logos. in the daytime: Sarah (Sarah sheet: plus-size, auburn side braid, white visor, coral tee, denim capris, mint crossbody bag, wearing the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole)) walks happily toward the camera holding a pink cotton candy, whole body visible.",
+  "refs": [
+   "cs_sarah"
+  ]
+ },
+ {
+  "id": "K_b14_last",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Same plaza as the reference picture. Medium-wide shot of Sarah (Sarah sheet: plus-size, auburn side braid, white visor, coral tee, denim capris, mint crossbody bag, wearing the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole)) in the crowd, facing the camera, clapping as a huge golden finale firework fills the sky behind her.",
+  "refs": [
+   "cs_sarah",
+   "@K_b01_fire"
+  ]
+ },
+ {
+  "id": "K_b15_box",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoes; no other text, no captions, no watermarks. Medium-wide shot at the sunny front entrance of a resort hotel in the morning: a canopy, potted palms, a bench, clean paving: Sarah (Sarah sheet: plus-size, auburn side braid, white visor, coral tee, denim capris, mint crossbody bag, wearing the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole)) on the RIGHT holds out an open plain white shoebox (no logo) to Jen (Jen sheet: plus-size, deep brown skin, curly black hair, a wide-brimmed straw sun hat, turquoise sleeveless blouse, khaki capri shorts and a small purple backpack, wearing Hoka Bondi running shoes (white mesh, light-blue accents, laces, very thick white foam midsole, blue HOKA word on the side)) on the LEFT; inside the box lies a pair of the navy knit shoes from the navy product reference (navy knit, bright-blue accents, bungee laces, thick white rocker sole). Jen smiles, touched.",
+  "refs": [
+   "cs_jen",
+   "cs_sarah",
+   "NB"
+  ]
+ },
+ {
+  "id": "K_b16_tag",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is \"60% OFF\" on the tag, spelled exactly, sharp and legible; no other text. Product shot on a sunny warm-beige tabletop with a softly blurred tropical palm-leaf backdrop and small warm string lights: a pair of the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole) stands in the middle at true size; a red gift tag on a string reading \"60% OFF\" leans against the front shoe.",
+  "refs": [
+   "GP"
+  ]
+ },
+ {
+  "id": "K_b16_ship",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is \"FREE SHIPPING\" on the label, spelled exactly, sharp and legible; no other text. Product shot on a sunny warm-beige tabletop with a softly blurred tropical palm-leaf backdrop and small warm string lights: an open kraft cardboard shipping box with tissue paper and a pair of the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole) inside; a white label on the box front reads \"FREE SHIPPING\".",
+  "refs": [
+   "GP"
+  ]
+ },
+ {
+  "id": "K_b16_seal",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is \"30-DAY MONEY-BACK GUARANTEE\" on the certificate, spelled exactly, sharp and legible; no other text. Product shot on a sunny warm-beige tabletop with a softly blurred tropical palm-leaf backdrop and small warm string lights: a cream certificate with a gold seal and the words \"30-DAY MONEY-BACK GUARANTEE\" lies flat and square to the camera beside one the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole).",
+  "refs": [
+   "GP"
+  ]
+ },
+ {
+  "id": "K_b16_card",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is \"HSA / FSA ELIGIBLE\" on the card, spelled exactly, sharp and legible; no other text. Product shot on a sunny warm-beige tabletop with a softly blurred tropical palm-leaf backdrop and small warm string lights: a blue benefits card with the words \"HSA / FSA ELIGIBLE\" and no numbers lies flat and square to the camera beside one the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole).",
+  "refs": [
+   "GP"
+  ]
+ },
+ {
+  "id": "K_b17_both",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot on the sunny main avenue of a generic theme park: candy-coloured shopfronts with striped awnings, tall palm trees, a big white Ferris wheel and a looping roller coaster in the distance, a balloon cart, pale concrete pavement, cartoon visitors strolling. Generic invented park: no castle, no mouse ears, no costumed characters, no logos. in the morning: Jen (Jen sheet: plus-size, deep brown skin, curly black hair, a wide-brimmed straw sun hat, turquoise sleeveless blouse, khaki capri shorts and a small purple backpack, wearing the navy knit shoes from the navy product reference (navy knit, bright-blue accents, bungee laces, thick white rocker sole)) on the LEFT and Sarah (Sarah sheet: plus-size, auburn side braid, white visor, coral tee, denim capris, mint crossbody bag, wearing the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole)) on the RIGHT walk arm in arm toward the camera, laughing, whole bodies and all four shoes visible.",
+  "refs": [
+   "cs_jen",
+   "cs_sarah",
+   "NB"
+  ]
+ },
+ {
+  "id": "K_end",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Clean product shot on a sunny warm-beige tabletop with a softly blurred tropical palm-leaf backdrop and small warm string lights: a pair of the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole) stands in the lower-middle of the frame at true size, the upper third of the picture is plain soft blurred background.",
+  "refs": [
+   "GP"
+  ]
+ }
+]
