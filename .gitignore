@@ -89,3 +89,9 @@ ads/video/projects/disney4/gen/keys/*.png
 ads/video/projects/disney4/gen/keys/*.jpg
 ads/video/projects/disney4/gen/doc/*.mp4
 ads/video/projects/disney4/gen/doc/*.wav
+ads/video/projects/*/gen/**/*.mp4
+ads/video/projects/*/gen/**/*.mp3
+ads/video/projects/*/gen/**/*.wav
+ads/video/projects/*/gen/**/*.jpg
+ads/video/projects/*/gen/**/*.png
+ads/video/projects/*/reference/sheets/

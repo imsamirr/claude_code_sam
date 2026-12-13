@@ -1,0 +1,9 @@
+{"note":"Revana generations for COM510. download_url via get_video_link(id). cost in USD.",
+ "product_ref":"https://api.revana.si/v1/uploads/46cebd7ea4eadea8/upl_322d44363d0fd206ed9a9f89/shoe_all_black.png",
+ "items":[
+ {"id":"gen_8552567053c345288f0c","what":"sheet Sarah","model":"nano-banana-pro 2K","cost":0.04},
+ {"id":"gen_65d25fa289d6468ebf38","what":"sheet Maya","model":"nano-banana-pro 2K","cost":0.04},
+ {"id":"gen_ac30f737c32d419fabee","what":"sheet Denise","model":"nano-banana-pro 2K","cost":0.04},
+ {"id":"gen_997a1a785924476c8a33","what":"sheet Lisa","model":"nano-banana-pro 2K","cost":0.04},
+ {"id":"gen_5abd7f38dee64e52901d","what":"set master (nurses station + corridor)","model":"nano-banana-pro 2K","cost":0.04}
+ ]}
