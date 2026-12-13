@@ -263,7 +263,7 @@ def end_layers():
     return np.asarray(im, np.float32), ar
 
 def sticker_layers():
-    C = EDL.STICKER; f1, f2, f3 = ImageFont.truetype(HEAVY, 70), ImageFont.truetype(HEAVY, 210), ImageFont.truetype(HEAVY, 74)
+    C = EDL.STICKER; f1, f2, f3 = ImageFont.truetype(HEAVY, 70), ImageFont.truetype(HEAVY, 150), ImageFont.truetype(HEAVY, 74)
     def box(t, f, fg, bg, padx, pady, rad):
         w = _D.textlength(t, font=f); a, de = f.getmetrics(); im = Image.new("RGBA", (int(w + 2 * padx) + 40, a + de + 2 * pady + 40), (0, 0, 0, 0))
         sh = Image.new("RGBA", im.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle((20, 28, im.width - 20, im.height - 12), rad, fill=(0, 0, 0, 120))
@@ -352,7 +352,7 @@ def main():
         if o.get("flash") and lt < 8 / FPS:
             a = (1 - lt * FPS / 8) * 0.8; fr = (fr.astype(np.float32) * (1 - a) + np.array([255, 244, 225]) * a).astype(np.uint8)
         if o.get("zoomblur") and lt < 4 / FPS:
-            fr = np.asarray(Image.fromarray(fr).filter(ImageFilter.GaussianBlur(10 * (1 - lt * FPS / 4))))
+            fr = np.array(Image.fromarray(fr).filter(ImageFilter.GaussianBlur(10 * (1 - lt * FPS / 4))))
         if s["src"] == "END":
             k = min(1.0, lt / 0.25); blend(fr, endL, 0, int((1 - k) * 60), alpha=k)
             bob = int(14 * np.sin(lt * 2 * np.pi * 1.6)); blend(fr, np.asarray(arrow, np.float32), (W - 200) // 2, 1250 + bob, alpha=k)
