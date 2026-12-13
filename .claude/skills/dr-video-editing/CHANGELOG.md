@@ -46,3 +46,6 @@
 
 ## 2026-12-11 — nightly merge
 - Ledger: generator order Revana → Kie.ai → VidLab (user, 2026-12-10), replacing the same day's VidLab-by-default; rule text is in the repo CLAUDE.md.
+
+## 2026-12-13 — nightly merge
+- Ledger: video editing moves to Opus 5.5 (user, 2026-12-12).
