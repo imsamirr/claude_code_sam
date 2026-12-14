@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrueClean Meta ad library</title>
+<meta name="claude:search" content="A coded swipe library of every TrueClean (truecleanhome.com) Meta ad that has run 15+ days live or 60+ days before stopping, plus dust-mite competitor ads. Each ad card shows its thumbnail, code, days running, hook, angle, persona and landing page, with filters, search and a detail view. Like a Foreplay or Meta Ad Library board for competitor research.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0b0b);--ink:light-dark(#0b0b0b,#f4f4f4);--mute:light-dark(#5b5b5b,#a9a9a9);--line:light-dark(#e3e3e3,#262626);--card:light-dark(#fafafa,#141414);--mint:#b8f5d0;--mintink:light-dark(#0b0b0b,#b8f5d0);--field:light-dark(#b8f5d0,#0f2a1c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,5vw,52px)}h2{font-size:clamp(24px,3vw,34px)}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;border-bottom:1px solid var(--line)}
+.top .l{padding:clamp(24px,4vw,56px) max(4vw,16px)}
+.top .r{background:var(--field);color:light-dark(#0b0b0b,#e8fff1);padding:clamp(24px,4vw,56px) max(4vw,16px)}
+.sub{color:var(--mute);max-width:62ch;margin:14px 0 0}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;margin-top:28px}
+.fig b{display:block;font:700 clamp(34px,5vw,56px)/1 "Space Grotesk",sans-serif}
+.fig span{font-size:14px;color:var(--mute)}
+.r h3{font-size:20px;margin-bottom:12px}
+.bars{display:grid;gap:7px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:2px 10px;align-items:center;background:none;border:0;padding:2px 0;font:inherit;color:inherit;text-align:left;cursor:pointer;min-height:44px}
+.bar em{font-style:normal;font-size:14px}
+.bar i{grid-column:1/-1;display:block;height:10px;background:light-dark(#0b0b0b,#b8f5d0);border-radius:2px}
+.bar small{font-size:14px;font-weight:600;text-align:right}
+.bar[aria-pressed=true] i{outline:3px solid light-dark(#0b0b0b,#fff);outline-offset:2px}
+.tabs{display:flex;gap:8px;margin-top:18px;flex-wrap:wrap}
+.tabs button,.ctl select,.ctl input,.ctl button{font:inherit;font-size:16px;min-height:44px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;padding:8px 12px}
+.tabs button[aria-pressed=true]{background:light-dark(#0b0b0b,#b8f5d0);color:light-dark(#fff,#0b0b0b);border-color:transparent}
+.ctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;position:sticky;top:0;z-index:5;background:var(--bg);padding-block:12px;border-bottom:1px solid var(--line)}
+.ctl input{grid-column:span 2}
+:focus-visible{outline:3px solid #2bb673;outline-offset:2px}
+.count{color:var(--mute);margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;text-align:left;font:inherit;color:inherit;padding:0}
+.card:hover{border-color:var(--mute)}
+.ph{position:relative;aspect-ratio:4/5;background:var(--line);overflow:hidden}
+.th{display:block;width:100%;height:100%;background-repeat:no-repeat}
+.big{aspect-ratio:4/5;border-radius:6px;overflow:hidden}
+.code{position:absolute;left:8px;top:8px;background:#0b0b0b;color:#fff;font:700 15px "Space Grotesk",sans-serif;padding:3px 8px;border-radius:4px}
+.st{position:absolute;right:8px;top:8px;font-size:13px;font-weight:600;padding:3px 8px;border-radius:4px;background:var(--mint);color:#0b0b0b}
+.st.off{background:#e8e8e8;color:#444}
+.days{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.75);color:#fff;font-size:13px;padding:2px 8px;border-radius:4px}
+.cb{padding:12px 12px 14px;display:grid;gap:6px}
+.cb h3{font:600 16px/1.3 Inter,sans-serif}
+.cb p{margin:0;font-size:14px;color:var(--mute)}
+.tag{display:inline-block;font-size:13px;padding:2px 8px;border-radius:99px;border:1px solid var(--line);margin:2px 4px 0 0}
+.tag.p{background:var(--field);border-color:transparent;color:light-dark(#0b0b0b,#e8fff1)}
+dialog{max-width:min(900px,94vw);width:100%;border:0;border-radius:10px;padding:0;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+.dl{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px;padding:20px}
+
+.kv{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:4px 12px;font-size:14px;margin:12px 0}
+.kv dt{color:var(--mute)}.kv dd{margin:0;overflow-wrap:anywhere}
+.copy{white-space:pre-wrap;font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px;max-height:260px;overflow:auto}
+.x{position:sticky;top:0;float:right;margin:10px;min-height:44px;min-width:44px;font-size:20px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.links a,.links button{font:inherit;font-size:15px;min-height:44px;display:inline-flex;align-items:center;padding:8px 14px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;cursor:pointer}
+.comp{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:20px}
+.comp div{border-top:3px solid var(--ink);padding-top:12px}
+.comp h3{font-size:19px}
+.comp p{font-size:15px;margin:6px 0 0}
+.note{font-size:14px;color:var(--mute);max-width:80ch}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600}
+.more{display:block;margin:20px auto 0;font:inherit;min-height:44px;padding:8px 18px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer}
+@media(max-width:820px){.top{grid-template-columns:minmax(0,1fr)}.dl{grid-template-columns:minmax(0,1fr)}.big{max-width:300px}.ctl{position:static}.ctl input{grid-column:auto}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="top">
+  <div class="l">
+    <h1>TrueClean is running 249 long-lived Meta ads, almost all on one idea: the cause is in your mattress</h1>
+    <p class="sub">Every TrueClean (truecleanhome.com and thenaturalhousehold.co) Meta ad that is live and has run more than 14 days, or stopped after running at least 60 days. Each creative has a code (TC001 is the longest-running) so you can refer to it. Competitor ads selling against dust mites are coded CP01 onward. Pulled from StefanBrain Swipes on 14 Dec 2026.</p>
+    <div class="figs">
+      <div class="fig"><b id="fTot">263</b><span>TrueClean creatives that qualify</span></div>
+      <div class="fig"><b id="fLive">249</b><span>live 15+ days; 14 stopped after 60+ days</span></div>
+      <div class="fig"><b id="fVid">73%</b><span>are video</span></div>
+      <div class="fig"><b>0</b><span>other brands advertising a capture card on Meta</span></div>
+    </div>
+  </div>
+  <div class="r">
+    <h3>Angle families (click to filter)</h3>
+    <div class="bars" id="angBars"></div>
+    <h3 style="margin-top:24px">Who they write for</h3>
+    <div class="bars" id="perBars"></div>
+  </div>
+</header>
+
+<section class="band" id="library">
+  <div class="wrap">
+    <h2>The library</h2>
+    <div class="tabs" id="tabs">
+      <button type="button" data-g="TrueClean" aria-pressed="true">TrueClean</button>
+      <button type="button" data-g="Competitor" aria-pressed="false">Competitors</button>
+      <button type="button" data-g="" aria-pressed="false">Both</button>
+    </div>
+    <div class="ctl">
+      <input id="q" type="search" placeholder="Search code, hook, headline, copy…" aria-label="Search">
+      <select id="st" aria-label="Status"><option value="">Live and stopped</option><option value="1">Live only</option><option value="0">Stopped only</option></select>
+      <select id="fm" aria-label="Format"><option value="">All formats</option><option value="video">Video</option><option value="image">Image</option></select>
+      <select id="pe" aria-label="Persona"><option value="">All personas</option></select>
+      <select id="an" aria-label="Angle family"><option value="">All angle families</option></select>
+      <select id="lp" aria-label="Landing page"><option value="">All landing pages</option></select>
+      <select id="so" aria-label="Sort"><option value="days">Longest running</option><option value="code">Code</option><option value="new">Newest start</option><option value="copies">Most copies</option></select>
+      <button type="button" id="reset">Clear filters</button>
+    </div>
+    <p class="count" id="count">Loading the ads…</p>
+    <div class="grid" id="grid"></div>
+    <button type="button" class="more" id="more" hidden>Show more</button>
+    <p class="note">Angle is Swipes' read of each ad. Persona and angle family are tagged from the hook, headline, opening copy and landing page, using NaturalAway's persona names where they fit. Days running and copies come from Swipes' index of the Meta Ad Library; "copies" is how many ad records reuse the same creative, not spend.</p>
+  </div>
+</section>
+
+<section class="band" id="competitors" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <h2>No one else is advertising a dust-mite capture card on Meta</h2>
+    <p class="sub">We searched Swipes for "dust mite trap / card / patch / sheet" and lure-and-adhesive copy, and ran one Atria library search. Every capture-card ad found belongs to TrueClean's own pages: The Natural Household, TrueClean, Clean Home Review and the thenaturalhousehold.co store. The products below exist but showed no Meta ads. The 24 CP ads in the library are adjacent dust-mite products that meet the same run-time rules.</p>
+    <div class="comp">
+      <div><h3>Danitori (Kuraray, Japan)</h3><p>Adhesive mite-trap sheets for under rugs, carpets and mattresses, replaced about every 3 months. Sold through Japanese retailers and Wafuu. <a href="https://trading.kuraray.com/en/products/danitori-ze/">Maker page</a> · <a href="https://wafuu.com/en-us/products/danitori-sheet-dx-plus-stick-on-mite-trap-sheet-special-set">Wafuu listing</a></p></div>
+      <div><h3>VARSAN / LEC V Dani Tori</h3><p>Mite "attractant sheet" with a fruit-based lure and sticky surface, made in Japan. <a href="https://wafuu.com/en-us/products/v-dani-tori-attractant-sheet-s-2-sheets">Wafuu listing</a></p></div>
+      <div><h3>ARS Mite Trap Sheet (Earth)</h3><p>Bait plus sticky sheet, said to last up to 3 months. <a href="https://www.earth-th.com/en/products/ars-mite-trap-sheet/">Maker page</a></p></div>
+      <div><h3>Toro Bed Bug &amp; Dust Mite Trap (UK)</h3><p>12-pack glue traps for under mattresses, sold at Screwfix. <a href="https://www.screwfix.com/p/toro-bed-bug-dust-mite-trap-12-pack/717aw">Screwfix</a></p></div>
+      <div><h3>Fight Mite capture pads</h3><p>3-pack capture pads on desertcart, listed as out of stock. <a href="https://www.desertcart.co.uk/products/26131059-fight-mite-dust-mite-capture-pads-3-pack.md">Listing</a></p></div>
+    </div>
+    <h3 style="margin-top:36px;font-size:22px">Adjacent dust-mite advertisers in the library</h3>
+    <div class="scroll"><table class="stack" id="compTable"><thead><tr><th>Brand</th><th>Product</th><th>Codes</th><th>Longest run</th><th>Main angle</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<dialog id="dlg" aria-label="Ad detail"><button type="button" class="x" id="close" aria-label="Close">×</button><div id="dbody"></div></dialog>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let all=[],shown=60,group='TrueClean';
+const f={q:'',st:'',fm:'',pe:'',an:'',lp:'',so:'days'};
+function opts(sel,vals){sel.insertAdjacentHTML('beforeend',vals.map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join(''))}
+function cnt(arr,k){const m={};arr.forEach(o=>m[o[k]]=(m[o[k]]||0)+1);return Object.entries(m).sort((a,b)=>b[1]-a[1])}
+function bars(el,arr,key){
+  const max=arr[0][1];
+  el.innerHTML=arr.map(([n,c])=>{const w=Math.max(4,c/max*100);return `<button type="button" class="bar" data-k="${key}" data-v="${esc(n)}" aria-pressed="false"><em>${esc(n)}</em><small>${c}</small><i style="width:${w}%"></i></button>`}).join('');
+}
+function list(){
+  const q=f.q.toLowerCase();
+  let r=all.filter(o=>(!group||o.group===group)&&(f.st===''||String(+o.live)===f.st)&&(!f.fm||o.fmt===f.fm)&&(!f.pe||o.persona===f.pe)&&(!f.an||o.family===f.an)&&(!f.lp||o.lpslug===f.lp)&&(!q||[o.code,o.headline,o.hook,o.text,o.angle,o.brand,o.lpslug].join(' ').toLowerCase().includes(q)));
+  const s={days:(a,b)=>b.days-a.days,code:(a,b)=>a.code.localeCompare(b.code),new:(a,b)=>b.started.localeCompare(a.started),copies:(a,b)=>b.copies-a.copies}[f.so];
+  return r.sort(s);
+}
+function th(o){const [n,c,r,rows]=o.sp;return `<i class="th" role="img" aria-label="${esc(o.code)} ${esc(o.fmt)} thumbnail" style="background-image:url(s${n}.jpg);background-size:1000% ${rows*100}%;background-position:${c/9*100}% ${rows>1?r/(rows-1)*100:0}%"></i>`}
+function card(o){
+  return `<button type="button" class="card" data-c="${esc(o.code)}"><div class="ph">${th(o)}<span class="code">${esc(o.code)}</span><span class="st${o.live?'':' off'}">${o.live?'Live':'Stopped'}</span><span class="days">${o.days} days · ${esc(o.fmt)}${o.dur?' '+o.dur+'s':''}</span></div><div class="cb"><h3>${esc(o.hook||o.headline||'(no headline)')}</h3><p>${esc(o.angle||o.headline)}</p><div><span class="tag p">${esc(o.persona)}</span><span class="tag">${esc(o.family)}</span>${o.group==='Competitor'?`<span class="tag">${esc(o.brand)}</span>`:''}</div></div></button>`;
+}
+function render(){
+  const r=list();
+  $('#count').textContent=`${r.length} ad${r.length===1?'':'s'} shown`+(r.length>shown?` (first ${shown})`:'');
+  $('#grid').innerHTML=r.slice(0,shown).map(card).join('');
+  $('#more').hidden=r.length<=shown;
+  document.querySelectorAll('.bar').forEach(b=>b.setAttribute('aria-pressed',String(f[b.dataset.k]===b.dataset.v)));
+}
+function detail(code){
+  const o=all.find(x=>x.code===code);if(!o)return;
+  const kv=[['Brand / page',o.brand+(o.domain?' ('+o.domain+')':'')],['Product',o.product],['Status',(o.live?'Live':'Stopped')+`, ${o.days} days (${o.started} to ${o.last})`],['Format',o.fmt+(o.dur?`, ${o.dur}s`:'')+(o.format?` · ${o.format}`:'')],['Persona',o.persona],['Angle family',o.family],['Angle',o.angle],['Hook',o.hook],['Hook type',o.hooktype],['Awareness',o.aware],['Offer',o.offer],['Headline',o.headline],['CTA',o.cta],['Landing page',o.lpslug+(o.lptype?` (${o.lptype})`:'')],['Copies of creative',o.copies],['Rank in brand',o.rank]].filter(x=>x[1]!==''&&x[1]!=null);
+  $('#dbody').innerHTML=`<div class="dl"><div><div class="big">${th(o)}</div><div class="links"><a href="${esc(o.swipes)}">Open in Swipes</a>${o.lp?`<a href="${esc(o.lp)}">Landing page</a>`:''}<button type="button" id="cp">Copy code</button></div></div><div><h2>${esc(o.code)}</h2><dl class="kv">${kv.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl><h3 style="font-size:17px;margin:12px 0 6px">Primary text</h3><div class="copy">${esc(o.text||'(none)')}</div></div></div>`;
+  $('#cp').onclick=()=>navigator.clipboard?.writeText(o.code).then(()=>$('#cp').textContent='Copied',()=>{});
+  const d=$('#dlg');if(!d.open)d.showModal();
+  if(location.hash!=='#'+o.code)history.replaceState(null,'','#'+o.code);
+}
+function fromHash(){const h=location.hash.slice(1).toUpperCase();if(/^(TC\d{3}|CP\d{2})$/.test(h))detail(h)}
+function compTable(){
+  const by={};all.filter(o=>o.group==='Competitor').forEach(o=>{const k=o.domain;(by[k]=by[k]||[]).push(o)});
+  $('#compTable tbody').innerHTML=Object.values(by).sort((a,b)=>b.length-a.length).map(a=>{const top=a.slice().sort((x,y)=>y.days-x.days)[0];return `<tr><td>${esc([...new Set(a.map(o=>o.brand))].join(', '))} (${esc(top.domain)})</td><td>${esc(top.product)}</td><td>${a.map(o=>`<a href="#${esc(o.code)}">${esc(o.code)}</a>`).join(' ')}</td><td>${top.days} days${top.live?' (live)':''}</td><td>${esc(top.angle||top.hook||top.headline)}</td></tr>`}).join('');
+}
+fetch('data.json').then(r=>r.json()).then(d=>{
+  all=d;const tc=d.filter(o=>o.group==='TrueClean');
+  $('#fTot').textContent=tc.length;$('#fLive').textContent=tc.filter(o=>o.live).length;
+  $('#fVid').textContent=Math.round(tc.filter(o=>o.fmt==='video').length/tc.length*100)+'%';
+  bars($('#angBars'),cnt(tc,'family'),'an');bars($('#perBars'),cnt(tc,'persona'),'pe');
+  opts($('#pe'),cnt(d,'persona').map(x=>x[0]).sort());opts($('#an'),cnt(d,'family').map(x=>x[0]).sort());
+  opts($('#lp'),cnt(d,'lpslug').filter(x=>x[0]).map(x=>x[0]));
+  compTable();render();fromHash();
+}).catch(()=>{$('#count').textContent='The ad data did not load. Reload the page to try again.'});
+['q','st','fm','pe','an','lp','so'].forEach(k=>$('#'+k).addEventListener('input',e=>{f[k]=e.target.value;shown=60;render()}));
+$('#tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;group=b.dataset.g;document.querySelectorAll('#tabs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));shown=60;render()});
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.bar');
+  if(b){const k=b.dataset.k,v=b.dataset.v;f[k]=f[k]===v?'':v;$('#'+k).value=f[k];group='TrueClean';document.querySelectorAll('#tabs button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.g==='TrueClean')));shown=60;render();$('#library').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});return}
+  const c=e.target.closest('.card');if(c)detail(c.dataset.c);
+  const a=e.target.closest('#compTable a');if(a){e.preventDefault();detail(a.getAttribute('href').slice(1))}
+});
+$('#more').addEventListener('click',()=>{shown+=60;render()});
+$('#reset').addEventListener('click',()=>{Object.assign(f,{q:'',st:'',fm:'',pe:'',an:'',lp:'',so:'days'});['q','st','fm','pe','an','lp'].forEach(k=>$('#'+k).value='');$('#so').value='days';shown=60;render()});
+$('#close').addEventListener('click',()=>$('#dlg').close());
+$('#dlg').addEventListener('close',()=>{if(location.hash)history.replaceState(null,'',location.pathname+location.search)});
+$('#dlg').addEventListener('click',e=>{if(e.target.id==='dlg')$('#dlg').close()});
+addEventListener('hashchange',fromHash);
+}
+</script>
+</body>
+</html>
