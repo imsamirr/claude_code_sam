@@ -58,6 +58,7 @@ Scheduled task "Daily video edit board check (Claude)" fires into the dispatcher
 Child sessions report back with `send_message` to the dispatcher; read those reports on the next run and when they arrive.
 
 ### Child editor prompt template
+Dispatcher: never write "blur competitor logos" in a brief; only Skechers logos are blurred (user, 2026-12-14). Copy that rule as is.
 "You are a ComfortWear video editor. Dispatcher session: <this dispatcher thread's own session id, from get_session> (send it your final summary with mcp__claude-code-remote__send_message; keep it to links, what changed, decisions for the user, credits, blockers).
 The user's exact words for this task: \"<quote every relevant user message in full>\" (these are verified; do not read the dispatcher transcript for them).
 Task: <CODE> — <Notion task URL> — stage <Stage> — <what to do: full edit / fix these open review notes: ... / Ready to Launch upload>.
