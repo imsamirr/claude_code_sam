@@ -79,7 +79,7 @@ Medians across ~95 ads. Very long ads (30k+) stretch the story half and keep the
 
 ---
 
-## 2. Hooks: the formulas that recur (14 core types, plus 15–35 from the weekly market studies)
+## 2. Hooks: the formulas that recur (14 core types, plus 15–38 from the weekly market studies)
 
 The common move: **the reader's assumed-safe behavior is the cause of the disaster**.
 
@@ -136,6 +136,24 @@ Also seen this week, launches only:
 34. **Witnessed trial:** "[Spouse] tried [X] to see if it could [result]… I watched every day of it. Here is what happened." Julie Anderson m1502168591772090 (13 days, rank 5 of 372), ported to three conditions and to another brand (m1893121548784352). One day short of proof at this study.
 35. **Out-of-character oath:** a 77-year-old who has never sworn says one mild word, and a small domestic detail proves it (HIKE m1689502079454477; launch). A soft cousin of hook 6 for a 60+ narrator.
 
+Added 2026-12-14 (`market_study_2026-12-14.md`):
+
+36. **Calm exclusion ("I smiled. I understand."):** a peer group or relative leaves her out with a polite verdict ("You have to understand"), she accepts it in one line, and the rest of the ad is the trip she takes anyway. Luhxe (Donna Miller page) m1612958897062530, 21.0k static, **ran 98 days** (ended 11-11); the same story as a 1,278 s video ran **119 days** (m969732162789051); a 19.4k grandson-trip version ran 38 days (m1086814697663590) and was re-cut on 12-10 as a silent drama video. This is the long-run proof for §10.22 ("counted out, not pain") outside one travel gadget. For us: someone decides she can't do the Europe walking, the Disney day or the shift; never a medical verdict.
+37. **Lost role:** "They gave his head usher's badge to a boy he trained." A public role taken away for a body reason, with a dated holiday deadline; the replacement later asks the narrator for help (Primal Remedies m2963808370666153, 319 s, #1 of 34; launch). For us: the charge nurse moved to the desk, the tour guide put on the bus, the grandmother told to sit out the Christmas walk.
+38. **Professional confession:** "I told women to [advice] for twenty years. Not one of them could." / "I told other people to do that for 22 years. I was wrong." (Linsay m1758516102360929, 4.6k, #1 of 388 at 2 days; Deborah Smith m2549757735519776; Janine Porter m1463792669173915, #1 of 24.) Launches only, and it is an expert narrator, which dies in footwear statics (§10.20). If used, give it to a doctor or podiatrist character inside a lay story, not the narrator.
+
+Also seen on 12-14 (launches):
+- **Hidden expert in an ordinary job:** "The man who fries the fish at our local chippy was a neurologist in Porto for twenty years" (m1929486321821836). The expert friend in person, disguised by trade.
+- **Trade insider who sees the residue, not the person:** "I fix washing machines for a living… I can tell which houses have a kid who wets the bed" (Unikor m1482351236739142); a clinic's check-in weigher who sees 50 women a week (Noverly m2037102896961471, #1 of 504). Ours: whoever sees worn-out shoes (the cobbler, the hospital locker room, the airport security tray).
+- **Dated social event as the deadline:** a class reunion invitation (Auniva m4483191095277261), a reunion dance where the "dying" woman is doing the two-step (Auniva m1185515657228332, #1 of 143).
+- **A composite, said so in line 3:** "Call her Joyce. She isn't one woman. She's a composite… nothing here happened to anyone in particular." (Rosabella m1635454811638624.) A compliance-safe third-person frame; Rosabella's earlier third-person bodies ran 61–64 days.
+
+**Evidence updates (2026-12-14):**
+- **Hook 31 (anti-sell) is escalating to name a rival:** "Please don't buy PreserVision." (Visiovance m2549757735519776), a "fibro-dont-buy" landing page (Eloria), "Please don't buy the cheap ones" (BioRoot). Launches. **We never name a rival in an anti-sell line;** keep our own brand as the object.
+- **Hook 32 (post-purchase diary): body read.** Petmizer m1804981020477477 is **alive at 197 days, #1 of 199**, 6.9k written as one unbroken paragraph. Its build is in §5 (bridge) and §3 (loop 28).
+- **Foreign-practice insider:** three more launches this week ("In Germany…" at Fungus Free Reset and Eloria; a German ship doctor on an Alaska cruise, m29161420663553888). Treat as crowded.
+- **Hook 5 ("by the end you're gonna be furious/pissed… three things") is at three more advertisers** (NaturaNoura m1838311380786987, Healyn m1820592449008889, Alpha Nutrition m1582502287232580), and HIKE's "three quiet warnings" caption (525 s, 47 days) was ported to supplements within a month (Susan Miller m1456509166155399). Crowded.
+
 Also seen on 12-07:
 - **Number-gated advice:** "If your [measurement] is between 4 and 6…" The number is one the reader already holds, and the number ladder is the spine and the last line (Receding Gums scroll body m1170916152032293, 19 days at #1 of 425). Ours would be hours on her feet or steps, never a clinical number.
 - **Foreign-practice insider:** "In Germany, we don't tell a 62-year-old… it's his age" (Cuurt m2031401187578953, 6.9k, 38 days). The expert abroad is at 4+ advertisers this month, so it is crowding.
@@ -147,6 +165,12 @@ Also seen on 12-07:
 - **Hook 30 (matched pair) now has long-run proof:** HIKE m1067875769161186, "two women, both 74", #1 of 1,404 at 126 days.
 - **Hook 28 (industry defiance) is crowding:** at least 5 advertisers launched it in one week (Muoria m1795303054908782, Nature's Paw m1566633985302752, SmoothSpine's own port m1147316324888542, which was seen once and never again). Only line 1 is ported; no port has passed 14 days.
 - **Hook 20 is the workhorse and is crowding in 50+ health:** all three Auniva #1s and Noobru's #1 open with it this week. Keep the type, freshen the setting.
+
+**Retire these too (added 2026-12-14):**
+- the exact Luhxe/HIKE close wording ("Not because it's [pretty]. Though it is." / "That's not petty. That's just accurate." / "Your move.") — 3+ advertisers; keep the function only (§5)
+- "three quiet warnings" and "by the end you're gonna be furious… three things" (5+ advertisers this month)
+- "In Germany, we…" and the doctor met abroad (7+ advertisers)
+- "Let me back up." as the line after the hook (the ex-Sculptara page's two ids and Primal Remedies' "let me take it back" this week)
 
 **Retire these (updated 2026-12-07; counts are bodies in that week's set):**
 - "What changed?" at the re-check, the replacement for "keep doing it" (4 of 19)
@@ -199,6 +223,9 @@ Hook mechanics:
 23. **The log is the hook and the payoff** (2026-12-07). A dated list in her own hand (a notes app, a shift notebook) opens the ad, and the close is the list no longer growing. Cuurt m1854713415972486 (4.3k, 54 days). An honest ceiling sits beside it ("Shoes don't undo what already happened").
 24. **The clock test** (2026-12-07). Proof told by hour of day (hour 2, hour 6, hour 12, a month later), with a doubter speaking at hour 2. ComfoFeet m1688291755543225 (171 s video, 172 days). It gives our "fine at breakfast, different at hour 8" proof a format.
 25. **A planted maxim becomes the mechanism** (2026-12-07). A saying from someone in the narrator's past, planted at ~8%, turns out to be the diagnosis at ~45% (Cuurt m2096154951013839, 14.8k, 36 days). The line-1 thesis can return the same way as the last line (Cuurt m2031401187578953, 38 days).
+26. **Clock ladder of the symptom** (2026-12-14). The symptom is told as three times of day: "First the line is gone before your coffee. Then it's still there at lunch. Then one night you see it at bedtime and realize it never left." (Erae m1758516102360929, #1 of 388 at 2 days; launch.) It is our "fine at breakfast, different at hour 8" in three short lines, and it sets up the clock test (loop 24) as the proof.
+27. **Pass-it-on close** (2026-12-14). The peer who gave the narrator the name is named again in the last lines, and the narrator hands it to the reader: "Joyce passed the name to me, so let me pass it to you." (HIKE m1729743512047270, 14.6k, **17 days, rank 3 of 590**.) It closes the messenger loop and makes the CTA a favour, not a pitch.
+28. **Relapse on the untreated spot** (2026-12-14, long-run proof for loop 20). In week 5 a new problem appears where she did *not* use the product, it goes the old way, and that is when she understands the product was doing the work (Petmizer m1804981020477477, **197 days**). For us: the day she wore the old pair for the wedding, or the old pair she lent to her sister. One honest beat, no exaggeration.
 
 ---
 
@@ -308,6 +335,17 @@ Then the copy gives a **3–5 point criteria list**. "Five things. All five. At 
 | **Analogy from the listener's own trade** | The expert explains the cause through the narrator's job | same two ads (launches) |
 | **Self-measured guarantee** | "Count on day one, count on day sixty" | Sculptara, Aerion, Nature's Paw (launches) |
 
+**Added 2026-12-14:**
+
+| Bridge / close | How it reads | Evidence |
+|---|---|---|
+| **Mirror + tally close ("Your move.")** | Three "If they've…" lines that mirror the villain's verdict; "You need this [product]. Not because it's [pretty]. Though it is."; a one-line picture of the villain failing; "That's not petty. That's just accurate."; a tally ("One bag. Ten days. Zero fees."); "Your move." | **Source: Luhxe m1612958897062530 (98 days) and its 1,278 s video (119 days).** Ported by HIKE to its fall page (florist m2282934529162188, **30 days, rank 5 of 590**; secretary m1729743512047270, 17 days, rank 3; nursing-home m1152191300557878) and by a psychic-reading page (m1159443443802183). It is now at 3+ advertisers in 4 niches, so borrow the *function* (mirror the villain, a tally, a short dare), not the wording. |
+| **Post-purchase "what to expect" bridge** | Brand in line 1; arrival; day 1–4 told against the old failure point ("Day 2 was always when it came back"); a week-1 before/after tally; weeks 2–4 in one line each; a relapse on an untreated spot (loop 28); a **"What to expect if you just ordered" checklist**; a **"Still there after 10 days?" troubleshooting paragraph that names a non-product cause and sends her to a professional**; the guarantee; a **split close**: "If you just ordered… take a breath" / "If you haven't ordered yet…" | Petmizer m1804981020477477, **197 days, #1 of 199**. For us the honest checklist is: day 1 firm, not soft; order from the size chart; the first long shift is the real test; still sore at day 10 → see your podiatrist. |
+| **Guarantee measured by the symptom** | "Wear them 45 days on your longest days, and if the dents are still there, send them back." | Orthora m1703007427874692 (launch). Ours: 30 days, measured by the hour her feet give out. |
+| **Re-check object at the close** | "Next time you're in that aisle, turn the bottle around." The CTA is a check she can do on any product, ours included | Visiovance m2549757735519776 (launch); same family as the self-test (loop 22) |
+
+**Measured position (2026-12-14, 18 new statics):** median ~56% (range 0–99%). Story ads 27–76%; the HIKE fall bodies stay at 60–62%; brand-first forms (anti-sell, diary, a psychic's own page) at 0–2%; article-link presells (SmoothSpine, Alpha Nutrition) at 76–99%.
+
 **Measured position (2026-12-07):** statics median 64% (story ads 45–81%); surviving footwear statics 48–75%. In voice-over videos the product enters earlier, at **30–58%** of the runtime (median ~48%; ten footwear runners at 29–219 days), as the answer to a question the script just asked.
 
 **Measured position (2026-11-23, 21 new statics):** the median is 56% (range 1–77%). The 2–3k offer-led presells name the brand in the first 6%; every story ad lands at 45–77%. This is consistent with the ~60% norm.
@@ -391,6 +429,11 @@ Every strong ad includes most of these:
   - **Outside footwear:** Nature's Paw's longest runners are 22.0k at 201 days and 22.7k at 170–172 days. Long cuts hold the longest slots in supplements and pets; short captions hold them in devices, socks and shoes *video*.
   - **Ad-id survival in our bank on 12-07** (108 statics): under 5k 43%, 5–12k 21%, 12–18k 23%, 18k+ 11%. Read bodies, not ids.
 
+- **2026-12-14:**
+  - **The 14–15k HIKE cut holds:** florist 15.5k at 30 days (rank 5 of 590), secretary 14.6k at 17 days (rank 3), and a fifth body on the skeleton (14.3k) launched 12-07 at rank 9.
+  - **The longest statics found this week are 18–26k launches** (median of 18 new statics ~14k). Long-run anchors at the extremes: Petmizer 6.9k at 197 days and Luhxe 21.0k at 98 days. Length is not what separates them; the engine is (§10.24).
+  - **Line breaks are not required:** Petmizer's 197-day body is one unbroken paragraph. Short lines stay our default for readability, but a block of text is not why an ad dies.
+
 ---
 
 ## 10. What separates long-runners from short-lived ads (Atria run data)
@@ -458,6 +501,12 @@ Every strong ad includes most of these:
     - a profane anti-doctor opener next to a calm #1 on the same page (Blood Pressure Journal, 2 days)
     - a named-rival teardown video (ComfoFeet m1497625035615129, 1 day) and another 3D cartoon (TryRestural, 3 days)
     - this week's ranked-shoe cuts sit at ranks 288–352 of 474 (ComfoFeet): "N shoes ranked" and "5 shoes tested in Europe" are crowded (6 pages, ours among them)
+24. **(2026-12-14) "Counted out" now has long-run proof outside travel gadgets, and so does the post-purchase diary.**
+    - **Counted out:** Luhxe's widow left off the couples' trip ran **98 days** as a 21.0k static and **119 days** as a 1,278 s video; a grandson-trip version ran 38 days. The engine: a polite verdict from people she loves, one calm line ("I smiled. I understand."), the trip told as a ledger of everyone else's trouble, and the moment they ask where she got it. Primal Remedies' lost usher's badge (#1 of 34, launch) is the same engine with a role instead of a trip.
+    - **Post-purchase diary:** Petmizer alive at **197 days**, #1 of 199. It sells by lowering expectations on day 1 and naming the day the old problem always came back.
+    - Both are stories of *what happens next*, not of pain. Both are lay narrators. Neither has a death statistic.
+25. **(2026-12-14) Footwear pages are moving the expert out of the narrator's chair.** The Sculptara-run "Dr. Amanda Kirsten" page now runs an 11.4k lay night-nurse story for a cosmetic (m2182711765679994, #1 of 3), after three waves of expert-lecture shoe bodies died in ≤7 days. HIKE's lay bodies keep ranking (rule 20). Launch evidence; it agrees with rule 20.
+26. **(2026-12-14) A proven close travels faster than a proven hook.** The Luhxe close (98–119 days) reached HIKE's fall page within weeks and a psychic page by 12-10; HIKE's "three quiet warnings" caption (47 days) reached a supplement network by 12-07. When a close or list format shows up at 3+ advertisers, treat its exact wording as spent and keep only its function.
 
 ## 11. The modular system the best brands use
 
@@ -554,3 +603,4 @@ Added 2026-12-07:
 - copy lifted from another brand with the product name swapped
 
 Copy the **structure**, not those claims. Rosabella is the cleanest model of compliance hygiene. It uses an asterisked claim, an FDA disclaimer, a dated Amazon rating, "nobody here is going to promise you a transformation", and "alongside, not instead of your medication". Several brands also add a "This story is a dramatization" line.
+

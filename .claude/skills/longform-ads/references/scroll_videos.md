@@ -123,6 +123,26 @@ Source: `ads/brands/comfortwear/research/learning/market_study_2026-12-07.md`. F
 - **A third lane with proof:** a long film with a long caption (HIKE's fall page, 481–649 s with 7–10k captions at ranks 1–3 of 480, 15–40 days; Bronoir 273–415 s with 3.7–5.7k captions, 90–133 days).
 - **Don't copy:** fall and death statistics, invented doctors, fake TV stages, rivals named with made-up scores, survey frames we don't have.
 
+## Market study 2026-12-14: the typewriter keeps spreading, long captions under silent drama, and the cartoon lane has proof in 65+ footwear
+
+Source: `ads/brands/comfortwear/research/learning/market_study_2026-12-14.md`. Frames checked with ffmpeg; Atria transcripts for audio.
+
+| Ad | Run data | Picture | Audio | Pace / length |
+|---|---|---|---|---|
+| Kathy Miller m2209305266289118 (+ sibling m1707705537643368) | launched 12-08, ranks 11–12 of 78 at 5 days | **typewriter page**, black serif | music | **3.96 w/s (684 s) and 2.99 w/s (908 s)**: a pace grid on one 15.3k body, again |
+| HIKE m2635021410284670 | **47 days, #1 of 590** (same film m4007503559384568: 25 days, rank 6) | **3D Pixar-style** film, burned captions | voice-over | 507 s / 7.6k caption |
+| Luhxe m2574246589764059 | launch, rank 3 of 9 | **AI cinematic drama, no voice, white subtitle boxes for the dialogue** | music | 111 s under the full **18.6k** story caption (the static of this body ran 38 days) |
+| Alpha Nutrition m1582502287232580 | launch, rank 6 of 127 | AI-realistic selfie talking head (a 70+ man in his garage), one-word captions | voice | 645 s / 11.1k caption |
+| ComfoFeet m1689615839472018 | launch, rank 96 of 464 | **1930s black-and-white rubber-hose cartoon**, yellow captions | voice | 242 s / 1.25k caption |
+| Aerion m1867350654392537 (+8 ids) | launch, ranks 4–15 of 194 | warehouse B-roll + clinician in scrubs | voice | **one 648-char caption under 9 cuts of 172–403 s** |
+
+**What this changes:**
+1. **The typewriter page is now at 3+ advertisers** (Rejuveen, two Orgatics pages, Radiancy) and Kathy Miller keeps launching it with a pace grid (3.0 and 4.0 w/s). It is still our first skin to test, but it will look common by January. Keep MS29's cells and add one non-paper skin (below).
+2. **Long caption + silent drama is a second way to "scroll" a story.** Luhxe re-cut a 38-day static body (19.4k) as a 111 s music-only AI drama with dialogue subtitles and left the full story in the caption. The caption carries the read; the video carries the stop. This is non-negotiable 11's "new video skin over the same caption" in its cheapest form. Launch evidence for the skin; long-run evidence for the body.
+3. **Cartoon film has proof in 65+ footwear:** HIKE's 3D film is #1 of 590 at 47 days (40 days last week). ComfoFeet tried a vintage rubber-hose cartoon this week (launch). If we run a drama/cartoon slot (CREATIVE_LEARNINGS A.2), it has a footwear precedent now; keep the voice-over and the burned captions.
+4. **Runtime grids on short captions are the footwear video norm this week** (Aerion 9 cuts of 172–403 s; Vibit/DIY Foot Pain 9+ ids of 106–146 s). For our voice-over lane, ship 2–3 runtimes of one script on day one rather than one cut.
+5. **Our mechanism is being said on camera by a rival:** Orthora's swollen-feet ranked video (m1703007427874692) says "Memory foam molds to your 7 a.m. foot. By 3 p.m., you've got a different foot… It's not a size problem. It's a sinking problem," plus a tonight self-test (look at the red lines). Our scroll and voice-over scripts should prove the afternoon collapse with our own device (the clock test, the insole), not with ranked rivals or "sinking".
+
 ## Pipeline: `ads/scroll_video.py`
 
 ```bash
