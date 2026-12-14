@@ -56,3 +56,41 @@
 5. COM545: are there real knockoff sites selling copies? I'd like to brief what they actually get wrong.
 6. COM547: should "2 weeks" stay as her personal timeline? Our brief rules have no result timelines.
 7. COM536 overlaps COM523 ("We asked 500 women with balance issues"). Keep both?
+
+---
+
+## Final: created in Notion on 2026-12-14
+
+**Samir's answers:**
+- Status is Writing.
+- Drop COM546 (neuropathy, a duplicate of COM534) and COM536 (500 women over 65; COM523 already covers it).
+- Ignore "Zach D" and follow the reference's editing style.
+- The copycats are on Amazon, Temu and other sites.
+- Keep the 2-week timeline.
+- The conversion splits into Disney only and Barcelona/Italy only.
+
+**Codes after renumbering:**
+
+| Code | Idea |
+|---|---|
+| COM536 | COM55 Senior iteration |
+| COM537 | Cruise |
+| COM538 | Podcast: plus-size Hokas at Disney |
+| COM539 | 30-day plus-size timeline |
+| COM540 | Hokas and Brooks balance, 72+ |
+| COM541 | Worst walking shoes (reverse review) |
+| COM542 | Do not buy: plus-size Disney |
+| COM543 | Do not buy: Europe |
+| COM544 | Fake copies (Amazon, Temu) |
+| COM545 | Flat feet and back, 2 weeks |
+| COM546 | Women with diabetes walking |
+| COM547 | Plus-size diabetic, wrong shoes |
+| COM548 | Conversion, Disney only |
+| COM549 | Conversion, Barcelona/Italy only |
+| COM550 | Knee pain, 60+ |
+| COM551 | Disney drama skit |
+
+**Page setup:**
+- Each reference link and its notes are posted as a page comment.
+- Page bodies are blank, ready for the briefs.
+- Columns set on every page: Offer "Christmas Sale", Product "Ortho", Month "December".
