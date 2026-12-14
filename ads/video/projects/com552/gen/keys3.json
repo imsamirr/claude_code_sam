@@ -1,0 +1,13 @@
+[
+ {
+  "id": "K_green2",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "9:16",
+  "refs": [
+   "gen/keys/K_office.png"
+  ],
+  "prompt": "Keep this exact baby doctor unchanged (same face, glasses, white lab coat over blue scrubs, bare hands with no ring, same pose, same size and position in the frame) and replace everything behind and around him (wall, charts, chair, desk, laptop) with a perfectly flat, uniform, evenly lit chroma-key green screen (#00B140). Where the desk was, his lab coat and lap continue naturally down to the bottom edge of the frame. No shadows on the green, no text. Photorealistic."
+ }
+]

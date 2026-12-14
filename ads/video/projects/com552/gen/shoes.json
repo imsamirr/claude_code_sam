@@ -1,0 +1,68 @@
+[
+ {
+  "id": "shoe_hoka",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "16:9",
+  "refs": [
+   "gen/keys/shoe_hoka_src.png"
+  ],
+  "prompt": "Isolate only the shoe from this image on a perfectly flat, uniform chroma-key green background (#00B140). Keep the shoe EXACTLY as it is: same shoe, same colours, same angle, same proportions, same details, and keep any blurred areas blurred (do not add or restore any logo or brand mark). Remove everything else: the man, the lab coat, the tie, the caption box and text. The whole shoe is visible, centered, filling most of the frame. No shadow, no text. Photorealistic product cut-out."
+ },
+ {
+  "id": "shoe_crocs",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "16:9",
+  "refs": [
+   "gen/keys/shoe_crocs_src.png"
+  ],
+  "prompt": "Isolate only the shoe from this image on a perfectly flat, uniform chroma-key green background (#00B140). Keep the shoe EXACTLY as it is: same shoe, same colours, same angle, same proportions, same details, and keep any blurred areas blurred (do not add or restore any logo or brand mark). Remove everything else: the man, the lab coat, the tie, the caption box and text. The whole shoe is visible, centered, filling most of the frame. No shadow, no text. Photorealistic product cut-out."
+ },
+ {
+  "id": "shoe_skechers",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "16:9",
+  "refs": [
+   "gen/keys/shoe_skechers_src.png"
+  ],
+  "prompt": "Isolate only the shoe from this image on a perfectly flat, uniform chroma-key green background (#00B140). Keep the shoe EXACTLY as it is: same shoe, same colours, same angle, same proportions, same details, and keep any blurred areas blurred (do not add or restore any logo or brand mark). Remove everything else: the man, the lab coat, the tie, the caption box and text. The whole shoe is visible, centered, filling most of the frame. No shadow, no text. Photorealistic product cut-out."
+ },
+ {
+  "id": "shoe_nike",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "16:9",
+  "refs": [
+   "gen/keys/shoe_nike_src.png"
+  ],
+  "prompt": "Isolate only the shoe from this image on a perfectly flat, uniform chroma-key green background (#00B140). Keep the shoe EXACTLY as it is: same shoe, same colours, same angle, same proportions, same details, and keep any blurred areas blurred (do not add or restore any logo or brand mark). Remove everything else: the man, the lab coat, the tie, the caption box and text. The whole shoe is visible, centered, filling most of the frame. No shadow, no text. Photorealistic product cut-out."
+ },
+ {
+  "id": "shoe_brooks",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "16:9",
+  "refs": [
+   "gen/keys/shoe_brooks_src.png"
+  ],
+  "prompt": "Isolate only the shoe from this image on a perfectly flat, uniform chroma-key green background (#00B140). Keep the shoe EXACTLY as it is: same shoe, same colours, same angle, same proportions, same details, and keep any blurred areas blurred (do not add or restore any logo or brand mark). Remove everything else: the man, the lab coat, the tie, the caption box and text. The whole shoe is visible, centered, filling most of the frame. No shadow, no text. Photorealistic product cut-out."
+ },
+ {
+  "id": "shoe_cw",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "16:9",
+  "refs": [
+   "gen/keys/shoe_cw_src.png"
+  ],
+  "prompt": "Isolate only the shoe from this image on a perfectly flat, uniform chroma-key green background (#00B140). Keep the shoe EXACTLY as it is: same shoe, same colours, same angle, same proportions, same details, and keep any blurred areas blurred (do not add or restore any logo or brand mark). Remove everything else: the man, the lab coat, the tie, the caption box and text. The whole shoe is visible, centered, filling most of the frame. No shadow, no text. Photorealistic product cut-out."
+ }
+]

@@ -1,0 +1,6 @@
+[
+ {"id": "K_office", "kind": "image", "model": "nano-banana-pro", "res": "2K", "aspect": "9:16", "refs": ["gen/keys/K_baby_b.png"],
+  "prompt": "Keep this photo exactly the same, pixel for pixel, with one fix: remove the ring from the baby's finger so his chubby baby hands have no jewelry at all. Same baby, same glasses, same lab coat and scrubs, same pose, same background, same framing, lighting and crop. Photorealistic."},
+ {"id": "K_green", "kind": "image", "model": "nano-banana-pro", "res": "2K", "aspect": "9:16", "refs": ["gen/keys/K_baby_b.png"],
+  "prompt": "Same baby doctor, same pose, same size and position in the frame, same glasses, white lab coat over blue scrubs, hands together in front of him, but remove the chair, the desk and the laptop and the whole office: the background is a perfectly flat, uniform, evenly lit chroma-key green screen (#00B140) filling the entire frame behind and around him. No ring or jewelry on his hands. His body is cut off at the bottom of the frame at the waist. No shadows on the background, no text. Photorealistic."}
+]

@@ -1,0 +1,149 @@
+{
+ "_uploads": {
+  "gen/keys/src_71.jpg|144748|1797276837": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1797276837_src_71.jpg",
+  "gen/keys/ref_baby.jpg|114553|1797276837": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1797276837_ref_baby.jpg",
+  "gen/keys/K_baby_b.png|5836009|1797276898": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1797276898_K_baby_b.png",
+  "gen/keys/K_office.png|5884153|1797277150": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1797277150_K_office.png",
+  "gen/keys/shoe_hoka_src.png|259739|1797277532": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1797277532_shoe_hoka_src.png",
+  "gen/keys/shoe_crocs_src.png|264068|1797277532": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1797277532_shoe_crocs_src.png",
+  "gen/keys/shoe_skechers_src.png|265892|1797277532": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1797277532_shoe_skechers_src.png",
+  "gen/keys/shoe_nike_src.png|270890|1797277532": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1797277532_shoe_nike_src.png",
+  "gen/keys/shoe_brooks_src.png|280885|1797277532": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1797277532_shoe_brooks_src.png",
+  "gen/keys/shoe_cw_src.png|273115|1797277532": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1797277532_shoe_cw_src.png"
+ },
+ "K_baby_a": {
+  "task": "eafe82b553e071aefd3362911fec41d6",
+  "kind": "image",
+  "prompt": "Edit the first image. Replace the male doctor with a photorealistic baby doctor that looks like the baby in the second image: a chubby, adorable baby boy about 12 to 15 months old, short light brown hair, big blue eyes, wearing black rectangular glasses, a tiny crisp white lab coat over blue medical scrubs. The baby sits in the doctor's chair behind the same wooden desk, centered, facing the camera, upper body visible, his little hands resting together on the desk in front of him. Frame the baby large like the second image: the baby's face sits at the same height and place as the man's face and the baby fills the same width the man filled. Keep EVERYTHING else from the first image exactly the same: the wall of foot anatomy charts, the desk, the laptop, lighting, camera angle, lens, framing and crop. Remove all on-screen caption text and white caption boxes completely. Photorealistic, natural baby skin, sharp, no text anywhere.",
+  "state": "success",
+  "t": 1797276840.658135,
+  "url": "https://tempfile.aiquickdraw.com/46256406/7753b414194526c910b91c3ff4a299e4.png",
+  "credits": 18.0
+ },
+ "K_baby_b": {
+  "task": "e6c030af1614d0faaaf16216bbb78e8a",
+  "kind": "image",
+  "prompt": "Swap the person in the first image for a real-looking toddler doctor like the one in the second image: a cute chubby baby boy around one year old with short blond-brown hair and blue eyes, black-framed glasses, a small white doctor's lab coat worn over blue scrubs. He sits upright in the same chair behind the same desk, centered and facing the camera, with his hands together on the desk. Make him big in the frame: his head is where the man's head was, his shoulders as wide as possible. Everything else stays identical to the first image: foot anatomy chart wall, desk, laptop, light, camera, crop. No caption text or caption boxes anywhere. Photorealistic photo.",
+  "state": "success",
+  "t": 1797276842.5461488,
+  "url": "https://tempfile.aiquickdraw.com/04c44dc7/f253dfe1f1d093f9879a74a65cc109bd.png",
+  "credits": 18.0
+ },
+ "_spend": [
+  {
+   "jobs": "gen/keys.json",
+   "before": 19007.77,
+   "after": 18971.77,
+   "used": 36.0,
+   "at": "2026-12-14 19:34:58"
+  },
+  {
+   "jobs": "gen/keys2.json",
+   "before": 18971.77,
+   "after": 18953.77,
+   "used": 18.0,
+   "at": "2026-12-14 19:37:18"
+  },
+  {
+   "jobs": "gen/keys2.json",
+   "before": 18953.77,
+   "after": 18935.77,
+   "used": 18.0,
+   "at": "2026-12-14 19:39:10"
+  },
+  {
+   "jobs": "gen/keys3.json",
+   "before": 18935.77,
+   "after": 18917.77,
+   "used": 18.0,
+   "at": "2026-12-14 19:40:16"
+  },
+  {
+   "jobs": "gen/shoes.json",
+   "before": 16884.67,
+   "after": 14676.74,
+   "used": 2207.93,
+   "at": "2026-12-14 20:01:03"
+  }
+ ],
+ "K_office": {
+  "task": "9583d956d8b9de70cd60716b21916cb9",
+  "kind": "image",
+  "prompt": "Keep this photo exactly the same, pixel for pixel, with one fix: remove the ring from the baby's finger so his chubby baby hands have no jewelry at all. Same baby, same glasses, same lab coat and scrubs, same pose, same background, same framing, lighting and crop. Photorealistic.",
+  "state": "success",
+  "t": 1797277080.4464743,
+  "url": "https://tempfile.aiquickdraw.com/bbbd9585/11b0f4dfbe17fdbdb5a6feae6ff3a521.png",
+  "credits": 18.0
+ },
+ "K_green": {
+  "task": "56df5c37c7eb7c7752fbe26381201e54",
+  "kind": "image",
+  "prompt": "Same baby doctor, same pose, same size and position in the frame, same glasses, white lab coat over blue scrubs, hands together in front of him, but remove the chair, the desk and the laptop and the whole office: the background is a perfectly flat, uniform, evenly lit chroma-key green screen (#00B140) filling the entire frame behind and around him. No ring or jewelry on his hands. His body is cut off at the bottom of the frame at the waist. No shadows on the background, no text. Photorealistic.",
+  "state": "success",
+  "t": 1797276916.6510427,
+  "url": "https://tempfile.aiquickdraw.com/be554979/fe66acfbf36444a7a90377ea3e4f704b.png",
+  "credits": 18.0
+ },
+ "K_green2": {
+  "task": "7bb8543dc8b0bfc76737a99dfb29237f",
+  "kind": "image",
+  "prompt": "Keep this exact baby doctor unchanged (same face, glasses, white lab coat over blue scrubs, bare hands with no ring, same pose, same size and position in the frame) and replace everything behind and around him (wall, charts, chair, desk, laptop) with a perfectly flat, uniform, evenly lit chroma-key green screen (#00B140). Where the desk was, his lab coat and lap continue naturally down to the bottom edge of the frame. No shadows on the green, no text. Photorealistic.",
+  "state": "success",
+  "t": 1797277162.9726639,
+  "url": "https://tempfile.aiquickdraw.com/9cfc30d5/c7cde28a350ba561875bb6d208ebeb52.png",
+  "credits": 18.0
+ },
+ "shoe_hoka": {
+  "task": "5f9100cb6b925111c03e45566a6869b5",
+  "kind": "image",
+  "prompt": "Isolate only the shoe from this image on a perfectly flat, uniform chroma-key green background (#00B140). Keep the shoe EXACTLY as it is: same shoe, same colours, same angle, same proportions, same details, and keep any blurred areas blurred (do not add or restore any logo or brand mark). Remove everything else: the man, the lab coat, the tie, the caption box and text. The whole shoe is visible, centered, filling most of the frame. No shadow, no text. Photorealistic product cut-out.",
+  "state": "success",
+  "t": 1797277535.3094578,
+  "url": "https://tempfile.aiquickdraw.com/1630a3d2/01aaf4bac575916645ebaac8166f2122.png",
+  "credits": 18.0
+ },
+ "shoe_crocs": {
+  "task": "ae227c4237564db20c2ec8dcc29f7f33",
+  "kind": "image",
+  "prompt": "Isolate only the shoe from this image on a perfectly flat, uniform chroma-key green background (#00B140). Keep the shoe EXACTLY as it is: same shoe, same colours, same angle, same proportions, same details, and keep any blurred areas blurred (do not add or restore any logo or brand mark). Remove everything else: the man, the lab coat, the tie, the caption box and text. The whole shoe is visible, centered, filling most of the frame. No shadow, no text. Photorealistic product cut-out.",
+  "state": "success",
+  "t": 1797277538.1515098,
+  "url": "https://tempfile.aiquickdraw.com/2ce2102a/02dacc6567365a660492cfb623ddc2c6.png",
+  "credits": 18.0
+ },
+ "shoe_skechers": {
+  "task": "42075c3b068b4f150eb88719faebc343",
+  "kind": "image",
+  "prompt": "Isolate only the shoe from this image on a perfectly flat, uniform chroma-key green background (#00B140). Keep the shoe EXACTLY as it is: same shoe, same colours, same angle, same proportions, same details, and keep any blurred areas blurred (do not add or restore any logo or brand mark). Remove everything else: the man, the lab coat, the tie, the caption box and text. The whole shoe is visible, centered, filling most of the frame. No shadow, no text. Photorealistic product cut-out.",
+  "state": "success",
+  "t": 1797277540.96659,
+  "url": "https://tempfile.aiquickdraw.com/c9a9cc8c/e8ab7847ccfb1ad2ba9a9dc8aae55b76.png",
+  "credits": 18.0
+ },
+ "shoe_nike": {
+  "task": "6706c4e3d52e6d0af9588561ce8afb45",
+  "kind": "image",
+  "prompt": "Isolate only the shoe from this image on a perfectly flat, uniform chroma-key green background (#00B140). Keep the shoe EXACTLY as it is: same shoe, same colours, same angle, same proportions, same details, and keep any blurred areas blurred (do not add or restore any logo or brand mark). Remove everything else: the man, the lab coat, the tie, the caption box and text. The whole shoe is visible, centered, filling most of the frame. No shadow, no text. Photorealistic product cut-out.",
+  "state": "success",
+  "t": 1797277543.9111521,
+  "url": "https://tempfile.aiquickdraw.com/34c2e454/9565697bf3a2ca52f88859041d7a307a.png",
+  "credits": 18.0
+ },
+ "shoe_brooks": {
+  "task": "e7817c39f62029bd77e4f64ba08642e0",
+  "kind": "image",
+  "prompt": "Isolate only the shoe from this image on a perfectly flat, uniform chroma-key green background (#00B140). Keep the shoe EXACTLY as it is: same shoe, same colours, same angle, same proportions, same details, and keep any blurred areas blurred (do not add or restore any logo or brand mark). Remove everything else: the man, the lab coat, the tie, the caption box and text. The whole shoe is visible, centered, filling most of the frame. No shadow, no text. Photorealistic product cut-out.",
+  "state": "fail",
+  "t": 1797277546.8306806,
+  "err": "The upstream API service timed out and no results were returned, please try again."
+ },
+ "shoe_cw": {
+  "task": "48a53b3728e467e162edd8a8e3f3dd2a",
+  "kind": "image",
+  "prompt": "Isolate only the shoe from this image on a perfectly flat, uniform chroma-key green background (#00B140). Keep the shoe EXACTLY as it is: same shoe, same colours, same angle, same proportions, same details, and keep any blurred areas blurred (do not add or restore any logo or brand mark). Remove everything else: the man, the lab coat, the tie, the caption box and text. The whole shoe is visible, centered, filling most of the frame. No shadow, no text. Photorealistic product cut-out.",
+  "state": "success",
+  "t": 1797277550.8674958,
+  "url": "https://tempfile.aiquickdraw.com/de50ae98/9191e198ccc826aee587c78bca9ec9d0.png",
+  "credits": 18.0
+ }
+}
