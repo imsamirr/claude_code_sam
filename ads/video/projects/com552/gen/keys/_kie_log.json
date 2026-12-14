@@ -9,7 +9,10 @@
   "gen/keys/shoe_skechers_src.png|265892|1797277532": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1797277532_shoe_skechers_src.png",
   "gen/keys/shoe_nike_src.png|270890|1797277532": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1797277532_shoe_nike_src.png",
   "gen/keys/shoe_brooks_src.png|280885|1797277532": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1797277532_shoe_brooks_src.png",
-  "gen/keys/shoe_cw_src.png|273115|1797277532": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1797277532_shoe_cw_src.png"
+  "gen/keys/shoe_cw_src.png|273115|1797277532": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1797277532_shoe_cw_src.png",
+  "gen/keys/shoe_hoka.png|4001204|1797277581": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1797277581_shoe_hoka.png",
+  "gen/keys/shoe_crocs.png|4033084|1797277593": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1797277593_shoe_crocs.png",
+  "gen/keys/shoe_nike.png|5446279|1797277604": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1797277604_shoe_nike.png"
  },
  "K_baby_a": {
   "task": "eafe82b553e071aefd3362911fec41d6",
@@ -64,6 +67,13 @@
    "after": 14676.74,
    "used": 2207.93,
    "at": "2026-12-14 20:01:03"
+  },
+  {
+   "jobs": "gen/clean_shoes.json",
+   "before": 14676.74,
+   "after": 14604.74,
+   "used": 72.0,
+   "at": "2026-12-14 20:42:05"
   }
  ],
  "K_office": {
@@ -144,6 +154,42 @@
   "state": "success",
   "t": 1797277550.8674958,
   "url": "https://tempfile.aiquickdraw.com/de50ae98/9191e198ccc826aee587c78bca9ec9d0.png",
+  "credits": 18.0
+ },
+ "clean_hoka": {
+  "task": "d6789844351f74c2deb9987e76f12b48",
+  "kind": "image",
+  "prompt": "This image shows the white Hoka Clifton running shoe with its brand logo blurred out. Restore the real brand logo: the HOKA wordmark logo on the side panel exactly where the blurred rectangle is, in a light grey tone like Hoka prints on all-white Cliftons. Remove all blur so the logo is sharp and readable, as on the real product photo. Change nothing else: exactly the same shoe, colours, angle, size, position in the frame and lighting. Put the shoe alone on a perfectly flat, uniform green background with no shadow and no text or other objects (remove any person, tie, clothing or caption). Photorealistic product photo.",
+  "state": "success",
+  "t": 1797280863.85143,
+  "url": "https://tempfile.aiquickdraw.com/e6558e58/72efaf8800f5bee736e87463cb6f237a.png",
+  "credits": 18.0
+ },
+ "clean_crocs": {
+  "task": "2e60a9eb102025c374004ac9d8590aca",
+  "kind": "image",
+  "prompt": "This image shows the lavender Crocs Classic clog with its brand logo blurred out. Restore the real brand logo: the Crocs crocodile logo moulded on the round strap rivet button, where the button is blurred. Remove all blur so the logo is sharp and readable, as on the real product photo. Change nothing else: exactly the same shoe, colours, angle, size, position in the frame and lighting. Put the shoe alone on a perfectly flat, uniform green background with no shadow and no text or other objects (remove any person, tie, clothing or caption). Photorealistic product photo.",
+  "state": "success",
+  "t": 1797280867.5392334,
+  "url": "https://tempfile.aiquickdraw.com/bbc7a098/9e2ffeefce3dfe5bde7e8c9b353a0a05.png",
+  "credits": 18.0
+ },
+ "clean_nike": {
+  "task": "4762588353d542407975a7d6b43474e1",
+  "kind": "image",
+  "prompt": "This image shows the black Nike Air Max Plus (TN) sneaker with its brand logo blurred out. Restore the real brand logo: the Nike swoosh on the side exactly where the blurred blob is, glossy black-on-black like the real triple-black Air Max Plus. Remove all blur so the logo is sharp and readable, as on the real product photo. Change nothing else: exactly the same shoe, colours, angle, size, position in the frame and lighting. Put the shoe alone on a perfectly flat, uniform green background with no shadow and no text or other objects (remove any person, tie, clothing or caption). Photorealistic product photo.",
+  "state": "success",
+  "t": 1797280871.4793813,
+  "url": "https://tempfile.aiquickdraw.com/eab17ee7/4a68e325bb02654d83b194d65c583895.png",
+  "credits": 18.0
+ },
+ "clean_brooks": {
+  "task": "801823150e9778f391629fb99d6b1eb3",
+  "kind": "image",
+  "prompt": "This image shows the black Brooks running shoe with the green and white midsole with its brand logo blurred out. Restore the real brand logo: the Brooks chevron logo on the side panel and the Brooks marks on the midsole exactly where the blurred areas are, in the green/white colours of this shoe. Remove all blur so the logo is sharp and readable, as on the real product photo. Change nothing else: exactly the same shoe, colours, angle, size, position in the frame and lighting. Put the shoe alone on a perfectly flat, uniform magenta (#FF00FF) background with no shadow and no text or other objects (remove any person, tie, clothing or caption). Photorealistic product photo.",
+  "state": "success",
+  "t": 1797280873.4066844,
+  "url": "https://tempfile.aiquickdraw.com/52bb9c93/edc518bc3b79b52ee61f09997de9db04.png",
   "credits": 18.0
  }
 }

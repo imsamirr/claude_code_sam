@@ -20,6 +20,9 @@ Skill: dr-video-editing (photoreal reference, so not cartoon-ads); pipeline adap
 6. Measurement: edit/framing.py (punch-ins, all centred 1.0-1.2x), edit/clip2base.py, edit/shoes.py + the Skechers/Nike re-fit (cut-outs from nano-banana isolations; Brooks from isnet, because its green accents would key out), swap frames 0/212/457/654/956/1146 by frame differencing (edit/shoe_track.json), edit/pip_place.py (the doctor's PiP face per shot), edit/ocr_caps.py (caption track, reference/ocr.json).
 7. `edit/render.py <f0> <f1> <out>` in 4 chunks -> out/parts, joined and muxed with the mix -> out/COM552_H1_final.mp4 + out/COM552_H1.srt.
 
+## v2 (2026-12-14, user rule "you do not need to blur other brands. ONLY skechers")
+- The winner's blur on Hoka (side panel), Crocs (strap rivet), Nike (swoosh) and Brooks (chevron + midsole) is gone: nano-banana restored each real logo on the same shoe (gen/clean_shoes.json, 72 Kie credits), fitted onto the v1 places by edit/clean_shoes.py (IoU 0.89-0.99 with v1); Brooks masked from its v1 silhouette (magenta key), the tie remnant above its tongue cut out. Skechers unchanged. Only 0-40 s re-rendered.
+
 ## Known limits
 - PiP shots: the doctor's silhouette is removed with one mask per shot (union of 3 isnet masks, grown 9 px); where the baby does not cover it the b-roll is inpainted. The baby PiP ends at the same hard bottom edge as the doctor's PiP (y = 1040 of 1280).
 - The voice was chosen by measurement (pitch 112 Hz vs the reference's 131 Hz; the original doctor was 161 Hz) and by a word-for-word transcript; nobody has listened to it.

@@ -1,0 +1,46 @@
+[
+ {
+  "id": "clean_hoka",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "16:9",
+  "refs": [
+   "gen/keys/shoe_hoka.png"
+  ],
+  "prompt": "This image shows the white Hoka Clifton running shoe with its brand logo blurred out. Restore the real brand logo: the HOKA wordmark logo on the side panel exactly where the blurred rectangle is, in a light grey tone like Hoka prints on all-white Cliftons. Remove all blur so the logo is sharp and readable, as on the real product photo. Change nothing else: exactly the same shoe, colours, angle, size, position in the frame and lighting. Put the shoe alone on a perfectly flat, uniform green background with no shadow and no text or other objects (remove any person, tie, clothing or caption). Photorealistic product photo."
+ },
+ {
+  "id": "clean_crocs",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "16:9",
+  "refs": [
+   "gen/keys/shoe_crocs.png"
+  ],
+  "prompt": "This image shows the lavender Crocs Classic clog with its brand logo blurred out. Restore the real brand logo: the Crocs crocodile logo moulded on the round strap rivet button, where the button is blurred. Remove all blur so the logo is sharp and readable, as on the real product photo. Change nothing else: exactly the same shoe, colours, angle, size, position in the frame and lighting. Put the shoe alone on a perfectly flat, uniform green background with no shadow and no text or other objects (remove any person, tie, clothing or caption). Photorealistic product photo."
+ },
+ {
+  "id": "clean_nike",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "16:9",
+  "refs": [
+   "gen/keys/shoe_nike.png"
+  ],
+  "prompt": "This image shows the black Nike Air Max Plus (TN) sneaker with its brand logo blurred out. Restore the real brand logo: the Nike swoosh on the side exactly where the blurred blob is, glossy black-on-black like the real triple-black Air Max Plus. Remove all blur so the logo is sharp and readable, as on the real product photo. Change nothing else: exactly the same shoe, colours, angle, size, position in the frame and lighting. Put the shoe alone on a perfectly flat, uniform green background with no shadow and no text or other objects (remove any person, tie, clothing or caption). Photorealistic product photo."
+ },
+ {
+  "id": "clean_brooks",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "16:9",
+  "refs": [
+   "gen/keys/shoe_brooks_src.png"
+  ],
+  "prompt": "This image shows the black Brooks running shoe with the green and white midsole with its brand logo blurred out. Restore the real brand logo: the Brooks chevron logo on the side panel and the Brooks marks on the midsole exactly where the blurred areas are, in the green/white colours of this shoe. Remove all blur so the logo is sharp and readable, as on the real product photo. Change nothing else: exactly the same shoe, colours, angle, size, position in the frame and lighting. Put the shoe alone on a perfectly flat, uniform magenta (#FF00FF) background with no shadow and no text or other objects (remove any person, tie, clothing or caption). Photorealistic product photo."
+ }
+]
