@@ -1,0 +1,33 @@
+# COM553: Expert-Recommended_16 with a woman presenter (late 40s to early 50s), English
+
+Notion tracker: https://app.notion.com/p/43623caff44481ceac63c6b562bab22a · Board card: https://app.notion.com/p/43623caff44481ccb873dba5f0631119
+Source: Expert-Recommended_16_ORIGINAL.mp4 (1:44, 720x1280), Drive folder "SOURCE - Expert-Recommended_16 (doctor rates nurse shoes)".
+User (2026-12-14): "Turn it into a woman rating the shoes (late 40s, early 50s, attractive) ... Keep the script the exact same."
+Method: DOCSWAP1 (the Spanish female-doctor swap of the same script), adapted to the English source. Sibling: COM552 (baby format, another editor).
+
+## What changed, what did not
+- Changed: the presenter (a new woman, about 50, shoulder-length honey-brown hair, pearl studs, white lab coat over a light-blue blouse,
+  same office, same seated pose with hands clasped) and the voice (ElevenLabs Matilda, same words and timing).
+- Copy changes, only the offer (stefanbrain/copy_changes.md): "45 days" -> "30 days" (approved guarantee); "Most brands panic at 30" ->
+  "Most brands won't take them worn." (StefanBrain); end card "DISCOUNTS / 40% OFF / 45 DAYS" -> "THE HOLIDAY SALE / 60% OFF / 30 DAYS"
+  plus a new "HSA/FSA ELIGIBLE" badge (StefanBrain's words).
+- Same frame for frame: every cut and punch-in (0.91x-1.09x zooms measured per frame), b-roll, shoe cut-outs (pop-in and position),
+  captions (copied pixel for pixel; the two changed ones redrawn in the original's font and box), ORDER NOW pill, PiP positions,
+  end-card animation, music stem, length (104.2 s). Rival names stay obscured as in the source captions ("H0kas", "Sketch3rs", ...).
+
+## Pipeline (run from this folder)
+1. `src/original.mp4` from Drive; Demucs `htdemucs --two-stems=vocals` -> `src/voice_stem.wav`, `src/music_stem.wav`.
+2. `edit/transcribe.py` -> reference/transcript_orig.*; script in reference/script.md; scene cuts reference/cuts.txt.
+3. Woman: Revana nano-banana-pro edit of the 77 s frame (gen/keys/K_woman_a, prompt in the delivery notes); `gen/make_wide_key.py` puts her
+   into the original's wide framing (registration + isnet mattes, the original office kept) -> K_office; `gen/make_green_key.py` -> K_green.
+4. Voice: ElevenLabs speech-to-speech (`eleven_english_sts_v2`, Matilda) on the voice stem (edit/voicetest/ for the 5-voice test);
+   the changed line = TTS (male "Chris", multilingual v2) -> STS Matilda, spliced at the original's sentence times (edit/vo/newline_times.json).
+5. Lip-sync: Kie kling/ai-avatar-pro, `gen/make_avatar.py`, one job per span (gen/avatar/segments.json; tasks + URLs in gen/avatar/tasks.json).
+6. Measurements: edit/framing.py (zoom per frame + which frames are office shots), edit/clip2base.py, edit/shoes.py + edit/track_shoes.py,
+   edit/ocr_caps.py + edit/capbox.py (caption boxes), edit/pip_place.py (YuNet; model in work/, from opencv_zoo), edit/endcard.py (tracking cached in edit/endcard_track.json).
+7. `edit/render.py <f0> <f1> <out>` in 6 chunks -> out/parts, joined with out/mix.wav (voice +6 dB over the music stem, loudnorm -14.2 LUFS like the original).
+
+## Known limits
+- 84.3-88.9 s has no PiP in the source, so P5 was only needed for 82.1-84.3 s (about 4.6 s of lip-sync billed but unused).
+- End card: one blurred frame (98.1 s) of the headline flying in still holds the old second line; unreadable at speed.
+- Voice chosen by measurement (pitch, word accuracy), not by ear.
