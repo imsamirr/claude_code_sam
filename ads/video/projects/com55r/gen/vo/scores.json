@@ -1,0 +1,398 @@
+{
+ "H1_1": {
+  "sim": 0.798,
+  "wpm": 180,
+  "exact": false,
+  "span": [
+   1.16,
+   5.82
+  ],
+  "maxgap": 0.36,
+  "txt": "of the most expensive walking shoes for seniors, out of 10."
+ },
+ "H1_2": {
+  "sim": 0.824,
+  "wpm": 130,
+  "exact": false,
+  "span": [
+   0.0,
+   6.46
+  ],
+  "maxgap": 0.28,
+  "txt": "Dr. Rating four of the most expensive walking shoes for seniors out of 10."
+ },
+ "H1_3": {
+  "sim": 0.87,
+  "wpm": 144,
+  "exact": true,
+  "span": [
+   0.0,
+   5.82
+  ],
+  "maxgap": 0.0,
+  "txt": "Doctor rating four of the most expensive walking shoes for seniors out of 10."
+ },
+ "H2_1": {
+  "sim": 0.863,
+  "wpm": 182,
+  "exact": false,
+  "span": [
+   1.2,
+   7.48
+  ],
+  "maxgap": 0.34,
+  "txt": "keep spending $160 on walking shoes. So let's rate them out of 10."
+ },
+ "H2_2": {
+  "sim": 0.857,
+  "wpm": 148,
+  "exact": true,
+  "span": [
+   0.0,
+   7.68
+  ],
+  "maxgap": 0.42,
+  "txt": "My senior patients keep spending $160 on walking shoes. So let's rate them out of 10."
+ },
+ "H2_3": {
+  "sim": 0.834,
+  "wpm": 184,
+  "exact": false,
+  "span": [
+   1.2,
+   7.38
+  ],
+  "maxgap": 0.5,
+  "txt": "keep spending $160 on walking shoes. So let's rate them out of 10."
+ },
+ "H3_1": {
+  "sim": 0.874,
+  "wpm": 152,
+  "exact": true,
+  "span": [
+   0.0,
+   9.1
+  ],
+  "maxgap": 0.48,
+  "txt": "Before you spend $160 on senior walking shoes, a doctor rates four of the most expensive pairs out of ten."
+ },
+ "H3_2": {
+  "sim": 0.868,
+  "wpm": 158,
+  "exact": true,
+  "span": [
+   0.0,
+   8.72
+  ],
+  "maxgap": 0.52,
+  "txt": "Before you spend $160 on senior walking shoes, a doctor rates four of the most expensive pairs out of ten."
+ },
+ "H3_3": {
+  "sim": 0.868,
+  "wpm": 146,
+  "exact": true,
+  "span": [
+   0.0,
+   9.46
+  ],
+  "maxgap": 0.56,
+  "txt": "Before you spend $160 on senior walking shoes, a doctor rates four of the most expensive pairs out of ten."
+ },
+ "R1_1": {
+  "sim": 0.815,
+  "wpm": 285,
+  "exact": false,
+  "span": [
+   0.0,
+   3.58
+  ],
+  "maxgap": 0.0,
+  "txt": "wide toe box so your toes can spread naturally,"
+ },
+ "R1_2": {
+  "sim": 0.84,
+  "wpm": 295,
+  "exact": false,
+  "span": [
+   0.0,
+   3.46
+  ],
+  "maxgap": 0.0,
+  "txt": "Wide toe box so your toes can spread naturally,"
+ },
+ "R1_3": {
+  "sim": 0.831,
+  "wpm": 145,
+  "exact": true,
+  "span": [
+   0.0,
+   7.02
+  ],
+  "maxgap": 0.44,
+  "txt": "Wide toe box so your toes can spread naturally, especially for anyone dealing with bunions or arthritis."
+ },
+ "R2_1": {
+  "sim": 0.791,
+  "wpm": 292,
+  "exact": false,
+  "span": [
+   0.0,
+   3.9
+  ],
+  "maxgap": 0.0,
+  "txt": "elastic no -tie laces with a heel pull tab."
+ },
+ "R2_2": {
+  "sim": 0.738,
+  "wpm": 137,
+  "exact": true,
+  "span": [
+   0.0,
+   8.3
+  ],
+  "maxgap": 0.48,
+  "txt": "Elastic no -tie laces with a heel pull tab. So there are no laces to tie, just pull the tab."
+ },
+ "R2_3": {
+  "sim": 0.705,
+  "wpm": 259,
+  "exact": false,
+  "span": [
+   0.0,
+   4.4
+  ],
+  "maxgap": 0.0,
+  "txt": "elastic no -tie laces with a heel pull tab."
+ },
+ "R2_4": {
+  "sim": 0.722,
+  "wpm": 145,
+  "exact": true,
+  "span": [
+   0.0,
+   7.86
+  ],
+  "maxgap": 0.6,
+  "txt": "Elastic no -tie laces with a heel pull tab. So there are no laces to tie, just pull the tab."
+ },
+ "R2_5": {
+  "sim": 0.805,
+  "wpm": 152,
+  "exact": true,
+  "span": [
+   0.0,
+   7.52
+  ],
+  "maxgap": 0.6,
+  "txt": "Elastic no -tie laces with a heel pull tab. So there are no laces to tie, just pull the tab."
+ },
+ "R2_6": {
+  "sim": 0.787,
+  "wpm": 143,
+  "exact": true,
+  "span": [
+   0.0,
+   7.96
+  ],
+  "maxgap": 0.44,
+  "txt": "Elastic no -tie laces with a heel pull tab. So there are no laces to tie, just pull the tab."
+ },
+ "R2_7": {
+  "sim": 0.74,
+  "wpm": 289,
+  "exact": false,
+  "span": [
+   0.0,
+   3.94
+  ],
+  "maxgap": 0.0,
+  "txt": "elastic no -tie laces with a heel pull tab."
+ },
+ "R2_8": {
+  "sim": 0.812,
+  "wpm": 143,
+  "exact": true,
+  "span": [
+   0.0,
+   7.98
+  ],
+  "maxgap": 0.5,
+  "txt": "Elastic no -tie laces with a heel pull tab. So there are no laces to tie, just pull the tab."
+ },
+ "R2_9": {
+  "sim": 0.803,
+  "wpm": 144,
+  "exact": true,
+  "span": [
+   0.0,
+   7.92
+  ],
+  "maxgap": 0.56,
+  "txt": "Elastic no -tie laces with a heel pull tab. So there are no laces to tie, just pull the tab."
+ },
+ "R3_1": {
+  "sim": 0.836,
+  "wpm": 142,
+  "exact": true,
+  "span": [
+   0.0,
+   5.9
+  ],
+  "maxgap": 0.0,
+  "txt": "And the stretch -knit upper gives your feet room as they swell by the afternoon."
+ },
+ "R3_2": {
+  "sim": 0.84,
+  "wpm": 134,
+  "exact": true,
+  "span": [
+   0.0,
+   6.28
+  ],
+  "maxgap": 0.0,
+  "txt": "And the stretch -knit upper gives your feet room as they swell by the afternoon."
+ },
+ "R3_3": {
+  "sim": 0.82,
+  "wpm": 134,
+  "exact": true,
+  "span": [
+   0.0,
+   6.28
+  ],
+  "maxgap": 0.0,
+  "txt": "And the stretch -knit upper gives your feet room as they swell by the afternoon."
+ },
+ "R4_1": {
+  "sim": 0.797,
+  "wpm": 162,
+  "exact": true,
+  "span": [
+   0.0,
+   2.6
+  ],
+  "maxgap": 0.0,
+  "txt": "Women across the country have already switched."
+ },
+ "R4_2": {
+  "sim": 0.738,
+  "wpm": 126,
+  "exact": false,
+  "span": [
+   0.0,
+   3.34
+  ],
+  "maxgap": 0.0,
+  "txt": "the country have already switched."
+ },
+ "R4_3": {
+  "sim": 0.773,
+  "wpm": 120,
+  "exact": false,
+  "span": [
+   0.0,
+   3.5
+  ],
+  "maxgap": 0.0,
+  "txt": "have already switched."
+ },
+ "R4_4": {
+  "sim": 0.706,
+  "wpm": 124,
+  "exact": false,
+  "span": [
+   0.0,
+   3.38
+  ],
+  "maxgap": 0.0,
+  "txt": "have already switched."
+ },
+ "R4_5": {
+  "sim": 0.832,
+  "wpm": 122,
+  "exact": true,
+  "span": [
+   0.0,
+   3.44
+  ],
+  "maxgap": 0.0,
+  "txt": "Women across the country have already switched."
+ },
+ "R4_6": {
+  "sim": 0.748,
+  "wpm": 116,
+  "exact": true,
+  "span": [
+   0.0,
+   3.62
+  ],
+  "maxgap": 0.0,
+  "txt": "Women across the country have already switched."
+ },
+ "R4_7": {
+  "sim": 0.783,
+  "wpm": 130,
+  "exact": true,
+  "span": [
+   0.0,
+   3.22
+  ],
+  "maxgap": 0.0,
+  "txt": "Women across the country have already switched."
+ },
+ "R4_8": {
+  "sim": 0.79,
+  "wpm": 136,
+  "exact": true,
+  "span": [
+   0.0,
+   3.08
+  ],
+  "maxgap": 0.0,
+  "txt": "Women across the country have already switched."
+ },
+ "R4_9": {
+  "sim": 0.829,
+  "wpm": 133,
+  "exact": true,
+  "span": [
+   0.0,
+   3.16
+  ],
+  "maxgap": 0.0,
+  "txt": "Women across the country have already switched."
+ },
+ "R5_1": {
+  "sim": 0.848,
+  "wpm": 132,
+  "exact": false,
+  "span": [
+   0.0,
+   8.16
+  ],
+  "maxgap": 0.22,
+  "txt": "Right now, you can get 60 % off site -wide plus free shipping backed by a 30 -day money -back guarantee."
+ },
+ "R5_2": {
+  "sim": 0.843,
+  "wpm": 128,
+  "exact": false,
+  "span": [
+   0.0,
+   8.46
+  ],
+  "maxgap": 0.32,
+  "txt": "Right now, you can get 60 % off site -wide, plus free shipping backed by a 30 -day money -back guarantee."
+ },
+ "R5_3": {
+  "sim": 0.807,
+  "wpm": 129,
+  "exact": false,
+  "span": [
+   0.0,
+   8.38
+  ],
+  "maxgap": 0.54,
+  "txt": "Right now, you can get 60 % off site -wide, plus free shipping, backed by a 30 -day money -back guarantee."
+ }
+}

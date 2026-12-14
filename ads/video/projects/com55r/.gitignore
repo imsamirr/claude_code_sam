@@ -1,0 +1,12 @@
+# media stays out of git (masters are in Drive)
+*.wav
+*.mp3
+*.mp4
+*.mov
+*.MOV
+*.png
+*.jpg
+*.srt
+out/
+stock/
+reference/*.mp4
