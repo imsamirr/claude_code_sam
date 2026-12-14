@@ -1,0 +1,144 @@
+{
+ "matilda": {
+  "id": "XrExE9yKIg1WjnnlVkGX",
+  "tag": [],
+  "lang": "es",
+  "p": 0.994,
+  "match": 0.794,
+  "wpm": 131,
+  "f0": [
+   227.8,
+   4.75
+  ],
+  "heard": "Los Hoka, 3 de 10, tienen demasiado cojín. Para la hora 4, ya sientes que tu pie no puede sostenerte. Los Crocs Classics, 7.8 de 10, barato sí, pero cero soporte de arco."
+ },
+ "sarah": {
+  "id": "EXAVITQu4vr4xnSDxMaL",
+  "tag": [],
+  "lang": "es",
+  "p": 0.996,
+  "match": 0.824,
+  "wpm": 137,
+  "f0": [
+   229.2,
+   4.87
+  ],
+  "heard": "Los Hoka, 3 de 10. Tienen demasiado cojín. Para la hora 4, ya sientes que tu pie no puede sostenerte. Los Crocs Classics, 7.8 de 10. Baratos, sí, pero cero soporte de arco."
+ },
+ "laura": {
+  "id": "FGY2WhTYpPnrIDTdsKH5",
+  "tag": [],
+  "lang": "es",
+  "p": 0.99,
+  "match": 0.794,
+  "wpm": 153,
+  "f0": [
+   205.3,
+   6.14
+  ],
+  "heard": "Los Hoka, 3 de 10. Tienen demasiado cojín. Para la hora 4 ya sientes que tu pie no puede sostenerte. Los Crocs Classics, 7.8 de 10. Barato sí, pero cero soporte de arco."
+ },
+ "jessica": {
+  "id": "cgSgspJ2msm6clMCkdW9",
+  "tag": [],
+  "lang": "es",
+  "p": 0.986,
+  "match": 0.794,
+  "wpm": 130,
+  "f0": [
+   179.8,
+   8.9
+  ],
+  "heard": "Los hoca, 3 de 10, tienen demasiado cojín. Para la hora 4, ya sientes que tu pie no puede sostenerte. Los Crocs Classics, 7.8 de 10, baratos sí, pero cero soporte de arco."
+ },
+ "matilda_mx": {
+  "id": "XrExE9yKIg1WjnnlVkGX",
+  "tag": [
+   "Mexican accent"
+  ],
+  "lang": "es",
+  "p": 0.99,
+  "match": 0.824,
+  "wpm": 130,
+  "f0": [
+   229.2,
+   4.76
+  ],
+  "heard": "Los Hoka, 3 de 10. Tienen demasiado cojín. Para la hora 4, ya sientes que tu pie no puede sostenerte. Los Crocs Classics, 7.8 de 10. Baratos, sí, pero cero soporte de arco."
+ },
+ "sarah_mx": {
+  "id": "EXAVITQu4vr4xnSDxMaL",
+  "tag": [
+   "Mexican accent"
+  ],
+  "lang": "es",
+  "p": 0.995,
+  "match": 0.794,
+  "wpm": 139,
+  "f0": [
+   220.7,
+   3.96
+  ],
+  "heard": "Los Hoka, 3 de 10, tienen demasiado cojín. Para la hora 4, ya sientes que tu pie no puede sostenerte. Los Crocs Classics, 7.8 de 10. Barato, sí, pero cero soporte de arco."
+ },
+ "matilda_fast": {
+  "id": "XrExE9yKIg1WjnnlVkGX",
+  "tag": [
+   "Mexican accent, speaking briskly"
+  ],
+  "lang": "es",
+  "p": 0.993,
+  "match": 0.824,
+  "wpm": 138,
+  "f0": [
+   258.0,
+   5.11
+  ],
+  "heard": "Los Hoka, 3 de 10, tienen demasiado cojín. Para la hora 4 ya sientes que tu pie no puede sostenerte. Los Crocs Classics, 7.8 de 10. Baratos, sí, pero cero soporte de arco."
+ },
+ "laura_fast": {
+  "id": "FGY2WhTYpPnrIDTdsKH5",
+  "tag": [
+   "Mexican accent, speaking briskly"
+  ],
+  "lang": "es",
+  "p": 0.991,
+  "match": 0.765,
+  "wpm": 144,
+  "f0": [
+   215.7,
+   6.62
+  ],
+  "heard": "Los Hoka, 3 de 10, tienen demasiado cojín. Para la hora 4, ya sientes que tu piel no puede sostenerte. Los Crocs Classics, 7.8 de 10, barato sí, pero cero soporte de arco."
+ },
+ "jessica_fast": {
+  "id": "cgSgspJ2msm6clMCkdW9",
+  "tag": [
+   "Mexican accent, speaking briskly"
+  ],
+  "lang": "es",
+  "p": 0.991,
+  "match": 0.794,
+  "wpm": 125,
+  "f0": [
+   185.1,
+   7.6
+  ],
+  "heard": "Los Oka, 3 de 10. Tienen demasiado cojín. Para la hora 4, ya sientes que tu pie no puede sostenerte. Los Crocs Classics, 7.8 de 10. Baratos, sí, pero cero soporte de arco."
+ },
+ "sarah_fast": {
+  "id": "EXAVITQu4vr4xnSDxMaL",
+  "tag": [
+   "Mexican accent, speaking briskly"
+  ],
+  "lang": "es",
+  "p": 0.995,
+  "match": 0.794,
+  "wpm": 138,
+  "f0": [
+   218.8,
+   5.17
+  ],
+  "heard": "Los Hoka, 3 de 10, tienen demasiado cojín. Para la hora 4 ya sientes que tu pie no puede sostenerte. Los Crocs Classics, 7.8 de 10, barato, sí, pero cero soporte de arco."
+ }
+}

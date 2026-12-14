@@ -1,0 +1,32 @@
+{
+ "_uploads": {
+  "gen/keys/src_61.jpg|178006|1797266784": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1797266784_src_61.jpg"
+ },
+ "K_woman_a": {
+  "task": "68e24a84ce8c5550b776a17464381015",
+  "kind": "image",
+  "prompt": "Replace the male doctor in this photo with a female doctor: a Latina woman about 50 years old (late 40s to early 50s), warm and trustworthy, natural skin texture with fine lines, dark brown hair pulled back neatly into a low bun, small stud earrings, light natural makeup. She wears the same crisp white lab coat over a light blue collared blouse. Keep EVERYTHING else exactly the same: the same podiatry office background, window with city view, shelves with foot anatomy models, plants, lighting, camera angle, lens, framing and crop. She sits in the same position and pose, centered, facing the camera, upper body and lap visible, hands loosely together in front of her waist at the same place as his hands, same dark navy trousers. Remove all on-screen caption text and white caption boxes completely. Photorealistic, sharp, no text anywhere.",
+  "state": "success",
+  "t": 1797266787.2821062,
+  "url": "https://tempfile.aiquickdraw.com/fbbb5198/546be0e10849f75f2f538201f01c65a9.png",
+  "credits": 18.0
+ },
+ "K_woman_b": {
+  "task": "63a547fad5e86a19e544261df2e48678",
+  "kind": "image",
+  "prompt": "Swap the person: the doctor becomes a woman of about 48 to 52 years old with Latin American features, shoulder-length dark brown hair with a few strands of grey, tucked behind her ears, kind confident expression, natural realistic skin. Same crisp white lab coat, worn over a pale blue blouse. Everything else identical to the input image: office set, background, lighting, camera position, framing, her seated pose with hands together in front of her waist, dark navy trousers. Remove the caption text and white caption boxes so the image has no text at all. Photorealistic.",
+  "state": "success",
+  "t": 1797266789.169729,
+  "url": "https://tempfile.aiquickdraw.com/bb2c6c6c/6b61b471ea4b4ca0bfe21c3bd2e506c8.png",
+  "credits": 18.0
+ },
+ "_spend": [
+  {
+   "jobs": "gen/keys.json",
+   "before": 22158.7,
+   "after": 22122.7,
+   "used": 36.0,
+   "at": "2026-12-14 16:48:40"
+  }
+ ]
+}
