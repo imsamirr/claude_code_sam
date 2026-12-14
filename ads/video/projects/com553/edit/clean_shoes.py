@@ -18,5 +18,13 @@ for n in sys.argv[1:]:
     ch,cw=(h+20)*4,(w+20)*4; oy,ox=(S-ch)//2,(S-cw)//2
     small=cv2.resize(reg[oy:oy+ch,ox:ox+cw],(w+20,h+20),interpolation=cv2.INTER_AREA)
     out=cut.copy(); a=cut[y-10:y+h+10,x-10:x+w+10,3:4].astype(np.float32)/255
+    if n!="hoka":   # the old matte held bits of his tie above the shoe: keep only the restored shoe (drop its white background)
+        sm=small.astype(int); bg=((sm.min(axis=2)>238)&((sm.max(axis=2)-sm.min(axis=2))<14)).astype(np.uint8)
+        bg=cv2.morphologyEx(bg,cv2.MORPH_OPEN,np.ones((3,3),np.uint8)); n_,lab,st,_=cv2.connectedComponentsWithStats(bg)
+        keep=np.zeros_like(bg)
+        for i in range(1,n_):
+            if st[i,4]>25: keep[lab==i]=1        # only sizeable white areas (background), not white highlights inside the shoe
+        al=cut[y-10:y+h+10,x-10:x+w+10,3].astype(np.float32)/255*(1-cv2.GaussianBlur(keep.astype(np.float32),(3,3),0))
+        out[y-10:y+h+10,x-10:x+w+10,3]=(al*255).astype(np.uint8); a=al[...,None]
     out[y-10:y+h+10,x-10:x+w+10,:3]=(small*(a>0)+cut[y-10:y+h+10,x-10:x+w+10,:3]*(a<=0)).astype(np.uint8)
     cv2.imwrite(f"work/shoes/{n}.png",out)
