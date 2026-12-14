@@ -1,0 +1,45 @@
+FOOT PROBLEM top 25:
+    4638 plantar fasciitis
+    4141 no foot pain
+    4139 only need for comfort
+    2071 arthritis
+    1938 neuropathy
+    1422 bunions
+     222 morton's neuroma
+     175 none
+     161 other
+     147 flat feet
+      53 high arches
+      51 foot pain
+      35 high arch
+      31 heel pain
+      28 hammer toes
+      26 heel spurs
+      25 knee pain
+      24 bone spurs
+      24 back pain
+      23 fallen arches
+      23 heel spur
+      23 wide feet
+      22 hammer toe
+      21 pain
+      17 corns
+THEMES (cols 3,6,9,12,14):
+  arthritis           2234
+  neuropathy/numb     2069
+  bunion              1618
+  wide/swollen        1178
+  knee/hip/back       544
+  travel/trip         294
+  neuroma             258
+  balance/fall        189
+  bend/tie            130
+  hammertoe           109
+  plus/heavy          45
+  retail/cashier      29
+  teacher             17
+  hair                11
+  cobble              11
+  disney/theme park   11
+  fat pad/bony        2
+AGE [('', 11056), ('65+', 3473), ('50-65', 2872), ('40-50', 749), ('30-40', 274), ('20-30', 97)]
