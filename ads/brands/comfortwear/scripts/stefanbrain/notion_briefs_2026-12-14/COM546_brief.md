@@ -6,7 +6,7 @@
 - Reference: ComfoFeet via "Diabetic Relief Journal" (m29941436965442018: https://app.tryatria.com/ad/m29941436965442018)
 - Target Audience: Women ages 50 to 65+ living with diabetes, foot sensitivity, tingling toes, and burning sensations on hard floors
 - Format: 9:16 Doctor-Hook Mini-VSL (on-camera female doctor presenter for 0:00 to 0:05 in bottom-left corner, continuing as voiceover over b-roll and visual demonstrations)
-- Spoken Script Word Count: 527 words (benchmark: 503 words in reference)
+- Spoken Script Word Count: 505 words (benchmark: 503 words in reference)
 - Offer: Holiday Sale: 60% off sitewide plus free shipping through December 31, backed by a 30-day money-back guarantee, HSA/FSA eligible
 - End Card: 60% off with 30-day money-back guarantee, HSA/FSA eligible
 
@@ -28,27 +28,27 @@ For task COM546, we transplant this exact structure and rhythm, shifting the foc
   - Zero claims of curing, reversing, or treating diabetic neuropathy or damaged nerves.
   - Zero healing timelines (the reference's "within days tingling stops, within weeks burning fades" lines are completely removed).
   - No claims of balance restoration, fall prevention, or pain-free living.
-  - ComfortWear is never called a "diabetic shoe" or claimed to be designed specifically for neuropathy. It is positioned truthfully as a walking shoe with a roomy toe box and stretch-knit upper that eliminates side squeezing for sensitive feet.
+  - ComfortWear is never called a "diabetic shoe" or claimed to be designed specifically for neuropathy. It is positioned truthfully for what it gets right: providing a roomy toe box, a stretch-knit upper, and firm arch support that eliminates side squeezing for sensitive feet.
   - "Podiatrist-recommended" is spoken exactly once, attributed to the anatomical arch insole.
 - Prohibited Terminology and Claims:
   - Unverified adjectives ("lightweight", "breathable", "4-way stretch") are completely omitted.
   - Nothing is described as "hands-free" or "no bending".
+  - Unsourced testimonials and simulated customer quotes are removed in favor of plain, descriptive statements about how the shoe feels and supports daily walking.
   - The competitor's invented customer count ("60,000 diabetic men") and artificial sellout scarcity are cut; the call to action relies strictly on the confirmed holiday sale deadline of December 31st.
   - No dollar price is stated for our shoe.
   - No em dashes are used anywhere in the brief or script.
 - Mechanism and Feature Mapping:
-  - Hero Feature: Roomy toe box paired with a stretch-knit upper (answers the "squeezing from the sides" enemy).
-  - Supporting Feature 1: Elastic no-tie laces with heel pull tab (adjusts smoothly without cinching down on sensitive insteps).
-  - Supporting Feature 2: Cushioned heel (softens ground impact without compromising stability).
-  - Supporting Feature 3: Podiatrist-recommended anatomical arch insole (firm contoured support that distributes body weight evenly).
-  - Total features: 5 (matching the reference count of 4 plus at most one). The generic "arch holds its shape / rocker / stretch-knit gives" stock paragraph is completely avoided.
+  - Hero Feature: Roomy toe box (gives sensitive toes space to spread naturally instead of squeezing from the sides).
+  - Supporting Feature 1: Stretch-knit upper (accommodates foot shape smoothly without rigid pinch points).
+  - Supporting Feature 2: Podiatrist-recommended anatomical arch insole (firm contoured support that distributes body weight evenly).
+  - Dropped Features: Laces and cushioned heel lines dropped per teardown guidance to maintain a focused 3-feature structure (matching the teardown's recommended 3 to 4 features). The generic "arch holds its shape / rocker / stretch-knit gives" stock paragraph is completely avoided.
 
 ### Production and Visual Direction
 - Casting:
   - Doctor Presenter (0:00 to 0:05): A relatable female doctor or podiatrist in her late 30s or early 40s (Dr. Sarah), dressed in blue clinical scrubs, positioned as a cutout in the bottom-left corner over b-roll, speaking warmly yet authoritatively.
   - Audience B-Roll: Mature women ages 50 to 65+, including plus-size women (200 to 250 lbs), in natural everyday clothing (casual pants, cardigans, walking attire). Only women appear on camera.
 - Settings: Realistic suburban and domestic settings: a sunlit bedroom morning routine, a supermarket produce aisle, a neighborhood sidewalk, front porch steps, and a kitchen with hard tile flooring.
-- B-Roll and Graphics: Real product footage of ComfortWear Ortho Stretch Cushion Shoe in core colorways (All Black, Grey Pink, Burgundy, Black Purple). Demonstrations highlight 3D anatomy overlays (nerve signals, red pressure zones versus green roomy outlines), a hand pressing a soft competitor insole to show lack of side structure, and hands demonstrating the roomy toe box and heel tab. All competitor logos are cleanly blurred.
+- B-Roll and Graphics: Real product footage of ComfortWear Ortho Stretch Cushion Shoe in core colorways (All Black, Grey Pink, Burgundy, Black Purple). Demonstrations highlight 3D anatomy overlays (nerve signals, red pressure zones versus green roomy outlines), a hand pressing a soft competitor insole to show lack of side structure, and tabletop display of the roomy toe box and arch insole. All competitor logos are cleanly blurred.
 - Audio and Music: A steady, documentary-style rhythmic music bed that remains continuous under the voiceover. The tone begins curious and serious during the problem setup, transitioning into warm, uplifting clarity as the ComfortWear solution is revealed.
 - Landing Page: Sensitive foot comfort, walking shoe collection, or holiday promotion landing page.
 
@@ -97,17 +97,15 @@ For task COM546, we transplant this exact structure and rhythm, shifting the foc
 | Because cushioning and proper fit are two completely different things. | Split-screen demonstration: squishy foam compressing flat on the left versus rigid narrow sidewalls pinching on the right. In-scene headline: CUSHIONING AND PROPER FIT ARE TWO DIFFERENT THINGS |
 | That's why footwear for sensitive feet needs to do more than just cushion every step. | A mature woman looking at her footwear with frustration, shaking her head. |
 | It needs to reduce unnecessary squeezing, accommodate the foot's natural movement, and provide a comfortable fit. | Graphic text overlays highlight: REDUCE SQUEEZING / ACCOMMODATE MOVEMENT / PROPER FIT. |
-| And that's exactly why ComfortWear was designed. | Product reveal at 64%. Clean pan across rows of ComfortWear Ortho Stretch Cushion Shoes in All Black, Grey Pink, and Burgundy on a natural wood floor. |
+| And that's what ComfortWear gets right. | Product reveal at 64%. Clean pan across rows of ComfortWear Ortho Stretch Cushion Shoes in All Black, Grey Pink, and Burgundy on a natural wood floor. |
 | A roomy toe box gives those sensitive toes room to spread instead of squeezing them together. | Top-down macro shot of a foot inside ComfortWear: an illuminated green outline demonstrates generous space for toes to splay freely with zero side pressure. In-scene headline: ROOM TO SPREAD INSTEAD OF SQUEEZING |
 | A stretch-knit upper helps accommodate the foot without the stiffness of conventional footwear. | Close-up camera angle showing fingers gently stretching the flexible knit fabric over the forefoot and bunion area, illustrating smooth give. |
-| Elastic no-tie laces with a heel pull tab adjust without cinching down on sensitive insteps. | A woman slips her foot easily into the shoe using the rear pull tab; the elastic no-tie laces expand and settle gently across her instep. |
-| A cushioned heel softens the impact of every step. | Low-angle slow-motion capture of a ComfortWear cushioned heel making contact with hard concrete, absorbing the downward force smoothly. |
 | And a podiatrist-recommended anatomical arch insole supports your foot so weight distributes evenly. | Hands slide out the contoured anatomical insole, demonstrating firm arch support that stays upright under pressure. |
-| Together, these features create a more comfortable environment for already sensitive feet. | 3D visual breakdown highlighting all key elements together with gentle green checkmarks: roomy toe box, stretch-knit upper, cushioned heel, anatomical arch. |
+| Together, these features create a more comfortable environment for already sensitive feet. | Visual breakdown highlighting key elements together with gentle green checkmarks: roomy toe box, stretch-knit upper, anatomical arch insole. |
 | It's not about trying another expensive brand that crushes your toes. | A woman sets aside an overpriced, narrow athletic sneaker with the logo cleanly blurred. |
-| It's about a shoe actually built for what sensitive feet need. | Woman smiling as she stands upright in ComfortWear shoes in her living room, shifting weight comfortably. |
-| Women who wear them say stepping into them is an immediate relief for tired, tender feet. | UGC-style interview clip of a woman in her early 60s talking to the camera, gesturing happily toward her shoes. |
-| They're back to walking their neighborhoods, running errands without dread, and keeping up with their grandkids. | Montage of active lifestyle b-roll: mature women walking along a sunny park trail, pushing a shopping cart effortlessly, and walking hand-in-hand with grandchildren. |
+| It's about wearing a shoe that finally gives your feet the room and support they actually need. | Woman smiling as she stands upright in ComfortWear shoes in her living room, shifting weight comfortably. |
+| Giving your toes room to spread changes how walking feels all day. | Ground-level tracking shot of a woman walking comfortably across hardwood and carpet in her home. |
+| Women are back to walking their neighborhoods, running errands without dread, and keeping up with their grandkids. | Montage of active lifestyle b-roll: mature women walking along a sunny park trail, pushing a shopping cart effortlessly, and walking hand-in-hand with grandchildren. |
 | Walking comfortably and feeling like themselves again. | A smiling plus-size woman in her 50s pausing on a park bench, looking energized and happy with her ComfortWear shoes on. |
 | Right now for the holiday sale, you can get 60% off sitewide plus free shipping through December 31st, along with a 30-day money-back guarantee. | Unboxing shot of a fresh pair of ComfortWear shoes arriving in branded packaging. Cut to dynamic product layout with colorway options. In-scene headline: 60% OFF + FREE SHIPPING / 30-DAY MONEY-BACK GUARANTEE / HSA/FSA ELIGIBLE |
 | They're also HSA and FSA eligible. | Close-up of official HSA / FSA card placed neatly beside the shoes on a tabletop. |
