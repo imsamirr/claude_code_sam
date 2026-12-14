@@ -21,3 +21,9 @@ Rebuild in a fresh container: Drive download, Demucs, then the clips from the UR
 ## Known limits
 - PiP shots: the woman is drawn 10-20 % larger than the man and ~35 px higher so she covers his silhouette (his shoulders and ears were wider). Small pockets beside her neck that she still does not cover are filled from the surrounding b-roll (inpainting + grain).
 - The foot model from the office set came along in the green keyframe; it is masked out of the PiP layer.
+
+## v2 (2026-12-14, user: "Fix both in v2")
+- Lines 76.9-82.3 s: StefanBrain's "Además, te damos 30 días para probarlos. / La mayoría de las marcas no los aceptan usados." (`stefanbrain/offer_fix.md`); voice `edit/make_vo2.py` (ElevenLabs multilingual_v2 Matilda at speed 1.1, then speech-to-speech), track `edit/vo2/vo_v2.wav`; new lip-sync F8b (Kie 193 credits).
+- Captions: "45"→"30" redrawn in place; "se asustan a los 30." → "no los aceptan usados." on the same baseline (`edit/v2_prep.py`, TikTok Sans 700 matched by ink density).
+- End card: "40% OFF SITEWIDE" → "60% OFF SITEWIDE" (StefanBrain), `edit/banner6.py` + `edit/banner_track.py`; render.py with `V2=1` redraws the "6" per frame through the pill's outline (separate x/y scale during the pop-in).
+- Rebuild: `V2=1 python3 edit/render.py 2306 2767 …`, v1 parts for 0-2305, `V2=1 CONCAT=out/concat_v2.txt OUTV=out/video_cap_v2.mp4 python3 edit/cap_pass.py`, mix from vo_v2.wav.

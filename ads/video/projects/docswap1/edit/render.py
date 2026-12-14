@@ -39,6 +39,77 @@ class Reader:
             s.last = np.frombuffer(b, np.uint8).reshape(s.h, s.w, 3); s.i += 1
         return s.last
 readers = {}
+import os
+V2 = os.environ.get("V2") == "1"
+if V2:   # v2 (user 2026-12-14 "Fix both in v2"): 30-day lines, new lip-sync F8b, caption edits, 60% banner
+    SEG.pop("F8", None)
+    V2R = json.load(open("edit/v2_ranges.json")); V2D = cv2.imread("work/v2_digits.png"); V2DXY = json.load(open("work/v2_digits_xy.json"))
+    V2C = cv2.imread("work/v2_cap2.png", cv2.IMREAD_UNCHANGED); V2C = cv2.resize(V2C, (OW, OH), interpolation=cv2.INTER_LANCZOS4)
+    V2CA = V2C[..., 3:].astype(np.float32) / 255
+    BP = cv2.imread("work/banner_patch.png"); BXY = np.load("work/banner_patch_xy.npy"); BT = json.load(open("edit/banner_track.json"))
+G6 = np.load("work/banner_6_alpha.npy") if os.path.exists("work/banner_6_alpha.npy") else None
+B6 = np.load("work/banner_6_box.npy") if os.path.exists("work/banner_6_box.npy") else None
+BREF = cv2.imread("work/banner_ref.png") if os.path.exists("work/banner_ref.png") else None
+PILL_REF = None
+def banner6_frame(out, s, tx, ty):
+    """refine the banner's scale/offset, then replace its "4" by a "6" in this frame's own pill and text colours (works while the banner fades in)."""
+    # map the reference "4" box through the pill's own outline in this frame (separate x/y scale: the pop-in is not uniform)
+    def pill_box(img, gx0, gy0, gx1, gy1):
+        """the pill = rows holding one long unbroken blue run (the headline's letters never do)."""
+        reg = img[gy0:gy1, gx0:gx1].astype(np.int32); blue = (reg[..., 0] - reg[..., 2] > 35)
+        blue = cv2.morphologyEx(blue.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((1, 7), np.uint8)) > 0
+        best = []
+        for y in range(blue.shape[0]):
+            row = np.r_[0, blue[y].astype(np.int8), 0]; d = np.diff(row); st, en = np.flatnonzero(d == 1), np.flatnonzero(d == -1)
+            if len(st): i = np.argmax(en - st); best.append((en[i] - st[i], st[i], en[i]))
+            else: best.append((0, 0, 0))
+        L = np.array([b[0] for b in best])
+        if L.max() < 40: return None
+        rows = np.flatnonzero(L > 0.6 * L.max())
+        # keep the largest block of consecutive pill rows
+        groups = np.split(rows, np.flatnonzero(np.diff(rows) > 0.1 * L.max()) + 1); g = max(groups, key=len)
+        xs0 = np.median([best[y][1] for y in g]); xs1 = np.median([best[y][2] for y in g])
+        return gx0 + xs0, gy0 + g[0], xs1 - xs0, g[-1] - g[0] + 1
+    global PILL_REF
+    if "PILL_REF" not in globals() or PILL_REF is None: PILL_REF = pill_box(BREF, 120, 560, 980, 760)
+    rx, ry, rw, rh = PILL_REF
+    pb = pill_box(out, max(0, int(s * 120 + tx) - 60), max(0, int(s * 560 + ty) - 60), min(OW, int(s * 980 + tx) + 60), min(OH, int(s * 760 + ty) + 60))
+    if pb is None: return
+    px, py, pw, ph = pb
+    if px <= 2 or px + pw >= OW - 2: px, py, pw, ph = s * rx + tx, s * ry + ty, s * rw, s * rh     # pill cut by the frame edge: use the track
+    sx, sy = pw / rw, ph / rh
+    if pw < 60 or ph < 10 or not (0.5 < sx / sy < 2): return
+    x0, y0, x1, y1 = B6
+    gx0, gy0 = px + (x0 - rx) * sx, py + (y0 - ry) * sy; gx1, gy1 = px + (x1 + 1 - rx) * sx, py + (y1 + 1 - ry) * sy
+    # snap horizontally to where the bright text actually starts (blur widens the pill's edge)
+    wx0, wx1 = int(gx0) - 25, int(gx0) + 25; strip = out[int(gy0):int(gy1), max(0, wx0):wx1].astype(np.float32).mean(axis=2)
+    if strip.size and sx > 0.8:
+        lo, hi = np.percentile(strip, 10), np.percentile(strip, 99); colsb = (strip > lo + 0.6 * (hi - lo)).sum(0)
+        nz = np.flatnonzero(colsb >= max(2, 0.08 * strip.shape[0]))
+        if len(nz): d = (max(0, wx0) + nz[0]) - gx0; gx0 += d; gx1 += d
+    Bx0, By0, Bx1, By1 = int(np.floor(gx0)) - 8, int(np.floor(gy0)) - 5, int(np.ceil(gx1)) + 4, int(np.ceil(gy1)) + 5
+    box = out[By0:By1, Bx0:Bx1].astype(np.float32); bl = box.mean(axis=2)
+    if bl.size == 0: return
+    txt = box[bl >= np.percentile(bl, 95)].mean(axis=0); pill = box[bl <= np.percentile(bl, 25)].mean(axis=0)
+    m = (bl > pill.mean() + 0.3 * (txt.mean() - pill.mean())).astype(np.uint8) * 255; m[:, -4:] = 0; m = cv2.dilate(m, np.ones((5, 5), np.uint8))
+    clean = cv2.inpaint(out[By0:By1, Bx0:Bx1], m, 3, cv2.INPAINT_TELEA).astype(np.float32)
+    gw, gh = max(1, int(round(gx1 - gx0))), max(1, int(round(gy1 - gy0)))
+    g = cv2.resize(G6, (gw, gh), interpolation=cv2.INTER_AREA)[..., None]
+    ox, oy = int(round(gx0)) - Bx0, int(round(gy0)) - By0; h, w = min(gh, clean.shape[0] - oy), min(gw, clean.shape[1] - ox)
+    clean[oy:oy + h, ox:ox + w] = clean[oy:oy + h, ox:ox + w] * (1 - g[:h, :w]) + txt * g[:h, :w]
+    out[By0:By1, Bx0:Bx1] = clean.clip(0, 255).astype(np.uint8)
+def v2_overlays(f, out, cm):
+    a, b = V2R["digits"]
+    if a <= f < b:
+        x, y = V2DXY; p = cv2.resize(V2D, None, fx=1.5, fy=1.5, interpolation=cv2.INTER_LANCZOS4)
+        X, Y = int(round(x * 1.5)), int(round(y * 1.5)); out[Y:Y + p.shape[0], X:X + p.shape[1]] = p
+    a, b = V2R["cap2"]
+    if a <= f < b: out[:] = (V2C[..., :3] * V2CA + out * (1 - V2CA)).astype(np.uint8)
+    if f >= 2581:
+        k = str(min(f, max(int(x) for x in BT)))
+        sc, s, tx, ty = BT[k]
+        if sc >= 0.5: banner6_frame(out, s, tx, ty)
+    return out
 def clip_frame(name, t):
     if name not in readers: readers[name] = Reader(f"gen/avatar/{name}.mp4", 1072, 1920)
     return readers[name].get(max(0, round((t - SEG[name][2]) * FPS)))
@@ -123,7 +194,9 @@ def render(f, orig):
     else:
         out = O
     cm = caption_mask(f, orig)
-    if cm is not None: out[cm] = O[cm]
+    skip = V2 and V2R["cap2"][0] <= f < V2R["cap2"][1]          # the old line is replaced, not copied
+    if cm is not None and not skip: out[cm] = O[cm]
+    if V2: out = v2_overlays(f, out, cm)
     return out
 
 src = Reader("src/original.mp4", W, H)
