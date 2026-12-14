@@ -34,4 +34,16 @@ Skechers and New Balance are gone. COM55's music bed was separated from her voic
 
 ## Spend
 - Atria: 1 credit (analytics_ad_get). Revana: $0 (balance $0.33, too little for any job). VidLab: $0.
-- Kie: voice tests and takes 127 credits, lip-sync 136 credits (3 hooks): about 263 credits.
+- Kie: voice tests and takes 127 credits, lip-sync 136 credits (3 hooks): about 263 credits (balance 19,270.95 -> 19,007.77).
+
+
+
+## Hook check against the source (house_style, check of 2026-12-14)
+COM55's first 3 s: studio, silent white-box headline over a blurred shoe, the doctor small and pointing; first score at 2.5 s.
+- H1/H2/H3: same camera type (studio, the same doctor seated), not calmer: she speaks the line from frame 1, the headline box sits in the lap area 0–3 s (face clear), the four rival shoes pop at chest height on "four" (H1 0.9 s, H3 4.8 s) or "walking shoes" (H2 4.2 s), punch-in at 3 s. H3's line runs 7.8 s, so its first score lands at about 8 s (COM55: 2.5 s).
+
+## Offer audit (every offer, guarantee and date on screen or in VO)
+- VO: "60% off sitewide plus free shipping, backed by a 30-day money-back guarantee" (R5). No "40%", "45 day", "Under $60", "500,000" or "only shoe on this list" left: COM55 0:62.8–0:72.6 is not used.
+- Sticker: 60% OFF / + FREE SHIPPING. Badge: 30-DAY MONEY-BACK GUARANTEE (R5 and end card). End card: HOLIDAY SALE / 60% OFF SITEWIDE / + FREE SHIPPING / HSA/FSA ELIGIBLE / SHOP NOW.
+- Home page photo: crop below "Shop Sale Now", so no countdown, "+ FREE GIFTS" or "BUY 2 PAIRS". Reviews recording: cropped below its "July 4th Summer Sale – Up to 40% Off" bar. No dates anywhere.
+- Kept as recorded (Samir to decide): "$200" for Orthofeet. Doctor name: none on screen or in VO.
