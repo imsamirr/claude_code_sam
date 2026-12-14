@@ -415,7 +415,7 @@
         },
         {
           "name": "Flux Footwear",
-          "advertiser_id": null,
+          "advertiser_id": "m246451686051824",
           "approved": [
             "F14"
           ],
@@ -423,56 +423,56 @@
         },
         {
           "name": "Canopy",
-          "advertiser_id": null,
+          "advertiser_id": "m101091778331091",
           "approved": [
             "F02"
           ]
         },
         {
           "name": "The Luna Zone",
-          "advertiser_id": null,
+          "advertiser_id": "m305175022685172",
           "approved": [
             "F12"
           ]
         },
         {
           "name": "NuFACE",
-          "advertiser_id": null,
+          "advertiser_id": "m129174701846",
           "approved": [
             "N25"
           ]
         },
         {
           "name": "Boxhero US",
-          "advertiser_id": null,
+          "advertiser_id": "m104897697658483",
           "approved": [
             "N18"
           ]
         },
         {
           "name": "NanoRevive",
-          "advertiser_id": null,
+          "advertiser_id": "m353046621227809",
           "approved": [
             "N22"
           ]
         },
         {
           "name": "Uqora",
-          "advertiser_id": null,
+          "advertiser_id": "m1653954234891255",
           "approved": [
             "N28"
           ]
         },
         {
           "name": "WAMA",
-          "advertiser_id": null,
+          "advertiser_id": "m203666556654677",
           "approved": [
             "N30"
           ]
         },
         {
           "name": "Blood Pressure Daily (Resilia)",
-          "advertiser_id": null,
+          "advertiser_id": "m102485889216797",
           "approved": [
             "N13"
           ]
@@ -484,7 +484,12 @@
             "N37"
           ]
         }
-      ]
+      ],
+      "last_board": {
+        "week": "2026-W51-inspo-board",
+        "artifact": "https://claude.ai/artifact/SW2Jp61684hGJkociZJF3m",
+        "pulled_launched_after": "2026-11-20"
+      }
     }
   },
   "colorway_template": "The shoe is the {label} colorway shown in the reference photo.",
