@@ -13,7 +13,10 @@ Method: DOCSWAP1 (the Spanish female-doctor swap of the same script), adapted to
   plus a new "HSA/FSA ELIGIBLE" badge (StefanBrain's words).
 - Same frame for frame: every cut and punch-in (0.91x-1.09x zooms measured per frame), b-roll, shoe cut-outs (pop-in and position),
   captions (copied pixel for pixel; the two changed ones redrawn in the original's font and box), ORDER NOW pill, PiP positions,
-  end-card animation, music stem, length (104.2 s). Rival names stay obscured as in the source captions ("H0kas", "Sketch3rs", ...).
+  end-card animation, music stem, length (104.2 s). The captions' own spellings ("H0kas", "Sketch3rs", ...) are kept (script unchanged).
+- Logos (user rule 2026-12-14, relayed by the dispatcher: "you do not need to blur other brands. ONLY skechers"): the source's Hoka, Crocs,
+  Nike and Brooks cut-outs carried a burned-in logo blur; each was restored on Revana (nano-banana-pro edit of the same cut-out, logo back,
+  everything else unchanged) and registered onto the original outline (`edit/clean_shoes.py`). The Skechers cut-out keeps its covered logo.
 
 ## Pipeline (run from this folder)
 1. `src/original.mp4` from Drive; Demucs `htdemucs --two-stems=vocals` -> `src/voice_stem.wav`, `src/music_stem.wav`.
