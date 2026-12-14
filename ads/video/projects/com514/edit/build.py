@@ -5,7 +5,7 @@ mix to -15 LUFS, SRT.
     python edit/build.py plan H1              # shot table with durations (no render)
     python edit/build.py docaudio             # cut the presenter audio segments (gen/doc/<seg>.wav) for lip-sync
     python edit/build.py render H1 [--preview]
-Run from ads/video/projects/com511."""
+Run from ads/video/projects/com514."""
 import hashlib, json, re, subprocess, sys
 from pathlib import Path
 import numpy as np, soundfile as sf

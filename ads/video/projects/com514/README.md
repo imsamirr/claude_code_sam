@@ -1,3 +1,5 @@
+> Code change 2026-12-14 (user): this ad is now **COM514** (script tracker). It was built as COM511; that code now belongs to the COM55 recut. File names inside still say COM511.
+
 # COM511: Podiatrist rates top shoes for heavier women with knee pain (v1)
 
 Card: https://app.notion.com/p/43123caff44481fd92f1dc7069acd849 · Brief: https://app.notion.com/p/42f23caff44480068c25fd2f2387d384 · Reference: HIKE "The Best & Worst Shoes for Aching Knees" (Atria m1847967939539768), study in `reference/REF_breakdown.md`.
