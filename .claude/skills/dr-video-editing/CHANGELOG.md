@@ -49,3 +49,6 @@
 
 ## 2026-12-13 — nightly merge
 - Ledger: video editing moves to Opus 5.5 (user, 2026-12-12).
+
+## 2026-12-14 — nightly merge
+- Ledger: COM511 retro; shared lessons from COM508 and COM510 (Revana balance is shared, Kling framing jump, skin-colour wording). The cartoon and drama retros archived in their own skills (their rules already landed in cartoon-ads production.md and drama-ads Production).
