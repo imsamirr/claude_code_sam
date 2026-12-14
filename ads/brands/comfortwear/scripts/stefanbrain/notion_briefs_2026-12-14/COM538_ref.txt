@@ -1,0 +1,47 @@
+SKELETON FOR COM538: BioRoot Labs podcast clip, "Natural Relief in Weeks" (competitor format skeleton; turmeric supplement)
+Source: StefanBrain Swipes, ad cd631cc4-b391-4bef-a3ab-c5e01da70dc1 (Meta Library 2543229852830721). Swipes label: creative_format = Podcast Clip.
+Facts as stored: 129 s; started 2026-10-01; this copy ran 66 days; 6 ads share the creative, one copy started 2026-10-08 still live (67 days); tier "scaling" (a public-signal band, not spend).
+Stored read: hook type "Objection Callout"; mechanism "black pepper curcumin absorption"; proof "Customer Testimonial, Clinical Study, Customer Count, Third-Party Testing".
+Speaker labels below are INFERRED from the dialogue (the stored transcript has none): HOST = the skeptic asking; EXPERT = the clinician answering. Timestamps are the stored ones.
+Its product claims (ibuprofen, inflammation, 2,000%, patient results) are supplement claims we can never carry over. Study the structure only.
+
+=== TRANSCRIPT (verbatim as stored) ===
+
+[0:00] HOST: Honestly, this is where you lose me a little bit.
+[0:02] HOST: I've taken turmeric, my wife's taken it, pretty much everybody I know has taken turmeric, and it never seems to work.
+[0:08] HOST: So how are you saying this is any different?
+[0:10] EXPERT: Look, you're right to be skeptical.
+[0:11] EXPERT: Most turmeric supplements on the market, they're basically useless, and it comes down to one word: absorption.
+[0:17] EXPERT: Only about 2% of the active compound curcumin actually makes it into your bloodstream.
+[0:22] HOST: So you're saying 98% of it is basically wasted?
+[0:26] EXPERT: Unfortunately, that is correct.
+[0:27] EXPERT: Most companies will sell you formulas to cut corners.
+[0:30] EXPERT: Curcumin, the compound in turmeric actually needs 2 helpers to be effective.
+[0:35] EXPERT: It needs black pepper extract to open the door for absorption and then a carrier oil like MCT to deliver it.
+[0:41] EXPERT: And when you combine them, you can boost that absorption up by 2,000%.
+[0:45] HOST: All right, and you've found a supplement that has all of that?
+[0:48] EXPERT: Yes, I did.
+[0:49] EXPERT: This is BioRoot Labs, the only company that I found that are doing it right.
+[0:53] EXPERT: They use 1,000 milligrams of high-potency turmeric, the black pepper extract, and the MCT oil, plus They add ginger, bee propolis.
+[1:02] EXPERT: All of that is to support your inflammation, immunity, and your brain health and overall wellness.
+[1:07] EXPERT: It's just incredible value for what you're getting.
+[1:10] HOST: And you've gotten your patients to come off of ibuprofen to this?
+[1:14] EXPERT: Absolutely.
+[1:15] EXPERT: I have a 52-year-old teacher who went from 6 Advil a day for her back pain to zero in under 2 months.
+[1:21] EXPERT: I mean, my own husband stopped needing ibuprofen for his knee stiffness within 3 weeks.
+[1:25] EXPERT: It takes 3 of these capsules daily, and there's no side effects.
+[1:29] HOST: All right, uh, 3 weeks though.
+[1:31] HOST: Honestly, that's, uh, sounds a little too good to be true.
+[1:34] EXPERT: I mean, yes, look, the relief feels fast because it is the first time your body is finally getting the clinical dose it needs to calm the inflammation.
+[1:42] EXPERT: It's not a miracle.
+[1:43] EXPERT: It's just what happens when you use the correct complete formula.
+[1:47] EXPERT: That is why, unlike most brands, BioRoot Labs can offer a 60-day risk-free guarantee because they have over 45,000 happy customers proving their formula works.
+[1:57] EXPERT: And for anyone who feels like they're stuck in that trap, this is a much safer long-term approach to managing pain and inflammation.
+
+=== CONTENT SOURCE (our own words on Hokas for plus-size Disney, to be re-said in the podcast device; not the skeleton) ===
+
+COM284 Hoka cell (scripts_2026_sep_nov.md): "Next, they tried the Hoka's, around $165 because the massive cushion looks impressive. Those thick soles change the way your foot naturally rolls with every step, and a different rolling pattern puts more pressure on the plantar fascia, not less. On top of that, hokas are heavy, almost twice the weight of a normal shoe. By lunch, you're not just fighting tired feet. Your legs carry that extra weight with every step. Everyone said their knees hurt more than their feet by the end of the day."
+
+COM376_HO1 (live transcript, video_transcripts.md): "Hokas and Brooks are the worst shoes you can wear for Disney. I know that'll upset people. It's not the brand, it's the design. These shoes are built to move a runner forward for 40 minutes, not for someone waiting in line at Disney." … "The soft foam is made to spring you during a run, but Disney means walking to an attraction, standing in line for an hour, then walking to the next attraction and standing again. Because the line doesn't get shorter when your feet start aching from the foam turning flat."
+
+OCTWK4_VID4 (live transcript, video_transcripts.md): "If you're heavier than your feet would prefer and Disney World's around the corner, stop taking shoe advice from people who don't walk in your body." … "[Running shoes] are more foam than support. That's why they felt so good in the store and why they won't hold more weight all day. The foam flattens, your arch drops, and that's the ache that sends you to the bench."

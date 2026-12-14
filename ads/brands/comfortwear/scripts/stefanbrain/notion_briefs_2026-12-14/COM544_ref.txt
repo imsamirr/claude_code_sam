@@ -1,0 +1,52 @@
+COM544 reference transcript
+Reference: https://app.tryatria.com/ad/m3348352335352253
+Advertiser: Oobend (product "KyotoStep" barefoot shoe). Taken from the on-screen lower third "Founder, Oobend" and the URL "oobend.com". inspo_ad_get was not called, to save a credit.
+Length: 1:43 (103.0 s), 9:16 (720x1280), 325 spoken words.
+Concept (Samir): "Fake ComfortWear shoes on cheap websites (Amazon, Temu and other copycats)"
+Source: local faster-whisper transcript (transcribe.py). It matches Atria's stored transcript, which spells the brand "Ubend" and cuts off at 0:56 ("...is just" / caption "is just comfortable."). The spoken brand is "Oobend" ("Ubend" in the ASR).
+
+[0:00] There's a fake Kyoto step everywhere right now.
+[0:03] Here's how to spot it.
+[0:04] This is fake.
+[0:05] This is fake.
+[0:07] And if it's under $40 on Amazon,
+[0:09] Timu, or AliExpress, it's definitely fake.
+[0:12] Those knockoffs are made in China with fake rubber,
+[0:14] just a cheap sole that will slip on a wet floor
+[0:17] instead of gripping it.
+[0:18] Whatever you do, do not get scammed buying these knockoffs.
+[0:22] I'm the founder of Ubend,
+[0:23] and this is the real Kyoto step.
+[0:25] I know they look the same in the pictures.
+[0:27] They should.
+[0:28] Those are our pictures.
+[0:30] What's under your foot is completely different.
+[0:33] With the real Kyoto step,
+[0:34] you're getting nothing but a real rubber sole,
+[0:37] a thin, flexible base with a gentle, cushioned insole
+[0:40] and heel support,
+[0:41] and a Japan knit upper that stretches when your feet swell.
+[0:44] All three engineered to actually keep you steady.
+[0:47] No shortcuts, no cheap foam pretending to do what this does.
+[0:51] People tell us they feel more balanced
+[0:52] than they have in a very long time,
+[0:55] and that the shoe is just comfortable.
+[0:57] Most knockoff brands use cheap foam soles
+[1:00] that do not offer any real grip.
+[1:02] The one thing that actually keeps you from slipping.
+[1:04] Ours is real rubber, so it grips the floor.
+[1:07] And it's thin, so your feet feel the ground,
+[1:10] and the small muscles that keep you steady
+[1:12] start working again.
+[1:13] Don't take my word for it.
+[1:15] Check it yourself.
+[1:16] Before you pay, look at the top of your screen.
+[1:19] If it doesn't say Ubend.com, it's not us.
+[1:22] And over 50,000 people are wearing the real one right now.
+[1:26] We're running a limited buy one, get one free deal right now
+[1:30] with a 30 day money back guarantee,
+[1:32] which no copy gives you.
+[1:33] So if you've been on the fence,
+[1:35] or you've caught yourself reaching for the counter
+[1:37] more than you used to, now's the time.
+[1:39] Get the real one and feel steady on your feet again.

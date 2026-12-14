@@ -1,0 +1,32 @@
+COM542 / COM543 — reference transcript (shared reference)
+Reference: https://app.tryatria.com/ad/m1150124834465519
+Advertiser: ComfoFeet (named in the VO and on the end card, "ComfoFeet. FOOTWEAR"). inspo_ad_get was not called, so the page name, run dates and ad copy aren't recorded.
+Length: 71.6s video (720x1280). Speech 0:00–1:01.8, then an end card with music to 1:11.6. 216 words.
+Video: https://cdn.tryatria.com/adfiles/m1150124834465519_96TO0D9hpKU.mp4
+Source: Atria inspo_ad_transcript_get, checked against a local faster-whisper pass. The local pass restores the close that Atria truncated: "But don't say I didn't warn you about how comfortable they might feel."
+Speaker: a first-person male voiceover (an older man with diabetic neuropathy) over clips of several different older men.
+
+[0:00.0] Do not buy these shoes before you watch this.
+[0:02.0] Here's why you shouldn't get them.
+[0:03.8] Number one, they're too gentle on my diabetic feet.
+[0:06.0] The extra wide design gives so much room
+[0:08.7] that my toes can actually spread naturally.
+[0:11.0] And being incredibly lightweight, they don't put
+[0:13.3] pressure on my sensitive feet like my old shoes did.
+[0:16.5] Number two, they're too comfortable for daily activities
+[0:18.6] thanks to the premium cushioning.
+[0:20.0] Even after hours of errands, doctor visits,
+[0:22.8] and playing with my grandkids, I don't feel the same discomfort from my shoes.
+[0:26.9] It's almost unfair how good they feel.
+[0:29.2] Number three, the stability is too good.
+[0:31.2] They give me a much more secure feeling underfoot.
+[0:34.0] I used to worry about my footing because neuropathy sometimes makes my feet feel numb,
+[0:39.0] but now I feel more comfortable wearing these shoes during my everyday walks.
+[0:43.0] My wife says I'm walking around like I'm 20 years younger,
+[0:46.0] which is honestly embarrassing.
+[0:47.3] Give them a try and let me know if they're worth their ridiculously good value.
+[0:50.0] ComfoFeet is doing buy one, get one free if you order in the next few days,
+[0:54.0] which means you'll get two pairs of comfortable walking shoes for the price of one.
+[0:58.5] But don't say I didn't warn you
+[0:59.6] about how comfortable they might feel.
+[1:01.8–1:11.6] (no speech — end card, music)

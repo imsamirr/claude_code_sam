@@ -1,0 +1,38 @@
+COM541 — reference transcript
+Reference: https://app.tryatria.com/ad/m29255999890689720
+Advertiser: ComfoFeet (named in the VO and on the end card, "ComfoFeet. FOOTWEAR"). inspo_ad_get was not called, so the page name, run dates and ad copy aren't recorded.
+Length: 93.3s video (720x1280). Speech 0:00–1:21.5, then an end card with music to 1:33. 240 words.
+Video: https://cdn.tryatria.com/adfiles/m29255999890689720_ED6p4c_765w.mp4
+Source: Atria inspo_ad_transcript_get, checked against a local faster-whisper pass. The local pass fills Atria's truncated line at 1:04 ("...the pain that's been destroying your life").
+Speaker: a man about 60, first person, as a voiceover over b-roll of himself.
+
+[0:00.0] These are the worst orthopedic shoes I ever wore.
+[0:03.3] Look, I'm not here to sugarcoat it.
+[0:05.1] For three years, diabetic neuropathy destroyed my life.
+[0:09.1] Burning feet, shooting pain, numbness that made every step pure hell.
+[0:14.3] I thought I could push through the pain.
+[0:16.0] I thought any old shoe would do.
+[0:17.7] I thought I could deal with it.
+[0:19.5] And every day I waited, the damage got worse.
+[0:22.6] More burning, more numbness, less balance, less freedom.
+[0:26.6] Then, my wife got me ComfoFeet.
+[0:28.4] These don't look like medical shoes at all, they look normal,
+[0:31.7] but they're specifically engineered for men with diabetes, neuropathy, and foot pain.
+[0:36.5] The worst thing about them? They actually work!
+[0:39.3] Within one week, the constant burning stopped.
+[0:42.3] The shooting pain disappeared.
+[0:44.0] I could walk without wincing for the first time in years.
+[0:47.3] Here's why they work when everything else fails.
+[0:49.9] ComfoFeet are 30% wider where diabetic feet need it most.
+[0:54.1] This restores blood flow to your dying nerves
+[0:56.5] instead of cutting it off like regular shoes do.
+[0:59.0] Over 200,000 men with diabetic foot pain
+[1:02.2] now wear ComfoFeet exclusively.
+[1:04.4] Not because they're comfortable,
+[1:05.8] because they eliminate the pain that's been destroying your life.
+[1:08.6] Right now, buy one pair and get a second pair absolutely free,
+[1:13.0] plus a 60-day money-back guarantee.
+[1:15.0] If diabetic foot pain is controlling your life,
+[1:18.0] these are definitely the worst orthopedic shoes you could try,
+[1:20.0] unless you want to walk without pain again.
+[1:21.5–1:33.3] (no speech — end card, music)

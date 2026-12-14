@@ -1,0 +1,104 @@
+COM548 / COM549 reference transcript (one reference, two tasks: COM548 = Disney, COM549 = Barcelona/Italy)
+Reference: https://app.tryatria.com/ad/m2613857985686212
+Advertiser: HIKE Footwear, product "Hike Footwear Stride" (brand and product from the VO and on-screen caption. The Meta page name wasn't pulled, to save an Atria credit).
+Length: 3:04 (184.5 s), 616 words, ~200 wpm. First-person female VO ("we" = her and her husband) over a b-roll montage.
+Transcript source:
+  - Local faster-whisper, checked against Atria's transcript. Atria's had gaps at 1:58–2:02, 2:29–2:32 and 2:58–3:01; the local run fills them.
+  - Product name: the caption reads "Hike Footwear Stride"; whisper heard "Stripe", Atria "Strive".
+  - The VO says "Señora"; the caption reads "Signora".
+  - Atria also logs an exclaimed "Oh" at 0:01, from the native audio of the dancing clip.
+On-screen hook text (0:00–0:05): "Me: 72 / My husband: 75" (top), "Even our doctor can't explain / So here's our secret" (lower). It contradicts the VO's "I'm 62".
+
+[0:01] Our daughters run out of breath before we do.
+[0:08] Even our doctor asked what we were doing differently.
+[0:10] And no, it's not a diet, it's not the gym,
+[0:13] and it's definitely not good genes.
+[0:15] It's one small thing we changed
+[0:17] that almost nobody our age has ever heard of.
+[0:19] It started on a trip to Italy 10 years ago.
+[0:22] We'd saved for that trip our whole lives.
+[0:24] But the thing we came home talking about
+[0:26] wasn't the food, it was the people.
+[0:28] Grandmothers walking up cobblestone streets
+[0:30] without a rail.
+[0:31] Couples older than us dancing in the village square
+[0:33] like they were 30 years younger.
+[0:35] I'm not exaggerating.
+[0:36] Nobody shuffled, nobody watched their feet.
+[0:38] We figured it had to be the genes.
+[0:40] Good Italian stock, right?
+[0:42] Meanwhile, I've held onto the railing
+[0:44] on every stairwell since I got there.
+[0:46] And my husband wouldn't step off a curb
+[0:47] without looking down first.
+[0:49] We told ourselves, that's just what your 60s look like.
+[0:52] There was one woman, silver hair, easily in her 70s,
+[0:55] spinning on those uneven cobblestones
+[0:57] with more balance than I had in my 40s.
+[0:59] When the music paused, I couldn't help myself.
+[1:02] I walked over and asked her,
+[1:03] you were incredible out there.
+[1:05] I have to ask, how are your feet not killing you
+[1:07] on these cobblestones?
+[1:09] I'm 62 and I'm terrified of tripping on a curb.
+[1:12] She laughed, looked right down at our sneakers
+[1:14] and said, Señora, it's your shoes.
+[1:16] Then she looked down at her own feet.
+[1:18] She was wearing these flat shoes
+[1:19] and told us something we'd never heard in our lives.
+[1:22] American people wear shoes
+[1:24] that do all the work for their feet.
+[1:25] Italian people wear shoes
+[1:27] that let their feet do the work.
+[1:28] That's the only difference.
+[1:30] She explained that most American shoes
+[1:32] are designed for comfort.
+[1:33] Thick foam, high heels, narrow toes.
+[1:36] They feel soft, but every year you wear them,
+[1:38] your balance gets weaker.
+[1:40] Italian people figured this out decades ago.
+[1:42] The night we got back to the States,
+[1:44] I started looking for shoes
+[1:45] that let your feet move like that.
+[1:46] But almost every barefoot shoe in America
+[1:49] was made for 20 something marathon runners.
+[1:51] Stiff, narrow and impossible to get on
+[1:54] until I found Hike Footwear Stride.
+[1:56] They were developed with podiatrists
+[1:57] specifically for feet like ours.
+[1:59] The sole is completely zero drop
+[2:01] so your heel and toes sit flat.
+[2:03] The toe box is extra wide.
+[2:05] That's where your balance actually lives.
+[2:07] The sole is thin and flexible
+[2:09] so your feet can feel the ground again.
+[2:11] And best of all, they're hands-free.
+[2:13] You just slide your foot in and go.
+[2:14] No bending over, no laces,
+[2:16] and no wobbling on one foot
+[2:18] just trying to put your shoes on.
+[2:20] We ordered a pair the night we got home.
+[2:22] We won't lie.
+[2:22] The first couple of days felt strange
+[2:25] because our feet hadn't actually felt the ground in years.
+[2:28] But by the end of the first week,
+[2:29] we stopped reaching for the railing.
+[2:31] We stopped watching every step.
+[2:32] We felt confident on our own feet again.
+[2:35] That was years ago.
+[2:36] We haven't worn anything else since.
+[2:38] Now we take the stairs without thinking.
+[2:40] We walk the whole farmer's market
+[2:41] and never sit down once.
+[2:43] And yes, we still dance.
+[2:45] These shoes are built for people
+[2:46] who want to walk strong into their 80s.
+[2:49] The way the Italians do.
+[2:50] Right now, they're up to 50% off
+[2:52] with free shipping and a 30-day guarantee.
+[2:54] If you don't feel steadier, send them back.
+[2:56] I'll leave the link below.
+[2:57] Just a heads up.
+[2:58] Most popular sizes sell out fast.
+[3:00] So if your size is still available,
+[3:02] I'd grab a pair before they're gone.

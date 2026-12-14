@@ -1,0 +1,99 @@
+COM551 reference transcript (dialogue skit)
+Reference: https://app.tryatria.com/ad/m29332842649658993
+Advertiser: HIKE Footwear (barefoot shoes). The brand appears only as the "HIKE" logo and SHOP NOW button on the end card (4:45); no product name is spoken. The Meta page name wasn't pulled, to save an Atria credit.
+Length: 4:51 (290.9 s), ~480 spoken words. 720x900 (4:5). Two characters, cinematic drama (likely AI-generated; see the visual file).
+Characters:
+  - HENRY: man, ~70s, plaid shirt, bad knees, widower-type, lost his dog Buddy.
+  - ROSE: woman, ~70, silver hair, white peasant blouse, golden retriever Max. She is the messenger.
+Transcript source:
+  - Atria transcript plus local faster-whisper. Timestamps are Atria's where its segments are clean, checked against on-screen captions.
+  - Atria merged 2:29–3:37 into long blocks, so those timestamps are local whisper's.
+  - Speakers are assigned from the on-screen shots and the context. (?) = inferred, with the other character possibly speaking off-screen.
+  - The VO is diegetic throughout. During Rose's flashback (2:34–3:37) her lines play over flashback footage of her younger/struggling self.
+
+Time | Speaker | Line | Picture
+0:00 | (none) | (store ambience/music) | Henry pushing a red-bullseye shopping cart down a big-box aisle; Rose ahead with a basket
+0:05 | HENRY | Oh, there she is. There she is. | Henry close-up, smiling
+0:07 | HENRY | Come on, Henry. Go talk to her. | self-talk
+0:11 | HENRY | Oh, come on! How does that woman walk so damn fast? | Henry with the cart, losing her
+0:19 | HENRY | Oh, you've got to be kidding me. | Rose already out the café door; Henry seated
+0:22 | HENRY | All right. Just ask her. | coffee shop counter
+0:30 | HENRY | Morning. | Rose walks past with a coffee
+0:31 | ROSE | Oh, morning. | she's out the door
+0:35 | HENRY | Well, that went beautifully. | Henry alone at the counter
+0:37 | HENRY | Oh, there she is. | Henry at his front door; Rose walks Max down the street
+0:45 | HENRY | Morning. |
+0:47 | ROSE | Hi, handsome. |
+0:49 | HENRY | Beautiful day. | Henry on his porch
+0:50 | ROSE | Perfect for a walk. | she keeps walking
+0:58 | HENRY | Handsome, huh? | Henry on the porch steps, gripping the rail
+1:00 | HENRY | If only I could keep up with you. |
+1:12 | HENRY | Damn knees. | Henry sinking into his armchair at home
+1:20 | HENRY | Rose! Good morning. | Henry at his mailbox; Rose approaches with Max
+1:22 | ROSE | Haven't seen your little dog lately. |
+1:24 | HENRY | Buddy? Lost him a few months ago. |
+1:28 | ROSE | Oh, Henry. I'm so sorry. |
+1:31 | HENRY | Fifteen years. Used to walk him every morning. |
+1:34 | ROSE | You must miss him. | (Henry reaction shot)
+1:39 | ROSE | Oh, careful. | Henry bends to pet Max, wobbles
+1:42 | HENRY | I'm all right. Just can't bend like I used to. |
+1:47 | ROSE | Are your knees bothering you? |
+1:50 | HENRY | Knees, feet, balance. Take your pick. |
+1:54 | ROSE | You know, Max and I walk around the block every morning. |
+1:57 | HENRY | I've seen you. |
+1:58 | ROSE | You should join us sometime. |
+2:00 | HENRY | Rose, I can barely make it out of my porch. |
+2:03 | ROSE | I used to be the same way. |
+2:05 | HENRY | You? Come on. I've seen you practically running through Target. |
+2:09 | ROSE | You saw me at Target? |
+2:10 | HENRY | Well, maybe. |
+2:12 | ROSE | Henry, were you trying to catch up with me? |
+2:14 | HENRY | I was trying to ask you out. |
+2:15 | ROSE | Well, why didn't you? |
+2:18 | HENRY | Because I couldn't catch up. |
+2:19 | ROSE | Henry, two years ago, I could barely walk to the end of this street. |
+2:23 | HENRY | I don't believe you. |
+2:25 | ROSE | It's true. Come on. Let's sit down. I'll tell you about it. | they walk toward a porch with rocking chairs
+2:29 | HENRY | Fair warning. I'm not very fast. |
+2:32 | ROSE | Henry, I'm not going anywhere. |
+2:34 | ROSE | I couldn't even take Max around the block. | FLASHBACK: Rose sitting on her porch steps
+2:42 | ROSE | My daughter was walking him for me. | daughter walking Max
+2:44 | HENRY | What happened? |
+2:45 | ROSE | My knees hurt. My feet hurt. | flashback: Rose shuffling, a carer/PT at her side
+2:47 | ROSE | I was afraid of falling. Sound familiar? | Rose holding a picket fence
+2:50 | HENRY | You just described my entire retirement. | both on porch rockers
+2:54 | HENRY | So what changed? |
+2:55 | ROSE | Little things. Physical therapy, walking a little more every day. |
+3:00 | HENRY | I've been doing all that. |
+3:02 | ROSE | So was I. But I was wearing those big, thick sneakers. | close-up of chunky white sneakers
+3:06 | ROSE | My toes were all squeezed together, and I never felt quite steady in them. |
+3:10 | HENRY | That's what I wear. |
+3:12 | ROSE | Then one morning, I went barefoot in my garden. | flashback: Rose steps out barefoot onto the lawn
+3:15 | ROSE | And Henry, I couldn't believe the difference. |
+3:17 | ROSE | My toes could spread. I could actually feel the ground. | bare feet on grass
+3:22 | ROSE | I felt so much more comfortable. |
+3:24 | HENRY | So what? You started walking around barefoot? |
+3:27 | ROSE | Well, I couldn't exactly walk into Walmart like that. |
+3:32 | ROSE | But my daughter found me these barefoot shoes. | flashback: daughter hands Rose an open shoe box
+3:34 | ROSE | Same freedom for my toes, that flat, flexible feeling. | close-up of beige knit shoes on Rose's feet (FIRST PRODUCT SHOT, 3:36)
+3:37 | ROSE | I started wearing them on my little walks. |
+3:45 | HENRY | Look at you. Up and down like you're 40. | Rose pops up from the rocking chair with ease
+3:48 | ROSE | Oh, stop it. |
+3:49 | HENRY | Those are the shoes? |
+3:51 | ROSE | These are the ones. I practically live in them now. | shoes close-up on the porch
+3:55 | HENRY | They look comfortable. |
+3:56 | ROSE | They are. You ought to try a pair. |
+4:00 | HENRY | I've spent a fortune on shoes, Rose. | Henry's white velcro sneakers
+4:03 | ROSE | I know. Just give them 30 days. |
+4:05 | ROSE | Keep up with your exercises. See how you feel. |
+4:08 | HENRY | 30 days, huh? |
+4:10 | ROSE | 30 days. |
+4:12 | (none) | — | Henry opens a shoe box at home
+4:15 | (title card) | ONE MONTH LATER | black card, white caps
+4:22 | ROSE | Morning, handsome. | Henry steps out his door in a vest; Rose waiting
+4:24 | HENRY | Morning, beautiful. |
+4:26 | ROSE (?) | Ready? |
+4:27 | HENRY | Been ready since seven. |
+4:29 | HENRY (?) | Coffee? |
+4:34 | ROSE (?) | I thought you'd never ask. | walking side by side; feet in the new shoes
+4:45 | (end card) | HIKE logo + SHOP NOW | shoes walking on leaves; music out by 4:48

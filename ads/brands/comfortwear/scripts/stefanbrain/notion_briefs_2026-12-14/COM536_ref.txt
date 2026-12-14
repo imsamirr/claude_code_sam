@@ -1,0 +1,62 @@
+COM536 — reference transcript (iteration of our own COM55)
+Reference: our own ad, WearOrtho account (Atria account a829d015648d481fb70eb471556cdb77)
+Ad name: INT_07.03.26_General Foot Pain Page_COM55_TOFv5_AR20 - Senior - 929 Iteration 2_Iteration_Ever green_AI+ExistingFootage_Iteration_Expert - Doctor_Louella_Julieta_IT4_v1
+platform_ad_id: 120249091946750335 · video_id: 1012735548347828
+Advertiser: ComfortWear (own ad)
+Length: 75.8s video (1080x1920). Speech 0:02.2–1:12.6, then a silent end card to 1:15.8. 231 words.
+Landing page: https://comfortorthowear.com/pages/new-tired-of-daily-foot-pain-these-shoes-help-foot-pain-swelling-painful-heels-of1
+Headline: "2026's Best Shoes For Foot Pain Relief" · CTA: SHOP_NOW
+Primary text includes: "Rated 4.9 stars by 500,000+ customers" and "Try them risk-free for 45 days"
+Performance (Atria analytics, currency CAD):
+  last 30d (Nov 14–Dec 13): spend $16,191 (#2 in account), 229 purchases, CPA $70.70, ROAS 1.29, CPM $101, CTR 4.9%
+  last 7d (Dec 7–13): spend $3,449, 48 purchases, CPA $71.85, ROAS 1.20
+  retargeting copy (RTGv1_P4, same video), last 30d: spend $1,455, CPA $46.94, ROAS 2.24
+  Hook rate: not returned by the default Atria metric set.
+Source: Atria analytics_creative_transcript_get, checked against a local faster-whisper pass.
+Note: Atria's first segment "Thanks for watching!" (0:00–0:03.7) is a Whisper hallucination. The local pass and the frames show NO speech before 0:02.2: the opening is a silent title card over a quiet audio bed.
+
+[0:00.0–0:02.2] (no speech — title card "Podiatrist Rates Safest Shoes For Seniors")
+[0:02.2] Skechers GoWalk.
+[0:03.8] Two out of 10.
+[0:04.6] No arch support.
+[0:05.9] Your heel is gonna hurt within a week.
+[0:08.0] Hoka Bondi.
+[0:08.9] Three out of 10.
+[0:09.7] The cushioning is so high, it shifts your balance
+[0:11.6] and puts strain directly on your knees.
+[0:13.6] New Balance.
+[0:14.5] Three out of 10.
+[0:15.3] Too heavy for daily walking.
+[0:16.6] Wears your hips and knees out faster than it should.
+[0:18.9] Brooks.
+[0:19.8] Four out of 10.
+[0:20.6] The arch compresses under your weight.
+[0:22.3] Plantar fasciitis doesn't get better in these.
+[0:24.5] Vionic. (transcribed "Bionic"; on-screen caption "Vion1c")
+[0:25.3] Four out of 10.
+[0:26.2] Toe box is too narrow.
+[0:27.3] If you have bunions or arthritis, these make it worse.
+[0:30.0] Orthofeet. (transcribed "Ortho Feet")
+[0:31.0] Three out of 10.
+[0:31.8] $200 and the arch is still in the wrong position
+[0:35.4] for most feet.
+[0:36.2] The ComfortWear Ortho Stretch.
+[0:38.2] 10 out of 10.
+[0:39.3] Why 10 out of 10?
+[0:40.3] It gets everything right for feet
+[0:42.2] that have changed with age.
+[0:43.6] Firm arch support, not foam,
+[0:45.7] holds all day instead of collapsing by noon.
+[0:48.1] Wide toe box so your toes can spread naturally.
+[0:50.9] Critical for balance and for anyone dealing
+[0:53.0] with bunions or arthritis.
+[0:54.7] Lightweight so your legs don't tire on a short walk.
+[0:57.6] Slip resistant sole.
+[0:58.8] And the material breathes so your feet don't
+[1:01.0] swell and ache by the afternoon.
+[1:02.8] Over 500,000 women have already switched.
+[1:05.4] Under $60, 40% off right now,
+[1:08.0] and the only shoe on this list
+[1:09.6] with a 45-day money-back guarantee.
+[1:11.6] Link is below.
+[1:12.6–1:15.8] (silence — end card)

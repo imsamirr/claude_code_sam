@@ -1,0 +1,59 @@
+COM546 reference transcript
+Reference: https://app.tryatria.com/ad/m29941436965442018
+Advertiser (Atria): "Diabetic Relief Journal", an advertorial page with 787 likes, running for ComfoFeet ("Ultra Comfy" knit shoe). Landing page comfofeet.com/pages/footinsider03. Title "Walk Naturally, Live Pain Free!". Started 2026-12-07, so only 6 days running as of 2026-12-13. Active, US/CA, impression trend "rising", 2 creative duplicates.
+Length: 2:59 (179.1 s). VO ends about 2:48, then a 9 s ComfoFeet end card ("SHOP NOW" / "BUNDLE NOW & SAVE"). 9:16 (720x1280), 503 spoken words.
+Concept (Samir): "Women with diabetes walking"
+NOTE: the reference speaks to MEN ("some men with diabetes", "many men don't realize", "60,000 diabetic men"), and the whole cast is men.
+Source: Atria had no transcript (status not_transcribed, no video_url in the transcript call). The video URL came from inspo_ad_get, and this is a local faster-whisper transcript.
+
+Primary text (ad copy, for context): a quoted testimonial ("Boaz, Retiree from New York") claiming "improvements in my balance" and "decrease in numbness and tingling"; bullets "Minimized Pressure On The Foot / Pro-Shock Absorbent Cushioning / Wide Toe Box, Anti slip sole"; "Grab a pair, gift a pair!"
+
+[0:00] There's a medical name for why some men with diabetes feel like they're walking on hot
+[0:04] sand, even when they're wearing socks.
+[0:06] Here's what I mean.
+[0:07] It starts with a burning sensation in the toes.
+[0:10] Then, the pins and needles, the tiny electric shocks, and that strange feeling of walking
+[0:15] on hot sand.
+[0:17] For some men, even putting on a pair of compression socks or having a bed sheet touch
+[0:21] their toes becomes uncomfortable.
+[0:23] A simple trip to the grocery store becomes something they dread.
+[0:26] They're walking less, going out less, and slowly giving up the things they used to enjoy.
+[0:32] And the last thing they want is to become the version of themselves their kids have
+[0:35] to take care of.
+[0:36] But why can something that feels numb still hurt so much?
+[0:40] You see, inside healthy feet are different types of nerves that send signals to the brain.
+[0:45] Some help you feel pressure, others help you feel temperature and pain.
+[0:49] But over time, diabetes can damage these nerves and disrupt the signals they send.
+[0:53] Think of it like a faulty alarm system.
+[0:56] Some signals become weaker, making parts of the foot feel numb, while other nerves can
+[1:00] react painfully to something as simple as a sock touching the toes.
+[1:04] This is known as allodynia.
+[1:06] It means something that normally shouldn't hurt can suddenly feel painful.
+[1:10] Now imagine putting those already sensitive feet inside a narrow, rigid shoe.
+[1:15] With every step, the shoe can squeeze their toes, rub against their skin, and put additional
+[1:20] pressure on their feet.
+[1:22] And here's what many men don't realize.
+[1:24] A shoe can feel incredibly soft underneath, while still squeezing and irritating their
+[1:28] sensitive feet from the sides.
+[1:30] Because cushioning and proper fit are two completely different things.
+[1:34] That's why footwear for sensitive diabetic feet needs to do more than just cushion
+[1:38] every step.
+[1:39] It needs to reduce unnecessary squeezing, accommodate the foot's natural movement, and provide a
+[1:44] comfortable fit.
+[1:45] And that's exactly why Comfo Feet Ultra Comfy was designed.
+[1:49] A wide toe box gives those sensitive toes room to spread instead of squeezing them together.
+[1:54] A flexible construction moves with the foot instead of restricting it.
+[1:58] A soft, breathable knit upper helps accommodate the foot without the stiffness of conventional
+[2:03] footwear.
+[2:04] And a cushioned sole softens the impact of every step.
+[2:07] Together, these features create a more comfortable environment for already sensitive feet.
+[2:12] It's not about trying another expensive brand.
+[2:15] It's about a shoe actually designed for what neuropathy needs.
+[2:18] Within days, men report less tingling.
+[2:21] Within weeks, the constant burning starts to fade.
+[2:24] Within a month, they're walking distances they thought were gone forever.
+[2:28] Walking with their kids, running errands without pain, feeling like themselves again.
+[2:33] Over 60,000 diabetic men with neuropathy have already made the switch.
+[2:38] Right now, you can get up to 60% off, along with a 30-day money-back guarantee.
+[2:43] Last time they did something like this, they sold out in hours.
+[2:46] So if the link down below doesn't work, then you're already too late.
