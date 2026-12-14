@@ -1,6 +1,6 @@
-"""COM55R (COM55 recut, expensive shoes first; script code COM511) compositor.
+"""COM511 (COM55 recut, expensive shoes first; script code COM511) compositor.
     python edit/build.py plan H1            # print the timeline
-    python edit/build.py render H1 [--preview]   -> out/COM55R_H1_raw.mp4 (+ .srt)
+    python edit/build.py render H1 [--preview]   -> out/COM511_H1_raw.mp4 (+ .srt)
 Frames are composited in numpy and piped to ffmpeg. Sources: reference/COM55.mp4 (the live ad), gen/lip/H*.mp4 (Kie Volcengine
 lip-sync of her own take 0:39.4-0:43.45), vo/*_eq.wav (Kie Seed Audio 1.5 clone of her voice, words from the script page),
 stock/lib (Drive library), stock/site (home page captured 2026-12-14), stock/cutouts (rival cut-outs lifted from COM55 frames)."""
@@ -231,7 +231,7 @@ def patch_orig(fr, n):
 # ------------------------------------------------------------------ render
 def render(hook, preview=False):
     T, total = timeline(hook); N = int(round(total * FPS)); scale = 0.5 if preview else 1.0
-    out = f"out/COM55R_{hook}_{'preview' if preview else 'raw'}.mp4"; os.makedirs("out", exist_ok=True)
+    out = f"out/COM511_{hook}_{'preview' if preview else 'raw'}.mp4"; os.makedirs("out", exist_ok=True)
     audio = build_audio(hook, T, total)
     ow, oh = int(W * scale), int(H * scale)
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", audio,
@@ -312,7 +312,7 @@ def write_srt(hook, T, srt):
             rows.append((seg["t0"], seg["t0"] + seg["dur"], "Right now you can get 60% off sitewide plus free shipping, backed by a 30-day money-back guarantee."))
         if seg["kind"] == "end": rows.append((seg["t0"], seg["t0"] + 1.2, "Link is below."))
     rows.sort(); ts = lambda t: f"{int(t // 3600):02d}:{int(t % 3600 // 60):02d}:{int(t % 60):02d},{int(round(t % 1 * 1000)) % 1000:03d}"
-    open(f"out/COM55R_{hook}.srt", "w").write("".join(f"{i + 1}\n{ts(a)} --> {ts(b)}\n{c}\n\n" for i, (a, b, c) in enumerate(rows)))
+    open(f"out/COM511_{hook}.srt", "w").write("".join(f"{i + 1}\n{ts(a)} --> {ts(b)}\n{c}\n\n" for i, (a, b, c) in enumerate(rows)))
 
 # ------------------------------------------------------------------ audio
 def build_audio(hook, T, total):

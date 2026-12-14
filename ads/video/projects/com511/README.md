@@ -1,7 +1,8 @@
-# COM55R: COM55 recut, expensive shoes first (script code COM511)
+# COM511: COM55 recut, expensive shoes first
 
-Not COM511: `projects/com511` and the review rows COM511-H1..H3-v1 hold the podiatrist-ranking ad. This recut lives here and on the
-review platform as COM55R-H1-v1 / H2-v1 / H3-v1, titled "COM55 recut (script code COM511)". The dispatcher asks the user which code to keep.
+Final code COM511 (user, 2026-12-14). Built first as "COM55R" while COM511 held the podiatrist-ranking ad; that ad is now COM514
+(`projects/com514`). Everything here was re-keyed from COM55R to COM511: this folder (was `projects/com55r`), the review rows
+COM511-H1..H3-v1 (superseded) and -v2 (current), and the Drive file names.
 
 - Script page: Notion 42f23caff44480b1a52fd1037398f590 (hooks, re-record list, "Samir to confirm" notes). Card: 43623caff4448162bd0ffb1c1d572591.
 - Source: live COM55, Meta ad 120249091946750335 (76 s), pulled with Atria analytics_ad_get (1 credit). Not in the repo's weekly folders (sheets there are uncommitted).

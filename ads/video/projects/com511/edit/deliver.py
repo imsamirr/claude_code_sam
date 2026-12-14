@@ -1,7 +1,7 @@
-"""out/COM55R_<H>_raw.mp4 -> out/COM55R_<H>_final.mp4 (two-pass loudnorm -15 LUFS / -1.5 dBTP, video copied). python edit/deliver.py H1 H2 H3"""
+"""out/COM511_<H>_raw.mp4 -> out/COM511_<H>_final.mp4 (two-pass loudnorm -15 LUFS / -1.5 dBTP, video copied). python edit/deliver.py H1 H2 H3"""
 import json, subprocess, sys, re
 for h in sys.argv[1:]:
-    src, dst = f"out/COM55R_{h}_raw.mp4", f"out/COM55R_{h}_final.mp4"
+    src, dst = f"out/COM511_{h}_raw.mp4", f"out/COM511_{h}_final.mp4"
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", src, "-af", "loudnorm=I=-15:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr
     m = json.loads(re.findall(r"\{[^{}]+\}", r)[-1])
     af = f"loudnorm=I=-15:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true"
