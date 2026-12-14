@@ -192,7 +192,41 @@ def clean_caption_band(fr):
     m = cv2.dilate(m, np.ones((9, 9), np.uint8)); out = fr.copy()
     out[1310:1460, 60:1020] = cv2.inpaint(np.ascontiguousarray(band), m, 7, cv2.INPAINT_TELEA); return out
 
-CUTS = [np.asarray(Image.open(f"stock/cutouts/{n}.png").convert("RGBA"), np.float32) for n in ("hoka", "brooks", "vionic", "orthofeet")]
+def _fit(p, w):
+    im = Image.open(p).convert("RGBA"); return np.asarray(im.resize((w, int(im.height * w / im.width)), Image.LANCZOS), np.float32)
+# Only Skechers logos are blurred (user, 2026-12-14): Hoka and Brooks use clean cut-outs with readable logos (stock/clean, from projects/sciatica_v1/edit/gfx)
+CUTS = [_fit("stock/clean/hoka.png", 700), _fit("stock/clean/brooks.png", 600)] + [np.asarray(Image.open(f"stock/cutouts/{n}.png").convert("RGBA"), np.float32) for n in ("vionic", "orthofeet")]
+
+# COM55's own Hoka and Brooks cut-outs carry a logo blur: fill their area with her scrubs' navy and place the clean cut-out on top
+def _old_mask(t):
+    f = subprocess.run(["ffmpeg", "-v", "quiet", "-ss", str(t), "-i", REF, "-frames:v", "1", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
+    im = np.frombuffer(f, np.uint8).reshape(H, W, 3)[840:1300, 40:1060].astype(np.int32); r, g, b = im[..., 0], im[..., 1], im[..., 2]
+    m = (~((b > r + 35) & (b > g + 15) & (r < 90)) & ~((r > g + 25) & (r > b + 25))).astype(np.uint8) * 255
+    m = cv2.morphologyEx(m, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8)); m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, np.ones((15, 15), np.uint8))
+    n, lab, st, _ = cv2.connectedComponentsWithStats(m); k = 1 + np.argmax(st[1:, 4]); m = ((lab == k) * 255).astype(np.uint8)
+    ff = m.copy(); mm = np.zeros((m.shape[0] + 2, m.shape[1] + 2), np.uint8); cv2.floodFill(ff, mm, (0, 0), 255); m = m | cv2.bitwise_not(ff)
+    full = np.zeros((H, W), np.uint8); full[840:1300, 40:1060] = cv2.dilate(m, np.ones((13, 13), np.uint8))
+    return cv2.GaussianBlur(full, (9, 9), 0).astype(np.float32)[..., None] / 255.0
+PATCH = [(238, 407, 10.5, "stock/clean/hoka.png", (190, 932, 860, 1240), 1.12), (566, 733, 21.5, "stock/clean/brooks.png", (185, 930, 880, 1240), 1.02)]
+_PC = {}
+def patch_orig(fr, n):
+    for f0, f1, t, img, (x0, y0, x1, y1), sc in PATCH:
+        if f0 <= n < f1:
+            if img not in _PC:
+                w = int((x1 - x0) * sc); c = _fit(img, w); cx, cy = (x0 + x1) // 2, (y0 + y1) // 2 - 10
+                cov = np.zeros((H, W), np.float32); px, py = cx - c.shape[1] // 2, cy - c.shape[0] // 2
+                cov[py:py + c.shape[0], px:px + c.shape[1]] = c[..., 3] / 255.0
+                old = cv2.dilate(((_old_mask(t)[..., 0] > 0.2) * 255).astype(np.uint8), np.ones((21, 21), np.uint8))
+                hole = ((old > 0) & (cov < 0.6)).astype(np.float32)
+                ring = (cv2.dilate((hole > 0).astype(np.uint8), np.ones((31, 31), np.uint8)) > 0) & (old == 0) & (cov < 0.05)
+                ring[:, :int(px + 0.15 * c.shape[1])] = False; ring[:, int(px + 0.85 * c.shape[1]):] = False   # chest only, not arms
+                _PC[img] = (cv2.GaussianBlur(hole, (0, 0), 6)[..., None], c, px, py, np.where(ring))
+            hole, c, px, py, ring = _PC[img]
+            navy = np.median(fr[ring], 0)                                      # her scrubs right around the old cut-out, this frame
+            g = np.random.default_rng(n).normal(0, 2.5, (H, W, 1))            # keep the camera grain
+            fr[:] = np.clip(fr * (1 - hole) + (navy + g) * hole, 0, 255).astype(np.uint8)
+            blend(fr, c, px, py)
+    return fr
 
 # ------------------------------------------------------------------ render
 def render(hook, preview=False):
@@ -230,7 +264,7 @@ def render(hook, preview=False):
         elif seg["kind"] == "orig":
             frs = orig_frames(seg["f0"], seg["f1"])
             if len(frs) < n: frs = np.concatenate([frs, np.repeat(frs[-1:], n - len(frs), 0)])
-            for i in range(n): enc.stdin.write(frs[i].tobytes())
+            for i in range(n): enc.stdin.write(patch_orig(frs[i], seg['f0'] + i).tobytes())
         elif seg["kind"] == "vo":
             k = seg["vo"]; caps = [(wt(k, a) - 0.05, c) for a, b, c in CAPS.get(k, [])]
             st = 0.0; done = 0
