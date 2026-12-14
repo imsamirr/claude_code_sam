@@ -28,7 +28,8 @@ Edit file schema (see the skill `video-ads` for the full guide):
      "push": 0.0,                                # slow zoom over the clip (0.06 = +6% by the end)
      "speed": 1.0,                               # 0.5..2.0
      "gain": 1.0,                                # source audio level for this clip (0 = mute)
-     "hflip": false}
+     "hflip": false,
+     "split": {"layout": "stack", "panels": [{"src": "b", "in": 1.0}]}}   # optional split screen (split_clip)
   ],
   "captions": [
     {"start": 0.0, "end": 3.0, "text": "POV: ...", "style": "box", "y": 0.30, "size": 54, "width": 0.84}
@@ -600,6 +601,65 @@ def cut_clip(i, clip, src_path, meta, tmp):
     return out.with_suffix(".mov"), dur
 
 
+def split_clip(i, clip, srcs, metas, tmp):
+    """Split-screen scene (playbook F50; Archies "morning to bedtime" 3-panel stack, Armadilo side-by-side
+    opener). The clip itself is panel 1; clip["split"] = {"layout": "stack"|"side", "panels": [{"src",
+    "in", "focus", "focus_y", "zoom", "band_y"}, ...], "area": "feed"|"full", "gap": 6, "gap_color": "white"}.
+    Every panel runs as long as panel 1. stack = 2-3 horizontal bands (band_y: which part of each 9:16
+    panel frame shows in its band, 0 top .. 1 bottom, default 0.5); side = 2 columns. area "feed" (default)
+    keeps the panels inside the 4:5 area (y 285-1635) over a blurred copy of panel 1, so nothing is lost in
+    the feed crop; "full" fills the whole 9:16 frame. Audio comes from panel 1."""
+    sp = clip["split"]
+    layout, area = sp.get("layout", "stack"), sp.get("area", "feed")
+    gap, gcol = int(sp.get("gap", 6)) // 2 * 2, sp.get("gap_color", "white")
+    span = float(clip["out"]) - float(clip["in"])
+    panels = [dict(clip, split=None)] + [dict(pn, out=float(pn["in"]) + span,
+                                                speed=clip.get("speed", 1.0), gain=0) for pn in sp["panels"]]
+    n = len(panels)
+    if layout == "stack" and not 2 <= n <= 3 or layout == "side" and n != 2:
+        raise SystemExit(f"clip {i}: split '{layout}' takes {'2-3' if layout == 'stack' else '2'} panels, got {n}")
+    files, dur = [], None
+    for k, pn in enumerate(panels):
+        meta = metas[pn["src"]]
+        if float(pn["out"]) > meta["dur"] + 0.05:
+            raise SystemExit(f"clip {i} panel {k}: out {pn['out']} > source '{pn['src']}' duration {meta['dur']:.2f}")
+        f, d = cut_clip(i * 10 + k + 100, pn, srcs[pn["src"]], meta, tmp)
+        files.append(f)
+        dur = d if dur is None else dur
+    top, ah = (0, H) if area == "full" else (int(SAFE_TOP * H) // 2 * 2, FEED_H)
+    fc = []
+    if layout == "stack":
+        bh = (ah - gap * (n - 1)) // n // 2 * 2
+        for k, pn in enumerate(panels):
+            by = int((H - bh) * float(pn.get("band_y", 0.5))) // 2 * 2
+            fc.append(f"[{k}:v]crop={W}:{bh}:0:{by}[p{k}]")
+        pos = [(0, top + k * (bh + gap)) for k in range(n)]
+        cell = (W, bh)
+    else:
+        cw = (W - gap) // 2 // 2 * 2
+        for k, pn in enumerate(panels):
+            fc.append(f"[{k}:v]scale=-2:{ah},crop={cw}:{ah}:(iw-{cw})*{float(pn.get('focus', 0.5))}:0[p{k}]")
+        pos = [(0, top), (cw + gap, top)]
+        cell = (cw, ah)
+    if area == "full":
+        fc.append(f"color=c={gcol}:s={W}x{H}:r={FPS}:d={dur:.4f}[bg0]")
+    else:
+        fc.append(f"[0:v]split[b0][b1];[b0]scale={int(W * 1.3) // 2 * 2}:-2,crop={W}:{H},boxblur=30:3[blur];"
+                  f"color=c={gcol}:s={W}x{ah}:r={FPS}:d={dur:.4f}[gapc];[blur][gapc]overlay=0:{top}[bg0]")
+        fc[0] = fc[0].replace("[0:v]", "[b1]", 1)
+    for k, (x, y) in enumerate(pos):
+        fc.append(f"[bg{k}][p{k}]overlay={x}:{y}:shortest=1[bg{k + 1}]")
+    fc.append(f"[bg{n}]setsar=1,format=yuv420p,trim=duration={dur:.4f},setpts=PTS-STARTPTS[v]")
+    out = tmp / f"clip_{i:02d}_split.mov"
+    cmd = ["ffmpeg", "-v", "error", "-y"]
+    for f in files:
+        cmd += ["-i", str(f)]
+    cmd += ["-filter_complex", ";".join(fc), "-map", "[v]", "-map", "0:a", "-c:v", "libx264", "-preset",
+            "medium", "-crf", "10", "-r", str(FPS), "-c:a", "pcm_s16le", str(out)]
+    run(cmd)
+    return out, dur
+
+
 def speech_segments(path, silence_db=-40, min_pause=0.12, n=None):
     """(start, end) of each spoken line in a voiceover take. Pauses >= min_pause are candidate
     line breaks; with n, the n-1 longest pauses are used (sentence ends are longer than commas)."""
@@ -792,7 +852,8 @@ def build(edit_path, sheet_every=1.5, feed=False):
             meta = metas[clip["src"]]
             if float(clip["out"]) > meta["dur"] + 0.05:
                 raise SystemExit(f"clip {i}: out {clip['out']} > source '{clip['src']}' duration {meta['dur']:.2f}")
-            p, d = cut_clip(i, clip, srcs[clip["src"]], meta, tmp)
+            p, d = (split_clip(i, clip, srcs, metas, tmp) if clip.get("split")
+                    else cut_clip(i, clip, srcs[clip["src"]], meta, tmp))
             parts.append(p)
             durs.append(d)
             t = clip.get("transition", edit.get("transition", "fade"))

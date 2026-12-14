@@ -27,7 +27,7 @@ The approved look (set A) is a **phone video that a real woman would post to her
 
 ---
 
-## 2. Format library (48 formats)
+## 2. Format library (51 formats)
 
 Each entry gives the template, real references (advertiser, Atria id, days running, length), a shot recipe and an example Comfort Wear caption. **The example captions only show each format's shape: every caption that ships is written by StefanBrain (user rule, 2026-11-18 / 11-19), and StefanBrain can pick the concepts too.** Days running are as of 2026-11-13. "Doctor-recommended" and "podiatrist-recommended" are approved since 2026-11-18; all Comfort Wear lines still avoid review counts or stars, and cure or treatment language.
 
@@ -286,6 +286,9 @@ Each entry gives the template, real references (advertiser, Atria id, days runni
   - 15-20 s: slipping them on at the doormat, walking off; brand name in a white box.
   - **Build for us (no VO):** POV title `box` 54 on clip 0, 3-4 script beats (§8), then the in-hand clip (Heather `1UC8gAyKvYUs6f1Q054uBnS4Cnsl1KZo_`, Susan "Bending showing shoe and sole" `1XeOCeCJonqL3oi3UAMkDsmM4mgRQl0l5`) with three `box` pills (see §7, W50) timed 0.7 s apart. Pill words must be approved claims or plain feature words; StefanBrain writes them. Personas: Tired Nurse, Classroom Pacer.
 
+- **2026-12-14 update, the doormat bookend + fast serif subtitles:** Archies `m1084765724607291` (26.7 s, NZ, 20 d, **rank #72, up 358 places in 14 d**, the account's best short climber this week). "okay so movement is kind of a non negotiable for me…": ~25 shots in 27 s (Pilates studio, coffee, dog walk, beach steps, feet rinsed under the beach shower in the slides), tiny centred white serif, 2-4 words per shot. **The pair sits waiting on the front-door mat in the first shot and is back on the same mat in the last one.**
+  - **Build for us:** open and close on the pair on a doormat (a footage request; a still from a clip works for 1.5 s), 10-14 beats of 1.2-2 s in between, `{"style": "serif", "font": "serif", "size": 40, "y": 0.45}` one per clip (small serif is below our 72 px no-box floor, so keep it to 2-4 words and test it on a phone). A `"split"` scene (F50) can carry the "all day" beat. Personas: Active Senior (morning walk, garden, grandkids), Classroom Pacer.
+
 ### F37. Credential title + red arrow at the shoe, expert holds it and explains (candidate, 2026-11-24)
 - **Example:** Thepickleballchiropractor with Cuurt `m2995570030794162` (partner ad, launched 2026-11-12, 27.7 s, rising: rank #139 of ~1,600, up 211 places in 14 d; a sibling `m1701094821667773` is at #124).
   - A chiropractor sits at a club bar with the shoes on the table, talking to camera.
@@ -396,6 +399,38 @@ Each entry gives the template, real references (advertiser, Atria id, days runni
 - **Example:** Trent Project Man with Hollow `m2251294225793107` (partner ad, 26.9 s, 6 d, **rising: rank #38 of ~1,660, up 431 places since launch**, Hollow's best-ranked short video this week). A creator in a garage holds the sock pack to camera for the whole video, small white subtitles: "these are way too expensive" → "Yes, these socks are made of alpaca not wool" → "Yes, they do hold heat three times better than wool" → "temperature regulating…" → "and yes, they are the number one sock at Bass Pro" → "but they're too… well they used to be" → three packs fanned out, "running one of their biggest sales of the year… just don't pay full price".
 - **Why it works:** it opens on the buyer's own objection and concedes every feature as a "yes" before the turn.
 - **For us:** talking-head and VO-led, and the turn is a sale (§1). The reusable part is the shape: objection as the hook, three "Yes, …" beats over product-in-hand shots, then a turn. A non-offer turn exists in our approved claims (30-day money-back guarantee, HSA/FSA eligible); whether that lands is StefanBrain's call. Build as script captions (§8) over in-hand clips: hook `box` 50, beats `classic` 72.
+
+### F49. "Daily Uniform" series title: one shoe through every outfit of the day (candidate, 2026-12-14)
+- **Example:** Archies `m2434801447343864` (25.7 s, US, launched 2026-12-07, **rising: rank #276 of ~1,290, up 162 places in 7 d**); the same cut relaunched as `m1217131567366588` on Dec 12 with the line "Everyone's got a uniform. The shoes are the part people get wrong."
+  - 0-3 s: creator selfie in a parked car. A bold white sans title types on at the top, "Daily Uniform", then a small cyan italic serif subtitle appears under it, "On the go edition". Her voiceover runs as tiny white centred subtitles, 2-3 words at a time.
+  - 3-20 s: "today's lineup": the outfit walk-by on pavers, a close-up of the brown flip flop mid-step, browsing a boutique, crouching at a shelf, a café deck with a drink, a mirror-free full-length pose; then a sole close-up in hand ("arch support makes all those steps feel easy").
+  - 20-25.7 s: she holds the pair up to the lens, closer ("one pair… every outfit… check out Archies Footwear").
+- **Why it works:** a series name ("Daily Uniform", "___ edition") reads like a creator's recurring post, not an ad, and every outfit is different while the shoe stays the same, so the shoe is the one thing the eye keeps landing on.
+- **Comfort Wear build (no voiceover; script captions, §8):** 18-25 s, 7-9 clips, the same pair in every clip.
+  - Title on clip 0 (selfie or mirror, or a car-seat/doorway shot): `{"style": "shadow", "font": "helvetica", "weight": "Bold", "size": 84, "y": 0.2}`; subtitle 0.6 s later: `{"style": "serif", "font": "serif", "italic": true, "size": 44, "text": "*… edition*", "accent": "#3FD6E6", "y": 0.25}`. For the type-on, two timed captions (partial word, then full).
+  - Beats: `{"style": "shadow", "size": 40, "y": 0.62}`, one short line per clip.
+  - Clips: scrubs at the car door → hospital hallway steps → break-room standing → kitchen at home (Tired Nurse, "12-hour shift edition"); classroom aisle → playground duty → grocery aisle (Classroom Pacer); park path → grocery → grandkid pickup (Active Senior). Close on a `shoes_visible` in-hand shot or the pair at the door.
+  - StefanBrain writes the title and every beat; send the persona and the clip list.
+
+### F50. Split-screen "morning to bedtime": 2-3 moments stacked in one frame (candidate, engine built 2026-12-14)
+- **Examples:**
+  - Monique Alyce × Archies `m953892554326271` (partner ad, 21 s, NZ, 12 d, rising, up 42 in 14 d): "Buying my best friend her own pair so she stops stealing mine..." in a small white header over a seated creator behind five colours on a table; VO subtitles 2 words at a time; on "I'm on my feet from **morning to bedtime**" the frame splits into **three stacked bands** (dog walk on the footpath / standing at the dishwasher / a supermarket aisle), each with the flip flop in view, for about 3 s.
+  - Armadilo `m991111146830356` (chef clogs, 24 s, 36 d, **rising, #4 of 26**): opens **side by side**, a wide shot of the chef walking into his kitchen on the left and the clog held to the lens on the right, under "I was replacing clogs every 3 months, / until I found the perfect ones".
+- **Why it works:** "all day" is said once and shown three times at once; the split itself is a pattern break in a feed of single shots.
+- **Comfort Wear build:** a `"split"` scene inside any F23/F36/F49 video (new in build.py, 2026-12-14):
+  - `{"src": "a", "in": 3.0, "out": 6.0, "split": {"layout": "stack", "panels": [{"src": "b", "in": 1.2}, {"src": "c", "in": 0.4, "band_y": 0.7}]}}`: the clip is panel 1; each panel runs as long as it; `band_y` picks which slice of each 9:16 frame shows in its band (0.7 = lower, where the feet are).
+  - `"layout": "side"` takes exactly 2 panels (wide + close-up, Armadilo); `focus` picks each column's crop.
+  - Default `"area": "feed"` keeps the panels inside the 4:5 area over a blurred copy of panel 1 (nothing lost in the feed crop); `"area": "full"` fills 9:16. White 6 px gaps (`gap`, `gap_color`).
+  - Pick clips where the shoe sits in the chosen band: tag `on_foot` + `shoes_visible`. Three-band stack: hallway walk / kitchen standing / couch feet-up (Tired Nurse "6 am to 8 pm"); one caption over the middle band.
+  - StefanBrain writes the caption; send "the split shows three moments of one day".
+
+### F51. "___ in [brand]" photo dump: one-word colour label per shot, no voice (candidate, blocked on 3+ colourways on feet, 2026-12-14)
+- **Example:** Jess Owen × Archies `m962413940139976` (partner ad, 15 s, AU, launched 2026-12-10, **rising, up 64 places on day 1**). The file has **no audio track at all**. Five near-still shots, about 3 s each: the creator posing against a wall (tiny white serif title, two lines: "pregnant girl / summer in Archies"), then feet in pink on a garden bench ("pink"), on driftwood at the beach ("white"), in a flower garden, by a pool reading ("taupe"). Each later label is a single lowercase colour name in the same tiny serif, just under the feet.
+- **Why it works:** it is an Instagram photo dump, the least ad-like thing in the feed; the colour names do the selling without a claim.
+- **Comfort Wear build:** 12-16 s, 4-6 clips of 2.5-3 s (slow or static), one colourway per clip on feet.
+  - Title: `{"style": "serif", "font": "serif", "size": 40, "y": 0.3}`; labels: `{"style": "serif", "font": "serif", "size": 36, "y": 0.62, "clip": i}` (set `y` just under the feet per clip).
+  - Music: soft acoustic (§4) or silent like the reference (`"music": null`; a silent ad plays fine with sound off, which most feed viewing is).
+  - Persona title by StefanBrain ("___ winter in Comfort Wear": nurse, teacher, grandma). Blocked until we have at least 3 colourways filmed on feet; add to the footage requests.
 
 **Length variants for any format:** a 2 to 6 s single-shot loop (Shop Sunny Tails 6.5 s / 397 d; Mama Bear Oasis `m1381490440616057` 2.6 s / 83 d; Coco & Eve `m2097321387574561` 1 s / 31 d). Volume measured "long text stacked over a 6-second clip" at a median 27x in careers and "more text than the clip lets you read" at 9x in wellness, so dense story captions (F3, F13) can run on very short loops.
 
@@ -606,6 +641,14 @@ it's new; drop it when results say so.
 | W50 (seen, not built) | Wall-calendar whiteboard prop with days crossed off ("after two weeks") held by the creator | same Viasox ad, 16-19 s | a prop for F18 / F29; creator shoot request, not an engine feature |
 | W50 (seen, VO-led) | Word-pop karaoke: tiny white words with one word jumping to 3x size ("hour", "for", "found", "slipping"), cartoon balloon stickers on "puff up like balloons" | Not Your Grandma's `m1514368957413076` (nurse socks, rising) | VO-led; our ads have no voiceover. The balloon sticker would need an image-overlay caption type |
 | W50 (seen, offer-only) | Meme small-caps (Impact-style, white with black stroke) + red arrow at the product; bold white serif over a soles-to-lens selfie | Peak `m1134627169327236`, `m2147259815881543` | deal lines (§1). The serif look is already `"style": "serif", "weight": "Bold"`; the arrow is `"style": "arrow"` |
+| W51 (Dec 14, watchlist) | Bold white sans title that types on ("Daily Uniform") + small cyan italic serif subtitle under it ("On the go edition"), top of frame | Archies `m2434801447343864` (rising, up 162) — F49 | title `"style": "shadow", "font": "helvetica", "weight": "Bold", "size": 84, "y": 0.2`; subtitle `"style": "serif", "font": "serif", "italic": true, "size": 44, "accent": "#3FD6E6"`, text in `*…*`; type-on = two timed captions |
+| W51 | Tiny centred white serif, no box, 2-4 words per shot cut to a fast voiceover (25 shots in 27 s) | Archies `m1084765724607291` ("okay so movement is kind of a non negotiable for me", #72, up 358 in 14 d) — F36 update | `"style": "serif", "font": "serif", "size": 40, "y": 0.45`; for us a one-caption-per-clip script (§8), no VO |
+| W51 (built) | Split screen: three stacked bands with thin white gaps; or two side-by-side columns | Monique Alyce × Archies `m953892554326271`; Armadilo `m991111146830356` — F50 | clip option `"split": {"layout": "stack"/"side", "panels": [...], "area": "feed"/"full", "gap": 6}` (new in build.py `split_clip`, 2026-12-14). Test-rendered: stack inside the 4:5 area over a blurred copy of panel 1, side-by-side full frame |
+| W51 | Tiny lowercase serif colour name under the feet, one per shot ("pink", "white", "taupe") | Jess Owen × Archies `m962413940139976` — F51 | `"style": "serif", "font": "serif", "size": 36` |
+| W51 (seen, offer-only) | Chapter headline: bold condensed white with a dark shadow at the top, changing every beat ("Someone is getting fired!" → "7 for the price of 3?!" → "Mix and Match" → "ANY product"), karaoke subtitles under | Inspire Create Flow × Hollow `m3561978720637391` (rising, #57, up 255 in 7 d) | the look is `"style": "shadow", "font": "condensed", "weight": "Bold", "size": 70, "y": 0.2` with one caption per clip; the lines are a pricing-mistake deal (§1) |
+| W51 (seen, offer-only) | Three-tier label stack: black box white caps, red box white caps, a small typewriter line | Peak `m1727561052218226` (boots on a snowy step, slow push-in) | `dark` + `box` with `"bg": "#E3242B", "fg": "white"` + mono; sale lines (§1) |
+| W51 (seen) | Closing CTA: green bold line ("Click below to get yours before they sell out.") + a big green down arrow | Armadilo `m991111146830356` | `"style": "arrow", "direction": "down", "color": "#39E23A"`; the scarcity line is not for us (no urgency claims we can't back) |
+| W51 (seen, not built) | Green-screen presenter cut-out in the lower-left over full-frame b-roll, all-caps white subtitles | Viasox `m1848114213175630` (rising, up 277 in 14 d; a man in scrubs over wound and swollen-leg b-roll) | needs a picture-in-picture overlay with background removal; the content is a medical/condition claim we can't make, so not planned |
 
 ## 8. Script captions (user, Nov 14)
 
@@ -673,6 +716,7 @@ the user's picks. Mark promising ones "candidate" and say so in the summary.
 | Peak Footwear (added 2026-11-24) | `m214832425046409` | Wide-toe-box comfort shoes/boots via creator partners ("Lizzie's Picks", "fltofucita"); product in every frame, sole-flex and lining proof shots, ~770 ads |
 | Viasox (added 2026-11-30) | `m805189916549928` | Compression/diabetic socks for tired, swollen feet; ~14,300 ads run through dozens of persona creator pages (older women, nurses); belief-flip UGC with the product on feet in every frame |
 | Nurse Babes (added 2026-12-07) | `m430308136825733` | Slip-on stretch-knit comfort shoes sold to nurses (the closest product and audience match on the list); ~160 ads; caption-less feet-only demos: sole bend, slip-on, walk. Its copy makes treatment claims we must never echo |
+| Armadilo (added 2026-12-14) | `m280847901780673` | Kitchen/work clogs sold to chefs on their feet for 12-hour services; ~26 ads; native UGC with the clog in every frame (held to lens, sole and insole, walking on kitchen floors), side-by-side split opener, VO with small white subtitles. Our hard-floors, all-shift angle on a different job |
 
 ### Watchlist log
 
@@ -780,6 +824,34 @@ Every ad below was downloaded and watched as a 2-fps frame strip, with on-screen
   2. F36 with the ✅ pill build-up (Classroom Pacer or Tired Nurse): POV title → beats → Heather or Susan in-hand clip with three pills.
   3. F40 caption-less demo in the Nurse Babes order (sole to camera → bend → slip on → walk), from Susan "Bending showing shoe and sole" and Heather clips.
   4. Footage requests: (a) top-down gift-wrap take (F46, time-sensitive: it only works before Christmas), (b) follow-cam behind Heather or Susan on the phone at home (F45), (c) still open: multi-pair display, soles-to-lens opener.
+
+**2026-12-14 (weekly run, Monday routine): all eight brands + 1 look-alike**
+
+Twelve watchlist ads and two look-alike ads were downloaded and watched as 2-fps frame strips, with on-screen text read at full size. Transcripts were not read. Audio was only checked for whether a track exists. Ranks are within each advertiser's own ad pool; "up N" is places gained in the window Atria reports (7 or 14 d). Atria credits this run: 28 (every call is billed now).
+
+- **Archies** (126 short videos launched since Nov 30; 38 rising). Black Friday is over: the account is gift cuts ("The gift on everyone's wishlist", Christmas cutoff dates), new colourways (brown, royal blue, lemon) and creator day-in-the-life cuts.
+  - **Best climber: "okay so movement is kind of a non negotiable for me"** `m1084765724607291` (26.7 s, NZ, 20 d, **#72, up 358 in 14 d**). A routine montage of ~25 shots: Pilates studio → coffee → dog walk → beach steps → rinsing her feet under the beach shower in the slides → home. The slides wait on the doormat in the first and last shots ("and they just released this new brown colour"). Tiny centred white serif, 2-4 words per shot, on a voiceover. It's F36/F23 bones with a **doormat bookend** (pair waiting at the door → same pair back at the door), which our clips can do (F36 note).
+  - **"Daily Uniform / On the go edition"** `m2434801447343864` (25.7 s, US, 6 d, **#276, up 162 in 7 d**; relaunched Dec 12 as `m1217131567366588`) → **F49 candidate**. Series-title look logged in §7.
+  - **Split-screen "morning to bedtime"** in Monique Alyce's gift cut `m953892554326271` (21 s, 12 d, rising) → **F50 candidate**; split scenes are now built in build.py.
+  - **Silent colour photo dump** Jess Owen `m962413940139976` (15 s, no audio track, rising on day 1): "pregnant girl summer in Archies" + one colour name per shot → **F51 candidate** (blocked on colourways).
+  - 4.3 s colour flash `m30617061567896899` (entered at **#74 on day 0**): eight top-down pairs on eight ground textures (sand, asphalt, gravel), ~0.5 s each, logo only. F34's fastest cousin; needs the multi-colour clip we still don't have.
+- **Cuurt:** no short video launched in 14 days. The top of the account is still the long VSL-style "Best Pickleball Shoes 2026" cuts (40-275 s, 150-170 d) and "Buy 1 Get 1 FREE" (199 d, #8). Nothing new for us.
+- **Hollow** (319 short launches since Nov 30, all "Buy 2, Get 2" holiday).
+  - Leader: Inspire Create Flow `m3561978720637391` (20.4 s, 2 d, **#57, up 255 in 7 d**): sock packs pegged on a clothesline in the snow, the creator behind them, a bold condensed chapter headline changing each beat ("Someone is getting fired!" → "7 for the price of 3?!" → "Alpaca socks Made in the USA" → "Mix and Match" → "ANY product"). It's a pricing-mistake deal (F38 family); the changing chapter headline is logged in §7.
+  - Brand cut `m1430796498853541` (10 s, entered at #160): "Before you ask… no it's not a typo… literally pocket change rn 😁" over concert confetti → socks under a Christmas tree. Deal line again. Its Meta copy is now pitched at "the person on their feet all day" (compression socks): our nurse audience.
+- **Mason Gear** (79 short launches): `m1609960591147304` (10 s, 4 d, **#106, up 377**) is the same F38 line, "Is anyone else grabbing the Mason Work socks on that holiday sale while it's so cheap!", over work boots → Christmas tree → socks in hand. Nothing new in format.
+- **Mellow Sleep:** **F43 "Are you hypermobile?" was relaunched as a brand DCO ad** `m1982949976002855` (17.4 s, 5 d, **#64 of ~21,100, up 235**): named sleep positions ("the pretzel", "the flamingo", "Dino hands"), then the pillow thrown in and placed with one serif label per beat. That's the second time this F43 script has ranked (it was #104 as a creator post). F43 stays our candidate with the strongest outside evidence.
+- **Peak Footwear** (24 short launches, BOGO winter boots): Lizzie's Picks `m1503892848287913` (15.7 s, 4 d, **#83, up 262**): the "If you waited until now… GENIUS" deal line over a sole-to-camera shot, folding the boot in half by hand, the fur lining pinched, and walking on trail and steps. The F40 touch sequence (sole → bend → lining → walk) again, under a sale line. Brand cut `m1727561052218226` (10 s): a slow push-in on boots on a snowy step under a three-tier sale stack (§7).
+- **Viasox** (64 short launches): `m1848114213175630` (15 s, 12 d, **#56, up 277 in 14 d**): a man in scrubs cut out green-screen style in the lower-left over b-roll of swollen legs, a foot wound and neuropathy, then the sock stretched to the lens. It's a condition/medical-authority video: not for us (claims), and no engine plan.
+- **Nurse Babes:** nothing new short. The top ad is still a 31 s "Imagine walking pain-free for 12+ hours" cut (80 d, #1); `m1868088214216175` (the caption-less feet-only demo we logged) holds #9 after 31 days.
+- **Look-alike added: Armadilo** (`m280847901780673`, chef/kitchen clogs, ~26 ads; tracked in Atria, added to `brand.json`). `m991111146830356` (24 s, 36 d, **rising, #4 of 26**): a chef in his kitchen. It opens side by side (him walking in + the clog held to the lens), "I was replacing clogs every 3 months, until I found the perfect ones". Then the clog flexed, the green insole shown, feet planted on a greasy floor ("They grip those greasy floors"), "moving through a 12-hour service", a "30-day money-back guarantee" line, and both pairs held up with a green down arrow. Small white subtitles. It's our hard-floors, all-shift story on a different job; the 30-day guarantee line is one we can say too.
+- **Look-alike seen, not added: Wooten Gear** (`m1148817784986863`, work socks): `m1283719198161716` is **#1 of ~450 for 104 days** ("Turns concrete into carpet.", 19.5 s), but it's AI-generated cinematic product scenes (a calendar flipping from January to December while a cheap sock disintegrates next to theirs) with orange condensed titles. Not native UGC, so not our style. The idea of showing one year of wear in 5 seconds is noted.
+- **Read across the list:** (1) the sale line is everywhere (Hollow, Mason, Peak, Viasox) and keeps winning there, but the brands that are not on sale (Archies) rank with creator day-in-the-life cuts; (2) two layouts we didn't have are working: the series title ("Daily Uniform") and the split screen; (3) Mellow relaunching F43 as a brand ad is the clearest sign that a format "graduated" this week.
+- **Comfort Wear builds to try next batch (StefanBrain writes every word; persona named in each brief):**
+  1. F49 "Daily Uniform: 12-hour shift edition" (Tired Nurse): car door → hallway → break room → kitchen, the same pair every clip, series title + beats.
+  2. F43 coping-posture labels (Tired Nurse or Classroom Pacer): still unbuilt, and now validated twice by Mellow.
+  3. F50 split scene inside an F36 routine (Active Senior: morning walk / kitchen / grandkid pickup) with the doormat bookend from the Archies movement cut.
+  4. Footage requests: 3+ colourways on feet, one per location (F51, F34 colour flash); the pair waiting on a doormat (start and end shot).
 
 ## 11. Weekly refresh — 2026-11-26 (W48 batch run)
 
