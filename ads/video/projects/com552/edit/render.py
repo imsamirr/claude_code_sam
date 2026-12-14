@@ -26,13 +26,12 @@ FF = [(0, 1207), (2138, 2171), (2280, 2355), (2428, 2464), (2667, 2928)]
 END0, ENDSRC = 2928, 2985
 LAYER = {}
 for n in ["hoka", "crocs", "skechers", "nike", "brooks", "cw"]:
-    c = cv2.imread(f"work/shoes/{n}.png", cv2.IMREAD_UNCHANGED)
-    # the baby's chin sits lower than the doctor's (y~700 of 1280 at the 1.2x punch-ins): fit each shoe into his chest band y 706-866
-    ys, xs = np.where(c[..., 3] > 128); y0, y1, cx = ys.min(), ys.max(), (xs.min() + xs.max()) / 2
-    k = min(1.0, 160 / (y1 - y0)); M = np.float32([[k, 0, cx * (1 - k)], [0, k, 706 - k * y0]])
-    c = cv2.warpAffine(c, M, (W, H), flags=cv2.INTER_AREA)
-    LAYER[n] = (cv2.resize(c[..., :3], (OW, OH), interpolation=cv2.INTER_CUBIC).astype(np.float32),
-                cv2.resize(cv2.GaussianBlur(c[..., 3], (3, 3), 0), (OW, OH), interpolation=cv2.INTER_LINEAR).astype(np.float32)[..., None] / 255)
+    # 1080p layers built straight from the 2K cut-outs, sized into the baby's chest band (edit/shoes_hd.py)
+    c = cv2.imread(f"work/shoes/hd_{n}.png", cv2.IMREAD_UNCHANGED)
+    LAYER[n] = (c[..., :3].astype(np.float32), cv2.GaussianBlur(c[..., 3], (3, 3), 0).astype(np.float32)[..., None] / 255)
+CAPS = {int(k): v for k, v in json.load(open("edit/cap_track.json")).items()}
+FONT_CTA = ImageFont.truetype("/home/user/claude_code_sam/ads/video/fonts/Montserrat-900.ttf", 48)
+RED = (226, 18, 36)
 BM = cv2.imread("work/base_man_mask.png", 0)
 ses = new_session("isnet-general-use")
 FONT = ImageFont.truetype("/home/user/claude_code_sam/ads/video/fonts/Montserrat-600.ttf", 70)
@@ -118,15 +117,32 @@ def pip(f, t, orig, O):
         base[yy0:, xx0:xx1] = (fill.clip(0, 255) * r + crop * (1 - r)).astype(np.uint8)
     return (fgw * alw[..., None] + base * (1 - alw[..., None])).astype(np.uint8)
 
-def text_boxes(img, lines, top, line_h=107, pad=20, rad=16):
-    """original caption style: one white rounded box per line, black Montserrat SemiBold, centred (output coords)."""
+def draw_captions(img, lines, dy=0, line_h=107, pad=20, rad=14):
+    """the original's caption style, redrawn crisp at 1080: one white rounded box per line, black Montserrat SemiBold,
+    centred where the original's line was (lines: [text, cx, top] in 720 coords)."""
     im = Image.fromarray(cv2.cvtColor(img, cv2.COLOR_BGR2RGB)); d = ImageDraw.Draw(im)
-    for i, t in enumerate(lines):
-        w = d.textlength(t, font=FONT); y = top + i * line_h
-        d.rounded_rectangle((OW / 2 - w / 2 - pad, y, OW / 2 + w / 2 + pad, y + line_h + (rad if i < len(lines) - 1 else 0)), rad, fill=(255, 255, 255))
-    for i, t in enumerate(lines):
-        d.text((OW / 2, top + i * line_h + 0.75 * line_h), t, font=FONT, fill=(0, 0, 0), anchor="ms")
-    return cv2.cvtColor(np.array(im), cv2.COLOR_RGB2BGR)
+    for i, (t, cx, top) in enumerate(lines):
+        w = d.textlength(t, font=FONT); x = cx * 1.5; y = (top + dy) * 1.5
+        d.rounded_rectangle((x - w / 2 - pad, y, x + w / 2 + pad, y + line_h), rad, fill=(255, 255, 255))
+    for t, cx, top in lines:
+        d.text((cx * 1.5, (top + dy) * 1.5 + 0.755 * line_h), t, font=FONT, fill=(0, 0, 0), anchor="ms")
+    return im, d
+
+CTA_LAST = {}
+def draw_cta(im, d, orig, f):
+    """ORDER NOW pill (pulses) and the arrow circle (bobs): redrawn at the original's measured box in this frame."""
+    m = cap_mask(orig, red_only=True); n, lab, st, _ = cv2.connectedComponentsWithStats(m)
+    for x, y, w, h, a in st[1:]:
+        kind = "pill" if w > 120 else "dot"; CTA_LAST[kind] = (f, (x + 2, y + 2, w - 4, h - 4))
+    for kind, (g, (x, y, w, h)) in list(CTA_LAST.items()):
+        if f - g > 15 or not (2758 <= f < 2928): continue
+        X0, Y0, X1, Y1 = x * 1.5, y * 1.5, (x + w) * 1.5, (y + h) * 1.5
+        if kind == "pill":
+            d.rounded_rectangle((X0, Y0, X1, Y1), (Y1 - Y0) / 2, fill=(255, 255, 255))
+            d.text(((X0 + X1) / 2, (Y0 + Y1) / 2 + 2), "ORDER NOW", font=FONT_CTA, fill=RED, anchor="mm")
+        else:
+            d.ellipse((X0, Y0, X1, Y1), fill=(255, 255, 255))
+            d.text(((X0 + X1) / 2, (Y0 + Y1) / 2 + 2), "V", font=FONT_CTA, fill=RED, anchor="mm")
 
 def render(f, orig):
     t = f / FPS
@@ -135,15 +151,12 @@ def render(f, orig):
     if any(a <= f < b for a, b in FF): out = full_frame(f, t)
     elif 2529 <= f < 2667: out = O.copy()
     else: out = pip(f, t, orig, O)
-    cm = ocr_mask(orig, f)
-    if 2667 <= f < 2820:      # the guarantee lines: keep only the red CTA elements of the original here
-        cm = ocr_mask(orig, f, red_only=True)
-    if cm.any():
-        m = cv2.resize(cm, (OW, OH), interpolation=cv2.INTER_NEAREST) > 0; out[m] = O[m]
-    if 2667 <= f < 2758:
-        out = text_boxes(out, ["Plus we give you 30", "days to test them"], 1293)
-    elif 2758 <= f < 2820:
-        out = text_boxes(out, ["Wear them on", "your shifts"], 1192)
+    # captions: the original's, redrawn (never copied from the 720p source); during the shoe section they sit below the bigger shoe
+    lines = CAPS.get(f, [])
+    dy = max(0.0, 941 - min(l[2] for l in lines)) if (lines and f < 1207) else 0.0
+    im, d = draw_captions(out, lines, dy)
+    draw_cta(im, d, orig, f)
+    out = cv2.cvtColor(np.array(im), cv2.COLOR_RGB2BGR)
     return out
 
 src = Reader("src/original.mp4", W, H)

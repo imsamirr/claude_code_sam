@@ -23,6 +23,10 @@ Skill: dr-video-editing (photoreal reference, so not cartoon-ads); pipeline adap
 ## v2 (2026-12-14, user rule "you do not need to blur other brands. ONLY skechers")
 - The winner's blur on Hoka (side panel), Crocs (strap rivet), Nike (swoosh) and Brooks (chevron + midsole) is gone: nano-banana restored each real logo on the same shoe (gen/clean_shoes.json, 72 Kie credits), fitted onto the v1 places by edit/clean_shoes.py (IoU 0.89-0.99 with v1); Brooks masked from its v1 silhouette (magenta key), the tie remnant above its tongue cut out. Skechers unchanged. Only 0-40 s re-rendered.
 
+## v3 (2026-12-14, user: "around the text there is some blur from the previous video ... the shoe style look too small ... The quality needs to match the original video")
+- Captions are no longer copied from the 720p source (soft text, slivers of the old presenter at the box edges): every caption is redrawn at 1080 in the original's style from an OCR track of the original with frame-accurate timing (edit/cap_track.py; spellings H0kas / Cr0cs / Sketch3rs / N!ke / Bro0ks / curly quotes as in the winner). ORDER NOW pill and arrow redrawn per frame at the original's pulsing size and position.
+- Shoes rebuilt at 1080 straight from the 2K cut-outs (edit/shoes_hd.py), about 1.4-1.7x the original's size, in the baby's chest band (top y=705 of 1280); captions sit just below them during 0-40 s.
+
 ## Known limits
 - PiP shots: the doctor's silhouette is removed with one mask per shot (union of 3 isnet masks, grown 9 px); where the baby does not cover it the b-roll is inpainted. The baby PiP ends at the same hard bottom edge as the doctor's PiP (y = 1040 of 1280).
 - The voice was chosen by measurement (pitch 112 Hz vs the reference's 131 Hz; the original doctor was 161 Hz) and by a word-for-word transcript; nobody has listened to it.
