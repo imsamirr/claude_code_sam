@@ -1,0 +1,11 @@
+# media and caches stay out of git (rebuild steps in README.md)
+src/
+out/
+work/
+*.mp4
+*.mp3
+*.wav
+*.png
+*.jpg
+*.npy
+*.onnx
