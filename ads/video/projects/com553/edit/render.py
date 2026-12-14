@@ -6,19 +6,28 @@ Layers per frame (see README.md):
   PiP shots:               original frame (b-roll) + man covered by the keyed woman (edit/pip_place.json, edit/pip_fit.json);
                            pockets she does not cover: inpainted from the b-roll around his silhouette + grain
   b-roll without PiP, end card: the original, upscaled (end-card text patched in edit/endcard.py)
-  on top: caption boxes and the ORDER NOW pill/arrow copied pixel for pixel from the original (changed captions: edit/captions.py)"""
+  on top (v2, user note 2026-12-14 "quality needs to match the original"): every caption and the ORDER NOW pill/arrow REDRAWN crisp at 1080
+  in the original's style and timing (edit/cap_track.json; never copied from the 720p source); old caption boxes that stick out past
+  the new ones are inpainted; shoes are 1080p layers ~1.45x the source's size (edit/shoes_hd.py), popping in as the original's do"""
 import sys, os; sys.path.insert(0,"edit")
 from comp_lib import *
 os.environ.setdefault("OMP_NUM_THREADS","1")
 from rembg import remove, new_session
 from PIL import Image
-import captions, endcard
+import endcard
+from caps import cap_mask
+from PIL import ImageDraw, ImageFont
 F0,F1,OUT=int(sys.argv[1]),int(sys.argv[2]),sys.argv[3]
 FR=json.load(open("edit/framing.json")); SHOE=json.load(open("edit/shoe_track.json")); BB=json.load(open("work/shoes/bbox.json"))
 PP=json.load(open("edit/pip_place.json")); FIT=json.load(open("edit/pip_fit.json")) if os.path.exists("edit/pip_fit.json") else {}
 CAP=json.load(open("edit/capbox2.json"))
 FF=[(0,1207),(2138,2171),(2280,2355),(2428,2464),(2667,2926)]
-CUT={n:cv2.imread(f"work/shoes/{n}.png",cv2.IMREAD_UNCHANGED) for n in BB}
+HD={}
+for n in BB:
+    c=cv2.imread(f"work/shoes/hd_{n}.png",cv2.IMREAD_UNCHANGED); ys,xs=np.where(c[...,3]>128)
+    HD[n]=(c,((xs.min()+xs.max())/2,(ys.min()+ys.max())/2))
+CAPS={int(k):v for k,v in json.load(open("edit/cap_track.json")).items()}
+FD="/home/user/claude_code_sam/ads/video/fonts/"; FONT=ImageFont.truetype(FD+"Montserrat-600.ttf",70); FONT_CTA=ImageFont.truetype(FD+"Montserrat-900.ttf",48); RED=(226,18,36)
 BM=cv2.imread("work/base_man_mask.png",0)
 so=None
 def ses():
@@ -64,13 +73,33 @@ def button_mask(f,orig):
     full=np.zeros((H,W),np.uint8); full[900:1090,200:520]=m
     return cv2.dilate(cv2.resize(full,(OW,OH),interpolation=cv2.INTER_NEAREST),np.ones((3,3),np.uint8))>0
 def shoe_layer(f):
-    n,s,cx,cy,_=SHOE[str(f)]
-    if s<=0.03: return None,None
-    c=CUT[n]; x,y,w,h=BB[n]; ox,oy=x+w/2,y+h/2
-    M=np.float32([[1.5*s,0,1.5*(cx-s*ox)],[0,1.5*s,1.5*(cy-s*oy)]])
-    rgb=cv2.warpAffine(c[...,:3],M,(OW,OH),flags=cv2.INTER_CUBIC)
-    a=cv2.warpAffine(c[...,3].astype(np.float32)/255,M,(OW,OH),flags=cv2.INTER_LINEAR)
-    return rgb,a
+    """1080p shoe layer (edit/shoes_hd.py), scaled by the original's pop-in scale s about its own centre."""
+    n,s_,cx,cy,_=SHOE[str(f)]
+    if s_<=0.03: return None,None
+    c,(ox,oy)=HD[n]
+    if abs(s_-1)<0.01: return c[...,:3],c[...,3].astype(np.float32)/255
+    M=np.float32([[s_,0,ox*(1-s_)],[0,s_,oy*(1-s_)]])
+    return cv2.warpAffine(c[...,:3],M,(OW,OH),flags=cv2.INTER_AREA),cv2.warpAffine(c[...,3].astype(np.float32)/255,M,(OW,OH))
+def draw_captions(img,lines,line_h=107,pad=20,rad=14):
+    """the original's caption style redrawn crisp at 1080: a white rounded box per line, black Montserrat SemiBold, centred where the
+    original's line was (lines: [text, cx, top] in 720 coords). Returns the image and the mask of the new boxes."""
+    im=Image.fromarray(cv2.cvtColor(img,cv2.COLOR_BGR2RGB)); d=ImageDraw.Draw(im); mk=Image.new("L",(OW,OH),0); dm=ImageDraw.Draw(mk)
+    for t,cx,top in lines:
+        w=d.textlength(t,font=FONT); x=cx*1.5; y=top*1.5
+        for dd,fill in ((d,(255,255,255)),(dm,255)): dd.rounded_rectangle((x-w/2-pad,y,x+w/2+pad,y+line_h),rad,fill=fill)
+    for t,cx,top in lines: d.text((cx*1.5,top*1.5+0.755*line_h),t,font=FONT,fill=(0,0,0),anchor="ms")
+    return im,d,np.array(mk)>0
+CTA_LAST={}
+def draw_cta(d,orig,f):
+    """ORDER NOW pill (pulses) and arrow circle (bobs), redrawn at the original's measured box in this frame (91.93 s on)."""
+    if not (2758<=f<2926): return
+    m=cap_mask(orig,red_only=True); n,lab,st,_=cv2.connectedComponentsWithStats(m)
+    for x,y,w,h,a in st[1:]: CTA_LAST["pill" if w>120 else "dot"]=(f,(x+2,y+2,w-4,h-4))
+    for kind,(g,(x,y,w,h)) in list(CTA_LAST.items()):
+        if f-g>15: continue
+        X0,Y0,X1,Y1=x*1.5,y*1.5,(x+w)*1.5,(y+h)*1.5
+        if kind=="pill": d.rounded_rectangle((X0,Y0,X1,Y1),(Y1-Y0)/2,fill=(255,255,255)); d.text(((X0+X1)/2,(Y0+Y1)/2+2),"ORDER NOW",font=FONT_CTA,fill=RED,anchor="mm")
+        else: d.ellipse((X0,Y0,X1,Y1),fill=(255,255,255)); d.text(((X0+X1)/2,(Y0+Y1)/2+2),"V",font=FONT_CTA,fill=RED,anchor="mm")
 def man_mask(orig,s,tx,ty):
     reg=cv2.warpAffine(BM,np.float32([[s,0,tx],[0,s,ty]]),(W,H)); ys,xs=np.where(reg>128)
     x0,y0,x1=max(0,xs.min()-40),max(0,ys.min()-40),min(W,xs.max()+40)
@@ -92,7 +121,8 @@ def pip_woman(f,t,p):
     return cv2.warpAffine(fg,A,(OW,OH),flags=cv2.INTER_LINEAR),cv2.warpAffine(al,A,(OW,OH),flags=cv2.INTER_LINEAR)
 def render(f,orig):
     t=f/FPS; O=cv2.resize(orig,(OW,OH),interpolation=cv2.INTER_LANCZOS4)
-    pp=[q for q in PP if q[0]<=f<q[1]]
+    if f>=2926: return endcard.patch(f,O)
+    pp=[q for q in PP if q[0]<=f<q[1]]; from_orig=False
     if any(a<=f<b for a,b in FF):
         name=seg_for(t,"F"); s,tx,ty=FR[str(f)][:3]
         out=cv2.warpAffine(clip_frame(name,t),clip_to_out(name,s,tx,ty),(OW,OH),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
@@ -100,7 +130,7 @@ def render(f,orig):
             rgb,a=shoe_layer(f)
             if rgb is not None: out=(rgb*a[...,None]+out*(1-a[...,None])).astype(np.uint8)
     elif pp:
-        p=pp[0]; fg,al=pip_woman(f,t,p)
+        p=pp[0]; fg,al=pip_woman(f,t,p); from_orig=True
         man=man_mask(orig,*p[2:5]); man=cv2.dilate(man.astype(np.uint8),np.ones((5,5),np.uint8))>0
         res=man&~(al>0.5); base=O.copy()
         if res.any():
@@ -112,13 +142,23 @@ def render(f,orig):
             r=cv2.GaussianBlur(res[y0:y1,x0:x1].astype(np.float32),(5,5),0)[...,None]
             base[y0:y1,x0:x1]=(fill.clip(0,255)*r+crop*(1-r)).astype(np.uint8)
         out=(fg*al[...,None]+base*(1-al[...,None])).astype(np.uint8)
-    elif f>=2926:
-        return endcard.patch(f,O)
     else:
-        return O
-    for m in (caption_mask(f,orig),button_mask(f,orig)):
-        if m is not None: out[m]=O[m]
-    return captions.patch(f,out,O)
+        out=O.copy(); from_orig=True
+    lines=CAPS.get(f,[])
+    im,d,newm=draw_captions(out,lines)
+    draw_cta(d,orig,f)
+    out=cv2.cvtColor(np.array(im),cv2.COLOR_RGB2BGR)
+    if from_orig:   # the source's own caption boxes are burned into the b-roll: clear any part that sticks out past the new boxes
+        old=cv2.resize(cap_mask(orig),(OW,OH),interpolation=cv2.INTER_NEAREST)>0
+        if 2758<=f<2926: old&=~(cv2.resize(cap_mask(orig,red_only=True),(OW,OH),interpolation=cv2.INTER_NEAREST)>0)
+        res=cv2.dilate((old&~newm).astype(np.uint8),np.ones((7,7),np.uint8))
+        if res.any():
+            ys,xs=np.where(res); y0,y1,x0,x1=max(0,ys.min()-20),min(OH,ys.max()+21),max(0,xs.min()-20),min(OW,xs.max()+21)
+            out[y0:y1,x0:x1]=cv2.inpaint(out[y0:y1,x0:x1],res[y0:y1,x0:x1]*255,5,cv2.INPAINT_TELEA)
+            # the new boxes stay on top
+            im,d,_=draw_captions(out,lines); draw_cta(d,orig,f); out=cv2.cvtColor(np.array(im),cv2.COLOR_RGB2BGR)
+    return out
+
 src=Reader("src/original.mp4",W,H)
 enc=subprocess.Popen(["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","bgr24","-s",f"{OW}x{OH}","-r","30","-i","-",
                       "-c:v","libx264","-preset","medium","-crf","14","-pix_fmt","yuv420p",OUT],stdin=subprocess.PIPE)
