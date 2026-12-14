@@ -12,6 +12,47 @@ Almost every winning long-form static uses an **amateur phone snapshot of one mo
 - photo misdirection ("Nobody punched me")
 - a hand-drawn split diagram
 
+## Bright native look (user feedback + study, 2026-12-14): applies to static images AND scroll-video backgrounds
+
+**Feedback:** Samir: "The background images are way too dark… look at the style of images they are using for their native
+ads [ads with copy longer than 700 characters]. We are video scrolling long form native ad, but it's the same concept."
+
+**Evidence:** the top-impression Atria image ads with 3,000+ character copy, running 21+ days. The contact sheet is in
+`ads/brands/comfortwear/research/2026-12-14_native_longcopy_image_refs.jpg`; the full note is `2026-12-14_native_background_study.md`.
+- **Brightness:** mean luma (0–255) runs 65–210, and most are 100–200. Our moody backgrounds were 31–89.
+- **Light:** daylight from a window, open shade or plain overhead room light; flat, even and slightly overexposed.
+  Never golden hour, night, candle or lamp glow, vignette or colour grading.
+- **Subject:** one clear subject, large and centred or near-centred, in an ordinary moment at home, at work or out.
+  Examples:
+  - a man mid-step in his kitchen
+  - bare feet in pink pajama pants on a carpet
+  - a podiatrist holding a patient's foot in a bright clinic
+  - a Ziploc bag with a sticky note on a granite counter
+  - a handwritten note beside a ring on a table
+  - a dog nosing a parcel in a kitchen
+- **Feel:** a real person's camera roll, not an ad: cluttered real rooms, ordinary clothes, a slightly crooked frame.
+- **Text:** story ads almost never put text on the image. The 700–2,000 character "offer" ads do use designed graphics
+  (a price, a quote card), but that is a different format; don't copy it for story images.
+
+**Rules for every long-form image and scroll background:**
+1. **Bright by default.** Daytime or a well-lit interior. A night story moment is shot indoors under plain room light,
+   or moved to the next morning. Fireworks, sunsets and dark bedrooms become daytime equivalents (for example a family
+   photo in a sunny plaza, a nurse with her feet up on a couch on a bright afternoon).
+2. **Brightness QA:** both scripts print each image's mean luma. Re-render anything under 95, and aim for 110–200.
+   Check with `python -c "from PIL import Image,ImageStat;print(ImageStat.Stat(Image.open('bg.jpg').convert('L')).mean[0])"`.
+3. **Scroll-video text stays readable without darkening the photo:** the 5px black outline on the white text carries
+   it. Render brightness is 0 (it was -0.06). Don't ask for a "darker lower half"; check one mock frame instead.
+4. **A person in the scene beats an empty object shot** for story ads: the narrator or the persona, plainly dressed and
+   matching the persona's age and size, mid-action. Object close-ups (worn-out sneakers held up, a cut-open shoe) are
+   fine as one of the set.
+5. **Research refresh:** when the format or brand changes, repeat the study.
+   - Use **TrendTrack** if it is connected; the user prefers it. It needs a login or API key, and these sessions had neither on 2026-12-14.
+   - Otherwise use Atria `inspo_ad_search`:
+     - `media_format=["image"]`, `min_body_length` 700 (offer ads) or 3000 (story ads)
+     - `order=most_impressions`, `min_days_running` 14+, `language=["en"]`
+     - `fields=["advertiser_name","body_length","preview_image_url","days_running"]`
+   - Download 20–25 `preview_image_url`s, make a contact sheet, measure luma, and note the light, subject and framing patterns.
+
 ## Tooling
 
 **Script:** `python ads/longform_images.py --brand <brand> <IDs>`
@@ -59,6 +100,10 @@ The script prepends the iPhone style automatically: camera roll, edge to edge, n
 | Wrong season or clothing (winter coats at a spring-break park) | State the weather and clothing explicitly. |
 | Narrator doesn't read as the persona (plus-size, age) | Be explicit: "clearly US size 22, round face, heavy arms". |
 | Too cinematic, golden glow, bokeh | Remove "golden hour", "warm glow" and "sunset light" wording; add "ordinary light, slightly overexposed sky". |
+| Too dark or moody (luma under 95): night scenes, lamp light, "low-key" | Move the moment to daylight or a bright interior; drop night, lamp, moody and shadow wording. The style line already says bright and evenly lit. |
+| Image comes back as a Facebook or Instagram post screenshot (feed UI, likes bar) | Never mention Facebook, posting or sharing in the prompt. The style says "never a screenshot of a social media post". Re-render. |
+| Shop signs or storefront lettering (theme-park cafés, street shops) | Add "blank facades, no signs" for that scene, or reframe away from shopfronts. |
+| A finger over the lens, or an awkward point-of-view limb | Say who took it and from where ("photographed by her friend from across the table"). Avoid first-person point of view. |
 
 **Always:**
 - **Contact sheet:** build one with PIL and Read it before uploading.

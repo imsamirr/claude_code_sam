@@ -1,5 +1,13 @@
 # longform-ads skill changelog
 
+## 2026-12-14: bright native images (user feedback)
+Evidence: `ads/brands/comfortwear/research/2026-12-14_native_background_study.md` and its contact sheet: 24 top-impression Atria image ads with 700+ and 3,000+ character copy (TrendTrack wasn't connected). Their images sit at mean luma 100–200; our LF35V–LF40V backgrounds were 31–89, which Samir called "way too dark".
+- `references/image_prompts.md`: new section, "Bright native look": the evidence, 5 rules (bright by default, luma QA ≥95 with a 110–200 target, text readable without darkening, a person in the scene, how to refresh the research in TrendTrack or Atria), and 4 new failure rows (too dark, feed-screenshot UI, shop signs, finger over the lens or awkward point of view).
+- `scripts/longform_images.py` and `ads/longform_images.py`: the STYLE now asks for bright, evenly exposed daylight, one subject large in the frame, never a social-post screenshot, no shop signs; each saved image prints its luma and flags anything under 95.
+- `scripts/scroll_video.py` and `ads/scroll_video.py`: the IMG_STYLE is the bright native snapshot style (replacing "low-key, moody… lower half darker"); render brightness went from -0.06 to 0; each background prints its luma and flags anything under 95.
+- `references/scroll_videos.md`: retired the mid-to-dark background and "darker lower half" rules.
+- `SKILL.md` non-negotiable 9: images are bright and daylit, for statics and scroll backgrounds.
+
 ## 2026-11-12
 - Scroll videos: HQ still-image mode is the default (1080x1920, 50 fps, 1 px/frame, light background blur, CRF 27). Notion gets 30 s full-quality hook previews; the user uploads full files to the Drive folder. Reason: the user rejected the 720p/19MB renders as poor quality.
 - Added the weekly Monday market study plus skill-update loop (scheduled task trig_011ZJquwEETg3Es2LQseZ9jj).

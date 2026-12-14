@@ -24,16 +24,20 @@ import time
 from pathlib import Path
 
 import requests
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageStat, ImageDraw, ImageFont
 
 API = "https://api.kie.ai/api/v1/jobs"
 STYLE = ("A real, unremarkable snapshot straight from a regular person's phone camera roll. The image is the photo only, edge to edge, "
-         "with no captions, timestamps, camera labels, borders or interface of any kind. Native iPhone camera look: "
-         "everything in focus front to back (small phone sensor, NO shallow depth of field, NO bokeh), flat HDR processing with slightly "
-         "lifted shadows, a bit over-sharpened, mild JPEG compression, some noise in dark areas, white balance slightly off from the room "
-         "lighting, handheld and a little crooked, subject not perfectly centered, ordinary cluttered real-life surroundings. Not a "
-         "professional photo, not cinematic, no color grading, no dramatic lighting, no film look, no studio, not an ad, no text overlays, "
-         "no app interface, no borders. No logos, brand names, watermarks, recognizable landmarks or characters. ")
+         "with no captions, timestamps, camera labels, borders or interface of any kind, and never a screenshot of a social media post. "
+         "Native iPhone camera look: BRIGHT and evenly exposed, lit by ordinary daylight from a window, open shade outdoors, or plain "
+         "overhead room light; true everyday colours; nothing dark, moody or low-key. Everything in focus front to back (small phone "
+         "sensor, NO shallow depth of field, NO bokeh), flat HDR processing with lifted shadows, a bit over-sharpened, mild JPEG "
+         "compression, white balance slightly off from the room lighting, handheld and a little crooked, ordinary cluttered real-life "
+         "surroundings, one clear subject large in the frame. Not a professional photo, not cinematic, no color grading, no vignette, "
+         "no dramatic lighting, no film look, no studio, not an ad, no text overlays, no app interface, no borders, no fingers over "
+         "the lens. No logos, brand names, shop signs, watermarks, recognizable landmarks or characters. ")
+# 2026-12-14 native-image study: long-copy native ad photos sit at mean luma 100-210 (0-255); ours at 31-89 read as too dark.
+LUMA_MIN = 95                  # a render darker than this is flagged in the run log for a re-render
 MODEL = "nano-banana-pro"      # most photo-real on Kie.ai in a side-by-side test (2026-11-11)
 FEED = (1080, 1350)            # 4:5 feed size; renders are 3:4 and centre-cropped to this
 
@@ -160,7 +164,8 @@ def render(key, out, brand, rules, sid, s):
     if s.get("overlay", {}) and s["overlay"].get("type") == "imessage":
         img = imessage(img, s["overlay"])
     img.convert("RGB").save(final, quality=84)  # re-compressed like a phone photo uploaded to Facebook
-    return f"{sid}: saved {final}"
+    luma = ImageStat.Stat(img.convert("L")).mean[0]
+    return f"{sid}: saved {final} (luma {luma:.0f}{'  TOO DARK: re-render brighter' if luma < LUMA_MIN else ''})"
 
 
 def main():

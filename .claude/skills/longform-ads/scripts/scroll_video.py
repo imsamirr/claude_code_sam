@@ -79,11 +79,15 @@ def veo_clip(prompt, dest):
 
 
 # ---------- still-image background (Kie nano-banana-pro) with a slow zoom ----------
-IMG_STYLE = ("A real, unedited vertical photo straight from a regular person's phone camera roll, edge to edge: no borders, "
-             "captions, text, logos, brand names or interface. Native phone-camera look, everything sharp front to back, a bit "
-             "of noise in the shadows, slightly crooked framing. The story's key object is large, sharp and clearly visible in the "
-             "UPPER HALF of the frame; the lower half is darker and simpler (a counter, a floor, a tabletop in shadow) because big "
-             "white text scrolls over it. Low-key, moody, realistic light; gross details stay realistic, never cartoonish. ")
+IMG_STYLE = ("A bright, ordinary, unedited snapshot straight from a regular person's phone camera roll, vertical, edge to edge, "
+             "the look of a long-form native Facebook ad photo: well lit by daylight from a window or overhead room light, "
+             "flat even exposure, true everyday colours, no colour grading, no vignette, no dramatic or moody lighting, "
+             "no dark shadows. Casual, slightly imperfect framing, everything in focus. One clear subject, large and centred, "
+             "caught in a real everyday moment at home, at work or out and about. ABSOLUTELY NO TEXT of any kind: no captions, "
+             "words, letters, numbers, signs, logos, watermarks or phone interface. This is the photo itself, full frame, "
+             "never a screenshot of a social media post or app; no shop signs or storefront lettering; no fingers over the lens. ")
+# market study 2026-12-14: long-copy native ads (3,000+ char copy) use bright daylight phone snapshots (mean luma 100-210);
+# the old low-key style averaged 31-89 and read as dark behind the scrolling text.
 
 
 def still_image(prompt, dest):
@@ -96,7 +100,14 @@ def still_image(prompt, dest):
         time.sleep(5)
         d = requests.get(f"{KIE}/jobs/recordInfo", headers=kie_headers(), params={"taskId": tid}, timeout=60).json()["data"]
         if d["state"] == "success":
-            return get(json.loads(d["resultJson"])["resultUrls"][0], dest)
+            r = get(json.loads(d["resultJson"])["resultUrls"][0], dest)
+            try:  # 2026-12-14 native-image study: backgrounds below luma ~95 read as too dark
+                from PIL import Image, ImageStat
+                lu = ImageStat.Stat(Image.open(dest).convert("L")).mean[0]
+                print(f"  background {Path(dest).parent.name}: luma {lu:.0f}" + ("  TOO DARK: re-render brighter" if lu < 95 else ""), flush=True)
+            except Exception:
+                pass
+            return r
         if d["state"] == "fail":
             raise RuntimeError(d.get("failMsg"))
     raise RuntimeError("image timeout")
@@ -148,7 +159,14 @@ def tts_kie(text, gender, dest, wait=240, voice=None):
         time.sleep(6)
         d = requests.get(f"{KIE}/jobs/recordInfo", headers=kie_headers(), params={"taskId": tid}, timeout=60).json()["data"]
         if d["state"] == "success":
-            return get(json.loads(d["resultJson"])["resultUrls"][0], dest)
+            r = get(json.loads(d["resultJson"])["resultUrls"][0], dest)
+            try:  # 2026-12-14 native-image study: backgrounds below luma ~95 read as too dark
+                from PIL import Image, ImageStat
+                lu = ImageStat.Stat(Image.open(dest).convert("L")).mean[0]
+                print(f"  background {Path(dest).parent.name}: luma {lu:.0f}" + ("  TOO DARK: re-render brighter" if lu < 95 else ""), flush=True)
+            except Exception:
+                pass
+            return r
         if d["state"] == "fail":
             raise RuntimeError(d.get("failMsg"))
     raise RuntimeError("kie tts timeout")
@@ -501,7 +519,7 @@ def build(spec, out_root, only=None, music=None):
     # frame (~1 fps per render). Output frames are pixel-identical; renders are ~40x faster.
     still = str(bg).endswith(".png")
     cache = f"loop=loop=-1:size=1:start=0,setpts=N/({FPS}*TB)"
-    vfc = (f"[0:v]eq=brightness=-0.06:saturation=0.95,format=yuv420p{',' + cache if still else ''}[bgv];"
+    vfc = (f"[0:v]eq=brightness=0:saturation=1,format=yuv420p{',' + cache if still else ''}[bgv];"
            f"[1:v]format=yuva420p,{cache}[tx];"
            f"[bgv][tx]overlay=x=0:y='{yexpr}':eval=frame:shortest=0,fps={FPS}[v]")
     bg_in = ["-i", str(bg)] if still else ["-stream_loop", "-1", "-i", str(bg)]

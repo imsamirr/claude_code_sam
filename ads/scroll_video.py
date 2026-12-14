@@ -100,7 +100,14 @@ def still_image(prompt, dest):
         time.sleep(5)
         d = requests.get(f"{KIE}/jobs/recordInfo", headers=kie_headers(), params={"taskId": tid}, timeout=60).json()["data"]
         if d["state"] == "success":
-            return get(json.loads(d["resultJson"])["resultUrls"][0], dest)
+            r = get(json.loads(d["resultJson"])["resultUrls"][0], dest)
+            try:  # 2026-12-14 native-image study: backgrounds below luma ~95 read as too dark
+                from PIL import Image, ImageStat
+                lu = ImageStat.Stat(Image.open(dest).convert("L")).mean[0]
+                print(f"  background {Path(dest).parent.name}: luma {lu:.0f}" + ("  TOO DARK: re-render brighter" if lu < 95 else ""), flush=True)
+            except Exception:
+                pass
+            return r
         if d["state"] == "fail":
             raise RuntimeError(d.get("failMsg"))
     raise RuntimeError("image timeout")
@@ -152,7 +159,14 @@ def tts_kie(text, gender, dest, wait=240, voice=None):
         time.sleep(6)
         d = requests.get(f"{KIE}/jobs/recordInfo", headers=kie_headers(), params={"taskId": tid}, timeout=60).json()["data"]
         if d["state"] == "success":
-            return get(json.loads(d["resultJson"])["resultUrls"][0], dest)
+            r = get(json.loads(d["resultJson"])["resultUrls"][0], dest)
+            try:  # 2026-12-14 native-image study: backgrounds below luma ~95 read as too dark
+                from PIL import Image, ImageStat
+                lu = ImageStat.Stat(Image.open(dest).convert("L")).mean[0]
+                print(f"  background {Path(dest).parent.name}: luma {lu:.0f}" + ("  TOO DARK: re-render brighter" if lu < 95 else ""), flush=True)
+            except Exception:
+                pass
+            return r
         if d["state"] == "fail":
             raise RuntimeError(d.get("failMsg"))
     raise RuntimeError("kie tts timeout")
