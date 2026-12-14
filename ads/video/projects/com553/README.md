@@ -34,3 +34,11 @@ Method: DOCSWAP1 (the Spanish female-doctor swap of the same script), adapted to
 - 84.3-88.9 s has no PiP in the source, so P5 was only needed for 82.1-84.3 s (about 4.6 s of lip-sync billed but unused).
 - End card: one blurred frame (98.1 s) of the headline flying in still holds the old second line; unreadable at speed.
 - Voice chosen by measurement (pitch, word accuracy), not by ear.
+
+## v2 (2026-12-14, user note: "the shoe style look too small ... quality needs to match the original video")
+- Captions and the ORDER NOW pill/arrow are redrawn crisp at 1080 (Montserrat SemiBold, like COM552 v3) from edit/cap_track.json
+  (OCR track of the original, reference/ocr_full.json = COM552's OCR of the same source); old burned-in box edges that stick out in b-roll
+  frames are inpainted. edit/captions.py (v1 glyph patch) is no longer used.
+- Shoes: edit/shoes_hd.py -> 1080p layers ~1.45x the source size (480 px wide in 720 space, band y 615-855 under her chin), from the 1K
+  logo-restored images (isnet mattes) and COM552's 2K Skechers / ComfortWear cut-outs (gen/shoes/shoe_*.png, from its Kie jobs). No new generation.
+- Render: out/parts2, master out/COM553_H1_final.mp4 (v2); review row COM553-H1-v2, v1 superseded; Drive master replaced.
