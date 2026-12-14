@@ -1,5 +1,10 @@
 # cartoon-ads changelog
 
+## 2026-12-14, weekly update
+- references/winners.md: two song ads watched (HIKE Christmas gift song m1484296900574603, Pain Relief Journal nurse song m1196175656099193): the gift hand-over at 24 % and foam-failure metaphor shots, as ideas.
+- SKILL.md weekly notes: COM473 0.72 and COM475 1.04 (strong hook and hold, no sales yet, small spend); COM471 v3 approved 2026-12-10; COM507 and COM508 awaiting review.
+- No rule changes. The COM507 note repeated an existing rule (reference decides the format); the stronger check went into dr-video-editing SKILL.md (two lines at the top of REF_breakdown.md), and Gate 1 here now opens REF_breakdown.md with the same two lines ("Reference format:" / "Brief editor note:").
+
 ## 2026-12-07, weekly update
 - SKILL.md Gate 6: every accepted clip gets a 3 fps glitch sheet and a last-frame / next-first-frame join check before it enters the cut, logged in `edit/takes.md`. Evidence: glitch notes on COM469 v1/v2, COM471, COM478, COM485 and six scene-join notes on COM485 round 1 (2026-12-03 to 12-06), all after the Gate 8 scan existed.
 - references/winners.md: Orthora's sung dog-walk story (watched 2026-12-07): rival shoe as a recurring prop, mechanism inside the story world, a thumb on the advertiser's own sole, no end card.

@@ -17,6 +17,9 @@ Full notes and sheets: `ads/video/research/drama/` (study dated 2026-12-07).
 | lymph_new | https://app.tryatria.com/ad/m916686291533769 | Contrast: narrated 3D story, not this format |
 | comp_orthora_youngnurse (weekly 2026-12-06) | https://app.tryatria.com/ad/m4160677760734475 | **The first footwear drama in this format** (Orthora, 6:26, photoreal, characters speak to each other, median 1.33 s). Mother and daughter nurses; opens mid-conflict at a hallway rail; manager's office with a response-time sheet; "60 DAYS" / "56 DAYS LEFT" supers count the deadline; a peer at a diner folds the old shoe and shows the flat heel, then the hands-on demo on her own pair (~2:55, 45 %); price and trial said in dialogue; phone order at 3:48; closet of rival shoes and an insert drawer as the payoff of the doubt |
 | comp_oobend_twins (weekly 2026-12-06) | https://app.tryatria.com/ad/m1234955585864732 | Contrast: photoreal but narrated (one twin tells it), old photos on a table for back-story, stairs with and without the railing as before/after, shoe handed over at ~43 %, one x-ray studio block |
+| hike_shoeguy (weekly 2026-12-14) | https://app.tryatria.com/ad/m1908533363660892 | **Short dialogue skit, 53 s, no narrator** (HIKE, photoreal, rank 294 of 1,281 and rising): husband with a shoehorn, her tablet order at night, hands-free step-in, the reversal at the front door; product card as the end card. beat_map "Short skit". |
+| orth_barcelona (weekly 2026-12-14) | https://app.tryatria.com/ad/m1504341311607359 | Contrast: narrator to camera at home as the spine with a re-enactment on every sentence (median 1.1 s); the friend's suitcase audit is the alternatives teardown; product at 42 %. Rank 12 of 116. |
+| oob_kyoto (weekly 2026-12-14) | https://app.tryatria.com/ad/m2250029139224688 | Contrast: narrated; payoff cold open with an age label; a stranger at a festival points at their shoes (1:27); studio demo block after the reveal. Rank 26 of 219, rising. |
 
 ## Advertisers to watch (Atria advertiser ids)
 - Koriderm: m964998840030543
@@ -24,8 +27,9 @@ Full notes and sheets: `ads/video/research/drama/` (study dated 2026-12-07).
 - Glow and Thrive Daily (Lymphoria): m102343266298098
 - Lymphatic Wellness Explained (Lymphoria): m115986671557833
 - Orthora (footwear, a competitor): m825781737288711
+- HIKE Footwear (footwear, a competitor; short skits since 2026-12-08): m275270825974823
 
 Search: `inspo_ad_search` with `scope=advertiser`, `video_length=["120-"]`, `order=most_impressions`, `collapse_variants=true` (advertiser scope does not use the monthly search allowance; each call may cost a workspace credit). Library-wide searches for this format in footwear returned nothing on 2026-12-07, but Orthora (m825781737288711) runs one (above): search Orthora's advertiser scope first; try again with `visual_styles=["cinematic","realistic"]`, `ai_generated=true`, a rising trend and no query.
 
 ## Not yet watched
-Koriderm m1780934459999831, m3559018114269226, m1842738800061574, m2096422057684014, m2123317084942893, m1672887394425637; Quia m1480521504222801, m4495118104044105 (animated). Nurse Babes skit m2307281213147126 (Atria 429 on 2026-12-07).
+Koriderm m1780934459999831, m3559018114269226, m1842738800061574, m2096422057684014, m2123317084942893, m1672887394425637; Quia m1480521504222801, m4495118104044105 (animated). Nurse Babes skit m2307281213147126 was COM510's reference (studied in that build, `ads/video/projects/com510/reference/`).

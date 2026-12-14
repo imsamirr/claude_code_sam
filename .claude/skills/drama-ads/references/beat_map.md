@@ -18,6 +18,8 @@ From nine drama ads (study: `ads/video/research/drama/DRAMA_ADS_STUDY_2026-12-07
 - **Result first** (quia_airport): open on the changed lead not being recognised, card "6 WEEKS EARLIER", and the peer's explanation is retold as a conversation between the two leads on one set. Two characters, about 60 shots: the cheapest way to try the format.
 - **Stage** (koriderm_cream): the lead performs (a song) and the story is told in the lyric montage; judges ask what she uses. Needs an original song; see `cartoon-ads` for song practice.
 - **One take** (koriderm_b1g2): a single argument in one room. Cheapest and the weakest of the ten; avoid as a first build.
+- **Short skit, under 60 s** (HIKE "She Fired Her Shoe Guy", m1908533363660892, watched 2026-12-14; rising, no numbers we can see): one moment, no narrator. Beat 1 is the daily humiliation shown (husband kneels with a shoehorn), beat 3 is one line of shame, beat 4 is not a peer but her own night-time order on a tablet, beat 6 is the reversal at the front door (she waits with the keys) and its payoff line; then a product card (shoe, colours, rating, 30-day guarantee, "click the link below"). 3 sets, about 26 shots, median 1.6 s. Cheap to make three situations from one script; the deep dive's walking-buddy concept is this shape.
+- **Narrated story with a stranger's reveal** (Oobend Kyoto m2250029139224688, Orthora Barcelona m1504341311607359, watched 2026-12-14): not this format (one narrator, no spoken scenes between characters), but the peer is replaced by a stranger who names the shoes inside the story (a festival dancer points at their sneakers; a friend audits the suitcase). Useful as beat 4 in a dialogue version.
 
 ## Translating the beats to shoes (premises to brief, not copy)
 

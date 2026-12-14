@@ -52,3 +52,12 @@
 
 ## 2026-12-14 — nightly merge
 - Ledger: COM511 retro; shared lessons from COM508 and COM510 (Revana balance is shared, Kling framing jump, skin-colour wording). The cartoon and drama retros archived in their own skills (their rules already landed in cartoon-ads production.md and drama-ads Production).
+
+## 2026-12-14 — weekly update (deep dive, week ending 2026-12-13)
+- performance_learnings.md: "Latest week" replaced (account $38.7k at 1.53; COM423_HO1 2.56, COM320_HO1 2.10, new launches COM483 2.89 / COM472 2.15 / COM494 2.03 under $300; faders COM336, COM55, Kyro390v1_H5; leaks; competitors). Durable patterns 1, 2, 5, 9 and 10 got this week's evidence (COM423 vs COM336, plus-size call-outs, five weeks of 45 days / Black Friday, budget down → recovery, big hooks losing again). The named-rival foam-fails block is the best-held section for a second week; it becomes durable if a third week shows it. Nothing deleted: no durable pattern was contradicted (COM483's late name is a small-sample exception, noted under pattern 1).
+- editing_library.md: 2026-12-14 weekly study, 9 ads (COM483, COM423_HO1, COM472, COM336; Oobend Kyoto and founder "spot a fake", HIKE podiatrist copycat and "Shoe Guy" skit, Orthora Barcelona) and nine techniques with build notes. List: `ads/video/research/weekly/2026-12-13/README.md`.
+- hook_learnings.md: week ending 2026-12-13 (every 45 %+ ad with its ROAS; the ones that lost it; COM483, COM423, COM336, COM472 first 3 s).
+- iteration_playbook.md: rewritten for the 2026-12-14 deep dive (Kyro369v2, COM225 ES, COM55, COM472, COM483, COM423 recuts, JULYWK3 end card, COM284 60+ retell, COM320 ES, bets 8–10, the eight section-7 concepts by skill); dropped the 2026-12-07 entries the deep dive no longer lists.
+- house_style.md: hook check, a 2 fps sheet of our first 3 s beside the reference's before the first render (hook scene choice drew user notes on COM389 and COM509 in one week); expert rule gets the COM423-vs-COM336 evidence and "propose the keyed expert as its own test" for parents with no expert.
+- SKILL.md: the "follow the brief's editor note" hard rule now carries the user's COM469/COM507 exception (reference format wins; the note is reported) with a check at the top of REF_breakdown.md, because the note came back after the rule existed; QA step 6 adds the hook-versus-reference sheet and a scene-cut check on every generated clip (internal cuts or glitches on COM508, COM510 and COM511 in one week).
+- No user rule removed.

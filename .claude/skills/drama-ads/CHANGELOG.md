@@ -1,5 +1,10 @@
 # drama-ads changelog
 
+## 2026-12-14, weekly update
+- references/examples.md: HIKE "She Fired Her Shoe Guy" (53 s skit), Orthora Barcelona and Oobend Kyoto (narrated contrasts) watched; HIKE added to the advertisers to watch; the Nurse Babes skit marked as studied in COM510.
+- references/beat_map.md: two observed variants, "Short skit, under 60 s" and "Narrated story with a stranger's reveal" (descriptions, not rules).
+- SKILL.md weekly notes: COM510 in review, not live; LF35VB 1.36 on $211. No rule changes (no drama notes from the user).
+
 ## 2026-12-13, first build (COM510)
 - Production rewritten from the COM510 build: Route B (ElevenLabs + OmniHuman) with one clip per camera setup, Seedance Mini inserts with scene-cut check, measured costs. Retro in feedback/.
 

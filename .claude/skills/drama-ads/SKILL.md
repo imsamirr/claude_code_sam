@@ -70,3 +70,8 @@ Generators follow the repo `CLAUDE.md` order (Revana first). Everything below ra
 - After any user note: fix it, write `feedback/<date>_<CODE>_<slug>.md` (quote, fix, rule, scope), fold the rule into this file, commit and push.
 - After each build: a retro in `feedback/` (what the two talking-shot routes actually did, credits, what the checks caught), and correct "Production".
 - Weekly update (`../dr-video-editing/references/weekly_update.md`): watch the newest and top-ranked drama ads from the advertisers in `references/examples.md`, add what is new to `references/beat_map.md` and `references/examples.md`, and record how any drama ad of ours performed.
+
+### Week ending 2026-12-13 (deep dive; written 2026-12-14)
+- Ours: COM510 (first drama, nurse shift-change, 3 hooks) is in review with no note yet and not live. The only AI drama that ran is LF35VB "Laughed Off the Pitch Stage" (founder drama, not built here): 1.36 on $211, hook 62.3 %, flagged by the deep dive for claim risk (a Shark Tank founder story).
+- Competitors: HIKE's first short skit (53 s, no narrator) and two narrated stories with a stranger's reveal (Oobend Kyoto, Orthora Barcelona), watched; see examples.md and beat_map "Variants". The deep dive's concepts 2 (suitcase audit) and 4 (walking-buddy skit, under 60 s) would come to this skill.
+- No drama notes from the user this week; the COM510 retro is already in "Production". No rule changes.

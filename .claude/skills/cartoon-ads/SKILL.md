@@ -18,6 +18,7 @@ Started fresh on 2026-12-03 at the user's request ("I want you to make a whole n
 Do not start a gate until the one before it passes. Each gate has a file you commit, so the next person can see it was done.
 
 ### Gate 1: the reference, frame by frame → `reference/REF_breakdown.md`
+`REF_breakdown.md` starts with two lines, "Reference format:" and "Brief editor note:". A note that asks for another format (real actors, UGC, split screen) against an animated reference is reported to the dispatcher before any generation, not followed (user on COM469, 2026-12-02, and on COM507, 2026-12-09; check added 2026-12-14 because the note came back after the rule existed; COM508 applied it).
 If the reference is a mechanism explainer or an offer-led ad and not a story drama, it still decides the structure; take from `references/scene_recipes.md` only the product and proof shots.
 If the task has no reference video, commit `reference/REF_breakdown.md` saying so and naming the ad in `references/winners.md` whose look, caption style and pacing you take instead (COM471 v3).
 Find the task's reference video (brief, Atria). It decides the look, the caption style, the song or voice, and the pacing; where it differs from `references/winners.md`, the reference wins. Make a shot list of it: one row per shot with time, the words over it, what is on screen, shot size, what moves. Measure the music (tempo, key, seconds per line). Look at every contact sheet yourself.
@@ -94,3 +95,9 @@ Write it to `feedback/<date>_<CODE>_<slug>.md` in their words first, then the ru
 
 ## Weekly update
 Every Monday after the ad-account deep dive the dispatcher updates this skill too (`.claude/skills/dr-video-editing/references/weekly_update.md`): cartoon and song ads competitors are scaling, how ours performed, and the week's notes. Account numbers live in `.claude/skills/dr-video-editing/references/performance_learnings.md`; iteration plans in `iteration_playbook.md` beside it.
+
+### Week ending 2026-12-13 (deep dive; written 2026-12-14)
+- Ours live: COM473 1960s nurse song 0.72 on $129 (hook 60.4 %, hold 22 %), COM475 retro cartoon stairs 1.04 on $230 (hook 56.1 %, hold 27.9 %). Both stop and hold 45+ women better than the account (38 % / 17 %) and have not sold yet; the deep dive calls them too small to kill. Its bet 10 is one song for 60+ whose verse 2 is the foam failure (iteration_playbook).
+- Approved this week: COM471 v3, all three hooks (review platform, 2026-12-10). In review, no notes yet: COM507 (claymation), COM508 (3D, first build).
+- Notes: COM507 "Here it needs to also be animation/cartoon style" (the reference decides the format; it repeated COM469's 2026-12-02 rule, so dr-video-editing now has a format check at the top of REF_breakdown.md). COM508 retro (Kling jump at ~2.8 s, skin-colour words, shared Revana balance) is already in production.md.
+- Competitor songs watched (winners.md, 2026-12-14): HIKE's Christmas gift song (shoe handed over at 24 %) and the Pain Relief Journal nurse song (foam failure drawn as a metaphor shot). No rule changes.

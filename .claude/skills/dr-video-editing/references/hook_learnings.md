@@ -26,6 +26,17 @@ Source: Atria analytics, WearOrtho account (id a829d015648d481fb70eb471556cdb77)
 ## Week ending 2026-12-06 (deep dive numbers; only COM284 and COM320 hooks watched again)
 45 %+: COM458_H3 66 %, COM284_HO1 60 %, COM336 59 %, COM423_HO1 57 %, COM320_HO1 relaunch 57 %, COM429 57 %, OCTWK4 56 %, 807_Aubrey 52 %, COM444 47 %. Of these only Kyro369v2 (recovered to 1.32) and COM320 (1.55) made money this week; COM284, OCTWK4 and 807 faded. The four cheapest new-customer ads all hooked 34–42 % (rows above). So a 45 %+ hook is a reach signal, not a buyer signal (performance_learnings pattern 10): keep the scene rules below for the hook, but judge an iteration on new-customer CPA. The one hook fault that shows in the numbers is a picture that does not change (COM454_HO3, COM408).
 
+## Week ending 2026-12-13 (deep dive numbers; COM483, COM472, COM423 and COM336 hooks watched at 2 fps on 2026-12-14)
+45 %+: Kyro369v2 62.7 % (1.14), LF35VB founder drama 62.3 % (1.36), COM284_HO1 60.9 % (1.04), COM473 nurse song 60.4 % (0.72), COM483 59.1 % (2.89), DECWK1 NurseHeavierFSA 57.6 % (2.11), COM469 France story 57.6 % (0.81), COM423_HO1 56.9 % (2.56), COM51 Teachers 56.3 % (2.13), COM475 cartoon stairs 56.1 % (1.04), Short-form barefoot hard tile 55.3 % (1.70), COM336 54.5 % (0.92), H2_COM388 V3 54.0 % (2.79), COM494 53.6 % (2.03), COM320_HO1 53.1 % (2.10), 807_Aubrey 52.0 %, COM43 50.8 % (0.60), COM504 45.8 % (1.01), COM472 46.7 % (2.15). Half of them made money; the reach-not-buyer rule (performance_learnings 10) holds a third week.
+Lost it or never had it: Kyro390v1_H5 33.2 % (from 34 %, now 1.22), COM454 HSA/FSA urgency callout 34.0 % (1.11), COM454_HO3 38.7 %, SPANISH3 Seniors ES 37.9 % (1.00), COM225 Spanish 39.8 % (the deep dive's bet 2 adds a nurse call-out to lift it), DISNEYAGNCY_WK4 remake 43.7 % (0.43).
+
+| Ad | Hook | First 3 s on screen (watched) |
+|---|---|---|
+| COM483 (ours) | 59 % | AI doctor keyed bottom-left with a raised "stop" palm; plus-size woman walking toward camera at the park; red outlined hook text top third for 2.5 s, then a cut to Crocs in a red-tinted puddle with the doctor still keyed. The audience is named in the hook text, the doctor's gesture is the stop. |
+| COM423_HO1 | 57 % | Women 55–65 looking at their shoes on cobblestones, presenter keyed bottom-centre, no hook text, big white outlined captions; the scene changes at 3 s (Eiffel café) and 5 s (rival unboxing). |
+| COM336 | 55 % | The same cobblestone opener and words as COM423 with no presenter: the hook rate is almost the same, the result is not (0.92 vs 2.56). The presenter matters after the hook, not for it. |
+| COM472 (ours) | 47 % | Plus-size woman out of breath on a sidewalk, clinician keyed bottom-right, two-line boxed label (black + red) naming the audience. |
+
 ## What the 45 %+ hooks have in common
 1. **The scene does the work.** A wide, real-looking shot of the exact persona in the exact place (plus-size women at Disney, a crowd at the park gate, a European street, the cruise ship, a nurse in a hospital hallway). You know who it's for in the first frame. Never a product shot, a graphic or a talking head on a busy background.
 2. **Hook text is small or absent.** When there is text it is 2–3 short lines in a compact box (≈ 6–9 % of the frame height), placed in the top third or just above the subject, never over a face or the action. COM336 and both drama ads have none. Nothing like the big mid-frame card I used.

@@ -1,5 +1,9 @@
 # spanish-ads changelog
 
+## 2026-12-14, weekly update
+- SKILL.md weekly notes: COM225 Spanish 1.35 on $3.9k (45 días in the VO against a 30-day card, English end card, teachers page); SPANISH3 Seniors ES 1.00; COM483 and JULYWK3 proposed for Spanish versions, Kyro390v1_H5 dropped; the deep dive's Spanish bets both need the Latin American voice and mouth-sync rules of 2026-12-09.
+- No rule changes.
+
 ## 2026-12-09, SPANISH3 folded in (user: "You can update your skills because that was great")
 - Step 2: when StefanBrain writes the Spanish, measure the first draft against the spans and send overlong lines back with word budgets before recording.
 - Step 6: new rule "no visible blur or patch where English was removed" (user note on the Traveling Spanish ad), with the cover method per kind of text (labels, outline captions via a clean plate from other frames, flat graphics, glows, sticker words, animated intros, footage text).
