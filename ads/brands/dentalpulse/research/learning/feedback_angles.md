@@ -194,3 +194,98 @@ Bonus seeds with thin evidence (1-2 mentions each): "fit better / the hold" afte
 - **Second persona:** 60+ night guard owner (24%): the least satisfied segment. Write for freshness and hygiene, not stain removal.
 - **Real customer phrases to borrow:** "impeccable", "white again", "as white as when I first got it", "no more smell", "isn't slimy", "clear not milky", "clean as if I just got them", "without scrubbing", "fill fresh without chemicals", "gross yellow and cloudy", "film left even after brushing", "crevices a brush leaves".
 - The empty "Who are you buying this for?" column suggests a form bug. Worth telling the owner.
+
+## 2026-11-26 additions
+
+Source: same sheet, re-read 2026-11-26 via CSV export. The sheet now has **213 rows** (was 198). The previous pass ended at the 11/11/2026 8:59 response (sheet row 199). **New rows: 15 (sheet rows 200-214, 13 Nov to 24 Nov 2026).** Row refs below are sheet rows (header = row 1).
+
+### Counts (new rows only, n=15)
+- **Appliance:** Night guard **9** · Retainer 4 · Denture 1 · Sleep apnea + repositioner 1. Night guards are now the majority of new responses (were 24% of the first 198).
+- **Satisfaction:** 5★ 4 · 4★ 2 · 3★ 4 · 2★ 5 · 1★ 1 (avg 3.07, below the earlier 3.52).
+- **Age:** 60+ 11 · 50-60 2 · 40-50 1 · blank 0 (one 40-50 is the 1★ row).
+- **Previous method:** toothbrush/toothpaste 3 · tablets 3 ("cleaning tablets" ×2, "Other tablets which were good") · another pod/machine 4 (Zima, "A similar cleaner", "A similar product", "A machine that I got with the night guard") · water/mild soap 2 · Dawn + weekly Efferdent 1 · nothing 1.
+- **Why bought:** Yellow stains 10 · Bacteria 9 · Smell 3 · "dark stains" 1.
+- **What almost stopped them:** price 4 · doubt it would work / reviews 3 ("Some reviews", "I didn't think it would really work") · "confusion with all brands" 1 · nothing 5.
+- **Who noticed:** wife 1 ("Wife"), plus 1 "Wife" given as the answer to what almost stopped him (row 212, columns look shifted) · "Me" 1 · no one/N/A 12.
+- **Result:** clearly positive 5 (clear and clean, odorless, discoloring disappeared, not hurting) · partial/gradual 5 ("slowly", "getting better", "somewhat better", "a bit cleaner") · no difference 4 · scam/no answer 1.
+
+### Verbatim quotes by angle (spelling as written)
+
+**Night guard: brownish / cloudy / "never looked clean"**
+- "Never looked clean. Brownish." → "Looks cleaner. Still not clear but looks better." (row 202, Night guard, 60+, 5★, almost stopped by "Price and confusion with all brands")
+- "white stuff on top of bite gaurd that won't come off" (row 204, Night guard, 60+, 2★, was "water rinsing")
+- "Rinsing with water was easy and cheap and not frustrating" (row 204: a water-only rinser who didn't feel a problem until the white crust)
+- "Never completely cleaned" → "The discoloring has disappeared." (row 211, Night guard, water with a little mild soap, 60+, 4★)
+
+**Mess and taste → odorless, and the wife noticed**
+- "Mess and taste" → "Clearness of guard, odorless". Noticed by: "Wife" (row 208, Night guard, toothpaste & toothbrush, 60+, 5★)
+
+**Tablets didn't do it (smell and stains stayed)**
+- "Didn't clean it and still had a smell" (row 210, Night guard, cleaning tablets, 50-60). Also: "I didn't think it would really work"
+- "Did not remove stains" (row 209, Night guard, tablets, 50-60, 3★) → "Cleans somewhat better"
+- "not as clean" → "the retainers are clear and clean". Noticed by: "Me" (row 214, Retainer, cleaning tablets, 60+, 5★)
+
+**The machine that came with the guard / the earlier pod that quit**
+- "A machine that I got with the night guard." / "It did not clean very well." → "How much cleaner it gets my night guard" (row 207, 60+, 5★, almost stopped by "Timing wasn't right.")
+- "I had a similar product and it wasn't doing the job and after a while the electrical feature stopped working." (row 203, Night guard, 60+, 2★)
+- "None. Just got old" (Zima) → "Slowly getting yellow stains out" (row 206, Night guard, 60+, 3★)
+- "The 2 retainers stain didn't come all the way clear" ("A similar cleaner") → "Stain is getting better" (row 201, Retainer, 60+)
+
+**Too hands-on (Dawn + toothbrush + weekly Efferdent)**
+- "too hands on, did not clean thoroughly" (row 200, "sleep apnea thingie and repositioned", toothbrush and dawn daily, efferent weekly, bought for "Bacteria, dark stains", 60+)
+
+**Denture: "Not hurting"**
+- "Not working" → "Not hurting" (row 212, Denture, 60+, 4★, used nothing before). One-line, ambiguous, but the only comfort/sore-gum outcome in the sheet so far.
+
+**Yellow plaque that stays**
+- "Feels clean but still have yellow plaque" (row 213, Retainer, "Other tablets which were good", 60+, 2★)
+
+### What's new vs the first 198 rows
+- **"The machine that came with my night guard"**: first mention of a cleaner bundled with the appliance at the dentist/lab (row 207). Seed: the freebie in the box vs. a real clean.
+- **"Not hurting"** (row 212): first comfort outcome for a denture wearer. Thin (1 row).
+- **"Rinsing with water was easy and cheap and not frustrating"** (row 204): the water-only rinser who felt no pain until the "white stuff" crust appeared.
+- **"confusion with all brands"** (row 202) adds to the "too many choices" objection (now ~9).
+- Night guard + yellow stains still drives most of the partial or "slowly" results (7 of the 9 new night-guard rows ticked yellow stains).
+
+## 2026-12-03 additions
+
+Source: same sheet, re-read 2026-12-03 via CSV export. The sheet now has **219 rows** (was 213). The previous pass ended at the 11/24/2026 14:50 response (sheet row 214). **New rows: 6 (sheet rows 215-220, 26 Nov to 2 Dec 2026).** Row refs below are sheet rows (header = row 1).
+
+### Counts (new rows only, n=6)
+- **Appliance:** Night guard **3** · Retainer 2 · Aligner (Invisalign) 1 · Denture 0. Second pass in a row with almost no denture responses (1 of the last 21 rows).
+- **Satisfaction:** 5★ 3 · 4★ 2 · 3★ 1 · 2★ 0 · 1★ 0 (avg 4.33, well above the 3.07 of the previous 15 rows and the 3.52 of the first 198).
+- **Age:** 60+ 5 · 40-50 1 (the 40-50 is a 4★ retainer owner; the Invisalign owner is 60+).
+- **Previous method:** tablets 3 ("Water with retainer tablet", "tablets", "Polident") · water only 1 · hydrogen peroxide 1 (aligner) · toothbrush and toothpaste 1. No earlier-pod owners this week.
+- **Why bought (what they ticked):** Yellow stains **5** · Bacteria 4 · Smell 3 · Food debris 1 (the aligner owner ticked all four).
+- **What almost stopped them:** price/cost 4 ("Price" ×2, "Cost", "US dollars") · doubt 2 ("I thought they are not true as the advertise", "Unsure how well it would work").
+- **Who noticed:** wife 1 ("My wife") · self 2 ("Myself", "Nobody sees them except me") · no one 3.
+- **Result:** clearly positive 5 · none 1 ("NONE", row 216).
+
+### Verbatim quotes by angle (spelling as written)
+
+**The sceptic of the ads who was proved wrong**
+- "I thought they are not true as the advertise" → "My retainer looks cleaned and it removed all the stains in my retainers". Noticed by: "Myself" (row 215, Retainer, was "Water with retainer tablet", frustration "It didn’t removes all the stains", 40-50, 4★)
+
+**"Nobody sees them except me"**
+- "Nothing looked clean or felt clean" → "Retainers look clean". Who noticed: "Nobody sees them except me" (row 220, Retainer, toothbrush and toothpaste, 60+, 5★, almost stopped by "Price")
+
+**Invisalign at 60+ turned yellow on hydrogen peroxide**
+- "My Invisalign turned yellow" → "Cleaner" (row 218, Aligner, was "Hydrogen peroxide", ticked Bacteria, Yellow Stains, Food Debris, Smell, 60+, 5★, almost stopped by "Cost")
+
+**Water-only night guard: "Didn’t feel clean" → "clear"**
+- "Didn’t feel clean" → "Night guard is clear" (row 217, Night guard, was "Water", ticked Bacteria only, 60+, 5★). Almost stopped by: "US dollars" (currency, not the price itself; third currency mention in the sheet)
+
+**Polident didn't do it, and the wife noticed**
+- "Didn't clean well" → "Cleaner, fresher mouthguard". Noticed by: "My wife" (row 219, Night guard, was "Polident", ticked Yellow Stains, Smell, 60+, 4★, "Unsure how well it would work")
+
+**Tablets take time**
+- Frustration with tablets: "Time" (row 216, Night guard, 60+, 3★, ticked Bacteria, Yellow Stains). Result: "NONE". The only flat result this week.
+
+### What's new vs the first 213 rows
+- **"Nobody sees them except me"** (row 220): first answer that says out loud that the clean is for the wearer alone. Seed: the retainer nobody else will ever look at, and the owner who still wants it to look and feel clean.
+- **"I thought they are not true as the advertise"** (row 215): the ad-sceptic who ends up writing "it removed all the stains". Pairs with the ~45 earlier "too good to be true" rows, but this one closes the loop in the buyer's own words.
+- **Hydrogen peroxide → yellow Invisalign** (row 218): second peroxide user in the sheet and the first on aligners; a 60+ Invisalign wearer whose home remedy turned the trays yellow.
+- **"Mouthguard"** and **"fresher"** (row 219): "fresher" is a word the sheet rarely uses for night guards (earlier rows say "odorless" or "no smell"). Second wife-noticed night guard in two weeks (after row 208).
+- **"Didn’t feel clean" / "Nothing looked clean or felt clean"** (rows 217, 220): the *feel* of clean, not only the look, from water-only and toothpaste users.
+- **"Time"** as the tablet frustration (row 216): one word, but it matches the Reddit soak-routine fatigue.
+- Tablets were the previous method in 3 of 6; yellow stains ticked by 5 of 6; all three night-guard rows are 60+.

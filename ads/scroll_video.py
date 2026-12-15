@@ -31,6 +31,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ADS = Path(__file__).resolve().parent
 FONT = ADS / "assets" / "fonts" / "Montserrat.ttf"
+SERIF_FONT = Path(os.environ.get("SCROLL_SERIF_FONT", "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf"))
 KIE = "https://api.kie.ai/api/v1"
 W, H, FPS = 1080, 1920, 60   # full-HD vertical; 60fps so the text can move exactly 1px per frame
 START_Y = 0.60      # the hook's top sits here at t=0 (fraction of H), like the examples
@@ -78,11 +79,15 @@ def veo_clip(prompt, dest):
 
 
 # ---------- still-image background (Kie nano-banana-pro) with a slow zoom ----------
-IMG_STYLE = ("A real, unedited vertical photo straight from a regular person's phone camera roll, edge to edge: no borders, "
-             "captions, text, logos, brand names or interface. Native phone-camera look, everything sharp front to back, a bit "
-             "of noise in the shadows, slightly crooked framing. The story's key object is large, sharp and clearly visible in the "
-             "UPPER HALF of the frame; the lower half is darker and simpler (a counter, a floor, a tabletop in shadow) because big "
-             "white text scrolls over it. Low-key, moody, realistic light; gross details stay realistic, never cartoonish. ")
+IMG_STYLE = ("A bright, ordinary, unedited snapshot straight from a regular person's phone camera roll, vertical, edge to edge, "
+             "the look of a long-form native Facebook ad photo: well lit by daylight from a window or overhead room light, "
+             "flat even exposure, true everyday colours, no colour grading, no vignette, no dramatic or moody lighting, "
+             "no dark shadows. Casual, slightly imperfect framing, everything in focus. One clear subject, large and centred, "
+             "caught in a real everyday moment at home, at work or out and about. ABSOLUTELY NO TEXT of any kind: no captions, "
+             "words, letters, numbers, signs, logos, watermarks or phone interface. This is the photo itself, full frame, "
+             "never a screenshot of a social media post or app; no shop signs or storefront lettering; no fingers over the lens. ")
+# market study 2026-12-14: long-copy native ads (3,000+ char copy) use bright daylight phone snapshots (mean luma 100-210);
+# the old low-key style averaged 31-89 and read as dark behind the scrolling text.
 
 
 def still_image(prompt, dest):
@@ -95,7 +100,14 @@ def still_image(prompt, dest):
         time.sleep(5)
         d = requests.get(f"{KIE}/jobs/recordInfo", headers=kie_headers(), params={"taskId": tid}, timeout=60).json()["data"]
         if d["state"] == "success":
-            return get(json.loads(d["resultJson"])["resultUrls"][0], dest)
+            r = get(json.loads(d["resultJson"])["resultUrls"][0], dest)
+            try:  # 2026-12-14 native-image study: backgrounds below luma ~95 read as too dark
+                from PIL import Image, ImageStat
+                lu = ImageStat.Stat(Image.open(dest).convert("L")).mean[0]
+                print(f"  background {Path(dest).parent.name}: luma {lu:.0f}" + ("  TOO DARK: re-render brighter" if lu < 95 else ""), flush=True)
+            except Exception:
+                pass
+            return r
         if d["state"] == "fail":
             raise RuntimeError(d.get("failMsg"))
     raise RuntimeError("image timeout")
@@ -147,13 +159,44 @@ def tts_kie(text, gender, dest, wait=240, voice=None):
         time.sleep(6)
         d = requests.get(f"{KIE}/jobs/recordInfo", headers=kie_headers(), params={"taskId": tid}, timeout=60).json()["data"]
         if d["state"] == "success":
-            return get(json.loads(d["resultJson"])["resultUrls"][0], dest)
+            r = get(json.loads(d["resultJson"])["resultUrls"][0], dest)
+            try:  # 2026-12-14 native-image study: backgrounds below luma ~95 read as too dark
+                from PIL import Image, ImageStat
+                lu = ImageStat.Stat(Image.open(dest).convert("L")).mean[0]
+                print(f"  background {Path(dest).parent.name}: luma {lu:.0f}" + ("  TOO DARK: re-render brighter" if lu < 95 else ""), flush=True)
+            except Exception:
+                pass
+            return r
         if d["state"] == "fail":
             raise RuntimeError(d.get("failMsg"))
     raise RuntimeError("kie tts timeout")
 
 
-EL_VOICES = {"female": "21m00Tcm4TlvDq8EpW7j", "male": "nPczCjzI2devNBz1zQrb"}  # ElevenLabs "Rachel" / "Brian"
+EL_VOICES = {"female": "21m00Tcm4TlvDq8ikWAM", "male": "nPczCjzI2devNBz1zQrb"}  # ElevenLabs "Rachel" / "Brian" (Rachel id fixed 2026-11-12)
+# named US voices tested with this account (2026-11-12); specs can pick one with "el_voice": "<name>"
+EL_VOICE_NAMES = {"Rachel": "21m00Tcm4TlvDq8ikWAM", "Matilda": "XrExE9yKIg1WjnnlVkGX", "Aria": "9BWtsMINqrJLrRacOk9x",
+                  "Jessica": "cgSgspJ2msm6clMCkdW9", "Laura": "FGY2WhTYpPnrIDTdsKH5", "Brian": "nPczCjzI2devNBz1zQrb"}
+
+
+def normalize_spec(s, no_voice=False):
+    """Make ComfortWear-style specs work here too (both brands share this script):
+    background_image_prompt -> background_image (a photo prompt); "voiceover": true -> "audio": "voice";
+    no "audio" field -> music-only (voice is opt-in, user rule: 1-2 voiced videos per run); "el_voice" name -> el_voice_id."""
+    if s.get("background_image_prompt") and not s.get("background_image"):
+        s["background_image"] = s["background_image_prompt"]
+    if "audio" not in s:
+        s["audio"] = "voice" if s.get("voiceover") else "music"
+    if no_voice:
+        s["audio"] = "music"
+    if s["audio"] != "music" and not s.get("el_voice_id"):
+        name = s.get("el_voice")
+        if name not in EL_VOICE_NAMES and not s.get("voice", "").lower().startswith("male"):
+            m = re.search(r"(\d{2})", s.get("voice", ""))
+            age = int(m.group(1)) if m else 50
+            name = "Matilda" if age >= 55 else ("Jessica" if age < 42 else "Rachel")
+        if name in EL_VOICE_NAMES:
+            s["el_voice_id"] = EL_VOICE_NAMES[name]
+    return s
 
 
 EL_MODEL = "eleven_turbo_v2_5"   # 0.5 credit per character (multilingual_v2 costs 1 per character)
@@ -199,6 +242,11 @@ def tts_eleven(text, gender, dest, voice_id=None):
         time.sleep(min(60, 5 * 2 ** attempt))
     r.raise_for_status()
     dest.write_bytes(r.content)
+    try:  # the API key may lack user_read, so log the real cost from the response header per section
+        with open(Path(dest).parent / "el_costs.txt", "a") as f:
+            f.write(f"{Path(dest).name}\t{r.headers.get('character-cost', '?')}\t{len(text)}\n")
+    except OSError:
+        pass
     return dest
 
 
@@ -234,11 +282,15 @@ def paragraphs(script):
     return [re.sub(r"\s+", " ", p).strip() for p in re.split(r"\n\s*\n", script.strip()) if p.strip()]
 
 
-def layout(paras, color):
-    font = ImageFont.truetype(str(FONT), round(46 * W / 720))
-    font.set_variation_by_name("ExtraBold")
+def layout(paras, color, ink=False):
     k = W / 720
-    maxw, lh, gap, stroke = int(W * 0.86), round(56 * k), round(34 * k), round(5 * k)
+    if ink and SERIF_FONT.exists():
+        # "paper skin" (market study 2026-11-30): dark serif ink, no outline, over a typewriter/notebook still
+        font = ImageFont.truetype(str(SERIF_FONT), round(40 * k))
+    else:
+        font = ImageFont.truetype(str(FONT), round(46 * W / 720))
+        font.set_variation_by_name("ExtraBold")
+    maxw, lh, gap, stroke = int(W * 0.86), round(56 * k), round(34 * k), (0 if ink else round(5 * k))
     probe = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
     blocks = []
     for p in paras:
@@ -454,8 +506,9 @@ def build(spec, out_root, only=None, music=None):
     if not clips and not spec.get("background_image"):
         raise RuntimeError("no background clips")
     # 3. text layer
-    color = {"yellow": (255, 236, 64), "white": (255, 255, 255)}.get(spec.get("text_color", "white"))
-    img, tops, text_h = layout(paras, color)
+    tc = spec.get("text_color", "white")
+    color = {"yellow": (255, 236, 64), "white": (255, 255, 255), "ink": (34, 30, 28)}.get(tc)
+    img, tops, text_h = layout(paras, color, ink=(tc == "ink"))
     img.save(d / "text.png")
     if music_only:
         yexpr, total = integer_scroll(tops[0], text_h)
@@ -519,18 +572,24 @@ def build(spec, out_root, only=None, music=None):
                f"[vo][mu]amix=inputs=2:duration=first:dropout_transition=0[a]")
     else:
         afc = "[2:a]anull[a]"
-    vfc = (f"[0:v]eq=brightness=-0.06:saturation=0.95,format=yuv420p[bgv];"
-           f"[bgv][1:v]overlay=x=0:y='{yexpr}':eval=frame:shortest=0,fps={FPS}[v]")
-    bg_in = ["-loop", "1", "-framerate", str(FPS), "-i", str(bg)] if str(bg).endswith(".png") else ["-stream_loop", "-1", "-i", str(bg)]
-    subprocess.run(["ffmpeg", "-v", "error", "-y", *bg_in, "-loop", "1", "-framerate", str(FPS), "-i", d / "text.png",
+    # Decode the still background and the tall text layer ONCE and cache them with the loop filter
+    # (2026-11-19): "-loop 1 -i text.png" re-decoded and re-converted the ~1080x20000 RGBA PNG on every
+    # frame (~1 fps per render). Output frames are pixel-identical; renders are ~40x faster.
+    still = str(bg).endswith(".png")
+    cache = f"loop=loop=-1:size=1:start=0,setpts=N/({FPS}*TB)"
+    vfc = (f"[0:v]eq=brightness=0:saturation=1,format=yuv420p{',' + cache if still else ''}[bgv];"
+           f"[1:v]format=yuva420p,{cache}[tx];"
+           f"[bgv][tx]overlay=x=0:y='{yexpr}':eval=frame:shortest=0,fps={FPS}[v]")
+    bg_in = ["-i", str(bg)] if still else ["-stream_loop", "-1", "-i", str(bg)]
+    subprocess.run(["ffmpeg", "-v", "error", "-y", *bg_in, "-i", d / "text.png",
                     *a_inputs, "-filter_complex", vfc + ";" + afc, "-map", "[v]", "-map", "[a]",
-                    "-t", f"{total:.2f}", "-r", str(FPS), "-c:v", "libx264", "-preset", "medium", "-crf", "17",
+                    "-t", f"{total:.2f}", "-r", str(FPS), "-c:v", "libx264", "-preset", os.getenv("SCROLL_X264_PRESET", "medium"), "-crf", "17",
                     "-profile:v", "high", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", final], check=True)
     return final, total
 
 
 def main():
-    global TTS, EL_MODEL, VOICE_BUDGET
+    global TTS, EL_MODEL, VOICE_BUDGET, PX_PER_FRAME
     p = argparse.ArgumentParser()
     p.add_argument("--brand", default="comfortwear")
     p.add_argument("--spec", required=True)
@@ -540,9 +599,14 @@ def main():
                    help="elevenlabs = direct API (env ElevenLabKey); kie also tries direct ElevenLabs first when that key is set")
     p.add_argument("--el-model", default=EL_MODEL, choices=list(EL_RATE), help="ElevenLabs model (turbo = half the credits)")
     p.add_argument("--voice-budget", type=int, default=VOICE_BUDGET, help="max ElevenLabs credits per day across all runs")
+    p.add_argument("--no-voice", action="store_true", help="force music-only for every video in this call")
+    p.add_argument("--px-per-frame", type=int, default=PX_PER_FRAME,
+                   help="music-only steady scroll speed in whole pixels per frame (1 = 60px/s, about 2.5 words/s; "
+                        "2 = 120px/s, about 4-4.5 words/s, the pace of the market's long-running full-static re-cuts)")
     p.add_argument("ids", nargs="*")
     a = p.parse_args()
     TTS, EL_MODEL, VOICE_BUDGET = a.tts, a.el_model, a.voice_budget
+    PX_PER_FRAME = max(1, a.px_per_frame)
     out_root = ADS / "brands" / a.brand / "output" / "scroll_videos"
     out_root.mkdir(parents=True, exist_ok=True)
     specs = json.loads(Path(a.spec).read_text())
@@ -557,8 +621,12 @@ def main():
     for s in specs:
         if a.ids and s["id"] not in a.ids:
             continue
+        normalize_spec(s, a.no_voice)
+        only = a.only
+        if only == "render" and s["audio"] == "voice" and not (out_root / s["id"] / "voice.m4a").exists():
+            only = None  # a voiced spec needs its narration generated first (budget-capped inside build)
         print(f"{s['id']}: building…", flush=True)
-        f, t = build(s, out_root, a.only, music)
+        f, t = build(s, out_root, only, music)
         print(f"  {f or 'assets ready'} ({t / 60:.1f} min)", flush=True)
 
 

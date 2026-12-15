@@ -31,6 +31,36 @@ Narrators: chemistry teacher, aligner patient, unit clerk, daughter, bus driver,
 - No named competitor failures in long-form; use "the $30 one from Amazon".
 - UV-C appears in our top winner transcripts but is not in `approved_claims`; leave it out until confirmed.
 
+
+## Batch 2 — 2026-11-19 (10 net-new statics + 12 scroll videos)
+
+Sources: `weekly_research_2026-11-19.md` (this run), `ads/brands/comfortwear/research/learning/market_study_2026-11-16.md` (new hook types 15–19, revenge/vindication engine, measurement-as-proof, late-EDIT organic posts), `research/data/longform_winners.md` (Family 1 "6 of 7 pods leave live bacteria", $150k, 1.68 ROAS), `feedback_angles.md`, `reddit_angles.md`.
+Mix: dentures 5 (DLF11–15), night guards 2 (DLF16–17), aligners/retainers 3 (DLF18–20). All net-new: no DLF ad has proven spend yet (DLF01–10 launched 2026-11-11). Copy: StefanBrain (sessions dentalpulse-longform-2026-11-19-s1…s5).
+Offer: evergreen 40% off ($99.95) + free travel bag + free dental case, 120-day money-back guarantee, no end date.
+
+| ID | Persona / appliance | Angle and evidence | New story (narrator, setting) | Hook type | Borrowed format (source) | Images A/B/C/D |
+|---|---|---|---|---|---|---|
+| DLF11 | Denture caregiver | Hospital/aspiration pneumonia: O'Donnell 2016, Quinn 2014, Iinuma 2015 | Infection-prevention nurse, 57, Baton Rouge; mother 84 | Professional irony | BeetWise 911-dispatcher irony (rank 1) | A hospital denture cup; B swabbing a bed rail; C slimy swab; D Pod brown water |
+| DLF12 | Denture wearer, man | Denture stomatitis, antifungals fail, yeast re-seeds | Retired long-haul trucker, 64, Billings MT; $4,200 dentures in a cup | Sunk-cost object | Volosso RV body (294 days) | A dentures in a cloudy glass; B rinse bottles + soup; C filmy palate; D Pod |
+| DLF13 | Denture wearer + adhesive | Adhesive layer + biofilm, sore palate, smell | Retired church organist, 69, Albuquerque; overheard at a wedding | Overheard insult + vindication | Forge overheard insult; revenge engine (Whisp, EverWell rank 1) | A adhesive-caked plate; B reception table from behind; C tablet glass; D Pod |
+| DLF14 | Denture wearer/spouse | Ultrasonic is what dental labs use; chest infections | Retired machinist, 61, Hartford CT; grandfather's dental-lab notebook | Historical secret + heirloom | YouthRite 1944 nurses (rank 1/204) | A notebook + dirty denture; B old ultrasonic tank; C tablet glass; D Pod |
+| DLF15 | Denture caregiver | Nursing-home pneumonia, Yoneyama 1999 | Court reporter, 49, Sacramento; mother 86 moves in Friday 9 a.m. | Hard deadline + found object | PhotoStick Friday 8 AM (rank 1) | A cup under the sink; B packing boxes; C tablet boxes; D Pod in new room |
+| DLF16 | Night guard | Mold in the wet case; throat/sinus | Resort housekeeper, 38, Las Vegas; what rich guests keep on the counter | Insider voyeur | Fleece Hamptons nanny (rank 1) | A moldy case; B hotel counter; C guard in locker; D Pod |
+| DLF17 | Switcher, night guard | "6 of 7 pods leave live bacteria" (our #1 winner) | HS football coach, 41, Boise; two one-star reviews | One-star reviewer / scam reversal, with his own pod test | Account Family 1 test format | A filmy guard + towel; B drawer of dead pods; C cheap pod basin; D Pod |
+| DLF18 | Aligner | Tray is a lid: white spot/cavity | Biology teacher, 31, Tulsa; class grows her tray on agar | Classroom experiment / measured proof | Measurement-as-proof (market study lesson 8) | A busy agar plate; B lab bench plates; C cloudy tray; D Pod |
+| DLF19 | Retainer parent | Teen retainer: white spots, crack, shifting, cost | Firefighter dad, 45, Providence; daughter 16, braces off last Christmas | Open letter to parents | Seasonal braces-off (December) | A crusty retainer case; B cracked retainer + bill; C tablet cup; D Pod |
+| DLF20 | Aligner (partner) | Smell, mold, decay under trays | Pharmacy tech, 30, Jersey City; threw fiancé's trays out | AITA forum post, brand at late EDIT | Orthora criteria → late EDIT | A trays in trash; B couch, ring; C moldy case; D Pod |
+
+### Scroll videos 2026-11-19 (DV13–DV24, 4 angles x 3)
+| IDs | Angle | Stories |
+|---|---|---|
+| DV13–15 | Hospital pneumonia (dentures in the hospital cup) | DV13 Baltimore bus mechanic, wife's hip surgery (VOICE); DV14 Richmond transport aide, grandfather; DV15 Birmingham retired welder, knee replacement |
+| DV16–18 | Switchers: 6 of 7 pods leave live bacteria | DV16 Lexington band director, drawer of dead pods (guard); DV17 Jackson MS retired postal carrier, stomatitis, paper-towel test; DV18 Fort Collins dog groomer, aligners |
+| DV19–21 | Mold in wet appliances | DV19 Little Rock HVAC tech (guard); DV20 Fresno line cook dad, teen retainer in a duffel; DV21 Burlington VT florist, retainer + sinus infections |
+| DV22–24 | Partials rot the anchor teeth (new) | DV22 Grand Rapids church secretary; DV23 Iowa farmer, pulled tooth; DV24 Salt Lake City daughter, mother stops smiling in photos |
+
+Status: written 2026-11-19 (see Notion cards). Batch 1 backlog items used this week: none directly (switcher one-star reviewer → DLF17; nursing-home daughter → DLF15; braces-off retainer → DLF19; adhesive jelly → DLF13).
+
 ## Backlog (not in batch 1)
 - The dog knew: $750 night guard chewed (was DLF06).
 - The one-star reviewer switcher (was DLF09).
@@ -41,3 +71,84 @@ Narrators: chemistry teacher, aligner patient, unit clerk, daughter, bus driver,
 - A nursing-home Sunday-visit daughter (Yoneyama trial; ombudsman lost-denture data). Close to DLF04, so hold for batch 2.
 - Sleep apnea / snore device owner who can't use tablets (NHS, SomnoDent warnings): small audience.
 - Brand-new retainer protection right after braces come off.
+
+
+## Batch 3 — 2026-11-26 (10 net-new statics + 12 scroll videos)
+
+Sources: `weekly_research_2026-11-26.md` (this run: account pull, 27 new market ads, survivors, customer voice), `ads/brands/comfortwear/research/learning/market_study_2026-11-23.md` (hook type 20, near-miss, witness format), `ads/creative_playbook/CREATIVE_LEARNINGS.md` (hero mechanism, references, core emotion, one pain point, hooks). No DLF/DV ad has proven spend (DLF10 $91, DLF13 $84, DV02 $521 at 1.27), so all 10 are net-new.
+Mix: dentures 5 (DLF21–25), night guards 3 (DLF26–28), aligners/retainers 2 (DLF29–30). Narrator: witness 3 (DLF21, 23, 30), self 7. Copy: StefanBrain (sessions dentalpulse-longform-2026-11-26-s1…s5, dvA…dvD).
+Hero mechanism (every row): biofilm in the appliance's tiny scratches and pores that brushing, soaking and tablets can't reach; 42,000 Hz ultrasonic + UV-C in one 5-minute cycle does.
+
+| ID | Persona / appliance | Angle (one pain point) | Story (narrator, setting) | Hook type | References (structure modelled) | Core emotion | Format (fatigue check) | Images A/B/C/D |
+|---|---|---|---|---|---|---|---|---|
+| DLF21 | Denture caregiver (witness) | Aspiration pneumonia | Piano tuner, 50, Chattanooga; mother-in-law's cough at Thanksgiving | Dated domestic incident / someone else's moment (type 20) | Auniva dated-incident long-runners (120–145d) + Cuurt witness + Ploise ER (153d) | Dread → guilt | Witness long-form; fresh in dental | A mug denture; B Thanksgiving table; C plate underside; D Pod |
+| DLF22 | Denture wearer, woman | Denture stomatitis | Bakery owner, 66, Lancaster PA; told husband it was reflux | Concealment / lie to a spouse | Anna Janeston "faked jaw pain" (hooks die fast; used for structure only) + DEN64 | Shame → relief | Confession; intimacy hooks crowded in dental, so health-secret angle | A floury plate; B antacids + soak; C bakery case; D Pod |
+| DLF23 | Denture caregiver son (witness) | Smell | Airline mechanic, 52, Indianapolis; Mom's hairdresser calls | Outsider notices first | Marie Peterseon "mail carrier told her" + witness | Guilt, protectiveness | Outsider-noticer, new in dental | A nightstand cup; B salon chair; C card table; D Pod |
+| DLF24 | Denture wearer, man | Tablets fail | The biofilm narrates; host is a retired Amtrak conductor, 70, Charleston WV | Personified enemy monologue | Matter Nutrition "I am high blood pressure" (rank 1/17); Holyswish gumline | Disgust, indignation | Drama/personified; only Holyswish (gum) near it | A macro palate; B fizzing glass; C brush scratches; D Pod |
+| DLF25 | Denture wearer, woman | Cost of replacing dentures | Retired cafeteria manager, 71, Asheville; $2,600 financing form | Point-of-no-return near-miss | PhotoStick relaunch m1127648890268432 + tradesman analogy (detailing shop ultrasonic washer) | Near-regret → vindication | Near-miss, new | A filmy plate; B finance form; C parts washer; D Pod |
+| DLF26 | Night guard, woman | Cavities | Court interpreter, 38, Las Cruces NM; dentist asked about soda | Misdiagnosis reversal / accused of a habit | Playbook hook 8 + Smooch MUA "it was the product, not you" demo (disclosing dye) | Disbelieved → vindicated | Expert-appointment reveal | A dyed guard; B x-ray; C wet case; D Pod |
+| DLF27 | Night guard, man | Winter chest infections | Fishing captain, 49, Gloucester MA; quit smoking for his lungs | Compliance paradox (type 2) | Playbook type 2 + Try Pup Labs "the part nobody talks about" | Betrayal, fear for livelihood | Respiratory angle new for guards (r/TMJ strep post) | A case on boat shelf; B meds table; C calendar; D Pod |
+| DLF28 | Night guard, woman | Tablets made it brittle + yellow film | Vet tech, 41, Albany NY; uses ultrasonic on dogs | Interactive task / self-test in line 1 | Playbook type 14 + professional irony | Disgust → self-laugh | Interactive test | A guard to window; B tablet glass; C vet scaler; D Pod |
+| DLF29 | Aligner, man | Cavities / white spots | Real-estate photographer, 28, Charlotte; on camera now | Forced trade-off | Kathy Miller "pick between the body and my hair" (rank 1/135) + Family 1 | Betrayal, vanity | Male aligner narrator, new | A filmy tray; B camera + case; C tooth model; D Pod |
+| DLF30 | Teen retainer parent (witness) | Relapse cost | Loan officer, 48, Columbia SC; son relapsed, daughter's braces just off | Sibling pattern / already happened once | Olivia Miller sibling frame (rank 1/52) + witness | Protective dread | Witness | A backpack case; B invoices folder; C soak cup; D Pod |
+
+### Scroll videos 2026-11-26 (DV25–DV36, 4 angles × 3)
+| IDs | Angle | Core emotion | Stories (narrator, town, hook type, reveal) |
+|---|---|---|---|
+| DV25–27 | Home for the holidays: aspiration pneumonia | Guilt, dread | DV25 (VOICE) freight dispatcher, 45, Toledo → father in Erie PA, coffee-mug dentures, cousin RT on the phone; DV26 roofer, 38, Tucson → grandmother in Yuma who never takes them out; DV27 retired Navy cook, 57, Norfolk VA → mother-in-law's cough through the wall |
+| DV28–30 | The tray is a lid: cavities under aligners/retainers | Betrayal | DV28 nail tech, 26, Orlando; DV29 electrician dad, 50, Rochester NY, son's 4 fillings; DV30 Pilates instructor, 39, San Diego, 24-year streak broken |
+| DV31–33 | Night guard and the winter chest infection | Betrayal, exhaustion | DV31 ski-lift mechanic, 44, Bozeman; DV32 school principal, 52, Anchorage; DV33 bartender, 36, Chicago |
+| DV34–36 | Adhesive and the burning palate (stomatitis) | Shame, daily pain | DV34 retired bowling-alley owner, 70, Wilmington DE; DV35 retired auctioneer, 68, Springfield IL; DV36 locksmith son, 45, Reno |
+
+Status: **written 2026-11-26** (StefanBrain copy after send-backs; 40 images; 10 DLF + 4 DV Notion cards In Review). Send-backs this run: "evergreen" shown to readers (5), a "[Learn More]" bracket line (2), "sells out" scarcity (2), "clear again" guarantee condition (2), shipping-time lines (3), stain-lifting/peeling lines (3), named dentists endorsing the Pod (2), prevention wording (DLF21, DLF26, DV29), misattributed Iinuma/O'Donnell research (DLF27, DV32), a "Doctors Urge" headline (DLF27), name clashes across the batch (7), a repeated wedding motive (DV28).
+Narrators (for next week's no-reuse list): DLF21 Owen (Martha), DLF22 Donna (Stan), DLF23 Greg (Wanda, Kevin), DLF24 Calvin (Peggy), DLF25 Mrs. Gable (Dylan), DLF26 Carmen (Andrea, Dr. Vance), DLF27 Brendan (Colleen, Lauren, Neil, Dr. Hayes), DLF28 Christine (Dr. Morrison), DLF29 Connor (Sarah, Dr. Vance), DLF30 Valerie (Luke, Abby, Darcy); DV25 Megan (Russell, Keith), DV26 Jesse (Evelyn, Sarah), DV27 Patricia (Frances, Bonnie), DV28 Brianna, DV29 Patrick (Sam, Dave), DV30 Tessa, DV31 Brett (Miller), DV32 Sandra (Linda), DV33 Julian (Maya, Rachel), DV34 Connie, DV35 Gordon (Miller), DV36 Derek (Arthur). Towns: Chattanooga, Lancaster PA, Dayton/Indianapolis, Charleston WV, Asheville, Las Cruces/El Paso, Gloucester MA, Albany NY, Charlotte, Columbia SC, Toledo/Erie, Tucson/Yuma, Norfolk, Orlando, Rochester NY, San Diego, Bozeman, Anchorage, Chicago, Wilmington DE, Springfield IL, Reno.
+
+### New backlog from this run
+- Splitting Polident tablets to save money, fear that the acrylic turns orange (r/Dentures 11-16).
+- Yellow trays in the holiday photos (r/Invisalign 11-23): a December aligner story.
+- Travel: lost/forgotten trays on vacation; the Travel Pod.
+- "The machine that came with my night guard didn't clean" (sheet row 207): a bundled-cleaner switcher.
+- Outsider professional asks the one question (Denise Hughes paramedic, rank 20/231) for a denture caregiver.
+- An expert who failed her own mother (Dr. Amanda Kirsten, 17k, rank 1/25): a hygienist narrator.
+
+
+## Batch 4 — 2026-12-03 (10 net-new statics + 12 scroll videos)
+
+Sources: `weekly_research_2026-12-03.md` (this run), `ads/brands/comfortwear/research/learning/market_study_2026-11-30.md` (hook types 25–30: double standard, quoted forum post, prediction to the reader, industry defiance; self-test refrain; anomaly messenger; tired tropes to drop), `ads/creative_playbook/CREATIVE_LEARNINGS.md`, the 12-03 sections of `feedback_angles.md` and `reddit_angles.md`. No DLF/DV ad has proven spend and ROAS, so all 10 are net-new (no iterations, no long cut).
+Mix: dentures 5 (DLF31–35), night guards 2 (DLF36–37), aligners/retainers 3 (DLF38–40). Narrator: witness 1 (DLF35), self 9. Copy: StefanBrain (sessions dentalpulse-longform-2026-12-03-s1…s5, dvA…dvD).
+Hero mechanism (every row): biofilm in the appliance's tiny scratches and pores that brushing, soaking and tablets can't reach; 42,000 Hz ultrasonic + UV-C in one 5-minute cycle does.
+
+| ID | Persona / appliance | Angle (one pain point) | Story (narrator, setting) | Hook type | References (structure modelled) | Core emotion | Format (fatigue check) | Images A/B/C/D |
+|---|---|---|---|---|---|---|---|---|
+| DLF31 | Denture caregiver (adult daughter, authority narrator) | Aspiration pneumonia | Bridget, 54, dental hygienist, Scranton PA; father Emmett, 79; brother Curtis; SLP Ingrid; mid-December | Expert failed her own family / time-stamped phone call | 'Expert who failed at home' long-form (podiatrist 'Amanda, don't panic' 6:04 AM call, 17k, rank 1/25; hepatologist who missed it at home, 17k) + Ploise pneumonia long-runners (153–173 d) | Professional shame → guilt | Authority-narrator long-form; fresh in dental (no hygienist-failed-her-own-parent story in the category) | A gloved hand, filmy denture; B stale glass on Dad's sink; C hygienist tray + bagged denture; D Pod brown water |
+| DLF32 | Denture wearer, woman 60+ | Denture stomatitis (burning palate) | Lorraine, 67, retired county librarian, Roanoke VA; husband Vernon; late winter | Double standard | Radiancy double-standard long-runners (4+ bodies, 246–325 d) + our DEN64 native ad ($36k, 2.05) | Injustice → vindication | Double-standard injustice lead; the month's longest-running hook type, unused in dental | A filmy plate on a washcloth; B rinse bottles + tablet glass; C cold tomato soup; D Pod |
+| DLF33 | Denture wearer 60+, tablet user (insider narrator) | The slimy film that's back by lunchtime | Maureen, 63, 26 years at a denture clinic's front desk, South Bend IN; lab tech Hollis; autumn | Industry defiance from an insider | SmoothSpine industry-defiance long-runner (232–254 d) + the dose-ladder structure (North Ridge, 23k) + Family 1 tablet lines | Indignation, a little guilt | Insider defiance; proven 254 d in another niche, no dental version | A slimy denture at midday; B drawer of sample boxes; C three tablets + bleach; D Pod |
+| DLF34 | Denture wearer, man 60+ | Visible white crusty film | Clifford, 74, retired barber, Mobile AL; wife Odessa; lab tech Percy at the domino table; summer | Prediction to the reader in line 1 (thumbnail self-test refrain) | Nuflos prediction-to-the-reader opener (154 d, rank 1/13) + SelenePets self-test refrain (77 d) | Disgust → a craftsman's pride restored | Reader-does-the-test spine; proven 77–154 d elsewhere | A thumbnail scraping film; B worn brush + scuffed denture; C barber's disinfectant jar; D Pod |
+| DLF35 | Denture caregiver (adult daughter) | Smell (and what it made her give up) | Hannah, 44, property manager, Greenville SC; mother Geraldine, 76, 40-year choir alto; friend Jocelyn (prosthodontist's assistant); December → Easter | Apology to a parent | Adult child's apology ('For two years, I told my mum she was just getting old', Headlight Glasses UK) + Cuurt witness-buyer format | Guilt, protectiveness | Witness long-form with an apology lead; seasonal (Christmas cantata) | A filmy denture on a saucer; B empty choir chair; C mints + tablet glass; D Pod |
+| DLF36 | Night guard wearer, woman 30s | Strep that keeps coming back | Kendra, 34, kindergarten paraeducator, Colorado Springs; husband Dustin; friend Simone (ENT nurse); autumn | Quoted forum post | Radiancy quoted-forum-post cold open (249–261 d ×3) using the real r/TMJ post 1xpp9xd (2026-11-06) + Family 1 '6 of 7 pods' | Exhaustion, suspicion → vindication | Verified forum-post open; long-run proof, unused in dental | A filmy guard, specks in case; B pharmacy bags; C cheap ultrasonic bath; D Pod |
+| DLF37 | Switcher, night guard wearer, man | Yellow crust / stale morning taste | Garrett, 47, overnight 911 dispatcher, Oklahoma City; wife Jolene; spring | Return label printed before opening | SmoothSpine skeptic return-label confession ('I had the UPS return label printed…') + our Family 1 test format ('I tested 7 pods', ~$165k, 1.70) | Skepticism → grudging respect | Skeptic proof story; test format is our own winner | A yellowed guard; B return label on unopened box; C bundled mini-cleaner; D Pod |
+| DLF38 | Aligner wearer, woman 30s | Visibly yellow, cloudy trays | Nina, 33, flight attendant based in Atlanta; sister Leah; hygienist Ramona in the jump seat; December | The photo she asked to be cropped out of | Zima clinician explainer ('mouldy cheese', 71+ d) + 'photo is the secret' opener + r/Invisalign holiday-photo posts | Embarrassment → relief | Seasonal photo story; fresh for aligners | A cloudy trays on a lavatory sink; B group photo on a phone; C hotel sink + toothpaste; D Pod |
+| DLF39 | Adult retainer wearer, woman late 20s | Smell | Molly, 27, pastry cook, Syracuse NY; beagle mix Waffles; boyfriend Theo; friend Erica (dental assistant); January | Absurd specific / animal behavior, single sentence | Stefan Georgi's single-sentence open-ended hook pattern (golden retriever example) + casual-yapper story + Reddit dog-ate-my-retainer posts (5 in 3 weeks) | Embarrassed amusement → disgust | Light, funny story; contrast to the batch's disease pieces | A chewed retainer; B guilty beagle; C crusty retainer in case; D Pod + beagle nose |
+| DLF40 | Aligner wearer, woman ~40 | White spots (early cavities) | Monica, 41, paralegal, Kalamazoo MI; coworker Desmond, 38; autumn | The anomaly: the coworker who doesn't have the problem | Niptic 'anomaly messenger' + ledger-with-a-planted-clue (ranks 1–3 of 39, launch-stage) + our 'tray is a lid' family | Envy, betrayal → relief | Investigation story; device is launch-stage evidence only | A milky tray at the window; B office kitchen; C legal-pad notes; D Pod |
+
+### Scroll videos 2026-12-03 (DV37–DV48, 4 angles × 3)
+| IDs | Angle | Core emotion | Stories (narrator, town, hook type, reveal) |
+|---|---|---|---|
+| DV37–39 | In the nursing home, who cleans the teeth? Aspiration pneumonia (Yoneyama 1999) | Helpless guilt → taking control | DV37 Pauline, 58, school secretary, Akron (mother in memory care; the dry cup; care-plan meeting); DV38 Roland, 61, retired delivery driver, Tallahassee (father's pillowcases; daughter a nursing student); DV39 (VOICE) Marjorie, 79, Bakersfield (takes her husband's teeth home in her purse; the night nurse) |
+| DV40–42 | The smell: somebody finally said it without saying it | Shame → social repair | DV40 Alma, 69, retired bank teller, Shreveport (peppermint tin at bridge); DV41 Otis, 72, retired referee, Peoria (third dinner); DV42 Rosa, 64, banquet server, Corpus Christi (gum in her apron) |
+| DV43–45 | Cleaned to death: the cracked, cloudy appliance and the replacement bill | Anger at wasted money | DV43 Jared, 39, tow-truck operator, Fayetteville AR (guard snapped); DV44 Kimberly, 46, pack-and-ship owner, Manchester NH (three receipts); DV45 Felix, 31, wedding DJ, Tampa (hotel coffee maker) |
+| DV46–48 | New dentures, one rule ("no tablets"), and the burning mouth: denture stomatitis | Abandoned, paranoid → in control | DV46 Dolores, 61, crossing guard, Worcester MA; DV47 Earl, 66, retired grain-elevator operator, Fargo; DV48 Tamara, 52, home daycare, Knoxville |
+
+Names used (for next week's no-reuse list): Bridget, Emmett, Curtis, Ingrid, Lorraine, Vernon, Maureen, Hollis, Clifford, Odessa, Percy, Hannah, Geraldine, Jocelyn, Kendra, Dustin, Simone, Garrett, Jolene, Nina, Leah, Ramona, Molly, Waffles, Theo, Erica, Monica, Desmond, Pauline, Edith, Roland, Floyd, Imani, Marjorie, Lyle, Alma, Estelle, Otis, Rosa, Nia, Jared, Kimberly, Cora, Victor, Felix, Troy, Dolores, Earl, Norma, Burt, Tamara, Gwen. Towns: Scranton, Roanoke, South Bend, Mobile, Greenville SC, Colorado Springs, Oklahoma City, Atlanta, Syracuse, Kalamazoo, Akron, Tallahassee, Bakersfield, Shreveport, Peoria, Corpus Christi, Fayetteville AR, Manchester NH, Tampa, Worcester MA, Fargo, Knoxville.
+
+Status: **written and delivered 2026-12-03** (StefanBrain copy after send-backs; 40 images; 10 DLF + 4 DV Notion cards In Review; 12 videos on Drive, DV39 with voice). Send-back causes are listed in `weekly_research_2026-12-03.md` section 5. Product fact learned this run: the Pod's lid is solid white (no viewing window), so narrators see the brown water only when the lid opens.
+
+### Backlog carried forward
+- Outsider professional asks the one question (paramedic / home-health aide) for a denture caregiver.
+- Splitting Polident tablets to save money (r/Dentures 11-16).
+- Travel: lost or forgotten trays; the Travel Pod.
+- "One smelly spot": the boyfriend smell-test for an aligner tray (r/Invisalign 1yaddxy, 12-03 pull).
+- "First adult cavities in four decades" during aligners (12-03 pull).
+- Hot tea turned the brand-new retainer cloudy (r/braces 1yaqn6k).
+- Conditional ritual callout ("If your husband runs the faucet before he takes his teeth out…"); launch-stage evidence only.
+- Paper-skin scroll video (typewriter / notebook) over a proven DLF body, once one has spend (`"text_color": "ink"`).

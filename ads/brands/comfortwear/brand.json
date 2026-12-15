@@ -13,9 +13,9 @@
     "High-end e-commerce photography quality, sharp focus, natural soft shadows, no watermarks, no extra logos."
   ],
   "claims_to_avoid": [
-    "money-back guarantee, free/easy returns or fast shipping (top complaints in reviews and the survey)",
-    "'orthopedic approved', 'podiatrist recommended', 'doctor recommended' or any cure/treatment claim",
-    "specific review counts or star ratings unless confirmed"
+    "free/easy returns or fast shipping (top complaints in reviews and the survey)",
+    "'orthopedic approved' or any cure/treatment claim ('doctor-recommended' and 'podiatrist-recommended' ARE approved, user 2026-11-18)",
+    "star ratings (not confirmed)"
   ],
   "colorways": {
     "black_purple": {
@@ -249,5 +249,144 @@
     },
     "roas_note": "ROAS is unreliable Feb–Dec 2025 (tracking break): rank older ads by spend."
   },
-  "colorway_template": "The shoe is the {label} colorway shown in the reference photo."
+  "colorway_template": "The shoe is the {label} colorway shown in the reference photo.",
+  "confirmed_claims": {
+    "guarantee": "30-day money-back guarantee: full refund within 30 days (100% of your money back; user confirmed 2026-11-18)",
+    "customer_count": "500,000+",
+    "hsa_fsa": "HSA/FSA eligible",
+    "confirmed_by_user": "2026-11-11",
+    "doctor_endorsed": "Doctor-recommended / endorsed by doctors (user 2026-11-18: 'we are endorsed by doctors now'). 'Doctor-recommended' may be used in copy and badges, and doctor characters or narrators are allowed (a doctor who recommends the shoe, a doctor reversal, an ER doctor narrator). Podiatrists count as doctors here: 'podiatrist-recommended' and podiatrist characters or narrators are approved too (user, 2026-11-18). Still no named real doctors or invented doctor counts, no cure/treatment claims."
+  },
+  "offers": [
+    {
+      "name": "Black Friday Sale",
+      "start": "2026-11-01",
+      "end": "2026-12-05",
+      "line": "60% off sitewide",
+      "note": "Black Friday offers are EITHER 60% off sitewide OR buy-2-get-2-gifts, never combined (statics program rule). No dollar value for gifts, no fast-shipping or easy-returns wording.",
+      "alt_line": "buy 2 pairs, get 2 free gifts (3-pack cushioned socks + travel bag)"
+    },
+    {
+      "name": "Christmas Sale",
+      "start": "2026-12-06",
+      "end": "2026-12-31",
+      "line": "60% off, plus 2 free gifts when you buy 2 pairs",
+      "note": "confirmed by user 2026-11-11"
+    },
+    {
+      "name": "New Year Sale",
+      "start": "2027-01-01",
+      "end": "2027-01-15",
+      "line": "40% off"
+    }
+  ],
+  "offers_note": "Write the close for the offer live on the launch date, and add ready-to-paste swaps for every later offer the ad may still be running in. Always name the end date.",
+  "longform_program": {
+    "split": "6 iterations on top-spending prospecting families (each a different story, setting and image look) + 4 net-new swings (directions never tested)",
+    "learning": {
+      "daily_sources": [
+        "Atria library: image ads >= 2k chars launched last 2 days (en)",
+        "Atria library: video ads 60s+ launched last 2 days in footwear, foot pain, senior, health/supplement long-form",
+        "Survival re-check of logged ads at 7/14/30 days"
+      ],
+      "transcription": "Authorized by user 2026-11-11: spend Atria credits to transcribe other brands' new library videos and our own ads. Always call get_library_ad_transcript (free) first; transcribe_library_ad only when none exists.",
+      "outputs": [
+        "research/learning/hook_loop_bank.csv",
+        "research/learning/daily/<date>.md"
+      ]
+    },
+    "net_new_sources": [
+      "library long-form (all industries, translated to footwear)",
+      "competitor/adjacent long-runners",
+      "customer voice: Trustpilot, 1-3 star survey, comments on our ads",
+      "persona gaps",
+      "Notion Ad Angle Databank",
+      "calendar moments"
+    ],
+    "open_questions": [],
+    "schedule": "Weekly, Thursday 8:00 AM America/New_York",
+    "weekly_output": 10,
+    "images_per_concept": 4,
+    "ids": "LF<nn> in ad names (confirmed by user 2026-11-11), continue numbering from the highest existing LF file",
+    "research_sources": [
+      "Atria: own account longform pull (top spenders), saved ads incl. same-category competitors (Orthora), new library long-form + video transcripts",
+      "Feedback summary sheet (Google Drive)",
+      "Reddit (r/nursing, r/Teachers, r/plussize, r/disney/WDW, r/travel, r/Serverlife, r/PlantarFasciitis)"
+    ],
+    "atria_account": "WearOrtho",
+    "category_terms": [
+      "nurse shoes",
+      "work shoes",
+      "comfort shoes",
+      "orthopedic shoes",
+      "plantar fasciitis",
+      "standing all day",
+      "wide toe box",
+      "swollen feet"
+    ],
+    "competitors_longform": [
+      "Orthora (page: '2026 Best Work Shoes')",
+      "Hike Footwear",
+      "Stepprs",
+      "Orthofeet",
+      "KURU",
+      "Vessi"
+    ],
+    "feedback_sheet": {
+      "name": "ComfortWear Customer Feedback (Responses)",
+      "file_id": "1qX2aoUaOvjqh40EQkhY3kYNcgm1nj2Lpjybes2J6FKI"
+    },
+    "reddit": {
+      "subreddits": [
+        "nursing",
+        "CNA",
+        "Teachers",
+        "Serverlife",
+        "AmazonFC",
+        "retailhell",
+        "PlantarFasciitis",
+        "plussize",
+        "WDW",
+        "travel",
+        "AskOldPeople",
+        "Menopause"
+      ],
+      "access_note": "reddit.com fetch is blocked from the cloud; archive mirrors (reddit.sentinel-team.org) and Mumsnet worked"
+    },
+    "notion": {
+      "data_source": "collection://fc6096bb-6bca-4768-8e0d-b62435082e48",
+      "board_name": "👟 ComfortWear Creative Board",
+      "title_format": "LF<nn> | Long-Form Static | <Story> (<Angle>)",
+      "properties": {
+        "Stage": "In Review",
+        "Strategist": "Samir"
+      }
+    },
+    "landing_pages": {
+      "travel": "/pages/10-reasons-why-these-shoes-are-your-perfect-travel-companion-this-summer",
+      "nurse": "/pages/here-are-7-reasons-why-this-is-the-best-gift-for-healthcare-workers",
+      "teacher": "/pages/the-5-best-shoes-for-teachers-and-educators-tested-across-480-hours",
+      "disney": "/pages/the-5-best-shoes-for-disney"
+    },
+    "image_rules": [
+      "women wear the shoe; men only as background or gift-givers",
+      "no competitor or car logos; describe shoes as plain smooth side panels",
+      "no castles, characters or theme-park landmarks",
+      "season and clothing must match the story"
+    ],
+    "schedule_trigger_id": "trig_01AfktTkVKQdqBERXt1LoV5k",
+    "output_dir": "output/longform",
+    "scroll_video_drive_folder": "1rdVCQGunFdbi3UPNo9F6guXJjfvrxjTE",
+    "market_study_trigger_id": "trig_011ZJquwEETg3Es2LQseZ9jj",
+    "market_study_schedule": "Mondays 6:23am America/New_York: study other brands' new long-form (static + video), update the skill"
+  },
+  "stefanbrain": {
+    "product_id": "e5fa84f6-6ec9-4a2c-b24e-60fe2a0e1f60",
+    "project_id": "proj_59a994cdb82b45a4b43afb8ba51c357a",
+    "session_prefix": "comfortwear",
+    "note": "StefanBrain writes all copy (user rule 2026-11-18): long-form via ads/stefanbrain.py write --kind longform (longform-ads §2.3), statics and short-form on their branches."
+  },
+  "approved_claims": [
+    "30-day money-back guarantee = FULL refund within 30 days (user confirmed 2026-11-18). Say it plainly in ads (e.g. 'return them within 30 days for a full refund'); never 45 days, never partial refunds, store credit or 'donate and send the receipt' wording."
+  ]
 }

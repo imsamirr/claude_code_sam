@@ -25,6 +25,13 @@ Thumbs.db
 # Local output
 output.csv
 
+# scroll video working assets and renders (large; delivered via Drive)
+ads/brands/*/output/scroll_videos/LV*/
+ads/brands/*/output/scroll_videos/*.mp4
+ads/brands/*/output/scroll_videos/scripts/*.mp3
+ads/brands/*/output/scroll_videos/_rejected/
+ads/brands/*/output/scroll_videos/notion/
+ads/brands/*/output/scroll_videos/notion_hq/
 # scrolling long-form videos: finals go to Drive, intermediates are rebuildable
 ads/brands/*/output/scroll_videos/*.mp4
 ads/brands/*/output/scroll_videos/*/*.mp4

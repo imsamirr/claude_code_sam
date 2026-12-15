@@ -1,0 +1,23 @@
+{
+ "DLF40_A": {
+  "copy": "DLF40 A",
+  "prompt": "A clear aligner tray held up between two fingers against an office window, the tray dull, yellowish and cloudy with a thick milky white slimy film coating the inside, dried saliva strings and chalky white plaque lines where the gumline sits, scratches visible. Gross-out realism: shot extremely close with the harsh direct phone flash, wet glistening highlights, every disgusting detail sharp. It should make the viewer physically recoil, like an unedited photo someone posted to complain. Realistic, not cartoonish, no blood, no gore, no text, no logos, every box, bottle and package plain white or grey with no printing. Gross and clearly dirty, not clean.",
+  "size": "3:4"
+ },
+ "DLF40_B": {
+  "copy": "DLF40 B",
+  "prompt": "An office kitchen counter at lunchtime: a coffee machine, stained mugs, a microwave with splatters, and an aligner case sitting open on a paper towel next to a sink. Ordinary phone photo, slightly crooked, harsh flash or flat everyday light, grimy and unflattering, realistic, no text, no logos, no readable labels; every box and bottle plain white or grey.",
+  "size": "3:4"
+ },
+ "DLF40_C": {
+  "copy": "DLF40 C",
+  "prompt": "A yellow legal pad with dense handwritten dated notes (illegible, no readable text) on a cluttered desk beside a cold coffee and a closed aligner case. Ordinary phone photo, slightly crooked, harsh flash or flat everyday light, grimy and unflattering, realistic, no text, no logos, no readable labels; every box and bottle plain white or grey.",
+  "size": "3:4"
+ },
+ "DLF40_D": {
+  "copy": "DLF40 D",
+  "prompt": "The open DentalPULSE Pod (the white ribbed dome ultrasonic cleaner from the reference photo) shot from above with the phone flash right after its first 5-minute cycle: the water in the stainless steel basin is murky yellow-brown and cloudy, with floating flecks, stringy whitish film and a scummy ring at the waterline. A clear aligner tray sits in the murky water; a woman's hand rests on the counter next to the Pod. Gross-out realism: shot extremely close with the harsh direct phone flash, wet glistening highlights, every disgusting detail sharp. It should make the viewer physically recoil, like an unedited photo someone posted to complain. Realistic, not cartoonish, no blood, no gore, no text, no logos, every box, bottle and package plain white or grey with no printing.",
+  "size": "3:4",
+  "ref": "pod_open"
+ }
+}

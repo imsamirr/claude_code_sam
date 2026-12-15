@@ -108,8 +108,8 @@ def replace(tok, path, file_id, mime="video/mp4"):
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--brand", required=True)
-    p.add_argument("--folder", help="folder name (default: '<Brand> Long-Form Videos (auto)')")
+    p.add_argument("--brand", default="comfortwear")
+    p.add_argument("--folder", help="folder name (default: '<Brand> Long-Form Videos (auto)'), or an existing folder ID")
     p.add_argument("--subfolder", help="optional subfolder, e.g. the batch date 2026-11-19")
     p.add_argument("--check", action="store_true", help="only verify the credentials and the folder")
     p.add_argument("--folder-id", help="upload into this existing Drive folder (needs the full drive scope)")
@@ -118,6 +118,9 @@ def main():
     p.add_argument("files", nargs="*")
     a = p.parse_args()
     tok = access_token()
+    import re as _re
+    if a.folder and not a.folder_id and _re.fullmatch(r"[A-Za-z0-9_-]{25,}", a.folder):  # an ID, not a name
+        a.folder_id, a.folder = a.folder, None
     root = a.folder_id or folder_id(tok, a.folder or f"{a.brand.capitalize()} Long-Form Videos (auto)")
     parent = folder_id(tok, a.subfolder, root) if a.subfolder else root
     names = json.loads(Path(a.names).read_text()) if a.names else {}
@@ -131,7 +134,8 @@ def main():
         print(f"ok: credentials work; folder https://drive.google.com/drive/folders/{parent}")
         return
     for f in a.files:
-        link = upload(tok, Path(f), parent, name=names.get(f))
+        f, _, inline = f.partition("::")  # also accepts "path.mp4::Drive name.mp4"
+        link = upload(access_token(), Path(f), parent, name=inline or names.get(f))  # fresh token per file
         print(f"{f}\t{link}", flush=True)
 
 

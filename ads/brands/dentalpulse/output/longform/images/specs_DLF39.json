@@ -1,0 +1,23 @@
+{
+ "DLF39_A": {
+  "copy": "DLF39 A",
+  "prompt": "A clear plastic retainer chewed into jagged pieces on a hardwood floor, covered in dog slobber, tooth punctures in it, the pieces cloudy with white film, a few dog hairs stuck to it. Gross-out realism: shot extremely close with the harsh direct phone flash, wet glistening highlights, every disgusting detail sharp. It should make the viewer physically recoil, like an unedited photo someone posted to complain. Realistic, not cartoonish, no blood, no gore, no text, no logos, every box, bottle and package plain white or grey with no printing.",
+  "size": "3:4"
+ },
+ "DLF39_B": {
+  "copy": "DLF39 B",
+  "prompt": "A beagle mix dog sitting on a rumpled bed looking guilty, ears back, a chewed empty retainer case on the blanket in front of it, phone flash, messy bedroom. Ordinary phone photo, slightly crooked, harsh flash or flat everyday light, grimy and unflattering, realistic, no text, no logos, no readable labels; every box and bottle plain white or grey.",
+  "size": "3:4"
+ },
+ "DLF39_C": {
+  "copy": "DLF39 C",
+  "prompt": "An opened retainer case on a nightstand next to a glass of water, the retainer inside cloudy with a white crusty film and a slimy sheen. Ordinary phone photo, slightly crooked, harsh flash or flat everyday light, grimy and unflattering, realistic, no text, no logos, no readable labels; every box and bottle plain white or grey.",
+  "size": "3:4"
+ },
+ "DLF39_D": {
+  "copy": "DLF39 D",
+  "prompt": "The open DentalPULSE Pod (the white ribbed dome ultrasonic cleaner from the reference photo) shot from above with the phone flash right after its first 5-minute cycle: the water in the stainless steel basin is murky yellow-brown and cloudy, with floating flecks, stringy whitish film and a scummy ring at the waterline. A clear retainer sits in the murky water; a young woman's hand rests on the counter next to the Pod and a beagle's nose pokes into the corner of the frame. Gross-out realism: shot extremely close with the harsh direct phone flash, wet glistening highlights, every disgusting detail sharp. It should make the viewer physically recoil, like an unedited photo someone posted to complain. Realistic, not cartoonish, no blood, no gore, no text, no logos, every box, bottle and package plain white or grey with no printing.",
+  "size": "3:4",
+  "ref": "pod_open"
+ }
+}
