@@ -261,3 +261,13 @@ StefanBrain writes every word. Each idea names its angle, how it traces to the h
 - **Brief StefanBrain away from:** the Luhxe/HIKE close wording ("Not because they are pretty. Though they are." / "That's not petty. That's just accurate." / "Your move."); "three quiet warnings"; "by the end you'll be furious… three things"; "In Germany" or a doctor abroad; "Let me back up."; and last week's list.
 - **Never name a rival in an anti-sell line;** no ranked rivals with scores.
 - **Proven this week, usable as references:** the witnessed trial (20 d), the founder anti-sell (Nuflos 18 d, #1/111), Koprez's customer anti-sell static (31 d), Cuurt's 12.6–14.8k stories (42–63 d).
+
+## Batch 2026-12-15 (HIKE / Cuurt formats on our winning angles): written
+
+| ID | Type | Angle (source) | Story | Notion |
+|---|---|---|---|---|
+| LF41 | HIKE insider | Nurse B | retired night nurse, 37 years on 4-West; granddaughter's first December of nights | https://app.notion.com/p/43723caff44481c4b453e51a34e63be2 |
+| LF42 | HIKE insider | Europe A2 | retired tour director, 24 seasons on cobblestones; sisters' Christmas-market trip | https://app.notion.com/p/43723caff44481ba93c5e3b60bfe2207 |
+| LF43 | Cuurt witness | Disney plus-size A | husband: why his wife stopped being in the family photos | https://app.notion.com/p/43723caff444818b99c0cd50e0f8428d |
+| LF44 | Cuurt witness | Teacher C | daughter logs how long mom sits in the car after school | https://app.notion.com/p/43723caff444816e9b45ddf84f35796e |
+| LF45 | HIKE insider, new world | Standing mechanism C | department store saleswoman, 32 Christmases on the floor | https://app.notion.com/p/43723caff4448169863ee0de1e56dfd6 |

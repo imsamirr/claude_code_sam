@@ -46,7 +46,7 @@ I spent months convinced she was tired of me, or that thirty-four years of marri
 
 The truth did not turn up in a counselor's office. It turned up on the top shelf of our hall closet inside a plastic grocery bag.
 
-Linda and I are sixty-one. We met at a bowling alley in Ohio back in 1989, and after three decades together, we know each other's routines by heart. I know how she takes her coffee, two spoonfuls of raw sugar and just enough milk to turn it tan. She knows when my lower back acts up just by the way I get up from my recliner.
+I am sixty-one and Linda is fifty-eight. We met at a bowling alley in Ohio back in 1989, and after three decades together, we know each other's routines by heart. I know how she takes her coffee, two spoonfuls of raw sugar and just enough milk to turn it tan. She knows when my lower back acts up just by the way I get up from my recliner.
 
 We do not keep secrets. At least, that was what I believed until our annual December trip to Orlando started falling apart.
 

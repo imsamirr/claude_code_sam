@@ -1,4 +1,4 @@
-# LF45 | Long-Form Static | 31 Christmases on the Floor (Standing Worker)
+# LF45 | Long-Form Static | 32 Christmases on the Floor (Standing Worker)
 
 **Type:** Net-new world (HIKE insider skeleton on angle C's standing mechanism) · narrator: self (insider) · batch 2026-12-15
 
@@ -8,7 +8,7 @@
 
 **Persona:** Persona 10, 65+ Working Senior (Dolores, 69, department store saleswoman, 31st Christmas)
 
-**Headline:** Planted on Concrete for 31 Christmases
+**Headline:** Planted on Concrete for 32 Christmases
 
 **CTA:** Learn More
 
@@ -40,7 +40,7 @@ images/D
 
 ## Primary text
 
-I am 69 years old, and after 31 Christmases working the floor of the same downtown department store, I can finally tell you what the holiday retail veterans knew that the shoppers in the cosmetic aisles never did.
+I am 69 years old, and after 32 Christmases working the floor of the same downtown department store, I can finally tell you what the holiday retail veterans knew that the shoppers in the cosmetic aisles never did.
 
 The secret was never in the break room coffee, the compression stockings, or the register stools management took away twenty-five years ago.
 
@@ -48,7 +48,7 @@ It was down behind the mahogany counter, on our feet, where shoppers never looke
 
 From November of 1995 to this very December, I have worked the third-floor holiday floor: crystal stemware, fine china, and wool winter coats. Standing on commercial carpet for nine hours a day tests every bone in your body.
 
-The physical reality of thirty-one holiday seasons on concrete is very different.
+The physical reality of thirty-two holiday seasons on concrete is very different.
 
 Our doors unlocked at 7:00 in the morning, and during the December rush, nine-hour shifts routinely stretched into ten or eleven hours.
 
@@ -64,7 +64,7 @@ By 11:00 in the morning, the heat in your arches begins to build. By 2:30 in the
 
 Yet year after year, I watched our store managers enforce a strict employee dress code: clean, professional shoes, no scuffed work boots, and no sloppy neon running shoes.
 
-Over thirty-one years, I watched dozens of wonderful women leave retail for good before they hit fifty. They did not quit because they disliked customer service. They quit because their heels could no longer survive standing on that floor.
+Over thirty-two years, I watched dozens of wonderful women leave retail for good before they hit fifty. They did not quit because they disliked customer service. They quit because their heels could no longer survive standing on that floor.
 
 My own breaking point came in December of 2004, ten years into my career. I was forty-seven years old.
 
@@ -114,13 +114,13 @@ The veteran floor ladies guarded that shoe like an unspoken secret. You had to p
 
 Later that week, Miss Gertrude helped me order my first pair.
 
-They carried me through the next fifteen Christmases. I never leaned against my register counter again. I reached the final bell at 9:00 p.m. with energy left to spare, and my heels stopped throbbing.
+They carried me through the next sixteen Christmases. I never leaned against my register counter again. I reached the final bell at 9:00 p.m. with energy left to spare, and my heels stopped throbbing.
 
 Then, around 2020, my original shoe brand was discontinued.
 
-Over the next three years, I tried to replace them with whatever the shoe stores recommended: \$85 memory foam shoes that crushed flat before lunch, \$160 clogs that felt like concrete blocks, and \$140 walking sneakers that squeezed my toes purple.
+Over the next six years, I tried to replace them with whatever the shoe stores recommended: \$85 memory foam shoes that crushed flat before lunch, \$160 clogs that felt like concrete blocks, and \$140 walking sneakers that squeezed my toes purple.
 
-By November of this year, at age sixty-nine, that old sickening heel throb had returned with a vengeance. I found myself leaning on the register again, wondering if this 31st Christmas would be the year I finally had to surrender my badge and resign.
+By November of this year, at age sixty-nine, that old sickening heel throb had returned with a vengeance. I found myself leaning on the register again, wondering if this 32nd Christmas would be the year I finally had to surrender my badge and resign.
 
 Then came the first week of this December.
 
@@ -144,7 +144,7 @@ She lifted one foot so I could examine the sole. "A podiatrist recommended them 
 
 Martha explained that the anatomical arch support is structural, built directly into the foundation of the shoe so there is no loose foam insert to pack down under your body weight. It holds your arches upright even when you are standing in one three-foot square for nine hours.
 
-"The heel cushioning absorbs the shock of slab concrete through your entire shift," Martha added. "And the stretch-knit upper gives naturally as your feet swell in the afternoon, so your toes never feel squeezed."
+"The heel cushioning absorbs the shock of slab concrete through your entire shift," Martha added. "And the stretch-knit upper gives naturally as your feet swell in the afternoon, so your toes have room to rest without feeling cramped."
 
 The minute my shift ended, I went home and looked them up online. They were \$59.95. I had spent \$160 on clogs that felt like bricks. Sixty dollars felt almost too reasonable, so I checked the policy.
 
@@ -220,4 +220,4 @@ Right now, Comfort Wear is running their New Year Sale: 40% off your entire orde
 
 **H3:** You are not walking on the sales floor. You are planted. Running shoes are tuned to bounce a stride forward, and standing in one place packs that soft foam flat before your first lunch break.
 
-**H4:** For thirty-one Christmases on the department store floor, the veteran saleswomen behind the coat counter shared an unspoken survival secret. The shoppers only saw the velvet garlands, but our survival was hidden beneath the register.
+**H4:** For thirty-two Christmases on the department store floor, the veteran saleswomen behind the coat counter shared an unspoken survival secret. The shoppers only saw the velvet garlands, but our survival was hidden beneath the register.
