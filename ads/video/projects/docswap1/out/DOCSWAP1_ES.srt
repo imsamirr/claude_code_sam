@@ -1,163 +1,107 @@
 1
-00:00:00,000 --> 00:00:00,780
-Los Hoka.
+00:00:00,000 --> 00:00:01,606
+Los Hoka. 3 de 10.
 
 2
-00:00:01,020 --> 00:00:01,560
-3 de 10.
-
-3
-00:00:01,760 --> 00:00:02,900
+00:00:01,760 --> 00:00:02,960
 Tienen demasiado cojín.
 
-4
-00:00:03,040 --> 00:00:06,040
+3
+00:00:03,080 --> 00:00:05,862
 Para la hora 4, ya sientes que tu pie no puede sostenerte.
 
+4
+00:00:06,010 --> 00:00:08,469
+Los Crocs Classics. 7.8 de 10.
+
 5
-00:00:06,160 --> 00:00:07,140
-Los Crocs Classics.
+00:00:08,589 --> 00:00:10,504
+Baratos, sí, pero cero soporte de arco.
 
 6
-00:00:07,320 --> 00:00:08,200
-7.8 de 10.
-
-7
-00:00:08,420 --> 00:00:08,820
-Baratos.
-
-8
-00:00:09,000 --> 00:00:10,500
-Sí, pero cero soporte de arco.
-
-9
-00:00:10,600 --> 00:00:12,740
+00:00:10,624 --> 00:00:12,556
 Para el almuerzo, el pie ya te está gritando.
 
+7
+00:00:12,690 --> 00:00:15,154
+Los Skech*rs Go Walk. 8.1 de 10.
+
+8
+00:00:15,274 --> 00:00:19,070
+No están mal por $65. Pero para la semana 3, se aplastan.
+
+9
+00:00:19,280 --> 00:00:21,821
+Los Nike Air Max. 8.2 de 10.
+
 10
-00:00:12,840 --> 00:00:14,260
-Los Skech*rs Go Walk.
+00:00:21,941 --> 00:00:25,556
+Mira, son tenis para correr. No están hechos para pasar 12 horas de pie.
 
 11
-00:00:14,380 --> 00:00:15,220
-8.1 de 10.
-
-12
-00:00:15,260 --> 00:00:17,060
-No están mal por $65.
-
-13
-00:00:17,240 --> 00:00:19,100
-Pero para la semana 3, se aplastan.
-
-14
-00:00:19,300 --> 00:00:20,620
-Los Nike Air Max.
-
-15
-00:00:20,860 --> 00:00:21,760
-8.2 de 10.
-
-16
-00:00:22,000 --> 00:00:23,280
-Mira, son tenis para correr.
-
-17
-00:00:23,440 --> 00:00:25,360
-No están hechos para pasar 12 horas de pie.
-
-18
-00:00:25,560 --> 00:00:28,120
+00:00:25,676 --> 00:00:28,225
 Encima, son estrechos y el pie se te hincha como un globo.
 
-19
-00:00:28,240 --> 00:00:28,800
-Los Brooks.
+12
+00:00:28,345 --> 00:00:29,939
+Los Brooks. 8.3 de 10.
 
-20
-00:00:28,920 --> 00:00:29,720
-8.3 de 10.
+13
+00:00:30,059 --> 00:00:32,493
+Pesados. Hacen que hasta caminar te cueste más trabajo.
 
-21
-00:00:29,720 --> 00:00:30,440
-Pesados.
-
-22
-00:00:30,540 --> 00:00:32,480
-Hacen que hasta caminar te cueste más trabajo.
-
-23
-00:00:32,620 --> 00:00:34,060
+14
+00:00:32,613 --> 00:00:34,060
 Por eso creamos Comfort Wear.
 
-24
-00:00:34,200 --> 00:00:36,800
+15
+00:00:34,180 --> 00:00:36,777
 No diseñamos estos tenis para corredores de maratón.
 
-25
-00:00:36,880 --> 00:00:39,780
-Los diseñamos para enfermeras que hacen turnos de 12 horas.
+16
+00:00:36,897 --> 00:00:41,476
+Los diseñamos para enfermeras que hacen turnos de 12 horas, donde sentarse no es una opción.
 
-26
-00:00:40,040 --> 00:00:41,720
-Donde sentarse no es una opción.
+17
+00:00:41,800 --> 00:00:46,070
+Tienen punta ancha, o sea que a la hora 6, tu pie no está apretado como en una prisión.
 
-27
-00:00:41,800 --> 00:00:42,760
-Tienen punta ancha.
+18
+00:00:46,360 --> 00:00:50,487
+Además, soporte de arco de verdad, para que no llegues cojeando al carro al final del turno.
 
-28
-00:00:42,900 --> 00:00:46,140
-O sea que a la hora 6, tu pie no está apretado como en una prisión.
+19
+00:00:50,820 --> 00:00:55,682
+Y la suela antideslizante, para que no hagas ese pasito raro cuando el piso del hospital está recién trapeado.
 
-29
-00:00:46,360 --> 00:00:48,140
-Además, soporte de arco de verdad.
+20
+00:00:56,280 --> 00:01:00,597
+Y malla que respira, para que tu pie no se convierta en una criatura del pantano a mitad de turno.
 
-30
-00:00:48,320 --> 00:00:50,720
-Para que no llegues cojeando al carro al final del turno.
-
-31
-00:00:50,820 --> 00:00:56,080
-Y la suela antideslizante para que no hagas ese pasito raro cuando el piso del hospital está recién trapeado.
-
-32
-00:00:56,280 --> 00:00:57,220
-Y malla que respira.
-
-33
-00:00:57,220 --> 00:01:00,860
-Para que tu pie no se convierta en una criatura del pantano a mitad de turno.
-
-34
-00:01:01,000 --> 00:01:05,820
+21
+00:01:01,000 --> 00:01:05,773
 Las demás marcas agarraron un tenis de correr y le pegaron un sticker que dice aprobado para el trabajo.
 
-35
-00:01:06,000 --> 00:01:09,780
-Los nuestros los hicimos desde cero pensando en el dolor real de las enfermeras.
+22
+00:01:06,000 --> 00:01:09,710
+Los nuestros los hicimos desde cero, pensando en el dolor real de las enfermeras.
 
-36
-00:01:09,880 --> 00:01:12,540
+23
+00:01:09,880 --> 00:01:12,292
 Por eso puedes agarrar un turno extra sin que te dé pavor.
 
-37
-00:01:12,720 --> 00:01:16,660
+24
+00:01:12,720 --> 00:01:16,262
 Por eso las enfermeras están dejando sus Hoka de $180 por estos.
 
-38
-00:01:16,940 --> 00:01:19,640
-Además, te damos 45 días para probarlos.
+25
+00:01:16,926 --> 00:01:19,713
+Además, te damos 30 días para probarlos.
 
-39
-00:01:19,900 --> 00:01:22,220
-La mayoría de las marcas se asustan a los 30.
+26
+00:01:19,833 --> 00:01:22,290
+La mayoría de las marcas no los aceptan usados.
 
-40
-00:01:22,380 --> 00:01:24,960
-Si no sobreviven tus próximos tres turnos de 12,
-
-41
-00:01:24,960 --> 00:01:25,880
-los devuelves.
+27
+00:01:22,410 --> 00:01:25,903
+Si no sobreviven tus próximos tres turnos de 12, los devuelves.
