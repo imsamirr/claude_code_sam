@@ -48,3 +48,9 @@ COM55's first 3 s: studio, silent white-box headline over a blurred shoe, the do
 - Sticker: 60% OFF / + FREE SHIPPING. Badge: 30-DAY MONEY-BACK GUARANTEE (R5 and end card). End card: HOLIDAY SALE / 60% OFF SITEWIDE / + FREE SHIPPING / HSA/FSA ELIGIBLE / SHOP NOW.
 - Home page photo: crop below "Shop Sale Now", so no countdown, "+ FREE GIFTS" or "BUY 2 PAIRS". Reviews recording: cropped below its "July 4th Summer Sale – Up to 40% Off" bar. No dates anywhere.
 - Kept as recorded (Samir to decide): "$200" for Orthofeet. Doctor name: none on screen or in VO.
+
+## v3 (2026-12-15, the user's four notes)
+- No spoken hook: the ad opens on COM55's Hoka score; each hook is the page's headline on that shot for 0–3 s (`HOOKS`, `HEAD_SECS`). The cloned hook lines and lip-syncs (gen/lip) are no longer used; the body re-records still are.
+- Every caption redrawn (`ORIG_CAPS` for COM55's frames, `CAPS` for the re-records): black Montserrat-800 72 px on white boxes at y 1381; COM55's burned captions painted out first (`clean_caption_band`, limited to the old caption's own box). Full brand names, digits for numbers.
+- Punch-ins between scores (`ZOOM`). Every hook is 67.8 s.
+- Review: COM511-H1..H3-v3 (v2 superseded; v1 rows and assets deleted for platform space). Drive folder holds only v3.

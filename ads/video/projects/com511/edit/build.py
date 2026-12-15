@@ -16,17 +16,27 @@ CAPF = str(FONTS / "Montserrat-600.ttf"); HEAVY = str(FONTS / "Montserrat-800.tt
 REF = "reference/COM55.mp4"; LIB = "stock/lib/"
 VW = json.load(open("vo/words.json"))
 
-HOOKS = {  # headline words: StefanBrain's in-scene headlines on the script page (title case of the page's caps)
-    "H1": dict(head="Doctor Rates 4 Most Expensive Senior Walking Shoes", burst_word=2,   # "four"
-               caps=[(9, 10, "for seniors,"), (11, 13, "out of 10.")]),
-    "H2": dict(head="Are $160 Senior Walking Shoes Worth It?", burst_word=10,          # "walking"
-               caps=[(10, 11, "on walking shoes,"), (12, 15, "so let's rate them"), (16, 18, "out of 10.")]),
-    "H3": dict(head="Doctor Rates 4 Senior Shoes (Before You Spend $160)", burst_word=14,  # "four"
-               caps=[(11, 13, "a doctor rates"), (14, 17, "four of the most"), (18, 19, "expensive pairs"), (20, 22, "out of 10.")]),
+HOOKS = {  # StefanBrain's in-scene headlines from the script page; no spoken hook (user, 2026-12-15: "the podiatrist does not need to read the hook, it should transition directly into rating shoes")
+    "H1": "Doctor Rates 4 Most Expensive Senior Walking Shoes",
+    "H2": "Are $160 Senior Walking Shoes Worth It?",
+    "H3": "Doctor Rates 4 Senior Shoes (Before You Spend $160)",
 }
+HEAD_SECS = 3.0
+# captions over COM55's own frames (source seconds), full brand names and digits (user, 2026-12-15)
+ORIG_CAPS = [
+    (7.93, "Hoka Bondi."), (8.75, "3 out of 10,"), (9.50, "the cushioning is so high,"), (10.55, "it shifts your balance"), (11.44, "and puts strain"), (12.20, "directly on your knees."),
+    (18.87, "Brooks."), (19.58, "4 out of 10,"), (20.34, "the arch compresses"), (21.16, "under your weight."), (22.45, "Plantar fasciitis"), (23.20, "doesn't get better in these."),
+    (24.43, "Vionic."), (25.05, "4 out of 10,"), (26.08, "toe box is too narrow."), (27.32, "If you have bunions"), (28.14, "or arthritis,"), (28.94, "these make it worse."),
+    (29.93, "Orthofeet."), (31.10, "3 out of 10."), (32.14, "$200"), (32.58, "and the arch is still"), (34.42, "in the wrong position"), (35.14, "for most feet."),
+    (36.23, "ComfortWear Ortho Stretch."), (38.08, "10 out of 10."), (39.30, "Why 10 out of 10?"), (40.20, "It gets everything right"), (41.44, "for feet that have"), (42.24, "changed with age."),
+    (43.50, "Firm arch support,"), (44.86, "not foam,"), (45.54, "holds all day"), (46.44, "instead of collapsing"), (47.32, "by noon."),
+    (57.37, "Slip resistant sole."),
+]
+# punch-ins between scores (source frame ranges, zoom)
+ZOOM = [(328, 407, 1.12), (733, 898, 1.10), (1087, 1172, 1.12)]
 # word-index caption chunks for the re-recorded body lines (display text = the script page's words)
 CAPS = {
-    "R1": [(9, 11, "especially for anyone"), (12, 13, "dealing with"), (14, 16, "bunions or arthritis.")],
+    "R1": [(0, 5, "Wide toe box so your toes"), (6, 8, "can spread naturally,"), (9, 11, "especially for anyone"), (12, 13, "dealing with"), (14, 16, "bunions or arthritis.")],
     "R2": [(0, 3, "Elastic no-tie laces"), (4, 8, "with a heel pull tab,"), (9, 12, "so there are no"), (13, 15, "laces to tie,"), (16, 19, "just pull the tab.")],
     "R3": [(0, 4, "And the stretch-knit upper"), (5, 8, "gives your feet room"), (9, 11, "as they swell"), (12, 14, "by the afternoon.")],
     "R4": [(0, 3, "Women across the country"), (4, 6, "have already switched.")],
@@ -38,8 +48,6 @@ def wt(k, i): return VW[k]["words"][i][1]
 def timeline(hook):
     """list of segments: dict(kind, dur, video..., audio...)"""
     T = []
-    hd = VW[hook]["dur"] + 0.12
-    T.append(dict(name=hook, kind="hook", dur=hd, vo=hook, music=(0.0, hd)))
     T.append(dict(name="hoka", kind="orig", f0=238, f1=407))                       # 0:07.933-0:13.567 Hoka Bondi 3/10
     T.append(dict(name="brooks_to_why10", kind="orig", f0=566, f1=1305))           # 0:18.867-0:43.500 Brooks, Vionic, Orthofeet, CW 10/10, why
     T.append(dict(name="firm_arch", kind="orig", f0=1305, f1=1441))                # 0:43.5-0:48.033 as recorded
@@ -72,15 +80,17 @@ def timeline(hook):
 
 # ------------------------------------------------------------------ text layers
 _D = ImageDraw.Draw(Image.new("RGB", (1, 1)))
-def caption_layer(text, size=47):
-    """COM55 caption: white sentence case, semibold, soft dark drop shadow, centred at y 1381"""
-    f = ImageFont.truetype(CAPF, size)
-    while _D.textlength(text, font=f) > 900: f = ImageFont.truetype(CAPF, f.size - 2)
-    w = int(_D.textlength(text, font=f)); a, d = f.getmetrics(); im = Image.new("RGBA", (w + 60, a + d + 60), (0, 0, 0, 0))
-    sh = Image.new("RGBA", im.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).text((32, 33), text, font=f, fill=(0, 0, 0, 235), stroke_width=4, stroke_fill=(0, 0, 0, 235))
-    im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(5)))
-    ImageDraw.Draw(im).text((30, 30), text, font=f, fill=(255, 255, 255, 255), stroke_width=2, stroke_fill=(0, 0, 0, 150))
-    arr = np.asarray(im, np.float32); return arr, (W - arr.shape[1]) // 2, 1381 - arr.shape[0] // 2 - 6
+_CAPC = {}
+def caption_layer(text, size=72):
+    """big boxed caption (user, 2026-12-15: "Text caption is too small"): black heavy sentence case on a white rounded box, centred at y 1381"""
+    if text in _CAPC: return _CAPC[text]
+    f = ImageFont.truetype(HEAVY, size)
+    while _D.textlength(text, font=f) > 940: f = ImageFont.truetype(HEAVY, f.size - 2)
+    w = int(_D.textlength(text, font=f)); a, d = f.getmetrics(); px, py = 30, 14; bw, bh = w + 2 * px, a + d + 2 * py
+    im = Image.new("RGBA", (bw + 40, bh + 40), (0, 0, 0, 0)); sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((20, 26, bw + 20, bh + 26), 24, fill=(0, 0, 0, 110)); im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(8)))
+    dr = ImageDraw.Draw(im); dr.rounded_rectangle((20, 20, bw + 20, bh + 20), 24, fill=(255, 255, 255, 255)); dr.text((20 + px, 20 + py - 4), text, font=f, fill=(0, 0, 0))
+    arr = np.asarray(im, np.float32); _CAPC[text] = (arr, (W - arr.shape[1]) // 2, 1381 - arr.shape[0] // 2); return _CAPC[text]
 
 def headline_layer(text):
     """COM55 hook look: black bold title case in one white box, top safe area"""
@@ -94,7 +104,7 @@ def headline_layer(text):
     ImageDraw.Draw(sh).rounded_rectangle((20, 26, bw + 20, bh + 26), 18, fill=(0, 0, 0, 90)); im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(8)))
     dr = ImageDraw.Draw(im); dr.rounded_rectangle((20, 20, bw + 20, bh + 20), 18, fill=(255, 255, 255, 250))
     for i, l in enumerate(lines): dr.text((20 + (bw - _D.textlength(l, font=f)) / 2, 34 + i * lh), l, font=f, fill=(0, 0, 0))
-    arr = np.asarray(im, np.float32); return arr, (W - arr.shape[1]) // 2, 1300
+    arr = np.asarray(im, np.float32); return arr, (W - arr.shape[1]) // 2, 1290
 
 def sticker_layers():
     def box(t, size, fg, bg, padx, pady, rad, font=BLACK):
@@ -187,10 +197,23 @@ def shot_frames(sh, n):
     return read_frames(sh["src"], sh["ss"], n)
 
 def clean_caption_band(fr):
-    """paint out COM55's burned caption over the navy scrubs (hook source take only)"""
-    band = fr[1310:1460, 60:1020]; m = ((band.min(2) > 175) | (band.max(2) < 28)).astype(np.uint8) * 255
-    m = cv2.dilate(m, np.ones((9, 9), np.uint8)); out = fr.copy()
-    out[1310:1460, 60:1020] = cv2.inpaint(np.ascontiguousarray(band), m, 7, cv2.INPAINT_TELEA); return out
+    """paint out COM55's burned caption (white text with a dark outline) before the new caption goes on"""
+    band = fr[1315:1445, 60:1020]; white = band.min(2) > 205; dark = band.max(2) < 50
+    text = white & (cv2.dilate(dark.astype(np.uint8), np.ones((7, 7), np.uint8)) > 0)    # white strokes with the dark outline next to them
+    ys, xs = np.where(text)
+    if len(ys) < 40: return fr
+    y0, y1, x0, x1 = max(0, ys.min() - 8), ys.max() + 9, max(0, xs.min() - 8), xs.max() + 9
+    m = np.zeros(white.shape, np.uint8); m[y0:y1, x0:x1] = ((white | dark)[y0:y1, x0:x1]) * 255
+    m = cv2.dilate(m, np.ones((7, 7), np.uint8)); out = fr.copy()
+    out[1315:1445, 60:1020] = cv2.inpaint(np.ascontiguousarray(band), m, 5, cv2.INPAINT_TELEA); return out
+
+def zoom(fr, z):
+    big = cv2.resize(fr, (int(W * z), int(H * z))); y0 = int((big.shape[0] - H) * 0.35); x0 = (big.shape[1] - W) // 2
+    return np.ascontiguousarray(big[y0:y0 + H, x0:x0 + W])
+
+def orig_caption(ts, f0):
+    cur = [c for s0, c in ORIG_CAPS if s0 <= ts + 0.001 and s0 >= f0 / FPS - 0.05]
+    return cur[-1] if cur else None
 
 def _fit(p, w):
     im = Image.open(p).convert("RGBA"); return np.asarray(im.resize((w, int(im.height * w / im.width)), Image.LANCZOS), np.float32)
@@ -240,31 +263,27 @@ def render(hook, preview=False):
     st1, st2 = sticker_layers(); bdg = badge_layer(); endl, arrow = end_layer(); written = 0; srt = []
     for seg in T:
         n = int(round((seg["t0"] + seg["dur"]) * FPS)) - written
-        if seg["kind"] == "hook":
-            raw = subprocess.run(["ffmpeg", "-v", "error", "-i", f"gen/lip/{hook}.mp4", "-vf", f"fps={FPS}", "-frames:v", str(n), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
-            frs = np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3)
-            if len(frs) < n: frs = np.concatenate([frs, np.repeat(frs[-1:], n - len(frs), 0)])
-            hd = HOOKS[hook]; hl = headline_layer(hd["head"]); tb = wt(hook, hd["burst_word"]); caps = [(wt(hook, a), c) for a, b, c in hd["caps"]]
-            for i in range(n):
-                t = i / FPS; fr = clean_caption_band(frs[i])
-                if t >= 3.0:                                                            # picture change by 3 s: punch-in on her face
-                    z = 1.14; big = cv2.resize(fr, (int(W * z), int(H * z))); y0 = int(H * 0.10 * (z - 1) / 0.14 * 0.6); x0 = (big.shape[1] - W) // 2
-                    fr = big[y0:y0 + H, x0:x0 + W].copy()
-                k = int(np.floor((t - tb) / 0.42))
-                if 0 <= k < 4:                                                          # the four expensive shoes, 0.42 s each, at chest height
-                    c = CUTS[k]; s = min(1.0, 0.8 + (t - tb - k * 0.42) * 2.5); c2 = scaled(c, s * 0.98)
-                    blend(fr, c2, (W - c2.shape[1]) // 2, 1120 - c2.shape[0] // 2)
-                if t < 3.0: blend(fr, hl[0], hl[1], hl[2])
-                else:
-                    cur = [c for s0, c in caps if s0 - 0.05 <= t]
-                    if cur: L = caption_layer(cur[-1]); blend(fr, *L)
-                enc.stdin.write(fr.tobytes())
-            for j, (s0, c) in enumerate(caps):
-                e0 = caps[j + 1][0] if j + 1 < len(caps) else seg["dur"]; srt.append((seg["t0"] + s0, seg["t0"] + e0, c))
-        elif seg["kind"] == "orig":
+        if seg["kind"] == "orig":
             frs = orig_frames(seg["f0"], seg["f1"])
             if len(frs) < n: frs = np.concatenate([frs, np.repeat(frs[-1:], n - len(frs), 0)])
-            for i in range(n): enc.stdin.write(patch_orig(frs[i], seg['f0'] + i).tobytes())
+            hl = headline_layer(HOOKS[hook]) if seg["t0"] == 0 else None
+            for i in range(n):
+                fn = seg["f0"] + min(i, seg["f1"] - seg["f0"] - 1); ts = fn / FPS
+                fr = clean_caption_band(patch_orig(frs[i], fn))
+                for a0, a1, z in ZOOM:
+                    if a0 <= fn < a1: fr = zoom(fr, z)
+                t = seg["t0"] + i / FPS
+                if hl is not None and t < HEAD_SECS: blend(fr, *hl)
+                else:
+                    c = orig_caption(ts, seg["f0"])
+                    if c: blend(fr, *caption_layer(c))
+                enc.stdin.write(fr.tobytes())
+            caps = [(s0, c) for s0, c in ORIG_CAPS if seg["f0"] / FPS - 0.05 <= s0 < seg["f1"] / FPS]
+            for j, (s0, c) in enumerate(caps):
+                e0 = caps[j + 1][0] if j + 1 < len(caps) else seg["f1"] / FPS
+                a = seg["t0"] + s0 - seg["f0"] / FPS; b = seg["t0"] + e0 - seg["f0"] / FPS
+                if hl is not None: a = max(a, HEAD_SECS)
+                if b > a: srt.append((a, b, c))
         elif seg["kind"] == "vo":
             k = seg["vo"]; caps = [(wt(k, a) - 0.05, c) for a, b, c in CAPS.get(k, [])]
             st = 0.0; done = 0
@@ -272,7 +291,7 @@ def render(hook, preview=False):
                 m = int(round((st + sh["dur"]) * FPS)) - done if sh is not seg["shots"][-1] else n - done
                 frs = shot_frames(sh, m)
                 for i in range(m):
-                    t = (done + i) / FPS; fr = frs[i]
+                    t = (done + i) / FPS; fr = clean_caption_band(frs[i]) if sh.get("orig") else frs[i]
                     if sh.get("sticker"):
                         u = t - st; s = max(1.0, 1.9 - u * 4.5); a1 = min(1.0, u * 6)
                         l1 = scaled(st1, s); blend(fr, l1, (W - l1.shape[1]) // 2, 470 - l1.shape[0] // 2, a1)
@@ -282,7 +301,7 @@ def render(hook, preview=False):
                         b2 = scaled(bdg, s * 0.85); blend(fr, b2, 175 - b2.shape[1] // 2, 450 - b2.shape[0] // 2, min(1.0, u * 6))
                     else:
                         cur = [c for s0, c in caps if s0 <= t]
-                        if cur and not sh.get("orig"): blend(fr, *caption_layer(cur[-1]))
+                        if cur: blend(fr, *caption_layer(cur[-1]))
                     enc.stdin.write(fr.tobytes())
                 done += m; st += sh["dur"]
             for j, (s0, c) in enumerate(caps):
@@ -299,15 +318,8 @@ def render(hook, preview=False):
     write_srt(hook, T, srt); print("wrote", out, round(total, 2), "s", flush=True)
 
 def write_srt(hook, T, srt):
-    # COM55's own burned captions on the kept doctor sections are transcribed from the original word timings
-    W55 = json.load(open("reference/COM55_words.json")); rows = list(srt)
+    rows = list(srt)
     for seg in T:
-        if seg["kind"] == "orig":
-            a, b = seg["f0"] / FPS, seg["f1"] / FPS
-            for s in W55:
-                if a - 0.05 <= s["s"] < b: rows.append((seg["t0"] + s["s"] - a, seg["t0"] + min(s["e"], b) - a, s["t"]))
-        if seg["kind"] == "vo" and seg["vo"] == "R1":
-            rows.append((seg["t0"], seg["t0"] + wt("R1", 9) - 0.05, "Wide toe box so your toes can spread naturally,"))
         if seg["kind"] == "vo" and seg["vo"] == "R5":
             rows.append((seg["t0"], seg["t0"] + seg["dur"], "Right now you can get 60% off sitewide plus free shipping, backed by a 30-day money-back guarantee."))
         if seg["kind"] == "end": rows.append((seg["t0"], seg["t0"] + 1.2, "Link is below."))
