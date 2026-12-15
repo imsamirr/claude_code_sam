@@ -1,0 +1,30 @@
+{
+ "order": "Set 1 (in progress, weeks/2026-W51-refs) -> set 2 -> set 3 -> set 4. Same 5 angles (Disney, Nurse, Travel, Knee Pain, Arthritis) unless the user says otherwise.",
+ "set2": {
+  "requested": "2026-12-15 (user, mid-batch): 'Work on these next, do not forget.'",
+  "refs": [
+   "reference/benchmarks/r51b_ref_search_bar.jpg (Hike: search bar over real photo of hands tying shoe)",
+   "reference/benchmarks/r51b_ref_4_reasons.jpg (serif '4 reasons X over 55 are switching' numbered list + 3 products)",
+   "reference/benchmarks/r51b_ref_stop_wearing.jpg (dark bg 'STOP WEARING X.' product + arrow callouts + check list)",
+   "reference/benchmarks/r51b_ref_ms_paint.jpg + r51b_ref_ms_paint_shift.jpg (Stepprs MS Paint scribble, '<pain> WILL BE GONE', was/now price)"
+  ],
+  "plan": "Same 5 angles (Disney, Nurse, Travel, Knee Pain, Arthritis) unless the user says otherwise. Folder weeks/2026-W51-refs2."
+ },
+ "set3": {
+  "requested": "2026-12-15 'Then work on these'",
+  "refs": [
+   "r51c_ref_question_callout.jpg (Musabela: 'Knee pain changing your plans?' shoe + sole + feature callout + inset photo + offer bar)",
+   "r51c_ref_festive_sale_brace.jpg (2-line headline, product on foot, sale tag block, bottom brand bar)",
+   "r51c_ref_still_in_cart.jpg (cart reminder 'STILL IN YOUR CART' + 3 products + green button; drop ends-tonight/BOGO)",
+   "r51c_ref_short_lines_icons.jpg ('Long shifts. More toe room.' pair + 4 icon bullets + pill)",
+   "r51c_ref_floors_fsa.jpg ('HARDWOOD FLOORS ARE WRECKING YOUR FEET.' + FSA/HSA button + product carousel strip)"
+  ]
+ },
+ "set4": {
+  "requested": "2026-12-15 'And also these'",
+  "refs": [
+   "r51d_ref_hsa_callouts.jpg (g.defy 'USE YOUR HSA/FSA DOLLARS!' floating shoe, arrow callouts, check list, seal)",
+   "r51d_ref_warehouse_pov.jpg ('POV: our warehouse after our 60% off deal went live' bin of boxes; drop final chance/last pallet)"
+  ]
+ }
+}

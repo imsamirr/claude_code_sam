@@ -2755,6 +2755,26 @@
     "study_m1140437738589238": {
       "file": "weeks/2026-W50-board-study/comp/m1140437738589238.jpg",
       "use_for": "BOARD STUDY ref (user asked for all 45, 2026-12-08): Hollow coupon: Perforated Holiday Newspaper Coupon. Recreate the layout; never their brand, product or claims."
+    },
+    "r51_ref_comparison_table": {
+      "file": "reference/benchmarks/r51_ref_comparison_table.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-15 (Disney/Nurse/Travel/Knee/Arthritis batch): Pink 2-line headline (2nd line in highlight bar) + 3 products in a row + 3-column check/cross table. Layout only; never their words, product or claims."
+    },
+    "r51_ref_sticky_knee": {
+      "file": "reference/benchmarks/r51_ref_sticky_knee.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-15 (Disney/Nurse/Travel/Knee/Arthritis batch): Real couch phone photo: bare knee with two handwritten sticky notes, hand holding the product. Layout only; never their words, product or claims."
+    },
+    "r51_ref_benefit_list": {
+      "file": "reference/benchmarks/r51_ref_benefit_list.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-15 (Disney/Nurse/Travel/Knee/Arthritis batch): Light bg, big 2-line headline with highlight behind key phrase, grey subhead, 4 dot bullets, products right, dark pill button. Layout only; never their words, product or claims."
+    },
+    "r51_ref_sorry_letter": {
+      "file": "reference/benchmarks/r51_ref_sorry_letter.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-15 (Disney/Nurse/Travel/Knee/Arthritis batch): Black screen apology letter: big white 2-line caps headline, typed paragraphs, sign-off, P.S.. Layout only; never their words, product or claims."
+    },
+    "r51_ref_flare_glow": {
+      "file": "reference/benchmarks/r51_ref_flare_glow.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-15 (Disney/Nurse/Travel/Knee/Arthritis batch): Real photo of older woman at home holding product, glowing orange fire effect over the sore body part, 2-line bold caps headline (white question, yellow answer). Layout only; never their words, product or claims."
     }
   },
   "benchmarks_note": "User 2026-10-13: 'the quality is not good, use these statics as references; you should know the benchmark'. Every concept sets 'benchmark' to the closest key; generate.py attaches that image as a style/quality reference.",

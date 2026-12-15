@@ -1,0 +1,82 @@
+{
+ "chat": "chat_040835ced7ae4922b13c41bebd2a1587",
+ "ads": [
+  {
+   "ref": "R1",
+   "persona": "The Active Senior / Retiree (Ages 60 to 80+)",
+   "slots": {
+    "headline_line1": "Cushions every hard step,",
+    "headline_line2_highlight": "softer feel on hard floors.",
+    "col1_label": "Flat Insoles",
+    "col1_sub": "packs down fast",
+    "col2_label": "Stiff Sneakers",
+    "col2_sub": "jars on impact",
+    "col3_label": "Comfort Wear",
+    "col3_sub": "cushioned rocker sole",
+    "row1": "Shock-absorbing heel cushion",
+    "row2": "Built-in arch support",
+    "row3": "Bungee no-tie laces"
+   },
+   "primary_text": "Walking on unyielding tile, laminate, or hardwood floors in flat insoles or stiff sneakers makes every step feel harsh and unyielding. The women's Ortho Stretch Cushion Shoe is engineered for all-day comfort, combining a thick cushioned heel and rocker sole that soften every foot strike on hard ground. Built-in anatomical arch support stabilizes your stride, while bungee no-tie laces let you slip them on without bending over.\n\nDuring our Holiday Sale, get 60% off sitewide for just $59.95, plus free gifts and free shipping. Try them for 30 days with our full money-back guarantee. If you are not completely satisfied, return them for a 100% full refund. Use code LEAKED10 at checkout for an extra 10% off. HSA/FSA eligible (many FSA funds expire Dec 31).",
+   "fb_headline": "Shock-Absorbing Comfort Shoes",
+   "fb_description": "$59.95 + 30-Day Full Refund",
+   "why": "Direct comparison knocks out temporary foam insoles and rigid sneakers, highlighting our cushioned rocker sole and arch support for softer walking on hard floors."
+  },
+  {
+   "ref": "R2",
+   "persona": "The Active Senior / Retiree (Ages 60 to 80+)",
+   "slots": {
+    "note1": "My knees hated hard tile floors",
+    "note2": "Cushioned soles soften every hard step"
+   },
+   "primary_text": "Hard tile, laminate, and concrete floors offer zero give, making every step feel harsh and unyielding in flat or rigid shoes. For women 55 and older, stiff everyday footwear can turn simple household chores into a grueling slog on hard surfaces. The women's Ortho Stretch Cushion Shoe replaces that rigid feel with a podiatrist-recommended cushioned rocker sole that softens heel strike on hard ground. Featuring built-in arch support to steady your stride and elastic bungee laces that slip on easily without tying, it is designed for all-day comfort.\n\nClaim our Holiday Sale price of $59.95 (60% off sitewide) with free gifts and free shipping included. Test them inside your home for 30 days. If you do not love how soft and supportive walking feels, return them for a full refund within 30 days. Enter code LEAKED10 at checkout for an extra 10% off. HSA/FSA eligible (many FSA plans expire Dec 31).",
+   "fb_headline": "Cushions Every Step on Tile",
+   "fb_description": "$59.95 + Free Gifts Today",
+   "why": "Handwritten sticky note on knee captures authentic personal frustration with hard floors, while presenting our cushioned rocker sole for a softer walking feel."
+  },
+  {
+   "ref": "R3",
+   "persona": "The Plus-Size / Heavy-Weight Woman",
+   "slots": {
+    "headline": "Soft cushioned comfort [on hard floors].",
+    "subhead": "Doctor-recommended cushioning built for all-day walking.",
+    "bullet1": "Cushioned heel softens hard floor impact",
+    "bullet2": "Built-in arch support steadies your stride",
+    "bullet3": "Bungee toggle laces, no tying needed",
+    "bullet4": "Roomy toe box with stretch knit",
+    "button": "SHOP NOW"
+   },
+   "primary_text": "Long days spent on rigid tile, hardwood, or concrete floors make every step feel harsh and exhausting, especially in flat or thinly cushioned footwear. The women's Ortho Stretch Cushion Shoe provides generous, stable cushioning engineered for all-day walking. Its thick cushioned heel and rocker sole soften every step on hard ground, built-in arch support keeps your foot stable and supported, and the roomy stretch-knit upper lets your toes relax naturally without pinching.\n\nShop our Holiday Sale now to save 60% sitewide at just $59.95, complete with free gifts and free shipping. Try them risk-free for 30 days with our full money-back guarantee. If you are not delighted with how soft and comfortable they feel, receive a 100% full refund. Take an extra 10% off at checkout with code LEAKED10. HSA/FSA eligible (remember many FSA funds expire Dec 31).",
+   "fb_headline": "Doctor-Recommended Comfort Shoes",
+   "fb_description": "Now $59.95 + Free Gifts",
+   "why": "Feature and benefit stack outlines how the cushioned heel, rocker sole, and built-in arch support deliver a softer, more stable walking feel on unyielding floors."
+  },
+  {
+   "ref": "R4",
+   "persona": "The Retail / Big Box / Concrete-Floor Worker",
+   "slots": {
+    "headline": "WE APOLOGIZE. / HARD FLOORS DESERVE REAL CUSHION.",
+    "paragraph1": "Everyday flat shoes and rigid sneakers were never built for long hours on hard tile and concrete floors. Walking on unyielding ground requires thick heel cushioning and stable arch support. You deserved softer comfort.",
+    "offer_paragraph": "During our Holiday Sale, take 60% off sitewide for $59.95. Every order includes free gifts, free shipping, and full HSA/FSA eligibility.",
+    "signoff": "The Comfort Wear Team",
+    "ps": "P.S. Wear them for 30 days. If you are not completely satisfied, get a 100% full refund."
+   },
+   "primary_text": "Standing and walking on polished concrete or supermarket tile for an entire shift feels exhausting in flat, rigid footwear that has zero give. The women's Ortho Stretch Cushion Shoe is engineered specifically for unforgiving floors. Its cushioned rocker sole softens every heel strike, built-in arch support keeps your foot steady and supported, and elastic bungee laces let you slip them on easily with no tying required.\n\nDuring our Holiday Sale, get 60% off sitewide for only $59.95, plus free gifts and free shipping with every order. Test them on your toughest work shifts for 30 days under our 100% full refund money-back guarantee. Enter code LEAKED10 at checkout for an extra 10% off. HSA/FSA eligible (many FSA accounts expire Dec 31).",
+   "fb_headline": "Holiday Sale: 60% Off Comfort Wear",
+   "fb_description": "$59.95 + 30-Day Full Refund",
+   "why": "Apology format interrupts concrete-floor workers with empathy, explaining how cushioned rocker soles and arch support deliver a softer, steadier shift."
+  },
+  {
+   "ref": "R5",
+   "persona": "The Active Senior / Retiree (Ages 60 to 80+)",
+   "slots": {
+    "headline_line1": "WALKING ON HARD FLOORS?",
+    "headline_line2": "SWITCH TO SHOCK-ABSORBING CUSHION"
+   },
+   "primary_text": "Walking across hard kitchen tile or hardwood floors in thin, flat shoes makes every foot strike feel harsh and stiff. The women's Ortho Stretch Cushion Shoe transforms daily steps with a doctor-recommended cushioned rocker sole that softens impact on hard surfaces. Its built-in arch support steadies your stride, the cushioned heel provides cloud-like support, and the stretch-knit fabric with a roomy toe box lets your feet relax naturally without friction.\n\nTake advantage of our Holiday Sale: 60% off sitewide at just $59.95, with free gifts and free shipping included. Walk in them for 30 days; if you do not feel noticeable comfort, return them for a 100% full refund. Use code LEAKED10 at checkout for an extra 10% off. HSA/FSA eligible (many FSA plans expire Dec 31).",
+   "fb_headline": "Doctor-Recommended Comfort Shoes",
+   "fb_description": "Now $59.95 + Free Shipping",
+   "why": "Visual heat effect highlights hard floor impact zones, while copy presents doctor-recommended cushioned rocker soles for a softer, more forgiving walking experience."
+  }
+ ]
+}
