@@ -394,6 +394,13 @@
    "after": 14206.74,
    "used": 334.0,
    "at": "2026-12-15 02:07:03"
+  },
+  {
+   "jobs": "gen/jobs_v2_sit.json",
+   "before": 13903.74,
+   "after": 13772.74,
+   "used": 131.0,
+   "at": "2026-12-15 02:10:46"
   }
  ],
  "V_b02_two": {
@@ -481,15 +488,19 @@
   "task": "4e8edefa036b6eac38feafa2869009a5",
   "kind": "video",
   "prompt": "The tour guide holds the microphone out toward Jen; Jen laughs and leans toward it, Sarah smiles and nods. Locked-off camera, the bench and avenue stay still. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797300432.812687
+  "state": "success",
+  "t": 1797300432.812687,
+  "url": "https://tempfile.aiquickdraw.com/k/4e8edefa036b6eac38feafa2869009a5_1_1797300601_1852.mp4",
+  "credits": 101.0
  },
  "V_h2_mic": {
   "task": "5eea95e22c8d6b67a4e6cf27fa2df60a",
   "kind": "video",
   "prompt": "The guide holds the microphone steady toward Sarah; Sarah laughs and answers with an open-hand gesture while Jen nods along. Locked-off camera. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797300435.4192977
+  "state": "success",
+  "t": 1797300435.4192977,
+  "url": "https://tempfile.aiquickdraw.com/k/5eea95e22c8d6b67a4e6cf27fa2df60a_1_1797300581_9672.mp4",
+  "credits": 101.0
  },
  "V_b01_bucket": {
   "task": "d47c02290b71369ed09b1445aa087bea",
@@ -504,14 +515,18 @@
   "task": "ede5edcc2c013150e9cc911ea2bad4ee",
   "kind": "video",
   "prompt": "She turns toward the short wooden bench at the LEFT edge of the frame, takes two slow limping steps to it and sits down on it heavily, then lets out a long breath. Locked-off camera. The bench is fixed to the ground and stays exactly where it is at the left edge, the same size; no new bench appears; lamp posts and palm trees never move. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797300470.5652444
+  "state": "success",
+  "t": 1797300470.5652444,
+  "url": "https://tempfile.aiquickdraw.com/k/ede5edcc2c013150e9cc911ea2bad4ee_1_1797300635_2536.mp4",
+  "credits": 101.0
  },
  "V_b11_sitV": {
   "task": "718fa298cf6ecd1a5eab11c2c1a732a7",
   "kind": "video",
   "prompt": "She turns toward the short wooden bench at the LEFT edge of the frame, takes two slow limping steps to it and sits down on it heavily, then lets out a long breath. Locked-off camera. The bench is fixed to the ground and stays exactly where it is at the left edge, the same size; no new bench appears; lamp posts and palm trees never move. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797300472.455641
+  "state": "success",
+  "t": 1797300472.455641,
+  "url": "https://tempfile.aiquickdraw.com/v/718fa298cf6ecd1a5eab11c2c1a732a7_0_1797300540.mp4",
+  "credits": 30.0
  }
 }

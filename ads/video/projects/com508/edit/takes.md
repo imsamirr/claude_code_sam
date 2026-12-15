@@ -54,3 +54,17 @@
 | b16_card | Kie Kling 3.0 pro 5 s | accept | 0-2.6 + 2.85-4.9 | |
 | b17_both | Kie Veo 3.1 Lite 8 s | accept | all | Jen in navy ComfortWear |
 | end | Kie Kling 3.0 pro 5 s | accept | all | |
+
+## v2 (review notes 2026-12-15; edit/remarks_v2.md). All on Kie (Revana $0.05)
+| clip | model | verdict | window |
+|---|---|---|---|
+| V_h2_ask | Veo 3.1 Lite: FAIL (Kie "Audio generation failed", twice incl. h2_mic) -> Kling 3.0 pro 5 s | accept: guide holds the mic to Jen, no jump seen | 0.3-4.8 |
+| V_h2_mic | Kling 3.0 pro 5 s | accept: over the guide's shoulder, mic to Sarah | 0.3-4.8 |
+| V_b01_bucket | Veo 3.1 Lite | accept: full body, feet on the bucket (feet leave it after 6 s) | 0.3-5.5 |
+| V_b09_flat | Veo first/last frame: REJECT (a pale leg drops in, sole never squashes) -> built in the edit from K_b09_flat: the sole band (insole + foam) squashed to a third over 1.8 s with ease, shoe drops onto it, 4 % push-in | accept | 0.2-3.75 |
+| V_b11_heel | Kling 3.0 pro | accept second half only (framing jump at 2.8 s; first half shows the shoe lifting, no crushed foam) | 3.0-4.8 |
+| V_b11_sit | Veo (first try): REJECT, the bench stretches across the frame as she sits (same fault as the note). Kling re-roll: REJECT, framing jump at 2.8 s. Veo re-roll (V_b11_sitV): accept, starts on b11_knee's last shown frame (5.9 s), bench stays at the left edge, slight follow pan | 0.0-5.0 played at 1.28x |
+| V_b12_cush | Kling 3.0 pro | accept second half (jump at 1.5 s); pink insole with heel cup under the heel | 2.2-4.5 |
+| V_b12_roll | Veo 3.1 Lite | accept: real steps, feet on the ground | 0.3-6.5 |
+| b06_cut, b10_insole | (no new clip) | second, punched-in windows dropped; first window slowed (0.56x, 0.59x) | |
+| b11_knee | (no new clip) | in-point moved to 1.25 s so it ends on 5.9 s, the first frame of b11_sit | 1.25-6.0 |
