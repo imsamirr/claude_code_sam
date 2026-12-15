@@ -4,18 +4,34 @@
   "kind": "video",
   "first": "@K_h2_ask",
   "prompt": "The tour guide holds the microphone out toward Jen; Jen laughs and leans toward it, Sarah smiles and nods. Locked-off camera, the bench and avenue stay still. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "model": "veo3_lite",
-  "duration": 8,
-  "resolution": "720p"
+  "model": "kling-3.0/video",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
  },
  {
   "id": "V_h2_mic",
   "kind": "video",
   "first": "@K_h2_mic",
   "prompt": "The guide holds the microphone steady toward Sarah; Sarah laughs and answers with an open-hand gesture while Jen nods along. Locked-off camera. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "model": "veo3_lite",
-  "duration": 8,
-  "resolution": "720p"
+  "model": "kling-3.0/video",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
  },
  {
   "id": "V_b01_bucket",

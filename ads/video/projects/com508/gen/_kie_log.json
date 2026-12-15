@@ -172,8 +172,10 @@
   "task": "6fa82df3bbf3551ba1c34724421efeac",
   "kind": "video",
   "prompt": "The foot presses down with full body weight; the pale-blue insole and the thick white foam midsole under it slowly squash flatter and flatter until both are thin and packed flat, and stay flat. Locked-off camera, no cut. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797300246.3307998
+  "state": "success",
+  "t": 1797300246.3307998,
+  "url": "https://tempfile.aiquickdraw.com/v/6fa82df3bbf3551ba1c34724421efeac_0_1797300321.mp4",
+  "credits": 30.0
  },
  "V_b10_insole": {
   "task": "ec07a5549115623a1e18a93e540acf05",
@@ -206,8 +208,10 @@
   "task": "edb9e6a53e2160ebd0edf208a95c7562",
   "kind": "video",
   "prompt": "The heel strikes down hard on the thin crushed foam; there is no bounce and the whole shoe jolts against the concrete. Locked-off camera. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797300250.1233823
+  "state": "success",
+  "t": 1797300250.1233823,
+  "url": "https://tempfile.aiquickdraw.com/k/edb9e6a53e2160ebd0edf208a95c7562_1_1797300394_9226.mp4",
+  "credits": 101.0
  },
  "V_b09_arch": {
   "task": "2fa631047740eb4d4353149160293145",
@@ -231,22 +235,28 @@
   "task": "2657b8423cc0463db981d9beb5f291ae",
   "kind": "video",
   "prompt": "She turns to her right, limps two slow steps to the wooden bench at the left of the walkway and sits down heavily, letting out a long breath. Locked-off camera: the bench, lamp posts and palm trees never move. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797300253.0112083
+  "state": "success",
+  "t": 1797300253.0112083,
+  "url": "https://tempfile.aiquickdraw.com/v/2657b8423cc0463db981d9beb5f291ae_0_1797300348.mp4",
+  "credits": 30.0
  },
  "V_b12_cush": {
   "task": "1ac594aa3fc358ca867e0ea47f16d8f0",
   "kind": "video",
   "prompt": "The heel lands on the concrete; the firm insole's heel cup cradles the heel and holds the foot level and steady; the shoe stays whole. Locked-off camera. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797300257.9347498
+  "state": "success",
+  "t": 1797300257.9347498,
+  "url": "https://tempfile.aiquickdraw.com/k/1ac594aa3fc358ca867e0ea47f16d8f0_1_1797300412_5609.mp4",
+  "credits": 101.0
  },
  "V_b12_roll": {
   "task": "2143936bf3b45355dabd64156a6535e5",
   "kind": "video",
   "prompt": "She walks steadily from left to right with real steps: each foot lands on its heel, rolls through to the toe on the curved sole and pushes off; the feet always touch the ground. The camera tracks alongside at ankle height. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "submitted",
-  "t": 1797300260.9579086
+  "state": "success",
+  "t": 1797300260.9579086,
+  "url": "https://tempfile.aiquickdraw.com/v/2143936bf3b45355dabd64156a6535e5_0_1797300347.mp4",
+  "credits": 30.0
  },
  "V_b12_stride": {
   "task": "c784539d4d0c57d5405570460439bf49",
@@ -377,6 +387,13 @@
    "after": 14540.74,
    "used": 16.0,
    "at": "2026-12-15 02:03:25"
+  },
+  {
+   "jobs": "gen/jobs_v2_vid.json",
+   "before": 14540.74,
+   "after": 14206.74,
+   "used": 334.0,
+   "at": "2026-12-15 02:07:03"
   }
  ],
  "V_b02_two": {
@@ -461,24 +478,40 @@
   "credits": 8.0
  },
  "V_h2_ask": {
-  "task": "8365b0eff3357932b8697886f20a5e41",
+  "task": "4e8edefa036b6eac38feafa2869009a5",
   "kind": "video",
   "prompt": "The tour guide holds the microphone out toward Jen; Jen laughs and leans toward it, Sarah smiles and nods. Locked-off camera, the bench and avenue stay still. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
   "state": "submitted",
-  "t": 1797300235.8805053
+  "t": 1797300432.812687
  },
  "V_h2_mic": {
-  "task": "bf6fe01192b70381a3af7e3c20654b86",
+  "task": "5eea95e22c8d6b67a4e6cf27fa2df60a",
   "kind": "video",
   "prompt": "The guide holds the microphone steady toward Sarah; Sarah laughs and answers with an open-hand gesture while Jen nods along. Locked-off camera. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
   "state": "submitted",
-  "t": 1797300239.2474997
+  "t": 1797300435.4192977
  },
  "V_b01_bucket": {
   "task": "d47c02290b71369ed09b1445aa087bea",
   "kind": "video",
   "prompt": "She rubs her calf slowly and winces as her feet shift on the cold bucket; then she lets out a sigh. Locked-off camera, the whole room stays in frame. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797300243.229966,
+  "url": "https://tempfile.aiquickdraw.com/v/d47c02290b71369ed09b1445aa087bea_0_1797300328.mp4",
+  "credits": 30.0
+ },
+ "V_b11_sitK": {
+  "task": "ede5edcc2c013150e9cc911ea2bad4ee",
+  "kind": "video",
+  "prompt": "She turns toward the short wooden bench at the LEFT edge of the frame, takes two slow limping steps to it and sits down on it heavily, then lets out a long breath. Locked-off camera. The bench is fixed to the ground and stays exactly where it is at the left edge, the same size; no new bench appears; lamp posts and palm trees never move. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
   "state": "submitted",
-  "t": 1797300243.229966
+  "t": 1797300470.5652444
+ },
+ "V_b11_sitV": {
+  "task": "718fa298cf6ecd1a5eab11c2c1a732a7",
+  "kind": "video",
+  "prompt": "She turns toward the short wooden bench at the LEFT edge of the frame, takes two slow limping steps to it and sits down on it heavily, then lets out a long breath. Locked-off camera. The bench is fixed to the ground and stays exactly where it is at the left edge, the same size; no new bench appears; lamp posts and palm trees never move. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "submitted",
+  "t": 1797300472.455641
  }
 }

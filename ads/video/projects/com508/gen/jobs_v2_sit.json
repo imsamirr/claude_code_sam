@@ -1,0 +1,28 @@
+[
+ {
+  "id": "V_b11_sitK",
+  "kind": "video",
+  "first": "gen/K_b11_sit2.png",
+  "prompt": "She turns toward the short wooden bench at the LEFT edge of the frame, takes two slow limping steps to it and sits down on it heavily, then lets out a long breath. Locked-off camera. The bench is fixed to the ground and stays exactly where it is at the left edge, the same size; no new bench appears; lamp posts and palm trees never move. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "kling-3.0/video",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b11_sitV",
+  "kind": "video",
+  "first": "gen/K_b11_sit2.png",
+  "prompt": "She turns toward the short wooden bench at the LEFT edge of the frame, takes two slow limping steps to it and sits down on it heavily, then lets out a long breath. Locked-off camera. The bench is fixed to the ground and stays exactly where it is at the left edge, the same size; no new bench appears; lamp posts and palm trees never move. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ }
+]

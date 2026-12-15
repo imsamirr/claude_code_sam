@@ -48,9 +48,9 @@ KF = [
   + s.OURS + "; the back foot planted flat on the concrete, the front foot landing on its heel, both shoes touching the ground with clear contact shadows."),
 ]
 VID = [
- ("V_h2_ask", "veo3_lite", "@K_h2_ask", None,
+ ("V_h2_ask", "kling", "@K_h2_ask", None,
   "The tour guide holds the microphone out toward Jen; Jen laughs and leans toward it, Sarah smiles and nods. Locked-off camera, the bench and avenue stay still."),
- ("V_h2_mic", "veo3_lite", "@K_h2_mic", None,
+ ("V_h2_mic", "kling", "@K_h2_mic", None,
   "The guide holds the microphone steady toward Sarah; Sarah laughs and answers with an open-hand gesture while Jen nods along. Locked-off camera."),
  ("V_b01_bucket", "veo3_lite", "@K_b01_bucket", None,
   "She rubs her calf slowly and winces as her feet shift on the cold bucket; then she lets out a sigh. Locked-off camera, the whole room stays in frame."),
