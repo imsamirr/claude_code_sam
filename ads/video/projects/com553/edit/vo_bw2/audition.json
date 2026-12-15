@@ -1,0 +1,51 @@
+{
+ "grace": {
+  "wpm": 181,
+  "f0_med": 145,
+  "range_st": 13.6,
+  "match": 0.935,
+  "heard": "That's why we built Comfort Wear. We didn't design shoes for marathon runners. We designed them for nurses on 12 -hour shifts, where sitting down isn't an option. They have a wide toe box, which means your feet aren't squeezed into a narrow prison by hour six."
+ },
+ "sarah": {
+  "wpm": 164,
+  "f0_med": 215,
+  "range_st": 9.8,
+  "match": 0.945,
+  "heard": "That's why we built Comfortwear. We didn't design shoes for marathon runners. We designed them for nurses on 12 -hour shifts, where sitting down isn't an option. They have a wide toe box, which means your feet aren't squeezed into a narrow prison by hour 6."
+ },
+ "laura": {
+  "wpm": 184,
+  "f0_med": 215,
+  "range_st": 9.8,
+  "match": 0.935,
+  "heard": "That's why we built Comfort Wear. We didn't design shoes for marathon runners. We designed them for nurses on 12 -hour shifts, where sitting down isn't an option. They have a wide toe box, which means your feet aren't squeezed into a narrow prison by hour six."
+ },
+ "matilda": {
+  "wpm": 189,
+  "f0_med": 228,
+  "range_st": 15.5,
+  "match": 0.935,
+  "heard": "That's why we built Comfort Wear. We didn't design shoes for marathon runners. We designed them for nurses on 12 -hour shifts, where sitting down isn't an option. They have a wide toe box, which means your feet aren't squeezed into a narrow prison by hour six."
+ },
+ "jessica": {
+  "wpm": 169,
+  "f0_med": 189,
+  "range_st": 8.8,
+  "match": 0.935,
+  "heard": "That's why we built comfort wear. We didn't design shoes for marathon runners. We designed them for nurses on 12 -hour shifts, where sitting down isn't an option. They have a wide toe box, which means your feet aren't squeezed into a narrow prison by hour six."
+ },
+ "alice": {
+  "wpm": 171,
+  "f0_med": 207,
+  "range_st": 12.2,
+  "match": 0.967,
+  "heard": "That's why we built Comfortwear. We didn't design shoes for marathon runners. We designed them for nurses on 12 -hour shifts, where sitting down isn't an option. They have a wide toe box, which means your feet aren't squeezed into a narrow prison by hour six."
+ },
+ "lily": {
+  "wpm": 151,
+  "f0_med": 199,
+  "range_st": 13.7,
+  "match": 0.967,
+  "heard": "That's why we built Comfortwear. We didn't design shoes for marathon runners. We designed them for nurses on 12 -hour shifts, where sitting down isn't an option. They have a wide toe box, which means your feet aren't squeezed into a narrow prison by hour six."
+ }
+}
