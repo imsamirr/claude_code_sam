@@ -181,3 +181,7 @@ Evidence: `ads/brands/comfortwear/research/learning/market_study_2026-12-07.md`.
 - **SKILL.md non-negotiable 11:** added Luhxe (21.0k static 98 days → same story as a video 119 days) as evidence for "a new video skin over the same caption".
 - **Not changed:** no claims or offers; brand.json untouched. Softened nothing this week; the 12-07 footwear-length rewrite is confirmed by the HIKE and Cuurt re-checks.
 - Mirrored into `ads/research/long-form-copy/PLAYBOOK.md`; portable zip rebuilt.
+
+## 2026-12-15: HIKE and Cuurt image ideas
+- `longform_images.py`: specs can set `"style": "archival"` for an old film-print look (HIKE's insider-world main images).
+- `image_prompts.md`: new section on the image ideas behind HIKE's and Cuurt's longest-running statics (Atria pull 2026-12-15).

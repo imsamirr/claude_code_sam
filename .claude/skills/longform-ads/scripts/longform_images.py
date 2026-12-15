@@ -36,6 +36,14 @@ STYLE = ("A real, unremarkable snapshot straight from a regular person's phone c
          "surroundings, one clear subject large in the frame. Not a professional photo, not cinematic, no color grading, no vignette, "
          "no dramatic lighting, no film look, no studio, not an ad, no text overlays, no app interface, no borders, no fingers over "
          "the lens. No logos, brand names, shop signs, watermarks, recognizable landmarks or characters. ")
+# HIKE's insider-world statics (2026-12-15 study: the White House florist 15.5k at 31 days, the line-dance 14.6k at rank 3)
+# lead with an OLD print of the narrator in her past job. Specs opt in with "style": "archival".
+ARCHIVE_STYLE = ("A real old family snapshot from the 1980s or 1990s: a 35mm point-and-shoot film print, scanned flat, edge to edge. "
+                 "Bright on-camera flash or plain daylight, evenly exposed, slightly warm faded colours, soft film grain, a little "
+                 "soft focus, ordinary candid framing by an amateur, period-correct clothes, hair and surroundings. The image is the "
+                 "photo only: no white print border, no date stamp, no captions, no scrapbook, no hands holding the print, no frame. "
+                 "Not dark, not moody, not cinematic, not sepia, not black and white. No logos, brand names, shop signs, watermarks, "
+                 "recognizable landmarks or characters. ")
 # 2026-12-14 native-image study: long-copy native ad photos sit at mean luma 100-210 (0-255); ours at 31-89 read as too dark.
 LUMA_MIN = 95                  # a render darker than this is flagged in the run log for a re-render
 MODEL = "nano-banana-pro"      # most photo-real on Kie.ai in a side-by-side test (2026-11-11)
@@ -60,9 +68,9 @@ def ref_url(key, path):
     return _ref_urls[path]
 
 
-def kie(key, prompt, size, refs=(), res="1K"):
+def kie(key, prompt, size, refs=(), res="1K", style=None):
     h = {"Authorization": f"Bearer {key}", "Content-Type": "application/json"}
-    inp = {"prompt": STYLE + prompt + (REF_NOTE if refs else ""), "aspect_ratio": size, "resolution": res}
+    inp = {"prompt": (ARCHIVE_STYLE if style == "archival" else STYLE) + prompt + (REF_NOTE if refs else ""), "aspect_ratio": size, "resolution": res}
     if refs:
         inp["image_input"] = list(refs)
     r = requests.post(f"{API}/createTask", headers=h, timeout=60, json={"model": MODEL, "input": inp}).json()
@@ -154,7 +162,7 @@ def render(key, out, brand, rules, sid, s):
         refs = [ref_url(key, str(out.parents[2] / cw.get("file", s["ref"])))]
     for attempt in range(3):
         try:
-            raw.write_bytes(kie(key, prompt, s.get("size", "3:4"), refs))
+            raw.write_bytes(kie(key, prompt, s.get("size", "3:4"), refs, style=s.get("style")))
             break
         except Exception as e:  # transient Kie failures: retry twice
             print(f"{sid}: attempt {attempt + 1} failed: {e}", flush=True)

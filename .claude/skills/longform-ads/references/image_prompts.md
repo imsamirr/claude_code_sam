@@ -53,6 +53,12 @@ ads [ads with copy longer than 700 characters]. We are video scrolling long form
      - `fields=["advertiser_name","body_length","preview_image_url","days_running"]`
    - Download 20–25 `preview_image_url`s, make a contact sheet, measure luma, and note the light, subject and framing patterns.
 
+## Competitor image ideas that are running long (Atria study, 2026-12-15)
+
+**HIKE (insider-world statics, "Fall Prevention Tips" page):** the main image is an OLD film print of the narrator in her past job, matching line 1 of the story: the florist beside a decorated Christmas tree, the florist at her workbench, a 1990s line-dance hall (m2282934529162188 15.5k at 31 days, rank 5; m1729743512047270 14.6k, rank 3). The payoff images are present-day daylight snapshots (an older woman walking outdoors, grandson and grandma by a Christmas tree). For these, set `"style": "archival"` in the spec: `ads/longform_images.py` then swaps in `ARCHIVE_STYLE` (1980s–90s point-and-shoot print, flash or daylight, warm faded colours, grain, no border or date stamp; still bright). Use it for the A image of an insider-world concept only; the other three stay phone photos.
+
+**Cuurt (witness statics, "Active Court Community"):** the image is the witness's point of view on an evidence moment, never a posed product shot: the wife in the truck's passenger seat with her paddle and his hand on her knee (12.6k, 63 days), taped toes and a dented water bottle, bare feet on a garage floor beside a paddle, a sign-up clipboard on the court fence, the wife asleep seen through a half-open door. Build the A image of a witness concept the same way: the behavior the narrator noticed, shot from where the narrator stood.
+
 ## Tooling
 
 **Script:** `python ads/longform_images.py --brand <brand> <IDs>`
