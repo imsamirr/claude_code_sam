@@ -1,0 +1,69 @@
+{
+  "ads": [
+    {
+      "ref": "S1",
+      "persona": "The Active Senior / Retiree (Ages 60 to 80+)",
+      "slots": {
+        "query": "walking shoes for knee pain",
+        "suggestion1": "walking shoes for knee pain [on hard floors]",
+        "suggestion2": "walking shoes for knee pain [women over 55]",
+        "suggestion3": "walking shoes for knee pain [with rocker soles]"
+      },
+      "primary_text": "When daily neighborhood walks on hard pavement leave feet and legs feeling exhausted, stiff sneakers only make each step harder. The women's Ortho Stretch Cushion Shoe is designed to make daily walking feel soft and effortless. Its thick cushioned heel and rocker sole soften ground contact with every stride, while built-in anatomical arch support steadies your foot on uneven sidewalks. Elastic bungee laces with an adjustable toggle slip on easily without bending over to tie them, and the breathable stretch-knit upper with a roomy toe box lets your toes rest comfortably.\n\nDuring our Holiday Sale, take 60% off sitewide for just $59.95, plus free gifts and free shipping with every order. Test them on your daily neighborhood walks for 30 days. If you do not love how comfortable walking feels, return them for a 100% full refund. Use code LEAKED10 at checkout for an extra 10% off. HSA/FSA eligible (many FSA plans expire Dec 31).",
+      "fb_headline": "Built for Daily Neighborhood Walks",
+      "fb_description": "$59.95 + 30-Day Full Refund",
+      "why": "Search bar overlay mirrors real search behavior for walking shoes, leading into the cushioned rocker sole and bungee toggle that soften neighborhood pavement."
+    },
+    {
+      "ref": "S2",
+      "persona": "The Active Senior / Retiree (Ages 60 to 80+)",
+      "slots": {
+        "headline": "4 reasons women over 55 choose Comfort Wear shoes",
+        "item1_title": "Cushioned Rocker Sole",
+        "item1_sub": "Softens impact on hard floors",
+        "item2_title": "Built-In Arch Support",
+        "item2_sub": "Steadies your stride all day",
+        "item3_title": "Bungee Toggle Laces",
+        "item3_sub": "Slips on without any tying",
+        "item4_title": "Roomy Toe Box",
+        "item4_sub": "Space for toes to relax"
+      },
+      "primary_text": "Spending hours standing on hard kitchen tile or walking across living room hardwood floors can make everyday footwear feel unyielding by mid-day. The women's Ortho Stretch Cushion Shoe was built specifically for unforgiving household surfaces. Its doctor-recommended cushioned rocker sole softens every heel strike, while built-in anatomical arch support keeps each step steady and balanced. Bungee no-tie laces let you slip them on in seconds with zero bending, while the breathable stretch upper and roomy toe box give toes space to rest naturally.\n\nShop our Holiday Sale today to get 60% off sitewide for just $59.95, complete with free gifts and free shipping. Wear them around your home for 30 days under our 100% full refund money-back guarantee. Enter code LEAKED10 at checkout for an extra 10% off. HSA/FSA eligible (remember many FSA funds expire Dec 31).",
+      "fb_headline": "Doctor-Recommended Comfort Shoes",
+      "fb_description": "Now $59.95 + Free Gifts",
+      "why": "Numbered editorial format breaks down four core footwear features that deliver cloud-like comfort across hard kitchen tile and living room floors."
+    },
+    {
+      "ref": "S3",
+      "persona": "The Plus-Size / Heavy-Weight Woman",
+      "slots": {
+        "headline": "STOP WEARING STIFF SNEAKERS.",
+        "callout1": "THICK CUSHIONED HEEL",
+        "callout2": "BUILT-IN ARCH SUPPORT",
+        "check1": "ROOMY TOE BOX",
+        "check2": "BUNGEE TOGGLE LACES",
+        "check3": "STRETCH-KNIT UPPER",
+        "check4": "SLIP-RESISTANT GRIP"
+      },
+      "primary_text": "Traditional running sneakers and flat lifestyle shoes are often rigid, heavy, and completely unyielding on hard floors. When you are on your feet preparing meals in the kitchen or moving through the house, stiff soles make every step feel jarring. The women's Ortho Stretch Cushion Shoe provides generous, stable cushioning that softens ground impact. Built-in anatomical arch support keeps your foot steady, bungee toggle laces slip on without tying, and the breathable stretch-knit fabric with a roomy toe box lets your toes spread naturally.\n\nTake advantage of our Holiday Sale: 60% off sitewide at just $59.95, with free gifts and free shipping included. Test them on your hard floors for 30 days. If you do not love the soft, supportive feel, return them for a full refund within 30 days. Use code LEAKED10 at checkout for an extra 10% off. HSA/FSA eligible (many FSA plans expire Dec 31).",
+      "fb_headline": "Holiday Sale: 60% Off Comfort Shoes",
+      "fb_description": "$59.95 + 30-Day Full Refund",
+      "why": "High-contrast callout format eliminates rigid sneakers as the enemy, highlighting thick heel cushion and built-in arch support for daily kitchen and home wear."
+    },
+    {
+      "ref": "S4",
+      "persona": "The Retail / Big Box / Concrete-Floor Worker",
+      "slots": {
+        "tag": "HOLIDAY SALE NOW LIVE",
+        "headline": "STIFF FLAT SNEAKERS\nWILL BE\nGONE",
+        "price_line1": "60% OFF",
+        "price_line2": "$59.95",
+        "guarantee": "30-Day Full Refund Guarantee"
+      },
+      "primary_text": "Walking and standing on unyielding tile and hard floors for hours can feel exhausting in flat, rigid shoes. The women's Ortho Stretch Cushion Shoe replaces stiff everyday footwear with a thick cushioned rocker sole designed to soften ground contact. Built-in anatomical arch support provides steady footing, slip-resistant traction grips smooth tile, and bungee toggle laces let you slip them on easily without bending over to tie laces.\n\nDuring our Holiday Sale, claim 60% off sitewide for only $59.95, plus free gifts and free shipping on all orders. Try them risk-free for 30 days; if you do not love their soft, supportive feel on hard floors, get a 100% full refund. Enter code LEAKED10 at checkout for an extra 10% off. HSA/FSA eligible (many FSA plans expire Dec 31).",
+      "fb_headline": "Soft Steps on Hard Floors",
+      "fb_description": "$59.95 + Free Gifts Today",
+      "why": "Playful MS Paint aesthetic creates instant visual disruption in feed, pairing a blunt replacement of stiff footwear with the clear $59.95 holiday offer."
+    }
+  ]
+}

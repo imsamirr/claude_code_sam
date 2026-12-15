@@ -1,0 +1,69 @@
+{
+  "ads": [
+    {
+      "ref": "S1",
+      "persona": "Persona 2: The High-Step Vacationer: Cobblestones & Theme Parks (The Disney Walker)",
+      "slots": {
+        "query": "Best shoes for Disney walking",
+        "suggestion1": "best shoes for disney [with arch support]",
+        "suggestion2": "best shoes for disney [for plantar fasciitis]",
+        "suggestion3": "best shoes for disney [for all-day standing]"
+      },
+      "primary_text": "A full day at a theme park means hours of walking across unyielding concrete and standing in stationary ride queues. When standard sneakers pack flat after a few hours, heels take harsh shock with every step, and narrow toe boxes squeeze feet as they swell in the afternoon heat.\n\nThe Comfort Wear Ortho Stretch Cushion Shoe is built for full days on theme-park pavement. It features firm anatomical arch support, a cushioned heel, and an ergonomic rocker sole that cushions concrete impact. The breathable stretch-knit upper and roomy toe box give toes space to rest naturally, while bungee no-tie laces slide on easily with an adjustable toggle.\n\nDuring our Holiday Sale, take 60% off sitewide, now $59.95. Every order includes free gifts, free shipping, and HSA/FSA eligibility (many FSA plans expire Dec 31). Enter code LEAKED10 at checkout for an extra 10% off. Test them for 30 full days on your longest walks. If your feet are not completely satisfied, return them for a full refund.",
+      "fb_headline": "Holiday Sale: 60% Off Comfort Wear",
+      "fb_description": "$59.95 | Free Gifts & Free Shipping",
+      "why": "Targets theme-park footwear search intent with visual autocomplete cues, answering searchers with core shoe mechanics."
+    },
+    {
+      "ref": "S2",
+      "persona": "Persona 2: The High-Step Vacationer: Cobblestones & Theme Parks (The Disney Walker)",
+      "slots": {
+        "headline": "4 reasons Disney walkers over 55 choose Comfort Wear",
+        "item1_title": "Cushioned rocker sole",
+        "item1_sub": "Softens hard concrete steps",
+        "item2_title": "Firm arch support",
+        "item2_sub": "Stabilizes feet in long lines",
+        "item3_title": "Roomy toe box",
+        "item3_sub": "Accommodates afternoon foot swelling",
+        "item4_title": "Bungee no-tie laces",
+        "item4_sub": "No bending down to tie"
+      },
+      "primary_text": "Theme parks are notorious for concrete walkways and long, slow-moving queues. For walkers over 55, conventional sneakers often fall short because soft running foam flattens out during hours of static standing.\n\nThat is why Disney walkers choose the Comfort Wear Ortho Stretch Cushion Shoe. First, the cushioned rocker sole softens repetitive heel strikes on hard pavement. Second, firm anatomical arch support holds its shape during long waits in line. Third, the roomy toe box and flexible stretch-knit upper accommodate normal afternoon foot swelling. Fourth, elastic bungee laces let you step right in without bending over to tie loose knots.\n\nOur Holiday Sale is currently live with 60% off sitewide, bringing each pair to $59.95. All orders include free gifts, free shipping, and HSA/FSA eligibility (many FSA plans expire Dec 31). Use code LEAKED10 at checkout to receive an extra 10% off. Try them for 30 days on your neighborhood walks and travels. If they do not meet your expectations, send them back for a full refund.",
+      "fb_headline": "4 Reasons Walkers Choose Comfort Wear",
+      "fb_description": "60% Off Holiday Sale | $59.95",
+      "why": "Editorial numbered list breaking down the 4 distinct mechanical features solving theme-park concrete walking."
+    },
+    {
+      "ref": "S3",
+      "persona": "Persona 2: The High-Step Vacationer: Cobblestones & Theme Parks (The Disney Walker)",
+      "slots": {
+        "headline": "STOP WEARING RUNNING SNEAKERS.",
+        "callout1": "NO-BEND TOGGLE LACES",
+        "callout2": "CUSHIONED ROCKER SOLE",
+        "check1": "FIRM ARCH SUPPORT",
+        "check2": "ROOMY TOE BOX",
+        "check3": "BREATHABLE STRETCH KNIT",
+        "check4": "SLIP-RESISTANT GRIP"
+      },
+      "primary_text": "Running sneakers are engineered for forward jogging on tracks, not for standing on hard theme-park concrete for eight hours straight. Thin running foam flattens out in long lines, while tight synthetic uppers pinch the forefoot as the day heats up.\n\nThe Comfort Wear Ortho Stretch Cushion Shoe was created specifically for all-day walking. An ergonomic cushioned rocker sole absorbs pavement shock, and firm anatomical arch support provides stability on flat concrete. The breathable stretch-knit upper and roomy toe box give feet plenty of space to breathe, and the bungee toggle system means zero bending down to retie loose laces.\n\nClaim your pair during our Holiday Sale for 60% off sitewide at just $59.95. Every order comes with free gifts, free shipping, and HSA/FSA eligibility (many FSA plans expire Dec 31). Enter code LEAKED10 at checkout for an extra 10% off. Take 30 full days to test them on your longest walking days. If you are not completely satisfied, return them for a full refund.",
+      "fb_headline": "Holiday Sale: 60% Off Sitewide",
+      "fb_description": "Doctor-Recommended | Free Gifts & Shipping",
+      "why": "Pattern-interrupt command re-educating theme-park travelers away from running sneakers toward orthotic walking support."
+    },
+    {
+      "ref": "S4",
+      "persona": "Persona 2: The High-Step Vacationer: Cobblestones & Theme Parks (The Disney Walker)",
+      "slots": {
+        "tag": "Holiday Sale Now Live",
+        "headline": "TYING LACES\nAT DISNEY\nWILL BE GONE",
+        "price_line1": "60% OFF",
+        "price_line2": "$59.95",
+        "guarantee": "30-Day Money-Back Guarantee"
+      },
+      "primary_text": "Spending all day walking through theme parks should not mean constantly stopping to retie loose shoelaces or bending down on crowded walkways. When walking all day on unyielding pavement, ordinary laces come undone, and stiff sneakers offer little cushion for hours of standing in line.\n\nThe Comfort Wear Ortho Stretch Cushion Shoe eliminates lace-tying completely. Built with an elastic bungee toggle system, it slips right on and stays secure without knots. Underneath, a cushioned rocker sole and firm anatomical arch support absorb harsh concrete impact with every step, while the flexible stretch-knit upper and roomy toe box provide breathable comfort.\n\nOur Holiday Sale is now live with 60% off sitewide, making the Ortho Stretch Shoe just $59.95. Every order includes free gifts, free shipping, and HSA/FSA eligibility (many FSA funds expire Dec 31). Add code LEAKED10 at checkout to save an additional 10%. We back every order with a 30-day money-back guarantee for a full refund, so you can test them risk-free before your next family trip.",
+      "fb_headline": "Holiday Sale: 60% Off Comfort Wear",
+      "fb_description": "$59.95 | 30-Day Money-Back Guarantee",
+      "why": "Low-fi MS Paint offer format highlighting the elimination of lace-tying on theme-park concrete, driving straight to the $59.95 deal."
+    }
+  ]
+}

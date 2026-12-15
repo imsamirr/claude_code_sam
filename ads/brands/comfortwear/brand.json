@@ -2775,6 +2775,54 @@
     "r51_ref_flare_glow": {
       "file": "reference/benchmarks/r51_ref_flare_glow.jpg",
       "use_for": "USER-SENT inspiration 2026-12-15 (Disney/Nurse/Travel/Knee/Arthritis batch): Real photo of older woman at home holding product, glowing orange fire effect over the sore body part, 2-line bold caps headline (white question, yellow answer). Layout only; never their words, product or claims."
+    },
+    "r51b_ref_search_bar": {
+      "file": "reference/benchmarks/r51b_ref_search_bar.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-15 (set 2, Disney/Nurse/Travel/Knee/Arthritis): Real close photo of hands tying a shoe on a brick path, phone search box with typed query + 3 autocomplete suggestions over the top. Layout only; never their words, product or claims."
+    },
+    "r51b_ref_4_reasons": {
+      "file": "reference/benchmarks/r51b_ref_4_reasons.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-15 (set 2, Disney/Nurse/Travel/Knee/Arthritis): Cream bg, big 2-line serif headline \"4 reasons ... are switching\", 4 numbered gold circles with bold title + one-line sub on the left, 3 products stacked right. Layout only; never their words, product or claims."
+    },
+    "r51b_ref_stop_wearing": {
+      "file": "reference/benchmarks/r51b_ref_stop_wearing.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-15 (set 2, Disney/Nurse/Travel/Knee/Arthritis): \"STOP WEARING X.\" 2-line caps headline, product centered, 2 hand-drawn arrows from left labels, 4-item check list on right. Use a LIGHT background for ours. Layout only; never their words, product or claims."
+    },
+    "r51b_ref_ms_paint": {
+      "file": "reference/benchmarks/r51b_ref_ms_paint.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-15 (set 2, Disney/Nurse/Travel/Knee/Arthritis): MS Paint look: toolbar on top, small tag, product left, hand-drawn box with 3-line marker headline, crossed price + big new price, small guarantee line. Layout only; never their words, product or claims."
+    },
+    "r51b_ref_ms_paint_shift": {
+      "file": "reference/benchmarks/r51b_ref_ms_paint_shift.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-15 (set 2, Disney/Nurse/Travel/Knee/Arthritis): Second version of the MS Paint layout (shift-worker headline). Layout only; never their words, product or claims."
+    },
+    "r51c_ref_question_callout": {
+      "file": "reference/benchmarks/r51c_ref_question_callout.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-15 (set 3, Disney/Nurse/Travel/Knee/Arthritis): Question headline, shoe + sole view, feature callout, inset photo, offer bar. Layout only; never their words, product or claims."
+    },
+    "r51c_ref_festive_sale_brace": {
+      "file": "reference/benchmarks/r51c_ref_festive_sale_brace.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-15 (set 3, Disney/Nurse/Travel/Knee/Arthritis): 2-line headline, product on foot, sale tag block, bottom brand bar. Layout only; never their words, product or claims."
+    },
+    "r51c_ref_still_in_cart": {
+      "file": "reference/benchmarks/r51c_ref_still_in_cart.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-15 (set 3, Disney/Nurse/Travel/Knee/Arthritis): Cart reminder \"STILL IN YOUR CART\" + 3 products + button (no ends-tonight/BOGO). Layout only; never their words, product or claims."
+    },
+    "r51c_ref_short_lines_icons": {
+      "file": "reference/benchmarks/r51c_ref_short_lines_icons.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-15 (set 3, Disney/Nurse/Travel/Knee/Arthritis): Short 2-sentence headline, pair of shoes, 4 icon bullets, pill. Layout only; never their words, product or claims."
+    },
+    "r51c_ref_floors_fsa": {
+      "file": "reference/benchmarks/r51c_ref_floors_fsa.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-15 (set 3, Disney/Nurse/Travel/Knee/Arthritis): Caps shock headline about floors, FSA/HSA button, product carousel strip. Layout only; never their words, product or claims."
+    },
+    "r51d_ref_hsa_callouts": {
+      "file": "reference/benchmarks/r51d_ref_hsa_callouts.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-15 (set 4, Disney/Nurse/Travel/Knee/Arthritis): \"USE YOUR HSA/FSA DOLLARS!\" floating shoe, arrow callouts, check list, seal. Layout only; never their words, product or claims."
+    },
+    "r51d_ref_warehouse_pov": {
+      "file": "reference/benchmarks/r51d_ref_warehouse_pov.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-15 (set 4, Disney/Nurse/Travel/Knee/Arthritis): \"POV: our warehouse after our deal went live\" bin of boxes (no final-chance/last-pallet lines). Layout only; never their words, product or claims."
     }
   },
   "benchmarks_note": "User 2026-10-13: 'the quality is not good, use these statics as references; you should know the benchmark'. Every concept sets 'benchmark' to the closest key; generate.py attaches that image as a style/quality reference.",

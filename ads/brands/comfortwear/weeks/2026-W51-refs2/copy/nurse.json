@@ -1,0 +1,70 @@
+{
+ "ads": [
+  {
+   "ref": "S1",
+   "persona": "The 12-Hour Shift Nurse / Acute Care Worker",
+   "slots": {
+    "query": "Shoes for nurses with sore feet",
+    "suggestion1": "Shoes for nurses with [plantar fasciitis]",
+    "suggestion2": "Shoes for nurses [built for 12-hour shifts]",
+    "suggestion3": "Shoes for nurses [with roomy toe box]"
+   },
+   "primary_text": "Sitting on the bench in the hospital break room after hours on your feet, adjusting your scrubs, you realize standard footwear just is not designed for hospital tile.\n\nMost running sneakers are made for short jogs, not grueling 12-hour shifts. Under continuous standing, standard sneaker foam packs down flat. Once the sole compresses, your feet take the full shock of hard linoleum on every patient walk.\n\nComfort Wear Ortho Stretch Cushion Shoes are purpose-built for 12-hour shifts. The thick cushioned rocker sole provides deep shock-absorbing cushion underfoot and smoothly rolls each step forward. Built-in anatomical arch support cradles the foot through long hours, while the breathable stretch-knit upper and roomy toe box let swelling feet relax without friction. Plus, elastic bungee no-tie laces with a quick toggle mean you never touch dirty laces on the floor, and slip-resistant outsoles keep you steady on slick hallway surfaces.\n\nDoctor-recommended and podiatrist-recommended.\n\nDuring our Holiday Sale, get 60% off sitewide at just $59.95, plus free shipping and free gifts included with every order. Enter code LEAKED10 at checkout for an extra 10% off. HSA/FSA eligible (many FSA funds expire Dec 31). Try them on your unit for 30 days. If they are not the most comfortable shoes you have worn on shift, return them within 30 days for a full refund.",
+   "fb_headline": "Built For 12-Hour Shifts",
+   "fb_description": "30-Day Money-Back Guarantee",
+   "why": "Transposes the search bar concept to reflect authentic nurse search intent while showcasing the hands-free bungee toggle in a hospital break room."
+  },
+  {
+   "ref": "S2",
+   "persona": "The 12-Hour Shift Nurse / Acute Care Worker",
+   "slots": {
+    "headline": "4 reasons nurses choose shoes built for 12-hour shifts",
+    "item1_title": "Cushioned Rocker Sole",
+    "item1_sub": "Smooth roll across hard tile",
+    "item2_title": "Anatomical Arch Support",
+    "item2_sub": "Cradles the foot through shifts",
+    "item3_title": "Roomy Toe Box",
+    "item3_sub": "Lets swelling toes relax naturally",
+    "item4_title": "Slip-Resistant Outsole",
+    "item4_sub": "Steady traction on clinic floors"
+   },
+   "primary_text": "Walk down any hospital hallway during shift change, and you will see floor nurses trading shoe recommendations in their scrubs. Standard running sneakers and stiff clogs have let healthcare workers down for years by compressing flat on unyielding tile.\n\nHere is why floor nurses choose Comfort Wear Ortho Stretch Cushion Shoes:\n\n1. Cushioned Rocker Sole: Delivers thick underfoot cushioning that smoothly rolls each stride forward across unforgiving hospital concrete.\n2. Anatomical Arch Support: Cradles the foot to provide steady comfort through long hours on the floor.\n3. Roomy Toe Box: Flexible stretch-knit upper allows swelling feet and toes plenty of space to relax without tight pinching.\n4. Slip-Resistant Outsole: Provides dependable traction on slick clinic and emergency room tile.\n\nDoctor-recommended and podiatrist-recommended. These shoes are truly built for 12-hour shifts.\n\nShop our Holiday Sale now: 60% off sitewide at $59.95, with free shipping and free gifts added to every package. Take an extra 10% off with code LEAKED10. HSA/FSA eligible (many FSA plans expire Dec 31). Test them on your hospital floor for 30 full days. If they are not completely comfortable, return them within 30 days for a full refund.",
+   "fb_headline": "4 Reasons Nurses Switch",
+   "fb_description": "30-Day Money-Back Guarantee",
+   "why": "Breaks down 4 functional features that solve footwear flattening during 12-hour hospital shifts using a clean editorial numbered list."
+  },
+  {
+   "ref": "S3",
+   "persona": "The 12-Hour Shift Nurse / Acute Care Worker",
+   "slots": {
+    "headline": "STOP WEARING RUNNING SHOES.",
+    "callout1": "CUSHIONED ROCKER SOLE",
+    "callout2": "BREATHABLE STRETCH KNIT",
+    "check1": "ROOMY TOE BOX",
+    "check2": "ARCH SUPPORT",
+    "check3": "NO-TIE TOGGLE",
+    "check4": "SLIP-RESISTANT GRIP"
+   },
+   "primary_text": "If you work 12-hour shifts in scrubs, stop wearing running shoes on hard hospital tile. Running sneakers are built for short forward runs, not continuous standing on concrete slab. By midday, that soft, airy foam crushes flat, leaving feet with virtually no cushion against bare linoleum.\n\nComfort Wear Ortho Stretch Cushion Shoes are footwear built for 12-hour shifts.\n\nDesigned specifically for women on their feet all day, they combine a thick cushioned rocker sole that absorbs floor impact with anatomical arch support that cradles your foot. The breathable stretch-knit upper features a roomy toe box that lets swelling toes spread naturally, while elastic bungee laces let you slip them on with a quick toggle pull and never bend down to touch dirty hospital floors. Finished with slip-resistant grip for wet clinic tiles.\n\nDoctor-recommended and podiatrist-recommended.\n\nOur Holiday Sale is live today: 60% off sitewide at $59.95, plus free shipping and free gifts with every order. Use checkout code LEAKED10 for an additional 10% off. HSA/FSA eligible (many FSA plans expire Dec 31). Wear them for 30 days on your unit. If they are not the best shift shoes you have ever owned, return them within 30 days for a full refund.",
+   "fb_headline": "Stop Wearing Running Shoes",
+   "fb_description": "30-Day Money-Back Guarantee",
+   "why": "Uses a pattern-interrupt headline to challenge the common nurse habit of buying running sneakers for hard hospital tile."
+  },
+  {
+   "ref": "S4",
+   "persona": "The 12-Hour Shift Nurse / Acute Care Worker",
+   "slots": {
+    "tag": "HOLIDAY SALE NOW LIVE",
+    "headline": "CRUSHED SNEAKER FOAM / WILL BE / GONE",
+    "price_line1": "60% OFF",
+    "price_line2": "$59.95",
+    "guarantee": "30-Day Money-Back Guarantee"
+   },
+   "primary_text": "When you are halfway through a 12-hour shift in scrubs, walking briskly down hospital hallways, the last thing you need is footwear that bottoms out. Standard running shoe foam compresses flat after hours on unyielding tile, leaving feet to take the brunt of the hard floor.\n\nComfort Wear Ortho Stretch Cushion Shoes are engineered to change that. Built for 12-hour shifts, they feature a thick cushioned rocker sole that absorbs floor impact and rolls smoothly through every stride. Anatomical arch support cradles the foot, while our roomy toe box and breathable stretch-knit upper give swelling feet space to breathe. Elastic bungee no-tie laces with an easy toggle make slipping them on effortless, and slip-resistant outsoles keep you grounded on slick floors.\n\nDoctor-recommended and podiatrist-recommended.\n\nHoliday Sale is live now: get 60% off sitewide at just $59.95, plus free shipping and free gifts with every order. Use code LEAKED10 at checkout for an extra 10% off. HSA/FSA eligible (many FSA plans expire Dec 31). Try them for 30 days on your hospital unit. If you are not completely satisfied with their comfort, return them within 30 days for a full refund.",
+   "fb_headline": "Shoes Built For 12-Hour Shifts",
+   "fb_description": "30-Day Money-Back Guarantee",
+   "why": "Combines raw MS Paint style direct-response aesthetic with an upfront holiday offer to stop footwear foam compression on hospital tile."
+  }
+ ],
+ "chat": "chat_3145ca72c6704f2b8f84922f1f007e22"
+}
