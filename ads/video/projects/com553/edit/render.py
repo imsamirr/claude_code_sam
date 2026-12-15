@@ -38,7 +38,7 @@ def ses():
     return so
 readers={}
 def clip_frame(name,t):
-    if name not in readers: readers[name]=Reader(f"gen/avatar/{name}.mp4",1072,1920)
+    if name not in readers: readers[name]=Reader(f"{AV}/{name}.mp4",1072,1920)
     return readers[name].get(max(0,round((t-SEG[name][2])*FPS)))
 def seg_for(t,kind):
     c=[n for n,v in SEG.items() if n[0]==kind and v[0]-0.02<=t<v[1]+0.02]

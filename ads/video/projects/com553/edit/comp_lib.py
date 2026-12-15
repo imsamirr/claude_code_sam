@@ -1,7 +1,9 @@
 """Shared compositing helpers for COM553 (source 720x1280, output 1080x1920, 30 fps)."""
-import cv2, numpy as np, json, subprocess
+import cv2, numpy as np, json, subprocess, os
+AV=os.environ.get("AVDIR","gen/avatar")  # gen/avatar_bw for the H2 (Southern) presenter
+C2BF=os.environ.get("C2B","edit/clip2base.json")
 OW,OH=1080,1920; W,H=720,1280; FPS=30
-SEG=json.load(open("gen/avatar/segments.json")); C2B=json.load(open("edit/clip2base.json"))
+SEG=json.load(open(f"{AV}/segments.json")); C2B=json.load(open(C2BF))
 C2B_AVG=np.mean([np.array(v) for v in C2B.values()],axis=0)
 def clip_to_out(name,s=1.0,tx=0.0,ty=0.0):
     """affine clip(1072x1920) -> output 1080 coords, via base (720) -> frame (s,tx,ty in 720 coords) -> x1.5"""

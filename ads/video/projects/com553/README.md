@@ -42,3 +42,11 @@ Method: DOCSWAP1 (the Spanish female-doctor swap of the same script), adapted to
 - Shoes: edit/shoes_hd.py -> 1080p layers ~1.45x the source size (480 px wide in 720 space, band y 615-855 under her chin), from the 1K
   logo-restored images (isnet mattes) and COM552's 2K Skechers / ComfortWear cut-outs (gen/shoes/shoe_*.png, from its Kie jobs). No new generation.
 - Render: out/parts2, master out/COM553_H1_final.mp4 (v2); review row COM553-H1-v2, v1 superseded; Drive master replaced.
+
+## H2: Black woman presenter, Southern accent (user request 2026-12-15)
+- Same edit, script, captions, HD shoes and end card as v2; only the presenter and voice changed.
+- Voice: ElevenLabs "Grace" (premade, Southern American female) TTS of the script (edit/vo_bw/script.txt), fitted phrase by phrase to the original timing (edit/vo_bw/fit_take.py -> vo_bw.wav). Mix: +9.9 dB to match vo_final, then the v1 recipe (+6 dB over the music stem, loudnorm -14.2).
+- Presenter: Kie nano-banana-pro keys (gen/keys_bw.json, 36 credits), wide/green keys via make_wide_key.py / make_green_key.py.
+- Lip-sync: gen/make_avatar_bw.py -> gen/avatar_bw (13 clips, 2,035.78 Kie credits). Revana had $0.05, too little for the job.
+- Render: `AVDIR=gen/avatar_bw C2B=edit/clip2base_bw.json python edit/render.py f0 f1 out/parts_bw/p_f0.mp4` (6 chunks), master out/COM553_H1_BW_final.mp4.
+- Delivered to the same Drive folder. Not on the review platform: its asset storage (1 GB) is full.

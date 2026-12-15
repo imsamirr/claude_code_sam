@@ -1,13 +1,15 @@
 """Wide office keyframe (K_office): the original wide frame (71.6 s) with the man replaced by the woman of K_woman_a.
 Woman = isnet matte of K_woman_a, warped into the wide framing (registration: base->K 1.007,-1.9,-1.2 ; base->wide 0.909,32.7,58.2).
 Where the man's matte is not covered by her: the generated background of K_woman_a (warped), feathered. Everything else: the original."""
-import cv2, numpy as np
+import cv2, numpy as np, sys, json
+KIN=sys.argv[1] if len(sys.argv)>1 else "gen/keys/K_woman_a.jpg"; KOUT=sys.argv[2] if len(sys.argv)>2 else "gen/keys/K_office.jpg"
+REG=json.loads(sys.argv[3]) if len(sys.argv)>3 else [1.007,-1.915,-1.249]   # base(720)->K(720): s, tx, ty
 from rembg import remove, new_session
 from PIL import Image
 ses=new_session("isnet-general-use"); W,H=1440,2560
 wide=cv2.resize(cv2.imread("gen/keys/src_wide.jpg"),(W,H),interpolation=cv2.INTER_CUBIC)
-k=cv2.imread("gen/keys/K_woman_a.jpg"); sK=k.shape[1]/720.
-Kb=np.diag([sK,sK,1])@np.array([[1.007,0,-1.915],[0,1.007,-1.249],[0,0,1]])
+k=cv2.imread(KIN); sK=k.shape[1]/720.
+Kb=np.diag([sK,sK,1])@np.array([[REG[0],0,REG[1]],[0,REG[0],REG[2]],[0,0,1]])
 M=(np.diag([2,2,1])@np.array([[0.909,0,32.716],[0,0.909,58.232],[0,0,1]])@np.linalg.inv(Kb))[:2]
 warp=cv2.warpAffine(k,M,(W,H),flags=cv2.INTER_AREA,borderMode=cv2.BORDER_REPLICATE)
 mt=lambda im: np.array(remove(Image.fromarray(cv2.cvtColor(im,cv2.COLOR_BGR2RGB)),session=ses,only_mask=True,post_process_mask=True)).astype(np.float32)/255
@@ -34,6 +36,6 @@ if len(rows):
             pass
     print("left band rows",y0,y1)
 print("edge px",int(edge.sum()))
-cv2.imwrite("gen/keys/K_office.jpg",out,[cv2.IMWRITE_JPEG_QUALITY,95])
+cv2.imwrite(KOUT,out,[cv2.IMWRITE_JPEG_QUALITY,95])
 cv2.imwrite("work/K_office_small.jpg",cv2.resize(out,(540,960)))
 print("hole px",int((hole>0.5).sum()))
