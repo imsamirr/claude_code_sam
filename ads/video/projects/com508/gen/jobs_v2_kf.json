@@ -1,0 +1,71 @@
+[
+ {
+  "id": "K_h2_ask",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide shot on the sunny main avenue of a generic theme park: candy-coloured shopfronts with striped awnings, tall palm trees, a big white Ferris wheel and a looping roller coaster in the distance, a balloon cart, pale concrete pavement, cartoon visitors strolling. Generic invented park: no castle, no mouse ears, no costumed characters, no logos. Jen (Jen sheet: plus-size, deep brown skin, curly black hair, a wide-brimmed straw sun hat, turquoise sleeveless blouse, khaki capri shorts and a small purple backpack, wearing Hoka Bondi running shoes (white mesh, light-blue accents, laces, very thick white foam midsole, blue HOKA word on the side)) on the LEFT and Sarah (Sarah sheet: plus-size, auburn side braid, white visor, coral tee, denim capris, mint crossbody bag, wearing the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole)) in the MIDDLE sit side by side on a green park bench, whole bodies and all four shoes visible; standing at the RIGHT of the frame, half turned toward them, a friendly theme-park tour guide (a cheerful young man in a plain teal polo shirt, khaki shorts, a plain teal cap, a blank white name badge with no writing) holding a small black handheld microphone holds the microphone out toward Jen. Both women look at the guide with friendly, amused faces.",
+  "refs": [
+   "gen/cs_jen.jpg",
+   "gen/cs_sarah.jpg"
+  ]
+ },
+ {
+  "id": "K_h2_mic",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Same bench, avenue and light as the reference picture; the camera is now closer, just behind the tour guide's right shoulder (his teal polo sleeve and cap edge soft in the near foreground on the right). Medium shot of Jen (LEFT) and Sarah (RIGHT) on the bench from the knees up; the guide's hand holds the small black microphone out toward Sarah, who laughs and starts to answer while Jen smiles beside her.",
+  "refs": [
+   "gen/cs_jen.jpg",
+   "gen/cs_sarah.jpg",
+   "@K_h2_ask"
+  ]
+ },
+ {
+  "id": "K_b01_bucket",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Same hotel room, beds and lamp light as the reference picture, now seen from the side at a three-quarter angle, camera at seated eye level and a few steps back. Full-body medium shot: Jen (Jen sheet, no hat, no backpack, barefoot) sits on the edge of the LEFT bed leaning forward, rubbing her calf with both hands, her bare swollen feet resting across an upside-down silver ice bucket on the beige carpet, a few ice cubes scattered. Her whole body from her head down to her feet and the bucket is in frame with space around it; nothing cropped.",
+  "refs": [
+   "gen/cs_jen.jpg",
+   "@K_b01_room"
+  ]
+ },
+ {
+  "id": "K_b09_flat",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoe; no other text, no captions, no watermarks. An extreme close-up side view at ground level on cobblestones of ONE white-and-blue Hoka Bondi running shoe with the blue HOKA word on the upper; the lower part of the shoe is cut open like a clean window, showing in cross-section TWO clearly separate layers under a smooth simple cartoon deep brown foot (plain skin, no bones): a pale-blue cushioned insole lying on top of a very thick, tall white foam midsole. Both layers are thick, puffy and new. The upper above the window is whole.",
+  "refs": [
+   "gen/prop_shoes.jpg"
+  ]
+ },
+ {
+  "id": "K_b09_flat_end",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoe; no other text, no captions, no watermarks. Exactly the same picture as the reference image: same shoe, same foot, same camera, same cobblestones and light. One big change: the pale-blue insole is now squashed paper-thin and the white foam midsole is crushed pancake-flat, only a thin creased sliver of each left, bulging out a little at the sides, and the foot sits much lower, almost on the ground.",
+  "refs": [
+   "@K_b09_flat"
+  ]
+ },
+ {
+  "id": "K_b11_heel",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoe; no other text, no captions, no watermarks. Close-up side view at ground level on a concrete walkway in golden late-afternoon light: the heel of a white-and-blue Hoka Bondi running shoe on Jen's foot, her deep brown ankle and the khaki capri hem above. The shoe upper is whole and closed all the way round, no hole or window in the upper and no skin showing through it. Only the white foam sole is shown cut open in cross-section like a slice of cake, and the foam under the heel is crushed flat, thin, creased and cracked.",
+  "refs": [
+   "gen/prop_shoes.jpg"
+  ]
+ },
+ {
+  "id": "K_b12_cush",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close-up side view at ground level on a concrete walkway in golden late-afternoon light of the heel half of the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole) on Sarah's foot, her fair lightly tanned ankle above. The window is cut low through the side of the sole only: inside we clearly see the firm contoured pink ComfortWear insole, with a deep cupped heel and the start of a raised arch, lying on the white sole, and a smooth simple cartoon heel resting in the insole's heel cup, cradled and held level. No foam pillows, no loose cushions; the insole is the one thing under the foot. The knit upper above is whole.",
+  "refs": [
+   "/home/user/claude_code_sam/ads/brands/comfortwear/reference/shoe_grey_pink.png"
+  ]
+ },
+ {
+  "id": "K_b12_roll",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Low side view at ankle height on the theme park's long straight concrete exit walkway in late-afternoon golden light: lamp posts and benches along the side, palm trees, an open-air striped parking tram far away at the end. Generic invented park: no castle, no mouse ears, no costumed characters, no logos. the camera beside her: Sarah's lower legs from the knees down (fair lightly tanned skin, denim capri hems) mid-stride walking from left to right in the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole); the back foot planted flat on the concrete, the front foot landing on its heel, both shoes touching the ground with clear contact shadows.",
+  "refs": [
+   "gen/cs_sarah.jpg",
+   "/home/user/claude_code_sam/ads/brands/comfortwear/reference/shoe_grey_pink.png"
+  ]
+ }
+]

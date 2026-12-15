@@ -35,7 +35,21 @@
   "gen/K_b16_card.png|7164566|1797134796": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797134796_K_b16_card.png",
   "gen/K_b17_both.png|7176472|1797134797": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797134797_K_b17_both.png",
   "gen/K_end.png|7408404|1797134798": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797134798_K_end.png",
-  "gen/K_b02_two.png|7879757|1797134678": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797134678_K_b02_two.png"
+  "gen/K_b02_two.png|7879757|1797134678": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797134678_K_b02_two.png",
+  "gen/cs_jen.jpg|1938616|1797134198": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797134198_cs_jen.jpg",
+  "gen/cs_sarah.jpg|1790077|1797134197": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797134197_cs_sarah.jpg",
+  "gen/K_b01_room.png|8459395|1797134662": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797134662_K_b01_room.png",
+  "gen/prop_shoes.jpg|1832979|1797134199": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797134199_prop_shoes.jpg",
+  "/home/user/claude_code_sam/ads/brands/comfortwear/reference/shoe_grey_pink.png|937917|1797130848": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797130848_shoe_grey_pink.png",
+  "gen/K_h2_ask.png|1562801|1797300032": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797300032_K_h2_ask.png",
+  "gen/K_b09_flat.png|1537564|1797299896": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797299896_K_b09_flat.png",
+  "gen/K_h2_mic.png|1340472|1797300205": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797300205_K_h2_mic.png",
+  "gen/K_b01_bucket.png|2003023|1797299847": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797299847_K_b01_bucket.png",
+  "gen/K_b09_flat_end.png|1471368|1797300228": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797300228_K_b09_flat_end.png",
+  "gen/K_b11_heel.png|1877442|1797299848": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797299848_K_b11_heel.png",
+  "gen/K_b11_sit2.png|1713676|1797299760": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797299760_K_b11_sit2.png",
+  "gen/K_b12_cush.png|1420203|1797299887": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797299887_K_b12_cush.png",
+  "gen/K_b12_roll.png|2051563|1797299850": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797299850_K_b12_roll.png"
  },
  "V_b04_lace": {
   "task": "8264ee97186a09e77d2057e56db66a93",
@@ -155,13 +169,11 @@
   "credits": 30.0
  },
  "V_b09_flat": {
-  "task": "17369572c764c2863b1479fcc62b8095",
+  "task": "6fa82df3bbf3551ba1c34724421efeac",
   "kind": "video",
-  "prompt": "The foot presses down with full body weight and the thick white foam midsole squashes down flatter and flatter until it is thin and packed flat, and stays flat. Locked-off camera. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "success",
-  "t": 1797135227.9654047,
-  "url": "https://tempfile.aiquickdraw.com/k/17369572c764c2863b1479fcc62b8095_1_1797135308_3274.mp4",
-  "credits": 101.0
+  "prompt": "The foot presses down with full body weight; the pale-blue insole and the thick white foam midsole under it slowly squash flatter and flatter until both are thin and packed flat, and stay flat. Locked-off camera, no cut. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "submitted",
+  "t": 1797300246.3307998
  },
  "V_b10_insole": {
   "task": "ec07a5549115623a1e18a93e540acf05",
@@ -191,13 +203,11 @@
   "credits": 30.0
  },
  "V_b11_heel": {
-  "task": "bef8cae1b60440e64882b40a92d1dac7",
+  "task": "edb9e6a53e2160ebd0edf208a95c7562",
   "kind": "video",
-  "prompt": "The heel strikes down hard on the thin flat foam and the whole shoe jolts against the concrete. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "success",
-  "t": 1797135244.173402,
-  "url": "https://tempfile.aiquickdraw.com/k/bef8cae1b60440e64882b40a92d1dac7_1_1797135335_5877.mp4",
-  "credits": 101.0
+  "prompt": "The heel strikes down hard on the thin crushed foam; there is no bounce and the whole shoe jolts against the concrete. Locked-off camera. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "submitted",
+  "t": 1797300250.1233823
  },
  "V_b09_arch": {
   "task": "2fa631047740eb4d4353149160293145",
@@ -218,31 +228,25 @@
   "credits": 30.0
  },
  "V_b11_sit": {
-  "task": "bf4889ef5367c7733b6b5a5e3aa57219",
+  "task": "2657b8423cc0463db981d9beb5f291ae",
   "kind": "video",
-  "prompt": "Jen sits down heavily on the bench and lets out a breath; Sarah turns back toward her. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "success",
-  "t": 1797135251.5849798,
-  "url": "https://tempfile.aiquickdraw.com/v/bf4889ef5367c7733b6b5a5e3aa57219_0_1797135314.mp4",
-  "credits": 30.0
+  "prompt": "She turns to her right, limps two slow steps to the wooden bench at the left of the walkway and sits down heavily, letting out a long breath. Locked-off camera: the bench, lamp posts and palm trees never move. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "submitted",
+  "t": 1797300253.0112083
  },
  "V_b12_cush": {
-  "task": "bea77e501882459357dd832ce268534e",
+  "task": "1ac594aa3fc358ca867e0ea47f16d8f0",
   "kind": "video",
-  "prompt": "The heel lands and the cushion under it compresses softly and springs back; the shoe stays whole. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "success",
-  "t": 1797135256.2401,
-  "url": "https://tempfile.aiquickdraw.com/k/bea77e501882459357dd832ce268534e_1_1797135379_5357.mp4",
-  "credits": 101.0
+  "prompt": "The heel lands on the concrete; the firm insole's heel cup cradles the heel and holds the foot level and steady; the shoe stays whole. Locked-off camera. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "submitted",
+  "t": 1797300257.9347498
  },
  "V_b12_roll": {
-  "task": "687a7cbd8d40dcd3634dfa69ef0c3750",
+  "task": "2143936bf3b45355dabd64156a6535e5",
   "kind": "video",
-  "prompt": "The shoe rolls smoothly forward on its curved rocker sole from the heel through to the toe and pushes off. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
-  "state": "success",
-  "t": 1797135260.4616685,
-  "url": "https://tempfile.aiquickdraw.com/k/687a7cbd8d40dcd3634dfa69ef0c3750_1_1797135371_4396.mp4",
-  "credits": 101.0
+  "prompt": "She walks steadily from left to right with real steps: each foot lands on its heel, rolls through to the toe on the curved sole and pushes off; the feet always touch the ground. The camera tracks alongside at ankle height. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "submitted",
+  "t": 1797300260.9579086
  },
  "V_b12_stride": {
   "task": "c784539d4d0c57d5405570460439bf49",
@@ -359,6 +363,20 @@
    "after": 25809.4,
    "used": 2296.0,
    "at": "2026-12-13 04:19:15"
+  },
+  {
+   "jobs": "gen/jobs_v2_kf.json",
+   "before": 14604.74,
+   "after": 14556.74,
+   "used": 48.0,
+   "at": "2026-12-15 02:00:32"
+  },
+  {
+   "jobs": "gen/jobs_v2_kf.json",
+   "before": 14556.74,
+   "after": 14540.74,
+   "used": 16.0,
+   "at": "2026-12-15 02:03:25"
   }
  ],
  "V_b02_two": {
@@ -369,5 +387,98 @@
   "t": 1797135336.8187687,
   "url": "https://tempfile.aiquickdraw.com/v/db72f7c6bea8d62527300cd1593790fa_0_1797135435.mp4",
   "credits": 30.0
+ },
+ "K_h2_ask": {
+  "task": "ed457de1ae4f3c488e41320bf4c62f31",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide shot on the sunny main avenue of a generic theme park: candy-coloured shopfronts with striped awnings, tall palm trees, a big white Ferris wheel and a looping roller coaster in the distance, a balloon cart, pale concrete pavement, cartoon visitors strolling. Generic invented park: no castle, no mouse ears, no costumed characters, no logos. Jen (Jen sheet: plus-size, deep brown skin, curly black hair, a wide-brimmed straw sun hat, turquoise sleeveless blouse, khaki capri shorts and a small purple backpack, wearing Hoka Bondi running shoes (white mesh, light-blue accents, laces, very thick white foam midsole, blue HOKA word on the side)) on the LEFT and Sarah (Sarah sheet: plus-size, auburn side braid, white visor, coral tee, denim capris, mint crossbody bag, wearing the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole)) in the MIDDLE sit side by side on a green park bench, whole bodies and all four shoes visible; standing at the RIGHT of the frame, half turned toward them, a friendly theme-park tour guide (a cheerful young man in a plain teal polo shirt, khaki shorts, a plain teal cap, a blank white name badge with no writing) holding a small black handheld microphone holds the microphone out toward Jen. Both women look at the guide with friendly, amused faces.",
+  "state": "success",
+  "t": 1797299810.518076,
+  "url": "https://tempfile.aiquickdraw.com/aacb8f75/b43c7623fc7655192767e9c4d0dedf2a.png",
+  "credits": 8.0
+ },
+ "K_b01_bucket": {
+  "task": "afc8c4cf17f906307a57b436ed5c911d",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Same hotel room, beds and lamp light as the reference picture, now seen from the side at a three-quarter angle, camera at seated eye level and a few steps back. Full-body medium shot: Jen (Jen sheet, no hat, no backpack, barefoot) sits on the edge of the LEFT bed leaning forward, rubbing her calf with both hands, her bare swollen feet resting across an upside-down silver ice bucket on the beige carpet, a few ice cubes scattered. Her whole body from her head down to her feet and the bucket is in frame with space around it; nothing cropped.",
+  "state": "success",
+  "t": 1797299815.8048732,
+  "url": "https://tempfile.aiquickdraw.com/f77fd3b0/9ca78c751217342a439eb91c52365f6f.png",
+  "credits": 8.0
+ },
+ "K_b09_flat": {
+  "task": "a5b416b549a6c02c6391eae7441ded64",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoe; no other text, no captions, no watermarks. An extreme close-up side view at ground level on cobblestones of ONE white-and-blue Hoka Bondi running shoe with the blue HOKA word on the upper; the lower part of the shoe is cut open like a clean window, showing in cross-section TWO clearly separate layers under a smooth simple cartoon deep brown foot (plain skin, no bones): a pale-blue cushioned insole lying on top of a very thick, tall white foam midsole. Both layers are thick, puffy and new. The upper above the window is whole.",
+  "state": "success",
+  "t": 1797299818.970356,
+  "url": "https://tempfile.aiquickdraw.com/p/a5b416b549a6c02c6391eae7441ded64_1_1797299848_5533.png",
+  "credits": 8.0
+ },
+ "K_b11_heel": {
+  "task": "736f8e75b2e304e216b6ee509b9dfeb3",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoe; no other text, no captions, no watermarks. Close-up side view at ground level on a concrete walkway in golden late-afternoon light: the heel of a white-and-blue Hoka Bondi running shoe on Jen's foot, her deep brown ankle and the khaki capri hem above. The shoe upper is whole and closed all the way round, no hole or window in the upper and no skin showing through it. Only the white foam sole is shown cut open in cross-section like a slice of cake, and the foam under the heel is crushed flat, thin, creased and cracked.",
+  "state": "success",
+  "t": 1797299820.8430402,
+  "url": "https://tempfile.aiquickdraw.com/a5309b09/30b2820fa2353a4e0804b80db2ec6690.png",
+  "credits": 8.0
+ },
+ "K_b12_cush": {
+  "task": "9b891a31b35b6f1f59e4bcf4e482730a",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close-up side view at ground level on a concrete walkway in golden late-afternoon light of the heel half of the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole) on Sarah's foot, her fair lightly tanned ankle above. The window is cut low through the side of the sole only: inside we clearly see the firm contoured pink ComfortWear insole, with a deep cupped heel and the start of a raised arch, lying on the white sole, and a smooth simple cartoon heel resting in the insole's heel cup, cradled and held level. No foam pillows, no loose cushions; the insole is the one thing under the foot. The knit upper above is whole.",
+  "state": "success",
+  "t": 1797299824.2159822,
+  "url": "https://tempfile.aiquickdraw.com/p/9b891a31b35b6f1f59e4bcf4e482730a_1_1797299827_5146.png",
+  "credits": 8.0
+ },
+ "K_b12_roll": {
+  "task": "74f42813ef0686c5be6e601028a15826",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Low side view at ankle height on the theme park's long straight concrete exit walkway in late-afternoon golden light: lamp posts and benches along the side, palm trees, an open-air striped parking tram far away at the end. Generic invented park: no castle, no mouse ears, no costumed characters, no logos. the camera beside her: Sarah's lower legs from the knees down (fair lightly tanned skin, denim capri hems) mid-stride walking from left to right in the Grey Pink knit shoe from the product reference (light-grey knit, pink collar, bungee laces with black toggle, pink square grid, heel tab, thick white rocker sole); the back foot planted flat on the concrete, the front foot landing on its heel, both shoes touching the ground with clear contact shadows.",
+  "state": "success",
+  "t": 1797299826.0849245,
+  "url": "https://tempfile.aiquickdraw.com/e6db19d3/79d3980629b966f35b41f6938d11cb65.png",
+  "credits": 8.0
+ },
+ "K_h2_mic": {
+  "task": "b019a47718edb9304813b9b711a19279",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. No text, no letters, no signs with words, no logos, no captions, no watermarks. Same bench, avenue and light as the reference picture; the camera is now closer, just behind the tour guide's right shoulder (his teal polo sleeve and cap edge soft in the near foreground on the right). Medium shot of Jen (LEFT) and Sarah (RIGHT) on the bench from the knees up; the guide's hand holds the small black microphone out toward Sarah, who laughs and starts to answer while Jen smiles beside her.",
+  "state": "success",
+  "t": 1797300046.868681,
+  "url": "https://tempfile.aiquickdraw.com/a2/b019a47718edb9304813b9b711a19279_1797300202479.png",
+  "credits": 8.0
+ },
+ "K_b09_flat_end": {
+  "task": "fee28f7ef9a65499b45d9ffd0b2eea64",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen. The only lettering anywhere is the word HOKA on the running shoe; no other text, no captions, no watermarks. Exactly the same picture as the reference image: same shoe, same foot, same camera, same cobblestones and light. One big change: the pale-blue insole is now squashed paper-thin and the white foam midsole is crushed pancake-flat, only a thin creased sliver of each left, bulging out a little at the sides, and the foot sits much lower, almost on the ground.",
+  "state": "success",
+  "t": 1797300049.992216,
+  "url": "https://tempfile.aiquickdraw.com/a2/fee28f7ef9a65499b45d9ffd0b2eea64_1797300079229.png",
+  "credits": 8.0
+ },
+ "V_h2_ask": {
+  "task": "8365b0eff3357932b8697886f20a5e41",
+  "kind": "video",
+  "prompt": "The tour guide holds the microphone out toward Jen; Jen laughs and leans toward it, Sarah smiles and nods. Locked-off camera, the bench and avenue stay still. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "submitted",
+  "t": 1797300235.8805053
+ },
+ "V_h2_mic": {
+  "task": "bf6fe01192b70381a3af7e3c20654b86",
+  "kind": "video",
+  "prompt": "The guide holds the microphone steady toward Sarah; Sarah laughs and answers with an open-hand gesture while Jen nods along. Locked-off camera. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "submitted",
+  "t": 1797300239.2474997
+ },
+ "V_b01_bucket": {
+  "task": "d47c02290b71369ed09b1445aa087bea",
+  "kind": "video",
+  "prompt": "She rubs her calf slowly and winces as her feet shift on the cold bucket; then she lets out a sigh. Locked-off camera, the whole room stays in frame. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "submitted",
+  "t": 1797300243.229966
  }
 }

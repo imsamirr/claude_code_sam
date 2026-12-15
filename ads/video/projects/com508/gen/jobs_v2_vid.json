@@ -1,0 +1,91 @@
+[
+ {
+  "id": "V_h2_ask",
+  "kind": "video",
+  "first": "@K_h2_ask",
+  "prompt": "The tour guide holds the microphone out toward Jen; Jen laughs and leans toward it, Sarah smiles and nods. Locked-off camera, the bench and avenue stay still. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_h2_mic",
+  "kind": "video",
+  "first": "@K_h2_mic",
+  "prompt": "The guide holds the microphone steady toward Sarah; Sarah laughs and answers with an open-hand gesture while Jen nods along. Locked-off camera. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b01_bucket",
+  "kind": "video",
+  "first": "@K_b01_bucket",
+  "prompt": "She rubs her calf slowly and winces as her feet shift on the cold bucket; then she lets out a sigh. Locked-off camera, the whole room stays in frame. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b09_flat",
+  "kind": "video",
+  "first": "@K_b09_flat",
+  "prompt": "The foot presses down with full body weight; the pale-blue insole and the thick white foam midsole under it slowly squash flatter and flatter until both are thin and packed flat, and stay flat. Locked-off camera, no cut. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p",
+  "last": "@K_b09_flat_end"
+ },
+ {
+  "id": "V_b11_heel",
+  "kind": "video",
+  "first": "@K_b11_heel",
+  "prompt": "The heel strikes down hard on the thin crushed foam; there is no bounce and the whole shoe jolts against the concrete. Locked-off camera. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "kling-3.0/video",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b11_sit",
+  "kind": "video",
+  "first": "gen/K_b11_sit2.png",
+  "prompt": "She turns to her right, limps two slow steps to the wooden bench at the left of the walkway and sits down heavily, letting out a long breath. Locked-off camera: the bench, lamp posts and palm trees never move. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b12_cush",
+  "kind": "video",
+  "first": "@K_b12_cush",
+  "prompt": "The heel lands on the concrete; the firm insole's heel cup cradles the heel and holds the foot level and steady; the shoe stays whole. Locked-off camera. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "kling-3.0/video",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
+ },
+ {
+  "id": "V_b12_roll",
+  "kind": "video",
+  "first": "@K_b12_roll",
+  "prompt": "She walks steadily from left to right with real steps: each foot lands on its heel, rolls through to the toe on the curved sole and pushes off; the feet always touch the ground. The camera tracks alongside at ankle height. 3D animated film. Keep the characters, outfits, shoes and set exactly as in the first frame; natural motion; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ }
+]
