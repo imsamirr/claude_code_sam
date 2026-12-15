@@ -23,7 +23,10 @@ SHOE = ("Every shoe is EXACTLY the knit shoe from the product reference in the n
         "bungee no-tie laces with a toggle, cushioned rocker sole, true proportions, sharp and large.")
 TAIL = ("ALL words in black, deep navy or white only (no red, yellow, gold or colored words); a colored fill (bar, highlight, pill, check/X icon) "
         "may sit behind or beside text. Very large readable text for women over 60 (no text smaller than about 2.6% of image height); "
-        "at least 7% margin from every edge. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts "
+        "at least 7% margin from every edge. SIDE EDGES: the left and right 8% of the image contain ONLY plain background "
+        "or soft out-of-focus scenery; no text, bar, highlight, pill, shoe, insole, product or partial object touches or "
+        "comes near the left or right edge, and nothing is cut off at the sides. Headline type is a heavy geometric sans "
+        "(like Poppins ExtraBold), never a condensed font. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts "
         "appear as words: no other headline, tagline, badge, logo or callout, and never the reference's own words, brand, product, prices or claims.")
 
 def q(s): return '"' + s.replace('"', "'") + '"'
