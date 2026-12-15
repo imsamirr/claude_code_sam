@@ -19,3 +19,9 @@
 | 15 | 4:5 safe area | Captions at y 1420-1620, end-card text at about y 430-560: inside 285-1635. |
 | 16 | Scene joins | Each close-up generated from its wide; hard cuts inside a place. |
 | 17 | World changes | Every change of place is a 5-frame dissolve (edl508._plan); inside the hooks hard cuts between places, as the reference does. |
+
+## v2 (2026-12-15, review round 1)
+- checks508 on the v2 masters: H1 120.2 s / H2 123.7 s / H3 123.5 s, 47 shots each, median 2.8 to 2.9 s, no shot under 1 s, no freezes over 4 frames; stills: only b16_ship (1.2 s flat insert, allowed). Clips used twice: h1_walk and b16_card (deliberate second angles); h2_ask no longer repeats.
+- Each note's timestamp re-checked on frame grabs (scratch sheet): all 7 fixed. b11_knee's last shown frame is b11_sit's first frame (75.3 s).
+- 3 fps glitch scan of H1 9-16 s, 52-56 s, 66-88 s and H2 0-4.2 s: clean. b11_sit: Jen reaches the bench and sits as the cut to b12_cush lands.
+- Known: b06_cut and b10_insole now play slowed (0.56x, 0.59x) to keep the wider framing.

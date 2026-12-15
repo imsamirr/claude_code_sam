@@ -10,4 +10,4 @@ Generic invented theme park: no castle, mouse ears, characters or park logos on 
 - Edit: edit/edl508.py (cut on the words, clean windows per clip from edit/takes.md, second windows as second angles, 5-frame dissolves at place changes), edit/engine4.py, captions text376.cap507, end card endcard507.
 - Spend: Revana $6.95; Kie 2,216 credits for clips + the music bed; ElevenLabs ~2,100 characters; StefanBrain 1 turn.
 - Rebuild: keyframes/clips from the Revana links in gen/_revana.json (30 days) or kie.py with gen/jobs_kie.json; `python edit/make_vo.py H1 H2 H3 A B tl`; `python edit/music.py` (or reuse song/); `cd edit && python engine4.py H1 && python deliver.py H1`.
-- Delivery: review platform rows COM508-H{1,2,3}-v1; Drive "(in review)" folder https://drive.google.com/drive/folders/1SQjMGgUJPNXQNqTR31K4nenXtTi1EI9_
+- Delivery: review platform rows COM508-H{1,2,3}-v2 (v1 superseded; remarks edit/remarks_v2.md); Drive "(in review)" folder https://drive.google.com/drive/folders/1SQjMGgUJPNXQNqTR31K4nenXtTi1EI9_
