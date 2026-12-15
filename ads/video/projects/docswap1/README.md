@@ -27,3 +27,9 @@ Rebuild in a fresh container: Drive download, Demucs, then the clips from the UR
 - Captions: "45"→"30" redrawn in place; "se asustan a los 30." → "no los aceptan usados." on the same baseline (`edit/v2_prep.py`, TikTok Sans 700 matched by ink density).
 - End card: "40% OFF SITEWIDE" → "60% OFF SITEWIDE" (StefanBrain), `edit/banner6.py` + `edit/banner_track.py`; render.py with `V2=1` redraws the "6" per frame through the pill's outline (separate x/y scale during the pop-in).
 - Rebuild: `V2=1 python3 edit/render.py 2306 2767 …`, v1 parts for 0-2305, `V2=1 CONCAT=out/concat_v2.txt OUTV=out/video_cap_v2.mp4 python3 edit/cap_pass.py`, mix from vo_v2.wav.
+
+## v3 (2026-12-15, user: voice tone changes on the brand names; captions glitching, e.g. 0:20)
+- Voice: one consistent ElevenLabs TTS read (Matilda, eleven_multilingual_v2, sentence takes with neighbouring text, speed 1.0-1.2, tempo ≤ 1.12): `edit/vo3/script.json`, `edit/make_vo3.py`, `edit/place_vo3.py` → `edit/vo3/vo3_track.wav`. Brand call-outs 184-224 Hz vs 199 Hz median (v2: 280-360 Hz). `edit/flatten_brands.py` is the failed attempt (pitch-flattening the source before speech-to-speech does not hold).
+- Lip-sync: all 12 shots re-made on the v3 voice, `AVDIR=gen/avatar3`.
+- Captions: `edit/capstates.py` → `edit/caprects.json` (boxes per caption state); render.py copies them with 11 px corners; `edit/qa_caps_v3.py` checks every frame (0 flagged).
+- Render: `V2=1 AVDIR=gen/avatar3 python3 edit/render.py <f0> <f1> <out>` (4 chunks), mix `out/mix_v3.wav`, SRT `out/DOCSWAP1_ES_v3.srt`. The man's PiP masks are cached in work/manmask/.
