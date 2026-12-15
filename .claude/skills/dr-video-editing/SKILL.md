@@ -47,6 +47,7 @@ You are the creative strategist **and** the editor. The user (Samir) gives brief
 - **Spanish version of an ad:** not this skill. Use the `spanish-ads` skill (`.claude/skills/spanish-ads/SKILL.md`).
 - **Drama ad (photoreal short film with on-screen dialogue, Koriderm / Quia / Lymphoria style):** not this skill. Use the `drama-ads` skill (`.claude/skills/drama-ads/SKILL.md`).
 - **Remake or re-edit of a finished ad ("remake this exact video"):** same script, same voice, same shots in the same order; only the edit layer changes. Rules in the ledger (2026-12-07, DISNEY4); tools in `ads/video/projects/disney4/edit`.
+- **Presenter swap ("same script and video, change the avatar/doctor", a woman, a baby format):** `references/presenter_swap.md`. It is the method the user called "much better" on COM552/COM553: redraw captions and overlays at 1080, big sharp shoes, STS voice, Kling lip-sync per span.
 - **Cartoon / Pixar-style / animation:** `references/animation_kie.md` (Kie.ai, best quality per credit).
 - **Daily board check (10 PM ET routine):** `references/board_workflow.md` → "Daily routine".
 

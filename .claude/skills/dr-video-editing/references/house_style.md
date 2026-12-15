@@ -44,6 +44,9 @@ One accent per section change, nowhere else; never two in a row:
 - Check, added 2026-12-14 (hook scene choice drew user notes on two ads in one week: COM389 on 2026-12-07, "improve the scene selection for the hook", and COM509 on 2026-12-09): before the first render, put our first 3 s of each hook beside the reference's first 3 s on one 2 fps sheet and write one line per hook in the plan: camera type (phone, CCTV, studio, drone), intensity (what happens to the person), and where the persona is. Any line where ours is calmer or a different camera type is fixed before render, not after the user sees it. No reference: compare with the top hook of the same angle in `ads/video/research/hooks90/`.
 - The reference decides the format: an animated reference means an animated ad, whatever the brief's editor note says (user, 2026-12-09, COM507).
 
+- Master at 1080x1920 even from a 720p source: captions, buttons and end cards are redrawn at master resolution in the original style, never copied as burned-in pixels from a lower-resolution source (user on COM552/COM553, 2026-12-14: "around the text there is some blur from the previous video ... quality needs to match the original"; method in presenter_swap.md).
+- A shoe the presenter rates is shown big and sharp: about 60-65 % of the frame width, from a 1K/2K cut-out, in the chest band below the chin, with the caption just below it (same notes: "the shoe style look too small").
+
 ## Top text / supers (user, 2026-11-30: "You keep adding features/captions at the top of the video that's repetitive to the subtitle")
 - Prefer none: our editor's COM451 has no top labels at all; features are counted by the words "first / second / and third" in the caption and rival names sit in the caption.
 - If used, allowed ONLY for: (a) a numbered feature list ("1. ARCH SUPPORT", "2. WIDE TOE-BOX") and (b) a competitor brand name when the VO names it ("#1 HOKA"). Then show that product within the next 1–2 shots.

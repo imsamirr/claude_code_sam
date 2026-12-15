@@ -61,3 +61,7 @@
 - house_style.md: hook check, a 2 fps sheet of our first 3 s beside the reference's before the first render (hook scene choice drew user notes on COM389 and COM509 in one week); expert rule gets the COM423-vs-COM336 evidence and "propose the keyed expert as its own test" for parents with no expert.
 - SKILL.md: the "follow the brief's editor note" hard rule now carries the user's COM469/COM507 exception (reference format wins; the note is reported) with a check at the top of REF_breakdown.md, because the note came back after the rule existed; QA step 6 adds the hook-versus-reference sheet and a scene-cut check on every generated clip (internal cuts or glitches on COM508, COM510 and COM511 in one week).
 - No user rule removed.
+
+## 2026-12-15 — presenter-swap playbook (user: "The quality is much better")
+- New references/presenter_swap.md from COM552 (baby), COM553 (woman) and DOCSWAP1 (Spanish woman): what stays and what changes, quality bar (1080 overlays, big sharp shoes), pipeline (Demucs, STS voice, keyframe in the wide framing, Kling lip-sync per span, PiP window, end-card patches), traps, cost.
+- SKILL.md links it under Other task types; house_style.md gains the 1080 overlay rule and the rated-shoe size; spanish-ads links it for Spanish swaps.
