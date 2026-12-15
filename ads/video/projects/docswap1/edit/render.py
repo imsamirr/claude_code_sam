@@ -42,7 +42,7 @@ readers = {}
 import os
 V2 = os.environ.get("V2") == "1"
 if V2:   # v2 (user 2026-12-14 "Fix both in v2"): 30-day lines, new lip-sync F8b, caption edits, 60% banner
-    SEG.pop("F8", None)
+    if "F8b" in SEG: SEG.pop("F8", None)
     V2R = json.load(open("edit/v2_ranges.json")); V2D = cv2.imread("work/v2_digits.png"); V2DXY = json.load(open("work/v2_digits_xy.json"))
     V2C = cv2.imread("work/v2_cap2.png", cv2.IMREAD_UNCHANGED); V2C = cv2.resize(V2C, (OW, OH), interpolation=cv2.INTER_LANCZOS4)
     V2CA = V2C[..., 3:].astype(np.float32) / 255
@@ -111,13 +111,24 @@ def v2_overlays(f, out, cm):
         if sc >= 0.5: banner6_frame(out, s, tx, ty)
     return out
 def clip_frame(name, t):
-    if name not in readers: readers[name] = Reader(f"gen/avatar/{name}.mp4", 1072, 1920)
+    if name not in readers: readers[name] = Reader(f"{AVDIR}/{name}.mp4", 1072, 1920)
     return readers[name].get(max(0, round((t - SEG[name][2]) * FPS)))
 def seg_for(t, kind):
     c = [n for n, v in SEG.items() if n[0] == kind and v[0] - 0.02 <= t < v[1] + 0.02]
     return c[0]
 
+CAPR = json.load(open("edit/caprects.json")) if os.path.exists("edit/caprects.json") else None
+def caption_mask_states(f):
+    rects = CAPR.get(str(f)) if CAPR else None
+    if not rects: return None
+    m = np.zeros((H, W), np.uint8); r = 11
+    for L, T, R, B in rects:
+        L, T, R, B = L + 1, T + 1, R - 1, B - 1
+        cv2.rectangle(m, (L + r, T), (R - 1 - r, B - 1), 1, -1); cv2.rectangle(m, (L, T + r), (R - 1, B - 1 - r), 1, -1)
+        for cx, cy in [(L + r, T + r), (R - 1 - r, T + r), (L + r, B - 1 - r), (R - 1 - r, B - 1 - r)]: cv2.circle(m, (cx, cy), r, 1, -1)
+    return cv2.resize(m, (OW, OH), interpolation=cv2.INTER_LINEAR) > 0
 def caption_mask(f, orig):
+    if CAPR is not None: return caption_mask_states(f)
     """union of the original's caption boxes in this frame (output coords, bool)."""
     a = f - f % 3; cands = [k for k in (a, a + 3) if str(k) in CAP]
     best, bm = None, None
@@ -178,7 +189,11 @@ def render(f, orig):
             if rgb is not None: out = (rgb * a[..., None] + out * (1 - a[..., None])).astype(np.uint8)
     elif any(a <= f < b for a, b in PIPR):
         fg, al, (s, tx, ty) = pip_woman(f, t)
-        man = man_mask(orig, s, tx, ty); man = cv2.dilate(man.astype(np.uint8), np.ones((5, 5), np.uint8)) > 0
+        cp = f"work/manmask/{f}.png"
+        if os.path.exists(cp): man = cv2.imread(cp, 0) > 0
+        else:
+            man = man_mask(orig, s, tx, ty); os.makedirs("work/manmask", exist_ok=True); cv2.imwrite(cp, man.astype(np.uint8) * 255)
+        man = cv2.dilate(man.astype(np.uint8), np.ones((5, 5), np.uint8)) > 0
         cover = al > 0.5; res = man & ~cover
         base = O.copy()
         if res.any():

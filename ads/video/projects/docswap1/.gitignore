@@ -9,3 +9,4 @@ work/
 *.jpg
 *.npy
 *.onnx
+gen/avatar3/*.wav

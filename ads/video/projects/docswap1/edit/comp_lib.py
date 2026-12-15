@@ -1,7 +1,9 @@
 """Shared compositing helpers for DOCSWAP1 (output 1080x1920)."""
 import cv2, numpy as np, json, subprocess
 OW,OH=1080,1920; FPS=30
-SEG=json.load(open("gen/avatar/segments.json")); C2B=json.load(open("edit/clip2base.json"))
+import os
+AVDIR=os.environ.get("AVDIR","gen/avatar")
+SEG=json.load(open(f"{AVDIR}/segments.json")); C2B=json.load(open("edit/clip2base.json"))
 GREEN_M=np.array([[0.6702,0,1.5],[0,0.6702,-2.85]])
 def clip_to_out(name, s=1.0, tx=0.0, ty=0.0):
     """affine clip(1072x1920) -> output 1080 coords, after base->frame transform (s,tx,ty in 720 coords)"""

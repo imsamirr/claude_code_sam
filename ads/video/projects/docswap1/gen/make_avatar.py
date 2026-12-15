@@ -2,7 +2,7 @@
     python gen/make_avatar.py submit F1 F5 ...   -> gen/avatar/tasks.json
     python gen/make_avatar.py poll               -> gen/avatar/<name>.mp4"""
 import json, os, sys, time, requests
-K = os.environ["KIE_AI"]; H = {"Authorization": f"Bearer {K}"}; D = "gen/avatar"
+K = os.environ["KIE_AI"]; H = {"Authorization": f"Bearer {K}"}; D = os.environ.get("AVDIR", "gen/avatar")
 SEG = json.load(open(f"{D}/segments.json")); TF = f"{D}/tasks.json"
 tasks = json.load(open(TF)) if os.path.exists(TF) else {}
 PROMPT = {"K_office": "A female doctor in a white lab coat sits in a podiatry office and talks warmly and confidently to the camera in Spanish; natural blinking, small natural head movements; her hands stay low in front of her waist with small relaxed gestures; static camera, office background unchanged.",
