@@ -1,7 +1,7 @@
 # Renders the PF headline banner as a 1080x1920 RGBA overlay, geometry measured from Atria ad m1789141772364566 (720x1280), scaled 1.5x.
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
-F='/tmp/claude-0/s/198238635677/scratchpad/fonts/Poppins-700.ttf'
+F='fonts/Poppins-700.ttf'  # Poppins Bold (Google Fonts woff2 converted to ttf)
 S=3  # supersample: draw in 720-space * S, then resize to 1080
 W,H=720*S,1280*S
 L1="YOU’RE TREATING PLANTAR"; L2="FASCIITIS ALL WRONG"   # user's words, exactly; no period (the user's text has none)
