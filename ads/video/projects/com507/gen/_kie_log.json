@@ -1,71 +1,8 @@
 {
  "_uploads": {
-  "../../../brands/comfortwear/reference/shoe_all_black.png|1033172|1796650993": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796650993_shoe_all_black.png",
-  "gen/cs_sarah.png|5032009|1796821146": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821146_cs_sarah.png",
-  "gen/cs_lisa.png|4959510|1796821128": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821128_cs_lisa.png",
   "gen/prop_shoes.png|5600442|1796821147": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821147_prop_shoes.png",
-  "../../../brands/comfortwear/reference/shoe_grey_pink.png|937917|1796650993": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796650993_shoe_grey_pink.png",
-  "gen/K_h1_call.png|1395522|1796821258": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821258_K_h1_call.png",
   "gen/K_h2_two.png|1514968|1796821259": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821259_K_h2_two.png",
-  "gen/K_b02_room.png|1556612|1796821274": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821274_K_b02_room.png",
-  "gen/K_b05_lace.png|1725613|1796821279": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821279_K_b05_lace.png",
-  "gen/K_b16_call.png|1302199|1796821323": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821323_K_b16_call.png",
-  "gen/K_h1_done.png|1602302|1796821256": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821256_K_h1_done.png",
-  "gen/K_h1_out.png|1622220|1796821257": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821257_K_h1_out.png",
-  "gen/K_h1_foot.png|6215238|1796821363": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821363_K_h1_foot.png",
-  "gen/K_h2_floor.png|1576770|1796821352": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821352_K_h2_floor.png",
-  "gen/K_h2_bed.png|1590549|1796821260": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821260_K_h2_bed.png",
-  "gen/K_h2_in.png|1628029|1796821261": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821261_K_h2_in.png",
-  "gen/K_h3_busy.png|1555677|1796821262": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821262_K_h3_busy.png",
-  "gen/K_h3_tile.png|1667989|1796821535": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821535_K_h3_tile.png",
-  "gen/K_h3_shoes.png|1776514|1796821469": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821469_K_h3_shoes.png",
-  "gen/K_h3_twelve.png|1529445|1796821266": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821266_K_h3_twelve.png",
-  "gen/K_h3_sick.png|6031052|1796821271": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821271_K_h3_sick.png",
-  "gen/K_b01_doors.png|1522972|1796821272": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821272_K_b01_doors.png",
-  "gen/K_b01_chart.png|1471734|1796821273": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821273_K_b01_chart.png",
-  "gen/K_b02_off.png|5989558|1796821364": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821364_K_b02_off.png",
-  "gen/K_b03_same.png|1513066|1796821275": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821275_K_b03_same.png",
-  "gen/K_b03_floor.png|1430505|1796821277": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821277_K_b03_floor.png",
-  "gen/K_b04_pair.png|1580622|1796821278": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821278_K_b04_pair.png",
-  "gen/K_b05_hoka.png|6313356|1796821395": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821395_K_b05_hoka.png",
-  "gen/K_b05_slip.png|7386878|1796821456": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821456_K_b05_slip.png",
-  "gen/K_b05_stand.png|1706219|1796821367": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821367_K_b05_stand.png",
-  "gen/K_b06_cart.png|1580895|1796821280": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821280_K_b06_cart.png",
-  "gen/K_b06_toes.png|5987935|1796821500": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821500_K_b06_toes.png",
-  "gen/K_b07_top.png|1683713|1796821457": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821457_K_b07_top.png",
-  "gen/K_b07_room.png|6270795|1796821545": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821545_K_b07_room.png",
-  "gen/K_b08_rush.png|1533649|1796821285": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821285_K_b08_rush.png",
-  "gen/K_b08_steps.png|1643848|1796821473": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821473_K_b08_steps.png",
-  "gen/K_b09_flat.png|6427145|1796821288": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821288_K_b09_flat.png",
-  "gen/K_b09_lean.png|1517812|1796821289": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821289_K_b09_lean.png",
-  "gen/K_b10_insole.png|6214490|1796821474": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821474_K_b10_insole.png",
-  "gen/K_b10_walk.png|1503759|1796821292": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821292_K_b10_walk.png",
-  "gen/K_b11_hours.png|1543507|1796821293": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821293_K_b11_hours.png",
-  "gen/K_b12_limp.png|1564633|1796821294": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821294_K_b12_limp.png",
-  "gen/K_b12_heel.png|6650426|1796821296": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821296_K_b12_heel.png",
-  "gen/K_b13_cush.png|7009529|1796821298": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821298_K_b13_cush.png",
-  "gen/K_b14_stride.png|1533198|1796821299": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821299_K_b14_stride.png",
-  "gen/K_b15_noon.png|1577101|1796821300": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821300_K_b15_noon.png",
-  "gen/K_b15_car.png|1667387|1796821301": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821301_K_b15_car.png",
-  "gen/K_b16_pf.png|6207643|1796821386": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821386_K_b16_pf.png",
-  "gen/K_b16_clock.png|1551076|1796821303": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821303_K_b16_clock.png",
-  "gen/K_b16_go.png|1425989|1796821304": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821304_K_b16_go.png",
-  "gen/K_b17_hold.png|1593212|1796821305": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821305_K_b17_hold.png",
-  "gen/K_b17_line.png|6792967|1796821307": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821307_K_b17_line.png",
-  "gen/K_b18_seal.png|7178912|1796821308": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821308_K_b18_seal.png",
-  "gen/K_b18_card.png|6621273|1796821309": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821309_K_b18_card.png",
-  "gen/K_b18_gift.png|1606131|1796821310": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821310_K_b18_gift.png",
-  "gen/K_b18_both.png|1543941|1796821312": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821312_K_b18_both.png",
-  "gen/K_end.png|6956927|1796821313": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821313_K_end.png",
-  "gen/K_b17_ship.png|6726123|1796821598": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796821598_K_b17_ship.png",
-  "gen/K_b03_floor.png|5765774|1796822648": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796822648_K_b03_floor.png",
-  "gen/K_b05_slip.png|6510632|1796822622": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796822622_K_b05_slip.png",
-  "gen/K_b07_room.png|6920450|1796822507": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796822507_K_b07_room.png",
-  "gen/K_b10_insole.png|6947288|1796822527": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796822527_K_b10_insole.png",
-  "gen/K_b12_heel.png|5990283|1796822497": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796822497_K_b12_heel.png",
-  "gen/K_b13_soft.png|1671120|1796822498": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796822498_K_b13_soft.png",
-  "gen/K_b17_ship.png|7168434|1796822518": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796822518_K_b17_ship.png",
-  "gen/K_b16_go.png|5758615|1796822935": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1796822935_K_b16_go.png"
+  "gen/K_h2_floor.png|6283203|1797300446": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797300446_K_h2_floor.png"
  },
  "cs_sarah": {
   "task": "f07a0050c410e1907889d2ef33173e19",
@@ -192,6 +129,34 @@
    "after": 38780.6,
    "used": 202.0,
    "at": "2026-12-09 13:31:51"
+  },
+  {
+   "jobs": "gen/jobs_kf.json",
+   "before": 14188.74,
+   "after": 14218.74,
+   "used": -30.0,
+   "at": "2026-12-15 02:06:06"
+  },
+  {
+   "jobs": "gen/jobs_vid.json",
+   "before": 14218.74,
+   "after": 14218.74,
+   "used": 0.0,
+   "at": "2026-12-15 02:06:19"
+  },
+  {
+   "jobs": "gen/jobs_kf.json",
+   "before": 14218.74,
+   "after": 14004.74,
+   "used": 214.0,
+   "at": "2026-12-15 02:07:26"
+  },
+  {
+   "jobs": "gen/jobs_vid.json",
+   "before": 14004.74,
+   "after": 13772.74,
+   "used": 232.0,
+   "at": "2026-12-15 02:10:12"
   }
  ],
  "K_h1_done": {
@@ -609,13 +574,13 @@
   "credits": 12.0
  },
  "K_h2_floor": {
-  "task": "a2a21cb7a8f7d1ca09df42998aecac9a",
+  "task": "c9073de03f5fe2e39c45df5150933c6b",
   "kind": "image",
-  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. The only lettering anywhere in the picture is the word HOKA on the running shoes; no other text, no captions, no watermarks. Same corridor and light as the reference picture; the camera is now at floor level. Low close-up of two pairs of feet walking side by side on the shiny hard cream linoleum: on the LEFT lilac scrub trousers and Hoka Bondi running shoes (white mesh upper with light-blue accents, traditional white laces, a very thick oversized white foam midsole, and the word HOKA in blue capital letters on the side of the shoe), on the RIGHT teal scrub trousers and the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture. The floor reflects them.",
+  "prompt": "Stop-motion claymation film still, vertical 9:16: hand-sculpted plasticine characters with soft matte clay texture and faint fingerprint marks, on a detailed handmade miniature set, soft studio lighting, shallow depth of field, charming Aardman-like craft feel but original character designs. One continuous full-frame picture (no borders, no split screen, no panels). The subject sits in the middle of the frame with clear space above and below. The only lettering anywhere in the picture is the word HOKA on the running shoes; no other text, no captions, no watermarks. Low-angle shot from floor level in the corridor of a miniature hospital medical-surgical unit: a curved pale-wood nurses' station desk with two computer monitors and a desk lamp, a round wall clock above it, pale-green walls, a long corridor with a shiny cream linoleum floor, patient-room doors with small call lights above them, and handrails along the wall, one continuous picture: two nurses walk side by side toward the camera, framed from the knees down, their legs complete and solid and continuing naturally up out of the top edge of the frame. On the LEFT, lilac scrub trousers and Hoka Bondi running shoes (white mesh upper with light-blue accents, traditional white laces, a very thick oversized white foam midsole, and the word HOKA in blue capital letters on the side of the shoe); on the RIGHT, teal scrub trousers and the exact shoe from the product reference (an all-black stretch-knit sock-style slip-on sneaker with a snug knit collar, black elastic bungee laces with a small black toggle, a pull tab at the heel, and a thick black curved rocker midsole with a wavy sculpted side profile), kept faithful in shape, sculpted in clay with a visible knit texture. All four feet are on the hard shiny cream floor, mid-step, with reflections. No arms, no hands, no upper bodies anywhere in the frame.",
   "state": "success",
-  "t": 1796821328.523195,
-  "url": "https://tempfile.aiquickdraw.com/4d284a9c/a9d7b08c16fa22b72770bbbe3baa577c.png",
-  "credits": 8.0
+  "t": 1797300394.0523226,
+  "url": "https://tempfile.aiquickdraw.com/a310b837/da6c2292f4dffbbb826879782152bb50.png",
+  "credits": 12.0
  },
  "K_b02_off": {
   "task": "da419edf66180bce2e5027b279cce445",
@@ -708,12 +673,12 @@
   "credits": 30.0
  },
  "V_h2_floor": {
-  "task": "cb960051ca033e50ec82a0a50d0fec6c",
+  "task": "e01b42891e5bd3415ba16385f21be42e",
   "kind": "video",
-  "prompt": "Both pairs of feet take steady walking steps along the hard shiny floor toward the camera. Only the legs and feet are in frame the whole time; nothing else appears. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "prompt": "Both pairs of feet take steady, real walking steps toward the camera along the hard shiny floor. The framing stays on the legs from the knees down the whole time; no arms, hands or upper bodies come into the frame. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
   "state": "success",
-  "t": 1796822660.7166727,
-  "url": "https://tempfile.aiquickdraw.com/k/cb960051ca033e50ec82a0a50d0fec6c_1_1796822773_6761.mp4",
+  "t": 1797300450.7568746,
+  "url": "https://tempfile.aiquickdraw.com/k/e01b42891e5bd3415ba16385f21be42e_1_1797300608_1435.mp4",
   "credits": 101.0
  },
  "V_h2_bed": {

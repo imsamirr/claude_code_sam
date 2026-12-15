@@ -1,0 +1,9 @@
+- date: 2026-12-15
+- task: COM507-H2-v1 (one note on the review platform) + chat
+- quote (platform, 0:05): "Theres a glitch in this scene"
+- quote (chat): "I added notes on 1 hook, but otherwise, all good to go once you fix that hook. Give me the high quality version"
+- what was wrong: the hook-2 feet shot (0:03 to 0:05) had legs that were cut-off blocks floating in the corridor and an arm dangling into the top corner. I had seen both on the re-roll strip and kept the clip by trimming to its first 1.9 s and slowing it; the trimmed part still had the cut-off legs.
+- fix (v2): new keyframe (legs solid, running out of the top of the frame, no arms) and a new Kling clip; hook 2 re-rendered; hooks 1 and 3 untouched. Old hook-2 master moved to Drive trash, folder renamed without "(in review)", card to Ready to Launch.
+- rule: a clip with a fault in the keyframe itself (cut-off limbs, a pasted look) is re-rolled from a new keyframe, never rescued by trimming or slowing; a legs-only or feet-only shot must show the legs running out of the frame edge, and the prompt says so.
+- also learned: after a few days Kie's uploaded reference images expire ("Image fetch failed"); clear `_uploads` in gen/_kie_log.json before a revision (already in production.md; it cost one failed run here).
+- scope: all cartoon ads

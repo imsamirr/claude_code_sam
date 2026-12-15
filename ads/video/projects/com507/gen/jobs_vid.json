@@ -65,7 +65,7 @@
   "kind": "video",
   "model": "kling-3.0/video",
   "first": "@K_h2_floor",
-  "prompt": "Both pairs of feet take steady walking steps along the hard shiny floor toward the camera. Only the legs and feet are in frame the whole time; nothing else appears. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
+  "prompt": "Both pairs of feet take steady, real walking steps toward the camera along the hard shiny floor. The framing stays on the legs from the knees down the whole time; no arms, hands or upper bodies come into the frame. Locked-off camera, no camera movement. Stop-motion claymation, everything stays exactly as in the first frame apart from the described motion.",
   "input": {
    "image_urls": [
     "@first"
