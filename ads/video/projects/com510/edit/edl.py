@@ -42,7 +42,8 @@ CUT = {
 }
 # StefanBrain's on-screen badges (edit/script.md). (line, from t, to t relative to the line start; None = line end + gap)
 BADGE_HOOK = {"H1": "3RD 12 IN A ROW", "H2": "THREE BACK-TO-BACK 12s?", "H3": "REFUSING SHIFT HANDOFF"}[HOOK]
-BADGES = [(HOOK, 0.0, None, BADGE_HOOK), ("26", 0.0, 2.6, "BUILT FOR STANDING, NOT RUNNING"),
+# v2 (user note 2026-12-15 on COM510-H1-v1 @0:00.5): no hook badge on the opening, all hooks
+BADGES = [("26", 0.0, 2.6, "BUILT FOR STANDING, NOT RUNNING"),
           ("37", 0.0, 2.8, "BUILT FOR 12-HOUR SHIFTS"), ("48", 11.0, 20.0, "60% OFF HOLIDAY SALE | 30-DAY GUARANTEE")]
 TAIL = ("sil_I_WALK", 0.6, 4.4)  # Maya walks off after Denise's last line
 
@@ -70,6 +71,15 @@ for k, i in enumerate(ORDER):
     shots += base
 shots.append((end_dialogue, end_dialogue + TAIL[2], TAIL[0], TAIL[1]))
 shots = [dict(t0=round(a, 3), t1=round(b, 3), src=c, sin=round(x, 3)) for a, b, c, x in shots if b - a > 0.04]
+# v2 (user note 2026-12-15 @0:08.1, "transition a bit glitchy" = a 0.12 s flash of the speaker before a cutaway):
+# a shot shorter than MIN_SHOT is absorbed by the next shot (which starts earlier in its own source)
+MIN_SHOT = 0.35
+k = 0
+while k < len(shots) - 1:
+    a, b = shots[k], shots[k + 1]
+    if a["t1"] - a["t0"] < MIN_SHOT:
+        back = b["t0"] - a["t0"]; b["sin"] = round(max(0.0, b["sin"] - back), 3); b["t0"] = a["t0"]; shots.pop(k); continue
+    k += 1
 
 caps = []
 for i in ORDER:

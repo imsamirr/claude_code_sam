@@ -1,5 +1,8 @@
 # drama-ads changelog
 
+## 2026-12-15, COM510 user notes
+- Opening rule now explicit: no hook headline even if the brief/StefanBrain asks. New rule: no shot under 0.35 s. Feedback file 2026-12-15_COM510_no-hook-badge-and-no-flash-cuts.md.
+
 ## 2026-12-14, weekly update
 - references/examples.md: HIKE "She Fired Her Shoe Guy" (53 s skit), Orthora Barcelona and Oobend Kyoto (narrated contrasts) watched; HIKE added to the advertisers to watch; the Nurse Babes skit marked as studied in COM510.
 - references/beat_map.md: two observed variants, "Short skit, under 60 s" and "Narrated story with a stranger's reveal" (descriptions, not rules).
