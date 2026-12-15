@@ -29,3 +29,6 @@ ElevenLabs v3 voice per character (Sarah = Matilda, Maya = Cassidy, Denise = Jes
 | ElevenLabs | 52 lines + 2 regenerated + voice tests | ≈ 4,650 characters |
 | StefanBrain | script + one follow-up (claims fixes) | 2 turns |
 | Atria | reference ad + transcript | 2 workspace credits (MCP calls past plan) |
+
+## v2 (2026-12-15, revision round 1)
+User notes on COM510-H1-v1: hook badge removed (all hooks), 4-frame flash cuts absorbed (edl.py MIN_SHOT 0.35 s). Re-cut only, no generation: $0. Review previews: v1 assets deleted from the platform to make room (1 GB asset store was full).
