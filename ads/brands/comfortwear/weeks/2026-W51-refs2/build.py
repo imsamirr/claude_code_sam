@@ -49,11 +49,11 @@ def prompt(angle, r, s, col):
     if r == "S3":
         checks = ", ".join(q(s[f"check{i}"]) for i in (1, 2, 3, 4))
         return (f"Recreate the reference ad's layout closely (STOP WEARING callout ad) but on a LIGHT background: soft pale grey-beige studio backdrop with a "
-                f"subtle floor shadow. Top centre: a big two-line uppercase headline in a tall but NOT condensed heavy sans (like Poppins ExtraBold), black: "
+                f"subtle floor shadow. TYPEFACE for EVERY word in this ad: Poppins ExtraBold / Poppins SemiBold, a WIDE round geometric sans whose letters are about as wide as they are tall. Do NOT copy the reference's tall narrow condensed font: no Impact, Bebas, Anton, Oswald or League Gothic look anywhere. Top centre: a big two-line uppercase headline in Poppins ExtraBold, black, fitting comfortably inside the centre 80% of the width: "
                 f"{q(s['headline'])}. Centre: one of our Ortho Stretch Cushion Shoes in {col}, side/three-quarter view, about 45% of the width, floating slightly "
                 f"with a soft shadow. Left side: two short black uppercase labels with hand-drawn black curved arrows pointing at the shoe: {q(s['callout1'])} "
-                f"(upper, arrow to the knit upper) and {q(s['callout2'])} (lower, arrow to the sole). Right side: a vertical check list of four items, each with a "
-                f"black check mark on a light grey bar: {checks}. {SHOE} {TAIL}")
+                f"(upper, arrow to the knit upper) and {q(s['callout2'])} (lower, arrow to the sole). Bottom: a centred 2x2 grid of four light grey rounded bars, each with a "
+                f"black check mark and short Poppins SemiBold uppercase text: {checks}. The whole grid sits inside the centre 80% of the width with clear space on both sides; every bar shows its full text. {SHOE} {TAIL}")
     if r == "S4":
         hl = [x.strip() for x in re.split(r"\s*/\s*|\n", s["headline"]) if x.strip()]
         return (f"Recreate the reference ad's layout closely: it looks made in MS Paint. White canvas. Top edge: a grey MS Paint toolbar strip (tool icons, "
