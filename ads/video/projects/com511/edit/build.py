@@ -48,6 +48,7 @@ def wt(k, i): return VW[k]["words"][i][1]
 def timeline(hook):
     """list of segments: dict(kind, dur, video..., audio...)"""
     T = []
+    T.append(dict(name="hook", kind="orig", f0=0, f1=77, head=True))               # COM55's own silent hook shot (0:00-0:02.567), our headline over theirs
     T.append(dict(name="hoka", kind="orig", f0=238, f1=407))                       # 0:07.933-0:13.567 Hoka Bondi 3/10
     T.append(dict(name="brooks_to_why10", kind="orig", f0=566, f1=1305))           # 0:18.867-0:43.500 Brooks, Vionic, Orthofeet, CW 10/10, why
     T.append(dict(name="firm_arch", kind="orig", f0=1305, f1=1441))                # 0:43.5-0:48.033 as recorded
@@ -91,6 +92,22 @@ def caption_layer(text, size=72):
     ImageDraw.Draw(sh).rounded_rectangle((20, 26, bw + 20, bh + 26), 24, fill=(0, 0, 0, 110)); im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(8)))
     dr = ImageDraw.Draw(im); dr.rounded_rectangle((20, 20, bw + 20, bh + 20), 24, fill=(255, 255, 255, 255)); dr.text((20 + px, 20 + py - 4), text, font=f, fill=(0, 0, 0))
     arr = np.asarray(im, np.float32); _CAPC[text] = (arr, (W - arr.shape[1]) // 2, 1381 - arr.shape[0] // 2); return _CAPC[text]
+
+def hook_headline_layer(text):
+    """hook card on COM55's opening shot: black heavy title case on a white box that fully covers COM55's own headline box (x 92-971, y 393-570)"""
+    f = ImageFont.truetype(HEAVY, 66); lines, cur = [], []
+    for w in text.split():
+        if _D.textlength(" ".join(cur + [w]), font=f) > 860 and cur: lines.append(" ".join(cur)); cur = [w]
+        else: cur.append(w)
+    lines.append(" ".join(cur)); a, d = f.getmetrics(); lh = a + d + 4
+    bw = max(int(max(_D.textlength(l, font=f) for l in lines)) + 70, 910); bh = max(lh * len(lines) + 40, 215)
+    im = Image.new("RGBA", (bw + 40, bh + 40), (0, 0, 0, 0)); sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((20, 26, bw + 20, bh + 26), 18, fill=(0, 0, 0, 90)); im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(8)))
+    dr = ImageDraw.Draw(im); dr.rounded_rectangle((20, 20, bw + 20, bh + 20), 18, fill=(255, 255, 255, 255))
+    y0 = 20 + (bh - lh * len(lines)) / 2
+    for i, l in enumerate(lines): dr.text((20 + (bw - _D.textlength(l, font=f)) / 2, y0 + i * lh - 4), l, font=f, fill=(0, 0, 0))
+    arr = np.asarray(im, np.float32); cy = 481
+    return arr, 531 - arr.shape[1] // 2, max(285 - 20, cy - arr.shape[0] // 2)
 
 def headline_layer(text):
     """COM55 hook look: black bold title case in one white box, top safe area"""
@@ -266,23 +283,22 @@ def render(hook, preview=False):
         if seg["kind"] == "orig":
             frs = orig_frames(seg["f0"], seg["f1"])
             if len(frs) < n: frs = np.concatenate([frs, np.repeat(frs[-1:], n - len(frs), 0)])
-            hl = headline_layer(HOOKS[hook]) if seg["t0"] == 0 else None
+            hl = hook_headline_layer(HOOKS[hook]) if seg.get("head") else None
             for i in range(n):
                 fn = seg["f0"] + min(i, seg["f1"] - seg["f0"] - 1); ts = fn / FPS
-                fr = clean_caption_band(patch_orig(frs[i], fn))
+                fr = frs[i].copy() if hl is not None else clean_caption_band(patch_orig(frs[i], fn))
                 for a0, a1, z in ZOOM:
                     if a0 <= fn < a1: fr = zoom(fr, z)
                 t = seg["t0"] + i / FPS
-                if hl is not None and t < HEAD_SECS: blend(fr, *hl)
+                if hl is not None: blend(fr, *hl)
                 else:
                     c = orig_caption(ts, seg["f0"])
                     if c: blend(fr, *caption_layer(c))
                 enc.stdin.write(fr.tobytes())
-            caps = [(s0, c) for s0, c in ORIG_CAPS if seg["f0"] / FPS - 0.05 <= s0 < seg["f1"] / FPS]
+            caps = [] if hl is not None else [(s0, c) for s0, c in ORIG_CAPS if seg["f0"] / FPS - 0.05 <= s0 < seg["f1"] / FPS]
             for j, (s0, c) in enumerate(caps):
                 e0 = caps[j + 1][0] if j + 1 < len(caps) else seg["f1"] / FPS
                 a = seg["t0"] + s0 - seg["f0"] / FPS; b = seg["t0"] + e0 - seg["f0"] / FPS
-                if hl is not None: a = max(a, HEAD_SECS)
                 if b > a: srt.append((a, b, c))
         elif seg["kind"] == "vo":
             k = seg["vo"]; caps = [(wt(k, a) - 0.05, c) for a, b, c in CAPS.get(k, [])]

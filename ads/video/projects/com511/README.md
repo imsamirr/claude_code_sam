@@ -54,3 +54,7 @@ COM55's first 3 s: studio, silent white-box headline over a blurred shoe, the do
 - Every caption redrawn (`ORIG_CAPS` for COM55's frames, `CAPS` for the re-records): black Montserrat-800 72 px on white boxes at y 1381; COM55's burned captions painted out first (`clean_caption_band`, limited to the old caption's own box). Full brand names, digits for numbers.
 - Punch-ins between scores (`ZOOM`). Every hook is 67.8 s.
 - Review: COM511-H1..H3-v3 (v2 superseded; v1 rows and assets deleted for platform space). Drive folder holds only v3.
+
+## v4 (2026-12-15, "the hook is separate from the rating")
+- The hook is its own 2.6 s shot before any rating: COM55 frames 0–76 (the doctor pointing up at a headline over a blurred ComfortWear shoe), each hook's page headline drawn over COM55's (`hook_headline_layer`). The Hoka score then runs with captions from its first word. Every hook is 70.4 s.
+- Review: COM511-H1..H3-v4 (v3 superseded; v2 rows and assets deleted for platform space). Drive folder holds only v4.
