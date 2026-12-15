@@ -352,7 +352,7 @@ def main():
                 im = img(("hl", hook), lambda: headline(HL["text"], HL["red"])); blend(fr, im, (W - im.shape[1]) // 2, HL.get("y", 300))
             lt3 = EDL.LOWER3.get(hook)
             if lt3 and lt3["t0"] <= t < lt3["t1"]:
-                im = img(("lt3", hook), lambda: lower_third(*lt3["text"])); blend(fr, im, 60, lt3.get("y", 1180), alpha=min(1.0, (t - lt3["t0"]) / 0.2))
+                im = img(("lt3", hook), lambda: lower_third(*lt3["text"])); blend(fr, im, lt3.get("x", 40), lt3.get("y", 1180), alpha=min(1.0, (t - lt3["t0"]) / 0.2))
             lab = o.get("label")
             if lab and lt >= lab.get("at", 0):
                 im = img(("lab", lab["name"], lab["score"]), lambda: score_label(lab)); k = min(1.0, (lt - lab.get("at", 0)) / 0.15)

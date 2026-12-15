@@ -28,7 +28,7 @@ HEADLINE = {
  "H2": dict(text="DOCTOR RATES WORST TO BEST SHOES FOR WOMEN WITH KNEE PAIN", red=["WORST", "BEST", "KNEE", "PAIN"], until=2.45, y=1130),
 }
 LOWER3 = {
- "H2": dict(text=("Dr. Sara Adams", "Podiatrist, DPM"), t0=0.5, t1=2.45, y=1400),
+ "H2": dict(text=("Dr. Sara Adams", "Podiatrist, DPM"), t0=0.5, t1=2.45, y=290),   # v2: the bigger 4-line headline fills y 1130-1610, so the name tag sits top-left above her head
  "H3": dict(text=("Dr. Sara Adams", "Podiatrist, DPM"), t0=0.2, t1=3.0, y=1400),
 }
 LAB = lambda name, score, **k: dict(name=name, score=score, y=1262, caps=True, **k)   # v2: bigger label (94/180 px), under the shoe so its logo shows, bottom at 1635 (4:5 safe)
