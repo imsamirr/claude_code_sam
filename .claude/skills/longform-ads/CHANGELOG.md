@@ -185,3 +185,9 @@ Evidence: `ads/brands/comfortwear/research/learning/market_study_2026-12-07.md`.
 ## 2026-12-15: HIKE and Cuurt image ideas
 - `longform_images.py`: specs can set `"style": "archival"` for an old film-print look (HIKE's insider-world main images).
 - `image_prompts.md`: new section on the image ideas behind HIKE's and Cuurt's longest-running statics (Atria pull 2026-12-15).
+
+## 2026-12-15: market research widened to health & wellness (user request)
+- User: "The most important is knowing what the other brands are doing... do not limit yourself with what brands in our niche are doing... explore other health & wellness brands like supplements... very important to keep learning this skill."
+- SKILL.md non-negotiable 4: market research is now the top input; at least half of each market study's ads come from health & wellness outside footwear (supplements first); new `research/learning/brand_watchlist.md` re-checked weekly.
+- SKILL.md §4 learning loop and research_sources.md: wellness query terms, watchlist fields, weekly re-check.
+- Monday market-study scheduled task prompt updated to match.
