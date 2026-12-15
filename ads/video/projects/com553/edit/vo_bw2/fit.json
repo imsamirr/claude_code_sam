@@ -1,0 +1,626 @@
+[
+ {
+  "ref": [
+   0.0,
+   0.9
+  ],
+  "placed": [
+   0.0,
+   0.9
+  ],
+  "take": [
+   0.12,
+   1.05
+  ],
+  "tempo": 1.03,
+  "words": "hokas"
+ },
+ {
+  "ref": [
+   1.24,
+   2.68
+  ],
+  "placed": [
+   1.21,
+   2.65
+  ],
+  "take": [
+   0.95,
+   2.33
+  ],
+  "tempo": 0.959,
+  "words": "5 6 out of 10"
+ },
+ {
+  "ref": [
+   2.96,
+   4.4
+  ],
+  "placed": [
+   2.93,
+   4.25
+  ],
+  "take": [
+   2.64,
+   3.89
+  ],
+  "tempo": 0.95,
+  "words": "way too much cushioning"
+ },
+ {
+  "ref": [
+   4.74,
+   7.12
+  ],
+  "placed": [
+   4.71,
+   7.07
+  ],
+  "take": [
+   4.06,
+   6.3
+  ],
+  "tempo": 0.95,
+  "words": "your feet get unstable after hour 4"
+ },
+ {
+  "ref": [
+   7.38,
+   8.1
+  ],
+  "placed": [
+   7.35,
+   8.07
+  ],
+  "take": [
+   6.74,
+   7.55
+  ],
+  "tempo": 1.12,
+  "words": "crocs classic"
+ },
+ {
+  "ref": [
+   8.48,
+   9.44
+  ],
+  "placed": [
+   8.45,
+   9.41
+  ],
+  "take": [
+   7.71,
+   8.73
+  ],
+  "tempo": 1.068,
+  "words": "7 8"
+ },
+ {
+  "ref": [
+   9.62,
+   10.08
+  ],
+  "placed": [
+   9.49,
+   10.15
+  ],
+  "take": [
+   8.88,
+   9.63
+  ],
+  "tempo": 1.12,
+  "words": "affordable"
+ },
+ {
+  "ref": [
+   10.56,
+   12.22
+  ],
+  "placed": [
+   10.53,
+   12.02
+  ],
+  "take": [
+   9.64,
+   11.06
+  ],
+  "tempo": 0.95,
+  "words": "but zero arch support"
+ },
+ {
+  "ref": [
+   12.4,
+   14.92
+  ],
+  "placed": [
+   12.37,
+   14.51
+  ],
+  "take": [
+   11.13,
+   13.16
+  ],
+  "tempo": 0.95,
+  "words": "your feet start screaming around lunch"
+ },
+ {
+  "ref": [
+   15.38,
+   16.32
+  ],
+  "placed": [
+   15.33,
+   16.31
+  ],
+  "take": [
+   13.42,
+   14.52
+  ],
+  "tempo": 1.12,
+  "words": "skechers go walk"
+ },
+ {
+  "ref": [
+   16.66,
+   17.5
+  ],
+  "placed": [
+   16.63,
+   17.47
+  ],
+  "take": [
+   14.66,
+   15.59
+  ],
+  "tempo": 1.107,
+  "words": "8 1"
+ },
+ {
+  "ref": [
+   17.8,
+   19.16
+  ],
+  "placed": [
+   17.72,
+   19.18
+  ],
+  "take": [
+   15.71,
+   17.35
+  ],
+  "tempo": 1.12,
+  "words": "not bad for 65"
+ },
+ {
+  "ref": [
+   19.78,
+   21.8
+  ],
+  "placed": [
+   19.75,
+   21.63
+  ],
+  "take": [
+   17.58,
+   19.37
+  ],
+  "tempo": 0.95,
+  "words": "still collapses by week 3"
+ },
+ {
+  "ref": [
+   21.98,
+   22.96
+  ],
+  "placed": [
+   21.92,
+   22.96
+  ],
+  "take": [
+   19.58,
+   20.76
+  ],
+  "tempo": 1.12,
+  "words": "nike air max"
+ },
+ {
+  "ref": [
+   23.14,
+   24.02
+  ],
+  "placed": [
+   23.11,
+   23.99
+  ],
+  "take": [
+   20.82,
+   21.77
+  ],
+  "tempo": 1.079,
+  "words": "8 2"
+ },
+ {
+  "ref": [
+   24.24,
+   24.44
+  ],
+  "placed": [
+   24.15,
+   24.47
+  ],
+  "take": [
+   21.9,
+   22.26
+  ],
+  "tempo": 1.12,
+  "words": "look"
+ },
+ {
+  "ref": [
+   24.76,
+   25.68
+  ],
+  "placed": [
+   24.73,
+   25.65
+  ],
+  "take": [
+   22.27,
+   23.25
+  ],
+  "tempo": 1.063,
+  "words": "theyre running shoes"
+ },
+ {
+  "ref": [
+   25.94,
+   31.84
+  ],
+  "placed": [
+   25.91,
+   31.38
+  ],
+  "take": [
+   23.35,
+   28.54
+  ],
+  "tempo": 0.95,
+  "words": "theyre not made for standing 12 hours straight too narrow and your feet swell up like balloons"
+ },
+ {
+  "ref": [
+   32.14,
+   33.64
+  ],
+  "placed": [
+   32.1,
+   33.62
+  ],
+  "take": [
+   28.71,
+   30.42
+  ],
+  "tempo": 1.12,
+  "words": "brux 8 3"
+ },
+ {
+  "ref": [
+   33.94,
+   34.6
+  ],
+  "placed": [
+   33.91,
+   34.57
+  ],
+  "take": [
+   30.54,
+   31.29
+  ],
+  "tempo": 1.12,
+  "words": "too heavy"
+ },
+ {
+  "ref": [
+   34.94,
+   38.02
+  ],
+  "placed": [
+   34.91,
+   37.58
+  ],
+  "take": [
+   31.37,
+   33.91
+  ],
+  "tempo": 0.95,
+  "words": "they make your legs work harder just to walk around"
+ },
+ {
+  "ref": [
+   38.26,
+   40.16
+  ],
+  "placed": [
+   38.23,
+   40.13
+  ],
+  "take": [
+   34.68,
+   36.78
+  ],
+  "tempo": 1.107,
+  "words": "thats why we built comfortwear"
+ },
+ {
+  "ref": [
+   40.62,
+   42.94
+  ],
+  "placed": [
+   40.57,
+   42.93
+  ],
+  "take": [
+   37.15,
+   39.78
+  ],
+  "tempo": 1.12,
+  "words": "we didnt design shoes for marathon runners"
+ },
+ {
+  "ref": [
+   43.28,
+   48.36
+  ],
+  "placed": [
+   43.25,
+   48.33
+  ],
+  "take": [
+   39.94,
+   45.46
+  ],
+  "tempo": 1.087,
+  "words": "we designed them for nurses on 12 hour shifts where sitting down isnt an option"
+ },
+ {
+  "ref": [
+   48.56,
+   49.98
+  ],
+  "placed": [
+   48.53,
+   49.95
+  ],
+  "take": [
+   45.75,
+   47.24
+  ],
+  "tempo": 1.053,
+  "words": "they have a wide toe box"
+ },
+ {
+  "ref": [
+   50.24,
+   53.46
+  ],
+  "placed": [
+   50.12,
+   53.52
+  ],
+  "take": [
+   47.28,
+   51.09
+  ],
+  "tempo": 1.12,
+  "words": "which means your feet arent squeezed into a narrow prison by"
+ },
+ {
+  "ref": [
+   54.23,
+   54.54
+  ],
+  "placed": [
+   53.75,
+   54.61
+  ],
+  "take": [
+   51.05,
+   52.13
+  ],
+  "tempo": 1.25,
+  "words": "plus"
+ },
+ {
+  "ref": [
+   54.54,
+   59.26
+  ],
+  "placed": [
+   54.51,
+   58.78
+  ],
+  "take": [
+   52.24,
+   56.29
+  ],
+  "tempo": 0.95,
+  "words": "real arch support so youre not limping to your car at the end of your shift"
+ },
+ {
+  "ref": [
+   59.58,
+   66.28
+  ],
+  "placed": [
+   59.55,
+   66.04
+  ],
+  "take": [
+   56.48,
+   62.65
+  ],
+  "tempo": 0.95,
+  "words": "and the slip resistant tread means youre not doing that awkward shuffle walk on freshly mocked hospital floors"
+ },
+ {
+  "ref": [
+   66.5,
+   71.16
+  ],
+  "placed": [
+   66.47,
+   70.96
+  ],
+  "take": [
+   62.81,
+   67.07
+  ],
+  "tempo": 0.95,
+  "words": "and breathable mesh so your feet dont turn into swamp creatures halfway through"
+ },
+ {
+  "ref": [
+   71.42,
+   75.92
+  ],
+  "placed": [
+   71.39,
+   75.89
+  ],
+  "take": [
+   67.35,
+   72.09
+  ],
+  "tempo": 1.052,
+  "words": "every other brand took a running shoe and slapped work approved on the box"
+ },
+ {
+  "ref": [
+   76.1,
+   80.78
+  ],
+  "placed": [
+   76.07,
+   80.75
+  ],
+  "take": [
+   72.24,
+   76.93
+  ],
+  "tempo": 1.001,
+  "words": "we built ours from the ground up for nurses dealing with real pain"
+ },
+ {
+  "ref": [
+   80.78,
+   84.28
+  ],
+  "placed": [
+   80.75,
+   84.25
+  ],
+  "take": [
+   77.18,
+   80.64
+  ],
+  "tempo": 0.989,
+  "words": "thats why you can pick up an extra shift without dreading it"
+ },
+ {
+  "ref": [
+   84.48,
+   88.78
+  ],
+  "placed": [
+   84.45,
+   88.75
+  ],
+  "take": [
+   80.85,
+   85.46
+  ],
+  "tempo": 1.072,
+  "words": "thats why nurses are ditching their 180 hokas for these"
+ },
+ {
+  "ref": [
+   89.08,
+   89.4
+  ],
+  "placed": [
+   88.97,
+   89.45
+  ],
+  "take": [
+   85.66,
+   86.2
+  ],
+  "tempo": 1.12,
+  "words": "plus"
+ },
+ {
+  "ref": [
+   89.56,
+   91.5
+  ],
+  "placed": [
+   89.53,
+   91.47
+  ],
+  "take": [
+   86.27,
+   88.31
+  ],
+  "tempo": 1.054,
+  "words": "we give you 30 days to test them"
+ },
+ {
+  "ref": [
+   92.22,
+   93.8
+  ],
+  "placed": [
+   92.1,
+   93.86
+  ],
+  "take": [
+   88.48,
+   90.45
+  ],
+  "tempo": 1.12,
+  "words": "most brands wont take them worn"
+ },
+ {
+  "ref": [
+   94.02,
+   96.3
+  ],
+  "placed": [
+   93.99,
+   96.27
+  ],
+  "take": [
+   90.66,
+   92.91
+  ],
+  "tempo": 0.987,
+  "words": "if they dont survive your next 3 on"
+ },
+ {
+  "ref": [
+   96.62,
+   97.4
+  ],
+  "placed": [
+   96.59,
+   97.37
+  ],
+  "take": [
+   93.14,
+   93.98
+  ],
+  "tempo": 1.071,
+  "words": "send them back"
+ }
+]

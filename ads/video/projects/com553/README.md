@@ -50,3 +50,12 @@ Method: DOCSWAP1 (the Spanish female-doctor swap of the same script), adapted to
 - Lip-sync: gen/make_avatar_bw.py -> gen/avatar_bw (13 clips, 2,035.78 Kie credits). Revana had $0.05, too little for the job.
 - Render: `AVDIR=gen/avatar_bw C2B=edit/clip2base_bw.json python edit/render.py f0 f1 out/parts_bw/p_f0.mp4` (6 chunks), master out/COM553_H1_BW_final.mp4.
 - Delivered to the same Drive folder. Not on the review platform: its asset storage (1 GB) is full.
+
+### H2 voice redo (user note 2026-12-15: "sounds very much like AI")
+- Cause: Grace on eleven_multilingual_v2 at speed 1.08, then 12 of 42 phrases stretched more than 10% (up to 1.28x).
+- Auditions (edit/vo_bw2/audition.py): 7 stock voices on eleven_v3 with a Southern-accent direction tag; user picked Grace v3.
+- Takes (edit/vo_bw2/make_takes.py): two sections, two tries each; A_1 + B_0 used (word-perfect, near the original's length).
+- Fit (edit/vo_bw2/fit_take2.py): tempo held to 0.95-1.12 (median 1.06; one word, "plus", at 1.25); a long phrase borrows up to 0.45 s
+  from the pause before it; phrase edges bounded by its spoken words; number words and "Comfort Wear" normalised before matching.
+- Lip-sync gen/avatar_bw2 (make_avatar_bw2.py, 2,035.78 Kie credits); clip2base_bw2.json; render out/parts_bw2 (chunk 1520-1830 in 3
+  pieces after a container restart); mix out/mix_bw2.wav. Master out/COM553_H1_BW_final.mp4 replaced on Drive (old one trashed there).
