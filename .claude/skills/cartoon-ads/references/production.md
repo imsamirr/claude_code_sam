@@ -8,6 +8,7 @@
 - Veo (Lite and Fast) also refuses a character facing the camera as if speaking ("Audio generation failed" five times on three clips, COM471 v3): go to Kling 3.0 pro. A bare-foot close-up was refused as "minors"; reframing with the adult's face in shot passed.
 - A keyframe whose only references are square product photos comes back letterboxed with blurred bands: reference the 9:16 prop sheet instead.
 - `kie.py` crashes if a keyframe references another non-master keyframe (`@K_x`) that is not made yet: order the jobs or run `--only` for x first. The log keeps the latest take per id only, so re-roll spend is not in the project total: report spend from the balance before and after as well.
+- Kling 3.0 pro also fixed every COM507 clip where Veo changed a clock, a door, a shoe or a person between frames; write in the motion prompt what must NOT change. Re-roll single clips with `--only <id> --force`. Splitting the clip scan between two fresh checkers (half the clips each, 18-frame sheets against a per-clip brief: line, what must show, motion) found 16 bad and 23 partial clips before the first render on COM507.
 - `kie.py` keeps the old clip when a keyframe is re-rolled under an unchanged motion prompt: pass `--force` for that clip id.
 - Keyframe prompts: do not ask for "action in the upper two-thirds, floor continues to the bottom"; it makes waist-up shots look pasted behind a counter. Frame the shot the row needs and place the caption afterwards.
 - Veo draws bare toes through a closed shoe if the motion prompt mentions toes: describe the shoe's toe box, not toes, when the shoe is on. Veo refuses shots it reads as featuring minors: keep children in the background and word them plainly.
@@ -18,7 +19,7 @@
 - Two runs of kie.py on one folder at once are safe (the log merges), but check that a prompt edit landed before paying for a re-roll.
 - Song: Suno through Kie (`edit/song.py` in com480 or com478 is a working example); voiceover: ElevenLabs `eleven_v3`, speed about 1.0, no tempo filter.
 
-- Kling 3.0 pro (Kie and Revana) often cuts to a closer framing near 2.8 s of a 5 s clip even with multi_shots false (8 of 13 clips on COM508). Scan for it; use the two halves as two angles of one line, never across the jump.
+- Kling 3.0 pro (Kie and Revana) often cuts to a closer framing near 2.8 s of a 5 s clip even with multi_shots false (8 of 13 clips on COM508). Scan for it; use the two halves as two angles of one line, never across the jump, and never use the tighter half as an extra angle on a shot that is already a close-up of a shoe (COM508 round 1: "This scene looks really zoomed in").
 - Skin tones: write "fair, lightly tanned" or "deep brown", never "olive" (rendered green on COM508).
 - Revana (first in the generator order) is one balance shared by every editor: check get_balance right before each batch and send the hooks first.
 

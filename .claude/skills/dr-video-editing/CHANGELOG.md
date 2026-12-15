@@ -65,3 +65,6 @@
 ## 2026-12-15 — presenter-swap playbook (user: "The quality is much better")
 - New references/presenter_swap.md from COM552 (baby), COM553 (woman) and DOCSWAP1 (Spanish woman): what stays and what changes, quality bar (1080 overlays, big sharp shoes), pipeline (Demucs, STS voice, keyframe in the wide framing, Kling lip-sync per span, PiP window, end-card patches), traps, cost.
 - SKILL.md links it under Other task types; house_style.md gains the 1080 overlay rule and the rated-shoe size; spanish-ads links it for Spanish swaps.
+
+## 2026-12-15 — nightly merge
+- Ledger: only Skechers is blurred (COM511, user 2026-12-14; rule in skechers_blur.md, the 2026-11-29 Skechers entry now points to it); COM552/COM553 caption and shoe-size note (house_style.md, presenter_swap.md); presenter-swap playbook note (2026-12-15); COM511, COM552, COM553 retros in the self-review log. Last consolidated 2026-12-15. Seven feedback files archived.

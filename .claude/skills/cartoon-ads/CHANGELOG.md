@@ -1,5 +1,8 @@
 # cartoon-ads changelog
 
+## 2026-12-15, nightly merge
+- Ten feedback files (2026-12-03 to 2026-12-15) archived; most rules were already in SKILL.md, checks.md and production.md. Added what was missing: gate 2, the knit never "stretches" (COM478); gate 5, count the shoes in every keyframe (COM478); gate 6, a keyframe fault is re-rolled from a new keyframe, not trimmed or slowed, and legs-only shots run out of the frame edge (COM507-H2, 2026-12-15), props held with the forearm in frame and no tear/flame effects (COM471), head-warp scan on dance clips (COM478); production.md, Kling for Veo's consistency failures and the split clip scan (COM507 retro), no tighter Kling half on a shoe close-up (COM508 round 1).
+
 ## 2026-12-14, weekly update
 - references/winners.md: two song ads watched (HIKE Christmas gift song m1484296900574603, Pain Relief Journal nurse song m1196175656099193): the gift hand-over at 24 % and foam-failure metaphor shots, as ideas.
 - SKILL.md weekly notes: COM473 0.72 and COM475 1.04 (strong hook and hold, no sales yet, small spend); COM471 v3 approved 2026-12-10; COM507 and COM508 awaiting review.

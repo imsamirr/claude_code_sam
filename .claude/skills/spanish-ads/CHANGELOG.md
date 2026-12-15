@@ -1,5 +1,8 @@
 # spanish-ads changelog
 
+## 2026-12-15, nightly merge
+- Thirteen feedback files (2026-12-06 to 2026-12-14, COM391, SPANISH3, the two 2026-12-09 rules, DOCSWAP1) archived; their rules were already in SKILL.md and dr-video-editing/references/presenter_swap.md. Added: check 3 runs the leftover-English OCR on every 5th frame (COM391 v2 trap).
+
 ## 2026-12-14, weekly update
 - SKILL.md weekly notes: COM225 Spanish 1.35 on $3.9k (45 días in the VO against a 30-day card, English end card, teachers page); SPANISH3 Seniors ES 1.00; COM483 and JULYWK3 proposed for Spanish versions, Kyro390v1_H5 dropped; the deep dive's Spanish bets both need the Latin American voice and mouth-sync rules of 2026-12-09.
 - No rule changes.

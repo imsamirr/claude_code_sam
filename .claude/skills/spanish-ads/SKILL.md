@@ -68,7 +68,7 @@ Each Spanish text element takes the original element's position, font, size, col
 |---|---|---|
 | 1 | Cut list of the Spanish version beside the original's | Same shots, same order; any stretched span listed |
 | 2 | One frame per text element, original beside Spanish | Same position, style, size (or listed), line count, timing |
-| 3 | OCR of the finished cut for leftover English (`com391/edit/qa_english.py`) | None |
+| 3 | OCR of the finished cut for leftover English (`com391/edit/qa_english.py`) on every 5th frame, not every 10th: leaks at caption changes and dissolves last 1-2 frames (COM391 v2, SPANISH3) | None |
 | 4 | Transcription of the Spanish voice against the provided words | Word for word |
 | 5 | Voice gender, tone and accent beside the original | Same gender; Latin American accent, no Spain markers (check the voice's accent label and listen for "th" on c/z in the transcription test words such as "zapatos", "gracias"); stated as not confirmed by ear |
 | 6 | Music and loudness beside the original | Same bed, same balance |
