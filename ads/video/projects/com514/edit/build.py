@@ -1,4 +1,4 @@
-"""COM511 builder (adapted from COM389's): hook take + four body takes, hard cuts on the phrase, presenter shots
+"""COM514 builder (built as COM511 for v1) (adapted from COM389's): hook take + four body takes, hard cuts on the phrase, presenter shots
 lip-synced to the timeline (DOC:<seg>), reference-style captions (black bold on white rounded boxes), score labels on the
 presenter's rival shots, numbered feature supers, hook headline 0-3 s, offer sticker + end card, Skechers logo blur,
 mix to -15 LUFS, SRT.
@@ -91,7 +91,8 @@ def docaudio():
 
 def doc_inpoint(s, takepos):
     seg = s["src"][4:]; m = json.load(open(P / "gen" / "doc" / "segments.json"))[seg]
-    return s["t"] - (takepos[m["take"]] + m["take_t0"]), P / "gen" / "doc" / f"{seg}.mp4"
+    v2 = P / "gen" / "doc2" / f"{seg}.mp4"          # v2: Kling avatar re-sync (same audio, same in-points); v1 OmniHuman clips jumped
+    return s["t"] - (takepos[m["take"]] + m["take_t0"]), v2 if v2.exists() else P / "gen" / "doc" / f"{seg}.mp4"
 
 # ---------------------------------------------------------------- shots
 def dur_of(p):
@@ -112,9 +113,11 @@ def render_shot(s, takepos, preview=False):
     if s["src"].startswith("DOC:"):
         ss, p = doc_inpoint(s, takepos); ss = max(0.0, ss)
     else:
-        special = {"END": EDL.END_CARD, "STICK": EDL.STICKER}.get(s["src"])
-        src = special["bg"] if special else s["src"]; ss = special["bg_ss"] if special else s["ss"]; p = (P / src).resolve()
-    key = hashlib.md5(json.dumps(["v3", str(p), round(ss, 3), s["n"], o, preview, p.stat().st_mtime if p.exists() else 0], sort_keys=True).encode()).hexdigest()[:12]
+        if s["src"] == "END": src, ss = EDL.END_CARD["video"], 0.0
+        elif s["src"] == "STICK": src, ss = EDL.STICKER["bg"], EDL.STICKER["bg_ss"]
+        else: src, ss = s["src"], s["ss"]
+        p = (P / src).resolve()
+    key = hashlib.md5(json.dumps(["v4", str(p), round(ss, 3), s["n"], o, preview, p.stat().st_mtime if p.exists() else 0], sort_keys=True).encode()).hexdigest()[:12]
     out = SHOTS / f"{key}.mp4"
     if out.exists() and out.stat().st_size > 1000: return out
     enc = ["-an", "-c:v", "libx264", "-preset", "veryfast" if preview else "medium", "-crf", "20" if preview else "15", "-pix_fmt", "yuv420p", "-r", str(FPS), "-frames:v", str(s["n"]), str(out)]
@@ -127,13 +130,12 @@ def render_shot(s, takepos, preview=False):
         z = o.get("z", 1.0); fx, fy = o.get("fx", 0.5), o.get("fy", 0.5); spd = o.get("spd", 1.0)
         if s["src"].startswith("DOC:"): spd = 1.0                    # lips stay on the words
         elif avail / spd < d: spd = max(0.6, avail / d)              # clip shorter than the line: slow it (never freeze)
-        vf = ["trim=start_frame=2", "setpts=PTS-STARTPTS"] if not s["src"].startswith("DOC:") else []
+        vf = ["trim=start_frame=2", "setpts=PTS-STARTPTS"] if not s["src"].startswith(("DOC:", "END")) else []
         vf += [f"setpts=PTS/{spd:.4f}"] if abs(spd - 1) > 1e-3 else []
         if o.get("hflip"): vf.append("hflip")
         vf += [f"scale={round(W * z)}:{round(H * z)}:force_original_aspect_ratio=increase", f"crop={W}:{H}:(iw-{W})*{fx}:(ih-{H})*{fy}", f"fps={FPS}", "setsar=1"]
         if o.get("gray"): vf.append("hue=s=0.25,eq=brightness=-0.04")
         if s["src"] == "STICK": vf.append("gblur=sigma=18,eq=brightness=-0.12")
-        if s["src"] == "END": vf.append("eq=brightness=-0.05")
         vf.append("tpad=stop_mode=clone:stop_duration=3")
         cmd = ["ffmpeg", "-v", "error", "-y", "-ss", f"{ss:.3f}", "-i", str(p), "-vf", ",".join(vf)] + enc
     r = subprocess.run(cmd, capture_output=True, text=True)
@@ -147,7 +149,7 @@ def eff_spd(s):
     avail = dur_of(P / s["src"]) - s["ss"] - 0.05; d = s["n"] / FPS
     return max(0.6, avail / d) if avail / spd < d else spd
 
-CAP = dict(size=66, padx=24, pady=10, rad=20, maxw=800)
+CAP = dict(size=84, padx=28, pady=12, rad=24, maxw=920)          # v2 (user 2026-12-15 "make the text bigger"): 66 -> 84 px
 _D = ImageDraw.Draw(Image.new("RGB", (1, 1)))
 STOP = {"a", "an", "the", "and", "or", "on", "in", "at", "to", "for", "of", "by", "with", "my", "your", "their", "our", "those", "these", "that", "as", "is", "was", "are", "be", "not", "do", "you", "they", "i", "so", "but", "from", "than", "which", "where", "how", "what", "can", "will", "have", "had", "get", "right", "every", "under", "over", "just", "it's", "its", "you've", "you're", "i'm", "i'll", "there", "this"}
 def chunks(words, sec):
@@ -215,8 +217,8 @@ def outlined(text, size, fill, stroke=7, font=HEAVY, maxw=980):
 
 def score_label(lab):
     """reference score label: small spoken-words box + brand name in white heavy caps + big 'N/10' (score red, ours green)"""
-    name = outlined(lab["name"], 88, (255, 255, 255)); sc, col = lab["score"], ((40, 190, 70) if lab.get("ours") else (226, 24, 32))
-    big_a = outlined(sc, 170, col); big_b = outlined("/10", 170, (255, 255, 255))
+    name = outlined(lab["name"], 94, (255, 255, 255), maxw=1000); sc, col = lab["score"], ((40, 190, 70) if lab.get("ours") else (226, 24, 32))
+    big_a = outlined(sc, 180, col); big_b = outlined("/10", 180, (255, 255, 255))
     Wd = max(name.width, big_a.width + big_b.width) + 20; Ht = name.height + big_a.height - 10
     im = Image.new("RGBA", (Wd, Ht), (0, 0, 0, 0)); im.alpha_composite(name, ((Wd - name.width) // 2, 0))
     x = (Wd - big_a.width - big_b.width) // 2; im.alpha_composite(big_a, (x, name.height - 10)); im.alpha_composite(big_b, (x + big_a.width - 8, name.height - 10))
@@ -224,43 +226,22 @@ def score_label(lab):
 
 def headline(text, red):
     """hook headline box: up to 3 lines of black heavy caps on white boxes, persona/condition words in red (reference look)"""
-    f = ImageFont.truetype(HEAVY, 64); lines = wrap(text, f, 880)
-    if len(lines) > 3: f = ImageFont.truetype(HEAVY, 56); lines = wrap(text, f, 900)
+    f = ImageFont.truetype(HEAVY, 82); lines = wrap(text, f, 960)          # ledger: hook text >= 78 px
+    if len(lines) > 4: f = ImageFont.truetype(HEAVY, 78); lines = wrap(text, f, 980)
     cols = {norm(w): (214, 20, 34) for w in red}
     return np.asarray(boxes(lines, f, padx=22, pady=8, rad=10, colors=cols), np.float32)
 
 def lower_third(name, cred):
-    f1, f2 = ImageFont.truetype(HEAVY, 54), ImageFont.truetype(FONT, 42)
-    w = int(max(_D.textlength(name, font=f1), _D.textlength(cred, font=f2))) + 70; im = Image.new("RGBA", (w + 30, 190), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    d.rounded_rectangle((10, 10, w + 10, 180), 18, fill=(255, 255, 255, 245)); d.rectangle((10, 10, 26, 180), fill=(20, 40, 90, 255))
-    d.text((48, 26), name, font=f1, fill=(20, 40, 90)); d.text((48, 104), cred, font=f2, fill=(60, 60, 60))
+    f1, f2 = ImageFont.truetype(HEAVY, 66), ImageFont.truetype(FONT, 52)
+    w = int(max(_D.textlength(name, font=f1), _D.textlength(cred, font=f2))) + 80; im = Image.new("RGBA", (w + 30, 226), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle((10, 10, w + 10, 216), 20, fill=(255, 255, 255, 245)); d.rectangle((10, 10, 28, 216), fill=(20, 40, 90, 255))
+    d.text((52, 26), name, font=f1, fill=(20, 40, 90)); d.text((52, 124), cred, font=f2, fill=(60, 60, 60))
     return np.asarray(im, np.float32)
 
 def super_label(text):
-    f = ImageFont.truetype(HEAVY, 60)
-    while _D.textlength(text, font=f) > 900: f = ImageFont.truetype(HEAVY, f.size - 4)
+    f = ImageFont.truetype(HEAVY, 74)
+    while _D.textlength(text, font=f) > 960: f = ImageFont.truetype(HEAVY, f.size - 4)
     return np.asarray(boxes([text.split()], f, fg=(255, 255, 255), bg=(20, 40, 90, 245), padx=30, pady=12, rad=16), np.float32)
-
-def end_layers():
-    C = EDL.END_CARD; im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    def fit(t, size, maxw, font=HEAVY):
-        f = ImageFont.truetype(font, size)
-        while _D.textlength(t, font=f) > maxw: size -= 2; f = ImageFont.truetype(font, size)
-        return f
-    def row(t, y, size, fg, bg, maxw=940, padx=34, pady=18, rad=26, font=HEAVY):
-        f = fit(t, size, maxw - 2 * padx, font); w = _D.textlength(t, font=f); a, de = f.getmetrics(); h = a + de + 2 * pady
-        x0 = (W - w) / 2 - padx
-        if bg: d.rounded_rectangle((x0, y, x0 + w + 2 * padx, y + h), rad, fill=bg)
-        d.text(((W - w) / 2, y + pady - 2), t, font=f, fill=fg); return y + h
-    y = row(C["sale"], 320, 72, (255, 255, 255), (150, 14, 30, 255))
-    y = row(C["big"], y + 16, 120, (150, 14, 30), (255, 255, 255, 255))
-    y = row(C["ship"], y + 16, 64, (255, 255, 255), (20, 40, 90, 240), pady=14, rad=20)
-    y = row(C["guarantee"], y + 22, 50, (0, 0, 0), (255, 255, 255, 240), pady=12, rad=18, font=FONT)
-    row(C["trust"], y + 14, 44, (0, 0, 0), (255, 255, 255, 235), pady=10, rad=16, font=FONT)
-    row(C["cta"], 1460, 72, (255, 255, 255), (232, 24, 32, 255), maxw=720, padx=56, pady=22, rad=60)
-    ar = Image.new("RGBA", (200, 200), (0, 0, 0, 0)); da = ImageDraw.Draw(ar)
-    da.polygon([(70, 10), (130, 10), (130, 100), (180, 100), (100, 190), (20, 100), (70, 100)], fill=(232, 24, 32, 255), outline=(255, 255, 255, 255), width=6)
-    return np.asarray(im, np.float32), ar
 
 def sticker_layers():
     C = EDL.STICKER; f1, f2, f3 = ImageFont.truetype(HEAVY, 70), ImageFont.truetype(HEAVY, 150), ImageFont.truetype(HEAVY, 74)
@@ -301,6 +282,10 @@ def main():
     if mode == "docaudio": return docaudio()
     hook = sys.argv[2]; preview = "--preview" in sys.argv
     audio, words, total, takepos = timeline(hook); shots = shots_for(hook, words, total)
+    end_t0 = next(s["t"] for s in shots if s["src"] == "END")
+    if end_t0 + EDL.END_CARD["dur"] > total:          # v2: the user's end card plays whole (9.95 s)
+        extra = end_t0 + EDL.END_CARD["dur"] - total; audio = np.concatenate([audio, np.zeros(int((extra + 0.3) * SR))]); total += extra
+        shots = shots_for(hook, words, total)
     caps = captions(hook, words, shots)
     end_t = next(s["t"] for s in shots if s["src"] == "END")
     if mode == "plan":
@@ -322,12 +307,12 @@ def main():
                         f"[1:a]volume={EDL.MUSIC_DB}dB,afade=t=out:st={total - 1.5:.2f}:d=1.5[m];[0:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-15:TP=-1.5:LRA=11[a]", "-map", "[a]", "-ar", str(SR), "-t", f"{total:.3f}", str(mix)], check=True)
     else:
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(wav), "-af", "loudnorm=I=-15:TP=-1.5:LRA=11", "-ar", str(SR), str(mix)], check=True)
-    out = P / "out" / f"COM511_{hook}{tag}.mp4"
+    out = P / "out" / f"COM514_{hook}{tag}.mp4"
     dec = subprocess.Popen(["ffmpeg", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
     scale = ["-vf", "scale=540:960"] if preview else []
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", str(mix), *scale,
                             "-c:v", "libx264", "-preset", "veryfast" if preview else "slow", "-crf", "24" if preview else "17", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)], stdin=subprocess.PIPE)
-    endL, arrow = end_layers(); SH, SB_, SR_ = sticker_layers()
+    SH, SB_, SR_ = sticker_layers()
     stick = next((x for x in shots if x["src"] == "STICK"), None)
     logos = json.load(open(P / "build" / "logo_tracks.json")) if (P / "build" / "logo_tracks.json").exists() else {}
     nframes = shots[-1]["f1"]; hook_end = next(s["f0"] for s in shots if s["sec"] == "P1"); cache = {}
@@ -353,9 +338,7 @@ def main():
             a = (1 - lt * FPS / 8) * 0.8; fr = (fr.astype(np.float32) * (1 - a) + np.array([255, 244, 225]) * a).astype(np.uint8)
         if o.get("zoomblur") and lt < 4 / FPS:
             fr = np.array(Image.fromarray(fr).filter(ImageFilter.GaussianBlur(10 * (1 - lt * FPS / 4))))
-        if s["src"] == "END":
-            k = min(1.0, lt / 0.25); blend(fr, endL, 0, int((1 - k) * 60), alpha=k)
-            bob = int(14 * np.sin(lt * 2 * np.pi * 1.6)); blend(fr, np.asarray(arrow, np.float32), (W - 200) // 2, 1250 + bob, alpha=k)
+        if s["src"] == "END": pass                         # the user's end card, nothing drawn over it
         elif s["src"] == "STICK":
             def pop(im_, cy, t0):
                 if lt < t0: return
@@ -385,7 +368,7 @@ def main():
                         blend(fr, im, (W - im.shape[1]) // 2, cy - im.shape[0] // 2); break
         enc.stdin.write(fr.tobytes())
     enc.stdin.close(); enc.wait(); dec.wait()
-    with open(P / "out" / f"COM511_{hook}.srt", "w") as fh:
+    with open(P / "out" / f"COM514_{hook}.srt", "w") as fh:
         n = 0
         for c in caps:
             if c["s"] >= end_t - 0.05: continue

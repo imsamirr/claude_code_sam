@@ -4,7 +4,7 @@ src: DOC:<seg> = presenter lip-sync clip (in-point from the timeline); lib/ = ow
 gen/clips = generated b-roll (Revana minimax-h3-lite, Kie veo3_lite); gen/stills = keyframe stills and live-site cards;
 STICK = offer sticker; END = end card.
 Options: cap_y (caption centre), fx/fy/z framing, spd, label (score label on presenter), super (numbered feature),
-flash (reveal accent), zoomblur (new feature accent), burst (list burst, allowed < 1.2 s), even (share span equally)."""
+flash (reveal accent), zoomblur (new feature accent; v2: not on the rival score shots, so their logos stay sharp), burst (list burst, allowed < 1.2 s), even (share span equally)."""
 L, G, S = "lib/", "gen/clips/", "gen/stills/"
 
 # presenter segments: which sections (cut before `until`), which keyframe she holds
@@ -28,11 +28,11 @@ HEADLINE = {
  "H2": dict(text="DOCTOR RATES WORST TO BEST SHOES FOR WOMEN WITH KNEE PAIN", red=["WORST", "BEST", "KNEE", "PAIN"], until=2.45, y=1130),
 }
 LOWER3 = {
- "H2": dict(text=("Dr. Sara Adams", "Podiatrist, DPM"), t0=0.5, t1=2.45, y=1440),
- "H3": dict(text=("Dr. Sara Adams", "Podiatrist, DPM"), t0=0.2, t1=3.0, y=1440),
+ "H2": dict(text=("Dr. Sara Adams", "Podiatrist, DPM"), t0=0.5, t1=2.45, y=1400),
+ "H3": dict(text=("Dr. Sara Adams", "Podiatrist, DPM"), t0=0.2, t1=3.0, y=1400),
 }
-LAB = lambda name, score, **k: dict(name=name, score=score, y=1300, caps=True, **k)
-DOCCAP = 1200          # caption above the score label on the presenter's rival shots
+LAB = lambda name, score, **k: dict(name=name, score=score, y=1262, caps=True, **k)   # v2: bigger label (94/180 px), under the shoe so its logo shows, bottom at 1635 (4:5 safe)
+DOCCAP = 420           # v2: captions on the score shots sit above her head, so the bigger text never covers the shoe or its logo
 
 HOOKS = {
  "H1": [("H1|I'm a podiatrist", "DOC:dH1", 0, {}),
@@ -42,7 +42,7 @@ HOOKS = {
         ("H1|walking shoes actually", S + "K2_skechers.mp4", 0.2, dict(even=1, burst=1)),
         ("H1|walking shoes actually", S + "K3_nb.mp4", 0.2, dict(even=1, burst=1)),
         ("H1|walking shoes actually", S + "K4_crocs.mp4", 0.2, dict(even=1, burst=1))],
- "H2": [("H2|Hi", "DOC:dH2", 0, dict(cap_y=1300)),
+ "H2": [("H2|Hi", "DOC:dH2", 0, dict(cap_y=1230)),
         ("H2|and I'm seeing", L + "Broll_overweight_lady_going_to_bed_and_getting_up_in_pain.MOV", 14.0, {}),
         ("H2|wear the wrong", G + "k16_shoe_wall.mp4", 0.3, {}),
         ("H2|Today I'll be", S + "K1_hoka.mp4", 0.2, dict(even=1, burst=1)),
@@ -50,7 +50,7 @@ HOOKS = {
         ("H2|Today I'll be", S + "K3_nb.mp4", 0.2, dict(even=1, burst=1)),
         ("H2|Today I'll be", S + "K4_crocs.mp4", 0.2, dict(even=1, burst=1)),
         ("H2|from worst to", L + "Broll_overweight_lady_giving_thumbs_down_while_holding_non-CW_shoes.MOV", 3.0, {})],
- "H3": [("H3|If your knees", "DOC:dH3", 0, dict(cap_y=1300)),
+ "H3": [("H3|If your knees", "DOC:dH3", 0, dict(cap_y=1230)),
         ("H3|and getting up", L + "Broll_overweight_lady_going_to_bed_and_getting_up_in_pain.MOV", 14.0, {}),
         ("H3|your sneakers might", G + "k16_shoe_wall.mp4", 0.3, {}),
         ("H3|Let's rate the", S + "K1_hoka.mp4", 0.2, dict(even=1, burst=1)),
@@ -61,7 +61,7 @@ HOOKS = {
 
 BODY = [
  # 1 Hoka Bondi 4/10
- ("P1|Number one", "DOC:d1", 0, dict(label=LAB("HOKA BONDI", "4"), cap_y=DOCCAP, zoomblur=1)),
+ ("P1|Number one", "DOC:d1", 0, dict(label=LAB("HOKA BONDI", "4"), cap_y=DOCCAP)),
  ("P1|I know so", L + "hoka.mp4", 2.0, {}),
  ("P1|That thick cushion", "DOC:d1", 0, {}),
  ("P1|but here's what", "DOC:d1", 0, dict(z=1.22, fy=0.3)),
@@ -74,7 +74,7 @@ BODY = [
  ("P2|and that shock", G + "g1_knee_shock.mp4", 0.3, {}),
  ("P2|By the end", G + "g4_swollen_evening.mp4", 0.2, {}),
  # 2 Skechers memory foam 2/10
- ("P3|Number two", "DOC:d3", 0, dict(label=LAB("SKECHERS MEMORY FOAM", "2"), cap_y=DOCCAP, zoomblur=1)),
+ ("P3|Number two", "DOC:d3", 0, dict(label=LAB("SKECHERS MEMORY FOAM", "2"), cap_y=DOCCAP)),
  ("P3|If you think", "DOC:d3", 0, dict(z=1.22, fy=0.3)),
  ("P3|look at these", L + "sketchers.mp4", 0.7, dict(spd=0.6)),
  ("P3|They feel incredible", L + "sketchers.mp4", 4.5, dict(spd=0.95)),
@@ -92,7 +92,7 @@ BODY = [
  ("P5|they need real", L + "B-Roll_-_Slow_Painful_Walk_to_Bathroom_Holding_Walls.MOV", 2.0, {}),
  ("P5|that doesn't collapse", L + "3D_FX_2.mp4", 0.3, {}),
  # 3 New Balance 5/10
- ("P6|Number three", "DOC:d6", 0, dict(label=LAB("NEW BALANCE WALKING", "5"), cap_y=DOCCAP, zoomblur=1)),
+ ("P6|Number three", "DOC:d6", 0, dict(label=LAB("NEW BALANCE WALKING", "5"), cap_y=DOCCAP)),
  ("P7|They're sturdy and", L + "new_balance.mp4", 1.0, {}),
  ("P7|but watch the", "DOC:d6", 0, {}),
  ("P7|If you wear", L + "Bunion_Animation.mp4", 0.3, {}),
@@ -102,7 +102,7 @@ BODY = [
  ("P7|When your knees", L + "knee_pain.mov", 2.0, {}),
  ("P7|the last thing", L + "rubbing_feet.mov", 3.0, {}),
  # 4 Crocs 3/10
- ("P8|Number four", "DOC:d8", 0, dict(label=LAB("CROCS CLASSIC", "3"), cap_y=DOCCAP, zoomblur=1)),
+ ("P8|Number four", "DOC:d8", 0, dict(label=LAB("CROCS CLASSIC", "3"), cap_y=DOCCAP)),
  ("P8|So what about", L + "Female_Throwing_crocs_01.MOV", 0.2, {}),
  ("P8|I get why", "DOC:d8", 0, {}),
  ("P8|but watch what", "DOC:d8", 0, dict(z=1.22, fy=0.3)),
@@ -153,7 +153,7 @@ BODY = [
  ("P16|ComfortWear isn't an", "DOC:d16", 0, {}),
  ("P16|and no shoe", "DOC:d16", 0, dict(z=1.22, fy=0.3)),
  ("P16|If you have", "DOC:d16", 0, {}),
- ("P17|Right now ComfortWear", S + "card_home.mp4", 0.0, dict(cap_y=1560)),
+ ("P17|Right now ComfortWear", S + "card_home.mp4", 0.0, dict(cap_y=1480)),
  ("P17|with free shipping", "STICK", 0, {}),
  ("P17|They're also HSA", S + "card_price_hsa.mp4", 0.0, {}),
  ("P17|so you can", L + "Larissa_Mom_Sitting_on_couch_01.MOV", 1.0, {}),
@@ -164,8 +164,9 @@ BODY = [
 ]
 
 STICKER = dict(bg=L + "OSCS_Cushion_01.MOV", bg_ss=8.0, head="HOLIDAY SALE", big="60% OFF", ribbon="+ FREE SHIPPING")
-END_CARD = dict(bg=L + "Broll_overweight_lady_walking_outside_in_CW_shoes.MOV", bg_ss=18.0, sale="HOLIDAY SALE", big="60% OFF", ship="+ FREE SHIPPING",
-                guarantee="30-Day Money-Back Guarantee", trust="HSA / FSA Eligible  |  500,000+ Happy Customers", cta="TAP TO SHOP RISK-FREE")
+# v2 (user, 2026-12-15): "Use this endcard instead" -> the user's CW_Endcard_2.mp4 (Christmas sale, 60% off, HSA/FSA, 30-day guarantee,
+# free shipping), played whole with nothing drawn over it. The v1 drawn card (HOLIDAY SALE rows over b-roll) is retired.
+END_CARD = dict(video="gen/endcard/CW_Endcard_2.mp4", dur=9.95)
 MUSIC_DB = -20
 SITE_CROP = {}
 SITE_PAINT = {}

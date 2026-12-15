@@ -43,8 +43,8 @@ def seeds(src, pts, pad=22):
 
 def main():
     tracks = {}
-    # presenter holding the Skechers (OmniHuman clip of keyframe K2): the S mark on the side panel
-    o, w, h = track("gen/doc/d3.mp4", 0.0, 14.0, (110, 735, 190, 800)); tracks["DOC:d3"] = dict(w=w, h=h, **o)
+    # presenter holding the Skechers (v2: Kling avatar clip gen/doc2/d3.mp4, 1072x1920, of keyframe K2): the S mark on the side panel
+    o, w, h = track("gen/doc2/d3.mp4", 0.0, 13.6, (198, 1098, 288, 1148)); tracks["DOC:d3"] = dict(w=w, h=h, **o)
     # creator clip: pink Skechers in hand, then on the foot (hand-read from a 0.5 s gridded sheet)
     o1, w, h = track("lib/sketchers.mp4", 0.6, 3.0, (338, 420, 398, 460), pad=18)
     o2, w, h = track("lib/sketchers.mp4", 4.4, 7.6, (150, 395, 202, 422), pad=18); o = {**o1, **o2}
@@ -55,7 +55,7 @@ def main():
     print({k: len(v) - 2 for k, v in tracks.items()})
 
 def check(src, t0, t1):
-    tr = json.load(open(P / "build" / "logo_tracks.json"))[src]; key = src.replace("DOC:", "gen/doc/") + (".mp4" if src.startswith("DOC:") else "")
+    tr = json.load(open(P / "build" / "logo_tracks.json"))[src]; key = src.replace("DOC:", "gen/doc2/") + (".mp4" if src.startswith("DOC:") else "")
     fr, w, h = frames(key, t0, t1, fps=6); tiles = []
     for i, f in enumerate(fr):
         k = str(round((t0 + i / 6) * 30)); f = f.copy()

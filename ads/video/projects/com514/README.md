@@ -1,6 +1,6 @@
 > Code change 2026-12-14 (user): this ad is now **COM514** (script tracker). It was built as COM511; that code now belongs to the COM55 recut. File names inside still say COM511.
 
-# COM511: Podiatrist rates top shoes for heavier women with knee pain (v1)
+# COM514 (built as COM511): Podiatrist rates top shoes for heavier women with knee pain (v2)
 
 Card: https://app.notion.com/p/43123caff44481fd92f1dc7069acd849 · Brief: https://app.notion.com/p/42f23caff44480068c25fd2f2387d384 · Reference: HIKE "The Best & Worst Shoes for Aching Knees" (Atria m1847967939539768), study in `reference/REF_breakdown.md`.
 
@@ -11,6 +11,15 @@ Card: https://app.notion.com/p/43123caff44481fd92f1dc7069acd849 · Brief: https:
 - **Edit:** `edit/build.py` + `edit/edl511.py` (hard cuts on the phrase, reference-style captions black on white boxes, score labels, numbered feature supers, headline 0-3 s on H1/H2, name lower third on H2/H3, flash into the reveal, zoom-blur into each rival and feature, sticker + end card). 102 shots, median 2.7 s.
 - **Skechers:** logo blurred (template tracking, `edit/logos.py` → `build/logo_tracks.json`) on the presenter's Skechers, the creator try-on clip and the hook still; checked on gridded sheets and on frames of the preview.
 - **Music:** the reference has a continuous quiet bed (never below -45 dB for 0.25 s); Suno via Kie instrumental (`gen/music.py`), two takes crossfaded, -20 dB.
+
+## v2 (2026-12-15, user notes in chat)
+| Note | Change |
+|---|---|
+| "remove the blur off the logos here. Only keep the blur for skechers" | No library clip carried a non-Skechers blur; the "blurred" logos were our generated shoes (Hoka with no logo, soft NB N and Crocs badge in motion) plus a zoom-blur accent on each rival score shot. New keyframes K1/K3/K4 with the real logos sharp (`gen/keys2/`, Kie nano-banana-pro edit with a real-product frame as reference), presenter clips re-lip-synced from them, hook burst stills and the Hoka sole close-up remade from the new keys (v1 copies in `gen/stills/v1/`), zoom-blur removed from the four rival score shots. Skechers keeps its blur (re-tracked on the new d3). |
+| "make the text bigger" | Captions 66 -> 84 px, score labels 94/180 px (moved under the shoe so the logo shows), supers 74 px, headline 82 px, lower third 66/52 px; all inside the 4:5 safe area; captions on the score shots sit above her head. The price/HSA card and the guarantee card were re-captured from the live product page at 320 px and 4x (`gen/site/site_shot_v2.js`, 2026-12-15) so their text shows about twice as big ("Save an average of 30%" left out, as in v1). |
+| "no glitches when AI avatar is speaking" | v1 OmniHuman clips over ~8 s jumped every 1-2 s (frame-diff scan). d1, d3, d6, d8, d11, d16 re-lip-synced on Kie kling/ai-avatar-pro (`gen/make_avatar.py`, `gen/doc2/`), same audio, 0 ms offset; max frame diff now 5-7 (normal motion). Revana had $0.05, so the jobs moved to Kie. |
+| "Use this endcard instead" | The user's `CW_Endcard_2.mp4` (`gen/endcard/`, gitignored) plays whole (9.95 s) from "Tap the link below", nothing drawn over it. Ad length about 4:54. |
+Masters: `out/COM514_H1|H2|H3_raw.mp4`. Spend v2: Kie 1,484.7 credits (`gen/SPEND.md`).
 
 ## Competitor lines: what each claims and how it was checked
 | Rival | Line in the ad | Check |

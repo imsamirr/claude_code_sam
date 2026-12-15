@@ -1,0 +1,46 @@
+{
+ "_uploads": {
+  "gen/keys/K1_hoka.jpg|672676|1797134503": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys2/1797134503_K1_hoka.jpg",
+  "gen/keys/refs/hoka_real.jpg|99337|1797303410": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys2/1797303410_hoka_real.jpg",
+  "gen/keys/K3_nb.jpg|746550|1797134504": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys2/1797134504_K3_nb.jpg",
+  "gen/keys/refs/nb_real.jpg|73121|1797303411": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys2/1797303411_nb_real.jpg",
+  "gen/keys/K4_crocs.jpg|688605|1797134504": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys2/1797134504_K4_crocs.jpg",
+  "gen/keys/refs/crocs_real.jpg|95995|1797303411": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys2/1797303411_crocs_real.jpg"
+ },
+ "K1_hoka": {
+  "task": "f6479677b13d26430009135c168b314a",
+  "kind": "image",
+  "prompt": "Edit the first image only. Put the real HOKA logo on the outer side of the white shoe she is holding: the grey HOKA wordmark running along the side panel exactly like the shoe in the second image, printed sharp and clearly readable. Change nothing else: same woman, same face, same hands and fingers, same pose, same office, same shoe shape, same lighting and framing.",
+  "state": "success",
+  "t": 1797303424.5417178,
+  "url": "https://tempfile.aiquickdraw.com/3245b2ac/f167585dbd15848a75cf04a4231263cd.png",
+  "credits": 18.0
+ },
+ "K3_nb": {
+  "task": "ed01fbf0229693909bbcd81a8e339d28",
+  "kind": "image",
+  "prompt": "Edit the first image only. Make the New Balance 'N' logo on the side of the grey shoe she is holding crisp, clean and correctly shaped, like the real New Balance N logo in the second image, sharp and clearly readable. Change nothing else: same woman, same face, same hands and fingers, same pose, same office, same grey shoe, same lighting and framing.",
+  "state": "success",
+  "t": 1797303428.9968674,
+  "url": "https://tempfile.aiquickdraw.com/ae7f1793/60a302cfa50f50a27da27a316fd3d491.png",
+  "credits": 18.0
+ },
+ "K4_crocs": {
+  "task": "b708567f591f0431974bd5893274f02d",
+  "kind": "image",
+  "prompt": "Edit the first image only. Make the round Crocs logo button on the heel strap of the beige clog she is holding sharp and clearly readable, the real Crocs logo (the crocodile mark with the word crocs) like the clog in the second image. Change nothing else: same woman, same face, same hands and fingers, same pose, same office, same beige clog, same lighting and framing.",
+  "state": "success",
+  "t": 1797303433.3883884,
+  "url": "https://tempfile.aiquickdraw.com/80cc3575/0d222bbf9ce26e6db6489acfcada80de.png",
+  "credits": 18.0
+ },
+ "_spend": [
+  {
+   "jobs": "gen/keys2/jobs.json",
+   "before": 11700.96,
+   "after": 11646.96,
+   "used": 54.0,
+   "at": "2026-12-15 02:57:53"
+  }
+ ]
+}

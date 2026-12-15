@@ -10,3 +10,7 @@
 | 12-13 04:40 | Kie | 4 more b-roll (clog slip, clog wobble, curb, shoe wall): 4 keyframes + 4 veo3_lite | ~152 cr | 152 cr (Kie total 362) | gen/clips/_kie_log.json |
 | 12-13 05:00 | Kie (Suno) | music bed, instrumental, 2 takes | ~13 cr | ~13 cr | gen/music/_log.json |
 | totals | | Revana $11.92 · Kie ~375 credits · VidLab $0 · ElevenLabs ~6,100 characters · StefanBrain 1 turn · Atria 2 credits (MCP fees) | | | |
+| 12-15 02:56 | Revana | balance check before the v2 jobs: $0.05 available, cannot pay for any job | - | $0 | - |
+| 12-15 02:57 | Kie (moved down from Revana: empty balance) | v2 keyframes K1/K3/K4 with sharp real logos, nano-banana-pro 2K edits x3 | ~54 cr | 54 cr | gen/keys2/_kie_log.json |
+| 12-15 03:00 | Kie | v2 presenter re-lip-sync, kling/ai-avatar-pro x6 (d1 d3 d6 d8 d11 d16, 70.8 s) | ~1,500 cr | 1,430.7 cr | gen/doc2/tasks.json |
+| v2 totals | | Kie 1,484.7 credits · Revana $0 · VidLab $0 · StefanBrain 0 turns (no new words) | | | |
