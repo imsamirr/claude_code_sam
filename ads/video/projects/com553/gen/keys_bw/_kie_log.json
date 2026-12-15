@@ -1,0 +1,32 @@
+{
+ "_uploads": {
+  "gen/keys/src_77.jpg|147443|1797276524": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys_bw/1797276524_src_77.jpg"
+ },
+ "K_bw_a": {
+  "task": "2db278c433d4413d3e8b32da3eef4ee1",
+  "kind": "image",
+  "prompt": "Replace the male doctor in this photo with a female doctor: an attractive, elegant Black woman about 50 years old (late 40s to early 50s), warm and confident, natural realistic dark brown skin with fine lines, shoulder-length soft natural hair styled neatly (a defined, polished look), small pearl stud earrings, light natural makeup, friendly closed-mouth expression looking straight into the camera. She wears the same crisp white lab coat over a light blue collared blouse (no tie). Keep EVERYTHING else exactly the same: the same podiatry office background with the foot anatomy posters, the foot model and the shelf, the desk, the laptop in the bottom right corner, lighting, camera angle, lens, framing and crop. She sits in the same position and pose, centered, facing the camera, her head at the same height and size as his, hands clasped together on the desk at the same place as his hands. Remove the on-screen caption text and the white caption box completely. Photorealistic, sharp, no text anywhere.",
+  "state": "success",
+  "t": 1797302118.8048515,
+  "url": "https://tempfile.aiquickdraw.com/p/2db278c433d4413d3e8b32da3eef4ee1_1_1797302123_4339.png",
+  "credits": 18.0
+ },
+ "K_bw_b": {
+  "task": "60f3b95f5b690e1d1cdf34b067ccfc8d",
+  "kind": "image",
+  "prompt": "Swap the person: the doctor becomes a beautiful, polished Black woman of about 48 to 52 years old, warm and trustworthy, rich deep brown skin with a natural realistic texture and subtle lines, chin-length relaxed bob with soft curls at the ends, bright kind eyes, light makeup, small gold stud earrings, a gentle confident expression with lips closed, looking straight into the camera. Same crisp white lab coat, worn over a pale blue blouse. Everything else identical to the input image: the office set with the foot anatomy posters, the foot model on the shelf, the wooden desk, the laptop at the bottom right, lighting, camera position, framing, her seated pose centered with hands clasped together on the desk where his are. Remove the caption text and white caption box so the image has no text at all. Photorealistic.",
+  "state": "success",
+  "t": 1797302120.6877358,
+  "url": "https://tempfile.aiquickdraw.com/57e2d8ba/0eccc908344fe4951692fbfe5b8df9d8.png",
+  "credits": 18.0
+ },
+ "_spend": [
+  {
+   "jobs": "gen/keys_bw.json",
+   "before": 13772.74,
+   "after": 13736.74,
+   "used": 36.0,
+   "at": "2026-12-15 02:36:41"
+  }
+ ]
+}
