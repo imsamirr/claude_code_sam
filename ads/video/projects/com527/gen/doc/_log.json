@@ -1,0 +1,52 @@
+{
+ "_up": {
+  "gen/doc/src_dH1.mp4|4383689|1797440094": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com511/src_dH1.mp4",
+  "gen/doc/dH1.wav|421506|1797440089": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com511/dH1.wav",
+  "gen/doc/src_d7.mp4|2794595|1797440097": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com511/src_d7.mp4",
+  "gen/doc/d7.wav|232366|1797440089": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com511/d7.wav",
+  "gen/doc/src_d8.mp4|4212055|1797440102": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com511/src_d8.mp4",
+  "gen/doc/d8.wav|385964|1797440089": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com511/d8.wav",
+  "gen/doc/src_d10.mp4|3344635|1797440107": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com511/src_d10.mp4",
+  "gen/doc/d10.wav|301486|1797440089": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com511/d10.wav",
+  "gen/doc/src_dH2.mp4|8670844|1797440116": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com511/src_dH2.mp4",
+  "gen/doc/dH2.wav|827452|1797440089": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com511/dH2.wav",
+  "gen/doc/src_dH3.mp4|7241011|1797440125": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com511/src_dH3.mp4",
+  "gen/doc/dH3.wav|684750|1797440089": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com511/dH3.wav"
+ },
+ "dH1": {
+  "task": "b2e08b94618b7515bb8cb4d21fa6fa48",
+  "model": "volcengine/video-to-video-lip-sync",
+  "url": "https://tempfile.aiquickdraw.com/volcengine-video-to-video-lip-sync/1797441457310-76nriqt18qh.mp4",
+  "credits": 32.0
+ },
+ "d7": {
+  "task": "d8d2ebedd227543ecb139c4a370a3a98",
+  "model": "volcengine/video-to-video-lip-sync",
+  "url": "https://tempfile.aiquickdraw.com/volcengine-video-to-video-lip-sync/1797440216946-qdzeauiext.mp4",
+  "credits": 16.0
+ },
+ "d8": {
+  "task": "a02c979cab80bd1aba694b86c5eb1702",
+  "model": "volcengine/video-to-video-lip-sync",
+  "url": "https://tempfile.aiquickdraw.com/volcengine-video-to-video-lip-sync/1797440310594-r6a1fiv9l48.mp4",
+  "credits": 32.0
+ },
+ "d10": {
+  "task": "83ca4a732ff10fe1d06263ac09861b01",
+  "model": "volcengine/video-to-video-lip-sync",
+  "url": "https://tempfile.aiquickdraw.com/volcengine-video-to-video-lip-sync/1797441662507-aa68w18e9p.mp4",
+  "credits": 24.0
+ },
+ "dH2": {
+  "task": "8020e259506ce8de174c2b4f4c83b4c4",
+  "model": "volcengine/video-to-video-lip-sync",
+  "url": "https://tempfile.aiquickdraw.com/volcengine-video-to-video-lip-sync/1797441785379-7twtp17654e.mp4",
+  "credits": 64.0
+ },
+ "dH3": {
+  "task": "169a46316b8294720265c0988d49cf76",
+  "model": "volcengine/video-to-video-lip-sync",
+  "url": "https://tempfile.aiquickdraw.com/volcengine-video-to-video-lip-sync/1797441966861-pfi3vqt01lk.mp4",
+  "credits": 56.0
+ }
+}

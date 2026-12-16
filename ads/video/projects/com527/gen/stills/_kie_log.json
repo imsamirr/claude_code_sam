@@ -1,0 +1,30 @@
+{
+ "s_run": {
+  "task": "5dde6da9d72768256ed6d052d0e9c82b",
+  "kind": "image",
+  "prompt": "Photorealistic studio product photo, vertical 9:16. One bulky, chunky white and light-grey maximal-cushion running shoe with a very thick stacked foam midsole, standing on a white cylindrical pedestal in a soft light-grey studio, three-quarter side view, shoe in the lower middle of the frame with empty space above it. No logos, no text, no brand marks anywhere. Crisp, high detail, soft shadows.",
+  "state": "success",
+  "t": 1797439825.375742,
+  "url": "https://tempfile.aiquickdraw.com/bb035bf2/8b9e25220d5ea3e3d13f1fc7968ff643.png",
+  "credits": 8.0
+ },
+ "_uploads": {},
+ "s_hosp": {
+  "task": "d4ddae19023387209ab925ae13f058d6",
+  "kind": "image",
+  "prompt": "Photorealistic vertical 9:16 photo. A pair of clunky, old-fashioned plain white leather orthopedic medical shoes with two wide velcro straps each, thick flat white soles, standing on a speckled clinic linoleum floor under flat fluorescent light. Dated, bulky, unattractive hospital shoes. Shoes in the middle of the frame. No logos, no text.",
+  "state": "success",
+  "t": 1797439827.288471,
+  "url": "https://tempfile.aiquickdraw.com/e2349e92/55d206ccce234fdd73d86de7d46ead1d.png",
+  "credits": 8.0
+ },
+ "_spend": [
+  {
+   "jobs": "gen/stills_jobs.json",
+   "before": 1376.48,
+   "after": 1360.48,
+   "used": 16.0,
+   "at": "2026-12-16 16:50:47"
+  }
+ ]
+}

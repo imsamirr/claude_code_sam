@@ -1,0 +1,4 @@
+[
+ {"id": "s_run", "kind": "image", "prompt": "Photorealistic studio product photo, vertical 9:16. One bulky, chunky white and light-grey maximal-cushion running shoe with a very thick stacked foam midsole, standing on a white cylindrical pedestal in a soft light-grey studio, three-quarter side view, shoe in the lower middle of the frame with empty space above it. No logos, no text, no brand marks anywhere. Crisp, high detail, soft shadows.", "refs": []},
+ {"id": "s_hosp", "kind": "image", "prompt": "Photorealistic vertical 9:16 photo. A pair of clunky, old-fashioned plain white leather orthopedic medical shoes with two wide velcro straps each, thick flat white soles, standing on a speckled clinic linoleum floor under flat fluorescent light. Dated, bulky, unattractive hospital shoes. Shoes in the middle of the frame. No logos, no text.", "refs": []}
+]

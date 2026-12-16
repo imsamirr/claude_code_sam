@@ -1,0 +1,15 @@
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.wav
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.webm
+*.m4a
+build/
+lib/
+stock/
+tiktok/
