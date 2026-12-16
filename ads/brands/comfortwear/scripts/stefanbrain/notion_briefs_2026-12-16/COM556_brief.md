@@ -9,8 +9,8 @@
   - Current Status and Fatigue: Over the last 30 days, performance dropped to 1.12 ROAS at an elevated $181 CPM. The hook rate remains strong at 62%, but the 3-second hold rate plummets to 17%.
   - Diagnosis: Viewers stop because of the Europe travel premise, but leave quickly because the original never named who the test was for, buried the product reveal until 1:40 (57% into the ad), and critiqued competitors with generic fatigue points rather than condition-specific mechanics.
 - **Angle:**
-  - Real-world Europe travel shoe test specifically focused on women with flat feet and fallen arches.
-  - Price contrast where expensive, big-name athletic and squishy sneakers ($130 to $165) fail because they collapse or lack medial support, while ComfortWear's firm anatomical arch support insole keeps the foot upright and aligned on 400-year-old cobblestones.
+  - Real-world Europe travel shoe test specifically focused on women with flat feet.
+  - Price contrast where expensive, big-name athletic and squishy sneakers ($130 to $165) fail because narrow builds cramp feet or soft foam gives out on uneven stone, while ComfortWear's firm anatomical arch insole keeps the foot supported on 400-year-old cobblestones through hour nine.
 - **Casting:**
   - On-camera talent: Everyday woman traveler in her late 40s to mid-50s with flat feet. Natural, authentic, relatable, dressed in practical vacation clothes (jeans, casual jacket, crossbody bag). She is an active vacationer, not an athlete or fitness model.
   - Narrator Voice: Single female voiceover (or the traveler speaking). Warm, candid, conversational tone with natural contractions.
@@ -22,8 +22,8 @@
   - Real product footage only: authentic close-ups of the ComfortWear Ortho Stretch Cushion Shoe (never AI-recreated shoe b-roll).
   - Competitor testing: Nike Air Max, Hoka, and Skechers Memory Foam shown being worn and tested on cobblestones with brand logos discreet or blurred.
   - Proof demos:
-    1. Insole thumb press demo showing firm rebound that resists collapsing under body weight.
-    2. Rear tracking shot of foot and ankle walking over uneven cobblestones, showing the heel staying upright and neutral without rolling inward.
+    1. Insole thumb press demo showing firm rebound that resists flattening under body weight.
+    2. Rear tracking shot of foot walking steadily over uneven cobblestones.
 - **Landing Page:**
   - Travel landing page (comfortorthowear.com/pages/travel).
 
@@ -57,24 +57,28 @@ Each hook names the audience (women with flat feet) in line 1, features the Comf
 | We tested four popular travel shoes on women with flat feet to see which one actually survives a full day of sightseeing. | Frame 1: Close-up of ComfortWear Ortho Stretch Cushion Shoe held against a scenic European cobblestone street. Cut to all four test pairs lined up on stone hotel steps.<br>On-screen text: 4 SHOES TESTED FOR FLAT FEET |
 | When you're exploring on 400-year-old cobblestones for ten hours straight, what we found will change how you pack. | Fast-paced montage of European sightseeing: walking over historic bridges, standing in museum lines, climbing cathedral steps. |
 | First up, Nike Air Max. Around $130. | Cut to Nike Air Max sneaker on cobblestones with brand logo blurred. |
-| Seems like an obvious choice, but Nike built them for gym tracks, not flat feet on rough cobblestones. The narrow toe box and flat sole do nothing to stop your foot from collapsing inward. | Close-up of foot stepping awkwardly on uneven cobblestones. Side angle shows toes squeezed in the narrow front. |
-| By hour four, our testers were hunting for a bench with aching arches and beaten-up ankles. | Tester sitting on museum steps rubbing the inside of her arch and ankle in frustration. |
-| Next, we tried Hokas. The big ones. Around $165. | Cut to Hoka sneaker on cobblestones with brand logo blurred. |
-| That thick cushion feels great at first, but here's how Hokas fool women with flat feet: soft foam has zero lateral stability. | Hand pressing into the marshmallow-soft foam sole, showing how easily it squishes down under pressure. |
-| When your arch is already flat, soft foam lets your foot roll inward with every step on uneven cobblestones. | Slow-motion rear view of the heel and ankle collapsing inward as the soft foam yields on rough stones. |
-| Your arch drops right through the cushion, and by hour six, your knees hurt worse than your feet. | Tester walking gingerly across a stone plaza, then sitting by a fountain holding her sore knee. |
-| Then we tested Skechers Memory Foam. About $70. | Cut to Skechers Memory Foam sneaker on stone pavement with brand logo blurred. |
-| Comfortable at the hotel, but memory foam has one fatal flaw: it packs flat under body weight and doesn't bounce back. | Tester slipping the shoe on in hotel room, cut to hand pressing into memory foam insole showing it pack completely flat. |
-| By your second museum, the foam has packed flat, leaving you on hard stone with zero support. The foam gave up. Your feet haven't. | Tester pausing on steep stone cathedral steps, shifting weight uncomfortably. |
+| Seems like the obvious choice, right? But Nike built these for gym floors, not 400-year-old cobblestones. | Tester tying sneakers outside a hotel, then stepping onto uneven stone pavement. |
+| The toe box is narrow. Fine for a short run, brutal for flat feet that need room to spread. | Close-up of foot stepping on rough cobblestones. Side view shows toes squeezed in the narrow front. |
+| By hour four, our testers were looking for somewhere to sit. Their feet felt beaten up. | Tester sitting on museum steps, resting her head in her hands in fatigue. |
+| Next, Hokas. The big ones. Around $165. | Cut to Hoka sneaker on cobblestones with brand logo blurred. |
+| For the first hour, honestly, that thick cushion felt great. But here's how Hokas fool women with flat feet. | Tester stepping out enthusiastically onto a wide European avenue. |
+| All that thick cushioning absorbs impact going straight down on a flat road. | Hand pressing into the thick soft foam sole, showing how easily it squishes down under pressure. |
+| On cobblestones, your foot rolls side to side with every step, and all that foam gives you almost nothing for that. | Slow-motion rear view of foot stepping across uneven cobblestones, showing lateral wobble on rough stone. |
+| When your arch is already flat, your foot rolls inward, and all that soft foam just lets it happen. | Close-up of foot stepping on uneven stones as the soft foam yields under body weight. |
+| By hour six, our testers said their knees hurt more than their feet. | Tester walking gingerly across a stone plaza, then sitting by a fountain holding her knee. |
+| Then Skechers Memory Foam. About $70. | Cut to Skechers Memory Foam sneaker on stone pavement with brand logo blurred. |
+| Comfortable in the morning, but memory foam has one fatal flaw for flat feet: it packs flat under your weight and doesn't bounce back until night. | Tester slipping the shoe on in hotel room, cut to hand pressing into memory foam insole showing it compress flat. |
+| By your second museum, the foam has packed flat. You're walking on hard stone with the least support of the entire day. | Tester pausing on steep stone cathedral steps, shifting weight uncomfortably. |
+| The foam gave up. Your feet haven't. | Close-up of worn, compressed insole inside the sneaker. |
 | Then we tested ComfortWear, and this is where the test stopped being a competition. | Reveal shot: ComfortWear Ortho Stretch Cushion Shoe held up in front of a stunning European skyline, cutting to tester walking effortlessly on cobblestones. |
-| ComfortWear doesn't make shoes for gym tracks or athletes. They make shoes for people whose feet have to survive real life. | Wide shot of tester walking confidently through a bustling European city square. |
-| Nurses, healthcare workers, and women with flat feet who want to actually enjoy the vacation they saved up for. | Quick cuts of everyday women on their feet, then returning to our traveler enjoying the sights. |
-| Here's the difference for flat feet: ComfortWear built a podiatrist-recommended anatomical arch insole that stays firm under your body weight. | Crisp product close-up: thumb firmly pressing into the ComfortWear anatomical arch insole, showing it resist compression and rebound instantly.<br>On-screen text: ARCH SUPPORT INSOLE: BLOCKS INWARD ROLL |
-| When your arch tries to collapse, that firm contour physically blocks your foot from rolling inward. | Split screen or rear tracking shot: competitor shoe collapsing inward versus ComfortWear shoe keeping the ankle and heel completely upright and aligned. |
-| Your foot and ankle stay aligned with every step, so that inward strain never travels up to your knees or lower back. | Full-body side shot of tester walking smoothly across historic stone streets with upright posture. |
-| The sole has a cushioned heel to absorb the impact of hard cobblestones, and a rocker midsole that smoothly rolls your stride forward. | Close-up of foot strike: cushioned heel landing softly on cobblestones, then the rocker midsole rolling the foot effortlessly into the next step. |
-| Plus, the toe box is roomy with a stretch-knit upper, so your toes can spread out naturally for real balance instead of getting pinched together. | Top-down camera view of foot in ComfortWear shoe, showing natural toe splay through the stretch-knit upper without squeezing. |
-| And the arch support doesn't quit at 2 p.m. It's still holding you upright at hour nine when you're walking back from dinner along the river, so your arches never collapse and your ankles stay aligned. | Golden hour shot of tester walking along a river promenade, energetic and relaxed. |
+| ComfortWear doesn't make shoes for athletes or gym floors. They make shoes for people whose feet have to survive real life. | Wide shot of tester walking confidently through a bustling European city square. |
+| Nurses, healthcare workers, and women with flat feet who want to actually enjoy the trip they've been saving for. | Quick cuts of everyday women on their feet, then returning to our traveler enjoying the sights. |
+| The sole is firm enough to protect you from cobblestones, but flexible enough that you're not clomping around like you're wearing hiking boots. | Side-profile shot of the shoe flexing naturally while stepping across cobblestones without rigidity. |
+| The cushioned heel absorbs the impact of hard stone, and the rocker midsole smoothly rolls your stride forward so you're not dragging your legs. | Close-up of foot strike: cushioned heel landing softly on stone, then the rocker midsole rolling the foot effortlessly into the next step. |
+| The toe box is roomy with a stretch-knit upper, so your toes can actually spread out and do their job instead of getting crushed together after mile three. | Top-down camera view of foot in ComfortWear shoe, showing natural toe splay through the stretch-knit upper without squeezing. |
+| And the arch support doesn't quit at 2 p.m. | Crisp product close-up: thumb firmly pressing into the ComfortWear anatomical arch insole, showing it resist compression and rebound instantly.<br>On-screen text: FIRM ARCH SUPPORT: DOESN'T FLATTEN |
+| It's a podiatrist-recommended anatomical arch insole that doesn't flatten under your weight. | Product demo showing the structured contour of the insole maintaining its height. |
+| It's still holding your foot up at hour nine when you're walking back from dinner along the river. | Golden hour shot of tester walking along a river promenade, energetic and relaxed. |
 | After a full day of testing, 22,000 steps through historic European streets, our testers with flat feet all said the exact same thing. | Close-up of smartwatch showing 22,148 steps against a sunset city backdrop.<br>On-screen text: 22,000 STEPS: DIDN'T HURT |
 | Their feet didn't hurt. Not hurt less. Didn't hurt. | Tester turning to the camera with a genuine, relieved smile while walking across a scenic bridge at dusk. |
 | That means you're not the person cutting the sightseeing short because your feet gave out. | Cut to an exhausted tourist sitting on a curb rubbing her feet, contrasted with our tester walking happily past. |
