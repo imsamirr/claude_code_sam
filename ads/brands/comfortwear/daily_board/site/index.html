@@ -1,0 +1,202 @@
+<title>Daily ad research</title>
+<meta name="claude:search" content="A daily feed of the top new static ads launched in footwear and health and wellness, each shown with its image, how long it has run and why it works, matched to one of our own winning ad angles with a headline and opening line written for our version. Pick a day, filter by niche or angle, and mark ads to build or skip with a note. An inspiration board or swipe file that refreshes every morning.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#ffffff,#04140d);--ink:light-dark(#0c1512,#e9f3ee);--muted:light-dark(#56635d,#9db0a7);--line:light-dark(#dfe6e2,#1d3229);
+ --card:light-dark(#ffffff,#0a1f16);--green:#00a86b;--green-ink:light-dark(#00754a,#4fd9a0);--pink:light-dark(#ffd6e0,#3b1d26);--pink-ink:light-dark(#8a1838,#ffb3c6);--soft:light-dark(#eefaf4,#0d2a1d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;margin:0;overflow-x:clip}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{background:var(--green);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 32px);padding-bottom:28px}
+.hwrap{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;align-items:end}
+h1{font-weight:800;font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0}
+.lede{margin:10px 0 0;max-width:62ch;font-size:17px}
+.stats{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.stat{background:#fff;color:#0c1512;border-radius:10px;padding:10px 14px;min-width:92px}
+.stat b{display:block;font-size:28px;line-height:1;font-weight:800;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:#56635d}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-block:10px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+.bwrap{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+select,.chip{font-family:inherit;font-size:15px;font-weight:500;line-height:1;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:10px 14px;min-height:44px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.status{margin-left:auto;font-size:13px;color:var(--muted)}
+main{max-width:1240px;margin:0 auto;padding-block:20px 56px}
+.crit{font-size:14px;color:var(--muted);margin:0 0 16px}
+.angles{background:var(--pink);color:var(--ink);border-radius:12px;padding:14px 16px;margin-bottom:20px}
+.angles h2{font-size:18px;margin:0 0 8px}
+.alist{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:6px 18px;margin:0;padding:0;list-style:none;font-size:14px}
+.alist b{color:var(--pink-ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card.build{border:2px solid var(--green);box-shadow:0 0 0 3px var(--soft)}
+.card.skip{opacity:.5}
+.shot{position:relative;border:0;padding:0;background:var(--line);cursor:zoom-in;display:block;width:100%}
+.shot img{display:block;width:100%;height:auto}
+.rank{position:absolute;top:8px;left:8px;background:rgba(0,0,0,.75);color:#fff;font-size:12px;font-weight:700;border-radius:6px;padding:2px 8px}
+.niche{position:absolute;top:8px;right:8px;background:#fff;color:#0c1512;font-size:12px;font-weight:700;border-radius:6px;padding:2px 8px}
+.body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px}
+.meta{font-size:13px;color:var(--muted)}.meta b{color:var(--ink)}
+.fmt{font-size:17px;font-weight:700;line-height:1.25;margin:0}
+.why{font-size:14px;color:var(--muted);margin:0}
+.theirs{font-size:13px;color:var(--muted);margin:0;border-left:3px solid var(--line);padding-left:8px}
+.ours{background:var(--soft);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:4px}
+.atag{font-size:12px;font-weight:700;color:var(--green-ink)}
+.hl{font-size:19px;font-weight:800;line-height:1.2;margin:0}
+.op{font-size:14px;margin:0}
+.src{font-size:12px;color:var(--muted);margin:0}
+.lbl{font-size:13px;color:var(--muted)}
+textarea{width:100%;min-height:56px;resize:vertical;border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-family:inherit;font-size:16px;line-height:1.4;background:var(--bg);color:var(--ink)}
+.acts{display:flex;gap:8px}
+.btn{border:0;border-radius:8px;min-height:44px;padding:0 14px;font-family:inherit;font-size:15px;font-weight:700;cursor:pointer}
+.b-build{background:var(--green);color:#fff;flex:1}
+.build .b-build{background:var(--ink);color:var(--bg)}
+.b-skip{background:transparent;border:1px solid var(--line);color:var(--muted)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.saved{font-size:12px;color:var(--muted);min-height:1em}
+.empty{color:var(--muted);text-align:center;padding:48px 0}
+.notice{background:var(--pink);border-radius:10px;padding:10px 14px;margin-bottom:14px}
+:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+dialog{border:0;padding:0;background:transparent;max-width:min(92vw,720px)}dialog::backdrop{background:rgba(0,0,0,.8)}
+dialog img{display:block;max-width:100%;max-height:88vh;border-radius:10px}
+@media(max-width:720px){.hwrap{grid-template-columns:1fr}.stats{justify-content:flex-start}.status{margin-left:0;width:100%}}
+</style>
+
+<header class="pad"><div class="hwrap">
+ <div>
+  <h1>Daily ad research</h1>
+  <p class="lede">The top new static ads in footwear and health &amp; wellness, refreshed every morning. Each one is matched to one of our proven winning angles, with a headline and opener by StefanBrain for our version. Mark the ones to build.</p>
+ </div>
+ <div class="stats" aria-live="polite">
+  <div class="stat"><b id="sAds">0</b><span>Ads today</span></div>
+  <div class="stat"><b id="sBuild">0</b><span>To build</span></div>
+  <div class="stat"><b id="sDays">0</b><span>Days logged</span></div>
+ </div>
+</div></header>
+
+<div class="bar pad"><div class="bwrap" role="toolbar" aria-label="Filters">
+ <label class="lbl" for="day">Day</label><select id="day"></select>
+ <span id="niches"></span>
+ <select id="angle" aria-label="Angle"><option value="all">All angles</option></select>
+ <button class="chip" id="onlyBuild" aria-pressed="false">To build only</button>
+ <span class="status" id="status">Loading…</span>
+</div></div>
+
+<main class="pad">
+ <div id="notice" class="notice" hidden></div>
+ <p class="crit" id="crit"></p>
+ <section class="angles" aria-labelledby="ah"><h2 id="ah">Our winning angles</h2><ul class="alist" id="alist"></ul></section>
+ <div class="grid" id="grid"><p class="empty">Loading today's ads…</p></div>
+</main>
+<dialog id="zoom"><img id="zoomImg" alt=""></dialog>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let angles=[],angleMap={},day=null,picks={},niche="all",angleF="all",onlyBuild=false,coll=null;
+const timers={},chains={};
+
+function card(a){
+ const g=angleMap[a.angle]||{name:a.angle||"",source:""};
+ const days=a.days!=null?`${a.days} days running`:"";
+ const grow=a.growth!=null&&a.growth>0?` · climbed ${a.growth} places in 7 days`:"";
+ return `<article class="card" id="c-${esc(a.id)}" data-id="${esc(a.id)}">
+  <button class="shot" type="button" aria-label="Enlarge ${esc(a.brand)} ad"><img loading="lazy" src="${esc(a.img)}" width="${+a.w||480}" height="${+a.h||600}" alt="${esc(a.brand)} ad"><span class="rank">#${+a.rank||""}</span><span class="niche">${esc(a.niche)}</span></button>
+  <div class="body">
+   <div class="meta"><b>${esc(a.brand)}</b> · ${esc(days)}${esc(grow)}</div>
+   <h3 class="fmt">${esc(a.format||"Format notes coming")}</h3>
+   ${a.why?`<p class="why">${esc(a.why)}</p>`:""}
+   ${a.title?`<p class="theirs">Their headline: ${esc(a.title)}</p>`:""}
+   <div class="ours">
+    <span class="atag">Our angle: ${esc(g.name)}</span>
+    ${a.hook?`<p class="hl">${esc(a.hook)}</p>`:`<p class="op">StefanBrain copy not in yet.</p>`}
+    ${a.opener?`<p class="op">${esc(a.opener)}</p>`:""}
+    ${g.source?`<p class="src">Built on: ${esc(g.source)}</p>`:""}
+   </div>
+   <label class="lbl" for="n-${esc(a.id)}">Note</label>
+   <textarea id="n-${esc(a.id)}" placeholder="e.g. Nurse persona, navy colourway, bigger offer"></textarea>
+   <div class="acts"><button class="btn b-build" type="button">Build this</button><button class="btn b-skip" type="button">Skip</button></div>
+   <div class="saved" aria-live="polite"></div>
+  </div></article>`;
+}
+function paint(id){
+ const el=document.getElementById("c-"+id);if(!el)return;
+ const p=picks[id]||{};
+ el.classList.toggle("build",p.status==="build");el.classList.toggle("skip",p.status==="skip");
+ el.querySelector(".b-build").textContent=p.status==="build"?"Building ✓ (undo)":"Build this";
+ el.querySelector(".b-skip").textContent=p.status==="skip"?"Skipped (undo)":"Skip";
+ const ta=el.querySelector("textarea");if(document.activeElement!==ta&&typeof p.note==="string"&&ta.value!==p.note)ta.value=p.note;
+}
+function tally(){
+ const ads=day?day.ads:[];$("#sAds").textContent=ads.length;
+ $("#sBuild").textContent=Object.values(picks).filter(p=>p.status==="build").length;
+}
+function filter(){
+ if(!day)return;let n=0;
+ day.ads.forEach(a=>{const el=document.getElementById("c-"+a.id);const p=picks[a.id]||{};
+  const v=(niche==="all"||a.niche===niche)&&(angleF==="all"||a.angle===angleF)&&(!onlyBuild||p.status==="build");el.hidden=!v;if(v)n++;});
+ let e=$("#none");if(!n){if(!e){e=document.createElement("p");e.id="none";e.className="empty";$("#grid").after(e);}e.textContent="Nothing matches these filters.";e.hidden=false}else if(e)e.hidden=true;
+}
+function render(){
+ $("#crit").textContent=(day.criteria||"")+(day.copy_by?" Headlines and openers by StefanBrain.":"");
+ $("#grid").innerHTML=day.ads.length?day.ads.map(card).join(""):'<p class="empty">No new ads met the criteria on this day.</p>';
+ const ns=[...new Set(day.ads.map(a=>a.niche))];
+ $("#niches").innerHTML=["all",...ns].map(x=>`<button class="chip" data-n="${esc(x)}" aria-pressed="${x===niche}">${x==="all"?"All niches":esc(x)}</button>`).join(" ");
+ day.ads.forEach(a=>paint(a.id));tally();filter();if(!coll)lock();
+}
+function loadDay(d){
+ $("#grid").innerHTML='<p class="empty">Loading…</p>';
+ fetch("days/"+encodeURIComponent(d)+".json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{day=j;render()}).catch(()=>{$("#grid").innerHTML='<p class="empty">Couldn\'t load this day. Reload the page.</p>'});
+}
+function save(id,data){
+ if(!coll)return;const s=document.querySelector("#c-"+CSS.escape(id)+" .saved");if(s)s.textContent="Saving…";
+ chains[id]=(chains[id]||Promise.resolve()).then(()=>coll.doc(id).set(data)).then(()=>{if(s)s.textContent="Saved"},err=>{if(s)s.textContent=err&&err.code==="permission_denied"?"You need edit access to save":"Couldn't save, try again"});
+}
+function decide(id,st){
+ const cur=picks[id]||{};const next=cur.status===st?"":st;
+ const data={status:next,note:document.getElementById("n-"+id).value,day:day.date,at:new Date().toISOString()};
+ picks[id]=data;paint(id);tally();filter();save(id,data);
+}
+function lock(){document.querySelectorAll(".b-build,.b-skip,textarea").forEach(b=>b.disabled=true)}
+function unlock(){document.querySelectorAll(".b-build,.b-skip,textarea").forEach(b=>b.disabled=false)}
+
+document.addEventListener("click",e=>{
+ const nb=e.target.closest("[data-n]");if(nb){niche=nb.dataset.n;document.querySelectorAll("[data-n]").forEach(b=>b.setAttribute("aria-pressed",b===nb));filter();return}
+ if(e.target.closest("#onlyBuild")){onlyBuild=!onlyBuild;$("#onlyBuild").setAttribute("aria-pressed",onlyBuild);filter();return}
+ const c=e.target.closest(".card");if(!c)return;const id=c.dataset.id;
+ if(e.target.closest(".b-build"))decide(id,"build");else if(e.target.closest(".b-skip"))decide(id,"skip");
+ else if(e.target.closest(".shot")){const i=c.querySelector("img");$("#zoomImg").src=i.src;$("#zoom").showModal()}
+});
+$("#zoom").addEventListener("click",()=>$("#zoom").close());
+$("#angle").addEventListener("change",e=>{angleF=e.target.value;filter()});
+$("#day").addEventListener("change",e=>loadDay(e.target.value));
+document.addEventListener("input",e=>{if(!e.target.matches("textarea")||!coll)return;const id=e.target.closest(".card").dataset.id;
+ clearTimeout(timers[id]);timers[id]=setTimeout(()=>{const cur=picks[id]||{status:""};const v=e.target.value;if((cur.note||"")===v)return;
+  const data={status:cur.status||"",note:v,day:day.date,at:new Date().toISOString()};picks[id]=data;save(id,data)},900)});
+
+Promise.all([fetch("days/index.json").then(r=>r.json()),fetch("winning_angles.json").then(r=>r.json())]).then(([idx,ang])=>{
+ angles=ang;ang.forEach(a=>angleMap[a.key]=a);
+ $("#alist").innerHTML=ang.map(a=>`<li><b>${esc(a.name)}</b><br>${esc(a.source)}</li>`).join("");
+ $("#angle").insertAdjacentHTML("beforeend",ang.map(a=>`<option value="${esc(a.key)}">${esc(a.name)}</option>`).join(""));
+ const ds=idx.days||[];$("#sDays").textContent=ds.length;
+ $("#day").innerHTML=ds.map(d=>{const t=new Date(d+"T12:00:00");return `<option value="${esc(d)}">${esc(t.toLocaleDateString(undefined,{weekday:"short",month:"short",day:"numeric"}))}</option>`}).join("");
+ if(ds.length)loadDay(ds[0]);else $("#grid").innerHTML='<p class="empty">The first daily pull hasn\'t run yet.</p>';
+}).catch(()=>{$("#grid").innerHTML='<p class="empty">Couldn\'t load the board. Reload the page.</p>'});
+
+const to=setTimeout(()=>$("#status").textContent="Can't reach saved picks yet",10000);
+(window.claude?window.claude.use("db"):Promise.resolve(null)).then(db=>{
+ if(!db){clearTimeout(to);$("#status").textContent="View only";const n=$("#notice");n.textContent="Picks and notes can't be saved here. Open this board signed in to claude.ai to mark ads.";n.hidden=false;return}
+ coll=db.collection("picks");unlock();
+ coll.onSnapshot(snap=>{
+  if(!snap.metadata.fromCache){clearTimeout(to);$("#status").textContent="Picks are live"}
+  snap.docs.forEach(d=>{const v=d.data()||{};picks[d.id]={status:typeof v.status==="string"?v.status:"",note:typeof v.note==="string"?v.note:"",day:v.day,at:v.at};paint(d.id)});
+  tally();filter();
+ },()=>{clearTimeout(to);$("#status").textContent="Couldn't load saved picks"});
+});
+}
+</script>

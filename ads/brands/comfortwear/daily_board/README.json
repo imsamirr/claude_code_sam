@@ -1,0 +1,9 @@
+{
+  "artifact_url": "https://claude.ai/artifact/SBHzwP1JWfWUkE7BEZuGkp",
+  "db_collection": "picks",
+  "doc_shape": {"status": "build|skip|", "note": "text", "day": "YYYY-MM-DD", "at": "ISO time"},
+  "site_dir": "ads/brands/comfortwear/daily_board/site",
+  "stefanbrain_chat": "chat_e329256a93fa4a8ab5be9eea333e2a9c (session daily-ad-board, project proj_59a994cdb82b45a4b43afb8ba51c357a)",
+  "routine_prompt": "ads/brands/comfortwear/daily_board/ROUTINE.md",
+  "first_day": "2026-12-16"
+}
