@@ -20,7 +20,54 @@ These are the facts to pick from. A script names only the ones that answer its e
 - Buyers and on-camera wearers are women.
 
 ## Mechanism and product introduction (changed 2026-12-03)
-- **The enemy** (background, not a paragraph to recite): soft foam compresses under body weight within hours. By afternoon the arch collapses and the heel takes every step on hard ground.
+- **The enemy depends on the condition (Samir, 2026-12-16: "Diabetic neuropathy will have a different
+  mechanism than plantar fasciitis. Same for bunions.")**
+  - "Soft foam compresses, the arch collapses by afternoon" is the plantar fasciitis enemy. It also fits
+    flat feet and knee/back pain from standing. Don't use it for other conditions.
+  - The angle's condition chooses the enemy, the hero feature and the proof demo.
+  - Each feature line says what the feature does to the part of her foot that hurts.
+  - **Swap test:** if the product paragraph still works with another condition's name in it, it's too
+    generic.
+  - Plantar fasciitis / heel pain:
+    - Enemy: thin, soft, worn-out shoes leave the arch unsupported and the heel unpadded.
+    - Hero: the firm arch insole, plus the cushioned heel.
+  - Bunions / hammertoes:
+    - Enemy: a narrow, pointed toe box squeezes the toes and rubs the bump. Sizing up gives "the same
+      squeeze up front".
+    - Hero: the roomy toe box, with stretch-knit that gives over the bump.
+    - Support: the rocker means less bending at the big-toe joint.
+    - Don't lead with the arch.
+  - Diabetic neuropathy:
+    - Enemy: she can't feel where a shoe rubs or squeezes, so tight toe boxes and laces cinched across the
+      top of the foot do damage before she notices.
+    - Hero: the roomy stretch-knit toe box, with no tight spots on toes she can't fully feel.
+    - Support: no-tie laces (no lace pressure on top of the foot) and the slip-resistant tread.
+    - The arch is support only.
+    - Don't make "max cushion" the hero: customers say heavy cushion bothers their nerves.
+  - Morton's neuroma / ball of foot:
+    - Enemy: a tight toe box squeezes the forefoot bones and pinches the nerve between them.
+    - Hero: the roomy toe box.
+    - No metatarsal pad claims. Don't sell the rocker.
+  - Swollen feet:
+    - Enemy: by afternoon her feet have outgrown the shoe that fit at 7 a.m.
+    - Hero: the stretch-knit upper.
+    - Support: no-tie laces and the heel tab.
+  - Arthritis:
+    - Enemy: stiff, narrow shoes press on sore, swollen joints, every step bends them, and tying laces
+      hurts.
+    - Hero: the rocker midsole, which rolls the step so joints bend less.
+    - Support: the roomy toe box, no-tie laces and the heel tab.
+  - Flat feet / overpronation:
+    - Enemy: soft shoes do nothing to stop the foot rolling inward.
+    - Hero: the firm arch insole.
+  - Knee / back pain from standing:
+    - Enemy: a shoe that's too soft lets the knees and back take the strain ("Hokas… too soft").
+    - Hero: the firm arch plus heel support.
+  - Fear of falling:
+    - Enemy: slick soles, loose shoes, soft and bouncy thick soles.
+    - Hero: the slip-resistant tread and a secure fit.
+    - No rocker. No fall-prevention or balance claims.
+  - Full map, customer words and competitor examples: `research/condition_mechanisms.md`.
 - **Don't write a stock feature paragraph.** Our last 45 scripts all used "arch holds its shape + rocker takes the pounding + stretch-knit gives as feet swell". The references we adapt almost never do: across 22 references, "rocker" appears twice, and "holds its shape", "podiatrist-recommended" and "stretch-knit" never appear. Samir noticed and isn't happy.
 - **Introduce the product the way the reference does.** The request includes a reference intro card. Keep:
   - the reference's device (test, named principle, enemy reframe, messenger, origin story, one hero feature, analogy, ranked comparison);
@@ -42,6 +89,8 @@ These are the facts to pick from. A script names only the ones that answer its e
 - "Podiatrist-recommended" and "doctor-recommended" are OK. Lead with them where they help, and say them out loud.
 - Fictional doctor or podiatrist characters are OK, first name only.
 - Not allowed:
+  - for neuropathy specifically: relieves or stops nerve pain or compression, prevents ulcers, sores or
+    infection, breathable, improves circulation, "diabetic shoe";
   - cure or healing timelines;
   - "tears" or "degeneration";
   - nerve-treatment, balance-restoration or fall-prevention promises;

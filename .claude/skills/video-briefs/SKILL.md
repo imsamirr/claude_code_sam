@@ -1,6 +1,6 @@
 ---
 name: video-briefs
-description: Write ComfortWear (or any brand's) video ad scripts/briefs from Notion Creative Strategy Tracker tasks or a reference ad, with StefanBrain writing every word. Covers reading the task + its Atria reference (comment on the page), getting the transcript cheaply, briefing StefanBrain, the review checklist that catches what it gets wrong, the Notion page format, filling the tracker columns, and the WearOrtho ad-account and Atria learnings. Use for "work on these briefs", "write the script for these Notion tasks", "write this script for ComfortWear" + an Atria link, "give me 3 hooks", "how can we apply this angle", "adapt this reference", or any ComfortWear script/hook request. For yapper ads (one creator talking straight to camera like an organic video), use the yapper-briefs skill instead; it builds on this one.
+description: Write ComfortWear (or any brand's) video ad scripts/briefs from Notion Creative Strategy Tracker tasks or a reference ad, with StefanBrain writing every word. Covers reading the task + its Atria reference (comment on the page), getting the transcript cheaply, briefing StefanBrain, matching the mechanism to the angle's condition (bunions, neuropathy, plantar fasciitis…), the review checklist that catches what it gets wrong, the Notion page format, filling the tracker columns, and the WearOrtho ad-account and Atria learnings. Use for "work on these briefs", "write the script for these Notion tasks", "write this script for ComfortWear" + an Atria link, "give me 3 hooks", "how can we apply this angle", "adapt this reference", or any ComfortWear script/hook request. For yapper ads (one creator talking straight to camera like an organic video), use the yapper-briefs skill instead; it builds on this one.
 ---
 
 # Video briefs (ComfortWear first; reusable for other brands)
@@ -22,6 +22,10 @@ Read first, every time:
 - `ads/brands/comfortwear/research/wearortho_deepdive_learnings.md`: the weekly account-review learnings.
 - `ads/creative_playbook/CREATIVE_LEARNINGS.md`: Stefan Georgi + Jamil Rashid; the enemy mechanism (section D).
   Do **not** use the "lean StefanBrain project" approach.
+- `ads/brands/comfortwear/research/condition_mechanisms.md`: **the mechanism for each condition**
+  (bunions, neuropathy, plantar fasciitis, Morton's, swelling, arthritis, flat feet, knee/back, falls):
+  enemy, hero feature, proof demo and claims to avoid. Read it for every brief that names a condition
+  (section 2c).
 - `ads/brands/comfortwear/research/mechanism_playbook.md`: **how to introduce the product.** It has the
   reference intro card, the eight devices, the feature map and competitor examples. Read it before every brief.
 - `ads/brands/comfortwear/research/ComfortWear_brief_rules.md`: the facts and rules file to upload to
@@ -95,6 +99,40 @@ what was inside it", then a podiatrist messenger, then three features, each tied
 **Check your input before review:** confirm the transcript belongs to this task, and that multi-column
 dialogue tables (Speaker | Line | Visual) were read in full.
 
+## 2c. Match the mechanism to the condition (Samir, 2026-12-16)
+
+Samir: "ensure that when you're writing scripts, they are relevant for the angle we are writing for:
+Diabetic neuropathy will have a different mechanism than plantar fasciitis. Same for bunions."
+
+He was right. Our rules gave every ad one enemy, "soft foam compresses, the arch collapses by afternoon",
+and that's the plantar fasciitis mechanism. So StefanBrain wrote:
+- COM531 (bunions): more arch lines than toe-box lines, and "squishy foam under your arch" as a sign;
+- COM534 (neuropathy): "foam packing flat" as a sign;
+- COM535 (neuropathy): an arch-collapse hero feature;
+- COM500 (swelling): 27 arch mentions.
+
+**Before briefing:**
+1. Name the angle's condition, from the Concept, the angle or the hook.
+2. Look it up in `research/condition_mechanisms.md`. Add the condition, its enemy, hero feature and proof
+   demo to the teardown card.
+3. If the reference sells a different condition, keep the reference's device, messenger, timing and
+   feature count, and swap the mechanism. A plantar fasciitis reference adapted for bunions turns its arch
+   lines into toe-box lines.
+
+The heroes at a glance:
+- bunions: the toe box, with stretch-knit over the bump;
+- neuropathy: the toe box and no pressure spots, with no-tie laces as support;
+- Morton's: the toe box;
+- swelling: the stretch-knit upper;
+- arthritis: the rocker;
+- falls: the tread and a secure fit, with no rocker;
+- plantar fasciitis, flat feet and knee/back: the firm arch.
+
+**Revising a mechanism on request** (e.g. "add more mechanism so it supports diabetic neuropathy"):
+- Send StefanBrain the condition's row from the map, its customer phrases and its off-limits claims.
+- Ask for each feature line to say what the feature does to the part of her foot that hurts.
+- Keep the filmed test or result lines unchanged.
+
 ## 3. Brief StefanBrain
 
 `ask_stefanbrain` with `project: proj_59a994cdb82b45a4b43afb8ba51c357a`, `session: notion-COMxxx` (one
@@ -122,9 +160,11 @@ Always include:
   likely") are not ours: unsourced stats get flagged, never presented as fact.
 - **The reference intro card (section 2b), plus this instruction:** introduce the product with the
   reference's own device, messenger and timing; keep its analogy or coined name, re-pointed at a true
-  feature; name no more features than the reference does, plus at most one. The enemy behind every
-  ComfortWear ad (soft foam compresses under body weight, the arch collapses by afternoon) is **background,
-  not a paragraph to recite**. **Never send the old fixed "arch holds its shape / rocker takes the
+  feature; name no more features than the reference does, plus at most one.
+- **The condition's mechanism (section 2c):** paste the angle's row from `condition_mechanisms.md`: its
+  enemy, hero, support, proof demo, its customer phrases, and what not to claim for that condition. The
+  foam-collapse / arch enemy is only for plantar fasciitis, flat feet and knee/back pain, and even there it
+  is background, not a paragraph to recite. **Never send the old fixed "arch holds its shape / rocker takes the
   pounding / stretch-knit gives as feet swell" wording.** When a reference argues something we can't claim
   (barefoot, zero-drop, compression, proprioception), keep its device and rewrite just that sentence around
   a true feature. Don't sell the rocker when the enemy is tilting or wobbling.
@@ -233,6 +273,16 @@ Pass the relevant ones to StefanBrain as facts and check drafts against them:
 
 Send substantive fixes back in the same chat ("keep everything else as is, return the full revised
 brief"); put small ones in the editor notes. Check for:
+- **Mechanism vs the condition (Samir, 2026-12-16):**
+  - The hero feature is the one the condition calls for in `condition_mechanisms.md`.
+  - The enemy is that condition's enemy. Foam collapse or arch collapse in a bunion, neuropathy, Morton's,
+    swelling, arthritis or falls script means send it back.
+  - **Swap test:** put another condition's name in the product paragraph. If it still reads fine, it's
+    generic: send it back.
+  - Every feature line says what it does to the part of her foot that hurts (the bump, numb toes, the ball
+    of the foot, the swollen instep, sore joints), not just what the feature is.
+  - The condition's off-limits claims are absent. For neuropathy: no relief, ulcers, circulation,
+    breathable, "diabetic shoe" or max-cushion hero.
 - **Product introduction vs the reference (check first; this is what Samir flagged on 2026-12-03):**
   - Put the reference's product paragraph beside ours. Every one of our sentences should map to a
     reference sentence. Three or more unmatched sentences in a row means send it back.

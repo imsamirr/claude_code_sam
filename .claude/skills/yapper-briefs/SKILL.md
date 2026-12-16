@@ -32,6 +32,9 @@ Read before every yapper:
 - `ads/brands/comfortwear/research/yapper_study_2026-12-11/yapper_analysis_brief.md`: StefanBrain's 7-reference teardown (all TaoClean, a 50+ audience), the ComfortWear blueprint, and two worked scripts.
 - `ads/brands/comfortwear/research/stefangeorgi_x_best_practices_2026-12-11.md`: Stefan Georgi's own yapper and hook workflow, with sources.
 - The `video-briefs` "read first" list (brief rules file, account learnings, mechanism playbook).
+- `ads/brands/comfortwear/research/condition_mechanisms.md` (`video-briefs` section 2c). In a yapper,
+  her one product line still has to fit her condition. A woman with bunions notices the room over her
+  bump, not the arch. A woman with neuropathy notices nothing pressing or pinching.
 
 ## 1. Read the task, get the reference
 

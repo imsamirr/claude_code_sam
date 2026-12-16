@@ -42,8 +42,15 @@ Features named (count, then each in the reference's exact words):
 Proof event on screen (clock test, try-on, cut-open shoe, ranking, messenger check...):
 Map to ComfortWear (one line per reference feature, see section 4):
 What we can't claim and how that sentence gets rewritten:
+Our angle's condition (from the Concept/hook):
+Condition enemy, hero and proof demo (from condition_mechanisms.md):
+If the reference's condition differs from ours: which mechanism lines get re-pointed:
 Hero feature for our script:
 ```
+
+When the reference sells a different condition from our angle, keep its device and swap the mechanism.
+Example: a plantar fasciitis reference adapted for bunions keeps the structure, but the arch lines become
+toe-box lines.
 
 ## 2. The eight devices references use to introduce the product
 
@@ -90,6 +97,20 @@ For each device below:
    - Account winner: Kyro 369/293, "this is where the tests stopped being a competition."
 
 In nearly every reference, **the features answer that reference's enemy**, often joined with "so" (COM475: "A zero drop sole, so your heel and toes sit on the same level").
+
+## 2b. The condition chooses the mechanism (Samir, 2026-12-16)
+
+The reference sets **how** the product is introduced: device, messenger, timing and feature count. The
+angle's **condition** sets **what** that introduction says: the enemy, the hero feature and the proof demo.
+Use `condition_mechanisms.md` for every brief that names a foot condition:
+- bunions lead with the toe box;
+- neuropathy leads with the toe box and no pressure spots;
+- arthritis leads with the rocker;
+- falls lead with the tread;
+- plantar fasciitis leads with the arch.
+
+The "foam packs flat, arch collapses" enemy is for plantar fasciitis, flat feet and knee/back pain only.
+Add the condition, its enemy and its hero to the intro card (section 1).
 
 ## 3. Feature-count rule
 
