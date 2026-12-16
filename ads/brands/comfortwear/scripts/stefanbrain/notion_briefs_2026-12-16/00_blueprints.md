@@ -29,6 +29,8 @@ Reveal times are targets for StefanBrain, not hard cuts. Samir asked to be told 
 
 ## COM556: Kyro369v2 with flat feet
 
+> **Samir, 2026-12-16:** Approved as written. No podiatrist (expert-free like the original). Keep the four-shoe test.
+
 **Original.** Kyro369v2 hook 2.
 - $63,309 at 1.26 ROAS, 826 purchases. Our biggest spender.
 - Last 30 days: 1.12 ROAS at a $181 CPM, so it's fatiguing.
@@ -69,6 +71,8 @@ Reveal times are targets for StefanBrain, not hard cuts. Samir asked to be told 
 
 ## COM555: "We asked 500 nurses with bunions"
 
+> **Samir, 2026-12-16:** Keep the nurse scenes, but a podiatrist is the narrator: Dr. Sara Adams (cut-out over real nurse footage). Keep the survey frame.
+
 **Original.** COM284_HO1.
 - $20,341 at 1.91, CPA $54. Retargeting version at 2.98.
 - Last 30 days: 1.38, so it's fading.
@@ -107,6 +111,8 @@ Reveal times are targets for StefanBrain, not hard cuts. Samir asked to be told 
 ---
 
 ## COM571: Skechers & Crocs, plus-size (COM388 H2 on the COM284 frame)
+
+> **Samir, 2026-12-16:** Change the brand names (Hoka and Brooks in the original become Skechers and Crocs). Keep the AI podiatrist of the original; real plus-size footage for b-roll where possible. Disney setting as in the original.
 
 **Original.** H2_COM388_COM284.
 - $393 at 1.19 (CPA $98, 4 purchases). Weak.
@@ -148,6 +154,8 @@ The COM284 frame it borrowed from got 1.91 with a real podiatrist and real foota
 
 ## COM572: Brooks, New Balance, On Cloud for Disney (COM483 / COM387 H2)
 
+> **Samir, 2026-12-16:** Approved as written. Keep the full length. The three hooks can each lead with a different one of the new brands.
+
 **Original.** COM483.
 - $404 at **3.65**, CPA $37, 11 purchases. Our best ROAS in this batch, on small spend.
 - 4:58. A real male podiatrist in a blue coat over real Disney footage.
@@ -175,6 +183,8 @@ The COM284 frame it borrowed from got 1.91 with a real podiatrist and real foota
 ---
 
 ## COM573: Five plus-size women, Europe cobblestones (COM423)
+
+> **Samir, 2026-12-16:** Lead with the sturdy arch. The wide, roomy toe box is the secondary function. Grip on cobblestones stays as a short third beat, not the lead. Group trip of five friends.
 
 **Original.** COM423_HO1.
 - $2,876 at 1.70; a second ad set at 1.35. Its base, COM336, spent $10.7k at 1.30.
@@ -209,6 +219,8 @@ The COM284 frame it borrowed from got 1.91 with a real podiatrist and real foota
 ---
 
 ## COM574: Heavier nurse with bunions (COM472)
+
+> **Samir, 2026-12-16:** The hook audience is a heavier nurse, not a heavier woman. Drop Orthofeet from the brand list.
 
 **Original.** COM472 h1.
 - $407 at **2.18**, CPA $41.
@@ -245,6 +257,8 @@ The COM284 frame it borrowed from got 1.91 with a real podiatrist and real foota
 
 ## COM575: Testing expensive shoes in Japan (COM423)
 
+> **Samir, 2026-12-16:** No comment from Samir on 2026-12-16; written as blueprinted (60+ women) and flagged to him.
+
 **Original.** COM423_HO1 (same as COM573): 1.70, a three-test structure, product at 63%.
 
 **What made it work.** See COM573: three tests, travel fantasy, the grip test.
@@ -276,6 +290,8 @@ The COM284 frame it borrowed from got 1.91 with a real podiatrist and real foota
 ---
 
 ## COM576: Two nurses with bunions (COM450_HO3)
+
+> **Samir, 2026-12-16:** Approved as written. Keep the podiatrist look of the original.
 
 **Original.** COM450_HO3 (fix).
 - $426 at 1.64, CPA $53.
@@ -311,6 +327,8 @@ The COM284 frame it borrowed from got 1.91 with a real podiatrist and real foota
 ---
 
 ## COM577: Two teachers with plantar fasciitis (COM450_HO3)
+
+> **Samir, 2026-12-16:** Approved as written. Landing page still open (no teacher page known); use the general HSA/plantar fasciitis page unless Samir says otherwise.
 
 **Original.** COM450_HO3, as above: 1.64, plantar fasciitis, two patients, cushion trap, product at 51%.
 
