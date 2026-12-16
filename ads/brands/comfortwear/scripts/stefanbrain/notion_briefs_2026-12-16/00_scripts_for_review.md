@@ -3,12 +3,12 @@ Hooks and spoken script for each task, plus editor notes. Full briefs (Strategis
 
 ## COM556
 
-**Editor notes
+**Editor notes**
 - Shoe in frame 1 (the COM367 learning); flat feet named in line 1 of every hook.
 - Four-shoe test kept; product now at about 40% of the script instead of 57%.
 - The tester results (22,000 steps, 'didn't hurt') are scripted, as in the original.
 
-**Hooks
+**Hooks**
 - In-scene headline: 4 SHOES TESTED FOR FLAT FEET
 - Spoken line: We tested four popular travel shoes on women with flat feet to see which one actually survives a full day of sightseeing.
 - In-scene headline: THE TRAVEL SHOE TEST FOR FLAT FEET
@@ -90,12 +90,12 @@ Tap the link below to get 60% off before the holiday sale ends on December 31st.
 
 ## COM555
 
-**Editor notes
+**Editor notes**
 - Dr. Sara Adams narrates over real nurse footage.
 - Every ranked shoe fails on toe-box shape; hero is the roomy stretch-knit toe box.
 - 'We asked 500 nurses' and 'the clear winner was ComfortWear' are scripted unless the survey is real. Your call.
 
-**Hooks
+**Hooks**
 - Spoken: We asked 500 nurses with bunions one simple question: which shoe actually gets you through a 12-hour shift without that burning ache on the side of your big toe?
 - In-Scene Headline: WE ASKED 500 NURSES WITH BUNIONS
 - Spoken: If you're a nurse with bunions who keeps buying a half size bigger just to stop your work shoes from pinching, listen to this. We surveyed 500 hospital nurses with bunions to see what actually works on 12-hour shifts.
@@ -133,12 +133,12 @@ Click the link below to claim your 60% discount before the holiday sale ends Dec
 
 ## COM571
 
-**Editor notes
+**Editor notes**
 - AI podiatrist kept, per your note. Check every AI frame of our shoe for design flaws; use real shoe footage where possible.
 - Skechers and Crocs reasons kept to true category facts (foam packs down, loose open-back clog).
 - Disney setting and Disney landing page.
 
-**Hooks
+**Hooks**
 - Spoken Voice: Conversational, clinical authority with natural contractions throughout
 - Spoken Word Count: 519 words (pacing 2:10 to 2:15 runtime, with product reveal at 44%)
 - Spoken: "Skechers and Crocs are the worst shoes a plus-size woman can wear to Disney."
@@ -176,12 +176,12 @@ Tap below to choose your colorway on sale before you head to Disney.
 
 ## COM572
 
-**Editor notes
+**Editor notes**
 - Changed as little as possible: On Cloud line kept, Hoka swapped for Brooks, Skechers for New Balance.
 - The Brooks paragraph is longer than the Hoka one it replaces; the editor can trim it.
 - Long like the original (about 4:58).
 
-**Hooks
+**Hooks**
 - Spoken Hook: "If you're a plus-sized woman packing Brooks, New Balance, or On Clouds for your Disney trip, stop. As a podiatrist, those are the exact shoes I see ruin dream vacations by day two."
 - In-Scene Headline: STOP PACKING THESE FOR DISNEY
 - Spoken Hook: "Stop packing New Balance, Brooks, or On Clouds for Disney. As a podiatrist, I watch women pack these thinking they'll save their feet, only to end up stranded on a park bench before lunch."
@@ -217,12 +217,12 @@ In-Scene Headline: HOLIDAY SALE: 60% OFF SITEWIDE Right now, ComfortWear is runn
 
 ## COM573
 
-**Editor notes
+**Editor notes**
 - Sturdy arch leads, roomy toe box second, cobblestone grip a short third beat.
 - Five plus-size friends now appear in the body too. 'Breathes' and the stale Black Friday card are gone.
 - Travel landing page, not the summer page.
 
-**Hooks
+**Hooks**
 - Spoken Script: Testing expensive travel shoes on European cobblestones revealed something nobody tells plus-size women. Price doesn't equal how comfortable a shoe will be during trips to Europe.
 - In-Scene Headline: 5 PLUS-SIZE FRIENDS TESTED EUROPE'S TOUGHEST COBBLESTONES
 - Spoken Script: If you're a plus-size woman planning a trip to Europe, most expensive walking shoes fail by day two on cobblestones. Five friends on a dream European vacation tested the top travel brands to find out why.
@@ -278,12 +278,12 @@ If they don't keep your feet completely comfortable on every cobblestone, send t
 
 ## COM574
 
-**Editor notes
+**Editor notes**
 - Hook is 'If you're a heavier nurse'. Orthofeet is out of the brand list.
 - The five-nurse wear test and Brenda are scripted, as in the original.
 - Toe box is the hero; the arch is support.
 
-**Hooks
+**Hooks**
 - Spoken: "If you're a heavier nurse, this one's for you. We test real shoes on nurses with bunions, not runners."
 - In-Scene Headline: IF YOU'RE A HEAVIER NURSE, THIS ONE'S FOR YOU
 - Spoken: "If you're a heavier nurse working 12-hour shifts with bunions, stop taking shoe advice from runners who don't work on concrete. We test real shoes on nurses our size."
@@ -319,12 +319,12 @@ Right now, you can try ComfortWear shoes with our 30-day money-back guarantee. Y
 
 ## COM575
 
-**Editor notes
+**Editor notes**
 - You didn't comment on this one; written as blueprinted (60+ women, Japan, shoes-off doorway test).
 - Visual note: show a hand pulling the heel tab at the temple doorway, never stepping in hands-free.
 - Three features only: no-tie laces with heel tab, firm arch, tread.
 
-**Hooks
+**Hooks**
 - Spoken Voiceover: "Testing expensive travel shoes in Japan revealed something nobody talks about. If you're a woman over 60, price doesn't equal comfort."
 - In-Scene Headline: TESTING EXPENSIVE SHOES IN JAPAN
 - Spoken Voiceover: "If you're a woman over 60 planning a trip to Japan, don't pack expensive running shoes until you see this test."
@@ -368,12 +368,12 @@ Right now, ComfortWear is running their holiday sale with 60% off sitewide and f
 
 ## COM576
 
-**Editor notes
+**Editor notes**
 - Bunion mechanism replaces the plantar fasciitis 'cushion trap'; coined name is now 'the taper trap'.
 - Narrator is 'Dr. Sarah' like the original, while COM555 uses Dr. Sara Adams. Pick one name if both run.
 - 'Six weeks later' is a story beat about her shifts, not a cure claim.
 
-**Hooks
+**Hooks**
 - Spoken: "Most nurses with bunions make the exact same shoe mistake, and it's actually making that joint throb even worse."
 - In-Scene Headline: THE EXACT SHOE MISTAKE NURSES WITH BUNIONS MAKE
 - Spoken: "If you're a nurse with bunions and you've been sizing up your shoes to get relief, here's why your feet still throb by hour four."
@@ -427,12 +427,12 @@ Tap below to claim your 60% discount before the holiday sale ends.
 
 ## COM577
 
-**Editor notes
+**Editor notes**
 - Arch now leads the product section; the original's coined names are kept.
 - Landing page is still open (no teacher page known). Default: the general HSA / plantar fasciitis page.
 - 'The teacher who recovered' is the original's wording.
 
-**Hooks
+**Hooks**
 - Spoken Word Count: 627 words (Reveal lands at row 6, word 260 of 627, or 41.3% of the script progression)
 - Spoken: "Most teachers with plantar fasciitis make the exact same shoe mistake, and it's actually keeping their heels inflamed."
 - In-Scene Headline: THE SHOE MISTAKE TEACHERS MAKE WITH PLANTAR FASCIITIS
