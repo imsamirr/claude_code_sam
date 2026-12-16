@@ -1,5 +1,8 @@
 # drama-ads changelog
 
+## 2026-12-16, nightly merge
+- COM510 feedback file archived (its two rules were already in SKILL.md on 2026-12-15). checks.md check 5: frame-difference jump scan of every lip-sync clip, OmniHuman segments under 8 s (from dr-video-editing COM514 note, scope all lip-sync).
+
 ## 2026-12-15, COM510 user notes
 - Opening rule now explicit: no hook headline even if the brief/StefanBrain asks. New rule: no shot under 0.35 s. Feedback file 2026-12-15_COM510_no-hook-badge-and-no-flash-cuts.md.
 

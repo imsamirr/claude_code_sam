@@ -4,6 +4,8 @@ User rule (2026-11-29): "Everytime the brand skechers is mentioned, you will nee
 
 User rule (2026-12-14, COM511 recut): "you do not need to blur other brands. ONLY skechers". Hoka, Brooks, Vionic, Orthofeet, Crocs, Clove and all other brands stay readable; if a source has a burned-in blur on another brand, cover it with a clean cut-out. Script pages that say "logos on competitor cut-outs blurred" mean Skechers only.
 
+User note (2026-12-15, COM514): "Can you remove the blur off the logos here. Only keep the blur for skechers". A generated rival shoe with no logo or a soft one reads as blurred: generated rivals carry their real logo, sharp (image edit with a real product frame as the second reference), checked at full size before lip-sync, and no zoom-blur accent sits on a rival's logo shot.
+
 What counts as a logo: the "S" swoosh mark on the shoe, the SKECHERS wordmark (heel, collar, insole, hang tags, boxes, shelf price labels, store signs). Product-line words (STRETCH FIT, MEMORY FOAM) are not logos. The shoe stays fully visible.
 
 ## Engine support (engine4.py)
@@ -18,4 +20,4 @@ What counts as a logo: the "S" swoosh mark on the shoe, the SKECHERS wordmark (h
 2. Read the logo boxes off the grid and write seeds every ~0.33 s while the shoe moves (fewer if static). Pad 20–40 px around the logo.
 3. `python edit/logo_check.py H1 P5_01 0.17`: red boxes drawn on frames every 0.17 s. Fix seeds wherever a box misses the logo; repeat until every logo is inside a box in every tile.
 4. Render, then make a 0.2 s contact sheet of the Skechers section and confirm no readable "S" or SKECHERS anywhere, including the background (store walls, boxes).
-5. Applies to every hook version and to Spanish versions. Also check non-Skechers sections for a stray Skechers (e.g. a creator wearing them).
+5. Applies to every hook version and to Spanish versions, remakes and avatar swaps: a reused Skechers cut-out or shot gets the blur even when the original showed the logo; check every one before the first review (user on DOCSWAP1, 2026-12-15: "Can you blur skechers go walk the S in the logo"). Blur on the cut-out itself so it stays blurred through a pop-in. Also check non-Skechers sections for a stray Skechers (e.g. a creator wearing them).

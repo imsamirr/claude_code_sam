@@ -68,3 +68,9 @@
 
 ## 2026-12-15 — nightly merge
 - Ledger: only Skechers is blurred (COM511, user 2026-12-14; rule in skechers_blur.md, the 2026-11-29 Skechers entry now points to it); COM552/COM553 caption and shoe-size note (house_style.md, presenter_swap.md); presenter-swap playbook note (2026-12-15); COM511, COM552, COM553 retros in the self-review log. Last consolidated 2026-12-15. Seven feedback files archived.
+
+## 2026-12-16 — nightly merge
+- Seven feedback files archived (COM511 v2 and v3 notes, COM514 logos, text size, avatar glitches, end card, retro).
+- house_style.md: caption floor 83 px / hook 78 px over any reference (default caption line updated from 74 px); names spelled right and numbers as digits on screen; rating-ad hook is its own text-only shot before the first score; recuts redraw the whole caption track; rival logos sharp on generated shoes; a user-supplied end card is played whole (COM514 only, not a new default).
+- skechers_blur.md: generated rivals carry real logos; reused Skechers cut-outs in remakes, swaps and Spanish versions get the blur. presenter_swap.md: frame-difference jump scan, OmniHuman segments under 8 s, STS per-phrase pitch check.
+- Ledger: six entries, COM514 retro; Last consolidated 2026-12-16.

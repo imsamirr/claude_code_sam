@@ -6,7 +6,7 @@ Run on the rendered files, every hook version. Write the results in `edit/CHECKS
 2. **Beats:** all eight are present; product first seen between 45 % and 65 % (or as the reference has it).
 3. **Faces:** contact sheet of every shot of each character side by side: same face, hair, build, outfit per scene. Re-make any that drift.
 4. **Voices:** one voice per character from first line to last; each line is word for word the script (listen with the script open; a transcript diff catches changed words).
-5. **Lips:** every speaking shot watched at full speed; mouth matches the audio, no talking from a character who has no line, no line over a closed mouth unless it is deliberately off-screen.
+5. **Lips:** every speaking shot watched at full speed; mouth matches the audio, no talking from a character who has no line, no line over a closed mouth unless it is deliberately off-screen. Plus a frame-difference jump scan of every lip-sync clip (any frame diff > 4x the clip median and > 8): a 3 fps sheet hid OmniHuman jumps on COM514; keep OmniHuman segments under 8 s (user, 2026-12-15: "Make sure there are no glitches when AI avatar is speaking").
 6. **Screen direction:** within a scene each character keeps her side and eyeline; an establishing shot opens every new place.
 7. **Continuity:** props, who sits and stands, shoes on or off, shoe colour, daylight, against `edit/bible.md`, pair by pair.
 8. **Glitches:** hands, extra limbs, morphing backgrounds, garbled signs or labels, frozen extras. Any text inside the picture is readable and correct or removed.

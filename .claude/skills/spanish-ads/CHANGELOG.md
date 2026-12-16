@@ -1,5 +1,8 @@
 # spanish-ads changelog
 
+## 2026-12-16, nightly merge
+- Three DOCSWAP1 files archived. Step 3: measure per-phrase pitch before speech-to-speech; a jumpy source gets one consistent TTS read. Step 5: reused Skechers shots get the blur; jump scan on lip-synced clips. Step 6: copied captions masked per caption state, with a tile check per state and around every caption change.
+
 ## 2026-12-15, nightly merge
 - Thirteen feedback files (2026-12-06 to 2026-12-14, COM391, SPANISH3, the two 2026-12-09 rules, DOCSWAP1) archived; their rules were already in SKILL.md and dr-video-editing/references/presenter_swap.md. Added: check 3 runs the leftover-English OCR on every 5th frame (COM391 v2 trap).
 

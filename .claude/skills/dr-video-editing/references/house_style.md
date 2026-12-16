@@ -22,11 +22,13 @@ One accent per section change, nowhere else; never two in a row:
 
 ## Captions (COM376 system, `text376.py`)
 - Highlighted words are a solid colour with clear contrast on their box: no glow, blur or overlay behind text, even when the reference has one; check them at phone size (user on COM389, 2026-12-07: "The overlay is making it hard to see the words").
-- Default for new live-action ads (our editor's COM451, which the user called great editing, 2026-12-06): white lowercase bold sans, about 74 px at 1080 wide, black outline plus soft shadow, no box, 2–5 words, at most two lines, centred at ~72 % of the height (y ≈ 1385). If the project's `text376.py` has no outlined caption, add one (DejaVu Sans Bold, 6 px black stroke) and check it against `ads/video/research/editors/COM451_HO1/full_cap.jpg`. The task's reference video still decides when it shows a different system; the COM376 boxes (black bold in white rounded boxes, 83 px, y ≈ 1320) stay for iterations of ads built with them.
+- Default for new live-action ads (our editor's COM451, which the user called great editing, 2026-12-06): white lowercase bold sans, at least 83 px at 1080 wide (size floor below; COM451 ran about 74 px, the ledger floor wins), black outline plus soft shadow, no box, 2–5 words, at most two lines, centred at ~72 % of the height (y ≈ 1385). If the project's `text376.py` has no outlined caption, add one (DejaVu Sans Bold, 6 px black stroke) and check it against `ads/video/research/editors/COM451_HO1/full_cap.jpg`. The task's reference video still decides when it shows a different system; the COM376 boxes (black bold in white rounded boxes, 83 px, y ≈ 1320) stay for iterations of ads built with them.
 - When the subject is low in frame (shoes, feet, the floor), the caption moves to the upper third (~27 %, `cap_y` ≈ 520) for that shot. Moving the text is preferred to reframing the picture.
 - One style from the first caption to the offer. The only coloured word is the brand name on the reveal (blue). Prices and rival names go in the caption itself ("$160 Hoka's").
 - 4:5 safe area (user on COM483, 2026-12-06: "within the safety zone of 4:5 within 9:16"; same note on COM469): every caption, hook text, label, sticker and end-card line sits between y = 285 and y = 1635 at 1080×1920. Check one frame per text element before delivery.
 - Captions follow the VO word timings exactly; no captions over the hook card or the end card.
+- Size floor: captions at least 83 px at 1080 wide, hook text at least 78 px, whatever size the reference or parent ad uses. Matching a reference means its system (position, box or outline, case), never a smaller size; measure a reference only to go bigger (user on COM511, 2026-12-15: "Text caption is too small"; on COM514, 2026-12-15: "Can you make the text bigger size here"). When text grows, re-check every overlay pair for collisions in each hook.
+- Brand and product names are spelled correctly on screen (Hoka Bondi, Brooks, Vionic, Orthofeet); never copy a parent's look-alike spellings (H0ka, Vion1c). On-screen numbers are digits: "3 out of 10", "$200", "60%", "30-day"; the voice may say them in words (user on COM511, 2026-12-15: "You can write the full name names correctly" / "instead of writing "Ten" or "two hundred", write the full number 10 out of 10, $200, etc.").
 - Burned-in creator captions are removed: OCR scan (`textscan.py`), then crop-zoom ≤ 1.5× or inpaint.
 
 ## Hook text (user, 2026-11-30: "you are hiding the important scene with a massive hook caption… the user is watching the video, not reading")
@@ -37,6 +39,7 @@ One accent per section change, nowhere else; never two in a row:
 - Its look (position, size, box or no box) is copied from the task's reference video, not from a house template. No reference → a compact 2-line label in the top safe area, ≤ 60 % of the frame width.
 - Exception, the presenter-over-b-roll hook (our editor's COM451; hook_learnings.md → "Presenter over b-roll"): a compact headline box in the top safe area (15–27 % of the height, three short lines, the condition or persona in red) may stay for the whole hook, up to ~8 s, because it covers nothing and the picture under it changes every 2–3 s. It leaves with the presenter. Any other hook text keeps the 3-second rule.
 - Never show the same words as hook text and as subtitle at once. While hook text is up, no subtitle (or use the subtitle only).
+- Rating / scorecard / list ads: the hook is on-screen text on its own shot that ends before the first item, not a spoken line (unless the brief's script asks for it spoken). Never lay hook text over a score or a named item, and never let the rule above hide a score's caption: every score gets its caption from its first word (user on COM511, 2026-12-15: "the podiatrist does not need to read the hook, it should transition directly into rating shoes"; after v3: "Can you ensure the hook is seperate from when the AI character is giving the rating").
 - Never open with a red line that asserts a negative personal attribute about the viewer (Meta personal-attribute policy).
 - Read references/hook_learnings.md (our 45 %+ hook-rate ads) before designing a hook.
 
@@ -44,7 +47,7 @@ One accent per section change, nowhere else; never two in a row:
 - Check, added 2026-12-14 (hook scene choice drew user notes on two ads in one week: COM389 on 2026-12-07, "improve the scene selection for the hook", and COM509 on 2026-12-09): before the first render, put our first 3 s of each hook beside the reference's first 3 s on one 2 fps sheet and write one line per hook in the plan: camera type (phone, CCTV, studio, drone), intensity (what happens to the person), and where the persona is. Any line where ours is calmer or a different camera type is fixed before render, not after the user sees it. No reference: compare with the top hook of the same angle in `ads/video/research/hooks90/`.
 - The reference decides the format: an animated reference means an animated ad, whatever the brief's editor note says (user, 2026-12-09, COM507).
 
-- Master at 1080x1920 even from a 720p source: captions, buttons and end cards are redrawn at master resolution in the original style, never copied as burned-in pixels from a lower-resolution source (user on COM552/COM553, 2026-12-14: "around the text there is some blur from the previous video ... quality needs to match the original"; method in presenter_swap.md).
+- Master at 1080x1920 even from a 720p source: captions, buttons and end cards are redrawn at master resolution in the original style, never copied as burned-in pixels from a lower-resolution source (user on COM552/COM553, 2026-12-14: "around the text there is some blur from the previous video ... quality needs to match the original"; method in presenter_swap.md). Recutting a parent with burned-in captions: paint them all out and redraw the whole caption track in one style; never mix the parent's captions with new ones (COM511, 2026-12-15).
 - A shoe the presenter rates is shown big and sharp: about 60-65 % of the frame width, from a 1K/2K cut-out, in the chest band below the chin, with the caption just below it (same notes: "the shoe style look too small").
 
 ## Top text / supers (user, 2026-11-30: "You keep adding features/captions at the top of the video that's repetitive to the subtitle")
@@ -70,6 +73,7 @@ One accent per section change, nowhere else; never two in a row:
 - No recognisable shot twice in one ad; drop any shot that can't hold ~1.5 s.
 - Payoff shots show OUR shoes on her feet (not clogs, not a competitor).
 - Competitor teardown: the brand named in the VO is the brand on screen (never a Skechers in the New Balance section).
+- Rival shoes other than Skechers show their real logo, sharp and readable, generated shoes included: a logo-less or soft generated shoe reads as "blurred". Check each generated rival shoe at full size before lip-sync; no blur or zoom-blur accent on a shot whose job is to show a rival's logo (user on COM514, 2026-12-15: "Can you remove the blur off the logos here. Only keep the blur for skechers").
 - When a presenter names a rival shoe on camera, a background-free image of that shoe appears with its name and price, below the face and above the subtitle, never over the face (user on COM483, 2026-12-06). Skechers image without the logo.
 
 ## Aggressive DR (user, 2026-11-24 and 2026-11-30: "as aggressive as possible", "be an aggressive direct response video editor")
@@ -91,6 +95,7 @@ One accent per section change, nowhere else; never two in a row:
 ## End card
 - Last shot: our shoes with the offer card (offer from the brief / current offer above, no end date unless the brief gives one) and the pulsing red arrow, held through the spoken CTA line plus 3–7 s (COM451: 10 s). The end card and the offer sticker just before it are the only places the offer appears as on-screen text.
 - Library "CTA animation.mp4" shows "45 days" and an old offer: do not use.
+- An end card the user hands over is used whole and untouched from the CTA line, with captions stopped at its first frame; check its offer against the claims list (user on COM514, 2026-12-15: "Use this endcard instead", CW_Endcard_2.mp4). That note was for COM514; it does not make CW_Endcard_2 the end card of other ads.
 - Iterations of a parent with no end card get one (JULYWK3, COM284, OCTWK4 and COM447 end without one; deep dive 2026-12-06).
 
 ## Voice (user on COM483, 2026-12-06: "The doctor sounds too much like AI … make him sound more real")
