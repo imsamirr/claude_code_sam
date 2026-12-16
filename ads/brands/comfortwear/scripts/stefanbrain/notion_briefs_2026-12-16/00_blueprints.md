@@ -280,7 +280,7 @@ The COM284 frame it borrowed from got 1.91 with a real podiatrist and real foota
 **Original.** COM450_HO3 (fix).
 - $426 at 1.64, CPA $53.
 - 3:36. "Most nurses with plantar fasciitis make the exact same shoe mistake."
-- A podiatrist (Dr. Adams, DPM, AI-looking, in an office) treated two nurses with the same condition; one recovered, one didn't.
+- A podiatrist (says "Dr. Sarah"; the lower third reads "Dr. Adams, DPM"; AI-looking, in an office) treated two nurses with the same condition; one recovered, one didn't.
 - Coined name "the shift breakdown"; enemy "the cushion trap: soft doesn't mean supported".
 - Product at 1:51 (51%): "full foot load distribution", with toe box, arch insole, rocker, pull tab, tread.
 - "Six weeks later" outcome. Current offer and end card.
