@@ -10,7 +10,8 @@ short Slack DM to Samir only (U04PZNV9FV0). Keep it cheap: text only, no video f
 | HIKE Footwear | m275270825974823 (main page; ignore the DK and UK pages) |
 | Oobend | m431052126762119 |
 | ComfoFeet | m358314890708719 |
-| OrthoFit Store | m109264244009092 (fuzzy-matched 2026-12-09; skip any ads that aren't footwear and say so) |
+| QomfortCo | m292298163958756 (added 2026-12-17; skip pure sale ads) |
+| Cuurt | m748341365031310 (added 2026-12-17; includes "<creator> with Cuurt" partner ads) |
 | Orthora Footwear | m825781737288711 |
 
 ## Steps

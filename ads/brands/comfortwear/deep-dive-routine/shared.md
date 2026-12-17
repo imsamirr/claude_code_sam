@@ -132,4 +132,4 @@ Personas and objections:
   only, anywhere.
 - Never create, pause or edit ads. Spend Atria credits only where your role file allows it. Count the
   credits you spend and put the count in your reply.
-- Focus competitors: only the 11 brands in `research.md` (plus their publisher pages).
+- Focus competitors: only the 12 brands in `research.md` (plus their publisher pages).

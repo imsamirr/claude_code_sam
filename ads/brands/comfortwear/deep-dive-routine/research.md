@@ -1,6 +1,6 @@
 # Role: angle researcher → `W/part_angles.json` (section 8) + `W/research.md`
 
-## Focus competitors (only these 11, plus their publisher pages)
+## Focus competitors (only these 12, plus their publisher pages)
 Atria advertiser ids, main Meta page. Use scope=advertiser; no re-resolving needed.
 
 | Brand | id | Notes |
@@ -15,7 +15,8 @@ Atria advertiser ids, main Meta page. Use scope=advertiser; no re-resolving need
 | Archies Footwear | m636547869707697 | |
 | ComfoFeet | m358314890708719 | also "ComfoFeet Footwear" m595476083646366 |
 | Nurse Babes | m430308136825733 | |
-| QomfortCo | m292298163958756 | lifestyle brand: styling, product-drop, scarcity, offers and "comfort that looks good" only; skip pure sale ads |
+| QomfortCo | m292298163958756 | clogs/sandals/socks; scope widened 2026-12-17: every new launch except pure sale ads (founder/transparency, styling UGC, objection-first stories, offer framing) |
+| Cuurt | m748341365031310 | wide-toe-box court shoes (page also shows as "Wemuuv"); added 2026-12-17. Include its partner ads ("<creator> with Cuurt"). Watch: industry-insider exposé, persona mechanism (big guys), "Why CUURT?" checklist static, per-sport landing pages |
 
 Publisher pages:
 - "Pain Relief Journal" m806592715881039 (Orthora)
