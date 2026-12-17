@@ -9,7 +9,11 @@
   "gen/doc/src_d4.mp4|2995005|1797477997": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com555/src_d4.mp4",
   "gen/doc/d4.wav|392204|1797477975": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com555/d4.wav",
   "gen/doc/src_d5.mp4|1701665|1797478000": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com555/src_d5.mp4",
-  "gen/doc/d5.wav|224684|1797477975": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com555/d5.wav"
+  "gen/doc/d5.wav|224684|1797477975": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com555/d5.wav",
+  "gen/doc/src_d6.mp4|2592369|1797478005": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com555/src_d6.mp4",
+  "gen/doc/d6.wav|343724|1797477975": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com555/d6.wav",
+  "gen/doc/src_dH2.mp4|2389467|1797478009": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com555/src_dH2.mp4",
+  "gen/doc/dH2.wav|348524|1797477975": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com555/dH2.wav"
  },
  "dH1": {
   "task": "ad0b21f61e84bc89b6a378fc3873f860",
@@ -34,7 +38,17 @@
   "fail": "The server is busy, please try again later"
  },
  "d5": {
-  "task": "6832b8d4e4ecc9d2f8c5ca9b70c06df7",
+  "task": null,
+  "model": "volcengine/video-to-video-lip-sync",
+  "fail": "The server is busy, please try again later"
+ },
+ "d6": {
+  "task": null,
+  "model": "volcengine/video-to-video-lip-sync",
+  "fail": "The server is busy, please try again later"
+ },
+ "dH2": {
+  "task": "44472faa634654e83ba19fe36dd9f31d",
   "model": "volcengine/video-to-video-lip-sync"
  }
 }
