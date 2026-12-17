@@ -66,14 +66,14 @@ BODY = [
  ("P1|The answers came", L + "Broll_nurse_holding_non-CW_shoes_giving_no_gesture_.mp4", 0.5, {}),
  ("P1|and why every", L + "Brianna_Nurse_Dissatisfied_old_shoe_02.MOV", 0.5, {}),
  # P2 Skechers
- ("P2|Coming in fourth", "DOC:d2", 0, dict(cap_y=1560)),
+ ("P2|Coming in fourth", "DOC:d2", 0, dict(cap_y=1500)),
  ("P2|They're affordable and", L + "Broll_showing_180_degrees_of_Skechers_shoes.mov", 0.3, dict(cap="top")),
  ("P2|but the toe", L + "Old_shoe_toe_box.mov", 1.0, dict(cap="top", mark=X(0.9, y=1250))),
- ("P2|That narrow slant", L + "Bunion_Animation.mp4", 2.2, dict(cap_y=1560)),
+ ("P2|That narrow slant", L + "Bunion_Animation.mp4", 2.2, dict(cap_y=1500)),
  ("P2|rubbing the inflamed", L + "Broll_nurse_walking_in_pain.MOV", 4.0, {}),
  # P3 Hoka
- ("P3|Taking spot number", DOCS("d3", "S_hoka"), 0, dict(cap_y=1560)),
- ("P3|around one hundred", DOCS("d3", "S_hoka"), 0, dict(cap_y=1560, z=1.18, fy=0.25)),
+ ("P3|Taking spot number", DOCS("d3", "S_hoka"), 0, dict(cap_y=1500)),
+ ("P3|around one hundred", DOCS("d3", "S_hoka"), 0, dict(cap_y=1500, z=1.18, fy=0.25)),
  ("P3|Nurses buy them", L + "hoka.mp4", 0.0, dict(cap="top")),
  ("P3|But the front", L + "hoka.mp4", 7.0, dict(cap="top", z=1.45, fx=0.3, fy=0.55, mark=X(0.5, y=1150))),
  ("P3|After hours on", L + "Taking_shoe_off_in_car", 1.0, {}),
@@ -85,14 +85,14 @@ BODY = [
  ("P4|Sizing up doesn't", L + "Taking_off_shoes_rubbing_heel.MOV", 0.5, {}),
  ("P4|while keeping the", L + "OSCS_Old_shoes_01.MOV", 0.5, dict(cap="top")),
  # P5 New Balance
- ("P5|And the top", DOCS("d5", "S_nb"), 0, dict(cap_y=1560)),
+ ("P5|And the top", DOCS("d5", "S_nb"), 0, dict(cap_y=1500)),
  ("P5|They feel great", L + "new_balance.mp4", 0.5, dict(cap="top")),
  ("P5|But after standing", L + "Broll_nurse_walking_slowly_in_pain_.mp4", 0.0, {}),
  ("P5|With no room", L + "new_balance.mp4", 6.0, dict(cap="top", z=1.4, fy=0.7, mark=X(0.6, y=1250))),
  ("P5|that morning fit", L + "Larissa_Mom_Foot_pain_01.MOV", 3.0, {}),
  # P6 reveal
  ("P6|So which shoe", L + "Broll_nurse_pushing_an_elderly_in_a_wheelchair_while_wearing_CW_shoes.MOV", 30.0, dict(dim=0.5, title="THE NURSES' TOP CHOICE")),
- ("P6|The clear favorite", DOCS("d6", "S_ours"), 0, dict(cap_y=1560, flash=1)),
+ ("P6|The clear favorite", DOCS("d6", "S_ours"), 0, dict(cap_y=1500, flash=1)),
  ("P6|It wasn't the", L + "Broll_nurse_holding_and_showing_off_CW_shoes.MOV", 0.5, {}),
  ("P6|but it's the", L + "Broll_nurse_happily_showing_CW_shoes.MOV", 0.5, {}),
  # P7 toe box
