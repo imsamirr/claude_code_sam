@@ -6,7 +6,7 @@ from rembg import remove, new_session
 PIP_H = 940; PIP_W = round(PIP_H * 1080 / 1920)
 sess = new_session("u2net_human_seg")
 for seg in sys.argv[1:]:
-    src = f"gen/doc/{seg}.mp4"; out = f"build/pip/{seg}"; os.makedirs(out, exist_ok=True)
+    src = f"gen/doc2/{seg}.mp4" if os.path.exists(f"gen/doc2/{seg}.mp4") else f"gen/doc/{seg}.mp4"; out = f"build/pip/{seg}"; os.makedirs(out, exist_ok=True)
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", src, "-vf", f"fps=30,scale={PIP_W}:{PIP_H}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
     n = len(raw) // (PIP_W * PIP_H * 3); prev = None
     for i in range(n):

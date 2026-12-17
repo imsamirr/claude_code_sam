@@ -5,7 +5,7 @@ re-mouthed to our VO with Kie volcengine video-to-video lip-sync; PIP = the same
 lib/ = owned Drive library; STICK = offer sticker; END = end card."""
 import os
 L, D = "lib/", "gen/docsrc/"
-HAVE = lambda seg: os.path.exists(os.path.join(os.path.dirname(__file__), "..", "gen", "doc", seg + ".mp4"))
+HAVE = lambda seg: any(os.path.exists(os.path.join(os.path.dirname(__file__), "..", "gen", d, seg + ".mp4")) for d in ("doc", "doc2"))   # doc2 = Kling avatar fallback
 # v1 fallback while Kie's lip-sync model answers "server busy": a closed-mouth freeze of her COM514 clip holding the shoe (real logo), slow push-in
 DOCS = lambda seg, still: ("DOC:" + seg) if HAVE(seg) else ("gen/stills/" + still + ".mp4")
 
