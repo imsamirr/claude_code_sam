@@ -1,0 +1,68 @@
+{
+  "id": "V51_02_f32_marble_floor_at_home",
+  "version": 1,
+  "created": "2026-12-17",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "Persona 6 (Plus-Size Woman / Weight-Bearing Walker on Hard Home Floors): Unforgiving home hardwood and hard stone tile punish unprotected feet; slipping into podiatrist-recommended arch support inside the house stops indoor heel strain",
+  "format": "F32 Archies \"text you read\" at home ⭐",
+  "caption_style": "Plain white text, soft shadow, one paragraph (F32), 72 px",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/archies_acoustic_81bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:19ELvDY9suOQYwopdY6pvVjXVFT1VYq3U"
+  },
+  "source_notes": {
+    "c0": "2025/Larissa content /Purple shoes /IMG_0915.MOV"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 5.0,
+      "out": 16.0,
+      "shift_y": 0.14
+    }
+  ],
+  "captions": [
+    {
+      "clips": [
+        0,
+        0
+      ],
+      "text": "Walking barefoot on hard indoor tile used to send sharp aches straight into my heels. Slipping into these *podiatrist-recommended stretch cushion shoes* gives my arches firm support all day around the house. Game changer! 🏠🩺✨",
+      "style": "shadow",
+      "weight": "SemiBold",
+      "size": 72,
+      "width": 0.96,
+      "y": 0.2,
+      "avoid_faces": false
+    }
+  ],
+  "persona": "Persona 6: plus-size woman on hard floors at home (Larissa, curvy creator, purple pair)",
+  "based_on": "RTGv1_H3 | Ortho-Stretch-Cushion-Shoe-#753_2.jpg (top, $1,497 spend, ROAS 2.17, 7d to 2026-12-16). StefanBrain concept SF02: keeps its angle; new format/hook/story.",
+  "primary_text": "Hardwood and unyielding tile floors inside your home deliver harsh, unbuffered impact straight into your heels and arches with every barefoot step. For women who spend hours cooking, cleaning, or managing a household, hard floors cause cumulative foot fatigue. The Ortho Stretch Cushion Shoe provides podiatrist-recommended arch support integrated directly into the sole, paired with a shock-absorbing heel cushion cup and a breathable 4-way stretch knit upper. Elastic no-tie laces let you slip them on effortlessly the moment you step out of bed. Protect your arches on hard indoor surfaces. Take advantage of discounts, 40% off sitewide. Backed by our full 30-day money-back guarantee, full refund if not completely satisfied. Tap Shop Now.",
+  "headline": "Hard Indoor Floor Comfort | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+  "copy_source": "stefanbrain",
+  "stefanbrain_chat": "chat_5dbeaad702524666a04d727202a5205d",
+  "stefanbrain_concept": "SF02",
+  "stefanbrain_title": "Hardwood to Tile At-Home Continuous Walk",
+  "stefanbrain_shots": [
+    "Shot 1 (10.5s): Continuous single take: POV camera looking down at woman's feet in cropped black lounge pants wearing black/mint Ortho Stretch Cushion Shoes as she walks across living room hardwood and onto hard kitchen tile, pausing at the counter, our shoes on her feet the entire time."
+  ],
+  "qa": {
+    "shoe_seconds": 10.7,
+    "content_seconds": 10.7,
+    "shoe_share": 1.0,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-17"
+  }
+}

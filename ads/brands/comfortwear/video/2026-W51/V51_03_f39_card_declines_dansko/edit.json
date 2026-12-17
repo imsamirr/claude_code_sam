@@ -1,0 +1,77 @@
+{
+  "id": "V51_03_f39_card_declines_dansko",
+  "version": 1,
+  "created": "2026-12-17",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "Persona 1 (Hospital Nurse on 12-Hour Shifts): Rigid wooden clogs versus nurse-designed shift shoes: trading heavy traditional hospital footwear for lightweight reinforced arch support",
+  "format": "F39 Mellow Sleep \"card declines\" meme over a slow multi-pair product shot ⭐",
+  "caption_style": "Heavy meme stroke: white Black-weight text, black outline (F39), 72 px",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/upbeat_pop_vlog_105bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:1C5O2QzvhbSWz3G5TSoJEt6jQXxKFwaQV",
+    "c1": "drive:1VjrxxcBouiWBNwrxJ-rZMIVbRVxvzuHu"
+  },
+  "source_notes": {
+    "c0": "2025/Brenda Romanowski/ComfortWear /Extra B-roll/Product Clip",
+    "c1": "2026/Tiffanie/Script 888/Hook3"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 0.0,
+      "out": 8.0,
+      "speed": 0.8
+    },
+    {
+      "src": "c1",
+      "in": 0.0,
+      "out": 3.5
+    }
+  ],
+  "captions": [
+    {
+      "clips": [
+        0,
+        1
+      ],
+      "text": "When your card declines on Dansko clogs so you grab the *nurse-designed stretch shoes* that actually survive 12-hour shifts 😭🩺🙌",
+      "style": "outline",
+      "weight": "Black",
+      "size": 72,
+      "width": 0.98,
+      "y": 0.16,
+      "avoid_faces": false
+    }
+  ],
+  "persona": "Persona 1: The Shift Survivor (plus-size nurse payoff: Tiffanie, navy scrubs)",
+  "based_on": "TOFV1_RP1 | LF35VC - Laughed Off the Pitch Stage (Shark Tank Set - Walking Off) (new, $208 spend, ROAS 2.12, 7d to 2026-12-16). StefanBrain concept SF03: keeps its angle; new format/hook/story.",
+  "primary_text": "Heavy wooden clogs and stiff work shoes might seem like hospital tradition, but their rigid soles send jarring impact into your heels and lower back with every step on concrete. When Sarah pitched an ergonomic shoe designed specifically for 12-hour nurse shifts, TV investors turned her away. But healthcare workers proved them right: the Ortho Stretch Cushion Shoe delivers reinforced arch support that will not bottom out, responsive heel cushioning to absorb floor impact, and an anatomical wide toe box that gives your toes room to splay naturally. Slip-resistant rubber tread keeps you secure through emergency calls. Clock out without limping to your car. Take advantage of discounts, 40% off sitewide right now. Backed by our full 30-day money-back guarantee, full refund if you do not love them. Tap Shop Now.",
+  "headline": "Nurse-Designed Shift Shoes | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/pages/here-are-7-reasons-why-this-is-the-best-gift-for-healthcare-workers",
+  "copy_source": "stefanbrain",
+  "stefanbrain_chat": "chat_5dbeaad702524666a04d727202a5205d",
+  "stefanbrain_concept": "SF03",
+  "stefanbrain_title": "Card Declines On Dansko Clogs Meme",
+  "stefanbrain_shots": [
+    "Shot 1 (7.5s): Slow handheld push-in on a single black/mint Comfort Wear pair resting on a clean wooden surface, showcasing the contoured arch bridge profile and grooved slip-resistant outsole tread.",
+    "Shot 2 (3.5s): Payoff shot: Tiffanie (plus-size nurse in navy scrubs) walking down hallway in scrub pants, camera low tracking our shoes on her feet with an energized, steady stride."
+  ],
+  "footage_note": "Multi-pair display found this week: Brenda Romanowski \"Product Clip\" (black, grey and burgundy pairs on autumn leaves), slow handheld move.",
+  "qa": {
+    "shoe_seconds": 12.9,
+    "content_seconds": 12.9,
+    "shoe_share": 1.0,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-17"
+  }
+}

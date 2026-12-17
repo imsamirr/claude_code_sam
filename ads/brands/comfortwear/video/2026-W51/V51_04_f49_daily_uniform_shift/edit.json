@@ -1,0 +1,123 @@
+{
+  "id": "V51_04_f49_daily_uniform_shift",
+  "version": 1,
+  "created": "2026-12-17",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "Persona 1 (Hospital Nurse on 12-Hour Shifts): The healthcare worker daily uniform: why shift-proof arch support is the most critical tool for standing 12 hours on concrete",
+  "format": "F49 \"Daily Uniform\" series title (watchlist)",
+  "caption_style": "NEW W51 look: bold Helvetica title with shadow (Archies F49 \"Daily Uniform\"), shadow beats",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/confident_strut_95bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:1O_qX_zFot2OqBbnm07aEUirLkPmqJV3d",
+    "c1": "drive:1ea6HArwIpQ6-Ld89uEKhKpYG8rRUYDJj",
+    "c2": "drive:16pVoAFERwHCIfN0zzdMcczDzf84Shnkh"
+  },
+  "source_notes": {
+    "c0": "2026/Sara/DRIVING NURSE/DRIVING NURSE BROLL/DRIVING NURSE_BROLL_product use_leaving for work.MOV",
+    "c1": "2026/Sara/DRIVING NURSE/DRIVING NURSE BROLL/DRIVING NURSE_BROLL_putting shoes on_close up.MOV",
+    "c2": "2026/Sara/DRIVING NURSE/DRIVING NURSE BROLL/DRIVING NURSE_BROLL_product use_close up.MOV"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 6.0,
+      "out": 9.5,
+      "shift_y": 0.12
+    },
+    {
+      "src": "c1",
+      "in": 0.5,
+      "out": 4.5,
+      "zoom": 1.1
+    },
+    {
+      "src": "c1",
+      "in": 14.0,
+      "out": 18.0
+    },
+    {
+      "src": "c2",
+      "in": 2.0,
+      "out": 6.0
+    }
+  ],
+  "captions": [
+    {
+      "clip": 0,
+      "text": "The Daily Uniform: 12-Hour Shift Edition 🩺📋",
+      "style": "shadow",
+      "font": "helvetica",
+      "weight": "Bold",
+      "size": 84,
+      "width": 0.9,
+      "y": 0.2,
+      "x": 0.6,
+      "avoid_faces": true
+    },
+    {
+      "clip": 1,
+      "text": "Scrubs, stethoscope, and *shoes that survive four 12s* 👟✨",
+      "style": "shadow",
+      "font": "helvetica",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.9,
+      "y": 0.22,
+      "avoid_faces": false
+    },
+    {
+      "clip": 2,
+      "text": "Built-in arch support that never flattens on concrete ☁️",
+      "style": "shadow",
+      "font": "helvetica",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.9,
+      "y": 0.22,
+      "avoid_faces": false
+    },
+    {
+      "clip": 3,
+      "text": "Clocked out after 12 hours with zero aching heels 🙌👣",
+      "style": "shadow",
+      "font": "helvetica",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.9,
+      "y": 0.22,
+      "avoid_faces": false
+    }
+  ],
+  "persona": "Persona 1: The Shift Survivor (curly-haired nurse in royal-blue scrubs, black/purple pair)",
+  "based_on": "RTGv1_B6 | 203_Iteration_UGC_OrthoStretch_H1 V1 - Copy (top, $1,259 spend, ROAS 4.25, 7d to 2026-12-16). StefanBrain concept SF04: keeps its angle; new format/hook/story.",
+  "primary_text": "Your 12-hour hospital uniform is not complete without footwear that actually protects your feet on unyielding concrete floors. While regular running sneakers lose their cushioning four hours in, the Ortho Stretch Cushion Shoe is built for back-to-back shifts. Featuring built-in podiatrist-recommended arch support that will not collapse under continuous weight, a deep heel cushion cup to absorb floor shock, and an anatomical wide toe box that prevents pinching. Slip-resistant rubber soles keep you steady through urgent patient rounds. Step into the shift shoe healthcare workers rely on daily. Take advantage of discounts, 40% off sitewide. Backed by our full 30-day money-back guarantee, full refund if not completely satisfied. Tap Shop Now.",
+  "headline": "12-Hour Shift Daily Uniform | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+  "copy_source": "stefanbrain",
+  "stefanbrain_chat": "chat_5dbeaad702524666a04d727202a5205d",
+  "stefanbrain_concept": "SF04",
+  "stefanbrain_title": "Daily Uniform Series: 12-Hour Shift Edition",
+  "stefanbrain_shots": [
+    "Shot 1 (3.0s): Title hook: Nurse in navy scrubs at home picking up her hospital badge and stethoscope from table, bold on-screen series header: 'The Daily Uniform: 12-Hour Shift Edition 🩺'.",
+    "Shot 2 (3.5s): Nurse sitting on edge of sofa, slipping smoothly into the black/purple Ortho Stretch Cushion Shoes using elastic no-tie laces without bending down.",
+    "Shot 3 (4.0s): Hero shot: close-up in hand, nurse turning the shoe to show the reinforced arch bridge and deep heel cushioning cup.",
+    "Shot 4 (3.5s): Payoff shot: nurse in navy scrubs walking briskly down bright hospital corridor tile, camera tracking our shoes on her feet."
+  ],
+  "qa": {
+    "shoe_seconds": 12.0,
+    "content_seconds": 14.4,
+    "shoe_share": 0.83,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-17"
+  }
+}

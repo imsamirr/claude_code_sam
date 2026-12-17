@@ -1,0 +1,93 @@
+{
+  "id": "V51_08_f40_press_stretch_sole_walk",
+  "version": 1,
+  "created": "2026-12-17",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "Persona 4 (Plantar Fasciitis & Bunion Sufferer, Daily Walker): Physical bench testing proving high rebound heel cushioning, 4-way elastic bunion accommodation, and slip-resistant outsole grip",
+  "format": "F40 touch demo: press, stretch, sole, walk",
+  "caption_style": "Bold italic serif header, no box, 80 px",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/cuurt_chiro_lofi_89bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:1tGlq2bCRXiMm-0flvjfA8biQFVJuuYoJ",
+    "c1": "drive:1x3nEsC4a0BoPk8gZCLB5rSg7i6_542Ir",
+    "c2": "drive:1iV7pmkuGOr-Ur7yIMRrAVWKuymtinJtm",
+    "c3": "drive:1WGu5X0zDSUTeeI_hU_LuDfto7wOs_PEX"
+  },
+  "source_notes": {
+    "c0": "2026/Olivia/952_Aubrey_New UGC_Ortho_Stretch_Shoe_Top5ShoesCreator_@Samir Patel/952/BROLL (BLUE) 2/WIDE TOE BOX_2.MOV",
+    "c1": "2026/Olivia/952_Aubrey_New UGC_Ortho_Stretch_Shoe_Top5ShoesCreator_@Samir Patel/952/BROLL (BLUE) 2/ADAPTIVE STRETCH FABRIC_3.mov",
+    "c2": "2025/Larissa content /Purple shoes /IMG_0909.MOV",
+    "c3": "2026/Olivia/952_Aubrey_New UGC_Ortho_Stretch_Shoe_Top5ShoesCreator_@Samir Patel/952/BROLL (BLUE) 2/STANDING UP_2.mov"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 1.0,
+      "out": 4.0
+    },
+    {
+      "src": "c1",
+      "in": 0.0,
+      "out": 3.5
+    },
+    {
+      "src": "c2",
+      "in": 1.2,
+      "out": 3.4
+    },
+    {
+      "src": "c3",
+      "in": 0.0,
+      "out": 3.6
+    }
+  ],
+  "captions": [
+    {
+      "clips": [
+        0,
+        3
+      ],
+      "text": "*Hands-on physical test:* deep heel cushioning and flexible bunion stretch 🩺👟",
+      "style": "serif",
+      "font": "serif",
+      "weight": "Bold",
+      "italic": true,
+      "size": 80,
+      "width": 0.92,
+      "y": 0.17,
+      "avoid_faces": false
+    }
+  ],
+  "persona": "Persona 4: plantar fasciitis / bunion daily walker",
+  "based_on": "RTGv1_H3 | Ortho-Stretch-Cushion-Shoe-#753_2.jpg (top, $1,497 spend, ROAS 2.17, 7d to 2026-12-16). StefanBrain concept SF08: keeps its angle; new format/hook/story.",
+  "primary_text": "Most everyday walking shoes either pinch your bunions with stiff leather or collapse under your heel after a few miles. When footwear lacks structural integrity, every stride on hard pavement sends shock into your heels and joints. The Ortho Stretch Cushion Shoe passes every hands-on physical test: a resilient heel cushion cup absorbs ground impact, built-in podiatrist-recommended arch support prevents mid-foot fatigue, and an adaptive 4-way stretch knit upper eliminates friction over sensitive bunions. Slip-resistant rubber tread keeps you steady on wet or smooth surfaces. Experience real walking comfort every single day. Take advantage of discounts, 40% off sitewide. Backed by our full 30-day money-back guarantee, full refund if not completely satisfied. Tap Shop Now.",
+  "headline": "Hands-On Cushion Test | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+  "copy_source": "stefanbrain",
+  "stefanbrain_chat": "chat_5dbeaad702524666a04d727202a5205d",
+  "stefanbrain_concept": "SF08",
+  "stefanbrain_title": "Heel Rebound & Bunion Stretch Touch Demo",
+  "stefanbrain_shots": [
+    "Shot 1 (3.0s): Heel counter test: close-up heel counter of grey CW shoe, thumb pressing deeply into thick cushion cup showing instant shock-absorbing rebound.",
+    "Shot 2 (3.5s): Bunion stretch test: hands pulling 4-way knit upper outward, showing spacious anatomical stretch over the wide toe box zone.",
+    "Shot 3 (3.0s): Outsole traction test: female showing outsole of CW shoes to camera, tilting to display grooved non-slip rubber grip pattern.",
+    "Shot 4 (3.5s): Payoff shot: woman stepping into shoe with elastic no-tie laces and walking smoothly along paved park path, camera low tracking our shoes on her feet."
+  ],
+  "qa": {
+    "shoe_seconds": 11.2,
+    "content_seconds": 11.2,
+    "shoe_share": 1.0,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-17"
+  }
+}

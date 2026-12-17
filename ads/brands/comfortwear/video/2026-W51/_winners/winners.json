@@ -1,0 +1,83 @@
+{
+  "window": [
+    "2026-12-10",
+    "2026-12-16"
+  ],
+  "rules": {
+    "top_min_spend": 1000,
+    "top_min_roas": 1.6,
+    "new_min_spend": 200,
+    "new_min_roas": 1.6,
+    "days": 7
+  },
+  "winners": [
+    {
+      "tier": "top",
+      "account": "WearOrtho",
+      "platform_ad_id": "120238264065860335",
+      "ad_name": "RTGv1_B6 | 203_Iteration_UGC_OrthoStretch_H1 V1 - Copy",
+      "format": "VIDEO",
+      "status": "ACTIVE",
+      "spend_7d": 1258.69,
+      "roas_7d": 4.25,
+      "purchases_7d": 51.0,
+      "headline": "Orthopedic Shoes | 40% OFF",
+      "primary_text": "\"I'm a nurse with plantar fasciitis. I've worn popular shoes which always ended up hurting my feet after 3 12s in a row.\n\nI switched to ComfortWear 2 years ago, and they are by far the most comfortable. I have worn them up to 4 12s in a row at the ER with zero pain.\n\nI rotate between 2 pairs. I have one in the Black Purple and the White Blue color. They're also slip-resistant which is a necessity for us. Love them and so affordable if you're living on nurse wages.\" - Emily, RN.\n\nShop Now!",
+      "link": null,
+      "video_url": "https://cdn.tryatria.com/analytics/a829d015648d481fb70eb471556cdb77/cf2367f3fa12fbbff86c8ba3ef35b613.mp4",
+      "image_url": null,
+      "transcript": "I spent $60 on these shoes for my nursing job,  and I regret not buying them sooner.  I work 12-hour hospital shifts on concrete floors,  and these are hands-down the most comfortable work shoes  I've ever worn.  If you're in healthcare and struggle with foot pain  or plantar fasciitis from standing all day,  you need to try these.  They're designed by Nurses for Nurses  with arch support, superior heel cushioning,  and a wide toe box for those long shifts in surgery  or running between patient rooms.  No more cramped toes or aching heels by hour eight.  They're also easy to clean,  slip-resistant, and anti-sweat,  making them perfect for hospital floors.  Way cheaper than the $300 orthotics  my podiatrist wanted me to buy.  I've been using mine for six months  through countless shifts, and they still feel brand new.  No more limping to my car after a 12-hour shift.  My heels, knees, and lower back finally feel relief.  Honestly, it's like walking on clouds  during even the longest codes.  Three other nurses on my floor  ordered them after seeing mine.  They come with free US shipping, easy returns,  and a 45-day money-back guarantee  so you can test them through multiple shifts risk-free.  Right now, there's a 40% off sale,  but only for a limited time.  If you're tired of your feet destroying your shifts,  don't wait."
+    },
+    {
+      "tier": "top",
+      "account": "WearOrtho",
+      "platform_ad_id": "120232971055870335",
+      "ad_name": "RTGv1_H3 | Ortho-Stretch-Cushion-Shoe-#753_2.jpg",
+      "format": "IMAGE",
+      "status": "ACTIVE",
+      "spend_7d": 1497.29,
+      "roas_7d": 2.17,
+      "purchases_7d": 29.0,
+      "headline": "40% OFF TODAY + FREE Shipping!",
+      "primary_text": "We have the most comfortable & supportive shoes at 40% OFF + FREE shipping!\n\n👟 Fits Wide & Narrow Feet\n🦶 Relieves Plantar Fasciitis, Bunions, Neuropathy Pain\n👩‍⚕️ Podiatrist-Recommended Shoes\n⭐ 120,000 5-star reviews\n✅ Free shipping & returns\n\nGet yours now, tap 'Shop Now'!",
+      "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+      "video_url": null,
+      "image_url": "https://cdn.tryatria.com/analytics/a829d015648d481fb70eb471556cdb77/61a98c21b2970c7f08838b951dca0ec4.jpg",
+      "transcript": ""
+    },
+    {
+      "tier": "new",
+      "account": "WearOrtho",
+      "platform_ad_id": "120251263565210335",
+      "ad_name": "COM284_HO1",
+      "format": "VIDEO",
+      "status": "ACTIVE",
+      "spend_7d": 924.12,
+      "roas_7d": 1.77,
+      "purchases_7d": 14.0,
+      "headline": "2026's Favorite Shoes For Plus-Sized Traveling",
+      "primary_text": "A Disney day can mean miles of walking, hours standing in lines, and very little time off your feet. Your regular “comfortable sneakers” might feel fine at breakfast but hour 8 can be a very different story.\n\nThat's why 500,000+ customers trust ComfortWear.\n\n👣 Wide toe box gives your toes room instead of squeezing them together\n🦶 Supportive cushioning for hours of walking and standing\n☀️ Roomier, breathable fit when your feet start feeling swollen after a long day\n⭐ Rated 4.9 stars by 500,000+ customers\n🛡️ Try them risk-free for 30 days\n\nFeel the difference or send them back.\n\nWhat customers are saying:\n\n“I bought these for a trip where I knew we’d be walking all day. Even after hours on my feet, I was surprised by how comfortable they still felt.”\n~ Karen L. (⭐⭐⭐⭐⭐)\n\n“My regular sneakers usually leave my toes feeling cramped after a lot of walking. I love how much more room these give my feet.”\n~ Patricia M. (⭐⭐⭐⭐⭐)\n\n“I wanted something comfortable enough for long days of sightseeing and standing around. These quickly became the shoes I reached for every morning.”\n~ Susan R. (⭐⭐⭐⭐⭐)\n\nFrom the first ride to the fireworks.\n12-hour comfort starts with what you put on your feet.\n\nTap ‘Learn more’ to discover how these on your feet can make standing, walking and traveling long hours painless.",
+      "link": "https://comfortorthowear.com/pages/10-reasons-why-these-shoes-are-your-perfect-travel-companion-this-summer",
+      "video_url": "https://cdn.tryatria.com/analytics/a829d015648d481fb70eb471556cdb77/6285458dbd85d3f33bc58826be1a6d0d.mp4",
+      "image_url": null,
+      "transcript": ""
+    },
+    {
+      "tier": "new",
+      "account": "WearOrtho",
+      "platform_ad_id": "120251184672270335",
+      "ad_name": "TOFV1_RP1 | LF35VC - Laughed Off the Pitch Stage (Shark Tank Set - Walking Off)",
+      "format": "VIDEO",
+      "status": "ACTIVE",
+      "spend_7d": 207.61,
+      "roas_7d": 2.12,
+      "purchases_7d": 4.0,
+      "headline": "Shark Tank Shoes For Nurses",
+      "primary_text": "Sarah was laughed right off the TV pitch stage for designing a shoe for nurses.\n\nThe wealthy investors told her it was a silly idea. They sent her home without a penny.\n\nSarah was an emergency room nurse. She worked three grueling twelve-hour shifts every week.\n\nBy her third morning, her heels felt like stepping on hot coals.\n\nHer arches burned. Her lower back throbbed before her shift even hit lunch.\n\nShe tried the $165 Hoka Bondi sneakers everyone recommended.\n\nShe bought the $140 Brooks Ghost pairs.\n\nShe spent $180 on On Cloud shoes.\n\nShe even tried $90 Skechers with memory foam. But the soles went completely flat within a month.\n\nThe running shoe store always told her the exact same thing. Spend another $160 to $200 every few months.\n\nWhen she went to a podiatrist, the only answer was an insert. It was a $300 custom orthotic that felt like a brick.\n\nSarah finally stopped asking which running shoe was the softest.\n\nShe started asking why running shoes wear out after two hours on hard floors.\n\nAnd she asked what a shoe actually needs for a twelve-hour shift on concrete.\n\nShe needed room for her feet, a supportive sole, and cushioning that lasts longer than five minutes.\n\nShe realized the hidden trap.\n\nRunning shoes are built for thirty minutes on a track. They are not made for standing on linoleum all day.\n\nSquishy running foam feels soft in the shoe store.\n\nUnder body weight on hard floors, that soft foam crushes completely flat by lunch.\n\nOnce that foam collapses, your heel slams against the hard ground with every step.\n\nYour arch strains. The shock travels straight up into your knees and back.\n\nSarah sat at her kitchen table. She took a utility knife to her dead running shoes.\n\nShe sliced them open down the middle to see what went wrong inside.\n\nShe saw how narrow toe boxes squeezed her toes into a tight cramp.\n\nAnd she saw that overly soft foam did not feel secure. Her ankles rolled outward all day.\n\nSo she spent months sketching and building a completely different kind of sole.\n\nShe gave it a roomy wide toe box so toes could naturally spread out.\n\nShe built in firm arch support to cradle her arches through long shifts.\n\nAnd she added everyday cushioning that holds its shape under body weight.\n\nWithin weeks of wearing her prototype on the hospital floor, her heel pain stopped waking her up.\n\nShe stopped shopping for another pair or another insole.\n\nSoon, other nurses on twelve-hour shifts noticed. Sarah was walking without a limp at seven in the evening.\n\nThey begged her to make pairs for them. Her coworkers loved how supported their feet felt.\n\nThat gave her the courage to take her prototype to the famous TV investor show.\n\nShe walked out on stage, looked the panel in the eye, and pitched her shoe for healthcare workers.\n\nThe celebrity investors burst out laughing.\n\nOne of them smirked and said it was just a shoe. He told her nurses can wear regular sneakers.\n\nAnother investor laughed and told her that nurses should just sit down more.\n\nSarah held her head high. She walked away without a deal.\n\nShe put her own savings in to bring the Comfort Wear shoe to life.\n\nThat is how the Comfort Wear Ortho Stretch Cushion Shoe was born.\n\nIt was a shoe made by a nurse, for nurses.\n\nToday, over five hundred thousand customers wear Comfort Wear to get through their longest days.\n\nThey are doctor-recommended and podiatrist-recommended. They are eligible for health savings accounts and flexible spending accounts.\n\nRight now, you can get sixty percent off during our Christmas Sale.\n\nPlus, you will receive two free gifts when you buy two pairs. This special promotion ends December thirty-first.\n\nEvery pair comes with our full thirty-day money-back guarantee.\n\nWear them on your toughest twelve-hour shifts on hard floors.\n\nIf your heels, arches, and back do not feel completely supported, send them back for a full refund within thirty days.\n\nTap the button below right now to claim your sixty percent off and two free gifts before December 31st.",
+      "link": "https://comfortorthowear.com/pages/here-are-7-reasons-why-this-is-the-best-gift-for-healthcare-workers",
+      "video_url": "https://cdn.tryatria.com/analytics/a829d015648d481fb70eb471556cdb77/4477ee82dd78cfcc7a4d46c762d71b04.mp4",
+      "image_url": null,
+      "transcript": ""
+    }
+  ]
+}

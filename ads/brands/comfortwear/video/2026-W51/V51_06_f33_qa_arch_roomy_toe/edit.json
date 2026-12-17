@@ -1,0 +1,104 @@
+{
+  "id": "V51_06_f33_qa_arch_roomy_toe",
+  "version": 1,
+  "created": "2026-12-17",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "Persona 3 (Sensitive Feet & All-Day Walkers): Answering the toe box and arch structure objection with podiatrist-recommended support, a roomy anatomical toe box feature, and 30-day trial protection",
+  "format": "F33 Instagram \"Ask me a question\" sticker",
+  "caption_style": "IG \"Ask me a question\" sticker + dark answer boxes (F33)",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/soft_acoustic_80bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:1PGVdqlmAId-8OcgD2iyNcEPPDSpoDFuT",
+    "c1": "drive:12Yc1VK_H6yYbrQi3OCw-VQUYJv05eHiE",
+    "c2": "drive:1YlVoWz0d1WH27h65PSwxzVyZ1ICs5-rP"
+  },
+  "source_notes": {
+    "c0": "MISC B-ROLL/Nurses/Broll nurse showing shoes while holding it.MOV",
+    "c1": "MISC B-ROLL/Others/Broll 360 POV of shoe.MOV",
+    "c2": "MISC B-ROLL/Others/Broll stepping on step.MOV"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 2.0,
+      "out": 5.5,
+      "zoom": 1.45,
+      "focus_y": 0.78
+    },
+    {
+      "src": "c1",
+      "in": 1.0,
+      "out": 5.5
+    },
+    {
+      "src": "c2",
+      "in": 6.0,
+      "out": 10.0
+    }
+  ],
+  "captions": [
+    {
+      "clip": 0,
+      "text": "Q&A: What shoes have arch support and a roomy toe box? 👟",
+      "style": "ig_question",
+      "size": 42,
+      "width": 0.66,
+      "y": 0.2,
+      "fade": 0,
+      "avoid_faces": false
+    },
+    {
+      "clip": 1,
+      "text": "Switched to *podiatrist-recommended stretch shoes* with flexible knit ☁️",
+      "style": "dark",
+      "radius": 6,
+      "weight": "SemiBold",
+      "size": 46,
+      "width": 0.84,
+      "y": 0.24,
+      "avoid_faces": true
+    },
+    {
+      "clip": 2,
+      "text": "Roomy anatomical toe box and backed by a 30-day guarantee 🙌👟",
+      "style": "dark",
+      "radius": 6,
+      "weight": "SemiBold",
+      "size": 46,
+      "width": 0.84,
+      "y": 0.24,
+      "avoid_faces": true
+    }
+  ],
+  "persona": "Persona 3/4: daily walker who wants arch support and a roomy toe box (nurse creator, black/mint pair)",
+  "based_on": "RTGv1_H3 | Ortho-Stretch-Cushion-Shoe-#753_2.jpg (top, $1,497 spend, ROAS 2.17, 7d to 2026-12-16). StefanBrain concept SF06: keeps its angle; new format/hook/story.",
+  "primary_text": "Most walking sneakers either squeeze your toes in a narrow front or offer zero arch structure on hard ground. The Ortho Stretch Cushion Shoe delivers built-in podiatrist-recommended arch support integrated directly into the sole, paired with a shock-absorbing heel cushion cup and an anatomical roomy toe box. The flexible 4-way stretch knit upper flexes naturally with every step, while elastic no-tie laces make slipping them on effortless. Experience lasting walking comfort on pavement and hard floors. Take advantage of discounts, 40% off sitewide today. Try them completely risk-free with our 30-day money-back guarantee, full refund if you do not love them. Tap Shop Now.",
+  "headline": "Arch Support & Roomy Toe Box | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+  "copy_source": "stefanbrain",
+  "stefanbrain_chat": "chat_5dbeaad702524666a04d727202a5205d",
+  "stefanbrain_concept": "SF06",
+  "stefanbrain_title": "Arch Support & Roomy Toe Box IG Question Sticker",
+  "stefanbrain_shots": [
+    "Shot 1 (3.5s): Creator smiling with an Instagram Q&A sticker on screen: 'Ask me a question: What walking shoes have real arch support and a roomy toe box? 👟'. Creator points up at sticker.",
+    "Shot 2 (4.5s): Hero shot: creator holding the black/mint pair close to camera, stretching the flexible knit upper and tapping the reinforced arch bridge to show structural contour.",
+    "Shot 3 (4.0s): Payoff shot: POV walking on pavement in black/mint (pov;on_foot;walking;black_mint;shorts), camera tracking our shoes on her feet with an easy, comfortable stride."
+  ],
+  "qa": {
+    "shoe_seconds": 11.1,
+    "content_seconds": 11.1,
+    "shoe_share": 1.0,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-17"
+  }
+}

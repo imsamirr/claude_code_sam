@@ -1,0 +1,101 @@
+{
+  "id": "V51_09_f44_warning_flat_sneakers_vacation",
+  "version": 1,
+  "created": "2026-12-17",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "Persona 2 / 5 (Plus-Size Traveler & Theme Park Walker): Warning plus-size travelers against flat lifestyle sneakers that bottom out on theme park concrete, leading to afternoon heel exhaustion",
+  "format": "F44 warning pill",
+  "caption_style": "🚨 warning pill (white box) + TikTok Classic outline lines",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/park_whimsical_100bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:1WUCYA4k0L2DthOD_TuO0n_yeRfgHBQkM",
+    "c1": "drive:1lGSfYFq4ou-60MDYCskGvG7Ijnh0o3kO",
+    "c2": "drive:1oT7rK9UyLLsYJ-_ZLKEjYztsiOFGGSz5"
+  },
+  "source_notes": {
+    "c0": "Youtube/Tiktok Content/snaptik_7370846899156307242_v3.mp4",
+    "c1": "2026/Olivia/951_Aubrey_New UGC_Ortho_Stretch_Shoe_ShoesFor12HourShifts_@Samir Patel/951/ShoesFor12HourShifts/BROLL/WEARING IN PLACES_1.mov",
+    "c2": "2026/Susan Ceklosky/B-Rolls/Walking on concrete.MOV"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 0.0,
+      "out": 3.0
+    },
+    {
+      "src": "c1",
+      "in": 0.0,
+      "out": 4.5
+    },
+    {
+      "src": "c2",
+      "in": 0.0,
+      "out": 4.0
+    }
+  ],
+  "captions": [
+    {
+      "clip": 0,
+      "text": "🚨 WARNING: Flat lifestyle sneakers will ruin your vacation 🛑",
+      "style": "box",
+      "weight": "Bold",
+      "size": 46,
+      "width": 0.84,
+      "y": 0.24
+    },
+    {
+      "clip": 1,
+      "text": "Comfort Wear delivers *podiatrist-recommended arch support* for 20,000 steps ☁️",
+      "style": "classic",
+      "font": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.94,
+      "y": 0.22,
+      "avoid_faces": false
+    },
+    {
+      "clip": 2,
+      "text": "Walked all day through theme parks with zero arch fatigue 🙌🏰",
+      "style": "classic",
+      "font": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.9,
+      "y": 0.24,
+      "avoid_faces": false
+    }
+  ],
+  "persona": "Persona 2/5: plus-size traveler / theme-park walker",
+  "based_on": "COM284_HO1 (new, $924 spend, ROAS 1.77, 7d to 2026-12-16). StefanBrain concept SF09: keeps its angle; new format/hook/story.",
+  "primary_text": "Planning a dream vacation only to spend your afternoons sitting on park benches nursing sore heels is a traveler's worst nightmare. Flat lifestyle sneakers lack the structural support required for seven to ten miles of concrete walking each day. The Ortho Stretch Cushion Shoe features podiatrist-recommended arch support that holds firm under continuous body weight, a shock-absorbing heel cushion cup, and an anatomical wide toe box that lets your toes spread naturally. The breathable 4-way stretch knit upper flexes comfortably as your feet swell throughout warm vacation days. Featherlight and packable for every trip. Take advantage of discounts, 40% off sitewide. Backed by our full 30-day money-back guarantee, full refund if you do not love them. Tap Shop Now.",
+  "headline": "Vacation Walking Shoes | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/pages/10-reasons-why-these-shoes-are-your-perfect-travel-companion-this-summer",
+  "copy_source": "stefanbrain",
+  "stefanbrain_chat": "chat_5dbeaad702524666a04d727202a5205d",
+  "stefanbrain_concept": "SF09",
+  "stefanbrain_title": "Warning Pill: Flat Sneakers Ruin Vacations",
+  "stefanbrain_shots": [
+    "Shot 1 (3.0s): Problem beat: theme park queue on hard concrete, tourists shifting weight between sore feet in flat lifestyle sneakers (source from TikTok, Skech*rs markings blurred).",
+    "Shot 2 (4.5s): Hero shot: traveler sitting with feet in black/mint pair resting on a suitcase (on_foot;suitcase;travel;black_mint), pointing out the contoured arch support and thick heel cushioning cup.",
+    "Shot 3 (4.5s): Payoff shot: traveler in navy pair walking comfortably toward park plaza, camera low tracking our shoes on her feet with a light, energized stride."
+  ],
+  "qa": {
+    "shoe_seconds": 8.5,
+    "content_seconds": 10.6,
+    "shoe_share": 0.8,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-17"
+  }
+}

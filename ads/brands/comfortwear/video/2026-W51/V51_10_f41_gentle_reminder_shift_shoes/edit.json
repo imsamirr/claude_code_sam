@@ -1,0 +1,108 @@
+{
+  "id": "V51_10_f41_gentle_reminder_shift_shoes",
+  "version": 1,
+  "created": "2026-12-17",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "Persona 1 (Hospital Nurse on 12-Hour Shifts): Gentle reminder diagnostic: calling out midday running shoe failure and the dread of limping to the parking lot after a 12-hour shift",
+  "format": "F41 \"Gentle Reminder\" two-box reveal (watchlist)",
+  "caption_style": "NEW W51 look: stacked TikTok-classic boxes, bold label box over a paragraph box (Archies F41)",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/soft_acoustic_80bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:14eKuo90MrnoBLNaI59Ow0TucukjcDqaO",
+    "c1": "drive:1DOurgayHFch6sypDNl3GmTwFgPUJD_Qa",
+    "c2": "drive:1dLodpKoM0EiS3evB1Aem0Qn6SFenZAug"
+  },
+  "source_notes": {
+    "c0": "2026/Simone /Nurse POV/SIMONE POV BROLLS/Body 3 Visual grabbing foot arch.mp4",
+    "c1": "2026/Simone /Nurse POV/SIMONE POV BROLLS/Product closeup_cinematic.MOV",
+    "c2": "2026/Tiffanie/Script 888/IMG_8146.MOV"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 0.0,
+      "out": 3.5
+    },
+    {
+      "src": "c1",
+      "in": 150.0,
+      "out": 154.5
+    },
+    {
+      "src": "c2",
+      "in": 0.5,
+      "out": 4.5,
+      "zoom": 1.2,
+      "focus_y": 0.72
+    }
+  ],
+  "captions": [
+    {
+      "clip": 0,
+      "text": "Gentle Reminder:",
+      "style": "box",
+      "weight": "Bold",
+      "size": 46,
+      "y": 0.2,
+      "avoid_faces": false
+    },
+    {
+      "clip": 0,
+      "text": "Your shift shoes shouldn't fail by hour four 😮‍💨",
+      "style": "box",
+      "size": 44,
+      "width": 0.8,
+      "y": 0.28,
+      "avoid_faces": false
+    },
+    {
+      "clip": 1,
+      "text": "Switch to *podiatrist-recommended arch support* built for concrete 🩺",
+      "style": "box",
+      "size": 46,
+      "width": 0.84,
+      "y": 0.24,
+      "avoid_faces": false
+    },
+    {
+      "clip": 2,
+      "text": "Clock out after 12 hours and walk to your car with ease 🙌🚗",
+      "style": "box",
+      "size": 46,
+      "width": 0.84,
+      "y": 0.24,
+      "avoid_faces": false
+    }
+  ],
+  "persona": "Persona 1: The Shift Survivor (Simone in navy scrubs for the problem and hero; Tiffanie, plus-size nurse in navy scrubs and navy pair, for the payoff)",
+  "based_on": "RTGv1_B6 | 203_Iteration_UGC_OrthoStretch_H1 V1 - Copy (top, $1,259 spend, ROAS 4.25, 7d to 2026-12-16). StefanBrain concept SF10: keeps its angle; new format/hook/story.",
+  "primary_text": "If you find yourself dreading the long walk to your car after a 12-hour hospital shift, your shoes are failing your arches. Standard athletic sneakers are designed for thirty minutes of jogging on soft pavement, not half a day on unforgiving hospital concrete. The Ortho Stretch Cushion Shoe was created to keep healthcare workers standing tall: reinforced arch support holds its contour all shift long, a deep heel cushion cup absorbs repetitive impact, and an anatomical wide toe box gives your toes room to relax. Slip-resistant rubber tread keeps you steady on freshly cleaned floors. Finish your shifts without burning heels or aching knees. Take advantage of discounts, 40% off sitewide today. Backed by our full 30-day money-back guarantee, full refund if not completely satisfied. Tap Shop Now.",
+  "headline": "12-Hour Hospital Shift Shoes | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+  "copy_source": "stefanbrain",
+  "stefanbrain_chat": "chat_5dbeaad702524666a04d727202a5205d",
+  "stefanbrain_concept": "SF10",
+  "stefanbrain_title": "Gentle Reminder: Shift Shoes Shouldn't Fail",
+  "stefanbrain_shots": [
+    "Shot 1 (3.5s): Problem hook: nurse sitting in break room chair rubbing her tired heel and calf after hours on hard floor (source from TikTok, Skech*rs markings blurred).",
+    "Shot 2 (4.5s): Hero shot: creator holding Comfort Wear shoe up close to lens, flexing the forefoot while demonstrating the rigid reinforced arch bridge and deep heel cup.",
+    "Shot 3 (4.0s): Payoff shot: POV walk looking down, navy scrub pants and our navy pair, across a hospital parking lot toward her car, camera tracking our shoes on her feet with an energized, steady stride."
+  ],
+  "qa": {
+    "shoe_seconds": 8.5,
+    "content_seconds": 11.1,
+    "shoe_share": 0.77,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-17"
+  }
+}

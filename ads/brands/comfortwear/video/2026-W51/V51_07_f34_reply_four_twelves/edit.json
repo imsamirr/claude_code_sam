@@ -1,0 +1,113 @@
+{
+  "id": "V51_07_f34_reply_four_twelves",
+  "version": 1,
+  "created": "2026-12-17",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "Persona 1 (Hospital Nurse on 12-Hour Shifts): Answering whether reinforced arch support maintains its shape without flattening across four consecutive 12-hour emergency room shifts",
+  "format": "F34 TikTok comment reply bubble",
+  "caption_style": "TikTok reply bubble + white box, key phrase in dark blue",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/park_whimsical_100bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:1of2wi8_ksH6zMDJOrDX1yqLdSIinkKFr",
+    "c1": "drive:11qn-x18nmhE7OIyWFnQEBWTVXbaAhdVy",
+    "c2": "drive:1JcgToIxbRWR29vHUu9ZHCMA_NREM1b65"
+  },
+  "source_notes": {
+    "c0": "2026/Olivia/952_Aubrey_New UGC_Ortho_Stretch_Shoe_Top5ShoesCreator_@Samir Patel/952/BROLL (BLUE) 2/HOLDING SHOES_4.mov",
+    "c1": "2026/Olivia/952_Aubrey_New UGC_Ortho_Stretch_Shoe_Top5ShoesCreator_@Samir Patel/952/BROLL (BLUE) 2/SLIP-RESISTANT_1.MOV",
+    "c2": "2026/Olivia/952_Aubrey_New UGC_Ortho_Stretch_Shoe_Top5ShoesCreator_@Samir Patel/952/BROLL (BLUE) 2/SLIP-RESISTANT_2.mov"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 0.0,
+      "out": 3.5
+    },
+    {
+      "src": "c1",
+      "in": 0.0,
+      "out": 4.5
+    },
+    {
+      "src": "c2",
+      "in": 0.0,
+      "out": 4.0
+    }
+  ],
+  "captions": [
+    {
+      "clip": 0,
+      "text": "Does the arch support actually last through four 12s in a row? 🩺",
+      "name": "nurse_megan_er91",
+      "style": "reply_bubble",
+      "size": 40,
+      "width": 0.7,
+      "y": 0.56,
+      "avoid_faces": false
+    },
+    {
+      "clip": 0,
+      "text": "Replying to @nurse_megan_er91: *Yes! Built for four 12s in a row* 🩺",
+      "style": "box",
+      "weight": "Bold",
+      "size": 46,
+      "width": 0.84,
+      "box_accent": "#1F3A8A",
+      "y": 0.78,
+      "avoid_faces": false
+    },
+    {
+      "clip": 1,
+      "text": "Reinforced arch bridge holds its shape on solid hospital concrete ☁️",
+      "style": "box",
+      "weight": "Bold",
+      "size": 46,
+      "width": 0.84,
+      "box_accent": "#1F3A8A",
+      "y": 0.82,
+      "avoid_faces": true
+    },
+    {
+      "clip": 2,
+      "text": "Finished four 12-hour shifts with supported arches every step 🙌👣",
+      "style": "box",
+      "weight": "Bold",
+      "size": 46,
+      "width": 0.84,
+      "box_accent": "#1F3A8A",
+      "y": 0.24,
+      "avoid_faces": true
+    }
+  ],
+  "persona": "Persona 1: The Shift Survivor (Olivia, nurse in grey scrubs, navy/blue pair)",
+  "based_on": "RTGv1_B6 | 203_Iteration_UGC_OrthoStretch_H1 V1 - Copy (top, $1,259 spend, ROAS 4.25, 7d to 2026-12-16). StefanBrain concept SF07: keeps its angle; new format/hook/story.",
+  "primary_text": "Working four consecutive 12-hour emergency room shifts means pacing thousands of steps across unforgiving hospital concrete. When footwear lacks proper structure, unyielding floors lead to heavy foot fatigue by midday. The Ortho Stretch Cushion Shoe was built specifically for shift workers: built-in podiatrist-recommended arch support maintains its shape under continuous body weight, a deep heel cushion cup absorbs floor shock, and slip-resistant rubber tread keeps you steady in fast-paced clinical environments. The anatomical roomy toe box lets your toes spread naturally during long hours on your feet. Finish your toughest shift stretches with supported arches. Take advantage of discounts, 40% off sitewide. Backed by our full 30-day money-back guarantee, full refund if you do not love them. Tap Shop Now.",
+  "headline": "ER Nurse Shift Shoes | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+  "copy_source": "stefanbrain",
+  "stefanbrain_chat": "chat_5dbeaad702524666a04d727202a5205d",
+  "stefanbrain_concept": "SF07",
+  "stefanbrain_title": "Four 12s Shift Endurance Reply Bubble",
+  "stefanbrain_shots": [
+    "Shot 1 (3.5s): Olivia (nurse in light scrubs) at home holding the white/blue Comfort Wear pair up to camera, smiling, with TikTok reply sticker on screen: '@nurse_megan_er91: Does the arch support actually last through four 12s in a row? 🩺'.",
+    "Shot 2 (4.5s): Hero shot: Olivia holding shoe in hand, rotating to show the reinforced built-in arch bridge and deep shock-absorbing heel cushion cup.",
+    "Shot 3 (4.0s): Payoff shot: feet in grey scrub pants stepping, pivoting, and walking on hospital tile, camera low tracking our shoes on her feet."
+  ],
+  "qa": {
+    "shoe_seconds": 11.1,
+    "content_seconds": 11.1,
+    "shoe_share": 1.0,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-17"
+  }
+}

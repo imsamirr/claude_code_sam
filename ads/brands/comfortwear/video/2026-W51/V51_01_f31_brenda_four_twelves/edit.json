@@ -1,0 +1,177 @@
+{
+  "id": "V51_01_f31_brenda_four_twelves",
+  "version": 1,
+  "created": "2026-12-17",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "Persona 1 (Hospital Nurse on 12-Hour Shifts): Surviving four consecutive 12-hour hospital shifts without arch fatigue by replacing flimsy foam sneakers with podiatrist-recommended reinforced arch support",
+  "format": "F31 Cuurt creator review (6 shots, ~26 s) ⭐",
+  "caption_style": "F31: yellow condensed text, thin outline, one line per shot (Cuurt)",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/cuurt_lofi_89bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:1GQagBjmUTOg-5otXkcBgLf8igCNG6SgT",
+    "c1": "drive:1YC5MZKZ-y8yc3wDEK-4sWXG3RMeqbv7w",
+    "c2": "drive:1A4gaIpsxgZldEElULYdM3HEvHHLN7UNt",
+    "c3": "drive:1riK2FLqrhIILck-AFk7br9j3AXohH6AF",
+    "c4": "drive:1zW92ofg0F-vASAjSTjyf1k_CLaciSSaq"
+  },
+  "source_notes": {
+    "c0": "2026/Brenda Folder/Brenda COM 76/Script/CTA.mov",
+    "c1": "2026/Brenda Folder/Brenda COM 75/B-Roll/Body 2-slipping foot into shoe.mov",
+    "c2": "2026/Brenda Folder/Brenda COM 75/B-Roll/Body 1- showing insole and heel.mov",
+    "c3": "2026/Brenda Folder/Brenda COM 75/B-Roll/Hook 1-holding comfortwear shoes.mp4",
+    "c4": "2026/Brenda Folder/Brenda COM 75/B-Roll/Walking dog.mov"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 1.4,
+      "out": 5.4,
+      "zoom": 1.7,
+      "focus_y": 1.0
+    },
+    {
+      "src": "c1",
+      "in": 3.0,
+      "out": 7.5,
+      "zoom": 1.15,
+      "focus_y": 0.7
+    },
+    {
+      "src": "c2",
+      "in": 13.0,
+      "out": 17.0
+    },
+    {
+      "src": "c2",
+      "in": 4.0,
+      "out": 8.5
+    },
+    {
+      "src": "c3",
+      "in": 0.0,
+      "out": 4.5,
+      "shift_y": 0.06
+    },
+    {
+      "src": "c4",
+      "in": 13.5,
+      "out": 18.3,
+      "zoom": 1.35,
+      "focus_y": 0.8
+    }
+  ],
+  "captions": [
+    {
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.94,
+      "x": 0.5,
+      "y": 0.16,
+      "fade": 0,
+      "font": "condensed",
+      "avoid_faces": false,
+      "text": "*POV: you finally found shift shoes that survive 4 twelves 🩺✨*",
+      "clip": 0
+    },
+    {
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.94,
+      "x": 0.5,
+      "y": 0.16,
+      "fade": 0,
+      "font": "condensed",
+      "avoid_faces": false,
+      "text": "*Switched 45 days ago. Working back-to-back 12s in the ER.*",
+      "clip": 1
+    },
+    {
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.94,
+      "x": 0.5,
+      "y": 0.16,
+      "fade": 0,
+      "font": "condensed",
+      "avoid_faces": false,
+      "text": "*No more aching arches by hour 8\nNo more burning heels 😮‍💨*",
+      "clip": 2
+    },
+    {
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.94,
+      "x": 0.5,
+      "y": 0.16,
+      "fade": 0,
+      "font": "condensed",
+      "avoid_faces": false,
+      "text": "*Built-in podiatrist-recommended arch that never collapses under pressure ☁️*",
+      "clip": 3
+    },
+    {
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.94,
+      "x": 0.5,
+      "y": 0.16,
+      "fade": 0,
+      "font": "condensed",
+      "avoid_faces": false,
+      "text": "*✅ Reinforced arch bridge\n✅ Roomy anatomical toe box\n✅ Non-slip rubber grip*",
+      "clip": 4
+    },
+    {
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.94,
+      "x": 0.5,
+      "y": 0.16,
+      "fade": 0,
+      "font": "condensed",
+      "avoid_faces": false,
+      "text": "*10/10 recommend for nurses living on their feet all day 👍🩺*",
+      "clip": 5
+    }
+  ],
+  "persona": "Persona 1: The Shift Survivor (Brenda, ER nurse in royal-blue scrubs, grey pair; new F31 creator)",
+  "based_on": "RTGv1_B6 | 203_Iteration_UGC_OrthoStretch_H1 V1 - Copy (top, $1,259 spend, ROAS 4.25, 7d to 2026-12-16). StefanBrain concept SF01: keeps its angle; new format/hook/story.",
+  "primary_text": "Working four 12-hour shifts in a row on solid hospital concrete takes a brutal toll on your arches and heels. Standard running sneakers and soft foam insoles compress flat by lunch, leaving your joints to absorb every impact. The Ortho Stretch Cushion Shoe was engineered for healthcare workers on their feet all day. Built-in podiatrist-recommended arch support maintains its shape through continuous standing, a deep heel cushion cup absorbs hard floor shock, and an anatomical wide toe box lets your toes spread naturally. Slip-resistant rubber tread keeps you steady during urgent floor rounds. Finish your longest stretch of shifts with energized feet. Take advantage of discounts, 40% off sitewide. Backed by our full 30-day money-back guarantee, full refund if you do not love them. Tap Shop Now.",
+  "headline": "12-Hour Shift Nurse Shoes | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+  "copy_source": "stefanbrain",
+  "stefanbrain_chat": "chat_5dbeaad702524666a04d727202a5205d",
+  "stefanbrain_concept": "SF01",
+  "stefanbrain_title": "Brenda 4-Twelves Cuurt Creator Review",
+  "stefanbrain_shots": [
+    "Shot 1 (4.0s): Brenda (50s, nurse in grey scrubs) smiling at home, holding the grey Comfort Wear pair up to camera, pointing out the cushioned heel and firm arch profile.",
+    "Shot 2 (4.5s): Brenda in scrubs sitting on her bed, slipping smoothly into the grey pair with elastic no-tie laces without bending down.",
+    "Shot 3 (4.0s): Hero shot: Brenda tapping the firm arch bridge in hand and gently opening the flexible wide toe box directly toward the camera lens.",
+    "Shot 4 (4.5s): POV feet in grey pair stepping onto hospital-grade stone tile, testing firm grip and responsive bounce.",
+    "Shot 5 (4.5s): Brenda rotating the grey shoe 360 degrees in bright natural daylight, showcasing the reinforced heel counter and breathable 4-way stretch knit upper.",
+    "Shot 6 (4.5s): Payoff shot: Brenda in grey scrubs walking confidently down a hospital corridor at shift end, camera low tracking our shoes on her feet."
+  ],
+  "qa": {
+    "shoe_seconds": 24.0,
+    "content_seconds": 24.6,
+    "shoe_share": 0.98,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-17"
+  }
+}

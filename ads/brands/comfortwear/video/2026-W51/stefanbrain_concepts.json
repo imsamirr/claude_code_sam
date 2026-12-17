@@ -1,0 +1,321 @@
+{
+ "session": "comfortwear-shortform-2026-W51",
+ "chat": "chat_5dbeaad702524666a04d727202a5205d",
+ "url": "https://stefanbrain.com/chat/5dbeaad7-0252-4666-a04d-727202a5205d",
+ "concepts": [
+  {
+   "angle": "Persona 1 (Hospital Nurse on 12-Hour Shifts): Surviving four consecutive 12-hour hospital shifts without arch fatigue by replacing flimsy foam sneakers with podiatrist-recommended reinforced arch support",
+   "caption_mode": "script",
+   "captions": [
+    {
+     "shot": 1,
+     "text": "POV: you finally found shift shoes that survive 4 twelves 🩺✨"
+    },
+    {
+     "shot": 2,
+     "text": "Switched 45 days ago. Working back-to-back 12s in the ER."
+    },
+    {
+     "shot": 3,
+     "text": "No more aching arches by hour 8 / No more burning heels 😮‍💨"
+    },
+    {
+     "shot": 4,
+     "text": "*Built-in podiatrist-recommended arch* that never collapses under pressure ☁️"
+    },
+    {
+     "shot": 5,
+     "text": "✅ Reinforced arch bridge / ✅ Roomy anatomical toe box / ✅ Non-slip rubber grip"
+    },
+    {
+     "shot": 6,
+     "text": "10/10 recommend for nurses living on their feet all day 👍🩺"
+    }
+   ],
+   "fb_headline": "12-Hour Shift Nurse Shoes | 40% OFF",
+   "format": "F31 Cuurt creator review (6 shots, ~26 s)",
+   "id": "SF01",
+   "length_s": 26,
+   "music_mood": "warm upbeat acoustic lofi",
+   "primary_text": "Working four 12-hour shifts in a row on solid hospital concrete takes a brutal toll on your arches and heels. Standard running sneakers and soft foam insoles compress flat by lunch, leaving your joints to absorb every impact. The Ortho Stretch Cushion Shoe was engineered for healthcare workers on their feet all day. Built-in podiatrist-recommended arch support maintains its shape through continuous standing, a deep heel cushion cup absorbs hard floor shock, and an anatomical wide toe box lets your toes spread naturally. Slip-resistant rubber tread keeps you steady during urgent floor rounds. Finish your longest stretch of shifts with energized feet. Take advantage of discounts, 40% off sitewide. Backed by our full 30-day money-back guarantee, full refund if you do not love them. Tap Shop Now.",
+   "shots": [
+    "Shot 1 (4.0s): Brenda (50s, nurse in grey scrubs) smiling at home, holding the grey Comfort Wear pair up to camera, pointing out the cushioned heel and firm arch profile.",
+    "Shot 2 (4.5s): Brenda in scrubs sitting on her bed, slipping smoothly into the grey pair with elastic no-tie laces without bending down.",
+    "Shot 3 (4.0s): Hero shot: Brenda tapping the firm arch bridge in hand and gently opening the flexible wide toe box directly toward the camera lens.",
+    "Shot 4 (4.5s): POV feet in grey pair stepping onto hospital-grade stone tile, testing firm grip and responsive bounce.",
+    "Shot 5 (4.5s): Brenda rotating the grey shoe 360 degrees in bright natural daylight, showcasing the reinforced heel counter and breathable 4-way stretch knit upper.",
+    "Shot 6 (4.5s): Payoff shot: Brenda in grey scrubs walking confidently down a hospital corridor at shift end, camera low tracking our shoes on her feet."
+   ],
+   "title": "Brenda 4-Twelves Cuurt Creator Review",
+   "why": "Fulfills the user-flagged F31 Cuurt review format with a fresh, verified creator and persona (Brenda, 50s nurse in grey scrubs, grey pair) across her confirmed 6-shot set, strictly following the F31 template beats and directly iterating top winner RTGv1_B6.",
+   "winner": "RTGv1_B6"
+  },
+  {
+   "angle": "Persona 6 (Plus-Size Woman / Weight-Bearing Walker on Hard Home Floors): Unforgiving home hardwood and hard stone tile punish unprotected feet; slipping into podiatrist-recommended arch support inside the house stops indoor heel strain",
+   "caption_mode": "static",
+   "captions": [
+    {
+     "shot": 0,
+     "text": "Walking barefoot on hard indoor tile used to send sharp aches straight into my heels. Slipping into these *podiatrist-recommended stretch cushion shoes* gives my arches firm support all day around the house. Game changer! 🏠🩺✨"
+    }
+   ],
+   "fb_headline": "Hard Indoor Floor Comfort | 40% OFF",
+   "format": "F32 Archies 'text you read' at home",
+   "id": "SF02",
+   "length_s": 11,
+   "music_mood": "calm warm acoustic home lofi",
+   "primary_text": "Hardwood and unyielding tile floors inside your home deliver harsh, unbuffered impact straight into your heels and arches with every barefoot step. For women who spend hours cooking, cleaning, or managing a household, hard floors cause cumulative foot fatigue. The Ortho Stretch Cushion Shoe provides podiatrist-recommended arch support integrated directly into the sole, paired with a shock-absorbing heel cushion cup and a breathable 4-way stretch knit upper. Elastic no-tie laces let you slip them on effortlessly the moment you step out of bed. Protect your arches on hard indoor surfaces. Take advantage of discounts, 40% off sitewide. Backed by our full 30-day money-back guarantee, full refund if not completely satisfied. Tap Shop Now.",
+   "shots": [
+    "Shot 1 (10.5s): Continuous single take: POV camera looking down at woman's feet in cropped black lounge pants wearing black/mint Ortho Stretch Cushion Shoes as she walks across living room hardwood and onto hard kitchen tile, pausing at the counter, our shoes on her feet the entire time."
+   ],
+   "title": "Hardwood to Tile At-Home Continuous Walk",
+   "why": "Fulfills the user-flagged F32 format with a fresh hardwood-to-kitchen-tile continuous indoor walk, using unused black/mint on-foot footage, delivering a concise 35-word text block, and iterating top winner RTGv1_H3 into the everyday home recovery use case.",
+   "winner": "RTGv1_H3"
+  },
+  {
+   "angle": "Persona 1 (Hospital Nurse on 12-Hour Shifts): Rigid wooden clogs versus nurse-designed shift shoes: trading heavy traditional hospital footwear for lightweight reinforced arch support",
+   "caption_mode": "static",
+   "captions": [
+    {
+     "shot": 0,
+     "text": "When your card declines on Dansko clogs so you grab the *nurse-designed stretch shoes* that actually survive 12-hour shifts 😭🩺🙌"
+    }
+   ],
+   "fb_headline": "Nurse-Designed Shift Shoes | 40% OFF",
+   "format": "F39 Mellow Sleep 'if ur card declines on ___' meme over slow product shot",
+   "id": "SF03",
+   "length_s": 11,
+   "music_mood": "playful viral meme beat",
+   "primary_text": "Heavy wooden clogs and stiff work shoes might seem like hospital tradition, but their rigid soles send jarring impact into your heels and lower back with every step on concrete. When Sarah pitched an ergonomic shoe designed specifically for 12-hour nurse shifts, TV investors turned her away. But healthcare workers proved them right: the Ortho Stretch Cushion Shoe delivers reinforced arch support that will not bottom out, responsive heel cushioning to absorb floor impact, and an anatomical wide toe box that gives your toes room to splay naturally. Slip-resistant rubber tread keeps you secure through emergency calls. Clock out without limping to your car. Take advantage of discounts, 40% off sitewide right now. Backed by our full 30-day money-back guarantee, full refund if you do not love them. Tap Shop Now.",
+   "shots": [
+    "Shot 1 (7.5s): Slow handheld push-in on a single black/mint Comfort Wear pair resting on a clean wooden surface, showcasing the contoured arch bridge profile and grooved slip-resistant outsole tread.",
+    "Shot 2 (3.5s): Payoff shot: Tiffanie (plus-size nurse in navy scrubs) walking down hallway in scrub pants, camera low tracking our shoes on her feet with an energized, steady stride."
+   ],
+   "title": "Card Declines On Dansko Clogs Meme",
+   "why": "Fulfills the user-flagged F39 meme format with a fresh 'Dansko clogs' competitor hook, cleanly differentiating from W49 and W50 memes, while deploying the verified slow push wooden display hero shot and concluding with Tiffanie's confirmed hallway walking payoff.",
+   "winner": "TOFV1_RP1"
+  },
+  {
+   "angle": "Persona 1 (Hospital Nurse on 12-Hour Shifts): The healthcare worker daily uniform: why shift-proof arch support is the most critical tool for standing 12 hours on concrete",
+   "caption_mode": "script",
+   "captions": [
+    {
+     "shot": 1,
+     "text": "The Daily Uniform: 12-Hour Shift Edition 🩺📋"
+    },
+    {
+     "shot": 2,
+     "text": "Scrubs, stethoscope, and *shoes that survive four 12s* 👟✨"
+    },
+    {
+     "shot": 3,
+     "text": "Built-in arch support that never flattens on concrete ☁️"
+    },
+    {
+     "shot": 4,
+     "text": "Clocked out after 12 hours with zero aching heels 🙌👣"
+    }
+   ],
+   "fb_headline": "12-Hour Shift Daily Uniform | 40% OFF",
+   "format": "F49 'Daily Uniform' series title",
+   "id": "SF04",
+   "length_s": 14,
+   "music_mood": "energetic modern vlog groove",
+   "primary_text": "Your 12-hour hospital uniform is not complete without footwear that actually protects your feet on unyielding concrete floors. While regular running sneakers lose their cushioning four hours in, the Ortho Stretch Cushion Shoe is built for back-to-back shifts. Featuring built-in podiatrist-recommended arch support that will not collapse under continuous weight, a deep heel cushion cup to absorb floor shock, and an anatomical wide toe box that prevents pinching. Slip-resistant rubber soles keep you steady through urgent patient rounds. Step into the shift shoe healthcare workers rely on daily. Take advantage of discounts, 40% off sitewide. Backed by our full 30-day money-back guarantee, full refund if not completely satisfied. Tap Shop Now.",
+   "shots": [
+    "Shot 1 (3.0s): Title hook: Nurse in navy scrubs at home picking up her hospital badge and stethoscope from table, bold on-screen series header: 'The Daily Uniform: 12-Hour Shift Edition 🩺'.",
+    "Shot 2 (3.5s): Nurse sitting on edge of sofa, slipping smoothly into the black/purple Ortho Stretch Cushion Shoes using elastic no-tie laces without bending down.",
+    "Shot 3 (4.0s): Hero shot: close-up in hand, nurse turning the shoe to show the reinforced arch bridge and deep heel cushioning cup.",
+    "Shot 4 (3.5s): Payoff shot: nurse in navy scrubs walking briskly down bright hospital corridor tile, camera tracking our shoes on her feet."
+   ],
+   "title": "Daily Uniform Series: 12-Hour Shift Edition",
+   "why": "Deploys watchlist format F49 'Daily Uniform' series title, tapping into the viral GRWM shift-prep trend to iterate top winner RTGv1_B6 with verified unused nurse b-roll, a 4s hero shot, and a hospital tile payoff.",
+   "winner": "RTGv1_B6"
+  },
+  {
+   "angle": "Persona 2 / 5 (Plus-Size Traveler & Theme Park Walker): From 8 AM rope drop to 9 PM fireworks: plus-size vacation endurance through 20,000 steps without heel collapse or toe pinching",
+   "caption_mode": "script",
+   "captions": [
+    {
+     "shot": 1,
+     "text": "8:00 AM: Rope drop and 5,000 steps feeling energized ☀️🏰"
+    },
+    {
+     "shot": 2,
+     "text": "*Podiatrist-recommended arch support* cushions 20,000 steps of hard pavement ☁️"
+    },
+    {
+     "shot": 3,
+     "text": "9:00 PM: Still standing tall for fireworks with zero arch fatigue 🙌👟"
+    }
+   ],
+   "fb_headline": "All-Day Disney Walking Shoes | 40% OFF",
+   "format": "F50 split-screen 'morning to bedtime'",
+   "id": "SF05",
+   "length_s": 13,
+   "music_mood": "cheerful uplifting vacation beat",
+   "primary_text": "A full theme park vacation day means walking seven to ten miles across hard, sun-baked concrete and standing for hours in endless attraction lines. Standard sneakers might feel soft at breakfast, but by hour eight the foam compresses flat, leaving plus-size travelers with throbbing heels and aching knees. The Ortho Stretch Cushion Shoe delivers built-in podiatrist-recommended arch support that holds its shape all day, a deep heel cushion cup to absorb ground shock, and an anatomical wide toe box that lets your toes spread naturally. The breathable 4-way stretch knit upper expands gently as feet swell in the afternoon heat. Enjoy every magical moment from park open to the evening fireworks. Take advantage of discounts, 40% off sitewide. Backed by our full 30-day money-back guarantee, full refund if you do not love them. Tap Shop Now.",
+   "shots": [
+    "Shot 1 (3.5s): Morning energy: tourist arriving at park entrance in the morning, camera tracking her feet stepping light and brisk across smooth paved concrete in navy Comfort Wear shoes.",
+    "Shot 2 (4.5s): Hero shot: seated on park bench, traveler holding up the navy pair and pointing out the thick shock-absorbing heel cushion cup and roomy anatomical toe box.",
+    "Shot 3 (5.0s): Payoff shot: evening fireworks in background, traveler standing relaxed and smiling in crowd, camera low panning down to show our shoes on her feet, standing tall after 20,000 steps."
+   ],
+   "title": "Morning to Bedtime: 20,000-Step Theme Park Split",
+   "why": "Fulfills fresh watchlist format F50 morning-to-bedtime split progression, directly iterating plus-size travel winner COM284_HO1 without cobblestones, pairing confirmed bench hero footage with an authentic evening fireworks payoff.",
+   "winner": "COM284_HO1"
+  },
+  {
+   "angle": "Persona 3 (Chronic Foot Pain / Bunions & Neuropathy, Wide Feet Sufferer): Answering the real objection for wide feet and bunions: how anatomical toe box design and 4-way stretch knit stop painful pinching",
+   "caption_mode": "script",
+   "captions": [
+    {
+     "shot": 1,
+     "text": "Q&A: What shoes fit wide feet and bunions without pinching? 🦶"
+    },
+    {
+     "shot": 2,
+     "text": "Switched to *podiatrist-recommended stretch shoes* with wide toe box ☁️"
+    },
+    {
+     "shot": 3,
+     "text": "Passed 10,000 steps on concrete with zero bunion pressure 🙌👟"
+    }
+   ],
+   "fb_headline": "Wide Feet & Bunion Comfort | 40% OFF",
+   "format": "F33 ig_question",
+   "id": "SF06",
+   "length_s": 12,
+   "music_mood": "bright friendly acoustic vlog",
+   "primary_text": "Finding walking shoes that accommodate wide feet and sensitive bunions without painful rubbing is almost impossible with traditional tapered footwear. Narrow toe boxes cram your toes together, while stiff leather rubs joints raw within an hour. The Ortho Stretch Cushion Shoe solves both issues: an anatomical wide toe box allows your toes to splay naturally, while a flexible 4-way stretch knit upper expands seamlessly over bunions without friction. Built-in podiatrist-recommended arch support and responsive heel cushioning absorb pavement impact with every step. Walk miles in complete comfort. Take advantage of discounts, 40% off sitewide today. Try them risk-free with our 30-day money-back guarantee, full refund if not completely satisfied. Tap Shop Now.",
+   "shots": [
+    "Shot 1 (3.5s): Creator smiling with an Instagram Q&A sticker on screen: 'Ask me a question: What shoes actually fit wide feet and bunions without pinching? 🦶'. Creator points up at sticker.",
+    "Shot 2 (4.5s): Hero shot: creator holding the black/mint pair close to camera, stretching the wide anatomical toe box outward and tapping the reinforced arch bridge to show structural contour.",
+    "Shot 3 (4.0s): Payoff shot: POV walking on pavement in black/mint (pov;on_foot;walking;black_mint;shorts), camera tracking our shoes on her feet as her toes spread naturally."
+   ],
+   "title": "Wide Feet & Bunions IG Question Sticker",
+   "why": "Delivers watchlist format F33 ig_question sticker, deploying verified unused footage (pov;on_foot;walking;black_mint;shorts) to iterate static winner RTGv1_H3 with a direct answer to the wide feet and bunion objection.",
+   "winner": "RTGv1_H3"
+  },
+  {
+   "angle": "Persona 1 (Hospital Nurse on 12-Hour Shifts): Answering whether podiatrist-recommended arch support stabilizes the plantar fascia across four consecutive 12-hour emergency room shifts",
+   "caption_mode": "script",
+   "captions": [
+    {
+     "shot": 1,
+     "text": "Replying to @nurse_megan_er91: *Yes! Built for four 12s in a row* 🩺"
+    },
+    {
+     "shot": 2,
+     "text": "Reinforced arch support stabilizes plantar fascia all shift long ☁️"
+    },
+    {
+     "shot": 3,
+     "text": "Finished 48 hours of ER shifts with supported arches 🙌👣"
+    }
+   ],
+   "fb_headline": "ER Nurse Shift Shoes | 40% OFF",
+   "format": "F34 reply_bubble",
+   "id": "SF07",
+   "length_s": 12,
+   "music_mood": "upbeat crisp electronic beat",
+   "primary_text": "Working four consecutive 12-hour emergency room shifts means pacing thousands of steps across unforgiving hospital concrete. When you struggle with plantar fasciitis, unsupportive footwear makes every heel strike painful by hour six. The Ortho Stretch Cushion Shoe was built specifically for shift workers: podiatrist-recommended arch support stabilizes the plantar fascia under continuous body weight, a deep heel cushion cup absorbs floor shock, and slip-resistant rubber tread keeps you steady in fast-paced clinical environments. The anatomical wide toe box prevents cramping during long hours on your feet. Finish your toughest shift stretches with energized arches. Take advantage of discounts, 40% off sitewide. Backed by our full 30-day money-back guarantee, full refund if you do not love them. Tap Shop Now.",
+   "shots": [
+    "Shot 1 (3.5s): Olivia (nurse in light scrubs) at home holding the white/blue Comfort Wear pair up to camera, smiling, with TikTok reply sticker on screen: '@nurse_megan_er91: Do these actually hold up through four 12s in a row with plantar fasciitis? 🩺'.",
+    "Shot 2 (4.5s): Hero shot: Olivia holding shoe in hand, rotating to show the rigid built-in arch bridge and deep shock-absorbing heel cushion cup.",
+    "Shot 3 (4.0s): Payoff shot: feet in grey scrub pants stepping, pivoting, and walking on hospital tile, camera low tracking our shoes on her feet."
+   ],
+   "title": "Four 12s Plantar Fasciitis Reply Bubble",
+   "why": "Deploys watchlist format F34 reply bubble with a fictional handle (@nurse_megan_er91), directly tackling the core plantar fasciitis shift endurance question from winner RTGv1_B6 using Olivia's verified in-hand hero and hospital tile payoff.",
+   "winner": "RTGv1_B6"
+  },
+  {
+   "angle": "Persona 4 (Plantar Fasciitis & Bunion Sufferer, Daily Walker): Physical bench testing proving high rebound heel cushioning, 4-way elastic bunion accommodation, and slip-resistant outsole grip",
+   "caption_mode": "static",
+   "captions": [
+    {
+     "shot": 0,
+     "text": "*Hands-on physical test:* deep heel cushioning and flexible bunion stretch 🩺👟"
+    }
+   ],
+   "fb_headline": "Hands-On Cushion Test | 40% OFF",
+   "format": "F40 touch demo",
+   "id": "SF08",
+   "length_s": 13,
+   "music_mood": "crisp rhythmic tactile percussion",
+   "primary_text": "Most everyday walking shoes either pinch your bunions with stiff leather or collapse under your heel after a few miles. When footwear lacks structural integrity, every stride on hard pavement sends shock into your heels and joints. The Ortho Stretch Cushion Shoe passes every hands-on physical test: a resilient heel cushion cup absorbs ground impact, built-in podiatrist-recommended arch support prevents mid-foot fatigue, and an adaptive 4-way stretch knit upper eliminates friction over sensitive bunions. Slip-resistant rubber tread keeps you steady on wet or smooth surfaces. Experience real walking comfort every single day. Take advantage of discounts, 40% off sitewide. Backed by our full 30-day money-back guarantee, full refund if not completely satisfied. Tap Shop Now.",
+   "shots": [
+    "Shot 1 (3.0s): Heel counter test: close-up heel counter of grey CW shoe, thumb pressing deeply into thick cushion cup showing instant shock-absorbing rebound.",
+    "Shot 2 (3.5s): Bunion stretch test: hands pulling 4-way knit upper outward, showing spacious anatomical stretch over the wide toe box zone.",
+    "Shot 3 (3.0s): Outsole traction test: female showing outsole of CW shoes to camera, tilting to display grooved non-slip rubber grip pattern.",
+    "Shot 4 (3.5s): Payoff shot: woman stepping into shoe with elastic no-tie laces and walking smoothly along paved park path, camera low tracking our shoes on her feet."
+   ],
+   "title": "Heel Rebound & Bunion Stretch Touch Demo",
+   "why": "Delivers watchlist format F40 touch demo with a compliant single short header caption, executing the requested tactile sequence (heel rebound -> knit stretch -> outsole grip -> park walk payoff) to iterate RTGv1_H3.",
+   "winner": "RTGv1_H3"
+  },
+  {
+   "angle": "Persona 2 / 5 (Plus-Size Traveler & Theme Park Walker): Warning plus-size travelers against flat lifestyle sneakers that bottom out on theme park concrete, leading to afternoon heel exhaustion",
+   "caption_mode": "script",
+   "captions": [
+    {
+     "shot": 1,
+     "text": "🚨 WARNING: Flat lifestyle sneakers will ruin your vacation 🛑"
+    },
+    {
+     "shot": 2,
+     "text": "Comfort Wear delivers *podiatrist-recommended arch support* for 20,000 steps ☁️"
+    },
+    {
+     "shot": 3,
+     "text": "Walked all day through theme parks with zero arch fatigue 🙌🏰"
+    }
+   ],
+   "fb_headline": "Vacation Walking Shoes | 40% OFF",
+   "format": "F44 Warning pill format",
+   "id": "SF09",
+   "length_s": 12,
+   "music_mood": "punchy dynamic travel beat",
+   "primary_text": "Planning a dream vacation only to spend your afternoons sitting on park benches nursing sore heels is a traveler's worst nightmare. Flat lifestyle sneakers lack the structural support required for seven to ten miles of concrete walking each day. The Ortho Stretch Cushion Shoe features podiatrist-recommended arch support that holds firm under continuous body weight, a shock-absorbing heel cushion cup, and an anatomical wide toe box that lets your toes spread naturally. The breathable 4-way stretch knit upper flexes comfortably as your feet swell throughout warm vacation days. Featherlight and packable for every trip. Take advantage of discounts, 40% off sitewide. Backed by our full 30-day money-back guarantee, full refund if you do not love them. Tap Shop Now.",
+   "shots": [
+    "Shot 1 (3.0s): Problem beat: theme park queue on hard concrete, tourists shifting weight between sore feet in flat lifestyle sneakers (source from TikTok, Skech*rs markings blurred).",
+    "Shot 2 (4.5s): Hero shot: traveler sitting with feet in black/mint pair resting on a suitcase (on_foot;suitcase;travel;black_mint), pointing out the contoured arch support and thick heel cushioning cup.",
+    "Shot 3 (4.5s): Payoff shot: traveler in navy pair walking comfortably toward park plaza, camera low tracking our shoes on her feet with a light, energized stride."
+   ],
+   "title": "Warning Pill: Flat Sneakers Ruin Vacations",
+   "why": "Applies watchlist format F44 warning pill to iterate winner COM284_HO1, utilizing verified unused travel footage (on_foot;suitcase;travel;black_mint) and zero cobblestones, delivering strong scroll-stopping urgency.",
+   "winner": "COM284_HO1"
+  },
+  {
+   "angle": "Persona 1 (Hospital Nurse on 12-Hour Shifts): Gentle reminder diagnostic: calling out midday running shoe failure and the dread of limping to the parking lot after a 12-hour shift",
+   "caption_mode": "script",
+   "captions": [
+    {
+     "shot": 1,
+     "text": "Gentle Reminder: Your shift shoes shouldn't fail by hour four 😮‍💨"
+    },
+    {
+     "shot": 2,
+     "text": "Switch to *podiatrist-recommended arch support* built for concrete 🩺"
+    },
+    {
+     "shot": 3,
+     "text": "Clock out after 12 hours and walk to your car with ease 🙌🚗"
+    }
+   ],
+   "fb_headline": "12-Hour Hospital Shift Shoes | 40% OFF",
+   "format": "F41 'Gentle Reminder' two-box reveal",
+   "id": "SF10",
+   "length_s": 12,
+   "music_mood": "motivational rhythmic indie beat",
+   "primary_text": "If you find yourself dreading the long walk to your car after a 12-hour hospital shift, your shoes are failing your arches. Standard athletic sneakers are designed for thirty minutes of jogging on soft pavement, not half a day on unforgiving hospital concrete. The Ortho Stretch Cushion Shoe was created to keep healthcare workers standing tall: reinforced arch support holds its contour all shift long, a deep heel cushion cup absorbs repetitive impact, and an anatomical wide toe box gives your toes room to relax. Slip-resistant rubber tread keeps you steady on freshly cleaned floors. Finish your shifts without burning heels or aching knees. Take advantage of discounts, 40% off sitewide today. Backed by our full 30-day money-back guarantee, full refund if not completely satisfied. Tap Shop Now.",
+   "shots": [
+    "Shot 1 (3.5s): Problem hook: nurse sitting in break room chair rubbing her tired heel and calf after hours on hard floor (source from TikTok, Skech*rs markings blurred).",
+    "Shot 2 (4.5s): Hero shot: creator holding Comfort Wear shoe up close to lens, flexing the forefoot while demonstrating the rigid reinforced arch bridge and deep heel cup.",
+    "Shot 3 (4.0s): Payoff shot: POV walk looking down, navy scrub pants and our navy pair, across a hospital parking lot toward her car, camera tracking our shoes on her feet with an energized, steady stride."
+   ],
+   "title": "Gentle Reminder: Shift Shoes Shouldn't Fail",
+   "why": "Deploys watchlist format F41 gentle reminder to iterate top winner RTGv1_B6, contrasting mid-shift running shoe fatigue with reinforced shift support and finishing on the confirmed parking lot exit walk payoff.",
+   "winner": "RTGv1_B6"
+  }
+ ]
+}
