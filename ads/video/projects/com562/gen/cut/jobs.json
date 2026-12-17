@@ -1,0 +1,6 @@
+[
+ {"id":"vionic_logo","kind":"image","model":"nano-banana-pro","res":"2K","aspect":"4:3","refs":["gen/cut/vionic_green.png"],
+  "prompt":"Edit this product photo of a women's Vionic walking sneaker. Keep the exact same shoe: same shape, color, knit texture, sole, angle, size and position in the frame. Remove the dark blue fabric strip under the sole so the whole background is flat pure green. Add the real Vionic brand wordmark, lowercase 'vionic' in a clean dark grey sans-serif, printed small and sharp on the outer side of the shoe near the heel, clearly readable, as on a genuine Vionic shoe. Change nothing else. Studio product lighting, sharp focus."},
+ {"id":"orthofeet_logo","kind":"image","model":"nano-banana-pro","res":"2K","aspect":"4:3","refs":["gen/cut/orthofeet_green.png"],
+  "prompt":"Edit this product photo of a white Orthofeet knit walking sneaker. Keep the exact same shoe: same shape, color, knit texture, laces, grey heel and sole, angle, size and position in the frame. Remove the dark blue fabric under the sole so the whole background is flat pure green. Add the real Orthofeet brand wordmark, 'orthofeet' in a clean grey sans-serif, printed small and sharp on the outer side of the shoe near the heel, clearly readable, as on a genuine Orthofeet shoe. Change nothing else. Studio product lighting, sharp focus."}
+]

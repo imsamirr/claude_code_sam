@@ -1,0 +1,33 @@
+{
+ "_uploads": {
+  "gen/cut/vionic_green.png|349693|1797523978": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/cut/1797523978_vionic_green.png",
+  "gen/cut/orthofeet_green.png|514026|1797523981": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/cut/1797523981_orthofeet_green.png"
+ },
+ "vionic_logo": {
+  "task": "af9873801075a8e4bca41a99272e92e1",
+  "kind": "image",
+  "prompt": "Edit this product photo of a women's Vionic walking sneaker. Keep the exact same shoe: same shape, color, knit texture, sole, angle, size and position in the frame. Remove the dark blue fabric strip under the sole so the whole background is flat pure green. Add the real Vionic brand wordmark, lowercase 'vionic' in a clean dark grey sans-serif, printed small and sharp on the outer side of the shoe near the heel, clearly readable, as on a genuine Vionic shoe. Change nothing else. Studio product lighting, sharp focus.",
+  "state": "success",
+  "t": 1797523999.569496,
+  "url": "https://tempfile.aiquickdraw.com/dbe8fddc/b88322bfc800ce23455a990adfc2157b.png",
+  "credits": 18.0
+ },
+ "orthofeet_logo": {
+  "task": "9df19ed6629397bcc6c6e9ec851fd535",
+  "kind": "image",
+  "prompt": "Edit this product photo of a white Orthofeet knit walking sneaker. Keep the exact same shoe: same shape, color, knit texture, laces, grey heel and sole, angle, size and position in the frame. Remove the dark blue fabric under the sole so the whole background is flat pure green. Add the real Orthofeet brand wordmark, 'orthofeet' in a clean grey sans-serif, printed small and sharp on the outer side of the shoe near the heel, clearly readable, as on a genuine Orthofeet shoe. Change nothing else. Studio product lighting, sharp focus.",
+  "state": "success",
+  "t": 1797524002.8814478,
+  "url": "https://tempfile.aiquickdraw.com/0abd5835/b9b0f17d265b8d5b8e68a3a941d95b22.png",
+  "credits": 18.0
+ },
+ "_spend": [
+  {
+   "jobs": "gen/cut/jobs.json",
+   "before": 9042.73,
+   "after": 8950.73,
+   "used": 92.0,
+   "at": "2026-12-17 16:14:18"
+  }
+ ]
+}

@@ -1,0 +1,431 @@
+{
+ "A_1": {
+  "sim": 0.894,
+  "wpm": 138,
+  "exact": true,
+  "span": [
+   0.0,
+   8.72
+  ],
+  "maxgap": 0.54,
+  "txt": "Firm arch support, not foam, holds all day instead of collapsing by noon, keeping flat arches stable and fully supported."
+ },
+ "A_2": {
+  "sim": 0.895,
+  "wpm": 132,
+  "exact": true,
+  "span": [
+   0.0,
+   9.1
+  ],
+  "maxgap": 0.64,
+  "txt": "Firm arch support, not foam, holds all day instead of collapsing by noon, keeping flat arches stable and fully supported."
+ },
+ "A_3": {
+  "sim": 0.877,
+  "wpm": 132,
+  "exact": true,
+  "span": [
+   0.0,
+   9.08
+  ],
+  "maxgap": 0.56,
+  "txt": "Firm arch support, not foam, holds all day instead of collapsing by noon, keeping flat arches stable and fully supported."
+ },
+ "B_1": {
+  "sim": 0.816,
+  "wpm": 126,
+  "exact": true,
+  "span": [
+   0.0,
+   6.68
+  ],
+  "maxgap": 0.42,
+  "txt": "If you have flat feet or fallen arches, they give you zero lasting support."
+ },
+ "B_2": {
+  "sim": 0.839,
+  "wpm": 125,
+  "exact": true,
+  "span": [
+   0.0,
+   6.7
+  ],
+  "maxgap": 0.38,
+  "txt": "If you have flat feet or fallen arches, they give you zero lasting support."
+ },
+ "B_3": {
+  "sim": 0.818,
+  "wpm": 129,
+  "exact": true,
+  "span": [
+   0.0,
+   6.52
+  ],
+  "maxgap": 0.44,
+  "txt": "If you have flat feet or fallen arches, they give you zero lasting support."
+ },
+ "G_1": {
+  "sim": 0.842,
+  "wpm": 134,
+  "exact": true,
+  "span": [
+   0.0,
+   5.36
+  ],
+  "maxgap": 0.0,
+  "txt": "It gets everything right for women's feet that have changed with age."
+ },
+ "G_2": {
+  "sim": 0.843,
+  "wpm": 134,
+  "exact": true,
+  "span": [
+   0.0,
+   5.36
+  ],
+  "maxgap": 0.0,
+  "txt": "It gets everything right for women's feet that have changed with age."
+ },
+ "G_3": {
+  "sim": 0.812,
+  "wpm": 129,
+  "exact": true,
+  "span": [
+   0.0,
+   5.56
+  ],
+  "maxgap": 0.0,
+  "txt": "It gets everything right for women's feet that have changed with age."
+ },
+ "H_1": {
+  "sim": 0.878,
+  "wpm": 134,
+  "exact": true,
+  "span": [
+   0.0,
+   11.2
+  ],
+  "maxgap": 0.54,
+  "txt": "The cushioning is so high, it shifts your balance and puts strain directly on your knees, making walking unstable if you struggle with sensitive nerves."
+ },
+ "H_2": {
+  "sim": 0.902,
+  "wpm": 142,
+  "exact": true,
+  "span": [
+   0.0,
+   10.56
+  ],
+  "maxgap": 0.48,
+  "txt": "The cushioning is so high, it shifts your balance and puts strain directly on your knees, making walking unstable if you struggle with sensitive nerves."
+ },
+ "H_3": {
+  "sim": 0.889,
+  "wpm": 140,
+  "exact": true,
+  "span": [
+   0.0,
+   10.72
+  ],
+  "maxgap": 0.54,
+  "txt": "The cushioning is so high, it shifts your balance and puts strain directly on your knees, making walking unstable if you struggle with sensitive nerves."
+ },
+ "K_1": {
+  "sim": 0.836,
+  "wpm": 141,
+  "exact": true,
+  "span": [
+   0.0,
+   6.8
+  ],
+  "maxgap": 0.0,
+  "txt": "and the flexible stretch knit moves with your feet as they naturally swell by the afternoon."
+ },
+ "K_2": {
+  "sim": 0.823,
+  "wpm": 145,
+  "exact": false,
+  "span": [
+   0.0,
+   6.6
+  ],
+  "maxgap": 0.0,
+  "txt": "stretch knit moves with your feet as they naturally swell by the afternoon."
+ },
+ "K_3": {
+  "sim": 0.812,
+  "wpm": 124,
+  "exact": true,
+  "span": [
+   0.0,
+   7.72
+  ],
+  "maxgap": 0.0,
+  "txt": "And the flexible stretch knit moves with your feet as they naturally swell by the afternoon."
+ },
+ "L_1": {
+  "sim": 0.574,
+  "wpm": 140,
+  "exact": true,
+  "span": [
+   0.0,
+   1.72
+  ],
+  "maxgap": 0.0,
+  "txt": "The link is below."
+ },
+ "L_2": {
+  "sim": 0.644,
+  "wpm": 146,
+  "exact": true,
+  "span": [
+   0.0,
+   1.64
+  ],
+  "maxgap": 0.0,
+  "txt": "The link is below."
+ },
+ "L_3": {
+  "sim": 0.625,
+  "wpm": 140,
+  "exact": true,
+  "span": [
+   0.0,
+   1.72
+  ],
+  "maxgap": 0.0,
+  "txt": "The link is below."
+ },
+ "N_1": {
+  "sim": 0.882,
+  "wpm": 131,
+  "exact": false,
+  "span": [
+   0.0,
+   5.48
+  ],
+  "maxgap": 0.46,
+  "txt": "Where's your hips, knees, and stiff joints out faster than it should?"
+ },
+ "N_2": {
+  "sim": 0.826,
+  "wpm": 132,
+  "exact": false,
+  "span": [
+   0.0,
+   5.46
+  ],
+  "maxgap": 0.48,
+  "txt": "hips, knees, and stiff joints out faster than it should."
+ },
+ "N_3": {
+  "sim": 0.851,
+  "wpm": 136,
+  "exact": false,
+  "span": [
+   0.0,
+   5.28
+  ],
+  "maxgap": 0.48,
+  "txt": "Where's your hips, knees, and stiff joints out faster than it should?"
+ },
+ "O_1": {
+  "sim": 0.847,
+  "wpm": 140,
+  "exact": false,
+  "span": [
+   0.0,
+   9.02
+  ],
+  "maxgap": 0.38,
+  "txt": "Right now, you get 60 % off with free shipping, plus they are HSA and FSA eligible."
+ },
+ "O_2": {
+  "sim": 0.851,
+  "wpm": 145,
+  "exact": false,
+  "span": [
+   0.0,
+   8.68
+  ],
+  "maxgap": 0.36,
+  "txt": "Right now, you get 60 % off with free shipping, plus they are HSA and FSA eligible."
+ },
+ "O_3": {
+  "sim": 0.826,
+  "wpm": 141,
+  "exact": false,
+  "span": [
+   0.0,
+   8.94
+  ],
+  "maxgap": 0.34,
+  "txt": "Right now, you get 60 % off with free shipping plus they are HSA and FSA eligible."
+ },
+ "P_1": {
+  "sim": 0.859,
+  "wpm": 129,
+  "exact": false,
+  "span": [
+   0.0,
+   4.66
+  ],
+  "maxgap": 0.0,
+  "txt": "Over 500 ,000 women have already made the switch."
+ },
+ "P_2": {
+  "sim": 0.772,
+  "wpm": 140,
+  "exact": false,
+  "span": [
+   0.0,
+   4.3
+  ],
+  "maxgap": 0.0,
+  "txt": "Over 500 ,000 women have already made the switch."
+ },
+ "P_3": {
+  "sim": 0.849,
+  "wpm": 132,
+  "exact": false,
+  "span": [
+   0.0,
+   4.56
+  ],
+  "maxgap": 0.0,
+  "txt": "Over 500 ,000 women have already made the switch."
+ },
+ "R_1": {
+  "sim": 0.834,
+  "wpm": 150,
+  "exact": true,
+  "span": [
+   0.0,
+   10.02
+  ],
+  "maxgap": 0.66,
+  "txt": "and you get 30 days to try them. So if they are not right for you, just send them back and get your money back."
+ },
+ "R_2": {
+  "sim": 0.845,
+  "wpm": 140,
+  "exact": true,
+  "span": [
+   0.0,
+   10.7
+  ],
+  "maxgap": 0.56,
+  "txt": "and you get 30 days to try them. So if they are not right for you, just send them back and get your money back."
+ },
+ "R_3": {
+  "sim": 0.865,
+  "wpm": 148,
+  "exact": true,
+  "span": [
+   0.0,
+   10.14
+  ],
+  "maxgap": 0.64,
+  "txt": "and you get 30 days to try them. So if they are not right for you, just send them back and get your money back."
+ },
+ "S_1": {
+  "sim": 0.84,
+  "wpm": 122,
+  "exact": true,
+  "span": [
+   0.0,
+   7.9
+  ],
+  "maxgap": 0.6,
+  "txt": "If you have flat feet, your arches collapse immediately, leaving your heels throbbing within a week."
+ },
+ "S_2": {
+  "sim": 0.866,
+  "wpm": 122,
+  "exact": true,
+  "span": [
+   0.0,
+   7.86
+  ],
+  "maxgap": 0.64,
+  "txt": "If you have flat feet, your arches collapse immediately, leaving your heels throbbing within a week."
+ },
+ "S_3": {
+  "sim": 0.844,
+  "wpm": 123,
+  "exact": true,
+  "span": [
+   0.0,
+   7.8
+  ],
+  "maxgap": 0.6,
+  "txt": "If you have flat feet, your arches collapse immediately, leaving your heels throbbing within a week."
+ },
+ "T_1": {
+  "sim": 0.901,
+  "wpm": 136,
+  "exact": true,
+  "span": [
+   0.0,
+   10.62
+  ],
+  "maxgap": 0.3,
+  "txt": "A wide toe box lets your toes spread naturally, giving stiff arthritic joints room to relax without the cramped pressure that irritates sensitive nerves."
+ },
+ "T_2": {
+  "sim": 0.869,
+  "wpm": 136,
+  "exact": true,
+  "span": [
+   0.0,
+   10.56
+  ],
+  "maxgap": 0.38,
+  "txt": "A wide toe box lets your toes spread naturally, giving stiff arthritic joints room to relax without the cramped pressure that irritates sensitive nerves."
+ },
+ "T_3": {
+  "sim": 0.891,
+  "wpm": 138,
+  "exact": true,
+  "span": [
+   0.0,
+   10.44
+  ],
+  "maxgap": 0.41,
+  "txt": "A wide toe box lets your toes spread naturally, giving stiff arthritic joints room to relax without the cramped pressure that irritates sensitive nerves."
+ },
+ "V_1": {
+  "sim": 0.875,
+  "wpm": 139,
+  "exact": true,
+  "span": [
+   0.0,
+   10.78
+  ],
+  "maxgap": 0.94,
+  "txt": "The toe box is too narrow. If you deal with arthritis or burning neuropathy, cramming your toes together makes the stiffness and tingling even worse."
+ },
+ "V_2": {
+  "sim": 0.901,
+  "wpm": 138,
+  "exact": true,
+  "span": [
+   0.0,
+   10.9
+  ],
+  "maxgap": 0.94,
+  "txt": "The toe box is too narrow. If you deal with arthritis or burning neuropathy, cramming your toes together makes the stiffness and tingling even worse."
+ },
+ "V_3": {
+  "sim": 0.891,
+  "wpm": 138,
+  "exact": true,
+  "span": [
+   0.0,
+   10.88
+  ],
+  "maxgap": 0.98,
+  "txt": "The toe box is too narrow. If you deal with arthritis or burning neuropathy, cramming your toes together makes the stiffness and tingling even worse."
+ }
+}
