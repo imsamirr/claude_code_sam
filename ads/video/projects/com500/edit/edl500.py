@@ -36,7 +36,7 @@ TICK = lambda at=0.0, x=540, y=760, r=150: dict(kind="tick", at=at, x=x, y=y, r=
 HOOKS = {
  "H1": [("H1|If you're heavier", L + "IMG_0380.MOV", 2.0, {}),
         ("H1|and holiday shopping", T + "mallwide/attractions_7181215748910583086.mp4", 6.0, {}),
-        ("H1|stop listening to", T + "mallshoe/jdofficial_7547274063752875286.mp4", 0.0, dict(spd=0.85, z=1.3, fy=0.0)),
+        ("H1|stop listening to", T + "mallshoe/jdofficial_7547274063752875286.mp4", 0.0, dict(spd=0.85, z=1.55, fy=0.0)),
         ("H1|I'm a podiatrist,", T + "foam/paulthepodiatrist_7389162967029304608.mp4", 6.5, dict(z=1.55, fy=0.0)),
         ("H1|are what let", L + "Broll_overweight_lady_giving_thumbs_down_while_holding_non-CW_shoes.MOV", 2.0, dict(mark=X(0.3, y=1000)))],
  "H2": [("H2|If holiday shopping", L + "Broll_overweight_lady_going_to_bed_and_getting_up_in_foot_pain.MOV", 15.0, {}),
@@ -77,10 +77,10 @@ BODY = [
  ("P4|Your Hokas, Brooks,", L + "hoka.mp4", 1.0, dict(cap="top", burst=1)),
  ("P4|or On Clouds", T + "shoewall/lasvegasnorthpo_7507686918214208811.mp4", 0.0, dict(spd=0.88)),
  ("P4|not real support.", L + "BROLL_showing_expensive_runners_in_the_closet_going_unused.MOV", 0.3, dict(burst=1)),
- ("P4|They feel great", T + "mallshoe/annadani_7358872736745196842.mp4", 30.4, dict(cap="top", z=1.32, fy=0.0)),
+ ("P4|They feel great", T + "mallshoe/annadani_7358872736745196842.mp4", 30.4, dict(cap="top", z=1.5, fy=0.0)),
  ("P4|but under weight", R, 40.7, dict(SRCZ, cap="top")),
  ("P4|that foam flattens", T + "foam/cchungy__7214168808423050538.mp4", 11.35, dict(cap="top", z=1.3, fy=1.0, spd=0.66)),
- ("P4|your arch drops,", "ANIM:79.85", 0, dict(alen=0.95, burst=1)),
+ ("P4|your arch drops,", "ANIM:80.2", 0, dict(alen=0.55, burst=1)),
  ("P4|heels take the", L + "Broll_massaging_foot.MOV", 2.0, {}),
  # P5 the solution
  ("P5|This is ComfortWear.", L + "showing_shoe_features.MOV", 2.5, dict(flash=1)),

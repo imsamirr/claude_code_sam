@@ -42,3 +42,12 @@ Same camera type as the base ad, equal or higher intensity; H3's opener is not p
 | Colourway pan | live product photos, no prices or banners | n/a |
 | Borrowed base-ad frames | captions cropped out; none of its "Black Friday" / "free gifts" lines used | yes |
 No 45 days, no Black Friday, no free gifts, no end date, no shipping speed, no doctor name.
+
+## Delivered (v1, 2026-12-17)
+- Drive "(in review)": https://drive.google.com/drive/folders/1hwNW4TXigYSkt_VgKBknl2oYcxQC9Y81 (COM500_H1/H2/H3_final.mp4 1080x1920 -15.2 LUFS 112.6 / 113.0 / 111.8 s, SRTs, H1 licence sheet; sizes verified).
+- Review platform rows COM500-H1/H2/H3-v1 (status in_review) carry the Drive file links: the asset upload was refused (store full at 1 GB); nothing was deleted.
+- Card: In Review, Frame Link = the Drive folder, comment posted.
+- Pacing (scripts/pacing.py, H1): median 2.03 s (base ad 2.2 s), 55 shots.
+
+## Spend
+Kie 288.8 credits (cap 300): volcengine lip-sync dP1a 48, dP1b 16; kling/ai-avatar-pro dP2 73.5, dP3 74.9, dP6 76.4 (volcengine answered "server busy" to every other job for ~1.5 h). Revana $0 (balance $0.05, cannot pay any job). VidLab $0. ElevenLabs ~4,000 characters (5 takes + 1 H1 re-read). StefanBrain 1 turn. Mixkit free.
