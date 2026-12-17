@@ -65,7 +65,7 @@ def site_strip(kind):
     if not out.exists():
         if kind == "home":   # Holiday Sale headline + hero image only; the hero's second offer ("+ FREE GIFTS / BUY 2 PAIRS") is cut out
             src = Image.open(P / "gen" / "site_home_tall.png").convert("RGB")
-            parts = [src.crop((0, 116, 1080, 372)), src.crop((0, 372, 1080, 800)), src.crop((0, 1220, 1080, 2140))]
+            parts = [src.crop((0, 116, 1080, 372)), src.crop((0, 372, 1080, 745)), src.crop((0, 1220, 1080, 2140))]
             hgt = sum(p.height for p in parts); bg = src.getpixel((20, 500))
             im = Image.new("RGB", (1080, 1920), bg); y = (1920 - hgt) // 2 - 60
             for p_ in parts: im.paste(p_, (0, y)); y += p_.height
@@ -165,11 +165,15 @@ def cap_image(text, green=()):
 
 def hook_image(text, size=84, maxw=900):
     """parent's hook system: black heavy caps on a plain white box at the top (cap height ~60 px), compact lines"""
-    f = ImageFont.truetype(FONT, size); toks = text.split(); lines, cur = [], []
-    for t in toks:
-        if cur and _D.textlength(" ".join(cur + [t]), font=f) > maxw - 60: lines.append(cur); cur = [t]
-        else: cur.append(t)
-    lines.append(cur); lines = [" ".join(l) for l in lines]
+    f = ImageFont.truetype(FONT, size); toks = text.split(); import itertools
+    best = None
+    for n in (1, 2, 3, 4):                                   # fewest lines that fit, then the most even break (no orphan word)
+        for cuts in itertools.combinations(range(1, len(toks)), n - 1):
+            ls = [" ".join(toks[a:b]) for a, b in zip((0,) + cuts, cuts + (len(toks),))]
+            wmax = max(_D.textlength(l, font=f) for l in ls)
+            if wmax <= maxw - 60 and (best is None or wmax < best[0]): best = (wmax, ls)
+        if best: break
+    lines = best[1]
     asc, de = f.getmetrics(); lh = asc + de - 8; w = max(_D.textlength(l, font=f) for l in lines) + 60; h = lh * len(lines) + 36
     im = Image.new("RGBA", (int(w), int(h)), (255, 255, 255, 255)); d = ImageDraw.Draw(im)
     for i, l in enumerate(lines): d.text(((w - _D.textlength(l, font=f)) / 2, 14 + i * lh), l, font=f, fill=(0, 0, 0))
