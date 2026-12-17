@@ -8,7 +8,7 @@ Base ad (mandatory structure): our COM284_HO1 "We asked 500 plus-size women who'
 - **Brief rules followed:** captions only, word for word (no supers, no sticker, no buttons); the only extra text is the name card "Dr. Rodriguez, DPM / PODIATRIST PHYSICIAN" in each hook (base-ad look); women only on screen; no ComfortWear in the hooks; H3 two voices with a hard cut to the doctor on her line.
 - **Presenter (AI):** Dr. Rodriguez from the base ad's own frames: Kie nano-banana-pro edits of seven base-ad frames (captions removed; clinic, green screen, holding Skechers / Hoka / New Balance (replaces the base ad's Nike) / On / ComfortWear), `gen/keys.json`; lip-synced with Kie kling/ai-avatar-pro, one job per span (`gen/make_avatar.py`, 12 spans, 75.8 s). Skechers S blurred on the keyframe before lip-sync. Jump scan (`edit/jumpscan.py`): 11 clean; d8 flagged a fast hand lift (no glitch frame), cut to a punch-in before it anyway. Corner cut-outs: chroma key (hooks), rembg isnet-general-use keeping the held shoes (close), `gen/pip569.py`.
 - **Voice:** ElevenLabs eleven_v3 "Laura" for the doctor, closest of 19 voices to the base ad's narrator (`edit/voice_match.py` on the Demucs voice stem: 0.536 similarity, 205 Hz vs 205 Hz). H3 first-person woman: "Grace" (lowest pitch, 145 Hz, furthest from the doctor). Chosen by measurement, not heard. Takes: H1 11.2 s, H2 13.7 s, H3 14.6 + 2.9 s, body 83.7 + 96.0 s.
-- **Footage:** owned Drive library (`edit/pull1.txt`, `pull2.txt`; many of the base ad's own b-roll originals are in "Youtube/Tiktok Content"), two TikTok creator clips and two Mixkit clips from the sourcing agent (`edit/sourcing_tt.json`; licences: `out/COM569_H*_asset_sources.csv`).
+- **Footage:** owned Drive library (`edit/pull1.txt`, `pull2.txt`; many of the base ad's own b-roll originals are in "Youtube/Tiktok Content"), one TikTok creator clip (@kayladrobles) and two Mixkit clips from the sourcing agent (`edit/sourcing_tt.json`; licences: `out/COM569_H*_asset_sources.csv`).
 - **Edit:** `edit/build.py` (COM555 builder, base-ad caption system at 86 px, corner presenter, name card, typed title, user end card) + `edit/edl569.py`. Hard cuts; flash into the reveal; zoom blur into the toe-box, foam and stretch lines. Music = the base ad's own music stem (Demucs no_vocals), ~18 LU under the voice as in the base ad.
 - **Skechers:** logos blurred on the doctor's Skechers (keyframe), the Skechers 180 clip, the pink Skechers try-on (side S + outsole S) and the store Skechers in H3 (S, tongue, side tag, box wordmark): `edit/logos.py` template tracks. Hoka, New Balance, On and Brooks logos stay sharp.
 
@@ -20,3 +20,14 @@ VO P14 "Christmas Sale ... 60% off with free shipping ... fully HSA and FSA elig
 
 ## Spend
 Kie 1,656.6 credits of the 2,500 budget: 7 keyframe edits (nano-banana-pro 2K) 126.0; 12 lip-sync spans (kling/ai-avatar-pro, 75.8 s) 1,530.6. Revana $0 (balance $0.05: empty, skipped). VidLab $0. ElevenLabs ~8,400 characters (19-voice match + 8 takes). StefanBrain 2 turns. Atria 2 credits (MCP call fees).
+
+## Checks
+- Pacing (scripts/pacing.py, H1 master): median 1.63 s (base ad 1.67 s), 123 cuts incl. punch-ins, 0 % soft transitions.
+- Whole-ad sheet (1 frame / 2 s) of H1 and the first 20 s of H2/H3 against `reference/REF_breakdown.md`: fixed before delivery a readable Skechers S at the end of the pink try-on (window replaced), creator text burned into two On shots (punch-ins past it), the Nike toe-box clip on the On line, frozen presenter frames after short lip-sync clips.
+- Loudness: H1 -15.0, H2 -15.0, H3 -15.1 LUFS. End card whole from "Tap the link below", captions stop at its first frame.
+- Known small items: the H2 "a heavier woman" shot has a Disney castle in the background; the H1 hook's "what shoes are you wearing" is a 1.0 s list shot.
+
+## Delivered (v1, 2026-12-17)
+- Drive "(in review)": https://drive.google.com/drive/folders/16iWdsdwZMpcvTfQG8671ufwdVXz2uTPE (COM569_H1/H2/H3_final.mp4 1080x1920, 200.6 / 203.1 / 207.2 s, SRTs, licence sheets; sizes match local).
+- Review platform rows COM569-H1/H2/H3-v1 (in_review) carry the Drive file links: the asset upload was refused (store full at 1 GB); nothing deleted.
+- Card: In Review, Frame Link = the Drive folder, comment posted (+ licence correction reply).

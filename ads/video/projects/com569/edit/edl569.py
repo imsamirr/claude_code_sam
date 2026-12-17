@@ -41,7 +41,7 @@ HOOKS = {
         ("H2|for daily walking", C(13), 0.5, dict(cap_y=PIPCAP)),
         ("H2|on hard concrete.", C(30), 0.1, dict(cap_y=PIPCAP))],
  "H3": [("H3a|$165 for Hokas,", C(48), 0.2, dict(cap="top")),
-        ("H3a|$180 for On", C(46), 7.0, dict(cap="top")),
+        ("H3a|$180 for On", C(46), 7.0, dict(cap_y=1500, z=1.3, fy=1.0)),
         ("H3a|$140 for New", NB, 1.0, dict(cap="top")),
         ("H3a|plus Skechers,", C(41), 2.0, dict(cap="top")),
         ("H3a|all sitting in", C(0), 0.0, {}),
@@ -56,7 +56,7 @@ BODY = [
  ("P1|Most people start", "DOC:d1", 0, dict(cap_y=1500)),
  ("P1|They are affordable,", C(16), 0.3, dict(cap="top")),
  ("P1|and that memory", C(33), 0.3, dict(cap="top")),
- ("P1|when you first", C(33), 3.0, dict(cap="top")),
+ ("P1|amazing when you", PAIN_AFTER, 2.0, {}),
  # P2 memory foam goes flat
  ("P2|But that is", C(10), 0.5, {}),
  ("P2|before setting a", STREET, 0.5, {}),
@@ -99,7 +99,7 @@ BODY = [
  ("P8|and honestly,", C(46), 1.5, {}),
  # P9 narrow toe box
  ("P9|But trying to", C(14), 0.3, {}),
- ("P9|and that is", C(61), 7.0, dict(cap="top", z=1.15, fy=0.8)),
+ ("P9|and that is", C(61), 7.0, dict(cap="top", z=1.35, fy=1.0)),
  ("P9|For a heavier", HARD_TIME, 1.5, {}),
  ("P9|you need a", HARD_TIME, 9.0, {}),
  # P10 the turn and the reveal
