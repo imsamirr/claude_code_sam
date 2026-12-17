@@ -1,0 +1,86 @@
+[
+ {
+  "id": "dP1a",
+  "model": "volcengine/video-to-video-lip-sync",
+  "input": {
+   "mode": "lite",
+   "video_url": "file:gen/doc/src_dP1a.mp4",
+   "audio_url": "file:gen/doc/dP1a.wav",
+   "align_audio": true,
+   "align_audio_reverse": true
+  },
+  "ext": "mp4"
+ },
+ {
+  "id": "dP1b",
+  "model": "volcengine/video-to-video-lip-sync",
+  "input": {
+   "mode": "lite",
+   "video_url": "file:gen/doc/src_dP1b.mp4",
+   "audio_url": "file:gen/doc/dP1b.wav",
+   "align_audio": true,
+   "align_audio_reverse": true
+  },
+  "ext": "mp4"
+ },
+ {
+  "id": "dP2",
+  "model": "volcengine/video-to-video-lip-sync",
+  "input": {
+   "mode": "lite",
+   "video_url": "file:gen/doc/src_dP2.mp4",
+   "audio_url": "file:gen/doc/dP2.wav",
+   "align_audio": true,
+   "align_audio_reverse": true
+  },
+  "ext": "mp4"
+ },
+ {
+  "id": "dP3",
+  "model": "volcengine/video-to-video-lip-sync",
+  "input": {
+   "mode": "lite",
+   "video_url": "file:gen/doc/src_dP3.mp4",
+   "audio_url": "file:gen/doc/dP3.wav",
+   "align_audio": true,
+   "align_audio_reverse": true
+  },
+  "ext": "mp4"
+ },
+ {
+  "id": "dP4",
+  "model": "volcengine/video-to-video-lip-sync",
+  "input": {
+   "mode": "lite",
+   "video_url": "file:gen/doc/src_dP4.mp4",
+   "audio_url": "file:gen/doc/dP4.wav",
+   "align_audio": true,
+   "align_audio_reverse": true
+  },
+  "ext": "mp4"
+ },
+ {
+  "id": "dP5",
+  "model": "volcengine/video-to-video-lip-sync",
+  "input": {
+   "mode": "lite",
+   "video_url": "file:gen/doc/src_dP5.mp4",
+   "audio_url": "file:gen/doc/dP5.wav",
+   "align_audio": true,
+   "align_audio_reverse": true
+  },
+  "ext": "mp4"
+ },
+ {
+  "id": "dP6",
+  "model": "volcengine/video-to-video-lip-sync",
+  "input": {
+   "mode": "lite",
+   "video_url": "file:gen/doc/src_dP6.mp4",
+   "audio_url": "file:gen/doc/dP6.wav",
+   "align_audio": true,
+   "align_audio_reverse": true
+  },
+  "ext": "mp4"
+ }
+]

@@ -1,0 +1,40 @@
+{
+ "_up": {
+  "gen/doc/src_dP1a.mp4|4028776|1797477361": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com500/src_dP1a.mp4",
+  "gen/doc/dP1a.wav|649964|1797477342": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com500/dP1a.wav",
+  "gen/doc/src_dP1b.mp4|1541601|1797477902": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com500/src_dP1b.mp4",
+  "gen/doc/dP1b.wav|255404|1797477881": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com500/dP1b.wav",
+  "gen/doc/src_dP2.mp4|2594216|1797477910": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com500/src_dP2.mp4",
+  "gen/doc/dP2.wav|349484|1797477881": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com500/dP2.wav",
+  "gen/doc/src_dP3.mp4|2246778|1797477915": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com500/src_dP3.mp4",
+  "gen/doc/dP3.wav|355970|1797477881": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com500/dP3.wav",
+  "gen/doc/src_dP6.mp4|2398358|1797477926": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com500/src_dP6.mp4",
+  "gen/doc/dP6.wav|362924|1797477881": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com500/dP6.wav"
+ },
+ "dP1a": {
+  "task": "74afe4e8a7fe8d2108c192ce8c421996",
+  "model": "volcengine/video-to-video-lip-sync",
+  "url": "https://tempfile.aiquickdraw.com/volcengine-video-to-video-lip-sync/1797478088083-oz1qqp111t.mp4",
+  "credits": 48.0
+ },
+ "dP1b": {
+  "task": "8b75ed1e02bf397ddf64b7e388441be3",
+  "model": "volcengine/video-to-video-lip-sync",
+  "url": "https://tempfile.aiquickdraw.com/volcengine-video-to-video-lip-sync/1797478574164-jx72u876gj.mp4",
+  "credits": 16.0
+ },
+ "dP2": {
+  "task": null,
+  "model": "volcengine/video-to-video-lip-sync",
+  "fail": "The server is busy, please try again later"
+ },
+ "dP3": {
+  "task": null,
+  "model": "volcengine/video-to-video-lip-sync",
+  "fail": "The server is busy, please try again later"
+ },
+ "dP6": {
+  "task": "87cf4709a8410b69d4f0ca2270f129bc",
+  "model": "volcengine/video-to-video-lip-sync"
+ }
+}

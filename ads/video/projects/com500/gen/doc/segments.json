@@ -1,0 +1,44 @@
+{
+ "dP1a": {
+  "take": "bodyA",
+  "take_t0": 0.0,
+  "dur": 6.77,
+  "key": ""
+ },
+ "dP1b": {
+  "take": "bodyA",
+  "take_t0": 9.27,
+  "dur": 2.66,
+  "key": ""
+ },
+ "dP2": {
+  "take": "bodyA",
+  "take_t0": 25.79,
+  "dur": 3.64,
+  "key": ""
+ },
+ "dP3": {
+  "take": "bodyA",
+  "take_t0": 38.27,
+  "dur": 3.708,
+  "key": ""
+ },
+ "dP4": {
+  "take": "bodyB",
+  "take_t0": 0.0,
+  "dur": 2.03,
+  "key": ""
+ },
+ "dP5": {
+  "take": "bodyB",
+  "take_t0": 11.91,
+  "dur": 2.0,
+  "key": ""
+ },
+ "dP6": {
+  "take": "bodyB",
+  "take_t0": 27.34,
+  "dur": 3.78,
+  "key": ""
+ }
+}

@@ -1,0 +1,1 @@
+[{"id": "dP3", "model": "volcengine/video-to-video-lip-sync", "input": {"mode": "lite", "video_url": "file:gen/doc/src_dP3.mp4", "audio_url": "file:gen/doc/dP3.wav", "align_audio": true, "align_audio_reverse": true}, "ext": "mp4"}]
