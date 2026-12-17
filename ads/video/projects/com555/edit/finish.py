@@ -4,12 +4,11 @@ import csv, json, re, subprocess, sys
 from pathlib import Path
 P = Path(__file__).resolve().parent.parent; OUT = P / "out"
 def origin(src):
-    if src.startswith("DOC:"): return "Actor take (Drive New Content/2025/Female Actor #6, Debra) re-mouthed with Kie volcengine lip-sync", "owned actor footage"
-    if src == "END": return "User's end card CW_Endcard_2.mp4", "owned"
+    if src.startswith("DOC:"): return "Dr. Sara Adams (brand AI character, COM514 clips) re-mouthed with Kie volcengine lip-sync", "owned (generated)"
+    if src == "END": return "End card drawn over library shot OSCS_Cushion_01", "owned"
     if src == "STICK": return "Offer sticker over blurred library shot", "owned"
-    if "s_run" in src or "run" in src or "hosp" in src: return "Kie nano-banana-2 still", "owned (generated)"
-    if "home_sale" in src or "product_hsa" in src: return "Live site capture 2026-12-16 (comfortorthowear.com)", "owned"
-    if "calendar" in src: return "Drawn calendar graphic", "owned"
+    if src.startswith("tiktok/"): return "TikTok creator clip (see edit/sourcing_tt.json for creator + URL)", "LICENCE NEEDED before launch"
+    if "walking_nurses" in src or src.endswith(("hoka.mp4", "brooks.mp4", "new_balance.mp4")): return "Drive 'Youtube/Tiktok Content' (creator clip saved in our library)", "check licence before launch"
     return "ComfortWear Drive library", "owned"
 def run(h):
     raw, fin = OUT / f"COM555_{h}_raw.mp4", OUT / f"COM555_{h}_final.mp4"
