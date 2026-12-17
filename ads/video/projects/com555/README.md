@@ -25,3 +25,7 @@ VO P10-P12, sticker, end card: Holiday Sale 60% off sitewide + free shipping, 30
 
 ## Spend
 Kie 100 credits (lip-sync dH1 32, d2 32, dH2 24; Suno music 12); failed lip-sync jobs not charged. Revana $0, VidLab $0. ElevenLabs ~3,300 characters (6 takes). StefanBrain 1 turn. Atria 2 credits (MCP call fees).
+
+## v2 (2026-12-17, after the Kie top-up; dispatcher raised the cap to 1,000)
+Volcengine lip-sync still answered "server busy" (not charged), so the five missing spans (d3 Hoka, d4 Brooks corner, d5 New Balance, d6 reveal, dH3 H3 corner) were made with Kie kling/ai-avatar-pro (`gen/make_avatar.py`, keyframes `gen/doc2/<key>_1080.jpg` = closed-mouth frames of her COM514 clips with the real logos, K0 for the no-shoe corners): 376.4 credits (d3 114.7, d4 82.5, d6 72.3, dH3 59.6, d5 47.3), quote 376. Jump scan clean on all five (max diff 3.2-6.5). Corner cut-outs dH3, d4 by `gen/pip.py`. All three hooks re-rendered (-15.1 LUFS); Drive masters, SRTs and the licence sheet replaced in place with `edit/drive_replace.py` (same file ids and links). Review rows COM555-H*-v2 in_review (Drive links, the asset store is still full), v1 rows superseded. Card stays In Review, Frame Link -> #COM555-H1-v2, comment posted.
+Spend total: Kie ~476 credits (volcengine 88, Kling 376.4, music 12).
