@@ -1,0 +1,50 @@
+{
+ "dH1": {
+  "take": "H1",
+  "take_t0": 0.0,
+  "dur": 4.05,
+  "key": ""
+ },
+ "d2": {
+  "take": "bodyA",
+  "take_t0": 7.49,
+  "dur": 4.075,
+  "key": ""
+ },
+ "d3": {
+  "take": "bodyA",
+  "take_t0": 23.57,
+  "dur": 5.68,
+  "key": ""
+ },
+ "d4": {
+  "take": "bodyA",
+  "take_t0": 41.19,
+  "dur": 4.085,
+  "key": ""
+ },
+ "d5": {
+  "take": "bodyA",
+  "take_t0": 58.93,
+  "dur": 2.34,
+  "key": ""
+ },
+ "d6": {
+  "take": "bodyB",
+  "take_t0": 2.77,
+  "dur": 3.58,
+  "key": ""
+ },
+ "dH2": {
+  "take": "H2",
+  "take_t0": 0.0,
+  "dur": 3.63,
+  "key": ""
+ },
+ "dH3": {
+  "take": "H3",
+  "take_t0": 0.0,
+  "dur": 2.95,
+  "key": ""
+ }
+}

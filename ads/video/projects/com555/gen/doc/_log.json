@@ -1,0 +1,40 @@
+{
+ "_up": {
+  "gen/doc/src_dH1.mp4|2991837|1797477980": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com555/src_dH1.mp4",
+  "gen/doc/dH1.wav|388844|1797477975": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com555/dH1.wav",
+  "gen/doc/src_d2.mp4|3350786|1797477986": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com555/src_d2.mp4",
+  "gen/doc/d2.wav|391244|1797477975": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com555/d2.wav",
+  "gen/doc/src_d3.mp4|3324966|1797477992": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com555/src_d3.mp4",
+  "gen/doc/d3.wav|545324|1797477975": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com555/d3.wav",
+  "gen/doc/src_d4.mp4|2995005|1797477997": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com555/src_d4.mp4",
+  "gen/doc/d4.wav|392204|1797477975": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com555/d4.wav",
+  "gen/doc/src_d5.mp4|1701665|1797478000": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com555/src_d5.mp4",
+  "gen/doc/d5.wav|224684|1797477975": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com555/d5.wav"
+ },
+ "dH1": {
+  "task": "ad0b21f61e84bc89b6a378fc3873f860",
+  "model": "volcengine/video-to-video-lip-sync",
+  "url": "https://tempfile.aiquickdraw.com/volcengine-video-to-video-lip-sync/1797478084806-55p8a7hdv89.mp4",
+  "credits": 32.0
+ },
+ "d2": {
+  "task": "02c78586db3241c25c46f1b86c3dd678",
+  "model": "volcengine/video-to-video-lip-sync",
+  "url": "https://tempfile.aiquickdraw.com/volcengine-video-to-video-lip-sync/1797478723991-ulow95ek0ds.mp4",
+  "credits": 32.0
+ },
+ "d3": {
+  "task": null,
+  "model": "volcengine/video-to-video-lip-sync",
+  "fail": "The server is busy, please try again later"
+ },
+ "d4": {
+  "task": null,
+  "model": "volcengine/video-to-video-lip-sync",
+  "fail": "The server is busy, please try again later"
+ },
+ "d5": {
+  "task": "6832b8d4e4ecc9d2f8c5ca9b70c06df7",
+  "model": "volcengine/video-to-video-lip-sync"
+ }
+}
