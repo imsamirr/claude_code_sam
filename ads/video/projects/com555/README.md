@@ -13,3 +13,15 @@ Card: https://app.notion.com/p/43923caff44481d88eb5f2b27f83f29b · Brief: https:
 
 ## Rebuild
 `python edit/libindex.py` -> `python edit/pull.py edit/pull1.txt` -> TikTok clips from `edit/sourcing_tt.json` (scripts/tt_pull.sh) -> presenter sources: Revana ids in `../com514/gen/doc/batch.json` (get_video_link) and Kie URLs in `../com514/gen/doc2/tasks.json` into `gen/docsrc/` -> lip-sync clips from the URLs in `gen/doc/_log.json` -> `python gen/pip.py dH1 dH2 dH3 d4` -> `python edit/logos.py` -> `python edit/build.py render H1|H2|H3` -> `python edit/finish.py H1 H2 H3`.
+
+## Delivered (v1, 2026-12-17)
+Drive "(in review)": https://drive.google.com/drive/folders/15Xjy88FKjY5HdtLgdNMH5pPjA4tNUZz- (H1 3:11, H2 3:14, H3 3:15, 1080x1920, -15.1 LUFS, SRTs, licence sheet). Review rows COM555-H1/H2/H3-v1 (in_review) carry Drive links: the review artifact's 1 GB asset store is full (upload refused; nothing deleted). Card -> In Review, Frame Link set, comment posted.
+
+## Presenter spans (blocker)
+Kie volcengine lip-sync answered "server busy" to 6+14 retry rounds, then the shared Kie balance fell to 28.72 (402 "Credits insufficient"); Revana $0.05, VidLab $0. Lip-synced: dH1 (H1 corner), dH2 (H2 corner), d2 (Skechers). Fallback in v1 (`edl555.py` DOCS/HAVE, switches back automatically when a clip exists): d3 Hoka, d5 New Balance, d6 reveal = closed-mouth freeze of her COM514 clip holding the shoe (real logo) with a slow push-in; dH3 (H3 corner) and d4 (Brooks corner) left out. To finish: re-run `gen/lip_seq.sh` (IDS d3 d4 d5 d6 dH3; quote 40+32+16+24+16 = 128 Kie credits at 8/s), `python gen/pip.py dH3 d4`, re-render, re-deliver as v2.
+
+## Offer audit
+VO P10-P12, sticker, end card: Holiday Sale 60% off sitewide + free shipping, 30-day money-back guarantee, HSA/FSA eligible (live site 2026-12-17). No end date (Dec 31 dropped), no 45 days, no Black Friday, no shipping speed. Doctor name: Dr. Sara Adams only (named in the brief and the user's comment; brand AI character).
+
+## Spend
+Kie 100 credits (lip-sync dH1 32, d2 32, dH2 24; Suno music 12); failed lip-sync jobs not charged. Revana $0, VidLab $0. ElevenLabs ~3,300 characters (6 takes). StefanBrain 1 turn. Atria 2 credits (MCP call fees).
