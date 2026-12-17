@@ -3,7 +3,11 @@ anchor = "<section>|<first words of the line the cut lands on>". Words: StefanBr
 src: DOC:<seg> = Dr. Sara Adams (the brand's AI podiatrist character from COM514, not a real doctor), her COM514 clips
 re-mouthed to our VO with Kie volcengine video-to-video lip-sync; PIP = the same, cut out (rembg) in the corner over b-roll.
 lib/ = owned Drive library; STICK = offer sticker; END = end card."""
+import os
 L, D = "lib/", "gen/docsrc/"
+HAVE = lambda seg: os.path.exists(os.path.join(os.path.dirname(__file__), "..", "gen", "doc", seg + ".mp4"))
+# v1 fallback while Kie's lip-sync model answers "server busy": a closed-mouth freeze of her COM514 clip holding the shoe (real logo), slow push-in
+DOCS = lambda seg, still: ("DOC:" + seg) if HAVE(seg) else ("gen/stills/" + still + ".mp4")
 
 # presenter segments: sections, optional from/until anchors, the COM514 clip used as the lip-sync source and its in-point
 DOC = {
@@ -18,7 +22,7 @@ DOC = {
 }
 
 # corner cut-out spans (gen/pip.py makes the matte frames): bottom-left, as the reference hook (and the Brooks intro, which has no shoe in her hands)
-PIP = {"dH1": dict(x=-70), "dH2": dict(x=-70), "dH3": dict(x=-70), "d4": dict(x=-70)}
+PIP = {k: dict(x=-70) for k in ("dH1", "dH2", "dH3", "d4") if HAVE(k)}
 
 # words on screen: StefanBrain (edit/sb/COM555_script.md)
 HEADLINE = {
@@ -26,7 +30,7 @@ HEADLINE = {
  "H2": dict(text="STOP SIZING UP/YOUR WORK SHOES/FOR BUNIONS", red=["BUNIONS"], until=3.0, y=290),
  "H3": dict(text="8 HOURS INTO A SHIFT/AND YOUR BIG TOE/FEELS ON FIRE?", red=["BIG", "TOE", "FIRE?"], until=3.0, y=290),
 }
-LOWER3 = {h: dict(text=("DR. SARA ADAMS", "PODIATRIST (DPM)"), t0=0.3, t1=3.0, x=330, y=1250) for h in ("H1", "H2", "H3")}
+LOWER3 = {h: dict(text=("DR. SARA ADAMS", "PODIATRIST (DPM)"), t0=0.3, t1=3.0, x=330, y=1250) for h in ("H1", "H2", "H3") if HAVE("d" + h)}
 X = lambda at=0.0, x=540, y=760, r=170: dict(kind="x", at=at, x=x, y=y, r=r)
 TICK = lambda at=0.0, x=540, y=760, r=150: dict(kind="tick", at=at, x=x, y=y, r=r)
 T, TT = "tiktok/HOOK_A/", "tiktok/"
@@ -68,8 +72,8 @@ BODY = [
  ("P2|That narrow slant", L + "Bunion_Animation.mp4", 2.2, dict(cap_y=1560)),
  ("P2|rubbing the inflamed", L + "Broll_nurse_walking_in_pain.MOV", 4.0, {}),
  # P3 Hoka
- ("P3|Taking spot number", "DOC:d3", 0, dict(cap_y=1560)),
- ("P3|around one hundred", "DOC:d3", 0, dict(cap_y=1560, z=1.18, fy=0.25)),
+ ("P3|Taking spot number", DOCS("d3", "S_hoka"), 0, dict(cap_y=1560)),
+ ("P3|around one hundred", DOCS("d3", "S_hoka"), 0, dict(cap_y=1560, z=1.18, fy=0.25)),
  ("P3|Nurses buy them", L + "hoka.mp4", 0.0, dict(cap="top")),
  ("P3|But the front", L + "hoka.mp4", 7.0, dict(cap="top", z=1.45, fx=0.3, fy=0.55, mark=X(0.5, y=1150))),
  ("P3|After hours on", L + "Taking_shoe_off_in_car", 1.0, {}),
@@ -81,14 +85,14 @@ BODY = [
  ("P4|Sizing up doesn't", L + "Taking_off_shoes_rubbing_heel.MOV", 0.5, {}),
  ("P4|while keeping the", L + "OSCS_Old_shoes_01.MOV", 0.5, dict(cap="top")),
  # P5 New Balance
- ("P5|And the top", "DOC:d5", 0, dict(cap_y=1560)),
+ ("P5|And the top", DOCS("d5", "S_nb"), 0, dict(cap_y=1560)),
  ("P5|They feel great", L + "new_balance.mp4", 0.5, dict(cap="top")),
  ("P5|But after standing", L + "Broll_nurse_walking_slowly_in_pain_.mp4", 0.0, {}),
  ("P5|With no room", L + "new_balance.mp4", 6.0, dict(cap="top", z=1.4, fy=0.7, mark=X(0.6, y=1250))),
  ("P5|that morning fit", L + "Larissa_Mom_Foot_pain_01.MOV", 3.0, {}),
  # P6 reveal
  ("P6|So which shoe", L + "Broll_nurse_pushing_an_elderly_in_a_wheelchair_while_wearing_CW_shoes.MOV", 30.0, dict(dim=0.5, title="THE NURSES' TOP CHOICE")),
- ("P6|The clear favorite", "DOC:d6", 0, dict(cap_y=1560, flash=1)),
+ ("P6|The clear favorite", DOCS("d6", "S_ours"), 0, dict(cap_y=1560, flash=1)),
  ("P6|It wasn't the", L + "Broll_nurse_holding_and_showing_off_CW_shoes.MOV", 0.5, {}),
  ("P6|but it's the", L + "Broll_nurse_happily_showing_CW_shoes.MOV", 0.5, {}),
  # P7 toe box

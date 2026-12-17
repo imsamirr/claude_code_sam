@@ -55,7 +55,8 @@
   "fail": "The server is busy, please try again later"
  },
  "dH3": {
-  "task": "db8ecafbaca46a977a8813682e38e122",
-  "model": "volcengine/video-to-video-lip-sync"
+  "task": null,
+  "model": "volcengine/video-to-video-lip-sync",
+  "fail": "The server is busy, please try again later"
  }
 }
