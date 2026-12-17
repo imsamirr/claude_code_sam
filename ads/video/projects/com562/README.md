@@ -1,0 +1,19 @@
+# COM562: COM55 iteration, podiatrist ranks rival shoes (arthritis angle), v1
+
+Card: https://app.notion.com/p/43823caff4448116a8d8d22b4152a677 · Brief: https://app.notion.com/p/43723caff44481478859c7c7a26dedf7 · Source: COM55 (the brief page's attached video, 75.8 s) · Study: `reference/REF_breakdown.md`.
+
+- **Copy:** StefanBrain's script from the brief, with its claims pass applied (`edit/sb/COM562_claims_pass.md`, chat chat_fbfaa7795b66416eb603216ce896eec0). Persona: nurses, teachers and anyone on their feet all day, arthritis angle.
+- **Hooks:** a silent 2.5 s opener (COM55 frames 0-74: the doctor pointing, cut out with rembg u2net_human_seg) over a blurred real product photo from the live store (`stock/prod`): H1 Arthritis = navy/blue side view (25), H2 Neuropathy = burgundy (27), H3 Flat Feet = grey/pink top view (36). The super is a white rounded box (82 px).
+- **Body (identical in all three):** COM55's recorded lines where the words match. The new doctor lines use a Kie seed-audio clone of her voice (`edit/make_vo.py`, `edit/eq_vo.py`, picked by speaker similarity 0.84-0.90 plus exact words) and are lip-synced on her own COM55 takes with Kie volcengine (S, H, N, B, V; clean on a jump scan). The male brand names are COM55's own audio. "Ortho Stretch" is cut (brand = Comfortwear).
+- **Rivals:** COM55's burned cut-outs are filled with her scrub navy, then sharp cut-outs with real logos go on top at 700-760 px. Hoka, NB and Brooks come from `../sciatica_v1/edit/gfx`; Vionic and Orthofeet are COM55's own cut-outs with the wordmark restored (Kie nano-banana-pro). Skechers is COM55's cut-out with only the logo blurred (the heel badge `SK_BADGE` too). The score label sits under the shoe; captions are 86 px white with an outline.
+- **B-roll:** COM55's owned b-roll (insole press, park walk, toe-box arrows, cramped feet, scale, slip test, garden) plus the Drive library (senior putting on CW shoes, Susan stepping in and arch close-up, happy dance, Brenda stretching knit, park walk toward the camera, thumbs-up, holding the shoe). Women only.
+- **Offer:** 60% OFF + FREE SHIPPING sticker, HSA/FSA card, 30-day seal, own end card (no holiday wording, no price).
+- **Masters:** `out/COM562_H{1,2,3}_final.mp4` (-15 LUFS, 107.4 s) + SRT; Drive "(in review)": https://drive.google.com/drive/folders/1WJugbjucpba3G8nKCgodC1vrOGvkZ3HL. Review rows COM562-H1/H2/H3-v1 point to the Drive files because the platform's 1 GB store refused the upload.
+
+## Spend
+- Revana: $0 (about $0.05 left, treated as empty). VidLab: $0.
+- Kie: about 432 credits of the 2,500 budget. Voice clone, 39 takes: 140. Lip-sync: 256 (5 spans plus one Skechers redo after a jump scan caught the cut-out switch in the source). Logo edits: 36.
+- StefanBrain: 1 turn. ElevenLabs: 0.
+
+## Rebuild
+`python edit/build.py plan`, then `python edit/build.py render H1|H2|H3`, then `python edit/deliver.py H1 H2 H3`. Media is not in git: get COM55 from the brief page, the stems with `demucs --two-stems=vocals`, b-roll with `edit/pull_lib.py`, and the generated files from the URLs in the `gen/*/_log.json` files.
