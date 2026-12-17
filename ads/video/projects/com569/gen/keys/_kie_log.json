@@ -1,0 +1,81 @@
+{
+ "_uploads": {
+  "gen/keys/ref_114.0.jpg|110590|1797523947": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1797523947_ref_114.0.jpg",
+  "gen/keys/ref_13.3.jpg|98153|1797523946": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1797523946_ref_13.3.jpg",
+  "gen/keys/ref_34.6.jpg|119136|1797523946": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1797523946_ref_34.6.jpg",
+  "gen/keys/ref_62.4.jpg|102393|1797523946": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1797523946_ref_62.4.jpg",
+  "gen/keys/ref_83.4.jpg|105563|1797523947": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1797523947_ref_83.4.jpg"
+ },
+ "K_clinic": {
+  "task": "3a7b6d893a1ea3f40fa9a4ae0a839787",
+  "kind": "image",
+  "prompt": "Keep the woman exactly as she is: same face, same long dark wavy hair, same teal-blue scrubs and stethoscope, same expression, same framing and camera angle, same exam-room background. Remove every piece of text and caption from the image completely, leaving clean picture where the text was. Remove the two shoes she is holding; her hands now rest relaxed and together on the desk in front of her at the bottom of the frame. Photorealistic, same lighting.",
+  "state": "success",
+  "t": 1797523973.426524,
+  "url": "https://tempfile.aiquickdraw.com/1fb38189/a4dd715ecad88e4a5e3bea954cbc9cbf.png",
+  "credits": 18.0
+ },
+ "K_green": {
+  "task": "ceb2ce981376b4db6eae02c488d6cb2b",
+  "kind": "image",
+  "prompt": "Keep the woman exactly as she is: same face, same long dark wavy hair, same teal-blue scrubs and stethoscope, same expression, same framing and camera angle, same exam-room background. Remove every piece of text and caption from the image completely, leaving clean picture where the text was. Remove the two shoes she is holding; her hands rest relaxed and together in front of her at the bottom of the frame. Replace the entire background (room, desk, chair, walls) with one flat, perfectly uniform chroma-key green colour (#00B140) with no shadows or gradients. Photorealistic person, clean hair edges.",
+  "state": "success",
+  "t": 1797523975.5738676,
+  "url": "https://tempfile.aiquickdraw.com/f885df69/23a64d0173406069ebc095634055a0f1.png",
+  "credits": 18.0
+ },
+ "K_skx": {
+  "task": "4def9f7a62b6cc432b8e831eea244fe1",
+  "kind": "image",
+  "prompt": "Keep the woman exactly as she is: same face, same long dark wavy hair, same teal-blue scrubs and stethoscope, same expression, same framing and camera angle, same exam-room background. Remove every piece of text and caption from the image completely, leaving clean picture where the text was. Keep the dark navy sneaker she is holding exactly as it is. Photorealistic, same lighting.",
+  "state": "success",
+  "t": 1797523978.529838,
+  "url": "https://tempfile.aiquickdraw.com/d9475bdf/563f3773d019192fcc6be312899323aa.png",
+  "credits": 18.0
+ },
+ "K_hoka": {
+  "task": "1d105e9222d7027e28a389523246e1f7",
+  "kind": "image",
+  "prompt": "Keep the woman exactly as she is: same face, same long dark wavy hair, same teal-blue scrubs and stethoscope, same expression, same framing and camera angle, same exam-room background. Remove every piece of text and caption from the image completely, leaving clean picture where the text was. Keep the two pink Hoka running shoes she is holding exactly as they are, with the HOKA logo sharp and readable. Photorealistic, same lighting.",
+  "state": "success",
+  "t": 1797523981.7614837,
+  "url": "https://tempfile.aiquickdraw.com/ea882ac1/fb5ecc7c4710a457190fa5f5bce2ca62.png",
+  "credits": 18.0
+ },
+ "K_nb": {
+  "task": "31da5e3a88e2d7a8b0dfae18a507e6f1",
+  "kind": "image",
+  "prompt": "Keep the woman exactly as she is: same face, same long dark wavy hair, same teal-blue scrubs and stethoscope, same expression, same framing and camera angle, same exam-room background. Remove every piece of text and caption from the image completely, leaving clean picture where the text was. Replace the pink Nike sneakers she is holding with a pair of grey and white New Balance Fresh Foam X 880 women's running shoes with a thick foam midsole, held the same way at the same size, with the big New Balance 'N' logo sharp and readable on the side of the shoe. Photorealistic, same lighting.",
+  "state": "success",
+  "t": 1797523984.7770617,
+  "url": "https://tempfile.aiquickdraw.com/c147d11d/aae92da2018bf389ca240050d22eb48e.png",
+  "credits": 18.0
+ },
+ "K_on": {
+  "task": "19ae6abd9ec892a9d24304f57f0b844d",
+  "kind": "image",
+  "prompt": "Keep the woman exactly as she is: same face, same long dark wavy hair, same teal-blue scrubs and stethoscope, same expression, same framing and camera angle, same exam-room background. Remove every piece of text and caption from the image completely, leaving clean picture where the text was. Keep the white On Cloud running shoes she is holding exactly as they are, with the On logo sharp. Photorealistic, same lighting.",
+  "state": "success",
+  "t": 1797523987.9583282,
+  "url": "https://tempfile.aiquickdraw.com/9fa6777e/ad38ef3910a1644d49d0843708e4da7a.png",
+  "credits": 18.0
+ },
+ "K_cw": {
+  "task": "7d81cfb7ddeb87d4a0778098f81ce8ac",
+  "kind": "image",
+  "prompt": "Keep the woman exactly as she is: same face, same long dark wavy hair, same teal-blue scrubs and stethoscope, same expression, same framing and camera angle, same exam-room background. Remove every piece of text and caption from the image completely, leaving clean picture where the text was. Keep the black and purple knit sneakers she is holding exactly as they are. Photorealistic, same lighting.",
+  "state": "success",
+  "t": 1797523989.8775926,
+  "url": "https://tempfile.aiquickdraw.com/0f166be6/e5f8a0312b80e3cbb875a9f83c9001da.png",
+  "credits": 18.0
+ },
+ "_spend": [
+  {
+   "jobs": "gen/keys.json",
+   "before": 9168.73,
+   "after": 8950.73,
+   "used": 218.0,
+   "at": "2026-12-17 16:14:25"
+  }
+ ]
+}

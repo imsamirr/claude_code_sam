@@ -1,0 +1,86 @@
+{
+ "dH1": {
+  "take": "H1",
+  "ss": 0,
+  "to": 11.153,
+  "key": "K_green",
+  "dur": 11.15
+ },
+ "dH2": {
+  "take": "H2",
+  "ss": 0,
+  "to": 13.652,
+  "key": "K_green",
+  "dur": 13.65
+ },
+ "dH3": {
+  "take": "H3b",
+  "ss": 0,
+  "to": 2.869,
+  "key": "K_clinic",
+  "dur": 2.87
+ },
+ "d1": {
+  "take": "bodyA",
+  "ss": 0,
+  "to": 2.72,
+  "key": "K_skx_b",
+  "dur": 2.72
+ },
+ "d3": {
+  "take": "bodyA",
+  "ss": 25.07,
+  "to": 28.72,
+  "key": "K_hoka",
+  "dur": 3.65
+ },
+ "d6": {
+  "take": "bodyA",
+  "ss": 57.2,
+  "to": 61.9,
+  "key": "K_nb",
+  "dur": 4.7
+ },
+ "d8": {
+  "take": "bodyB",
+  "ss": 0,
+  "to": 3.5,
+  "key": "K_on",
+  "dur": 3.5
+ },
+ "d10": {
+  "take": "bodyB",
+  "ss": 31.55,
+  "to": 35.78,
+  "key": "K_cw",
+  "dur": 4.23
+ },
+ "d13": {
+  "take": "bodyB",
+  "ss": 55.8,
+  "to": 60.25,
+  "key": "K_cw",
+  "dur": 4.45
+ },
+ "dC1": {
+  "take": "bodyB",
+  "ss": 60.1,
+  "to": 69.5,
+  "key": "K_cw",
+  "dur": 9.4
+ },
+ "dC2": {
+  "take": "bodyB",
+  "ss": 69.7,
+  "to": 77.75,
+  "key": "K_cw",
+  "dur": 8.05
+ },
+ "dE": {
+  "take": "bodyB",
+  "ss": 88.5,
+  "to": 95.9,
+  "key": "K_cw",
+  "dur": 7.4
+ }
+}

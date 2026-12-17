@@ -1,0 +1,79 @@
+[
+ {
+  "id": "K_clinic",
+  "refs": [
+   "gen/keys/ref_114.0.jpg"
+  ],
+  "prompt": "Keep the woman exactly as she is: same face, same long dark wavy hair, same teal-blue scrubs and stethoscope, same expression, same framing and camera angle, same exam-room background. Remove every piece of text and caption from the image completely, leaving clean picture where the text was. Remove the two shoes she is holding; her hands now rest relaxed and together on the desk in front of her at the bottom of the frame. Photorealistic, same lighting.",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "9:16"
+ },
+ {
+  "id": "K_green",
+  "refs": [
+   "gen/keys/ref_114.0.jpg"
+  ],
+  "prompt": "Keep the woman exactly as she is: same face, same long dark wavy hair, same teal-blue scrubs and stethoscope, same expression, same framing and camera angle, same exam-room background. Remove every piece of text and caption from the image completely, leaving clean picture where the text was. Remove the two shoes she is holding; her hands rest relaxed and together in front of her at the bottom of the frame. Replace the entire background (room, desk, chair, walls) with one flat, perfectly uniform chroma-key green colour (#00B140) with no shadows or gradients. Photorealistic person, clean hair edges.",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "9:16"
+ },
+ {
+  "id": "K_skx",
+  "refs": [
+   "gen/keys/ref_13.3.jpg"
+  ],
+  "prompt": "Keep the woman exactly as she is: same face, same long dark wavy hair, same teal-blue scrubs and stethoscope, same expression, same framing and camera angle, same exam-room background. Remove every piece of text and caption from the image completely, leaving clean picture where the text was. Keep the dark navy sneaker she is holding exactly as it is. Photorealistic, same lighting.",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "9:16"
+ },
+ {
+  "id": "K_hoka",
+  "refs": [
+   "gen/keys/ref_34.6.jpg"
+  ],
+  "prompt": "Keep the woman exactly as she is: same face, same long dark wavy hair, same teal-blue scrubs and stethoscope, same expression, same framing and camera angle, same exam-room background. Remove every piece of text and caption from the image completely, leaving clean picture where the text was. Keep the two pink Hoka running shoes she is holding exactly as they are, with the HOKA logo sharp and readable. Photorealistic, same lighting.",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "9:16"
+ },
+ {
+  "id": "K_nb",
+  "refs": [
+   "gen/keys/ref_62.4.jpg"
+  ],
+  "prompt": "Keep the woman exactly as she is: same face, same long dark wavy hair, same teal-blue scrubs and stethoscope, same expression, same framing and camera angle, same exam-room background. Remove every piece of text and caption from the image completely, leaving clean picture where the text was. Replace the pink Nike sneakers she is holding with a pair of grey and white New Balance Fresh Foam X 880 women's running shoes with a thick foam midsole, held the same way at the same size, with the big New Balance 'N' logo sharp and readable on the side of the shoe. Photorealistic, same lighting.",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "9:16"
+ },
+ {
+  "id": "K_on",
+  "refs": [
+   "gen/keys/ref_83.4.jpg"
+  ],
+  "prompt": "Keep the woman exactly as she is: same face, same long dark wavy hair, same teal-blue scrubs and stethoscope, same expression, same framing and camera angle, same exam-room background. Remove every piece of text and caption from the image completely, leaving clean picture where the text was. Keep the white On Cloud running shoes she is holding exactly as they are, with the On logo sharp. Photorealistic, same lighting.",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "9:16"
+ },
+ {
+  "id": "K_cw",
+  "refs": [
+   "gen/keys/ref_114.0.jpg"
+  ],
+  "prompt": "Keep the woman exactly as she is: same face, same long dark wavy hair, same teal-blue scrubs and stethoscope, same expression, same framing and camera angle, same exam-room background. Remove every piece of text and caption from the image completely, leaving clean picture where the text was. Keep the black and purple knit sneakers she is holding exactly as they are. Photorealistic, same lighting.",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "9:16"
+ }
+]
