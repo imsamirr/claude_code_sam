@@ -44,7 +44,7 @@ def seeds(src, pts, pad=22):
 def main():
     tracks = {}
     # Dr. Sara Adams holding the navy Skechers (COM514 clip re-mouthed: gen/doc/d2.mp4): the S mark on the side panel
-    o, w, h = track("gen/doc/d2.mp4", 0.0, 4.08, (172, 1182, 268, 1224), pad=24); tracks["DOC:d2"] = dict(w=w, h=h, **o)
+    o, w, h = track("gen/doc/d2.mp4", 0.0, 4.08, (168, 1132, 268, 1180), pad=26); tracks["DOC:d2"] = dict(w=w, h=h, **o)
     # library clip turning the black Skechers knit: hand-read boxes (0.3 s gridded sheets), interpolated, hidden while the logo faces away
     tracks.update(json.load(open(P / "build" / "logo_tracks_sk180.json")))
     json.dump(tracks, open(P / "build" / "logo_tracks.json", "w"))
