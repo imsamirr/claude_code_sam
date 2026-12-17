@@ -9,7 +9,8 @@
   "gen/doc/src_dP3.mp4|2246778|1797477915": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com500/src_dP3.mp4",
   "gen/doc/dP3.wav|355970|1797477881": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com500/dP3.wav",
   "gen/doc/src_dP6.mp4|2398358|1797477926": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com500/src_dP6.mp4",
-  "gen/doc/dP6.wav|362924|1797477881": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com500/dP6.wav"
+  "gen/doc/dP6.wav|362924|1797477881": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com500/dP6.wav",
+  "gen/docsrc/K_doc_1080.jpg|270348|1797480782": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com500/K_doc_1080.jpg"
  },
  "dP1a": {
   "task": "74afe4e8a7fe8d2108c192ce8c421996",
@@ -24,17 +25,21 @@
   "credits": 16.0
  },
  "dP2": {
-  "task": null,
-  "model": "volcengine/video-to-video-lip-sync",
-  "fail": "The server is busy, please try again later"
+  "task": "8ea0012f4518bec1502c574f4ca66e9e",
+  "model": "kling/ai-avatar-pro",
+  "url": "https://tempfile.aiquickdraw.com/k/8ea0012f4518bec1502c574f4ca66e9e_1_1797481542_1688.mp4",
+  "credits": 73.52
  },
  "dP3": {
-  "task": null,
-  "model": "volcengine/video-to-video-lip-sync",
-  "fail": "The server is busy, please try again later"
+  "task": "069f0b697cc7885bd70b97cfe1e61378",
+  "model": "kling/ai-avatar-pro",
+  "url": "https://tempfile.aiquickdraw.com/k/069f0b697cc7885bd70b97cfe1e61378_1_1797481735_9627.mp4",
+  "credits": 74.89
  },
  "dP6": {
-  "task": "87cf4709a8410b69d4f0ca2270f129bc",
-  "model": "volcengine/video-to-video-lip-sync"
+  "task": "5a27bcd607adba1c9d56d5f820904c98",
+  "model": "kling/ai-avatar-pro",
+  "url": "https://tempfile.aiquickdraw.com/k/5a27bcd607adba1c9d56d5f820904c98_1_1797481931_4511.mp4",
+  "credits": 76.35
  }
 }
