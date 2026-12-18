@@ -1,0 +1,8 @@
+build/
+lib/
+reference/*.mp4
+gen/**/*.mp4
+gen/**/*.png
+gen/**/*.wav
+gen/**/*.jpg
+out/*.mp4

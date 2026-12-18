@@ -1,0 +1,32 @@
+[
+ {
+  "id": "k1x",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "refs": [
+   "gen/h2/k1.png"
+  ],
+  "prompt": "Edit this photo only to remove the thin vertical pale-cyan light streak (a lens artifact) that runs down across the woman's body and leg; restore the skin, clothes and carpet underneath naturally. Change nothing else at all: same woman, same face and expression, same pose, same room, same light, same framing. No text, no logos."
+ },
+ {
+  "id": "k2x",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "refs": [
+   "gen/h2/k2.png"
+  ],
+  "prompt": "Edit this photo only to remove the thin vertical pale-cyan light streak (a lens artifact) that runs down across the woman's body and leg; restore the skin, clothes and carpet underneath naturally. Change nothing else at all: same woman, same face and expression, same pose, same room, same light, same framing. No text, no logos."
+ },
+ {
+  "id": "k3x",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "refs": [
+   "gen/h2/k3.png"
+  ],
+  "prompt": "Edit this photo only to remove the thin vertical pale-cyan light streak (a lens artifact) that runs down across the woman's body and leg; restore the skin, clothes and carpet underneath naturally. Change nothing else at all: same woman, same face and expression, same pose, same room, same light, same framing. No text, no logos."
+ }
+]

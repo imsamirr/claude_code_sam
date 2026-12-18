@@ -1,0 +1,26 @@
+[
+ {
+  "id": "v1",
+  "kind": "video",
+  "model": "veo3_lite",
+  "first": "gen/h2/k1x.png",
+  "duration": 8,
+  "prompt": "The woman sits on the edge of the hotel bed, slowly slides forward and places both bare feet flat on the carpet, then shifts her weight onto them and winces slightly, looking down at her feet. Handheld iPhone footage, candid, realistic, natural morning light, subtle handheld sway. Only this one woman. No text, no captions, no music, no talking."
+ },
+ {
+  "id": "v2",
+  "kind": "video",
+  "model": "veo3_lite",
+  "first": "gen/h2/k2x.png",
+  "duration": 8,
+  "prompt": "Close-up: the woman pushes herself up from the bed and puts her weight on her heel for her first step; she squeezes her eyes shut in a sharp-pain grimace, sucks air through clenched teeth, and steadies herself with one hand. Handheld iPhone footage, candid, realistic, natural morning light, subtle handheld sway. Only this one woman. No text, no captions, no music, no talking."
+ },
+ {
+  "id": "v3",
+  "kind": "video",
+  "model": "veo3_lite",
+  "first": "gen/h2/k3x.png",
+  "duration": 8,
+  "prompt": "The camera slowly pushes in toward her foot as both hands press and massage the sole of her bare foot hard near the heel with her thumbs, her face tense; her worn white sneakers lie tossed on the carpet beside the bed. Handheld iPhone footage, candid, realistic, natural morning light, subtle handheld sway. Only this one woman. No text, no captions, no music, no talking."
+ }
+]

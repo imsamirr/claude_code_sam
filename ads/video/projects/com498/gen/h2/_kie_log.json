@@ -1,0 +1,121 @@
+{
+ "_uploads": {
+  "gen/h2/k1.png|8659064|1797564621": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/h2/1797564621_k1.png",
+  "gen/h2/k2.png|8040450|1797564692": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/h2/1797564692_k2.png",
+  "gen/h2/k3.png|8152935|1797564683": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/h2/1797564683_k3.png",
+  "gen/h2/k1x.png|7724104|1797565157": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/h2/1797565157_k1x.png",
+  "gen/h2/k2x.png|7241268|1797565158": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/h2/1797565158_k2x.png",
+  "gen/h2/k3x.png|7414713|1797565167": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/h2/1797565167_k3x.png"
+ },
+ "k1": {
+  "task": "18c4a79695b85354a4a0f85c8c48f095",
+  "kind": "image",
+  "prompt": "Vertical 9:16 photo taken on an iPhone, candid, natural light. A modest mid-range hotel room in Orlando in the early morning, warm sunlight coming through a half-open curtain. A heavier, plus-size American woman in her late 30s with shoulder-length brown hair, wearing a loose grey t-shirt and pyjama shorts, sits on the edge of an unmade white hotel bed and has just put her bare feet down on the beige carpet. She looks tired. Her worn white running sneakers lie tossed on the carpet next to the bed, no visible brand logos. Realistic skin, real body proportions, everyday look, slightly soft phone-camera grain. Only this one woman in the frame. No text, no captions, no logos, no watermark.",
+  "state": "success",
+  "t": 1797564577.0670123,
+  "url": "https://tempfile.aiquickdraw.com/0bca3172/c074591c96d9cc5fb955f40e4d1a9c73.png",
+  "credits": 18.0
+ },
+ "_spend": [
+  {
+   "jobs": "gen/h2/keys.json",
+   "before": 6026.62,
+   "after": 6008.62,
+   "used": 18.0,
+   "at": "2026-12-18 03:30:21"
+  },
+  {
+   "jobs": "gen/h2/keys.json",
+   "before": 6008.62,
+   "after": 5972.62,
+   "used": 36.0,
+   "at": "2026-12-18 03:31:33"
+  },
+  {
+   "jobs": "gen/h2/fix.json",
+   "before": 5748.62,
+   "after": 5712.62,
+   "used": 36.0,
+   "at": "2026-12-18 03:39:28"
+  },
+  {
+   "jobs": "gen/h2/vids.json",
+   "before": 5712.62,
+   "after": 5518.62,
+   "used": 194.0,
+   "at": "2026-12-18 03:44:00"
+  }
+ ],
+ "k2": {
+  "task": "c32cfa7dee1e1be852be6df1c7f327b5",
+  "kind": "image",
+  "prompt": "Same woman, same hotel room, same morning light and same grey t-shirt as in the reference photo. Vertical 9:16 close-up of her face and shoulders as she stands up from the bed: she squeezes her eyes shut in a sharp-pain grimace, teeth clenched, as she puts her weight on her heel for the first step. Realistic, candid iPhone photo, soft grain. Only this one woman. No text, no captions, no logos, no watermark.",
+  "state": "success",
+  "t": 1797564626.6739936,
+  "url": "https://tempfile.aiquickdraw.com/368864a7/7e8cdfebf088706146caf0f585db917a.png",
+  "credits": 18.0
+ },
+ "k3": {
+  "task": "1f91e40b1204ae22c5353b5cad66a784",
+  "kind": "image",
+  "prompt": "Same woman, same hotel room, same morning light and same grey t-shirt as in the reference photo. Vertical 9:16 close-up from slightly above: she sits on the edge of the bed with one bare foot pulled up across her knee and both hands pressing and massaging the sole of her foot hard near the heel. Her worn white sneakers lie tossed on the beige carpet next to the bed, no visible brand logos. Realistic hands and feet with five toes, candid iPhone photo, soft grain. Only this one woman. No text, no captions, no logos, no watermark.",
+  "state": "success",
+  "t": 1797564628.554713,
+  "url": "https://tempfile.aiquickdraw.com/6c0f80cd/3cc0d9b0c2fb3fa964f1aeb56effd640.png",
+  "credits": 18.0
+ },
+ "k1x": {
+  "task": "0b334d4bd946e3e66dbbcad9ba27af21",
+  "kind": "image",
+  "prompt": "Edit this photo only to remove the thin vertical pale-cyan light streak (a lens artifact) that runs down across the woman's body and leg; restore the skin, clothes and carpet underneath naturally. Change nothing else at all: same woman, same face and expression, same pose, same room, same light, same framing. No text, no logos.",
+  "state": "success",
+  "t": 1797565111.5242548,
+  "url": "https://tempfile.aiquickdraw.com/94c45ffb/2bb02fbd5e44b5b6de24467342dc4a13.png",
+  "credits": 12.0
+ },
+ "k2x": {
+  "task": "e0e37673c7c18c2f2200423a2dd61e2f",
+  "kind": "image",
+  "prompt": "Edit this photo only to remove the thin vertical pale-cyan light streak (a lens artifact) that runs down across the woman's body and leg; restore the skin, clothes and carpet underneath naturally. Change nothing else at all: same woman, same face and expression, same pose, same room, same light, same framing. No text, no logos.",
+  "state": "success",
+  "t": 1797565114.9700696,
+  "url": "https://tempfile.aiquickdraw.com/ad2384d1/89a13332e3640248e0ea5fef45ac6aaf.png",
+  "credits": 12.0
+ },
+ "k3x": {
+  "task": "569abba49de519585fe79c523367c13c",
+  "kind": "image",
+  "prompt": "Edit this photo only to remove the thin vertical pale-cyan light streak (a lens artifact) that runs down across the woman's body and leg; restore the skin, clothes and carpet underneath naturally. Change nothing else at all: same woman, same face and expression, same pose, same room, same light, same framing. No text, no logos.",
+  "state": "success",
+  "t": 1797565118.773136,
+  "url": "https://tempfile.aiquickdraw.com/2ca01397/2431c77ec358a5d6de8ba84c63a33731.png",
+  "credits": 12.0
+ },
+ "v1": {
+  "task": "9005814ee18ddd83ee4b115e5eced285",
+  "kind": "video",
+  "prompt": "The woman sits on the edge of the hotel bed, slowly slides forward and places both bare feet flat on the carpet, then shifts her weight onto them and winces slightly, looking down at her feet. Handheld iPhone footage, candid, realistic, natural morning light, subtle handheld sway. Only this one woman. No text, no captions, no music, no talking.",
+  "state": "success",
+  "t": 1797565180.9061887,
+  "url": "https://tempfile.aiquickdraw.com/v/9005814ee18ddd83ee4b115e5eced285_0_1797565437.mp4",
+  "credits": 30.0
+ },
+ "v2": {
+  "task": "2db6ee9922c4332f954cca5d0ac05188",
+  "kind": "video",
+  "prompt": "Close-up: the woman pushes herself up from the bed and puts her weight on her heel for her first step; she squeezes her eyes shut in a sharp-pain grimace, sucks air through clenched teeth, and steadies herself with one hand. Handheld iPhone footage, candid, realistic, natural morning light, subtle handheld sway. Only this one woman. No text, no captions, no music, no talking.",
+  "state": "success",
+  "t": 1797565184.3943734,
+  "url": "https://tempfile.aiquickdraw.com/v/2db6ee9922c4332f954cca5d0ac05188_0_1797565255.mp4",
+  "credits": 30.0
+ },
+ "v3": {
+  "task": "53ba0cae0e3187b2905bddaacfe29b24",
+  "kind": "video",
+  "prompt": "The camera slowly pushes in toward her foot as both hands press and massage the sole of her bare foot hard near the heel with her thumbs, her face tense; her worn white sneakers lie tossed on the carpet beside the bed. Handheld iPhone footage, candid, realistic, natural morning light, subtle handheld sway. Only this one woman. No text, no captions, no music, no talking.",
+  "state": "success",
+  "t": 1797565187.8039536,
+  "url": "https://tempfile.aiquickdraw.com/v/53ba0cae0e3187b2905bddaacfe29b24_0_1797565253.mp4",
+  "credits": 30.0
+ }
+}
