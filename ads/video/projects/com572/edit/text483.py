@@ -29,17 +29,19 @@ def caption(text):
 
 @lru_cache(maxsize=16)
 def hook_label(lines):
-    """v2 (user 2026-12-06): twice the v1 size, 30 % less shadow, kept inside the 4:5 safe area (max width 940 of 1080)"""
-    text = " ".join(lines); size = 100
-    while True:
-        f = F(size, "Montserrat-900"); ls = wrap(text, f, -0.5, 940)
-        if (len(ls) <= 4 and max(tl(l, f, -0.5) for l in ls) <= 940) or size <= 70: break
-        size -= 4
-    return _lines(tuple(ls), f, -0.5, (236, 28, 36), 6, (40, 0, 0), lh=int(size * 1.14), shadow_a=119)
+    """COM572: StefanBrain's lines kept as given (one per line), sized so the longest fits 960 px, never under the 78 px floor;
+    a line that still does not fit at 78 px wraps on its own. Red with a dark outline, 30 % lighter shadow (COM483 v2 notes)."""
+    size = 96
+    while size > 78 and max(tl(l, F(size, "Montserrat-900"), -0.5) for l in lines) > 960: size -= 2
+    f = F(size, "Montserrat-900"); ls = []
+    for l in lines: ls += wrap(l, f, -0.5, 960) if tl(l, f, -0.5) > 960 else [l]
+    return _lines(tuple(ls), f, -0.5, (236, 28, 36), 6, (40, 0, 0), lh=int(size * 1.12), shadow_a=119)
 
 @lru_cache(maxsize=32)
 def brand(lines):
-    f = F(72, "Montserrat-900"); return _lines(tuple(lines), f, -0.5, (255, 214, 10), 6, (0, 0, 0), lh=84)
+    size = 72
+    while size > 54 and max(tl(l, F(size, "Montserrat-900"), -0.5) for l in lines) > 960: size -= 2
+    f = F(size, "Montserrat-900"); return _lines(tuple(lines), f, -0.5, (255, 214, 10), 6, (0, 0, 0), lh=int(size * 1.17))
 
 @lru_cache(maxsize=32)
 def feature(lines):

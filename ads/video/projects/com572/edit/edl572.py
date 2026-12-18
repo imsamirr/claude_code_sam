@@ -37,35 +37,36 @@ CUTS = {k: None for k in ("New Balance", "On Clouds", "Brooks")}
 def trio(names):                                              # H2: the three shoes lined up above the doctor as he names them (brief)
     import text483 as T4
     xs = {"New Balance": 230, "On Clouds": 540, "Brooks": 850}
-    return [{"img": T4.shoe_cut(n, 300), "x": xs[n], "y": 760, "t0": 0.0 if i < len(names) - 1 else 0.05, "sc": 1.0} for i, n in enumerate(names)]
+    return [{"img": T4.shoe_cut(n, 330), "x": xs[n], "y": 740, "t0": 0.0 if i < len(names) - 1 else 0.05, "sc": 1.0} for i, n in enumerate(names)]
 
 LABEL = {"H1": ("THEME PARK MISTAKE", "3 POPULAR SNEAKERS", "TO LEAVE AT HOME"),        # StefanBrain, sb/r1_answer.md
-         "H2": ("PODIATRIST WARNING", "3 OVERRATED PAIRS", "FAILING ON CONCRETE"),
-         "H3": ("CRITICAL PACKING ERROR", "3 TRENDY WALKING SHOES", "GIVING OUT BY 2 PM")}
+         "H2": ("DOCTOR WARNING", "OVERRATED PAIRS", "FAILING AT PARKS"),               # sb/r3_answer.md (fits 78 px)
+         "H3": ("THEME PARK ALERT", "POPULAR SNEAKERS", "QUIT AFTER NOON")}
 LOGO = {}                        # no Skechers anywhere in COM572 (logo seeds only if one turns up in QA)
 
 SHOTS = {
- "H1": [(0, TT + "park/plussizeparkhoppers_7383816165354736927.mp4", 37.0, {"keep": True}),       # plus-size woman walking toward camera, Epcot
+ "H1": [(0, TT + "tired/plussizeparkhoppers_7243945406613228842.mp4", 43.8, {"keep": True}),           # two plus-size women walking toward camera, wide plaza (hook text sits over the palms)
         ("Brooks,", TB + "thefashionjogger_7423487753364458784.mp4", 4.0, {"keep": True}),       # Brooks lifted out of its box
         ("New Balance,", TN + "isabellaskoc1c_7489984011478109447.mp4", 19.0, {"keep": True}),   # NB 1080 held to camera
         ("or On Clouds", S("7492152354947583278"), 7.0, {"keep": True, "dt": 0.1}),              # On Cloud out of the box
         ("STOP.", TT + "park/disneyforfoodies_7354121301021314346.mp4", 5.0, {}),                 # packed park street
         ("those are the", PSP, 0.05, {}),                                                        # sore red shin, sitting
         ("ruin dream vacations", RAIL, 5.0, {})],
- "H2": [(0, TT + "park/plussizeparkhoppers_7634338191922728206.mp4", 44.0, {"keep": True, "crop": (0.08, 0.0, 0.84, 0.84)}),
-        ("to my plus-sized", TT + "park/plussizeparkhoppers_7383816165354736927.mp4", 37.0, {}),
+ "H2": [(0, CROWD, 2.0, {"keep": True}),                                                    # packed park street under open sky
+        ("to my plus-sized", TT + "tired/plussizeparkhoppers_7243945406613228842.mp4", 43.8, {"keep": True}),
         ("New Balance,", TN + "xannnne13_7416339152041528592.mp4", 17.0, {"keep": True, "stickers": ["New Balance"]}),
         ("On Clouds,", TO + "christinemillana4_7585391779633974541.mp4", 11.5, {"keep": True, "stickers": ["New Balance", "On Clouds"]}),
         ("and Brooks.", BR, 12.0, {"keep": True, "stickers": ["New Balance", "On Clouds", "Brooks"]}),
-        ("As a podiatrist,", CROWD, 2.0, {}),
+        ("As a podiatrist,", TT + "park/disneyforfoodies_7354121301021314346.mp4", 5.0, {}),
         ("these are the", PSP, 0.05, {}),
         ("ruin dream vacations", RAIL, 5.0, {})],
- "H3": [(0, TT + "tired/plussizeparkhoppers_7243945406613228842.mp4", 4.5, {"keep": True}),        # behind a plus-size woman crossing hot pavement
+ "H3": [(0, TT + "park/disneyforfoodies_7354121301021314346.mp4", 6.0, {"keep": True}),
+        ("plus-sized women", TT + "tired/plussizeparkhoppers_7243945406613228842.mp4", 43.8, {"keep": True}),
         ("the Brooks,", TB + "thefashionjogger_7423487753364458784.mp4", 13.3, {"keep": True}),   # Brooks on her foot
         ("New Balance,", TN + "holleygabrielle_7213758646914927915.mp4", 18.3, {"keep": True}),   # NB walking indoors
         ("and On Clouds", TO + "christinemillana4_7585391779633974541.mp4", 36.7, {"keep": True}),
         ("were engineered for", TB + "kayxct__7350978595533098241.mp4", 21.1, {}),               # slim runner on a sidewalk
-        ("not 12 hours", TT + "park/disneyforfoodies_7354121301021314346.mp4", 5.0, {}),
+        ("not 12 hours", TT + "park/plussizeparkhoppers_7634338191922728206.mp4", 47.8, {}),     # plus-size woman walking the hot park path
         ("As a podiatrist,", CROWD, 2.0, {}),
         ("those are the", PSP, 0.05, {}),
         ("ruin dream vacations", RAIL, 5.0, {})],
@@ -119,7 +120,7 @@ SHOTS = {
         ("completely flat within", INS + "BROKEN INSOLES_1.mov", 1.0, {}),
         ("It doesn't rebound", INS + "BROKEN INSOLES_3.mov", 0.5, {}),
         ("So by early", G("sk2"), 0.3, {}),
-        ("or walking across", TT + "tired/plussizeparkhoppers_7243945406613228842.mp4", 43.5, {}),
+        ("or walking across", TT + "park/plussizeparkhoppers_7383816165354736927.mp4", 37.3, {}),
         ("you're basically standing", INS + "BROKEN INSOLES_5.mov", 0.2, {}),
         ("Zero structural arch", S("7601578512855715094", " (1)"), 0.2, {}),
         ("and your heels", G("sk3"), 0.3, {})],
@@ -190,7 +191,7 @@ def build_shots(hook):
             cur = i + 1
             gen = src.startswith("gen/")
             fx = {} if gen else {"zoom": (1.03, 1.07)}
-            for kk in ("crop", "speed", "fy"):
+            for kk in ("crop", "speed", "fy", "z"):
                 if kk in ex: fx[kk] = ex[kk]
             s = {"sec": sec, "w": w, "sb": f"{sec}_{k + 1:02d}", "src": src, "ss": ss, "fx": fx}
             if "dt" in ex: s["dt"] = ex["dt"]
