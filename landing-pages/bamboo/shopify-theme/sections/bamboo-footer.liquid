@@ -21,7 +21,7 @@
         {%- endfor -%}
       </div>
     </div>
-    <p class="ftr__word serif" aria-hidden="true">{{ section.settings.wordmark }}</p>
+    <svg class="ftr__word" viewBox="0 0 1000 100" aria-hidden="true" focusable="false"><text x="0" y="78" textLength="1000" lengthAdjust="spacingAndGlyphs">{{ section.settings.wordmark | escape }}</text></svg>
     {%- if section.settings.tagline != blank %}<p class="ftr__tag">{{ section.settings.tagline }}</p>{% endif -%}
     <p class="ftr__copy">© {{ 'now' | date: '%Y' }} {{ section.settings.copyright_name }}</p>
   </div>
