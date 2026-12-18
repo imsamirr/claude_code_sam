@@ -73,7 +73,7 @@ One accent per section change, nowhere else; never two in a row:
 - No recognisable shot twice in one ad; drop any shot that can't hold ~1.5 s.
 - Payoff shots show OUR shoes on her feet (not clogs, not a competitor).
 - Competitor teardown: the brand named in the VO is the brand on screen (never a Skechers in the New Balance section).
-- Rival shoes other than Skechers show their real logo, sharp and readable, generated shoes included: a logo-less or soft generated shoe reads as "blurred". Check each generated rival shoe at full size before lip-sync; no blur or zoom-blur accent on a shot whose job is to show a rival's logo (user on COM514, 2026-12-15: "Can you remove the blur off the logos here. Only keep the blur for skechers").
+- Rival shoes other than Skechers show their real logo, sharp and readable, generated shoes included: a logo-less or soft generated shoe reads as "blurred". Check each generated rival shoe at full size before lip-sync; no blur or zoom-blur accent on a shot whose job is to show a rival's logo (user on COM514, 2026-12-15: "Can you remove the blur off the logos here. Only keep the blur for skechers"); restated on COM562, 2026-12-17: "ONly shoe that needs logo to be blurred is Skechers. The rest are fine."). When an iteration reuses a parent's rival cut-outs, replace every non-Skechers blur and check the Skechers cut-out for a second logo the parent left sharp (COM55's "S SLIP-INS" heel badge).
 - When a presenter names a rival shoe on camera, a background-free image of that shoe appears with its name and price, below the face and above the subtitle, never over the face (user on COM483, 2026-12-06). Skechers image without the logo.
 
 ## Aggressive DR (user, 2026-11-24 and 2026-11-30: "as aggressive as possible", "be an aggressive direct response video editor")
@@ -102,6 +102,11 @@ One accent per section change, nowhere else; never two in a row:
 - Before choosing a voice, measure the reference's or original's narrator: median pitch, pitch range, pace. Pick the closest match and an expressive setting. A deep announcer voice (COM483 v1: 95 Hz against the original doctor's 144 Hz) reads as AI. Voice cloning is not available on our key.
 - A new voice changes every word time: rebuild the shot timings and re-sync any lip-synced clips before rendering.
 - The delivery says the voice was chosen by measurement and not heard.
+
+## Lip-sync on Kie (editor retros COM500, COM555, COM569, 2026-12-17)
+- Kie `volcengine/video-to-video-lip-sync` (~7-8 credits/s, re-mouths a real take) answered "server busy" to every job for hours on 2026-12-17 (COM500 ~1.5 h, COM555 10+ rounds of retries; 5 of COM555's 8 presenter spans shipped as closed-mouth push-in stills). When it is busy, fall back to `kling/ai-avatar-pro` from a clean still (it ran all 12 of COM569's spans back to back with no "server busy"), at about 20 credits/s: price the spans first (seconds x ~20) and stay within the card's budget.
+- Submit every lip-sync job in the first 10-15 minutes, before sourcing, and keep a still fallback for each span from the start.
+- The Kie balance is shared with other editors (COM555 saw 899 fall to 28 in three hours): count your spend from each job's `creditsConsumed` in `_log.json`, not from the balance difference.
 
 ## Music
 - Voice-led ads: a quiet bed under the VO (−17 dB vs VO RMS for confessional pieces, −13 dB for energetic ones). Atria `ad_maker_video_ad_media_music_generate` (instrumental) works; ElevenLabs music is not enabled on our key.
