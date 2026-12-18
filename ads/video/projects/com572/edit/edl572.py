@@ -120,7 +120,7 @@ SHOTS = {
         ("completely flat within", INS + "BROKEN INSOLES_1.mov", 1.0, {}),
         ("It doesn't rebound", INS + "BROKEN INSOLES_3.mov", 0.5, {}),
         ("So by early", G("sk2"), 0.3, {}),
-        ("or walking across", TT + "park/disneyforfoodies_7417554300882144542.mp4", 40.0, {}),
+        ("or walking across", WDW, 20.0, {}),                                                      # crowd walking toward camera in the sun
         ("you're basically standing", INS + "BROKEN INSOLES_5.mov", 0.2, {}),
         ("Zero structural arch", S("7601578512855715094", " (1)"), 0.2, {}),
         ("and your heels", G("sk3"), 0.3, {})],
@@ -195,6 +195,7 @@ def build_shots(hook):
                 if kk in ex: fx[kk] = ex[kk]
             s = {"sec": sec, "w": w, "sb": f"{sec}_{k + 1:02d}", "src": src, "ss": ss, "fx": fx}
             if "dt" in ex: s["dt"] = ex["dt"]
+            if src.startswith((TB, TN, TO, BR, NBD)): s["keep_text"] = True          # rival shoes keep their own printing (no inpaint patch on a logo)
             if ex.get("keep") or ex.get("doc"): s["keep"] = True
             if ex.get("doc"): s["doc"] = ex["doc"]
             if ex.get("doc") in ("D_P6", "N_P9", "N_P10"): s["cap_y"] = 1520
