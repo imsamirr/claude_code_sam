@@ -31,3 +31,11 @@ Kie 1,656.6 credits of the 2,500 budget: 7 keyframe edits (nano-banana-pro 2K) 1
 - Drive "(in review)": https://drive.google.com/drive/folders/16iWdsdwZMpcvTfQG8671ufwdVXz2uTPE (COM569_H1/H2/H3_final.mp4 1080x1920, 200.6 / 203.1 / 207.2 s, SRTs, licence sheets; sizes match local).
 - Review platform rows COM569-H1/H2/H3-v1 (in_review) carry the Drive file links: the asset upload was refused (store full at 1 GB); nothing deleted.
 - Card: In Review, Frame Link = the Drive folder, comment posted (+ licence correction reply).
+
+## v2 (2026-12-18, Mica's card comment of 2026-12-17)
+- Body trimmed by StefanBrain to one failure per rival from the recorded sentences (`edit/sb/f2_answer.md`, `edit/cut_body.py` -> vo3/bodyA2/bodyB2, pauses over 0.30 s shortened outside presenter spans; `gen/avatar/segments_v2.json` re-places the same lip-sync clips; "That is the difference" span dropped with its line). ComfortWear at 1:12 / 1:15 / 1:19; lengths 140.1 / 142.6 / 146.7 s.
+- ComfortWear shots after the reveal: black/purple only (purple-pixel scan of Drive thumbnails; `edit/pull3.txt`, `pull4.txt`). Clips once per ad; phone clip never split. H1 opens on a mid-shot walker; corner doctor and first caption from frame 0.
+- Captions: <= 26 characters, clause-aware breaks, product names kept whole (build.py chunks()).
+- Skechers: logo strokes inpainted + light blur (build.py logo_blur), hand-read boxes for the store and pink try-on clips (edit/logos.py), doctor's Skechers patch re-softened.
+- Delivered: Drive "(in review)" COM569_H*_v2_final.mp4 (H1 1:11p4C4TAt4qglKGFNeIB79n8xe4yghFKX, H2 1SYq4tSJQpj2qd8cbav0k2uL8lWyK7Yf9, H3 1GM6lpIAknTAwDZvuejvNx90DtjI-w6g_), -15.0 LUFS, sizes verified; review rows COM569-H*-v2 (in_review), v1 superseded; card In Review, Revision Round 1, reply on Mica's comment. Pacing H1 median 1.57 s.
+- Spend v2: Kie 0 credits (no generation), StefanBrain 1 turn, ElevenLabs 0.

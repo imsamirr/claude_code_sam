@@ -18,7 +18,7 @@ SHOTS = P / "build" / "shots"; SHOTS.mkdir(parents=True, exist_ok=True)
 FONTS = P.parent.parent / "fonts"
 FONT = str(FONTS / "TikTokSans-800.ttf"); HEAVY = str(FONTS / "Montserrat-900.ttf")
 norm = lambda s: re.sub(r"[^a-z0-9$%]", "", s.lower())
-TAKES = ["bodyA", "bodyB"]
+TAKES = ["bodyA2", "bodyB2"]          # v2: StefanBrain's trimmed body (edit/cut_body.py)
 GAP_HOOK, GAP_BODY, END_HOLD = 0.30, 0.42, 4.6
 MAXSHOT = 2.5
 
@@ -182,28 +182,42 @@ def eff_spd(s):
 CAP = dict(size=86, padx=28, pady=12, rad=24, maxw=900)          # v2 (user 2026-12-15 "make the text bigger"): 66 -> 84 px
 _D = ImageDraw.Draw(Image.new("RGB", (1, 1)))
 STOP = {"a", "an", "the", "and", "or", "on", "in", "at", "to", "for", "of", "by", "with", "my", "your", "their", "our", "those", "these", "that", "as", "is", "was", "are", "be", "not", "do", "you", "they", "i", "so", "but", "from", "than", "which", "where", "how", "what", "can", "will", "have", "had", "get", "right", "every", "under", "over", "just", "it's", "its", "you've", "you're", "i'm", "i'll", "there", "this"}
+GLUE = [("new", "balance"), ("fresh", "foam", "880"), ("on", "clouds"), ("hsa", "and", "fsa", "eligible"), ("step", "5000"), ("1000", "women")]
+NOEND = None
 def chunks(words, sec):
-    """2-5 word caption chunks, broken at punctuation; no one-word orphans; never ends on a function word"""
-    ws = words[sec]; out, cur = [], []
-    for i, w in enumerate(ws):
-        cur.append(i); txt = " ".join(ws[k]["w"] for k in cur)
-        end = bool(re.search(r"[.,?!:]$", w["w"]))
-        if end or len(cur) >= 5 or len(txt) >= 24: out.append(cur); cur = []
+    """v2 (Mica: "caption ends on AND IF THEY'RE", "FULLY HSA" without FSA, a small long caption): 2-5 word chunks of at most ~24
+    characters so nothing shrinks, names kept whole (New Balance, Fresh Foam 880, HSA and FSA eligible), never ending on a function
+    word or mid-phrase, broken at punctuation; one-word orphans merged when the result still fits."""
+    global NOEND
+    if NOEND is None: NOEND = {norm(x) for x in STOP} | {"if", "theyre", "heavier", "when", "who", "very"}
+    ws = words[sec]; n = len(ws); groups, i = [], 0
+    while i < n:
+        g = [i]
+        for pat in GLUE:
+            if [norm(ws[k]["w"]) for k in range(i, min(n, i + len(pat)))] == list(pat): g = list(range(i, i + len(pat))); break
+        groups.append(g); i = g[-1] + 1
+    txt = lambda idx: " ".join(ws[k]["w"] for k in idx)
+    out, cur = [], []
+    for g in groups:
+        if cur and len(cur) >= 2 and norm(ws[g[0]]["w"]) in {"whose", "one", "what", "who", "when", "which", "because", "but", "so"}:
+            out.append(cur); cur = []                         # break before a new clause
+        if cur and (len(txt(cur + g)) > 26 or len(cur + g) > 5):
+            back = []
+            while len(cur) > 1 and norm(ws[cur[-1]]["w"]) in NOEND and not re.search(r"[.,?!:]$", ws[cur[-1]]["w"]): back.insert(0, cur.pop())
+            out.append(cur); cur = back
+        cur = cur + g
+        if re.search(r"[.,?!:]$", ws[g[-1]]["w"]): out.append(cur); cur = []
     if cur: out.append(cur)
-    stop = {norm(x) for x in STOP}
-    for k in range(len(out) - 1):
-        while len(out[k]) > 1 and norm(ws[out[k][-1]]["w"]) in stop and not re.search(r"[.,?!:]$", ws[out[k][-1]]["w"]) and len(out[k + 1]) < 6:
-            out[k + 1].insert(0, out[k].pop())
     k = 0
-    while k < len(out):
+    while k < len(out):                                     # one-word orphans: merge when it still fits
         if len(out[k]) == 1 and len(out) > 1:
-            if k > 0 and not re.search(r"[.?!:]$", ws[out[k - 1][-1]]["w"]) and len(out[k - 1]) < 6: out[k - 1] += out[k]; out.pop(k); continue
-            if k + 1 < len(out) and not re.search(r"[.?!:]$", ws[out[k][-1]]["w"]) and len(out[k + 1]) < 6: out[k + 1] = out[k] + out[k + 1]; out.pop(k); continue
+            if k > 0 and not re.search(r"[.?!:]$", ws[out[k - 1][-1]]["w"]) and len(txt(out[k - 1] + out[k])) <= 28: out[k - 1] += out[k]; out.pop(k); continue
+            if k + 1 < len(out) and not re.search(r"[.?!:]$", ws[out[k][-1]]["w"]) and len(txt(out[k] + out[k + 1])) <= 28: out[k + 1] = out[k] + out[k + 1]; out.pop(k); continue
         k += 1
     res = []
     for c in out:
-        txt = " ".join(ws[k]["w"] for k in c); txt = re.sub(r"[.,:]$", "", txt) if not txt.endswith("?") else txt
-        res.append(dict(sec=sec, text=txt, s=ws[c[0]]["s"], e=ws[c[-1]]["e"]))
+        t = txt(c); t = re.sub(r"[.,:]$", "", t) if not t.endswith("?") else t
+        res.append(dict(sec=sec, text=t, s=ws[c[0]]["s"], e=ws[c[-1]]["e"]))
     return res
 
 def boxes(lines, f, fg=(0, 0, 0), bg=(255, 255, 255, 255), padx=24, pady=10, rad=20, colors=None):
@@ -359,12 +373,21 @@ def blend(frame, layer, x, y, alpha=1.0):
     reg = frame[y0:y1, x0:x1].astype(np.float32); frame[y0:y1, x0:x1] = (reg * (1 - a) + l[..., :3] * a).astype(np.uint8)
 
 def logo_blur(fr, box):
-    """Skechers rule: pixelate + blur inside a feathered ellipse over the logo only"""
+    """Skechers rule: hide the logo only, never the shoe. v2 (Mica: "visible smudge"): the logo strokes (pixels that stand out from
+    the shoe's own colour inside the box) are filled from the fabric around them (cv2.inpaint), then a light feathered blur, so the
+    spot reads as plain shoe fabric instead of a blurred patch."""
+    import cv2
     x0, y0, x1, y1 = [int(v) for v in box]; x0, y0 = max(0, x0), max(0, y0); x1, y1 = min(W, x1), min(H, y1)
     if x1 - x0 < 6 or y1 - y0 < 6: return
-    reg = Image.fromarray(fr[y0:y1, x0:x1]); sm = reg.resize((max(1, (x1 - x0) // 14), max(1, (y1 - y0) // 14)), Image.BILINEAR).resize(reg.size, Image.NEAREST).filter(ImageFilter.GaussianBlur(6))
-    m = Image.new("L", reg.size, 0); ImageDraw.Draw(m).ellipse((2, 2, reg.size[0] - 2, reg.size[1] - 2), fill=255); m = m.filter(ImageFilter.GaussianBlur(4))
-    fr[y0:y1, x0:x1] = np.asarray(Image.composite(sm, reg, m))
+    reg = fr[y0:y1, x0:x1].copy(); h, w = reg.shape[:2]
+    ell = np.zeros((h, w), np.uint8); cv2.ellipse(ell, (w // 2, h // 2), (max(1, w // 2 - 2), max(1, h // 2 - 2)), 0, 0, 360, 255, -1)
+    med = np.median(reg[ell > 0].reshape(-1, 3), 0); dev = np.linalg.norm(reg.astype(np.float32) - med, axis=2)
+    strokes = ((dev > max(28.0, np.percentile(dev[ell > 0], 70))) & (ell > 0)).astype(np.uint8) * 255
+    strokes = cv2.dilate(strokes, np.ones((5, 5), np.uint8))
+    fill = cv2.inpaint(reg, strokes, 6, cv2.INPAINT_TELEA)
+    fill = cv2.GaussianBlur(fill, (0, 0), max(2.0, min(w, h) / 14))
+    m = cv2.GaussianBlur(ell.astype(np.float32) / 255.0, (0, 0), max(2.0, min(w, h) / 10))[..., None]
+    fr[y0:y1, x0:x1] = (fill.astype(np.float32) * m + reg.astype(np.float32) * (1 - m)).clip(0, 255).astype(np.uint8)
 
 # ---------------------------------------------------------------- render
 def srt_time(t): return f"{int(t // 3600):02d}:{int(t % 3600 // 60):02d}:{int(t % 60):02d},{int(round(t % 1 * 1000)) % 1000:03d}"
@@ -374,7 +397,7 @@ def captions(hook, words, shots):
     caps = [c for sec in secs for c in chunks(words, sec)]
     for i, c in enumerate(caps):
         nxt = caps[i + 1]["s"] if i + 1 < len(caps) else c["e"] + 0.3
-        c["t0"] = max(0.0, c["s"] - 0.04); c["t1"] = nxt - 0.04 if nxt - c["e"] < 0.7 else c["e"] + 0.3
+        c["t0"] = 0.0 if i == 0 else max(0.0, c["s"] - 0.04); c["t1"] = nxt - 0.04 if nxt - c["e"] < 0.7 else c["e"] + 0.3
     return caps
 
 def main():
@@ -419,6 +442,7 @@ def main():
     HL = EDL.HEADLINE.get(hook); spdc = {}
     segm = EDL.DOCSEG
     pips = [(seg, takepos[segm[seg]["take"]] + segm[seg]["ss"], segm[seg]["dur"]) for seg in EDL.PIP if segm[seg]["take"] in takepos]
+    pips = [(sg, 0.0 if p0 < 0.12 else p0, pd) for sg, p0, pd in pips]          # v2 (Mica: "Dr. Rodriguez only enters at 3 s"): on screen from frame 0
     lt3 = EDL.LOWER3.get(hook)
     if lt3 and lt3.get("at"): lt3 = dict(t0=takepos[lt3["at"]] + 0.15, t1=takepos[lt3["at"]] + lt3["d"])
     ARW = arrow_img(); ECARD = None if EDL.END_CARD.get("user") else end_card_img()

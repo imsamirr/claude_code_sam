@@ -51,9 +51,23 @@ def main():
     # the black Skechers knit turning in a hand (body P1): the S on the side panel until it turns away
     add("lib/Broll_showing_180_degrees_of_Skechers_shoes.mov", [(0.33, 1.6, (185, 670, 265, 770), 24)])
     # pink Skechers Arch Fit try-on (body P1): side S and the S on the outsole heel; second window from 3.0 s
-    add("lib/sketchers.mp4", [(0.33, 3.0, (392, 451, 426, 477), 12), (0.33, 3.0, (332, 574, 375, 596), 12), (3.0, 6.0, (131, 605, 174, 622), 12)])
+    # v2: hand-read boxes for the window used (0.37-2.0 s); the tracker drifted when the shoe turned
+    src = "lib/sketchers.mp4"; d = tracks.setdefault(src, {})
+    for pts, pad in [([(0.3, (398, 452, 443, 488)), (0.4, (395, 450, 440, 485)), (0.7, (300, 405, 365, 450)), (1.0, (209, 365, 289, 410)), (1.3, (230, 355, 310, 400)), (1.6, (250, 350, 330, 395)), (1.9, (232, 325, 310, 368)), (2.2, (214, 300, 289, 340)), (2.6, (214, 290, 289, 335))], 22),
+                     ([(0.3, (335, 565, 385, 600)), (0.4, (335, 565, 385, 600)), (0.8, (250, 520, 300, 560)), (0.85, (250, 520, 250, 520))], 20)]:
+        o, w, h = seeds(src, pts, pad=pad); d.update(w=w, h=h)
+        for k, v in o.items(): d.setdefault(k, []).extend(v)
     # black Skechers in a store (H3): big S, tongue tag, blue side tag, box wordmark
-    add("lib/snaptik_7474372737029442822_v3.mp4", [(1.9, 4.2, s, 14) for s in [(177, 528, 305, 588), (279, 366, 330, 392), (407, 579, 459, 639), (305, 238, 375, 341)]])
+    # v2: hand-read boxes (template tracking drifted on the black knit): S, tongue tag, blue side tag, box wordmark
+    src = "lib/snaptik_7474372737029442822_v3.mp4"; d = tracks.setdefault(src, {})
+    for pts in [[(1.9, (160, 500, 320, 645)), (2.6, (162, 470, 324, 610)), (3.2, (148, 425, 278, 550)), (3.8, (142, 410, 252, 530)), (4.2, (140, 400, 250, 520))],
+                [(1.9, (270, 365, 340, 420)), (2.6, (309, 350, 369, 395)), (3.2, (308, 345, 363, 390)), (3.8, (297, 325, 347, 365)), (4.2, (295, 318, 345, 358))],
+                [(1.9, (405, 560, 470, 630)), (2.6, (414, 570, 464, 625)), (3.2, (353, 575, 413, 620)), (3.8, (362, 550, 417, 595)), (4.2, (362, 545, 417, 590))],
+                [(1.9, (315, 240, 375, 320)), (2.6, (324, 240, 369, 300)), (3.2, (323, 230, 388, 300)), (3.8, (312, 220, 392, 280)), (4.2, (312, 215, 392, 275))]]:
+        o, w, h = seeds(src, pts, pad=16); d.update(w=w, h=h)
+        for k, v in o.items(): d.setdefault(k, []).extend(v)
+    # v2: the doctor's Skechers (S already blurred on the keyframe before lip-sync): soften that patch again with the clean blur
+    o, w, h = track("gen/avatar/d1.mp4", 0.0, 2.6, (793, 1087, 866, 1171), pad=18); tracks["DOC:d1"] = dict(w=w, h=h, **o)
     json.dump(tracks, open(P / "build" / "logo_tracks.json", "w"))
     print({k: len(v) - 2 for k, v in tracks.items()})
 

@@ -1,0 +1,45 @@
+COM569 v2 (same chat). The strategist (Mica) reviewed v1. Her note on the script: "Comfortwear is introduced late: H1 at ~2:08, H2 at ~2:30, H3 at ~2:38. I know the length is a deliberate decision from the word count; if we can trim, one example per rival shoe would get the product in before ~1:15."
+
+Please give me the trimmed body so ComfortWear is named before ~1:15 in every hook. Facts:
+- Hooks stay as they are: H1 11.2 s, H2 13.7 s, H3 17.8 s (H3 is the longest, so the body before "ComfortWear" has to fit in roughly 55 s at most).
+- The brief's mandatory structure still holds: 4 rivals one by one (Skechers, Hokas, New Balance Fresh Foam 880, On Clouds), each introduced by Dr. Rodriguez holding the shoe, then "so what actually works", ComfortWear, features, offer, 30 days, close.
+- Every sentence below is already recorded (and the doctor's intro lines are already lip-synced), so keeping sentences verbatim lets me cut the recording cleanly. If a cut leaves a gap in the logic, write the bridge line and tell me it is new (I will record it).
+- After the reveal, trims are welcome too, but the main goal is the reveal time. Keep the claims as you passed them last time.
+
+Recorded body, sentence by sentence, with the recorded length:
+P1: [1.4s] Most people start with Skechers.
+P1: [5.3s] They are affordable, lightweight, and that memory foam feels amazing when you first put them on.
+P2: [4.4s] But that is the problem nobody thinks about before setting a daily walking goal.
+P2: [12.3s] Memory foam compresses and goes flat under your weight during the day, and by step 5,000, you are standing on flat rubber with zero arch support, which is actually one of the worst things for your plantar fascia.
+P3: [7.5s] Next, they tried the Hokas, around $165, because that massive layer of cushion looks impressive.
+P4: [9.0s] Those thick rocker soles change the way your foot naturally rolls with every step, and that different rolling pattern puts more pressure on the plantar fascia, not less.
+P5: [1.9s] On top of that, Hokas are bulky.
+P5: [8.0s] That high stack height can feel unstable on hard pavement, and by step 5,000, your legs have to work harder to stay balanced with every step.
+P5: [3.6s] A lot of women said their knees hurt more than their feet by the end of the walk.
+P6: [4.4s] Then you have New Balance Fresh Foam 880, around $140.
+P6: [2.3s] Probably the most common walking choice.
+P6: [5.7s] They feel great around the house, and you can wear them basically anywhere, but they are still running shoes.
+P7: [6.6s] And after miles of walking and running errands, that standard fit can become a real problem as your feet start swelling.
+P7: [4.9s] What felt perfectly fine that morning can feel a whole lot tighter by step 5,000.
+P8: [1.3s] Next, On Clouds.
+P8: [1.6s] Expensive at $180.
+P8: [4.5s] They are lightweight, good looking, and honestly, really comfortable for everyday wear.
+P9: [8.5s] But trying to hit a daily step goal means miles of walking and standing, and that is where people start realizing how narrow the toe box is.
+P9: [5.2s] For a heavier woman, or anyone over 65, you need a shoe with a wide toe box.
+P10: [1.3s] So what actually works?
+P10: [7.0s] After we asked 1,000 women who spend entire days on their feet, the same answer kept coming up: ComfortWear.
+P10: [8.4s] Not the fanciest, not the most expensive, but it solves the mechanical problems that actually matter when you are a heavier woman trying to walk more comfortably.
+P11: [4.5s] The toe box is wide, so your toes are not being crushed together as your feet swell.
+P11: [3.8s] The cushioning is supportive without making the shoe feel huge and bulky.
+P12: [4.2s] And the stretch upper actually gives your feet more room as the day goes on.
+P13: [0.8s] That is the difference.
+P13: [3.0s] Most athletic shoes are designed around running and workouts.
+P13: [5.0s] ComfortWear is designed for heavier women who have to stay on their feet for hours.
+P13: [3.8s] And when you walk every single day, you need real structural support.
+P14: [7.8s] Right now for their Christmas Sale, ComfortWear is 60% off with free shipping, and they are fully HSA and FSA eligible.
+P15: [5.0s] You get 30 days to try them, and if they're not for you, send them back for a full refund.
+P15: [4.6s] More than enough time to see how they feel past step 5,000 on your daily walks.
+P15: [6.0s] If your resolution is to walk more this coming year, these might be the most important thing you put on your feet.
+P15: [0.7s] Tap the link below.
+
+Please return the final body as a list of the sentences to keep, in order (verbatim, with any new bridge sentence marked NEW), and the estimated time to the word "ComfortWear" for H3.
