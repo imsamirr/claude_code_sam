@@ -1,0 +1,2 @@
+StefanBrain is still working. Poll get_job_status with family "mcp_ask" and this run_id (every ~10s), then fetch the reply with get_job_result once the status is succeeded. The turn is working while progress.last_activity_at keeps moving, and a long rewrite can take an hour. Follow this run_id; an independent ask starts another billed turn.
+run_id: run_cb63d4c32ec04b41af739c99856d97dc · chat: chat_7b814b4756104badb1be3a07e1350530 · https://stefanbrain.com/chat/7b814b47-5610-4bad-b1be-3a07e1350530
