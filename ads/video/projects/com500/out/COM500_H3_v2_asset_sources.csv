@@ -1,0 +1,38 @@
+#,start_s,dur_s,cue,file,source_type,rights
+1,0.0,1.67,H3|Stuck on a,reference/SOURCE.mp4,"Base ad frame (OCTWK4_VID4 source, caption cropped out)",owned
+2,1.66,1.5,H3|else kept shopping?,tiktok/mallwide/attractions_7181215748910583086.mp4,TikTok creator clip (see edit/tiktok_sources.tsv),creator content: licence needed before launch
+3,3.16,1.8,H3|When you carry,lib/IMG_0386.MOV,ComfortWear Drive library,owned
+4,4.98,2.2,H3|squishy running sneakers,tiktok/foam/alexfilitti_7311649747239030049.mp4,TikTok creator clip (see edit/tiktok_sources.tsv),creator content: licence needed before launch
+5,7.16,3.53,"H3|I'm a podiatrist,",lib/IMG_0381.MOV,ComfortWear Drive library,owned
+6,10.72,2.5,P1|A day of,tiktok/mallwide/meganmauk_7442839187289656622.mp4,TikTok creator clip (see edit/tiktok_sources.tsv),creator content: licence needed before launch
+7,13.2,2.57,P1|on hard concrete,ANIM:23.0,Base ad 2D animation (OCTWK4_VID4 source) + keyed podiatrist,owned
+8,15.78,2.3,P2|That soft sneaker,ANIM:79.0,Base ad 2D animation (OCTWK4_VID4 source) + keyed podiatrist,owned
+9,18.08,1.5,P2|and as your,reference/SOURCE.mp4,"Base ad frame (OCTWK4_VID4 source, caption cropped out)",owned
+10,19.58,2.93,P2|your shoes feel,lib/IMG_0380.MOV,ComfortWear Drive library,owned
+11,22.52,3.97,P3|But there's a,DOC:dP3,Base ad podiatrist (DISNEY4 kling avatar render of her) re-mouthed with Kie volcengine lip-sync,owned (generated)
+12,26.48,1.1,"P4|Your Hokas, Brooks,",lib/hoka.mp4,ComfortWear Drive library,owned
+13,27.58,3.3,P4|or On Clouds,tiktok/foam/cchungy__7214168808423050538.mp4,TikTok creator clip (see edit/tiktok_sources.tsv),creator content: licence needed before launch
+14,30.88,1.4,P4|They feel great,tiktok/mallshoe/annadani_7358872736745196842.mp4,TikTok creator clip (see edit/tiktok_sources.tsv),creator content: licence needed before launch
+15,32.28,1.83,P4|but under weight,reference/SOURCE.mp4,"Base ad frame (OCTWK4_VID4 source, caption cropped out)",owned
+16,34.12,1.57,P4|that foam flattens,tiktok/foam/cchungy__7214168808423050538.mp4,TikTok creator clip (see edit/tiktok_sources.tsv),creator content: licence needed before launch
+17,35.66,1.13,"P4|your arch drops,",ANIM:80.2,Base ad 2D animation (OCTWK4_VID4 source) + keyed podiatrist,owned
+18,36.8,1.73,P4|heels take the,lib/Broll_massaging_foot.MOV,ComfortWear Drive library,owned
+19,38.54,1.87,P5|This is ComfortWear.,lib/showing_shoe_features.MOV,ComfortWear Drive library,owned
+20,40.41,2.3,P5|The sole absorbs,lib/IMG_6849(1).MOV,ComfortWear Drive library,owned
+21,42.69,1.73,P5|before it reaches,lib/Broll_showing_stride_cushion.mp4,ComfortWear Drive library,owned
+22,44.43,1.5,P5|while structured arch,lib/scene_2_render.mp4,ComfortWear Drive library,owned
+23,45.93,1.27,P5|built directly into,lib/IMG_6848.MOV,ComfortWear Drive library,owned
+24,47.21,2.27,P5|so it doesn't,lib/arch_support(1).MOV,ComfortWear Drive library,owned
+25,49.47,2.73,P5|And the stretch-knit,lib/Body_2-stretching_knit_upper.mov,ComfortWear Drive library,owned
+26,52.21,1.77,P5|so they don't,lib/IMG_0632.MOV,ComfortWear Drive library,owned
+27,53.97,3.67,P6|Most women I,DOC:dP6,Base ad podiatrist (DISNEY4 kling avatar render of her) re-mouthed with Kie volcengine lip-sync,owned (generated)
+28,57.65,1.57,P6|The shoes are,lib/Broll_overweight_lady_giving_thumbs_down_while_holding_non-CW_shoes.MOV,ComfortWear Drive library,owned
+29,59.19,2.17,P6|and that's the,lib/IMG_0392.MOV,ComfortWear Drive library,owned
+30,61.37,2.43,P6|before your next,lib/Broll_overweight_female_putting_on_CW_shoes_(side_view).MOV,ComfortWear Drive library,owned
+31,63.79,1.27,P7|Right now for,lib/OSCS_on_christmas_tree.MOV,ComfortWear Drive library,owned
+32,65.07,2.43,P7|ComfortWear is 60%,gen/stills/colorways.mp4,"Live-site product photos (comfortorthowear.com, 2026-12-17)",owned
+33,67.49,3.8,"P7|with free shipping,",lib/IMG_5087.MOV,ComfortWear Drive library,owned
+34,71.31,2.37,P7|If you don't,lib/Broll_overweight_lady_putting_ON_CW_shoes.MOV,ComfortWear Drive library,owned
+35,73.67,2.2,P7|get 100% of,lib/IMG_0389.MOV,ComfortWear Drive library,owned
+36,75.87,1.63,P7|Order today while,lib/Broll_overweight_lady_walking_outside_in_CW_shoes.MOV,ComfortWear Drive library,owned
+37,77.49,7.93,P7|and be the,lib/IMG_7244.MOV,ComfortWear Drive library,owned

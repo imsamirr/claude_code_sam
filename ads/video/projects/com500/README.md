@@ -51,3 +51,10 @@ No 45 days, no Black Friday, no free gifts, no end date, no shipping speed, no d
 
 ## Spend
 Kie 288.8 credits (cap 300): volcengine lip-sync dP1a 48, dP1b 16; kling/ai-avatar-pro dP2 73.5, dP3 74.9, dP6 76.4 (volcengine answered "server busy" to every other job for ~1.5 h). Revana $0 (balance $0.05, cannot pay any job). VidLab $0. ElevenLabs ~4,000 characters (5 takes + 1 H1 re-read). StefanBrain 1 turn. Mixkit free.
+
+## v2 (2026-12-18, Mica's review notes on the card, feedback/2026-12-18_COM500_review-v1-mica.md)
+- Body cut to her proposal by cutting the recorded take (`edit/cut_take.py` -> vo3/bodyA2_final; dP3 re-pointed to it in gen/doc/segments.json): P1 "A day of holiday shopping ... tile.", P2 "That soft sneaker foam ... 2 sizes too small.", P3 "But there's a way ..." only, P4 without the sneaker pile. No new copy, no new generation.
+- Supers set by hand in 2-3 lines ("|" breaks, width-checked at 78 px); captions from 0 s under the super.
+- Shots: H1/H3 open on the base ad's bench with bags (55.45 / 57.85 s, she pulls off her shoe and rubs her foot); "2 sizes too small" = Larissa IMG_0380 squeezing her laced white sneaker; "On Clouds" = On Cloudsurfers (cchungy); H2 last cut = woman massaging her foot on the bed; H3 "When you carry more weight" = Larissa limping in. Per-hook body openers (`alt` in edl): H1 mix_25516 + ANIM 31.0, H2 meganmauk 12.1 + ANIM 27.5, H3 meganmauk 36.55 + ANIM 23.0. All windows scene-cut clean.
+- Masters: COM500_H1/H2/H3_v2_final.mp4 (86.3 / 86.6 / 85.4 s, -15.2 LUFS), ComfortWear at 39.4 / 39.7 / 38.5 s; Drive "(in review)" (v1 files moved to its "v1 (superseded)" subfolder); review rows COM500-H*-v2 in_review with Drive links (store full), v1 rows superseded; card In Review, Revision Round 1, reply on Mica's thread.
+- Spend v2: Kie 0 (podiatrist clips reused), ElevenLabs 0, StefanBrain 0.

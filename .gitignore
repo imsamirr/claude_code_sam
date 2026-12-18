@@ -95,3 +95,6 @@ ads/video/projects/*/gen/**/*.wav
 ads/video/projects/*/gen/**/*.jpg
 ads/video/projects/*/gen/**/*.png
 ads/video/projects/*/reference/sheets/
+
+# nested output folders (e.g. out/v1/) also hold masters
+ads/video/projects/*/out/**/*.mp4

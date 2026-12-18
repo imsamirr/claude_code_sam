@@ -18,7 +18,7 @@ SHOTS = P / "build" / "shots"; SHOTS.mkdir(parents=True, exist_ok=True)
 FONTS = P.parent.parent / "fonts"
 FONT = str(FONTS / "TikTokSans-800.ttf"); HEAVY = str(FONTS / "Montserrat-900.ttf")
 norm = lambda s: re.sub(r"[^a-z0-9$%]", "", s.lower())
-TAKES = ["bodyA", "bodyB"]
+TAKES = ["bodyA2", "bodyB"]          # v2: bodyA2 = bodyA with Mica's cuts (edit/cut_take.py)
 GAP_HOOK, GAP_BODY, END_HOLD = 0.30, 0.42, 4.6
 
 # ---------------------------------------------------------------- timeline
@@ -45,6 +45,7 @@ def shots_for(hook, words, total):
     out = []
     for anchor, src, ss, o in EDL.HOOKS[hook] + EDL.BODY:
         sec, i = find(words, anchor); w = words[sec][i]
+        if hook in o.get("alt", {}): src, ss, o = o["alt"][hook][0], o["alt"][hook][1], {**{k: v for k, v in o.items() if k != "alt"}, **(o["alt"][hook][2] if len(o["alt"][hook]) > 2 else {})}
         out.append(dict(anchor=anchor, sec=sec, src=src, ss=ss, o=o, t=max(0.0, w["s"] - 0.06 + o.get("dt", 0))))
     out[0]["t"] = 0.0
     k = 0
@@ -245,7 +246,9 @@ def score_label(lab):
 
 def headline(text, red):
     """hook headline box: up to 3 lines of black heavy caps on white boxes, persona/condition words in red (reference look)"""
-    f = ImageFont.truetype(HEAVY, 78); lines = wrap(text, f, 1000)         # ledger: hook text >= 78 px; compact 2-3 line block
+    f = ImageFont.truetype(HEAVY, 78)                                     # ledger: hook text >= 78 px; compact 2-3 line block
+    lines = [l.split() for l in text.split("|")] if "|" in text else wrap(text, f, 1000)
+    assert max(_D.textlength(" ".join(l), font=f) for l in lines) <= 1000, "super line too wide for the frame: " + text
     cols = {norm(w): (255, 214, 64) for w in red}
     return np.asarray(boxes(lines, f, fg=(255, 255, 255), bg=(23, 43, 92, 250), padx=24, pady=10, rad=12, colors=cols), np.float32)
 
@@ -355,7 +358,7 @@ def main():
                         f"[1:a]volume={EDL.MUSIC_DB}dB,afade=t=out:st={total - 1.5:.2f}:d=1.5[m];[0:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-15:TP=-1.5:LRA=11[a]", "-map", "[a]", "-ar", str(SR), "-t", f"{total:.3f}", str(mix)], check=True)
     else:
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(wav), "-af", "loudnorm=I=-15:TP=-1.5:LRA=11", "-ar", str(SR), str(mix)], check=True)
-    out = P / "out" / f"COM500_{hook}{tag}.mp4"
+    out = P / "out" / f"COM500_{hook}_v2{tag}.mp4"
     dec = subprocess.Popen(["ffmpeg", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
     scale = ["-vf", "scale=540:960"] if preview else []
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", str(mix), *scale,
@@ -424,7 +427,7 @@ def main():
             sup = o.get("super")
             if sup:
                 im = img(("sup", sup), lambda: super_label(sup)); blend(fr, im, (W - im.shape[1]) // 2, o.get("sup_y", 320))
-            if not hl_on and not (lab and lt >= lab.get("at", 0) and not lab.get("caps")):
+            if not (lab and lt >= lab.get("at", 0) and not lab.get("caps")):   # v2 (Mica 12-17): captions from 0 s, under the super
                 for c in caps:
                     if stick and stick["t"] - 0.06 <= c["s"] < stick["t"] + stick["n"] / FPS - 0.06: continue
                     if c["t0"] <= t < c["t1"] and c["s"] < end_t - 0.05:
@@ -432,7 +435,7 @@ def main():
                         blend(fr, im, (W - im.shape[1]) // 2, cy - im.shape[0] // 2); break
         enc.stdin.write(fr.tobytes())
     enc.stdin.close(); enc.wait(); dec.wait()
-    with open(P / "out" / f"COM500_{hook}.srt", "w") as fh:
+    with open(P / "out" / f"COM500_{hook}_v2.srt", "w") as fh:
         n = 0
         for c in caps:
             if c["s"] >= end_t - 0.05: continue
