@@ -1,0 +1,141 @@
+{%- comment -%} Footer on warm grey: newsletter, link columns, giant serif wordmark, copyright. {%- endcomment -%}
+<footer class="ftr" id="footer">
+  <div class="wrap">
+    <div class="ftr__top">
+      <div class="ftr__news">
+        <p class="ftr__h serif">{{ section.settings.news_heading }}</p>
+        {%- if section.settings.news_text != blank %}<p>{{ section.settings.news_text }}</p>{% endif -%}
+        {%- form 'customer', id: 'bamboo-news' -%}
+          <input type="hidden" name="contact[tags]" value="newsletter,bamboo">
+          <div class="news">
+            <label for="news-email" class="vh">{{ section.settings.news_placeholder }}</label>
+            <input id="news-email" type="email" name="contact[email]" required autocomplete="email" placeholder="{{ section.settings.news_placeholder | escape }}">
+            <button type="submit" aria-label="{{ section.settings.news_button_label | escape }}">{% render 'bamboo-icon', name: 'arrow-right' %}</button>
+          </div>
+          <p class="news-msg" role="status">{% if form.posted_successfully? %}{{ section.settings.news_success }}{% elsif form.errors %}{{ section.settings.news_error }}{% endif %}</p>
+        {%- endform -%}
+      </div>
+      <div class="ftr__cols">
+        {%- for block in section.blocks -%}
+          <div {{ block.shopify_attributes }}><p class="ftr__h">{{ block.settings.heading }}</p>{{ block.settings.links }}</div>
+        {%- endfor -%}
+      </div>
+    </div>
+    <p class="ftr__word serif" aria-hidden="true">{{ section.settings.wordmark }}</p>
+    {%- if section.settings.tagline != blank %}<p class="ftr__tag">{{ section.settings.tagline }}</p>{% endif -%}
+    <p class="ftr__copy">© {{ 'now' | date: '%Y' }} {{ section.settings.copyright_name }}</p>
+  </div>
+</footer>
+{% schema %}
+{
+  "name": "Bamboo footer",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Newsletter"
+    },
+    {
+      "type": "text",
+      "id": "news_heading",
+      "label": "Heading",
+      "default": "Cooler Nights in Your Inbox"
+    },
+    {
+      "type": "textarea",
+      "id": "news_text",
+      "label": "Text",
+      "default": "Sign up for fabric care tips, new colorway drops, and exclusive bundle offers delivered to your inbox."
+    },
+    {
+      "type": "text",
+      "id": "news_placeholder",
+      "label": "Email placeholder",
+      "default": "Enter your email"
+    },
+    {
+      "type": "text",
+      "id": "news_button_label",
+      "label": "Submit button (screen readers)",
+      "default": "Subscribe"
+    },
+    {
+      "type": "text",
+      "id": "news_success",
+      "label": "Success message",
+      "default": "Welcome to cooler sleep. Check your inbox for your first update."
+    },
+    {
+      "type": "text",
+      "id": "news_error",
+      "label": "Error message",
+      "default": "Please enter a valid email address."
+    },
+    {
+      "type": "header",
+      "content": "Bottom"
+    },
+    {
+      "type": "text",
+      "id": "wordmark",
+      "label": "Giant wordmark",
+      "default": "The Bamboo Sheet Company"
+    },
+    {
+      "type": "text",
+      "id": "tagline",
+      "label": "Line under the wordmark",
+      "default": "100% bamboo viscose cooling bed sheets for hot sleepers."
+    },
+    {
+      "type": "text",
+      "id": "copyright_name",
+      "label": "Copyright name",
+      "default": "The Bamboo Sheet Company"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "column",
+      "name": "Link column",
+      "limit": 4,
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading"
+        },
+        {
+          "type": "richtext",
+          "id": "links",
+          "label": "Links (bulleted list)"
+        }
+      ]
+    }
+  ],
+  "default": {
+    "blocks": [
+      {
+        "type": "column",
+        "settings": {
+          "heading": "Shop",
+          "links": "<ul><li><a href=\"/products/the-bamboo-sheet-set\">Solid Sheets</a></li><li><a href=\"/products/the-bamboo-sheet-set-stripes\">Stripe Sheets</a></li><li><a href=\"#size-guide\">Size Guide</a></li></ul>"
+        }
+      },
+      {
+        "type": "column",
+        "settings": {
+          "heading": "Help",
+          "links": "<ul><li><a href=\"#faq\">FAQ</a></li><li><a href=\"/pages/contact\">Contact Us</a></li><li><a href=\"/policies/shipping-policy\">Shipping Policy</a></li><li><a href=\"/policies/refund-policy\">Refund Policy</a></li></ul>"
+        }
+      },
+      {
+        "type": "column",
+        "settings": {
+          "heading": "The Company",
+          "links": "<ul><li><a href=\"/policies/privacy-policy\">Privacy Policy</a></li><li><a href=\"/policies/terms-of-service\">Terms of Service</a></li></ul>"
+        }
+      }
+    ]
+  }
+}
+{% endschema %}

@@ -1,0 +1,40 @@
+{%- comment -%} Size guide (#size-guide): heading, intro and a table, one block per size. {%- endcomment -%}
+<section class="sizes-sec" id="size-guide" aria-labelledby="z-h-{{ section.id }}">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="z-h-{{ section.id }}">{{ section.settings.heading }}</h2>{%- if section.settings.intro != blank %}<p class="sub">{{ section.settings.intro }}</p>{% endif -%}</div>
+    <div class="cmp__scroll" role="region" aria-labelledby="z-h-{{ section.id }}" tabindex="0">
+      <table class="sz-table">
+        <thead><tr><th scope="col">{{ section.settings.h_size }}</th><th scope="col">{{ section.settings.h_fitted }}</th><th scope="col">{{ section.settings.h_flat }}</th><th scope="col">{{ section.settings.h_pillow }}</th><th scope="col">{{ section.settings.h_fits }}</th></tr></thead>
+        <tbody>
+          {%- for block in section.blocks -%}
+            <tr {{ block.shopify_attributes }}><th scope="row">{{ block.settings.size }}</th><td>{{ block.settings.fitted }}</td><td>{{ block.settings.flat }}</td><td>{{ block.settings.pillow }}</td><td>{{ block.settings.fits }}</td></tr>
+          {%- endfor -%}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Bamboo size guide",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading" },
+    { "type": "textarea", "id": "intro", "label": "Intro" },
+    { "type": "text", "id": "h_size", "label": "Column: size", "default": "Size" },
+    { "type": "text", "id": "h_fitted", "label": "Column: fitted sheet", "default": "Fitted Sheet" },
+    { "type": "text", "id": "h_flat", "label": "Column: flat sheet", "default": "Flat Sheet" },
+    { "type": "text", "id": "h_pillow", "label": "Column: pillowcases", "default": "Pillowcases" },
+    { "type": "text", "id": "h_fits", "label": "Column: fits mattress", "default": "Fits Mattress" }
+  ],
+  "blocks": [
+    { "type": "size", "name": "Size row", "settings": [
+      { "type": "text", "id": "size", "label": "Size" },
+      { "type": "text", "id": "fitted", "label": "Fitted sheet" },
+      { "type": "text", "id": "flat", "label": "Flat sheet" },
+      { "type": "text", "id": "pillow", "label": "Pillowcases" },
+      { "type": "text", "id": "fits", "label": "Fits mattress" }
+    ] }
+  ],
+  "presets": [ { "name": "Bamboo size guide" } ]
+}
+{% endschema %}

@@ -200,7 +200,7 @@
       <input type="hidden" name="form_type" value="product">
       <input type="hidden" name="utf8" value="✓">
       <input type="hidden" name="id" value="{{ current.id }}">
-      <button class="cta full" type="submit" data-sticky-anchor{% unless current.available %} disabled{% endunless %}><span data-label>{{ section.settings.atc_label }}</span><span class="dash" aria-hidden="true">–</span><span data-atc-price>{% if section.settings.show_offers %}{{ current.price | times: def | divided_by: 2 | money }}{% else %}{{ current.price | money }}{% endif %}</span></button>
+      <button class="cta full" type="submit" data-sticky-anchor{% unless current.available %} disabled{% endunless %}><span data-label>{{ section.settings.atc_label }}</span> <span data-atc-price>{% if section.settings.show_offers %}{{ current.price | times: def | divided_by: 2 | money }}{% else %}{{ current.price | money }}{% endif %}</span></button>
       <p class="form-msg vh" role="status" data-atc-status></p>
     </form>
 
@@ -235,8 +235,8 @@
 {%- if section.settings.sticky_show -%}
 <div class="sticky-atc" id="sticky-atc" aria-hidden="true">
   {%- if hero -%}<img id="sticky-img" src="{{ hero | image_url: width: 160 }}" alt="" width="48" height="48" loading="lazy">{%- endif -%}
-  <div><b>{{ p.title }}</b><span data-sticky-price>{{ current.price | money }}{% if section.settings.sticky_sub != blank %} · {{ section.settings.sticky_sub }}{% endif %}</span></div>
-  <a class="cta" href="#bamboo-cta" tabindex="-1">{{ section.settings.sticky_label }}</a>
+  <div><b>{{ p.title }}</b>{% if section.settings.sticky_sub != blank %}<span>{{ section.settings.sticky_sub }}</span>{% endif %}</div>
+  <a class="cta" href="#bamboo-cta" tabindex="-1">{{ section.settings.sticky_label }} <span data-sticky-price>{% if section.settings.show_offers %}{{ current.price | times: def | divided_by: 2 | money }}{% else %}{{ current.price | money }}{% endif %}</span></a>
 </div>
 {%- endif -%}
 
@@ -308,7 +308,7 @@
   ],
   "blocks": [
     { "type": "benefit", "name": "Benefit icon", "limit": 4, "settings": [
-      { "type": "select", "id": "icon", "label": "Icon", "default": "snow", "options": [ { "value": "snow", "label": "Snowflake" }, { "value": "drop", "label": "Drop" }, { "value": "feather", "label": "Feather" }, { "value": "leaf", "label": "Leaf" }, { "value": "wave", "label": "Wave" }, { "value": "moon", "label": "Moon" }, { "value": "shield", "label": "Shield" } ] },
+      { "type": "select", "id": "icon", "label": "Icon", "default": "snow", "options": [ { "value": "snow", "label": "Snowflake" }, { "value": "drop", "label": "Drop" }, { "value": "feather", "label": "Feather" }, { "value": "leaf", "label": "Leaf" }, { "value": "wave", "label": "Wave" }, { "value": "ruler", "label": "Ruler" }, { "value": "return", "label": "Return" }, { "value": "moon", "label": "Moon" }, { "value": "shield", "label": "Shield" } ] },
       { "type": "text", "id": "text", "label": "Text", "default": "Benefit" }
     ] },
     { "type": "accordion", "name": "Accordion", "settings": [

@@ -1,0 +1,163 @@
+{%- comment -%}
+  Slide-out cart. Rendered by Shopify and re-fetched with the Section Rendering API (/?sections=bamboo-cart-drawer)
+  after every cart change. The free sets come from the automatic "Buy 1, Get 1 Free" discount; this drawer only shows
+  what Shopify priced. The offer line counts the sheet sets in the cart (products listed in "Offer products").
+{%- endcomment -%}
+{%- liquid
+  assign handles = section.settings.offer_handles | split: ','
+  assign sets = 0
+  assign compare_total = 0
+  for item in cart.items
+    if handles contains item.product.handle
+      assign sets = sets | plus: item.quantity
+    endif
+    assign line_compare = item.variant.compare_at_price | times: item.quantity
+    if line_compare < item.original_line_price
+      assign line_compare = item.original_line_price
+    endif
+    assign compare_total = compare_total | plus: line_compare
+  endfor
+  assign shop_url = section.settings.empty_url | default: routes.all_products_collection_url
+-%}
+<div class="cart-drawer" id="cart-drawer" hidden role="dialog" aria-modal="true" aria-labelledby="cart-h">
+  <button type="button" class="scrim" data-close-cart aria-label="Close cart" tabindex="-1"></button>
+  <div class="panel-c" data-cart-inner data-count="{{ cart.item_count }}">
+    <div class="c-head">
+      <h2 id="cart-h" class="serif">{{ section.settings.title }}</h2>
+      {%- if cart.item_count > 0 %}<span class="c-count">{{ cart.item_count }}</span>{% endif -%}
+      <button type="button" class="c-x" data-close-cart aria-label="Close cart">{% render 'bamboo-icon', name: 'close' %}</button>
+    </div>
+    {%- if sets == 1 and section.settings.nudge_line != blank -%}
+      <p class="c-offer">{{ section.settings.nudge_line }}</p>
+    {%- elsif sets > 1 and section.settings.active_line != blank -%}
+      <p class="c-offer is-on">{% render 'bamboo-icon', name: 'check-circle' %}{{ section.settings.active_line }}</p>
+    {%- endif -%}
+
+    <div class="c-body">
+      {%- if cart.item_count == 0 -%}
+        <div class="c-empty">
+          <p>{{ section.settings.empty }}</p>
+          {%- if section.settings.empty_button != blank %}<a class="cta" href="{{ shop_url }}" data-close-cart>{{ section.settings.empty_button }}</a>{% endif -%}
+        </div>
+      {%- else -%}
+        <ul class="c-items">
+          {%- for item in cart.items -%}
+            {%- liquid
+              assign line_compare = item.variant.compare_at_price | times: item.quantity
+              if line_compare < item.original_line_price
+                assign line_compare = item.original_line_price
+              endif
+              assign free_units = 0
+              if item.original_price > 0
+                assign saved = item.original_line_price | minus: item.final_line_price
+                assign free_units = saved | divided_by: item.original_price
+              endif
+            -%}
+            <li class="c-line" data-key="{{ item.key }}">
+              <a class="c-line__img" href="{{ item.url }}">{%- if item.image -%}<img src="{{ item.image | image_url: width: 240 }}" alt="{{ item.image.alt | escape }}" width="96" height="96" loading="lazy">{%- endif -%}</a>
+              <div class="c-line__main">
+                <div class="c-line__top">
+                  <a class="t" href="{{ item.url }}">{{ item.product.title }}</a>
+                  <button type="button" class="c-rm" data-q="0" aria-label="{{ section.settings.remove_label | escape }}: {{ item.product.title | escape }}">{% render 'bamboo-icon', name: 'close' %}</button>
+                </div>
+                {%- unless item.product.has_only_default_variant %}<div class="v">{{ item.variant.title }}</div>{% endunless -%}
+                {%- if free_units > 0 and section.settings.free_tag != blank %}<span class="c-free">{{ section.settings.free_tag }}{% if item.quantity > 1 %} × {{ free_units }}{% endif %}</span>{% endif -%}
+                <div class="c-line__bottom">
+                  <div class="c-qty"><button type="button" data-q="{{ item.quantity | minus: 1 }}" aria-label="−1">−</button><span>{{ item.quantity }}</span><button type="button" data-q="{{ item.quantity | plus: 1 }}" aria-label="+1">+</button></div>
+                  <div class="pr">{%- if line_compare > item.final_line_price -%}<s>{{ line_compare | money }}</s>{%- endif -%}<b>{{ item.final_line_price | money }}</b></div>
+                </div>
+              </div>
+            </li>
+          {%- endfor -%}
+        </ul>
+      {%- endif -%}
+    </div>
+
+    {%- if cart.item_count > 0 -%}
+    <div class="c-foot">
+      <div class="c-total"><span>{{ section.settings.subtotal_label }}</span><span>{%- if compare_total > cart.total_price -%}<s>{{ compare_total | money }}</s> {% endif -%}<b>{{ cart.total_price | money }}</b></span></div>
+      <form action="{{ routes.cart_url }}" method="post"><button class="cta full" type="submit" name="checkout">{{ section.settings.checkout }}</button></form>
+      {%- if section.settings.note != blank %}<p class="c-note">{{ section.settings.note }}</p>{% endif -%}
+    </div>
+    {%- endif -%}
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Bamboo cart drawer",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "Your Sleep Cart"
+    },
+    {
+      "type": "text",
+      "id": "offer_handles",
+      "label": "Offer products (handles, comma-separated)",
+      "default": "the-bamboo-sheet-set,the-bamboo-sheet-set-stripes"
+    },
+    {
+      "type": "text",
+      "id": "nudge_line",
+      "label": "Line with 1 set in the cart",
+      "default": "Add 1 more set to claim your free 2nd sheet set!"
+    },
+    {
+      "type": "text",
+      "id": "active_line",
+      "label": "Line with 2 or more sets",
+      "default": "Buy 1 Get 1 applied: your 2nd set is free!"
+    },
+    {
+      "type": "text",
+      "id": "empty",
+      "label": "Empty cart text",
+      "default": "Your cart is empty. Cool sleep awaits."
+    },
+    {
+      "type": "text",
+      "id": "empty_button",
+      "label": "Empty cart button",
+      "default": "Shop Sheet Sets"
+    },
+    {
+      "type": "text",
+      "id": "empty_url",
+      "label": "Empty cart button link",
+      "default": "/products/the-bamboo-sheet-set"
+    },
+    {
+      "type": "text",
+      "id": "free_tag",
+      "label": "Free tag",
+      "default": "FREE"
+    },
+    {
+      "type": "text",
+      "id": "remove_label",
+      "label": "Remove (screen readers)",
+      "default": "Remove"
+    },
+    {
+      "type": "text",
+      "id": "subtotal_label",
+      "label": "Subtotal label",
+      "default": "Subtotal"
+    },
+    {
+      "type": "text",
+      "id": "checkout",
+      "label": "Checkout button",
+      "default": "Checkout Now"
+    },
+    {
+      "type": "text",
+      "id": "note",
+      "label": "Note under the button",
+      "default": "Taxes and shipping calculated at checkout."
+    }
+  ]
+}
+{% endschema %}

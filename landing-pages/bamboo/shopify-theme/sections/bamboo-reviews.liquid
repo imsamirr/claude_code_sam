@@ -1,0 +1,40 @@
+{%- comment -%}
+  Reviews band. Only real reviews: add one block per review (name, text, star count). With no review blocks the band
+  shows the heading and the note.
+{%- endcomment -%}
+{%- assign n = 0 -%}{%- for block in section.blocks -%}{%- if block.settings.text != blank -%}{%- assign n = n | plus: 1 -%}{%- endif -%}{%- endfor -%}
+<section class="rv" id="reviews" aria-labelledby="r-h-{{ section.id }}">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="r-h-{{ section.id }}">{{ section.settings.heading }}</h2></div>
+    {%- if n > 0 -%}
+      <div class="rv__track">
+        {%- for block in section.blocks -%}{%- if block.settings.text != blank -%}
+          <figure class="rv__card" {{ block.shopify_attributes }}>
+            <span class="stars" role="img" aria-label="{{ block.settings.stars }} / 5">{%- for i in (1..block.settings.stars) -%}{% render 'bamboo-icon', name: 'star' %}{%- endfor -%}</span>
+            <blockquote>{{ block.settings.text }}</blockquote>
+            <figcaption>{{ block.settings.name }}</figcaption>
+          </figure>
+        {%- endif -%}{%- endfor -%}
+      </div>
+    {%- elsif section.settings.note != blank -%}
+      <p class="rv__note">{{ section.settings.note }}</p>
+    {%- endif -%}
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Bamboo reviews",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading" },
+    { "type": "text", "id": "note", "label": "Note while there are no reviews" }
+  ],
+  "blocks": [
+    { "type": "review", "name": "Review (real only)", "settings": [
+      { "type": "text", "id": "name", "label": "Customer name" },
+      { "type": "textarea", "id": "text", "label": "Review text" },
+      { "type": "range", "id": "stars", "label": "Stars", "min": 1, "max": 5, "step": 1, "default": 5 }
+    ] }
+  ],
+  "presets": [ { "name": "Bamboo reviews" } ]
+}
+{% endschema %}

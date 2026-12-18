@@ -1,0 +1,29 @@
+{%- comment -%} FAQ accordion. {%- endcomment -%}
+<section class="faq" id="faq" aria-labelledby="f-h-{{ section.id }}">
+  <div class="wrap faq__in">
+    <div class="sec-head"><h2 id="f-h-{{ section.id }}">{{ section.settings.heading }}</h2></div>
+    <div class="acc">
+      {%- for block in section.blocks -%}
+        <details {{ block.shopify_attributes }}><summary>{{ block.settings.q }}<span class="pm" aria-hidden="true"></span></summary><div class="body">{{ block.settings.a }}</div></details>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+{%- if section.blocks.size > 0 -%}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{%- for block in section.blocks -%}{"@type":"Question","name":{{ block.settings.q | json }},"acceptedAnswer":{"@type":"Answer","text":{{ block.settings.a | strip_html | json }}}}{% unless forloop.last %},{% endunless %}{%- endfor -%}]}
+</script>
+{%- endif -%}
+{% schema %}
+{
+  "name": "Bamboo FAQ",
+  "settings": [ { "type": "text", "id": "heading", "label": "Heading" } ],
+  "blocks": [
+    { "type": "qa", "name": "Question", "settings": [
+      { "type": "text", "id": "q", "label": "Question" },
+      { "type": "richtext", "id": "a", "label": "Answer" }
+    ] }
+  ],
+  "presets": [ { "name": "Bamboo FAQ" } ]
+}
+{% endschema %}

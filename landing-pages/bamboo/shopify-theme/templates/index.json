@@ -1,0 +1,413 @@
+{
+  "layout": "bamboo",
+  "sections": {
+    "buybox": {
+      "type": "bamboo-buybox",
+      "blocks": {
+        "benefit-1": {
+          "type": "benefit",
+          "settings": {
+            "icon": "snow",
+            "text": "Silky cool to the touch"
+          }
+        },
+        "benefit-2": {
+          "type": "benefit",
+          "settings": {
+            "icon": "wave",
+            "text": "Breathable 400TC sateen"
+          }
+        },
+        "benefit-3": {
+          "type": "benefit",
+          "settings": {
+            "icon": "ruler",
+            "text": "Deep 17.7 in wall fit"
+          }
+        },
+        "benefit-4": {
+          "type": "benefit",
+          "settings": {
+            "icon": "moon",
+            "text": "100-night sleep trial"
+          }
+        },
+        "acc-1": {
+          "type": "accordion",
+          "settings": {
+            "title": "Care & Set Details",
+            "open": false,
+            "use_description": false,
+            "content": "<p>Each set includes 1 fitted sheet, 1 flat sheet, and 2 pillowcases (1 pillowcase on Twin/Twin XL). Deep 17.7 in pockets fit thick mattresses (15.7 in on Twin/Twin XL). Machine wash cold or warm on gentle cycle. Line dry in shade; do not tumble dry. Expect about 5% shrinkage after the first wash. Darker colors can show natural body oil over time like any dark bedding.</p>"
+          }
+        },
+        "acc-2": {
+          "type": "accordion",
+          "settings": {
+            "title": "What Bamboo Sateen Is",
+            "open": false,
+            "use_description": false,
+            "content": "<p>100% bamboo viscose woven in a 400 thread count sateen weave, pre-washed for instant softness. The sateen weave puts long, flat threads on the surface so more silky fabric touches your skin for immediate cool-to-the-touch comfort. Bamboo viscose absorbs moisture into the fiber instead of leaving it on skin. The 400TC weave is tightly woven yet light, keeping airflow steady all night.</p>"
+          }
+        },
+        "acc-3": {
+          "type": "accordion",
+          "settings": {
+            "title": "Returns & Guarantee",
+            "open": false,
+            "use_description": false,
+            "content": "<p>Sleep on your sheets for up to 100 nights. Wash them, test them in your bedroom, and see how cool you rest. If you are not completely satisfied with your sleep, contact us for a full refund. No stress, no risk.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "benefit-1",
+        "benefit-2",
+        "benefit-3",
+        "benefit-4",
+        "acc-1",
+        "acc-2",
+        "acc-3"
+      ],
+      "settings": {
+        "solid_handle": "the-bamboo-sheet-set",
+        "stripes_handle": "the-bamboo-sheet-set-stripes",
+        "default_color": "Sage",
+        "default_size": "Queen",
+        "badge_1": "Cool to Touch",
+        "badge_1_icon": "snow",
+        "badge_2": "100% Bamboo",
+        "badge_2_icon": "leaf",
+        "rating_text": "",
+        "sale_pill": "B1G1",
+        "promo": "Buy 1, get 1 free: mix any sizes, colors, and styles.",
+        "style_label": "Style:",
+        "solid_label": "Solid",
+        "stripes_label": "Stripes",
+        "color_label": "Color:",
+        "size_label": "Size:",
+        "size_guide_label": "Size Guide",
+        "show_offers": true,
+        "offer_heading": "SELECT YOUR BUNDLE",
+        "o1_title": "Buy 1, Get 1 Free (2 Sets)",
+        "o1_sub": "2 complete sheet sets",
+        "o2_title": "Buy 2, Get 2 Free (4 Sets)",
+        "o2_sub": "4 complete sheet sets",
+        "o2_badge": "BEST VALUE",
+        "items_label": "Choose your sets:",
+        "default_offer": "2",
+        "atc_label": "Add to Cart -",
+        "added_label": "Item Added!",
+        "error_label": "This option is out of stock. Please choose another color or size.",
+        "guarantee_line": "100-night trial. Full refund if unhappy.",
+        "assure_title": "100-Night Home Sleep Trial",
+        "assure_sub": "Try them in your bed. Full refund if unhappy.",
+        "sticky_show": true,
+        "sticky_sub": "(Buy 1, Get 1 Free)",
+        "sticky_label": "Add to Cart -",
+        "product": "the-bamboo-sheet-set"
+      }
+    },
+    "guarantee": {
+      "type": "bamboo-guarantee",
+      "blocks": {
+        "icon-1": {
+          "type": "icon",
+          "settings": {
+            "icon": "moon",
+            "text": "100-Night Trial"
+          }
+        },
+        "icon-2": {
+          "type": "icon",
+          "settings": {
+            "icon": "return",
+            "text": "Full Money Back"
+          }
+        },
+        "icon-3": {
+          "type": "icon",
+          "settings": {
+            "icon": "feather",
+            "text": "Pre-Washed Soft"
+          }
+        }
+      },
+      "block_order": [
+        "icon-1",
+        "icon-2",
+        "icon-3"
+      ],
+      "settings": {
+        "pill": "100-NIGHT GUARANTEE",
+        "heading": "Sleep On Them for 100 Nights",
+        "sub": "Try them in your bed. If you are not sleeping cooler, receive a full refund.",
+        "button": "Shop B1G1 Sheets",
+        "button_url": "#bamboo-cta"
+      }
+    },
+    "materials": {
+      "type": "bamboo-split",
+      "settings": {
+        "image": "shopify://shop_images/bamboo-material.jpg",
+        "flip": false,
+        "eyebrow": "100% BAMBOO VISCOSE",
+        "heading": "Woven to Keep You Cool All Night",
+        "text": "<p>Crafted from 100% bamboo viscose in a 400 thread count sateen weave. The sateen structure places long, flat threads across the surface, maximizing cool skin contact. The viscose fibers absorb moisture directly inside instead of trapping it on skin, creating a silky, pre-washed feel that stays breezy.</p>"
+      }
+    },
+    "how": {
+      "type": "bamboo-how",
+      "blocks": {
+        "col-1": {
+          "type": "col",
+          "settings": {
+            "image": "shopify://shop_images/bamboo-how-1.jpg",
+            "title": "Surface Sateen Threads",
+            "text": "The sateen weave lays long, flat threads across the top. More silky fabric touches skin with every turn, giving an immediate cool-to-the-touch sensation."
+          }
+        },
+        "col-2": {
+          "type": "col",
+          "settings": {
+            "image": "shopify://shop_images/bamboo-how-2.jpg",
+            "title": "Moisture Absorption",
+            "text": "Bamboo viscose absorbs moisture deep into the fiber rather than leaving it sitting on skin. You wake up feeling comfortably dry, not clammy."
+          }
+        },
+        "col-3": {
+          "type": "col",
+          "settings": {
+            "image": "shopify://shop_images/bamboo-how-3.jpg",
+            "title": "Light 400TC Airflow",
+            "text": "Tightly woven at 400TC for smooth durability without dense, stifling weight. Heat dissipates naturally through the fabric while you sleep."
+          }
+        }
+      },
+      "block_order": [
+        "col-1",
+        "col-2",
+        "col-3"
+      ],
+      "settings": {
+        "eyebrow": "HOW IT KEEPS COOL",
+        "heading": "Three Ways Bamboo Sateen Works"
+      }
+    },
+    "compare": {
+      "type": "bamboo-compare",
+      "blocks": {
+        "row-1": {
+          "type": "row",
+          "settings": {
+            "label": "Touch sensation",
+            "c1": "Cool to the touch",
+            "c2": "Neutral or warm",
+            "c3": "Traps heat quickly",
+            "c4": "Airy, rough initial"
+          }
+        },
+        "row-2": {
+          "type": "row",
+          "settings": {
+            "label": "Surface feel",
+            "c1": "Silky and smooth",
+            "c2": "Crisp or matte",
+            "c3": "Slick synthetic",
+            "c4": "Coarse texture"
+          }
+        },
+        "row-3": {
+          "type": "row",
+          "settings": {
+            "label": "Moisture handling",
+            "c1": "Absorbs into fiber",
+            "c2": "Holds surface damp",
+            "c3": "Repels, feels sticky",
+            "c4": "Absorbs and dries"
+          }
+        },
+        "row-4": {
+          "type": "row",
+          "settings": {
+            "label": "Weave and weight",
+            "c1": "Light 400TC sateen",
+            "c2": "Can feel heavy",
+            "c3": "Dense polyester",
+            "c4": "Heavy open weave"
+          }
+        },
+        "row-5": {
+          "type": "row",
+          "settings": {
+            "label": "Breathability",
+            "c1": "High, light airflow",
+            "c2": "Moderate airflow",
+            "c3": "Low, traps warmth",
+            "c4": "High, open weave"
+          }
+        },
+        "row-6": {
+          "type": "row",
+          "settings": {
+            "label": "First-night softness",
+            "c1": "Pre-washed and soft",
+            "c2": "Stiff until washed",
+            "c3": "Soft synthetic",
+            "c4": "Scratchy at start"
+          }
+        }
+      },
+      "block_order": [
+        "row-1",
+        "row-2",
+        "row-3",
+        "row-4",
+        "row-5",
+        "row-6"
+      ],
+      "settings": {
+        "heading": "How Bamboo Sateen Compares",
+        "col_1": "Bamboo Sateen",
+        "col_2": "Cotton",
+        "col_3": "Microfibre",
+        "col_4": "Linen"
+      }
+    },
+    "reviews": {
+      "type": "bamboo-reviews",
+      "settings": {
+        "heading": "Customer Sleep Experiences",
+        "note": "Customer reviews will appear here once our first sleepers test them."
+      }
+    },
+    "faq": {
+      "type": "bamboo-faq",
+      "blocks": {
+        "qa-1": {
+          "type": "qa",
+          "settings": {
+            "q": "Will the fitted sheet fit my deep mattress or topper?",
+            "a": "<p>Yes. Our fitted sheets feature extra-deep 17.7-inch pocket walls on Full, Queen, and King sets (15.7 inches on Twin/Twin XL). They stay tucked around deep pillow-top mattresses and memory foam toppers without slipping off the corners.</p>"
+          }
+        },
+        "qa-2": {
+          "type": "qa",
+          "settings": {
+            "q": "How do I care for these sheets, and will they shrink?",
+            "a": "<p>Wash on a cold or warm gentle cycle and line dry in the shade. Do not tumble dry. About 5% shrinkage in the first wash is normal. Darker colors can show natural body oil over time, like any dark bedding. The pre-washed fabric and 17.7-inch pocket walls leave plenty of room for deep mattresses.</p>"
+          }
+        },
+        "qa-3": {
+          "type": "qa",
+          "settings": {
+            "q": "How does the 100-night satisfaction guarantee work?",
+            "a": "<p>Sleep on your bamboo sheet set for up to 100 nights. Wash it, test it, and see how cool you sleep. If you are not completely happy with your experience, contact us for a full refund. Zero stress, full money back.</p>"
+          }
+        },
+        "qa-4": {
+          "type": "qa",
+          "settings": {
+            "q": "What is the difference between Solid and Stripes styles?",
+            "a": "<p>Both styles use the identical 400TC 100% bamboo viscose sateen weave at the exact same price. Solid offers 25 rich single colors; Stripes offers 20 two-tone stripe colorways. Our Buy 1, Get 1 Free offer lets you mix and match styles freely.</p>"
+          }
+        },
+        "qa-5": {
+          "type": "qa",
+          "settings": {
+            "q": "What is included in each bamboo sheet set?",
+            "a": "<p>Each set includes 1 fitted sheet, 1 flat sheet, and 2 pillowcases (Twin/Twin XL sets include 1 pillowcase). With our Buy 1 Get 1 Free promotion, you receive 2 complete sheet sets (or 4 complete sets when choosing Buy 2 Get 2).</p>"
+          }
+        },
+        "qa-6": {
+          "type": "qa",
+          "settings": {
+            "q": "Why does bamboo sateen feel cooler than cotton?",
+            "a": "<p>The sateen weave lays long, flat threads on the surface, keeping more cool fabric against skin. Bamboo viscose absorbs moisture deep into the fiber rather than leaving dampness on skin, while the light 400TC weave keeps air flowing freely.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "qa-1",
+        "qa-2",
+        "qa-3",
+        "qa-4",
+        "qa-5",
+        "qa-6"
+      ],
+      "settings": {
+        "heading": "Frequently Asked Questions"
+      }
+    },
+    "sizes": {
+      "type": "bamboo-sizes",
+      "blocks": {
+        "size-1": {
+          "type": "size",
+          "settings": {
+            "size": "Twin / Twin XL",
+            "fitted": "42 × 80 in, 15.7 in walls",
+            "flat": "83 × 102 in",
+            "pillow": "1",
+            "fits": "Twin 38 × 75 in, Twin XL 38 × 80 in"
+          }
+        },
+        "size-2": {
+          "type": "size",
+          "settings": {
+            "size": "Full",
+            "fitted": "54 × 76 in, 17.7 in walls",
+            "flat": "94 × 102 in",
+            "pillow": "2",
+            "fits": "54 × 75 in"
+          }
+        },
+        "size-3": {
+          "type": "size",
+          "settings": {
+            "size": "Queen",
+            "fitted": "60 × 80 in, 17.7 in walls",
+            "flat": "100 × 102 in",
+            "pillow": "2",
+            "fits": "60 × 80 in"
+          }
+        },
+        "size-4": {
+          "type": "size",
+          "settings": {
+            "size": "King",
+            "fitted": "80 × 80 in, 17.7 in walls",
+            "flat": "130 × 118 in",
+            "pillow": "2",
+            "fits": "76 × 80 in"
+          }
+        }
+      },
+      "block_order": [
+        "size-1",
+        "size-2",
+        "size-3",
+        "size-4"
+      ],
+      "settings": {
+        "heading": "Sheet Set Dimensions",
+        "intro": "Find your fit. Fitted sheets have 17.7 in walls (15.7 in on Twin/Twin XL) to fit thick mattresses and toppers securely.",
+        "h_size": "Size",
+        "h_fitted": "Fitted Sheet",
+        "h_flat": "Flat Sheet",
+        "h_pillow": "Pillowcases",
+        "h_fits": "Fits Mattress"
+      }
+    }
+  },
+  "order": [
+    "buybox",
+    "guarantee",
+    "materials",
+    "how",
+    "compare",
+    "reviews",
+    "faq",
+    "sizes"
+  ]
+}

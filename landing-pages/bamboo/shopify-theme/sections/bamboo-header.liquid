@@ -37,17 +37,96 @@
   "name": "Bamboo header",
   "class": "bamboo-header",
   "settings": [
-    { "type": "text", "id": "topbar", "label": "Top bar text" },
-    { "type": "text", "id": "wordmark", "label": "Wordmark text", "default": "The Bamboo Sheet Company", "info": "Shown when no logo image is chosen." },
-    { "type": "image_picker", "id": "logo", "label": "Logo image" },
-    { "type": "text", "id": "strip", "label": "Offer strip (black)", "info": "Wrap words in [square brackets] to show them in gold." },
-    { "type": "text", "id": "menu_label", "label": "Menu button (screen readers)", "default": "Menu" }
+    {
+      "type": "text",
+      "id": "topbar",
+      "label": "Top bar text",
+      "default": "BUY 1, GET 1 FREE: MIX ANY SIZES & COLORS"
+    },
+    {
+      "type": "text",
+      "id": "wordmark",
+      "label": "Wordmark text",
+      "default": "The Bamboo Sheet Company",
+      "info": "Shown when no logo image is chosen."
+    },
+    {
+      "type": "image_picker",
+      "id": "logo",
+      "label": "Logo image"
+    },
+    {
+      "type": "text",
+      "id": "strip",
+      "label": "Offer strip (black)",
+      "info": "Wrap words in [square brackets] to show them in gold.",
+      "default": "Buy 1 sheet set, get 1 [free]. Mix any styles."
+    },
+    {
+      "type": "text",
+      "id": "menu_label",
+      "label": "Menu button (screen readers)",
+      "default": "Menu"
+    }
   ],
   "blocks": [
-    { "type": "link", "name": "Nav link", "settings": [
-      { "type": "text", "id": "label", "label": "Label", "default": "Shop" },
-      { "type": "text", "id": "url", "label": "Link", "info": "A page address (/collections/all) or a section on this page (#faq)." }
-    ] }
-  ]
+    {
+      "type": "link",
+      "name": "Nav link",
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Label",
+          "default": "Shop"
+        },
+        {
+          "type": "text",
+          "id": "url",
+          "label": "Link",
+          "info": "A page address (/collections/all) or a section on this page (#faq)."
+        }
+      ]
+    }
+  ],
+  "default": {
+    "blocks": [
+      {
+        "type": "link",
+        "settings": {
+          "label": "Solid Sheets",
+          "url": "/products/the-bamboo-sheet-set"
+        }
+      },
+      {
+        "type": "link",
+        "settings": {
+          "label": "Stripe Sheets",
+          "url": "/products/the-bamboo-sheet-set-stripes"
+        }
+      },
+      {
+        "type": "link",
+        "settings": {
+          "label": "Size Guide",
+          "url": "#size-guide"
+        }
+      },
+      {
+        "type": "link",
+        "settings": {
+          "label": "FAQ",
+          "url": "#faq"
+        }
+      },
+      {
+        "type": "link",
+        "settings": {
+          "label": "Contact Us",
+          "url": "/pages/contact"
+        }
+      }
+    ]
+  }
 }
 {% endschema %}
