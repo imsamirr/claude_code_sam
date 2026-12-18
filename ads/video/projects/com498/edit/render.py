@@ -157,9 +157,11 @@ for n in range(n0, n1):
             if l["kind"] == "full": fr = cv2.resize(g, (720, 1280))
             else: fr[800:1280, 0:300] = cv2.resize(g, (300, 480), interpolation=cv2.INTER_AREA)
     al = anim_label(src, k / FPS) if k is not None and 78.9 < k / FPS < 81.2 else None
-    if al:   # paint the English animation label in the cream ground
-        bg = [int(v) for v in np.median(fr[al[1] - 2:al[3] + 2, 64:70].reshape(-1, 3), axis=0)]
-        cv2.rectangle(fr, (al[0] - 8, al[1] - 8), (al[2] + 8, al[3] + 8), bg, -1)
+    if al:   # remove only the English letters (red on the cream ground), leaving the drawn leg untouched
+        band = fr[al[1] - 6:al[3] + 6, al[0] - 6:al[2] + 6]
+        m = ((band[..., 2] > 120) & (band[..., 1] < 140) & (band[..., 0] < 140)).astype(np.uint8)
+        m = cv2.dilate(m, np.ones((5, 5), np.uint8)) * 255
+        fr[al[1] - 6:al[3] + 6, al[0] - 6:al[2] + 6] = cv2.inpaint(band, m, 5, cv2.INPAINT_TELEA)
     pill = k is not None and 115.9 < k / FPS < 120.4 and pill_present(src)
     if pill: cv2.rectangle(fr, (176, 860), (544, 943), (230, 230, 230), -1)
     if T >= ENDCARD_T and k is not None:   # under the end card the English captions are painted out in the night picture around them
@@ -174,7 +176,9 @@ for n in range(n0, n1):
     if navy_here or (H == "H2" and T < 8.0):
         r = NAVYBOX; navy_label(d, [r[0] * K - 3, r[1] * K - 3, r[2] * K + 3, r[3] * K + 3], HEAD[H])
     if al:
-        f = F(46 * K); s = al[4]; d.text((360 * K - text_w(f, s) / 2, al[1] * K - 4), s, font=f, fill=RED)
+        s = al[4]; sz = 46 * K
+        while al[0] * K + text_w(F(sz), s) > W - 36: sz -= 1          # shrink only as far as needed to stay in frame
+        f = F(sz); d.text((al[0] * K, al[1] * K - 4 + (46 * K - sz) * 0.7), s, font=f, fill=RED)
     if pill: sticker(d)
     if LT0 <= T < LT1: lower_third(d)
     if T >= ENDCARD_T:
