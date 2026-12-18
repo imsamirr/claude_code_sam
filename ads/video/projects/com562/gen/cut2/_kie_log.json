@@ -1,0 +1,61 @@
+{
+ "_uploads": {
+  "gen/cut2/ref_clean_hoka_00.jpg|76662|1797562953": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/cut2/1797562953_ref_clean_hoka_00.jpg",
+  "gen/cut2/ref_clean_nb_00.jpg|49178|1797562953": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/cut2/1797562953_ref_clean_nb_00.jpg",
+  "gen/cut2/ref_clean_brooks_31.jpg|89303|1797562953": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/cut2/1797562953_ref_clean_brooks_31.jpg",
+  "gen/cut2/ref_cw.jpg|110168|1797562954": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/cut2/1797562954_ref_cw.jpg",
+  "gen/cut2/hoka_white.png|4048997|1797563011": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/cut2/1797563011_hoka_white.png"
+ },
+ "hoka": {
+  "task": "038c8c10ff0cbeff9b20bf8f9077bbdc",
+  "kind": "image",
+  "prompt": "Replace the white background with a perfectly flat, pure chroma-key green background (#00B140) filling the whole frame. Keep the shoe exactly as it is: same white upper, black midsole, same HOKA logo on the side sharp and readable, same size and position. Remove the small dark mark at the back of the heel so the heel edge is clean. The only brand mark on the shoe is the HOKA wordmark. Nothing else changes.",
+  "state": "success",
+  "t": 1797563036.9741783,
+  "url": "https://tempfile.aiquickdraw.com/35e8a329/76fac0714beb2cc7efb65ae4667b454c.png",
+  "credits": 18.0
+ },
+ "nb": {
+  "task": "b0c7df6ce4b639caaab74cdd462be367",
+  "kind": "image",
+  "prompt": "Product photo edit. Show exactly the shoe in this image: the same model, the same colors and materials, the same New Balance N logo, sharp and readable on the side - as ONE single shoe in a clean side profile, toe pointing to the right, complete from heel to toe with every edge, lace and sole intact (nothing cut off, nothing transparent, no loose strings), crisp and sharp, soft studio lighting, on a perfectly flat pure green background (#00B140) with nothing else in the frame. The shoe fills about 80 percent of the image width.",
+  "state": "success",
+  "t": 1797562958.6910043,
+  "url": "https://tempfile.aiquickdraw.com/ccccd060/f743af648c776d94154f8e4bf4204267.png",
+  "credits": 18.0
+ },
+ "brooks": {
+  "task": "3dfe2c6608e17c3d1f5c98939d755d30",
+  "kind": "image",
+  "prompt": "Product photo edit. Show exactly the shoe in this image: the same model, the same colors and materials, the same Brooks logo and chevron, sharp and readable on the side - as ONE single shoe in a clean side profile, toe pointing to the right, complete from heel to toe with every edge, lace and sole intact (nothing cut off, nothing transparent, no loose strings), crisp and sharp, soft studio lighting, on a perfectly flat pure green background (#00B140) with nothing else in the frame. The shoe fills about 80 percent of the image width.",
+  "state": "success",
+  "t": 1797562961.5997558,
+  "url": "https://tempfile.aiquickdraw.com/94f14a84/21ff3b52bf12216fe1b489f345a0dcfd.png",
+  "credits": 18.0
+ },
+ "cw": {
+  "task": "51273759e12def7198b162b68b26081b",
+  "kind": "image",
+  "prompt": "Product photo edit. Show exactly the shoe in this image: the same model, the same colors and materials, the same navy knit upper with the light-blue pattern, light-blue collar, white sole and black outsole; no logo added - as ONE single shoe in a clean side profile, toe pointing to the right, complete from heel to toe with every edge, lace and sole intact (nothing cut off, nothing transparent, no loose strings), crisp and sharp, soft studio lighting, on a perfectly flat pure green background (#00B140) with nothing else in the frame. The shoe fills about 80 percent of the image width.",
+  "state": "success",
+  "t": 1797562964.3915098,
+  "url": "https://tempfile.aiquickdraw.com/a7990094/ff9e470752cdc0e77d3af3128e991339.png",
+  "credits": 18.0
+ },
+ "_spend": [
+  {
+   "jobs": "gen/cut2/jobs.json",
+   "before": 6260.62,
+   "after": 6188.62,
+   "used": 72.0,
+   "at": "2026-12-18 03:03:43"
+  },
+  {
+   "jobs": "gen/cut2/jobs_hoka.json",
+   "before": 6188.62,
+   "after": 6170.62,
+   "used": 18.0,
+   "at": "2026-12-18 03:05:14"
+  }
+ ]
+}

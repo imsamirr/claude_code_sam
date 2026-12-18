@@ -1,0 +1,13 @@
+[
+ {
+  "id": "hoka",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "4:3",
+  "refs": [
+   "gen/cut2/hoka_white.png"
+  ],
+  "prompt": "Replace the white background with a perfectly flat, pure chroma-key green background (#00B140) filling the whole frame. Keep the shoe exactly as it is: same white upper, black midsole, same HOKA logo on the side sharp and readable, same size and position. Remove the small dark mark at the back of the heel so the heel edge is clean. The only brand mark on the shoe is the HOKA wordmark. Nothing else changes."
+ }
+]

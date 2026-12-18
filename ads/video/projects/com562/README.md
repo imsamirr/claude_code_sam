@@ -17,3 +17,9 @@ Card: https://app.notion.com/p/43823caff4448116a8d8d22b4152a677 · Brief: https:
 
 ## Rebuild
 `python edit/build.py plan`, then `python edit/build.py render H1|H2|H3`, then `python edit/deliver.py H1 H2 H3`. Media is not in git: get COM55 from the brief page, the stems with `demucs --two-stems=vocals`, b-roll with `edit/pull_lib.py`, and the generated files from the URLs in the `gen/*/_log.json` files.
+
+## v2 (2026-12-18, Mica's review of v1)
+- Cut-outs: Hoka, NB, Brooks and ComfortWear re-cut as single complete shoes on chroma green (`gen/cut2`, Kie nano-banana-pro, 90 credits), keyed with speck removal (`stock/clean/*2.png`). The old burned cut-out is filled from a clean plate of her scrubs (`plate()`: median of COM55 40.3-43.3 s, phase-correlated per frame on the collar band, grade-matched), not a navy fill, so the V-neck stays. The ComfortWear cut-out is replaced too, with its 10/10 under it.
+- `$200` tag on the Orthofeet from the spoken "$200". Part 4: Heather pressing the arch, COM55's arch press, a top-view foot stepping down. Part 5: outsole tread, then the nurse stepping on a wet floor (+0.85 s). "HSA and FSA eligible" on one caption. H3 opener: the whole black/purple pair (prod/00), blur 11.
+- Masters `out/COM562_H{1,2,3}_v2_final.mp4` (108.2 s) in the same Drive "(in review)" folder; review rows COM562-H*-v2 (v1 superseded). v1 masters kept in `out/v1/` (local only).
+- Spend v2: Kie 90 credits (4 cut-outs + Hoka redo). Total for COM562: about 522 credits.

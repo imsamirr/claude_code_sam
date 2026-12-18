@@ -1,0 +1,46 @@
+[
+ {
+  "id": "hoka",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "4:3",
+  "refs": [
+   "gen/cut2/ref_clean_hoka_00.jpg"
+  ],
+  "prompt": "Product photo edit. Show exactly the shoe in this image: the same model, the same colors and materials, the same HOKA logo printed sharp and readable on the side - as ONE single shoe in a clean side profile, toe pointing to the right, complete from heel to toe with every edge, lace and sole intact (nothing cut off, nothing transparent, no loose strings), crisp and sharp, soft studio lighting, on a perfectly flat pure green background (#00B140) with nothing else in the frame. The shoe fills about 80 percent of the image width."
+ },
+ {
+  "id": "nb",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "4:3",
+  "refs": [
+   "gen/cut2/ref_clean_nb_00.jpg"
+  ],
+  "prompt": "Product photo edit. Show exactly the shoe in this image: the same model, the same colors and materials, the same New Balance N logo, sharp and readable on the side - as ONE single shoe in a clean side profile, toe pointing to the right, complete from heel to toe with every edge, lace and sole intact (nothing cut off, nothing transparent, no loose strings), crisp and sharp, soft studio lighting, on a perfectly flat pure green background (#00B140) with nothing else in the frame. The shoe fills about 80 percent of the image width."
+ },
+ {
+  "id": "brooks",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "4:3",
+  "refs": [
+   "gen/cut2/ref_clean_brooks_31.jpg"
+  ],
+  "prompt": "Product photo edit. Show exactly the shoe in this image: the same model, the same colors and materials, the same Brooks logo and chevron, sharp and readable on the side - as ONE single shoe in a clean side profile, toe pointing to the right, complete from heel to toe with every edge, lace and sole intact (nothing cut off, nothing transparent, no loose strings), crisp and sharp, soft studio lighting, on a perfectly flat pure green background (#00B140) with nothing else in the frame. The shoe fills about 80 percent of the image width."
+ },
+ {
+  "id": "cw",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "4:3",
+  "refs": [
+   "gen/cut2/ref_cw.jpg"
+  ],
+  "prompt": "Product photo edit. Show exactly the shoe in this image: the same model, the same colors and materials, the same navy knit upper with the light-blue pattern, light-blue collar, white sole and black outsole; no logo added - as ONE single shoe in a clean side profile, toe pointing to the right, complete from heel to toe with every edge, lace and sole intact (nothing cut off, nothing transparent, no loose strings), crisp and sharp, soft studio lighting, on a perfectly flat pure green background (#00B140) with nothing else in the frame. The shoe fills about 80 percent of the image width."
+ }
+]

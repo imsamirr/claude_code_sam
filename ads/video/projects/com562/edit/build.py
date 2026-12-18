@@ -21,7 +21,7 @@ VOC = "build/demucs/htdemucs/com55/vocals.wav"; MUS = "build/demucs/htdemucs/com
 HOOKS = {  # silent opener super (StefanBrain replaced "Safest Shoes" with "Top Walking Shoes")
     "H1": ("Podiatrist Rates", "Top Walking Shoes", "For Arthritis", "stock/prod/25.jpg"),   # navy/blue pair, side
     "H2": ("Podiatrist Rates", "Top Walking Shoes", "For Neuropathy", "stock/prod/27.jpg"),  # burgundy, side
-    "H3": ("Podiatrist Rates", "Top Walking Shoes", "For Flat Feet", "stock/prod/36.jpg"),   # grey/pink, top view
+    "H3": ("Podiatrist Rates", "Top Walking Shoes", "For Flat Feet", "stock/prod/00.jpg"),   # black/purple, side (v2: Mica asked for a clearly recognisable ComfortWear shoe)
 }
 OPEN_N = 75                       # COM55 frames 0-74 (her pointing pose), 2.5 s
 GAP = 0.12                        # pause after a cloned line
@@ -36,14 +36,15 @@ SEGS = [
     ("o", 29.93, 36.20, "ortho"),
     ("o", 36.23, 36.90, "cw"), ("o", 37.98, 40.18, "cw"),     # "Comfortwear" | ("Ortho Stretch" cut) | "10 out of 10. Why 10 out of 10?"
     ("v", "G", None), ("v", "A", None), ("v", "T", None),
-    ("o", 54.15, 57.52, None), ("o", 57.52, 58.74, None),     # "Lightweight ... short walk." "Slip resistant sole." as recorded
+    ("o", 54.15, 57.52, None), ("o", 57.52, 58.74, None, 0.85),   # +0.85 s so the tread and the wet floor both read     # "Lightweight ... short walk." "Slip resistant sole." as recorded
     ("v", "K", None), ("v", "P", None), ("v", "O", None), ("v", "R", None), ("v", "L", None),
 ]
 SWITCH = {"sk": (2.80, 7.90), "hoka": (7.93, 13.54), "nb": (13.57, 18.84), "brooks": (18.87, 24.40),
           "vionic": (24.43, 29.90), "ortho": (29.93, 36.20), "cw": (36.23, 40.20)}   # COM55 cut-out windows (measured)
 SCORE = {"sk": "2/10", "hoka": "3/10", "nb": "3/10", "brooks": "4/10", "vionic": "4/10", "ortho": "3/10", "cw": "10/10"}
 # rival cut-outs: only Skechers keeps a blur (user, 2026-12-14); others real logos, sharp (stock/clean)
-CLEAN = {"hoka": ("stock/clean/hoka.png", 10.5, 1.08), "nb": ("stock/clean/nb.png", 15.0, 1.06), "brooks": ("stock/clean/brooks.png", 21.0, 1.04),
+# v2: Hoka, NB, Brooks and ComfortWear re-cut as single complete shoes on green (Kie nano-banana-pro, gen/cut2) after Mica's notes
+CLEAN = {"hoka": ("stock/clean/hoka2.png", 10.5, 1.08), "nb": ("stock/clean/nb2.png", 15.0, 1.06), "brooks": ("stock/clean/brooks2.png", 21.0, 1.06), "cw": ("stock/clean/cw2.png", 37.0, 1.02),
          "vionic": ("stock/clean/vionic.png", 26.0, 1.00), "ortho": ("stock/clean/orthofeet.png", 33.0, 1.00)}
 SK_BADGE = (282, 1128, 374, 1164)   # Skechers "S SLIP-INS" heel badge (logo) on COM55's own Skechers cut-out
 
@@ -56,13 +57,15 @@ FIX = [(r"\bSketchers,? go walk\b", "Skechers GoWalk"), (r"\bBionic\b", "Vionic"
 BROLL = [
     ("G", 0, LIB + "Nurses__Broll senior putting on CW shoes.mov", 2.0, 1385),
     ("G", 7, LIB + "2026__Susan Ceklosky__B-Rolls__Stepping into shoe for first time.MOV", 9.0, 520),
-    ("A", 0, REF, 43.52, 520),                       # COM55: hand pressing the built-in arch (owned b-roll)
-    ("A", 5, REF, 45.75, 1385),                      # COM55: woman walking in the park
-    ("A", 13, LIB + "2026__Susan Ceklosky's Folder__The Morning Hobble__B-Roll Close-up Arch Support and Heel Area.MOV", 2.0, 1385),
+    ("A", 0, LIB + "2026__Heather__B roll__arch support with fingers.mov", 1.0, 1590),   # v2 (script part 4): hands pressing the built-in arch
+    ("A", 5, REF, 43.52, 520),                       # COM55: hand pressing the arch support (glow)
+    ("A", 13, LIB + "Others__Broll top view walking with CW shoes on.MOV", 0.8, 520),   # v2: a foot stepping down
     ("T", 0, REF, 48.05, 520),                       # COM55: top view, green arrows on the wide toe box
     ("T", 9, LIB + "Seniors__Broll WalkingHappyDance.mov", 0.6, 1385),
     ("T", 16, REF, 52.19, 1385),                     # COM55: cramped, painful feet (red marks)
-    ("o54", 0, REF, 54.62, 520),                     # COM55: lightweight, then slip-resistant sole (continuous)
+    ("o54", 0, REF, 54.62, 520),                     # COM55: lightweight (shoe on the scale)
+    ("o57", 0, LIB + "Others__Broll showing outsole of the CW shoes while wearing it .MOV", 3.0, 520),   # v2 (script part 5): the tread
+    ("o57", ("t", 1.05), LIB + "NEW CLIPS 01__Nurse_Stepping on wet ground.MOV", 2.0, 520),     # v2: stepping on a wet floor
     ("K", 0, LIB + "2026__Brenda Folder__Brenda COM 75__B-Roll__Body 2-stretching knit upper.mov", 0.8, 520),
     ("K", 9, REF, 60.15, 1385),                      # COM55: woman outdoors in the afternoon
     ("P", 0, LIB + "Seniors__Broll senior walking at the park towards camera.mov", 2.6, 1385),
@@ -184,17 +187,33 @@ def patch_prep(rival):
     oldd = cv2.dilate(old, np.ones((35, 35), np.uint8))
     hole = (oldd > 0).astype(np.float32)                              # fill the whole old cut-out: punch-ins move it out from under the new one
     ring = (cv2.dilate((oldd > 0).astype(np.uint8), np.ones((41, 41), np.uint8)) > 0) & (oldd == 0)
-    ring[:, :x0 + 60] = False; ring[:, x1 - 60:] = False; ring[:y0] = False   # her scrubs around the old cut-out, chest only
+    ring[:, :x0 + 60] = False; ring[:, x1 - 60:] = False   # her scrubs around the old cut-out
     _PC[rival] = (cv2.GaussianBlur(hole, (0, 0), 6)[..., None], c, px, py, np.where(ring), (x0, y0, x1, y1))
     return _PC[rival]
+
+_PLATE = {}
+def plate():
+    """her scrubs with no cut-out: median of COM55 40.3-43.3 s, where she sits alone (v2: Mica, "her outfit changes while the cutout is on screen")"""
+    if "p" not in _PLATE:
+        _PLATE["p"] = np.median(np.stack([ref_frames()[k] for k in range(1209, 1300, 6)]), 0).astype(np.float32)
+    return _PLATE["p"]
+
+def _align(fr, y0):
+    """shift of the plate onto this frame, from the band above the cut-out (neck, collar, shoulders)"""
+    a = cv2.cvtColor(plate().astype(np.uint8), cv2.COLOR_RGB2GRAY)[max(0, y0 - 260):y0 - 20, 140:940].astype(np.float32)
+    b = cv2.cvtColor(fr, cv2.COLOR_RGB2GRAY)[max(0, y0 - 260):y0 - 20, 140:940].astype(np.float32)
+    (dx, dy), resp = cv2.phaseCorrelate(a, b)
+    return (dx, dy) if resp > 0.05 and abs(dx) < 40 and abs(dy) < 40 else (0.0, 0.0)
 
 def patch_rival(fr, rival, n):
     if rival == "sk":                                                 # COM55's own Skechers cut-out: blur only its logo badge
         x0, y0, x1, y1 = SK_BADGE; roi = fr[y0:y1, x0:x1]; fr[y0:y1, x0:x1] = cv2.GaussianBlur(roi, (0, 0), 7); return fr, None
     if rival not in CLEAN: return fr, None
-    hole, c, px, py, ring, _ = patch_prep(rival)
-    navy = np.median(fr[ring], 0); g = np.random.default_rng(n).normal(0, 2.0, (H, W, 1))
-    fr = np.clip(fr * (1 - hole) + (navy + g) * hole, 0, 255).astype(np.uint8)
+    hole, c, px, py, ring, (x0, y0, x1, y1) = patch_prep(rival)
+    dx, dy = _align(fr, y0)
+    pl = cv2.warpAffine(plate(), np.float32([[1, 0, dx], [0, 1, dy]]), (W, H), borderMode=cv2.BORDER_REPLICATE)
+    pl = pl + (fr[ring].astype(np.float32).mean(0) - pl[ring].mean(0))   # match this frame's (or this lip-sync clip's) grade
+    fr = np.clip(fr * (1 - hole) + pl * hole, 0, 255).astype(np.uint8)
     return fr, (c, px, py)
 
 def score_pos(rival):
@@ -228,7 +247,7 @@ def timeline():
     T = []; t = OPEN_N / FPS
     for s in SEGS:
         if s[0] == "o":
-            _, a, b, rv = s; d = b - a
+            a, b, rv = s[1:4]; d = b - a + (s[4] if len(s) > 4 else 0)
             T.append(dict(kind="o", a=a, b=b, rival=rv, t0=t, dur=d, words=orig_words(a, b), key=f"o{int(a)}"))
         else:
             _, k, rv = s; d = wav_dur(f"vo/{k}_eq.wav"); g = GAP
@@ -241,7 +260,7 @@ def fix_text(s):
     return s
 
 # token-level display fixes: (spoken tokens, lowercase, no punctuation) -> on-screen tokens
-TOKFIX = [(["sketchers", "go", "walk"], ["Skechers", "GoWalk."]), (["h", "s", "a", "and", "f", "s", "a"], ["HSA", "and", "FSA"]),
+TOKFIX = [(["sketchers", "go", "walk"], ["Skechers", "GoWalk."]), (["h", "s", "a", "and", "f", "s", "a"], ["HSA and FSA"]), (["slip", "resistant"], ["Slip-resistant"]),
           (["five", "hundred", "thousand"], ["500,000"]), (["sixty", "percent"], ["60%"]), (["thirty", "days"], ["30", "days"]),
           (["orthostretch"], []), (["comfortwear"], ["Comfortwear."]), (["bionic"], ["Vionic."]), (["ortho", "feet"], ["Orthofeet."]),
           (["new", "balance"], ["New Balance."]), (["where's"], ["Wears"]), (["toebox"], ["Toe", "box"]), (["keeping"], ["keeping"])]
@@ -286,9 +305,10 @@ def broll_plan(T):
     for sg in T:
         if sg["kind"] == "v": seg[sg["key"]] = sg
         elif sg["a"] == 54.15: seg["o54"] = sg
+        elif sg["a"] == 57.52: seg["o57"] = sg
     shots = []
     for k, wi, src, ss, cy in BROLL:
-        sg = seg[k]; t0 = sg["t0"] + (sg["words"][wi][1] - 0.08 if wi else 0)
+        sg = seg[k]; t0 = sg["t0"] + (wi[1] if isinstance(wi, tuple) else (sg["words"][wi][1] - 0.08 if wi else 0))
         shots.append(dict(t0=max(sg["t0"], t0), src=src, ss=ss, cap_y=cy, key=k))
     for i, s in enumerate(shots): s["t1"] = shots[i + 1]["t0"] if i + 1 < len(shots) else None
     first = seg["G"]["t0"]
@@ -347,9 +367,15 @@ def sticker(i):
 # ---------------------------------------------------------------- render
 def opener_frames(hook):
     l1, l2, l3, bgp = HOOKS[hook]
-    bg = Image.open(bgp).convert("RGB"); s = max(W / bg.width, H / bg.height) * 1.05
-    bg = bg.resize((int(bg.width * s), int(bg.height * s)), Image.LANCZOS); x0, y0 = (bg.width - W) // 2, (bg.height - H) // 2 - 120
-    bg = np.asarray(bg.crop((x0, max(0, y0), x0 + W, max(0, y0) + H)).filter(ImageFilter.GaussianBlur(22)))
+    bg = Image.open(bgp).convert("RGB")
+    if hook == "H3":   # v2: the whole shoe, larger and less blurred, so it reads as ComfortWear at a glance (Mica on v1 H3)
+        s = 1.55 * W / bg.width; sh = bg.resize((int(bg.width * s), int(bg.height * s)), Image.LANCZOS)
+        cv_ = Image.new("RGB", (W, H), bg.getpixel((5, 5))); cv_.paste(sh, ((W - sh.width) // 2 + 60, 560 - sh.height // 2 + 330))
+        bg = np.asarray(cv_.filter(ImageFilter.GaussianBlur(11)))
+    else:
+        s = max(W / bg.width, H / bg.height) * 1.05
+        bg = bg.resize((int(bg.width * s), int(bg.height * s)), Image.LANCZOS); x0, y0 = (bg.width - W) // 2, (bg.height - H) // 2 - 120
+        bg = np.asarray(bg.crop((x0, max(0, y0), x0 + W, max(0, y0) + H)).filter(ImageFilter.GaussianBlur(22)))
     head = box_layer([l1, l2, l3], 82, padx=40, pady=24, rad=30, spacing=8)
     out = []
     for i in range(OPEN_N):
@@ -407,12 +433,16 @@ def render(hook, preview=False, still=None):
                 else:
                     fr = lip(sg["key"], int(sg["dur"] * FPS))[min(int(lt * FPS), int((sg["dur"] - GAP) * FPS))].copy()
                 fr = clean_caption_band(fr)
-                fr, ov = patch_rival(fr, rv, n)
+                src_t = st if sg["kind"] == "o" else 99
+                fr, ov = patch_rival(fr, rv, n) if not (rv == "cw" and src_t >= 39.07) else (fr, None)
                 # punch-in on her second sentence of each rival (cuts the static frame; one take)
                 z = 1.12 if sg["kind"] == "v" or (sg["kind"] == "o" and sg["a"] == 37.98) else 1.0   # punch-in on each re-mouthed span hides the take change
                 fr = zoom(fr, z, 0.30)
                 if ov is not None:                                    # the new cut-out sits at a fixed place on her chest, punch-in or not
                     c, px, py = ov; blend(fr, c, px, py)
+                    if rv == "ortho" and src_t >= 32.10:              # v2 (script part 3): "$200" on screen with the Orthofeet
+                        tag = layers.setdefault("p200", box_layer(["$200"], 96, fg=(255, 255, 255), bg=(214, 32, 39), padx=30, pady=10, rad=24))
+                        blend(fr, tag, min(W - tag.shape[1] - 30, px + c.shape[1] - tag.shape[1] + 40), max(300, py - tag.shape[0] + 30))
                 elif rv == "sk" and z != 1.0: pass
                 # score label once the score is spoken, until the rival changes
                 sw = [w for w in sg["words"] if re.match(r"^(Two|Three|Four|10)$", w[0])]
