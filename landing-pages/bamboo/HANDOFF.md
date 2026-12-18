@@ -121,3 +121,18 @@ Design tokens:
 - **Shipping times:** unknown, so they're not stated anywhere.
 - **Reviews:** none yet; the rating line is hidden and the testimonial cards are empty placeholders.
 - **Previewing:** Shopify returns 404 for DRAFT products on the storefront, even with `preview_theme_id`.
+
+## Store state (2026-12-18)
+All IDs are also in `research/store-ids.json` (variant ids by "Colour / Size", plus the variant photo per colour).
+- **Products** (both DRAFT, template suffix `bamboo`, vendor "The Bamboo Sheet Company"):
+  - `gid://shopify/Product/15482247217370` `the-bamboo-sheet-set`: Solid, 25 colours × 4 sizes = 100 variants, 155 photos.
+  - `gid://shopify/Product/15482241253594` `the-bamboo-sheet-set-stripes`: Stripes, 20 × 4 = 80 variants, 132 photos.
+  - Each variant's image is its colour's first photo. Photo alt = `<Colour> — The Bamboo Sheet Set`; the theme filters the gallery by that prefix.
+- **Discount:** `gid://shopify/DiscountAutomaticNode/1558080782554` "The Bamboo Sheet Company: Buy 1, Get 1 Free".
+  - Automatic, all customers, from 2026-12-18 15:00 Toronto, no end date.
+  - Buy 1 of either product, get 1 of either free, repeating.
+  - Combines with order and shipping discounts only.
+  - It's active, but it does nothing while both products are DRAFT.
+  - Checked with draftOrderCalculate: `tests/discount-check-2026-12-18.md`. Shopify frees the cheapest sets.
+- **Copy:** `copy/01-stefanbrain-product-page.md` (page) and `copy/02-stefanbrain-fixes-labels.md` (fixes, nav, labels, cart, footer).
+  - StefanBrain project `proj_9356bd72a57446dda09079868c2a3cda`, chat `chat_8bc0177b99de4f5abb06f71a02ba55df`, session `bamboo-pdp`.
