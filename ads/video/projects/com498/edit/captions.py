@@ -52,8 +52,9 @@ for p in tl["voice"]:
         j=best[1]; cur=ws[i:j]
         caps.append({"words":[x["w"] for x in cur],"s":cur[0]["s"],"e":cur[-1]["e"],"sid":p["id"]}); i=j
 # each caption stays up until the next one starts (or 0.35 s after its last word when a pause follows)
-for a,b in zip(caps,caps[1:]): a["t1"]=b["s"] if b["s"]-a["e"]<0.6 else a["e"]+0.35
+for a,b in zip(caps,caps[1:]): a["t1"]=b["s"]          # no gaps: the original always has a caption up, so a gap would show its English
 caps[-1]["t1"]=caps[-1]["e"]+0.35
+caps[0]["s"]=0.0 if H=="H1" else caps[0]["s"]
 for c in caps:
     c["t0"]=c["s"]; c["lines"]=lines_of(c["words"])
     c["col"]=["r" if norm(w) in {norm(x) for x in RED} or re.match(r"\d",w) else "b" if norm(w) in BLUE else "k" for w in c["words"]]

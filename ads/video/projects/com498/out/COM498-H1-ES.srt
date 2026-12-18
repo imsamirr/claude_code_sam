@@ -1,5 +1,5 @@
 1
-00:00:00,140 --> 00:00:01,265
+00:00:00,000 --> 00:00:01,265
 Si pesas un poco más
 
 2
@@ -105,7 +105,7 @@ los pies cargan
 más que el resto,
 
 24
-00:00:41,141 --> 00:00:43,723
+00:00:41,141 --> 00:00:44,094
 y cada pisada impacta
 con mayor fuerza.
 
@@ -207,7 +207,7 @@ y les pones hielo.
 Ayuda un poco,
 
 47
-00:01:20,557 --> 00:01:22,211
+00:01:20,557 --> 00:01:22,568
 pero no soluciona
 el problema.
 
@@ -229,7 +229,7 @@ de principio a fin,
 y levantarte a la mañana
 
 52
-00:01:27,711 --> 00:01:30,329
+00:01:27,711 --> 00:01:30,585
 siguiente con los pies
 listos para el siguiente.
 
@@ -297,7 +297,7 @@ está integrado en la
 estructura del zapato.
 
 67
-00:01:55,191 --> 00:01:57,934
+00:01:55,191 --> 00:01:58,410
 Mantiene tu arco
 elevado paso tras paso.
 
@@ -372,7 +372,7 @@ Pero el calzado es justo
 la parte que sí puedes
 
 84
-00:02:22,265 --> 00:02:23,865
+00:02:22,265 --> 00:02:24,214
 cambiar antes
 de este viaje.
 
@@ -408,7 +408,7 @@ Siente la diferencia
 en 30 días,
 
 92
-00:02:37,416 --> 00:02:40,248
+00:02:37,416 --> 00:02:40,555
 o te devolvemos
 el 100% de tu dinero.
 

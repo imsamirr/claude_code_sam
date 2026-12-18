@@ -166,7 +166,10 @@ for n in range(n0, n1):
     if pill: cv2.rectangle(fr, (176, 860), (544, 943), (230, 230, 230), -1)
     if T >= ENDCARD_T and k is not None:   # under the end card the English captions are painted out in the night picture around them
         m = np.zeros(fr.shape[:2], np.uint8)
-        for bb in eng_boxes(k): m[max(bb[1] - 6, 0):bb[3] + 6, max(bb[0] - 6, 0):bb[2] + 6] = 255
+        near = [b for kk in range(k - 45, k + 46) for b in boxes.get(kk, []) if b[4] == "w"]   # labels the detector misses on bright fireworks frames
+        if near:
+            bb = [min(b[0] for b in near), min(b[1] for b in near), max(b[2] for b in near), max(b[3] for b in near)]
+            m[max(bb[1] - 6, 0):bb[3] + 6, max(bb[0] - 6, 0):bb[2] + 6] = 255
         if m.any(): fr = cv2.inpaint(fr, m, 9, cv2.INPAINT_TELEA)
         fr = (fr.astype(np.float32) * (1 - 0.35 * min(1.0, (T - ENDCARD_T) / 0.2))).astype(np.uint8)   # light scrim under the card
     big = cv2.resize(fr, (W, HH), interpolation=cv2.INTER_LANCZOS4)
