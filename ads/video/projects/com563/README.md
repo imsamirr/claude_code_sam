@@ -18,3 +18,8 @@ Original: COM483 H2 (298.1 s, "plus-sized women STOP packing Hokas for Disney"),
 3. `python edit/make_vo_es.py`, `python edit/splice_fix.py`; `cd edit && python plan.py`; `python gen/mk_lip.py`; `gen/lip_seq.sh`.
 4. `cd edit && python textscan.py H1 H2 H3 && python engine4.py H1` (H2, H3), `python deliver.py H1 H2 H3`.
 5. Checks: `edit/checks.md`.
+
+## Delivery (v1, 2026-12-18)
+- Drive "(in review)": https://drive.google.com/drive/folders/1sr-HXa8S1GhPwgKadgXeRdFoRevR2bm2 (COM563-ES-H1/H2/H3.mp4 + .srt; replaced in place with `edit/drive_replace.py` + `drive_deliver.py`).
+- Review rows COM563-H1/H2/H3-v1 point to the Drive files (platform store full). Card In Review, Frame Link set, comment posted, "Delivered" added to the brief page.
+- Spend: Kie 576 credits (volcengine lip-sync, 10 spans + one P4 redo after the price fix). Revana $0 (about $0.05, treated as empty). VidLab $0. ElevenLabs ~6,000 characters. StefanBrain 1 turn.
