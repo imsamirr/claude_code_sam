@@ -1,0 +1,128 @@
+[
+ {
+  "id": "V_on1",
+  "kind": "video",
+  "first": "@K_on1",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "prompt": "She shifts her weight uncomfortably from one foot to the other, lifting one heel and then the other, standing in place; the queue does not move. Camera static. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music."
+ },
+ {
+  "id": "V_on2",
+  "kind": "video",
+  "first": "@K_on2",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "prompt": "She slides the shoe further off her heel and rubs the ball of her foot with her thumb, wincing, then exhales. Camera static. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music."
+ },
+ {
+  "id": "V_hk1",
+  "kind": "video",
+  "first": "@K_hk1",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "prompt": "She steps down off the curb; her foot lands and the ankle wobbles slightly side to side on the tall sole before she takes the next step forward. Camera static at ground level. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music."
+ },
+ {
+  "id": "V_hk2",
+  "kind": "video",
+  "first": "@K_hk2",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "prompt": "She presses her hand into her lower back and arches slightly, wincing, then bends a little and rubs her knee. Camera static. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music."
+ },
+ {
+  "id": "V_hk3",
+  "kind": "video",
+  "first": "@K_hk3",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "prompt": "She rubs her shin and calf slowly with both hands, up and down, then flexes her foot. Camera static. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music."
+ },
+ {
+  "id": "V_sk1",
+  "kind": "video",
+  "first": "@K_sk1",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "prompt": "She pulls the slip-on shoe onto her foot, presses her foot down into it, wiggles it and smiles, then stands up. Camera static. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music."
+ },
+ {
+  "id": "V_sk2",
+  "kind": "video",
+  "first": "@K_sk2",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "prompt": "She stands in place, shifts her weight, lets her shoulders drop and sighs, wiping her forehead; the queue barely moves. Camera static. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music."
+ },
+ {
+  "id": "V_sk3",
+  "kind": "video",
+  "first": "@K_sk3",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "prompt": "She presses her thumbs into the arch of her foot and winces, then moves her hand to her heel and squeezes it. Camera static. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music."
+ },
+ {
+  "id": "V_cw1",
+  "kind": "video",
+  "first": "@K_cw1",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "prompt": "She walks toward the camera with a light, energetic stride, smiling; the camera moves backward smoothly at her pace. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music."
+ },
+ {
+  "id": "V_cw2",
+  "kind": "video",
+  "first": "@K_cw2",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "prompt": "She walks at an easy pace along the path, smiling; the camera follows beside her. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music."
+ },
+ {
+  "id": "V_cw3",
+  "kind": "video",
+  "first": "@K_cw3",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "prompt": "She walks steadily across the wet pavement, each step landing securely with no slipping, small splashes from the puddles. Camera static at ground level. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music."
+ },
+ {
+  "id": "V_cw4",
+  "kind": "video",
+  "first": "@K_cw4",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "prompt": "She lowers her wrist, smiles, and walks on briskly past the camera. Camera static. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music."
+ },
+ {
+  "id": "V_cw5",
+  "kind": "video",
+  "first": "@K_cw5",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "prompt": "The family holds the pose, laughing; the children wave at the camera; she shifts her weight easily and smiles. Camera static. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music."
+ },
+ {
+  "id": "V_cw6",
+  "kind": "video",
+  "first": "@K_cw6",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "1080p",
+  "prompt": "Fireworks burst and fade in the sky; she stands relaxed, watching, and points up once. Camera static. Handheld phone video, realistic motion, real-time speed, no slow motion. Quiet ambient park sound only, no speech, no voices, no music."
+ }
+]

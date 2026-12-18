@@ -1,0 +1,15 @@
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+build/
+out/
+stock/
+tiktok/*/
+ref_media/
+tiktok/
+*.part

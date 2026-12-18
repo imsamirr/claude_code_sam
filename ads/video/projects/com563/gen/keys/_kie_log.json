@@ -1,0 +1,44 @@
+{
+ "_uploads": {
+  "ref/doc_36.2.jpg|43994|1796319684": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1796319684_doc_36.2.jpg",
+  "ref/doc_9.6.jpg|41788|1796319682": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1796319682_doc_9.6.jpg",
+  "ref/doc_136.6.jpg|48764|1796319686": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1796319686_doc_136.6.jpg",
+  "/home/user/claude_code_sam/ads/brands/comfortwear/reference/shoe_black_purple.png|907298|1796318627": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1796318627_shoe_black_purple.png"
+ },
+ "K_doc": {
+  "task": "f49ddb119847aecdcc1f718a1b2e3aa9",
+  "kind": "image",
+  "prompt": "Photorealistic vertical 9:16 phone-camera frame. The same man as in the reference images: a male podiatrist in his early fifties with the same face, light stubble and friendly, serious expression, wearing the same blue surgical scrub cap, the same light-blue button-up clinic jacket over a navy V-neck scrub top. He stands in the same bright modern clinic room with a pale wall and a large window on the left, medium shot from the waist up, centred, looking straight into the camera, mouth closed in a neutral relaxed expression, both hands relaxed in front of him at waist height. Natural soft daylight, realistic skin texture, true-to-life phone video look. Absolutely no text, no captions, no subtitles, no logos, no watermark anywhere in the image.",
+  "state": "success",
+  "t": 1796319711.2629683,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_15dce947645f9b986e8c80fe62512625.png",
+  "credits": 18.0
+ },
+ "K_green": {
+  "task": "6f2636a1afa7825fd009f0d20b6660ca",
+  "kind": "image",
+  "prompt": "Photorealistic vertical 9:16 frame. The same man as in the reference images: a male podiatrist in his early fifties with the same face and light stubble, wearing the same blue surgical scrub cap, the same light-blue button-up clinic jacket over a navy V-neck scrub top. Medium shot from the waist up, centred, looking straight into the camera, mouth closed, neutral relaxed expression, one hand slightly raised in front of his chest as if about to explain something. The entire background is a perfectly flat, uniform, evenly lit pure chroma-key green screen (#00B140), with no shadows, no gradient, no objects. Soft even studio light on the man, no green spill on him. Absolutely no text, no captions, no logos, no watermark.",
+  "state": "success",
+  "t": 1796319713.1357324,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_2daedbff2385f3eec9bce3ed581945f6.png",
+  "credits": 18.0
+ },
+ "K_shoe": {
+  "task": "0fd84bcfaccadd1e8cb9176c274bc233",
+  "kind": "image",
+  "prompt": "Photorealistic vertical 9:16 phone-camera frame. The same man as in the first two reference images: a male podiatrist in his early fifties with the same face and light stubble, the same blue surgical scrub cap, the same light-blue button-up clinic jacket over a navy V-neck scrub top, in the same bright clinic room with a pale wall and a window on the left. Medium shot from the waist up, centred, looking into the camera with a warm confident closed-mouth smile. He holds ONE sneaker in both open hands at chest height, side profile facing the camera, toe pointing left: exactly the shoe in the third reference image, a black stretch-knit slip-on sneaker with purple collar lining and purple knit dots on the side, black elastic no-tie laces with a toggle, and a thick white curved rocker sole with a black outsole. The shoe must match the reference product exactly in shape, colours and details. Natural daylight. Absolutely no text, no captions, no logos, no watermark anywhere in the image.",
+  "state": "success",
+  "t": 1796319718.6365604,
+  "url": "https://tempfile.aiquickdraw.com/workers/images/image_0327c9f4e10b0535d432b4fa2d9e24d9.png",
+  "credits": 18.0
+ },
+ "_spend": [
+  {
+   "jobs": "keys.json",
+   "before": 90396.49,
+   "after": 90342.49,
+   "used": 54.0,
+   "at": "2026-12-03 17:43:14"
+  }
+ ]
+}

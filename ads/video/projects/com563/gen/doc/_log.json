@@ -1,0 +1,85 @@
+{
+ "_up": {
+  "/home/user/claude_code_sam/ads/video/projects/com563/gen/doc/src/D_P1.mp4|2890754|1797562999": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com563/D_P1.mp4",
+  "/home/user/claude_code_sam/ads/video/projects/com563/gen/doc/es_D_P1.wav|297644|1797563876": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com563/es_D_P1.wav",
+  "/home/user/claude_code_sam/ads/video/projects/com563/gen/doc/src/D_P3.mp4|2922985|1797563008": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com563/D_P3.mp4",
+  "/home/user/claude_code_sam/ads/video/projects/com563/gen/doc/es_D_P3.wav|428876|1797563876": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com563/es_D_P3.wav",
+  "/home/user/claude_code_sam/ads/video/projects/com563/gen/doc/src/D_P4.mp4|2955572|1797563012": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com563/D_P4.mp4",
+  "/home/user/claude_code_sam/ads/video/projects/com563/gen/doc/es_D_P4.wav|473612|1797563876": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com563/es_D_P4.wav",
+  "/home/user/claude_code_sam/ads/video/projects/com563/gen/doc/src/D_P5.mp4|2856899|1797563015": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com563/D_P5.mp4",
+  "/home/user/claude_code_sam/ads/video/projects/com563/gen/doc/es_D_P5.wav|547244|1797563876": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com563/es_D_P5.wav",
+  "/home/user/claude_code_sam/ads/video/projects/com563/gen/doc/src/D_P6.mp4|6809156|1797563021": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com563/D_P6.mp4",
+  "/home/user/claude_code_sam/ads/video/projects/com563/gen/doc/es_D_P6.wav|499244|1797563876": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com563/es_D_P6.wav",
+  "/home/user/claude_code_sam/ads/video/projects/com563/gen/doc/src/D_P9.mp4|7014555|1797563033": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com563/D_P9.mp4",
+  "/home/user/claude_code_sam/ads/video/projects/com563/gen/doc/es_D_P9.wav|201644|1797563876": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com563/es_D_P9.wav",
+  "/home/user/claude_code_sam/ads/video/projects/com563/gen/doc/src/D_P10.mp4|3629921|1797563035": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com563/D_P10.mp4",
+  "/home/user/claude_code_sam/ads/video/projects/com563/gen/doc/es_D_P10.wav|220842|1797563876": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com563/es_D_P10.wav",
+  "/home/user/claude_code_sam/ads/video/projects/com563/gen/doc/src/D_H2.mp4|11284361|1797563848": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com563/D_H2.mp4",
+  "/home/user/claude_code_sam/ads/video/projects/com563/gen/doc/es_D_H1.wav|1255516|1797563876": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com563/es_D_H1.wav",
+  "/home/user/claude_code_sam/ads/video/projects/com563/gen/doc/src/D_H3.mp4|14257896|1797563036": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com563/D_H3.mp4",
+  "/home/user/claude_code_sam/ads/video/projects/com563/gen/doc/es_D_H2.wav|1504972|1797563876": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com563/es_D_H2.wav",
+  "/home/user/claude_code_sam/ads/video/projects/com563/gen/doc/es_D_H3.wav|1434884|1797563876": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com563/es_D_H3.wav",
+  "/home/user/claude_code_sam/ads/video/projects/com563/gen/doc/es_D_P9.wav|198474|1797566319": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com563/es_D_P9.wav",
+  "/home/user/claude_code_sam/ads/video/projects/com563/gen/doc/es_D_P10.wav|220842|1797566319": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com563/es_D_P10.wav"
+ },
+ "D_P1": {
+  "task": "525d09799d527bf5f6f4e5d2d82984b0",
+  "model": "volcengine/video-to-video-lip-sync",
+  "url": "https://tempfile.aiquickdraw.com/volcengine-video-to-video-lip-sync/1797564084437-sdbfpz8avm.mp4",
+  "credits": 24.0
+ },
+ "D_P3": {
+  "task": "1334f971798bcbf2dc43b2e8c28d548b",
+  "model": "volcengine/video-to-video-lip-sync",
+  "url": "https://tempfile.aiquickdraw.com/volcengine-video-to-video-lip-sync/1797564432839-kfuuuokjom.mp4",
+  "credits": 32.0
+ },
+ "D_P4": {
+  "task": "fe306cf8454e00f68ce6bbdcda76bc58",
+  "model": "volcengine/video-to-video-lip-sync",
+  "url": "https://tempfile.aiquickdraw.com/volcengine-video-to-video-lip-sync/1797564733824-cwdk2rvtuyq.mp4",
+  "credits": 32.0
+ },
+ "D_P5": {
+  "task": "4ef3d43ea47501670317086c73bd3071",
+  "model": "volcengine/video-to-video-lip-sync",
+  "url": "https://tempfile.aiquickdraw.com/volcengine-video-to-video-lip-sync/1797564884074-3zj4yiz3v7d.mp4",
+  "credits": 40.0
+ },
+ "D_P6": {
+  "task": "dd51f7d594bcdc65d46a6d5537be0757",
+  "model": "volcengine/video-to-video-lip-sync",
+  "url": "https://tempfile.aiquickdraw.com/volcengine-video-to-video-lip-sync/1797564969229-ssuku58139.mp4",
+  "credits": 40.0
+ },
+ "D_P9": {
+  "task": "508da136cfb4a3dd7227cced7a79a86e",
+  "model": "volcengine/video-to-video-lip-sync",
+  "url": "https://tempfile.aiquickdraw.com/volcengine-video-to-video-lip-sync/1797566541049-b5fbyv1spdr.mp4",
+  "credits": 16.0
+ },
+ "D_P10": {
+  "task": "5d4d0024267991eb143a0e2ecaf66d41",
+  "model": "volcengine/video-to-video-lip-sync",
+  "url": "https://tempfile.aiquickdraw.com/volcengine-video-to-video-lip-sync/1797566818192-jgwt64rr0qb.mp4",
+  "credits": 16.0
+ },
+ "D_H1": {
+  "task": "1a754e9f5ec4a0fe858068dd09ac93fd",
+  "model": "volcengine/video-to-video-lip-sync",
+  "url": "https://tempfile.aiquickdraw.com/volcengine-video-to-video-lip-sync/1797565218359-gi20ybie7ic.mp4",
+  "credits": 104.0
+ },
+ "D_H2": {
+  "task": "3c7fb6fa76be10a6e9f5ddf5ea9e56ba",
+  "model": "volcengine/video-to-video-lip-sync",
+  "url": "https://tempfile.aiquickdraw.com/volcengine-video-to-video-lip-sync/1797565776192-vs6ir82lqlp.mp4",
+  "credits": 120.0
+ },
+ "D_H3": {
+  "task": "042870525bb02f92ac599325e491a843",
+  "model": "volcengine/video-to-video-lip-sync",
+  "url": "https://tempfile.aiquickdraw.com/volcengine-video-to-video-lip-sync/1797566475997-cx1nx1jr2h5.mp4",
+  "credits": 112.0
+ }
+}

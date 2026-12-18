@@ -1,0 +1,82 @@
+{
+ "Eric_plain": {
+  "dur": 14.82,
+  "wpm": 142,
+  "f0_med": 155.3,
+  "range_st": 14.8,
+  "word_match": 0.93,
+  "hyp": "Si eres una mujer de talla grande y estás empacando hocas,  sketchers o crocs para tu viaje a Disney, detente.  Como podólogo, esos son exactamente los zapatos que veo  a arruinar vacaciones soñadas al segundo día."
+ },
+ "Eric_mx": {
+  "dur": 15.17,
+  "wpm": 138,
+  "f0_med": 150.0,
+  "range_st": 14.4,
+  "word_match": 0.93,
+  "hyp": "Si eres una mujer de talla grande y estás empacando hocas,  sketchers o crocs para tu viaje a Disney, detente.  Como podólogo, esos son exactamente los zapatos que veo  a arruinar vacaciones soñadas al segundo día."
+ },
+ "Roger_plain": {
+  "dur": 14.56,
+  "wpm": 144,
+  "f0_med": 111.4,
+  "range_st": 18.9,
+  "word_match": 0.93,
+  "hyp": "Si eres una mujer de talla grande y estás empacando hocas,  sketchers o crocs para tu viaje a Disney, detente.  Como podólogo, esos son exactamente los zapatos que veo  a arruinar vacaciones soñadas al segundo día."
+ },
+ "Roger_mx": {
+  "dur": 14.14,
+  "wpm": 148,
+  "f0_med": 113.1,
+  "range_st": 15.1,
+  "word_match": 0.901,
+  "hyp": "Si eres una mujer de talla grande y estás empacando hocas,  sketches o crocs para tu viaje a Disney, detente.  Como podólogo, esos son exactamente los zapatos que veo  a ruinar vacaciones soñadas al segundo día."
+ },
+ "Chris_plain": {
+  "dur": 11.52,
+  "wpm": 182,
+  "f0_med": 114.4,
+  "range_st": 13.9,
+  "word_match": 0.943,
+  "hyp": "Si eres una mujer de talla grande y estás empacando hocas,  sketches o crocs para tu viaje a Disney, detente.  Como podólogo, esos son exactamente los zapatos  que veo arruinar vacaciones soñadas al segundo día."
+ },
+ "Chris_mx": {
+  "dur": 12.9,
+  "wpm": 163,
+  "f0_med": 117.0,
+  "range_st": 14.7,
+  "word_match": 0.93,
+  "hyp": "Si eres una mujer de talla grande y estás empacando hocas,  sketches o crocs para tu viaje a Disney, detente.  Como podólogo, esos son exactamente los zapatos que veo  a arruinar vacaciones soñadas al segundo día."
+ },
+ "George_plain": {
+  "dur": 14.48,
+  "wpm": 145,
+  "f0_med": 132.9,
+  "range_st": 14.4,
+  "word_match": 0.943,
+  "hyp": "Si eres una mujer de talla grande y estás empacando hocas,  sketchers o crocs para tu viaje a Disney, detente.  Como podólogo, esos son exactamente los zapatos  que veo arruinar vacaciones soñadas al segundo día."
+ },
+ "George_mx": {
+  "dur": 14.74,
+  "wpm": 143,
+  "f0_med": 132.9,
+  "range_st": 11.8,
+  "word_match": 0.971,
+  "hyp": "Si eres una mujer de talla grande y estás empacando hocas,  Skechers o Crocs para tu viaje a Disney, detente.  Como podólogo, esos son exactamente los zapatos  que veo arruinar vacaciones soñadas al segundo día."
+ },
+ "Brian_plain": {
+  "dur": 14.88,
+  "wpm": 141,
+  "f0_med": 93.2,
+  "range_st": 12.5,
+  "word_match": 0.943,
+  "hyp": "Si eres una mujer de talla grande y estás empacando hocas,  sketches o crocs para tu viaje a Disney, detente.  Como podólogo, esos son exactamente los zapatos que veo  arruinar vacaciones soñadas al segundo día."
+ },
+ "Brian_mx": {
+  "dur": 14.96,
+  "wpm": 140,
+  "f0_med": 97.9,
+  "range_st": 12.6,
+  "word_match": 0.943,
+  "hyp": "Si eres una mujer de talla grande y estás empacando hocas,  sketchers o crocs para tu viaje a Disney, detente.  Como podólogo, esos son exactamente los zapatos  que veo arruinar vacaciones soñadas al segundo día."
+ }
+}
