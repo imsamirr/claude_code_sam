@@ -1,0 +1,39 @@
+{%- comment -%} Benefits grid: eyebrow, serif H2, subline, icon tiles (2 per row on mobile, 3 on desktop), optional footnote. {%- endcomment -%}
+<section class="bene" aria-labelledby="s-h-{{ section.id }}">
+  <div class="wrap">
+    <div class="sec-head">
+      {%- if section.settings.eyebrow != blank %}<p class="eyebrow">{{ section.settings.eyebrow }}</p>{% endif -%}
+      <h2 id="s-h-{{ section.id }}">{{ section.settings.heading }}</h2>
+      {%- if section.settings.sub != blank %}<p class="sub">{{ section.settings.sub }}</p>{% endif -%}
+    </div>
+    <ul class="bene__grid" role="list">
+      {%- for block in section.blocks -%}
+        <li class="bene__tile" {{ block.shopify_attributes }}>
+          <span class="bene__ic">{% render 'bamboo-icon', name: block.settings.icon %}</span>
+          <h3>{{ block.settings.title }}</h3>
+          {%- if block.settings.text != blank %}<p>{{ block.settings.text }}</p>{% endif -%}
+        </li>
+      {%- endfor -%}
+    </ul>
+    {%- if section.settings.note != blank %}<p class="bene__note">{{ section.settings.note }}</p>{% endif -%}
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Bamboo benefits grid",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+    { "type": "text", "id": "heading", "label": "Heading" },
+    { "type": "text", "id": "sub", "label": "Subline" },
+    { "type": "text", "id": "note", "label": "Footnote (small print under the grid)" }
+  ],
+  "blocks": [
+    { "type": "tile", "name": "Benefit", "limit": 9, "settings": [
+      { "type": "select", "id": "icon", "label": "Icon", "default": "leaf", "options": [ { "value": "snow", "label": "Snow" }, { "value": "wave", "label": "Wave" }, { "value": "leaf", "label": "Leaf" }, { "value": "drop", "label": "Drop" }, { "value": "feather", "label": "Feather" }, { "value": "paw", "label": "Paw" }, { "value": "sparkle", "label": "Sparkle" }, { "value": "shield", "label": "Shield" }, { "value": "wash", "label": "Wash" }, { "value": "moon", "label": "Moon" } ] },
+      { "type": "text", "id": "title", "label": "Title" },
+      { "type": "textarea", "id": "text", "label": "Text" }
+    ] }
+  ],
+  "presets": [ { "name": "Bamboo benefits grid" } ]
+}
+{% endschema %}

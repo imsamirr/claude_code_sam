@@ -28,8 +28,8 @@
         "benefit-4": {
           "type": "benefit",
           "settings": {
-            "icon": "moon",
-            "text": "100-night sleep trial"
+            "icon": "paw",
+            "text": "Easy pet hair release"
           }
         },
         "acc-1": {
@@ -74,10 +74,10 @@
         "stripes_handle": "the-bamboo-sheet-set-stripes",
         "default_color": "Sage",
         "default_size": "Queen",
-        "badge_1": "Cool to Touch",
-        "badge_1_icon": "snow",
-        "badge_2": "100% Bamboo",
-        "badge_2_icon": "leaf",
+        "badge_1": "100% Bamboo Sateen",
+        "badge_1_icon": "leaf",
+        "badge_2": "Easy Fur Release",
+        "badge_2_icon": "paw",
         "rating_text": "",
         "sale_pill": "B1G1",
         "promo": "Buy 1, get 1 free: mix any sizes, colors, and styles.",
@@ -145,6 +145,73 @@
         "button_url": "#bamboo-cta"
       }
     },
+    "benefits": {
+      "type": "bamboo-benefits",
+      "blocks": {
+        "tile-1": {
+          "type": "tile",
+          "settings": {
+            "icon": "snow",
+            "title": "Cool to the Touch",
+            "text": "Long flat surface threads maximize contact with your skin, giving an immediate cool sensation when you slide into bed."
+          }
+        },
+        "tile-2": {
+          "type": "tile",
+          "settings": {
+            "icon": "drop",
+            "title": "High Moisture Absorption",
+            "text": "Bamboo viscose absorbs moisture deep into the fiber, keeping your bed feeling fresh and dry rather than clammy.*"
+          }
+        },
+        "tile-3": {
+          "type": "tile",
+          "settings": {
+            "icon": "paw",
+            "title": "Less Pet Fur Cling",
+            "text": "Smooth sateen threads lack the rough texture pet hair weaves into. Loose fur wipes, brushes, or shakes off easily."
+          }
+        },
+        "tile-4": {
+          "type": "tile",
+          "settings": {
+            "icon": "leaf",
+            "title": "Plant-Based Cellulose",
+            "text": "Made from 100% bamboo viscose cellulose, shedding zero plastic microfibers in the wash unlike synthetic polyester."
+          }
+        },
+        "tile-5": {
+          "type": "tile",
+          "settings": {
+            "icon": "feather",
+            "title": "Silky 400TC Glide",
+            "text": "Tightly woven at 400 thread count for a fluid, silky drape that glides against your body without rough friction."
+          }
+        },
+        "tile-6": {
+          "type": "tile",
+          "settings": {
+            "icon": "wash",
+            "title": "Simple Gentle Washing",
+            "text": "Pre-washed for first-night softness. Just machine wash cold or warm on gentle and line dry in the shade."
+          }
+        }
+      },
+      "block_order": [
+        "tile-1",
+        "tile-2",
+        "tile-3",
+        "tile-4",
+        "tile-5",
+        "tile-6"
+      ],
+      "settings": {
+        "eyebrow": "THE BAMBOO ADVANTAGE",
+        "heading": "Six Reasons to Switch to Bamboo",
+        "sub": "Woven from 100% plant-based bamboo for cooler sleep, silky softness, and easier daily bed-making.",
+        "note": "*Standard ASTM D1909 fiber moisture regain values: bamboo viscose ~11%, cotton ~8.5%, polyester microfiber ~0.4%, linen ~12%."
+      }
+    },
     "materials": {
       "type": "bamboo-split",
       "settings": {
@@ -153,6 +220,18 @@
         "eyebrow": "100% BAMBOO VISCOSE",
         "heading": "Woven to Keep You Cool All Night",
         "text": "<p>Crafted from 100% bamboo viscose in a 400 thread count sateen weave. The sateen structure places long, flat threads across the surface, maximizing cool skin contact. The viscose fibers absorb moisture directly inside instead of trapping it on skin, creating a silky, pre-washed feel that stays breezy.</p>"
+      }
+    },
+    "fur": {
+      "type": "bamboo-split",
+      "settings": {
+        "image": "shopify://shop_images/bamboo-fur-dog.jpg",
+        "flip": true,
+        "eyebrow": "PET-FRIENDLY BEDDING",
+        "heading": "Finally, Sheets You Can Share With Your Pet",
+        "text": "<p>If you share your bed with dogs or cats, you know how hair can work into textured cotton or cling to synthetic microfiber. Our 400TC bamboo sateen is woven with long, flat surface threads, giving fur far less texture to catch on. Loose pet hair does not cling the same way, so a quick wipe, brush, or shake sends it right off the bed.</p><ul><li>Smooth sateen threads give loose pet hair less to catch on</li><li>Loose fur wipes, brushes, or shakes right off the surface</li><li>Plant-based fibre sheds no plastic microfibres in the wash</li></ul>",
+        "button_label": "Shop B1G1 Sheets",
+        "button_url": ""
       }
     },
     "how": {
@@ -255,6 +334,16 @@
             "c3": "Soft synthetic",
             "c4": "Scratchy at start"
           }
+        },
+        "row-7": {
+          "type": "row",
+          "settings": {
+            "label": "Pet hair release",
+            "c1": "Wipes or shakes off",
+            "c2": "Can work into fabric",
+            "c3": "Can hold onto fur",
+            "c4": "Can catch in weave"
+          }
         }
       },
       "block_order": [
@@ -263,7 +352,8 @@
         "row-3",
         "row-4",
         "row-5",
-        "row-6"
+        "row-6",
+        "row-7"
       ],
       "settings": {
         "heading": "How Bamboo Sateen Compares",
@@ -321,6 +411,20 @@
         "qa-6": {
           "type": "qa",
           "settings": {
+            "q": "Do these bamboo sheets attract or trap pet hair?",
+            "a": "<p>Our 400TC bamboo sateen is woven with long, flat surface threads, giving pet hair far less texture to catch on. Fur does not cling the way it often can to textured cotton or microfiber. While loose hair can settle on any bed, a quick wipe, brush, or shake clears it off much more easily.</p>"
+          }
+        },
+        "qa-7": {
+          "type": "qa",
+          "settings": {
+            "q": "Why should I choose bamboo viscose over traditional cotton?",
+            "a": "<p>Bamboo viscose feels noticeably cooler and silkier to the touch than cotton. Its sateen weave has flat surface threads that glide smoothly over skin, and the cellulose fiber absorbs moisture directly inside instead of holding dampness against you. Plus, pre-washed softness needs zero break-in.</p>"
+          }
+        },
+        "qa-8": {
+          "type": "qa",
+          "settings": {
             "q": "Why does bamboo sateen feel cooler than cotton?",
             "a": "<p>The sateen weave lays long, flat threads on the surface, keeping more cool fabric against skin. Bamboo viscose absorbs moisture deep into the fiber rather than leaving dampness on skin, while the light 400TC weave keeps air flowing freely.</p>"
           }
@@ -332,7 +436,9 @@
         "qa-3",
         "qa-4",
         "qa-5",
-        "qa-6"
+        "qa-6",
+        "qa-7",
+        "qa-8"
       ],
       "settings": {
         "heading": "Frequently Asked Questions"
@@ -402,7 +508,9 @@
   "order": [
     "buybox",
     "guarantee",
+    "benefits",
     "materials",
+    "fur",
     "how",
     "compare",
     "reviews",
