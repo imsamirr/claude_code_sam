@@ -16,6 +16,7 @@ if cmd == "ask":
         r.raise_for_status(); fid = r.json()["files"][0]["id"]; fids.append(fid); print("staged", f, fid, flush=True)
     args = {"chat": chat, "title": title, "message": open(mf).read()}
     if fids: args["file_ids"] = fids
+    if os.environ.get("SB_PROJECT"): args["project"] = os.environ["SB_PROJECT"]
     j = post("tools/ask_stefanbrain", {"arguments": args})
     txt = j["content"][0]["text"]
     if "run_id: " not in txt:                      # fast turns answer inline, no job to poll

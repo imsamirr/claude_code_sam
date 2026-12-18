@@ -1,0 +1,25 @@
+Hi StefanBrain. ComfortWear (WearOrtho) video ad COM572. I'm the editor; you write every word. Two files attached: the strategist's brief script for COM572 (brief_script.txt) and the recorded script of its parent ad COM483 (COM483_recorded_script.txt).
+
+WHAT THIS IS
+- COM572 is an iteration of our ad COM483 "STOP packing Hokas, Skechers, On Clouds for Disney" (AI podiatrist avatar, man in a blue scrub cap, over real theme-park phone footage; ~5:00; 3 hooks + one shared body). COM483 was the best new launch of the week ending 12-13: 2.89 ROAS, $35 CPA, 59% hook rate (small sample, 8 purchases).
+- The one variable the strategist changes: the rivals. Hokas -> Brooks, Skechers Memory Foam -> New Balance. On Cloud stays. Audience: plus-size women going to Disney (persona: plus-size woman, roughly 40-65, planning a family Disney trip, worried her feet will give out and she'll miss the day).
+- Strategist's card angle: "Plus-size Disney: stop packing Brooks, New Balance, On Cloud". Offer on the card: Christmas Sale.
+
+PRODUCTION FACTS (so you know what's cheap and what isn't)
+- Every body line of COM483 is already recorded (ElevenLabs male voice) with the doctor already lip-synced on it. Lines that stay word-for-word the same as COM483's recording cost nothing; any changed sentence is re-recorded in the same voice and spliced in, and any changed sentence the doctor says on camera needs a new lip-sync. So where COM483's recorded words are still right, keeping them is the cheaper path; that's your call, not a requirement.
+- The doctor speaks on camera in each hook (as a cut-out over b-roll) and full frame at each "we tested" turn, the reveal and the CTA.
+
+PRODUCT AND OFFER FACTS (live site, checked 2026-12-17)
+- Product: ComfortWear Ortho Stretch Cushion Shoe. Stretch-knit upper, structured arch support insole, slip-resistant outsole, heel pull tab, elastic no-tie laces. We sell no wide widths. Your claims pass on another ad (COM555) found it has no rocker sole.
+- Offer: Christmas Sale on the home page hero, 60% off sitewide + free shipping, HSA/FSA eligible, 30-day money-back guarantee. No end date shown on the site.
+- Approved claims: 30-day money-back guarantee, 500,000+ customers, HSA/FSA eligible, doctor-recommended, podiatrist-recommended (doctor/podiatrist characters allowed). Never: "orthopedic approved", cure/treatment claims, named real doctors or invented doctor counts, extra-wide or fits-everyone promises, instant relief, shipping speed. Unconfirmed, don't state: B-width last, EU tooling, no half sizes. Meta policy: no line asserting the viewer's personal attribute ("you're overweight"); "If you're a plus-sized woman..." framing has been fine.
+- Rival prices: please use prices you can stand behind for current Brooks (e.g. Ghost / Adrenaline) and New Balance (e.g. Fresh Foam) models; the brief says ~$140 and ~$120.
+- Disney: no Disney logos, characters or cast costumes appear on screen; naming Disney / Magic Kingdom / Epcot in the VO is what COM483 did.
+
+WHAT I NEED BACK (final words, ready to record and lay out)
+1. Three hooks (H1, H2, H3), each: the spoken lines, and a short on-screen hook text (up to 3 short lines; shown 0-3 s at the top; it must not repeat the spoken words). H2 is the brief's "3 shoes I would never recommend" version with the doctor and the three shoes in front of him.
+2. The full body VO, section by section, final wording. For each section, mark which sentences are unchanged from COM483's recording and which are new or changed.
+3. On-screen labels: brand + price label for each rival, the three feature names, and any headline the brief asks for that you keep (e.g. SOFT FOAM COMPRESSES FLAT).
+4. The offer/end-card lines (sticker + end card), matching the live offer.
+5. Your claims notes: every brief line you changed and why, and anything the strategist must decide.
+Format: plain text, one section per heading. Placement: Meta feed/Reels 9:16 video, voice-led, ~4:30-5:00.
