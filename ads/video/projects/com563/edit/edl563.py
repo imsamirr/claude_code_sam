@@ -42,9 +42,10 @@ SHOTS = {
         ("esos son exactamente", S("7626962630917229845"), 7.5, {}),
         ("arruinar vacaciones soñadas", PSP, 33.7, {})],
  "H2": [(0, TT + "park/plussizeparkhoppers_7634338191922728206.mp4", 44.0, {"keep": True, "crop": (0.08, 0.0, 0.84, 0.84)}),
-        ("Hokas o Skechers", S("7626962630917229845"), 7.5, {"keep": True}),                 # rival on screen = rival in the VO (no Crocs shot here)
+        ("Skechers pensando que", S("7626962630917229845"), 7.5, {"keep": True}),             # rival on screen = rival in the VO (no Crocs shot here)
         ("cuidado.", CROWD, 2.0, {}),
         ("veo a muchas", PSP, 0.05, {}),                                                      # COM483 H1's sore-leg shot
+        ("gastar más de", S("7626962630917229845"), 12.3, {}),                                # COM483 H3's later Hoka-table shot
         ("terminar cojeando apenas", PSP, 33.7, {})],
  "H3": [(0, S("7626962630917229845"), 7.5, {"keep": True}),
         ("o Crocs en", TT + "crocs/walruscarp_7237098640836136238.mp4", 13.76, {"keep": True}),

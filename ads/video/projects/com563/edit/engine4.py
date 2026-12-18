@@ -128,7 +128,7 @@ def base_clip(s):
     if fx.get("blur"): ch.append(f"gblur=sigma={fx['blur']}")
     ch += ["tpad=stop_mode=clone:stop_duration=30", "format=yuv420p"]
     dur = s["n"] / FPS / fx.get("speed", 1.0) + 1.0
-    pre = ["-ss", str(s.get("ss", 0)), "-t", f"{dur + (0 if not fx.get('rev') else 0):.2f}"]
+    pre = ["-ss", f"{max(0.0, s.get('ss', 0)):.3f}", "-t", f"{dur + (0 if not fx.get('rev') else 0):.2f}"]
     r = subprocess.run(["ffmpeg", "-v", "error", "-y", *pre, "-i", src, "-vf", ",".join(ch), "-frames:v", str(s["n"]), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "15", str(out)], capture_output=True, text=True)
     if r.returncode or not out.exists(): raise RuntimeError(f"{s['src']}: {r.stderr[-300:]}")
     return out
