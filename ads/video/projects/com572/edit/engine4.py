@@ -7,25 +7,33 @@ from pathlib import Path
 import numpy as np, cv2, soundfile as sf
 HERE = Path(__file__).resolve().parent; P = HERE.parent
 sys.path.insert(0, str(HERE)); sys.path.insert(0, str(P.parent / "sciatica_v1" / "edit"))
-import text376 as T, fxlib
+import text376 as T, text483 as T4, fxlib
 FPS, W, H = 30, 1080, 1920
 BUILD = P / "build" / "shots"; BUILD.mkdir(parents=True, exist_ok=True)
 SR = 48000
 norm = lambda s: re.sub(r"[^a-z0-9']", "", s.lower())
 
-VO3 = HERE / "vo3"
-CODE = P.name.upper()                                             # project dir name = ad code (com369 -> COM369)
-BODY_SECS = [r["id"] for r in json.load(open(HERE / "vo_script.json")) if not r["id"].startswith("H")]
+VO3 = P / "build" / "takes"
+CODE = P.name.upper()                                             # project dir name = ad code (com572 -> COM572)
+# COM572 timeline: the hook take, then COM483's own voice (demucs stem of its H1 master) for the unchanged sections,
+# and new ElevenLabs takes (same voice, StefanBrain's words) for the changed ones. (take, gap after it)
+BODY_TAKES = [("mA", 0.55), ("P4", 0.60), ("P5", 0.70), ("mB", 0.35), ("P7b", 0.70), ("P8", 0.70), ("P9", 0.50), ("mC", 0.35), ("P10x", 0.0)]
+BODY_SECS = ["P1", "P2", "P3", "P4", "P5", "P6", "P7a", "P7b", "P8", "P9", "P10a", "P10x"]
+TAKE_T = {}
+DOC = json.load(open(P / "gen" / "doc" / "doctor_lines.json"))
+def doc_t0(name):
+    """timeline time at which the lip-synced avatar clip <name> starts (its audio was cut from the VO take at s0)"""
+    d = DOC[name]; return TAKE_T[d["take"]] + d["s0"]
 def timeline_audio(hook):
-    """hook take + body takes A (P1-P5), B (P6-P8), C (P9-P10); each take is one continuous read"""
     words, off, parts, t = {}, {}, [np.zeros(int(0.15 * SR))], 0.15
-    for take, g in ((hook, 0.38), ("bodyA", 0.30), ("bodyB", 0.30), ("bodyC", 0.0)):
-        a, sr = sf.read(VO3 / f"{take}_final.wav"); a = a if a.ndim == 1 else a.mean(1)
-        j = json.load(open(VO3 / f"{take}_final.json"))
+    for take, g in [(hook, 0.40)] + BODY_TAKES:
+        a, sr = sf.read(VO3 / f"{take}.wav"); a = a if a.ndim == 1 else a.mean(1)
+        j = json.load(open(VO3 / f"{take}.json"))
         for sec, ws in j["sections"].items(): off[sec] = t + ws[0]["s"]; words[sec] = [{**w, "s": w["s"] + t, "e": w["e"] + t} for w in ws]
+        TAKE_T[take] = t
         parts += [a, np.zeros(int(g * SR))]; t += len(a) / SR + g
     parts.append(np.zeros(int(4.0 * SR)))
-    return np.concatenate(parts), words, off, t + 3.0          # end card holds ~3 s
+    return np.concatenate(parts), words, off, t + 3.0          # end card holds ~3 s after the last word
 
 def wi(words, sec, w):
     if isinstance(w, int): return w
@@ -38,7 +46,7 @@ def wi(words, sec, w):
             if k == nth: return i
     raise KeyError(f"{sec}: {w}")
 
-MIN_SHOT, DISSOLVE = 1.5, 4          # feedback: cuts felt abrupt -> no flash shots, cut inside the breath, 4-frame soft cut
+MIN_SHOT, DISSOLVE = 1.5, 0          # feedback: cuts felt abrupt -> no flash shots, cut inside the breath, 4-frame soft cut
 def build(shots, words, total):
     out = []
     for s in shots:
@@ -57,6 +65,7 @@ def build(shots, words, total):
         t1 = shots[i + 1]["t"] if i + 1 < len(shots) else total
         f0, f1 = round(s["t"] * FPS), round(t1 * FPS)
         if f1 <= f0: raise ValueError(f"no duration: {s}")
+        if s.get("doc"): s["ss"] = max(0.0, f0 / FPS - doc_t0(s["doc"]))
         out.append({**s, "i": i, "f0": f0, "n": f1 - f0, "t0": f0 / FPS})
     return out
 
@@ -177,7 +186,6 @@ def plan_clean(s, base):
         fx["zoom"] = (z, z + 0.035); fx["zc"] = (W / 2, cy); return f"crop z{z:.2f} win {a}-{b}"
     s["inp_boxes"] += big
     yb = max(iv, key=lambda v: v[1] - v[0]); yc = (yb[0] + yb[1]) / 2
-    if 650 < yc < 1550 and "cap_y" not in s: s["cap_y"] = int(yc)          # our caption box sits over the cleaned band
     return f"INPAINT-BIG {len(big)} ({b - a}px free) cap@{s.get('cap_y')}"
 
 def inpaint_rect(fr, b):
@@ -286,16 +294,50 @@ def overlays(fr, s, tl, gt, sec_heads):
     if s.get("hook"):
         a = T.hook_box(*s["hook"]); fxlib.blit(fr, a, W / 2, s.get("hook_y", 980), 1.0)
     if s.get("label") and gt < s.get("label_until", 3.0):          # small hook label, top safe area, first 3 s only
-        fxlib.blit(fr, T.label(s["label"]), W / 2, s.get("label_y", 330), 1.0, min(1.0, (s.get("label_until", 3.0) - gt) / 0.2))
+        lab = T4.hook_label(tuple(s["label"]))
+        fxlib.blit(fr, lab, W / 2, SAFE_TOP + 6 + lab.shape[0] / 2, 1.0, min(1.0, (s.get("label_until", 3.0) - gt) / 0.2))   # top edge inside the 4:5 safe area
     if s.get("doctor") and tl > 0.15: fxlib.blit(fr, T.doctor_label(), 380, 1030, 1.0)
     for st, en, lines in sec_heads:
-        if st <= gt < en: fxlib.blit(fr, T.section(lines), W / 2, 470, 1.0)
+        if st <= gt < en:
+            if lines[0] in T4.CUT:        # competitor intro: name + price over the doctor's chest, the shoe (no background) under it; his face stays clear
+                k = fxlib.ease((gt - st) / 0.2)
+                fxlib.blit(fr, T4.section(lines), W / 2, 900, 1.0)
+                fxlib.blit(fr, T4.shoe_cut(lines[0]), W / 2, 1130, 0.85 + 0.15 * k, k)
+            else: fxlib.blit(fr, T4.section(lines), W / 2, SAFE_TOP + 95, 1.0)
     for g in s.get("stickers", []):
         if tl < g.get("t0", 0): continue
         if isinstance(g["img"], str) and g["img"] == "ARROW":      # pulsing red CTA arrow
             fxlib.blit(fr, arrow(), g.get("x", W / 2), g.get("y", 900) + 14 * math.sin(2 * math.pi * 1.6 * tl), 1.0); continue
         fxlib.blit(fr, g["img"], g.get("x", W / 2), g.get("y", 900), g.get("sc", 1.0) * (0.8 + 0.2 * fxlib.ease((tl - g.get("t0", 0)) / 0.15)))
 
+CAP_Y = 1300
+SAFE_TOP, SAFE_BOT = 285, 1635        # 4:5 safe area inside 9:16 (1080x1350 centred)
+class Pip:
+    """keyed avatar frames, read sequentially from gen/doc/<name>.mp4 (green screen), scaled to PW x PH"""
+    PW, PH = 626, 1114
+    def __init__(self, name): self.name = name; self.p = None; self.k = -1; self.last = None
+    def open(self, k):
+        if self.p: self.p.kill()
+        self.p = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", f"{k / FPS:.3f}", "-i", str(P / "gen" / "doc" / f"{self.name}.mp4"), "-vf", f"fps={FPS},scale={self.PW}:{self.PH}",
+                                   "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE); self.k = k - 1
+    def frame(self, k):
+        k = max(0, k)
+        if self.p is None or k <= self.k or k > self.k + 60: self.open(k)
+        while self.k < k:
+            b = self.p.stdout.read(self.PW * self.PH * 3); self.k += 1
+            if len(b) == self.PW * self.PH * 3:
+                f = np.frombuffer(b, np.uint8).reshape(self.PH, self.PW, 3).astype(np.float32)
+                r, g, bl = f[..., 0], f[..., 1], f[..., 2]; d = g - np.maximum(r, bl)
+                a = 1 - np.clip((d - 18) / 38, 0, 1); a = cv2.GaussianBlur(cv2.erode(a, np.ones((3, 3), np.uint8)), (0, 0), 1.2)
+                f[..., 1] = np.minimum(g, np.maximum(r, bl) + 6)                       # despill
+                self.last = np.dstack([f, a * 255])
+        return self.last
+_PIPS = {}
+def pip_blit(fr, name, gt):
+    pp = _PIPS.setdefault(name, Pip(name)); im = pp.frame(int(round((gt - doc_t0(name)) * FPS)))
+    if im is None: return
+    x0, y0 = 0, H - Pip.PH; a = im[..., 3:4] / 255.0
+    fr[y0:, x0:x0 + Pip.PW] = (im[..., :3] * a + fr[y0:, x0:x0 + Pip.PW] * (1 - a)).astype(np.uint8)
 _ARROW = None
 def arrow():
     global _ARROW
@@ -366,10 +408,11 @@ def render(hook, only=None, preview=False, out=None):
             if k < DISSOLVE and prev is not None:
                 al = (k + 1) / (DISSOLVE + 1); fr = (prev.astype(np.float32) * (1 - al) + fr.astype(np.float32) * al).astype(np.uint8)
             if k == s["n"] - 1: prev = fr.copy()
+            if s.get("pip"): pip_blit(fr, s["pip"], gt)
             overlays(fr, s, tl, gt, heads)
-            if not s.get("nocap"):
+            if not s.get("nocap") and not (s.get("label") and gt < s.get("label_until", 3.0)):
                 for c in chunks:
-                    if c["s"] - 0.02 <= gt < c["e"]: fxlib.blit(fr, T.caption(c["text"]), W / 2, s.get("cap_y", 1320)); break
+                    if c["s"] - 0.02 <= gt < c["e"]: fxlib.blit(fr, T4.caption(c["text"]), W / 2, s.get("cap_y", CAP_Y)); break
             enc.stdin.write(np.ascontiguousarray(fr).tobytes())
     enc.stdin.close(); enc.wait(); print("wrote", out, f"{(f1 - f0) / FPS:.1f}s", len(sel), "shots")
     return shots
