@@ -136,3 +136,41 @@ All IDs are also in `research/store-ids.json` (variant ids by "Colour / Size", p
   - Checked with draftOrderCalculate: `tests/discount-check-2026-12-18.md`. Shopify frees the cheapest sets.
 - **Copy:** `copy/01-stefanbrain-product-page.md` (page) and `copy/02-stefanbrain-fixes-labels.md` (fixes, nav, labels, cart, footer).
   - StefanBrain project `proj_9356bd72a57446dda09079868c2a3cda`, chat `chat_8bc0177b99de4f5abb06f71a02ba55df`, session `bamboo-pdp`.
+
+## Theme (2026-12-18)
+- **Theme:** "The Bamboo Sheet Company (draft)" `gid://shopify/OnlineStoreTheme/189924475098`, **unpublished**. It's a copy of
+  the store's Dawn theme with our files added; the live theme ("NaturalAway (draft)") was not touched. Its home page
+  (`templates/index.json`) is the Solid product page; the Replo home page in that copy was removed (only in this copy).
+- **Files** (`shopify-theme/`): layout `bamboo.liquid`; sections `bamboo-header`, `-buybox`, `-guarantee`, `-split`, `-how`,
+  `-compare`, `-reviews`, `-faq`, `-sizes`, `-footer`, `-cart-drawer`; `snippets/bamboo-icon.liquid`; `assets/bamboo.css`,
+  `bamboo.js`; templates `product.bamboo.json` and `index.json`, built by `tools/build_templates.py` from the StefanBrain copy.
+  Header, footer and cart drawer are static sections; their copy is in their schema defaults.
+- **Uploads:** `themeFilesUpsert` from raw.githubusercontent URLs pinned to the pushed commit; section photos in Files as
+  `bamboo-material.jpg`, `bamboo-how-1..3.jpg` (Ecoy photos without text, from `images/`).
+- **Where the owner edits:** theme editor → product template "bamboo" (buy box labels, offer cards, accordions, sections
+  below), Header / Footer / Cart drawer sections (shown on every page).
+- **Previewing the draft products:** drafts 404 on the storefront. The admin preview link works with this theme:
+  `https://ff0c5a-21.myshopify.com/products_preview?preview_key=<key>&preview_theme_id=189924475098` (key = the product's
+  `onlineStorePreviewUrl`). Draft variants can't be added to a cart ("Cannot find variant"), and the Solid page can't see
+  the Stripes product while both are drafts (no Style toggle, no Stripes colours in the per-set selects).
+
+### Test results (2026-12-18, Playwright, desktop 1440 and iPhone 13, on the preview link)
+- No sideways scroll on either page (`scrollWidth - innerWidth` = 0), desktop and mobile.
+- Solid page opens on Sage / Queen: $119 (compare $238); bundle 2 sets $119 (worth $238), 4 sets $238 (worth $476).
+- Storm Blue + King: $139; 2 sets $139, 4 sets $278. Set #2 changed to Twin: 2 sets $139 (worth $238). Matches the
+  discount check (Shopify frees the cheapest sets).
+- Gallery shows only the chosen colour's 6 photos; swatch picks update the hidden variant id and the URL.
+- Stripes page: 20 swatches, sizes in one row on mobile, $119.
+- Sticky bar appears after scrolling past the button; cart drawer opens empty ("Shop Sheet Sets"), and with an item
+  (tested with the active Dust Mite Catcher on `?view=bamboo`): line, compare price, qty +, remove, count badge all work.
+  The cart was emptied again after the test.
+- Not testable until the products are active: adding sheet sets to the cart, the drawer's B1G1 lines and FREE tag, mixing
+  Stripes into the Solid page's bundle (and the other way round).
+
+### Known gaps / for the owner
+- Some Ecoy gallery photos carry Ecoy's own English text on the image ("Ultra deep 45cm sides", "Soft, cosy comfort",
+  "Breathable, prevents overheating", "Fitted sheet", "2 matching pillowcases"). That wording isn't StefanBrain's and
+  "prevents overheating" is a claim. Remove those photos or replace them with clean ones.
+- Pillowcase size isn't stated (Ecoy lists Standard 48 × 74 cm and European 65 × 65 cm, not which ships in the set), so
+  the size table shows the count only.
+- No reviews yet: the reviews band shows StefanBrain's note until real reviews are added as blocks.
