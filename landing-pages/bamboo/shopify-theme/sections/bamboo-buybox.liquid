@@ -1,0 +1,323 @@
+{%- comment -%}
+  Buy box in the reference layout: vertical thumbnails + main photo with pill badges; rating, title, price + SALE pill,
+  promo box, 2x2 benefit icons, Solid / Stripes style toggle (two products), colour swatches, size buttons,
+  offer cards (Buy 1 Get 1 = 2 sets, Buy 2 Get 2 = 4 sets) with a colour + size choice per set, Add to Cart with the
+  offer total, guarantee line, reassurance box, accordions, sticky bar.
+  Photos: each image's alt text starts with its colour name ("Sage — ..."); the gallery shows the chosen colour's photos.
+  Prices: the free sets come from the automatic discount "Buy 1, Get 1 Free" (Shopify Discounts), not from the theme.
+{%- endcomment -%}
+{%- liquid
+  assign p = section.settings.product
+  if p == blank
+    assign p = product
+  endif
+-%}
+{%- if p != blank -%}
+{%- liquid
+  assign solid = all_products[section.settings.solid_handle]
+  assign stripes = all_products[section.settings.stripes_handle]
+  assign is_stripes = false
+  if p.handle == section.settings.stripes_handle
+    assign is_stripes = true
+  endif
+  assign other = stripes
+  if is_stripes
+    assign other = solid
+  endif
+
+  assign current = p.selected_variant
+  if current == blank
+    for v in p.variants
+      if v.option1 == section.settings.default_color and v.option2 == section.settings.default_size and v.available
+        assign current = v
+        break
+      endif
+    endfor
+  endif
+  if current == blank
+    for v in p.variants
+      if v.option2 == section.settings.default_size and v.available
+        assign current = v
+        break
+      endif
+    endfor
+  endif
+  if current == blank
+    assign current = p.selected_or_first_available_variant
+  endif
+  assign hero = current.featured_media | default: p.featured_media
+  assign def = section.settings.default_offer | plus: 0
+-%}
+<section class="wrap pdp" id="buy" aria-label="{{ p.title | escape }}" data-buybox data-stripes="{{ is_stripes }}">
+  <div class="gallery">
+    <div class="thumbs" role="group" aria-label="Product images">
+      {%- for m in p.media -%}{%- if m.media_type == 'image' -%}
+        {%- assign mcol = m.alt | split: ' — ' | first | strip -%}
+        <button type="button" data-color="{{ mcol | escape }}" data-full="{{ m | image_url: width: 1200 }}" data-srcset="{{ m | image_url: width: 700 }} 700w, {{ m | image_url: width: 1000 }} 1000w, {{ m | image_url: width: 1400 }} 1400w" data-alt="{{ m.alt | escape }}"{% if m.id == hero.id %} aria-current="true"{% endif %}{% if mcol != current.option1 %} hidden{% endif %}><img src="{{ m | image_url: width: 160 }}" alt="{{ m.alt | escape }}" width="160" height="160" loading="lazy"></button>
+      {%- endif -%}{%- endfor -%}
+    </div>
+    <div class="stage">
+      {%- if hero -%}
+        <img src="{{ hero | image_url: width: 1200 }}" srcset="{{ hero | image_url: width: 700 }} 700w, {{ hero | image_url: width: 1000 }} 1000w, {{ hero | image_url: width: 1400 }} 1400w" sizes="(max-width: 960px) 100vw, 50vw" alt="{{ hero.alt | escape }}" width="1400" height="1400" fetchpriority="high">
+      {%- endif -%}
+      {%- if section.settings.badge_1 != blank or section.settings.badge_2 != blank -%}
+        <div class="pills">
+          {%- if section.settings.badge_1 != blank %}<span>{% render 'bamboo-icon', name: section.settings.badge_1_icon %}{{ section.settings.badge_1 }}</span>{% endif -%}
+          {%- if section.settings.badge_2 != blank %}<span>{% render 'bamboo-icon', name: section.settings.badge_2_icon %}{{ section.settings.badge_2 }}</span>{% endif -%}
+        </div>
+      {%- endif -%}
+      <button type="button" class="nav-btn prev" data-prev aria-label="Previous image">{% render 'bamboo-icon', name: 'arrow-left' %}</button>
+      <button type="button" class="nav-btn next" data-next aria-label="Next image">{% render 'bamboo-icon', name: 'arrow-right' %}</button>
+    </div>
+  </div>
+
+  <div class="buy">
+    {%- if section.settings.rating_text != blank -%}
+      <a class="rating" href="#reviews"><span class="stars">{% render 'bamboo-icon', name: 'star' %}{% render 'bamboo-icon', name: 'star' %}{% render 'bamboo-icon', name: 'star' %}{% render 'bamboo-icon', name: 'star' %}{% render 'bamboo-icon', name: 'star' %}</span><u>{{ section.settings.rating_text }}</u></a>
+    {%- endif -%}
+    <h1>{{ p.title }}</h1>
+    <div class="price-row">
+      <span class="price" data-price>{{ current.price | money }}</span>
+      <s data-compare>{% if current.compare_at_price > current.price %}{{ current.compare_at_price | money }}{% endif %}</s>
+      {%- if section.settings.sale_pill != blank %}<span class="pill-sale">{{ section.settings.sale_pill }}</span>{% endif -%}
+    </div>
+    {%- if section.settings.promo != blank %}<div class="promo">{{ section.settings.promo }}</div>{% endif -%}
+
+    {%- assign nb = 0 -%}{%- for block in section.blocks -%}{%- if block.type == 'benefit' -%}{%- assign nb = nb | plus: 1 -%}{%- endif -%}{%- endfor -%}
+    {%- if nb > 0 -%}
+    <ul class="benefits">
+      {%- for block in section.blocks -%}{%- if block.type == 'benefit' -%}
+        <li {{ block.shopify_attributes }}>{% render 'bamboo-icon', name: block.settings.icon %}<span>{{ block.settings.text }}</span></li>
+      {%- endif -%}{%- endfor -%}
+    </ul>
+    {%- endif -%}
+
+    {%- if solid != blank and stripes != blank -%}
+    <div class="opt">
+      <p class="opt__label">{{ section.settings.style_label }} <b>{% if is_stripes %}{{ section.settings.stripes_label }}{% else %}{{ section.settings.solid_label }}{% endif %}</b></p>
+      <div class="styles">
+        <a href="{{ solid.url }}" class="sz{% unless is_stripes %} is-on{% endunless %}"{% unless is_stripes %} aria-current="page"{% endunless %}>{{ section.settings.solid_label }}</a>
+        <a href="{{ stripes.url }}" class="sz{% if is_stripes %} is-on{% endif %}"{% if is_stripes %} aria-current="page"{% endif %}>{{ section.settings.stripes_label }}</a>
+      </div>
+    </div>
+    {%- endif -%}
+
+    {%- assign copt = p.options_with_values[0] -%}
+    {%- assign sopt = p.options_with_values[1] -%}
+    <fieldset class="opt">
+      <legend class="opt__label">{{ section.settings.color_label }} <b data-color-name>{{ current.option1 }}</b></legend>
+      <div class="swatches">
+        {%- for val in copt.values -%}
+          {%- assign vv = nil -%}{%- for v in p.variants -%}{%- if v.option1 == val -%}{%- assign vv = v -%}{%- break -%}{%- endif -%}{%- endfor -%}
+          {%- assign vm = vv.featured_media | default: p.featured_media -%}
+          <label class="sw" title="{{ val | escape }}"><input type="radio" name="bamboo-color" value="{{ val | escape }}"{% if val == current.option1 %} checked{% endif %}><span style="background-image:url('{{ vm | image_url: width: 300 }}')"></span><i class="vh">{{ val }}</i></label>
+        {%- endfor -%}
+      </div>
+    </fieldset>
+    {%- if sopt -%}
+    <fieldset class="opt">
+      <legend class="opt__label">{{ section.settings.size_label }} <b data-size-name>{{ current.option2 }}</b>{%- if section.settings.size_guide_label != blank %} <a class="sg" href="#size-guide">{{ section.settings.size_guide_label }}</a>{% endif -%}</legend>
+      <div class="sizes">
+        {%- for val in sopt.values -%}
+          <label class="sz"><input type="radio" name="bamboo-size" value="{{ val | escape }}"{% if val == current.option2 %} checked{% endif %}><span>{{ val }}</span></label>
+        {%- endfor -%}
+      </div>
+    </fieldset>
+    {%- endif -%}
+
+    {%- if section.settings.show_offers -%}
+    <div class="offers" id="bamboo-cta" data-offers>
+      {%- if section.settings.offer_heading != blank %}<p class="divider"><span>{{ section.settings.offer_heading }}</span></p>{% endif -%}
+      {%- for k in (1..2) -%}
+        {%- liquid
+          assign qty = k | times: 2
+          assign paid = k
+          if k == 1
+            assign title = section.settings.o1_title
+            assign sub = section.settings.o1_sub
+            assign badge = ''
+          else
+            assign title = section.settings.o2_title
+            assign sub = section.settings.o2_sub
+            assign badge = section.settings.o2_badge
+          endif
+          assign total = current.price | times: paid
+          assign worth = current.price | times: qty
+        -%}
+        {%- if title != blank -%}
+        <div class="o-card{% if qty == def %} is-on{% endif %}" data-paid="{{ paid }}">
+          {%- if badge != blank %}<span class="o-badge">{{ badge }}</span>{% endif -%}
+          <label class="o-card__main">
+            <input type="radio" name="bamboo-offer" value="{{ qty }}"{% if qty == def %} checked{% endif %}>
+            <span class="o-radio" aria-hidden="true"></span>
+            <span class="o-card__title">{{ title }}{% if sub != blank %}<small>{{ sub }}</small>{% endif %}</span>
+            <span class="o-card__price"><b data-o-total>{{ total | money }}</b><s data-o-worth>{{ worth | money }}</s></span>
+          </label>
+          <div class="o-items">
+            {%- if section.settings.items_label != blank %}<p class="o-items__head">{{ section.settings.items_label }}</p>{% endif -%}
+            {%- for i in (1..qty) -%}
+            <div class="o-item">
+              <span class="o-item__n">#{{ i }}</span>
+              <select class="o-col" aria-label="{{ section.settings.color_label | escape }} #{{ i }}">
+                {%- for pr in (1..2) -%}
+                  {%- liquid
+                    if pr == 1
+                      assign gp = p
+                      if is_stripes
+                        assign glabel = section.settings.stripes_label
+                      else
+                        assign glabel = section.settings.solid_label
+                      endif
+                    else
+                      assign gp = other
+                      if is_stripes
+                        assign glabel = section.settings.solid_label
+                      else
+                        assign glabel = section.settings.stripes_label
+                      endif
+                    endif
+                  -%}
+                  {%- if gp != blank -%}
+                  <optgroup label="{{ glabel | escape }}">
+                    {%- for val in gp.options_with_values[0].values -%}<option value="{{ val | escape }}"{% if pr == 1 and val == current.option1 %} selected{% endif %}>{{ val }}</option>{%- endfor -%}
+                  </optgroup>
+                  {%- endif -%}
+                {%- endfor -%}
+              </select>
+              <select class="o-size" aria-label="{{ section.settings.size_label | escape }} #{{ i }}">
+                {%- for val in sopt.values -%}<option value="{{ val | escape }}"{% if val == current.option2 %} selected{% endif %}>{{ val }}</option>{%- endfor -%}
+              </select>
+            </div>
+            {%- endfor -%}
+          </div>
+        </div>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+    {%- endif -%}
+
+    <form method="post" action="{{ routes.cart_add_url }}" accept-charset="UTF-8" enctype="multipart/form-data" data-bamboo-atc data-added="{{ section.settings.added_label | escape }}" data-error="{{ section.settings.error_label | escape }}"{% unless section.settings.show_offers %} id="bamboo-cta"{% endunless %}>
+      <input type="hidden" name="form_type" value="product">
+      <input type="hidden" name="utf8" value="✓">
+      <input type="hidden" name="id" value="{{ current.id }}">
+      <button class="cta full" type="submit" data-sticky-anchor{% unless current.available %} disabled{% endunless %}><span data-label>{{ section.settings.atc_label }}</span><span class="dash" aria-hidden="true">–</span><span data-atc-price>{% if section.settings.show_offers %}{{ current.price | times: def | divided_by: 2 | money }}{% else %}{{ current.price | money }}{% endif %}</span></button>
+      <p class="form-msg vh" role="status" data-atc-status></p>
+    </form>
+
+    {%- if section.settings.guarantee_line != blank -%}
+      <p class="g-line">{% render 'bamboo-icon', name: 'check-circle' %}{{ section.settings.guarantee_line }}</p>
+    {%- endif -%}
+    {%- if section.settings.assure_title != blank -%}
+      <div class="assure"><b>{{ section.settings.assure_title }}</b>{% if section.settings.assure_sub != blank %}<span>{{ section.settings.assure_sub }}</span>{% endif %}</div>
+    {%- endif -%}
+
+    <div class="acc">
+      {%- for block in section.blocks -%}{%- if block.type == 'accordion' -%}
+        <details {{ block.shopify_attributes }}{% if block.settings.open %} open{% endif %}><summary>{{ block.settings.title }}<span class="pm" aria-hidden="true"></span></summary>
+          <div class="body">{%- if block.settings.use_description -%}{{ p.description }}{%- else -%}{{ block.settings.content }}{%- endif -%}</div>
+        </details>
+      {%- endif -%}{%- endfor -%}
+    </div>
+  </div>
+
+  <script type="application/json" data-variants>
+    {%- capture vjson -%}
+    {%- for pr in (1..2) -%}{%- if pr == 1 -%}{%- assign gp = p -%}{%- else -%}{%- assign gp = other -%}{%- endif -%}
+      {%- if gp != blank -%}{%- for v in gp.variants -%}
+        {"id":{{ v.id }},"p":{{ pr }},"c":{{ v.option1 | json }},"s":{{ v.option2 | json }},"price":{{ v.price }},"cmp":{{ v.compare_at_price | default: 0 }},"av":{{ v.available }},"m":{{ v.featured_media.id | default: 0 }},"t":{{ v.featured_media | image_url: width: 160 | json }}},
+      {%- endfor -%}{%- endif -%}
+    {%- endfor -%}
+    {%- endcapture -%}
+    [{{ vjson | strip | remove_last: ',' }}]
+  </script>
+</section>
+
+{%- if section.settings.sticky_show -%}
+<div class="sticky-atc" id="sticky-atc" aria-hidden="true">
+  {%- if hero -%}<img id="sticky-img" src="{{ hero | image_url: width: 160 }}" alt="" width="48" height="48" loading="lazy">{%- endif -%}
+  <div><b>{{ p.title }}</b><span data-sticky-price>{{ current.price | money }}{% if section.settings.sticky_sub != blank %} · {{ section.settings.sticky_sub }}{% endif %}</span></div>
+  <a class="cta" href="#bamboo-cta" tabindex="-1">{{ section.settings.sticky_label }}</a>
+</div>
+{%- endif -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": {{ p.title | json }},
+  "url": {{ request.origin | append: p.url | json }},
+  {%- if p.featured_image %}"image": [{{ p.featured_image | image_url: width: 1200 | prepend: 'https:' | json }}],{% endif %}
+  "description": {{ p.description | strip_html | json }},
+  "brand": { "@type": "Brand", "name": {{ p.vendor | json }} },
+  "offers": [
+    {%- for v in p.variants -%}
+    { "@type": "Offer", "name": {{ v.title | json }}, "sku": {{ v.sku | json }}, "availability": "http://schema.org/{% if v.available %}InStock{% else %}OutOfStock{% endif %}", "price": {{ v.price | divided_by: 100.0 | json }}, "priceCurrency": {{ cart.currency.iso_code | json }}, "url": {{ request.origin | append: v.url | json }} }{% unless forloop.last %},{% endunless %}
+    {%- endfor -%}
+  ]
+}
+</script>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Bamboo buy box",
+  "tag": "div",
+  "class": "bamboo-buybox",
+  "settings": [
+    { "type": "product", "id": "product", "label": "Product", "info": "Leave empty on the product page to use that page's product." },
+    { "type": "text", "id": "solid_handle", "label": "Solid product handle", "default": "the-bamboo-sheet-set" },
+    { "type": "text", "id": "stripes_handle", "label": "Stripes product handle", "default": "the-bamboo-sheet-set-stripes" },
+    { "type": "text", "id": "default_color", "label": "Colour selected by default", "default": "Sage", "info": "Used when this product has that colour." },
+    { "type": "text", "id": "default_size", "label": "Size selected by default", "default": "Queen" },
+    { "type": "header", "content": "Photo badges" },
+    { "type": "text", "id": "badge_1", "label": "Badge 1" },
+    { "type": "select", "id": "badge_1_icon", "label": "Badge 1 icon", "default": "leaf", "options": [ { "value": "leaf", "label": "Leaf" }, { "value": "snow", "label": "Snowflake" }, { "value": "drop", "label": "Drop" }, { "value": "feather", "label": "Feather" }, { "value": "shield", "label": "Shield" }, { "value": "moon", "label": "Moon" } ] },
+    { "type": "text", "id": "badge_2", "label": "Badge 2" },
+    { "type": "select", "id": "badge_2_icon", "label": "Badge 2 icon", "default": "snow", "options": [ { "value": "leaf", "label": "Leaf" }, { "value": "snow", "label": "Snowflake" }, { "value": "drop", "label": "Drop" }, { "value": "feather", "label": "Feather" }, { "value": "shield", "label": "Shield" }, { "value": "moon", "label": "Moon" } ] },
+    { "type": "header", "content": "Text" },
+    { "type": "inline_richtext", "id": "rating_text", "label": "Rating line", "info": "Shown with 5 stars. Leave empty until you have real reviews." },
+    { "type": "text", "id": "sale_pill", "label": "Pill next to the price", "default": "SALE" },
+    { "type": "inline_richtext", "id": "promo", "label": "Promo box under the price" },
+    { "type": "text", "id": "style_label", "label": "Style label", "default": "Style:" },
+    { "type": "text", "id": "solid_label", "label": "Solid style name", "default": "Solid" },
+    { "type": "text", "id": "stripes_label", "label": "Stripes style name", "default": "Stripes" },
+    { "type": "text", "id": "color_label", "label": "Colour label", "default": "Color:" },
+    { "type": "text", "id": "size_label", "label": "Size label", "default": "Size:" },
+    { "type": "text", "id": "size_guide_label", "label": "Size guide link", "default": "Size guide" },
+    { "type": "header", "content": "Offer cards" },
+    { "type": "checkbox", "id": "show_offers", "label": "Show offer cards", "default": true, "info": "Card 1 adds 2 sets, card 2 adds 4. The automatic discount \"Buy 1, Get 1 Free\" makes every second set free at checkout." },
+    { "type": "text", "id": "offer_heading", "label": "Divider heading" },
+    { "type": "text", "id": "o1_title", "label": "Card 1 title (2 sets)" },
+    { "type": "text", "id": "o1_sub", "label": "Card 1 subline" },
+    { "type": "text", "id": "o2_title", "label": "Card 2 title (4 sets)" },
+    { "type": "text", "id": "o2_sub", "label": "Card 2 subline" },
+    { "type": "text", "id": "o2_badge", "label": "Card 2 badge" },
+    { "type": "text", "id": "items_label", "label": "Label above the per-set choices", "default": "Color, Size" },
+    { "type": "select", "id": "default_offer", "label": "Card selected by default", "default": "2", "options": [ { "value": "2", "label": "Card 1 (2 sets)" }, { "value": "4", "label": "Card 2 (4 sets)" } ] },
+    { "type": "header", "content": "Add to cart" },
+    { "type": "text", "id": "atc_label", "label": "Button label", "default": "Add To Cart" },
+    { "type": "text", "id": "added_label", "label": "Added message", "default": "Added ✓" },
+    { "type": "text", "id": "error_label", "label": "Error message", "default": "Could not add to cart. Please check your connection and try again." },
+    { "type": "text", "id": "guarantee_line", "label": "Guarantee line under the button" },
+    { "type": "text", "id": "assure_title", "label": "Reassurance box: bold line" },
+    { "type": "text", "id": "assure_sub", "label": "Reassurance box: subline" },
+    { "type": "header", "content": "Sticky bar" },
+    { "type": "checkbox", "id": "sticky_show", "label": "Show sticky bar", "default": true },
+    { "type": "text", "id": "sticky_sub", "label": "Text after price" },
+    { "type": "text", "id": "sticky_label", "label": "Button label (scrolls to the offer)", "default": "Choose your sets" }
+  ],
+  "blocks": [
+    { "type": "benefit", "name": "Benefit icon", "limit": 4, "settings": [
+      { "type": "select", "id": "icon", "label": "Icon", "default": "snow", "options": [ { "value": "snow", "label": "Snowflake" }, { "value": "drop", "label": "Drop" }, { "value": "feather", "label": "Feather" }, { "value": "leaf", "label": "Leaf" }, { "value": "wave", "label": "Wave" }, { "value": "moon", "label": "Moon" }, { "value": "shield", "label": "Shield" } ] },
+      { "type": "text", "id": "text", "label": "Text", "default": "Benefit" }
+    ] },
+    { "type": "accordion", "name": "Accordion", "settings": [
+      { "type": "text", "id": "title", "label": "Title", "default": "Details" },
+      { "type": "checkbox", "id": "open", "label": "Open by default", "default": false },
+      { "type": "checkbox", "id": "use_description", "label": "Show the product description", "default": false },
+      { "type": "richtext", "id": "content", "label": "Content" }
+    ] }
+  ],
+  "presets": [ { "name": "Bamboo buy box" } ]
+}
+{% endschema %}

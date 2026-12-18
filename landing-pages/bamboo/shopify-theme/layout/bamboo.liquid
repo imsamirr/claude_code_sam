@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="{{ request.locale.iso_code }}">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="canonical" href="{{ canonical_url }}">
+  {%- liquid
+    assign bamboo_product = all_products['the-bamboo-sheet-set']
+    if request.page_type == 'index' and bamboo_product != blank
+      assign bamboo_title = bamboo_product.seo.title | default: bamboo_product.title
+      assign bamboo_desc = bamboo_product.seo.description | default: bamboo_product.description | strip_html | strip_newlines | truncate: 155
+    else
+      assign bamboo_title = page_title
+      assign bamboo_desc = page_description
+    endif
+  -%}
+  <title>{{ bamboo_title }}{% if current_page != 1 %} – {{ current_page }}{% endif %}</title>
+  {%- if bamboo_desc != blank %}<meta name="description" content="{{ bamboo_desc | escape }}">{% endif %}
+  {%- if settings.favicon != blank %}<link rel="icon" type="image/png" href="{{ settings.favicon | image_url: width: 32, height: 32 }}">{% else %}<link rel="icon" type="image/svg+xml" href="{{ 'bamboo-favicon.svg' | asset_url }}">{% endif %}
+  <meta property="og:site_name" content="The Bamboo Sheet Company">
+  <meta property="og:title" content="{{ bamboo_title | escape }}">
+  <meta property="og:url" content="{{ canonical_url }}">
+  {%- if bamboo_desc != blank %}<meta property="og:description" content="{{ bamboo_desc | escape }}">{% endif %}
+  {%- if request.page_type == 'product' %}
+    <meta property="og:type" content="product">
+    {%- if product.featured_image %}<meta property="og:image" content="https:{{ product.featured_image | image_url: width: 1200 }}">{% endif %}
+  {%- elsif bamboo_product.featured_image %}
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https:{{ bamboo_product.featured_image | image_url: width: 1200 }}">
+  {%- endif %}
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400&family=Outfit:wght@400;500;600;700&display=swap">
+  {{ 'bamboo.css' | asset_url | stylesheet_tag }}
+  <script>window.BambooCart = { moneyFormat: {{ shop.money_format | json }} };</script>
+  <script src="{{ 'bamboo.js' | asset_url }}" defer></script>
+  {{ content_for_header }}
+</head>
+<body class="bamboo">
+  <a class="vh" href="#MainContent">Skip to content</a>
+  {% section 'bamboo-header' %}
+  <main id="MainContent">
+    {{ content_for_layout }}
+  </main>
+  {% section 'bamboo-footer' %}
+  {% section 'bamboo-cart-drawer' %}
+</body>
+</html>
