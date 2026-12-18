@@ -46,23 +46,23 @@ LOGO = {}                        # no Skechers anywhere in COM572 (logo seeds on
 
 SHOTS = {
  "H1": [(0, TT + "tired/plussizeparkhoppers_7243945406613228842.mp4", 43.8, {"keep": True}),           # two plus-size women walking toward camera, wide plaza (hook text sits over the palms)
-        ("Brooks,", TB + "thefashionjogger_7423487753364458784.mp4", 4.0, {"keep": True}),       # Brooks lifted out of its box
-        ("New Balance,", TN + "isabellaskoc1c_7489984011478109447.mp4", 19.0, {"keep": True}),   # NB 1080 held to camera
+        ("Brooks,", BR, 3.0, {"keep": True}),                                                   # BROOKS box
+        ("New Balance,", TN + "holleygabrielle_7213758646914927915.mp4", 18.3, {"keep": True}),   # NB Fresh Foam on her feet (no face under the hook text)
         ("or On Clouds", S("7492152354947583278"), 7.0, {"keep": True, "dt": 0.1}),              # On Cloud out of the box
         ("STOP.", TT + "park/disneyforfoodies_7354121301021314346.mp4", 5.0, {}),                 # packed park street
         ("those are the", PSP, 0.05, {}),                                                        # sore red shin, sitting
         ("ruin dream vacations", RAIL, 5.0, {})],
- "H2": [(0, CROWD, 2.0, {"keep": True}),                                                    # packed park street under open sky
+ "H2": [(0, TT + "park/disneyforfoodies_7354121301021314346.mp4", 5.0, {"keep": True}),      # packed park street under open sky
         ("to my plus-sized", TT + "tired/plussizeparkhoppers_7243945406613228842.mp4", 43.8, {"keep": True}),
         ("New Balance,", TN + "xannnne13_7416339152041528592.mp4", 17.0, {"keep": True, "stickers": ["New Balance"]}),
         ("On Clouds,", TO + "christinemillana4_7585391779633974541.mp4", 11.5, {"keep": True, "stickers": ["New Balance", "On Clouds"]}),
         ("and Brooks.", BR, 12.0, {"keep": True, "stickers": ["New Balance", "On Clouds", "Brooks"]}),
-        ("As a podiatrist,", TT + "park/disneyforfoodies_7354121301021314346.mp4", 5.0, {}),
+        ("As a podiatrist,", WDW, 15.5, {}),
         ("these are the", PSP, 0.05, {}),
         ("ruin dream vacations", RAIL, 5.0, {})],
  "H3": [(0, TT + "park/disneyforfoodies_7354121301021314346.mp4", 6.0, {"keep": True}),
         ("plus-sized women", TT + "tired/plussizeparkhoppers_7243945406613228842.mp4", 43.8, {"keep": True}),
-        ("the Brooks,", TB + "thefashionjogger_7423487753364458784.mp4", 13.3, {"keep": True}),   # Brooks on her foot
+        ("the Brooks,", BR, 3.0, {"keep": True}),                                                 # BROOKS box
         ("New Balance,", TN + "holleygabrielle_7213758646914927915.mp4", 18.3, {"keep": True}),   # NB walking indoors
         ("and On Clouds", TO + "christinemillana4_7585391779633974541.mp4", 36.7, {"keep": True}),
         ("were engineered for", TB + "kayxct__7350978595533098241.mp4", 21.1, {}),               # slim runner on a sidewalk
@@ -99,7 +99,7 @@ SHOTS = {
         ("They're a massive", TB + "thisiowamom_7376474708532858158.mp4", 0.3, {}),                # feet in Brooks Ghost
         ("but they're engineered", TB + "katstickler_7486614993840934187.mp4", 13.1, {}),          # runner up a sunny street
         ("not standing stationary", TT + "park/disneyforfoodies_7417554300882144542.mp4", 36.4, {}),
-        ("They're built with", TB + "alastair.running_7651573330285317389.mp4", 8.65, {"keep": True}),   # Brooks side-on, heel stack vs forefoot
+        ("They're built with", TB + "thefashionjogger_7423487753364458784.mp4", 13.3, {}),        # Brooks Glycerin on her foot, side view (heel)
         ("When you're standing", S("7511803351269395754"), 8.0, {}),                               # long queue between rock walls
         ("that steep angle", BR, 13.5, {}),                                                         # standing in Brooks
         ("and your knees.", A + "misc/Seniors/Senior massaging knees.mov", 0.0, {"keep": True}),
@@ -120,7 +120,7 @@ SHOTS = {
         ("completely flat within", INS + "BROKEN INSOLES_1.mov", 1.0, {}),
         ("It doesn't rebound", INS + "BROKEN INSOLES_3.mov", 0.5, {}),
         ("So by early", G("sk2"), 0.3, {}),
-        ("or walking across", TT + "park/plussizeparkhoppers_7383816165354736927.mp4", 37.3, {}),
+        ("or walking across", TT + "park/disneyforfoodies_7417554300882144542.mp4", 40.0, {}),
         ("you're basically standing", INS + "BROKEN INSOLES_5.mov", 0.2, {}),
         ("Zero structural arch", S("7601578512855715094", " (1)"), 0.2, {}),
         ("and your heels", G("sk3"), 0.3, {})],
