@@ -1,0 +1,1 @@
+[{"id": "D_H3", "model": "volcengine/video-to-video-lip-sync", "ext": "mp4", "input": {"mode": "lite", "video_url": "file:/home/user/claude_code_sam/ads/video/projects/com563/gen/doc/src/D_H3.mp4", "audio_url": "file:/home/user/claude_code_sam/ads/video/projects/com563/gen/doc2/es_D_H3.wav", "align_audio": true, "align_audio_reverse": true}}]

@@ -13,11 +13,12 @@ BUILD = P / "build" / "shots"; BUILD.mkdir(parents=True, exist_ok=True)
 SR = 48000
 norm = lambda s: re.sub(r"[^a-z0-9']", "", s.lower())
 
-VO3 = HERE / "vo_es"
+VO3 = HERE / os.environ.get("VODIR", "vo_es")
 CODE = P.name.upper()                                             # project dir name = ad code (com369 -> COM369)
-BODY_SECS = [r["id"] for r in json.load(open(HERE / "vo_script.json")) if not r["id"].startswith("H")]
+BODY_SECS = [f"P{i}" for i in range(1, 16)] if os.environ.get("VODIR") == "vo_v2" else [r["id"] for r in json.load(open(HERE / "vo_script.json")) if not r["id"].startswith("H")]
 TAKE_T = {}
-DOC = json.load(open(P / "gen" / "doc" / "doctor_lines.json")) if (P / "gen" / "doc" / "doctor_lines.json").exists() else {}
+DOCDIR = P / "gen" / os.environ.get("DOCDIR", "doc")
+DOC = json.load(open(DOCDIR / "doctor_lines.json")) if (DOCDIR / "doctor_lines.json").exists() else {}
 def doc_t0(name):
     """timeline time at which the lip-synced avatar clip <name> starts (its audio was cut from the VO take at s0)"""
     d = DOC[name]; return TAKE_T[d["take"]] + d["s0"]
@@ -299,7 +300,10 @@ def overlays(fr, s, tl, gt, sec_heads):
     if s.get("doctor") and tl > 0.15: fxlib.blit(fr, T.doctor_label(), 380, 1030, 1.0)
     for st, en, lines in sec_heads:
         if st <= gt < en:
-            if lines[0] in T4.CUT:        # competitor intro: name + price over the doctor's chest, the shoe (no background) under it; his face stays clear
+            if lines[0] == "@shoe":        # round 1: the rival shoe image only, no name/price label
+                k = fxlib.ease((gt - st) / 0.2)
+                fxlib.blit(fr, T4.shoe_cut(lines[1]), W / 2, 1130, 0.85 + 0.15 * k, k)
+            elif lines[0] in T4.CUT:        # competitor intro: name + price over the doctor's chest, the shoe (no background) under it; his face stays clear
                 k = fxlib.ease((gt - st) / 0.2)
                 fxlib.blit(fr, T4.section(lines), W / 2, 900, 1.0)
                 fxlib.blit(fr, T4.shoe_cut(lines[0]), W / 2, 1130, 0.85 + 0.15 * k, k)
@@ -318,7 +322,7 @@ class Pip:
     def __init__(self, name): self.name = name; self.p = None; self.k = -1; self.last = None
     def open(self, k):
         if self.p: self.p.kill()
-        self.p = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", f"{k / FPS:.3f}", "-i", resolve(f"gen/doc/{self.name}.mp4") if os.environ.get("DOC_FALLBACK") else str(P / "gen" / "doc" / f"{self.name}.mp4"), "-vf", f"fps={FPS},scale={self.PW}:{self.PH}",
+        self.p = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", f"{k / FPS:.3f}", "-i", resolve(f"gen/doc/{self.name}.mp4") if os.environ.get("DOC_FALLBACK") else str(DOCDIR / f"{self.name}.mp4"), "-vf", f"fps={FPS},scale={self.PW}:{self.PH}",
                                    "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE); self.k = k - 1
     def frame(self, k):
         k = max(0, k)

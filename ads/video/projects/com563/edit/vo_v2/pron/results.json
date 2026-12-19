@@ -1,0 +1,59 @@
+{
+ "hoka:Hokas": {
+  "text": "Luego, probamos los hawkas, alrededor de $165.",
+  "word": " hawkas,",
+  "voiced_onset": 1.0
+ },
+ "hoka:Jokas": {
+  "text": "Luego, probamos los Yokas, alrededor de 165 dólares.",
+  "word": " Yokas,",
+  "voiced_onset": 1.0
+ },
+ "hoka:Jóhkas": {
+  "text": "Luego, probamos los Hokkas, alrededor de 165 dólares.",
+  "word": " Hokkas,",
+  "voiced_onset": 1.0
+ },
+ "hoka:Jou-kas": {
+  "text": "Luego, probamos los Jokas, alrededor de $165.",
+  "word": " Jokas,",
+  "voiced_onset": 1.0
+ },
+ "hoka:Hóukas": {
+  "text": "Luego, probamos los hawkas, alrededor de $165.",
+  "word": " hawkas,",
+  "voiced_onset": 1.0
+ },
+ "cw:Comfortwear": {
+  "text": "Luego probamos Comfortwear, y la diferencia fue total.",
+  "gaps": [
+   0.0,
+   0.22,
+   0.0
+  ]
+ },
+ "cw:Cómfortwear": {
+  "text": "Luego, probamos Comfortwear, y la diferencia fue total.",
+  "gaps": [
+   0.0,
+   0.2,
+   0.0
+  ]
+ },
+ "cw:Comfortuer": {
+  "text": "Luego, probamos Confortur, y la diferencia fue total.",
+  "gaps": [
+   0.0,
+   0.44,
+   0.0
+  ]
+ },
+ "cw:Comfort-wear": {
+  "text": "Luego probamos Comfortwear y la diferencia fue total.",
+  "gaps": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}
