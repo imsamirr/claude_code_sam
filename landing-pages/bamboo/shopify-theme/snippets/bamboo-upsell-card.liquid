@@ -1,7 +1,9 @@
 {%- comment -%}
   One upsell card in the cart drawer: photo, title, price, colour + size dropdowns, add button.
-  Pass: up (product), size (size to pick first), free (true when adding this set makes one free), s (drawer settings).
-  The colour picked first is the first available one not already in the cart, in the given size.
+  Pass: up (product), size (size to pick first), free (true when adding this set makes one free),
+  match ("|Colour|Colour|" of the sheet sets in the cart), s (drawer settings).
+  A one-option product (pillowcases) starts on a sheet colour from the cart when it has it, and shows the match tag.
+  Otherwise the colour picked first is the first available one not already in the cart, in the given size.
 {%- endcomment -%}
 {%- liquid
   assign incolors = '|'
@@ -15,6 +17,23 @@
     assign two = true
   endif
   assign dv = nil
+  assign matched = false
+  if two == false and match != blank
+    assign mlist = match | split: '|'
+    for mc in mlist
+      if dv == nil and mc != blank
+        assign key = '|' | append: mc | append: '|'
+        unless incolors contains key
+          for v in up.variants
+            if dv == nil and v.available and v.option1 == mc
+              assign dv = v
+              assign matched = true
+            endif
+          endfor
+        endunless
+      endif
+    endfor
+  endif
   for v in up.variants
     if dv == nil and v.available
       assign ok = true
@@ -44,10 +63,14 @@
   endif
   assign cimg = dv.featured_media | default: up.featured_media
 -%}
-<div class="c-card" data-upsell>
+<div class="c-card" data-upsell{% if two == false and match != blank %} data-match="{{ match | escape }}"{% endif %}>
   <a class="c-card__img" href="{{ up.url }}">{%- if cimg -%}<img src="{{ cimg | image_url: width: 240 }}" alt="{{ cimg.alt | escape }}" width="84" height="84" loading="lazy" data-u-img>{%- endif -%}</a>
   <div class="c-card__main">
-    {%- if free and s.upsell_free_tag != blank %}<span class="c-card__tag">{{ s.upsell_free_tag }}</span>{% endif -%}
+    {%- if free and s.upsell_free_tag != blank -%}
+      <span class="c-card__tag">{{ s.upsell_free_tag }}</span>
+    {%- elsif two == false and match != blank and s.upsell_match_tag != blank -%}
+      <span class="c-card__tag" data-u-match{% unless matched %} hidden{% endunless %}>{{ s.upsell_match_tag }}</span>
+    {%- endif -%}
     <a class="t" href="{{ up.url }}">{{ up.title }}</a>
     <div class="pr"><b data-u-price>{{ dv.price | money }}</b><s data-u-cmp>{%- if dv.compare_at_price > dv.price -%}{{ dv.compare_at_price | money }}{%- endif -%}</s></div>
   </div>

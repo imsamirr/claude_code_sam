@@ -1,5 +1,5 @@
 /* Bamboo Sheets Co. theme behaviour: mobile menu, buy box (colour-filtered gallery, colour + size, bundle cards
-   with a colour and size per set), AJAX add to cart, slide-out cart (Shopify-rendered section) with sheet-set upsells, sticky add-to-cart bar,
+   with a colour and size per set), AJAX add to cart, slide-out cart (Shopify-rendered section) with pillowcase and sheet-set upsells, sticky add-to-cart bar,
    size guide popup.
    Bundle prices: the automatic "Buy 1, Get 1 Free" discount frees the cheapest sets, so a bundle costs the sum of its
    `paid` most expensive sets. */
@@ -283,6 +283,8 @@
       if (img && v.img) img.src = v.img;
       if (pr) pr.textContent = money(v.p);
       if (cm) cm.textContent = v.cmp > v.p ? money(v.cmp) : '';
+      var tag = $('[data-u-match]', card), m = card.getAttribute('data-match');
+      if (tag && m) tag.hidden = m.indexOf('|' + v.c + '|') < 0;
     }
     drawer.addEventListener('change', function (e) {
       var card = e.target.closest('[data-upsell]');

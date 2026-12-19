@@ -430,3 +430,4 @@ html.sg-open, html.sg-open body { overflow: hidden; }
 .c-card__row:has(.c-card__sel--size) { flex-wrap: wrap; }
 .c-card__row:has(.c-card__sel--size) .c-card__sel { flex: 1 1 calc(50% - 4px); }
 .c-card__row:has(.c-card__sel--size) .c-card__add { flex: 1 1 100%; }
+.c-card__tag[hidden] { display: none; }

@@ -20,15 +20,24 @@
   assign shop_url = section.settings.empty_url | default: routes.all_products_collection_url
 
   comment
-    Upsells: the sheet sets (or the products picked in the theme editor), the ones not in the cart first.
-    Each card starts on the size of the first set in the cart and a colour that isn't in the cart yet.
+    Upsells: the products picked in the theme editor, else the "Upsell product handles" list (pillowcases first,
+    then the sheet sets). Sheet sets already in the cart move to the end; everything else keeps the list order.
+    Each card starts on the size of the first set in the cart and a colour that isn't in the cart yet. Pillowcase
+    cards (one option) start on the colour of a sheet set in the cart when they have it, and show the match tag.
   endcomment
   assign incart = ','
   assign first_size = ''
+  assign sheet_colors = '|'
   for item in cart.items
     assign incart = incart | append: item.product.handle | append: ','
-    if first_size == '' and handles contains item.product.handle and item.variant.option2 != blank
-      assign first_size = item.variant.option2
+    if handles contains item.product.handle
+      if first_size == '' and item.variant.option2 != blank
+        assign first_size = item.variant.option2
+      endif
+      assign ckey = '|' | append: item.variant.option1 | append: '|'
+      unless sheet_colors contains ckey
+        assign sheet_colors = sheet_colors | append: item.variant.option1 | append: '|'
+      endunless
     endif
   endfor
   if first_size == ''
@@ -36,6 +45,8 @@
   endif
   if section.settings.upsell_products != blank
     assign ups = section.settings.upsell_products
+  elsif section.settings.upsell_handles != blank
+    assign ups = section.settings.upsell_handles | split: ','
   else
     assign ups = handles
   endif
@@ -102,12 +113,14 @@
                 {%- if u.title -%}{%- assign up = u -%}{%- else -%}{%- assign h = u | strip -%}{%- assign up = all_products[h] -%}{%- endif -%}
                 {%- if up != blank and up.available -%}
                   {%- assign key = ',' | append: up.handle | append: ',' -%}
-                  {%- comment -%} pass 1: sets not in the cart yet; pass 2: the rest {%- endcomment -%}
+                  {%- comment -%} pass 1: everything but sheet sets already in the cart; pass 2: those sets {%- endcomment -%}
+                  {%- assign later = false -%}
+                  {%- if incart contains key -%}{%- if handles contains up.handle -%}{%- assign later = true -%}{%- endif -%}{%- endif -%}
                   {%- assign show = false -%}
-                  {%- if incart contains key -%}{%- if pass == 2 -%}{%- assign show = true -%}{%- endif -%}{%- elsif pass == 1 -%}{%- assign show = true -%}{%- endif -%}
+                  {%- if later -%}{%- if pass == 2 -%}{%- assign show = true -%}{%- endif -%}{%- elsif pass == 1 -%}{%- assign show = true -%}{%- endif -%}
                   {%- if show -%}
                     {%- assign free = false -%}{%- if free_next and handles contains up.handle -%}{%- assign free = true -%}{%- endif -%}
-                    {%- render 'bamboo-upsell-card', up: up, size: first_size, free: free, s: section.settings -%}
+                    {%- render 'bamboo-upsell-card', up: up, size: first_size, free: free, match: sheet_colors, s: section.settings -%}
                   {%- endif -%}
                 {%- endif -%}
               {%- endfor -%}
@@ -214,7 +227,14 @@
       "id": "upsell_products",
       "label": "Products",
       "limit": 6,
-      "info": "Empty shows the offer products (the Solid and Stripes sheet sets). Products not in the cart are shown first."
+      "info": "Picked products replace the handle list below. Sheet sets already in the cart are shown last."
+    },
+    {
+      "type": "text",
+      "id": "upsell_handles",
+      "label": "Upsell product handles",
+      "default": "the-bamboo-pillowcase-set,the-bamboo-pillowcase-set-stripes,the-bamboo-sheet-set,the-bamboo-sheet-set-stripes",
+      "info": "Used when no products are picked above, in this order. Comma-separated."
     },
     {
       "type": "text",
@@ -240,6 +260,12 @@
       "id": "upsell_free_tag",
       "label": "Tag while the cart has 1 set",
       "default": "Your Free 2nd Set"
+    },
+    {
+      "type": "text",
+      "id": "upsell_match_tag",
+      "label": "Tag when a pillowcase matches a sheet set in the cart",
+      "default": "Matches Your Sheets"
     },
     {
       "type": "text",
