@@ -269,6 +269,73 @@ Pass the relevant ones to StefanBrain as facts and check drafts against them:
     already accepted (contractions, "30-day money-back guarantee", no hands-free wording, feature count) to
     the next concept, so the same fixes aren't sent every time.
 
+## 3e. StefanBrain's updated copywriting rules (2026-12-19)
+
+StefanBrain updated its copywriting skills. Its own account of the changes is in
+`research/stefanbrain_skills_update_2026-12-19.md`. It now applies these by itself, so **don't paste them
+into briefs**. Check drafts against them instead (section 4).
+
+**What changed on its side:**
+- **Hooks:**
+  - No template openers ("So I just found out why…", "As a [specialist], the one thing I'd never do…").
+  - At least a third of any hook batch is 8 words or fewer.
+  - At most 1 in 4 hooks starts with "I" or "My", unless the modeled reference does.
+  - Every hook in a batch uses a different angle and a different opening type. Two hooks on the same idea
+    count as one.
+- **Product in line 1:**
+  - Authority/podiatrist and drama: no product in line 1.
+  - Casual peer: about a third may name the product, as her own find.
+  - Demo/UGC testimonial: the product may open.
+- **Reference roles:** a reference is a **1:1 swipe** (keep its beats, proof order, close and length; add
+  nothing), **Voice only** or **Idea only**.
+- **Outline first by default:** it pauses after an outline unless the brief says "deliver finished copy in
+  one pass".
+- **Anti-AI voice:**
+  - No em dashes, semicolons or connecting ellipses.
+  - No triads ("Not X. Not Y. But Z.", three matching fragments).
+  - No ad-speak or AI words ("game-changer", "elevate", "obsessed", "the reality is", "quietly…").
+- **Continuity:** people, props and time move cleanly between beats. Every reveal says who knows it and
+  how. Mechanism stays at a 6th–7th-grade sensory level.
+
+**Send in every brief now** (and keep the rest out):
+1. **The deliverable and turn mode:**
+   - The exact count and fields.
+   - For hooks: the body's first line and its speaker/format.
+   - For scripts: "deliver finished copy in one pass", unless you want its outline first (section 3d).
+2. **The format by name** (Authority Yapper, Casual Yapper, Drama, UGC Testimonial, Product Demo,
+   Comparison, Song…) and who speaks.
+3. **The reference role:**
+   - Notion iterations of a COM winner are **1:1 swipes**: our own lines stay word for word where usable.
+   - Competitor references are 1:1 in structure, with fresh lines.
+   - Say "Voice only" or "Idea only" when that's what Samir means.
+4. **Only the facts this slot needs:** persona, SKU, the one offer, and that condition's row from
+   `condition_mechanisms.md`.
+   - Stop pasting long survey/learnings walls; StefanBrain says they make the copy stiff.
+   - The rules file stays attached as the facts file.
+5. **A target spoken length** (words or seconds), taken from the reference.
+
+**Where Samir's rules beat StefanBrain's defaults.** Say these in the brief whenever they apply:
+- **Layout:**
+  - Samir's **Script | Visual table** (plus a Speaker column for several characters), not its
+    `SHOWS:`/`SPOKEN:` blocks.
+  - Ask it to keep each monologue beat as one continuous spoken passage inside its row, not chopped into
+    single sentences.
+- **No square brackets anywhere.** StefanBrain brackets unverified facts. Ask for a plain note after the
+  script instead.
+- **Competitors may be named** (Hoka, Brooks, Skechers…), with logos blurred on screen. StefanBrain's
+  default avoids negative competitor mentions. Flag only untrue specifics.
+- **Guarantee wording is exactly "30-day money-back guarantee"**, not "30-day full money-back guarantee".
+- **Strategist's Note and in-scene headlines are requested output**, so its "script only" default doesn't
+  apply.
+
+**Tools:**
+- `ask_stefanbrain` stays the main tool for hooks, outlines, scripts and reviews. There's no `review_copy`
+  tool: ask it for a critique in the chat.
+- `find_angles` is for upstream angle research, or for many variations of one proven hook or claim. It
+  doesn't write final scripts.
+- `swipes_research_brief` / `swipes_get_ad` pull competitor ads before briefing.
+- `research_shortform` is for organic TikTok/IG only.
+
 ## 4. Review checklist (StefanBrain reliably slips on these)
 
 Send substantive fixes back in the same chat ("keep everything else as is, return the full revised
@@ -303,6 +370,16 @@ brief"); put small ones in the editor notes. Check for:
 - **Hands-free wording** ("slide right in without bending down", "step in", "tongue tab") → "no laces to
   tie, just pull the heel tab".
 - **Missing contractions** ("you are", "do not") and awkward ones ("there're", "shoes that're").
+- **StefanBrain's own new rules (section 3e).** Run `python3 -I scripts/copy_lint.py <file>` (add `--hooks`
+  for a hook batch). It flags:
+  - em dashes, semicolons, ellipses, brackets, AI/ad-speak words, triads and missing contractions;
+  - for hooks: template openers, the 8-words share, the I/My share and repeated openings.
+
+  Then check by eye:
+  - the hook hands off into the body's first line with the same speaker and doesn't answer the loop early;
+  - no product in line 1 of an authority or drama hook;
+  - continuity (people, props, time);
+  - every reveal explains who knows it and how.
 - **Medical overreach:** "tears/tearing", "completely off your plantar fascia", "stops the nerve pinching",
   "relief" in headlines, healing timelines, balance/fall-prevention promises.
 - **Leaked brief words:** "exact 30-day…", "4-way stretch" (it's "stretch-knit"), internal survey data said
@@ -345,9 +422,18 @@ Per task: link, concept, how it's built (one line). The columns set. The decisio
 - "Write this script for ComfortWear" + Atria link: check whether a task already used that reference;
   deliver the spoken script in chat (hooks first, then the script as plain paragraphs), save the brief in
   the repo, Notion untouched unless asked.
-- "Give me N hooks": ask StefanBrain with the account hook winners and the body's first line; return each
-  hook with its in-scene headline and the winner it's modeled on; recommend one; flag script lines
-  that break the rules (unsourced stats, offer elements, claims).
+- "Give me N hooks":
+  - **Brief StefanBrain with:**
+    - the competitor hooks from `research/hook_bank/hook_bank.json` that fit the audience, verbatim, with
+      days live and copies (refreshed daily);
+    - the account hook winners;
+    - the body's first line, its speaker and its format.
+  - **Run `scripts/copy_lint.py --hooks`** on the batch. Send back:
+    - template openers ("As a podiatrist, I've…", "If you're a…" twice);
+    - two hooks on the same idea;
+    - too few short hooks.
+  - **Return to Samir:** each hook with its in-scene headline and the winner it's modeled on. Recommend
+    one, and flag script lines that break the rules (unsourced stats, offer elements, claims).
 - "New concepts / a hook bank" (stem hooks, Stefan's workflow): ask StefanBrain for 30 or more stem hooks,
   each an underlying idea tied to an outside trigger (a recognisable moment, object or situation), with
   speaker, situation and the story it leads into. Judge the situation before the wording: can you picture
