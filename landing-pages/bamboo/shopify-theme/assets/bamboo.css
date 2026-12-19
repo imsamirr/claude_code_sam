@@ -426,3 +426,7 @@ html.sg-open, html.sg-open body { overflow: hidden; }
 .c-card__err { grid-column: 1 / -1; margin: -2px 0 0; font-size: 12.5px; color: #B4412F; }
 .c-card__err[hidden] { display: none; }
 .c-ups__head:has(+ .c-ups__track > .c-card:only-child) .c-ups__nav { display: none; }
+/* cards with colour and size: the two dropdowns share a row, the button gets its own full-width row */
+.c-card__row:has(.c-card__sel--size) { flex-wrap: wrap; }
+.c-card__row:has(.c-card__sel--size) .c-card__sel { flex: 1 1 calc(50% - 4px); }
+.c-card__row:has(.c-card__sel--size) .c-card__add { flex: 1 1 100%; }
