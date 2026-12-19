@@ -1,5 +1,9 @@
 # spanish-ads changelog
 
+## 2026-12-19, nightly merge
+- Two editor retros archived (COM498 v1, COM563 v1; no user notes yet). Method and checks only, no user rule changed: step 4 counts the provided words against the picture in the first 10 minutes, anchors stretches on 1-4 sentence beats and lengthens music by repetition; step 5 runs Whisper medium on every take before lip-sync (numbers and prices), a busy-retry loop for volcengine, and crop-upscale for small faces; Tools: rebuild our own engine-built ads from their EDL, copy the source `.gitignore` first, size Spanish labels to the union of the English ones, inpaint + scrim under end cards.
+- Open items (user/strategist decisions, not rules): COM563's brief Spanish had a rocker/curved-sole line ("suela curva ... impulsándote suavemente") that StefanBrain removed, as in COM483, COM555 and COM572; whether the shoe has any rocker is a product question for the user. COM498's 568 provided words make H1 2:54 against the brief's 2:15-2:30: accept the length or have StefanBrain trim. Both are in dr-video-editing/references/feedback_ledger.md "Open items".
+
 ## 2026-12-16, nightly merge
 - Three DOCSWAP1 files archived. Step 3: measure per-phrase pitch before speech-to-speech; a jumpy source gets one consistent TTS read. Step 5: reused Skechers shots get the blur; jump scan on lip-synced clips. Step 6: copied captions masked per caption state, with a tile check per state and around every caption change.
 

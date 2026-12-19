@@ -74,3 +74,8 @@
 - house_style.md: caption floor 83 px / hook 78 px over any reference (default caption line updated from 74 px); names spelled right and numbers as digits on screen; rating-ad hook is its own text-only shot before the first score; recuts redraw the whole caption track; rival logos sharp on generated shoes; a user-supplied end card is played whole (COM514 only, not a new default).
 - skechers_blur.md: generated rivals carry real logos; reused Skechers cut-outs in remakes, swaps and Spanish versions get the blur. presenter_swap.md: frame-difference jump scan, OmniHuman segments under 8 s, STS per-phrase pitch check.
 - Ledger: six entries, COM514 retro; Last consolidated 2026-12-16.
+
+## 2026-12-19, nightly merge
+- Four files archived: Mica's v1 reviews of COM500, COM562 and COM569 (2026-12-17) and the COM572 retro.
+- house_style.md: new "Shots, repeats and reveal" (brief visuals as a shot list, each clip once per ad, openers varied per hook, one ComfortWear colourway, reveal measured on the plan, no small keyed presenter, clean-plate cut-out swaps, rebuild our own ads on their engine); hook supers in 2-3 balanced lines and VO captions from 0 s when the super is not the spoken words; caption chunks never mid-phrase or splitting a name; clean Skechers patch (also skechers_blur.md step 6, Skechers only); rocker-sole flag; Lip-sync on Kie: retry loop, Whisper medium on numbers, pgrep waiter trap; new "Delivery (review page)": drive_file rows while the page's 1 GB storage is full (dispatcher, 2026-12-19).
+- Ledger: three edit notes, one standing rule, four open items (rocker sole, plus-size mall footage vs no AI people, COM498 length, unreadable Notion reference attachment), COM572 + Spanish self-review lines; Last consolidated 2026-12-19.
