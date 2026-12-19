@@ -2,7 +2,7 @@
 
 usage: python3 infographics.py BASEDIR FONTDIR OUTDIR
 BASEDIR holds the Kie base photos (incl-solid.png, incl-stripes.png, features-bed.png, 2048 px, no text).
-FONTDIR holds Fraunces.ttf and Outfit.ttf (the theme's fonts, Google Fonts). Coordinates below are on an 800 px grid.
+FONTDIR holds Fraunces.ttf and Outfit.ttf (the theme's fonts, Google Fonts). Coordinates below are on an 800 px grid. The top ~13% stays free of text: the theme's badge pills sit there.
 """
 import math, os, sys
 from PIL import Image, ImageDraw, ImageFont
@@ -50,7 +50,7 @@ def text(d, xy, s, f, color, anchor='la', pill=None):
 def included(src, dst, spots):
     im = Image.open(os.path.join(BASE, src)).convert('RGB')
     d = ImageDraw.Draw(im)
-    text(d, (400, 92), "What's Included?", font('Fraunces.ttf', 54, 400), INK, 'mm')
+    text(d, (400, 150), "What's Included?", font('Fraunces.ttf', 54, 400), INK, 'mm')
     lab = font('Outfit.ttf', 27, 500)
     for s, xy, anc, a in spots:
         text(d, xy, s, lab, INK, anc)
@@ -62,27 +62,27 @@ def included(src, dst, spots):
 os.makedirs(OUT, exist_ok=True)
 # Solid: pillowcases 205-390, flat sheet 310-500, fitted sheet 445-625 (x 80-720).
 included('incl-solid.png', 'bamboo-info-included-solid.jpg', [
-    ("2x Pillowcases*", (760, 175), 'rm', ((660, 195), (690, 230), (600, 262))),
-    ("1x Flat Sheet", (40, 205), 'lm', ((95, 228), (60, 300), (110, 372))),
+    ("2x Pillowcases*", (760, 215), 'rm', ((665, 237), (690, 255), (600, 268))),
+    ("1x Flat Sheet", (40, 255), 'lm', ((95, 278), (60, 330), (110, 380))),
     ("1x Fitted Sheet", (40, 690), 'lm', ((120, 665), (110, 600), (170, 560))),
 ])
 # Stripes: pillowcases 210-430 (x 130-665), flat sheet 340-520, fitted sheet 430-625.
 included('incl-stripes.png', 'bamboo-info-included-stripes.jpg', [
-    ("2x Pillowcases*", (760, 175), 'rm', ((660, 195), (700, 245), (640, 275))),
-    ("1x Flat Sheet", (40, 220), 'lm', ((90, 243), (50, 320), (100, 390))),
+    ("2x Pillowcases*", (760, 215), 'rm', ((665, 237), (705, 260), (640, 280))),
+    ("1x Flat Sheet", (40, 255), 'lm', ((90, 278), (50, 330), (100, 390))),
     ("1x Fitted Sheet", (40, 690), 'lm', ((120, 665), (110, 600), (150, 560))),
 ])
 
 # Features: bed photo. White pills, ink arrows.
 im = Image.open(os.path.join(BASE, 'features-bed.png')).convert('RGB')
 d = ImageDraw.Draw(im)
-text(d, (40, 70), "Anatomy of a", font('Fraunces.ttf', 46, 400), INK, 'ls')
-text(d, (40, 122), "Cooler Bed", font('Fraunces.ttf', 46, 400), INK, 'ls')
+text(d, (40, 190), "Anatomy of a", font('Fraunces.ttf', 46, 400), INK, 'ls')
+text(d, (40, 242), "Cooler Bed", font('Fraunces.ttf', 46, 400), INK, 'ls')
 lab = font('Outfit.ttf', 24, 500)
 W = (255, 255, 255)
 for s, xy, anc, a in [
-    ("Cool-Touch Pillowcases", (560, 130), 'mm', ((600, 152), (640, 190), (615, 238))),
-    ("Silky 400TC Bamboo Sateen", (195, 285), 'mm', ((175, 308), (140, 360), (190, 430))),
+    ("Cool-Touch Pillowcases", (560, 150), 'mm', ((600, 172), (640, 200), (615, 238))),
+    ("Silky 400TC Bamboo Sateen", (195, 305), 'mm', ((175, 328), (140, 370), (190, 435))),
     ("Light, Breathable Drape", (585, 660), 'mm', ((660, 638), (720, 590), (700, 510))),
     ("17.7\" Deep Pocket Walls", (190, 735), 'mm', ((300, 712), (360, 690), (388, 630))),
 ]:
