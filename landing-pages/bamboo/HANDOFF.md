@@ -125,8 +125,8 @@ Design tokens:
 ## Store state (2026-12-18)
 All IDs are also in `research/store-ids.json` (variant ids by "Colour / Size", plus the variant photo per colour).
 - **Products** (both DRAFT, template suffix `bamboo`, vendor "The Bamboo Sheet Company"):
-  - `gid://shopify/Product/15482247217370` `the-bamboo-sheet-set`: Solid, 25 colours × 4 sizes = 100 variants, 155 photos.
-  - `gid://shopify/Product/15482241253594` `the-bamboo-sheet-set-stripes`: Stripes, 20 × 4 = 80 variants, 132 photos.
+  - `gid://shopify/Product/15482247217370` `the-bamboo-sheet-set`: Solid, 25 colours × 4 sizes = 100 variants, 80 photos (155 before the Ecoy-text photos were removed on 2026-12-19).
+  - `gid://shopify/Product/15482241253594` `the-bamboo-sheet-set-stripes`: Stripes, 20 × 4 = 80 variants, 72 photos (132 before 2026-12-19).
   - Each variant's image is its colour's first photo. Photo alt = `<Colour> — The Bamboo Sheet Set`; the theme filters the gallery by that prefix.
 - **Discount:** `gid://shopify/DiscountAutomaticNode/1558080782554` "The Bamboo Sheet Company: Buy 1, Get 1 Free".
   - Automatic, all customers, from 2026-12-18 15:00 Toronto, no end date.
@@ -168,9 +168,8 @@ All IDs are also in `research/store-ids.json` (variant ids by "Colour / Size", p
   Stripes into the Solid page's bundle (and the other way round).
 
 ### Known gaps / for the owner
-- Some Ecoy gallery photos carry Ecoy's own English text on the image ("Ultra deep 45cm sides", "Soft, cosy comfort",
-  "Breathable, prevents overheating", "Fitted sheet", "2 matching pillowcases"). That wording isn't StefanBrain's and
-  "prevents overheating" is a claim. Remove those photos or replace them with clean ones.
+- ~~Ecoy gallery photos with Ecoy's English text on them~~: removed 2026-12-19 (see below). Ecoy's small sewn label
+  may still be visible on some of the remaining photos; none was clear enough to spot on the contact sheets.
 - Pillowcase size isn't stated (Ecoy lists Standard 48 × 74 cm and European 65 × 65 cm, not which ships in the set), so
   the size table shows the count only.
 - No reviews yet: the reviews band shows StefanBrain's note until real reviews are added as blocks.
@@ -225,3 +224,18 @@ were rewritten.
 - Desktop and iPhone 13 checks: no sideways scroll, no page errors, 6 tiles, 7 comparison rows, 8 FAQs.
 - Screenshots: `screenshots/mobile-benefits.png`, `mobile-fur-friendly.png`, `desktop-fur-friendly.png`,
   `desktop-compare.png`.
+
+## Ecoy-text photos removed (2026-12-19)
+
+The owner approved removing the photos that show Ecoy's English text. Each colour had 3 such photos ("Fitted sheet",
+"Flat sheet" and "2 matching pillowcases", with the lines "Ultra deep 45cm sides", "Soft, cosy comfort", "Breathable,
+prevents overheating", "Secure fit" and "Gentle on skin & hair").
+- **Solid:** removed 75 of 155 photos, 80 left. Every one of the 25 colours keeps at least 3.
+- **Stripes:** removed 60 of 132 photos, 72 left. Every one of the 20 colours keeps at least 3.
+- **Method:** `fileUpdate` with `referencesToRemove`, so the photos left the product galleries but are still in Content →
+  Files. They can be re-attached from there, or deleted for good in that view.
+- **Checks:**
+  - `mediaCount` is 80 and 72;
+  - all 180 variants still point at their colour's first photo;
+  - the iPhone preview shows 3 clean photos for Sage and for Blooming Pink Stripe, with no sideways scroll and no errors.
+- **Screenshots:** `screenshots/mobile-first-screen.png` and `mobile-stripes-first.png` were re-taken.
