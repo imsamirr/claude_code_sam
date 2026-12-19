@@ -19,7 +19,7 @@ Per-ad files are in `2026-12-19/`: `adN_<name>_log.md` (full log), `_transcript.
 | 3 | Koriderm wrinkles, "Who is he?" ([m961904260112720](https://app.tryatria.com/ad/m961904260112720)); koriderm_b1g2 in the 12-07 study | 3:02 | photoreal | drama, the floor of the format |
 | 4 | Quasi collagen mask, "Berlin / the bride" ([m2310309389514185](https://app.tryatria.com/ad/m2310309389514185)) | 4:34 | photoreal, cinematic | drama |
 | 5 | Cardiovascular Health Journal / Resilia aged garlic, "98-year-old apple seller" ([m1454933092901104](https://app.tryatria.com/ad/m1454933092901104)) | 4:12 | photoreal, cinematic | drama |
-| 6 | Smooche peptide collagen lifting mask ([m1640387667566313](https://app.tryatria.com/ad/m1640387667566313)) | 5:09 | 3D cartoon | **cartoon-ads** (see below) |
+| 6 | Smooche peptide collagen lifting mask ([m1640387667566313](https://app.tryatria.com/ad/m1640387667566313)) | 5:09 | 3D cartoon | drama in cartoon style (user ruling, §10) |
 | 7 | Primal Queen beef organs, "touched out" ([m1994182071540450](https://app.tryatria.com/ad/m1994182071540450)) | 7:21 | photoreal, cinematic and mostly locked off. Atria's "UGC handheld" tag is wrong; only the end card is filmed footage | drama |
 
 All seven are 720x1280, 9:16, 0.55–1.0 Mbps; 30 fps, except ad 7 at 24 fps.
@@ -232,7 +232,7 @@ None of the seven has a headline, top text, logo bug or lower-third name super a
 14. **Screen inserts** (phone, email, laptop) work as plot devices, built as clean composited UI and checked letter by letter (ads 1, 2, 4, 7).
 15. **beat_map variants**: flash-forward (1, 7), outsider mentor with a debt (2, 5), slow cinematic with a VO spine (7), second arc (1, 4). **examples.md**: all seven added.
 
-## 8. Open questions for the user
+## 8. Open questions for the user (answered, see §10)
 
 1. The skill now allows a short dip to black or dissolve (0.4–0.6 s) at time jumps, as five of these six do. Do you want them, or hard cuts only?
 2. Four of the six close on a text end card (offer, guarantee, "Order now"). May our drama ads end on one, or should the offer stay spoken only?
@@ -245,3 +245,13 @@ None of the seven has a headline, top text, logo bug or lower-third name super a
 - **Nobody listened to the audio.** Music genre, stings, swells and whether one voice actor reads several parts (ad 6, ad 7's end card) are inferred from levels and timing only.
 - **The scene detector misses or invents cuts.** It missed every dip to black in ad 2 and the dissolves in ad 4, and counted camera moves as cuts in ads 1, 3 and 7. The shot counts above are corrected by eye from frame strips, so they are ±3 %.
 - The Atria copy and stats were not re-pulled (the dispatcher holds them).
+
+## 10. The user's answers (2026-12-19), now in the skill
+
+1. Transitions: "This should be the same as the reference videos you watched." Joins at changes of place or time follow the references: one 0.4–0.6 s dip-to-black or dissolve style, and a hard cut only for continuous action. Flashes and light leaks stay out under the COM510 rule.
+2. "No endcards. Make character say it at the end while holding product but keep it subtle, not like an ad." There is no end card. A character says the offer while holding the shoe in the last scene.
+3. The lead's own voice-over: "Yes".
+4. "No speaker name".
+5. Smooche: "No, this is also a drama style ad but made with cartoon style." It stays in drama-ads (story, beats and edit), with the render taken from cartoon-ads. This overrides the verdict in §2.
+
+Feedback file: `.claude/skills/drama-ads/feedback/2026-12-19_study_user-answers.md`.

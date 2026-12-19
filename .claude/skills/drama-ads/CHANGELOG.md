@@ -1,5 +1,12 @@
 # drama-ads changelog
 
+## 2026-12-19, user answers to the study's open questions (feedback/2026-12-19_study_user-answers.md)
+- Transitions: same as the reference ads. Default at every jump in time / new place is one 0.4–0.6 s dip-to-black or dissolve style; hard cut with carry-over only for continuous action; flashes and light leaks still out.
+- No end cards: the offer is said at the end by a character holding the product, understated and in-scene. checks 11 and beat_map row 7 updated.
+- Lead's own voice-over: confirmed.
+- No speaker names in captions.
+- Smooche (ad 6) is a drama made in cartoon style: stays in drama-ads (story, beats, edit), render from cartoon-ads; not added to cartoon-ads examples. Description and format test widened.
+
 ## 2026-12-19, seven-ad study (user request: "master everything you can about them in terms scene transitions, editing quality, voiceover, storyline")
 Study `ads/video/research/drama/DRAMA_ADS_STUDY_2026-12-19.md` (all seven watched in full, every scene change frame-checked, Whisper transcripts mapped onto shots; logs in `2026-12-19/`). Ads cited as 1 Goda, 2 Resilia prisoner, 3 Koriderm, 4 Quasi, 5 Resilia apples, 6 Smooche, 7 Primal Queen.
 - Transitions: hard cuts only *inside* scenes (all); at a change of place or time a hard cut with carry-over OR one 0.4–0.6 s dip to black / dissolve style per film (ads 1, 2, 4, 5; 3 as a repair). Time cards 2–3 s on live picture or 1 s chapter cards on black (1, 2). User rules kept: nothing under 0.35 s; flashes, light leaks and glitch effects stay out although ads 1 and 4 use them.
