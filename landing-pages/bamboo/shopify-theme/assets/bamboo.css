@@ -55,6 +55,7 @@ a.vh:focus { position: fixed !important; top: 8px; left: 8px; width: auto; heigh
 .nav__x { align-self: flex-start; margin-bottom: 8px; }
 body.nav-open .nav { transform: none; visibility: visible; }
 body.nav-open::after { content: ''; position: fixed; inset: 0; background: rgba(0,0,0,.35); z-index: 50; }
+body.nav-open .hdr { z-index: 55; } /* the sticky header is its own stacking context: lift it (and the menu inside it) above the dim overlay */
 .strip { background: #000; color: #fff; text-align: center; font: 500 14px/1.35 var(--sans); letter-spacing: .06em; padding: 10px var(--pad); }
 .strip em { font-style: normal; color: var(--gold); font-weight: 700; text-transform: uppercase; }
 
