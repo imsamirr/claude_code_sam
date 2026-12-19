@@ -1,5 +1,8 @@
 # cartoon-ads changelog
 
+## 2026-12-19, routing note
+- Cartoon-style dramas (user ruling on Smooche, 2026-12-19) take story, beats and edit from drama-ads; render and animation from here. Description and a pointer near the top of SKILL.md.
+
 ## 2026-12-15, nightly merge
 - Ten feedback files (2026-12-03 to 2026-12-15) archived; most rules were already in SKILL.md, checks.md and production.md. Added what was missing: gate 2, the knit never "stretches" (COM478); gate 5, count the shoes in every keyframe (COM478); gate 6, a keyframe fault is re-rolled from a new keyframe, not trimmed or slowed, and legs-only shots run out of the frame edge (COM507-H2, 2026-12-15), props held with the forearm in frame and no tear/flame effects (COM471), head-warp scan on dance clips (COM478); production.md, Kling for Veo's consistency failures and the split clip scan (COM507 retro), no tighter Kling half on a shoe close-up (COM508 round 1).
 

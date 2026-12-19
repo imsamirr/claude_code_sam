@@ -1,11 +1,13 @@
 ---
 name: cartoon-ads
-description: Make and revise cartoon / Pixar-style / animation / AI-song video ads for ComfortWear (WearOrtho). Use for any Notion Creative Board task whose reference video or brief is a cartoon, 3D animation, retro cartoon or sung story ad, for revisions of one, and whenever the user gives feedback on a cartoon ad. This skill replaces the cartoon parts of dr-video-editing; do not follow that skill's animation rules, budgets or house style for cartoon work. Exception: a cartoon-style drama (characters speak to each other on screen and the product is handed over inside the story, like the Smooche reference) follows drama-ads for story, beats and edit, and this skill only for the cartoon render (user, 2026-12-19).
+description: Make and revise cartoon / Pixar-style / animation / AI-song video ads for ComfortWear (WearOrtho). Use for any Notion Creative Board task whose reference video or brief is a cartoon, 3D animation, retro cartoon or sung story ad, for revisions of one, and whenever the user gives feedback on a cartoon ad. This skill replaces the cartoon parts of dr-video-editing; do not follow that skill's animation rules, budgets or house style for cartoon work. A drama told in cartoon style (characters, a wound, a friend who hands over the product, the same people react; e.g. Smooche) takes its story, beats and edit from drama-ads; only the render and animation craft come from here.
 ---
 
 # Cartoon ads (ComfortWear)
 
 Started fresh on 2026-12-03 at the user's request ("I want you to make a whole new skill... I want to avoid repeating mistakes from the previous skill"). Everything here comes from three sources only: the user's own reviews (`references/user_review_*.md`), frame-by-frame studies of winning cartoon ads (`references/winners.md`), and what a finished build measured. If a rule has no such source, it does not belong here.
+
+**Cartoon-style dramas** (user 2026-12-19: Smooche "is also a drama style ad but made with cartoon style"): read `../drama-ads/SKILL.md` first for the story, beats, transitions, voice, captions and the no-end-card close; use this skill for the look, the animation, the shot checks and generation.
 
 **The standard.** The user's verdict on the last build made the old way: "a lot of images, not actual animation scenes. The scenes don't really correspond to the text... fillers and a lot of mistakes in terms of glitches." A cartoon ad is done when every shot is moving animation of exactly what its line says, the story holds together from shot to shot, the shoes look like the real shoes, and nothing glitches. Speed and credits do not count against that: there is no credit cap ("You can remove the limit on the credit... I do not want you to feel limited and make mistakes due to that"). Report what you spent.
 
