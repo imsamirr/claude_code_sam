@@ -48,3 +48,6 @@ Spanish voice at the original voice stem's loudness. The original's music stem (
 - VidLab: $0.
 - ElevenLabs: ~12,000 characters (8 voice tests, 39 sentences, 6 re-takes).
 - StefanBrain: 1 turn.
+
+## Ready to Launch (2026-12-19)
+The board moved the card to Ready to Launch: v1 (H1 2:54, H2 2:50) is approved as delivered, with no re-cut. The Drive folder is renamed to "COM498 - OCTWK4_VID4_JACK_GeneralOverweightParkDay SPANISH" (same link: https://drive.google.com/drive/folders/1pk7ti9VD0w7RBjwJ7d2VePihzFLPC7tG; final masters + SRTs, sizes verified). Review rows COM498-H1-v1 and H2-v1 are approved (handled, drive_url = folder). The card thread has a comment with the final links. Kie spend for this step: 0.
