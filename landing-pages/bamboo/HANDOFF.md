@@ -351,3 +351,17 @@ added another'".
     cart; 2 sets; a colour sold out in the cart's size; an empty cart; upsells switched off.
   - Ordering, picked colour and size, the free tag, the offer line, and the empty-cart and switched-off cases all came
     out right.
+  - Live on the preview, phone: the sheet sets are drafts and can't go in a cart, so the test used a temporary drawer
+    copy that counted the active Dust Mite Catcher as a sheet set. The real drawer was put back afterwards, and the
+    test file is deleted. With 1 item in the cart, the offer nudge, the heading and the "Your Free 2nd Set" tag showed.
+    Changing the dropdown updated the price. "+ Add" added it: count 2, and the offer line switched to "Buy 1 Get 1
+    applied". The cart was emptied afterwards. No page errors, no sideways scroll; the footer has no wordmark.
+  - Live on desktop: adding opened the drawer with the upsell card. The full desktop run was then stopped by the
+    store's Cloudflare challenge, so the desktop look was checked offline (same 460px drawer).
+  - Not yet seen live: the two-dropdown sheet-set card (offline render only, `screenshots/*-upsell-sheet-cards-mock.png`)
+    and the brief "Added!" button state (the drawer refreshes about 1 s after an add).
+  - Card layout: cards with colour and size put the two dropdowns side by side and give "+ Add" its own full-width row.
+  - Screenshots: `mobile-upsell-live-1item.png`, `mobile-upsell-live-after-add.png`,
+    `mobile-upsell-sheet-cards-mock.png`, `desktop-upsell-sheet-cards-mock.png`, `mobile-footer-no-wordmark.png`.
+- Nothing was published: theme 189924475098 is still UNPUBLISHED, the live theme 189564485850 was not touched, and both
+  products are still DRAFT.
