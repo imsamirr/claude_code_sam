@@ -365,3 +365,54 @@ added another'".
     `mobile-upsell-sheet-cards-mock.png`, `desktop-upsell-sheet-cards-mock.png`, `mobile-footer-no-wordmark.png`.
 - Nothing was published: theme 189924475098 is still UNPUBLISHED, the live theme 189564485850 was not touched, and both
   products are still DRAFT.
+
+## Pillowcase upsells in the cart drawer (2026-12-19)
+
+**Why the cart wouldn't open.** It wasn't stock. Every variant has inventory untracked, the policy set to keep selling,
+and shows as available. The cause is that the products are **drafts**: Shopify won't put a draft product in a cart
+("Cannot find variant"). The cart will work, and the upsell cards will show, once the products are made active. The
+owner chose to keep everything in draft for now.
+
+- **New products (DRAFT, vendor Bamboo Sheets Co.):**
+
+  | Product | Handle | ID | Colours | Photos |
+  | --- | --- | --- | --- | --- |
+  | The Bamboo Pillowcase Set - Solid | `the-bamboo-pillowcase-set` | `gid://shopify/Product/15485363126490` | 19 | 37 |
+  | The Bamboo Pillowcase Set - Stripes | `the-bamboo-pillowcase-set-stripes` | `gid://shopify/Product/15485550624986` | 20 | 30 |
+
+  - Each is a set of 2 at $29, compare-at $58 (the owner's price). Inventory is untracked and the policy keeps selling.
+  - SKUs: `TBSC-PCS-*` and `TBSC-PCT-*`. Product type "Pillowcase Set". Tags `bamboo-pillowcases` and
+    `style:solid` / `style:stripes`.
+  - Pillowcases are **not** part of Buy 1 Get 1 (owner's choice). The discount still covers only the two sheet sets.
+  - Photos come from Ecoy's pillowcase listings. Storage-bag packshots and photos with printed text were left out.
+  - Build script: `tools/build_pillowcases.py`. Its source is `research/pillowcase-set*.json` and it writes
+    `research/productset-*.json`.
+  - Copy by StefanBrain (`copy/07-stefanbrain-pillowcases.md`): titles, descriptions, SEO, and the tag
+    "Matches Your Sheets".
+- **Drawer order:** pillowcase cards come first, then the sheet sets (owner's choice). A sheet set that's already in the
+  cart still moves to the end.
+  - New setting "Upsell product handles", default
+    `the-bamboo-pillowcase-set,the-bamboo-pillowcase-set-stripes,the-bamboo-sheet-set,the-bamboo-sheet-set-stripes`.
+  - Products picked in "Products" still replace that list.
+- **Colour match:**
+  - A pillowcase card starts on the colour of a sheet set in the cart when it stocks that colour. The names are the same
+    in both (e.g. "Forest Green", "Sand Stripe"). It then shows the gold tag "Matches Your Sheets" (setting "Tag when a
+    pillowcase matches a sheet set in the cart").
+  - If the shopper switches to a colour that doesn't match, the tag hides.
+  - Without a match, the card starts on the first colour not already in the cart, and no tag shows.
+  - "Your Free 2nd Set" still shows only on the sheet-set cards, while the cart has exactly 1 set.
+- **Tested offline** (python-liquid render of the real section and snippet, with mock sheet and pillowcase products):
+  - 1 Solid set in the cart: Solid pillowcase on Sage with the tag. The Stripes pillowcase has no Sage, so it has no tag.
+  - 1 Stripes set: the Stripes pillowcase matches.
+  - 2 sets: both pillowcases match, and no free tag.
+  - Matching colour sold out: falls back with no tag.
+  - Pillowcase already in the cart.
+  - Only a pillowcase in the cart: no offer line, and no free tag.
+  - Empty cart; upsells switched off.
+  - All came out right.
+  - Screenshots: `screenshots/mobile-upsell-pillowcases-mock.png` and `desktop-upsell-pillowcases-mock.png`. Photos are
+    blank there because the render used mock images.
+- **Not tested live:** the store can't put draft products in a cart, and the drawer can't load draft products for the
+  cards. After the products go active: add a sheet set, check the pillowcase card picks the same colour, and add one.
+- Uploaded to theme 189924475098 only (still UNPUBLISHED): the drawer section, the card snippet, `bamboo.js` and
+  `bamboo.css`. The live theme 189564485850 was not touched. All four products are still DRAFT.
