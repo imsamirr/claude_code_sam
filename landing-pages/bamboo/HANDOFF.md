@@ -174,3 +174,54 @@ All IDs are also in `research/store-ids.json` (variant ids by "Colour / Size", p
 - Pillowcase size isn't stated (Ecoy lists Standard 48 × 74 cm and European 65 × 65 cm, not which ships in the set), so
   the size table shows the count only.
 - No reviews yet: the reviews band shows StefanBrain's note until real reviews are added as blocks.
+
+## Bamboo benefits and fur-friendly sections (2026-12-19)
+
+**Fleece Company product page, read 2026-12-18 (structure only, no wording copied).** In order:
+- announcement bar (100-night guarantee);
+- buy box:
+  - badges (Oeko-Tex, Natural), review count;
+  - 4 benefit icons (natural fibres, soft, softer every wash, breathable);
+  - colour and size;
+  - bundle cards with a mystery gift, add to cart, 30-day line, countdown, shipping line;
+  - "Pairs well with" cross-sell;
+  - accordions (Care & Details, What is Muslin Cotton, Shipping & Returns);
+- guarantee band;
+- materials image + text;
+- 3-step "how it's made";
+- reviews slider;
+- FAQ with image (5 questions: washing, all seasons, why muslin, shrinkage, how long it lasts);
+- reviews widget (4.8, 6,660);
+- footer with newsletter.
+
+Nothing about pets. Our page already had the same structure, plus a comparison table and a size guide.
+
+**Added** (copy: StefanBrain, `copy/04-stefanbrain-benefits-fur.md`; personas "The Overheated Waker" and "The Pet-Sharing
+Sleeper"):
+- **Benefits grid** (new section `bamboo-benefits`), 6 icon tiles: cool touch, moisture, less pet fur cling,
+  plant-based, 400TC glide, easy washing. A footnote gives the standard ASTM D1909 moisture-regain values (fibre values,
+  not our test).
+- **Fur-friendly** image + text with 3 check-mark bullets and a button. `bamboo-split` now takes a button and shows
+  check marks on lists. Photo: `bamboo-fur-dog.jpg`, generated with Kie.ai. A spare cat photo is uploaded as
+  `bamboo-fur-cat.jpg`.
+- **Comparison table:** a "Pet hair release" row.
+- **FAQ:** pet hair, and bamboo vs cotton (8 questions now).
+- **Gallery badges:** "100% Bamboo Sateen" and "Easy Fur Release".
+- **Buy-box benefit 4:** "Easy pet hair release" replaces "100-night sleep trial", which still appears under the button, in
+  the reassurance box, an accordion and the guarantee band.
+- **New icons:** paw, sparkle, wash.
+- **New section order:** buy box, guarantee, benefits, materials, fur-friendly, how it works, compare, reviews, FAQ, sizes.
+
+**Evidence for "fur-friendly":** there is no lab test. The supplier sells these sheets with "Pet hair" as one of its two
+reasons to buy, and its customer reviews say dog hair wipes or shakes off. The copy therefore stays relative: "less to
+catch on", "doesn't cling the same way", "wipes, brushes or shakes off". It avoids "repels", "hair-proof", static,
+scratch-proof and allergy claims. StefanBrain's first draft included "zero static cling", "nowhere to weave into", an FAQ
+answer starting with "No.", and unhedged cells for the other fabrics. These went back to StefanBrain in the same chat and
+were rewritten.
+
+**Uploads and checks:**
+- Theme files were upserted from commit `31ac348`.
+- The templates were overwritten only after a check showed they still matched the last upload (no theme-editor edits).
+- Desktop and iPhone 13 checks: no sideways scroll, no page errors, 6 tiles, 7 comparison rows, 8 FAQs.
+- Screenshots: `screenshots/mobile-benefits.png`, `mobile-fur-friendly.png`, `desktop-fur-friendly.png`,
+  `desktop-compare.png`.
