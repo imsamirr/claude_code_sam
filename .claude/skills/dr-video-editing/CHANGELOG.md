@@ -1,5 +1,7 @@
 # dr-video-editing changelog
 
+- 2026-12-19: references/drama_ads_study.md, a study of 7 drama ads from the user (story engine, pacing, voice modes, product timing, callbacks). The visual frame-by-frame section is still pending.
+
 ## 2026-11-29 — skill created
 - Process from the user's 13-point setup message: board workflow (To Do → In Review → Ready to Launch → Drive), review platform, daily 10 PM ET routine, Skechers logo rule, Spanish translations, Kie animation defaults, StefanBrain at every step, feedback ledger.
 - Seeded the feedback ledger with every note since 2026-11-14 (sciatica v1/v2, COM458, COM459, COM429, COM369).
