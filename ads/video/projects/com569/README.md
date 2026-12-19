@@ -39,3 +39,6 @@ Kie 1,656.6 credits of the 2,500 budget: 7 keyframe edits (nano-banana-pro 2K) 1
 - Skechers: logo strokes inpainted + light blur (build.py logo_blur), hand-read boxes for the store and pink try-on clips (edit/logos.py), doctor's Skechers patch re-softened.
 - Delivered: Drive "(in review)" COM569_H*_v2_final.mp4 (H1 1:11p4C4TAt4qglKGFNeIB79n8xe4yghFKX, H2 1SYq4tSJQpj2qd8cbav0k2uL8lWyK7Yf9, H3 1GM6lpIAknTAwDZvuejvNx90DtjI-w6g_), -15.0 LUFS, sizes verified; review rows COM569-H*-v2 (in_review), v1 superseded; card In Review, Revision Round 1, reply on Mica's comment. Pacing H1 median 1.57 s.
 - Spend v2: Kie 0 credits (no generation), StefanBrain 1 turn, ElevenLabs 0.
+
+## Ready to Launch (2026-12-19)
+Mica approved v2 on the card (2026-12-18 15:47 UTC: "this is ready to launch, disregard the first versions. V2 are final"). Drive folder renamed to "COM569 - Steps as the New Year's resolution" (same link: https://drive.google.com/drive/folders/16iWdsdwZMpcvTfQG8671ufwdVXz2uTPE); final files = COM569_H1/H2/H3_v2_final.mp4 + v2 SRTs + licence sheet; v1 files moved to the "v1 (superseded)" subfolder (nothing deleted). Review rows COM569-H*-v2 approved (handled, drive_url); review-page assets untouched. Card thread: final links + open licence (@kayladrobles). Card left at Ready to Launch (Done is the media buyer's). Kie 0.
