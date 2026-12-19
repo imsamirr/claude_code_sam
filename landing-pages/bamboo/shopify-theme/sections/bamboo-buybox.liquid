@@ -4,6 +4,7 @@
   offer cards (Buy 1 Get 1 = 2 sets, Buy 2 Get 2 = 4 sets) with a colour + size choice per set, Add to Cart with the
   offer total, guarantee line, reassurance box, accordions, sticky bar.
   Photos: each image's alt text starts with its colour name ("Sage — ..."); the gallery shows the chosen colour's photos.
+  Photos whose alt text starts with "All colours — " show for every colour (the infographics).
   Prices: the free sets come from the automatic discount "Buy 1, Get 1 Free" (Shopify Discounts), not from the theme.
 {%- endcomment -%}
 {%- liquid
@@ -53,7 +54,7 @@
     <div class="thumbs" role="group" aria-label="Product images">
       {%- for m in p.media -%}{%- if m.media_type == 'image' -%}
         {%- assign mcol = m.alt | split: ' — ' | first | strip -%}
-        <button type="button" data-color="{{ mcol | escape }}" data-full="{{ m | image_url: width: 1200 }}" data-srcset="{{ m | image_url: width: 700 }} 700w, {{ m | image_url: width: 1000 }} 1000w, {{ m | image_url: width: 1400 }} 1400w" data-alt="{{ m.alt | escape }}"{% if m.id == hero.id %} aria-current="true"{% endif %}{% if mcol != current.option1 %} hidden{% endif %}><img src="{{ m | image_url: width: 160 }}" alt="{{ m.alt | escape }}" width="160" height="160" loading="lazy"></button>
+        <button type="button" data-color="{{ mcol | escape }}" data-full="{{ m | image_url: width: 1200 }}" data-srcset="{{ m | image_url: width: 700 }} 700w, {{ m | image_url: width: 1000 }} 1000w, {{ m | image_url: width: 1400 }} 1400w" data-alt="{{ m.alt | escape }}"{% if m.id == hero.id %} aria-current="true"{% endif %}{% if mcol != current.option1 and mcol != 'All colours' %} hidden{% endif %}><img src="{{ m | image_url: width: 160 }}" alt="{{ m.alt | escape }}" width="160" height="160" loading="lazy"></button>
       {%- endif -%}{%- endfor -%}
     </div>
     <div class="stage">

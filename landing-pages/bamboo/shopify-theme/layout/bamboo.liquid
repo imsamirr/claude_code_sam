@@ -19,7 +19,7 @@
   <title>{{ bamboo_title }}{% if current_page != 1 %} – {{ current_page }}{% endif %}</title>
   {%- if bamboo_desc != blank %}<meta name="description" content="{{ bamboo_desc | escape }}">{% endif %}
   {%- if settings.favicon != blank %}<link rel="icon" type="image/png" href="{{ settings.favicon | image_url: width: 32, height: 32 }}">{% else %}<link rel="icon" type="image/svg+xml" href="{{ 'bamboo-favicon.svg' | asset_url }}">{% endif %}
-  <meta property="og:site_name" content="The Bamboo Sheet Company">
+  <meta property="og:site_name" content="Bamboo Sheets Co.">
   <meta property="og:title" content="{{ bamboo_title | escape }}">
   <meta property="og:url" content="{{ canonical_url }}">
   {%- if bamboo_desc != blank %}<meta property="og:description" content="{{ bamboo_desc | escape }}">{% endif %}

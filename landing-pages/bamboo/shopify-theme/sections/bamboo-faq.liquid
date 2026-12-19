@@ -1,11 +1,19 @@
-{%- comment -%} FAQ accordion. {%- endcomment -%}
-<section class="faq" id="faq" aria-labelledby="f-h-{{ section.id }}">
+{%- comment -%} FAQ: optional image beside an accordion (eyebrow + serif heading above the questions). {%- endcomment -%}
+<section class="faq{% if section.settings.image != blank %} faq--img{% endif %}" id="faq" aria-labelledby="f-h-{{ section.id }}">
   <div class="wrap faq__in">
-    <div class="sec-head"><h2 id="f-h-{{ section.id }}">{{ section.settings.heading }}</h2></div>
+    {%- if section.settings.image != blank -%}
+      <div class="faq__img">{{ section.settings.image | image_url: width: 1200 | image_tag: widths: '500, 800, 1200', sizes: '(max-width: 960px) 100vw, 45vw', loading: 'lazy', alt: section.settings.image.alt }}</div>
+    {%- endif -%}
+    <div class="faq__body">
+    <div class="sec-head">
+      {%- if section.settings.eyebrow != blank %}<p class="eyebrow">{{ section.settings.eyebrow }}</p>{% endif -%}
+      <h2 id="f-h-{{ section.id }}">{{ section.settings.heading }}</h2>
+    </div>
     <div class="acc">
       {%- for block in section.blocks -%}
         <details {{ block.shopify_attributes }}><summary>{{ block.settings.q }}<span class="pm" aria-hidden="true"></span></summary><div class="body">{{ block.settings.a }}</div></details>
       {%- endfor -%}
+    </div>
     </div>
   </div>
 </section>
@@ -17,7 +25,11 @@
 {% schema %}
 {
   "name": "Bamboo FAQ",
-  "settings": [ { "type": "text", "id": "heading", "label": "Heading" } ],
+  "settings": [
+    { "type": "image_picker", "id": "image", "label": "Image (shown beside the questions)" },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+    { "type": "text", "id": "heading", "label": "Heading" }
+  ],
   "blocks": [
     { "type": "qa", "name": "Question", "settings": [
       { "type": "text", "id": "q", "label": "Question" },

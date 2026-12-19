@@ -1,4 +1,4 @@
-/* The Bamboo Sheet Company theme. Layout and design system modelled on the reference store (warm greys, serif
+/* Bamboo Sheets Co. theme. Layout and design system modelled on the reference store (warm greys, serif
    headings, black 8px buttons); fonts are free near-matches: Fraunces (headings) and Outfit (body). Mobile first. */
 :root {
   --text: #3B3B3B;
@@ -287,6 +287,27 @@ body.cart-open { overflow: hidden; }
 .split .rte ul { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; }
 .split .rte li { position: relative; padding-left: 28px; }
 .split .rte li::before { content: ""; position: absolute; left: 0; top: .2em; width: 18px; height: 18px; border-radius: 50%; background: var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center / 12px no-repeat; }
+/* How: numbered steps and proof line */
+.how .sec-head .sub { color: #fff; }
+.how__n { display: block; font: 700 13px/1 var(--sans); letter-spacing: .14em; color: var(--warm-d); margin-bottom: 8px; }
+.how__stat { display: flex; align-items: center; gap: 8px; margin: -6px 18px 20px; padding: 10px 12px !important; background: var(--band); border-radius: 6px; font: 600 13px/1.3 var(--sans) !important; color: var(--ink); }
+.how__stat svg { width: 16px; height: 16px; flex: none; }
+/* Results row inside image + text */
+.res { display: grid; gap: 14px; margin-top: 6px; padding-top: 18px; border-top: 1px solid var(--line); }
+.res__h { font: 700 12px/1.2 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--warm-d); }
+.res__stats { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.res__stat { background: var(--band); border-radius: var(--radius); padding: 14px 10px; display: grid; gap: 6px; align-content: start; text-align: center; }
+.res__stat b { font: 600 30px/1 var(--serif); color: var(--ink); }
+.res__stat span { font-size: 12.5px; line-height: 1.35; }
+.res__stat--ph b { color: var(--warm-d); }
+.res__stat--ph { outline: 1.5px dashed var(--warm-d); outline-offset: -1.5px; }
+.res__checks { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; font-size: 14px; }
+.res__checks li { position: relative; padding-left: 24px; }
+.res__checks li::before { content: ""; position: absolute; left: 0; top: .15em; width: 16px; height: 16px; border-radius: 50%; background: var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center / 10px no-repeat; }
+.res__note { font-size: 11.5px; color: var(--warm-d); }
+/* FAQ with image */
+.faq--img .faq__in { max-width: 1200px; display: grid; gap: 28px; }
+.faq__img img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); }
 @media (min-width: 750px) {
   :root { --pad: 32px; }
   .benefits li { font-size: 15px; }
@@ -320,4 +341,11 @@ body.cart-open { overflow: hidden; }
   .ftr__top { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 56px; }
   .sticky-atc { left: 50%; right: auto; bottom: 16px; transform: translate(-50%, 140%); width: min(640px, calc(100% - 32px)); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
   .sticky-atc.on { transform: translate(-50%, 0); }
+}
+
+@media (min-width: 990px) {
+  .faq--img .faq__in { grid-template-columns: 5fr 6fr; gap: 56px; align-items: start; }
+  .faq--img .faq__img { position: sticky; top: 96px; }
+  .faq--img .faq__img img { aspect-ratio: 4 / 5; }
+  .faq--img .sec-head { text-align: left; margin-left: 0; }
 }

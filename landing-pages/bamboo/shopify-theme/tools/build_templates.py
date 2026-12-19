@@ -1,8 +1,9 @@
-"""Builds templates/product.bamboo.json and templates/index.json for The Bamboo Sheet Company theme.
+"""Builds templates/product.bamboo.json and templates/index.json for Bamboo Sheets Co. theme.
 
 Copy: StefanBrain, persona "The Overheated Waker" (copy/02-stefanbrain-fixes-labels.md,
 copy/03-stefanbrain-micro-labels.md) and, for the benefits grid and fur-friendly section, "The Pet-Sharing Sleeper"
-(copy/04-stefanbrain-benefits-fur.md). Only punctuation is added here (a colon after the option labels).
+(copy/04-stefanbrain-benefits-fur.md); the buy-box feature row, the "How Bamboo Keeps You Cool" section, the results row in
+the materials section and the Fleece-style FAQ come from copy/05-stefanbrain-cooling-results-faq.md. Only punctuation is added here (a colon after the option labels).
 Size table cells are measurements, not copy: Ecoy's size guide (cm) converted to inches, under the US size names
 in HANDOFF.md. Run this only before the owner starts editing in the theme editor; it overwrites both templates."""
 import json, os, html
@@ -18,12 +19,18 @@ ACCORDIONS = [
     ("What Bamboo Sateen Is", "100% bamboo viscose woven in a 400 thread count sateen weave, pre-washed for instant softness. The sateen weave puts long, flat threads on the surface so more silky fabric touches your skin for immediate cool-to-the-touch comfort. Bamboo viscose absorbs moisture into the fiber instead of leaving it on skin. The 400TC weave is tightly woven yet light, keeping airflow steady all night."),
     ("Returns & Guarantee", "Sleep on your sheets for up to 100 nights. Wash them, test them in your bedroom, and see how cool you rest. If you are not completely satisfied with your sleep, contact us for a full refund. No stress, no risk."),
 ]
-BENEFITS = [("snow", "Silky cool to the touch"), ("wave", "Breathable 400TC sateen"), ("ruler", "Deep 17.7 in wall fit"), ("paw", "Easy pet hair release")]
+# copy/05 section A (persona "The Overheated Waker" / "The Discerning Comfort Upgrader").
+BENEFITS = [("snow", "Silky Cool to Touch"), ("feather", "Buttery Soft Texture"), ("wave", "Always Breathable"), ("ruler", "Deep 17.7\" Stay-Put")]
+# copy/05 section B (persona "The Overheated Waker"). [lab figure] = the owner's Q-max result, to fill in.
 HOW = [
-    ("how-1.jpg", "Surface Sateen Threads", "The sateen weave lays long, flat threads across the top. More silky fabric touches skin with every turn, giving an immediate cool-to-the-touch sensation."),
-    ("how-2.jpg", "Moisture Absorption", "Bamboo viscose absorbs moisture deep into the fiber rather than leaving it sitting on skin. You wake up feeling comfortably dry, not clammy."),
-    ("how-3.jpg", "Light 400TC Airflow", "Tightly woven at 400TC for smooth durability without dense, stifling weight. Heat dissipates naturally through the fabric while you sleep."),
+    ("how-1.jpg", "1. Pulls Heat Away on Contact", "Our sateen weave lays long, flat threads across the surface so more fabric touches your skin with every turn, creating an immediate cool-to-the-touch sensation.", "Tested cool contact: Q-max touch score of [lab figure]."),
+    ("how-2.jpg", "2. Absorbs Sweat Into the Fiber", "Unlike polyester that traps moisture on your skin, bamboo viscose absorbs perspiration deep into the cellulose core to keep you comfortably dry instead of clammy.", "Moisture regain: ~11% of fiber weight (ASTM D1909 standard)."),
+    ("how-3.jpg", "3. Stays Smooth, Light & Breezy", "Tightly woven at 400 thread count and pre-washed for first-night drape. The smooth sateen weave stays light and airy, allowing body heat to dissipate naturally.", "400TC sateen: tightly woven, smooth and light, not heavy."),
 ]
+# copy/05 section C. Stat values stay XX% (dashed placeholder) until the owner adds their own survey figures.
+RESULTS = [("XX%", "Reported waking up feeling cooler and less sweaty"), ("XX%", "Confirmed overall sleep quality improved after switching"), ("XX%", "Noticed less nighttime flipping searching for a cold spot")]
+CHECKS = ["Cool sensation the moment you slide into bed", "Fewer sweaty, overheated midnight wake-ups", "Less flipping to find a cool spot in bed", "Fewer temperature battles with your partner"]
+RESULTS_NOTE = "*Based on a post-sleep survey of [XX] US hot sleepers conducted in [Month, Year]. Individual sleep results may vary."
 COMPARE = [
     ("Touch sensation", "Cool to the touch", "Neutral or warm", "Traps heat quickly", "Airy, rough initial"),
     ("Surface feel", "Silky and smooth", "Crisp or matte", "Slick synthetic", "Coarse texture"),
@@ -33,15 +40,16 @@ COMPARE = [
     ("First-night softness", "Pre-washed and soft", "Stiff until washed", "Soft synthetic", "Scratchy at start"),
     ("Pet hair release", "Wipes or shakes off", "Can work into fabric", "Can hold onto fur", "Can catch in weave"),
 ]
+# copy/05 section D (Fleece-style FAQ; personas "The Overheated Waker", "The Pet-Sharing Sleeper", "The Discerning Comfort Upgrader").
 FAQ = [
-    ("Will the fitted sheet fit my deep mattress or topper?", "Yes. Our fitted sheets feature extra-deep 17.7-inch pocket walls on Full, Queen, and King sets (15.7 inches on Twin/Twin XL). They stay tucked around deep pillow-top mattresses and memory foam toppers without slipping off the corners."),
-    ("How do I care for these sheets, and will they shrink?", "Wash on a cold or warm gentle cycle and line dry in the shade. Do not tumble dry. About 5% shrinkage in the first wash is normal. Darker colors can show natural body oil over time, like any dark bedding. The pre-washed fabric and 17.7-inch pocket walls leave plenty of room for deep mattresses."),
-    ("How does the 100-night satisfaction guarantee work?", "Sleep on your bamboo sheet set for up to 100 nights. Wash it, test it, and see how cool you sleep. If you are not completely happy with your experience, contact us for a full refund. Zero stress, full money back."),
-    ("What is the difference between Solid and Stripes styles?", "Both styles use the identical 400TC 100% bamboo viscose sateen weave at the exact same price. Solid offers 25 rich single colors; Stripes offers 20 two-tone stripe colorways. Our Buy 1, Get 1 Free offer lets you mix and match styles freely."),
-    ("What is included in each bamboo sheet set?", "Each set includes 1 fitted sheet, 1 flat sheet, and 2 pillowcases (Twin/Twin XL sets include 1 pillowcase). With our Buy 1 Get 1 Free promotion, you receive 2 complete sheet sets (or 4 complete sets when choosing Buy 2 Get 2)."),
-    ("Do these bamboo sheets attract or trap pet hair?", "Our 400TC bamboo sateen is woven with long, flat surface threads, giving pet hair far less texture to catch on. Fur does not cling the way it often can to textured cotton or microfiber. While loose hair can settle on any bed, a quick wipe, brush, or shake clears it off much more easily."),
-    ("Why should I choose bamboo viscose over traditional cotton?", "Bamboo viscose feels noticeably cooler and silkier to the touch than cotton. Its sateen weave has flat surface threads that glide smoothly over skin, and the cellulose fiber absorbs moisture directly inside instead of holding dampness against you. Plus, pre-washed softness needs zero break-in."),
-    ("Why does bamboo sateen feel cooler than cotton?", "The sateen weave lays long, flat threads on the surface, keeping more cool fabric against skin. Bamboo viscose absorbs moisture deep into the fiber rather than leaving dampness on skin, while the light 400TC weave keeps air flowing freely."),
+    ("How should I wash and care for my bamboo sheets?", "Machine wash on a cold or warm gentle cycle with mild detergent. Line dry in the shade to preserve the silky sateen finish, and avoid tumble drying. Like any dark bedding, darker colors can show natural body oil over time. Following these simple steps keeps the fibers light, smooth, and cool wash after wash."),
+    ("Are bamboo sateen sheets suitable for all seasons?", "Yes. In warmer months, the smooth sateen weave feels cool to the touch and absorbs moisture into the fiber to keep you feeling dry and comfortable. During cooler months, pairing the sheets with your favorite duvet or comforter adds cozy warmth while maintaining a silky, breathable layer against your skin."),
+    ("Why are bamboo sheets better than regular cotton sheets?", "Bamboo viscose feels significantly silkier and cooler against the skin than standard cotton. The sateen weave places long, flat threads on the surface for immediate cool contact. While cotton holds moisture against you, bamboo absorbs moisture deep into the fiber core (about 11% moisture regain vs. 8.5% for cotton), so you sleep comfortably dry."),
+    ("Do bamboo sheets shrink after washing?", "About 5% shrinkage during your first gentle wash is normal for 100% bamboo viscose. Our sheets come pre-washed for softness. To care for them, machine wash cold or warm on a gentle cycle, line dry in the shade, and avoid tumble drying. With 17.7-inch deep walls (15.7 inches on Twin/Twin XL), the fitted sheet leaves room to spare over thick mattresses."),
+    ("How long do these bamboo sheets last?", "How long sheets last depends largely on laundry care. To protect the smooth 400TC sateen weave, machine wash on a cold or warm gentle cycle, line dry in the shade, and do not tumble dry. We encourage you to try them in your own bed and see how they hold up during our risk-free 100-night satisfaction guarantee, with a full refund if you are not happy."),
+    ("Will the fitted sheet stay put on thick mattresses or toppers?", "Yes. Our fitted sheets feature extra-deep 17.7-inch pocket walls on Full, Queen, and King sizes (15.7 inches on Twin and Twin XL). They stay tucked around deep pillow-top mattresses and memory foam toppers without slipping off the corners while you sleep."),
+    ("Do these sheets attract or hold onto pet hair?", "Because our 400TC bamboo sateen is woven with long, flat surface threads, loose pet fur has far less rough texture to catch on compared to coarse cotton or synthetic microfiber. While pet hair can settle on any bed, it does not cling the same way, meaning a quick wipe, brush, or morning shake easily clears fur off the sheets."),
+    ("How does the 100-night sleep guarantee work?", "Try your sheets in your own bed for up to 100 nights. Wash them, sleep on them, and experience the cooling comfort firsthand. If you are not completely satisfied that you are sleeping cooler and more comfortably, contact our team for a hassle-free, full refund. Zero risk, 100% money back."),
 ]
 # copy/04-stefanbrain-benefits-fur.md (personas "The Overheated Waker" and "The Pet-Sharing Sleeper").
 BENEFIT_TILES = [
@@ -95,9 +103,10 @@ def buybox(product=None):
 
 
 def page(product=None):
-    hb, ho = blocks('col', [{"type": "col", "settings": {"image": IMG(f), "title": t, "text": x}} for f, t, x in HOW])
+    hb, ho = blocks('col', [{"type": "col", "settings": {"image": IMG(f), "title": t, "text": x, "stat": st}} for f, t, x, st in HOW])
     cb, co = blocks('row', [{"type": "row", "settings": dict(zip(["label", "c1", "c2", "c3", "c4"], r))} for r in COMPARE])
     fb, fo = blocks('qa', [{"type": "qa", "settings": {"q": q, "a": P(a)}} for q, a in FAQ])
+    rb, ro = blocks('res', [{"type": "stat", "settings": {"value": v, "label": l}} for v, l in RESULTS] + [{"type": "check", "settings": {"text": c}} for c in CHECKS])
     zb, zo = blocks('size', [{"type": "size", "settings": dict(zip(["size", "fitted", "flat", "pillow", "fits"], r))} for r in SIZES])
     tb, to = blocks('tile', [{"type": "tile", "settings": {"icon": i, "title": t, "text": x}} for i, t, x in BENEFIT_TILES])
     gb, go = blocks('icon', [{"type": "icon", "settings": {"icon": i, "text": t}} for i, t in [("moon", "100-Night Trial"), ("return", "Full Money Back"), ("feather", "Pre-Washed Soft")]])
@@ -111,24 +120,30 @@ def page(product=None):
             "eyebrow": "THE BAMBOO ADVANTAGE", "heading": "Six Reasons to Switch to Bamboo",
             "sub": "Woven from 100% plant-based bamboo for cooler sleep, silky softness, and easier daily bed-making.",
             "note": "*Standard ASTM D1909 fiber moisture regain values: bamboo viscose ~11%, cotton ~8.5%, polyester microfiber ~0.4%, linen ~12%."}},
-        "materials": {"type": "bamboo-split", "settings": {
+        "materials": {"type": "bamboo-split", "blocks": rb, "block_order": ro, "settings": {
             "image": IMG("material.jpg"), "flip": False, "eyebrow": "100% BAMBOO VISCOSE", "heading": "Woven to Keep You Cool All Night",
-            "text": P("Crafted from 100% bamboo viscose in a 400 thread count sateen weave. The sateen structure places long, flat threads across the surface, maximizing cool skin contact. The viscose fibers absorb moisture directly inside instead of trapping it on skin, creating a silky, pre-washed feel that stays breezy.")}},
+            "text": P("Crafted from 100% bamboo viscose in a 400 thread count sateen weave. The sateen structure places long, flat threads across the surface, maximizing cool skin contact. The viscose fibers absorb moisture directly inside instead of trapping it on skin, creating a silky, pre-washed feel that stays breezy."),
+            "res_heading": "Proven Results for Hot Sleepers", "res_note": RESULTS_NOTE}},
         "fur": {"type": "bamboo-split", "settings": {
             "image": IMG("fur-dog.jpg"), "flip": True, "eyebrow": "PET-FRIENDLY BEDDING", "heading": "Finally, Sheets You Can Share With Your Pet",
             "text": P(FUR_BODY) + "<ul>" + "".join(f"<li>{html.escape(b, quote=False)}</li>" for b in FUR_BULLETS) + "</ul>",
             "button_label": "Shop B1G1 Sheets", "button_url": ""}},
-        "how": {"type": "bamboo-how", "blocks": hb, "block_order": ho, "settings": {"eyebrow": "HOW IT KEEPS COOL", "heading": "Three Ways Bamboo Sateen Works"}},
+        "how": {"type": "bamboo-how", "blocks": hb, "block_order": ho, "settings": {
+            "eyebrow": "THE COOLING SCIENCE", "heading": "How Bamboo Keeps You Cool", "numbered": False,
+            "sub": "Engineered with 400TC bamboo sateen to pull heat away on contact, absorb moisture into the fiber, and keep airflow moving all night long."}},
         "compare": {"type": "bamboo-compare", "blocks": cb, "block_order": co, "settings": {
             "heading": "How Bamboo Sateen Compares", "col_1": "Bamboo Sateen", "col_2": "Cotton", "col_3": "Microfibre", "col_4": "Linen"}},
         "reviews": {"type": "bamboo-reviews", "settings": {"heading": "Customer Sleep Experiences", "note": "Customer reviews will appear here once our first sleepers test them."}},
-        "faq": {"type": "bamboo-faq", "blocks": fb, "block_order": fo, "settings": {"heading": "Frequently Asked Questions"}},
+        "faq": {"type": "bamboo-faq", "blocks": fb, "block_order": fo, "settings": {
+            "image": IMG("fur-cat.jpg"), "eyebrow": "LEARN MORE", "heading": "Frequently Asked Questions"}},
         "sizes": {"type": "bamboo-sizes", "blocks": zb, "block_order": zo, "settings": {
             "heading": "Sheet Set Dimensions",
             "intro": "Find your fit. Fitted sheets have 17.7 in walls (15.7 in on Twin/Twin XL) to fit thick mattresses and toppers securely.",
             "h_size": "Size", "h_fitted": "Fitted Sheet", "h_flat": "Flat Sheet", "h_pillow": "Pillowcases", "h_fits": "Fits Mattress"}},
     }
-    return {"layout": "bamboo", "sections": sections, "order": list(sections)}
+    order = ["buybox", "guarantee", "benefits", "materials", "how", "fur", "compare", "reviews", "faq", "sizes"]
+    assert sorted(order) == sorted(sections)
+    return {"layout": "bamboo", "sections": sections, "order": order}
 
 
 if __name__ == '__main__':

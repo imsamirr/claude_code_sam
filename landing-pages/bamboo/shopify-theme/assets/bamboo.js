@@ -1,4 +1,4 @@
-/* The Bamboo Sheet Company theme behaviour: mobile menu, buy box (colour-filtered gallery, colour + size, bundle cards
+/* Bamboo Sheets Co. theme behaviour: mobile menu, buy box (colour-filtered gallery, colour + size, bundle cards
    with a colour and size per set), AJAX add to cart, slide-out cart (Shopify-rendered section), sticky add-to-cart bar.
    Bundle prices: the automatic "Buy 1, Get 1 Free" discount frees the cheapest sets, so a bundle costs the sum of its
    `paid` most expensive sets. */
@@ -62,7 +62,7 @@
     if (next) next.addEventListener('click', function () { show(cur + 1); });
     function filterColor(color) {
       var any = thumbs.some(function (t) { return t.dataset.color === color; });
-      thumbs.forEach(function (t) { t.hidden = any && t.dataset.color !== color; });
+      thumbs.forEach(function (t) { t.hidden = any && t.dataset.color !== color && t.dataset.color !== 'All colours'; });
       visible(); show(0);
       var row = $('.thumbs', box); if (row) row.scrollTo({ left: 0, top: 0 });
     }

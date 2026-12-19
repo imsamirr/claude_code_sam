@@ -8,28 +8,28 @@
           "type": "benefit",
           "settings": {
             "icon": "snow",
-            "text": "Silky cool to the touch"
+            "text": "Silky Cool to Touch"
           }
         },
         "benefit-2": {
           "type": "benefit",
           "settings": {
-            "icon": "wave",
-            "text": "Breathable 400TC sateen"
+            "icon": "feather",
+            "text": "Buttery Soft Texture"
           }
         },
         "benefit-3": {
           "type": "benefit",
           "settings": {
-            "icon": "ruler",
-            "text": "Deep 17.7 in wall fit"
+            "icon": "wave",
+            "text": "Always Breathable"
           }
         },
         "benefit-4": {
           "type": "benefit",
           "settings": {
-            "icon": "paw",
-            "text": "Easy pet hair release"
+            "icon": "ruler",
+            "text": "Deep 17.7\" Stay-Put"
           }
         },
         "acc-1": {
@@ -215,12 +215,70 @@
     },
     "materials": {
       "type": "bamboo-split",
+      "blocks": {
+        "res-1": {
+          "type": "stat",
+          "settings": {
+            "value": "XX%",
+            "label": "Reported waking up feeling cooler and less sweaty"
+          }
+        },
+        "res-2": {
+          "type": "stat",
+          "settings": {
+            "value": "XX%",
+            "label": "Confirmed overall sleep quality improved after switching"
+          }
+        },
+        "res-3": {
+          "type": "stat",
+          "settings": {
+            "value": "XX%",
+            "label": "Noticed less nighttime flipping searching for a cold spot"
+          }
+        },
+        "res-4": {
+          "type": "check",
+          "settings": {
+            "text": "Cool sensation the moment you slide into bed"
+          }
+        },
+        "res-5": {
+          "type": "check",
+          "settings": {
+            "text": "Fewer sweaty, overheated midnight wake-ups"
+          }
+        },
+        "res-6": {
+          "type": "check",
+          "settings": {
+            "text": "Less flipping to find a cool spot in bed"
+          }
+        },
+        "res-7": {
+          "type": "check",
+          "settings": {
+            "text": "Fewer temperature battles with your partner"
+          }
+        }
+      },
+      "block_order": [
+        "res-1",
+        "res-2",
+        "res-3",
+        "res-4",
+        "res-5",
+        "res-6",
+        "res-7"
+      ],
       "settings": {
         "image": "shopify://shop_images/bamboo-material.jpg",
         "flip": false,
         "eyebrow": "100% BAMBOO VISCOSE",
         "heading": "Woven to Keep You Cool All Night",
-        "text": "<p>Crafted from 100% bamboo viscose in a 400 thread count sateen weave. The sateen structure places long, flat threads across the surface, maximizing cool skin contact. The viscose fibers absorb moisture directly inside instead of trapping it on skin, creating a silky, pre-washed feel that stays breezy.</p>"
+        "text": "<p>Crafted from 100% bamboo viscose in a 400 thread count sateen weave. The sateen structure places long, flat threads across the surface, maximizing cool skin contact. The viscose fibers absorb moisture directly inside instead of trapping it on skin, creating a silky, pre-washed feel that stays breezy.</p>",
+        "res_heading": "Proven Results for Hot Sleepers",
+        "res_note": "*Based on a post-sleep survey of [XX] US hot sleepers conducted in [Month, Year]. Individual sleep results may vary."
       }
     },
     "fur": {
@@ -242,24 +300,27 @@
           "type": "col",
           "settings": {
             "image": "shopify://shop_images/bamboo-how-1.jpg",
-            "title": "Surface Sateen Threads",
-            "text": "The sateen weave lays long, flat threads across the top. More silky fabric touches skin with every turn, giving an immediate cool-to-the-touch sensation."
+            "title": "1. Pulls Heat Away on Contact",
+            "text": "Our sateen weave lays long, flat threads across the surface so more fabric touches your skin with every turn, creating an immediate cool-to-the-touch sensation.",
+            "stat": "Tested cool contact: Q-max touch score of [lab figure]."
           }
         },
         "col-2": {
           "type": "col",
           "settings": {
             "image": "shopify://shop_images/bamboo-how-2.jpg",
-            "title": "Moisture Absorption",
-            "text": "Bamboo viscose absorbs moisture deep into the fiber rather than leaving it sitting on skin. You wake up feeling comfortably dry, not clammy."
+            "title": "2. Absorbs Sweat Into the Fiber",
+            "text": "Unlike polyester that traps moisture on your skin, bamboo viscose absorbs perspiration deep into the cellulose core to keep you comfortably dry instead of clammy.",
+            "stat": "Moisture regain: ~11% of fiber weight (ASTM D1909 standard)."
           }
         },
         "col-3": {
           "type": "col",
           "settings": {
             "image": "shopify://shop_images/bamboo-how-3.jpg",
-            "title": "Light 400TC Airflow",
-            "text": "Tightly woven at 400TC for smooth durability without dense, stifling weight. Heat dissipates naturally through the fabric while you sleep."
+            "title": "3. Stays Smooth, Light & Breezy",
+            "text": "Tightly woven at 400 thread count and pre-washed for first-night drape. The smooth sateen weave stays light and airy, allowing body heat to dissipate naturally.",
+            "stat": "400TC sateen: tightly woven, smooth and light, not heavy."
           }
         }
       },
@@ -269,8 +330,10 @@
         "col-3"
       ],
       "settings": {
-        "eyebrow": "HOW IT KEEPS COOL",
-        "heading": "Three Ways Bamboo Sateen Works"
+        "eyebrow": "THE COOLING SCIENCE",
+        "heading": "How Bamboo Keeps You Cool",
+        "numbered": false,
+        "sub": "Engineered with 400TC bamboo sateen to pull heat away on contact, absorb moisture into the fiber, and keep airflow moving all night long."
       }
     },
     "compare": {
@@ -377,57 +440,57 @@
         "qa-1": {
           "type": "qa",
           "settings": {
-            "q": "Will the fitted sheet fit my deep mattress or topper?",
-            "a": "<p>Yes. Our fitted sheets feature extra-deep 17.7-inch pocket walls on Full, Queen, and King sets (15.7 inches on Twin/Twin XL). They stay tucked around deep pillow-top mattresses and memory foam toppers without slipping off the corners.</p>"
+            "q": "How should I wash and care for my bamboo sheets?",
+            "a": "<p>Machine wash on a cold or warm gentle cycle with mild detergent. Line dry in the shade to preserve the silky sateen finish, and avoid tumble drying. Like any dark bedding, darker colors can show natural body oil over time. Following these simple steps keeps the fibers light, smooth, and cool wash after wash.</p>"
           }
         },
         "qa-2": {
           "type": "qa",
           "settings": {
-            "q": "How do I care for these sheets, and will they shrink?",
-            "a": "<p>Wash on a cold or warm gentle cycle and line dry in the shade. Do not tumble dry. About 5% shrinkage in the first wash is normal. Darker colors can show natural body oil over time, like any dark bedding. The pre-washed fabric and 17.7-inch pocket walls leave plenty of room for deep mattresses.</p>"
+            "q": "Are bamboo sateen sheets suitable for all seasons?",
+            "a": "<p>Yes. In warmer months, the smooth sateen weave feels cool to the touch and absorbs moisture into the fiber to keep you feeling dry and comfortable. During cooler months, pairing the sheets with your favorite duvet or comforter adds cozy warmth while maintaining a silky, breathable layer against your skin.</p>"
           }
         },
         "qa-3": {
           "type": "qa",
           "settings": {
-            "q": "How does the 100-night satisfaction guarantee work?",
-            "a": "<p>Sleep on your bamboo sheet set for up to 100 nights. Wash it, test it, and see how cool you sleep. If you are not completely happy with your experience, contact us for a full refund. Zero stress, full money back.</p>"
+            "q": "Why are bamboo sheets better than regular cotton sheets?",
+            "a": "<p>Bamboo viscose feels significantly silkier and cooler against the skin than standard cotton. The sateen weave places long, flat threads on the surface for immediate cool contact. While cotton holds moisture against you, bamboo absorbs moisture deep into the fiber core (about 11% moisture regain vs. 8.5% for cotton), so you sleep comfortably dry.</p>"
           }
         },
         "qa-4": {
           "type": "qa",
           "settings": {
-            "q": "What is the difference between Solid and Stripes styles?",
-            "a": "<p>Both styles use the identical 400TC 100% bamboo viscose sateen weave at the exact same price. Solid offers 25 rich single colors; Stripes offers 20 two-tone stripe colorways. Our Buy 1, Get 1 Free offer lets you mix and match styles freely.</p>"
+            "q": "Do bamboo sheets shrink after washing?",
+            "a": "<p>About 5% shrinkage during your first gentle wash is normal for 100% bamboo viscose. Our sheets come pre-washed for softness. To care for them, machine wash cold or warm on a gentle cycle, line dry in the shade, and avoid tumble drying. With 17.7-inch deep walls (15.7 inches on Twin/Twin XL), the fitted sheet leaves room to spare over thick mattresses.</p>"
           }
         },
         "qa-5": {
           "type": "qa",
           "settings": {
-            "q": "What is included in each bamboo sheet set?",
-            "a": "<p>Each set includes 1 fitted sheet, 1 flat sheet, and 2 pillowcases (Twin/Twin XL sets include 1 pillowcase). With our Buy 1 Get 1 Free promotion, you receive 2 complete sheet sets (or 4 complete sets when choosing Buy 2 Get 2).</p>"
+            "q": "How long do these bamboo sheets last?",
+            "a": "<p>How long sheets last depends largely on laundry care. To protect the smooth 400TC sateen weave, machine wash on a cold or warm gentle cycle, line dry in the shade, and do not tumble dry. We encourage you to try them in your own bed and see how they hold up during our risk-free 100-night satisfaction guarantee, with a full refund if you are not happy.</p>"
           }
         },
         "qa-6": {
           "type": "qa",
           "settings": {
-            "q": "Do these bamboo sheets attract or trap pet hair?",
-            "a": "<p>Our 400TC bamboo sateen is woven with long, flat surface threads, giving pet hair far less texture to catch on. Fur does not cling the way it often can to textured cotton or microfiber. While loose hair can settle on any bed, a quick wipe, brush, or shake clears it off much more easily.</p>"
+            "q": "Will the fitted sheet stay put on thick mattresses or toppers?",
+            "a": "<p>Yes. Our fitted sheets feature extra-deep 17.7-inch pocket walls on Full, Queen, and King sizes (15.7 inches on Twin and Twin XL). They stay tucked around deep pillow-top mattresses and memory foam toppers without slipping off the corners while you sleep.</p>"
           }
         },
         "qa-7": {
           "type": "qa",
           "settings": {
-            "q": "Why should I choose bamboo viscose over traditional cotton?",
-            "a": "<p>Bamboo viscose feels noticeably cooler and silkier to the touch than cotton. Its sateen weave has flat surface threads that glide smoothly over skin, and the cellulose fiber absorbs moisture directly inside instead of holding dampness against you. Plus, pre-washed softness needs zero break-in.</p>"
+            "q": "Do these sheets attract or hold onto pet hair?",
+            "a": "<p>Because our 400TC bamboo sateen is woven with long, flat surface threads, loose pet fur has far less rough texture to catch on compared to coarse cotton or synthetic microfiber. While pet hair can settle on any bed, it does not cling the same way, meaning a quick wipe, brush, or morning shake easily clears fur off the sheets.</p>"
           }
         },
         "qa-8": {
           "type": "qa",
           "settings": {
-            "q": "Why does bamboo sateen feel cooler than cotton?",
-            "a": "<p>The sateen weave lays long, flat threads on the surface, keeping more cool fabric against skin. Bamboo viscose absorbs moisture deep into the fiber rather than leaving dampness on skin, while the light 400TC weave keeps air flowing freely.</p>"
+            "q": "How does the 100-night sleep guarantee work?",
+            "a": "<p>Try your sheets in your own bed for up to 100 nights. Wash them, sleep on them, and experience the cooling comfort firsthand. If you are not completely satisfied that you are sleeping cooler and more comfortably, contact our team for a hassle-free, full refund. Zero risk, 100% money back.</p>"
           }
         }
       },
@@ -442,6 +505,8 @@
         "qa-8"
       ],
       "settings": {
+        "image": "shopify://shop_images/bamboo-fur-cat.jpg",
+        "eyebrow": "LEARN MORE",
         "heading": "Frequently Asked Questions"
       }
     },
@@ -511,8 +576,8 @@
     "guarantee",
     "benefits",
     "materials",
-    "fur",
     "how",
+    "fur",
     "compare",
     "reviews",
     "faq",
