@@ -126,7 +126,7 @@ Design tokens:
 
 ## Store state (2026-12-18)
 All IDs are also in `research/store-ids.json` (variant ids by "Colour / Size", plus the variant photo per colour).
-- **Products** (both DRAFT, template suffix `bamboo`, vendor "The Bamboo Sheet Company"):
+- **Products** (both DRAFT, template suffix `bamboo`, vendor "Bamboo Sheets Co." since 2026-12-19):
   - `gid://shopify/Product/15482247217370` `the-bamboo-sheet-set`: Solid, 25 colours × 4 sizes = 100 variants, 80 photos (155 before the Ecoy-text photos were removed on 2026-12-19).
   - `gid://shopify/Product/15482241253594` `the-bamboo-sheet-set-stripes`: Stripes, 20 × 4 = 80 variants, 72 photos (132 before 2026-12-19).
   - Each variant's image is its colour's first photo. Photo alt = `<Colour> — The Bamboo Sheet Set`; the theme filters the gallery by that prefix.
@@ -267,9 +267,9 @@ The user's seven notes, and what was done:
 6. **Brand name "Bamboo Sheets Co.":** header logo text, footer wordmark and copyright (schema defaults), `og:site_name`,
    the theme name, and the discount title (customers see it in the cart and at checkout). The discount's rules were
    re-read after the title change: still buy 1 get 1 at 100%, combines with order and shipping discounts, no end date.
-   **Not changed yet (needs the user's yes, two records):** product vendor is still "The Bamboo Sheet Company" and the SEO
-   titles still end "| The Bamboo Sheet Co." (that shows in the browser tab). StefanBrain's new SEO titles are in copy/05's
-   master file: "Bamboo Sheet Set - Solid | Bamboo Sheets Co." and "… - Stripes | Bamboo Sheets Co.".
+   After the user's yes ("Rename both products"), both products' vendor is "Bamboo Sheets Co." and their SEO titles are
+   StefanBrain's "Bamboo Sheet Set - Solid | Bamboo Sheets Co." and "Bamboo Sheet Set - Stripes | Bamboo Sheets Co."
+   (SEO descriptions unchanged; both still DRAFT). `tools/build_products.py` uses the new vendor too.
 7. **FAQ like Fleece:** `bamboo-faq` got an image beside the accordion (sticky on desktop, on top on mobile) and an eyebrow.
    "LEARN MORE" / "Frequently Asked Questions", 8 questions on Fleece's topics (wash, all seasons, why better than regular
    sheets, shrink, how long they last) plus fit, pet hair and the guarantee. Image: `bamboo-fur-cat.jpg`.

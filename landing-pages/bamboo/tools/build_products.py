@@ -22,14 +22,14 @@ PRODUCTS = {
         handle='the-bamboo-sheet-set', code='SOL',
         title='The Bamboo Sheet Set - Solid',
         body='<p>Sleep cooler with The Bamboo Sheet Set in Solid. Made from 100% bamboo viscose in a 400 thread count sateen weave, each set feels silky, smooth, and cool to the touch from the very first night. Pre-washed for softness.</p><p>The sateen weave places flat surface threads against your skin while the bamboo fiber absorbs moisture to keep you comfortably dry. Each set includes 1 fitted sheet with deep 17.7 in walls (15.7 in on Twin/Twin XL), 1 flat sheet, and 2 pillowcases (1 on Twin/Twin XL).</p><p>Choose from 25 rich solid colors. Backed by our 100-night satisfaction guarantee.</p>',
-        seo_title='Bamboo Sheet Set - Solid | The Bamboo Sheet Co.',
+        seo_title='Bamboo Sheet Set - Solid | Bamboo Sheets Co.',
         seo_desc='100% bamboo viscose sheet sets in 25 solid colors. 400TC sateen weave, cool to the touch, with deep 17.7" pockets. Try them risk-free for 100 nights.',
         tags=['bamboo-sheets', 'style:solid']),
     'sateen-bamboo-sheet-sets-stripes': dict(
         handle='the-bamboo-sheet-set-stripes', code='STR',
         title='The Bamboo Sheet Set - Stripes',
         body='<p>Add timeless style with The Bamboo Sheet Set in Stripes. Crafted from 100% bamboo viscose in a 400 thread count sateen weave, each set feels silky, smooth, and cool to the touch. Pre-washed for immediate comfort.</p><p>The sateen weave maximizes cool fabric contact while absorbing moisture into the fiber. Each set includes 1 fitted sheet with 17.7 in deep walls (15.7 in on Twin/Twin XL), 1 flat sheet, and 2 pillowcases (1 on Twin/Twin XL).</p><p>Available in 20 two-tone stripe colorways. Try them risk-free with our 100-night satisfaction guarantee.</p>',
-        seo_title='Bamboo Sheet Set - Stripes | The Bamboo Sheet Co.',
+        seo_title='Bamboo Sheet Set - Stripes | Bamboo Sheets Co.',
         seo_desc='Cooling 100% bamboo viscose sheets in 20 two-tone stripe patterns. 400TC sateen weave, deep 17.7" pockets, silky touch. 100-night trial with full refunds.',
         tags=['bamboo-sheets', 'style:stripes']),
 }
@@ -57,7 +57,7 @@ def build(src_handle):
             })
     inp = {
         'title': d['title'], 'handle': d['handle'], 'descriptionHtml': d['body'],
-        'vendor': 'The Bamboo Sheet Company', 'productType': 'Sheet Set', 'status': 'DRAFT',
+        'vendor': 'Bamboo Sheets Co.', 'productType': 'Sheet Set', 'status': 'DRAFT',
         'templateSuffix': 'bamboo', 'tags': d['tags'],
         'seo': {'title': d['seo_title'], 'description': d['seo_desc']},
         'productOptions': [
