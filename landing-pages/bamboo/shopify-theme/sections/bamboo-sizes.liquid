@@ -1,4 +1,11 @@
-{%- comment -%} Size guide (#size-guide): heading, intro and a table, one block per size. {%- endcomment -%}
+{%- comment -%}
+  Size guide: heading, intro and a table, one block per size.
+  Shown two ways: as a section on the page (#size-guide, can be switched off) and as a popup (#size-guide-pop) that every
+  link to "#size-guide" opens (buy box "Size Guide", header menu, footer). The popup is a bottom sheet on phones and a
+  centred card on larger screens; it fades and eases in, and closes with the X, a tap outside, Esc, or a swipe down.
+  Without JavaScript the links still jump to the section.
+{%- endcomment -%}
+{%- if section.settings.show_section -%}
 <section class="sizes-sec" id="size-guide" aria-labelledby="z-h-{{ section.id }}">
   <div class="wrap">
     <div class="sec-head"><h2 id="z-h-{{ section.id }}">{{ section.settings.heading }}</h2>{%- if section.settings.intro != blank %}<p class="sub">{{ section.settings.intro }}</p>{% endif -%}</div>
@@ -14,6 +21,28 @@
     </div>
   </div>
 </section>
+{%- endif -%}
+<div class="sg-pop" id="size-guide-pop" hidden role="dialog" aria-modal="true" aria-labelledby="zp-h-{{ section.id }}">
+  <button type="button" class="sg-pop__scrim" data-close-sg tabindex="-1" aria-label="{{ section.settings.close_label | escape }}"></button>
+  <div class="sg-pop__panel" tabindex="-1">
+    <div class="sg-pop__head" data-sg-drag>
+      <span class="sg-pop__grip" aria-hidden="true"></span>
+      <h2 id="zp-h-{{ section.id }}">{{ section.settings.heading }}</h2>
+      <button type="button" class="sg-pop__x" data-close-sg aria-label="{{ section.settings.close_label | escape }}">{% render 'bamboo-icon', name: 'close' %}</button>
+    </div>
+    <div class="sg-pop__body">
+      {%- if section.settings.intro != blank %}<p class="sg-pop__intro">{{ section.settings.intro }}</p>{% endif -%}
+      <table class="sz-table sg-pop__table">
+        <thead><tr><th scope="col">{{ section.settings.h_size }}</th><th scope="col">{{ section.settings.h_fitted }}</th><th scope="col">{{ section.settings.h_flat }}</th><th scope="col">{{ section.settings.h_pillow }}</th><th scope="col">{{ section.settings.h_fits }}</th></tr></thead>
+        <tbody>
+          {%- for block in section.blocks -%}
+            <tr><th scope="row">{{ block.settings.size }}</th><td data-label="{{ section.settings.h_fitted | escape }}">{{ block.settings.fitted }}</td><td data-label="{{ section.settings.h_flat | escape }}">{{ block.settings.flat }}</td><td data-label="{{ section.settings.h_pillow | escape }}">{{ block.settings.pillow }}</td><td data-label="{{ section.settings.h_fits | escape }}">{{ block.settings.fits }}</td></tr>
+          {%- endfor -%}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
 {% schema %}
 {
   "name": "Bamboo size guide",
@@ -24,7 +53,11 @@
     { "type": "text", "id": "h_fitted", "label": "Column: fitted sheet", "default": "Fitted Sheet" },
     { "type": "text", "id": "h_flat", "label": "Column: flat sheet", "default": "Flat Sheet" },
     { "type": "text", "id": "h_pillow", "label": "Column: pillowcases", "default": "Pillowcases" },
-    { "type": "text", "id": "h_fits", "label": "Column: fits mattress", "default": "Fits Mattress" }
+    { "type": "text", "id": "h_fits", "label": "Column: fits mattress", "default": "Fits Mattress" },
+    { "type": "header", "content": "Popup" },
+    { "type": "paragraph", "content": "Every \"Size Guide\" link (buy box, menu, footer) opens the size guide as a popup." },
+    { "type": "checkbox", "id": "show_section", "label": "Also show the size table as a section on the page", "default": true },
+    { "type": "text", "id": "close_label", "label": "Close button label (screen readers)", "default": "Close size guide" }
   ],
   "blocks": [
     { "type": "size", "name": "Size row", "settings": [

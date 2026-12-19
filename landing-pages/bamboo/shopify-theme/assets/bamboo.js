@@ -1,5 +1,6 @@
 /* Bamboo Sheets Co. theme behaviour: mobile menu, buy box (colour-filtered gallery, colour + size, bundle cards
-   with a colour and size per set), AJAX add to cart, slide-out cart (Shopify-rendered section), sticky add-to-cart bar.
+   with a colour and size per set), AJAX add to cart, slide-out cart (Shopify-rendered section), sticky add-to-cart bar,
+   size guide popup.
    Bundle prices: the automatic "Buy 1, Get 1 Free" discount frees the cheapest sets, so a bundle costs the sum of its
    `paid` most expensive sets. */
 (function () {
@@ -266,6 +267,67 @@
     }
   }
   $$('[data-open-cart]').forEach(function (b) { b.addEventListener('click', function (e) { if (!drawer) return; e.preventDefault(); openCart(); refresh(); }); });
+
+  /* ---------- size guide popup: links to #size-guide open it; X, tap outside, Esc or a swipe down closes it ---------- */
+  var sg = $('#size-guide-pop');
+  if (sg) {
+    var sgPanel = $('.sg-pop__panel', sg), sgX = $('.sg-pop__x', sg), sgLast = null, sgTimer = null;
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function sgOpen(trigger) {
+      sgLast = trigger || document.activeElement;
+      clearTimeout(sgTimer);
+      var gap = window.innerWidth - document.documentElement.clientWidth;
+      if (gap > 0) document.body.style.paddingRight = gap + 'px';
+      sg.hidden = false;
+      document.documentElement.classList.add('sg-open');
+      sgPanel.style.transform = '';
+      requestAnimationFrame(function () { requestAnimationFrame(function () { sg.classList.add('is-open'); }); });
+      setTimeout(function () { sgX.focus({ preventScroll: true }); }, reduce ? 0 : 60);
+    }
+    function sgClose(swiped) {
+      if (sg.hidden || !sg.classList.contains('is-open')) return;
+      sg.classList.remove('is-open', 'is-drag');
+      sgPanel.style.transform = swiped ? 'translateY(100%)' : '';
+      sgTimer = setTimeout(function () {
+        sg.hidden = true;
+        document.documentElement.classList.remove('sg-open');
+        document.body.style.paddingRight = '';
+      }, reduce ? 0 : 380);
+      if (sgLast && sgLast.focus) sgLast.focus({ preventScroll: true });
+    }
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest('a[href="#size-guide"], [data-open-size-guide]');
+      if (a) { e.preventDefault(); sgOpen(a); return; }
+      if (e.target.closest('[data-close-sg]')) { e.preventDefault(); sgClose(false); }
+    });
+    document.addEventListener('keydown', function (e) {
+      if (sg.hidden) return;
+      if (e.key === 'Escape') { e.preventDefault(); sgClose(false); return; }
+      if (e.key === 'Tab') {
+        var f = $$('button:not([tabindex="-1"]), [href], [tabindex="0"]', sgPanel);
+        if (!f.length) return;
+        var first = f[0], last = f[f.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+        else if (!sgPanel.contains(document.activeElement)) { e.preventDefault(); first.focus(); }
+      }
+    });
+    /* swipe down on the sheet's top bar (phones) */
+    var drag = $('[data-sg-drag]', sg), y0 = null, dy = 0;
+    if (drag) {
+      drag.addEventListener('touchstart', function (e) { if (e.target.closest('.sg-pop__x')) return; y0 = e.touches[0].clientY; dy = 0; sg.classList.add('is-drag'); }, { passive: true });
+      drag.addEventListener('touchmove', function (e) {
+        if (y0 === null) return;
+        dy = Math.max(0, e.touches[0].clientY - y0);
+        sgPanel.style.transform = 'translateY(' + dy + 'px)';
+      }, { passive: true });
+      drag.addEventListener('touchend', function () {
+        if (y0 === null) return;
+        y0 = null; sg.classList.remove('is-drag');
+        if (dy > 90) sgClose(true); else sgPanel.style.transform = '';
+      });
+    }
+  }
 
   /* ---------- sticky bar: shows once the main button scrolls away; its button scrolls back to the bundle picker ---------- */
   var sticky = $('#sticky-atc'), anchor = $('[data-sticky-anchor]');
