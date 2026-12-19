@@ -294,3 +294,30 @@ Before overwriting the templates, Shopify's copies were read back and matched th
 Note: `theme_bash`'s copy of this theme is stale (it shows the 12-18 files), so changes go through `themeFilesUpsert`.
 Screenshots: `mobile-how-cool.png`, `mobile-results.png`, `mobile-faq.png`, `mobile-gallery-*.png`, `desktop-how-cool.png`,
 `desktop-results.png`, `desktop-faq.png`.
+
+## Size guide popup (2026-12-19)
+
+Asked for: "make the size guide a popup … a smooth popup, not the one that jumps in your face … make it easy to close."
+
+- Every "Size Guide" link (buy box, header menu, footer, and anything linking to `#size-guide` or carrying
+  `data-open-size-guide`) now opens a popup instead of jumping down the page. No new copy: it reuses the size section's
+  existing heading, intro and table. The only new text is the screen-reader label "Close size guide", in the same style
+  as "Close cart" and "Close menu".
+- **Phone:** a bottom sheet that slides up 28px while fading in (~0.35 s). The table turns into one card per size.
+- **Desktop:** a centred card that fades in and rises slightly.
+- **Closing:** the round X button, a tap outside the popup, the Esc key, or a swipe down on the sheet's top bar (phone).
+  A short drag springs back.
+- The page doesn't move: scrolling is locked while the popup is open, and the scrollbar gap is padded so nothing
+  shifts. Focus goes to the X and returns to the link afterwards; Tab stays inside the popup.
+- Reduced-motion users get no animation.
+- The size table section further down the page is still there. To hide it, untick it in the theme editor: Sizes
+  section → "Also show the size table as a section on the page". The popup works either way.
+- **Bug fixed on the way:** on phones, the dark overlay behind the open menu sat on top of the menu links (the sticky
+  header is its own stacking context), so tapping a link only closed the menu. `body.nav-open .hdr { z-index: 55 }`
+  fixes it, and menu links now work.
+- **Tested on the preview** (iPhone 13 and 1440px desktop): opens from the buy box, the menu, the header and the footer.
+  Mid-animation opacity was about 0.5 at 110 ms. All four ways of closing work, and so does the focus trap. No change
+  in scroll position, no sideways scroll, no page errors.
+  Screenshots: `screenshots/mobile-sg-open.png`, `mobile-sg-opening.png`, `desktop-sg-open.png`.
+- Files: `sections/bamboo-sizes.liquid`, `assets/bamboo.css`, `assets/bamboo.js` (uploaded to theme 189924475098;
+  the theme is still unpublished).
