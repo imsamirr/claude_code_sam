@@ -1,5 +1,16 @@
 # drama-ads changelog
 
+## 2026-12-19, seven-ad study (user request: "master everything you can about them in terms scene transitions, editing quality, voiceover, storyline")
+Study `ads/video/research/drama/DRAMA_ADS_STUDY_2026-12-19.md` (all seven watched in full, every scene change frame-checked, Whisper transcripts mapped onto shots; logs in `2026-12-19/`). Ads cited as 1 Goda, 2 Resilia prisoner, 3 Koriderm, 4 Quasi, 5 Resilia apples, 6 Smooche, 7 Primal Queen.
+- Transitions: hard cuts only *inside* scenes (all); at a change of place or time a hard cut with carry-over OR one 0.4–0.6 s dip to black / dissolve style per film (ads 1, 2, 4, 5; 3 as a repair). Time cards 2–3 s on live picture or 1 s chapter cards on black (1, 2). User rules kept: nothing under 0.35 s; flashes, light leaks and glitch effects stay out although ads 1 and 4 use them.
+- Opening: motion in frame 1, first line by 2 s or by 5 s when the wound is shown (2, 4); flash-forward option (1, 7). No headline, unchanged.
+- Voice: the lead's own past-tense VO allowed for back-story, research, the time skip, an inner confession and the recap (1, 2, 3, 5, 7); wound, mentor and reaction stay dialogue. Format test unchanged; ad 6 placed in cartoon-ads.
+- Story: product first seen 30–65 % (was 45–65 %; ads at 29–66 %), brand name held back to the reaction or close (all seven); mentor tears down the failed fixes and answers objections (all six photoreal); a stake (deadline or rival) by 20 %; callback mirrors the opening in the payoff 65–90 %; close has three options and an optional 4–5 s end card (2, 4, 5, 7; open question to the user).
+- Edit: median 2–3.5 s, up to three planned 8–15 s holds (VO over a silent face), a new place every 20–45 s, one or two wordless music beats; grade may follow place or story state.
+- Captions default changed to white sentence case, geometric sans, soft shadow, no box/outline; 2–3 % line height, baseline 60–72 % from top; speaker-name line optional (ad 4).
+- Sound: no dead air; music down under the explanation and at the low point, up for wordless beats.
+- references: beat_map (ranges, four variants), frames_and_cuts (2026-12-19 section), checks (1, 2, 10, 11, 13, 15), examples (all seven).
+
 ## 2026-12-16, nightly merge
 - COM510 feedback file archived (its two rules were already in SKILL.md on 2026-12-15). checks.md check 5: frame-difference jump scan of every lip-sync clip, OmniHuman segments under 8 s (from dr-video-editing COM514 note, scope all lip-sync).
 

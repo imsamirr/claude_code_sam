@@ -1,19 +1,24 @@
 # Beat map
 
-From nine drama ads (study: `ads/video/research/drama/DRAMA_ADS_STUDY_2026-12-07.md`). Percentages are of total runtime. Lines quoted are from the reference ads, to show the kind of line; our lines come from StefanBrain.
+From nine drama ads (study: `ads/video/research/drama/DRAMA_ADS_STUDY_2026-12-07.md`), re-checked on 2026-12-19 against six more photoreal top spenders timed to the second (`DRAMA_ADS_STUDY_2026-12-19.md`, "ad 1–7"). Percentages are of total runtime. Lines quoted are from the reference ads, to show the kind of line; our lines come from StefanBrain.
 
 | Beat | Where | What happens | What to plan | In the references |
 |---|---|---|---|---|
-| 1. The public wound | 0–8 % | Mid-scene, first line inside 2 s, a named character, witnesses | The place, who sees it, the one line that stings | "Dale, isn't that your wife?"; school gate: mother taken for the grandmother; "So how old are you, dear?" at Christmas dinner |
+| 1. The public wound | 0–8 % | Mid-scene, motion in frame 1, first line inside 2 s (or the wound in pictures, line by 5 s: ads 2, 4), a named character, witnesses; a stake (deadline, rival, a scare that repeats) set by 20 % | The place, who sees it, the one line that stings | "Dale, isn't that your wife?"; school gate: mother taken for the grandmother; "So how old are you, dear?" at Christmas dinner |
 | 2. Worse at home | 8–25 % | Someone close repeats it or takes the other side | Who, and the quotable line | "Can Gail pick me up from now on?"; "the safest man in Ohio" |
 | 3. Fixes fail | 20–40 % | A professional, a counter, a cabinet of things already bought; one number spoken | Which fixes this persona has really tried (survey digest, VOC) | "$6,200"; "normal at your age"; "you already have a cabinet full of them" |
-| 4. The peer | 35–60 % | Lead asks the viewer's question; the peer gives one reason, shows it with her hands, hands over her spare | Who the peer is (older sister, friend, neighbour), the one reason, the hands-on demo | ring that will not come off: "that's not fat, that's fluid"; cream into the back of a hand |
+| 4. The peer | 25–60 % | Lead asks the viewer's question; the peer gives one reason, takes apart the failed fixes by name, answers 2–3 objections, shows it with her hands, hands over her spare. Product first seen as an object 30–65 %; brand name held back | Who the peer is (older sister, friend, neighbour), the one reason, the hands-on demo | ring that will not come off: "that's not fat, that's fluid"; cream into the back of a hand |
 | 5. Use over time | 55–70 % | Short shots of the routine, time cards | 3–5 moments, cards (WEEK 1 / THREE WEEKS LATER) | mirror, dropper, peel-off |
-| 6. They react | 65–85 % | Opening's place and people; role reversal; "what are you using?" | The mirror image of beat 1; the comeback line; who asks | tug-of-war; pickup line at school; brunch table |
-| 7. To camera | 85–97 % | Lead recaps: insult, reason, how, offer, guarantee, where | Others stay in the background of the shot | "He said I gave up. I didn't." |
-| 8. Tag | last 3–5 s | Callback to the opening | One line | "Safest nanny in Ohio." |
+| 6. They react | 60–90 % | Opening's place and people; role reversal; "what are you using?" (first time the brand is said); the callback mirrors the opening line or moment | The mirror image of beat 1; the comeback line; who asks | tug-of-war; pickup line at school; brunch table |
+| 7. The close | 85–98 % | To camera (ads 3, 2, 5), or the lead's voice-over recap over the same world ending on one to-camera line (1, 2, 5), or the offer said by a character inside a scene (4, 7); optional 4–5 s end card (2, 4, 5, 7) | Others stay in the background of the shot | "He said I gave up. I didn't." |
+| 8. Tag | last 3–5 s | Callback to the opening, or an emotional last line when the callback already landed in beat 6 (ad 5) | One line | "Safest nanny in Ohio." |
 
 ## Variants
+
+- **Flash-forward** (ad 1 Goda, ad 7 Primal Queen, 2026-12-19): open on the climax of the wound (the discovery, the outburst at the kids' game), a card ("4 HOURS EARLIER", "9 YEARS EARLIER"), the ordinary day before it, then the same shots replayed in context at 12–18 %. A dialogue hook at 0 s that also buys room for back-story.
+- **Outsider mentor and a debt** (ads 2 and 5, Resilia's template): a kindness or a rescue between strangers of different status (a tycoon and a street seller, an officer and a prisoner) creates a debt; the outsider repays it with the reason. A cliffhanger can cut the explanation off just as the remedy is named, so the lead finds it himself (ad 2). The product arrives without a hand-over (60–66 %); a sceptical professional confirms at the end ("whatever you've been doing, keep doing it"); the callback reverses the opening ("For you? One dollar." / "Front seat this time").
+- **Slow cinematic with a voice-over spine** (ad 7; ad 1's middle): median 3.75 s, 80 % of cuts in pauses onto reactions, the lead's past-tense voice-over compresses years, a 13 s held face with an inner monologue, a wordless 30 s payoff. Needs strong faces and a strong rival to hold 7 minutes.
+- **Second arc after the payoff** (ad 1: a reward escalation over 44 % of the runtime; ad 4: the antagonist gets the product and apologises, 20 %): the story keeps going after the proof, so the last quarter is still drama; the CTA line can be the lead's advice to the antagonist (ad 4).
 
 - **Result first** (quia_airport): open on the changed lead not being recognised, card "6 WEEKS EARLIER", and the peer's explanation is retold as a conversation between the two leads on one set. Two characters, about 60 shots: the cheapest way to try the format.
 - **Stage** (koriderm_cream): the lead performs (a song) and the story is told in the lyric montage; judges ask what she uses. Needs an original song; see `cartoon-ads` for song practice.

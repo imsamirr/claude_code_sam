@@ -1,6 +1,6 @@
 # Example ads and where to find more
 
-Full notes and sheets: `ads/video/research/drama/` (study dated 2026-12-07).
+Full notes and sheets: `ads/video/research/drama/` (studies dated 2026-12-07 and 2026-12-19).
 
 ## Watched
 | Sheets name | Ad | Why it is worth re-watching |
@@ -9,7 +9,7 @@ Full notes and sheets: `ads/video/research/drama/` (study dated 2026-12-07).
 | lymph_glow | https://app.tryatria.com/ad/m1136528349111819 | "Safe Doug": male lead, neighbourhood cast, hands-on demo (the ring), tug-of-war payoff |
 | koriderm_cream | https://app.tryatria.com/ad/m1773547653743120 | Talent-show stage with an original song and lyric montage |
 | lymph_explained | https://app.tryatria.com/ad/m1591131516035683 | Day cards, misunderstanding plot |
-| koriderm_b1g2 | https://app.tryatria.com/ad/m961904260112720 | One-take argument; shows the floor of the format |
+| koriderm_b1g2 | https://app.tryatria.com/ad/m961904260112720 | One-take argument; shows the floor of the format. Re-watched 2026-12-19 (ad 3): 11 whole generated clips (median ~15 s), one dissolve hiding a prop jump, product at 32 %, brand at 86 % |
 | quia_look | https://app.tryatria.com/ad/m1543072324254643 | 9:46; sister as the peer; café payoff |
 | quia_gaveup | https://app.tryatria.com/ad/m1667704091550781 | Strongest reach of the Quia set; price scene at the clinic; brunch payoff (explicit) |
 | quia_airport | https://app.tryatria.com/ad/m1931603498005718 | Result-first variant; two characters, one set |
@@ -20,6 +20,18 @@ Full notes and sheets: `ads/video/research/drama/` (study dated 2026-12-07).
 | hike_shoeguy (weekly 2026-12-14) | https://app.tryatria.com/ad/m1908533363660892 | **Short dialogue skit, 53 s, no narrator** (HIKE, photoreal, rank 294 of 1,281 and rising): husband with a shoehorn, her tablet order at night, hands-free step-in, the reversal at the front door; product card as the end card. beat_map "Short skit". |
 | orth_barcelona (weekly 2026-12-14) | https://app.tryatria.com/ad/m1504341311607359 | Contrast: narrator to camera at home as the spine with a re-enactment on every sentence (median 1.1 s); the friend's suitcase audit is the alternatives teardown; product at 42 %. Rank 12 of 116. |
 | oob_kyoto (weekly 2026-12-14) | https://app.tryatria.com/ad/m2250029139224688 | Contrast: narrated; payoff cold open with an age label; a stranger at a festival points at their shoes (1:27); studio demo block after the reveal. Rank 26 of 219, rising. |
+
+
+## Sent by the user, 2026-12-19 (all long-running top spenders; full logs, transcripts and shot lists in `ads/video/research/drama/2026-12-19/`, study `DRAMA_ADS_STUDY_2026-12-19.md`)
+| # | Ad | Why it is worth re-watching |
+|---|---|---|
+| 1 | Goda Silk Body Oil, 8:09, https://app.tryatria.com/ad/m1843217273372597 | Flash-forward open + "4 HOURS EARLIER" replay; lead VO over a B&W flashback; product at 29 %; opening line returned by the ex at 67 %; stranger reads the deal off her phone; fades to black with typed cards (explicit: affair, profanity, underwear) |
+| 2 | Resilia aged garlic, "prisoner doctor", 8:25, https://app.tryatria.com/ad/m27155539177477057 | Outsider mentor and a debt; cliffhanger as the guard ends the visit; lead's research VO; 13 dips to black + black chapter cards; pace slows 2.3 → 3.7 s; selfie-style close in his car; end card |
+| 3 | Koriderm (koriderm_b1g2), 3:02 | see above |
+| 4 | Quasi collagen mask, "Berlin / the bride", 4:34, https://app.tryatria.com/ad/m2310309389514185 | **Cleanest dialogue-only drama**: bouncer cold open, wedding deadline on screen, music drop-out at the low point, friend answers three objections, dissolves with cards at each time jump, speaker-name captions, reaction over three scenes, antagonist redemption as the CTA, 5 s end card |
+| 5 | Resilia aged garlic, "98-year-old apple seller", 4:12, https://app.tryatria.com/ad/m1454933092901104 | **Tightest pacing** (median 2.1 s flat): kindness cold open, sceptic questions every 10–15 s in the explanation, 7 dips to black with the caption over the black, Day cards held across two shots, reversed-price callback before the offer, VO recap + 5 s to camera + end card |
+| 6 | Smooche lifting mask, 5:09, 3D, https://app.tryatria.com/ad/m1640387667566313 | Contrast, **a cartoon-ads job**: 92 % narrated, reported dialogue, Pixar-style render; useful for the second-worse reveal at 0:29 and the callback that mirrors the hook's device |
+| 7 | Primal Queen beef organs, "touched out", 7:21, https://app.tryatria.com/ad/m1994182071540450 | Slow cinematic (median 3.75 s, cuts in pauses onto faces); flash-forward; rival-neighbour threat; 13 s confession hold with inner-monologue VO; mentor tears down each failed fix and says the offer in the scene; 30 s wordless payoff; end card with button (Atria's "UGC" tag is wrong) (sexual themes, profanity) |
 
 ## Advertisers to watch (Atria advertiser ids)
 - Koriderm: m964998840030543
