@@ -1,6 +1,6 @@
 ---
 name: cartoon-ads
-description: Make and revise cartoon / Pixar-style / animation / AI-song video ads for ComfortWear (WearOrtho). Use for any Notion Creative Board task whose reference video or brief is a cartoon, 3D animation, retro cartoon or sung story ad, for revisions of one, and whenever the user gives feedback on a cartoon ad. This skill replaces the cartoon parts of dr-video-editing; do not follow that skill's animation rules, budgets or house style for cartoon work.
+description: Make and revise cartoon / Pixar-style / animation / AI-song video ads for ComfortWear (WearOrtho). Use for any Notion Creative Board task whose reference video or brief is a cartoon, 3D animation, retro cartoon or sung story ad, for revisions of one, and whenever the user gives feedback on a cartoon ad. This skill replaces the cartoon parts of dr-video-editing; do not follow that skill's animation rules, budgets or house style for cartoon work. Exception: a cartoon-style drama (characters speak to each other on screen and the product is handed over inside the story, like the Smooche reference) follows drama-ads for story, beats and edit, and this skill only for the cartoon render (user, 2026-12-19).
 ---
 
 # Cartoon ads (ComfortWear)
