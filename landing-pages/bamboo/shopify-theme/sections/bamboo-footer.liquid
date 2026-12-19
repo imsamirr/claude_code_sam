@@ -1,5 +1,5 @@
-{%- comment -%} Footer on warm grey: newsletter, link columns, giant serif wordmark, copyright. {%- endcomment -%}
-<footer class="ftr" id="footer">
+{%- comment -%} Footer on warm grey: newsletter, link columns, optional giant serif wordmark (off by default), copyright. {%- endcomment -%}
+<footer class="ftr{% unless section.settings.show_wordmark %} ftr--noword{% endunless %}" id="footer">
   <div class="wrap">
     <div class="ftr__top">
       <div class="ftr__news">
@@ -21,7 +21,9 @@
         {%- endfor -%}
       </div>
     </div>
+    {%- if section.settings.show_wordmark -%}
     <svg class="ftr__word" viewBox="0 0 1000 100" aria-hidden="true" focusable="false"><text x="0" y="78" textLength="1000" lengthAdjust="spacingAndGlyphs">{{ section.settings.wordmark | escape }}</text></svg>
+    {%- endif -%}
     {%- if section.settings.tagline != blank %}<p class="ftr__tag">{{ section.settings.tagline }}</p>{% endif -%}
     <p class="ftr__copy">© {{ 'now' | date: '%Y' }} {{ section.settings.copyright_name }}</p>
   </div>
@@ -73,6 +75,12 @@
     {
       "type": "header",
       "content": "Bottom"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_wordmark",
+      "label": "Show the giant wordmark",
+      "default": false
     },
     {
       "type": "text",

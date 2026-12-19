@@ -1,0 +1,73 @@
+{%- comment -%}
+  One upsell card in the cart drawer: photo, title, price, colour + size dropdowns, add button.
+  Pass: up (product), size (size to pick first), free (true when adding this set makes one free), s (drawer settings).
+  The colour picked first is the first available one not already in the cart, in the given size.
+{%- endcomment -%}
+{%- liquid
+  assign incolors = '|'
+  for item in cart.items
+    if item.product.id == up.id
+      assign incolors = incolors | append: item.variant.option1 | append: '|'
+    endif
+  endfor
+  assign two = false
+  if up.options.size > 1
+    assign two = true
+  endif
+  assign dv = nil
+  for v in up.variants
+    if dv == nil and v.available
+      assign ok = true
+      if two and v.option2 != size
+        assign ok = false
+      endif
+      assign key = '|' | append: v.option1 | append: '|'
+      if incolors contains key
+        assign ok = false
+      endif
+      if ok
+        assign dv = v
+      endif
+    endif
+  endfor
+  if dv == nil
+    for v in up.variants
+      if dv == nil and v.available
+        if two == false or v.option2 == size
+          assign dv = v
+        endif
+      endif
+    endfor
+  endif
+  if dv == nil
+    assign dv = up.selected_or_first_available_variant
+  endif
+  assign cimg = dv.featured_media | default: up.featured_media
+-%}
+<div class="c-card" data-upsell>
+  <a class="c-card__img" href="{{ up.url }}">{%- if cimg -%}<img src="{{ cimg | image_url: width: 240 }}" alt="{{ cimg.alt | escape }}" width="84" height="84" loading="lazy" data-u-img>{%- endif -%}</a>
+  <div class="c-card__main">
+    {%- if free and s.upsell_free_tag != blank %}<span class="c-card__tag">{{ s.upsell_free_tag }}</span>{% endif -%}
+    <a class="t" href="{{ up.url }}">{{ up.title }}</a>
+    <div class="pr"><b data-u-price>{{ dv.price | money }}</b><s data-u-cmp>{%- if dv.compare_at_price > dv.price -%}{{ dv.compare_at_price | money }}{%- endif -%}</s></div>
+  </div>
+  <div class="c-card__row">
+    {%- unless up.has_only_default_variant -%}
+      <select class="c-card__sel" data-u-col aria-label="{{ up.options_with_values[0].name | default: s.upsell_color_label | escape }}">
+        {%- for o in up.options_with_values[0].values -%}<option{% if o == dv.option1 %} selected{% endif %}>{{ o }}</option>{%- endfor -%}
+      </select>
+      {%- if two -%}
+        <select class="c-card__sel c-card__sel--size" data-u-size aria-label="{{ up.options_with_values[1].name | default: s.upsell_size_label | escape }}">
+          {%- for o in up.options_with_values[1].values -%}<option{% if o == dv.option2 %} selected{% endif %}>{{ o }}</option>{%- endfor -%}
+        </select>
+      {%- endif -%}
+    {%- endunless -%}
+    <button type="button" class="c-card__add" data-upsell-add data-variant="{{ dv.id }}" data-added="{{ s.upsell_added | escape }}"{% unless dv.available %} disabled{% endunless %}>{{ s.upsell_add }}</button>
+  </div>
+  <p class="c-card__err" role="status"{% if dv.available %} hidden{% endif %}>{{ s.upsell_error }}</p>
+  <script type="application/json" data-u-variants>[
+    {%- for v in up.variants -%}
+      {"id":{{ v.id }},"c":{{ v.option1 | json }},"s":{{ v.option2 | json }},"av":{{ v.available }},"p":{{ v.price }},"cmp":{{ v.compare_at_price | default: 0 }},"img":{{ v.featured_media | default: up.featured_media | image_url: width: 240 | json }}}{% unless forloop.last %},{% endunless %}
+    {%- endfor -%}
+  ]</script>
+</div>

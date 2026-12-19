@@ -1,5 +1,5 @@
 /* Bamboo Sheets Co. theme behaviour: mobile menu, buy box (colour-filtered gallery, colour + size, bundle cards
-   with a colour and size per set), AJAX add to cart, slide-out cart (Shopify-rendered section), sticky add-to-cart bar,
+   with a colour and size per set), AJAX add to cart, slide-out cart (Shopify-rendered section) with sheet-set upsells, sticky add-to-cart bar,
    size guide popup.
    Bundle prices: the automatic "Buy 1, Get 1 Free" discount frees the cheapest sets, so a bundle costs the sum of its
    `paid` most expensive sets. */
@@ -237,11 +237,56 @@
       var c = e.target.closest('[data-close-cart]');
       /* a link with data-close-cart (e.g. "Shop Sheet Sets") closes the drawer and still follows its link */
       if (c) { if (c.tagName !== 'A') e.preventDefault(); closeCart(); return; }
+      /* upsell carousel arrows */
+      var nav = e.target.closest('[data-car]');
+      if (nav) {
+        var tr = $('.c-ups__track', drawer), cd = tr && $('.c-card', tr);
+        if (tr) tr.scrollBy({ left: Number(nav.dataset.car) * ((cd ? cd.getBoundingClientRect().width : 300) + 10), behavior: 'smooth' });
+        return;
+      }
+      /* upsell add: one set of the chosen colour and size */
+      var add = e.target.closest('[data-upsell-add]');
+      if (add) {
+        var card = add.closest('[data-upsell]'), v = upsellPick(card);
+        if (!v || !v.av) { upsellState(card, v); return; }
+        add.disabled = true;
+        post('/cart/add.js', { items: [{ id: v.id, quantity: 1 }] })
+          .then(function (r) { if (!r.ok) throw new Error('add'); return r.json(); })
+          .then(function () { add.textContent = add.dataset.added; add.classList.add('is-done'); add.disabled = false; setTimeout(refresh, 900); })
+          .catch(function () { add.disabled = false; var er = $('.c-card__err', card); if (er) er.hidden = false; });
+        return;
+      }
       var q = e.target.closest('button[data-q]');
       if (q) {
         var li = q.closest('.c-line'); if (li) li.classList.add('busy');
         post('/cart/change.js', { id: li.dataset.key, quantity: Number(q.dataset.q) }).then(refresh);
       }
+    });
+    /* upsell cards: the colour and size dropdowns pick the variant, photo and price */
+    function upsellVariants(card) {
+      if (!card._v) { try { card._v = JSON.parse($('[data-u-variants]', card).textContent); } catch (err) { card._v = []; } }
+      return card._v;
+    }
+    function upsellPick(card) {
+      var col = $('[data-u-col]', card), size = $('[data-u-size]', card), list = upsellVariants(card);
+      if (!col) return list[0] || null;
+      for (var i = 0; i < list.length; i++) { if (list[i].c === col.value && (!size || list[i].s === size.value)) return list[i]; }
+      return null;
+    }
+    function upsellState(card, v) {
+      var ok = !!(v && v.av), add = $('[data-upsell-add]', card), er = $('.c-card__err', card);
+      $$('.c-card__sel', card).forEach(function (sel) { sel.classList.toggle('err', !ok); });
+      if (add) { add.disabled = !ok; add.classList.remove('is-done'); }
+      if (er) er.hidden = ok;
+      if (!v) return;
+      var img = $('[data-u-img]', card), pr = $('[data-u-price]', card), cm = $('[data-u-cmp]', card);
+      if (img && v.img) img.src = v.img;
+      if (pr) pr.textContent = money(v.p);
+      if (cm) cm.textContent = v.cmp > v.p ? money(v.cmp) : '';
+    }
+    drawer.addEventListener('change', function (e) {
+      var card = e.target.closest('[data-upsell]');
+      if (card && e.target.matches('.c-card__sel')) upsellState(card, upsellPick(card));
     });
     document.addEventListener('keydown', function (e) {
       if (drawer.hidden) return;

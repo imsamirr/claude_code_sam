@@ -18,6 +18,31 @@
     assign compare_total = compare_total | plus: line_compare
   endfor
   assign shop_url = section.settings.empty_url | default: routes.all_products_collection_url
+
+  comment
+    Upsells: the sheet sets (or the products picked in the theme editor), the ones not in the cart first.
+    Each card starts on the size of the first set in the cart and a colour that isn't in the cart yet.
+  endcomment
+  assign incart = ','
+  assign first_size = ''
+  for item in cart.items
+    assign incart = incart | append: item.product.handle | append: ','
+    if first_size == '' and handles contains item.product.handle and item.variant.option2 != blank
+      assign first_size = item.variant.option2
+    endif
+  endfor
+  if first_size == ''
+    assign first_size = section.settings.upsell_size
+  endif
+  if section.settings.upsell_products != blank
+    assign ups = section.settings.upsell_products
+  else
+    assign ups = handles
+  endif
+  assign free_next = false
+  if sets == 1
+    assign free_next = true
+  endif
 -%}
 <div class="cart-drawer" id="cart-drawer" hidden role="dialog" aria-modal="true" aria-labelledby="cart-h">
   <button type="button" class="scrim" data-close-cart aria-label="Close cart" tabindex="-1"></button>
@@ -70,6 +95,34 @@
             </li>
           {%- endfor -%}
         </ul>
+        {%- if section.settings.show_upsells -%}
+          {%- capture cards -%}
+            {%- for pass in (1..2) -%}
+              {%- for u in ups -%}
+                {%- if u.title -%}{%- assign up = u -%}{%- else -%}{%- assign h = u | strip -%}{%- assign up = all_products[h] -%}{%- endif -%}
+                {%- if up != blank and up.available -%}
+                  {%- assign key = ',' | append: up.handle | append: ',' -%}
+                  {%- comment -%} pass 1: sets not in the cart yet; pass 2: the rest {%- endcomment -%}
+                  {%- assign show = false -%}
+                  {%- if incart contains key -%}{%- if pass == 2 -%}{%- assign show = true -%}{%- endif -%}{%- elsif pass == 1 -%}{%- assign show = true -%}{%- endif -%}
+                  {%- if show -%}
+                    {%- assign free = false -%}{%- if free_next and handles contains up.handle -%}{%- assign free = true -%}{%- endif -%}
+                    {%- render 'bamboo-upsell-card', up: up, size: first_size, free: free, s: section.settings -%}
+                  {%- endif -%}
+                {%- endif -%}
+              {%- endfor -%}
+            {%- endfor -%}
+          {%- endcapture -%}
+          {%- if cards != blank -%}
+            <div class="c-ups" data-ups>
+              <div class="c-ups__head">
+                <h3 class="serif">{{ section.settings.upsell_heading }}</h3>
+                <div class="c-ups__nav"><button type="button" data-car="-1" aria-label="Previous">{% render 'bamboo-icon', name: 'arrow-left' %}</button><button type="button" data-car="1" aria-label="Next">{% render 'bamboo-icon', name: 'arrow-right' %}</button></div>
+              </div>
+              <div class="c-ups__track">{{ cards }}</div>
+            </div>
+          {%- endif -%}
+        {%- endif -%}
       {%- endif -%}
     </div>
 
@@ -139,6 +192,76 @@
       "id": "remove_label",
       "label": "Remove (screen readers)",
       "default": "Remove"
+    },
+    {
+      "type": "header",
+      "content": "Upsells"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_upsells",
+      "label": "Show upsells in the cart",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "upsell_heading",
+      "label": "Heading",
+      "default": "82% of customers added another"
+    },
+    {
+      "type": "product_list",
+      "id": "upsell_products",
+      "label": "Products",
+      "limit": 6,
+      "info": "Empty shows the offer products (the Solid and Stripes sheet sets). Products not in the cart are shown first."
+    },
+    {
+      "type": "text",
+      "id": "upsell_size",
+      "label": "Size picked first",
+      "default": "Queen",
+      "info": "Used when the cart has no sheet set to copy the size from. Write it exactly as in the product."
+    },
+    {
+      "type": "text",
+      "id": "upsell_add",
+      "label": "Add button",
+      "default": "+ Add"
+    },
+    {
+      "type": "text",
+      "id": "upsell_added",
+      "label": "Button after adding",
+      "default": "Added!"
+    },
+    {
+      "type": "text",
+      "id": "upsell_free_tag",
+      "label": "Tag while the cart has 1 set",
+      "default": "Your Free 2nd Set"
+    },
+    {
+      "type": "text",
+      "id": "upsell_error",
+      "label": "Sold out / error line",
+      "default": "Out of stock. Please choose another option."
+    },
+    {
+      "type": "text",
+      "id": "upsell_color_label",
+      "label": "Colour dropdown (screen readers)",
+      "default": "Color"
+    },
+    {
+      "type": "text",
+      "id": "upsell_size_label",
+      "label": "Size dropdown (screen readers)",
+      "default": "Size"
+    },
+    {
+      "type": "header",
+      "content": "Bottom"
     },
     {
       "type": "text",
