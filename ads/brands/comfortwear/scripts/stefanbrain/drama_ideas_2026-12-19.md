@@ -78,3 +78,34 @@ Here are the updated 5 concepts with your fixes applied:
 ---
 
 Let me know which 1 or 2 concepts you want to take to beat-by-beat outlines and full scripts next.
+---
+
+## Cheating angle: Concept 4 reworked (runs run_08b45ac4b06d4863a9275424c26ec490, run_a051feed2e634bd59a737910d58fa409)
+
+Opening line replaced after review (the first draft echoed Ascend Skin's own line). New openers:
+
+**New opener:** "I've been seeing someone since June, and I'm moving out Friday."
+
+**Alternate 1:** "I'm not working late anymore, Karen. I'm living with Rachel."
+
+**Alternate 2:** "Cancel our New Year's trip. I met somebody else."
+Concept:
+
+**Concept 4 (The Holiday Party Dance Floor)** is the best fit for the cheating angle, reworked around a divorce confession instead of mild party jealousy. Concepts 1, 2, 3, and 5 rely on coworker, parent-grandkid, tour-guide, and doctor tensions, whereas Concept 4 already centers on a wife sidelined in a chair while her husband pulls away.
+
+---
+
+### 4. Reworked: Furniture No More
+**Target Product / SKU:** ComfortWear Ortho Stretch Cushion Shoe
+
+- **Persona and setting:** Karen, a 58-year-old elementary school teacher, opening in her kitchen when her husband Mark confesses an affair, cutting to a neighborhood diner with her divorced friend Claire (64, retired teacher), and closing on Karen's front porch and at a New Year's Eve party.
+- **Opening line of dialogue:** "I slept with someone, and I want a divorce."
+- **The conflict:** Over dinner dishes, Mark tells Karen she has become "furniture" in their marriage because she collapses into a chair every evening and never goes anywhere anymore. Blindsided and ashamed, Karen meets Claire at a diner and blames her age: after standing on concrete classroom floors all day, her feet swell so badly she kicks her shoes off by 5 p.m., even after wasting money on Skechers and clogs.
+- **The turn:** Claire (who survived a divorce five years ago after her ex made the same cruel excuse) tells Karen she is not furniture, she is just stuffing swollen feet into rigid shoes that cut off her evenings. Claire pulls a pair of ComfortWear Ortho Stretch Cushion Shoes from her bag, hands them over for Karen to put on (no laces to tie, just pull the heel tab), and shows how the stretch-knit upper gives as feet swell. She reminds Karen that mid-December HSA/FSA money vanishes on Dec 31 and the Holiday Sale is 60% off sitewide right now.
+- **Condition and single shoe feature:** Evening foot swelling from standing on classroom floors all day, paid off by the stretch-knit upper with a roomy toe box that gives as feet swell.
+- **How it closes:** Two weeks later, when Mark stops by to pick up his boxes from the garage, he freezes watching Karen walk briskly out to meet friends for New Year's Eve without limping or wincing. When he tries to apologize, she shuts the door cleanly and tells him to leave the key in the mailbox. At the party, Karen turns directly to camera, speaks to women sitting alone thinking their best years are over because their feet hurt, reminds them to use expiring HSA/FSA funds before Dec 31, and calls out the 60% off sitewide Holiday Sale with free shipping and the 30-day money-back guarantee.
+- **Modeled on:** Ascend Skin ("I slept with someone. Stop playing.")
+
+---
+
+Would you like to swap this reworked Concept 4 into the 5-concept set and move forward to beat-by-beat outlines on any of them?
