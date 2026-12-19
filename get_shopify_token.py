@@ -9,12 +9,13 @@ Quick script to complete Shopify OAuth and get an access token.
 import http.server
 import urllib.parse
 import requests
+import os
 import threading
 import sys
 
-SHOP = "ortho-wears.myshopify.com"
-CLIENT_ID = "2950875a7389c3574d7e8139272a22ce"
-CLIENT_SECRET = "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"
+SHOP = os.environ.get("SHOPIFY_SHOP", "ortho-wears.myshopify.com")
+CLIENT_ID = os.environ.get("SHOPIFY_CLIENT_ID", "").strip()
+CLIENT_SECRET = os.environ.get("SHOPIFY_CLIENT_SECRET", "").strip()
 REDIRECT_URI = "http://localhost:12345/callback"
 SCOPES = "read_orders,read_products,read_customers"
 
@@ -73,7 +74,30 @@ class CallbackHandler(http.server.BaseHTTPRequestHandler):
         pass  # Suppress default logging
 
 
+def require_credentials():
+    missing = [
+        name
+        for name, value in (
+            ("SHOPIFY_CLIENT_ID", CLIENT_ID),
+            ("SHOPIFY_CLIENT_SECRET", CLIENT_SECRET),
+        )
+        if not value
+    ]
+    if missing:
+        sys.exit(
+            "[!] Missing environment variable(s): "
+            + ", ".join(missing)
+            + "\n    Set them to the app's client ID and client secret from the Shopify"
+            " Partner/Dev dashboard, e.g.\n"
+            "    export SHOPIFY_CLIENT_ID=...\n"
+            "    export SHOPIFY_CLIENT_SECRET=...\n"
+            "    (optional) export SHOPIFY_SHOP=your-store.myshopify.com"
+        )
+
+
 def main():
+    require_credentials()
+
     auth_url = (
         f"https://{SHOP}/admin/oauth/authorize"
         f"?client_id={CLIENT_ID}"
