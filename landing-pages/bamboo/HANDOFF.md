@@ -321,3 +321,33 @@ Asked for: "make the size guide a popup … a smooth popup, not the one that jum
   Screenshots: `screenshots/mobile-sg-open.png`, `mobile-sg-opening.png`, `desktop-sg-open.png`.
 - Files: `sections/bamboo-sizes.liquid`, `assets/bamboo.css`, `assets/bamboo.js` (uploaded to theme 189924475098;
   the theme is still unpublished).
+
+## Footer logo removed, sheet-set upsells in the cart drawer (2026-12-19)
+
+Asked for: "remove the logo from the footer" and "add other sheet set as upsells in the cart drawer '82% of customers
+added another'".
+
+- **Footer:** the giant "Bamboo Sheets Co." wordmark is hidden. New footer setting "Show the giant wordmark" (off by
+  default); the tagline and copyright now sit under a thin divider. The header logo is unchanged.
+- **Cart drawer upsells** (`sections/bamboo-cart-drawer.liquid` → `snippets/bamboo-upsell-card.liquid`, CSS and JS in
+  `assets/bamboo.css` and `assets/bamboo.js`):
+  - Shown under the cart lines whenever the cart has something in it. Heading: the owner's line, "82% of customers added
+    another" (theme editor: Cart drawer → Upsells → Heading).
+  - One swipeable card per sheet set (Solid and Stripes by default; "Products" picks others). Sets not yet in the cart
+    come first.
+  - Each card: photo, title, price and compare-at price, colour and size dropdowns, and the "+ Add" button. Picking a
+    colour or size swaps the photo and price. A sold-out combination disables the button and shows the error line.
+    After an add, the button says "Added!" and the drawer refreshes.
+  - A card starts on the size of the set already in the cart (or "Size picked first", default Queen) and the first
+    colour not already in the cart.
+  - While the cart holds exactly 1 set, each card shows the gold tag "Your Free 2nd Set", because adding it triggers
+    B1G1.
+  - Labels by StefanBrain: `copy/06-stefanbrain-cart-upsell-labels.md`. Settings: "Show upsells in the cart",
+    "Products", "Size picked first", and each label.
+- **The 82% line is the owner's own number.** It is shown as given; there is no order data behind it yet, since the
+  products are drafts with no sales. Keep it only if it can be backed up, or change it in the theme editor.
+- **Tested:**
+  - Offline (python-liquid render of the real section and snippet, with mock Solid and Stripes products): 1 set in the
+    cart; 2 sets; a colour sold out in the cart's size; an empty cart; upsells switched off.
+  - Ordering, picked colour and size, the free tag, the offer line, and the empty-cart and switched-off cases all came
+    out right.
