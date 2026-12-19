@@ -1,8 +1,10 @@
-# The Bamboo Sheet Company: bamboo cooling sheets (draft brand)
+# Bamboo Sheets Co.: bamboo cooling sheets (draft brand)
 
 New brand on the **NaturalAway** Shopify store (naturalaway.com, ff0c5a-21.myshopify.com, USD). Everything stays in
 **draft**: products are `DRAFT`, and the theme is unpublished. Brand name and domain from the user: The Bamboo Sheet Company /
 thebamboosheetcompany.com. (The domain is not connected to the store; that is the user's step.)
+**Renamed 2026-12-19 to "Bamboo Sheets Co."** (user: "Our brand name, just put it Bamboo Sheets Co."). Older sections below keep
+the old name where they describe what was done then.
 
 Slug: `bamboo` (template suffix `bamboo`, files `bamboo-*`). Vendor: `The Bamboo Sheet Company`.
 
@@ -128,7 +130,7 @@ All IDs are also in `research/store-ids.json` (variant ids by "Colour / Size", p
   - `gid://shopify/Product/15482247217370` `the-bamboo-sheet-set`: Solid, 25 colours × 4 sizes = 100 variants, 80 photos (155 before the Ecoy-text photos were removed on 2026-12-19).
   - `gid://shopify/Product/15482241253594` `the-bamboo-sheet-set-stripes`: Stripes, 20 × 4 = 80 variants, 72 photos (132 before 2026-12-19).
   - Each variant's image is its colour's first photo. Photo alt = `<Colour> — The Bamboo Sheet Set`; the theme filters the gallery by that prefix.
-- **Discount:** `gid://shopify/DiscountAutomaticNode/1558080782554` "The Bamboo Sheet Company: Buy 1, Get 1 Free".
+- **Discount:** `gid://shopify/DiscountAutomaticNode/1558080782554` "Bamboo Sheets Co.: Buy 1, Get 1 Free" (renamed 2026-12-19).
   - Automatic, all customers, from 2026-12-18 15:00 Toronto, no end date.
   - Buy 1 of either product, get 1 of either free, repeating.
   - Combines with order and shipping discounts only.
@@ -138,7 +140,7 @@ All IDs are also in `research/store-ids.json` (variant ids by "Colour / Size", p
   - StefanBrain project `proj_9356bd72a57446dda09079868c2a3cda`, chat `chat_8bc0177b99de4f5abb06f71a02ba55df`, session `bamboo-pdp`.
 
 ## Theme (2026-12-18)
-- **Theme:** "The Bamboo Sheet Company (draft)" `gid://shopify/OnlineStoreTheme/189924475098`, **unpublished**. It's a copy of
+- **Theme:** "Bamboo Sheets Co. (draft)" (renamed 2026-12-19) `gid://shopify/OnlineStoreTheme/189924475098`, **unpublished**. It's a copy of
   the store's Dawn theme with our files added; the live theme ("NaturalAway (draft)") was not touched. Its home page
   (`templates/index.json`) is the Solid product page; the Replo home page in that copy was removed (only in this copy).
 - **Files** (`shopify-theme/`): layout `bamboo.liquid`; sections `bamboo-header`, `-buybox`, `-guarantee`, `-split`, `-how`,
@@ -239,3 +241,56 @@ prevents overheating", "Secure fit" and "Gentle on skin & hair").
   - all 180 variants still point at their colour's first photo;
   - the iPhone preview shows 3 clean photos for Sage and for Blooming Pink Stripe, with no sideways scroll and no errors.
 - **Screenshots:** `screenshots/mobile-first-screen.png` and `mobile-stripes-first.png` were re-taken.
+
+## Cooling section, results row, Fleece-style FAQ, infographics, rename (2026-12-19)
+
+The user's seven notes, and what was done:
+1. **Buy-box feature labels, Fleece-style:** now "Silky Cool to Touch" (snow), "Buttery Soft Texture" (feather),
+   "Always Breathable" (wave), "Deep 17.7\" Stay-Put" (ruler). Hush's labels were read for ideas only
+   (hushblankets.com/products/hush-sheets: "Advanced Cooling Technology", "Buttery Soft Texture", "Moisture-Wicking
+   Properties"…); nothing Hush claims that we can't back (antibacterial, hypoallergenic, temperature regulation) was used.
+2. **"How Bamboo Keeps You Cool":** the old "Three Ways Bamboo Sateen Works" section became it, moved right under the
+   materials section. Eyebrow "THE COOLING SCIENCE", a subline, three numbered steps (Ecoy's 1-2-3 structure), each with a
+   proof line under the text (new `stat` block setting; `bamboo-how` also got `sub` and `numbered` settings).
+3. **Ecoy study as copy ideas:** StefanBrain had Ecoy's how-it-works and results text as reference, not to copy.
+4. **Results row in "Woven to Keep You Cool All Night":** `bamboo-split` gained Stat and Check blocks plus a heading and a
+   source note. Heading "Proven Results for Hot Sleepers", 3 stat cards, 4 check items, footnote.
+5. **Arrow infographics:** Ecoy's "arrow images" are the "What's included?" graphics with hand-drawn arrows. Ours are
+   new: Kie drew text-free bases (a sage stack, a striped stack, a made bed; Ecoy's graphic only as a composition
+   reference, no Ecoy text or labels), and `tools/infographics.py` draws StefanBrain's labels and arrows in the theme's
+   fonts (Fraunces, Outfit), US units.
+   - Files: `bamboo-info-included-solid.jpg` (MediaImage 47629375602906, on Solid), `bamboo-info-included-stripes.jpg`
+     (47629375635674, on Stripes), `bamboo-info-features.jpg` (47629375668442, on both). Solid now has 82 photos, Stripes 74.
+   - Their alt text starts with "All colours — ", and the gallery shows those photos for every colour (buy box Liquid and
+     `bamboo.js` filter). They sit after each colour's own photos.
+   - Text stays out of the top 13% of the image, where the theme's two badge pills sit.
+6. **Brand name "Bamboo Sheets Co.":** header logo text, footer wordmark and copyright (schema defaults), `og:site_name`,
+   the theme name, and the discount title (customers see it in the cart and at checkout). The discount's rules were
+   re-read after the title change: still buy 1 get 1 at 100%, combines with order and shipping discounts, no end date.
+   **Not changed yet (needs the user's yes, two records):** product vendor is still "The Bamboo Sheet Company" and the SEO
+   titles still end "| The Bamboo Sheet Co." (that shows in the browser tab). StefanBrain's new SEO titles are in copy/05's
+   master file: "Bamboo Sheet Set - Solid | Bamboo Sheets Co." and "… - Stripes | Bamboo Sheets Co.".
+7. **FAQ like Fleece:** `bamboo-faq` got an image beside the accordion (sticky on desktop, on top on mobile) and an eyebrow.
+   "LEARN MORE" / "Frequently Asked Questions", 8 questions on Fleece's topics (wash, all seasons, why better than regular
+   sheets, shrink, how long they last) plus fit, pet hair and the guarantee. Image: `bamboo-fur-cat.jpg`.
+
+**Copy:** StefanBrain, `copy/05-stefanbrain-cooling-results-faq.md`. Five lines went back for unsupported claims
+("thermoregulates", "generous sizing accounts for shrinkage", durability claims with no test, an airflow "lab rating" with
+no test, "without slipping, bunching, or popping off"); the rewrites are what's on the page.
+
+**Placeholders the owner must fill (theme editor → product template "bamboo"):**
+- How Bamboo Keeps You Cool → column 1 → Proof line: "Q-max touch score of [lab figure]". Put in your own lab result.
+  Ecoy's 0.389 is Ecoy's SGS test; it can go on our page only if it's the same certified fabric and you hold the report.
+- Woven to Keep You Cool All Night → Stat blocks: value "XX%" shows as a dashed placeholder card. Enter your own survey
+  percentages (not Ecoy's 96/91/63, which are Ecoy's customers). Results source note: fill [XX] and [Month, Year].
+- If you have no survey yet, delete the three Stat blocks (and the source note); the check items can stay.
+- Note the template builder overwrites these if it's run again; after you edit in the theme editor, don't rerun it.
+
+**Checks (preview theme, Solid and Stripes, iPhone 13 and 1440 px desktop):** status 200, no page errors, no sideways
+scroll; 4 new feature labels; how section heading, 3 steps and 3 proof lines; 3 placeholder stat cards, 4 checks and the
+note; FAQ eyebrow, image and 8 questions; logo, footer wordmark and og:site_name "Bamboo Sheets Co."; the gallery shows 2
+infographics for the default colour and still after switching colour (Sage → Black, Blooming Pink → Sand Stripe).
+Before overwriting the templates, Shopify's copies were read back and matched the previous upload (no owner edits).
+Note: `theme_bash`'s copy of this theme is stale (it shows the 12-18 files), so changes go through `themeFilesUpsert`.
+Screenshots: `mobile-how-cool.png`, `mobile-results.png`, `mobile-faq.png`, `mobile-gallery-*.png`, `desktop-how-cool.png`,
+`desktop-results.png`, `desktop-faq.png`.
