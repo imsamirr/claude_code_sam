@@ -251,226 +251,189 @@ Note for editor: Cold Open 1 sits in Row 1 of the script below. To test Cold Ope
 ### Strategist's Note
 
 - **Reference:** https://stefanbrain.com/swipes/brands/0188ae05-9f73-4523-a246-ddb40bfe9adc?ad=b896a3fb-ea11-428f-8c37-24d4fd45ecba (BioRoot Labs "Aperol spritzes, Italian ER")
-- **Angle:** An American woman in her 50s whose arthritic feet give out on cobblestones in Rome, where an Italian doctor reveals that flat, bendy, narrow shoes force sore toe joints to flex and grind on every step, and gives her a three-part shoe spec centered on a curved rocker midsole.
+- **Angle:** An ordinary American woman in her 50s whose arthritic feet give out on cobblestones in Rome after buying Hokas and Brooks, where an Italian doctor reveals why narrow, squishy, or bendy sneakers punish sore swollen toe joints, and gives her a three-part spec combining a curved rocker midsole with a roomy stretch-knit toe box and no-tie laces.
 - **Intended Landing Page:** comfortorthowear.com Ortho Stretch Cushion Shoe product and holiday sale page (60% off sitewide + free shipping through December 31, 30-day money-back guarantee, HSA/FSA eligible).
 - **How to Produce:**
-  - **Casting:** Real actors only. Laura (54, American woman traveling), husband Dave (56), Italian clinic doctor Dr. Conti (50s, warm, authoritative accent), Italian receptionist, US big-box shoe store clerk (20s-30s), Dave's brother Dr. Mike (50s, podiatrist for 12 years, wearing clean clinical attire).
-  - **Settings:** Roman cobblestone street and cafe terrace (stock/real destination scenes with zero trademarked landmarks if restricted, or genuine open Rome streets), small Italian urgent care clinic room, American big-box shoe store aisle with generic competitor sneakers (logos blurred), Laura and Dave's bright US kitchen and front porch, scenic park path for payoff.
-  - **B-Roll & Visuals:** Real footage of ComfortWear Ortho Stretch Cushion Shoes: clear side-profile shot demonstrating how the curved rocker midsole rolls smoothly through a step so the forefoot bends less, roomy toe-box shot, and fingers pulling the heel tab with elastic no-tie laces. Side-by-side fold test showing a cheap store lookalike bending sharply across the toes (logo blurred). Feature callout on screen only when named: WIDE TOE-BOX. Deliver 9:16 with readable on-screen text inside Meta's safe zone, never one word at a time.
-  - **Music:** Match the reference's dramatic arc: light European travel guitar into sudden tense strings in Rome, grounded steady pulse in the Italian clinic, lighter curious beat in the US store, triumphant warm acoustic lift at the payoff.
+  - **Format & Video Director Rules:** Generated as an AI drama video via Video Director, paired with real footage of ComfortWear Ortho Stretch Cushion Shoes where product is shown. Spoken captions and the end card only, with zero in-scene headlines and zero feature callout overlays. Say "ComfortWear shoes" in all spoken dialogue. Blur all competitor shoe logos on screen (Hokas, Brooks, store lookalikes).
+  - **Casting:** Laura (54, everyday woman in her 50s), husband Dave (56), Italian clinic doctor Dr. Conti (50s, warm, authoritative accent), Italian clinic nurse, US shoe store clerk (20s-30s), Dave's brother Dr. Mike (50s, podiatrist for 12 years).
+  - **Settings:** Roman cobblestone street and crowded cafe corner, small tiled Italian urgent care clinic room, US shoe store aisle (competitor logos blurred), Laura and Dave's modest US kitchen and front hallway, neighborhood park walking path.
+  - **B-Roll & Visuals:** Clear side-profile shot demonstrating how ComfortWear's curved rocker midsole rolls smoothly from heel to toe so sore toe joints bend less, roomy stretch-knit toe box shot for swollen joints, and fingers pulling the heel tab with elastic no-tie laces. Side-by-side fold test ONLY on Brooks or a flat store lookalike bending sharply across the toes, plus close-up of a narrow Hoka front squeezing swollen toes (logos blurred). Deliver 9:16 with spoken captions inside Meta's safe zone.
+  - **Music:** Light acoustic travel guitar turning into sharp tense strings on the cobblestones, calm steady pulse in the clinic, skeptical curiosity in the US store, warm upbeat lift at the payoff.
 
 ### 3 Alternate Cold Opens
 
 1. **Cold Open 1 (Direct-to-Camera Lead into Rome Scene - Matches Reference)**
-   - **In-Scene Headline:** What an Italian Doctor Told Me About My Arthritic Feet
-   - **Opening Scene:** Laura (54) stands on a stone street in Rome looking straight into camera, holding her sneakers, before cutting straight into her hobbling on cobblestones.
+   - **Opening Scene:** Laura (54) stands on a cobblestone street in Rome looking straight into camera, holding her blurred Hokas, before cutting straight into her gripping a stone wall in pain.
    - **Lines:**
-     - LAURA (to camera): "A doctor in Italy told me something about my arthritic feet no American doctor ever had. I walked two miles on Roman cobblestones for our 25th anniversary and ended up in an Italian clinic unable to take another step."
+     - LAURA (to camera): "A doctor in Italy told me something about my arthritic feet no American doctor ever had. We saved two years for our 25th anniversary in Rome, and two miles on cobblestones put me straight into an Italian clinic."
 
-2. **Cold Open 2 (The Store Clerk Rejection)**
-   - **In-Scene Headline:** Why Regular "Comfort Sneakers" Hurt Arthritic Feet
-   - **Opening Scene:** Big-box shoe store aisle. Clerk holds out a cheap flat cushioned sneaker (logo blurred). Laura bends it in half with two fingers and hands it right back.
+2. **Cold Open 2 (The Store Clerk Confrontation)**
+   - **Opening Scene:** US shoe store aisle. A clerk hands Laura a flat cushioned sneaker (logo blurred). Laura folds the toe straight up with two fingers and hands it right back.
    - **Lines:**
-     - LAURA: "Flat sole, folds right across the toes, narrow front, regular laces. That's the exact lookalike that left me stranded in an Italian clinic on my anniversary."
-     - CLERK: "It's our bestselling comfort walker."
-     - LAURA: "Then you've never walked two miles with arthritic feet."
+     - LAURA: "Folds right across the toes and narrows up front. That's the same trap that left me stranded in Rome even after I spent $165 on Hokas."
+     - CLERK: "Ma'am, everyone wears those."
+     - LAURA: "Then they don't have arthritis in their feet."
 
 3. **Cold Open 3 (The Cobblestone Breakdown)**
-   - **In-Scene Headline:** 54 and Stranded on Our 25th Anniversary Trip
-   - **Opening Scene:** Sunny Roman piazza. Dave walks a few paces ahead with a camera. Laura freezes mid-stride on the cobblestones, clutching her forefoot and bracing against a stone wall.
+   - **Opening Scene:** Crowded Roman street. Dave walks a few steps ahead taking photos. Laura stops dead on the uneven stones, grabs a café chair back, and can't put her right foot down.
    - **Lines:**
-     - LAURA: "Oh my God, ouch! Dave, stop!"
-     - DAVE: "What happened? Did you twist your ankle?"
-     - LAURA: "No, it's my toe joints. Every step feels like grinding glass."
+     - LAURA: "Dave! Stop! Don't move!"
+     - DAVE: "What happened? Did you twist something?"
+     - LAURA: "No, it's my toe joints. Every step feels like grinding broken glass."
 
-Note for editor: Cold Open 1 sits in Row 1 of the script below. To test Cold Opens 2 or 3, swap them into Row 1 and bridge straight into the Rome trip scene.
+Note for editor: Cold Open 1 sits in Row 1 of the script below. To test Cold Opens 2 or 3, swap them into Row 1 and bridge straight into the Rome street scene.
 
 ### Script
 
 | Speaker | Script | Visual |
 |---|---|---|
-| LAURA (to camera) | A doctor in Italy told me something about my arthritic feet no American doctor ever had. I walked two miles on Roman cobblestones for our 25th anniversary and ended up in an Italian clinic unable to take another step. | **IN-SCENE HEADLINE: What an Italian Doctor Told Me About My Arthritic Feet.** Laura (54) speaks straight to camera on a quiet street, then cut to Rome cobblestone street. |
-| DAVE | Twenty-five years together, huh? | Dave (56) puts an arm around Laura as they stroll past outdoor cafes in Rome, carrying a small travel bag. |
-| LAURA | We'd been planning this trip for two years. | Laura smiles, though she shifts her weight carefully off her front foot. |
-| DAVE | Should've come ten years ago. | Dave grins, pointing toward a fountain down the block. |
-| LAURA | Let's just make it to the piazza. | Laura slows down, wincing slightly as her sneaker bends on an uneven stone. |
-| DAVE | You said that three blocks ago. | Dave glances back, noticing her pace drop. |
-| LAURA | Oh my God, ouch! I just got this sharp stab right across the front of my foot. Now it's throbbing. | Laura stops abruptly, grabbing Dave's elbow and lifting her right foot off the stone. |
-| DAVE | What's going on? | Dave drops the camera strap onto his shoulder, alarmed. |
-| LAURA | Every time my foot bends forward, it feels like a hot nail in my toe joints. | Laura leans against a stone wall, staring down at her cushioned lace-up sneakers. |
-| DAVE | Where? Show me. | Dave crouches beside her. |
-| LAURA | Right across here. Right in the joints. I'm going to try to walk it off. | Laura points across the ball and big-toe joint of her shoe, takes two shaky steps, and stops cold. |
-| LAURA | Ow! Ouch! I can't. I can't push off at all. It's getting sharper. | Laura clutches Dave's arm, unable to put weight through her toes. |
-| LAURA | Ugh, stupid cobblestones and cheap American sneakers. | She shakes her head, furious and embarrassed. |
-| DAVE | Look, we're getting this checked out. Where's the nearest clinic? | Dave flags down a passerby near a café corner. |
-| LAURA | Don't make a scene, Dave. Please, I'm fine. | Laura tries to wave him back, teeth clenched. |
-| DAVE | Sweetheart, you can't even walk back to the cab. Excuse me, does anyone speak English? Clinic? | Dave calls over to an Italian cafe worker. |
-| WORKER | Non parlo inglese. Clinic, avanti, signore. Avanti. | The worker points two doors down toward a small medical clinic sign. |
-| LAURA | Tell them it's my joints. Every time my toes bend. | Laura limps inside leaning heavily on Dave. |
-| RECEPTIONIST | Take off the shoes now. We look. | Inside the bright, tiled Italian clinic room. A nurse/receptionist motions to the exam chair. |
-| LAURA | My doctor back home took X-rays two months ago. Said it was mild arthritis, just wear soft sneakers. | Laura unlaces her tight sneakers slowly, wincing as she slides them off. |
-| RECEPTIONIST | Not just the bone. Look at the swelling across here. Look at how tight the front is. | The nurse points to the red, swollen toe joints and tight crease across the top of Laura's foot. |
-| LAURA | Oh, come on. I'm 54, everybody my age has stiff feet. | Laura waves it off nervously. |
-| DR. CONTI | Good evening. I am Dr. Conti. I looked at your feet and the notes from your X-rays. | Quiet exam room. Dr. Conti (50s, calm, crisp white coat) steps in with a clipboard. |
-| LAURA | Is it bad? | Laura sits up straight, anxious. |
-| DR. CONTI | No, very good. Put your tight sneakers back on and go walk ten more miles on cobblestones. | Dr. Conti gives a dry, deadpan smile, then pulls up a stool. |
-| DR. CONTI | Sit back. There is no hurry. Tell me, how much do you walk at home? Not on holiday. | Dr. Conti sits calmly facing Laura and Dave. |
-| LAURA | Not huge miles. Errands, grocery store, standing in the kitchen, walking the dog. Same as everyone else my age. | Laura looks confused by the question. |
-| DR. CONTI | Yes, that is what the swelling on your toe joints says too. | Dr. Conti glances down at her red, puffy forefoot. |
-| LAURA | My doctor at home has never said one word about my shoes. Not once. Just gave me ibuprofen and told me to buy soft sneakers. | Laura shakes her head in disbelief. |
-| DR. CONTI | Your doctor at home has never watched how a soft sneaker moves. | **IN-SCENE HEADLINE: Why Flat Soft Sneakers Hurt Arthritic Foot Joints.** Dr. Conti leans forward, holding up Laura's old sneaker. |
-| DR. CONTI | Let me show you something. Every step you take in a flat, bendy sneaker, look what happens right here at the ball of your foot. | Dr. Conti flexes Laura's sneaker sharply upward at the toe box so the middle folds. |
-| DR. CONTI | Your toes have to bend sharply on every step. With swollen arthritic joints, that bend grinds them thousands of times a day. | Close-up on the folding crease across the sneaker forefoot. |
-| DAVE | And the laces? | Dave points to the tight lace-up front. |
-| DR. CONTI | Tight, narrow uppers press right against swollen joints, and lacing them tight across the top locks your foot into that squeeze all day. | Dr. Conti taps the narrow toe cap. |
-| DR. CONTI | Tell me, in the morning when you first step onto the floor, or after dinner when you stand up, how do your feet feel? Stiff? | Dr. Conti looks directly at Laura. |
-| LAURA | Yes. | Laura nods slowly. |
-| DR. CONTI | Like you are walking on rusty hinges? | Dr. Conti asks softly. |
-| LAURA | Yes, every morning. | Laura glances at Dave. |
-| DAVE | She limps around the kitchen for twenty minutes before coffee. | Dave chimes in softly. |
-| LAURA | Well, I'm 54. | Laura shrugs defensively. |
-| DR. CONTI | That is not why. That is what happens when stiff, swollen joints spend all day flexing inside flat, narrow shoes. | Dr. Conti shakes his head firmly. |
-| LAURA | Okay, so they're stiff. That's just arthritis, right? | Laura sighs. |
-| DR. CONTI | No. Now the part I do not like to say. You keep forcing swollen joints to bend hard on every step, and soon a short errand costs you the whole next day. First you skip the trip. Then you skip the walk with your husband. Then you sit on benches watching everybody else go ahead. | Dr. Conti speaks plainly, zero sugarcoating. |
-| LAURA | Then I'll just rest more and buy thicker cushion. | Laura bites her lip. |
-| DR. CONTI | Resting will not fix what your shoe does the moment you stand up. And thick flat foam still bends right across your toes. You need something that stops forcing those joints to bend so far. | Dr. Conti sets her old sneaker down. |
-| DAVE | Wait, what kind of shoe does that? | Dave leans in. |
-| DR. CONTI | A rocker midsole. | Dr. Conti writes on a small clinic notepad. |
-| LAURA | A rocker? Like a rocking chair? | Laura blinks, skeptical. |
-| DR. CONTI | A curved sole underneath. Instead of bending sharply over sore toe joints, it rolls your step forward from heel to toe so your joints bend far less. | Real b-roll: side-view diagram/footage of a curved rocker midsole rolling forward smoothly on pavement without creasing the toes. |
-| LAURA | You say that like it's Advil. You're telling me a curved sole makes the difference? | Laura crosses her arms, doubtful. |
-| DR. CONTI | Walk in flat shoes if you like. You do not need to take my advice. | Dr. Conti shrugs calmly. |
-| LAURA | No, wait. It's just that I already spent $165 on big thick-soled walking sneakers at home. Wore them for six weeks. Nothing changed. | Laura softens, frustrated by wasted money. |
-| DR. CONTI | One question. Look at the sole on those expensive sneakers. Was it flat across the bottom? | Dr. Conti holds up one finger. |
-| LAURA | Well, yeah. Thick foam, flat bottom, narrow at the front, laces up the top. | Laura describes her shoes. |
-| DR. CONTI | That is why you wasted six weeks. Thick flat foam bends right under your toes. And a narrow toe box squeezes swollen joints from both sides. | Dr. Conti tears the small sheet off his clinic notepad and hands it to Laura. |
-| LAURA | What is this? | Laura reads the handwritten note. |
-| DR. CONTI | Find this at home. First, a rocker midsole so arthritic joints bend less. Second, a roomy toe box for swollen joints. Third, elastic no-tie laces with a heel pull tab. No laces to tie, just pull the heel tab. | Close-up on the handwritten clinic note listing the three features clearly. |
-| LAURA | Can't you just sell me a pair here? | Laura looks up hopefully. |
-| DR. CONTI | I am a doctor, not a shoe shop. When you get home, find this. Do not settle for a flat lookalike. | Dr. Conti smiles warmly as he stands. |
-| CLERK | We've got comfort walkers right here. Thick soft foam, lace-up front, cheap price! | American big-box shoe store. A young clerk pulls a cheap generic sneaker box off a shelf in Aisle 4 (brand logo blurred). |
-| LAURA | Flat sole, folds right in half at the toes, narrow front, regular laces. That's the exact shoe that left me stranded in Rome. Never mind, Dave, let's try somewhere else. | Laura bends the clerk's shoe easily in half with two fingers and hands it back, disgusted. |
-| CLERK | It's all basically the same thing, ma'am. Foam in a sneaker. | The clerk shrugs as they walk out. |
-| DAVE | Well, ask my brother Mike. He's been a podiatrist for 12 years. | Kitchen at home in the US. Dave lays the Italian doctor's note on the kitchen island in front of his brother Dr. Mike (50s). |
-| LAURA | Rocker midsole, roomy toe box, no-tie laces with a heel pull tab. | Laura points down at the note. |
-| DR. MIKE | Who wrote this? | Mike reads the paper carefully, surprised. |
-| LAURA | A doctor at a clinic in Rome. | Laura sips her coffee. |
-| DR. MIKE | The Italian doctor's dead right. Most comfort sneakers sitting on store shelves are built flat and narrow. They bend right through your sore joints on every push-off. The brand I tell my own patients to get is ComfortWear Ortho Stretch Cushion Shoes. | Mike pulls up ComfortWear Ortho Stretch Cushion Shoes on his phone and sets a sample pair on the table. |
-| LAURA | ComfortWear? I've never tried them. | Laura picks up the shoe, looking closely at the curved sole underneath. |
-| DR. MIKE | Podiatrist-recommended. That curved rocker midsole rolls your step forward so sore toe joints bend less. Up front, a roomy toe box gives swollen joints space. | Close-up b-roll: side view of the ComfortWear Ortho Stretch Cushion Shoe rolling smoothly forward on a table, plus the roomy toe box up front. **On-screen callout: WIDE TOE-BOX.** |
-| DR. MIKE | And look at the top. Elastic no-tie laces with a heel pull tab. No laces to tie, just pull the heel tab. Miss any one of those, and walking still feels like a chore. It wasn't that your feet gave up on traveling, Laura. It was the flat, stiff shoes. | Close-up of fingers pulling the ComfortWear heel pull tab smoothly without tying laces. |
-| LAURA | Thank you, Mike. I'm ordering them right now. | Laura pulls out her phone, visibly relieved. |
-| DAVE | Nothing yet? | **IN-SCENE HEADLINE: Days Later.** Front hallway at home. Laura sits pulling on her ComfortWear Ortho Stretch Cushion Shoes by the heel tab. |
-| LAURA | Come on, it's been six days. Give it time. | Laura stands up smoothly, testing a few steps. |
-| DAVE | I know, I just hate seeing you worried. | Dave watches her walk down the hall. |
-| LAURA | I still feel a twinge for a second when I first get moving, just less every morning. | Laura heads out the front door onto the sunny sidewalk. |
-| DAVE | You're already back? | Two weeks later, Saturday morning kitchen. Dave walks downstairs in pajamas as Laura sets her keys on the counter in her ComfortWear shoes. |
-| LAURA | I'm back. Did two miles around the park and my toes aren't throbbing at all. | Laura pours coffee effortlessly, zero limp. |
-| DAVE | You always need the ice pack after half a mile. | Dave stares at her feet, amazed. |
-| LAURA | I know. I really thought limping out of bed was just what being 54 felt like. | Laura laughs softly. |
-| DAVE | Four hours at the botanical gardens and you didn't ask for a bench once. | Later that afternoon, outdoor stone garden path. Dave and Laura walk side by side, holding iced teas. |
-| LAURA | I actually don't remember the last time my toe joints felt locked up after walking. | Laura steps briskly along the stone path in her ComfortWear shoes. |
-| DAVE | I called our travel agent this morning about rebooking the rest of that Italy tour. | Dave pulls a printed itinerary from his jacket pocket. |
-| LAURA | Wait, what? | Laura stops, eyes wide. |
-| DAVE | Mike checked your range of motion on Tuesday. Said whatever those rocker shoes are doing, keep walking. | Dave smiles proudly. |
-| LAURA | This is amazing. Last month I couldn't cross a piazza. Now I'm walking miles while friends half our age are rubbing their feet on benches. | Laura beams, hugging Dave's arm. |
-| DAVE | Don't say that out loud to them. | Dave chuckles. |
-| LAURA | Tell them to go get stranded on cobblestones in Rome. | Laura laughs, then turns straight toward camera as the background softens onto real shoe footage. |
-| LAURA (to camera) | Women in their 50s wake up with stiff feet and blame age. Slow mornings, weekend trips leaving your toes throbbing for days. That's flat, narrow shoes forcing arthritic joints to bend on every step. Skip the cheap flat lookalikes. ComfortWear Ortho Stretch Cushion Shoes give you a rocker midsole, a roomy toe box, and no laces to tie, just pull the heel tab. They're 60% off sitewide with free shipping through December 31st, HSA/FSA eligible, and backed by a 30-day money-back guarantee. Try them with a 30-day money-back guarantee. | **IN-SCENE HEADLINE: 60% Off Sitewide + Free Shipping Through Dec 31 \| 30-Day Money-Back Guarantee \| HSA/FSA Eligible.** Real footage of ComfortWear Ortho Stretch Cushion Shoes in Black White, Burgundy, and White Blue rolling smoothly along pavement. |
+| LAURA (to camera) | A doctor in Italy told me something about my arthritic feet no American doctor ever had. We saved two years for our 25th anniversary in Rome, and two miles on cobblestones put me straight into an Italian clinic. | Laura (54) speaks directly to camera on a Roman street, holding a pair of Hokas (logo blurred), then cut to Laura and Dave walking past outdoor cafes. |
+| DAVE | Twenty-five years together, huh? | Dave (56) puts an arm around Laura as they stroll past tables, smiling. |
+| LAURA | Two years saving every spare dime for this trip. | Laura smiles tightly, trying to hide how stiff her steps are getting. |
+| DAVE | Should've come ten years ago. | Dave points excitedly toward a fountain ahead. |
+| LAURA | Let's just make it to the café corner. | Laura slows way down as her foot slides forward inside her sneaker on an uneven stone. |
+| DAVE | You said that three blocks ago. | Dave looks back, noticing she's falling behind. |
+| LAURA | Oh my God, stop! Dave, I can't! | Laura grabs Dave's forearm hard, lifting her right foot off the stones, eyes watering. |
+| DAVE | What's going on? You're white as a sheet. | Dave catches her shoulders, alarmed, as tourists walk around them. |
+| LAURA | Every time my foot presses forward, it feels like someone's shoving a hot needle straight into my toe joints. | Laura leans hard against a stone wall, staring down at her Hokas (logo blurred). |
+| DAVE | Where? Show me. | Dave kneels on the cobblestones beside her. |
+| LAURA | Right across here. Give me a second, I'll walk it off. | Laura tries one cautious step, gasps loudly, and collapses back against the wall. |
+| LAURA | Ow! I can't. My toes won't even push off. I just ruined our whole anniversary trip! | Laura covers her face with one hand, mortified and frustrated. |
+| DAVE | Hey, you didn't ruin anything. We're getting help right now. | Dave looks around urgently at the street signs. |
+| LAURA | Don't call an ambulance, Dave! Everybody's staring, please! | Laura grips his jacket sleeve, panicked. |
+| DAVE | Sweetheart, you can't even cross the street. Excuse me, does anyone speak English? Clinic? | Dave calls over to an Italian cafe waiter wiping a table. |
+| WORKER | Non parlo inglese. Clinic, avanti, signore. Right there. | The waiter points urgently two doors down toward a small medical clinic sign. |
+| LAURA | Tell them it's my joints. Every time my toes bend or press forward. | Dave supports Laura's weight as she limps through the clinic doors. |
+| NURSE | Sit down, take off the shoes. We look. | Bright tiled Italian clinic room. A nurse motions to the exam chair as Laura gingerly unlaces her sneakers. |
+| LAURA | My doctor at home took X-rays two months ago. Said it was mild arthritis, buy good cushioned sneakers. Look, these are Hokas! | Laura pulls her swollen, red foot out of the shoe, wincing. |
+| NURSE | Good money, bad shape for these joints. Look how swollen across here. Look how narrow the front is. | The nurse points to Laura's red, puffy toe joints and the tapered front of her Hoka (logo blurred). |
+| LAURA | I'm 54, everybody my age gets stiff feet. | Laura forces a weak laugh, trying not to cry. |
+| DR. CONTI | Good evening. I am Dr. Conti. I looked at your feet and your X-rays. | Quiet exam room. Dr. Conti (50s, calm, crisp white coat) steps in holding a clipboard. |
+| LAURA | Is it bad? Did I break something? | Laura sits up straight, gripping the paper on the exam table. |
+| DR. CONTI | No, nothing broken. Put those tight sneakers back on and go walk five more miles on cobblestones. | Dr. Conti gives a dry, deadpan smile, then pulls up a stool. |
+| DR. CONTI | Sit back. Tell me what you wear at home. Not just on holiday. | Dr. Conti sits calmly facing Laura and Dave. |
+| LAURA | I spent $165 on these Hokas for travel, and I've got $140 Brooks sitting in my closet at home. Everybody on Facebook swears by them. | Laura gestures toward her shoes on the floor. |
+| DR. CONTI | Yes, and both pairs left your toe joints looking like this. | Dr. Conti nods toward her swollen forefoot. |
+| LAURA | My doctor at home has never said one word about my Hokas or my Brooks. Just handed me ibuprofen and told me to walk less. | Laura shakes her head in disbelief. |
+| DR. CONTI | Your doctor at home has never looked at what those shoes actually do to swollen, arthritic toes. Look at your Hokas first. | Dr. Conti picks up Laura's Hoka (logo blurred) and points to the tapered toe front. |
+| DR. CONTI | The front narrows right where your swollen joints sit, squeezing them from both sides. Tight laces cinch down across the top, and soft foam inside squishes so your foot slides right forward into that narrow pinch. | Close-up on the tapered forefoot and tight laces across the top of the shoe. |
+| DAVE | What about the Brooks at home? | Dave asks, leaning forward. |
+| DR. CONTI | Regular running shoes like Brooks bend sharply across the toes on every push-off, forcing stiff arthritic joints to flex and grind thousands of times a day. | Real b-roll: a Brooks-style running shoe (logo blurred) bending sharply upward at the forefoot during a step. |
+| DR. CONTI | Tell me, in the morning when you first hit the floor, do your feet feel like rusty hinges? | Dr. Conti looks straight at Laura. |
+| LAURA | Yes. Every morning. | Laura glances at Dave, caught. |
+| DAVE | She limps around our kitchen for twenty minutes before she can make coffee. | Dave chimes in softly. |
+| LAURA | Well, I'm 54. | Laura shrugs helplessly. |
+| DR. CONTI | That isn't just being 54. Keep jamming swollen joints into narrow shoes or folding them flat mile after mile, and soon Rome isn't the only thing you skip. You skip the grocery store. You stay in the car while your husband walks the park. You sit out family trips watching everybody else move ahead. | Dr. Conti leans forward, completely serious. |
+| LAURA | Then I'll just stay off my feet more. | Laura bites her lip, shaken. |
+| DR. CONTI | You need all three things built into one shoe, not half the job. | Dr. Conti sets her Hoka down firmly and pulls out a small clinic notepad. |
+| DAVE | What three things? | Dave leans in. |
+| DR. CONTI | First, a curved rocker midsole that rolls your step forward so sore joints bend less. Second, a genuinely roomy toe box with a soft stretch-knit upper so swollen joints aren't squeezed. Third, elastic no-tie laces with a heel pull tab, so there's no tight lace pressure across the top. | Close-up on the clinic note listing the three features clearly. |
+| LAURA | Wait, you're telling me one shoe puts all of that together? | Laura blinks, skeptical. |
+| DR. CONTI | Keep squeezing your toes in Hokas or folding them in Brooks if you want. Nobody forces you to listen. | Dr. Conti shrugs calmly. |
+| LAURA | No, I want to listen. I'm just sick of wasting money I don't have on shoes that leave me stuck in a clinic. | Laura's voice cracks slightly. |
+| DR. CONTI | Take this list home. Do not settle for a narrow sneaker or a cheap flat lookalike. | Dr. Conti tears off the sheet and hands it to Laura, smiling warmly as he stands. |
+| CLERK | Right here, ma'am! Thick plush foam, lace-up front, half the price of Hokas! | Back in the US, a big-box shoe store aisle. A clerk holds out a generic sneaker box (logo blurred). |
+| LAURA | Folds right across the toes, narrow front, regular laces. That's the exact trap that left me stranded in Rome. Come on, Dave, let's go. | Laura folds the store shoe in half with two fingers and hands it straight back, disgusted. |
+| CLERK | It's all just foam in a sneaker, lady! | The clerk shrugs as Laura and Dave walk out the door. |
+| DAVE | Ask my brother Mike. He's been a podiatrist for twelve years. | Laura and Dave's kitchen at home. Dave slides Dr. Conti's note across the table to his brother Dr. Mike (50s). |
+| LAURA | Rocker midsole, roomy stretch-knit toe box, no-tie laces with a heel pull tab. | Laura points down at the paper. |
+| DR. MIKE | Who wrote this? | Mike reads the paper carefully, eyebrows raised. |
+| LAURA | A doctor at a clinic in Rome after my trip turned into a nightmare. | Laura leans on the counter, tired. |
+| DR. MIKE | That Italian doctor nailed it. Brooks bend your toes too far, and Hokas still squeeze swollen joints up front with tight laces. What you want are ComfortWear shoes. | Mike sets a pair of ComfortWear Ortho Stretch Cushion Shoes on the table beside his phone. |
+| LAURA | ComfortWear shoes? Never heard of them. | Laura picks one up, turning it sideways to look at the curved sole and soft knit front. |
+| DR. MIKE | Podiatrist-recommended. You get a curved rocker midsole that rolls your step so arthritic joints bend less, plus a roomy toe box with a soft stretch-knit upper that gives space to swollen joints. And elastic no-tie laces with a heel pull tab. No laces to tie, just pull the heel tab. | Real b-roll: side view of the ComfortWear Ortho Stretch Cushion Shoe rolling smoothly forward on a table, fingers pressing the roomy stretch-knit toe box, and pulling the heel tab cleanly. |
+| LAURA | It wasn't that my traveling days were over. It was the wrong shoes. Thank you, Mike, I'm ordering them tonight. | Laura grabs her phone, relieved and hopeful. |
+| DAVE | How do they feel so far? | Front hallway at home, days later. Laura sits pulling her ComfortWear shoes on by the heel tab. |
+| LAURA | They roll right forward when I step, and my toes finally have room up front. | Laura stands up smoothly and walks down the hall without wincing. |
+| DAVE | Wait, you're back already? | First Saturday morning. Dave comes down into the kitchen in a bathrobe and sees Laura pouring coffee in her ComfortWear shoes. |
+| LAURA | Walked two miles around the park before you even woke up. | Laura smiles bright, zero limp. |
+| DAVE | You didn't grab the ice pack? Usually half a mile puts you on the couch! | Dave stares down at her shoes, stunned. |
+| LAURA | I really thought limping out of bed was just what being 54 felt like. | Laura laughs softly, hugging her coffee mug. |
+| DAVE | Four hours walking the outdoor market and you didn't ask for a bench once. | Later that afternoon. Dave and Laura stroll down a lively outdoor stone market path holding iced coffees. |
+| LAURA | I can't remember the last time I walked all afternoon without my toe joints flaring up. | Laura walks briskly beside him in her ComfortWear shoes. |
+| DAVE | Good, because I just booked us a make-up weekend in Italy next fall. | Dave pulls a printed flight confirmation out of his jacket pocket. |
+| LAURA | Dave, are you serious?! | Laura stops, eyes wide, grabbing his arm. |
+| DAVE | Now you can actually finish that piazza walk. | Dave grins proudly as she laughs and hugs him. |
+| LAURA (to camera) | Women in their 50s wake up with stiff, aching feet and think getting older means sitting on benches while everybody else walks ahead. I spent $165 on Hokas and $140 on Brooks, and between narrow toe fronts, tight laces, and soles that bent right across my toes, my arthritic feet still flared up. ComfortWear shoes combine a curved rocker midsole that rolls your step forward with a roomy stretch-knit toe box and no laces to tie, just pull the heel tab. Right now they're 60% off sitewide with free shipping through December 31st, HSA/FSA eligible, and backed by a 30-day money-back guarantee. Try them for yourself. | Laura speaks straight to camera from her porch, cutting to real footage of ComfortWear Ortho Stretch Cushion Shoes in Black White, Burgundy, and White Blue rolling smoothly along pavement. |
 | END CARD | | 60% off with 30-day money-back guarantee, HSA/FSA eligible |
 
-## Ad 4: Claire's Thanksgiving Divorce & the Secret Company (Bunions)
+## Ad 4: Claire's Thanksgiving Divorce & the Credit Union Reversal (Arthritis in the Feet)
 
 ### Strategist's Note
 
 - **Reference:** https://stefanbrain.com/swipes/brands/0188ae05-9f73-4523-a246-ddb40bfe9adc?ad=bb12e74d-0b98-4b7d-b4cc-732f0fa9c259 (BioRoot Labs "Meredith, divorced at Thanksgiving")
-- **Angle:** A 54-year-old woman humiliated by her ex-husband's family who secretly built a $40M company, struggling with painful bunions even after sizing up twice, who discovers that sizing up still squeezes the bump and switches to a roomy toe box with a stretch-knit upper that gives over the bunion.
+- **Angle:** An ordinary 54-year-old woman on Facebook, a longtime credit union loan officer whose husband of 30 years dumps her at Thanksgiving while his family's struggling plumbing shop begs her branch to renew their loan. Her arthritic feet throb even in Hokas and Brooks until a coworker shows her why narrow fronts and bendy soles hurt sore, swollen toe joints, versus a roomy stretch-knit toe box, curved rocker midsole, and no-tie laces.
 - **Intended Landing Page:** comfortorthowear.com Ortho Stretch Cushion Shoe product and holiday sale page (60% off sitewide + free shipping through December 31, 30-day money-back guarantee, HSA/FSA eligible).
 - **How to Produce:**
-  - **Casting:** Real actors only. Claire (54, sharp, composed, relatable woman in her 50s), ex-husband Victor (56), girlfriend Chloe (30s-40s), Victor's mother/family at Thanksgiving, doctor (50s), business partner/friend Nadia (54, wearing ComfortWear Ortho Stretch Cushion Shoes in All Black or Burgundy), daughter Megan (24), lobby receptionist/woman (40s).
-  - **Settings:** Warm family Thanksgiving dining room, sleek office / mediation room, modern doctor's exam room, upscale cafe counter, Claire's bright sunlit entryway and staircase, modern glass boardroom.
-  - **B-Roll & Visuals:** Real footage of ComfortWear Ortho Stretch Cushion Shoes: top-down shot showing toes spreading comfortably inside the roomy toe box, fingers gently pressing the soft stretch-knit upper outward right where a bunion bump sits, side-by-side comparison with a tapered/pointed shoe (competitor logo blurred), and the Week 1 entryway check showing zero red rub mark on the side of the foot. Feature callout on screen only when named: WIDE TOE-BOX. Deliver 9:16 with readable on-screen text inside Meta's safe zone, never one word at a time. Never lead with the arch or claim to shrink/correct bunions.
-  - **Music:** Match the reference's dramatic beat: tense dramatic strings at Thanksgiving and the coffee insult, reflective piano at the doctor and Nadia's reveal, brisk triumphant build from Week 1 through the boardroom reveal.
+  - **Format & Video Director Rules:** Generated as an AI drama video via Video Director, paired with real footage of ComfortWear Ortho Stretch Cushion Shoes where product is shown. Spoken captions and the end card only, with zero in-scene headlines and zero feature callout overlays. Say "ComfortWear shoes" in all spoken dialogue. Blur all competitor shoe logos on screen (Hokas, Brooks).
+  - **Casting:** Claire (54, relatable everyday woman, senior loan officer at a local credit union), ex-husband Victor (56), younger girlfriend Chloe (30s-40s), Victor's mother and brother at Thanksgiving, doctor (50s), coworker Nadia (54), daughter Megan (24), lobby receptionist (40s).
+  - **Settings:** Family Thanksgiving dining room, neighborhood doctor's exam room, cozy cafe near the credit union, Claire's modest duplex kitchen and porch steps, credit union conference room and lobby.
+  - **B-Roll & Visuals:** Clear side-profile shot of ComfortWear Ortho Stretch Cushion Shoes rolling smoothly forward so sore toe joints bend less, roomy stretch-knit toe box shot for swollen joints, and fingers pulling the heel tab with elastic no-tie laces. Side-by-side comparison showing Brooks bending sharply across the toes and Hokas narrowing across swollen forefoot joints (logos blurred). Deliver 9:16 with spoken captions inside Meta's safe zone.
+  - **Music:** Tense dramatic strings at Thanksgiving and the diner insult, grounded emotional piano at the doctor and Nadia's reveal, brisk confident lift through Day 1 and the Friday loan-meeting reveal.
 
 ### 3 Alternate Cold Opens
 
 1. **Cold Open 1 (Coffee-Carrying Insult - Matches Reference)**
-   - **In-Scene Headline:** 54, Dumped at Thanksgiving, and Mocked for My Shoes
-   - **Opening Scene:** Upscale cafe lobby. Claire (54) walks slowly holding two coffee cups, wearing oversized clunky sneakers. Victor's girlfriend Chloe smirks as she passes.
+   - **Opening Scene:** Credit union lobby cafe. Claire (54) walks slowly holding two paper coffee cups in Hokas (logo blurred). Victor's girlfriend Chloe smirks as she passes.
    - **Lines:**
-     - CHLOE: "Look at you, Claire, running coffee errands now. Maybe buy shoes that fit."
-     - CLAIRE (VO): "She had no idea I owned the company her family was begging for money, or what was about to happen to my bunions."
+     - CHLOE: "Look at you, Claire, carrying coffee errands now. Maybe buy shoes that don't make you limp."
+     - CLAIRE (VO): "She had no idea I was the loan officer her family's shop was begging to bail them out, or what I was about to find for my arthritic feet."
 
 2. **Cold Open 2 (The Ground-Floor Insult - Matches Reference Alternate Cut)**
-   - **In-Scene Headline:** "Ground Floor Only. Better for Your Feet."
-   - **Opening Scene:** Conference room table during divorce mediation. Chloe slides a condo flyer across the table with a smug smile. Cut straight to Claire striding briskly up 40 courthouse steps in ComfortWear shoes while Victor waits by the lobby.
+   - **Opening Scene:** Cafe counter. Chloe slides a cheap rental flyer across the table with a smug smile. Cut straight to Claire walking briskly into the credit union conference room in ComfortWear shoes while Victor stares from his chair.
    - **Lines:**
-     - CHLOE: "We picked a ground-floor condo for you. Easier on your feet."
-     - CLAIRE (VO): "My husband's new girlfriend said that to me during our divorce. Later, I walked straight up forty courthouse steps while he waited by the lobby."
+     - CHLOE: "We found a ground-floor apartment for you. Easier on your arthritic feet."
+     - CLAIRE (VO): "My husband's new girlfriend said that to me when he left me at Thanksgiving. Not long after, I walked straight into my conference room without a limp while his family begged me to save their shop."
 
-3. **Cold Open 3 (The Week-1 Bunion Proof - Matches Reference Variant)**
-   - **In-Scene Headline:** One Week After Sizing Up Failed Me
-   - **Opening Scene:** Claire sits on her entryway bench pulling off her shoe and sock, looking closely at the side of her big toe in shock. Cut straight into the Thanksgiving confrontation.
+3. **Cold Open 3 (The Hokas & Brooks Wake-Up - Matches Reference Variant)**
+   - **Opening Scene:** Claire sits on her living room couch unlacing her Hokas (logo blurred), wincing as she rubs her swollen, stiff toe joints. Cut straight into Thanksgiving dinner.
    - **Lines:**
-     - CLAIRE (to camera): "For four years, every shoe left a raw red blister burning on my bunion. One week after my husband left me at Thanksgiving, I walked three miles without a single red mark on my foot."
+     - CLAIRE (to camera): "I spent $165 on Hokas and $140 on Brooks, and my arthritic feet still felt like grinding gravel after one grocery trip. Then my husband dumped me at Thanksgiving and told me I was too old to keep up."
 
-Note for editor: Cold Open 1 sits in Row 1 of the script below. To test Cold Opens 2 or 3, swap them into Row 1 and drop straight into the Thanksgiving scene.
+Note for editor: Cold Open 1 sits in Row 1 of the script below. To test Cold Opens 2 or 3, swap them into Row 1 and bridge straight into the Thanksgiving scene.
 
 ### Script
 
 | Speaker | Script | Visual |
 |---|---|---|
-| CHLOE | Look at you, Claire, running coffee errands now. Suits you. | **IN-SCENE HEADLINE: 54, Dumped at Thanksgiving, and Mocked for My Shoes.** Upscale cafe lobby. Claire (54) walks stiffly carrying two coffee cups. Chloe (30s) smirks right past her. |
-| CLAIRE (VO) | She had no idea I owned the company her family was begging for money, or what was about to happen to my bunions. | Close-up on Claire's calm expression as Chloe walks off, cutting straight back to Thanksgiving dinner. |
-| VICTOR | Since everybody's here, Claire and I are done. | Formal Thanksgiving dining room. Victor (56) stands at the head of the table and slides divorce papers past the turkey platter toward Claire. |
-| CHLOE | Your copy. | Chloe leans in from the side doorway, dropping a folder on the table. |
-| VICTOR'S MOM | Finally! Welcome to the family, sweetheart. | Victor's mother hugs Chloe while Claire stares calmly at the papers. |
-| VICTOR'S BROTHER | Chloe's uncle is introducing us to new investors next week. That should finally save our company. | Victor's brother raises a glass at the table, relieved. |
-| CLAIRE | Victor, there's something you should know. | Claire starts to reach for her phone on the table. |
-| VICTOR | Drop it, Claire. Tonight isn't about you. | Victor waves her off without looking at her. |
-| CLAIRE (VO) | That Thanksgiving, my husband of 32 years handed me divorce papers. What he didn't know was I'd just built a 40-million-dollar firm, and his family's failing business was about to beg me for a lifeline. | Claire sits in the back of a quiet town car looking out the window. |
-| CLAIRE (VO) | I married into that family at 22. I gave them everything, and still no one accepted me. They always wanted Chloe instead of me, so I built something of my own. | Montage: Claire signing contracts in a sleek private office late at night. |
-| NADIA | The wire cleared this morning. Should we announce it? | Bright modern office. Business partner Nadia (54) steps in holding a tablet. |
-| CLAIRE | No, not until the hearing. Mediation in four weeks, the final hearing in seven. | Claire signs a document calmly, then glances down at her aching feet. |
-| CLAIRE (VO) | Seven weeks, then I never have to see him again. Thirty-two years of giving everything to that family and to my company. Now it was my turn to take care of me. | Claire walks into a bright new townhouse, unpacked boxes around her. |
-| CLAIRE (VO) | Three weeks in: a new house, a trainer, two physios, a chef. I'm 54, and I still took the stairs one at a time because my bunions throbbed in every shoe I owned. | Claire holds the stair railing, stepping slowly in oversized sneakers. |
-| DOCTOR | Bunions are just normal for your age, Claire. Size up half a size, wear wider flats, take ibuprofen, and we'll manage it. | Doctor's exam room. Doctor (50s) taps a tablet without looking closely at her foot. |
-| CLAIRE | I already sized up twice! My heel slips right out the back while the front still squeezes the bump like a vise. | Claire gestures toward her foot, frustrated. |
-| CHLOE | Look at you, Claire, running coffee errands now. Suits you. | Upscale lobby cafe. Claire holds two coffees while waiting for Nadia. Chloe and Victor walk up smugly. |
-| CHLOE | I'm so sorry, she must be exhausting to assist. | Chloe smiles sarcastically at Nadia beside Claire. |
-| VICTOR | See you at mediation. | Victor smirks as he and Chloe walk out the glass doors. |
-| NADIA | Say the word and I'll tell them who you are. | Nadia watches them leave, ready to march after them. |
-| CLAIRE | No. Let them talk. | Claire sets the coffees down on a small bistro table and rubs the side of her big toe through her shoe. |
-| NADIA | This was me four years ago, hiding under tables in house slippers because every pair of shoes rubbed my bunions raw. | Nadia sits across from Claire and pulls an old photo up on her phone. |
-| NADIA | Same sized-up sneakers, same "wide" dress flats, same X-ray telling me everything's fine. It wasn't fine. Every regular shoe tapers inward right at the front. | **IN-SCENE HEADLINE: Sizing Up Gives the Same Squeeze Up Front.** Cut to real b-roll: a narrow/tapered sneaker pressing right against the side of a foot (logo blurred). |
-| NADIA | When you buy a bigger size, all you get is extra length in the toe and a sloppy heel. The front still forces your toes inward and rubs straight across that bone bump. | Nadia draws a quick tapered shape on a cafe napkin, then shakes her head. |
-| NADIA | You can't break in a narrow toe box over a bunion, Claire. You have to stop squeezing the bump. | Close on Claire listening intently. |
-| CLAIRE | "We'll manage it." That's what the doctor told me. | Claire sighs, remembering the exam room. |
-| CLAIRE | Two physios, a closet full of sized-up shoes, and you hand me another pair of sneakers? | Claire looks skeptically at the shoe bag Nadia pulls from beside her chair. |
-| NADIA | Money didn't fix mine either. Those shoes squeeze. These give. Week one, check the side of your foot when you take them off. | Nadia pulls out a pair of ComfortWear Ortho Stretch Cushion Shoes (Burgundy) and sets them on the table. |
-| NADIA | ComfortWear Ortho Stretch Cushion Shoes. Podiatrist-recommended. Look up front: a genuinely roomy toe box so your toes can spread naturally, with a soft stretch-knit upper that actually gives right over the bump. | Real b-roll: top-down shot of toes spreading freely inside the ComfortWear toe box, then fingers pressing the stretch-knit upper outward over the bunion spot. **On-screen callout: WIDE TOE-BOX.** |
-| NADIA | Slip them on every morning. Watch week one when you take them off at night. That angry red rub mark on your bunion is gone. | Nadia slides the shoes across to Claire. |
-| MEGAN | Morning one, Mom. | Claire's sunlit foyer. Daughter Megan (24) hands her a coffee mug as Claire slips into her ComfortWear shoes. |
-| CLAIRE | Morning one. | Claire stands up, gently pressing the soft stretch-knit over her bunion, surprised by the instant room. |
-| CLAIRE | Just like Nadia said. First week walking all day, and not even a red mark on my bunion. | **IN-SCENE HEADLINE: Week 1: Zero Red Rub Marks After a Full Day.** Entryway bench. Claire slips off one shoe and sock after errands and checks the side of her foot, smiling wide. |
-| MEGAN | Mom! You're walking the whole house without stopping once! | Later that month. Megan stares from the kitchen as Claire carries a storage box briskly across the hallway. |
-| CLAIRE | And not a single sore spot on my feet. | Claire winks from the doorway. |
-| VICTOR | We'll offer you the ground-floor condo. Zero steps. Easier on those feet. | Week 4, mediation table. Victor pushes a flyer across the table with a smirk while Chloe checks her nails. |
-| VICTOR'S LAWYER | The bank pulled their credit. If Crestwood Ventures doesn't invest by Friday, the family company is done. | Whispered aside across the hall, visible through glass as Claire packs her briefcase calmly. |
-| CLAIRE | See you at the hearing. | Claire walks cleanly out the door in her ComfortWear shoes without a limp. |
-| VICTOR | Wait, since when do you take the steps? Where's your limp? | Final hearing, courthouse exterior. Victor waits near the ground-floor doors as Claire strides effortlessly past him up the stone steps. |
-| CHLOE | There she is. | Boardroom glass doors, Crestwood Ventures. Chloe spots Claire walking down the hall. |
-| VICTOR | Excuse me, is Claire here yet? Wait, why is she in here? | Inside the sunlit boardroom, Victor and his family stand holding pitch binders as Claire steps to the head of the table. |
-| CLAIRE | Hi, Victor. | Claire sits comfortably in the leather chair at the head of the table. |
-| NADIA | Victor, she's the founder of Crestwood Ventures. The company you've been begging for money. | Nadia steps in beside Claire, smiling coolly. Victor's jaw drops. |
-| VICTOR | Claire, why didn't you tell me? | Victor stammers, clutching his binder. |
-| CLAIRE | I tried telling you at Thanksgiving. You told me tonight wasn't about me, so I stayed quiet. | Claire closes her folder smoothly. Cut to the building lobby moments later as Claire walks toward the exit. |
-| LOBBY WOMAN | Excuse me, I saw you limping through here a few weeks ago. How are you walking like that? | Lobby receptionist/woman (40s) steps out from behind the desk, genuinely stunned. |
-| CLAIRE | Regular shoes squeeze your toes together and rub raw on your bunion, even when you size up. You need a roomy toe box with a stretch-knit upper that actually gives over the bump. | Claire smiles warmly, glancing down at her ComfortWear Ortho Stretch Cushion Shoes. |
-| LOBBY WOMAN | You're barely even favoring that foot anymore. | The woman looks amazed. |
-| CLAIRE | I walk every night now. | Claire nods happily. |
-| LOBBY WOMAN | What are those called? | The woman asks, leaning in to look at her shoes. |
-| CLAIRE (to camera) | ComfortWear Ortho Stretch Cushion Shoes. A roomy toe box and a soft stretch-knit upper that gives right over the bump. Right now they're 60% off sitewide with free shipping through December 31st, HSA/FSA eligible, and backed by a 30-day money-back guarantee. | **IN-SCENE HEADLINE: 60% Off Sitewide + Free Shipping Through Dec 31 \| 30-Day Money-Back Guarantee \| HSA/FSA Eligible.** Real footage of ComfortWear Ortho Stretch Cushion Shoes in Burgundy, Black White, and Grey Pink. |
+| CHLOE | Look at you, Claire, carrying coffee errands now. Maybe buy shoes that don't make you limp. | Credit union lobby cafe. Claire (54) walks stiffly carrying two coffee cups in Hokas (logo blurred). Chloe (30s) smirks right past her. |
+| CLAIRE (VO) | She had no idea I was the loan officer her family's shop was begging to bail them out, or what I was about to find for my arthritic feet. | Close-up on Claire's calm expression as Chloe walks off, cutting straight back to Thanksgiving dinner. |
+| VICTOR | Since everybody's here, Claire and I are done. | Family Thanksgiving dining room. Victor (56) stands at the head of the table and slides divorce papers past the turkey platter toward Claire. |
+| CHLOE | Your copy. | Chloe steps in from the hallway, dropping a folder on the table. |
+| VICTOR'S MOM | Finally! Welcome to the family, sweetheart. | Victor's mother hugs Chloe while Claire stares steadily at the papers. |
+| VICTOR'S BROTHER | Chloe's uncle knows somebody at First Valley Credit Union. Our shop's loan renewal goes through Friday and saves the business. | Victor's brother raises a glass at the table, grinning with relief. |
+| CLAIRE | Victor, there's something you should know. | Claire starts to speak up across the table. |
+| VICTOR | Drop it, Claire. Tonight isn't about you. | Victor waves her off without even looking at her. |
+| CLAIRE (VO) | Thirty years of marriage, working overtime so his family's plumbing shop could pay its bills, and he dumped me at Thanksgiving. What he didn't know was I'm the senior loan officer at First Valley Credit Union, the exact bank deciding whether their shop stays open Friday. | Claire packs her small suitcase in her bedroom, calm and hurt. |
+| CLAIRE (VO) | I moved into a modest duplex, started physical therapy, and bought the sneakers everyone on Facebook raves about, Hokas and Brooks. | Claire walks slowly into her cozy duplex living room carrying a small box of kitchen plates. |
+| CLAIRE (VO) | I'm 54, and I still grabbed the porch railing one step at a time because my arthritic feet locked up by noon. | Claire grips the handrail outside her front door, taking each step slowly in Hokas (logo blurred). |
+| DOCTOR | Arthritis in your toe joints is just normal at 54, Claire. Take ibuprofen, wear softer sneakers, and stay off your feet when they ache. | Neighborhood doctor's exam room. Doctor (50s) glances at her chart without looking closely at her shoes. |
+| CLAIRE | I spent $165 on Hokas and $140 on Brooks! Why does every step still hurt? | Claire points down at her sneakers, frustrated and exhausted. |
+| CHLOE | Still limping, Claire? Better ask for a ground-floor desk at work. | Neighborhood cafe near the credit union. Claire sits with coworker Nadia (54) as Chloe and Victor stroll past the booth smugly. |
+| VICTOR | We'll send you a card when our loan clears Friday. | Victor smirks as he and Chloe walk out the glass doors. |
+| NADIA | Say the word and I'll tell them who's signing off on their loan Friday. | Nadia watches them leave, ready to march out after them. |
+| CLAIRE | No. Let them talk. | Claire rubs the stiff, swollen joints across the front of her foot under the table. |
+| NADIA | This was me two years ago, stuck on the bleachers while everybody else walked the fairgrounds because my arthritic feet throbbed in every pair of shoes I owned. | Nadia shows an old photo on her phone. |
+| NADIA | I bought Brooks and Hokas too. Here's why neither one helped. Regular running shoes like Brooks bend sharply right across your toes on every step, forcing stiff arthritic joints to flex and grind. | Cut to real b-roll: a Brooks-style sneaker (logo blurred) flexing sharply right across the forefoot. |
+| NADIA | And narrow sneakers like Hokas squish inside so your foot slides forward into a tight front that squeezes swollen toe joints from both sides, with laces cinched down on top. | Close-up on a narrow tapered sneaker front and tight laces across the instep (logo blurred). |
+| CLAIRE | Physical therapy, a closet full of pricey sneakers, and you're handing me another pair? | Claire eyes the shoe bag Nadia lifts from beside her chair, skeptical. |
+| NADIA | Those shoes bend your joints or pinch them. ComfortWear shoes solve all three at once. | Nadia pulls out a pair of ComfortWear Ortho Stretch Cushion Shoes (Burgundy) and sets them on the table. |
+| NADIA | Podiatrist-recommended. You get a roomy toe box with a soft stretch-knit upper so swollen joints aren't squeezed, plus a curved rocker midsole that rolls your step forward so sore joints bend less. | Real b-roll: fingers gently pressing the roomy stretch-knit toe box, and side-profile shot of the ComfortWear Ortho Stretch Cushion Shoe rolling smoothly forward. |
+| NADIA | And elastic no-tie laces with a heel pull tab. No laces to tie, just pull the heel tab. Wear them to work tomorrow and see how your feet feel walking to your car at five o'clock. | Close-up of fingers pulling the heel tab smoothly. |
+| MEGAN | Day one, Mom. | Claire's modest kitchen. Daughter Megan (24) hands her a coffee mug as Claire pulls her ComfortWear shoes on by the heel tab. |
+| CLAIRE | Day one. | Claire stands up and takes a step, surprised by how smoothly the sole rolls forward and how open the front feels. |
+| CLAIRE | Just like Nadia said. Full shift on my feet, and my toe joints didn't lock up once walking to the car. | Entryway at 5 p.m. Claire walks inside carrying a grocery bag, smiling wide as she looks down at her ComfortWear shoes. |
+| MEGAN | Mom! You haven't touched that porch railing in days! | Days later. Megan watches from the porch doorway as Claire walks briskly up the steps carrying laundry. |
+| CLAIRE | Wait till Friday. | Claire winks from the front door. |
+| VICTOR | If First Valley doesn't renew this loan today, the bank shuts our doors Monday. | Friday morning, First Valley Credit Union conference room. Victor, his brother, and Chloe sit anxiously clutching their shop's loan folder. |
+| VICTOR | Claire? How are you walking like that, and why are you sitting in the director's chair? | The conference room door opens. Claire walks briskly across the floor in her ComfortWear shoes with zero limp and sits at the head of the table. |
+| NADIA | Victor, she's the senior loan officer at First Valley Credit Union. The one deciding on your shop's loan today. | Nadia steps in beside Claire, smiling coolly. Victor's jaw drops. |
+| VICTOR | Claire, why didn't you tell me? | Victor stammers, clutching his folder. |
+| CLAIRE | I tried telling you at Thanksgiving. You told me tonight wasn't about me, so I stayed quiet. | Claire opens the loan folder calmly. Cut to the credit union lobby later as Claire walks toward the exit. |
+| LOBBY WOMAN | Excuse me, I saw you limping through here last month. How are you walking like that? | Lobby receptionist (40s) steps out from behind the desk, genuinely stunned. |
+| CLAIRE | I stopped squeezing swollen arthritic toes into Hokas or folding them in Brooks. ComfortWear shoes give you a roomy stretch-knit toe box, a curved rocker midsole that rolls your step forward so sore joints bend less, and no laces to tie, just pull the heel tab. | Claire smiles warmly, glancing down at her ComfortWear shoes. |
+| LOBBY WOMAN | And no tight laces pressing down all morning? | The woman nods, listening closely. |
+| CLAIRE (to camera) | Not anymore. Right now ComfortWear shoes are 60% off sitewide with free shipping through December 31st, HSA/FSA eligible, and backed by a 30-day money-back guarantee. | Claire speaks straight to camera, cutting to real footage of ComfortWear Ortho Stretch Cushion Shoes in Burgundy, Black White, and Grey Pink. |
 | LOBBY WOMAN | I'm ordering right now. | Lobby woman pulls out her phone, smiling. |
 | END CARD | | 60% off with 30-day money-back guarantee, HSA/FSA eligible |
 
