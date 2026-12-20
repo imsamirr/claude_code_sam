@@ -7,9 +7,9 @@
 **What's new:** Wade, 53, Knoxville TN, and Lloyd, 81; the diligent routine listed proudly (pill box, groceries, every cleaner on the shelf, a $30 Amazon pod dead in three weeks); denture stomatitis diagnosed by Lloyd's doctor, antifungal clears it and it comes back; Iinuma 2015 and O'Donnell 2016 (dentures, elderly); messenger: a sterile-processing tech in the pharmacy pickup line ("You're cleaning the wrong layer"). Hook: guilt confession. Payoff: Lloyd eats the Sunday pot roast and asks for more gravy.
 **Format:** static image + long primary text (main cell, 8–12k)
 **DR tags:** awareness=solution · lead=story · belief="I was cleaning the wrong layer: the yeast lives inside the plate, and only 42,000 Hz + UV-C reaches it" · problem_mechanism=Candida in acrylic pores re-seeds the palate · solution_mechanism=42,000 Hz + medical-grade UV-C, tap water · messenger=lay (hospital sterile-processing tech) · proof=doctor's diagnosis + 2 studies, brown water, 6 of 7 lab test · offer=40% off $99.95 + free travel bag + free dental case, 120-day guarantee · narrator=witness
-**Scorecard:** 19/20 (hook 2, awareness 2, one belief 2, mechanism 2, proof 2, objections 2, enemy/price inversion 2, payoff 2, offer/close 2, line craft 1: the headline credits the cleaner with stopping the burn). Graded by Claude.
+**Scorecard:** 19/20 (hook 2, awareness 2, one belief 2, mechanism 2, proof 2, objections 2, enemy/price inversion 2, payoff 2, offer/close 2, line craft 1: the doctor and pharmacy-line scenes carry a lot of setup before the trial). Graded by Claude.
 **Measured:** `8,709 chars, 1,548 words, 128 paras, 10 w/para, 55% short paras, 8.6 w/sent, grade 3.7, 7 min read, P.S. 2 brand@66% (story 5,715 / pitch 2,994)`
-**Headline:** This ultrasonic cleaner stopped my dad's denture burn after cheap pods failed
+**Headline:** My dad brushed and soaked his dentures every day until this ultrasonic cleaner turned the tap water brown
 **CTA:** Learn More
 **Landing page:** TBD
 **Images (4):**

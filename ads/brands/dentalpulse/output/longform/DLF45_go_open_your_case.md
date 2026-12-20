@@ -190,7 +190,7 @@ Tap water only. No tablets, no harsh chemicals, no monthly subscription.
 
 Those 42,000 tiny implosions every second blast the white film out of the bite grooves without scratching the plastic.
 
-Then the medical-grade UV-C light eliminates 99.9% of bacteria in that same 5-minute cycle.
+Together, the 42,000 Hz ultrasonic waves and medical-grade UV-C light eliminate 99.9% of bacteria in that same 5-minute cycle.
 
 I want to be totally straight about one thing.
 

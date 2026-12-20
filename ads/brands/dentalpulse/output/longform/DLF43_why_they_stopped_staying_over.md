@@ -7,7 +7,7 @@
 **What's new:** Marlys, 67, Dubuque IA; her son's family drives three hours home the same night for two years; granddaughter Hazel, 8: "Because the glass by your bed smells, Grandma."; the daughter-in-law's gentle phone call; messenger: her neighbor, retired hospital central-supply worker (ultrasonic tanks for 30 years); partial-clasp plaque research. Hook: the change noticed before it's explained. Payoff: New Year's Eve, three sleeping bags on the floor, Hazel asleep in Grandma's room.
 **Format:** static image + long primary text (main cell, 8–12k)
 **DR tags:** awareness=unaware · lead=story · belief="My nightstand glass and tablets never reached the film in the pores and around the clasps; 42,000 Hz + UV-C in tap water does" · problem_mechanism=film in acrylic pores and around partial clasps · solution_mechanism=42,000 Hz + medical-grade UV-C, tap water · messenger=lay (retired central-supply neighbor) · proof=brown water, 6 of 7 lab test, partial-clasp study · offer=40% off $99.95 + free travel bag + free dental case, 120-day guarantee · narrator=self
-**Scorecard:** 18/20 (hook 2, awareness 2, one belief 2, mechanism 2, proof 2, objections 2, enemy/price inversion 1: no dollar inversion, payoff 2, offer/close 2, line craft 1: "No harsh tablets eating at metal clasps" and the clasp-safety answer rest on the neighbor's word, not a product fact). Graded by Claude.
+**Scorecard:** 18/20 (hook 2, awareness 2, one belief 2, mechanism 2, proof 2, objections 2, enemy/price inversion 1: no dollar inversion, payoff 2, offer/close 2, line craft 1: the clasp-safety answer rests on the neighbor's word, not a product fact). Graded by Claude.
 **Measured:** `8,209 chars, 1,452 words, 126 paras, 11 w/para, 57% short paras, 10.5 w/sent, grade 4.9, 6 min read, P.S. 3 brand@61% (story 4,981 / pitch 3,228)`
 **Headline:** What One 5-Minute Ultrasonic Cleaner Cycle Pulled Off My Partial
 **CTA:** Learn More
@@ -15,7 +15,7 @@
 **Images (4):**
 - **A** (`images/DLF43_A.jpg`): main · before · Marlys folding a child's sleeping bag in winter daylight, looking at the window
 - **B** (`images/DLF43_B.jpg`): problem · the glass by the bed: denture in cloudy water on the nightstand
-- **C** (`images/DLF43_C.jpg`): evidence · the neighbor explaining with a small steel ultrasonic basket (image shows a man; the copy's neighbor is a woman)
+- **C** (`images/DLF43_C.jpg`): evidence · the neighbor explaining with a small steel ultrasonic basket
 - **D** (`images/DLF43_D.jpg`): after · New Year's morning, three sleeping bags, Hazel laughing, Grandma with pancakes
 
 ---
@@ -176,7 +176,7 @@ One button.
 
 Plain tap water only.
 
-No harsh tablets eating at metal clasps.
+Cleans partials with no tablets and no chemicals.
 
 No monthly boxes showing up on my porch.
 

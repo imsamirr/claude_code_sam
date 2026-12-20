@@ -152,7 +152,7 @@ First, brushing with toothpaste. Free, familiar, and actually making the problem
 
 Second, soaking tablets and the aligner brand's own cleaning crystals. A nightly chemical soak that makes the tray smell minty for an hour and leaves the colony underneath untouched. Worse, the tablets made my trays look milky and feel brittle. And those brand crystals are a forever bill on top of plastic that still gets cloudy.
 
-Third, cheap $30 pods online. I almost bought one. Then I read what owners wrote after a month. They clean okay for about a week. Then the ultrasonic motor weakens, and most stop working before 90 days are up.
+Third, cheap $25 pods online. I almost bought one. Then I read what owners wrote after a month. They clean okay for about a week. Then the ultrasonic motor weakens, and most stop working before 90 days are up.
 
 And here's the question I learned to check before buying anything.
 

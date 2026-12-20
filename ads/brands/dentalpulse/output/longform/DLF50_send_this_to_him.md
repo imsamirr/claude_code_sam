@@ -216,7 +216,7 @@ It eliminates 99.9% of bacteria in one 5-minute cycle.
 
 Cost me $99.95.
 
-That's a fraction of a new $600 night guard from the dentist, and way smarter than throwing thirty bucks away on cheap pods that break.
+That's a fraction of a new $600 night guard from the dentist, and way smarter than throwing twenty-five bucks away on cheap pods that break.
 
 When the box showed up, I drove over and set it on Brent's kitchen table.
 
