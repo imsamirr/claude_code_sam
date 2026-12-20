@@ -91,14 +91,14 @@ Note for editor: Cold Open 1 sits in Row 1 of the script below. To test Cold Ope
 | SUE | Wasn't doing much of either last spring. My feet would burn up after twenty minutes in sneakers. Taking my shoes off hurt worse than putting them on. | Sue leans back. |
 | CAROL | So what changed? | Carol leans in. |
 | SUE | Ever look at the front of the shoes you're wearing? | Sue points down toward Carol's feet. |
-| CAROL | Oh, Sue, don't start with comfort shoes. I've got a brand-new pair in my closet Rachel bought me. Heavy cushion, laced tight. Made my toes burn worse. | Carol groans. |
+| CAROL | Oh, Sue, don't start with comfort shoes. I've got Hokas and Skechers in my closet Rachel bought me. Heavy cushion, laced tight. Made my toes burn worse. | Carol groans. |
 | SUE | Let me guess. Narrow front, and laces cinched down over the top? | Sue raises an eyebrow. |
 | CAROL | Well, yeah, they're sneakers. | Carol shrugs. |
 | SUE | That's why. When your toes are numb, you don't feel a narrow front squeezing them or tight laces pressing the top of your foot until they're burning. | **IN-SCENE HEADLINE: Tight Toe Boxes & Laces Create Hidden Pressure Spots.** Cut to b-roll: a hand squeezes a narrow laced sneaker toe box (logo blurred). |
 | CAROL | Wait, so the shoe itself was setting off the pressure? | Carol blinks, listening closely. |
 | SUE | You can't put numb toes in a shoe with tight spots or stiff laces across the instep. | Sue lifts her foot slightly to show her ComfortWear Ortho Stretch Cushion Shoe. |
 | CAROL | So what are those? | Carol squints down at the smooth knit shoe. |
-| SUE | ComfortWear Ortho Stretch Cushion Shoes. Podiatrist-recommended. | Close-up of the ComfortWear Ortho Stretch Cushion Shoe. **On-screen callout: WIDE TOE-BOX.** |
+| SUE | ComfortWear shoes. Podiatrist-recommended. | Close-up of the ComfortWear Ortho Stretch Cushion Shoe. **On-screen callout: WIDE TOE-BOX.** |
 | SUE | Roomy toe box with a soft stretch-knit upper. No tight pressure spots on toes you can't fully feel. | Real b-roll: a hand gently presses the stretch-knit front of the ComfortWear shoe from the outside, showing soft give, plus a top-down clip of toes wiggling freely inside. |
 | CAROL | Wait, no laces to tie either? | Carol points at the top of Sue's shoe. |
 | SUE | Elastic no-tie laces and a heel pull tab. No lace pressure on top, no laces to tie, just pull the heel tab. | Close-up of fingers gripping the heel pull tab and sliding the foot in smoothly without tying anything. |
@@ -118,7 +118,7 @@ Note for editor: Cold Open 1 sits in Row 1 of the script below. To test Cold Ope
 | CAROL | I'll go grab them. | Carol stands smoothly in her ComfortWear shoes and walks easily into the kitchen. |
 | EMMA | Grandma, wait for me! | Emma giggles, trotting along beside her across the hardwood floor. |
 | CAROL | Right behind you! | Carol smiles back at Emma as Rachel watches from the doorway, amazed. Cut to Carol speaking directly to camera in her living room, holding up her ComfortWear Ortho Stretch Cushion Shoe. |
-| CAROL (to camera) | I nearly laughed Sue out of that driveway. Tight sneakers failed me before, so I figured real shoes were done. I'm glad she made me look at the shape of what I was buying. ComfortWear Ortho Stretch Cushion Shoes give numb toes a roomy stretch-knit toe box with no pressure spots, and no laces to tie, just pull the heel tab. Right now they're 60% off sitewide with free shipping through December 31st, HSA/FSA eligible, and backed by a 30-day money-back guarantee. Rachel still checks on me. Only now she catches me halfway through something she was going to tell me not to start. | **IN-SCENE HEADLINE: 60% Off Sitewide + Free Shipping Through Dec 31 \| 30-Day Money-Back Guarantee \| HSA/FSA Eligible.** Real b-roll of ComfortWear Ortho Stretch Cushion Shoes in Black Purple, Light Grey, and Burgundy, followed by Carol stepping briskly into the frame with a laundry basket or paint roller. |
+| CAROL (to camera) | I nearly laughed Sue out of that driveway. Tight sneakers failed me before, so I figured real shoes were done. I'm glad she made me look at the shape of what I was buying. ComfortWear shoes give numb toes a roomy stretch-knit toe box with no pressure spots, and no laces to tie, just pull the heel tab. Right now they're 60% off sitewide with free shipping through December 31st, HSA/FSA eligible, and backed by a 30-day money-back guarantee. Rachel still checks on me. Only now she catches me halfway through something she was going to tell me not to start. | **IN-SCENE HEADLINE: 60% Off Sitewide + Free Shipping Through Dec 31 \| 30-Day Money-Back Guarantee \| HSA/FSA Eligible.** Real b-roll of ComfortWear Ortho Stretch Cushion Shoes in Black Purple, Light Grey, and Burgundy, followed by Carol stepping briskly into the frame with a laundry basket or paint roller. |
 | RACHEL | Mom, you beat me to it again! | Rachel walks into the doorway, hands on her hips, half-laughing as Carol unpacks a craft shelf. |
 | CAROL | Well, quit moving so slow! | Carol grins right back at her. |
 | END CARD | | 60% off with 30-day money-back guarantee, HSA/FSA eligible |
