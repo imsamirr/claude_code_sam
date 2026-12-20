@@ -17,3 +17,14 @@
 1. Everything is AI-made, the cast and the shoe included. That goes against the standing editor rule of real footage of our shoe, and the account's AI-acted dramas ran at 0 to 1.2 ROAS. The shoe does look like ours: knit upper, white sole, toggle laces, purple dot pattern, burgundy and grey colorways. It should still get a design-flaw check against the real product.
 2. The hook and offer headlines are small. The offer box is a small two-line label at the top left, so it's hard to read on a phone.
 3. The squish demo shoe shows no visible competitor logo.
+
+## Revision V3 (Samir's notes, 2026-12-20, 14:07–14:39 UTC)
+- Samir's notes:
+  - remove every in-scene headline and callout overlay, ARCH SUPPORT included;
+  - name Hokas and Skechers in the closet and dance-hall lines;
+  - say "ComfortWear shoes" instead of the full product name.
+- StefanBrain rewrote 4 lines (v3_all.md). The director regenerated s04, s06c, s06f and s09b.
+- V3 (captioned) and V4 (no captions): 5:06, 720x1280.
+- Verified: no headline or callout boxes on the frame sheet. The transcript has "Hokas" at 1:26, "Hokas, Skechers" at 2:47–2:49 and "ComfortWear shoes" at 3:23 and 4:46. End card unchanged.
+- Small issues: Diane says "holds steady" where the script says "hold"; Joan adds a stray "Mm" around 2:48 and says "gonna"; one shoe angle has a purple sheen.
+- Video Minutes used in total: about 2.21 (17.788 left).
