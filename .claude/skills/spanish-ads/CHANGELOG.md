@@ -1,5 +1,9 @@
 # spanish-ads changelog
 
+## 2026-12-20, nightly merge
+- COM563 round 1 (Mica, strategist) and retro archived. Step 3 now has a brand-words line (Comfortwear one word, Hoka spelled "Hóhkas" for eleven_v3, prices in words, Whisper medium per take); step 4 says a strategist's new script or length target wins over the original timing. Hooks name only products the body tests, and the offer and guarantee are said once at the end: these were already dr-video-editing rules. StefanBrain removed the curved/rocker-sole line again (open item for the user, unchanged).
+- Drama-ads: the user's answers to the 2026-12-19 study were already applied by the study session (drama-ads CHANGELOG); file archived only.
+
 ## 2026-12-19, nightly merge
 - Two editor retros archived (COM498 v1, COM563 v1; no user notes yet). Method and checks only, no user rule changed: step 4 counts the provided words against the picture in the first 10 minutes, anchors stretches on 1-4 sentence beats and lengthens music by repetition; step 5 runs Whisper medium on every take before lip-sync (numbers and prices), a busy-retry loop for volcengine, and crop-upscale for small faces; Tools: rebuild our own engine-built ads from their EDL, copy the source `.gitignore` first, size Spanish labels to the union of the English ones, inpaint + scrim under end cards.
 - Open items (user/strategist decisions, not rules): COM563's brief Spanish had a rocker/curved-sole line ("suela curva ... impulsándote suavemente") that StefanBrain removed, as in COM483, COM555 and COM572; whether the shoe has any rocker is a product question for the user. COM498's 568 provided words make H1 2:54 against the brief's 2:15-2:30: accept the length or have StefanBrain trim. Both are in dr-video-editing/references/feedback_ledger.md "Open items".
