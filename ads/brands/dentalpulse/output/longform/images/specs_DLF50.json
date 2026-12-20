@@ -14,7 +14,7 @@
  "DLF50_C": {
   "copy": "The case hinge",
   "role": "problem",
-  "prompt": "Close phone photo on a truck seat in daylight: an open plastic night-guard case with black specks along the hinge and a cloudy guard. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "prompt": "Close phone photo on a truck seat in daylight: an open plastic night-guard case with black specks along the hinge and a cloudy guard. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere. IMPORTANT: clearly visible black mold specks along the case hinge and rim, grime and a cloudy, yellowed guard inside.",
   "size": "3:4"
  },
  "DLF50_D": {

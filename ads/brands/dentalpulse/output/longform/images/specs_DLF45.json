@@ -14,7 +14,7 @@
  "DLF45_C": {
   "copy": "The case, close",
   "role": "evidence",
-  "prompt": "Flat phone photo on a white bathroom counter in daylight: an open night-guard case with a wet, cloudy guard inside and a slimy film pooled in the corner of the case. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "prompt": "Flat phone photo on a white bathroom counter in daylight: an open night-guard case with a wet, cloudy guard inside and a slimy film pooled in the corner of the case. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere. IMPORTANT: the guard is visibly dirty: cloudy white film coating it, yellowish residue in the tooth grooves, and a slimy wet film pooled in the bottom of the case.",
   "size": "3:4"
  },
  "DLF45_D": {

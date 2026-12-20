@@ -1,5 +1,8 @@
 # longform-ads skill changelog
 
+## 2026-12-20 (DentalPULSE batch 5): short-paragraph definition
+The 12-20 briefs told StefanBrain "30–60% of paragraphs at 8 words or fewer", but `copy_length.py` counts a short paragraph as 12 words or fewer, so DentalPULSE DLF41–50 came back flagged at 61–69% and the revision request pointed at the wrong number. `SKILL.md` §2.3 now defines it: 12 words or fewer, briefed with that number.
+
 ## 2026-12-20 (later): no short cuts
 User: "Let's skip the short-cuts." `SKILL.md` §2.3 and playbook §9: the 4–7k short cut is no longer briefed or built beside a concept. Each concept is a main 8–12k cut, plus a 15–20k long cut only for a real lay or witness story. `copy_length.py` keeps the `short` cell for measuring only.
 
