@@ -1,0 +1,26 @@
+{
+ "DLF43_A": {
+  "copy": "Hook: the sleepovers stopped",
+  "role": "before",
+  "prompt": "Bright living room in winter daylight: a grandmother, 67, silver bob, cardigan, folding a child's purple sleeping bag on the sofa, looking toward the front window where snow is visible outside. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF43_B": {
+  "copy": "The glass by the bed",
+  "role": "problem",
+  "prompt": "Bright bedroom in daylight: a bedside table with a lamp turned off, a drinking glass of cloudy water holding a denture with visible film, a hand cream tube and a framed photo of a little girl (no readable text). Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF43_C": {
+  "copy": "The neighbor's explanation",
+  "role": "evidence",
+  "prompt": "A sunny kitchen: an older man, 70, in a flannel shirt, holding up a small stainless steel ultrasonic basket the way you'd explain something, talking to the grandmother, 67, across the counter, both in daylight. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF43_D": {
+  "copy": "New Year's sleepover",
+  "role": "after",
+  "prompt": "Bright morning living room: three children's sleeping bags on the carpet, a girl of 8 sitting up and laughing, the grandmother in her robe carrying a plate of pancakes, sunlight through the window. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ }
+}

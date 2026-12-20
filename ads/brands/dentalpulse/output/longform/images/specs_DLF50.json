@@ -1,0 +1,26 @@
+{
+ "DLF50_A": {
+  "copy": "Hook: the lunchbox",
+  "role": "villain",
+  "prompt": "Bright garage in daylight: two men, 47, in flannel and work jackets at a workbench, one holding up a scuffed metal lunchbox opened to show a grimy plastic night-guard case, the other frowning at it. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF50_B": {
+  "copy": "Deer season",
+  "role": "before",
+  "prompt": "Bright snowy woods in daylight: a man, 47, in a hunting jacket sitting on a tailgate, coughing into his fist, a thermos beside him. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF50_C": {
+  "copy": "The case hinge",
+  "role": "problem",
+  "prompt": "Close phone photo on a truck seat in daylight: an open plastic night-guard case with black specks along the hinge and a cloudy guard. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF50_D": {
+  "copy": "The text",
+  "role": "after",
+  "prompt": "Bright garage in daylight: one man, 47, grinning at his phone, the other clapping him on the shoulder, both laughing. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ }
+}

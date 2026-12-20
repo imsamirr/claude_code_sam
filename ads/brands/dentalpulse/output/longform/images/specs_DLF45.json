@@ -1,0 +1,26 @@
+{
+ "DLF45_A": {
+  "copy": "Hook: the dare",
+  "role": "problem",
+  "prompt": "Bright bathroom in morning light: a woman, 39, brunette ponytail, in a T-shirt, holding an open plastic night-guard case up near her nose and grimacing, the clear guard inside cloudy with white film. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF45_B": {
+  "copy": "The guest room",
+  "role": "setting",
+  "prompt": "Bright guest bedroom in afternoon daylight, no person: a single pillow and a folded man's T-shirt on a made twin bed, a phone charger on the nightstand. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF45_C": {
+  "copy": "The case, close",
+  "role": "evidence",
+  "prompt": "Flat phone photo on a white bathroom counter in daylight: an open night-guard case with a wet, cloudy guard inside and a slimy film pooled in the corner of the case. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF45_D": {
+  "copy": "Back together",
+  "role": "after",
+  "prompt": "Bright kitchen at breakfast: the woman, 39, and her husband, 41, side by side at the counter, his hand on her shoulder, both laughing, coffee mugs, daylight. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "DLF42_A": {
+  "copy": "Hook: the text from a friend",
+  "role": "before",
+  "prompt": "Bright kitchen in daylight: a woman, 58, short brown hair, cafeteria-manager polo shirt, sitting at the table reading her phone, one hand pressed over her mouth, a coffee mug beside her. The phone screen faces away from the camera. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF42_B": {
+  "copy": "The plate after the soak",
+  "role": "problem",
+  "prompt": "Close shot on a bathroom counter in daylight: an upper denture lifted out of a glass of blue tablet water, cloudy film on the acrylic, stringy residue, a soft toothbrush beside it. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF42_C": {
+  "copy": "First cycle",
+  "role": "result",
+  "prompt": "Overhead phone shot of the open DentalPULSE Pod on a bright bathroom counter after its first cycle: the stainless steel basin holds murky brownish water with floating flecks and a scum ring, an upper denture inside. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4",
+  "ref": "pod_open"
+ },
+ "DLF42_D": {
+  "copy": "The wedding",
+  "role": "after",
+  "prompt": "Daylight wedding reception in a community hall with big windows: the same woman, 58, in a blue dress, laughing on the dance floor with an older woman friend hugging her, guests around them, ordinary snapshot. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ }
+}

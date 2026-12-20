@@ -1,0 +1,27 @@
+{
+ "DLF48_A": {
+  "copy": "Hook: closed-lip smile",
+  "role": "before",
+  "prompt": "Bright front doorway in winter daylight: a mother, 48, hugging her daughter, 19, who is home from college with a suitcase; the daughter smiles with her lips pressed closed. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF48_B": {
+  "copy": "The backpack",
+  "role": "problem",
+  "prompt": "Bright bedroom floor in daylight: an open student backpack, a plastic retainer case open beside it with a cloudy clear retainer crusted with white buildup. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF48_C": {
+  "copy": "First cycle",
+  "role": "result",
+  "prompt": "Overhead phone shot of the open DentalPULSE Pod on a bright bathroom counter after a cycle: murky cloudy water with floating flecks in the stainless steel basin, a clear retainer inside. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4",
+  "ref": "pod_open"
+ },
+ "DLF48_D": {
+  "copy": "The real grin",
+  "role": "after",
+  "prompt": "Bright airport curb or living room in daylight: the daughter, 19, taking a selfie with her mother, both grinning with teeth showing. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ }
+}

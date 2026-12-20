@@ -1,0 +1,26 @@
+{
+ "DLF47_A": {
+  "copy": "Hook: he cried in the truck",
+  "role": "after",
+  "prompt": "Bright winter morning, taken from the passenger seat: a man, 46, Hispanic, in a gray HVAC work uniform, sitting in a pickup truck cab, wiping his eyes with the back of his hand, sunlight on the dashboard (blank, no emblem). Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF47_B": {
+  "copy": "Her winter",
+  "role": "before",
+  "prompt": "A bright kitchen window in daylight: a woman, 44, in a hoodie, holding a mug of tea with one hand at her throat, looking tired. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF47_C": {
+  "copy": "The case",
+  "role": "problem",
+  "prompt": "Flash-free close phone photo on a bathroom counter in daylight: an open night-guard case with dark specks along the hinge and a wet, cloudy guard inside. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF47_D": {
+  "copy": "The kiss",
+  "role": "after",
+  "prompt": "Bright kitchen at breakfast: the same couple, she kisses his cheek while he laughs, coffee pot on the counter, daylight. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ }
+}

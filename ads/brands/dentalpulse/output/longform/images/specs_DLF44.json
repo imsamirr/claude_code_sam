@@ -1,0 +1,26 @@
+{
+ "DLF44_A": {
+  "copy": "Hook: the untouched plate",
+  "role": "before",
+  "prompt": "Bright kitchen at noon: a man, 53, in a polo shirt, and his father, 81, thin, in a plaid shirt, at a table with pot roast; the father's plate is untouched and he holds his hand near his jaw, the son watching him. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF44_B": {
+  "copy": "Everything he bought",
+  "role": "villain",
+  "prompt": "A bright bathroom shelf photographed straight on: several plain unlabeled tablet boxes, a stiff denture brush, a cheap white plastic ultrasonic cleaner with a blue light, a bottle of mouthwash with no label, daylight. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF44_C": {
+  "copy": "The inventory",
+  "role": "evidence",
+  "prompt": "Overhead phone photo in daylight: a yellow legal pad on a kitchen table with a handwritten list and check marks (handwriting blurred), a pen, a plain denture case and a band director's baton beside it. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF44_D": {
+  "copy": "Sunday roast again",
+  "role": "after",
+  "prompt": "Bright dining room at Sunday noon: the father, 81, standing and carving a pot roast at the table, grinning, the son and two teenagers laughing, daylight through a window. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ }
+}

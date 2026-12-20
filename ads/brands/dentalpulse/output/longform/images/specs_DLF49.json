@@ -1,0 +1,26 @@
+{
+ "DLF49_A": {
+  "copy": "Hook: Nana's note",
+  "role": "symbol",
+  "prompt": "Bright kitchen table in morning light: a young woman, 31, auburn hair, holding a small handwritten card (writing blurred and unreadable) in one hand, a clear aligner case beside a cup of tea. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF49_B": {
+  "copy": "The cloudy trays",
+  "role": "problem",
+  "prompt": "Close phone photo in daylight: two clear aligner trays on a caf\u00e9 napkin beside an iced coffee, the trays cloudy and yellowish with white film inside the tooth cups. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF49_C": {
+  "copy": "The vet clinic",
+  "role": "setting",
+  "prompt": "A bright veterinary clinic back room in daylight, no animals in distress: a vet tech in scrubs at a stainless counter lifting surgical instruments out of a small ultrasonic tank, the young woman in a receptionist polo watching. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF49_D": {
+  "copy": "The fridge",
+  "role": "after",
+  "prompt": "A bright kitchen fridge door: a printed photo of the young woman grinning with her teeth, taped next to a small handwritten card, magnets around them (no readable text). Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ }
+}

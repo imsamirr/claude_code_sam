@@ -1,0 +1,26 @@
+{
+ "DLF41_A": {
+  "copy": "Hook: the two cups on the sink",
+  "role": "symbol",
+  "prompt": "Taken by his daughter from the bathroom doorway on a sunny morning: a man of 76, white hair, cardigan, standing at a plain bathroom sink with daylight from a frosted window. Beside the faucet sit two plain plastic denture cups: his with cloudy blue water and a full denture inside, hers empty, dry and a little dusty, a woman's hairbrush beside it. He is looking down at her cup. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF41_B": {
+  "copy": "The failed routine",
+  "role": "villain",
+  "prompt": "Close phone shot on a bright bathroom counter: a full upper denture just lifted out of a cup of blue tablet water, a slimy whitish film visible on the pink acrylic and yellowish buildup along the teeth, a torn plain tablet wrapper beside it, daylight from a window. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF41_C": {
+  "copy": "His verdict list",
+  "role": "evidence",
+  "prompt": "Overhead phone photo of a kitchen table in morning light: the back of a used envelope with a handwritten list of cleaning methods, each crossed out in pen with a short word beside it (handwriting blurred and unreadable), a pen, reading glasses, a mug of coffee and a plain tablet box. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF41_D": {
+  "copy": "The payoff",
+  "role": "after",
+  "prompt": "Bright living room on a Sunday morning: the same man, 76, in an armchair by a sunny window with his granddaughter, 9, on his lap, both laughing over the newspaper comics, his mouth open in a real smile. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ }
+}

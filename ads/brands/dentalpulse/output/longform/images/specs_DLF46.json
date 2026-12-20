@@ -1,0 +1,26 @@
+{
+ "DLF46_A": {
+  "copy": "Hook: the Friday counter",
+  "role": "setting",
+  "prompt": "Taken from behind the counter of a small, bright family pharmacy in daylight: a man, 61, glasses, plain blue vest, handing a plain white box across the counter to an older Latina woman, 74, whose free hand covers her mouth; shelves behind are blurred and unlabeled. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF46_B": {
+  "copy": "Her kitchen",
+  "role": "problem",
+  "prompt": "Bright kitchen counter in daylight: a glass of cloudy blue tablet water with a full denture in it, a plain windowsill, a plain tablet box, a cup of coffee. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF46_C": {
+  "copy": "The index card",
+  "role": "evidence",
+  "prompt": "Close phone photo in daylight: a handwritten index card on a pharmacy counter (handwriting blurred and unreadable), a pen clipped to it, a register edge. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ },
+ "DLF46_D": {
+  "copy": "The tamales",
+  "role": "after",
+  "prompt": "Bright pharmacy counter in daylight: the same woman, 74, laughing with her mouth open, handing a foil-covered tray of tamales across the counter to the man, 61, who is smiling. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "size": "3:4"
+ }
+}
