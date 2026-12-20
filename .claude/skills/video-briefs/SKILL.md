@@ -10,6 +10,14 @@ references, pull the data, brief StefanBrain, review its draft and send fixes ba
 You never write or rewrite copy yourself, not even "small" wording fixes: either send them back to
 StefanBrain or list them for the editor in the page's yellow notes box. No `[ ]` brackets in any copy.
 
+**When Samir corrects you (standing rule, 2026-12-20), do three things in the same answer:**
+1. Fix the work: send copy fixes to StefanBrain, steer the director, and update Notion.
+2. Find the line in this skill, or the missing line, that caused the mistake, and say which one it was.
+3. Write the new rule into this file where the mistake would happen next time, dated and in his words
+   where possible. Then commit and push it.
+
+Don't wait to be asked, and don't save these up for later.
+
 **Yapper or not?** If the reference or concept is one creator talking straight to a handheld phone, telling her
 own story like an organic video, switch to the **`yapper-briefs`** skill. It uses this skill's facts, offer,
 claim rules, scripts and Notion steps, but has its own teardown card, outline-first workflow and review checks.
@@ -178,6 +186,10 @@ Always include:
   with an **in-scene headline**, then a two-column **Script | Visual** table with short visuals. **No
   timestamp column**, no compliance checklists, no audio-timing sections. In-scene headlines only on the
   hook row, ≤2 key beats and the offer row (too much on-screen text is a documented loser).
+  **Exception: scripts made into videos in Video Director (drama ads and similar)** have **no in-scene
+  headlines or callouts at all** (Samir on COM604, 2026-12-20: "Remove all overlays"). Keep the cold opens
+  but without headlines, and tell StefanBrain so up front. Spoken captions and the end card are the only
+  on-screen text.
 - Hooks: base them on account hook winners (see `winning_patterns_for_briefs.md` and the learnings file),
   each must hand off into the body's first line; Samir often asks for "2 general + 2 plus-sized" hooks.
 
@@ -340,6 +352,20 @@ into briefs**. Check drafts against them instead (section 4).
 
 Send substantive fixes back in the same chat ("keep everything else as is, return the full revised
 brief"); put small ones in the editor notes. Check for:
+- **Drama and story scripts (Samir, 2026-12-20, COM604–608):**
+  - **Name the shoes she already owns.** Where a character describes the shoes she bought, name the
+    brands, e.g. "Hokas and Skechers" or "Hokas or Brooks", never just "sneakers" or "comfort shoes".
+    Competitor logos are blurred on screen.
+  - **Say "ComfortWear shoes" in dialogue**, never the full "ComfortWear Ortho Stretch Cushion Shoe".
+  - **Make it read like a real story** that's easy to follow on one watch, with drama. Use one timeline
+    and one reveal, no line repeated word for word, and nothing the viewer has to work out. COM607 v6
+    failed this: its reveal happened at a courthouse and again at a credit union.
+  - **Characters must be relatable to women 50+ on Facebook**: ordinary jobs and homes. Samir, on
+    COM607: "not a $40m company ceo."
+  - **Each competitor fact must be true of that brand.** Hokas are known for rocker soles (Hoka's
+    "Meta-Rocker"), so never call them flat or fold one on camera. Fault their narrow front and tight
+    laces instead, and do bend demos with Brooks or a store sneaker.
+  - **Say competitor prices once or twice per ad**, not in every scene.
 - **Mechanism vs the condition (Samir, 2026-12-16):**
   - The hero feature is the one the condition calls for in `condition_mechanisms.md`.
   - The enemy is that condition's enemy. Foam collapse or arch collapse in a bunion, neuropathy, Morton's,
@@ -410,6 +436,61 @@ brief"); put small ones in the editor notes. Check for:
    cell; callout children indented with a tab.
 5. Commit the batch folder (`ads/brands/comfortwear/scripts/stefanbrain/notion_briefs_<date>/`: briefs,
    `notion/`, `chats.json`) and push. The stop hook asks for commit+push whenever files are untracked.
+
+## 5b. Making the video in Video Director (Samir, 2026-12-20, COM604–608)
+
+Use this when Samir asks to "make" a brief with StefanBrain's drama ad generator or another Video
+Director format.
+
+**Starting the video**
+- Call `director_start` with these settings:
+  - format `drama-ad`, video_model `wan_4`, 720p, 9:16, styles `realism`;
+  - minutes_limit 5, project `proj_59a994cdb82b45a4b43afb8ba51c357a`;
+  - product `e5fa84f6-6ec9-4a2c-b24e-60fe2a0e1f60`. Its description says "500,000+", so tell the
+    director not to use that.
+- Attach the brief as an upload, and test 1 ad first.
+- The prompt must say:
+  - Follow the table word for word and use Cold Open 1.
+  - **No headline or callout overlays at all.** Captions on in clean_pop style.
+  - End card: "60% off with 30-day money-back guarantee, HSA/FSA eligible", Shop Now and
+    comfortorthowear.com.
+  - Say "ComfortWear shoes".
+  - The competitor shoes show no logos. Their prices are fine to say; never give a ComfortWear price.
+  - **One real colorway per character, the same in every shot.** COM605 came out navy with blue dots,
+    which isn't one of ours.
+  - **A bridge shot at every change of place or time.** Samir, on COM605: "they transition the scene from
+    the clinic to inside the house really suddenly." Examples: the outside of the clinic, an
+    establishing shot of the party, a "days later" shot.
+  - Cast real-looking characters who stay consistent, with any persona detail spelled out (e.g. a
+    plus-size woman).
+- Record the director chat ids in the batch's `chats.json`.
+
+**Checking progress**
+- `director_videos_read` returns 100k+ tokens. Only ever call it from a subagent.
+- `director_download_clips_ordered` returns S3 links that expire in 10 minutes. It also says "not ready"
+  until a final cut exists.
+- Schedule checks with `send_later` rather than polling.
+
+**Reviewing the final**
+- Download it, then run ffprobe and `transcribe.py`.
+- Make a contact sheet.
+- Find the scene cuts with ffmpeg's `select='gt(scene,0.30)'`, and look at frames on both sides of every
+  change of location or time.
+- Check that every spoken line has a caption on screen.
+- Check the end card and that the shoe is a real colorway.
+- Compare the words to the script.
+
+**Delivering it**
+- Set the Notion Status to "Ready to Review" and add a "### Delivered (…, in review)" section at the top
+  of the page.
+- Make a Drive folder per ad under `1xLpFrc2HlXBFSF7LQpJmrpio-jtw8eCL`.
+- **The Drive connector can't upload files over about 7 MB** (finals are 110–190 MB), and Notion's limit
+  is 20 MiB. Send Samir the MP4 with SendUserFile, and tell him in the same message that it needs dropping
+  into the Drive folder by hand. Don't claim it's on Drive.
+
+**Minutes**
+- A 5–6 minute drama has used about 2 Video Minutes, and a fix pass about 1.3–1.6.
+- `account_status` doesn't show the Video Minutes balance, so give estimates and say they're estimates.
 
 ## 6. Report to the user
 
