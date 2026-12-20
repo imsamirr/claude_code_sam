@@ -1,5 +1,25 @@
 # longform-ads skill changelog
 
+## 2026-12-20: copy length and texture study; 10-story breakdown (user: "understand the length of the copy as well")
+Evidence:
+- `ads/brands/comfortwear/research/learning/2026-12-20_copy_length_study.md`, with data in `2026-12-20_copy_length_sample.csv`: 431 live long-copy image ads across 38 wellness, footwear and dental queries; 251 at 14+ days, 64 at 120+.
+- `2026-12-20_longform_breakdown_10_stories.md`: 10 stories from BioRoot Labs, Kaori, Nova, MendMD, Healthy Petz, Auniva and Aurlux, with their images.
+
+Changes:
+- `SKILL.md` §2.3 Length: rewritten.
+  - Cells are main 8–12k (default), short 4–7k beside it, and long 15–20k only for a real lay or witness story. Don't default into 12–15k: survival to 120 days drops from 31% at 8–12k to 14% at 12–16k and 11% at 16–22k.
+  - New texture targets: 10–16 words per paragraph, 30–60% short paragraphs, about 9 words per sentence, grade 3–6, brand at 50–72%, a 2.5–4k pitch on a main cut.
+  - Every concept is measured with the new `ads/copy_length.py`. Anything flagged goes back to StefanBrain with the numbers.
+  - The brief carries the cell and the targets. The P.S. is optional.
+- New script `ads/copy_length.py` (also in `scripts/`): it measures the length, texture, brand position and story/pitch split of a copy file or a StefanBrain JSON, and flags anything outside the targets. Checked against LF41–45, which came in at 13.0–13.5k with 21–30 words per paragraph and 12–15 words per sentence, so all were flagged.
+- `references/playbook.md`:
+  - §9 adds the 2026-12-20 length study (survival by band, story vs pitch, texture, P.S. use, footwear 5.0k median at 60+ days).
+  - §10.27 adds the 10-story patterns: the checklist messenger outside the medical system, the failed cheap version, one skeleton across pages, drama first, the anti-brand hook, and the hook that points at the image.
+- `references/image_prompts.md`: new "Image roles" section, a table of 10 roles with evidence and Comfort Wear versions, plus a `"role"` field in specs.
+- `references/direct_response.md`: the readability line and scorecard item 10 now use the measured texture ranges.
+- `references/copy_template.md`: the fidelity check pastes the `copy_length.py` line.
+- Applies to every brand that uses this skill, including DentalPULSE: its Thursday routine reads this branch, and its "8–13k" line was updated to point to the cells.
+
 ## 2026-12-14: bright native images (user feedback)
 Evidence: `ads/brands/comfortwear/research/2026-12-14_native_background_study.md` and its contact sheet: 24 top-impression Atria image ads with 700+ and 3,000+ character copy (TrendTrack wasn't connected). Their images sit at mean luma 100–200; our LF35V–LF40V backgrounds were 31–89, which Samir called "way too dark".
 - `references/image_prompts.md`: new section, "Bright native look": the evidence, 5 rules (bright by default, luma QA ≥95 with a 110–200 target, text readable without darkening, a person in the scene, how to refresh the research in TrendTrack or Atria), and 4 new failure rows (too dark, feed-screenshot UI, shop signs, finger over the lens or awkward point of view).

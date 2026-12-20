@@ -106,7 +106,7 @@ Urgency must be true: use only the dated offers in brand.json.
 
 ## 8. Craft rules for the line level
 
-- Reading grade 4–6. Short paragraphs. One idea per paragraph.
+- Reading grade 3–6, about 9 words per sentence, median 10–16 words per paragraph, 30–60% of paragraphs at 12 words or fewer. One idea per paragraph. Measure with `ads/copy_length.py` (length study 2026-12-20).
 - Concrete nouns and sensory detail. The reader should *see* each scene.
 - Every paragraph earns the next: end beats on a question, a turn or a reveal.
 - Use the reader's own words, taken from reviews, feedback and Reddit.
@@ -140,4 +140,4 @@ Score each item 0–2 (0 = missing, 1 = weak, 2 = strong). **Ship at 16/20 or ab
 | 7 | **Enemy and price inversion** | failures are priced, mapped to features, and inverted |
 | 8 | **Payoff** | the opening image is reversed, and every loop is closed |
 | 9 | **Offer and close** | value equation covered, true deadline, guarantee, one CTA |
-| 10 | **Line craft and compliance** | grade 4–6, sensory, the reader's words, claims-safe |
+| 10 | **Line craft and compliance** | grade 3–6 and inside the `copy_length.py` texture ranges, sensory, the reader's words, claims-safe |

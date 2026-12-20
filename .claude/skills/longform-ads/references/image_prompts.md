@@ -59,6 +59,29 @@ ads [ads with copy longer than 700 characters]. We are video scrolling long form
 
 **Cuurt (witness statics, "Active Court Community"):** the image is the witness's point of view on an evidence moment, never a posed product shot: the wife in the truck's passenger seat with her paddle and his hand on her knee (12.6k, 63 days), taped toes and a dented water bottle, bare feet on a garage floor beside a paddle, a sign-up clipboard on the court fence, the wife asleep seen through a half-open door. Build the A image of a witness concept the same way: the behavior the narrator noticed, shot from where the narrator stood.
 
+## Image roles in long-running wellness statics (10-story study, 2026-12-20)
+
+None of the 10 images explains the product, and only 1 shows it. Each image plays **one role in the story**, and line 1 or the story points back at it. Pick the role first, then the scene. File: `ads/brands/comfortwear/research/learning/2026-12-20_longform_breakdown_10_stories.md`; contact sheet `img/2026-12-20_longform_10_stories.jpg`.
+
+| Role | Seen in | What it shows | Comfort Wear version (ideas) |
+|---|---|---|---|
+| **The "after", as the narrator's profile photo** | BioRoot sleep m913289891856089 (luma 161) | the narrator rested and smiling, café, daylight | the narrator laughing at a market stall or on a walk, shoes not the subject |
+| **Same-place before/after diptych** | BioRoot liver m1830986591645853 | the same woman at the same terrace with the same wine glass: wrecked, then fresh | the same bench or hospital corridor months apart: sitting with shoes off, then standing; two frames in one 4:5 image |
+| **The "before" moment from line 1** | BioRoot knees m1090758670090885 (989k reach in 23 days) | the old farmer leaning on the gate, dog at his feet | mum leaning on the shopping trolley or the kitchen counter, taking weight off her feet; **write the hook to point at it ("this photo")** |
+| **The setting, no person** | Kaori cabin m967019179392643 (216 days) | an empty lakeside lawn, a hula hoop, kayaks | the empty Disney bench, the hospital locker room, the cruise-ship deck |
+| **The villain or witness at a low point** | Kaori Tulum m991794330383847 (206 days) | the sunburned husband on his phone by the pool | the sister-in-law who said "you'll slow us down", now sitting out at the theme park |
+| **The feared future** | Nova m2114285166124636 (X-ray of hardware) | a medical image of where this leads | *not for Comfort Wear*: implies a medical outcome; skip |
+| **Evidence on a screen** | MendMD m4894283014132342 (barium swallow) | a monitor photo of a test with an arrow | a step counter or a phone photo of the shift schedule; never a fake app UI or a medical scan |
+| **Result plus package** | Healthy Petz m3155988194602637 (278 days) | the happy dog, the bottle, the opened box | the opened box on the porch with the shoes beside it, the narrator's feet up; a product shot is allowed here because the hook is about the purchase |
+| **A symbolic object** | Auniva m1450228956570288 (chili pot) | the thing the narrator lost, then got back | the unworn walking boots by the door, the wedding-dance shoes in the closet, the theme-park ticket on the fridge |
+| **The problem close-up** | Aurlux m2734853706894512 (194 days, stubble close-up) | the problem exactly as the copy describes it | feet at the end of a shift (red marks, a swollen ankle, sock lines), shot flat and unflattering; check it against the Meta personal-attributes rule (the narrator's feet, not "your feet") |
+
+Rules from the set:
+- Use one role per image, and say the role in the spec (`"role": "before|after|diptych|setting|villain|evidence|result|symbol|problem"`).
+- The 4 images of a concept use 4 different roles.
+- 6 of 10 are bright daylight (luma 110–161). The darker ones are screens and food (77–111). The bright-native rule above still applies to people and places.
+- The image of the strongest new ad *is* line 1, so write the A image and the hook together.
+
 ## Tooling
 
 **Script:** `python ads/longform_images.py --brand <brand> <IDs>`
