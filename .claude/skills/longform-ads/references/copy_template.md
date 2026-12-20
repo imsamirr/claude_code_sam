@@ -68,6 +68,6 @@ P.P.P.S. <share with someone>
 
 **Checks before delivery:**
 - no `[` placeholders
-- the length and brand position were measured
+- the length and brand position were measured with `python ads/copy_length.py --brand-name "<brand>" --cell <cell>` (paste its line: chars, words, words per paragraph, short-paragraph %, words per sentence, grade, brand %, story and pitch chars) and nothing is flagged
 - every fidelity row is filled
 - the swaps follow the offer combination rules

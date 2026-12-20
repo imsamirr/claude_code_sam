@@ -1,0 +1,92 @@
+{
+ "LF46_A": {
+  "role": "before: tired traveler on a tram-stop step in Lisbon",
+  "copy": "before: tired traveler on a tram-stop step in Lisbon",
+  "prompt": "Phone photo on a steep sunny street in Lisbon in winter: a woman in her early 60s in a light puffer jacket and jeans sits on a low stone step beside a yellow-trimmed tram stop, her white running shoes taken off and set beside her, rubbing one foot through her sock, a crossbody bag on her lap. Polished cream-and-grey patterned limestone sidewalk tiles, pastel tiled building facades, laundry on a balcony, the street dropping steeply behind her. Taken by her travel companion. Bright natural daylight, ordinary iPhone snapshot, slightly imperfect framing. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF46_B": {
+  "role": "evidence: the repairman's receipt tucked in her passport wallet",
+  "copy": "evidence: the repairman's receipt tucked in her passport wallet",
+  "prompt": "Close phone photo held in a woman's hand over a hotel bedspread: a small white paper cash-register receipt, creased and slightly curled, turned over to its blank back side, with three short numbered lines of blue ballpoint handwriting filling it, the handwriting a little blurry and not readable, an open travel passport wallet and reading glasses beneath it, window daylight. Bright natural daylight, ordinary iPhone snapshot, slightly imperfect framing. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF46_C": {
+  "role": "result: climbing the viewpoint stairs",
+  "copy": "result: climbing the viewpoint stairs",
+  "prompt": "Phone photo from a few steps below of a woman in her early 60s climbing a long stone staircase up to a sunny Lisbon viewpoint, smiling back over her shoulder at the camera, light jacket over her arm, plain grey knit sneakers, terracotta rooftops and the river in the distance, clear winter sky. Bright natural daylight, ordinary iPhone snapshot, slightly imperfect framing. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF47_A": {
+  "role": "symbol: the rental scooter nobody used",
+  "copy": "symbol: the rental scooter nobody used",
+  "prompt": "Phone photo of a folded mobility scooter parked against the wall beside a tall window in a historic hotel lobby in Savannah, a rental tag on the handle with no readable text, a potted palm and an armchair next to it, morning sun on the wood floor, nobody in the frame. Bright natural daylight, ordinary iPhone snapshot, slightly imperfect framing. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF47_B": {
+  "role": "setting: walking the Savannah squares",
+  "copy": "setting: walking the Savannah squares",
+  "prompt": "Phone photo from behind and slightly to the side of a plus-size woman about 50 in a cardigan and long skirt walking along a brick sidewalk through a Savannah square, live oaks hung with Spanish moss overhead, an iron bench and a fountain, her sister walking beside her, plain navy knit sneakers, mild sunny winter day. Bright natural daylight, ordinary iPhone snapshot, slightly imperfect framing. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF47_C": {
+  "role": "payoff: the reception, still on her feet",
+  "copy": "payoff: the reception, still on her feet",
+  "prompt": "Candid phone photo at an evening wedding reception in a courtyard with string lights: a plus-size woman about 50 in a dark green dress laughing while standing and talking with an older woman in a lilac dress who points down at her shoes, round tables with white cloths and candles behind them, warm but bright light, guests blurred in the background. Bright natural daylight, ordinary iPhone snapshot, slightly imperfect framing. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF48_A": {
+  "role": "evidence: the skeptic husband tests the shoe on his workbench",
+  "copy": "evidence: the skeptic husband tests the shoe on his workbench",
+  "prompt": "Close phone photo of an older man's hands pressing his thumb into the heel of one plain grey knit sneaker on a cluttered garage workbench, a vise, screwdrivers, a coffee can of bolts and a shop rag around it, garage door open with daylight pouring in. Bright natural daylight, ordinary iPhone snapshot, slightly imperfect framing. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF48_B": {
+  "role": "setting: the morning dog loop",
+  "copy": "setting: the morning dog loop",
+  "prompt": "Phone photo from behind of a grey-haired woman about 68 with short grey hair, slightly stooped, in a fleece jacket and loose pants, walking a golden retriever on a leash along a suburban sidewalk on a bright frosty winter morning, bare trees and brown winter lawns, long shadows, plain light-blue knit sneakers. Bright natural daylight, ordinary iPhone snapshot, slightly imperfect framing. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF48_C": {
+  "role": "result: the converted skeptic walking with her",
+  "copy": "result: the converted skeptic walking with her",
+  "prompt": "Phone photo taken by a neighbor of an older couple in their late 60s walking their golden retriever together on a quiet residential street in winter, bare leafless trees, brown lawns, the husband in a canvas work jacket and knit cap grinning and pointing at her shoes, she is laughing in a quilted vest over a sweater, bright cold morning sun. Bright natural daylight, ordinary iPhone snapshot, slightly imperfect framing. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF49_A": {
+  "role": "symbol: the vest and stop sign by the door",
+  "copy": "symbol: the vest and stop sign by the door",
+  "prompt": "Phone photo of a fluorescent orange crossing guard safety vest hanging on a coat hook by a front door, a handheld red octagonal stop paddle on a short pole leaning upright against the wall under it with the word STOP right side up, a small pile of envelopes on a bench and a pair of old worn sneakers on the mat, morning daylight from the door window, nobody in the frame. The paddle shows only the word STOP; no other readable text anywhere. Bright natural daylight, ordinary iPhone snapshot, slightly imperfect framing. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No other readable text; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF49_B": {
+  "role": "feared loss: the cards the kids made",
+  "copy": "feared loss: the cards the kids made",
+  "prompt": "Phone photo from above of a kitchen table covered with handmade construction-paper cards from young schoolchildren, crayon drawings of a smiling grey-haired lady in an orange safety vest holding a red sign, hearts, suns and stick-figure kids, glitter, NO words or letters anywhere on the cards, a coffee mug at the edge, bright window light. Bright natural daylight, ordinary iPhone snapshot, slightly imperfect framing. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF49_C": {
+  "role": "payoff: back on the corner in January",
+  "copy": "payoff: back on the corner in January",
+  "prompt": "Phone photo from across the street of a smiling woman about 71 in a winter coat with an orange safety vest over it, holding up a red stop paddle at a school crosswalk while children with backpacks cross in front of her, cold bright January morning, a brick elementary school in the background. Bright natural daylight, ordinary iPhone snapshot, slightly imperfect framing. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF50_A": {
+  "role": "before: the photo her son took",
+  "copy": "before: the photo her son took",
+  "prompt": "Phone photo in a home kitchen on a bright morning: a woman about 45 in navy scrubs asleep at the kitchen table with her head on her folded arms, her bare feet in a large steel mixing bowl of ice water on the floor, a hospital badge clip and a travel mug on the table, sunlight across the room. Taken quietly by her teenage son from the doorway. Bright natural daylight, ordinary iPhone snapshot, slightly imperfect framing. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF50_B": {
+  "role": "evidence: the custodian's paper-towel checklist",
+  "copy": "evidence: the custodian's paper-towel checklist",
+  "prompt": "Close phone photo of a brown paper towel on a hospital break-room counter with three short handwritten lines in black marker, the writing blurry and unreadable, next to a cup of vending-machine coffee, a mop bucket handle at the edge of the frame, fluorescent and window light. Bright natural daylight, ordinary iPhone snapshot, slightly imperfect framing. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF50_C": {
+  "role": "payoff: pancakes after a night shift",
+  "copy": "payoff: pancakes after a night shift",
+  "prompt": "Phone photo in a sunny home kitchen of a woman about 45 in navy scrubs standing at the stove flipping pancakes, laughing at the camera, her teenage son's arm reaching in to grab one from the plate, morning light, plain white knit sneakers. Bright natural daylight, ordinary iPhone snapshot, slightly imperfect framing. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ }
+}

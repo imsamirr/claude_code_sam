@@ -434,6 +434,26 @@ Every strong ad includes most of these:
   - **The longest statics found this week are 18–26k launches** (median of 18 new statics ~14k). Long-run anchors at the extremes: Petmizer 6.9k at 197 days and Luhxe 21.0k at 98 days. Length is not what separates them; the engine is (§10.24).
   - **Line breaks are not required:** Petmizer's 197-day body is one unbroken paragraph. Short lines stay our default for readability, but a block of text is not why an ad dies.
 
+- **2026-12-20, the length study (supersedes the "sweet spot 5–14k" row as the planning rule; the table above stays as history).** 431 live long-copy image ads across 38 wellness, footwear and dental queries; 251 at 14+ days, 64 at 120+. File: `ads/brands/comfortwear/research/learning/2026-12-20_copy_length_study.md`; data `2026-12-20_copy_length_sample.csv`.
+  - **Two peaks, one dip.** Share of 14+-day ads that reach 60 / 120 days:
+    - 1.5–3k: 65% / 40%
+    - 3–5k: 47% / 26%
+    - 5–8k: 53% / 26%
+    - **8–12k: 63% / 31%**
+    - 12–16k: 44% / 14%
+    - 16–22k: 37% / 11%
+    - 22k+: 62% / 25% (real fiction only: Deborah Williams 22.0k at 213 days, Miles & Motorcycles 29.1k at 210)
+  - **The oldest survivors are shorter:** the 120+-day median is 7.0k (middle half 2.9–11.6k), against 9–10k for 14–119 days.
+  - **Story stretches, pitch plateaus.** Median story (before the brand) / pitch (brand to end): 5.7k / 3.6k at 8–12k, 7.7k / 5.4k at 12–16k, 12.6k / 5.7k at 16–22k. A long cut adds story, not selling.
+  - **Texture is the same at every age:** median 14–16 words per paragraph, about 40% of paragraphs at 12 words or fewer, about 9 words per sentence, grade 4–5, 7–8 minutes to read. The 200+-day stories are the most broken-up: Healthy Petz m3155988194602637 (6.1k, 278 days), Kaori m967019179392643 (11.6k, 216) and m991794330383847 (10.6k, 206) run 8–9 words per paragraph, about 70% short paragraphs, 5–6 words per sentence, grade 2–3.
+  - **The P.S. is not what keeps an ad alive:** 57% of 14–29-day ads use one, against 31% of 120+-day ads.
+  - **Footwear runs shorter:** the 60+-day median is 5.0k (Cuurt 5.2k at 156 days, Koprez 5.3k at 85, Nimbao 4.8k at 71); socks and sleeves run 1.5–3k at 145–312 days.
+  - **Our LF41–45 measured 13.0–13.5k:** 21–30 words per paragraph, 12–31% short paragraphs, 12–15 words per sentence, pitch 4.4–5.7k. That is the weak band, with about twice the paragraph density.
+  - **Rule (SKILL.md §2.3):**
+    - cells are main 8–12k and long 15–20k only for a real lay or witness story; no short cuts (user, 2026-12-20)
+    - texture is 10–16 words per paragraph, 30–60% short paragraphs, about 9 words per sentence, grade 3–6, brand at 50–72%, and a 2.5–4k pitch on a main cut
+    - every concept is measured with `ads/copy_length.py`
+
 ---
 
 ## 10. What separates long-runners from short-lived ads (Atria run data)
@@ -507,6 +527,14 @@ Every strong ad includes most of these:
     - Both are stories of *what happens next*, not of pain. Both are lay narrators. Neither has a death statistic.
 25. **(2026-12-14) Footwear pages are moving the expert out of the narrator's chair.** The Sculptara-run "Dr. Amanda Kirsten" page now runs an 11.4k lay night-nurse story for a cosmetic (m2182711765679994, #1 of 3), after three waves of expert-lecture shoe bodies died in ≤7 days. HIKE's lay bodies keep ranking (rule 20). Launch evidence; it agrees with rule 20.
 26. **(2026-12-14) A proven close travels faster than a proven hook.** The Luhxe close (98–119 days) reached HIKE's fall page within weeks and a psychic page by 12-10; HIKE's "three quiet warnings" caption (47 days) reached a supplement network by 12-07. When a close or list format shows up at 3+ advertisers, treat its exact wording as spent and keep only its function.
+
+27. **(2026-12-20) The 10-story breakdown: what the 70–278-day wellness statics share** (`ads/brands/comfortwear/research/learning/2026-12-20_longform_breakdown_10_stories.md`).
+    - **The checklist messenger from outside the reader's medical system** (8 of 10): an Italian ER doctor, a NZ shearer and ex-physio, a retired nurse friend, a patient with a bottle, a colleague in the break room. They write or say a 3–6-point spec; the shops fail it; a third person names the brand. BioRoot Labs: m1830986591645853 (107 days), m1090758670090885 (989k reach in 23 days), m913289891856089 (105 days, #1 of 820).
+    - **The failed cheap version of the right thing** (6 of 10): the narrator already tried the ingredient in the wrong formula, which kills "I've tried that" and earns the checklist. Seen in BioRoot ×3, Nova m2114285166124636 (79 days), MendMD m4894283014132342 (72) and Healthy Petz m3155988194602637 (278). For shoes: the cheap "comfort" shoe that had one of the three things.
+    - **One skeleton, many pages.** BioRoot runs the same skeleton (expert outside the system, spec on paper, shops fail, relative names the brand, honest ceiling, "small company, sells out, not on Amazon, 60 days") for liver, knees and sleep across 3 persona pages. Kaori reuses the *same nurse character* in two stories at 206–216 days (m967019179392643, m991794330383847). This backs non-negotiable 11 (port a proven body).
+    - **Drama first, product as the turning point:** Kaori's stories hold the product back to 35–40% and spend the back half on social payoff (the grandson, the other grandmother, the husband apologising). There is no price, guarantee or link in the copy.
+    - **The anti-brand hook:** "Healthy Petz is a 'SCAM'" names the brand's biggest objection (slow shipping) in line 1, and the skeptical husband becomes the one who reorders (278 days). Never use shipping times for Comfort Wear.
+    - **The hook points at the image:** "My granddaughter took this photo of my grandad at the top gate…" (m1090758670090885). See `image_prompts.md`, 2026-12-20.
 
 ## 11. The modular system the best brands use
 
