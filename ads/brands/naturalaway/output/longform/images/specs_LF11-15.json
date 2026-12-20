@@ -1,0 +1,108 @@
+{
+ "LF11_A": {
+  "role": "symbol",
+  "copy": "the sealed bedding bag with the polite sticky note (hook)",
+  "prompt": "Overhead phone photo of a clear zip-top plastic storage bag holding a folded white pillow and folded pale-blue sheets, lying on a granite guest-bathroom counter in a tidy Texas home. A yellow sticky note is stuck on the bag with a few handwritten words in blue pen, too small and blurry to read, and a small doodled smiley face. Bright daylight from a frosted window, a folded hand towel and a soap dish nearby. IMPORTANT: no readable words anywhere, no brand names on the bag."
+ },
+ "LF11_B": {
+  "role": "before",
+  "copy": "she sits on the edge of the spotless guest bed after the family left",
+  "prompt": "Photographed by her husband from the bedroom doorway: a neat, slim 63-year-old woman with short silver hair, cardigan and slacks, sitting on the edge of a perfectly made guest bed, holding a clear zip-top bag of folded bedding in her lap and looking down at it. White crisp sheets, pressed pillowcases, a quilt folded at the foot, a dresser with family photos (faces too small to see). Bright late-morning daylight through the window, early winter in Texas."
+ },
+ "LF11_C": {
+  "role": "result",
+  "copy": "the card goes under the guest bed's fitted sheet",
+  "prompt": "Close phone photo of a woman's hand with a simple wedding band lifting the corner of a white fitted sheet on a guest bed; the card lies flat on the mattress under the sheet, below the pillow area. The only product visible is ONE thin padded deep-green fabric card (about the size of a phone, rounded corners, green zig-zag stitched edge) exactly like the card in the reference image, with its small white leaf wordmark and yellow ribbon label; no box, no packaging. Bright daytime guest bedroom, a laundry basket of folded towels on the floor.",
+  "ref": "reference/na-g1.jpg"
+ },
+ "LF11_D": {
+  "role": "after",
+  "copy": "Sunday morning: the grandson runs into the kitchen, no bedding bag in sight",
+  "prompt": "Taken by the grandmother from across a bright kitchen on a Sunday morning: an 8-year-old boy in dinosaur-print pajamas (plain dinosaurs, no characters) running toward the kitchen island with a big grin, his mother in her 30s in a sweatshirt laughing behind him holding a coffee mug. Granite island, a plate of pancakes, sunlight through the window over the sink. IMPORTANT: winter, cozy clothes, no logos."
+ },
+ "LF12_A": {
+  "role": "evidence",
+  "copy": "the card she kept finding under rich clients' fitted sheets (hook)",
+  "prompt": "Candid phone photo of the corner of a large, luxurious made bed in a bright guest room: a hand has pulled back the white fitted sheet a little, showing the card lying flat on a thick plush mattress. The only product visible is ONE thin padded deep-green fabric card (about the size of a phone, rounded corners, green zig-zag stitched edge) exactly like the card in the reference image, with its small white leaf wordmark and yellow ribbon label; no box, no packaging. Expensive upholstered headboard, linen curtains, desert daylight through the window.",
+  "ref": "reference/na-g1.jpg"
+ },
+ "LF12_B": {
+  "role": "before",
+  "copy": "blowing her nose on a client's $4,000 sectional",
+  "prompt": "Photographed by a friend from across the room: a 54-year-old woman with shoulder-length brown hair, plain T-shirt and jeans, sitting on a huge cream sectional sofa in a bright, expensive Arizona living room, blowing her nose into a tissue with a tissue box beside her. An older golden retriever lies on the rug at her feet. Big windows with desert light, a large plain abstract painting, a marble coffee table. IMPORTANT: no logos, no readable text."
+ },
+ "LF12_C": {
+  "role": "setting",
+  "copy": "the rich-client kitchen: green juice nobody drinks",
+  "prompt": "Phone photo of an open, oversized stainless steel built-in refrigerator in a bright luxury kitchen, its shelves holding rows of bottled green juice with blank plain labels, fancy cheeses and sparkling water in glass bottles. A dog leash hangs on a hook nearby. Bright daylight, marble counters. IMPORTANT: every label is blank, no brand names, no logo on the fridge."
+ },
+ "LF12_D": {
+  "role": "after",
+  "copy": "back in her own small townhome: waking up clear, coffee in hand",
+  "prompt": "Taken by her sister from the doorway: the same 54-year-old woman with shoulder-length brown hair, in a plain robe, sitting up in a simple full-size bed in a small modest townhome bedroom, smiling and holding a mug of coffee, breathing easy. Inexpensive bedding, a stack of folded clearance towels on a chair, a small window with bright morning Arizona light. No logos."
+ },
+ "LF13_A": {
+  "role": "before",
+  "copy": "the 10-year-old shepherd mix everyone blamed (hook)",
+  "prompt": "Phone photo from the foot of a lived-in bed: a gray-muzzled 10-year-old German-shepherd-mix dog asleep curled on a folded patchwork quilt on top of a white fitted sheet, one ear flopped. Rumpled pillows, a nightstand with reading glasses and a mug. Bright winter morning daylight from the window, plain bedroom. IMPORTANT: one dog only, real and ordinary, no logos."
+ },
+ "LF13_B": {
+  "role": "villain",
+  "copy": "the baby gate night: the old dog on the bare hallway floor",
+  "prompt": "Phone photo looking from inside a bedroom doorway at a white plastic baby gate across a hallway; on the other side, the same gray-muzzled shepherd-mix dog lies on the bare wood floor with his chin on his paws, looking toward the camera. Plain hallway, family photos on the wall too small to see faces, the hallway well lit by the ceiling light and daylight from a window at the end. No logos."
+ },
+ "LF13_C": {
+  "role": "result",
+  "copy": "the card on top of the zippered cover, under the fitted sheet",
+  "prompt": "Close phone photo of a hand lifting the corner of a white fitted sheet on a queen bed; under the sheet is a white quilted zippered mattress encasement, and the card lies flat on top of the encasement about a forearm's length below the pillow. The only product visible is ONE thin padded deep-green fabric card (about the size of a phone, rounded corners, green zig-zag stitched edge) exactly like the card in the reference image, with its small white leaf wordmark and yellow ribbon label; no box, no packaging. A folded patchwork quilt and a dog's gray fur on the sheet edge. Bright daytime.",
+  "ref": "reference/na-g1.jpg"
+ },
+ "LF13_D": {
+  "role": "after",
+  "copy": "waking up clear with the dog still behind her knees",
+  "prompt": "Taken by her daughter from the bedroom doorway on a bright winter morning: a 60-year-old woman with short gray hair in flannel pajamas sitting up in bed with a mug of coffee, smiling and relaxed, while the gray-muzzled shepherd-mix dog sleeps curled against her legs on the quilt. Ordinary bedroom, daylight from the window. No logos."
+ },
+ "LF14_A": {
+  "role": "symbol",
+  "copy": "baking soda, an oil spray and a steamer on a bare mattress (hook)",
+  "prompt": "Phone photo of the corner of a bare white quilted mattress (no sheets) in a bedroom: an open box of baking soda with plain white packaging and some white powder spilled on the mattress, a small amber spray bottle with a blank label, and a white handheld garment steamer lying beside them. Bright daylight from the window. IMPORTANT: no brand names, no readable text on anything."
+ },
+ "LF14_B": {
+  "role": "evidence",
+  "copy": "what's under the top layer: a cut-open old mattress in his shop",
+  "prompt": "Photographed by his coworker: a sturdy 50-year-old man with a short gray beard, plain work shirt and canvas apron, standing in a bright upholstery workshop, peeling back the cut-open quilted cover of an old worn pillow-top mattress on a big work table to show the thick layers of yellowed foam and batting underneath. Rolls of fabric, a staple gun and an old armchair frame in the background, overhead shop lights and big roll-up door daylight. No logos, no signs."
+ },
+ "LF14_C": {
+  "role": "result",
+  "copy": "the card goes under the recliner cushion and the spare bed",
+  "prompt": "Close phone photo of a man's work-worn hand sliding the card under the seat cushion of a worn brown fabric recliner in a living room. The only product visible is ONE thin padded deep-green fabric card (about the size of a phone, rounded corners, green zig-zag stitched edge) exactly like the card in the reference image, with its small white leaf wordmark and yellow ribbon label; no box, no packaging. Ordinary living room, a TV remote on the armrest, bright daylight.",
+  "ref": "reference/na-g1.jpg"
+ },
+ "LF14_D": {
+  "role": "evidence",
+  "copy": "month 3: holding the used card to the light",
+  "prompt": "Photographed by his wife: the same 50-year-old man with a short gray beard in his bright workshop, holding up the used card between two fingers in front of a phone flashlight, squinting at it with interest. The only product visible is ONE thin padded deep-green fabric card (about the size of a phone, rounded corners, green zig-zag stitched edge) exactly like the card in the reference image, with its small white leaf wordmark and yellow ribbon label; no box, no packaging. The card looks used and slightly dusty. Daylight from the roll-up door, fabric rolls behind. No logos.",
+  "ref": "reference/na-g1.jpg"
+ },
+ "LF15_A": {
+  "role": "setting",
+  "copy": "Mom's neat downstairs bedroom (hook)",
+  "prompt": "Phone photo of a neat downstairs bedroom: a made double bed with a white fitted sheet and a folded floral quilt at the foot, an older woman's reading glasses and a coffee mug on the nightstand beside a crossword book, a framed old wedding photo too small to see faces. Bright morning sun through sheer curtains, very tidy. No people, no logos."
+ },
+ "LF15_B": {
+  "role": "before",
+  "copy": "Mom clearing her throat at the toaster every morning",
+  "prompt": "Taken by her daughter from across the kitchen: a proud, neatly dressed 74-year-old woman with short white hair, cardigan and slacks, standing by a toaster on the counter, rubbing one eye with her knuckle and looking tired. Ordinary family kitchen, a bowl of fruit, bright winter morning daylight through the window. No logos, no readable text."
+ },
+ "LF15_C": {
+  "role": "result",
+  "copy": "the daughter quietly slides a card under Mom's pillow on laundry day",
+  "prompt": "Phone photo of a woman's hand lifting a plain white pillow up off a freshly made bed with a floral quilt, revealing the card lying flat on the white fitted sheet underneath where the pillow sat. IMPORTANT: the card is on the sheet, outside the pillow and outside any pillowcase; the pillow is clearly lifted above it. The only product visible is ONE thin padded deep-green fabric card (about the size of a phone, rounded corners, green zig-zag stitched edge) exactly like the card in the reference image, with its small white leaf wordmark and yellow ribbon label; no box, no packaging. The card is seen at a slight angle from a few feet away, so the only lettering is the small white wordmark; no other printed words or labels on the card. A laundry basket of folded sheets nearby. Bright daytime bedroom.",
+  "ref": "reference/na-g1.jpg"
+ },
+ "LF15_D": {
+  "role": "after",
+  "copy": "Mom at the table with her crossword, slept through to sunrise",
+  "prompt": "Taken by her daughter across a bright kitchen table: the same 74-year-old woman with short white hair, cardigan, smiling and alert, doing a newspaper-style crossword with a pen, a cup of coffee beside her, morning sunlight on the table. IMPORTANT: the crossword text is unreadable, no logos."
+ }
+}

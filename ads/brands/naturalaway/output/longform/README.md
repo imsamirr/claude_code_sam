@@ -28,3 +28,9 @@ Images: images/LFnn_A..D.jpg (A hook, B failed fix, C the card, D payoff), promp
 - The "was" prices ($51.96 / $103.92 / $155.88 / $259.80) are reference prices; confirm them before launch.
 - Legal review: LF03 and LF06 link misdiagnosed depression/ADHD or a failed surgery to the allergy (outcomes credited to doctors, not the card).
 - LF04 and LF10 put a card in a 5- and 4-year-old's single bed (allowed: not a crib or toddler bed). Confirm the brand is comfortable with that.
+
+## LF11–LF15 (2026-12-20): longform-ads skill, 12-20 length rules
+
+Copy: StefanBrain (chat 5193a8c4…), final JSON `stefanbrain/2026-12-20_ideas_r4.json`, readable file `LF11-15_ideas_2026-12-20.md`. All in the main cell (8.2–9.7k), measured with `ads/copy_length.py`.
+Images: `images/LF11_A`–`LF15_D.jpg` (Kie nano-banana-pro, bright native look, luma 115–178), prompts in `images/specs_LF11-15.json`, contact sheet `contact_sheet_LF11-15.jpg`. LF15_C re-rendered twice (pillow placement read as inside the pillowcase; garbled label text).
+Notion tracker: NA022 (LF11) · NA023 (LF12) · NA024 (LF13) · NA025 (LF14) · NA026 (LF15), status Ready to Review.
