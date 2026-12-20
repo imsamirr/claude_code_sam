@@ -14,7 +14,7 @@
  "DLF43_C": {
   "copy": "The neighbor's explanation",
   "role": "evidence",
-  "prompt": "A sunny kitchen: an older man, 70, in a flannel shirt, holding up a small stainless steel ultrasonic basket the way you'd explain something, talking to the grandmother, 67, across the counter, both in daylight. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere.",
+  "prompt": "A sunny kitchen: an older woman, 70, short gray hair, in a fleece vest, holding up a small stainless steel ultrasonic basket the way you'd explain something, talking to the grandmother, 67, across the counter, both in daylight. Bright, evenly lit daylight, an ordinary real room, slightly crooked phone framing. No logos, brand names or readable text anywhere. IMPORTANT: the neighbor is a woman of about 70, not a man.",
   "size": "3:4"
  },
  "DLF43_D": {
