@@ -1,5 +1,8 @@
 # longform-ads skill changelog
 
+## 2026-12-20 (later): no short cuts
+User: "Let's skip the short-cuts." `SKILL.md` §2.3 and playbook §9: the 4–7k short cut is no longer briefed or built beside a concept. Each concept is a main 8–12k cut, plus a 15–20k long cut only for a real lay or witness story. `copy_length.py` keeps the `short` cell for measuring only.
+
 ## 2026-12-20: copy length and texture study; 10-story breakdown (user: "understand the length of the copy as well")
 Evidence:
 - `ads/brands/comfortwear/research/learning/2026-12-20_copy_length_study.md`, with data in `2026-12-20_copy_length_sample.csv`: 431 live long-copy image ads across 38 wellness, footwear and dental queries; 251 at 14+ days, 64 at 120+.

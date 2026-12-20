@@ -450,7 +450,7 @@ Every strong ad includes most of these:
   - **Footwear runs shorter:** the 60+-day median is 5.0k (Cuurt 5.2k at 156 days, Koprez 5.3k at 85, Nimbao 4.8k at 71); socks and sleeves run 1.5–3k at 145–312 days.
   - **Our LF41–45 measured 13.0–13.5k:** 21–30 words per paragraph, 12–31% short paragraphs, 12–15 words per sentence, pitch 4.4–5.7k. That is the weak band, with about twice the paragraph density.
   - **Rule (SKILL.md §2.3):**
-    - cells are main 8–12k, short 4–7k beside it, and long 15–20k only for a real lay or witness story
+    - cells are main 8–12k and long 15–20k only for a real lay or witness story; no short cuts (user, 2026-12-20)
     - texture is 10–16 words per paragraph, 30–60% short paragraphs, about 9 words per sentence, grade 3–6, brand at 50–72%, and a 2.5–4k pitch on a main cut
     - every concept is measured with `ads/copy_length.py`
 
