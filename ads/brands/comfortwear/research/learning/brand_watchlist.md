@@ -6,6 +6,16 @@ Seeded 2026-12-15 from hook_loop_bank.csv (best days running seen so far).
 
 | Advertiser | Category | Niche | Format | Best ad id | Best days seen | Ads logged | First logged |
 |---|---|---|---|---|---|---|---|
+| Martha Rodgers (Healthy Petz) | dog collagen; brand-is-a-SCAM skeptic hook, 6.1k | wellness / other | image | m3155988194602637 | 278 | 1 | 2026-12-20 |
+| Patti Clayton (Kaori) | persimmon soap, women 60+; family-drama, nurse-friend messenger, 11.6k | wellness / other | image | m967019179392643 | 216 | 1 | 2026-12-20 |
+| Linda Doxey (Kaori) | persimmon soap; same skeleton, husband/Tulum, 10.6k | wellness / other | image | m991794330383847 | 206 | 1 | 2026-12-20 |
+| PCOS And Me (Aurlux) | facial-hair kit, PCOS; dismissed-by-doctor hook, 6.2k | wellness / other | image | m2734853706894512 | 194 | 1 | 2026-12-20 |
+| Dr Ruth White (BioRoot Labs) | magnesium + turmeric; doctor-as-patient, checklist, 4–11k | wellness / other | image | m913289891856089 | 141 | 6 | 2026-12-20 |
+| Liver Support Community (BioRoot Labs) | turmeric for liver; Italian ER doctor, 6.8k | wellness / other | image | m1830986591645853 | 107 | 3 | 2026-12-20 |
+| The Nova Bottle (Nova) | curcumin+boswellia joints; rheumatologist confession, 15.9k | wellness / other | image | m2114285166124636 | 79 | 1 | 2026-12-20 |
+| Anna Becker (MendMD) | reflux / PPI; valve-not-acid reframe, 12.8k | wellness / other | image | m4894283014132342 | 72 | 1 | 2026-12-20 |
+| Healthy Brain Community (BioRoot Labs) | turmeric, dementia; 5.8k | wellness / other | image | m1820551209395784 | 45 | 4 | 2026-12-20 |
+| The Joint Pain Journal (BioRoot Labs) | turmeric knees; "this photo" hook, witness granddaughter, 989k reach in 23d | wellness / other | image | m1090758670090885 | 23 | 2 | 2026-12-20 |
 | Deborah Williams | dog allergy alternative to Apoquel | wellness / other | image | m1519003453287963 | 206 | 1 | 2026-11-19 |
 | Joanne Hill (PetMizer) | pets / odor | wellness / other | image | m1804981020477477 | 197 | 1 | 2026-12-14 |
 | Diabetic Relief Journal (ComfoFeet page) | comfort shoes, heavy men (same category). SAVED LONG RUNNER | footwear | video | m1688291755543225 | 178 | 1 | 2026-12-07 |
@@ -38,7 +48,7 @@ Seeded 2026-12-15 from hook_loop_bank.csv (best days running seen so far).
 | Karen Whitfield (TrueForm) | fascia tool | wellness / other | image | m1149963201077009 | 30 | 1 | 2026-11-23 |
 | Laura Peterson (Auniva pomegranate) | blood sugar supplement | wellness / other | image | m3374935496026377 | 30 | 2 | 2026-11-23 |
 | Linda Carey (Pureveen) | Hashimoto's drops | wellness / other | video | m1683044290143367 | 30 | 1 | 2026-11-16 |
-| Nerve Support Community (Auniva amla) | neuropathy/hands supplement | wellness / other | image | m1450228956570288 | 30 | 1 | 2026-11-23 |
+| Nerve Support Community (Auniva amla) | neuropathy/hands supplement (chili/cumin-jar witness, 19.1k) | wellness / other | image | m1450228956570288 | 33 | 1 | 2026-11-23 |
 | Oobend | senior balance barefoot shoe | footwear | video | m2976485479381735 | 30 | 3 | 2026-11-16 |
 | Riverside Veterinary Clinic (Pet Organica) | dog itch supplement | wellness / other | image | m1155647423648275 | 30 | 1 | 2026-11-23 |
 | Steadfast Co. | CO monitor (home safety) | wellness / other | image | m1469064378564331 | 30 | 1 | 2026-11-16 |
