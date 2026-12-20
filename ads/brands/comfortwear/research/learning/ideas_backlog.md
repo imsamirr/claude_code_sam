@@ -272,7 +272,7 @@ StefanBrain writes every word. Each idea names its angle, how it traces to the h
 | LF44 | Cuurt witness | Teacher C | daughter logs how long mom sits in the car after school | https://app.notion.com/p/43723caff444816e9b45ddf84f35796e |
 | LF45 | HIKE insider, new world | Standing mechanism C | department store saleswoman, 32 Christmases on the floor | https://app.notion.com/p/43723caff4448169863ee0de1e56dfd6 |
 
-## 2026-12-20: 5 ideas adapted from the 10-story wellness breakdown (proposed, not yet briefed)
+## 2026-12-20: 5 ideas adapted from the 10-story wellness breakdown (written 2026-12-20 by StefanBrain: LF46–LF50)
 Source study: `2026-12-20_longform_breakdown_10_stories.md`. Each concept is one main 8–12k cut (no short cuts, user 2026-12-20). StefanBrain writes every word; the hooks below are hook *types and premises*, not lines.
 
 | ID | Borrowed from | Persona / our angle | Story | Hook type | Messenger + checklist | Image A (role) |
