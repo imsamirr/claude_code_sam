@@ -5,7 +5,9 @@ Instead, each note from the user becomes ONE new file here, named so it can neve
 
     feedback/<YYYY-MM-DD>_<CODE>_<short-slug>.md        e.g. 2026-11-30_COM512_hook-text-too-small.md
 
-Contents (keep it short):
+Write the rule into the skill file in the same answer as the fix (SKILL.md, "When the user corrects you"); this file records it for the ledger.
+
+Contents (keep it short; add `cause:` = the instruction that caused it, file:line, and `rule:` = where the new rule now lives):
 
     date: 2026-11-30
     task: COM512 (H2 v1, 0:41)            # or "chat" if the note came in a chat thread

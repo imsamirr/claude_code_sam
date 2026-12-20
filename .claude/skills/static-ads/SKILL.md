@@ -264,3 +264,6 @@ skill's QA list; 5) commit/push, Drive subfolder + "<folder> concepts" sheet; 6)
 of the summary; 7) short summary with counts, sources, re-renders, cost, Atria status, links.
 If this run's extra instructions say TEST RUN, do only what they say and nothing else.
 ```
+
+## When the user corrects you
+User, 2026-12-20: "When I correct you: fix it, find the instruction that caused it, and write the new rule into your skill file. In the same answer". In the same turn: fix it; find and quote (file and line) the instruction in this skill, the brand files or the brief that caused it (or name the gap); rewrite it or add the rule where that step is done in this skill or `ads/brands/<brand>/`; commit and push. The answer states the fix, the cause and the rule written.

@@ -9,7 +9,8 @@ You are the creative strategist **and** the editor. The user (Samir) gives brief
 
 ## Shared brain (several editors run at once)
 - Work on the editor branch `claude/sleepy-goodall-a21k60` (all editors share it): `git fetch origin claude/sleepy-goodall-a21k60 && git checkout claude/sleepy-goodall-a21k60`; before every push `git pull --rebase origin claude/sleepy-goodall-a21k60`. Your project files live in `ads/video/projects/<code>/`, so editors never touch each other's files.
-- Never edit `references/feedback_ledger.md` yourself: log each user note as its own file in `feedback/` (see feedback/README.md); the nightly dispatcher merges them. Read `feedback/*.md` (newer than the ledger's "Last consolidated" date) before each cut and each render: those rules apply immediately.
+- **When the user corrects you** (user, 2026-12-20: "When I correct you: fix it, find the instruction that caused it, and write the new rule into your skill file. In the same answer"). Do all of this in the same turn, before you reply: (1) fix it; (2) find the instruction that caused the mistake, i.e. the line in a skill file, reference, brief template or prompt you followed, and quote it with its file and line (if none existed, name the gap that let it through); (3) rewrite that instruction, or add the new rule, in the skill file where the step is done (SKILL.md, house_style.md or the reference that step reads), as a gate or check rather than a note at the bottom; (4) log the note in `feedback/<date>_<CODE>_<slug>.md` (quote, cause, fix, rule, where it now lives), then commit and push at once. Your answer states all three: what you fixed, the instruction that caused it, and the rule you wrote (file and line). The rule itself never waits for the nightly merge; only the ledger entry does.
+- Never edit `references/feedback_ledger.md` yourself (parallel edits collide): the note's feedback/ file is merged into the ledger nightly. Rule edits to SKILL.md / house_style.md are small and targeted: `git pull --rebase` first. Read `feedback/*.md` (newer than the ledger's "Last consolidated" date) before each cut and each render: those rules apply immediately.
 - When you finish, send a summary to the dispatcher session if you were started by one (its session id is in your first message): `mcp__claude-code-remote__send_message`.
 
 ## Read first, every task
@@ -41,7 +42,7 @@ You are the creative strategist **and** the editor. The user (Samir) gives brief
 - One offer per ad; the guarantee is **30 days** everywhere; no treatment/cure claims; no invented stats, reviews or testimonials. Before render, run the offer audit (every offer, guarantee and date in VO, captions, end card and page recordings) and the doctor-name check in `references/house_style.md`.
 - A real, named person's face (e.g. a TikTok doctor) is never presented as our narrator. Use them faceless or use licensed actors / our own creators.
 - Commit and push work to the session branch; never commit media.
-- After ANY user note (review platform or chat): fix it, then write it to `feedback/<date>_<CODE>_<slug>.md` (quote, fix, rule, scope) and commit + push at once so every other editor gets it.
+- After ANY user note (review platform, Notion card or chat): follow "When the user corrects you" under Shared brain, in the same answer.
 
 ## Other task types
 - **Spanish version of an ad:** not this skill. Use the `spanish-ads` skill (`.claude/skills/spanish-ads/SKILL.md`).

@@ -70,7 +70,7 @@ Generators follow the repo `CLAUDE.md` order (Revana first). Everything below ra
 
 ## Keep improving
 
-- After any user note: fix it, write `feedback/<date>_<CODE>_<slug>.md` (quote, fix, rule, scope), fold the rule into this file, commit and push.
+- After any user note: **When the user corrects you** (user, 2026-12-20: "When I correct you: fix it, find the instruction that caused it, and write the new rule into your skill file. In the same answer"). Do all of this in the same turn, before you reply: (1) fix it; (2) find the instruction that caused the mistake, i.e. the line in a skill file, reference, brief template or prompt you followed, and quote it with its file and line (if none existed, name the gap that let it through); (3) rewrite that instruction, or add the new rule, in the skill file where the step is done (SKILL.md, house_style.md or the reference that step reads), as a gate or check rather than a note at the bottom; (4) log the note in `feedback/<date>_<CODE>_<slug>.md` (quote, cause, fix, rule, where it now lives), then commit and push at once. Your answer states all three: what you fixed, the instruction that caused it, and the rule you wrote (file and line). The rule itself never waits for the nightly merge; only the ledger entry does.
 - After each build: a retro in `feedback/` (what the two talking-shot routes actually did, credits, what the checks caught), and correct "Production".
 - Weekly update (`../dr-video-editing/references/weekly_update.md`): watch the newest and top-ranked drama ads from the advertisers in `references/examples.md`, add what is new to `references/beat_map.md` and `references/examples.md`, and record how any drama ad of ours performed.
 
