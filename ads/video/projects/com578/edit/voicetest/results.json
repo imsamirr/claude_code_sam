@@ -1,0 +1,130 @@
+{
+ "doc_Laura_plain": {
+  "dur": 11.07,
+  "wpm": 179,
+  "f0_med": 198.3,
+  "range_st": 13.3,
+  "word_match": 1.0,
+  "hyp": "Dos de diez, sin soporte de arco, te va a doler el talón en una semana.  Tres de diez, la amortiguación es tan alta que altera tu equilibrio y sobrecarga directo  tus rodillas."
+ },
+ "doc_Laura_mx": {
+  "dur": 11.46,
+  "wpm": 173,
+  "f0_med": 204.2,
+  "range_st": 14.0,
+  "word_match": 1.0,
+  "hyp": "Dos de diez, sin soporte de arco, te va a doler el talón en una semana.  Tres de diez, la amortiguación es tan alta que altera tu equilibrio y sobrecarga directo  tus rodillas."
+ },
+ "doc_Sarah_plain": {
+  "dur": 11.28,
+  "wpm": 176,
+  "f0_med": 227.8,
+  "range_st": 11.9,
+  "word_match": 0.879,
+  "hyp": "2 de 10. Sin soporte de arco. Te va a doler el talón en una semana.  3 de 10. La amortiguación es tan alta que altera tu equilibrio y sobrecarga directo tus rodillas."
+ },
+ "doc_Sarah_mx": {
+  "dur": 11.74,
+  "wpm": 169,
+  "f0_med": 215.1,
+  "range_st": 13.2,
+  "word_match": 0.879,
+  "hyp": "2 de 10. Sin soporte de arco. Te va a doler el talón en una semana.  3 de 10. La amortiguación es tan alta que altera tu equilibrio y sobrecarga directo tus rodillas."
+ },
+ "doc_Matilda_plain": {
+  "dur": 11.84,
+  "wpm": 167,
+  "f0_med": 212.6,
+  "range_st": 13.2,
+  "word_match": 0.879,
+  "hyp": "2 de 10, sin soporte de arco, te va a doler el talón en una semana.  3 de 10, la amortiguación es tan alta que altera tu equilibrio y sobrecarga directo  tus rodillas."
+ },
+ "doc_Matilda_mx": {
+  "dur": 12.0,
+  "wpm": 165,
+  "f0_med": 212.6,
+  "range_st": 13.1,
+  "word_match": 0.879,
+  "hyp": "2 de 10. Sin soporte de arco, te va a doler el talón en una semana.  3 de 10. La amortiguación es tan alta que altera tu equilibrio y sobrecarga directo tus rodillas."
+ },
+ "doc_Jessica_plain": {
+  "dur": 11.6,
+  "wpm": 171,
+  "f0_med": 199.5,
+  "range_st": 14.9,
+  "word_match": 0.879,
+  "hyp": "2 de 10, sin soporte de arco.  Te va a doler el talón en una semana.  3 de 10, la amortiguación es tan alta que altera tu equilibrio  y sobrecarga directo tus rodillas."
+ },
+ "doc_Jessica_mx": {
+  "dur": 12.72,
+  "wpm": 156,
+  "f0_med": 185.1,
+  "range_st": 12.9,
+  "word_match": 0.879,
+  "hyp": "2 de 10, sin soporte de arco.  Te va a doler el talón en una semana.  3 de 10, la amortiguación es tan alta que altera tu equilibrio  y sobrecarga directo tus rodillas."
+ },
+ "doc_Alice_plain": {
+  "dur": 11.52,
+  "wpm": 172,
+  "f0_med": 225.9,
+  "range_st": 14.6,
+  "word_match": 1.0,
+  "hyp": "Dos de diez, sin soporte de arco, te va a doler el talón en una semana.  Tres de diez, la amortiguación es tan alta que altera tu equilibrio y sobrecarga directo  tus rodillas."
+ },
+ "doc_Alice_mx": {
+  "dur": 11.14,
+  "wpm": 178,
+  "f0_med": 215.1,
+  "range_st": 13.8,
+  "word_match": 1.0,
+  "hyp": "Dos de diez, sin soporte de arco, te va a doler el talón en una semana.  Tres de diez, la amortiguación es tan alta que altera tu equilibrio y sobrecarga directo  tus rodillas."
+ },
+ "male_Eric_plain": {
+  "dur": 8.29,
+  "wpm": 65,
+  "f0_med": 147.5,
+  "range_st": 13.2,
+  "word_match": 0.737,
+  "hyp": "Skechers Go Walk, Hoka Bondi, New Balance, Brooks, Vionic, Orthofeet."
+ },
+ "male_Eric_mx": {
+  "dur": 6.91,
+  "wpm": 78,
+  "f0_med": 138.4,
+  "range_st": 14.7,
+  "word_match": 0.667,
+  "hyp": "Sketchers GoWalk, Hoka Bondai, New Balance, Brooks, Vionic, Orthofeet"
+ },
+ "male_Chris_plain": {
+  "dur": 6.46,
+  "wpm": 84,
+  "f0_med": 136.8,
+  "range_st": 5.5,
+  "word_match": 0.632,
+  "hyp": "Skechers Go Walk, Hoka Bandy, New Balance, Brooks, Vionic, Orthofeet."
+ },
+ "male_Chris_mx": {
+  "dur": 7.04,
+  "wpm": 77,
+  "f0_med": 152.7,
+  "range_st": 7.3,
+  "word_match": 0.706,
+  "hyp": "Sketchers GoWalk, Hokkaibondi, New Balance, Brooks, Vionic, Orthofeet."
+ },
+ "male_George_plain": {
+  "dur": 8.96,
+  "wpm": 60,
+  "f0_med": 116.4,
+  "range_st": 15.9,
+  "word_match": 0.737,
+  "hyp": "Skechers Go Walk,  Hojka Bondi,  New Balance,  Brooks,  Vionic,  Orthofeet."
+ },
+ "male_George_mx": {
+  "dur": 8.74,
+  "wpm": 62,
+  "f0_med": 131.4,
+  "range_st": 17.2,
+  "word_match": 0.737,
+  "hyp": "Skechers Go Walk, Hawker Bondi, New Balance, Brooks, Vionic, Orthofeet."
+ }
+}

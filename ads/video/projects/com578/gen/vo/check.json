@@ -1,0 +1,126 @@
+{
+ "gen/vo/HB_578.mp3": {
+  "hyp": "Si tienes más de 60 años, estos son los tenis que jamás deberías usar.",
+  "match": 0.929
+ },
+ "gen/vo/HC_578.mp3": {
+  "hyp": "Si tienes facitis plantar, estos tenis populares están empeorando tu dolor de talón.  Vamos a calificarlos.",
+  "match": 0.938
+ },
+ "gen/vo/S_578.mp3": {
+  "hyp": "2 de 10, sin soporte de arco.  Te va a doler el talón en una semana.",
+  "match": 0.875
+ },
+ "gen/vo/H_578.mp3": {
+  "hyp": "3 de 10. La amortiguación es tan alta que altera tu equilibrio y sobrecarga directo tus rodillas.",
+  "match": 0.882
+ },
+ "gen/vo/N_578.mp3": {
+  "hyp": "3 de 10. Demasiado pesados para caminar a diario.  Desgastan tus caderas y rodillas más rápido de lo debido.",
+  "match": 0.895
+ },
+ "gen/vo/B_578.mp3": {
+  "hyp": "4 de 10. El arco se aplasta con tu peso. La facitis plantar no mejora con estos.",
+  "match": 0.824
+ },
+ "gen/vo/V_578.mp3": {
+  "hyp": "Cuatro de diez. La punta es demasiado estrecha.  Si tienes juanetes o artritis, los empeora.",
+  "match": 1.0
+ },
+ "gen/vo/O_578.mp3": {
+  "hyp": "3 de 10, 200 dólares, y el arco sigue en una posición incorrecta para la mayoría de los pies.",
+  "match": 0.789
+ },
+ "gen/vo/C1_578.mp3": {
+  "hyp": "Comfort Wear 10 de 10. ¿Por qué 10 de 10?",
+  "match": 0.421
+ },
+ "gen/vo/P7a_578.mp3": {
+  "hyp": "Tiene todo lo que necesitan los pies que han cambiado con edad.",
+  "match": 0.96
+ },
+ "gen/vo/P7b_578.mp3": {
+  "hyp": "Soporte de arco firme, no de espuma, que aguanta todo el día en vez de aplastarse al mediodía.",
+  "match": 1.0
+ },
+ "gen/vo/P7c_578.mp3": {
+  "hyp": "Punta ancha para que tus dedos se acomoden de forma natural.  Clave para el equilibrio y para quien lidia con juanetes o artritis.",
+  "match": 1.0
+ },
+ "gen/vo/P7d_578.mp3": {
+  "hyp": "Ligeros, para que tus piernas no se cansen al caminar.",
+  "match": 1.0
+ },
+ "gen/vo/P7e_578.mp3": {
+  "hyp": "Suela antideslizante.",
+  "match": 1.0
+ },
+ "gen/vo/P7f_578.mp3": {
+  "hyp": "Y el material transpira para que tus pies no se hinchen ni te duelen por la tarde.",
+  "match": 0.941
+ },
+ "gen/vo/P8a_578.mp3": {
+  "hyp": "Más de 500.000 mujeres ya se cambiaron.",
+  "match": 1.0
+ },
+ "gen/vo/P8b_578.mp3": {
+  "hyp": "Ahora mismo tienen 60% de descuento, envío gratis y son elegibles para HSA y FSA.",
+  "match": 1.0
+ },
+ "gen/vo/P8c_578.mp3": {
+  "hyp": "Tienes 30 días para probarlos y recibir tu dinero de vuelta si no son para ti.",
+  "match": 1.0
+ },
+ "gen/vo/P8d_578.mp3": {
+  "hyp": "El enlace está aquí abajo.",
+  "match": 1.0
+ },
+ "gen/vo/mS_George_578.mp3": {
+  "hyp": "Skechers Go Walk.",
+  "match": 0.4
+ },
+ "gen/vo/mS_Brian_578.mp3": {
+  "hyp": "Skechers Go Walk",
+  "match": 0.4
+ },
+ "gen/vo/mH_George_578.mp3": {
+  "hyp": "Hawke a Bondi.",
+  "match": 0.4
+ },
+ "gen/vo/mH_Brian_578.mp3": {
+  "hyp": "Hocabondi",
+  "match": 0.0
+ },
+ "gen/vo/mN_George_578.mp3": {
+  "hyp": "New Balance.",
+  "match": 1.0
+ },
+ "gen/vo/mN_Brian_578.mp3": {
+  "hyp": "New Balance",
+  "match": 1.0
+ },
+ "gen/vo/mB_George_578.mp3": {
+  "hyp": "Brookes",
+  "match": 0.0
+ },
+ "gen/vo/mB_Brian_578.mp3": {
+  "hyp": "Brooks",
+  "match": 1.0
+ },
+ "gen/vo/mV_George_578.mp3": {
+  "hyp": "Vionic",
+  "match": 1.0
+ },
+ "gen/vo/mV_Brian_578.mp3": {
+  "hyp": "Vionic",
+  "match": 1.0
+ },
+ "gen/vo/mO_George_578.mp3": {
+  "hyp": "Orthofeet.",
+  "match": 1.0
+ },
+ "gen/vo/mO_Brian_578.mp3": {
+  "hyp": "OrthoFeed",
+  "match": 0.0
+ }
+}

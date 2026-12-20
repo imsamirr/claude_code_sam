@@ -1,0 +1,127 @@
+{
+ "HB": {
+  "take": "HB_578",
+  "tempo": 1.207,
+  "dur": 4.26
+ },
+ "HC": {
+  "take": "HC_578",
+  "tempo": 1.22,
+  "dur": 5.56
+ },
+ "S": {
+  "take": "S_578",
+  "tempo": 1.08,
+  "dur": 4.46
+ },
+ "H": {
+  "take": "H_578",
+  "tempo": 1.22,
+  "dur": 5.48
+ },
+ "N": {
+  "take": "N_578",
+  "tempo": 1.22,
+  "dur": 6.08
+ },
+ "B": {
+  "take": "B_578",
+  "tempo": 1.141,
+  "dur": 5.13
+ },
+ "V": {
+  "take": "V_578",
+  "tempo": 1.22,
+  "dur": 4.75
+ },
+ "C1": {
+  "take": "C1_578",
+  "tempo": 1.22,
+  "dur": 3.26
+ },
+ "P7b": {
+  "take": "P7b_578",
+  "tempo": 1.217,
+  "dur": 5.42
+ },
+ "P7c": {
+  "take": "P7c_578",
+  "tempo": 1.08,
+  "dur": 6.78
+ },
+ "P7d": {
+  "take": "P7d_578",
+  "tempo": 1.22,
+  "dur": 3.06
+ },
+ "P7e": {
+  "take": "P7e_578",
+  "tempo": 1.22,
+  "dur": 1.39
+ },
+ "P7f": {
+  "take": "P7f_578",
+  "tempo": 1.08,
+  "dur": 4.86
+ },
+ "P8a": {
+  "take": "P8a_578",
+  "tempo": 1.178,
+  "dur": 2.46
+ },
+ "P8b": {
+  "take": "P8b_578",
+  "tempo": 1.215,
+  "dur": 6.48
+ },
+ "P8c": {
+  "take": "P8c_578",
+  "tempo": 1.08,
+  "dur": 4.56
+ },
+ "P8d": {
+  "take": "P8d_578",
+  "tempo": 1.22,
+  "dur": 1.63
+ },
+ "O": {
+  "take": "O_579",
+  "tempo": 1.096,
+  "dur": 5.86
+ },
+ "P7a": {
+  "take": "P7a_580",
+  "tempo": 1.08,
+  "dur": 3.3
+ },
+ "mS": {
+  "take": "mS_Brian_578",
+  "tempo": 1.0,
+  "dur": 1.6
+ },
+ "mH": {
+  "take": "mH_Brian_581",
+  "tempo": 1.0,
+  "dur": 1.05
+ },
+ "mN": {
+  "take": "mN_Brian_578",
+  "tempo": 1.0,
+  "dur": 0.69
+ },
+ "mB": {
+  "take": "mB_Brian_578",
+  "tempo": 1.0,
+  "dur": 0.71
+ },
+ "mV": {
+  "take": "mV_Brian_578",
+  "tempo": 1.0,
+  "dur": 1.03
+ },
+ "mO": {
+  "take": "mO_Brian_579",
+  "tempo": 1.0,
+  "dur": 1.1
+ }
+}
