@@ -1,0 +1,24 @@
+{
+ "name": "com472",
+ "dur": 130.29,
+ "shots": 72,
+ "median": 1.5150000000000001,
+ "share_lt1": 0.15,
+ "face_share_time": 0.39,
+ "bigface_share_time": 0.04,
+ "words": 383,
+ "wpm": 189,
+ "words_per_shot_med": 5.0,
+ "first_word": 0.0,
+ "lufs": -14.5,
+ "speech_db": -19.4,
+ "gap_db": -27.8,
+ "n_gaps": 5,
+ "cap_y_med": 1410,
+ "cap_y_p10_p90": [
+  628,
+  1487
+ ],
+ "cap_line_h_med": 57,
+ "frames_with_text_band": 0.99
+}

@@ -1,5 +1,10 @@
 # dr-video-editing changelog
 
+## 2026-12-21 — high soft metrics study (COM483_H2, COM494_H3, COM472_h1)
+- `ads/video/research/winners/HIGH_SOFT_METRICS_2026-12-21.md`: hook 45-59 %, hold 31-38 %; what the first 3 s do and what holds.
+- SKILL.md step 6: soft-metrics gate (persona in motion in frame 1, expert keyed from frame 1, first cut 2.0-2.8 s on the failure, hook text off by 3 s, hook ≤ 175 wpm and body ≤ 190, presenter back at each turn, brand after the teardown); step 4 wpm aligned.
+- house_style.md: Hook text rule with the evidence; "Persona STOP mini-VSL" recipe (COM483). hook_learnings.md and performance_learnings.md: 2026-12-21 sections.
+
 ## 2026-12-21 — weekly update (deep dive week ending 2026-12-20)
 - house_style.md → End card: every ComfortWear long-form ad ends on CW_Endcard_2, whole and untouched (user on COM572, 2026-12-21; widens the COM514 note, which the old line said not to do). The "last shot: offer card" line now covers short-form only. Clash with drama-ads' no-end-card ruling (2026-12-19) flagged for the user.
 - house_style.md → Shots: every product cut-out is the whole shoe at the reference's size, with a cut-out sheet before render listed in the delivery (COM552, COM562, COM572: four ads in a week after a narrower rule). SKILL.md pointer for both.

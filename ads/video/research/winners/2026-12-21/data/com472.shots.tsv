@@ -1,0 +1,73 @@
+i	start	len	face_pct	face_y	bands	words
+1	0.00	2.17	2.559999942779541	0.6000000238418579	[(849, 53, 84, 993)]	If you're a bigger woman, this one's for you.
+2	2.17	1.30	2.690000057220459	0.6000000238418579	[(1408, 67, 181, 917)]	We test real shoes on
+3	3.47	1.03	2.859999895095825	0.6100000143051147	[(1423, 52, 190, 889)]	heavy women,
+4	4.50	0.90	2.569999933242798	0.6100000143051147	[(1423, 51, 315, 787)]	not runners.
+5	5.40	1.50	0.0	None	[(1408, 67, 320, 760)]	We tested Hoka Bondi,
+6	6.90	1.50	0.0	None	[(1409, 66, 206, 875)]	New Balance 990,
+7	8.40	1.03	0.0	None	[(1408, 67, 188, 895)]	Brooks Adrenaline,
+8	9.43	1.34	0.0	None	[(1385, 51, 180, 878), (1461, 52, 436, 644)]	Sketchers Memory Foam,
+9	10.77	0.80	0.0	None	[(1408, 66, 11, 930)]	and Orthofeat.
+10	11.57	1.53	0.3199999928474426	0.33000001311302185	[(1369, 67, 160, 939), (1461, 52, 404, 937)]	All failed under our weight.
+11	13.10	0.93	0.0	None	[(1408, 67, 190, 889)]	Hoka's cushioning compressed
+12	14.03	1.40	0.0	None	[(1383, 53, 161, 893), (1461, 52, 414, 664)]	within weeks.
+13	15.43	2.94	0.0	None	[(1385, 51, 191, 908)]	New Balance were too narrow and squeezed my toes.
+14	18.37	1.93	0.0	None	[(1369, 67, 118, 984), (1461, 52, 353, 982)]	Brooks' sole ripped off by midday.
+15	20.30	2.30	0.0	None	[(1370, 66, 125, 912)]	Sketchers and Orthofeat Memory Foam insoles
+16	22.60	1.53	3.9800000190734863	0.38999998569488525	[(1374, 62, 167, 886), (1461, 52, 452, 633)]	flattened out in an hour.
+17	24.13	1.14	0.0	None	[(1385, 51, 223, 832), (1461, 52, 364, 712)]	These shoes are designed for
+18	25.27	1.16	0.23000000417232513	0.4000000059604645	[(1369, 67, 237, 820), (1461, 52, 391, 691)]	lightweight runners,
+19	26.43	1.87	1.6699999570846558	0.27000001072883606	[(1371, 65, 205, 833), (1461, 52, 258, 680)]	not 250 pounds women. The
+20	28.30	0.53	0.0	None	[(451, 67, 173, 883), (528, 67, 134, 968)]	foam goes
+21	28.83	0.24	0.0	None	[(451, 67, 173, 924), (528, 67, 134, 968)]	flat
+22	29.07	1.46	0.0	None	[(451, 67, 173, 883), (528, 67, 134, 949)]	under heavier bodies,
+23	30.53	1.77	0.0	None	[(1384, 52, 175, 882), (1461, 52, 337, 742)]	so your heel takes every step on
+24	32.30	1.03	0.0	None	[(1423, 52, 191, 888)]	hard concrete.
+25	33.33	1.40	0.0	None	[(1385, 51, 135, 944), (1461, 52, 138, 941)]	And the narrow toe boxes are
+26	34.73	1.20	1.7300000190734863	0.3199999928474426	[(1384, 52, 203, 855), (1461, 52, 395, 680)]	not made for women with
+27	35.93	1.34	0.0	None	[(1369, 67, 156, 901), (1461, 52, 378, 701)]	wifey that swell up.
+28	37.27	3.80	0.5199999809265137	0.4300000071525574	[(1422, 53, 2, 903)]	So we made a shoe specifically for heavier women and ran a test.
+29	41.07	3.50	2.049999952316284	0.30000001192092896	[(1384, 52, 196, 883), (1446, 67, 196, 806)]	Five women over 250 pounds, all dealing with foot pain,
+30	44.57	2.83	0.9300000071525574	0.27000001072883606	[(1371, 65, 168, 912), (1446, 67, 275, 801)]	wore comfort wear orthostretch through full work days.
+31	47.40	1.70	8.600000381469727	0.38999998569488525	[(1385, 51, 164, 915), (1455, 58, 164, 915)]	These women had spent hundreds trying
+32	49.10	1.53	0.0	None	[(1369, 67, 135, 920), (1461, 52, 159, 751)]	to find a shoe that works,
+33	50.63	3.64	0.7400000095367432	0.3799999952316284	[(1385, 51, 192, 865), (1460, 53, 365, 770)]	and honey, they were deeply skeptical. Here's what happened. Hour one,
+34	54.27	2.30	0.9300000071525574	0.25	[(1369, 67, 137, 915), (1461, 52, 332, 747)]	these feel stable and supportive, Brenda said, but
+35	56.57	0.66	0.0	None	[(511, 67, 142, 918), (602, 53, 325, 690)]	so did
+36	57.23	0.54	0.0	None	[(511, 67, 142, 918), (602, 53, 221, 954)]	my Hoka's
+37	57.77	0.50	0.0	None	[(511, 67, 119, 918), (602, 53, 121, 672)]	at first.
+38	58.27	2.26	0.47999998927116394	0.30000001192092896	[(1408, 66, 377, 722)]	Hour four, still firm, feet aren't aching.
+39	60.53	2.67	0.6399999856948853	0.25999999046325684	[(1369, 67, 117, 917)]	By hour eight, all five finished pain free.
+40	63.20	2.53	1.100000023841858	0.23000000417232513	[(1369, 67, 173, 881), (1446, 67, 175, 904)]	Comfort wear held firm the entire day.
+41	65.73	3.60	1.0700000524520874	0.30000001192092896	[(1370, 66, 186, 966), (1461, 52, 239, 810)]	A month later, all confirmed the shoes hadn't collapsed under their weight.
+42	69.33	1.77	0.7699999809265137	0.27000001072883606	[(1370, 66, 139, 914), (1461, 52, 162, 941)]	They're still wearing them every day.
+43	71.10	1.63	5.679999828338623	0.28999999165534973	[(1374, 62, 184, 875), (1447, 66, 279, 803)]	Here's what made comfort wear different.
+44	72.73	1.30	6.659999847412109	0.27000001072883606	[(1374, 62, 244, 718), (1461, 52, 242, 814)]	Podiatrist recommended arch
+45	74.03	1.17	0.0	None	[(1408, 67, 157, 921)]	support insole holds
+46	75.20	1.37	0.0	None	[(1369, 67, 183, 873)]	its shape all day under
+47	76.57	0.96	0.3799999952316284	0.18000000715255737	[(1423, 52, 3, 980)]	heavy pressure,
+48	77.53	1.77	0.3100000023841858	0.2800000011920929	[(1384, 54, 171, 890), (1460, 53, 200, 911)]	keeping your body properly aligned.
+49	79.30	1.20	0.0	None	[(1421, 54, 117, 963)]	Cushioned rocker sole takes
+50	80.50	0.03	0.0	None	[(1374, 62, 152, 900), (1460, 53, 191, 887)]	
+51	80.53	1.67	0.0	None	[(1374, 62, 152, 900), (1460, 53, 191, 887)]	the pounding from the concrete so
+52	82.20	1.50	0.5600000023841858	0.18000000715255737	[(1385, 51, 176, 877), (1446, 67, 294, 744)]	your knees and back don't.
+53	83.70	1.57	0.0	None	[(589, 67, 124, 932), (681, 51, 324, 831)]	Wide stretch knit toe box
+54	85.27	1.60	0.0	None	[(603, 53, 101, 978), (680, 52, 65, 976)]	gives your toes room to spread as
+55	86.87	2.50	0.0	None	[(1412, 63, 93, 966)]	your feet swell, creating a stable base.
+56	89.37	1.23	0.0	None	[(1412, 62, 175, 901)]	Slick resistant tread keeps
+57	90.60	2.17	0.0	None	[(1385, 51, 135, 1043), (1446, 67, 245, 966)]	you steady on slick wet floors,
+58	92.77	1.50	0.0	None	[(1369, 68, 167, 871), (1461, 52, 170, 808)]	and a lightweight design means less
+59	94.27	1.70	3.2699999809265137	0.30000001192092896	[(1374, 62, 116, 945)]	strain with every step.
+60	95.97	0.80	0.0	None	[(1423, 52, 286, 795)]	I wore Hoka's for
+61	96.77	1.03	0.0	None	[(1423, 51, 330, 748)]	two years.
+62	97.80	1.07	0.0	None	[(1418, 56, 157, 919)]	Every pair flattened
+63	98.87	1.00	0.0	None	[(1422, 52, 312, 851)]	in three months.
+64	99.87	1.63	0.0	None	[(881, 67, 182, 920), (959, 65, 279, 803)]	I'm four months into comfort wear,
+65	101.50	1.70	1.4199999570846558	0.30000001192092896	[(919, 67, 122, 957)]	and they still feel like day one.
+66	103.20	2.70	2.630000114440918	0.18000000715255737	[(1369, 67, 176, 882), (1446, 67, 236, 843)]	Didn't know shoes like this existed for women our size.
+67	105.90	6.83	0.6700000166893005	0.8100000023841858	[(1247, 66, 282, 796)]	All five asked to keep their test pairs and ordered backups. Over 500 ,000 heavier women have made the switch.
+68	112.73	1.87	0.0	None	[(1371, 65, 199, 898), (1461, 52, 183, 896)]	Try comfort wear shoes risk free for
+69	114.60	2.27	0.0	None	[(1383, 53, 119, 939), (1461, 52, 340, 739)]	30 days with our money back guarantee.
+70	116.87	1.06	0.0	None	[(1422, 53, 331, 729)]	Right now, you can get
+71	117.93	2.24	0.0	None	[]	60 % off plus free shipping.
+72	120.17	10.12	0.0	None	[(305, 142, 1, 869)]	Click below before the holiday sale ends.

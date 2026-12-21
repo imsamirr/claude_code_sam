@@ -1,0 +1,103 @@
+i	start	len	face_pct	face_y	bands	words
+1	0.00	2.57	1.9500000476837158	0.6399999856948853	[]	If you're a plus -sized woman packing hokas,
+2	2.57	3.66	1.8200000524520874	0.6499999761581421	[(1541, 44, 196, 884)]	sketchers, or crocs for your Disney trip,
+3	6.23	2.30	1.940000057220459	0.6399999856948853	[(1541, 44, 305, 849)]	stop. As a podiatrist,
+4	8.53	2.17	1.850000023841858	0.6600000262260437	[(1545, 40, 227, 851)]	those are the exact shoes I see
+5	10.70	3.07	7.980000019073486	0.15000000596046448	[(1552, 33, 154, 927)]	ruin dream vacations by day two.
+6	13.77	3.23	5.619999885559082	0.38999998569488525	[(1289, 36, 321, 759)]	When you take a trip to Disney, you're not just walking.
+7	17.00	2.50	0.0	None	[(1257, 33, 392, 688), (1328, 33, 270, 807)]	You're on cobblestone and concrete,
+8	19.50	2.43	0.5099999904632568	0.550000011920929	[(1280, 45, 137, 1053)]	standing in line for 60 to 90 minute rides
+9	21.93	4.04	0.5899999737739563	0.7099999785423279	[(1292, 33, 79, 785)]	and zigzagging eight to 10 miles a day while pushing strollers
+10	25.97	3.60	0.0	None	[]	and keeping up with your family. That's over 20 ,000 steps
+11	29.57	2.03	0.0	None	[(1292, 33, 146, 932)]	from morning rope drop to
+12	31.60	1.77	0.0	None	[(1257, 33, 303, 876), (1328, 32, 386, 692)]	the evening fireworks,
+13	33.37	2.53	0.0	None	[(1292, 33, 167, 909)]	with your feet carrying your entire body weight
+14	35.90	3.37	0.0	None	[(1292, 33, 315, 765)]	for 12 hours straight on solid stone.
+15	39.27	2.26	0.0	None	[(1257, 33, 350, 728), (1328, 33, 312, 770)]	So we took the three shoes people always pack
+16	41.53	2.57	1.5399999618530273	0.3400000035762787	[(1257, 33, 413, 668), (1328, 33, 279, 803)]	to see what actually happens to your feet.
+17	44.10	3.60	5.880000114440918	0.3799999952316284	[]	First up, on clouds. Around $150.
+18	47.70	3.20	6.039999961853027	0.3499999940395355	[(1280, 45, 179, 902)]	They look sleek and stylish for your Disney pictures,
+19	50.90	1.93	0.0	None	[(1292, 33, 193, 885)]	but they're built with a narrow toe box
+20	52.83	3.97	0.0	None	[(1257, 33, 341, 739), (1328, 33, 306, 774)]	and open hollow pods designed for short jogs, not
+21	56.80	0.03	0.07999999821186066	0.46000000834465027	[(1292, 33, 324, 754)]	
+22	56.83	2.84	0.2800000011920929	0.4300000071525574	[(1292, 33, 283, 798)]	standing on hard concrete all day.
+23	59.67	2.10	0.8700000047683716	0.6299999952316284	[(1292, 33, 14, 721)]	When you're walking under the hot sun,
+24	61.77	3.16	0.0	None	[(1292, 33, 245, 834)]	your feet naturally swell by early afternoon.
+25	64.93	2.57	0.0	None	[(1292, 33, 182, 894)]	In these, your toes get jammed together
+26	67.50	3.40	0.0	None	[]	with every single step, crushing them against the sides
+27	70.90	3.70	1.6299999952316284	0.36000001430511475	[(1280, 45, 286, 930)]	and leaving the ball of your foot bruised and burning.
+28	74.60	2.60	0.0	None	[(1292, 33, 349, 733)]	By hour five, our testers were limping
+29	77.20	3.47	1.559999942779541	0.2800000011920929	[(1280, 45, 153, 924)]	and hunting for any shady bench they could find.
+30	80.67	4.30	5.559999942779541	0.38999998569488525	[(1483, 42, 269, 809)]	Next, we tested Hoka's around $165.
+31	84.97	1.70	0.0	None	[(1280, 45, 247, 834)]	The first couple of hours feel like
+32	86.67	2.10	0.0	None	[(1257, 33, 266, 812), (1328, 32, 305, 776)]	you're walking on giant marshmallows,
+33	88.77	2.26	0.0	None	[(1280, 45, 174, 908)]	but that massive stack of foam
+34	91.03	3.64	0.0	None	[(1244, 46, 286, 794), (1328, 32, 365, 715)]	is engineered for straight line running on flat tracks,
+35	94.67	0.03	0.44999998807907104	0.8399999737739563	[(1292, 33, 376, 702)]	
+36	94.70	2.77	0.15000000596046448	0.8100000023841858	[(1257, 33, 350, 729), (1328, 33, 279, 797)]	not walking through packed theme parks on
+37	97.47	2.53	0.47999998927116394	0.6000000238418579	[(1280, 45, 132, 909)]	crowded walkways, turning tight corners
+38	100.00	3.73	0.09000000357627869	0.3100000023841858	[(1280, 45, 159, 1048)]	and stepping off curbs. Your foot wobbles from side to side
+39	103.73	1.97	0.0	None	[(1292, 33, 180, 813)]	with every single step.
+40	105.70	3.50	0.0	None	[(1245, 45, 287, 792), (1328, 32, 399, 680)]	That ultra -thick sole acts like a high platform, creating
+41	109.20	2.03	2.0299999713897705	0.1899999976158142	[(1257, 33, 269, 810), (1328, 32, 389, 692)]	balance issues for your ankles
+42	111.23	5.04	1.1399999856948853	0.3100000023841858	[(1292, 33, 219, 858)]	and sending the impact straight up through your knees, hips, and lower back.
+43	116.27	3.23	0.0	None	[(1280, 45, 150, 929)]	On top of that, they're bulky and heavy.
+44	119.50	3.93	0.0	None	[(1280, 45, 171, 908)]	Lifting that thick stack of rubber 20 ,000 times a day
+45	123.43	2.54	1.4900000095367432	0.3499999940395355	[(1292, 33, 157, 804)]	exhausts your shins and calves.
+46	125.97	3.43	0.33000001311302185	0.17000000178813934	[(1292, 33, 204, 876)]	By hour six, our testers said their knees and lower back
+47	129.40	2.27	1.8200000524520874	0.36000001430511475	[(1280, 45, 165, 915)]	ached worse than their feet.
+48	131.67	3.70	5.889999866485596	0.3799999952316284	[(1492, 33, 312, 769)]	Then we tested Skecher's memory foam, around $80.
+49	135.37	1.96	0.0	None	[(1280, 45, 250, 826)]	They feel soft and pillowy
+50	137.33	3.44	2.7699999809265137	0.25999999046325684	[(1292, 33, 136, 797), (1842, 78, 0, 888)]	when you slip them on in your hotel room at 8 a .m.
+51	140.77	3.03	0.0	None	[(1292, 33, 193, 889)]	But the memory foam insole are not reliable
+52	143.80	2.53	1.309999942779541	0.4699999988079071	[(1292, 33, 70, 892)]	when it comes to theme park vacations.
+53	146.33	2.74	13.6899995803833	0.7099999785423279	[(1280, 45, 148, 933)]	Under your body weight, memory foam can go
+54	149.07	2.33	25.6299991607666	0.7099999785423279	[(1280, 45, 156, 921)]	completely flat within a few hours.
+55	151.40	3.20	0.0	None	[(1280, 45, 250, 830)]	It doesn't rebound until you take them off at night. So
+56	154.60	4.77	1.1399999856948853	0.5699999928474426	[(1257, 32, 365, 714), (1328, 33, 288, 789)]	by early afternoon, right when you're standing in a two -hour line for the main coaster or
+57	159.37	2.86	0.0	None	[(1292, 33, 192, 887)]	walking across the park in the heat,
+58	162.23	3.24	0.0	None	[]	you're basically standing on flat, dead rubber.
+59	165.47	3.06	0.0	None	[]	Zero arch support. Your arches start burning
+60	168.53	6.07	1.5800000429153442	0.25999999046325684	[(1257, 33, 3, 735), (1328, 33, 73, 808)]	and your heels throb because the shoe completely quit on you halfway through the day.
+61	174.60	5.73	6.090000152587891	0.3799999952316284	[(1541, 44, 231, 850)]	Then we tested Comfortwear's Orthostretch shoe, and the difference was night and day.
+62	180.33	2.40	0.0	None	[(1247, 43, 320, 760), (1328, 33, 262, 820)]	Comfortwear isn't designed for marathon runners
+63	182.73	1.64	0.0	None	[(1292, 33, 439, 639)]	or sprinting tracks.
+64	184.37	1.50	0.0	None	[(1280, 45, 152, 930)]	It's engineered from the ground up
+65	185.87	2.16	0.0	None	[(1291, 34, 239, 837)]	for women who have to stand and walk
+66	188.03	5.27	0.0	None	[(1293, 32, 483, 939)]	on hard concrete and cobblestone all day. Nurses, retail workers,
+67	193.30	2.37	0.0	None	[(1257, 33, 328, 751), (1328, 32, 296, 937)]	and travelers walking theme parks.
+68	195.67	2.23	9.5	0.28999999165534973	[(362, 42, 257, 822), (1292, 33, 235, 843)]	First, the arch support is structural,
+69	197.90	1.60	0.0	None	[(362, 42, 257, 822), (1292, 33, 263, 816)]	not squishy foam.
+70	199.50	2.40	12.529999732971191	0.28999999165534973	[(1253, 38, 148, 932)]	It's podiatrist recommended to hold your arch
+71	201.90	2.00	0.0	None	[(1257, 33, 259, 822), (1328, 32, 413, 666)]	in proper alignment for your posture, from
+72	203.90	1.67	1.0	0.20000000298023224	[(1282, 43, 189, 892)]	the 8 a .m. rope drop
+73	205.57	3.43	0.8100000023841858	0.3700000047683716	[(1285, 40, 214, 863)]	to the late night walk back to the resort shuttle.
+74	209.00	3.07	0.0	None	[(362, 41, 259, 820), (1292, 33, 321, 758)]	Second, the toe box is genuinely wide and
+75	212.07	2.43	0.0	None	[(1257, 32, 417, 662), (1327, 34, 244, 836)]	the stretch knit upper flexes naturally
+76	214.50	2.97	0.0	None	[(1280, 45, 280, 797)]	as your feet swell in the afternoon heat.
+77	217.47	2.36	0.0	None	[(1283, 42, 198, 878)]	Your toes can spread and relax naturally
+78	219.83	3.17	0.0	None	[(1292, 33, 173, 905)]	instead of being squeezed and cramped together.
+79	223.00	2.93	0.0	None	[(1257, 33, 308, 767), (1328, 33, 301, 780)]	Third, the cushioned rocker midsole absorbs
+80	225.93	2.37	0.0	None	[(1257, 33, 350, 729), (1328, 33, 232, 846)]	the constant pounding of concrete,
+81	228.30	2.53	0.0	None	[(1257, 33, 371, 708), (1316, 45, 307, 767)]	rolling you smoothly into every step,
+82	230.83	2.74	0.0	None	[(362, 42, 265, 813), (1257, 32, 389, 689), (1327, 34, 235, 842)]	while the slip -resistant tread keeps your footing
+83	233.57	3.06	0.0	None	[(1257, 33, 146, 1016), (1328, 32, 51, 871)]	completely secure around slick splash zones,
+84	236.63	3.30	0.0	None	[(1292, 33, 226, 854)]	water ride exits, and wet park paths.
+85	239.93	3.60	1.2699999809265137	0.2800000011920929	[(1247, 43, 321, 758), (1328, 33, 364, 714)]	At the end of a 24 ,000 -step test across the parks,
+86	243.53	2.97	1.340000033378601	0.1599999964237213	[(1292, 33, 328, 750)]	our testers weren't looking for a place to sit down.
+87	246.50	2.03	0.0	None	[(1292, 33, 324, 756)]	They were ready to keep walking.
+88	248.53	2.74	0.9300000071525574	0.3499999940395355	[(1279, 46, 0, 1079)]	They're in every family photo in front of the castle,
+89	251.27	4.30	0.0	None	[(1292, 33, 195, 882)]	walking every mile and still going strong for the evening fireworks
+90	255.57	3.46	0.27000001072883606	0.699999988079071	[(1280, 45, 147, 935)]	when everyone else is limping toward the park exit.
+91	259.03	2.50	5.980000019073486	0.3799999952316284	[(1506, 44, 158, 920), (1588, 32, 463, 615)]	Right now, Comfortwear is running their holiday sale with
+92	261.53	3.04	0.0	None	[(1280, 45, 206, 874)]	60 % off site -wide and free shipping.
+93	264.57	6.16	0.0	None	[(1279, 46, 353, 928)]	They're also HSA and FSA eligible, which means you can use your pre -tax health savings dollars
+94	270.73	1.64	0.0	None	[(1293, 32, 395, 684)]	to grab your pair.
+95	272.37	4.36	0.0	None	[(1245, 45, 343, 738), (1328, 32, 341, 741)]	Plus, every order comes with a full 30 -day money -back guarantee.
+96	276.73	2.37	0.0	None	[(1280, 45, 156, 926)]	Wear them for your longest walking days at home
+97	279.10	3.27	0.0	None	[(1257, 33, 293, 783), (1328, 32, 367, 1051)]	or pack them on your upcoming Disney trip.
+98	282.37	2.63	0.0	None	[(1285, 40, 149, 927)]	If they don't give your feet the structured arch support
+99	285.00	2.30	0.0	None	[(1280, 45, 146, 936)]	and all -day comfort you need,
+100	287.30	3.90	0.0	None	[(1282, 43, 334, 741)]	send them back within 30 days for a full refund.
+101	291.20	2.20	5.46999979019165	0.3799999952316284	[(1540, 45, 240, 839)]	Tap the link below. Claim your 60
+102	293.40	4.71	0.0	None	[(572, 36, 198, 1074), (609, 35, 329, 1074)]	% holiday discount.

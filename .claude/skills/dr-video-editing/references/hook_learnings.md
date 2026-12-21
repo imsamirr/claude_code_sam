@@ -47,6 +47,22 @@ Lost it or low: Kyro390v1_H5 33.2 %, COM534 flip cards 35.6 % (1.60), JULYWK3 40
 | DECWK2_VID1 (not ours) | 54 % | Three plus-size women in race bibs at a park, white box hook text two lines with the body word in red; a second view at 1.8 s (plus-size group at Disney); a real female podiatrist to camera at 3.4 s. Rules 1, 2 and 5 below in one opener. |
 | DECWK2_VID2 (sister cut) | 45 % | The same hook-text style naming a heavier woman, over b-roll with a UGC voice and no presenter. Same week, same audience, ~$330 each: the cut with the expert and the scores hooked 9 points higher and sold at 1.66 vs 1.06. |
 
+## 2026-12-21: three hooks the user called out (45 %+ hook, 30 %+ hold)
+User: "COM472_h1 / com494_H3 / COM483_H2. These creatives are performing really well and the soft metrics are very strong. 45%+ for hooks and 30%+ for hold rate." Study: `ads/video/research/winners/HIGH_SOFT_METRICS_2026-12-21.md` (Atria 2026-12-01..12-20, hook = 3-s plays / impressions, hold = 15-s / 3-s plays; watched at 4 fps and 2 fps).
+
+| Ad | Hook (wk1 → wk2) | Hold | ROAS | First 3 s on screen | Voice, first line |
+|---|---|---|---|---|---|
+| COM483_H2 (RG2 120251182959580335, ours) | 58.9 % (59.1 → 58.8) | 38.4 % | 2.87 | Plus-size woman walks toward the camera on a sunny Disney path; podiatrist keyed big bottom-left, lifts a "stop" palm at 0.5 s; red outlined caps, 4 short lines, top third: "plus-sized women STOP packing Hokas for Disney". Hard cut at 2.6 s to Crocs in a red-tinted flooded puddle, doctor still keyed; subtitle from 3 s. | "If you're a plus-sized woman packing Hokas, Skechers, or Crocs for your Disney trip, stop. As a podiatrist…" (141 wpm) |
+| COM494_H3 (RH3 120251182981740335, ours) | 52.7 % (53.5 → 52.4) | 34.2 % | 1.55 | Low-angle walking shot of white running shoes through a packed holiday Disney crowd (red bows); doctor keyed small bottom-left; the white-box label changes every ~1.4 s on the same moving shot ("Biggest holiday Disney mistake" → "Running shoes fail in 2-hour lines"); low caption "We tested what actually survives" at 2.7 s. | "The biggest mistake you can make at Disney this Christmas is packing running shoes. You're not going for a jog." (185 wpm) |
+| COM472_h1 (RE1 120251182880920335, Michael) | 45.4 % (46.6 → 45.0) | 30.8 % | 1.69 | Plus-size woman in a hoodie, out of breath, walks toward the camera on a suburban sidewalk; clinician keyed bottom-right, talking with her hands; boxed label black + red "IF YOU'RE A BIGGER WOMAN / THIS ONE'S FOR YOU". Cut at 2.2 s to gloved calipers on a Hoka and a Brooks, 3.5 s woman holding her back at a car, 4.5 s a slim runner with a red X. | "If you're a bigger woman, this one's for you. We test real shoes on heavy women, not runners." (170 wpm) |
+
+What the three share (and share with COM284, COM423, COM320; not with COM376 or COM454_HO3):
+- Frame 1 = the persona in motion in the angle's place. The person moves; the camera is a phone.
+- The expert is in frame from frame 1, keyed in a bottom corner and doing something (a raised palm, talking hands). Big works (COM483, ~40 % of the height) when it sits beside the persona, not over her.
+- The first sentence names who, the rival or the mistake, and where, as a negative instruction ("STOP packing Hokas", "Biggest … mistake", "not runners"). The text and the voice carry it in different words.
+- The first cut is at 2.2-2.7 s and shows the failure or the test.
+- The slowest read holds best: COM483's hook at 141 wpm has the best hook and hold of the three.
+
 ## What the 45 %+ hooks have in common
 1. **The scene does the work.** A wide, real-looking shot of the exact persona in the exact place (plus-size women at Disney, a crowd at the park gate, a European street, the cruise ship, a nurse in a hospital hallway). You know who it's for in the first frame. Never a product shot, a graphic or a talking head on a busy background.
 2. **Hook text is small or absent.** When there is text it is 2–3 short lines in a compact box (≈ 6–9 % of the frame height), placed in the top third or just above the subject, never over a face or the action. COM336 and both drama ads have none. Nothing like the big mid-frame card I used.

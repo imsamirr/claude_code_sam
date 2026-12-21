@@ -1,0 +1,24 @@
+{
+ "name": "com494",
+ "dur": 195.01,
+ "shots": 110,
+ "median": 1.66,
+ "share_lt1": 0.17,
+ "face_share_time": 0.31,
+ "bigface_share_time": 0.15,
+ "words": 524,
+ "wpm": 169,
+ "words_per_shot_med": 5.0,
+ "first_word": 0.0,
+ "lufs": -14.1,
+ "speech_db": -18.7,
+ "gap_db": -31.6,
+ "n_gaps": 43,
+ "cap_y_med": 1410,
+ "cap_y_p10_p90": [
+  658,
+  1468
+ ],
+ "cap_line_h_med": 58,
+ "frames_with_text_band": 1.0
+}

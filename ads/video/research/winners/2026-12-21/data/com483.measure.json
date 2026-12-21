@@ -1,0 +1,24 @@
+{
+ "name": "com483",
+ "dur": 298.11,
+ "shots": 102,
+ "median": 2.755,
+ "share_lt1": 0.02,
+ "face_share_time": 0.36,
+ "bigface_share_time": 0.14,
+ "words": 785,
+ "wpm": 164,
+ "words_per_shot_med": 7.0,
+ "first_word": 0.0,
+ "lufs": -14.1,
+ "speech_db": -18.2,
+ "gap_db": -31.0,
+ "n_gaps": 76,
+ "cap_y_med": 1308,
+ "cap_y_p10_p90": [
+  1273,
+  1344
+ ],
+ "cap_line_h_med": 33,
+ "frames_with_text_band": 0.94
+}
