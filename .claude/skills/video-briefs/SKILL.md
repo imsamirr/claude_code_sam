@@ -486,7 +486,21 @@ Director format.
 - Make a Drive folder per ad under `1xLpFrc2HlXBFSF7LQpJmrpio-jtw8eCL`.
 - **The Drive connector can't upload files over about 7 MB** (finals are 110–190 MB), and Notion's limit
   is 20 MiB. Send Samir the MP4 with SendUserFile, and tell him in the same message that it needs dropping
-  into the Drive folder by hand. Don't claim it's on Drive.
+  into the Drive folder by hand. Don't claim it's on Drive. Drive's `sha256:` file references don't work
+  for these files either (tried 2026-12-21).
+- **Create a card on the ComfortWear Creative Board for every finished video (Samir, 2026-12-21: "ensure
+  that you have also created a task in our ComfortWear Creative Board as a task with the link to the FINAL
+  drama ad files").** The board is data source `collection://fc6096bb-6bca-4768-8e0d-b62435082e48`.
+  - First check that no card exists for that code.
+  - **Task:** the brief's Naming Convention, i.e. Code_Concept_Product_Angle_Offer_ExecutionStyle (spaces
+    removed)_NN/IT_CreatorType_Claude_Samir. The formula can't be read through the API, so build it from the
+    brief's fields.
+  - **Stage** "In Review", **V-Editor** "Claude", **Strategist** "Samir".
+  - **Brief:** a relation to the tracker page. **Frame Link:** the ad's Drive folder.
+  - **Revision Round:** the number of fix passes.
+  - **Body:** the final file name, length, size, the Video Director chat link and open notes.
+  - Then tick **Tracker created** on the brief, so the "Send to production" automation doesn't make a
+    duplicate card.
 
 **Minutes**
 - A 5–6 minute drama has used about 2 Video Minutes, and a fix pass about 1.3–1.6.
