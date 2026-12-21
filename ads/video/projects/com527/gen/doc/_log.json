@@ -62,7 +62,9 @@
   "credits": 246.72
  },
  "dH3": {
-  "task": "456cdd03654d24ab516024bb97c12106",
-  "model": "volcengine/video-to-video-lip-sync"
+  "task": "c1419cd57e9184d3e2c4fb1033c2f5a2",
+  "model": "kling/ai-avatar-pro",
+  "url": "https://tempfile.aiquickdraw.com/k/c1419cd57e9184d3e2c4fb1033c2f5a2_1_1797831374_3983.mp4",
+  "credits": 206.95
  }
 }
