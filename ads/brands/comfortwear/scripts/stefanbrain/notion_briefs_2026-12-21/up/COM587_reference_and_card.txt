@@ -1,0 +1,74 @@
+# COM587 teardown: "Podcast pickleball court shoes with expert"
+Reference: CUURT, https://app.tryatria.com/ad/m1035055239329321 (1:18, 211 words, running 146 days). "The Tennis Court Podcast" set: younger host asks, older grey-haired expert answers; cutaways to anatomy animations and court b-roll. Same skeleton as COM584's reference, in interview form.
+Hook device: podcast Q&A. Host: "What are you seeing that the average player doesn't know?" Expert: "The most expensive piece of equipment on the court is causing most of the injuries I treat."
+Enemy / reframe: "Three things wrong with every court shoe on the market." "Nike court, Adidas, all of them squeeze your toes together." "Match after match, the damage builds up and nobody connects it to the shoe."
+Product reveal: the reference never names the brand in the spoken script; the fix is stated as a spec ("Wide toe box... Zero drop... Firm court cushioning. Fix that first."). Spec at ~65%.
+Reveal device: messenger (expert) + enemy reframe + spec list.
+Bridge line: Host: "So what's the fix?"
+Analogy or coined name: none.
+Features named (3): "Wide toe box. Toes spread naturally. Foot stabilizes itself. Calves finally rest."; "Zero drop. Heel and forefoot level. Body aligned."; "Firm cork cushioning. foot works with the court."
+Proof event: expert's patients ("players tell me calf strain stopped, back pain gone, plantar fasciitis cleared up").
+Map to ComfortWear:
+- wide toe box → roomy stretch-knit toe box (true).
+- zero drop / elevated heel → NO equivalent. Replace with a true flaw/fix.
+- firm cushioning → firm anatomical arch insole that doesn't sink, plus cushioned heel.
+What we can't claim: zero-drop, healing results ("plantar fasciitis cleared up", "back pain gone"), "restricts blood flow"/circulation, court performance or lateral support, "injuries I treat" caused by brands as fact (opinion is fine). Expert = fictional podiatrist or physical therapist, first name only.
+Positioning (precedent COM436): ComfortWear is the everyday comfort shoe for women 50+ who play recreational pickleball (warm-ups, casual games, standing between games, the walk back to the car), not a performance court shoe. The expert names ComfortWear as what he/she tells patients to wear around the courts and on the days in between. Our account learning: name ComfortWear (the reference doesn't); a podiatrist on screen by 0:03.
+Our angle's condition: toe squeeze/bunion pressure and heel/arch pain on hard courts, women 50+.
+Hero feature: roomy stretch-knit toe box, then firm arch. Max 3 features.
+Competitors: the reference names Nike and Adidas; we may name Hoka, Brooks, Skechers, Asics (logos blurred). Asics pickleball ≈ $90–160.
+
+# Reference transcript (COM587), with timings
+# COM587 — Atria ad m1035055239329321 — transcript source: Atria (status ready)
+# video_url: https://cdn.tryatria.com/adfiles/m1035055239329321_aSELDpws6Es.mp4
+[0:00] What are you seeing that the average player doesn't know?
+[0:03] The most expensive piece of equipment on the court is causing most of the injuries I treat.
+[0:08] Three things wrong with every court shoe on the market.
+[0:11] First, narrow toe box.
+[0:13] Nike court, Adidas, all of them squeeze your toes together.
+[0:16] Your foot can't spread, can't stabilize.
+[0:18] Your calves do all the work, that's why they pop.
+[0:21] Second, elevated heel.
+[0:22] 8 to 12 millimeter lift tilts your pelvis forward.
+[0:25] Your lower back compensates the entire match.
+[0:29] stricts blood flow. Toes crushed together, circulation cut off. Perfect environment for
+[0:33] plantar fasciitis and chronic inflammation. So the wrong shoes are causing all of that.
+[0:38] Match after match, the damage builds up and nobody connects it to the shoe.
+[0:43] So what's the fix? Wide toe box. Toes spread naturally. Foot stabilizes itself. Calves finally
+[0:50] rest. Zero drop. Heel and forefoot level. Body aligned. Achilles at neutral. Firm cork cushioning.
+[0:58] foot works with the court. I've had players tell me calf strain stopped, back pain gone,
+[1:03] plantar fasciitis cleared up, playing five, six days a week without pain.
+[1:08] So it's fixing the root cause.
+[1:10] Your shoes are the cause. Wide toe box, zero drop, firm court cushioning. Fix that first.
+[1:16] Ready for the next concept?
+
+# Reference ad copy and metadata
+# COM587 — reference ad meta
+
+- Atria ad id: m1035055239329321 (Meta platform id 1035055239329321)
+- Advertiser (page): Active Court Community — brand: CUURT (cuurt.com)
+- Video duration: 78.2 s (720×1280, 9:16)
+- Landing page: https://cuurt.com/pages/landing-page-cuurt-muuv-shoes-tennis
+- CTA: Learn more
+- Running: since 2026-07-26, active, last seen 2026-12-19 (146 days); US, CA
+- Video: https://cdn.tryatria.com/adfiles/m1035055239329321_aSELDpws6Es.mp4
+- Transcript source: Atria (ready). Note: last line "Ready for the next concept?" is in the transcript as returned.
+
+## Headline
+Best Tennis Shoes 2026
+
+## Primary text
+Why CUURT shoes?
+
+✅ "Calf strains completely stopped"
+✅ "Wake up pain-free, not hobbling down stairs"
+✅ "Playing 5 times a week now instead of twice"
+✅ "Split steps feel stable for the first time"
+✅ "My partner asked what I changed—it's just the shoes"
+
+How?
+Wide toe box lets your toes spread → Foot muscles activate → Calves stop doing all the work
+Zero drop keeps spine aligned → No more back pain after long matches
+40% lighter → Legs stay fresh through multiple games
+
+Start playing pain-free →

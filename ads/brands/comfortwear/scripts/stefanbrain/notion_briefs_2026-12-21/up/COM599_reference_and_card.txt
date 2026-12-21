@@ -1,0 +1,89 @@
+# COM599 teardown: "Shark tank pitch"
+Reference: ComfoFeet "Ultra Comfy", https://app.tryatria.com/ad/m1467741818316024 (2:14, 276 words, new: 3 days, impressions rising). Skit: a big grey-bearded founder pitches on a studio investor-show set; 3–4 "sharks" react; one tries the shoes on; ends on product cards with the offer.
+Hook device: question to the panel. "Sharks, raise your hand if you've bought a $200 shoe that was done in three months." Shark: "Yes, I have."
+Enemy / reframe: "Most shoes are built for a 160-pound runner. Put 300 pounds on them for a full shift, and you're back at the store in three months, paying another $200."
+Product reveal: in line 3 ("This is Comfo Feet Ultra Comfy. The shoe built for men around 300 pounds."), by the founder.
+Reveal device: founder pitch + live demo + a shark's try-on.
+Features named (6): "supportive sole with real structure underneath. It holds up under real weight"; "Comfortable cushioning on top of real support"; "the front. 30% wider. So big feet that swell by mid-shift aren't squeezed"; "flat. zero drop"; "grip outsole"; "you just step in, no bending over to tie laces".
+Objection handled: Shark: "So it's a hard shoe?" Founder: "Not hard. Comfortable cushioning on top of real support."
+Proof event: a shark tries them on: "My toes aren't touching the sides." "This already feels right."
+Price/close: "just seventy nine dollars" / "I'm in" / "you didn't hear the valuation" / "I heard stop rebuying shoes every three months. I'm in." Then offer: "Up to 60% off right now with free shipping and a 30-day money-back guarantee."
+Map to ComfortWear:
+- "built for men around 300 pounds" → built for plus-size women (our persona). Cast the founder and the shark who tries them as women. Don't claim a weight rating.
+- supportive sole that holds up under weight → firm anatomical arch insole that doesn't sink under her weight.
+- cushioning on top of support → cushioned heel.
+- 30% wider front, swelling → roomy toe box with stretch-knit upper (no % figure).
+- zero drop → NO equivalent; drop it.
+- grip outsole → slip-resistant tread.
+- "just step in, no bending" → NOT allowed (hands-free). Use "no laces to tie, just pull the heel tab".
+- "$79" → no dollar price for our shoe. Competitor prices are fine (Hoka ≈ $165, Brooks ≈ $140).
+Feature cap: the reference names 6; we name at most 4 (arch, toe box, heel, laces), say the tread only on the end card.
+What we can't claim: the real Shark Tank show, set, logo or "as seen on"; a real founder story (ComfortWear has no verified founder; the founder is a scripted character); "valuation"/deal facts presented as real; hands-free; zero-drop.
+Our angle's condition: plus-size women whose feet hurt and swell after a full day on their feet (swelling + heel/arch pain).
+Hero feature: firm arch insole that holds up under real weight (the reference's own hero), toe box second.
+
+# Reference transcript (COM599), with timings
+# COM599 — Atria ad m1467741818316024 — transcript source: Atria (status ready)
+# video_url: https://cdn.tryatria.com/adfiles/m1467741818316024_Bm6s8yN4daM.mp4
+[0:00] Sharks, raise your hand if you've bought a $200 shoe that was done in three months.
+[0:06] Yes, I have.
+[0:07] This is Comfo Feet Ultra Comfy.
+[0:09] The shoe built for men around 300 pounds.
+[0:12] It's a shoe.
+[0:17] Most shoes are built for a 160-pound runner.
+[0:21] Put 300 pounds on them for a full shift,
+[0:24] and you're back at the store in three months, paying another $200.
+[0:28] That's every pair I've ever owned, plus the insoles.
+[0:30] Look at this.
+[0:33] supportive sole with real structure underneath. It holds up under real weight.
+[0:39] So it's a hard shoe? Not hard. Comfortable cushioning on top of real
+[0:43] support. So it still feels good at the end of your shift, not just in the store.
+[0:47] Now look at the front. 30% wider. So big feet that swell by mid-shift aren't
+[0:53] squeezed in a narrow shoe. And it's flat.
+[0:56] zero drop. Your weight stays centered instead of getting shoved onto your knees with every step,
+[1:02] plus a grip outsole. And you just step in, no bending over to tie laces before work.
+[1:08] Can I try it? Of course. My toes aren't touching the sides.
+[1:25] What do you mean every shoe I've got feels great for a month then I'm buying another insole to fix it
+[1:31] This already feels right. What's it cost less than you think just seventy nine dollars
+[1:37] I'm in you didn't hear the valuation. I heard stop rebuying shoes every three months. I'm in great
+[1:45] Comfo feet ultra comfy
+[1:48] built for heavier men
+[1:50] with a supportive sole a roomy toe box and
+[1:55] hands-free entry
+[1:57] Up to 60% off right now with free shipping and a 30-day money-back guarantee.
+[2:04] Tap below.
+
+# Reference ad copy and metadata
+# COM599 — reference ad meta
+
+- Atria ad id: m1467741818316024 (Meta platform id 1467741818316024)
+- Advertiser (page): Walter Smith — brand: ComfoFeet (comfofeet.com); product "Comfo Feet Ultra Comfy"
+- Video duration: 134.3 s (2:14; 720×1280, 9:16)
+- Landing page: http://comfofeet.com/pages/10-reasons
+- CTA: Shop now
+- Running: since 2026-12-17, active, last seen 2026-12-20 (3 days, impressions rising); US, CA
+- Video: https://cdn.tryatria.com/adfiles/m1467741818316024_Bm6s8yN4daM.mp4
+- Transcript source: Atria (ready)
+
+## Headline
+Stylish shoes for Big Guys 😎
+
+## Primary text
+After years of foot and knee pain, I thought being over 200 lbs just meant living with it.
+
+Every shoe I tried "max cushion," "extra support," you name it felt great for a week, then collapsed like a pancake.
+
+Then I found ComfoFeet, and everything changed.
+
+Now I can stand, walk, and move all day without that crushing pressure in my heels or that burn in my knees.
+My stride feels stable again — no wobble, no soreness — just pure comfort that actually lasts.
+
+👣 Lightweight Design
+👟 Wide Toe Box
+🏋️ Shock-Absorbing Cushioning
+🦶 Ergonomic Design 
+
+Take the first step toward pain-free stability and real comfort.
+
+Try ComfoFeet risk-free for 30 days! 
+Free delivery 👉 comfofeet.com/pages/10-reasons
