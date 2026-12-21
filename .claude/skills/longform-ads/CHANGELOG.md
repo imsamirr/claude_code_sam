@@ -214,3 +214,40 @@ Evidence: `ads/brands/comfortwear/research/learning/market_study_2026-12-07.md`.
 - SKILL.md non-negotiable 4: market research is now the top input; at least half of each market study's ads come from health & wellness outside footwear (supplements first); new `research/learning/brand_watchlist.md` re-checked weekly.
 - SKILL.md §4 learning loop and research_sources.md: wellness query terms, watchlist fields, weekly re-check.
 - Monday market-study scheduled task prompt updated to match.
+
+## 2026-12-21 (weekly market study, `ads/brands/comfortwear/research/learning/market_study_2026-12-21.md`)
+- **playbook.md §2 hooks 39–43** (header now "15–43"):
+  - 39 result-first good problem (Nivara m1103696526012601, #1 of 74; launch)
+  - 40 grandchild's verdict, paid off as the last line (Luvana, Elvera (original 198 d), Auniva m1635200981242245 (#1 of 237), HIKE Disney)
+  - 41 physics reframe of the comfort object (Volosso m1487215600285154, #1 of 25; the advertiser's earlier bodies ran 284–306 d)
+  - 42 glamorous "darling" insider memoir (Golden Years Solutions/HIKE m3964842370329432; launch)
+  - 43 one step past the trend (Konjoun m4694822524129412; launch)
+- **playbook.md §3 loops 29–31:**
+  - 29 age ledger (Luvana m1170722532434402; launch)
+  - 30 third-person projection log (Noverly m1154361207205072; gone in 3 d, so hook cell only)
+  - 31 one personal loop left open on purpose (Golden Years Solutions; launch)
+- **playbook.md §5:** new 2026-12-21 table:
+  - narrator recognises the shoe on a stranger (HIKE Disney, on the skeleton at 37 d)
+  - feature-to-symptom "If your knees…" mirror (HIKE ×4)
+  - safety P.P.S. (Riverside m1434634812075192, #1 of 1,090; page bodies at 114–121 d)
+  - EDIT-line brand reveal (Uvola)
+  - hook-mirror last line (Elvera)
+  - homework relapse test as the CTA (HIKE m2179650429354686)
+  - measured brand position (median ~60%)
+- **playbook.md §9:** 2026-12-21 note: footwear 12–18k statics now 7 of 15 alive (47%, up from 29%); Auniva 16.9–19.1k at 33–34 d. The length cells stand.
+- **playbook.md §10:**
+  - rule 28: a 30-day skeleton gets ported to new worlds in days (HIKE florist m2282934529162188 at 37 d, rank 4 of 936 → Disney, salon and flight-attendant worlds plus a third page, 12-19/20)
+  - rule 29: "soft isn't safe" has a long-run advertiser outside footwear (Volosso), and Orthora says it in short copy at 22–39 d; our proof device keeps it ours
+  - rule 30: every 12-14 novelty format died in 3–9 days (silent drama, rubber-hose cartoon, runtime grids, AI talking head, insider-residue, clock ladder, lost role); the founder anti-sell ended at 18 d
+- **scroll_videos.md:**
+  - new 2026-12-21 section: HIKE's 3D film is #1 of 936 at 54 days and HIKE launched 2 more, so it is our drama slot
+  - don't test silent drama or runtime grids until one survives 14 days
+  - a typewriter body lives about 2 months (Kathy Miller 65 d; Orgatics 22.7k at 48 d; new Orgatics body #1 of 460 at 2.77 w/s)
+  - pace band 2.4–3.0 w/s confirmed
+  - **Softened:** the 12-14 "long caption + silent drama" point is marked unproven, and the 12-14 "skins fade after 3–4 weeks" estimate is replaced with about 8 weeks for the typewriter.
+- **image_prompts.md:** new section with image ideas from this week's launches (HIKE's stranger-at-a-low-point main image, after-profile photos, an empty hospital room, the candle symbol, a POV airplane seat, the line-1 trigger object, archival sepia). New rule: the image may show a stranger from the story at their low point.
+- **SKILL.md non-negotiable 11:** two lines added:
+  - port a proven body to several worlds on the same day (HIKE, 37 d → 4 worlds in 48 h)
+  - a 3D Pixar film with VO and burned captions is the drama skin with footwear proof (HIKE m2635021410284670, 54 d, #1 of 936); the silent drama and vintage cartoon died
+- **Not changed:** claims, offers and brand.json.
+- Mirrored into `ads/research/long-form-copy/PLAYBOOK.md`; portable zip rebuilt.

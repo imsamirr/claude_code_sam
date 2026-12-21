@@ -138,10 +138,35 @@ Source: `ads/brands/comfortwear/research/learning/market_study_2026-12-14.md`. F
 
 **What this changes:**
 1. **The typewriter page is now at 3+ advertisers** (Rejuveen, two Orgatics pages, Radiancy) and Kathy Miller keeps launching it with a pace grid (3.0 and 4.0 w/s). It is still our first skin to test, but it will look common by January. Keep MS29's cells and add one non-paper skin (below).
-2. **Long caption + silent drama is a second way to "scroll" a story.** Luhxe re-cut a 38-day static body (19.4k) as a 111 s music-only AI drama with dialogue subtitles and left the full story in the caption. The caption carries the read; the video carries the stop. This is non-negotiable 11's "new video skin over the same caption" in its cheapest form. Launch evidence for the skin; long-run evidence for the body.
+2. **Long caption + silent drama is a second way to "scroll" a story.** *(2026-12-21: the Luhxe drama died at 3 days and has no proof; don't test it until one survives 14 days.)* Luhxe re-cut a 38-day static body (19.4k) as a 111 s music-only AI drama with dialogue subtitles and left the full story in the caption. The caption carries the read; the video carries the stop. This is non-negotiable 11's "new video skin over the same caption" in its cheapest form. Launch evidence for the skin; long-run evidence for the body.
 3. **Cartoon film has proof in 65+ footwear:** HIKE's 3D film is #1 of 590 at 47 days (40 days last week). ComfoFeet tried a vintage rubber-hose cartoon this week (launch). If we run a drama/cartoon slot (CREATIVE_LEARNINGS A.2), it has a footwear precedent now; keep the voice-over and the burned captions.
 4. **Runtime grids on short captions are the footwear video norm this week** (Aerion 9 cuts of 172–403 s; Vibit/DIY Foot Pain 9+ ids of 106–146 s). For our voice-over lane, ship 2–3 runtimes of one script on day one rather than one cut.
 5. **Our mechanism is being said on camera by a rival:** Orthora's swollen-feet ranked video (m1703007427874692) says "Memory foam molds to your 7 a.m. foot. By 3 p.m., you've got a different foot… It's not a size problem. It's a sinking problem," plus a tonight self-test (look at the red lines). Our scroll and voice-over scripts should prove the afternoon collapse with our own device (the clock test, the insole), not with ranked rivals or "sinking".
+
+## Market study 2026-12-21: HIKE scales the 3D film, the silent drama and grids die, and a typewriter body lives about two months
+
+Source: `ads/brands/comfortwear/research/learning/market_study_2026-12-21.md`. Frames were checked with ffmpeg; audio from Atria transcripts.
+
+| Ad | Run data | Picture | Audio | Pace / length |
+|---|---|---|---|---|
+| HIKE m2635021410284670 | **54 days, #1 of 936** (it was 47 d, #1 of 590 on 12-14) | 3D Pixar-style film, burned captions | voice-over | 507 s / 7.6k caption |
+| HIKE Fall Prevention Tips m1504279361634817 (+4 ids; a 394 s "bad balance" variant on 12-19) | launched 12-17, ranks 107–376 of 936 | **3D Pixar film**, word-by-word white captions centred low | music + VO | 341 s / 5.2k caption, ~2.7 w/s against the caption |
+| HIKE Fall Prevention Tips m1662735892319590 | launched 12-19, rank 119 of 936 | 3D Pixar film (nursing-home story), word captions | VO + music | 784 s / 9.9k caption, ~2.3 w/s |
+| Golden Years Solutions (HIKE) m3964842370329432 | launched 12-20, rank 30 of 97 | realistic AI footage, memoir voice | VO ("darling") | 470 s / 7.0k caption |
+| Orgatics Receding Gums m1911926843140592 | **#1 of 460** at 7 days | **typewriter page** | music | 759 s / 12.2k, **2.77 w/s** |
+| Orgatics Receding Gums m1475892194454735 | **48 days**, rank 12 | typewriter | music | 985 s / 22.7k, ~2.4 w/s |
+| Luhxe silent drama m2574246589764059 | **dead at 3 days** | AI drama, no voice, dialogue subtitles | music | 111 s under an 18.6k caption |
+| ComfoFeet rubber-hose cartoon m1689615839472018 | **dead at 9 days** | vintage B&W cartoon | VO | 242 s |
+| Kathy Miller pace grid m2209305266289118; her 22.7k typewriter body | dead at 5 days; last seen 12-13 at **65 days** | typewriter | music | 3.96 / 2.99 w/s |
+
+**What this changes:**
+1. **The 3D Pixar film is the drama/cartoon slot for 65+ footwear.**
+   - HIKE's first film is #1 of 936 at 54 days, and HIKE launched two more in one week (5+ ids each), plus an animated chapter lesson.
+   - The build: VO, burned word-by-word captions, the full story in the caption, the product at 49–64% of the runtime, 5–13 minutes.
+   - It replaces 12-14's silent-drama idea: the Luhxe drama died at 3 days and ComfoFeet's vintage cartoon at 9.
+2. **Don't run silent-drama or runtime-grid cells until one survives 14 days.** Aerion's 9-runtime grid died at 7 days and Vibit's at 3; Luhxe's silent drama at 3.
+3. **A typewriter body lives about two months.** Kathy Miller's body ran 65 days; Orgatics' 22.7k body is at 48 days, and a new Orgatics body is #1 of 460. Last week's "skins fade after 3–4 weeks" was too short for the typewriter: plan the next skin for a proven body at about 8 weeks, not 4.
+4. **Pace band confirmed again: 2.4–3.0 w/s** (Orgatics 2.4 and 2.77 w/s; HIKE's films 2.3–2.7 w/s against their captions). Kathy Miller's grids keep dying in days; don't test outside the band.
 
 ## Pipeline: `ads/scroll_video.py`
 

@@ -39,6 +39,8 @@ These are the lessons learned while building this program. Each one came from a 
    - a same-day length grid of one body (Healyn: 15k, 25k and 28.5k × 3 openers, every cell 68–71 days)
    - a new video skin over the same caption (Kathy Miller: a 22.6k body, 59 days as a static, then 50+ days as a typewriter scroll; Luhxe: a 21.0k static ran 98 days and the same story as a video ran 119 days, market study 2026-12-14)
    - porting the skeleton to a new life situation (SmoothSpine's 232–254-day body moved to a new condition)
+   - **porting it to several new worlds at once** (market study 2026-12-21): HIKE's lay-insider florist body reached 37 days, rank 4 of 936. Within 48 hours HIKE launched the same skeleton as a Disney cast member, a salon owner and a flight attendant (3–4 ids each) and put it on a third page. When an LF body clears the bar, brief 3 worlds of it for the same launch day.
+   - for video, a 3D Pixar-style film with voice-over and burned captions over the story is the drama skin with footwear proof (HIKE m2635021410284670: 54 days, #1 of 936; two more films launched 12-17/19). The silent drama (3 days) and the vintage cartoon (9 days) died.
    - relaunching a stalled body on a new ad id before calling the concept dead
 
 ## 1. Onboard a new brand (once)

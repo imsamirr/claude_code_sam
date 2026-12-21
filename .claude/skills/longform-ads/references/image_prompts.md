@@ -82,6 +82,22 @@ Rules from the set:
 - 6 of 10 are bright daylight (luma 110–161). The darker ones are screens and food (77–111). The bright-native rule above still applies to people and places.
 - The image of the strongest new ad *is* line 1, so write the A image and the hook together.
 
+## Image ideas from this week's long-form launches (market study 2026-12-21)
+
+All of these are launches, except where the advertiser's earlier ads give run proof. Main images were checked by eye.
+
+| Ad | Image | Role (2026-12-20 table) | Comfort Wear version (ideas) |
+|---|---|---|---|
+| HIKE Disney m1695824521896356 (skeleton at 37 d) | Main Street at night, crowded; a woman sitting on the curb rubbing her knees while her family walks on | **the villain or witness at a low point**: a *guest* from the story, not the narrator | the cruise-port pier or the airport moving walkway with one woman sitting on her suitcase while the group walks on |
+| HIKE salon m1789415892139921; flight attendant m3126672794343505 | the narrator today: at a scenic overlook at sunset; in a navy lace dress beside a wedding cake | **the "after" as a profile photo** | the narrator at the overlook on a Europe trip, or at a daughter's wedding, shoes not the subject |
+| Volosso m1487215600285154 | an empty hospital room: a bed with the rail up and a takeaway coffee cup on the tray table | **the setting, no person** | the empty staff break room at 3 p.m. with a pair of shoes kicked off under the table |
+| Luvana m1170722532434402 | a tidy living room with a lit candle on the coffee table | **a symbolic object** (the candle "in every room" from line 1) | the ice-pack drawer in the freezer, or the foot-soak tub by the couch |
+| Dr. Woof m3115647132106584 | POV in an airplane seat: her legs and white sneakers on the floor | **the "before" moment from line 1** (point of view) | POV of her feet under the seat in front before landing in Lisbon or Rome |
+| Auniva m1635200981242245 (#1 of 237) | a glass of sweet tea and a water glass on a diner table | **the trigger object from line 1** | the travel-day step counter at 21,000 on her wrist resting on a café table |
+| YouthRite m4806099622942246 | a sepia archival photo of a woman walking on a beach in a skirt | archival "past" (HIKE's style, see the 2026-12-15 section) | a 1980s film print of the narrator in her nurse's whites or her first classroom |
+
+**Rule this week adds:** the image may show **a stranger from the story at their low point** rather than the narrator (HIKE Disney). It works when line 1 or an early paragraph describes that moment ("I watched a mother… sit down on a bench… She could not stand up").
+
 ## Tooling
 
 **Script:** `python ads/longform_images.py --brand <brand> <IDs>`
