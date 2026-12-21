@@ -5,7 +5,7 @@ Sources: our $20k+ spenders (ads/video/research/breakdowns/wearortho_W01-W26.md,
 ## Precedence and format recipes (user, 2026-12-21, after notes on COM514 and COM527: "These should be prevented ... Those are what video editing we need to follow along with the reference video attached (if its cartoon, drama, yapper, mini-vsl, etc.)")
 When two sources disagree, the higher one wins:
 1. The user's note on this task.
-2. Ledger floors that only make things bigger or safer: caption ≥ 83 px, hook text ≥ 78 px, 4:5 safe area, only Skechers blurred, correct names, digits, claims, 1080p master. Spanish versions copy the original's text sizes instead of the size floors (user 2026-12-21, DECWK2-ES: "ensure it is EXACTLY the same, but in spanish"; spanish-ads step 6).
+2. Ledger floors that only make things bigger or safer: caption ≥ 83 px, hook text ≥ 78 px, 4:5 safe area, only Skechers blurred, correct names, digits, claims, 1080p master. Spanish versions copy the original's text sizes and brand spellings instead of the size floors and the correct-names rule (user 2026-12-21: "Copy the original") (user 2026-12-21, DECWK2-ES: "ensure it is EXACTLY the same, but in spanish"; spanish-ads step 6).
 3. The reference's format, shot types and density (the Format gate in SKILL.md step 1).
 4. The brief's Visual column.
 5. Every other rule in this file. A house element (accent, sticker, site capture, top caption, typed title, mark) goes in only if the reference uses that kind of element.
