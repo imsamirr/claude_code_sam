@@ -26,13 +26,13 @@
 },
 {
 "t0": 7.98,
-"t1": 9.62,
-"text": "Todos dicen que compres el tenis"
+"t1": 9.92,
+"text": "Todos dicen que compres el tenis famoso"
 },
 {
-"t0": 9.62,
+"t0": 9.92,
 "t1": 11.917,
-"text": "famoso más suave y acolchado"
+"text": "más suave y acolchado"
 },
 {
 "t0": 11.917,
@@ -46,18 +46,18 @@
 },
 {
 "t0": 13.747,
-"t1": 15.747,
-"text": "Esa amortiguación causa tu dolor de"
+"t1": 16.027,
+"text": "Esa amortiguación causa tu dolor de pies"
 },
 {
-"t0": 15.747,
-"t1": 18.087,
-"text": "pies y solo mujeres de mayor peso"
+"t0": 16.027,
+"t1": 18.347,
+"text": "y solo mujeres de mayor peso lo"
 },
 {
-"t0": 18.087,
+"t0": 18.347,
 "t1": 18.908,
-"text": "lo notan"
+"text": "notan"
 },
 {
 "t0": 18.908,
@@ -71,13 +71,8 @@
 },
 {
 "t0": 22.722,
-"t1": 24.782,
-"text": "Son para cuerpos livianos corriendo"
-},
-{
-"t0": 24.782,
 "t1": 25.462,
-"text": "una hora"
+"text": "Son para cuerpos livianos corriendo una hora"
 },
 {
 "t0": 25.462,
@@ -201,13 +196,13 @@
 },
 {
 "t0": 67.83,
-"t1": 70.35,
-"text": "ComfortWear creó un arco estructural que"
+"t1": 70.75,
+"text": "ComfortWear creó un arco estructural que mantiene"
 },
 {
-"t0": 70.35,
+"t0": 70.75,
 "t1": 72.273,
-"text": "mantiene su forma bajo más peso"
+"text": "su forma bajo más peso"
 },
 {
 "t0": 72.273,
@@ -221,13 +216,13 @@
 },
 {
 "t0": 75.848,
-"t1": 78.368,
-"text": "ComfortWear creó una solución que no"
+"t1": 78.488,
+"text": "ComfortWear creó una solución que no se"
 },
 {
-"t0": 78.368,
+"t0": 78.488,
 "t1": 79.215,
-"text": "se aplasta"
+"text": "aplasta"
 },
 {
 "t0": 79.215,
@@ -236,13 +231,8 @@
 },
 {
 "t0": 81.412,
-"t1": 83.254,
-"text": "cambiaron a ComfortWear y no"
-},
-{
-"t0": 83.254,
 "t1": 84.422,
-"text": "volvieron atrás"
+"text": "cambiaron a ComfortWear y no volvieron atrás"
 },
 {
 "t0": 84.422,

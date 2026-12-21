@@ -45,3 +45,10 @@ Revana: $0.05 balance, could not pay (the order's first generator). VidLab: $0.0
 
 ## Not confirmed
 Voice by ear (Latin American accent, real-person feel). Basic-mode lip-sync checked on frames and the jump scan, not in motion by a person.
+
+## v2 (user note 2026-12-21: "Can you make the borders for the text thinner? The text has a lot of white space in it. Can you watch the original video and ensure it is EXACTLY the same, but in spanish")
+- Banners, stickers and pills: the original's face (Inter Tight Bold, tight tracking, matched letter by letter), its size (fitted to the English ink widths: hook 62-66 px, sticker 59-60 px, pills 66 px at 1080), one white box per line with the English line's height and place, hugging the text with the original's ~20 px padding (no more widened boxes).
+- Captions: the original's size and outline: VID1 58 px Poppins Bold Italic, VID2 60 px Montserrat SemiBold, 3 px outline (was 86/84 px with 5-6 px). This overrides the house-style floors for these two ads at the user's word.
+- Text the length of the English (StefanBrain run 4): VID1 hook "DE PIE TODO EL DÍA EN CUERPO / GRANDE, DOLOR A LAS 5"; both stickers "60% MENOS · REEMBOLSO 30 DÍAS / GARANTIZADO", red where the original is red. The stickers now carry the original's content only (60% + 30-day guarantee; no holiday or free-shipping words, which the VO still says).
+- Rule written into spanish-ads SKILL.md step 6 + check 2 and house_style Precedence 2; feedback `.claude/skills/spanish-ads/feedback/2026-12-21_DECWK2-ES_text-exactly-like-original.md`.
+- Full-size comparisons: `qa/fb1_cmp_*.jpg` (v1 vs original), `qa/fb1_v2_vid1.jpg`, `qa/fb1_v2_vid2.jpg` (v2 vs original).

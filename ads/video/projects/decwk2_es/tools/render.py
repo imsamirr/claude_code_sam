@@ -9,11 +9,12 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 k = sys.argv[1]; PREV = len(sys.argv) > 3; T0, T1 = (float(sys.argv[2]), float(sys.argv[3])) if PREV else (0, 1e9)
 W, H, OW, OH, FPS = 720, 1280, 1080, 1920, 30
 FD = "../../fonts"; LF = "build/fonts"
-P = {"vid1": dict(code="DECWK2-VID1-ES", cap="karaoke", cap_y=1470, cap_size=86, band=(880, 1090)),
-     "vid2": dict(code="DECWK2-VID2-ES", cap="title", cap_y=1480, cap_size=84, band=(865, 1125))}[k]
+P = {"vid1": dict(code="DECWK2-VID1-ES", cap="karaoke", cap_y=1480, cap_size=58, band=(880, 1090)),
+     "vid2": dict(code="DECWK2-VID2-ES", cap="title", cap_y=1508, cap_size=60, band=(865, 1125))}[k]
 RED, BLACK, YEL = (226, 0, 26), (17, 17, 17), (255, 229, 0)
 def cond(size, w=750):
-    f = ImageFont.truetype(f"{LF}/RobotoCondensed[wght].ttf", size)
+    """the original's banner/pill face: Inter Tight Bold (matched letter by letter against the hook, 2026-12-21)"""
+    f = ImageFont.truetype(f"{LF}/InterTight.ttf", size)
     try: f.set_variation_by_axes([w])
     except Exception: pass
     return f
@@ -33,7 +34,7 @@ def fits_title(ws):
     lines = wrap2([title(STRIP(x["w"])) for x in ws])
     return lines is not None
 def textw(font, s): return font.getbbox(s)[2] - font.getbbox(s)[0]
-def wrap2(ws, maxw=980):
+def wrap2(ws, maxw=860):
     """two lines max, first line the longer one where possible (the original's look)"""
     if textw(F_TIT, " ".join(ws)) <= maxw: return [" ".join(ws)]
     for i in range(len(ws) - 1, 0, -1):
@@ -47,7 +48,7 @@ if P["cap"] == "karaoke":
         cur.append(w)
         ch = " ".join(STRIP(x["w"]) for x in cur)
         if w["end"] or len(cur) == 2 or (len(cur) == 1 and len(STRIP(w["w"])) > 9) or re.search(r"[,:;.?!]$", w["w"]):
-            if len(cur) == 2 and textw(F_KAR, ch) > 960: chunks.append(cur[:1]); cur = cur[1:]; continue
+            if len(cur) == 2 and textw(F_KAR, ch) > 860: chunks.append(cur[:1]); cur = cur[1:]; continue
             chunks.append(cur); cur = []
     if cur: chunks.append(cur)
 else:
@@ -82,12 +83,12 @@ def cap_layer(ci, act):
         toks = [STRIP(x["w"]) for x in c["words"]]; sp = textw(F_KAR, " ")
         tw = sum(textw(F_KAR, t) for t in toks) + sp * (len(toks) - 1); x = (OW - tw) / 2; y = 160 - P["cap_size"] * 0.62
         for j, t in enumerate(toks):
-            d.text((x, y), t, font=F_KAR, fill=YEL if j == act else (255, 255, 255), stroke_width=6, stroke_fill=BLACK); x += textw(F_KAR, t) + sp
+            d.text((x, y), t, font=F_KAR, fill=YEL if j == act else (255, 255, 255), stroke_width=3, stroke_fill=BLACK); x += textw(F_KAR, t) + sp
     else:
         lines = wrap2([title(STRIP(x["w"])) for x in c["words"]]) or [" ".join(title(STRIP(x["w"])) for x in c["words"])]
-        lh = int(P["cap_size"] * 1.12); y = 160 - lh * len(lines) / 2
+        lh = int(P["cap_size"] * 1.0); y = 160 - lh * len(lines) / 2
         for ln in lines:
-            d.text(((OW - textw(F_TIT, ln)) / 2, y), ln, font=F_TIT, fill=(255, 255, 255), stroke_width=5, stroke_fill=BLACK); y += lh
+            d.text(((OW - textw(F_TIT, ln)) / 2, y), ln, font=F_TIT, fill=(255, 255, 255), stroke_width=3, stroke_fill=BLACK); y += lh
     L = shadowed(L); CACHE[key] = (L, P["cap_y"] - 160); return CACHE[key]
 def box_stack(lines, size, top, cover=None, minw=0, pad=(22, 10), radius=10, font_w=760):
     """stepped white boxes, one per line; each run of [text, colour] parts; boxes widened/padded to cover the English graphic
@@ -118,30 +119,54 @@ def parts(s, red):
     if i < len(s): out.append((s[i:], BLACK))
     return out
 GB = json.load(open(f"{k}/build/gfx_boxes.json")); S = 1.5
-sc = lambda b: [b[0] * S, b[1] * S, b[2] * S, b[3] * S]
+def like_orig(eng, sp, fit_text, fit_ink_w, padx=20, radius=12, font_w=750):
+    """Spanish lines drawn exactly like the original's (user 2026-12-21: "EXACTLY the same"): the font size is the original's, found by
+    fitting its widest English line to that line's measured ink width; each Spanish line sits in its own white box with the English
+    line's height and vertical place, hugging the text with the original's side padding; a box is never narrower than the English
+    box under it (so no English shows). eng: English line boxes at 720 px; sp: per line [(text, colour)]."""
+    TRK = -0.035                     # the original's tight letter spacing, as a share of the size
+    tw_ = lambda f_, t: sum(f_.getlength(ch) + (0 if ch == " " else TRK * f_.size) for ch in t) - TRK * f_.size
+    size = next(z for z in range(20, 200) if tw_(cond(z, font_w), fit_text) >= fit_ink_w * S)
+    f = cond(size, font_w); cap = f.getbbox("H"); ch = cap[3] - cap[1]
+    top = int(min(e[1] for e in eng) * S); bot = int(max(e[3] for e in eng) * S)
+    L = Image.new("RGBA", (OW, bot - top + 4), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    for e, parts_ in zip(eng, sp):
+        x0e, y0e, x1e, y1e = [v * S for v in e]
+        tw = tw_(f, "".join(t for t, _ in parts_)); bw = max(tw + 2 * padx, x1e - x0e); cx = (x0e + x1e) / 2
+        bx0 = min(cx - bw / 2, x0e) if bw <= x1e - x0e else cx - bw / 2; bx1 = max(bx0 + bw, x1e)
+        d.rounded_rectangle([bx0, y0e - top, bx1, y1e - top], radius=radius, fill=(255, 255, 255, 255))
+        x = (bx0 + bx1 - tw) / 2; ty = (y0e + y1e) / 2 - top - ch / 2 - cap[1]
+        for t, col in parts_:
+            for ch_ in t: d.text((x, ty), ch_, font=f, fill=col); x += f.getlength(ch_) + (0 if ch_ == " " else TRK * f.size)
+    return L, top, size
 GFX = []   # (f0, f1, layer, y)
+SIZES = {}
 if k == "vid1":
-    hb = GB["hook"][0]; cov = sc(hb["union"]); top = int(cov[1])
-    L = box_stack([parts("DE PIE TODO EL DÍA", []), parts("EN UN CUERPO GRANDE,", ["CUERPO GRANDE,"]), parts("CON DOLOR A LAS 5 PM", [])], 80, top, cover=cov)
+    hb = GB["hook"][0]
+    L, top, SIZES["hook"] = like_orig([[43, 204, 677, 261], [134, 261, 589, 318]],
+        [parts("DE PIE TODO EL DÍA EN CUERPO", ["CUERPO"]), parts("GRANDE, DOLOR A LAS 5", ["GRANDE,"])], "STANDING ALL DAY IN A BIGGER", 597)
     GFX.append((hb["f0"], hb["f1"], L, top))
-    st = GB["sticker"][0]; cov = sc(st["union"]); top = int(cov[1])
-    L = box_stack([parts("OFERTA DE FIESTAS · 60% DE DESCUENTO", ["60% DE DESCUENTO"]), parts("ENVÍO GRATIS · GARANTÍA DE 30 DÍAS", [])], 60, top, cover=cov)
+    st = GB["sticker"][0]
+    L, top, SIZES["sticker"] = like_orig([[48, 184, 672, 249], [221, 249, 492, 300]],
+        [parts("60% MENOS · REEMBOLSO 30 DÍAS", ["60% MENOS"]), parts("GARANTIZADO", [])], "60% OFF · 30-DAY MONEY-BACK", 586)
     GFX.append((st["f0"], st["f1"], L, top))
     PILLS = [("#5 · ", "New Balance · ", "3.8/10"), ("#4 · ", "Brooks Ghost · ", "4.6/10"), ("#3 · ", "On Cloud · ", "5.9/10"),
              ("#2 · ", "Hoka Bondi · ", "6.7/10"), ("#1 · ", "ComfortWear · ", "9.1/10")]
     pills = [p for p in GB["pill"] if p["mid_boxes"][0][0] > 50]
     for p, (a, b, c) in zip(pills, PILLS):
-        mb = p["mid_boxes"]; cov = sc([min(x[0] for x in mb) - 4, min(x[1] for x in mb) - 4, max(x[2] for x in mb) + 4, max(x[3] for x in mb) + 6])
-        L = box_stack([[(a, RED), (b, BLACK), (c, RED)]], 62, int(cov[1]), cover=cov, radius=16)
-        GFX.append((p["f0"], p["f1"], L, int(cov[1])))
+        mbs = p["mid_boxes"]; mb = [min(x[0] for x in mbs), min(x[1] for x in mbs), max(x[2] for x in mbs), max(x[3] for x in mbs)]
+        L, top, SIZES["pill"] = like_orig([[mb[0] - 2, mb[1] - 2, mb[2] + 2, mb[3] + 3]], [[(a, RED), (b, BLACK), (c, RED)]], "#5 · N*w B*lance · 3.8/10", 482, radius=14)
+        GFX.append((p["f0"], p["f1"], L, top))
 else:
-    hb = GB["hook"][0]; cov = sc(hb["union"]); top = int(cov[1])
-    L = box_stack([parts("MUJER DE MAYOR PESO", ["MUJER DE MAYOR PESO"]), parts("DE PIE TODO EL DÍA,", ["DE PIE TODO EL DÍA,"]), parts("CON TENIS PARA ALGUIEN MÁS", [])], 80, top, cover=cov)
+    hb = GB["hook"][0]
+    L, top, SIZES["hook"] = like_orig([[90, 195, 665, 241], [84, 241, 665, 288], [103, 288, 637, 334]],
+        [parts("MUJER DE MAYOR PESO", ["MUJER DE MAYOR PESO"]), parts("DE PIE TODO EL DÍA,", ["DE PIE TODO EL DÍA,"]), parts("CON TENIS PARA ALGUIEN MÁS", [])], "FEET ALL DAY, IN SNEAKERS", 559)
     GFX.append((hb["f0"], hb["f1"], L, top))
     for st in GB["sticker"]:
-        cov = sc(st["union"]); top = int(cov[1])
-        L = box_stack([parts("60% DE DESCUENTO · ENVÍO GRATIS", []), parts("GARANTÍA DE DEVOLUCIÓN 30 DÍAS", ["GARANTÍA DE DEVOLUCIÓN 30 DÍAS"])], 60, top, cover=cov)
+        L, top, SIZES["sticker"] = like_orig([[39, 198, 674, 259], [234, 259, 486, 298]],
+            [parts("60% MENOS · REEMBOLSO 30 DÍAS", ["REEMBOLSO 30 DÍAS"]), parts("GARANTIZADO", [])], "60% OFF · 30-DAY MONEY-BACK", 586)
         GFX.append((st["f0"], st["f1"], L, top))
+print("graphic text sizes (px at 1080):", SIZES)
 def comp(img, L, y):
     a = np.asarray(L, np.float32); h = a.shape[0]; y0, y1 = max(0, y), min(OH, y + h); a = a[y0 - y:y1 - y]
     al = a[..., 3:4] / 255.0; img[y0:y1] = (img[y0:y1] * (1 - al) + a[..., :3] * al).astype(np.uint8)

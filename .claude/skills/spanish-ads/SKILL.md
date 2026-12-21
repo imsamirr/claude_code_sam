@@ -66,6 +66,12 @@ Unchanged: same shots, in-points, cuts, transitions, speed (apart from step 4), 
 ### 6. Text
 Each Spanish text element takes the original element's position, font, size, colour, box, case, alignment, line count and timing. When the Spanish is longer, keep the style and position and reduce the size only as far as needed to fit the same box or line count; list those elements. The English text must be completely gone: where the original has burned-in text, cover or remove it so no English shows, without a box that is visibly bigger than the original's. Graphics with text (lower thirds, stickers, end card) are rebuilt in Spanish in the same design.
 
+**Text looks exactly like the original's, at the original's size** (user, 2026-12-21, DECWK2-ES v1: "Can you make the borders for the text thinner? The text has a lot of white space in it. Can you watch the original video and ensure it is EXACTLY the same, but in spanish"). The house-style floors (caption ≥ 83 px, hook ≥ 78 px) do not apply to a Spanish version: measure the original and copy it.
+- Font: match the face letter by letter against a full-size crop (DECWK2's banners and pills were Inter Tight Bold with tight tracking, not Roboto Condensed). Size: fit the widest English line to its measured ink width at 1080 (`decwk2_es/tools/render.py` `like_orig`, `tools/measure_gfx.py`). Outline: the original's width (DECWK2: ~3 px at 1080), not a thick stroke.
+- Boxes: one box per line with the English line's height and place, hugging the text with the original's side padding. Never widen or pad a box to hide the English under it.
+- Graphic text the same length as the English: when the Spanish for a banner, sticker or pill runs longer than the English line it replaces, send it back to StefanBrain with the English line lengths (characters per line) and the original's content (no extra offer words the original doesn't carry). Captions on the footage are hidden by the clean plate, so their size never has to grow to cover English.
+- Check 2 is done at full size: the original's crop beside ours for every graphic and one caption per style, before the first review.
+
 **No visible blur or patch where English was removed** (user, 2026-12-08, SPANISH3: "Only 1 issue was the blur effect that you left on the Traveling Spanish ad where we can visibly see the blur"). A smudge left by inpainting is a fault, exactly like leftover English. How each kind of text is covered:
 - Captions on a label (white or dark box): the Spanish label covers the English label; inside a dark translucent label, inpaint the letters only (the label is flat, so nothing shows). Keep the label inside the frame.
 - Captions drawn straight on the footage (outline text, no label): build a clean plate first (`spanish3/cleanband.py`): fill the letters with real picture from nearby frames that show a different caption (a presenter layer continues across cuts; b-roll only inside its shot), accept a source only where it agrees with this frame around the letters, and only then fall back to a spatial fill with the neighbouring grain copied in. Give the Spanish caption the original's soft shadow and the English caption's width so it sits over the same picture.
@@ -78,7 +84,7 @@ Each Spanish text element takes the original element's position, font, size, col
 | # | Check | Pass |
 |---|---|---|
 | 1 | Cut list of the Spanish version beside the original's | Same shots, same order; any stretched span listed |
-| 2 | One frame per text element, original beside Spanish | Same position, style, size (or listed), line count, timing |
+| 2 | One frame per text element, original beside Spanish, at full size | Same face, size, outline width, box padding, position, line count, timing (user 2026-12-21: "EXACTLY the same"); no box wider than the text needs |
 | 3 | OCR of the finished cut for leftover English (`com391/edit/qa_english.py`) on every 5th frame, not every 10th: leaks at caption changes and dissolves last 1-2 frames (COM391 v2, SPANISH3) | None |
 | 4 | Transcription of the Spanish voice against the provided words | Word for word |
 | 5 | Voice gender, tone and accent beside the original | Same gender; Latin American accent, no Spain markers (check the voice's accent label and listen for "th" on c/z in the transcription test words such as "zapatos", "gracias"); stated as not confirmed by ear |
