@@ -309,6 +309,7 @@ def layers(k, fn):
     return _L[k]
 
 # ---------------------------------------------------------------- body render
+CAPINK = {}
 MAXSLOW = 1.4
 # caption height per b-roll shot (COM55 source in-point): the subject fills the caption band on these four, so the caption moves off it
 CAPY = {43.50: 560, 52.17: 1060, 57.37: 1580, 68.00: 1580}
@@ -344,7 +345,10 @@ def body_frame(n, T, shots, caps, V, lines, cache):
         cur = [c for c in caps if c[0] <= t < c[1]]
         if cur:
             cy = CAPY.get(sh["src0"], 1385) if sh else 1385
-            l = layers("cap:" + cur[-1][2], lambda: caption_layer(cur[-1][2])); blend(fr, l, (W - l.shape[1]) // 2, cy - l.shape[0] // 2)
+            l = layers("cap:" + cur[-1][2], lambda: caption_layer(cur[-1][2]))
+            ink = CAPINK.setdefault(cur[-1][2], np.where(l[..., 3] > 128)[0])            # rows that carry the white letters
+            cy = min(cy, 1632 - (ink.max() - l.shape[0] // 2))                            # letters stay inside the 4:5 area (y 285-1635)
+            blend(fr, l, (W - l.shape[1]) // 2, cy - l.shape[0] // 2)
     return fr
 
 def encoder(path, preview):
