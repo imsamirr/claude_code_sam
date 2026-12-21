@@ -43,6 +43,7 @@ def show(t):
     """caption spelling: the original drops commas/colons and sentence-final periods, keeps ? ! (and Spanish ¿ ¡);
     Skechers is written sk*chers as in the original"""
     if re.search(r"ske?t?ch?ers", t, re.I): return "sk*chers" + re.sub(r"^[^,.;:!?]*", "", t).replace(",", "").replace(".", "")
+    t = re.sub(r"\bHoka", "hoka", t)        # the original writes "the hoka's", "like hokas" (user 2026-12-21: copy the original's spellings)
     return re.sub(r"[,;:]+$|\.+$", "", t)
 def textw(s): b = F_CAP.getbbox(s); return b[2] - b[0]
 def wrap2(ws):
@@ -91,7 +92,7 @@ def ts(t): h, r = divmod(t, 3600); m, s = divmod(r, 60); ms = int(round((s % 1) 
 with open(f"{K}/out/{CODE}.srt", "w") as f:
     for i, r in enumerate(TL):
         nxt = TL[i + 1]["start"] if i + 1 < len(TL) else r["start"] + r["dur"] + 0.5
-        f.write(f"{i + 1}\n{ts(r['start'])} --> {ts(min(nxt, r['start'] + r['dur'] + 0.4))}\n{es[r['id']]}\n\n")
+        f.write(f"{i + 1}\n{ts(r['start'])} --> {ts(min(nxt, r['start'] + r['dur'] + 0.4))}\n{re.sub(r'(?i)ske?t?chers', 'sk*chers', re.sub(r'Hoka', 'hoka', es[r['id']]))}\n\n")
 # ---------------- caption drawing ----------------
 CACHE = {}
 def cap_layer(k):

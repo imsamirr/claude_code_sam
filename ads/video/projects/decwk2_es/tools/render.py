@@ -27,6 +27,25 @@ for r in TL:
     for w in vo[r["id"]]["words"]:
         words.append({"w": w["w"], "s": r["start"] + w["s"] / r["tempo"], "e": r["start"] + w["e"] / r["tempo"], "sid": r["id"], "end": False})
     words[-1]["end"] = True
+# captions copy the original's brand spellings (user 2026-12-21 "Copy the original"): H0ka(s), Br00ks Gh0st, N*w B*lance, H0ka B0ndi,
+# 0nCl0ud (one word, as the original writes it)
+SPELL = {"hoka": "H0ka", "hokas": "H0kas", "brooks": "Br00ks", "ghost": "Gh0st", "new": None, "balance": "B*lance", "bondi": "B0ndi"}
+def respell(ws):
+    out = []
+    for i, w in enumerate(ws):
+        core = re.sub(r"^[¿¡\"“(]+|[.,:;!?\"”)…]+$", "", w["w"]); pre, post = w["w"].split(core)[0] if core else "", w["w"][len(w["w"].split(core)[0]) + len(core):] if core else ""
+        lo = core.lower()
+        if lo == "cloud" and out and re.sub(r"[^a-z]", "", out[-1]["w"].lower()) == "on":
+            out[-1] = dict(out[-1], w=out[-1]["w"][:len(out[-1]["w"]) - 2] + "0nCl0ud" + post, e=w["e"], end=w["end"]); continue
+        if lo == "new" and i + 1 < len(ws) and ws[i + 1]["w"].lower().startswith("balance"): out.append(dict(w, w=pre + "N*w" + post)); continue
+        if lo in SPELL and SPELL[lo]: out.append(dict(w, w=pre + SPELL[lo] + post)); continue
+        out.append(w)
+    return out
+words = respell(words)
+def respell_text(t):
+    for a, b in ((r"\bOn Cloud\b", "0nCl0ud"), (r"\bNew Balance\b", "N*w B*lance"), (r"\bHokas\b", "H0kas"), (r"\bHoka\b", "H0ka"),
+                 (r"\bBrooks\b", "Br00ks"), (r"\bGhost\b", "Gh0st"), (r"\bBondi\b", "B0ndi")): t = re.sub(a, b, t)
+    return t
 STRIP = lambda t: re.sub(r"^[¿¡\"“(]+|[.,:;!?\"”)…]+$", "", t)
 def title(t):
     return re.sub(r"[A-Za-zÁÉÍÓÚÑáéíóúñü]", lambda m: m.group(0).upper(), t, count=1)
@@ -69,7 +88,7 @@ os.makedirs(f"{k}/out", exist_ok=True)
 with open(f"{k}/out/{P['code']}.srt", "w") as f:
     for i, r in enumerate(TL):
         nxt = TL[i + 1]["start"] if i + 1 < len(TL) else r["start"] + r["dur"] + 0.5
-        f.write(f"{i + 1}\n{ts(r['start'])} --> {ts(min(nxt, r['start'] + r['dur'] + 0.4))}\n{es[r['id']]}\n\n")
+        f.write(f"{i + 1}\n{ts(r['start'])} --> {ts(min(nxt, r['start'] + r['dur'] + 0.4))}\n{respell_text(es[r['id']])}\n\n")
 # ---------- overlay drawing ----------
 def shadowed(layer, blur=6, off=(0, 4), alpha=150):
     a = layer.split()[3]; sh = Image.new("RGBA", layer.size, (0, 0, 0, 0)); sh.putalpha(a.point(lambda v: min(alpha, v)))
@@ -150,8 +169,9 @@ if k == "vid1":
     L, top, SIZES["sticker"] = like_orig([[48, 184, 672, 249], [221, 249, 492, 300]],
         [parts("60% MENOS · REEMBOLSO 30 DÍAS", ["60% MENOS"]), parts("GARANTIZADO", [])], "60% OFF · 30-DAY MONEY-BACK", 586)
     GFX.append((st["f0"], st["f1"], L, top))
-    PILLS = [("#5 · ", "New Balance · ", "3.8/10"), ("#4 · ", "Brooks Ghost · ", "4.6/10"), ("#3 · ", "On Cloud · ", "5.9/10"),
-             ("#2 · ", "Hoka Bondi · ", "6.7/10"), ("#1 · ", "ComfortWear · ", "9.1/10")]
+    # the original's own look-alike spellings (user 2026-12-21 "Copy the original"; read off the original's pills at full size)
+    PILLS = [("#5 · ", "N*w B*lance · ", "3.8/10"), ("#4 · ", "Br00ks Gh0st · ", "4.6/10"), ("#3 · ", "0nCl0ud · ", "5.9/10"),
+             ("#2 · ", "H0ka B0ndi · ", "6.7/10"), ("#1 · ", "ComfortWear · ", "9.1/10")]
     pills = [p for p in GB["pill"] if p["mid_boxes"][0][0] > 50]
     for p, (a, b, c) in zip(pills, PILLS):
         mbs = p["mid_boxes"]; mb = [min(x[0] for x in mbs), min(x[1] for x in mbs), max(x[2] for x in mbs), max(x[3] for x in mbs)]
