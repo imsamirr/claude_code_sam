@@ -23,9 +23,9 @@ SP = json.load(open("edit/spans.json")); WD = json.load(open("vo/words.json"))
 SRATE = 48000
 
 # ---------------------------------------------------------------- words on screen
-HOOK = {"A": ("PODÓLOGA CALIFICA LOS ZAPATOS MÁS SEGUROS PARA ADULTOS MAYORES", None),
-        "B": ("PODÓLOGA: LOS PEORES ZAPATOS PARA MUJERES MAYORES DE 60", "HB"),
-        "C": ("PODÓLOGA: ZAPATOS QUE EMPEORAN TU FASCITIS PLANTAR", "HC")}
+HOOK = {"A": (("Podóloga Califica Tenis", "Más Seguros Para +60"), None),        # v1.2: StefanBrain's 2-line fit of the brief's supers
+        "B": (("Podóloga: Peores Tenis", "Para Mujeres De +60"), "HB"),         # (COM55's box holds 2 lines of ~23 characters)
+        "C": (("Tenis Que Empeoran", "Tu Fascitis Plantar"), "HC")}
 CENSOR = {"mS": "Skechers GoWalk", "mH": "Hoka Bondi", "mN": "New Balance", "mB": "Brooks", "mV": "Vionic", "mO": "OrthoFeet"}  # correct names: ledger floor beats the brief's look-alike spellings (house_style precedence 2, 2026-12-21)
 SCORE = {"Dos de diez.": "2/10", "Tres de diez.": "3/10", "Cuatro de diez.": "4/10", "Diez de diez.": "10/10"}
 RIVALS = ["S", "H", "N", "B", "V", "O"]
@@ -90,9 +90,14 @@ def caption_list(V):
         for ph in phrases:
             txt = " ".join(x[0] for x in ph)
             if txt in SCORE: caps.append([t0 + ph[0][1], t0 + ph[-1][2], SCORE[txt]]); continue
-            n = len(ph); k2 = 1 if n <= 5 else int(np.ceil(n / 4.5)); sizes = [n // k2 + (1 if j < n % k2 else 0) for j in range(k2)]; a = 0
-            for sz in sizes:
-                ch = ph[a:a + sz]; a += sz
+            n = len(ph); k2 = 1 if n <= 5 else int(np.ceil(n / 4.5))
+            f52 = font(CAPF, 52); wd = lambda ws: f52.getbbox(" ".join(x[0] for x in ws).rstrip(",:"))[2]
+            while True:                                               # 3-5 words, and every chunk fits COM55's caption slot on one line
+                sizes = [n // k2 + (1 if j < n % k2 else 0) for j in range(k2)]; chunks = []; a = 0
+                for sz in sizes: chunks.append(ph[a:a + sz]); a += sz
+                if all(wd(c) <= SLOT for c in chunks) or k2 >= n: break
+                k2 += 1
+            for ch in chunks:
                 caps.append([t0 + ch[0][1], t0 + ch[-1][2], " ".join(x[0] for x in ch).rstrip(",:")])
     caps.sort(key=lambda c: c[0])
     for i in range(len(caps) - 1):
@@ -107,7 +112,7 @@ def blend(fr, layer, x, y, alpha=1.0):
     l = layer[y0 - y:y1 - y, x0 - x:x1 - x]; a = l[..., 3:4].astype(np.float32) / 255.0 * alpha
     fr[y0:y1, x0:x1] = (fr[y0:y1, x0:x1].astype(np.float32) * (1 - a) + l[..., :3] * a).astype(np.uint8)
 
-def caption_layer(text, size=84, maxw=940):   # ledger floor >= 83 px (house_style precedence 2); COM55 itself is 52 px
+def caption_layer(text, size=52, maxw=99999):   # v1.2: COM55's own size and look (spanish-ads, user on DECWK2-ES 2026-12-21); one line, chunks fit SLOT
     """COM55's caption: white, no box, soft dark shadow, centred, wraps to two lines when long"""
     f = font(CAPF, size); words = text.split(); lines = [text]
     wd = lambda s: f.getbbox(s)[2] - f.getbbox(s)[0]
@@ -119,7 +124,7 @@ def caption_layer(text, size=84, maxw=940):   # ledger floor >= 83 px (house_sty
     for i, l in enumerate(lines):
         x = (w - wd(l)) // 2 - f.getbbox(l)[0]; y = 25 + i * lh
         ds.text((x + 1, y + 3), l, font=f, fill=(0, 0, 0, 200), stroke_width=2, stroke_fill=(0, 0, 0, 200))
-        d.text((x, y), l, font=f, fill=(255, 255, 255, 255))
+        d.text((x, y), l, font=f, fill=(255, 255, 255, 255), stroke_width=2, stroke_fill=(25, 25, 25, 235))   # COM55's thin dark edge
     out = Image.alpha_composite(sh.filter(ImageFilter.GaussianBlur(4)), im)
     return np.asarray(out)
 
@@ -312,7 +317,8 @@ def layers(k, fn):
 CAPINK = {}
 MAXSLOW = 1.4
 # caption height per b-roll shot (COM55 source in-point): the subject fills the caption band on these four, so the caption moves off it
-CAPY = {43.50: 560, 52.17: 1060, 57.37: 1580, 68.00: 1580}
+CAPY = {}   # v1.2: every caption at COM55's y 1385 (v1.1 moved four off the subject)
+SLOT = 720   # widest English caption in COM55 at 52 px ("and the only shoe on this list")
 def src_time(sh, lt):
     """a shot slower than 1.4x would read as slow motion: it plays at 1/1.25 speed and bounces (ping-pong) inside its own frames"""
     if sh["factor"] <= MAXSLOW: return sh["src0"] + lt / sh["factor"]
@@ -365,9 +371,16 @@ def render_body(preview=False, still=None):
     enc.stdin.close(); enc.wait(); print("body", round(total, 2))
 
 # ---------------------------------------------------------------- openers
-def super_layer(text):
-    f = font(BOXF, 62); lines = wrap(text, f, 820)
-    return box_layer(lines, 62, fnt=BOXF, padx=30, pady=18, rad=14, maxw=900, minw=880, minh=200, spacing=6, shadow=False)
+SUPF = str(FONTS / "TikTokSans-700.ttf")
+def super_layer(lines):
+    """COM55's title box, measured: white, x 112-971, y 393-570, radius ~16, black bold ~72 px, 2 lines centred, ink tops at 411 and 495"""
+    im = Image.new("RGBA", (860, 178)); d = ImageDraw.Draw(im); d.rounded_rectangle((0, 0, 859, 177), 16, fill=(255, 255, 255))
+    size = 72
+    while max(font(SUPF, size).getbbox(l)[2] - font(SUPF, size).getbbox(l)[0] for l in lines) > 821: size -= 1
+    f = font(SUPF, size); capt = f.getbbox("H")[1]
+    for l, top in zip(lines, (411 - 393, 495 - 393)):
+        bb = f.getbbox(l); d.text(((860 - (bb[2] - bb[0])) // 2 - bb[0], top - capt), l, font=f, fill=(0, 0, 0))
+    return np.asarray(im)
 
 def opener_len(h): return OPEN_N / FPS if HOOK[h][1] is None else SP[HOOK[h][1]]["L"] + (OPEN_N - WHIP0) / FPS
 
@@ -387,7 +400,7 @@ def opener_frame(h, n, cache):
             fr[y:y + hh, x:x + w] = (fr[y:y + hh, x:x + w] * (1 - m2) + small * m2).astype(np.uint8)
         else:
             idx = WHIP0 + (n - nl); fr = REFF[idx].copy()
-    if idx < 77: blend(fr, sup, (W - sup.shape[1]) // 2, 380)   # COM55 frames 0-76 carry the English title (75-76 inside the whip)
+    if idx < 77: blend(fr, sup, 112, 393)   # COM55 frames 0-76 carry the English title (75-76 inside the whip)
     return fr
 
 def render_opener(h, preview=False, still=None):
@@ -432,7 +445,7 @@ def mux(h):
     out = f"out/COM578-ES-{h}.mp4"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"build/v_{h}.mp4", "-i", f"build/a_{h}.wav", "-c:v", "copy", "-af", "loudnorm=I=-15:TP=-1.5:LRA=11",
                     "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-shortest", "-movflags", "+faststart", out], check=True)
-    allc = ([[0.0, ol, HOOK[h][0]]] if False else []) + [[c[0] + ol, c[1] + ol, c[2]] for c in caps]
+    allc = [] + [[c[0] + ol, c[1] + ol, c[2]] for c in caps]
     if HOOK[h][1]:
         hw = WD[HOOK[h][1]]; allc = [[hw[0][1], ol - 0.3, DOC[HOOK[h][1]]]] + allc
     def ts(x): hh, r = divmod(x, 3600); mm, s = divmod(r, 60); return f"{int(hh):02d}:{int(mm):02d}:{s:06.3f}".replace(".", ",")

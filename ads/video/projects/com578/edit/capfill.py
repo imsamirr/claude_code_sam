@@ -29,7 +29,10 @@ def mask(b, white_bg, bx):
         else:
             lum = r.mean(2); bl = cv2.GaussianBlur(lum.astype(np.float32), (0, 0), 9)
             white = (r.min(2) > 175) & (lum > bl + 8)
-            mm = cv2.dilate(white.astype(np.uint8), np.ones((9, 9), np.uint8))           # letters + outline + soft shadow
+            edge = (lum < bl - 22) & (r.max(2) < 110)                                     # the letters' dark outline (white-on-light text)
+            near = cv2.dilate(edge.astype(np.uint8), np.ones((7, 7), np.uint8)) > 0
+            white = white | ((r.min(2) > 185) & near)
+            mm = cv2.dilate((white | (edge & cv2.dilate(white.astype(np.uint8), np.ones((9, 9), np.uint8)).astype(bool))).astype(np.uint8), np.ones((9, 9), np.uint8))
         m[y0:y1, x0:x1] |= mm
     return cv2.dilate(m, np.ones((3, 3), np.uint8))
 
@@ -38,7 +41,8 @@ def fill(b, m, white_bg):
     if white_bg: o = b.copy(); o[m > 0] = 255; return o
     tel = cv2.inpaint(b, m, 7, cv2.INPAINT_TELEA).astype(np.float32)
     ys = np.where(m.any(1))[0]; h = int(ys.max() - ys.min() + 20)
-    up = np.roll(b, h, axis=0).astype(np.float32) if ys.min() - h >= 0 else np.roll(b, -h, axis=0).astype(np.float32)
+    base = b.astype(np.float32) * (1 - (m > 0)[..., None]) + tel * (m > 0)[..., None]   # grain source with the English letters already removed
+    up = np.roll(base, h, axis=0) if ys.min() - h >= 0 else np.roll(base, -h, axis=0)
     hf = up - cv2.GaussianBlur(up, (0, 0), 5)
     k = cv2.GaussianBlur(m.astype(np.float32), (0, 0), 2)[..., None]
     return np.clip(b * (1 - k) + (tel + hf) * k, 0, 255).astype(np.uint8)
@@ -57,10 +61,12 @@ if __name__ == "__main__":
     os.makedirs("build/cb", exist_ok=True); N = F1 - F0
     raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{F0 / FPS:.4f}", "-i", REF, "-frames:v", str(N), "-vf", f"crop={BW}:{BH}:{X0}:{Y0}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
     B = np.frombuffer(raw, np.uint8).reshape(-1, BH, BW, 3); N = len(B)
-    out = np.lib.format.open_memmap("build/cb/clean.npy", mode="w+", dtype=np.uint8, shape=(N, BH, BW, 3)); last = []
-    for i in range(N):
-        fi = F0 + i; wb = REV[0] <= fi < REV[1]; bx = boxes(B[i])
-        if not bx and last: bx = last                                     # OCR misses a frame at a caption change: keep the last box
-        last = bx; out[i] = fill(B[i].copy(), mask(B[i], wb, bx), wb)
+    out = np.lib.format.open_memmap("build/cb/clean.npy", mode="w+", dtype=np.uint8, shape=(N, BH, BW, 3))
+    BX = [boxes(B[i]) for i in range(N)]                                 # v1.2: OCR misses a line on some frames (COM578 chair shot left "ith"),
+    shot = np.searchsorted(np.array([43.50, 44.80, 45.73, 48.03, 52.17, 54.60, 57.37, 57.67, 58.53, 59.87, 62.77, 65.40, 66.63, 68.00, 69.47]) * FPS - F0, np.arange(N), side="right")
+    for i in range(N):                                                   # so each frame takes the boxes of +-6 frames of the same shot
+        fi = F0 + i; wb = REV[0] <= fi < REV[1]
+        bx = [b for j in range(max(0, i - 6), min(N, i + 7)) if shot[j] == shot[i] for b in BX[j]]
+        out[i] = fill(B[i].copy(), mask(B[i], wb, bx), wb)
         if i % 100 == 0: print(i, N, len(bx), flush=True)
     out.flush(); json.dump({"F0": F0, "N": N, "Y0": Y0, "X0": X0}, open("build/cb/meta.json", "w")); print("done", N)
