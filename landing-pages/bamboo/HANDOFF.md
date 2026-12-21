@@ -1,0 +1,50 @@
+# Bamboo Sheets Co. PDP: handoff
+
+## 2026-12-21: gallery images, comparison photos, Fabric & feel
+
+**Store:** NaturalAway. **Theme:** "Bamboo Sheets Co. (draft)" `gid://shopify/OnlineStoreTheme/189924475098`
+(unpublished; theme commit `eeb69ca`). Live theme 189564485850 was not touched. Nothing is published.
+
+### Product media (Solid: `the-bamboo-sheet-set`, `gid://shopify/Product/15482247217370`)
+- 125 new images, 5 per colour × 25 colours, all 2048×2048, in `images/solid/`:
+  `bsc-solid-<colour>-1-main` (same bedroom base photo recoloured), `-2-closeup` (sateen macro),
+  `-3-folded` (folded set + 4 callouts), `-4-fitted` (fitted corner), `-5-pillowcase`.
+- Alt text starts "<Colour> — The Bamboo Sheet Set, …" so the gallery groups them by colour.
+- Per colour, the order is the 5 new images, then that colour's older photos. Every variant's image is the new main.
+- Older photos stay on the product as extra images.
+- The two "All colours — …" images are at the end. **The gallery hides them for every colour** (old behaviour: in
+  `bamboo-buybox.liquid` and `bamboo.js`, a thumbnail shows only when its alt prefix equals the selected colour). They
+  can be shown by allowing the "All colours" prefix too. Before doing that, note the anatomy image says "Breathable
+  Drape", which StefanBrain dropped from the chart because we have no airflow test.
+
+### How the images were made (`tools/`)
+- `recolor.py`: masks the teal fabric in one base photo and recolours it to each colour's Lab target
+  (`colors_final.json`, sampled from each colour's own photo by `colors.py`, with manual tweaks).
+- `overlay.py KIND IN OUT`: adds StefanBrain's callouts (`copy/callouts.json`) in Fraunces/Outfit.
+- Bases:
+  - main: real Reef Teal studio photo (`images/bases/base-room-reef-teal.jpg`);
+  - close-up: real Merlot macro;
+  - folded, fitted and pillowcase: generated teal bases.
+
+### Theme changes (draft theme)
+- `sections/bamboo-compare.liquid`:
+  - an image picker per column (`col_N_img`), shown above the column name;
+  - a `footnote` setting.
+- CSS is at the end of `assets/bamboo.css`.
+- Comparison images are shop files: `bsc-cmp-bamboo|cotton|microfiber|linen.jpg` (`images/compare/`).
+  The cotton, microfiber and linen ones are generated illustrations, hence the footnote.
+- Template `product.bamboo.json`:
+  - StefanBrain's chart rows ("Breathability" became "Fabric drape"), "Microfiber" spelling;
+  - new "Fabric & feel" accordion (`acc-fabric`, first accordion);
+  - badge "100% Viscose";
+  - materials eyebrow "VISCOSE MADE FROM BAMBOO";
+  - acc-2 first sentence fixed.
+- All copy is StefanBrain's: `copy/01-stefanbrain-pdp-images-fabric.md`.
+
+### Not verified
+- The storefront page couldn't be screenshotted: the product is a draft, so it returns a 404.
+- The comparison header was checked in a local mock (`images/preview-compare-mock.png`).
+- Check the page in the theme editor preview once the product is active.
+
+### Next
+- After the owner reviews the Solid set, make the same image set for Stripes.
