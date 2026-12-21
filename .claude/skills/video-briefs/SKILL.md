@@ -516,6 +516,15 @@ Director format.
   - Then tick **Tracker created** on the brief, so the "Send to production" automation doesn't make a
     duplicate card.
 
+**Hook variants on a finished video (2026-12-21, COM604–608)**
+- Send one director_steer message per video: three 3–6s hook clips, each spliced in front of the approved
+  final at a named line, one new final per hook, with the approved final left untouched.
+- Check after about 30 minutes, using a subagent:
+  - One video never started (idle, no hook clips), so nudge it.
+  - Another built its H1–H3 finals with the captions step dropped. Ask for clean_pop captions on every new
+    final.
+- Raise the per-video minutes limit (5 → 8) on videos that already had fix passes, so they don't stall.
+
 **Minutes**
 - A 5–6 minute drama has used about 2 Video Minutes, and a fix pass about 1.3–1.6.
 - `account_status` doesn't show the Video Minutes balance, so give estimates and say they're estimates.
