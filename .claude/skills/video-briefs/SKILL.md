@@ -524,6 +524,21 @@ Director format.
   - Another built its H1–H3 finals with the captions step dropped. Ask for clean_pop captions on every new
     final.
 - Raise the per-video minutes limit (5 → 8) on videos that already had fix passes, so they don't stall.
+- **Hook continuity (Samir, 2026-12-21, on COM604: "not smooth at all. The transitions do not make any
+  sense").**
+  - What caused it: the first bullet above only said to splice a hook clip in front of a named line.
+    So StefanBrain's hook visuals went to new places ("cutting straight to the porch", a kitchen, a
+    clinic). I also picked a cut-in mid-action (0:01, mid-spin), which dropped the slow dance that
+    explains "Stop, stop, don't turn me". My hook review then skipped the scene-cut check under
+    "Reviewing the final".
+  - The hook plays in the opening scene's own place, time and wardrobe, either on camera or as a VO
+    over new shots of that scene. A hook in another place only works when the next line names that
+    place, and it still needs a bridge shot.
+  - Cut in at the start of the opening action (the dance, the fall, the walk), never mid-action, so the
+    viewer sees what causes the first line.
+  - Ask StefanBrain for hook visuals that stay in the opening scene, and name that scene in the ask.
+  - Before delivering, review every hook final with frames on both sides of the splice. A jump in
+    place, time or action means it goes back to Video Director.
 
 **Minutes**
 - A 5–6 minute drama has used about 2 Video Minutes, and a fix pass about 1.3–1.6.
