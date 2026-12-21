@@ -1,640 +1,644 @@
 1
-00:00:00,040 --> 00:00:01,400
+00:00:00,040 --> 00:00:01,410
 We tested four popular
 
 2
-00:00:01,400 --> 00:00:02,520
-travel shoes for women
+00:00:01,410 --> 00:00:02,692
+travel shoes for flat
 
 3
-00:00:02,520 --> 00:00:03,320
-with flat feet
+00:00:02,692 --> 00:00:03,855
+feet to see
 
 4
-00:00:03,320 --> 00:00:04,920
-to see which one actually
+00:00:03,855 --> 00:00:05,355
+which survives a full day
 
 5
-00:00:04,920 --> 00:00:06,400
-survives a full day
-
-6
-00:00:06,400 --> 00:00:07,751
+00:00:05,355 --> 00:00:06,333
 of sightseeing
 
-7
-00:00:07,751 --> 00:00:08,481
-When you're exploring
-
-8
-00:00:08,481 --> 00:00:10,325
-on 400-year-old cobblestones
-
-9
-00:00:10,325 --> 00:00:12,168
-for ten hours straight
-
-10
-00:00:12,168 --> 00:00:12,899
+6
+00:00:06,333 --> 00:00:07,160
 what we found
 
-11
-00:00:12,899 --> 00:00:14,499
+7
+00:00:07,160 --> 00:00:09,067
 will change how you pack
 
+8
+00:00:09,067 --> 00:00:09,797
+When you're exploring
+
+9
+00:00:09,797 --> 00:00:11,571
+on 400-year-old cobblestones
+
+10
+00:00:11,571 --> 00:00:13,154
+for ten hours straight
+
+11
+00:00:13,154 --> 00:00:14,215
+most everyday sneakers
+
 12
-00:00:14,499 --> 00:00:15,525
-First up
+00:00:14,215 --> 00:00:15,780
+aren't built to keep up
 
 13
-00:00:15,525 --> 00:00:16,673
-Nike Air Max
+00:00:15,780 --> 00:00:16,771
+First up
 
 14
-00:00:16,673 --> 00:00:17,987
-Around $130
+00:00:16,771 --> 00:00:17,832
+Nike Air Max
 
 15
-00:00:18,534 --> 00:00:19,855
-Seems like the obvious choice
+00:00:17,832 --> 00:00:19,181
+Around $130
 
 16
-00:00:19,855 --> 00:00:20,447
-right?
+00:00:19,745 --> 00:00:20,963
+Seems like the obvious choice
 
 17
-00:00:20,447 --> 00:00:21,160
-But Nike built
+00:00:20,963 --> 00:00:21,502
+right?
 
 18
-00:00:21,160 --> 00:00:22,760
-these for gym floors
+00:00:21,502 --> 00:00:22,250
+But Nike built
 
 19
-00:00:22,760 --> 00:00:24,961
-not 400-year-old cobblestones
+00:00:22,250 --> 00:00:23,624
+these for gym floors
 
 20
-00:00:25,334 --> 00:00:26,064
-The toe box
+00:00:23,624 --> 00:00:25,650
+not 400-year-old cobblestones
 
 21
-00:00:26,064 --> 00:00:27,368
-is narrow
+00:00:26,024 --> 00:00:26,754
+The toe box
 
 22
-00:00:27,368 --> 00:00:28,812
-Fine for a short run
+00:00:26,754 --> 00:00:27,589
+is narrow
 
 23
-00:00:28,812 --> 00:00:29,890
-brutal for flat feet
+00:00:27,589 --> 00:00:28,910
+Fine for a short run
 
 24
-00:00:29,890 --> 00:00:30,481
-that need room
+00:00:28,910 --> 00:00:29,850
+brutal for flat feet
 
 25
-00:00:30,481 --> 00:00:31,281
-to spread
+00:00:29,850 --> 00:00:30,424
+that need room
 
 26
-00:00:31,281 --> 00:00:32,377
-By hour four
+00:00:30,424 --> 00:00:31,171
+to spread
 
 27
-00:00:32,377 --> 00:00:33,577
-on those stones
+00:00:31,171 --> 00:00:32,110
+By hour four
 
 28
-00:00:33,577 --> 00:00:35,455
-feet feel completely beaten up
+00:00:32,110 --> 00:00:33,189
+on those stones
 
 29
-00:00:35,455 --> 00:00:36,673
-and you're already looking
+00:00:33,189 --> 00:00:34,876
+feet feel completely beaten up
 
 30
-00:00:36,673 --> 00:00:37,838
-for somewhere to sit
+00:00:34,876 --> 00:00:36,145
+and you're already looking
 
 31
-00:00:37,838 --> 00:00:39,003
-Next Hokas
+00:00:36,145 --> 00:00:37,494
+for somewhere to sit
 
 32
-00:00:39,003 --> 00:00:40,081
-The big ones
+00:00:38,493 --> 00:00:39,397
+Next Hokas
 
 33
-00:00:40,081 --> 00:00:41,569
-Around $165
+00:00:39,397 --> 00:00:40,441
+The big ones
 
 34
-00:00:42,429 --> 00:00:44,447
-For the first hour honestly
+00:00:40,441 --> 00:00:41,894
+Around $165
 
 35
-00:00:44,447 --> 00:00:46,586
-that thick cushion felt great
+00:00:42,632 --> 00:00:44,476
+For the first hour honestly
 
 36
-00:00:46,586 --> 00:00:47,734
-But here's how Hokas
+00:00:44,476 --> 00:00:46,250
+that thick cushion felt great
 
 37
-00:00:47,734 --> 00:00:49,264
-fool women with flat feet
+00:00:46,250 --> 00:00:47,345
+But here's how Hokas
 
 38
-00:00:49,264 --> 00:00:50,690
-All that thick cushioning
+00:00:47,345 --> 00:00:48,858
+fool women with flat feet
 
 39
-00:00:50,690 --> 00:00:52,325
-absorbs impact going straight
+00:00:48,858 --> 00:00:50,267
+All that thick cushioning
 
 40
-00:00:52,325 --> 00:00:53,908
-down on a flat road
+00:00:50,267 --> 00:00:51,971
+absorbs impact going straight
 
 41
-00:00:53,908 --> 00:00:55,177
-On cobblestones
+00:00:51,971 --> 00:00:53,432
+down on a flat road
 
 42
-00:00:55,177 --> 00:00:56,360
-your foot rolls side
+00:00:53,432 --> 00:00:54,754
+On cobblestones
 
 43
-00:00:56,360 --> 00:00:56,934
-to side
+00:00:54,754 --> 00:00:55,954
+your foot rolls side
 
 44
-00:00:56,934 --> 00:00:58,273
-with every step
+00:00:55,954 --> 00:00:56,476
+to side
 
 45
-00:00:58,273 --> 00:00:59,142
-and all that foam
+00:00:56,476 --> 00:00:57,658
+with every step
 
 46
-00:00:59,142 --> 00:01:00,551
-gives you almost nothing
+00:00:57,658 --> 00:00:58,615
+and all that foam
 
 47
-00:01:00,551 --> 00:01:01,438
-for that
+00:00:58,615 --> 00:00:59,989
+gives you almost nothing
 
 48
-00:01:01,438 --> 00:01:01,908
-When your arch
+00:00:59,989 --> 00:01:00,893
+for that
 
 49
-00:01:01,908 --> 00:01:03,142
-is already flat
+00:01:00,893 --> 00:01:01,467
+When your arch
 
 50
-00:01:03,142 --> 00:01:04,499
-your foot rolls inward
+00:01:01,467 --> 00:01:02,702
+is already flat
 
 51
-00:01:04,499 --> 00:01:05,421
-and all that soft
+00:01:02,702 --> 00:01:04,128
+your foot rolls inward
 
 52
-00:01:05,421 --> 00:01:07,264
-foam just lets it happen
+00:01:04,128 --> 00:01:05,137
+and all that soft
 
 53
-00:01:07,264 --> 00:01:08,325
-By hour six
+00:01:05,137 --> 00:01:06,841
+foam just lets it happen
 
 54
-00:01:08,325 --> 00:01:09,508
-that inward roll catches
+00:01:06,841 --> 00:01:07,971
+By hour six
 
 55
-00:01:09,508 --> 00:01:10,116
-up with you
+00:01:07,971 --> 00:01:09,310
+that inward roll catches
 
 56
-00:01:10,116 --> 00:01:11,229
-and your knees end
+00:01:09,310 --> 00:01:09,919
+up with you
 
 57
-00:01:11,229 --> 00:01:11,960
-up hurting more
+00:01:09,919 --> 00:01:11,084
+and your knees end
 
 58
-00:01:11,960 --> 00:01:12,777
-than your feet
+00:01:11,084 --> 00:01:11,710
+up hurting more
 
 59
-00:01:12,777 --> 00:01:14,760
-Then Skechers Memory Foam
+00:01:11,710 --> 00:01:12,493
+than your feet
 
 60
-00:01:14,760 --> 00:01:15,761
-About $70
+00:01:12,493 --> 00:01:15,067
+Then Skechers Memory Foam
 
 61
-00:01:16,447 --> 00:01:17,908
-Comfortable in the morning
+00:01:15,067 --> 00:01:16,120
+About $70
 
 62
-00:01:17,908 --> 00:01:18,864
-but memory foam has
+00:01:16,719 --> 00:01:18,163
+Comfortable in the morning
 
 63
-00:01:18,864 --> 00:01:19,942
-one fatal flaw
+00:01:18,163 --> 00:01:19,328
+but memory foam has
 
 64
-00:01:19,942 --> 00:01:21,386
-for flat feet: it packs
+00:01:19,328 --> 00:01:20,476
+one fatal flaw
 
 65
-00:01:21,386 --> 00:01:22,568
-flat under your weight
+00:01:20,476 --> 00:01:21,971
+for flat feet: it packs
 
 66
-00:01:22,568 --> 00:01:23,960
-and doesn't bounce back
+00:01:21,971 --> 00:01:23,067
+flat under your weight
 
 67
-00:01:23,960 --> 00:01:24,847
-until night
+00:01:23,067 --> 00:01:24,406
+and doesn't bounce back
 
 68
-00:01:24,847 --> 00:01:25,977
-By your second museum
+00:01:24,406 --> 00:01:25,206
+until night
 
 69
-00:01:25,977 --> 00:01:27,629
-the foam has packed flat
+00:01:25,206 --> 00:01:26,510
+By your second museum
 
 70
-00:01:27,629 --> 00:01:28,499
-You're walking on hard
+00:01:26,510 --> 00:01:28,110
+the foam has packed flat
 
 71
-00:01:28,499 --> 00:01:29,612
-stone with the least
+00:01:28,110 --> 00:01:29,102
+You're walking on hard
 
 72
-00:01:29,612 --> 00:01:31,490
-support of the entire day
+00:01:29,102 --> 00:01:30,371
+stone with the least
 
 73
-00:01:31,490 --> 00:01:32,638
-The foam gave up
+00:01:30,371 --> 00:01:32,128
+support of the entire day
 
 74
-00:01:32,638 --> 00:01:33,851
-Your feet haven't
+00:01:32,128 --> 00:01:33,450
+The foam gave up
 
 75
-00:01:33,851 --> 00:01:35,234
-Then we tested ComfortWear
+00:01:33,450 --> 00:01:34,631
+Your feet haven't
 
 76
-00:01:35,234 --> 00:01:35,755
-and this is
+00:01:34,631 --> 00:01:36,283
+Then we tested ComfortWear
 
 77
-00:01:35,755 --> 00:01:37,251
-where the test stopped being
+00:01:36,283 --> 00:01:36,666
+and this is
 
 78
-00:01:37,251 --> 00:01:37,877
-a competition
+00:01:36,666 --> 00:01:37,918
+where the test stopped being
 
 79
-00:01:37,877 --> 00:01:39,808
-ComfortWear doesn't make
+00:01:37,918 --> 00:01:38,492
+a competition
 
 80
-00:01:39,808 --> 00:01:40,660
-shoes for athletes
+00:01:38,492 --> 00:01:40,735
+ComfortWear doesn't make
 
 81
-00:01:40,660 --> 00:01:41,852
-or gym floors
+00:01:40,735 --> 00:01:41,605
+shoes for athletes
 
 82
-00:01:42,294 --> 00:01:42,921
-They make shoes
+00:01:41,605 --> 00:01:42,780
+or gym floors
 
 83
-00:01:42,921 --> 00:01:43,981
-for people whose feet
+00:01:43,222 --> 00:01:43,883
+They make shoes
 
 84
-00:01:43,981 --> 00:01:46,016
-have to survive real life
+00:01:43,883 --> 00:01:44,857
+for people whose feet
 
 85
-00:01:46,016 --> 00:01:47,634
-Nurses healthcare workers
+00:01:44,857 --> 00:01:46,979
+have to survive real life
 
 86
-00:01:47,634 --> 00:01:48,521
-and women with flat
+00:01:46,979 --> 00:01:48,579
+Nurses healthcare workers
 
 87
-00:01:48,521 --> 00:01:49,321
-feet who want
+00:01:48,579 --> 00:01:49,448
+and women with flat
 
 88
-00:01:49,321 --> 00:01:50,903
-to actually enjoy the trip
+00:01:49,448 --> 00:01:50,214
+feet who want
 
 89
-00:01:50,903 --> 00:01:52,260
-they've been saving for
+00:01:50,214 --> 00:01:51,674
+to actually enjoy the trip
 
 90
-00:01:52,260 --> 00:01:53,234
-The sole is firm
+00:01:51,674 --> 00:01:52,944
+they've been saving for
 
 91
-00:01:53,234 --> 00:01:53,912
-enough to protect
+00:01:52,944 --> 00:01:53,761
+The sole is firm
 
 92
-00:01:53,912 --> 00:01:55,251
-you from cobblestones
+00:01:53,761 --> 00:01:54,405
+enough to protect
 
 93
-00:01:55,251 --> 00:01:56,208
-but flexible enough
+00:01:54,405 --> 00:01:55,727
+you from cobblestones
 
 94
-00:01:56,208 --> 00:01:57,616
-that you're not clomping around
+00:01:55,727 --> 00:01:56,788
+but flexible enough
 
 95
-00:01:57,616 --> 00:01:59,147
-like you're wearing hiking boots
+00:01:56,788 --> 00:01:58,161
+that you're not clomping around
 
 96
-00:01:59,147 --> 00:02:00,347
-The cushioned heel absorbs
+00:01:58,161 --> 00:01:59,779
+like you're wearing hiking boots
 
 97
-00:02:00,347 --> 00:02:02,016
-the impact of hard stone
+00:01:59,779 --> 00:02:00,822
+The cushioned heel absorbs
 
 98
-00:02:02,016 --> 00:02:03,147
-and the rocker midsole
+00:02:00,822 --> 00:02:02,440
+the impact of hard stone
 
 99
-00:02:03,147 --> 00:02:04,868
-smoothly rolls your stride
+00:02:02,440 --> 00:02:03,431
+and the rocker midsole
 
 100
-00:02:04,868 --> 00:02:05,877
-forward so you're
+00:02:03,431 --> 00:02:05,118
+smoothly rolls your stride
 
 101
-00:02:05,877 --> 00:02:07,164
-not dragging your legs
+00:02:05,118 --> 00:02:06,074
+forward so you're
 
 102
-00:02:07,164 --> 00:02:08,208
-The wide toe box
+00:02:06,074 --> 00:02:07,292
+not dragging your legs
 
 103
-00:02:08,208 --> 00:02:09,686
-and flexible stretch-knit
+00:02:07,292 --> 00:02:08,231
+The wide toe box
 
 104
-00:02:09,686 --> 00:02:11,008
-upper let your toes
+00:02:08,231 --> 00:02:09,431
+and flexible stretch-knit
 
 105
-00:02:11,008 --> 00:02:12,277
-spread out naturally
+00:02:09,431 --> 00:02:10,770
+upper let your toes
 
 106
-00:02:12,277 --> 00:02:13,286
-instead of getting crushed
+00:02:10,770 --> 00:02:11,744
+spread out naturally
 
 107
-00:02:13,286 --> 00:02:14,903
-together after mile three
+00:02:11,744 --> 00:02:12,996
+instead of getting crushed
 
 108
-00:02:14,903 --> 00:02:15,860
-And the arch support
+00:02:12,996 --> 00:02:14,474
+together after mile three
 
 109
-00:02:15,860 --> 00:02:17,921
-doesn't quit at 2 p.m
+00:02:14,474 --> 00:02:15,501
+And the arch support
 
 110
-00:02:18,329 --> 00:02:20,068
-It's a podiatrist-recommended
+00:02:15,501 --> 00:02:17,588
+doesn't quit at 2 p.m
 
 111
-00:02:20,068 --> 00:02:21,790
-anatomical arch insole
+00:02:17,588 --> 00:02:19,309
+It's a podiatrist-recommended
 
 112
-00:02:21,790 --> 00:02:23,042
-that doesn't flatten
+00:02:19,309 --> 00:02:20,979
+anatomical arch insole
 
 113
-00:02:23,042 --> 00:02:23,947
-under your weight
+00:02:20,979 --> 00:02:22,196
+that doesn't flatten
 
 114
-00:02:23,947 --> 00:02:24,660
-It's still holding
+00:02:22,196 --> 00:02:23,101
+under your weight
 
 115
-00:02:24,660 --> 00:02:25,634
-your foot up at hour
+00:02:23,101 --> 00:02:23,814
+It's still holding
 
 116
-00:02:25,634 --> 00:02:26,886
-nine when you're walking
+00:02:23,814 --> 00:02:24,631
+your foot up at hour
 
 117
-00:02:26,886 --> 00:02:27,808
-back from dinner along
+00:02:24,631 --> 00:02:25,901
+nine when you're walking
 
 118
-00:02:27,808 --> 00:02:28,486
-the river
+00:02:25,901 --> 00:02:26,857
+back from dinner along
 
 119
-00:02:28,486 --> 00:02:29,355
-After a full day
+00:02:26,857 --> 00:02:27,553
+the river
 
 120
-00:02:29,355 --> 00:02:29,912
-of walking
+00:02:27,553 --> 00:02:28,266
+After a full day
 
 121
-00:02:29,912 --> 00:02:32,955
-22000 steps through historic
+00:02:28,266 --> 00:02:28,788
+of walking
 
 122
-00:02:32,955 --> 00:02:34,538
-European streets
+00:02:28,788 --> 00:02:31,118
+22000 steps through historic
 
 123
-00:02:34,538 --> 00:02:35,981
-the difference is night
+00:02:31,118 --> 00:02:32,718
+European streets
 
 124
-00:02:35,981 --> 00:02:36,886
-and day
+00:02:32,718 --> 00:02:33,883
+the difference is night
 
 125
-00:02:36,886 --> 00:02:38,764
-Your feet didn't give out
+00:02:33,883 --> 00:02:34,683
+and day
 
 126
-00:02:38,764 --> 00:02:40,260
-Not even close
+00:02:34,683 --> 00:02:36,283
+Your feet didn't give out
 
 127
-00:02:40,260 --> 00:02:41,529
-That means you're
+00:02:36,283 --> 00:02:37,423
+Not even close
 
 128
-00:02:41,529 --> 00:02:42,434
-not the person cutting
+00:02:37,953 --> 00:02:39,118
+That means you're
 
 129
-00:02:42,434 --> 00:02:43,721
-the sightseeing short because
+00:02:39,118 --> 00:02:39,970
+not the person cutting
 
 130
-00:02:43,721 --> 00:02:44,886
-your feet gave out
+00:02:39,970 --> 00:02:41,240
+the sightseeing short because
 
 131
-00:02:44,886 --> 00:02:45,373
-You're not sitting
+00:02:41,240 --> 00:02:42,353
+your feet gave out
 
 132
-00:02:45,373 --> 00:02:46,799
-on a stone bench watching
+00:02:42,353 --> 00:02:42,996
+You're not sitting
 
 133
-00:02:46,799 --> 00:02:47,808
-other people see
+00:02:42,996 --> 00:02:44,492
+on a stone bench watching
 
 134
-00:02:47,808 --> 00:02:49,042
-what you flew across
+00:02:44,492 --> 00:02:45,483
+other people see
 
 135
-00:02:49,042 --> 00:02:50,277
-the ocean to see
+00:02:45,483 --> 00:02:46,353
+what you flew across
 
 136
-00:02:50,277 --> 00:02:51,877
-You're still going
+00:02:46,353 --> 00:02:47,640
+the ocean to see
 
 137
-00:02:51,877 --> 00:02:52,921
-still exploring
+00:02:47,640 --> 00:02:49,066
+You're still going
 
 138
-00:02:52,921 --> 00:02:54,364
-still enjoying every minute
+00:02:49,066 --> 00:02:50,188
+still exploring
 
 139
-00:02:54,364 --> 00:02:55,442
-of your trip
+00:02:50,648 --> 00:02:51,883
+still enjoying every minute
 
 140
-00:02:55,442 --> 00:02:56,225
-Right now
+00:02:51,883 --> 00:02:52,892
+of your trip
 
 141
-00:02:56,225 --> 00:02:56,990
-ComfortWear is running
+00:02:52,892 --> 00:02:53,640
+Right now
 
 142
-00:02:56,990 --> 00:02:57,860
-their holiday sale
+00:02:53,640 --> 00:02:54,457
+ComfortWear is running
 
 143
-00:02:57,860 --> 00:03:00,590
-with 60% off sitewide plus
+00:02:54,457 --> 00:02:55,344
+their holiday sale
 
 144
-00:03:00,590 --> 00:03:01,581
-free shipping
+00:02:55,344 --> 00:02:57,848
+with 60% off sitewide plus
 
 145
-00:03:01,581 --> 00:03:02,851
-They're also HSA
+00:02:57,848 --> 00:02:58,840
+free shipping
 
 146
-00:03:02,851 --> 00:03:04,486
-and FSA eligible
+00:02:58,840 --> 00:02:59,918
+They're also HSA
 
 147
-00:03:04,486 --> 00:03:05,199
-and you
+00:02:59,918 --> 00:03:01,292
+and FSA eligible
 
 148
-00:03:05,199 --> 00:03:06,834
-get a full 30-day money-back
+00:03:01,292 --> 00:03:01,709
+and you
 
 149
-00:03:06,834 --> 00:03:08,694
-guarantee to test them yourself
+00:03:01,709 --> 00:03:03,222
+get a full 30-day money-back
 
 150
-00:03:08,694 --> 00:03:09,060
-Pack them
+00:03:03,222 --> 00:03:05,118
+guarantee to test them yourself
 
 151
-00:03:09,060 --> 00:03:10,225
-on your next trip
+00:03:05,118 --> 00:03:05,518
+Pack them
 
 152
-00:03:10,225 --> 00:03:12,468
-Put them through airports museums
+00:03:05,518 --> 00:03:06,509
+on your next trip
 
 153
-00:03:12,468 --> 00:03:13,077
-and full days
+00:03:06,509 --> 00:03:08,822
+Put them through airports museums
 
 154
-00:03:13,077 --> 00:03:14,478
-of rough cobblestones
+00:03:08,822 --> 00:03:09,414
+and full days
 
 155
-00:03:14,921 --> 00:03:15,790
-If your feet don't
+00:03:09,414 --> 00:03:10,884
+of rough cobblestones
 
 156
-00:03:15,790 --> 00:03:16,747
-feel better supported
+00:03:11,431 --> 00:03:12,161
+If your feet don't
 
 157
-00:03:16,747 --> 00:03:18,016
-than in anything else
+00:03:12,161 --> 00:03:13,031
+feel better supported
 
 158
-00:03:18,016 --> 00:03:19,216
-you've ever packed
+00:03:13,031 --> 00:03:14,335
+than in anything else
 
 159
-00:03:19,216 --> 00:03:19,825
-send them back
+00:03:14,335 --> 00:03:15,622
+you've ever packed
 
 160
-00:03:19,825 --> 00:03:21,042
+00:03:15,622 --> 00:03:16,040
+send them back
+
+161
+00:03:16,040 --> 00:03:17,535
 for a full refund
 
