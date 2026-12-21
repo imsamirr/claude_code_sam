@@ -1,0 +1,402 @@
+[
+{
+"id": "VID01",
+"en_s": 0.0,
+"en_e": 7.32,
+"start": 0,
+"dur": 7.42,
+"tempo": 1.0,
+"late": 0.0,
+"overrun": 0
+},
+{
+"id": "VID02",
+"en_s": 7.82,
+"en_e": 15.08,
+"start": 7.5,
+"dur": 6.385,
+"tempo": 1.0,
+"late": -0.32,
+"overrun": 0
+},
+{
+"id": "VID03",
+"en_s": 15.46,
+"en_e": 21.2,
+"start": 15.11,
+"dur": 6.267,
+"tempo": 1.004,
+"late": -0.35,
+"overrun": 0
+},
+{
+"id": "VID04",
+"en_s": 21.46,
+"en_e": 24.02,
+"start": 21.46,
+"dur": 2.647,
+"tempo": 1.0,
+"late": 0.0,
+"overrun": 0
+},
+{
+"id": "VID05",
+"en_s": 24.28,
+"en_e": 28.1,
+"start": 24.187,
+"dur": 3.051,
+"tempo": 1.0,
+"late": -0.093,
+"overrun": 0
+},
+{
+"id": "VID06",
+"en_s": 28.1,
+"en_e": 32.14,
+"start": 27.75,
+"dur": 3.558,
+"tempo": 1.0,
+"late": -0.35,
+"overrun": 0
+},
+{
+"id": "VID07",
+"en_s": 32.52,
+"en_e": 37.84,
+"start": 32.17,
+"dur": 5.637,
+"tempo": 1.0,
+"late": -0.35,
+"overrun": 0
+},
+{
+"id": "VID08",
+"en_s": 38.08,
+"en_e": 42.14,
+"start": 37.887,
+"dur": 3.803,
+"tempo": 1.0,
+"late": -0.193,
+"overrun": 0
+},
+{
+"id": "VID09",
+"en_s": 42.64,
+"en_e": 44.92,
+"start": 42.29,
+"dur": 2.35,
+"tempo": 1.0,
+"late": -0.35,
+"overrun": 0
+},
+{
+"id": "VID10",
+"en_s": 45.28,
+"en_e": 51.62,
+"start": 44.93,
+"dur": 5.842,
+"tempo": 1.0,
+"late": -0.35,
+"overrun": 0
+},
+{
+"id": "VID11",
+"en_s": 51.82,
+"en_e": 59.0,
+"start": 51.47,
+"dur": 7.807,
+"tempo": 1.004,
+"late": -0.35,
+"overrun": 0
+},
+{
+"id": "VID12",
+"en_s": 59.36,
+"en_e": 62.84,
+"start": 59.36,
+"dur": 2.967,
+"tempo": 1.0,
+"late": 0.0,
+"overrun": 0
+},
+{
+"id": "VID13",
+"en_s": 63.34,
+"en_e": 64.52,
+"start": 62.99,
+"dur": 1.481,
+"tempo": 1.0,
+"late": -0.35,
+"overrun": 0
+},
+{
+"id": "VID14",
+"en_s": 64.88,
+"en_e": 67.32,
+"start": 64.551,
+"dur": 2.568,
+"tempo": 1.0,
+"late": -0.329,
+"overrun": 0
+},
+{
+"id": "VID15",
+"en_s": 67.42,
+"en_e": 73.12,
+"start": 67.199,
+"dur": 6.092,
+"tempo": 1.0,
+"late": -0.221,
+"overrun": 0
+},
+{
+"id": "VID16",
+"en_s": 73.56,
+"en_e": 74.88,
+"start": 73.371,
+"dur": 1.697,
+"tempo": 1.0,
+"late": -0.189,
+"overrun": 0
+},
+{
+"id": "VID17",
+"en_s": 75.26,
+"en_e": 78.44,
+"start": 75.148,
+"dur": 3.493,
+"tempo": 1.12,
+"late": -0.112,
+"overrun": 0.06
+},
+{
+"id": "VID18",
+"en_s": 78.66,
+"en_e": 85.02,
+"start": 78.721,
+"dur": 6.357,
+"tempo": 1.076,
+"late": 0.061,
+"overrun": 0
+},
+{
+"id": "VID19",
+"en_s": 85.16,
+"en_e": 86.5,
+"start": 85.16,
+"dur": 1.053,
+"tempo": 1.0,
+"late": 0.0,
+"overrun": 0
+},
+{
+"id": "VID20",
+"en_s": 86.5,
+"en_e": 90.28,
+"start": 86.293,
+"dur": 3.584,
+"tempo": 1.0,
+"late": -0.207,
+"overrun": 0
+},
+{
+"id": "VID21",
+"en_s": 90.54,
+"en_e": 91.52,
+"start": 90.19,
+"dur": 1.69,
+"tempo": 1.0,
+"late": -0.35,
+"overrun": 0
+},
+{
+"id": "VID22",
+"en_s": 92.04,
+"en_e": 93.86,
+"start": 91.96,
+"dur": 2.396,
+"tempo": 1.12,
+"late": -0.08,
+"overrun": 0.44
+},
+{
+"id": "VID23",
+"en_s": 94.0,
+"en_e": 100.28,
+"start": 94.436,
+"dur": 6.201,
+"tempo": 1.035,
+"late": 0.436,
+"overrun": 0
+},
+{
+"id": "VID24",
+"en_s": 100.72,
+"en_e": 103.7,
+"start": 100.72,
+"dur": 3.191,
+"tempo": 1.12,
+"late": 0.0,
+"overrun": 0.13
+},
+{
+"id": "VID25",
+"en_s": 103.86,
+"en_e": 110.22,
+"start": 103.991,
+"dur": 6.166,
+"tempo": 1.0,
+"late": 0.131,
+"overrun": 0
+},
+{
+"id": "VID26",
+"en_s": 110.42,
+"en_e": 113.36,
+"start": 110.237,
+"dur": 2.902,
+"tempo": 1.0,
+"late": -0.183,
+"overrun": 0
+},
+{
+"id": "VID27",
+"en_s": 113.56,
+"en_e": 116.78,
+"start": 113.219,
+"dur": 3.639,
+"tempo": 1.0,
+"late": -0.341,
+"overrun": 0
+},
+{
+"id": "VID28",
+"en_s": 117.0,
+"en_e": 122.24,
+"start": 116.938,
+"dur": 5.4,
+"tempo": 1.082,
+"late": -0.062,
+"overrun": 0
+},
+{
+"id": "VID29",
+"en_s": 122.42,
+"en_e": 124.7,
+"start": 122.42,
+"dur": 2.23,
+"tempo": 1.0,
+"late": 0.0,
+"overrun": 0
+},
+{
+"id": "VID30",
+"en_s": 124.96,
+"en_e": 126.34,
+"start": 124.73,
+"dur": 1.291,
+"tempo": 1.0,
+"late": -0.23,
+"overrun": 0
+},
+{
+"id": "VID31",
+"en_s": 126.64,
+"en_e": 131.64,
+"start": 126.29,
+"dur": 4.915,
+"tempo": 1.0,
+"late": -0.35,
+"overrun": 0
+},
+{
+"id": "VID32",
+"en_s": 131.88,
+"en_e": 137.68,
+"start": 131.53,
+"dur": 5.303,
+"tempo": 1.0,
+"late": -0.35,
+"overrun": 0
+},
+{
+"id": "VID33",
+"en_s": 137.8,
+"en_e": 140.76,
+"start": 137.45,
+"dur": 2.385,
+"tempo": 1.0,
+"late": -0.35,
+"overrun": 0
+},
+{
+"id": "VID34",
+"en_s": 140.94,
+"en_e": 147.3,
+"start": 140.59,
+"dur": 6.328,
+"tempo": 1.0,
+"late": -0.35,
+"overrun": 0
+},
+{
+"id": "VID35",
+"en_s": 147.56,
+"en_e": 154.56,
+"start": 147.21,
+"dur": 6.839,
+"tempo": 1.0,
+"late": -0.35,
+"overrun": 0
+},
+{
+"id": "VID36",
+"en_s": 154.8,
+"en_e": 157.66,
+"start": 154.45,
+"dur": 2.901,
+"tempo": 1.0,
+"late": -0.35,
+"overrun": 0
+},
+{
+"id": "VID37",
+"en_s": 158.02,
+"en_e": 160.62,
+"start": 157.67,
+"dur": 3.094,
+"tempo": 1.12,
+"late": -0.35,
+"overrun": 0
+},
+{
+"id": "VID38",
+"en_s": 160.84,
+"en_e": 164.5,
+"start": 160.844,
+"dur": 3.362,
+"tempo": 1.0,
+"late": 0.004,
+"overrun": 0
+},
+{
+"id": "VID39",
+"en_s": 164.68,
+"en_e": 165.88,
+"start": 164.33,
+"dur": 1.446,
+"tempo": 1.0,
+"late": -0.35,
+"overrun": 0
+},
+{
+"id": "VID40",
+"en_s": 166.08,
+"en_e": 169.54,
+"start": 165.856,
+"dur": 3.725,
+"tempo": 1.02,
+"late": -0.224,
+"overrun": 0
+}
+]

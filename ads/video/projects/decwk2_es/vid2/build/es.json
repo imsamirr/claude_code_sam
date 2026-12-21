@@ -1,0 +1,51 @@
+{
+"lines": {
+"VID01": "¿Talla grande y tus Hoka u On Cloud no son cómodos? No estás sola.",
+"VID02": "Pasa más de lo que piensas, no es tu peso.",
+"VID03": "Todos dicen que compres el tenis famoso más suave y acolchado.",
+"VID04": "Lo compraste. ¿Resultado?",
+"VID05": "Esa amortiguación causa tu dolor de pies, y solo mujeres de mayor peso lo notan.",
+"VID06": "Las marcas grandes hacen buenos tenis, pero para otra persona.",
+"VID07": "Son para cuerpos livianos corriendo una hora.",
+"VID08": "Con más peso y de pie todo el día, su estructura y soporte no funcionan igual.",
+"VID09": "Marcas como Hoka y On Cloud usan arcos de espuma para dar soporte sin sumar peso.",
+"VID10": "Sirve si corres o buscas ligereza.",
+"VID11": "Tú no.",
+"VID12": "La espuma cede rápido con más peso, dejándote sin soporte de arco y con dolor cada noche.",
+"VID13": "Sin arco firme, el tejido bajo tu pie se tensa todo el día.",
+"VID14": "Esa tensión suele llevar a la fascitis plantar.",
+"VID15": "Ese dolor punzante en el talón al levantarte.",
+"VID16": "Tras investigar, quedó claro que había que cambiar esto.",
+"VID17": "Por eso ComfortWear creó el zapato Ortho Stretch para mujeres de mayor peso todo el día de pie.",
+"VID18": "En vez de espuma, ComfortWear creó un arco estructural que mantiene su forma bajo más peso.",
+"VID19": "Tendrás soporte tras horas de uso.",
+"VID20": "En vez de poner más espuma, ComfortWear creó una solución que no se aplasta.",
+"VID21": "Por eso más de 500,000 clientas se cambiaron a ComfortWear y no volvieron atrás.",
+"VID22": "Soporte real en tenis hechos para ti.",
+"VID23": "Ahora cambia tú también.",
+"VID24": "ComfortWear ofrece garantía total de reembolso de 30 días en cada compra.",
+"VID25": "¿No te encantan? Los devuelves.",
+"VID27": "Además, por fiestas: 60% de descuento y envío gratis.",
+"VID28": "Pruébalos 30 días, como más de 500,000 clientas.",
+"VID29": "O te devuelven todo. Pídelos hoy."
+},
+"draft1": {
+"VID04": "Lo compraste, ¿y adivina?",
+"VID25": "Si no te encantan, devuélvelos.",
+"VID27": "Además, en oferta de fiestas tienes 60% de descuento y envío gratis.",
+"VID28": "Prueba 30 días lo que sienten más de 500,000.",
+"VID29": "O te devuelven el 100%.",
+"VID26": "Reembolso total.",
+"VID30": "Pídelos hoy."
+},
+"merged": {
+"VID25": [
+"VID25",
+"VID26"
+],
+"VID29": [
+"VID29",
+"VID30"
+]
+}
+}

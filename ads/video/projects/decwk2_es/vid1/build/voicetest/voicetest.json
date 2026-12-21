@@ -1,0 +1,69 @@
+{
+ "text": "1,200 mujeres de talla grande que trabajan sobre concreto nos dijeron qué tenis llegan a las 5 sin dolor de pies. Casi todas ya habían pagado por los tenis de marca famosa, esos suaves que se sienten increíbles en la tienda.",
+ "original_f0_median_hz_and_spread_semitones": [
+  204.2,
+  2.76
+ ],
+ "voices": {
+  "Laura": {
+   "id": "FGY2WhTYpPnrIDTdsKH5",
+   "lang": "es",
+   "lang_prob": 0.997,
+   "word_match": 0.976,
+   "wpm": 171,
+   "f0": [
+    194.9,
+    4.91
+   ],
+   "heard": "1.200 mujeres de talla grande que trabajan sobre concreto nos dijeron que tenis llegan a las 5 sin dolor de pies. Casi todas ya habían pagado por los temis de marca famosa. Esos suaves que se sienten increíbles en la tienda."
+  },
+  "Sarah": {
+   "id": "EXAVITQu4vr4xnSDxMaL",
+   "lang": "es",
+   "lang_prob": 0.993,
+   "word_match": 0.976,
+   "wpm": 178,
+   "f0": [
+    218.8,
+    3.29
+   ],
+   "heard": "1.200 mujeres de talla grande que trabajan sobre concreto, nos dijeron que tenis llegan a las cinco sin dolor de pies. Casi todas ya habían pagado por los tenis de marca famosa, esos suaves que se sienten increíbles en la tienda."
+  },
+  "Jessica": {
+   "id": "cgSgspJ2msm6clMCkdW9",
+   "lang": "es",
+   "lang_prob": 0.993,
+   "word_match": 0.94,
+   "wpm": 179,
+   "f0": [
+    192.7,
+    5.77
+   ],
+   "heard": "Mil doscientas mujeres de talla grande que trabajan sobre concreto nos dijeron que tenis llegan a las cinco sin dolor de pies. Casi todas ya habían pagado por los tenis de marca famosa, esos suaves que se sienten increíbles en la tienda."
+  },
+  "Matilda": {
+   "id": "XrExE9yKIg1WjnnlVkGX",
+   "lang": "es",
+   "lang_prob": 0.992,
+   "word_match": 0.976,
+   "wpm": 179,
+   "f0": [
+    218.8,
+    4.22
+   ],
+   "heard": "1.200 mujeres de talla grande que trabajan sobre concreto, nos dijeron que tenis llegan a las cinco sin dolor de pies. Casi todas ya habían pagado por los tenis de marca famosa, esos suaves que se sienten increíbles en la tienda."
+  },
+  "River": {
+   "id": "SAz9YHcvj6GT2YYXdXww",
+   "lang": "es",
+   "lang_prob": 0.992,
+   "word_match": 0.976,
+   "wpm": 163,
+   "f0": [
+    169.7,
+    5.33
+   ],
+   "heard": "1.200 mujeres de talla grande que trabajan sobre concreto nos dijeron que tenis llegan a las cinco sin dolor de pies. Casi todas ya habían pagado por los tenis de marca famosa. Esos suaves que se sienten increíbles en la tienda."
+  }
+ }
+}

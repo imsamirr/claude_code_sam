@@ -1,0 +1,22 @@
+# media and bulky intermediates stay out of git (masters go to Drive)
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.npy
+*.npz
+*.png
+*.jpg
+src/
+*/out/
+*/build/cb/
+*/build/stems/
+*/build/lip/
+*/build/vo/*.wav
+*/build/fonts/
+build/fonts/
+*/build/ocr_*.json
+*/build/capboxes.json
+*/build/cuts*.json
+*.log

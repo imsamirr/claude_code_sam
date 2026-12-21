@@ -1,0 +1,362 @@
+[
+{
+"id": "VID01",
+"en": "1200 plus size women who spend the work day on concrete told us which sneakers get them to five o 'clock without aching feet.",
+"s": 0.0,
+"e": 7.32,
+"n": 24,
+"room": 7.67,
+"budget": 23
+},
+{
+"id": "VID02",
+"en": "Almost all of them had already paid for the big name sneakers, the soft ones that feel amazing in the store.",
+"s": 7.82,
+"e": 15.08,
+"n": 21,
+"room": 7.49,
+"budget": 22
+},
+{
+"id": "VID03",
+"en": "Almost everyone we interviewed said the same thing, great at the start of the day, flat and sore before it was over.",
+"s": 15.46,
+"e": 21.2,
+"n": 22,
+"room": 5.85,
+"budget": 17
+},
+{
+"id": "VID04",
+"en": "Forget how a shoe feels when you first try it on.",
+"s": 21.46,
+"e": 24.02,
+"n": 11,
+"room": 2.67,
+"budget": 8
+},
+{
+"id": "VID05",
+"en": "Every shoe feels good at eight in the morning and in the store.",
+"s": 24.28,
+"e": 28.1,
+"n": 13,
+"room": 3.67,
+"budget": 11
+},
+{
+"id": "VID06",
+"en": "What you need is the one that still has you standing easy at five o 'clock.",
+"s": 28.1,
+"e": 32.14,
+"n": 16,
+"room": 4.27,
+"budget": 12
+},
+{
+"id": "VID07",
+"en": "Most of these sneakers make their cushion and their arch out of foam and foam works by squishing.",
+"s": 32.52,
+"e": 37.84,
+"n": 18,
+"room": 5.41,
+"budget": 16
+},
+{
+"id": "VID08",
+"en": "Every step, your weight presses it down and it comes back a little less.",
+"s": 38.08,
+"e": 42.14,
+"n": 14,
+"room": 4.41,
+"budget": 13
+},
+{
+"id": "VID09",
+"en": "Carry more weight and it bottoms out sooner.",
+"s": 42.64,
+"e": 44.92,
+"n": 8,
+"room": 2.49,
+"budget": 7
+},
+{
+"id": "VID10",
+"en": "By mid afternoon, there's nothing left holding your arch, which is why your feet hurt more as the day goes on.",
+"s": 45.28,
+"e": 51.62,
+"n": 21,
+"room": 6.39,
+"budget": 19
+},
+{
+"id": "VID11",
+"en": "So we took the shoes the women we interviewed named most and scored each one on how your feet feel after a full day.",
+"s": 51.82,
+"e": 59.0,
+"n": 24,
+"room": 7.39,
+"budget": 22
+},
+{
+"id": "VID12",
+"en": "The winner is the only one here that was never made for running.",
+"s": 59.36,
+"e": 62.84,
+"n": 13,
+"room": 3.83,
+"budget": 11
+},
+{
+"id": "VID13",
+"en": "Number five, New Balance.",
+"s": 63.34,
+"e": 64.52,
+"n": 4,
+"room": 1.39,
+"budget": 4
+},
+{
+"id": "VID14",
+"en": "Comfy and plenty of us own a pair, 3 .8 out of 10.",
+"s": 64.88,
+"e": 67.32,
+"n": 13,
+"room": 2.39,
+"budget": 7
+},
+{
+"id": "VID15",
+"en": "Plus size women in the survey set the foam packs flat under them and the front squeezes as their feet swell by afternoon.",
+"s": 67.42,
+"e": 73.12,
+"n": 23,
+"room": 5.99,
+"budget": 17
+},
+{
+"id": "VID16",
+"en": "Number four, Brooks Ghost.",
+"s": 73.56,
+"e": 74.88,
+"n": 4,
+"room": 1.55,
+"budget": 4
+},
+{
+"id": "VID17",
+"en": "About $140, well built but only for a runner.",
+"s": 75.26,
+"e": 78.44,
+"n": 9,
+"room": 3.25,
+"budget": 9
+},
+{
+"id": "VID18",
+"en": "4 .6, women who wear them all day told us the arch actually caved in instead of packing straight down.",
+"s": 78.66,
+"e": 85.02,
+"n": 20,
+"room": 6.35,
+"budget": 19
+},
+{
+"id": "VID19",
+"en": "So they were walking lopsided.",
+"s": 85.16,
+"e": 86.5,
+"n": 5,
+"room": 1.19,
+"budget": 3
+},
+{
+"id": "VID20",
+"en": "A lopsided sneaker is calf and back pain waiting to happen.",
+"s": 86.5,
+"e": 90.28,
+"n": 11,
+"room": 3.89,
+"budget": 11
+},
+{
+"id": "VID21",
+"en": "Number three, On Cloud.",
+"s": 90.54,
+"e": 91.52,
+"n": 4,
+"room": 1.35,
+"budget": 4
+},
+{
+"id": "VID22",
+"en": "Light and honestly cute, 5 .9.",
+"s": 92.04,
+"e": 93.86,
+"n": 6,
+"room": 1.81,
+"budget": 5
+},
+{
+"id": "VID23",
+"en": "But the heavier women we asked said they wear out fast and cause more cases of blistered feet than any other sneaker we ranked.",
+"s": 94.0,
+"e": 100.28,
+"n": 24,
+"room": 6.57,
+"budget": 19
+},
+{
+"id": "VID24",
+"en": "And number two, Hoka Bondi, 6 .7.",
+"s": 100.72,
+"e": 103.7,
+"n": 7,
+"room": 2.99,
+"budget": 8
+},
+{
+"id": "VID25",
+"en": "The pair everyone recommends and yes, it does feel great at first, but it runs narrow even in the wide.",
+"s": 103.86,
+"e": 110.22,
+"n": 20,
+"room": 6.41,
+"budget": 19
+},
+{
+"id": "VID26",
+"en": "And it's just another foam arch that will go flat after a few hours.",
+"s": 110.42,
+"e": 113.36,
+"n": 14,
+"room": 2.99,
+"budget": 8
+},
+{
+"id": "VID27",
+"en": "So what was on the feet that made it through a whole day?",
+"s": 113.56,
+"e": 116.78,
+"n": 13,
+"room": 3.29,
+"budget": 9
+},
+{
+"id": "VID28",
+"en": "Our top choice, the Orthostretch cushion shoe from Comfortwear, 9 .1 out of 10.",
+"s": 117.0,
+"e": 122.24,
+"n": 14,
+"room": 5.27,
+"budget": 15
+},
+{
+"id": "VID29",
+"en": "Remember the foam that goes flat under your weight?",
+"s": 122.42,
+"e": 124.7,
+"n": 9,
+"room": 2.39,
+"budget": 7
+},
+{
+"id": "VID30",
+"en": "There's none under this arch.",
+"s": 124.96,
+"e": 126.34,
+"n": 5,
+"room": 1.53,
+"budget": 4
+},
+{
+"id": "VID31",
+"en": "Comfortwear built a structural arch so at the end of the day, it sits as high as it did when you first put it on.",
+"s": 126.64,
+"e": 131.64,
+"n": 25,
+"room": 5.09,
+"budget": 15
+},
+{
+"id": "VID32",
+"en": "The stretch fit knit upper stretches with a swollen or wide foot so it never starts pinching as the day goes on.",
+"s": 131.88,
+"e": 137.68,
+"n": 22,
+"room": 5.77,
+"budget": 17
+},
+{
+"id": "VID33",
+"en": "And there's room across the toes for a wide foot all day long.",
+"s": 137.8,
+"e": 140.76,
+"n": 13,
+"room": 2.99,
+"budget": 8
+},
+{
+"id": "VID34",
+"en": "Instead of building a sneaker for everyone, Comfortwear made a sneaker for heavier women who stand and walk all day.",
+"s": 140.94,
+"e": 147.3,
+"n": 20,
+"room": 6.47,
+"budget": 19
+},
+{
+"id": "VID35",
+"en": "More than half a million customers, a 4 .8 star rating, and the reviews from heavier women keep landing on one thing.",
+"s": 147.56,
+"e": 154.56,
+"n": 22,
+"room": 7.09,
+"budget": 21
+},
+{
+"id": "VID36",
+"en": "They make it to the end of the day and their feet aren't done.",
+"s": 154.8,
+"e": 157.66,
+"n": 14,
+"room": 3.07,
+"budget": 9
+},
+{
+"id": "VID37",
+"en": "Right now for the holidays, they're 60 % off.",
+"s": 158.02,
+"e": 160.62,
+"n": 9,
+"room": 2.67,
+"budget": 8
+},
+{
+"id": "VID38",
+"en": "Feel the difference in 30 days or get 100 % of your money back.",
+"s": 160.84,
+"e": 164.5,
+"n": 14,
+"room": 3.69,
+"budget": 11
+},
+{
+"id": "VID39",
+"en": "So grab your pair today.",
+"s": 164.68,
+"e": 165.88,
+"n": 5,
+"room": 1.25,
+"budget": 3
+},
+{
+"id": "VID40",
+"en": "They need no breaking in so your next long day can be your first one in them.",
+"s": 166.08,
+"e": 169.54,
+"n": 17,
+"room": 3.33,
+"budget": 9
+}
+]
