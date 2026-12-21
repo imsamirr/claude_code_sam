@@ -1,0 +1,32 @@
+[
+ {
+  "id": "kf_airmax",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "refs": [
+   "ref_airmax_prod.jpg"
+  ],
+  "prompt": "Photoreal smartphone POV photo looking straight down at my own two feet while walking on old uneven grey European cobblestones in a historic city street, daylight, light-wash jeans cuffed at the ankle, white ankle socks, 9:16 vertical, natural phone-camera look, no text, no watermark. On my feet: the exact sneakers from the reference image, same model, same colours, same logo placement, logo sharp and readable: Nike Air Max Excee, grey/white/black, white Nike swoosh on the side, the clear AIR MAX window and visible Air unit in the heel.",
+  "res": "2K"
+ },
+ {
+  "id": "kf_hoka",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "refs": [
+   "ref_hoka_prod.jpg"
+  ],
+  "prompt": "Photoreal smartphone POV photo looking straight down at my own two feet while walking on old uneven grey European cobblestones in a historic city street, daylight, light-wash jeans cuffed at the ankle, white ankle socks, 9:16 vertical, natural phone-camera look, no text, no watermark. On my feet: the exact sneakers from the reference image, same model, same colours, same logo placement, logo sharp and readable: Hoka Bondi 8, sage green upper with the thick oversized white-and-yellow rockered midsole, HOKA logo on the side.",
+  "res": "2K"
+ },
+ {
+  "id": "kf_sk",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "refs": [
+   "ref_sk_prod.jpg"
+  ],
+  "prompt": "Photoreal smartphone POV photo looking straight down at my own two feet while walking on old uneven grey European cobblestones in a historic city street, daylight, light-wash jeans cuffed at the ankle, white ankle socks, 9:16 vertical, natural phone-camera look, no text, no watermark. On my feet: the exact sneakers from the reference image, same model, same colours, same logo placement, logo sharp and readable: Skechers black knit walking sneakers with the thick soft white foam sole, the small Skechers S mark on the side.",
+  "res": "2K"
+ }
+]

@@ -11,7 +11,7 @@ os.makedirs("vo3", exist_ok=True)
 wm = WhisperModel("small.en", device="cpu", compute_type="int8")
 norm = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
 def say(t):
-    for a, b in (("$130", "a hundred and thirty dollars"), ("$165", "a hundred and sixty-five dollars"), ("$70", "seventy dollars"), ("400-year-old", "four-hundred-year-old"), ("22,000", "twenty-two thousand"),
+    for a, b in (("$130", "a hundred and thirty dollars"), ("$165", "a hundred and sixty-five dollars"), ("$70", "seventy dollars"), ("400-year-old", "four-hundred-year-old"), ("22,000", "twenty-two thousand"), ("20K", "twenty K"),
                  ("60%", "sixty percent"), ("30-day", "thirty-day"), ("2 p.m.", "two P M"), ("HSA and FSA", "H S A and F S A"), ("ComfortWear", "Comfort Wear")): t = t.replace(a, b)
     return t
 SCRIPT = {r["id"]: r["text"] for r in json.load(open("vo_script.json"))}
@@ -19,7 +19,7 @@ TAKES = {"bodyA": ["P1", "P2", "P3"], "bodyB": ["P4", "P5"], "H1": ["H1"], "H2":
 
 def tts(text, out):
     r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE}", headers={"xi-api-key": os.environ["ElevenLabKey"]},
-                      json={"text": text, "model_id": "eleven_v3", "voice_settings": {"stability": 0.5, "similarity_boost": 0.8, "speed": SPEED}}, timeout=600)
+                      json={"text": text, "model_id": "eleven_v3", "voice_settings": {"stability": float(os.environ.get("VO_STAB", "0.3")), "similarity_boost": 0.8, "speed": SPEED}}, timeout=600)
     if r.status_code != 200: raise SystemExit(f"{r.status_code} {r.text[:300]}")
     open(out, "wb").write(r.content)
 

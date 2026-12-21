@@ -1,0 +1,29 @@
+[
+ {
+  "id": "v_airmax",
+  "kind": "video",
+  "model": "veo3_lite",
+  "first": "@kf_airmax",
+  "prompt": "Handheld smartphone POV looking down: the person starts walking forward slowly over the old uneven cobblestones, one foot stepping ahead of the other, the shoes stay exactly the same, logos unchanged, natural daylight, realistic, no text. Quiet ambient street sound only, no speech, no voices.",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "v_hoka",
+  "kind": "video",
+  "model": "veo3_lite",
+  "first": "@kf_hoka",
+  "prompt": "Handheld smartphone POV looking down: the person starts walking forward slowly over the old uneven cobblestones, one foot stepping ahead of the other, the shoes stay exactly the same, logos unchanged, natural daylight, realistic, no text. Quiet ambient street sound only, no speech, no voices.",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "v_sk",
+  "kind": "video",
+  "model": "veo3_lite",
+  "first": "@kf_sk",
+  "prompt": "Handheld smartphone POV looking down: the person starts walking forward slowly over the old uneven cobblestones, one foot stepping ahead of the other, the shoes stay exactly the same, logos unchanged, natural daylight, realistic, no text. Quiet ambient street sound only, no speech, no voices.",
+  "duration": 8,
+  "resolution": "720p"
+ }
+]

@@ -10,65 +10,67 @@ from pathlib import Path
 A = "../sciatica_v1/assets/"
 E, O, SU = A + "misc/Others/Europe B-Roll/", A + "misc/Others/", A + "susan/"
 L1, L2, L3, L12, M = (A + "lib/" + d + "/" for d in ("01_Cushion and Arch Support", "02_Wide Toe Box", "03_Adaptive Stretch Fabric", "12_Animations", "10_Miscellaneous"))
+L10 = M
+TT, G = "tiktok/", "gen/pov/"   # creator TikToks of the exact rival models (sources.tsv); POV cobblestone shots generated on Kie from real product frames
 _YT = json.load(open(Path(__file__).resolve().parent.parent / "build" / "ytt_list.json")) if (Path(__file__).resolve().parent.parent / "build" / "ytt_list.json").exists() else []
 def Y(i): return A + "ytt/" + _YT[i]
 
 # Brief: our shoe in frame 1 against stone, flat feet named in line 1, hook text 0-3 s in a white box at the top (parent's system).
 # Scene order after frame 1 follows our 90-day travel winners (research/hooks90): real crowd / landmark, a new view every 1.5-2.5 s.
-HOOKS = {
- "H1": [("H1|We tested", SU + "B-Roll - Outside 4.MOV", 0.4, dict(z=1.12, fy=1.0)),
-        ("H1|for women", E + "IMG_4350.MOV", 1.0, {}),
-        ("H1|to see", E + "IMG_5322.MOV", 0.1, {}),
-        ("H1|a full day", E + "IMG_5077.MOV", 2.2, {})],
- "H2": [("H2|If you", SU + "B-Roll - Outside 5.MOV", 1.6, dict(z=1.1, fy=1.0)),
-        ("H2|and you're packing", O + "Broll packing ortho stretch in carryon.mp4", 1.0, dict(cap="top")),
-        ("H2|don't buy", O + "Broll showing non-CW shoes.mov", 1.0, {}),
-        ("H2|until you", E + "IMG_4459.MOV", 0.2, {})],
- "H3": [("H3|We took", SU + "B-Roll - Outside 2.MOV", 0.0, dict(z=1.1, fy=1.0)),
-        ("H3|to Europe", E + "IMG_5321.MOV", 0.5, {}),
-        ("H3|keeps women", E + "IMG_4128.MOV", 0.8, {}),
-        ("H3|after ten", Y(115), 0.0, dict(cap="top"))],
+HOOKS = {   # v2 (user on v1: "The hook style is not similar to the reference. In terms of scene selection and the way the message is written").
+ # H1 = Kyro369v2 hook2 shot for shot: night street with suitcases -> Sagrada Familia stairs (question box 0-5.7 s) -> creator holding our shoe ("RESULTS WERE EMBARRASSING") -> selfie on the walk.
+ "H1": [("H1|We tested", E + "IMG_5322.MOV", 0.1, {}),
+        ("H1|flat feet", E + "IMG_4459.MOV", 0.2, {}),
+        ("H1|sightseeing,", "reference/REF_kyro369v2_h2.mp4", 5.75, dict(beat2=1)),
+        ("H1|will change", E + "IMG_4350.MOV", 1.0, {})],
+ "H2": [("H2|We tested", E + "IMG_5327.MOV", 0.5, {}),
+        ("H2|flat feet", E + "IMG_5219.MOV", 0.3, {}),
+        ("H2|and what", L10 + "Brianna_Nurse_Holding shoe 01.mov", 5.5, dict(beat2=1)),
+        ("H2|how you", E + "IMG_4888.MOV", 0.5, {})],
+ "H3": [("H3|We tested", E + "IMG_5321.MOV", 0.5, {}),
+        ("H3|across an", E + "IMG_4128.MOV", 0.8, {}),
+        ("H3|and what", L10 + "Larissa_Mom_Showing shoes on hand 03.MOV", 2.5, dict(beat2=1)),
+        ("H3|how you", SU + "B-Roll - Italy 11.MOV", 0.5, {})],
 }
 BODY = [
  # P1: frame + Nike
  ("P1|When you're", E + "IMG_5390.MOV", 1.3, dict(cap="top", z=1.25, fy=1.0)),
  ("P1|for ten", SU + "B-Roll - Italy 2.mov", 0.5, {}),
- ("P1|what we found", Y(23), 0.3, {}),
- ("P1|First up", Y(34), 4.0, dict(cap="top", z=1.45, fy=1.0)),
- ("P1|Around $130", Y(34), 8.0, dict(cap="top", z=1.45, fy=1.0)),
- ("P1|Seems like", Y(34), 10.0, dict(cap="top", z=1.45, fy=1.0)),
+ ("P1|most everyday", Y(23), 0.3, {}),
+ ("P1|First up", G + "v_airmax.mp4", 0.15, dict(cap="top")),   # Air Max POV on cobblestones (Air window visible in the first 2 s)
+ ("P1|Around $130", TT + "airmax/classickjoker_7569242121207680269.mp4", 3.0, dict(cap="top", z=1.4, fy=1.0)),   # store shot of the Air Max Excee; creator text above the crop
+ ("P1|Seems like", TT + "airmax/lyssamariexo__7354472819587140907.mp4", 11.8, {}),
  ("P1|But Nike", Y(149), 0.5, {}),
  ("P1|not 400-year-old", E + "IMG_4129.MOV", 0.5, dict(cap="top", z=1.15, fy=1.0)),
- ("P1|The toe box", Y(34), 12.0, dict(cap="top", z=1.45, fy=1.0)),
+ ("P1|The toe box", TT + "airmax/lyssamariexo__7354472819587140907.mp4", 8.2, dict(cap="top")),
  ("P1|Fine for", Y(93), 1.0, {}),
  ("P1|brutal for", Y(142), 2.0, {}),
  ("P1|By hour four", E + "IMG_4602.MOV", 0.3, {}),
  ("P1|feet feel", Y(22), 0.5, dict(gray=1)),
  ("P1|and you're already", Y(106), 2.0, {}),
  # P2: Hoka
- ("P2|Next, Hokas", Y(30), 0.3, dict(cap="top")),
+ ("P2|Next, Hokas", G + "v_hoka.mp4", 0.15, dict(cap="top")),
  ("P2|Around $165", Y(165), 3.5, dict(cap="top")),
  ("P2|For the first", E + "IMG_4352.MOV", 0.3, {}),
- ("P2|that thick", Y(213), 3.0, dict(cap="top")),
- ("P2|But here's", Y(160), 1.0, dict(cap="top")),
+ ("P2|that thick", Y(213), 4.0, dict(cap="top", z=1.2, fy=0.0)),
+ ("P2|But here's", TT + "hoka/run.ant.run_7221069761403211010.mp4", 0.6, dict(cap="top", z=1.45, fy=1.0)),
  ("P2|All that thick", Y(165), 9.0, dict(cap="top")),
- ("P2|absorbs impact", Y(214), 0.3, dict(cap="top")),
- ("P2|on a flat", Y(213), 12.0, dict(cap="top")),
+ ("P2|absorbs impact", O + "broll lighting hoka shoes.mp4", 0.0, dict(cap="top")),
+ ("P2|on a flat", TT + "hoka/run.ant.run_7221069761403211010.mp4", 17.2, dict(cap="top", z=1.45, fy=1.0)),
  ("P2|On cobblestones", E + "IMG_4779.MOV", 0.5, dict(cap="top", z=1.2, fy=1.0)),
  ("P2|your foot rolls", Y(46), 3.0, {}),
- ("P2|and all that foam", O + "broll lighting hoka shoes.mp4", 0.0, dict(cap="top")),
- ("P2|almost nothing", Y(213), 16.0, dict(cap="top")),
- ("P2|When your arch", Y(143), 0.5, {}),
+ ("P2|and all that foam", Y(213), 16.0, dict(cap="top", z=1.2, fy=0.0)),
+ ("P2|When your arch", Y(143), 0.5, dict(z=1.2, fy=1.0)),   # anatomy clip with its "FLAT FOOT COLLAPSE" label cropped off (text gate)
  ("P2|and all that soft", Y(165), 13.0, dict(cap="top")),
  ("P2|By hour six", Y(26), 0.1, {}),
  ("P2|and your knees", Y(24), 0.2, dict(gray=1)),
  # P3: Skechers (logos blurred: Skechers only)
- ("P3|Then Skechers", Y(221), 0.3, dict(cap="top", blurk=[[(0, 565, 935, 180, 120), (0.25, 620, 950, 180, 120), (0.5, 650, 960, 180, 120), (0.75, 560, 960, 180, 120), (1.0, 590, 955, 180, 120), (1.25, 800, 950, 180, 120), (1.5, 790, 935, 180, 120), (1.75, 800, 930, 180, 120), (1.97, 800, 930, 180, 120)], [(0, 745, 1055, 150, 110), (0.25, 860, 1090, 150, 110), (0.5, 920, 1110, 150, 110), (0.75, 900, 1105, 150, 110), (1.0, 880, 1100, 150, 110), (1.25, 1000, 1090, 150, 110), (1.5, 1060, 1085, 150, 110), (1.97, 1060, 1085, 150, 110)], [(1.2, 520, 930, 160, 110), (1.5, 500, 930, 160, 110), (1.75, 570, 910, 160, 110), (1.97, 570, 910, 160, 110)]])),
- ("P3|About $70", Y(230), 1.0, dict(cap="top", blurk=[[(0, 570, 575, 280, 100), (0.33, 590, 590, 280, 100), (0.66, 560, 605, 240, 100), (0.99, 580, 615, 280, 100), (1.32, 620, 640, 260, 110), (1.65, 660, 655, 200, 110), (1.7, 660, 655, 200, 110)], [(0, 370, 900, 120, 210), (0.33, 380, 900, 120, 210), (0.66, 385, 900, 120, 210), (0.99, 410, 905, 130, 210), (1.32, 500, 925, 150, 220), (1.65, 620, 955, 200, 210), (1.7, 630, 958, 200, 210)]])),
+ ("P3|Then Skechers", G + "v_sk.mp4", 0.15, dict(cap="top", blur_tags=1)),
+ ("P3|About $70", Y(221), 0.3, dict(cap="top", blurk=[[(0, 565, 935, 180, 120), (0.25, 620, 950, 180, 120), (0.5, 650, 960, 180, 120), (0.75, 560, 960, 180, 120), (1.0, 590, 955, 180, 120), (1.25, 800, 950, 180, 120), (1.5, 790, 935, 180, 120), (1.75, 800, 930, 180, 120), (1.97, 800, 930, 180, 120)], [(0, 745, 1055, 150, 110), (0.25, 860, 1090, 150, 110), (0.5, 920, 1110, 150, 110), (0.75, 900, 1105, 150, 110), (1.0, 880, 1100, 150, 110), (1.25, 1000, 1090, 150, 110), (1.5, 1060, 1085, 150, 110), (1.97, 1060, 1085, 150, 110)], [(1.2, 520, 930, 160, 110), (1.5, 500, 930, 160, 110), (1.75, 570, 910, 160, 110), (1.97, 570, 910, 160, 110)]])),
  ("P3|Comfortable in", Y(39), 4.0, dict(cap="top", blurk=[[(0, 352, 767, 150, 90), (0.37, 342, 757, 150, 90), (0.73, 282, 782, 150, 90), (1.1, 247, 815, 150, 90), (1.47, 237, 815, 150, 90)]])),
  ("P3|but memory", M + "Brianna_Nurse_Dissatisfied old shoe 01.mov", 0.5, dict(cap="top")),
  ("P3|it packs", Y(107), 5.6, dict(cap="top", blurk=[[(0, 520, 1050, 260, 170), (0.33, 530, 1060, 260, 170), (0.66, 530, 1050, 260, 170), (0.99, 585, 905, 260, 170), (1.25, 590, 840, 240, 160), (1.63, 580, 840, 240, 160)], [(0, 572, 737, 110, 110), (0.33, 565, 765, 110, 110), (0.66, 600, 765, 110, 110), (0.99, 675, 640, 110, 110), (1.32, 730, 590, 110, 110), (1.63, 730, 590, 110, 110)]])),
- ("P3|and doesn't", E + "IMG_5327.MOV", 1.0, {}),
+ ("P3|and doesn't", E + "IMG_4797.mov", 0.3, {}),
  ("P3|By your second", E + "IMG_3959.MOV", 1.0, dict(burst=1)),
  ("P3|the foam has", O + "Broll showing non-CW shoes.MOV", 0.5, dict(cap="top")),
  ("P3|You're walking", SU + "B-Roll - Italy 5.MOV", 1.0, {}),
@@ -142,3 +144,4 @@ END_CARD = dict(offer="Holiday Sale: 60% Off", guarantee="30-Day Money-Back Guar
 STICKER = dict(head="HOLIDAY SALE", big="60% OFF", ribbon="FREE SHIPPING", bg=L3 + "OSCS_Fabric 01.MOV", bg_ss=1.0)
 GREEN = {}
 MUSIC_DB = -19.0
+MUSIC_UNDER_VO = 14.6   # Kyro369v2: music stem 14.6 dB under the voice stem (Demucs, 2026-12-21)

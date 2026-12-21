@@ -78,7 +78,7 @@ def site_strip(kind):
 
 def render_shot(s, preview=False):
     o = s["o"]; d = s["n"] / FPS
-    key = hashlib.md5(json.dumps(["v3", s["src"], s["ss"], s["n"], o, preview], sort_keys=True).encode()).hexdigest()[:12]
+    key = hashlib.md5(json.dumps(["v4", s["src"], s["ss"], s["n"], o, preview], sort_keys=True).encode()).hexdigest()[:12]
     out = SHOTS / f"{key}.mp4"
     if out.exists() and out.stat().st_size > 1000: return out
     enc = ["-an", "-c:v", "libx264", "-preset", "veryfast" if preview else "medium", "-crf", "20" if preview else "15", "-pix_fmt", "yuv420p", "-r", str(FPS), "-frames:v", str(s["n"]), str(out)]
@@ -95,7 +95,11 @@ def render_shot(s, preview=False):
         if avail * 1.0 / spd < d: spd = max(0.5, avail / d)          # clip shorter than the line: slow it (never freeze)
         vf = ["trim=start_frame=2", "setpts=PTS-STARTPTS"]          # the first decoded frame after a seek can be a stale one: drop it (it showed as a one-frame flash)
         vf += [f"setpts=PTS/{spd:.4f}"] if abs(spd - 1) > 1e-3 else []
-        vf += [f"scale={round(W * z)}:{round(H * z)}:force_original_aspect_ratio=increase", f"crop={W}:{H}:(iw-{W})*{fx}:(ih-{H})*{fy}", f"fps={FPS}", "setsar=1"]
+        vf += [f"scale={round(W * z)}:{round(H * z)}:force_original_aspect_ratio=increase:flags=lanczos", f"crop={W}:{H}:(iw-{W})*{fx}:(ih-{H})*{fy}", f"fps={FPS}", "setsar=1"]
+        try:                                                     # resolution gate: sources under 1080 on the short side get a mild unsharp after the Lanczos scale
+            sw = min(map(int, subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", p], capture_output=True, text=True).stdout.strip().split(",")[:2]))
+            if sw < 1000 or z > 1.15: vf.append("unsharp=5:5:0.6:5:5:0.0")
+        except Exception: pass
         if o.get("gray"): vf.append("hue=s=0.25,eq=brightness=-0.04")
         for (bx, by, bw, bh) in o.get("blur", []):     # Skechers logos only
             vf.append(f"split[m{bx}][b{bx}];[b{bx}]crop={bw}:{bh}:{bx}:{by},gblur=sigma=14[k{bx}];[m{bx}][k{bx}]overlay={bx}:{by}")
@@ -161,6 +165,14 @@ def cap_image(text, green=()):
             g = any(norm(t) == norm(k) for k in green)
             d.text((x, y), t, font=f, fill=(0, 158, 52) if g else (0, 0, 0))
             x += _D.textlength(t + " ", font=f)
+    return np.asarray(im, np.float32)
+
+def hook_lines_image(lines, size=84):
+    """parent's hook system, lines exactly as StefanBrain broke them: black heavy caps on a plain white box at the top"""
+    f = ImageFont.truetype(FONT, size); asc, de = f.getmetrics(); lh = asc + de - 8
+    w = max(_D.textlength(l, font=f) for l in lines) + 60; h = lh * len(lines) + 36
+    im = Image.new("RGBA", (int(w), int(h)), (255, 255, 255, 255)); d = ImageDraw.Draw(im)
+    for i, l in enumerate(lines): d.text(((w - _D.textlength(l, font=f)) / 2, 14 + i * lh), l, font=f, fill=(0, 0, 0))
     return np.asarray(im, np.float32)
 
 def hook_image(text, size=84, maxw=900):
@@ -248,8 +260,10 @@ def main():
     wav = P / "build" / f"{hook}_vo.wav"; sf.write(wav, audio[:int(total * SR)], SR)
     music = P / "build" / "music.wav"; mix = P / "build" / f"{hook}_mix.wav"
     if music.exists():
+        ma, _ = sf.read(music); ma = ma if ma.ndim == 1 else ma.mean(1); va = audio[np.abs(audio) > 1e-3]
+        rms = lambda x: 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9); mdb = rms(va) - EDL.MUSIC_UNDER_VO - rms(ma)
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(wav), "-stream_loop", "-1", "-i", str(music), "-filter_complex",
-                        f"[1:a]volume={EDL.MUSIC_DB}dB,afade=t=out:st={total - 1.5:.2f}:d=1.5[m];[0:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-15:TP=-1.5:LRA=11[a]", "-map", "[a]", "-ar", str(SR), "-t", f"{total:.3f}", str(mix)], check=True)
+                        f"[1:a]volume={mdb:.2f}dB,afade=t=out:st={total - 1.5:.2f}:d=1.5[m];[0:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-15:TP=-1.5:LRA=11[a]", "-map", "[a]", "-ar", str(SR), "-t", f"{total:.3f}", str(mix)], check=True)
     else:
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(wav), "-af", "loudnorm=I=-15:TP=-1.5:LRA=11", "-ar", str(SR), str(mix)], check=True)
     out = P / "out" / f"COM556_{hook}{tag}.mp4"
@@ -257,7 +271,8 @@ def main():
     scale = ["-vf", "scale=540:960"] if preview else []
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", str(mix), *scale,
                             "-c:v", "libx264", "-preset", "veryfast" if preview else "slow", "-crf", "24" if preview else "17", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)], stdin=subprocess.PIPE)
-    HOOK_T = 3.0; hookimg = hook_image(EDL.HOOK_TEXT[hook])
+    ln = EDL.HOOK_TEXT["_lines"][hook]; hook1, hook2 = hook_lines_image(ln[0]), hook_lines_image(ln[1])
+    b2 = next(x for x in shots if x["o"].get("beat2")); B2S, HOOK_T = b2["f0"] / FPS, b2["f1"] / FPS   # question box until the shoe shot, second beat during it (Kyro369v2 hook2)
     endL, arrow = end_layers(); X = xmark(); SH, SB_, SR_ = sticker_layers()
     stick = next((x for x in shots if x["src"] == "STICK"), None); green = EDL.GREEN.get(hook, ())
     nframes = shots[-1]["f1"]; hook_end = next(s["f0"] for s in shots if s["sec"] == "P1"); capimg = {}
@@ -279,6 +294,17 @@ def main():
             m = np.zeros((y1 - y0, x1 - x0), np.float32); cv2.ellipse(m, ((x1 - x0) // 2, (y1 - y0) // 2), ((x1 - x0) // 2, (y1 - y0) // 2), 0, 0, 360, 1, -1)
             m = cv2.GaussianBlur(m, (0, 0), max(2, (x1 - x0) / 12))[..., None]
             fr[y0:y1, x0:x1] = (reg * (1 - m) + pix * m).astype(np.uint8)
+        if o.get("blur_tags"):                                       # generated Skechers POV: blur every small bright label on the dark tongue, found per frame
+            hsv = cv2.cvtColor(fr, cv2.COLOR_RGB2HSV); m = ((hsv[..., 2] > 120) & (hsv[..., 1] < 55)).astype(np.uint8)
+            n, lab, st, _ = cv2.connectedComponentsWithStats(m, 8)
+            dark = cv2.cvtColor(fr, cv2.COLOR_RGB2GRAY) < 60
+            for k in range(1, n):
+                x, y, w_, h_, a_ = st[k]
+                if not (200 <= a_ <= 9000 and 30 <= w_ <= 240 and 10 <= h_ <= 130 and w_ >= 1.5 * h_): continue   # tongue labels are wide rectangles
+                x0, y0, x1, y1 = max(0, x - 22), max(0, y - 22), min(W, x + w_ + 22), min(H, y + h_ + 22)
+                if dark[y0:y1, x0:x1].mean() < 0.3: continue         # must sit on the black shoe, not on socks, jeans or stone
+                reg = fr[y0:y1, x0:x1]; sm = cv2.resize(reg, (max(1, (x1 - x0) // 10), max(1, (y1 - y0) // 10)), interpolation=cv2.INTER_AREA)
+                fr[y0:y1, x0:x1] = cv2.GaussianBlur(cv2.resize(sm, (x1 - x0, y1 - y0)), (0, 0), 5)
         if o.get("mark") == "x":
             k = min(1.0, lt / 0.2); sz = int(520 * (1.5 - 0.5 * k)); xi = np.asarray(X.resize((sz, sz), Image.LANCZOS), np.float32)
             blend(fr, xi, (W - sz) // 2, 1010 - sz // 2, alpha=k)
@@ -297,7 +323,8 @@ def main():
                 blend(fr, np.asarray(im2, np.float32), (W - im2.width) // 2, cy - im2.height // 2, alpha=min(1.0, k * 1.5))
             pop(SH, 660, 0.0); pop(SB_, 900, 0.12); pop(SR_, 1170, 0.75)
         elif t < HOOK_T:
-            blend(fr, hookimg, (W - hookimg.shape[1]) // 2, 330)
+            hi = hook1 if t < B2S else hook2
+            blend(fr, hi, (W - hi.shape[1]) // 2, 360)            # top 19-30 % like the reference; covers its burned box (y 381-554) on the reused beat
         else:
             for c in caps:
                 if stick and stick["t"] - 0.06 <= c["s"] < stick["t"] + stick["n"] / FPS - 0.06: continue

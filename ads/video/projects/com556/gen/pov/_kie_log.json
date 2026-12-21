@@ -1,0 +1,80 @@
+{
+ "_uploads": {
+  "ref_airmax_prod.jpg|32360|1797878687": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/pov/1797878687_ref_airmax_prod.jpg",
+  "ref_hoka_prod.jpg|34318|1797878687": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/pov/1797878687_ref_hoka_prod.jpg",
+  "ref_sk_prod.jpg|49849|1797878688": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/pov/1797878688_ref_sk_prod.jpg",
+  "./kf_airmax.png|11984553|1797878787": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/pov/1797878787_kf_airmax.png",
+  "./kf_hoka.png|12340444|1797878752": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/pov/1797878752_kf_hoka.png",
+  "./kf_sk.png|9591595|1797878753": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/pov/1797878753_kf_sk.png"
+ },
+ "kf_airmax": {
+  "task": "b084e59aa4508000866234947e5bacdd",
+  "kind": "image",
+  "prompt": "Photoreal smartphone POV photo looking straight down at my own two feet while walking on old uneven grey European cobblestones in a historic city street, daylight, light-wash jeans cuffed at the ankle, white ankle socks, 9:16 vertical, natural phone-camera look, no text, no watermark. On my feet: the exact sneakers from the reference image, same model, same colours, same logo placement, logo sharp and readable: Nike Air Max Excee, grey/white/black, white Nike swoosh on the side, the clear AIR MAX window and visible Air unit in the heel.",
+  "state": "success",
+  "t": 1797878698.555421,
+  "url": "https://tempfile.aiquickdraw.com/74363cc7/9a0aa9a28ee9114d52d075d7f5ac205c.png",
+  "credits": 18.0
+ },
+ "kf_hoka": {
+  "task": "2999373b21a8527f01a7d01a1b472256",
+  "kind": "image",
+  "prompt": "Photoreal smartphone POV photo looking straight down at my own two feet while walking on old uneven grey European cobblestones in a historic city street, daylight, light-wash jeans cuffed at the ankle, white ankle socks, 9:16 vertical, natural phone-camera look, no text, no watermark. On my feet: the exact sneakers from the reference image, same model, same colours, same logo placement, logo sharp and readable: Hoka Bondi 8, sage green upper with the thick oversized white-and-yellow rockered midsole, HOKA logo on the side.",
+  "state": "success",
+  "t": 1797878701.4953756,
+  "url": "https://tempfile.aiquickdraw.com/b21b5575/8464bcf82de0501a5826b19d3575894f.png",
+  "credits": 18.0
+ },
+ "kf_sk": {
+  "task": "f517a070eb51d692f7db635cc315c8dc",
+  "kind": "image",
+  "prompt": "Photoreal smartphone POV photo looking straight down at my own two feet while walking on old uneven grey European cobblestones in a historic city street, daylight, light-wash jeans cuffed at the ankle, white ankle socks, 9:16 vertical, natural phone-camera look, no text, no watermark. On my feet: the exact sneakers from the reference image, same model, same colours, same logo placement, logo sharp and readable: Skechers black knit walking sneakers with the thick soft white foam sole, the small Skechers S mark on the side.",
+  "state": "success",
+  "t": 1797878704.284735,
+  "url": "https://tempfile.aiquickdraw.com/b7a8ee51/e65c27357a4e51261ae35e3c0cdea1c2.png",
+  "credits": 18.0
+ },
+ "_spend": [
+  {
+   "jobs": "jobs_kf.json",
+   "before": 98514.96,
+   "after": 98460.96,
+   "used": 54.0,
+   "at": "2026-12-21 18:46:28"
+  },
+  {
+   "jobs": "jobs_vid.json",
+   "before": 98460.96,
+   "after": 98370.96,
+   "used": 90.0,
+   "at": "2026-12-21 18:48:28"
+  }
+ ],
+ "v_airmax": {
+  "task": "11f15cc74e27407bf21907f713dec4dc",
+  "kind": "video",
+  "prompt": "Handheld smartphone POV looking down: the person starts walking forward slowly over the old uneven cobblestones, one foot stepping ahead of the other, the shoes stay exactly the same, logos unchanged, natural daylight, realistic, no text. Quiet ambient street sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1797878802.7857902,
+  "url": "https://tempfile.aiquickdraw.com/v/11f15cc74e27407bf21907f713dec4dc_0_1797878864.mp4",
+  "credits": 30.0
+ },
+ "v_hoka": {
+  "task": "da6dfdfb45d4d8a6c0c3fce92c4034d6",
+  "kind": "video",
+  "prompt": "Handheld smartphone POV looking down: the person starts walking forward slowly over the old uneven cobblestones, one foot stepping ahead of the other, the shoes stay exactly the same, logos unchanged, natural daylight, realistic, no text. Quiet ambient street sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1797878807.5697348,
+  "url": "https://tempfile.aiquickdraw.com/v/da6dfdfb45d4d8a6c0c3fce92c4034d6_0_1797878900.mp4",
+  "credits": 30.0
+ },
+ "v_sk": {
+  "task": "c3b9ef451f6d3ebe7e79dac6e6dcd7af",
+  "kind": "video",
+  "prompt": "Handheld smartphone POV looking down: the person starts walking forward slowly over the old uneven cobblestones, one foot stepping ahead of the other, the shoes stay exactly the same, logos unchanged, natural daylight, realistic, no text. Quiet ambient street sound only, no speech, no voices.",
+  "state": "success",
+  "t": 1797878812.7347336,
+  "url": "https://tempfile.aiquickdraw.com/v/c3b9ef451f6d3ebe7e79dac6e6dcd7af_0_1797878898.mp4",
+  "credits": 30.0
+ }
+}
