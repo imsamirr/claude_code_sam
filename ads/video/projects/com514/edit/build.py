@@ -95,6 +95,10 @@ def doc_inpoint(s, takepos):
     return s["t"] - (takepos[m["take"]] + m["take_t0"]), v2 if v2.exists() else P / "gen" / "doc" / f"{seg}.mp4"
 
 # ---------------------------------------------------------------- shots
+def dims_of(p):
+    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(p)], capture_output=True, text=True).stdout.strip().split(",")
+    return int(r[0]), int(r[1])
+
 def dur_of(p):
     return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)], capture_output=True, text=True).stdout or 0)
 
@@ -117,7 +121,7 @@ def render_shot(s, takepos, preview=False):
         elif s["src"] == "STICK": src, ss = EDL.STICKER["bg"], EDL.STICKER["bg_ss"]
         else: src, ss = s["src"], s["ss"]
         p = (P / src).resolve()
-    key = hashlib.md5(json.dumps(["v4", str(p), round(ss, 3), s["n"], o, preview, p.stat().st_mtime if p.exists() else 0], sort_keys=True).encode()).hexdigest()[:12]
+    key = hashlib.md5(json.dumps(["v5", str(p), round(ss, 3), s["n"], o, preview, p.stat().st_mtime if p.exists() else 0], sort_keys=True).encode()).hexdigest()[:12]
     out = SHOTS / f"{key}.mp4"
     if out.exists() and out.stat().st_size > 1000: return out
     enc = ["-an", "-c:v", "libx264", "-preset", "veryfast" if preview else "medium", "-crf", "20" if preview else "15", "-pix_fmt", "yuv420p", "-r", str(FPS), "-frames:v", str(s["n"]), str(out)]
@@ -133,7 +137,11 @@ def render_shot(s, takepos, preview=False):
         vf = ["trim=start_frame=2", "setpts=PTS-STARTPTS"] if not s["src"].startswith(("DOC:", "END")) else []
         vf += [f"setpts=PTS/{spd:.4f}"] if abs(spd - 1) > 1e-3 else []
         if o.get("hflip"): vf.append("hflip")
-        vf += [f"scale={round(W * z)}:{round(H * z)}:force_original_aspect_ratio=increase", f"crop={W}:{H}:(iw-{W})*{fx}:(ih-{H})*{fy}", f"fps={FPS}", "setsar=1"]
+        # v2 upscale pass (user 2026-12-21 "upscale with your own tools, make sure it's 1080p"): Lanczos resample, and a mild
+        # unsharp on every shot that is enlarged (sub-1080 AI clips, the 576 px creator clip, punch-ins), stronger the more it grows
+        sw, sh = dims_of(p); grow = max(W * z / sw, H * z / sh)
+        vf += [f"scale={round(W * z)}:{round(H * z)}:force_original_aspect_ratio=increase:flags=lanczos+accurate_rnd+full_chroma_int", f"crop={W}:{H}:(iw-{W})*{fx}:(ih-{H})*{fy}", f"fps={FPS}", "setsar=1"]
+        if grow > 1.05: vf.append(f"unsharp=5:5:{0.45 if grow < 1.3 else 0.7 if grow < 1.7 else 0.85}:5:5:0.0")
         if o.get("gray"): vf.append("hue=s=0.25,eq=brightness=-0.04")
         if s["src"] == "STICK": vf.append("gblur=sigma=18,eq=brightness=-0.12")
         vf.append("tpad=stop_mode=clone:stop_duration=3")
@@ -311,7 +319,7 @@ def main():
     dec = subprocess.Popen(["ffmpeg", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
     scale = ["-vf", "scale=540:960"] if preview else []
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", str(mix), *scale,
-                            "-c:v", "libx264", "-preset", "veryfast" if preview else "slow", "-crf", "24" if preview else "17", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)], stdin=subprocess.PIPE)
+                            "-c:v", "libx264", "-preset", "veryfast" if preview else "slow", "-crf", "24" if preview else "15", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)], stdin=subprocess.PIPE)
     SH, SB_, SR_ = sticker_layers()
     stick = next((x for x in shots if x["src"] == "STICK"), None)
     logos = json.load(open(P / "build" / "logo_tracks.json")) if (P / "build" / "logo_tracks.json").exists() else {}
