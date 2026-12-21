@@ -71,3 +71,17 @@ images; I don't want the material to just look like satin".
 
 ### Next
 - After the owner reviews the Solid set, make the same image set for Stripes.
+
+## Round 4 of the Solid main images (2026-12-21): one real photo for every colour
+
+The owner found round 3 "dull, colorless, and low quality" and picked the Burnt Orange photo **Image_1097**
+(bouclé headboard, four pillows, rumpled flat sheet) as the main image for every colour.
+- `tools/main1097.py` builds all 25 mains from `base/Image_1097.jpg` (no matte, no grain, no blur):
+  - fabric mask from chroma and hue, minus the lit bouclé (light, low chroma) and the shadowed bouclé between the back
+    pillows (found by its knobbly texture);
+  - lightness mapped quantile-to-quantile onto each colour's own product photo (`tools/colors.py` SRC), colour from
+    that photo's lightness bands, lit shade pinned to `colors_final.json`;
+  - `MAIN_FIX` re-measures Caramel (tan, from Caramel2) and Eggplant (wine-plum) for the main only;
+  - the orange light on the bouclé is neutralised; shadows next to the fabric follow the new colour's depth.
+- Same media ids as before (`fileUpdate`), so gallery order and variant links are unchanged.
+- The other four image types (close-up, folded, fitted, pillowcase) are still round 3.
