@@ -1,0 +1,275 @@
+{
+ "H1_0": {
+  "sim": 0.851,
+  "wpm": 104,
+  "words": 1.0,
+  "maxgap": 1.08,
+  "txt": "As the podiatrist at Comfortwear, I'm going to be completely honest with you."
+ },
+ "H1_1": {
+  "sim": 0.861,
+  "wpm": 116,
+  "words": 1.0,
+  "maxgap": 1.2,
+  "txt": "As the podiatrist at Comfortwear, I'm going to be completely honest with you."
+ },
+ "H1_2": {
+  "sim": 0.827,
+  "wpm": 105,
+  "words": 1.0,
+  "maxgap": 1.1,
+  "txt": "As the podiatrist at Comfortwear, I'm going to be completely honest with you."
+ },
+ "H2_0": {
+  "sim": 0.888,
+  "wpm": 129,
+  "words": 1.0,
+  "maxgap": 0.74,
+  "txt": "As a podiatrist at Comfortwear, I wanted to let you know that if you have FSA funds left in your account, many plans expire at the end of the month."
+ },
+ "H2_1": {
+  "sim": 0.875,
+  "wpm": 134,
+  "words": 1.0,
+  "maxgap": 0.78,
+  "txt": "As a podiatrist at Comfortwear, I wanted to let you know that if you have FSA funds left in your account, many plans expire at the end of the month."
+ },
+ "H2_2": {
+  "sim": 0.886,
+  "wpm": 137,
+  "words": 1.0,
+  "maxgap": 0.96,
+  "txt": "As a podiatrist at Comfortwear, I wanted to let you know that if you have FSA funds left in your account, many plans expire at the end of the month."
+ },
+ "H3_0": {
+  "sim": 0.849,
+  "wpm": 121,
+  "words": 1.0,
+  "maxgap": 1.18,
+  "txt": "If you have FSA funds left in your account, I hate to tell you this, but many plans expire at the end of the month."
+ },
+ "H3_1": {
+  "sim": 0.852,
+  "wpm": 134,
+  "words": 1.0,
+  "maxgap": 0.96,
+  "txt": "If you have FSA funds left in your account, I hate to tell you this, but many plans expire at the end of the month."
+ },
+ "H3_2": {
+  "sim": 0.864,
+  "wpm": 123,
+  "words": 1.0,
+  "maxgap": 1.36,
+  "txt": "If you have FSA funds left in your account, I hate to tell you this, but many plans expire at the end of the month."
+ },
+ "P10_0": {
+  "sim": 0.826,
+  "wpm": 132,
+  "words": 1.0,
+  "maxgap": 0.0,
+  "txt": "Tap below to try them with our 30 -day money -back guarantee."
+ },
+ "P10_1": {
+  "sim": 0.836,
+  "wpm": 134,
+  "words": 1.0,
+  "maxgap": 0.0,
+  "txt": "Tap below to try them with our 30 -day money -back guarantee."
+ },
+ "P10_2": {
+  "sim": 0.773,
+  "wpm": 133,
+  "words": 1.0,
+  "maxgap": 0.0,
+  "txt": "Tap below to try them with our 30 -day money -back guarantee."
+ },
+ "P1_0": {
+  "sim": 0.873,
+  "wpm": 120,
+  "words": 1.0,
+  "maxgap": 0.96,
+  "txt": "Our holiday sale ends December 31st and so does your expiring FSA money. This shoe is fully HSA and FSA eligible so you can use those pre -tax dollars before they're gone."
+ },
+ "P1_1": {
+  "sim": 0.84,
+  "wpm": 120,
+  "words": 1.0,
+  "maxgap": 0.88,
+  "txt": "Our holiday sale ends December 31st, and so does your expiring FSA money. This shoe is fully HSA and FSA eligible, so you can use those pre -tax dollars before they're gone."
+ },
+ "P1_2": {
+  "sim": 0.822,
+  "wpm": 109,
+  "words": 1.0,
+  "maxgap": 0.92,
+  "txt": "Our holiday sale ends December 31st, and so does your expiring FSA money. This shoe is fully HSA and FSA eligible, so you can use those pre -tax dollars before they're gone."
+ },
+ "P2_0": {
+  "sim": 0.78,
+  "wpm": 116,
+  "words": 1.0,
+  "maxgap": 0.0,
+  "txt": "Because this was made for the very real problems your feet face every single day."
+ },
+ "P2_1": {
+  "sim": 0.772,
+  "wpm": 118,
+  "words": 1.0,
+  "maxgap": 0.0,
+  "txt": "because this was made for the very real problems your feet face every single day."
+ },
+ "P2_2": {
+  "sim": 0.772,
+  "wpm": 156,
+  "words": 1.0,
+  "maxgap": 0.0,
+  "txt": "Because this was made for the very real problems your feet face every single day."
+ },
+ "P3_0": {
+  "sim": 0.847,
+  "wpm": 147,
+  "words": 1.0,
+  "maxgap": 0.86,
+  "txt": "If your heels burn, your arches are flat, or your feet swell up by the end of the day, and you're tired of narrow shoes that squeeze your toes together, then you already know how much your feet can ruin your whole day."
+ },
+ "P3_1": {
+  "sim": 0.868,
+  "wpm": 146,
+  "words": 1.0,
+  "maxgap": 0.72,
+  "txt": "If your heels burn, your arches are flat, or your feet swell up by the end of the day, and you're tired of narrow shoes that squeeze your toes together, then you already know how much your feet can ruin your whole day."
+ },
+ "P3_2": {
+  "sim": 0.845,
+  "wpm": 145,
+  "words": 1.0,
+  "maxgap": 0.94,
+  "txt": "If your heels burn, your arches are flat, or your feet swell up by the end of the day, and you're tired of narrow shoes that squeeze your toes together, then you already know how much your feet can ruin your whole day."
+ },
+ "P4_0": {
+  "sim": 0.833,
+  "wpm": 127,
+  "words": 1.0,
+  "maxgap": 0.7,
+  "txt": "That's exactly why we made the toe box extra roomy with a stretch -knit upper, so your toes can finally spread out instead of being crushed."
+ },
+ "P4_1": {
+  "sim": 0.83,
+  "wpm": 137,
+  "words": 1.0,
+  "maxgap": 0.7,
+  "txt": "That's exactly why we made the toe box extra roomy with a stretch knit upper, so your toes can finally spread out instead of being crushed."
+ },
+ "P4_2": {
+  "sim": 0.832,
+  "wpm": 132,
+  "words": 1.0,
+  "maxgap": 0.94,
+  "txt": "That's exactly why we made the toe box extra roomy with a stretch knit upper. So your toes can finally spread out instead of being crushed."
+ },
+ "P5_0": {
+  "sim": 0.841,
+  "wpm": 125,
+  "words": 1.0,
+  "maxgap": 0.9,
+  "txt": "Our anatomical arch insole stays firm under your body weight so your arches don't collapse. And the cushioned heel absorbs the impact of every step to ease all day soreness."
+ },
+ "P5_1": {
+  "sim": 0.839,
+  "wpm": 124,
+  "words": 0.967,
+  "maxgap": 0.9,
+  "txt": "Our anatomical arch insole stays firm under your body weight so your arches don't collapse. And the cushioned heel absorbs the impact of every step to ease all day's soreness."
+ },
+ "P5_2": {
+  "sim": 0.863,
+  "wpm": 125,
+  "words": 1.0,
+  "maxgap": 0.92,
+  "txt": "Our anatomical arch insole stays firm under your body weight so your arches don't collapse. And the cushioned heel absorbs the impact of every step to ease all day soreness."
+ },
+ "P6_0": {
+  "sim": 0.827,
+  "wpm": 118,
+  "words": 1.0,
+  "maxgap": 0.66,
+  "txt": "So you can stay active, stay on your feet, and still feel like you without wearing something that looks like an ugly hospital shoe."
+ },
+ "P6_1": {
+  "sim": 0.806,
+  "wpm": 126,
+  "words": 1.0,
+  "maxgap": 0.84,
+  "txt": "So you can stay active, stay on your feet, and still feel like you without wearing something that looks like an ugly hospital shoe."
+ },
+ "P6_2": {
+  "sim": 0.785,
+  "wpm": 116,
+  "words": 1.0,
+  "maxgap": 0.7,
+  "txt": "So you can stay active, stay on your feet, and still feel like you without wearing something that looks like an ugly hospital shoe."
+ },
+ "P7_0": {
+  "sim": 0.845,
+  "wpm": 130,
+  "words": 1.0,
+  "maxgap": 0.64,
+  "txt": "Every week women come into my clinic after stiff clogs and flat slip -on sneakers gave out by noon. With comfort wear, their feet finally get the room and support they've been begging for."
+ },
+ "P7_1": {
+  "sim": 0.849,
+  "wpm": 137,
+  "words": 1.0,
+  "maxgap": 0.68,
+  "txt": "Every week, women come into my clinic after stiff clogs and flat slip -on sneakers gave out by noon. With comfort wear, their feet finally get the room and support they've been begging for."
+ },
+ "P7_2": {
+  "sim": 0.887,
+  "wpm": 127,
+  "words": 1.0,
+  "maxgap": 0.72,
+  "txt": "Every week, women come into my clinic after stiff clogs and flat slip -on sneakers gave out by noon. With comfort wear, their feet finally get the room and support they've been begging for."
+ },
+ "P8_0": {
+  "sim": 0.887,
+  "wpm": 101,
+  "words": 1.0,
+  "maxgap": 1.26,
+  "txt": "Most comfort shoes cost a fortune. Popular running shoes run $140 to $165 and still look bulky and clinical. Ours don't. You get real podiatrist recommended support without the markup and without the look."
+ },
+ "P8_1": {
+  "sim": 0.888,
+  "wpm": 101,
+  "words": 1.0,
+  "maxgap": 1.36,
+  "txt": "Most comfort shoes cost a fortune. Popular running shoes run $140 to $165 and still look bulky and clinical. Ours don't. You get real podiatrist recommended support without the markup and without the look."
+ },
+ "P8_2": {
+  "sim": 0.86,
+  "wpm": 99,
+  "words": 1.0,
+  "maxgap": 1.26,
+  "txt": "Most comfort shoes cost a fortune. Popular running shoes run $140 to $165 and still look bulky and clinical. Ours don't. You get real podiatrist recommended support without the markup and without the look."
+ },
+ "P9_0": {
+  "sim": 0.867,
+  "wpm": 114,
+  "words": 0.962,
+  "maxgap": 0.88,
+  "txt": "And, because it's our holiday sale, you get 60 % off site -wide, plus free shipping, and it's fully HSA and FSA eligible. But everything ends on December 31st. So if your feet have been asking for relief, now's the time!"
+ },
+ "P9_1": {
+  "sim": 0.867,
+  "wpm": 125,
+  "words": 0.962,
+  "maxgap": 0.8,
+  "txt": "And because it's our holiday sale, you get 60 % off site -wide plus free shipping and it's fully HSA and FSA eligible. But everything ends on December 31st. So if your feet have been asking for relief, now's the time."
+ },
+ "P9_2": {
+  "sim": 0.851,
+  "wpm": 120,
+  "words": 0.962,
+  "maxgap": 0.98,
+  "txt": "And because it's our holiday sale, you get 60 % off site -wide plus free shipping and it's fully HSA and FSA eligible. But everything ends on December 31st. So if your feet have been asking for relief, now's the time."
+ }
+}

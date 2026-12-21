@@ -1,0 +1,32 @@
+{
+ "_uploads": {
+  "gen/stills/s_hosp.png|1793468|1797439847": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/clips/1797439847_s_hosp.png"
+ },
+ "v_hosp1": {
+  "task": "628ba75e6d3fc9df4a5e5a75a2a2980e",
+  "kind": "video",
+  "prompt": "A woman wearing light blue scrub pants steps into the frame and walks slowly across the speckled clinic floor wearing these exact clunky white velcro shoes. Camera low at floor level, steady, slight push in. Realistic phone footage, flat fluorescent light. The shoes stay identical, no logos, no text, no music.",
+  "state": "success",
+  "t": 1797825659.1950955,
+  "url": "https://tempfile.aiquickdraw.com/v/628ba75e6d3fc9df4a5e5a75a2a2980e_0_1797825729.mp4",
+  "credits": 30.0
+ },
+ "v_hosp2": {
+  "task": "32cda88aa490ac53c3985178c3488b0f",
+  "kind": "video",
+  "prompt": "Low static floor-level shot in a hospital hallway: an older woman's feet in these exact bulky white velcro orthopedic shoes shuffle slowly past the camera on the speckled linoleum. Realistic phone footage, flat fluorescent light. No logos, no text, no music.",
+  "state": "success",
+  "t": 1797825660.9307792,
+  "url": "https://tempfile.aiquickdraw.com/v/32cda88aa490ac53c3985178c3488b0f_0_1797825734.mp4",
+  "credits": 30.0
+ },
+ "_spend": [
+  {
+   "jobs": "gen/hosp_jobs.json",
+   "before": 102672.47,
+   "after": 102612.47,
+   "used": 60.0,
+   "at": "2026-12-21 04:02:22"
+  }
+ ]
+}

@@ -2,37 +2,37 @@
  "dH1": {
   "take": "H1",
   "take_t0": 0.0,
-  "dur": 4.39,
+  "dur": 4.965,
   "key": ""
  },
  "d7": {
   "take": "bodyB",
-  "take_t0": 7.33,
-  "dur": 2.42,
+  "take_t0": 8.93,
+  "dur": 2.96,
   "key": ""
  },
  "d8": {
   "take": "bodyB",
-  "take_t0": 27.97,
-  "dur": 4.02,
+  "take_t0": 30.09,
+  "dur": 3.54,
   "key": ""
  },
  "d10": {
   "take": "bodyB",
-  "take_t0": 49.71,
-  "dur": 3.14,
+  "take_t0": 50.51,
+  "dur": 4.534,
   "key": ""
  },
  "dH2": {
   "take": "H2",
   "take_t0": 0.0,
-  "dur": 8.619,
+  "dur": 11.114,
   "key": ""
  },
  "dH3": {
   "take": "H3",
   "take_t0": 0.0,
-  "dur": 7.132,
+  "dur": 9.246,
   "key": ""
  }
 }

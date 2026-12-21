@@ -1,0 +1,240 @@
+{
+ "_up": {
+  "gen/vo/ref_debra.mp3|100705|1797824788": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com527/ref_debra.mp3",
+  "gen/vo/ref_debra2.mp3|104675|1797824926": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com527/ref_debra2.mp3"
+ },
+ "H1_0": {
+  "task": "05c0bf466624043e499ae268bc35c348",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824952268-jts5xbogsec.wav",
+  "credits": 3.51
+ },
+ "H1_1": {
+  "task": "71f73955cbf27b6423d13d7af28e51a7",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824952027-yyab8a3pumc.wav",
+  "credits": 3.53
+ },
+ "H1_2": {
+  "task": "044926fdd91304fe6df5a64639a75795",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824952655-wnq2sst77ng.wav",
+  "credits": 3.41
+ },
+ "H2_0": {
+  "task": "a77a55e910cbcc7792227e4d36c2050b",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824954903-usjpgzo9aed.wav",
+  "credits": 6.59
+ },
+ "H2_1": {
+  "task": "ad83d341c711d24361cbd782588b1410",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824955357-0gdzmvuuryxm.wav",
+  "credits": 6.15
+ },
+ "H2_2": {
+  "task": "3718e626233571dace803fd1dabf1c4f",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824958655-dezz3k8b1ja.wav",
+  "credits": 6.45
+ },
+ "H3_0": {
+  "task": "43b9eefe8b02fd557395f15a893d9708",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824957754-8b0oh5jq9ta.wav",
+  "credits": 5.71
+ },
+ "H3_1": {
+  "task": "3e634995008bdd151b9b569e06aeec59",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824956043-odcd8kwoqt9.wav",
+  "credits": 5.37
+ },
+ "H3_2": {
+  "task": "a05cb708c7c0bd3bb46016af1a2ad1f4",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824957436-2zzklrnu0qv.wav",
+  "credits": 5.62
+ },
+ "P1_0": {
+  "task": "f0978184b45979500c23c5cf83596cbc",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824956993-ch82aptlmq.wav",
+  "credits": 7.13
+ },
+ "P1_1": {
+  "task": "c2432e56b3460f657380aabd792a463c",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824958544-gj2ulps34op.wav",
+  "credits": 7.12
+ },
+ "P1_2": {
+  "task": "5a222607fdf9d96a1e2eda290d2c9d75",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824959121-sxvqesjjhia.wav",
+  "credits": 7.86
+ },
+ "P2_0": {
+  "task": "ee07f559985de61a1339903ec17681f0",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824959839-6ujjwcvi549.wav",
+  "credits": 3.64
+ },
+ "P2_1": {
+  "task": "e47476535943c3b152c7468d1a47357a",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824967692-n7b6gnhjbg.wav",
+  "credits": 3.58
+ },
+ "P2_2": {
+  "task": "0194d1eb2ef3b0d698bcb968dc113493",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824958172-f180k6yrei5.wav",
+  "credits": 2.67
+ },
+ "P3_0": {
+  "task": "7acdaf9a62b10d0ff3c5b44d21d9fa9c",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824964016-72qztrsicex.wav",
+  "credits": 8.03
+ },
+ "P3_1": {
+  "task": "b6f480e2bb3b1e0bf2dfd91b4305adf3",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824962238-bi1sjy0oiel.wav",
+  "credits": 8.12
+ },
+ "P3_2": {
+  "task": "d72dd52b84c883ab289ad20636b6e2bc",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824963276-lqpcneizxcf.wav",
+  "credits": 8.13
+ },
+ "P4_0": {
+  "task": "bd1272e1336ae182f7e6ed34da7f6c05",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824961659-05qz1yiokcbu.wav",
+  "credits": 5.5
+ },
+ "P4_1": {
+  "task": "b006d2f969de19b971f288bd4a966c1a",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824965906-jasq3ke1zv.wav",
+  "credits": 5.16
+ },
+ "P4_2": {
+  "task": "3e0184dd817e07f0dcae1a4961bce9f5",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824963815-a1f4iih3p95.wav",
+  "credits": 5.21
+ },
+ "P5_0": {
+  "task": "0156c0dae357f09ffe5af8a3e35e4122",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824964407-9k9ou67h4hr.wav",
+  "credits": 6.26
+ },
+ "P5_1": {
+  "task": "1d416dce3bd823cb5675bb021413e209",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824963790-48bhn0a24k9.wav",
+  "credits": 6.41
+ },
+ "P5_2": {
+  "task": "e05b80a22abca7aadee6d807541d1703",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824963558-m0gn0qf81yd.wav",
+  "credits": 6.38
+ },
+ "P6_0": {
+  "task": "477d36079c38889a9032a639e741a3b0",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824965357-m02ruvyabli.wav",
+  "credits": 5.61
+ },
+ "P6_1": {
+  "task": "545dd9db5f28877a455e20ddf5172d6d",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824970774-m3aubiysa1.wav",
+  "credits": 5.25
+ },
+ "P6_2": {
+  "task": "0ed558bee9afce97a0ace66bc873909b",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824968414-sqk8jsdtj9.wav",
+  "credits": 5.69
+ },
+ "P7_0": {
+  "task": "8a184fe811bdbc751a9c65245128e8e0",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824966158-tr5votnhpoa.wav",
+  "credits": 6.82
+ },
+ "P7_1": {
+  "task": "ac887f6747cede8da1e0abb3b54372f7",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824966336-3psdrj4hcxt.wav",
+  "credits": 6.4
+ },
+ "P7_2": {
+  "task": "7539ccd2637af67150b2a30c542af49d",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824966601-5qfjsgxdptn.wav",
+  "credits": 6.92
+ },
+ "P8_0": {
+  "task": "1211ecfb22e484cb896eb3cc426387d3",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824968513-x1wjky9d57n.wav",
+  "credits": 8.98
+ },
+ "P8_1": {
+  "task": "c9223bc21df04da91b198bd819686491",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824965850-728s770uaxj.wav",
+  "credits": 8.91
+ },
+ "P8_2": {
+  "task": "6b7301f78b3e07e9bb5c42054dd1cc49",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824970228-khgolvl503o.wav",
+  "credits": 9.11
+ },
+ "P9_0": {
+  "task": "310e4f12ed389a2758a584ab15264fef",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824973695-4gysjw7r4e4.wav",
+  "credits": 9.4
+ },
+ "P9_1": {
+  "task": "07512266ad124169c77d9a02c2db6ac9",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824968067-4nebaykyx24.wav",
+  "credits": 8.52
+ },
+ "P9_2": {
+  "task": "bb7d3d91dd27a42ea7290cc0ee57c00b",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824969802-6m4bx27h57k.wav",
+  "credits": 8.86
+ },
+ "P10_0": {
+  "task": "dd0180240d45916b10219bbf3c0facf2",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824969095-rr3jet8vnx.wav",
+  "credits": 2.22
+ },
+ "P10_1": {
+  "task": "d3992e00554a7345da5ab043263cca1e",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824971604-jjezxw9kvk8.wav",
+  "credits": 2.15
+ },
+ "P10_2": {
+  "task": "dde45c97c20051aaaf0e6eb70674a87e",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "url": "https://tempfile.aiquickdraw.com/seed-audio/1797824973526-w3nzryf6gmf.wav",
+  "credits": 2.22
+ }
+}

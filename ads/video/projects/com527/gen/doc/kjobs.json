@@ -1,0 +1,52 @@
+[
+ {
+  "id": "dH1",
+  "model": "kling/ai-avatar-pro",
+  "input": {
+   "image_url": "file:gen/doc/key_dH1.jpg",
+   "audio_url": "file:gen/doc/dH1.wav",
+   "prompt": "A warm podiatrist in a white lab coat talks naturally to camera with small natural head and hand movements."
+  },
+  "ext": "mp4"
+ },
+ {
+  "id": "d8",
+  "model": "kling/ai-avatar-pro",
+  "input": {
+   "image_url": "file:gen/doc/key_d8.jpg",
+   "audio_url": "file:gen/doc/d8.wav",
+   "prompt": "A warm podiatrist in a white lab coat talks naturally to camera with small natural head and hand movements."
+  },
+  "ext": "mp4"
+ },
+ {
+  "id": "d10",
+  "model": "kling/ai-avatar-pro",
+  "input": {
+   "image_url": "file:gen/doc/key_d10.jpg",
+   "audio_url": "file:gen/doc/d10.wav",
+   "prompt": "A warm podiatrist in a white lab coat talks naturally to camera with small natural head and hand movements."
+  },
+  "ext": "mp4"
+ },
+ {
+  "id": "dH2",
+  "model": "kling/ai-avatar-pro",
+  "input": {
+   "image_url": "file:gen/doc/key_dH2.jpg",
+   "audio_url": "file:gen/doc/dH2.wav",
+   "prompt": "A warm podiatrist in a white lab coat talks naturally to camera with small natural head and hand movements."
+  },
+  "ext": "mp4"
+ },
+ {
+  "id": "dH3",
+  "model": "kling/ai-avatar-pro",
+  "input": {
+   "image_url": "file:gen/doc/key_dH3.jpg",
+   "audio_url": "file:gen/doc/dH3.wav",
+   "prompt": "A warm podiatrist in a white lab coat talks naturally to camera with small natural head and hand movements."
+  },
+  "ext": "mp4"
+ }
+]

@@ -1,0 +1,4 @@
+[{"id": "v_hosp1", "kind": "video", "model": "veo3_lite", "first": "gen/stills/s_hosp.png", "duration": 8, "resolution": "720p",
+  "prompt": "A woman wearing light blue scrub pants steps into the frame and walks slowly across the speckled clinic floor wearing these exact clunky white velcro shoes. Camera low at floor level, steady, slight push in. Realistic phone footage, flat fluorescent light. The shoes stay identical, no logos, no text, no music."},
+ {"id": "v_hosp2", "kind": "video", "model": "veo3_lite", "first": "gen/stills/s_hosp.png", "duration": 8, "resolution": "720p",
+  "prompt": "Low static floor-level shot in a hospital hallway: an older woman's feet in these exact bulky white velcro orthopedic shoes shuffle slowly past the camera on the speckled linoleum. Realistic phone footage, flat fluorescent light. No logos, no text, no music."}]

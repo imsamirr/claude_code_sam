@@ -102,6 +102,10 @@ def doc_inpoint(s, takepos):
 def dur_of(p):
     return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)], capture_output=True, text=True).stdout or 0)
 
+def dims_of(p):
+    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(p)], capture_output=True, text=True).stdout.strip().split(",")
+    return int(r[0]), int(r[1])
+
 def site_strip(kind):
     """1080-wide strip of the live site captured today (gen/site). home = from the logo down (countdown bar left out); product = price block"""
     out = P / "build" / f"site_{kind}.png"
@@ -121,7 +125,7 @@ def render_shot(s, takepos, preview=False):
         elif s["src"] == "STICK": src, ss = EDL.STICKER["bg"], EDL.STICKER["bg_ss"]
         else: src, ss = s["src"], s["ss"]
         p = (P / src).resolve()
-    key = hashlib.md5(json.dumps(["v4", str(p), round(ss, 3), s["n"], o, preview, p.stat().st_mtime if p.exists() else 0], sort_keys=True).encode()).hexdigest()[:12]
+    key = hashlib.md5(json.dumps(["v5", str(p), round(ss, 3), s["n"], o, preview, p.stat().st_mtime if p.exists() else 0], sort_keys=True).encode()).hexdigest()[:12]
     out = SHOTS / f"{key}.mp4"
     if out.exists() and out.stat().st_size > 1000: return out
     enc = ["-an", "-c:v", "libx264", "-preset", "veryfast" if preview else "medium", "-crf", "20" if preview else "15", "-pix_fmt", "yuv420p", "-r", str(FPS), "-frames:v", str(s["n"]), str(out)]
@@ -137,7 +141,9 @@ def render_shot(s, takepos, preview=False):
         vf = ["trim=start_frame=2", "setpts=PTS-STARTPTS"] if not s["src"].startswith(("DOC:", "END")) else []
         vf += [f"setpts=PTS/{spd:.4f}"] if abs(spd - 1) > 1e-3 else []
         if o.get("hflip"): vf.append("hflip")
-        vf += [f"scale={round(W * z)}:{round(H * z)}:force_original_aspect_ratio=increase", f"crop={W}:{H}:(iw-{W})*{fx}:(ih-{H})*{fy}", f"fps={FPS}", "setsar=1"]
+        sw, sh = dims_of(p); grow = max(W * z / sw, H * z / sh)          # resolution gate (SKILL.md step 8): Lanczos + unsharp on enlarged shots
+        vf += [f"scale={round(W * z)}:{round(H * z)}:force_original_aspect_ratio=increase:flags=lanczos+accurate_rnd+full_chroma_int", f"crop={W}:{H}:(iw-{W})*{fx}:(ih-{H})*{fy}", f"fps={FPS}", "setsar=1"]
+        if grow > 1.05: vf.append(f"unsharp=5:5:{0.45 if grow < 1.3 else 0.7 if grow < 1.7 else 0.85}:5:5:0.0")
         if o.get("gray"): vf.append("hue=s=0.25,eq=brightness=-0.04")
         if s["src"] == "STICK": vf.append("gblur=sigma=18,eq=brightness=-0.12")
         vf.append("tpad=stop_mode=clone:stop_duration=3")
@@ -153,6 +159,7 @@ def eff_spd(s):
     avail = dur_of(P / s["src"]) - s["ss"] - 0.05; d = s["n"] / FPS
     return max(0.6, avail / d) if avail / spd < d else spd
 
+CAPAUTO = {}
 CAP = dict(size=84, padx=28, pady=12, rad=24, maxw=920)          # v2 (user 2026-12-15 "make the text bigger"): 66 -> 84 px
 _D = ImageDraw.Draw(Image.new("RGB", (1, 1)))
 STOP = {"a", "an", "the", "and", "or", "on", "in", "at", "to", "for", "of", "by", "with", "my", "your", "their", "our", "those", "these", "that", "as", "is", "was", "are", "be", "not", "do", "you", "they", "i", "so", "but", "from", "than", "which", "where", "how", "what", "can", "will", "have", "had", "get", "right", "every", "under", "over", "just", "it's", "its", "you've", "you're", "i'm", "i'll", "there", "this"}
@@ -267,6 +274,15 @@ def mark_img(kind, r):
         for col, w in (((255, 255, 255, 255), 64), ((40, 190, 70, 255), 44)): d.line(pts, fill=col, width=w, joint="curve")
     return np.asarray(im, np.float32)
 
+def badge_img(top, big):
+    """small calendar tile drawn over b-roll (v2: the full-screen calendar card was replaced by b-roll, user 2026-12-21)"""
+    w, h = 300, 330; im = Image.new("RGBA", (w + 30, h + 30), (0, 0, 0, 0)); sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((18, 24, w + 18, h + 24), 34, fill=(0, 0, 0, 120)); im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(10)))
+    d = ImageDraw.Draw(im); d.rounded_rectangle((10, 10, w + 10, h + 10), 34, fill=(255, 255, 255, 255)); d.rounded_rectangle((10, 10, w + 10, 120), 34, fill=(205, 22, 34, 255)); d.rectangle((10, 80, w + 10, 120), fill=(205, 22, 34, 255))
+    f1, f2 = ImageFont.truetype(HEAVY, 64), ImageFont.truetype(HEAVY, 170)
+    d.text((10 + (w - _D.textlength(top, font=f1)) / 2, 24), top, font=f1, fill="white"); d.text((10 + (w - _D.textlength(big, font=f2)) / 2, 118), big, font=f2, fill=(30, 30, 30))
+    return np.asarray(im, np.float32)
+
 def blend(frame, layer, x, y, alpha=1.0):
     h, w = layer.shape[:2]; x0, y0 = max(0, x), max(0, y); x1, y1 = min(W, x + w), min(H, y + h)
     if x1 <= x0 or y1 <= y0: return
@@ -326,10 +342,12 @@ def main():
     dec = subprocess.Popen(["ffmpeg", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
     scale = ["-vf", "scale=540:960"] if preview else []
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", str(mix), *scale,
-                            "-c:v", "libx264", "-preset", "veryfast" if preview else "slow", "-crf", "24" if preview else "17", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)], stdin=subprocess.PIPE)
+                            "-c:v", "libx264", "-preset", "veryfast" if preview else "slow", "-crf", "24" if preview else "15", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)], stdin=subprocess.PIPE)
     SH, SB_, SR_ = sticker_layers()
     stick = next((x for x in shots if x["src"] == "STICK"), None)
     logos = json.load(open(P / "build" / "logo_tracks.json")) if (P / "build" / "logo_tracks.json").exists() else {}
+    global CAPAUTO
+    CAPAUTO = json.load(open(P / "build" / "cap_auto.json")) if (P / "build" / "cap_auto.json").exists() else {}
     nframes = shots[-1]["f1"]; hook_end = next(s["f0"] for s in shots if s["sec"] == "P1"); cache = {}
     HL = EDL.HEADLINE.get(hook); spdc = {}
     def img(key, fn):
@@ -353,6 +371,11 @@ def main():
             a = (1 - lt * FPS / 8) * 0.8; fr = (fr.astype(np.float32) * (1 - a) + np.array([255, 244, 225]) * a).astype(np.uint8)
         if o.get("zoomblur") and lt < 4 / FPS:
             fr = np.array(Image.fromarray(fr).filter(ImageFilter.GaussianBlur(10 * (1 - lt * FPS / 4))))
+        bd = o.get("badge")
+        if bd and lt >= bd.get("at", 0):
+            im = img(("bd", bd["top"], bd["big"]), lambda: badge_img(bd["top"], bd["big"])); k = min(1.0, (lt - bd.get("at", 0)) / 0.2); sc = 1.25 - 0.25 * k
+            im2 = np.asarray(Image.fromarray(im.astype(np.uint8)).resize((int(im.shape[1] * sc), int(im.shape[0] * sc)), Image.LANCZOS), np.float32)
+            blend(fr, im2, bd.get("x", 540) - im2.shape[1] // 2, bd.get("y", 760) - im2.shape[0] // 2, alpha=k)
         mk = o.get("mark")
         if mk and lt >= mk.get("at", 0) and s["src"] not in ("END", "STICK"):
             im = img(("mk", mk["kind"], mk["r"]), lambda: mark_img(mk["kind"], mk["r"])); k = min(1.0, (lt - mk.get("at", 0)) / 0.12)
@@ -383,7 +406,7 @@ def main():
                 for c in caps:
                     if stick and stick["t"] - 0.06 <= c["s"] < stick["t"] + stick["n"] / FPS - 0.06: continue
                     if c["t0"] <= t < c["t1"] and c["s"] < end_t - 0.05:
-                        im = img(("cap", c["text"]), lambda: cap_image(c["text"])); cy = o.get("cap_y", 520 if o.get("cap") == "top" else 1360)
+                        im = img(("cap", c["text"]), lambda: cap_image(c["text"])); cy = o.get("cap_y", 520 if o.get("cap") == "top" else CAPAUTO.get(s["anchor"] + "|" + s["src"], 1360))
                         blend(fr, im, (W - im.shape[1]) // 2, cy - im.shape[0] // 2); break
         enc.stdin.write(fr.tobytes())
     enc.stdin.close(); enc.wait(); dec.wait()

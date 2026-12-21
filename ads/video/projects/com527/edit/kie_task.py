@@ -8,7 +8,7 @@ logf = f"{out}/_log.json"; log = json.load(open(logf)) if os.path.exists(logf) e
 def pub(v):
     if isinstance(v, str) and v.startswith("file:"):
         p = v[5:]; key = f"{p}|{os.path.getsize(p)}|{int(os.path.getmtime(p))}"
-        if key not in log.setdefault("_up", {}): log["_up"][key] = kie.upload(p, "comfortwear/com511")
+        if key not in log.setdefault("_up", {}): log["_up"][key] = kie.upload(p, "comfortwear/com527")
         return log["_up"][key]
     if isinstance(v, list): return [pub(x) for x in v]
     return v
