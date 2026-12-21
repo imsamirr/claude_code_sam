@@ -1,0 +1,264 @@
+# Weekly Health Ad Inspo — week-2026-12-21
+
+**Board:** "Weekly Health Ad Inspo" **does not exist** in Atria, so no board was used or created. The ads are saved with tags only. To see them, filter Saved ads by the tag **`week-2026-12-21`** (all weeks: `weekly-health-inspo`).
+
+## Counts
+- **80 ads filed** from **64 distinct brands** (max 2 per brand; creator/persona pages counted as the brand)
+- **TOFU 50 · MOFU 30**
+- Window: launched 2026-11-06 to 2026-12-17, active, video, English, rising, top 30% of the advertiser's own pool, advertisers with 1,000+ ads all-time. 283 ads from earlier weeks were skipped.
+- Dropped at the filter stage: offer-led hooks (Frido "54% off", Bettervits gift offer, many BOGO/% titles), Hindi/Spanish audio (Whole-Leaf, Curapod, GoBiotix), beauty leads (hair/skin collagen, lip-mask mouth tape, red light for skin), pet, and advertisers under 1,000 ads (e.g. Spacer Mobility, Orthora, Venalia, LES Labs, Fountain Life, AZO).
+
+## This week's patterns (Atria has no spend data, so "working" means the brand keeps pushing more impressions to it)
+1. **"It's not X, it's Y" reframes lead TOFU.** Examples: belly fat is cortisol, not your diet (IM8, SPNutrition, MoonBrew, Absorption: "it's not you, it's your hormones"). Hip pain is a worn tendon, not arthritis or age (Halsten ×2, Novabottle: "NOT wear and tear"). Stiff knees are a collagen crisis, not age (NativePath). The shoulder-blade knot starts in the neck (Artuvate). Orthotics never fix plantar fasciitis (Vibit).
+2. **Menopause/perimenopause is the biggest rising category (~17 ads).** Two lanes: (a) joint pain blamed on estrogen loss (Halsten, Osteva naming "Menopause Musculoskeletal Syndrome", Elavate, WarriorBabe); (b) peri awareness and care (Flo ×2, Midi, Qualia ×2, Ritual ×2, Mira, Bloomin, creatine for peri brain fog from Create). Many validate women who were dismissed: "Doctor Bingo" parodies the brush-off, "I wasn't losing it."
+3. **Cortisol and magnesium for men is new and climbing fast.** The "75% of men are missing this mineral", "it's not beer, it's stress" and Walmart shop-along cuts from SPNutrition climbed 109 and 215 places. IM8, Wholier, Wellbeing and 8hours sell the "wired but tired" angle.
+4. **Exact-moment and exact-sensation callouts.** "Legs swollen by 5 p.m." (Viasox), "foggy by 10am, dragging by 3pm" (Create), "waking at 3am" (Ritual MD), "legs crawling at night" (Neuropathy Guy), "pull, burn, electric jolt down your leg" (SmoothSpine), "rub your wrists after opening a jar" (NovaaLab), "press two fingers into your hip" (Halsten).
+5. **Expert voices and persona pages everywhere, with scripts copied across brands.** Doctor, PT, vein-nurse and podiatrist characters front most long ads. Metabolae runs the same cinnamon caption across 6+ "doctor" pages. Noverly's natto runs across 3 persona pages. Halsten runs a community page plus creator pages. The Nerve Brand's caption is a near-verbatim copy of Mama Bear Oasis's ("Struggling with nerve pain and sleepless nights?…") with "unlike magnesium-only formulas" added. The butterfly-pillow concept appears at both FluffCo and Pain Free Aussies.
+6. **Length by funnel stage.** TOFU median about **115s**, and 23 of 50 run over 2 minutes. These are advertorial/VSL-style, often linking to a free video or listicle: HIKE 8 min, SPNutrition 7.6 min, Uplife 7.4 min, Noverly 7.3 min. MOFU median about **43s**, with 10 of 30 under 30s (Lemme 7s, Pendulum 7s, Flo 7s, Neuro 14s, Kineon 22s).
+7. **Formats on the rise.** 3D cartoon and claymation explainers: Artuvate's talking massage gun, Novabottle, Elavate, MoonBrew, Nerve Brand. Trybe-sourced creator whitelisting: Kineon, Cushion Lab, Everstride, TheraPexa, PROMIX (15+ creator cuts of one script), Rho. Humor and shock also appear: Goli's poop warning, PROMIX's "fat D1 linebacker", the SPNutrition bar skit.
+
+## Every filed ad (sorted by rank within each stage; rank = current position in the advertiser's own ad pool, or best position where no current rank exists)
+
+### TOFU (50)
+- **Senzio** — Top 2.8% · #15 of 533 · 247s — https://app.tryatria.com/ad/m2190260191573171
+  - Angle: "Fastest way to relieve plantar fasciitis at home" — real cause is nerve starvation, not the heel (gabapentin was masking it)
+  - Why it's working: Reframe/root-cause story vs meds; best rank #15 of 533 — Senzio's top PF script
+- **WarriorBabe - Fit Over 40** — Top 3.4% · #3 of 87 · 306s — https://app.tryatria.com/ad/m1168824325940654
+  - Angle: "Can two dumbbells and 15 min a day do what hours of cardio couldn't?" (women 40+ in menopause)
+  - Why it's working: Question hook + "metabolic memory" reframe; #3 of 87
+- **Dr. Cornelius Carter (Metabolae)** — Top 4.1% · #51 of 1,254 · 222s — https://app.tryatria.com/ad/m1182321870937106
+  - Angle: "Pops, as a cardiovascular researcher, rank these BP remedies 1-10"
+  - Why it's working: Kid-asks-expert ranking format (tier list) for blood pressure; best #51 of 1,254
+- **The Neuropathy Guy (The Nerve Brand)** — Top 4.1% · #16 of 391 · 45s — https://app.tryatria.com/ad/m2316596765789457
+  - Angle: "The 3 worst things you can do for burning, tingling feet"
+  - Why it's working: Mistakes listicle (education-first) for neuropathy; #16 of 391 (top 4%)
+- **OrthoFlexx** — Top 4.2% · #27 of 637 · 33s — https://app.tryatria.com/ad/m1135616882859401
+  - Angle: "How people with flat feet go from knee/hip/back pain to walking straight"
+  - Why it's working: Chain-of-pain education (feet→knees→back) + no-surgery/no $600 customs comparison; #27 of 637
+- **Together Through Menopause (Halsten)** — Top 5.7% · #41 of 725 · 263s — https://app.tryatria.com/ad/m1702681448145722
+  - Angle: "Press two fingers into the bony point of your hip" — it's tendon not arthritis (menopause estrogen)
+  - Why it's working: Interactive self-test hook + "it's not X it's Y" reframe for dismissed women 50+; #41 of 725
+- **The Absorption Company** — Top 5.9% · #21 of 356 · 68s — https://app.tryatria.com/ad/m2711629605936636
+  - Angle: "Energy and mood all over the place? It's not you, it's your hormones"
+  - Why it's working: Blame-shift reframe + absorption proof (6.2x), 68s; #21 of 356 (top 6%)
+- **Jadas Health and Wellness with Serene Herbs** — Top 6.4% · #71 of 1,117 · 29s — https://app.tryatria.com/ad/m1183109307550758
+  - Angle: Wellness-girl nighttime routine: 3 winter glow-up habits (gut reset slotted in)
+  - Why it's working: Routine/vlog native format, product as one habit; #71 of 1,117
+- **Fall Prevention Tips (HIKE Footwear page)** — Top 6.4% · #60 of 936 · 489s(8min) — https://app.tryatria.com/ad/m1752543236591080
+  - Angle: Doctor of PT: sciatica pain "starts at the ground" — shoes make therapy stick
+  - Why it's working: 18-yr PT expert opener, fall-prevention/caregiver angle for seniors; HIKE network page #60 of 936
+- **HIKE Footwear** — Top 6.5% · #108 of 1,671 · 135s — https://app.tryatria.com/ad/m1689312982692720
+  - Angle: "If a woman over 180 lbs wears barefoot shoes for 3 weeks, this is what happens"
+  - Why it's working: Exact-persona callout + watch-what-happens curiosity, 'stop blaming age'; #108 of 1,671
+- **Wellbeing Nutrition** — Top 6.9% · #18 of 260 · 60s — https://app.tryatria.com/ad/m1500727738208398
+  - Angle: "This is high cortisol, this is high cortisol…" visual list
+  - Why it's working: Rapid-fire pattern hook naming stress signs, then magnesium forms explained; #18 of 260 (top 7%)
+- **Hostage Tape** — Top 7.7% · #16 of 209 · 59s — https://app.tryatria.com/ad/m3066331903709197
+  - Angle: "Did you see this?" — star footballer says on a podcast he tapes his mouth shut (no sponsorship) → nasal-breathing education
+  - Why it's working: Celebrity/authority clip reaction format; #16 of 209
+- **Dr. Matthew Walker (Metabolae)** — Top 7.8% · #63 of 804 · 193s — https://app.tryatria.com/ad/m1709238773889671
+  - Angle: "In Germany, when a diabetic's A1C crosses 6.5, we ask a different question"
+  - Why it's working: Foreign-doctor authority + contrarian 'not the number' reframe; #63 of 804
+- **Mama Bear Oasis** — Top 8.0% · #149 of 1,862 · 110s — https://app.tryatria.com/ad/m1164630582595221
+  - Angle: "Struggling with nerve pain and sleepless nights?" → magnesium lotion before bed, links to blog advertorial
+  - Why it's working: 110s problem-first video sending to an article; climbed 208 places in 7 days to #149 of 1,862
+- **Synocell** — Top 8.2% · #22 of 268 · 218s — https://app.tryatria.com/ad/m2049416426495448
+  - Angle: "My dad was 3 weeks out from a double knee replacement. Then a stranger messaged me…"
+  - Why it's working: Caregiver story with curiosity cliffhanger; #22 of 268
+- **Jacob Nash (SPNutrition)** — Top 8.2% · #75 of 912 · 457s(7.6min) — https://app.tryatria.com/ad/m1673334484273307
+  - Angle: "Hey, can I buy you a drink?" — "it's not beer, it's stress" cortisol belly for men
+  - Why it's working: Bar-skit humor + reframe aimed at men; persona page; #75 of 912
+- **Jacob Nash (SPNutrition)** — Top 8.6% · #78 of 912 · 171s — https://app.tryatria.com/ad/m1661650505737490
+  - Angle: "Come with me to Walmart, I'll show you which magnesium to get if your belly's gone hard"
+  - Why it's working: Shop-along education (which form), "beer belly is cortisol" reframe; #78 of 912
+- **Mama Bear Oasis** — Top 9.1% · #169 of 1,862 · 119s — https://app.tryatria.com/ad/m1491569849580368
+  - Angle: "Low magnesium in your muscles shows up as cramps… in your nerves as burning feet…" — topical bypasses the gut
+  - Why it's working: Connect-the-dots education list hook, 119s explainer; climbed 212 places in 7 days to #169 of 1,862
+- **jameswholebody with 8hours** — Top 9.1% · #64 of 704 · 119s — https://app.tryatria.com/ad/m1170421502621412
+  - Angle: "I had no idea my sleep was costing me this much"
+  - Why it's working: Revelation hook for performance-minded men; #64 of 704
+- **Dosaze Sleep** — Top 9.1% · #50 of 548 · 102s — https://app.tryatria.com/ad/m1159231400188376
+  - Angle: "If you're a side sleeper and keep waking with neck/shoulder pain…"
+  - Why it's working: Sleeper-type callout + exact morning moment; #50 of 548
+- **Viasox** — Top 9.7% · #136 of 1,395 · 34s — https://app.tryatria.com/ad/m1496220328700762
+  - Angle: "If your legs are swollen by 5 p.m., you already know you need compression. You just hate wearing it"
+  - Why it's working: Exact-time callout + names the objection up front; #136 of 1,395
+- **Together Through Menopause (Halsten)** — Top 9.9% · #72 of 725 · 139s — https://app.tryatria.com/ad/m1154115200573567
+  - Angle: "Doctor Bingo": normal x-ray, 'just your age, a little arthritis'…
+  - Why it's working: Validates dismissed menopausal women by parodying doctor brush-offs; #72 of 725
+- **Synocell** — Top 10.1% · #27 of 268 · 241s — https://app.tryatria.com/ad/m1300344145641690
+  - Angle: "Best foods to stop bone-on-bone knee pain? Watch this."
+  - Why it's working: Food-list education hook that pivots to a doctor-developed "two-tap method"; #27 of 268
+- **Osteva** — Top 10.8% · #40 of 372 · 106s — https://app.tryatria.com/ad/m1763479475493143
+  - Angle: "Menopause ripped my body apart" — joint/tendon pain is tendinopathy, made for women our age
+  - Why it's working: Emotional first-person title + root-cause education; #40 of 372
+- **Logan Cuffari with PROMIX Nutrition** — Top 10.9% · #105 of 963 · 70s — https://app.tryatria.com/ad/m1159988843545668
+  - Angle: "Eat like an athlete but look like a fat D1 linebacker?" — it's your gut, not overeating
+  - Why it's working: Humor + "you're not fat, your gut is screaming" reframe; one of many creator cuts; #105 of 963
+- **riley.floapp with Flo For Perimenopause** — Top 11.1% · #96 of 866 · 7s — https://app.tryatria.com/ad/m1439925131554849
+  - Angle: Perimenopause symptom checklist (sleep, mood, itchy skin, hot flashes, period changes) → spot patterns
+  - Why it's working: 7s creator/app screen-record, question-list caption; creator partner page, climbed 108 places in a week to #96 of 866
+- **Heart & Soil** — Top 11.5% · #93 of 809 · 34s — https://app.tryatria.com/ad/m2658712244628021
+  - Angle: "3 years after my cancer diagnosis I had my port taken out…" joint recovery story
+  - Why it's working: Raw survivor story hook, product enters late; #93 of 809
+- **Goli** — Top 14.0% · #51 of 364 · 40s — https://app.tryatria.com/ad/m1522887753053206
+  - Angle: "If you don't want your poop to slide out like this, don't eat more than one a day"
+  - Why it's working: Shock/gross-out humor warning hook; #51 of 364
+- **Aeyla** — Top 15.8% · #34 of 215 · 138s — https://app.tryatria.com/ad/m1567036915483591
+  - Angle: "Three things you should be doing for better sleep"
+  - Why it's working: Tips listicle, product slotted as tip; osteopath/chiro-recommended; #34 of 215
+- **FluffCo** — Top 16.4% · #154 of 937 · 39s — https://app.tryatria.com/ad/m1933608177624363
+  - Angle: "Tell me I'm not the only one who spends half the night flipping my pillow"
+  - Why it's working: Relatable confession/'not the only one' UGC hook; #154 of 937
+- **Flo Health** — Top 16.7% · #182 of 1,087 · 29s — https://app.tryatria.com/ad/m29337710432565523
+  - Angle: "Sharing what I wish someone had told me when I was going through it" (perimenopause)
+  - Why it's working: Big-sister advice framing, app shown as the tool; #182 of 1,087
+- **My Soothe Lab** — Top 18.8% · #6 of 32 · 141s — https://app.tryatria.com/ad/m1192864236579462
+  - Angle: "Could L4-L5 or L5-S1 be causing your outer hip pain?"
+  - Why it's working: Hyper-specific anatomy question hook educates first; best #6 of 32
+- **Ashley Smith (Noverly)** — Top 20.0% · #161 of 806 · 439s(7min) — https://app.tryatria.com/ad/m2118890955430266
+  - Angle: Varicose veins → clot fear; nattokinase "restores clot clearing"
+  - Why it's working: Fear-based education from a persona page; #161 of 806
+- **Flytex** — Top 20.5% · #211 of 1,027 · 127s — https://app.tryatria.com/ad/m1813513503061052
+  - Angle: "Three signs your knee needs compression"
+  - Why it's working: Listicle self-diagnosis education, product second; best #211 of 1,027
+- **NativePath** — Top 20.7% · #140 of 677 · 128s — https://app.tryatria.com/ad/m1162993143172782
+  - Angle: "Before you blame your age for stiff knees" — it's a collagen crisis
+  - Why it's working: Stairs/chairs callout + "it's not your age" reframe; 365-day guarantee; #140 of 677
+- **IM8 Health** — Top 20.9% · #174 of 833 · 132s — https://app.tryatria.com/ad/m1474599457575596
+  - Angle: "It's not your diet, it's cortisol" — belly/back/arm weight; wired at 10am, drained at 3pm
+  - Why it's working: Reframe + exact-time energy callout; #174 of 833
+- **MoonBrew** — Top 21.4% · #12 of 56 · 70s — https://app.tryatria.com/ad/m3723590717819614
+  - Angle: "Most people think belly weight means eating too much…" — it's cortisol in menopause
+  - Why it's working: It's-not-X-it's-Y reframe; #12 of 56
+- **Robin Berzin MD with Ritual** — Top 21.5% · #44 of 205 · 81s — https://app.tryatria.com/ad/m4682334045371322
+  - Angle: MD asks "How do you know if you're in perimenopause?"
+  - Why it's working: Doctor-led question/education; #44 of 205
+- **Health & Science (Artuvate)** — Top 22.0% · #184 of 836 · 88s — https://app.tryatria.com/ad/m1161616599749178
+  - Angle: "Stop hitting her shoulder blade. You're nowhere near the problem"
+  - Why it's working: Corrective "you're doing it wrong" reframe — the knot is the neck; best #184 of 836
+- **Pain Free Aussies** — Top 22.7% · #27 of 119 · 33s — https://app.tryatria.com/ad/m1832834981100863
+  - Angle: "You keep adjusting your pillow because your neck still isn't getting support"
+  - Why it's working: Exact-moment nightly callout, butterfly pillow second; best #27 of 119
+- **Create Wellness** — Top 23.0% · #70 of 305 · 12s — https://app.tryatria.com/ad/m1529389082625133
+  - Angle: "Foggy by 10am and dragging by 3pm. Welcome to perimenopause." — creatine for women
+  - Why it's working: Exact-time callout + new-category education (creatine for peri women), 12s; climbed 159 places in a week to #70 of 305
+- **Qualia (Neurohacker)** — Top 23.1% · #24 of 104 · 50s — https://app.tryatria.com/ad/m1155890613822460
+  - Angle: "Be honest, I bet you feel shame, guilt and fear…" — it might be perimenopause
+  - Why it's working: Emotional validation hook naming hidden feelings; #24 of 104
+- **The Vibit** — Top 23.2% · #22 of 95 · 226s — https://app.tryatria.com/ad/m2278415643106297
+  - Angle: "Orthotics never fix this" — can you erase PF in 10 min at home?
+  - Why it's working: Question hook + myth-bust of orthotics, then PT-cost comparison; #22 of 95
+- **Mums Health Hacks (Elavate)** — Top 23.2% · #156 of 671 · 157s — https://app.tryatria.com/ad/m1705459594518432
+  - Angle: "You could have perfect cartilage and still feel that grinding" — menopause collagen collapse
+  - Why it's working: It's-not-X-it's-Y reframe for menopausal women; community page for Elavate; #156 of 671
+- **Ritual** — Top 24.4% · #50 of 205 · 11s — https://app.tryatria.com/ad/m1646739576654569
+  - Angle: "Welcome to Peridise" — playful branded name for perimenopause, hormone-free support
+  - Why it's working: 11s brand-wordplay spot reframing peri as a stage to own; climbed 96 places in a week to #50 of 205
+- **Qualia (Neurohacker)** — Top 25.0% · #26 of 104 · 37s — https://app.tryatria.com/ad/m1869558747527508
+  - Angle: "Can you hear me now?" — perimenopause isn't one thing glitching, it's the whole house
+  - Why it's working: Metaphor skit (bad signal) explaining symptoms; #26 of 104
+- **Total Relief Today (SmoothSpine)** — Top 27.6% · #40 of 145 · 245s — https://app.tryatria.com/ad/m2551063522041625
+  - Angle: Sciatica callout: "pull, burn, electric jolt from lower back down your leg"
+  - Why it's working: Exact-sensation callout, then avoid-surgery decompression; 90-day guarantee; #40 of 145
+- **Health & Science (Artuvate)** — Top 27.6% · #215 of 778 · 186s — https://app.tryatria.com/ad/m4223038731319884
+  - Angle: "Almost nobody with a knot between their shoulder blades ever gets told this"
+  - Why it's working: Secret-knowledge hook, education-first neck decompression; best #215 of 778
+- **Living with joint pain – Community (Novabottle)** — Top 28.4% · #95 of 334 · 127s — https://app.tryatria.com/ad/m1716395916680483
+  - Angle: "This is what's causing that recurring hip pain… deep ache after sitting"
+  - Why it's working: Exact-moment callout → tendon inflammation education → curcumin/boswellia; community page, best #95 of 334
+- **Wholier** — Top 29.3% · #196 of 670 · 29s — https://app.tryatria.com/ad/m2235614580721264
+  - Angle: "Everyone's tried ashwagandha, magnesium, melatonin — one herb at a time doesn't work"
+  - Why it's working: Failed-solutions callout then stack logic; best #196 of 670
+
+### MOFU (30)
+- **Milamend** — Top 2.4% · #1 of 41 · 22s — https://app.tryatria.com/ad/m1140657958718070
+  - Angle: "If you have PCOS, you already know… most supplements don't do enough" + "Recommended by 800+ clinicians"
+  - Why it's working: Condition callout + clinician social proof, 22s; brand's #1 ad (of 41), climbed 28 places over 30 days
+- **Senzio** — Top 4.6% · #55 of 1,186 · 25s — https://app.tryatria.com/ad/m4728899850763775
+  - Angle: Product intro: "Meet Miracle Balm" rub-on relief
+  - Why it's working: Straight product demo hook, comfort-seeker; 2nd Senzio title in a 1,186-ad pool held at #55
+- **Bon Charge** — Top 5.4% · #47 of 872 · 13s — https://app.tryatria.com/ad/m2343824993106932
+  - Angle: Demi half-body red light panel for muscle/joint pain, 660/850nm specs
+  - Why it's working: 13s product-in-use demo with spec proof; climbed 353 places in 2 weeks to #47 of 872, reach up ~35x in 7 days (UK)
+- **KineonLabs** — Top 6.0% · #9 of 150 · 22s — https://app.tryatria.com/ad/m1892673931735037
+  - Angle: "Recovery shouldn't stop at the surface" — wearable red light vs bulky panels
+  - Why it's working: 22s creator demo (Trybe-sourced UGC) of on-body use on knees/shoulders; climbed 171 places in a week to #9 of 150 (top 6%)
+- **Bloomin** — Top 6.7% · #1 of 15 · 89s — https://app.tryatria.com/ad/m1639467607323363
+  - Angle: Founder: "If you bought Bloomin on Amazon or TikTok Shop…" — most menopause gummies are a scam
+  - Why it's working: Founder warning/us-vs-them on knockoffs; #1 of 15 (newer advertiser)
+- **The Neuropathy Guy (The Nerve Brand)** — Top 9.5% · #37 of 391 · 42s(transcript) — https://app.tryatria.com/ad/m1188003827013413
+  - Angle: "I used to stretch my calves on the stairs at night because my legs wouldn't stop crawling"
+  - Why it's working: Night-time exact-moment testimonial with friend-referral proof, rub-on demo, 42s; #37 of 391
+- **Midi Health** — Top 9.7% · #41 of 424 · 81s — https://app.tryatria.com/ad/m1637834517547054
+  - Angle: "You wake up dripping in sweat in the middle of the night…" → Midi clinicians, insurance-covered
+  - Why it's working: Night-sweat exact moment + clinician authority; #41 of 424 (top 10%)
+- **Frido** — Top 10.3% · #218 of 2,126 · 16s — https://app.tryatria.com/ad/m2335072100622142
+  - Angle: Orthopedic contour pillow "designed by ergonomic expert"
+  - Why it's working: Product-demo, expert-designed; #218 of 2,126
+- **Fit with Jess Rose McDowell with IM8 Health** — Top 10.6% · #78 of 737 · 45s — https://app.tryatria.com/ad/m999648406548432
+  - Angle: "Things I can do taking IM8 that you can't with 16 capsules"
+  - Why it's working: Us-vs-them comparison skit for busy moms; best #78 of 737
+- **Kelley Mom with TheraPexa** — Top 11.8% · #172 of 1,454 · 54s — https://app.tryatria.com/ad/m1185255703914918
+  - Angle: "If you know somebody with neck & shoulder pain (probably everybody)…" kneading massager demo
+  - Why it's working: Gift/caregiver framing + 'kneads like real hands' demo; #172 of 1,454
+- **What Emily Loves with The Absorption Company** — Top 12.6% · #45 of 356 · 40s — https://app.tryatria.com/ad/m1464314402509809
+  - Angle: "My expectations were low, I'd taken berberine before…" — absorption is the difference
+  - Why it's working: Skeptic testimonial + bioavailability comparison; #45 of 356
+- **Walk Fulton** — Top 12.9% · #8 of 62 · 52s — https://app.tryatria.com/ad/m1689733245880727
+  - Angle: Podiatrist (TV-show doctor) walks through why heel cup + arch stop overpronation
+  - Why it's working: Expert-authority demo; #8 of 62
+- **Hostage Tape** — Top 12.9% · #27 of 209 · 33s — https://app.tryatria.com/ad/m1147771608032463
+  - Angle: Founder: "I spent 6 months on the adhesive" — mouth breathing is the root cause
+  - Why it's working: Founder behind-the-scenes quality story; #27 of 209
+- **Uplifeshop USA** — Top 12.9% · #26 of 201 · 443s(7min) — https://app.tryatria.com/ad/m1555826306374257
+  - Angle: "Wait, you've got bone-on-bone knees? Watch this video."
+  - Why it's working: Exact-condition callout into 3-in-1 massager demo; #26 of 201
+- **ErgoLab Malaysia** — Top 13.6% · #78 of 574 · 66s — https://app.tryatria.com/ad/m1981520852983561
+  - Angle: "I used to have a bump in my neck… slept on the floor 3 months" → pillow testimonial
+  - Why it's working: Before/after posture story, 66s; jumped 296 places in a week to #78 of 574 (top 14%)
+- **Drink Magna** — Top 13.8% · #52 of 378 · 45s — https://app.tryatria.com/ad/m4641292229419404
+  - Angle: Founders: "We started a hydration company called Magna" — 3x magnesium, zero sugar
+  - Why it's working: Founder-to-camera story + competitor comparison; #52 of 378
+- **Cushion Lab** — Top 14.5% · #8 of 55 · 69s — https://app.tryatria.com/ad/m1542095417730739
+  - Angle: "Did you hear that?" (neck crack) → pillow aligns spine overnight
+  - Why it's working: Sound-pattern-interrupt hook into product demo; #8 of 55
+- **Koanna** — Top 14.9% · #124 of 831 · 26s — https://app.tryatria.com/ad/m2481194642286402
+  - Angle: "€800 red light therapy panels?" — same at home for less
+  - Why it's working: Price-shock comparison; #124 of 831
+- **Musabela** — Top 15.2% · #5 of 33 · 57s — https://app.tryatria.com/ad/m5592259601000032
+  - Angle: "When my podiatrist told me to switch to orthopedic shoes…" testimonial
+  - Why it's working: First-person story borrowing doctor authority; #5 of 33 (top 15%)
+- **Madeline Devaux with Neuro** — Top 16.5% · #65 of 394 · 14s — https://app.tryatria.com/ad/m1692998452568761
+  - Angle: Creator taste-test: "so sour in the best way… natural caffeine"
+  - Why it's working: UGC taste/feel review, afternoon-slump use case; #65 of 394
+- **Mira Fertility** — Top 17.5% · #295 of 1,686 · 53s — https://app.tryatria.com/ad/m3480632118810528
+  - Angle: "I wasn't losing it — perimenopause at 38"; at-home hormone test gives data
+  - Why it's working: Dismissed-by-doctor validation + data-as-proof testimonial; #295 of 1,686
+- **Dear Apothecary** — Top 18.5% · #70 of 378 · 26s — https://app.tryatria.com/ad/m1149893031222180
+  - Angle: Dual-source berberine 1,200mg, lab-tested
+  - Why it's working: Spec-first, trust/testing proof; #70 of 378
+- **The Longevity Store** — Top 20.9% · #169 of 807 · 86s — https://app.tryatria.com/ad/m2386640908819626
+  - Angle: "Everyone thinks she is 32" → 4-stage results timeline, replace the supplement tubs
+  - Why it's working: Social-proof curiosity + staged-results story + 'one scoop replaces 10' comparison; #169 of 807
+- **La Cocina De Sylvia with ColonBroom** — Top 21.0% · #74 of 353 · 35s — https://app.tryatria.com/ad/m2196349937936759
+  - Angle: "Five things make ColonBroom GLP-1 Booster different"
+  - Why it's working: Creator 5-reasons comparison vs injections; #74 of 353
+- **pamelareneeo with Everstride** — Top 22.4% · #140 of 624 · 56s — https://app.tryatria.com/ad/m2614006475763852
+  - Angle: "My doctor recommended compression socks for my swelling" — these don't dig in
+  - Why it's working: Doctor-sent testimonial solving the comfort objection; #140 of 624
+- **NovaaLab** — Top 24.2% · #83 of 343 · 44s — https://app.tryatria.com/ad/m1611554053458239
+  - Angle: "The one thing I added to my routine that actually made a difference" (red light)
+  - Why it's working: Creator testimonial, routine-add framing; best #83 of 343
+- **Pendulum Life** — Top 24.2% · #72 of 297 · 7s — https://app.tryatria.com/ad/m4693167147599446
+  - Angle: Customer quote: "bloating less and going more regular. Happy gut :)"
+  - Why it's working: 7s review-quote video, poop-focused landing page; climbed 124 places in a week to #72 of 297
+- **Dr. Jordan Burns with Rho Nutrition** — Top 25.3% · #317 of 1,252 · 35s — https://app.tryatria.com/ad/m1935843830915417
+  - Angle: Doctor (Dr. Jordan Burns) on what to add if you already take collagen
+  - Why it's working: Expert creator page; targets existing supplement users (upgrade, not convert); #317 of 1,252
+- **My Soothe Lab** — Top 27.6% · #8 of 29 · 78s — https://app.tryatria.com/ad/m1226786983187979
+  - Angle: "What happens when you use this 3-in-1 back massager daily for 2 weeks"
+  - Why it's working: Watch-what-happens demo + stat stack (94% relief); #8 of 29
+- **Lemme** — Top 28.8% · #346 of 1,201 · 7s — https://app.tryatria.com/ad/m1318958167678550
+  - Angle: "Meet Lemme Debloat" — comfortable after holiday meals
+  - Why it's working: 7s studio product spot sending to an advertorial page; climbed 95 places in a week to #346 of 1,201
