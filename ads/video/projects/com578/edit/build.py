@@ -26,7 +26,7 @@ SRATE = 48000
 HOOK = {"A": ("PODÓLOGA CALIFICA LOS ZAPATOS MÁS SEGUROS PARA ADULTOS MAYORES", None),
         "B": ("PODÓLOGA: LOS PEORES ZAPATOS PARA MUJERES MAYORES DE 60", "HB"),
         "C": ("PODÓLOGA: ZAPATOS QUE EMPEORAN TU FASCITIS PLANTAR", "HC")}
-CENSOR = {"mS": "Skech*rs GoWalk", "mH": "H0ka Bondi", "mN": "New Bal*nce", "mB": "Bro0ks", "mV": "Vion1c", "mO": "Orth0feet"}  # brief rule 8 (COM55's spellings)
+CENSOR = {"mS": "Skechers GoWalk", "mH": "Hoka Bondi", "mN": "New Balance", "mB": "Brooks", "mV": "Vionic", "mO": "OrthoFeet"}  # correct names: ledger floor beats the brief's look-alike spellings (house_style precedence 2, 2026-12-21)
 SCORE = {"Dos de diez.": "2/10", "Tres de diez.": "3/10", "Cuatro de diez.": "4/10", "Diez de diez.": "10/10"}
 RIVALS = ["S", "H", "N", "B", "V", "O"]
 CUT = {"S": "sk", "H": "hoka", "N": "nb", "B": "brooks", "V": "vionic", "O": "ortho"}
@@ -107,7 +107,7 @@ def blend(fr, layer, x, y, alpha=1.0):
     l = layer[y0 - y:y1 - y, x0 - x:x1 - x]; a = l[..., 3:4].astype(np.float32) / 255.0 * alpha
     fr[y0:y1, x0:x1] = (fr[y0:y1, x0:x1].astype(np.float32) * (1 - a) + l[..., :3] * a).astype(np.uint8)
 
-def caption_layer(text, size=52, maxw=760):
+def caption_layer(text, size=84, maxw=940):   # ledger floor >= 83 px (house_style precedence 2); COM55 itself is 52 px
     """COM55's caption: white, no box, soft dark shadow, centred, wraps to two lines when long"""
     f = font(CAPF, size); words = text.split(); lines = [text]
     wd = lambda s: f.getbbox(s)[2] - f.getbbox(s)[0]
@@ -271,22 +271,25 @@ def endcard(fr, lt):
     def flat(x0, y0, x1, y1, feather=0):
         """inpaint only the old letters (navy/blue strokes) on COM55's soft card ground, so no block shows"""
         reg = np.ascontiguousarray(fr[y0:y1, x0:x1]); a = reg.astype(int)
-        m = ((a[..., 2] > a[..., 0] + 18) & (a.mean(2) < 215)).astype(np.uint8) * 255
+        m = ((a[..., 2] > a[..., 0] + (18 if lt >= 0.66 else 11)) & (a.mean(2) < (215 if lt >= 0.66 else 230))).astype(np.uint8) * 255   # looser while the headline fades in
         m = cv2.dilate(m, np.ones((17, 17), np.uint8))
         sm = cv2.resize(reg, None, fx=0.5, fy=0.5, interpolation=cv2.INTER_AREA); mm = cv2.resize(m, (sm.shape[1], sm.shape[0]), interpolation=cv2.INTER_NEAREST)
         ip = cv2.resize(cv2.inpaint(sm, mm, 9, cv2.INPAINT_TELEA), (reg.shape[1], reg.shape[0]), interpolation=cv2.INTER_CUBIC)
         k = cv2.GaussianBlur(m.astype(np.float32) / 255, (0, 0), 3)[..., None]
         fr[y0:y1, x0:x1] = (reg * (1 - k) + ip * k).astype(np.uint8)
     if lt >= 0.50:
-        flat(95, 228, 990, 529)
+        flat(20, 228, 1060, 529)
         for i, l in enumerate(("APROVECHA", "LOS DESCUENTOS")):      # COM55's headline: condensed navy caps, cap height ~100 px, lines at 270 and 400
             ff = font(COND, HEADSZ)
             while ff.getbbox(l)[2] - ff.getbbox(l)[0] > 860: ff = font(COND, ff.size - 4)
             bb = ff.getbbox(l); lay = Image.new("RGBA", (bb[2] - bb[0] + 20, bb[3] - bb[1] + 20)); ImageDraw.Draw(lay).text((10 - bb[0], 10 - bb[1]), l, font=ff, fill=(16, 28, 92))
             blend(fr, np.asarray(lay), (W - lay.width) // 2, 262 + i * 128)
+    if lt >= 0.50:                                                    # COM55's banner zooms in from small (~0.55-0.77 s): ours follows the same curve
+        b = layers("ban", lambda: box_layer(["60% DE DESCUENTO"], 96, fg=(255, 255, 255), bg=(14, 26, 94), padx=40, pady=10, rad=22, fnt=BLACK, maxw=954, minw=954, minh=130, shadow=False))
+        k = min(1.0, max(0.2, 0.2 + 0.8 * (lt - 0.55) / 0.22))
+        if k >= 1.0: blend(fr, b, 68 - 8, 535 - 8)
+        else: bs = scaled(b, k); blend(fr, bs, 545 - bs.shape[1] // 2, 600 - bs.shape[0] // 2)
     if lt >= 0.70:
-        b = box_layer(["60% DE DESCUENTO"], 96, fg=(255, 255, 255), bg=(14, 26, 94), padx=40, pady=10, rad=22, fnt=BLACK, maxw=954, minw=954, minh=130, shadow=False)
-        blend(fr, b, 68 - 8, 535 - 8)
         s = layers("sealE", lambda: seal(178)); blend(fr, s, 245 - s.shape[1] // 2, 915 - s.shape[0] // 2)
     if lt >= 0.92:
         flat(505, 1745, 1040, 1850)
@@ -307,6 +310,8 @@ def layers(k, fn):
 
 # ---------------------------------------------------------------- body render
 MAXSLOW = 1.4
+# caption height per b-roll shot (COM55 source in-point): the subject fills the caption band on these four, so the caption moves off it
+CAPY = {43.50: 560, 52.17: 1060, 57.37: 1580, 68.00: 1580}
 def src_time(sh, lt):
     """a shot slower than 1.4x would read as slow motion: it plays at 1/1.25 speed and bounces (ping-pong) inside its own frames"""
     if sh["factor"] <= MAXSLOW: return sh["src0"] + lt / sh["factor"]
@@ -334,19 +339,12 @@ def body_frame(n, T, shots, caps, V, lines, cache):
         fr = clean_band(fr, int(round(st * FPS)))
         if 69.47 <= sh["src0"] < 72.63:                                # the 45-day seal -> StefanBrain's 30-day seal, same place, same scale-in
             k = min(1.0, (st - 69.47) / 0.25); s = scaled(layers("sealC", lambda: seal(172)), 1.4 - 0.4 * k); blend(fr, s, 208 - s.shape[1] // 2, 258 - s.shape[0] // 2)
-        # offer badges named in the brief (part 8), on the offer shots
-        p8b = lines["P8b"]; wb = WD["P8b"]
-        if p8b + wb[3][1] - 0.05 <= t < lines["P8c"]:
-            i = int((t - p8b - wb[3][1]) * FPS); s1 = layers("off", lambda: box_layer(["60% DE DESCUENTO"], 92, fg=(255, 255, 255), bg=(214, 32, 39), padx=40, pady=14, rad=28))
-            sc = 1.5 - 0.5 * min(1.0, i / 8); blend(fr, scaled(s1, sc), (W - int(s1.shape[1] * sc)) // 2, 980 - int((sc - 1) * 50))
-            if t >= p8b + wb[6][1] - 0.05:
-                s2 = layers("ship2", lambda: box_layer(["ENVÍO GRATIS"], 64, fg=(14, 32, 76), bg=(255, 255, 255), padx=32, pady=12, rad=22)); blend(fr, s2, (W - s2.shape[1]) // 2, 1130)
-            if t >= p8b + wb[10][1] - 0.05:
-                s3 = layers("hsa", lambda: box_layer(["ELEGIBLE HSA / FSA"], 64, fg=(255, 255, 255), bg=(18, 92, 196), padx=32, pady=12, rad=22)); blend(fr, s3, (W - s3.shape[1]) // 2, 1225)
+        # (v1 had the brief's 60% / ENVÍO GRATIS / HSA badges here; removed 2026-12-21: COM55 has no offer badges, house_style precedence 3 > brief)
     if not (sh and sh.get("end")):
         cur = [c for c in caps if c[0] <= t < c[1]]
         if cur:
-            l = layers("cap:" + cur[-1][2], lambda: caption_layer(cur[-1][2])); blend(fr, l, (W - l.shape[1]) // 2, 1385 - l.shape[0] // 2)
+            cy = CAPY.get(sh["src0"], 1385) if sh else 1385
+            l = layers("cap:" + cur[-1][2], lambda: caption_layer(cur[-1][2])); blend(fr, l, (W - l.shape[1]) // 2, cy - l.shape[0] // 2)
     return fr
 
 def encoder(path, preview):
@@ -385,7 +383,7 @@ def opener_frame(h, n, cache):
             fr[y:y + hh, x:x + w] = (fr[y:y + hh, x:x + w] * (1 - m2) + small * m2).astype(np.uint8)
         else:
             idx = WHIP0 + (n - nl); fr = REFF[idx].copy()
-    if idx < WHIP0: blend(fr, sup, (W - sup.shape[1]) // 2, 380)
+    if idx < 77: blend(fr, sup, (W - sup.shape[1]) // 2, 380)   # COM55 frames 0-76 carry the English title (75-76 inside the whip)
     return fr
 
 def render_opener(h, preview=False, still=None):

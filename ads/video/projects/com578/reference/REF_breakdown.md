@@ -25,10 +25,19 @@ Why it wins: one expert, one simple device (a scorecard), the rival brands the v
 - Captions: small white sentence case, light shadow, about y 1400, one phrase each. We keep the system, at our 86 px floor, with outline (ledger).
 - Pacing (scripts measured by frame diff): the rating section is one take with cut-out swaps every ~5.5 s; b-roll shots 1.2-4 s.
 
-## Quality bar for COM562
-- Her face, voice and clinic exactly as COM55; new lines re-mouthed on her own takes (volcengine), not a new avatar.
-- Rival shoes big and sharp at 65-70 % width, real logos except Skechers (user, 2026-12-14 and again 2026-12-17).
+## Quality bar for COM578 (Spanish version of COM55)
+- COM55's own picture, shots, order and edit; only the voice, the text and her mouth change (spanish-ads standard).
+- Her face, clinic and framing exactly as COM55; every Spanish line re-mouthed on her own takes (volcengine), not a new avatar.
+- Rival shoes big and sharp at 65-70 % width, real logos except Skechers; captions at the ledger floor (>= 83 px) with correct brand spellings (precedence 2 in house_style.md beats the brief's look-alike spellings and COM55's 52 px captions).
+- No English left in the picture and no visible patch where it was removed.
+
+## Format gate and Atria bar (2026-12-21)
+- Reference style: scorecard (presenter + one big rival shoe per item, score caption from its first word), then mini-VSL b-roll for the features, then proof/offer shots and an end card. Elements used: presenter take, rival cut-outs, single-line white captions, $200 tag, gold guarantee seal, end card. Not used: cards in the body, site captures, top captions, accents/whips beyond COM55's own whip into the first rival.
+- Atria bar: COM55 is itself the account's top spender of this style (WearOrtho, ad 120249091946750335: $3,786 in the last 7 days on 2026-12-20). Its numbers: median shot 1.4 s in the b-roll (43.5-72.6 s), b-roll share of the body 46 %, captions white, no box, ~52 px at y 1385 (ours: 83 px at the same y, the floor).
+
+## Old note (COM562, same ad)
 - Opener matches COM55's camera type and intensity (same studio key, same pointing take); the hook card text is bigger than COM55's (ledger floor).
 
 ## Hook check against COM55's first 3 s (house_style 2026-12-14)
-- H1/H2/H3: same camera type (keyed presenter pointing up over a blurred product, studio), same intensity, same persona; only the background shoe colourway/angle and the condition word change. The first score lands at 2.6 s (COM55: 2.6 s).
+- COM562 H1/H2/H3: same camera type (keyed presenter pointing up over a blurred product, studio), same intensity, same persona; only the background shoe colourway/angle and the condition word change. The first score lands at 2.6 s (COM55: 2.6 s).
+- COM578 A/B/C: COM55's own opener frames (A as is; B and C her pointing take re-mouthed to the spoken hook), same super box and place; the first rival name lands at 2.8 s (A), 4.8 s (B), 6.1 s (C).
