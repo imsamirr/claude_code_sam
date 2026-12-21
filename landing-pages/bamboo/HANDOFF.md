@@ -55,9 +55,12 @@ images; I don't want the material to just look like satin".
 - Product media was replaced in place with `fileUpdate` (same ids, names, order and variant links), from commit
   `ddbdf8b`. CDN files were checked against the renders.
 - Before/after: `images/preview-before-after-r2-r3.jpg`.
-- References: the Ecoy PDP gallery. Cozy Earth's site (cozyearth.com) and Atria's image CDN (cdn.tryatria.com) are blocked
-  in this cloud environment, so Cozy Earth's images were not viewed. The Cozy Earth sheet ads found in Atria (advertiser
-  `m123039741087725`, e.g. "Dreamy Bedding, Now In New Hues") are the ones to compare once a host is allowed.
+- References: Ecoy's PDP gallery, and Cozy Earth's Bamboo Sheet Set gallery (viewed after cozyearth.com and
+  cdn.tryatria.com were allowed on the environment). What Cozy Earth does:
+  - grey-background stack and folded-piece silos;
+  - warm, muted, tonal bedrooms shot low and side-on, with the flat sheet hanging over the bed edge;
+  - macro "detail" crops with a soft but clear sheen, glossier than Ecoy's.
+  Round 3 sits nearer Ecoy (soft, low lustre), as the owner asked. We don't have a side-on bed-edge drape shot yet.
 - Copy note: the pillowcase callout still says "Silky, pre-washed sateen" (StefanBrain's). If the owner wants the
   wording to move away from "silky" too, send it back to StefanBrain.
 
