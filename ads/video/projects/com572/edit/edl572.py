@@ -76,7 +76,7 @@ SHOTS = {
         ("and keeping up", A + "lib/09_Lifestyle/Larissa_Mom_Playing with kids at park 01.mov", 2.0, {}),   # replaces COM483's couple in a Minnie-print shirt (no Disney characters)
         ("from morning rope", TT + "queue/jerendelle_7465488428730404142.mp4", 45.2, {"keep": True, "dt": -0.2}),
         ("to the evening", TT + "night/emilyyyrosess_7673278261719338271.mp4", 130.75, {"keep": True, "dt": 0.1}),
-        ("with your feet", TT + "tired/plussizeparkhoppers_7243945406613228842.mp4", 4.9, {"crop": (0.16, 0.0, 0.66, 0.66)}),
+        ("with your feet", HEATHER + "foot pain.mov", 8.0, {}),                                         # replaces COM483's black-framed inset shot (v2 quality pass)
         ("for twelve hours", TT + "park/disneyforfoodies_7354121301021314346.mp4", 36.0, {})],   # replaces the ears-silhouette sunset shot
  "P2": [(0, S("7651370283030383903"), 14.0, {}),
         ("to see what", S("7525309732953820447", " (1)"), 0.2, {})],
