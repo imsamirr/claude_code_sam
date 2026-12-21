@@ -23,7 +23,7 @@
 - `overlay.py KIND IN OUT`: adds StefanBrain's callouts (`copy/callouts.json`) in Fraunces/Outfit.
 - Bases:
   - main: real Reef Teal studio photo (`images/bases/base-room-reef-teal.jpg`);
-  - close-up: real Merlot macro;
+  - close-up: real Merlot macro (rounds 1-2), generated matte teal macro (round 3);
   - folded, fitted and pillowcase: generated teal bases.
 
 ### Theme changes (draft theme)
@@ -40,6 +40,26 @@
   - materials eyebrow "VISCOSE MADE FROM BAMBOO";
   - acc-2 first sentence fixed.
 - All copy is StefanBrain's: `copy/01-stefanbrain-pdp-images-fabric.md`.
+
+### Round 3 of the Solid images (2026-12-21, owner feedback)
+Feedback: closer, slightly brighter, more comfortable and "cooling", then "look at Ecoy's and Cozy Earth's product
+images; I don't want the material to just look like satin".
+- `tools/rebuild.py` renders all 125 (`rebuild.py SCRATCH OUTDIR`). Round 2 had added a glossy sheen; round 3 removes it:
+  - fold highlights are flattened so the fabric has a soft, low lustre (`--matte`, default 0.7);
+  - a very fine grain gives a brushed, peach-skin surface (`--grain`, default 0.35);
+  - the room is a touch brighter and cooler (`--airy`);
+  - closer crops and the brighter colours from round 2 are kept;
+  - on pale colours the dark headboard slot between the back pillows is lifted a little.
+- New close-up base: a generated matte teal macro (StefanBrain image session `pdp-image-bases`,
+  `images/bases/base-closeup-matte-teal.jpg`). It replaces the satin-drape Merlot macro, which looked like liquid satin.
+- Product media was replaced in place with `fileUpdate` (same ids, names, order and variant links), from commit
+  `ddbdf8b`. CDN files were checked against the renders.
+- Before/after: `images/preview-before-after-r2-r3.jpg`.
+- References: the Ecoy PDP gallery. Cozy Earth's site (cozyearth.com) and Atria's image CDN (cdn.tryatria.com) are blocked
+  in this cloud environment, so Cozy Earth's images were not viewed. The Cozy Earth sheet ads found in Atria (advertiser
+  `m123039741087725`, e.g. "Dreamy Bedding, Now In New Hues") are the ones to compare once a host is allowed.
+- Copy note: the pillowcase callout still says "Silky, pre-washed sateen" (StefanBrain's). If the owner wants the
+  wording to move away from "silky" too, send it back to StefanBrain.
 
 ### Not verified
 - The storefront page couldn't be screenshotted: the product is a draft, so it returns a 404.
