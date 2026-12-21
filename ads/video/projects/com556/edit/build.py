@@ -167,9 +167,12 @@ def cap_image(text, green=()):
             x += _D.textlength(t + " ", font=f)
     return np.asarray(im, np.float32)
 
-def hook_lines_image(lines, size=84):
-    """parent's hook system, lines exactly as StefanBrain broke them: black heavy caps on a plain white box at the top"""
-    f = ImageFont.truetype(FONT, size); asc, de = f.getmetrics(); lh = asc + de - 8
+def hook_lines_image(lines, size=80, maxw=1040):
+    """parent's hook system, StefanBrain's words exactly: black heavy caps on a plain white box at the top.
+    Keeps SB's line breaks when they fit the frame at the floor size (>=78 px); otherwise re-breaks the same words."""
+    f = ImageFont.truetype(FONT, size)
+    if max(_D.textlength(l, font=f) for l in lines) > maxw - 60: return hook_image(" ".join(lines), size, maxw)
+    asc, de = f.getmetrics(); lh = asc + de - 8
     w = max(_D.textlength(l, font=f) for l in lines) + 60; h = lh * len(lines) + 36
     im = Image.new("RGBA", (int(w), int(h)), (255, 255, 255, 255)); d = ImageDraw.Draw(im)
     for i, l in enumerate(lines): d.text(((w - _D.textlength(l, font=f)) / 2, 14 + i * lh), l, font=f, fill=(0, 0, 0))
@@ -179,7 +182,7 @@ def hook_image(text, size=84, maxw=900):
     """parent's hook system: black heavy caps on a plain white box at the top (cap height ~60 px), compact lines"""
     f = ImageFont.truetype(FONT, size); toks = text.split(); import itertools
     best = None
-    for n in (1, 2, 3, 4):                                   # fewest lines that fit, then the most even break (no orphan word)
+    for n in (1, 2, 3, 4, 5):                                # fewest lines that fit, then the most even break (no orphan word)
         for cuts in itertools.combinations(range(1, len(toks)), n - 1):
             ls = [" ".join(toks[a:b]) for a, b in zip((0,) + cuts, cuts + (len(toks),))]
             wmax = max(_D.textlength(l, font=f) for l in ls)

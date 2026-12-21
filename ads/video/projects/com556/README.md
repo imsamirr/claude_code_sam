@@ -28,3 +28,13 @@ ElevenLabs eleven_v3 "Jessica". Five premade voices measured on one body line (S
 
 ## Rebuild
 `python edit/libindex.py` (Drive index) → `edit/dl_index.py` / `library_pull.py` pulls (Europe B-Roll, Others, lib 01/02/03/10/12, Susan's folder, "Youtube/Tiktok Content") → `node gen/site_shot.js` → `python edit/make_vo_v3.py` (takes) → `gen/music.py` + loop → `python edit/build.py render H1` (H2, H3).
+
+## v2 (2026-12-21): review round 1
+User notes: (1) hook not like the reference in scenes and message, (2) show each competitor's own shoe model, (3) study the reference's scene types, our winners' scene pattern and the music, (4) remove creator captions from TikTok/YouTube clips.
+- Reference used: Kyro369v2 hook 2 (`reference/REF_kyro369v2_h2.mp4`); the videos attached to the Notion review comment cannot be read through the connector.
+- Hooks: rebuilt on the reference's pattern. H1 uses the reference's own three shots in order (night street with suitcases → Sagrada Família stairs → creator holding the shoe) then a Europe walking selfie; H2/H3 follow the same pattern with other owned clips. Text system as the reference: black caps on a white box at the top, two beats (question, then the result). New hook text and hook VO lines from StefanBrain (`edit/hook_text.json`, `edit/vo_script.json`): "We tested four … what we found will change how you pack." Hook box re-breaks StefanBrain's words when a line is wider than the frame at the ≥78 px floor (words unchanged).
+- Rivals, model-exact: Nike = Air Max (Excee) only; Hoka = Bondi/Clifton only; Skechers = memory-foam slip-ons only. Three POV shots on cobblestones generated with Kie (Nano Banana Pro keyframe from a real frame of that model + Veo 3.1 Lite), plus four TikTok creator clips of the exact models (`tiktok/sources.tsv`). Silver Nike, Brooks and the anatomy label are gone.
+- Creator text: every shot OCR'd at output framing (`edit/ocr_shots.py`); clips with captions removed, re-pointed or zoom-cropped; finals OCR'd with `edit/ocr_master.py`.
+- Music: the reference bed measured after stem separation (Demucs): mellow lo-fi, sustained sub-bass + soft keys, C major, 14.6 dB under the voice. New Suno bed to match (`gen/music2.py`, 92 BPM C major), mixed 14.6 dB under VO. v1's bright acoustic bed is out.
+- Reference-match gate: `qa/side_by_side.md` and `qa/sbs_*.jpg`.
+- Spend v2: Kie 156 credits (3 keyframes 54, 3 Veo clips 90, music 12); Revana 0 (balance $0.05).
