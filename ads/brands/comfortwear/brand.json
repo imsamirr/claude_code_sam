@@ -2823,6 +2823,46 @@
     "r51d_ref_warehouse_pov": {
       "file": "reference/benchmarks/r51d_ref_warehouse_pov.jpg",
       "use_for": "USER-SENT inspiration 2026-12-15 (set 4, Disney/Nurse/Travel/Knee/Arthritis): \"POV: our warehouse after our deal went live\" bin of boxes (no final-chance/last-pallet lines). Layout only; never their words, product or claims."
+    },
+    "r52a_ref_stat_callouts": {
+      "file": "reference/benchmarks/r52a_ref_stat_callouts.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 5): big 3-line stat headline top, shoe on foot right, 4 round icon callouts left, dark bottom claims bar. Layout only; never their words, product or claims."
+    },
+    "r52a_ref_whiteboard_stack": {
+      "file": "reference/benchmarks/r52a_ref_whiteboard_stack.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 5): handwritten whiteboard 'If you want... -> ...' list with arrows, '...don't buy them all separately!', product and boxed value line bottom. Layout only; never their words, product or claims."
+    },
+    "r52a_ref_looking_for_story": {
+      "file": "reference/benchmarks/r52a_ref_looking_for_story.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 5): black Instagram-story card, 'WE ARE LOOKING FOR <group>' callout, short centred story lines, product line, offer line. Layout only; never their words, product or claims."
+    },
+    "r52a_ref_would_you_rather": {
+      "file": "reference/benchmarks/r52a_ref_would_you_rather.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 5): 'Would You Rather' split: left problem photo + caption, right product + caption, offer badge. Layout only; never their words, product or claims."
+    },
+    "r52a_ref_paint_looking_for": {
+      "file": "reference/benchmarks/r52a_ref_paint_looking_for.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 5): MS Paint canvas, handwritten red/black marker 'WE'RE LOOKING FOR ...!!' callout, doodled product, circled self-aware joke line at bottom. Layout only; never their words, product or claims."
+    },
+    "r52b_ref_viral_shift_rating": {
+      "file": "reference/benchmarks/r52b_ref_viral_shift_rating.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 6): 3-photo UGC collage of a worker (shift photos, foot-care products) over a dark band with a small tag and a 2-line news-style uppercase headline with a few highlighted words. Layout only; never their words, product or claims."
+    },
+    "r52b_ref_bedroom_question": {
+      "file": "reference/benchmarks/r52b_ref_bedroom_question.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 6): bright bedroom photo, woman on the bed edge slipping on a shoe, other shoes on the rug, left text column: question headline, sub question, 3-line explainer, pink CTA pill; product bottom right. Layout only; never their words, product or claims."
+    },
+    "r52b_ref_strikethrough_nos": {
+      "file": "reference/benchmarks/r52b_ref_strikethrough_nos.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 6): beige minimal: 3 struck-through 'No X.' lines, 2-line statement with bold end, dark pill button, product standing tall on the right. Layout only; never their words, product or claims."
+    },
+    "r52b_ref_quote_checklist": {
+      "file": "reference/benchmarks/r52b_ref_quote_checklist.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 6): pastel blue field, big quoted headline with a few colored words, legs in white trousers crossed wearing the shoes, 2x2 check-mark feature grid, white CTA pill. Layout only; never their words, product or claims."
+    },
+    "r52b_ref_search_solution": {
+      "file": "reference/benchmarks/r52b_ref_search_solution.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 6): cream background, 'the search:' label over a search bar with a typed question, 'the solution:' label over 3 benefits separated by bars, shoe pair (one showing its sole) below. Layout only; never their words, product or claims."
     }
   },
   "benchmarks_note": "User 2026-10-13: 'the quality is not good, use these statics as references; you should know the benchmark'. Every concept sets 'benchmark' to the closest key; generate.py attaches that image as a style/quality reference.",
