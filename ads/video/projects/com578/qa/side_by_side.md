@@ -30,3 +30,4 @@ Full-size crops, COM55 left / ours right at matched beats: `qa/crops_1.jpg` (tit
 - Captions: COM55's TikTok Sans 52 px, white with a thin dark edge and soft shadow, no box, y 1385 on every shot (v1.1's moves undone), one line, ≤ 720 px (COM55's widest English line). Capital height 37 px, same as COM55's.
 - English removed: OCR on every 5th frame of A finds English only in the reviews screenshot (footage). v1.2 fixed a fragment of COM55's second caption line on the chair shot (the copied grain carried the first line's letters).
 - Listed: fill marks where the English was wider than the Spanish (sidewalk band, burgundy-shot edges, chair shot under the caption, grass shadow), small and at the caption's height; median b-roll shot 2.5 s vs 1.5 s; chair-shot bounce.
+- v1.2 final: rival names back to COM55's spellings (user, 2026-12-21: "Copy the original").

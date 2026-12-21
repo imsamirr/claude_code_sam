@@ -26,7 +26,7 @@ SRATE = 48000
 HOOK = {"A": (("Podóloga Califica Tenis", "Más Seguros Para +60"), None),        # v1.2: StefanBrain's 2-line fit of the brief's supers
         "B": (("Podóloga: Peores Tenis", "Para Mujeres De +60"), "HB"),         # (COM55's box holds 2 lines of ~23 characters)
         "C": (("Tenis Que Empeoran", "Tu Fascitis Plantar"), "HC")}
-CENSOR = {"mS": "Skechers GoWalk", "mH": "Hoka Bondi", "mN": "New Balance", "mB": "Brooks", "mV": "Vionic", "mO": "OrthoFeet"}  # correct names: ledger floor beats the brief's look-alike spellings (house_style precedence 2, 2026-12-21)
+CENSOR = {"mS": "Skech*rs GoWalk", "mH": "H0ka Bondi", "mN": "New Bal*nce", "mB": "Bro0ks", "mV": "Vion1c", "mO": "Orth0feet"}  # COM55's own spellings (user, 2026-12-21: "Copy the original"; brief rule 8)
 SCORE = {"Dos de diez.": "2/10", "Tres de diez.": "3/10", "Cuatro de diez.": "4/10", "Diez de diez.": "10/10"}
 RIVALS = ["S", "H", "N", "B", "V", "O"]
 CUT = {"S": "sk", "H": "hoka", "N": "nb", "B": "brooks", "V": "vionic", "O": "ortho"}
