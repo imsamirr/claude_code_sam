@@ -12,15 +12,57 @@
   "gen/doc/d8.wav|339884|1797825534": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com527/d8.wav",
   "gen/doc/src_d10.mp4|4660480|1797825556": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com527/src_d10.mp4",
   "gen/doc/d10.wav|435272|1797825534": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com527/d10.wav",
-  "gen/doc/key_dH1.jpg|176152|1797826331": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com527/key_dH1.jpg"
- },
- "d7": {
-  "task": null,
-  "model": "volcengine/video-to-video-lip-sync",
-  "fail": "The server is busy, please try again later"
+  "gen/doc/key_dH1.jpg|176152|1797826331": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com527/key_dH1.jpg",
+  "gen/doc/key_dH2.jpg|177441|1797826332": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com527/key_dH2.jpg",
+  "gen/doc/key_dH3.jpg|196513|1797826332": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com527/key_dH3.jpg",
+  "gen/doc/key_d8.jpg|192784|1797826332": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com527/key_d8.jpg",
+  "gen/doc/src_dH1.mp4|5346239|1797827758": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com527/src_dH1.mp4",
+  "gen/doc/dH1.wav|522652|1797827750": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com527/dH1.wav",
+  "gen/doc/src_d7.mp4|3295275|1797827762": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com527/src_d7.mp4",
+  "gen/doc/d7.wav|282284|1797827750": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com527/d7.wav",
+  "gen/doc/key_d7.jpg|200886|1797826143": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com527/key_d7.jpg",
+  "gen/doc/src_d8.mp4|4101198|1797827767": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com527/src_d8.mp4",
+  "gen/doc/d8.wav|376364|1797827750": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com527/d8.wav",
+  "gen/doc/src_d10.mp4|5122639|1797827774": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com527/src_d10.mp4",
+  "gen/doc/d10.wav|484002|1797827750": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com527/d10.wav",
+  "gen/doc/key_d10.jpg|188100|1797826332": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com527/key_d10.jpg",
+  "gen/doc/src_dH2.mp4|12070201|1797827789": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com527/src_dH2.mp4",
+  "gen/doc/dH2.wav|1172616|1797827750": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com527/dH2.wav",
+  "gen/doc/src_dH3.mp4|10358821|1797827802": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com527/src_dH3.mp4",
+  "gen/doc/dH3.wav|983598|1797827750": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com527/dH3.wav"
  },
  "dH1": {
-  "task": "e6f130f79996eda8dd828abcc4b3e5d1",
-  "model": "kling/ai-avatar-pro"
+  "task": "255135e3487f6ff3b8a24bcc1fabc7dc",
+  "model": "kling/ai-avatar-pro",
+  "url": "https://tempfile.aiquickdraw.com/k/255135e3487f6ff3b8a24bcc1fabc7dc_1_1797828116_5365.mp4",
+  "credits": 109.96
+ },
+ "d7": {
+  "task": "bb8afd5307a6b619c36fee22e97c9f63",
+  "model": "kling/ai-avatar-pro",
+  "url": "https://tempfile.aiquickdraw.com/k/bb8afd5307a6b619c36fee22e97c9f63_1_1797828337_7254.mp4",
+  "credits": 59.38
+ },
+ "d8": {
+  "task": "57508d60123bc9e86e43f8847f182a66",
+  "model": "kling/ai-avatar-pro",
+  "url": "https://tempfile.aiquickdraw.com/k/57508d60123bc9e86e43f8847f182a66_1_1797828529_9232.mp4",
+  "credits": 79.18
+ },
+ "d10": {
+  "task": "94550cea6d2e3cb8df5cf15a8f647f3e",
+  "model": "kling/ai-avatar-pro",
+  "url": "https://tempfile.aiquickdraw.com/k/94550cea6d2e3cb8df5cf15a8f647f3e_1_1797828777_8258.mp4",
+  "credits": 101.83
+ },
+ "dH2": {
+  "task": "cd71988c267d046e8a7dc127988141fb",
+  "model": "kling/ai-avatar-pro",
+  "url": "https://tempfile.aiquickdraw.com/k/cd71988c267d046e8a7dc127988141fb_1_1797829138_4041.mp4",
+  "credits": 246.72
+ },
+ "dH3": {
+  "task": "456cdd03654d24ab516024bb97c12106",
+  "model": "volcengine/video-to-video-lip-sync"
  }
 }

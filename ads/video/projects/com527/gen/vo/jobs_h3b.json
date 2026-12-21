@@ -1,0 +1,38 @@
+[
+ {
+  "id": "H3_3",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "input": {
+   "prompt": "A warm, friendly American woman in her sixties, a podiatrist, talks naturally and conversationally straight to camera in her home office, like she is telling a good friend something important; relaxed, real, human, small natural pauses, clear close microphone, no music: \"If you have F.S.A. funds left in your account, I hate to tell you this, but many plans expire at the end of the month.\"",
+   "reference_audio_urls": [
+    "file:gen/vo/ref_debra2.mp3"
+   ],
+   "output_format": "wav"
+  },
+  "ext": "wav"
+ },
+ {
+  "id": "H3_4",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "input": {
+   "prompt": "A warm, friendly American woman in her sixties, a podiatrist, talks naturally and conversationally straight to camera in her home office, like she is telling a good friend something important; relaxed, real, human, small natural pauses, clear close microphone, no music: \"If you have F.S.A. funds left in your account, I hate to tell you this, but many plans expire at the end of the month.\"",
+   "reference_audio_urls": [
+    "file:gen/vo/ref_debra2.mp3"
+   ],
+   "output_format": "wav"
+  },
+  "ext": "wav"
+ },
+ {
+  "id": "H3_5",
+  "model": "bytedance/seed-audio-1-5-text-to-audio",
+  "input": {
+   "prompt": "A warm, friendly American woman in her sixties, a podiatrist, talks naturally and conversationally straight to camera in her home office, like she is telling a good friend something important; relaxed, real, human, small natural pauses, clear close microphone, no music: \"If you have F.S.A. funds left in your account, I hate to tell you this, but many plans expire at the end of the month.\"",
+   "reference_audio_urls": [
+    "file:gen/vo/ref_debra2.mp3"
+   ],
+   "output_format": "wav"
+  },
+  "ext": "wav"
+ }
+]

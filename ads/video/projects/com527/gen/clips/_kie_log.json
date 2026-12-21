@@ -1,6 +1,7 @@
 {
  "_uploads": {
-  "gen/stills/s_hosp.png|1793468|1797439847": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/clips/1797439847_s_hosp.png"
+  "gen/stills/s_hosp.png|1793468|1797439847": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/clips/1797439847_s_hosp.png",
+  "gen/stills/i_flat1.png|1690283|1797829158": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/clips/1797829158_i_flat1.png"
  },
  "v_hosp1": {
   "task": "628ba75e6d3fc9df4a5e5a75a2a2980e",
@@ -27,6 +28,47 @@
    "after": 102612.47,
    "used": 60.0,
    "at": "2026-12-21 04:02:22"
+  },
+  {
+   "jobs": "gen/flat_jobs.json",
+   "before": 101336.91,
+   "after": 101276.91,
+   "used": 60.0,
+   "at": "2026-12-21 04:58:47"
+  },
+  {
+   "jobs": "gen/flat_vid.json",
+   "before": 101260.91,
+   "after": 101230.91,
+   "used": 30.0,
+   "at": "2026-12-21 05:00:41"
   }
- ]
+ ],
+ "v_flat_side": {
+  "task": "c5ecaf72aa47e1fbf638a08e7060e74e",
+  "kind": "video",
+  "prompt": "Realistic phone footage, vertical. Close-up side view at floor level of a middle-aged woman's bare right foot standing on a light wooden floor: she has flat feet, the inner arch is completely collapsed and touches the floor along its whole length, no gap under the arch. She shifts her weight slightly. Natural daylight, steady handheld camera, shallow depth of field. No text, no music.",
+  "state": "success",
+  "t": 1797829070.311458,
+  "url": "https://tempfile.aiquickdraw.com/v/c5ecaf72aa47e1fbf638a08e7060e74e_0_1797829118.mp4",
+  "credits": 30.0
+ },
+ "v_flat_print": {
+  "task": "4d49488b63ef1e9b412cda1a0f576b84",
+  "kind": "video",
+  "prompt": "Realistic phone footage, vertical, top-down. A woman steps her wet bare foot onto a brown paper bag on the floor and lifts it away, leaving a wet footprint that is completely filled in with no inward curve at the arch, the footprint of a flat foot. Natural light, steady camera. No text, no music.",
+  "state": "success",
+  "t": 1797829072.1863787,
+  "url": "https://tempfile.aiquickdraw.com/v/4d49488b63ef1e9b412cda1a0f576b84_0_1797829121.mp4",
+  "credits": 30.0
+ },
+ "v_flat": {
+  "task": "f005e8b5c326bc042ad90053eeed3001",
+  "kind": "video",
+  "prompt": "Realistic phone footage. The woman stands still and shifts her weight very slightly onto this bare foot; the whole foot stays flat on the wooden floor, the inner edge keeps touching the floor, no arch appears. Camera steady at floor level, very slow push in. No text, no music.",
+  "state": "success",
+  "t": 1797829172.345395,
+  "url": "https://tempfile.aiquickdraw.com/v/f005e8b5c326bc042ad90053eeed3001_0_1797829239.mp4",
+  "credits": 30.0
+ }
 }

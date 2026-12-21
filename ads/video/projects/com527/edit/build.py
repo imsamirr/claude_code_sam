@@ -56,6 +56,19 @@ def shots_for(hook, words, total):
             for m in range(k, j): out[m]["t"] = t0 + (t1 - t0) * (m - k) / (j - k)
             k = j
         else: k += 1
+    lim = getattr(EDL, "AUTOSPLIT", None)
+    if lim:                                            # same take continues with a punch-in at the word nearest the middle
+        allw = sorted(w["s"] - 0.06 for ws in words.values() for w in ws)
+        k = 0
+        while k < len(out):
+            s = out[k]; t1 = out[k + 1]["t"] if k + 1 < len(out) else total
+            if (t1 - s["t"]) > lim and not s["src"].startswith(("DOC:", "END", "STICK")) and not s["o"].get("nosplit"):
+                mid = (s["t"] + t1) / 2; c = [w for w in allw if s["t"] + 1.0 <= w <= t1 - 1.0]
+                if c:
+                    w = min(c, key=lambda x: abs(x - mid)); o2 = dict(s["o"]); o2.pop("mark", None) if not s["o"].get("mark_both") else None
+                    o2["z"] = round(min(1.45, s["o"].get("z", 1.0) * 1.18), 3); o2["fy"] = s["o"].get("fy", 0.5); o2["burst"] = 1
+                    out.insert(k + 1, dict(anchor=s["anchor"] + "+", sec=s["sec"], src=s["src"], ss=s["ss"] + (w - s["t"]) * s["o"].get("spd", 1.0), o=o2, t=w)); continue
+            k += 1
     for k, s in enumerate(out):
         t1 = out[k + 1]["t"] if k + 1 < len(out) else total
         s["f0"], s["f1"] = round(s["t"] * FPS), round(t1 * FPS); s["n"] = s["f1"] - s["f0"]
@@ -263,6 +276,15 @@ def sticker_layers():
         d.rounded_rectangle((20, 20, im.width - 20, im.height - 20), rad, fill=bg); d.text((20 + padx, 20 + pady - 4), t, font=f, fill=fg); return im
     return (box(C["head"], f1, (150, 14, 30), (255, 255, 255, 255), 40, 16, 26), box(C["big"], f2, (255, 255, 255), (214, 20, 34, 255), 50, 6, 48), box(C["ribbon"], f3, (255, 255, 255), (20, 40, 90, 255), 40, 18, 26))
 
+def tag_img(text):
+    """hanging price tag on a rival shoe (the reference's $149.99 tag); digits, our drawing"""
+    f = ImageFont.truetype(HEAVY, 86); w = int(_D.textlength(text, font=f)) + 120; h = 150
+    im = Image.new("RGBA", (w + 40, h + 40), (0, 0, 0, 0)); sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((24, 28, w + 16, h + 24), 22, fill=(0, 0, 0, 110)); im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(8)))
+    d = ImageDraw.Draw(im); d.rounded_rectangle((16, 16, w + 16, h + 16), 22, fill=(250, 246, 235, 255), outline=(120, 110, 90, 255), width=4)
+    d.ellipse((40, 16 + h // 2 - 14, 68, 16 + h // 2 + 14), fill=(90, 90, 90, 255)); d.text((88, 16 + (h - 104) // 2), text, font=f, fill=(20, 20, 20))
+    return np.asarray(im, np.float32)
+
 def mark_img(kind, r):
     """footage mark (house style): red X over the bad option, green tick on ours; white outline so it reads on any shot"""
     sz = 2 * r + 40; im = Image.new("RGBA", (sz, sz), (0, 0, 0, 0)); d = ImageDraw.Draw(im); c = sz / 2
@@ -376,6 +398,10 @@ def main():
             im = img(("bd", bd["top"], bd["big"]), lambda: badge_img(bd["top"], bd["big"])); k = min(1.0, (lt - bd.get("at", 0)) / 0.2); sc = 1.25 - 0.25 * k
             im2 = np.asarray(Image.fromarray(im.astype(np.uint8)).resize((int(im.shape[1] * sc), int(im.shape[0] * sc)), Image.LANCZOS), np.float32)
             blend(fr, im2, bd.get("x", 540) - im2.shape[1] // 2, bd.get("y", 760) - im2.shape[0] // 2, alpha=k)
+        tg = o.get("tag")
+        if tg and lt >= tg.get("at", 0):
+            im = img(("tag", tg["text"]), lambda: tag_img(tg["text"])); k = min(1.0, (lt - tg.get("at", 0)) / 0.15)
+            blend(fr, im, tg.get("x", 540) - im.shape[1] // 2, tg.get("y", 900) - im.shape[0] // 2, alpha=k)
         mk = o.get("mark")
         if mk and lt >= mk.get("at", 0) and s["src"] not in ("END", "STICK"):
             im = img(("mk", mk["kind"], mk["r"]), lambda: mark_img(mk["kind"], mk["r"])); k = min(1.0, (lt - mk.get("at", 0)) / 0.12)

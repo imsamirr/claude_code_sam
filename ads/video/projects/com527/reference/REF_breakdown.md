@@ -1,5 +1,18 @@
-Reference format: photoreal live action, but fully AI-generated (talking-head "founder" in a warehouse, AI b-roll and product renders, animated x-ray overlays). Not animation.
-Brief editor note: "Cast a real woman actor, not an AI avatar." No conflict with the format rule (that rule is about animated references); followed: our presenter is a real licensed actor from the owned library (Female Actor #6, "Debra", doctor script), re-mouthed to the new lines. Reported to the dispatcher.
+Reference style: mini-VSL (presenter on camera at the open and the CTA, voice over fast literal b-roll for the body).
+Elements the reference uses: presenter mid shot holding the shoe (open 0-12 s, CTA 84-90 s); b-roll about 80 % of the body; captions black sentence case on white rounded boxes, low centre (y about 73-77 %), 1-2 lines; marks on footage (red X / green tick, glow outline, x-ray toes); one floating number over b-roll; one price tag on the rival shoe; soft continuous music; hard cuts only.
+Elements it does NOT use: site-capture or sale cards, offer stickers, calendar or badge graphics, headlines or lower thirds, top captions, zoom-blur or flash accents.
+Brief editor note: "Cast a real woman actor, not an AI avatar." Followed with a real licensed actor from our Drive. v2: her own take is re-mouthed (Kie volcengine) or, while that model answered "server busy", animated from a real frame of the same take with Kie kling/ai-avatar-pro (which model made which segment: README).
+Brief Visual lines that conflict with the style (precedence 4 < 3, not built): "Subtle corner badge: FSA / HSA ELIGIBLE", "On-screen graphic badge: 60% OFF + FREE SHIPPING", "Subtle calendar graphic", "In-scene headline" x4, "brand logo blurred" on the $165 running shoe (only Skechers is blurred).
+
+## Atria bar (pulled 2026-12-21, WearOrtho account, last 30 days by spend; 4 Atria credits)
+Top 3 in the same style (presenter + voice over literal b-roll): COM284_HO1 ($12,247, ROAS 1.28), COM336 ($9,389, 1.24, no presenter), COM408_HO1 ($3,986, 1.49, the HSA/FSA expert ad).
+| | median shot | b-roll share of body | captions |
+|---|---|---|---|
+| Reference (OrthoFit) | 1.27 s (63 shots / 90 s) | about 80 % | black on white boxes, ~51 px at 1080, y ~73-77 % |
+| COM284_HO1 (best) | 1.67 s (91 shots / 162 s) | about 75 % (podiatrist full frame at the turns, keyed PiP in the hook and the end) | white heavy caps with outline, ~60 px, y ~70 % |
+| COM408_HO1 | 2.10 s | about 50 % (static expert stack) | — |
+Target for our cut: median within 25 % of the reference (<= 1.59 s), b-roll >= 75 % of the body, captions low at the floor size (84 px), never over the subject.
+
 
 # COM527 reference: OrthoFit "As the founder of OrthoFit, I'm going to be completely honest with you" (Atria m1010419265329623)
 90.2 s, 720x1280, 133 days live, 25 creative duplicates, impression rank 6 of 3,152 at best (12 of 9,598 now, stable). US. Landing page: "i-tried-7-wide-shoes" advertorial. 50% off in the primary text.

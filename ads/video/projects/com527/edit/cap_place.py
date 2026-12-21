@@ -10,7 +10,7 @@ from pathlib import Path
 sys.argv, hooks = sys.argv[:1] + ["plan", "H1"], sys.argv[1:] or ["H1"]
 import importlib.util; spec = importlib.util.spec_from_file_location("B", str(Path(__file__).parent / "build.py")); B = importlib.util.module_from_spec(spec); spec.loader.exec_module(B)
 P = B.P; FACE = cv2.FaceDetectorYN.create("/tmp/claude-0/s/704965301448/scratchpad/models/yunet.onnx", "", (540, 960), 0.6)   # YuNet (OpenCV 5 has no Haar)
-BANDS = {520: (420, 620), 1360: (1260, 1460), 1560: (1460, 1640)}
+BANDS = {1360: (1260, 1460), 1460: (1360, 1560), 1560: (1460, 1640)}   # low bands only (house_style.md: captions stay low; reframe the shot)
 def frames(p, n):
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(p), "-vf", f"select='not(mod(n\\,{max(1, n // 4)}))',scale=540:960", "-vsync", "0", "-f", "rawvideo", "-pix_fmt", "bgr24", "-"], capture_output=True).stdout
     return np.frombuffer(raw, np.uint8).reshape(-1, 960, 540, 3)[:4]
@@ -30,9 +30,9 @@ for hook in hooks:
                 x, y, w, h = [max(0, int(v)) for v in d[:4]]; faces[y:y + int(h * 1.3), x:x + w] = 4.0
         score = {}
         for y, (a, b) in BANDS.items():
-            reg = slice(a // 2, b // 2), slice(40, 500); score[y] = float((detail[reg] + faces[reg]).mean()) * (0.85 if y == 1360 else 1.0)
+            reg = slice(a // 2, b // 2), slice(40, 500); score[y] = float((detail[reg] + faces[reg]).mean()) * (0.9 if y == 1460 else 1.0)
         y = min(score, key=score.get); key = s["anchor"] + "|" + s["src"]; auto[key] = y
-        o = s["o"]; yy = o.get("cap_y", 520 if o.get("cap") == "top" else y)
+        o = s["o"]; yy = o.get("cap_y", y)
         t = cv2.resize(fr[len(fr) // 2].astype(np.uint8), (180, 320)); a, b = yy - 100, yy + 100
         cv2.rectangle(t, (13, a // 6), (167, b // 6), (0, 255, 255), 2); cv2.putText(t, f"{s['t']:.1f} {yy}", (3, 12), 0, 0.4, (0, 255, 255), 1); tiles.append(t)
         print(f"{s['t']:6.1f} {Path(s['src']).name[:38]:38s} -> {yy}  " + " ".join(f"{k}:{v:.2f}" for k, v in score.items()), flush=True)

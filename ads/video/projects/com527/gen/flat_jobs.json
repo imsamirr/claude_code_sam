@@ -1,0 +1,4 @@
+[{"id": "v_flat_side", "kind": "video", "model": "veo3_lite", "duration": 8, "resolution": "720p",
+  "prompt": "Realistic phone footage, vertical. Close-up side view at floor level of a middle-aged woman's bare right foot standing on a light wooden floor: she has flat feet, the inner arch is completely collapsed and touches the floor along its whole length, no gap under the arch. She shifts her weight slightly. Natural daylight, steady handheld camera, shallow depth of field. No text, no music."},
+ {"id": "v_flat_print", "kind": "video", "model": "veo3_lite", "duration": 8, "resolution": "720p",
+  "prompt": "Realistic phone footage, vertical, top-down. A woman steps her wet bare foot onto a brown paper bag on the floor and lifts it away, leaving a wet footprint that is completely filled in with no inward curve at the arch, the footprint of a flat foot. Natural light, steady camera. No text, no music."}]

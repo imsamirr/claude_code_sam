@@ -25,6 +25,39 @@
    "after": 1360.48,
    "used": 16.0,
    "at": "2026-12-16 16:50:47"
+  },
+  {
+   "jobs": "gen/flat_img.json",
+   "before": 101276.91,
+   "after": 101260.91,
+   "used": 16.0,
+   "at": "2026-12-21 04:59:19"
   }
- ]
+ ],
+ "i_flat1": {
+  "task": "00d68f7b3b90f9d7998822c1864ac957",
+  "kind": "image",
+  "prompt": "Realistic phone photo, vertical 9:16, camera at floor level looking at the INNER side of a middle-aged woman's bare right foot standing flat on a light wooden floor, whole foot flat on the floor from heel to toes. She has flat feet (fallen arches): the inner edge of the foot touches the floor along its entire length, there is no arch and no gap under the middle of the foot, the ankle rolls slightly inward. Jeans hem at the top of the frame. Natural daylight. No text.",
+  "state": "success",
+  "t": 1797829143.7579515,
+  "url": "https://tempfile.aiquickdraw.com/1983e600/b9b5317e0aa4addd1f205161802281e9.png",
+  "credits": 8.0
+ },
+ "i_flat2": {
+  "task": "0d5532d4cf14c5bbae6d7b49d098d48a",
+  "kind": "image",
+  "prompt": "Realistic clinical-style photo, vertical 9:16: close-up of an adult woman's bare feet standing on a white floor, seen from behind and slightly to the inside: both arches collapsed, the inner sides of both feet rest flat on the floor, heels tilt inward (overpronation), flat feet. Soft natural light. No text.",
+  "state": "success",
+  "t": 1797829145.6679623,
+  "url": "https://tempfile.aiquickdraw.com/325fa343/9ed43de078c37f26009144bcbcf4a00f.png",
+  "credits": 8.0
+ },
+ "i_flat3": {
+  "task": "6447e512a51f86245a461add38ff3d5f",
+  "kind": "image",
+  "prompt": "Realistic phone photo, vertical 9:16, floor-level side view of a woman's bare foot on a grey tiled bathroom floor, flat foot: the sole lies completely flat on the tile with zero arch height, inner edge of the foot pressed against the floor along its full length. Natural light, phone quality. No text.",
+  "state": "fail",
+  "t": 1797829147.6441426,
+  "err": "The input or output was flagged as sensitive. Please try again with different inputs."
+ }
 }

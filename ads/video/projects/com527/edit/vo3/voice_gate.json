@@ -1,0 +1,48 @@
+{
+ "target": {
+  "f0": 176.4,
+  "rng": 158.8,
+  "wpm": 134,
+  "pause_std": 0.183
+ },
+ "H1": {
+  "f0": 158.5,
+  "rng": 129.5,
+  "wpm": 146,
+  "pause_std": 0.0,
+  "words": 1.0,
+  "pass": false
+ },
+ "H2": {
+  "f0": 177.4,
+  "rng": 137.6,
+  "wpm": 149,
+  "pause_std": 0.18,
+  "words": 1.0,
+  "pass": true
+ },
+ "H3": {
+  "f0": 175.4,
+  "rng": 143.8,
+  "wpm": 148,
+  "pause_std": 0.11,
+  "words": 1.0,
+  "pass": false
+ },
+ "bodyA": {
+  "f0": 186.3,
+  "rng": 129.0,
+  "wpm": 143,
+  "pause_std": 0.176,
+  "words": 1.0,
+  "pass": true
+ },
+ "bodyB": {
+  "f0": 191.2,
+  "rng": 142.4,
+  "wpm": 143,
+  "pause_std": 0.222,
+  "words": 0.979,
+  "pass": true
+ }
+}
