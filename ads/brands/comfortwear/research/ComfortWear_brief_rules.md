@@ -16,7 +16,7 @@ These are the facts to pick from. A script names only the ones that answer its e
 - Slip-resistant tread.
 - Elastic no-tie laces with a heel pull tab ("no laces to tie, just pull the tab"; nothing that implies hands-free or "no bending").
 - 9 colorways: Black Purple, All Black, Black White, White Blue, Burgundy, Black Mint, Purple, Light Grey, Grey Pink.
-- It's a walking and standing shoe: not a court shoe, not zero-drop, not thin, flat or barefoot.
+- It's a walking and standing shoe: not zero-drop, not thin, flat or barefoot. On pickleball and court concepts, sell it as a court shoe worn during play (Samir, 2026-12-21): toe box for quick stops, firm arch on hard courts, cushioned heel, slip-resistant tread grips the court, no laces to come untied. Never claim lateral/ankle stability, a non-marking outsole or injury prevention.
 - Buyers and on-camera wearers are women.
 
 ## Mechanism and product introduction (changed 2026-12-03)

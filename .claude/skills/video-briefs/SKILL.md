@@ -153,7 +153,7 @@ Always include:
 - **Product facts** (a menu to pick from per the intro card, never a list to recite): Ortho Stretch Cushion
   Shoe; podiatrist-recommended anatomical arch-support insole; cushioned heel; rocker midsole; roomy toe box
   with a stretch-knit upper; slip-resistant tread; elastic no-tie laces + heel pull tab; 9 colorways (Black Purple, All Black, Black White, White
-  Blue, Burgundy, Black Mint, Purple, Light Grey, Grey Pink). Walking/standing shoe, **not** a court shoe,
+  Blue, Burgundy, Black Mint, Purple, Light Grey, Grey Pink). Walking/standing shoe (but on pickleball/court concepts, sell it as a court shoe, see below),
   **not** zero-drop, thin, flat or barefoot. Buyers and on-camera wearers are **women**.
 - **Offer:** one offer only, always the current one. **Holiday sale (Samir, 2026-11-30): 60% off sitewide
   + free shipping, from now until the end of the year (Dec 31), with the 30-day money-back guarantee**
@@ -417,7 +417,21 @@ brief"); put small ones in the editor notes. Check for:
   lines are scripted; real customer lines (e.g. Emily RN's) must not be shown as attributed quotes;
   testimonials in animations are placeholders for real women's reviews.
 - **Offer:** single offer, the current end date (holiday sale: Dec 31), exact guarantee wording, nothing unconfirmed promised.
-- **Wardrobe/brand risk:** no Disney cast-member look or logos; no real Shark Tank set.
+- **Wardrobe/brand risk:** no Disney cast-member look or logos. Shark Tank pitches: see the rule below.
+- **Shark Tank pitch ads (Samir, 2026-12-21: "make ours more of a shark tank but a bit generic set as well"):**
+  make it feel like the show: the panel are "Sharks", a dim blue-lit tank-style stage with a row of leather
+  chairs, the founder's walk-in, an ask ("X for Y% of my company"), "I'm out" lines, a counter-offer and
+  "you've got a deal". Keep the set generic: no show name, network logo, real Sharks or lookalikes. Swap
+  the reference's features for ours one for one. (Before, this line said "no real Shark Tank set", and I
+  read it as "no Shark Tank feel at all", which made COM599 a bland investor panel.)
+- **Pickleball and court ads (Samir, 2026-12-21: "you will need to use your copywriting skills to make our
+  shoes a court shoe"):** sell ComfortWear as a court shoe worn during play, not as a shoe for the hours
+  around the game. Map true features to court benefits: roomy stretch-knit toe box (toes don't jam on
+  quick stops), firm arch insole (arch doesn't sink after an hour on hard courts), cushioned heel (hard
+  surfaces), slip-resistant tread (grip on the court), no-tie laces + heel tab (nothing comes untied
+  mid-game). Still never claim zero-drop, barefoot, lateral/ankle stability, a non-marking outsole or
+  injury prevention. (The old "not a court shoe" product line and the COM436 "position it around the
+  game" precedent caused COM584/587 to dodge the court.)
 - Same character names across briefs (Sarah, Brenda) are fine but note them.
 
 ## 5. Notion page + columns
