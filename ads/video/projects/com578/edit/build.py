@@ -207,6 +207,14 @@ def clean_caption_band(fr, y0=1290, y1=1490, white_bg=False):
     m = cv2.dilate(m, np.ones((7, 7), np.uint8)); out = fr.copy()
     out[y0:y1, 40:1040] = cv2.inpaint(np.ascontiguousarray(band), m, 5, cv2.INPAINT_TELEA); return out
 
+_CB = {}
+def clean_band(fr, fi):
+    """b-roll / offer shots: COM55's caption band from the clean plate (edit/capfill.py + edit/revfill.py: real picture, no blur)"""
+    if "c" not in _CB: _CB["m"] = json.load(open("build/cb/meta.json")); _CB["c"] = np.load("build/cb/clean.npy", mmap_mode="r")
+    m = _CB["m"]; i = fi - m["F0"]
+    if not 0 <= i < m["N"]: return clean_caption_band(fr)
+    c = _CB["c"][i]; fr[m["Y0"]:m["Y0"] + c.shape[0], m["X0"]:m["X0"] + c.shape[1]] = c; return fr
+
 # ---------------------------------------------------------------- rival cut-outs (COM562 v2 method: clean plate of her scrubs + sharp cut-out)
 CLEAN = {"hoka": ("stock/clean/hoka2.png", 10.5, 1.08), "nb": ("stock/clean/nb2.png", 15.0, 1.06), "brooks": ("stock/clean/brooks2.png", 21.0, 1.06),
          "cw": ("stock/clean/cw2.png", 37.0, 1.02), "vionic": ("stock/clean/vionic2.png", 26.0, 1.00), "ortho": ("stock/clean/orthofeet2.png", 33.0, 1.00)}
@@ -309,7 +317,7 @@ def body_frame(n, T, shots, caps, V, lines, cache):
     sh = next((s for s in shots if s["t0"] <= t < s["t1"]), None)
     if sh is None:
         sg = next((s for s in T if s["t0"] <= t < s["t0"] + s["dur"]), T[-1]); i = int((t - sg["t0"]) * FPS)
-        if cache.get("k") != sg["key"]: cache.clear(); cache["k"] = sg["key"]; cache["f"] = read_all(f"gen/lip/{sg['key']}.mp4")
+        if cache.get("k") != sg["key"]: cache.clear(); cache["k"] = sg["key"]; cache["f"] = read_all(f"gen/lip/{sg['key']}.mp4", "fps=30")
         fr = cache["f"][min(i, len(cache["f"]) - 1)].copy(); fr = clean_caption_band(fr)
         src_t = sg["src"][0] + i / FPS / (SP[sg["key"]].get("factor") or 1.0)
         if sg["key"] != "CW" or src_t < 39.07:
@@ -323,7 +331,7 @@ def body_frame(n, T, shots, caps, V, lines, cache):
         fr = endcard(REFF[int(round((72.63 + t - sh["t0"]) * FPS))], t - sh["t0"])
     else:
         st = src_time(sh, t - sh["t0"]); fr = REFF[int(round(st * FPS))].copy()
-        fr = clean_caption_band(fr, white_bg=(62.77 <= sh["src0"] < 65.4))
+        fr = clean_band(fr, int(round(st * FPS)))
         if 69.47 <= sh["src0"] < 72.63:                                # the 45-day seal -> StefanBrain's 30-day seal, same place, same scale-in
             k = min(1.0, (st - 69.47) / 0.25); s = scaled(layers("sealC", lambda: seal(172)), 1.4 - 0.4 * k); blend(fr, s, 208 - s.shape[1] // 2, 258 - s.shape[0] // 2)
         # offer badges named in the brief (part 8), on the offer shots
@@ -369,7 +377,7 @@ def opener_frame(h, n, cache):
         if n < nl:
             p = n % 150; idx = p if p < 75 else 149 - p; fr = REFF[idx].copy()
             if cache.get("k") != key:
-                cache["k"] = key; cache["f"] = read_all(f"gen/lip/{key}.mp4", "scale=1200:1200")
+                cache["k"] = key; cache["f"] = read_all(f"gen/lip/{key}.mp4", "fps=30,scale=1200:1200")
             lf = cache["f"][min(n, len(cache["f"]) - 1)]; x, y, w, hh = SP[key]["crop"]
             small = cv2.resize(lf, (w, hh), interpolation=cv2.INTER_AREA).astype(np.float32)
             m = layers("fm", lambda: cv2.GaussianBlur(np.pad(np.ones((hh - 40, w - 40), np.float32), 20), (0, 0), 8)[..., None])
@@ -420,7 +428,7 @@ def mux(h):
     open(f"build/cat_{h}.txt", "w").write(f"file 'op_{h}_v.mp4'\nfile 'body_v.mp4'\n")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"build/cat_{h}.txt", "-c", "copy", f"build/v_{h}.mp4"], check=True)
     out = f"out/COM578-ES-{h}.mp4"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"build/v_{h}.mp4", "-i", f"build/a_{h}.wav", "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"build/v_{h}.mp4", "-i", f"build/a_{h}.wav", "-c:v", "copy", "-af", "loudnorm=I=-15:TP=-1.5:LRA=11",
                     "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-shortest", "-movflags", "+faststart", out], check=True)
     allc = ([[0.0, ol, HOOK[h][0]]] if False else []) + [[c[0] + ol, c[1] + ol, c[2]] for c in caps]
     if HOOK[h][1]:

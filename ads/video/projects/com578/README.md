@@ -1,0 +1,42 @@
+# COM578: COM55 in Spanish (3 openers, v1)
+
+Card: https://app.notion.com/p/43923caff444813cad3becfc3de01f2f · Brief: https://app.notion.com/p/43923caff444802d9cf1ccefac9c692b · Strategist: Mica · Persona: seniors, women over 60 (Seniors angle).
+Skill: `.claude/skills/spanish-ads`. Original: COM55 "Podiatrist Rates Safest Shoes For Seniors" (live Meta ad 120249091946750335, pulled with Atria analytics_ad_get; 1080x1920, 75.8 s). Study: `reference/REF_breakdown.md` (COM562's study of the same ad, re-checked on a 1 fps sheet, the hook at 4 fps and the ending frames).
+
+Deliverables: `out/COM578-ES-A.mp4` (original silent opener, 1:31.6), `-B` (women over 60 warning, 1:33.6), `-C` (plantar fasciitis, 1:34.9), each with an .srt. Same body in all three.
+
+## What changed and what did not
+- **Picture = COM55's own picture**, same shots in the same order: opener (her pointing take + the whip), the six rivals on one continuous take, the Comfortwear reveal, the b-roll (insole glow, shoe, park walk, toe box arrows, sore feet, scale, slip test, garden), reviews screen, offer shots, chair shot, end card. Nothing added or dropped.
+- **Doctor mouths the Spanish** in every on-camera shot: her own COM55 takes, re-mouthed with Kie `volcengine/video-to-video-lip-sync` (lite), mouth only (`edit/mk_lip.py`, `edit/lip_seq.sh`). Rivals S/H/N/B/V/O and the reveal (CW) are full frames; hooks B and C use the opener's pointing take ping-ponged, her face cropped and upscaled 2x for the model and pasted back with a feathered edge. Audio sent to the model is the doctor only (silence while the man names the brand), so her mouth stays closed on the brand names. Jump scan: the only jumps are COM55's own cut-out swaps. Outputs come back at 25 fps; the compositor resamples to 30.
+- **Rival cut-outs**: COM562 v2's method (clean plate of her scrubs + sharp cut-out). Only Skechers keeps a blur (COM55's own blurred Skechers cut-out + the heel badge blurred); Hoka, New Balance, Brooks, Vionic, Orthofeet and Comfortwear show real logos (user: "Only shoe that needs logo to be blurred is Skechers"; this overrides the brief's "logo blurred" line). `$200` tag on the Orthofeet from "Doscientos dólares" (brief rule 8).
+- **Captions**: COM55's system: white TikTok Sans 52 px (measured on COM55), soft shadow, no box, centred at y 1385, one phrase of 3-5 words, the score as its own caption ("2/10"), the rival names in COM55's censored spellings (Skech*rs GoWalk, H0ka Bondi, New Bal*nce, Bro0ks, Vion1c, Orth0feet; brief rule 8). The brief's words are shown as written ("500,000", "60%", "30 días", "HSA y FSA").
+- **English removed** without a blur: on the doctor shots by inpainting the burned caption (it sits on her plain scrubs/lap); on the b-roll and offer shots with a clean plate (`edit/capfill.py`: OCR box per frame, letters + soft shadow masked, Telea fill with real grain copied from the picture above); on the reviews screen from nearby frames aligned by homography (`edit/revfill.py`; the caption is fixed while the screenshots scroll).
+- **Offer** (brief rule 9): 60% off, free shipping, HSA/FSA, 30-day money back only. COM55's "Under $60", "40% off" and the 45-day seal are gone: the seal on the chair shot is replaced by a gold seal in the same design and place, "GARANTÍA DE / REEMBOLSO / DE 30 DÍAS"; badges "60% DE DESCUENTO", "ENVÍO GRATIS", "ELEGIBLE HSA / FSA" pop on the offer shots as the voice says them. No price for Comfortwear, no holiday words.
+- **End card**: COM55's card, English letters inpainted on its soft ground, Spanish on top in the same places and style: "APROVECHA / LOS DESCUENTOS", banner "60% DE DESCUENTO", gold seal (30 días), round "ENVÍO / GRATIS" badge, "RECOMENDADO POR MÉDICOS", and a red pointer to the link (brief part 8). Labels not in the brief's Spanish are StefanBrain's (`stefanbrain/endcard_labels.md`). The "Comfort Wear" logo is the brand mark and stays.
+- **Supers** (openers): the brief's words in COM55's white rounded box, black bold, same place; three lines in Spanish instead of two.
+
+## Voice
+- Doctor: ElevenLabs eleven_v3, stock voice **Laura** + "[warm, natural Mexican Spanish accent]" (`edit/voicetest.py`: 5 female voices x 2 tags; 204 Hz vs COM55's doctor ~190-203 Hz, every word heard; the voice COM498 shipped with). Not confirmed by ear.
+- Brand names (man): stock voice **Brian** (93 Hz vs COM55's man 99 Hz), no accent tag. Hoka written "Hóhka" for the voice; the take used transcribes "Hocabondi" (HOH-kah). Brooks reads "Brux" (the Spanish way).
+- One take per line, pauses capped, tempo per line toward 195 wpm within 1.08-1.22 (`edit/make_vo.py`, `vo/vo_report.json`). Whisper medium on every final take (`vo/words_check.txt`): all words match; differences are digits for spelled numbers. Retakes: O ("una posición" → "la"), P7a (dropped "la").
+- Numbers spoken in words ("quinientas mil", "sesenta por ciento", "doscientos dólares", "treinta días"); HSA/FSA spelled in Spanish letters. Comfortwear sent as one word.
+- Not confirmed by ear: accent (no Castilian "th"), and P7f "duelan": Whisper writes "duelen" on all four takes (could be the transcriber).
+
+## Timing (decision for Mica)
+The brief asks for 76-85 s. At a natural pace (≤ 195 wpm, voice tempo up to 1.22) the brief's Spanish needs 88.8 s of body: A 1:31.6, B 1:33.6, C 1:34.9. Nothing was cut or rewritten. Getting to 85 s needs StefanBrain to trim about 8 % of the words (Mica's OK).
+Picture stretched to the Spanish (COM55 source → factor): rivals S x1.27, H x1.24, N x1.36, B x1.13, V x1.13, O x1.17 (lip-synced, so the mouth follows); reveal unchanged. B-roll: 43.50-44.80 x1.30, 45.73-48.03 x1.32, 48.03-52.17 x1.07, 52.17-54.60 x1.04, 54.60-57.37 x1.16, 57.37-59.87 x1.31, 59.87-62.77 x1.13, reviews x1.37. Offer shots 65.40-66.63 (x1.58), 68.00-69.47 (x1.99) and the chair shot 69.47-72.63 (x2.12) play at 0.8x and bounce (ping-pong) instead of crawling in slow motion; the tie-dye shot 66.63-68.00 is trimmed to 0.8 s. Music: COM55's stem, lengthened by repeating 12-60 s with 1.5 s crossfades, its last 3.2 s on the end card.
+
+## Rebuild
+1. `reference/COM55_notion.mp4` (Atria URL in this README's history / analytics_ad_get), `python3 -m demucs --two-stems=vocals -n htdemucs` → `build/demucs/htdemucs/com55`.
+2. Cut-outs: Kie URLs in `../com562/gen/cut*/_kie_log.json` → `stock/clean/g_*.png`, `python edit/key_cut.py`.
+3. Voice: `python edit/make_takes.py 578` (+ retakes 579-581), `python edit/make_vo.py`, `python edit/words.py`.
+4. Lip-sync: `python edit/mk_lip.py`, `bash edit/lip_seq.sh S H N B V O CW HB HC`.
+5. Clean plates: `python edit/capfill.py`, then `save_into_clean()` in `edit/revfill.py`.
+6. `python edit/build.py body`, `python edit/build.py opener A|B|C`, `python edit/build.py mux A|B|C`. Checks: `edit/checks.md`, `python edit/qa_english.py A`.
+Media is not in git.
+
+## Spend
+- Kie: 432 credits (cap 1,500), from each job's creditsConsumed: lip-sync S 48, H 48, N 56, B 48, V 48, O 56, CW 56, HB 32, HC 40. No retries needed.
+- Revana: $0 (balance $0.05, empty). VidLab: $0.
+- ElevenLabs: ~5,500 characters (voice tests 20 clips, 31 takes, 15 retakes).
+- StefanBrain: 1 turn (end-card labels).
