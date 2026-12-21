@@ -1,0 +1,77 @@
+i	start	len	face_pct	face_y	bands	words
+1	0.00	2.40	1.0	0.2199999988079071	[(1223, 55, 100, 949), (1319, 55, 247, 831)]	Testing expensive travel shoes on cobblestones revealed
+2	2.40	4.30	0.0	None	[(1271, 55, 87, 992)]	something nobody talks about. Price doesn't equal how comfortable or durable a
+3	6.70	3.87	0.05999999865889549	0.7599999904632568	[(1257, 69, 67, 1058)]	shoe will be during trips to Europe. Here's the truth. Choosing a walking shoe for travel can
+4	10.57	1.10	0.0	None	[(1223, 55, 366, 681), (1319, 55, 197, 878)]	be overwhelming and
+5	11.67	2.96	0.07000000029802322	0.5299999713897705	[(1223, 55, 126, 929), (1319, 55, 244, 837)]	expensive. So, a group of travel nurses and I,
+6	14.63	1.84	0.550000011920929	0.2800000011920929	[(1223, 55, 284, 700), (1319, 55, 233, 846)]	who go international, tested them all.
+7	16.47	1.26	0.019999999552965164	0.30000001192092896	[(1223, 55, 160, 887), (1319, 54, 450, 625)]	Over 10 miles a day.
+8	17.73	1.34	0.11999999731779099	0.36000001430511475	[(1223, 55, 151, 897), (1319, 54, 390, 691)]	Cobblestones in Lisbon,
+9	19.07	1.33	0.0	None	[(1271, 55, 275, 998)]	Barcelona and Paris.
+10	20.40	1.23	0.0	None	[(1223, 55, 194, 852), (1319, 54, 299, 782)]	Wet streets in Edinburgh and
+11	21.63	0.57	0.0	None	[(1271, 55, 259, 816)]	London.
+12	22.20	1.30	0.27000001072883606	0.5199999809265137	[(1252, 74, 89, 987)]	Long walks in Italy.
+13	23.50	1.30	0.0	None	[(567, 55, 155, 891), (650, 68, 213, 866)]	We broke down what actually makes
+14	24.80	1.03	0.0	None	[(1223, 55, 204, 851), (1319, 54, 368, 712)]	a shoe survive a
+15	25.83	0.97	0.0	None	[(1271, 55, 122, 956)]	real Europe trip.
+16	26.80	0.10	0.0	None	[(1139, 63, 433, 647)]	
+17	26.90	2.13	0.0	None	[(1090, 55, 221, 835), (1186, 54, 225, 855)]	First, durability on cobblestones. When
+18	29.03	1.44	0.1599999964237213	0.3499999940395355	[(1223, 55, 87, 959), (1319, 55, 224, 855)]	you walk on cobblestones,
+19	30.47	2.66	0.0	None	[(572, 55, 80, 967), (668, 54, 235, 846)]	every step sends a small impact up through your foot,
+20	33.13	1.84	0.0	None	[(1271, 55, 105, 975)]	into your knees and into your hips.
+21	34.97	1.93	0.0	None	[(1252, 74, 225, 859)]	If you buy cheap shoes like Skechers,
+22	36.90	3.03	0.0	None	[(1223, 55, 158, 893), (1319, 55, 225, 855)]	the foam insole flattens immediately on cobblestones.
+23	39.93	1.80	4.0	0.30000001192092896	[(1162, 68, 139, 908), (1257, 69, 101, 949), (1367, 54, 429, 653)]	And that's when the real problems start.
+24	41.73	2.37	0.0	None	[(487, 69, 166, 884), (596, 55, 252, 831)]	Most of the big brand shoes people buy for traveling have
+25	44.10	2.33	0.0	None	[(487, 69, 95, 950), (597, 54, 323, 754)]	a soft foam that feels great in the store,
+26	46.43	1.74	0.0	None	[(1210, 68, 170, 915), (1319, 54, 317, 766)]	but flattens out by hour four on
+27	48.17	0.93	0.0	None	[(1271, 55, 150, 930)]	cobblestones.
+28	49.10	1.77	0.0	None	[(1223, 55, 263, 783), (1319, 54, 298, 781)]	You need a reinforced arch support that
+29	50.87	3.10	0.0	None	[(1204, 74, 188, 861), (1319, 55, 265, 820)]	stays firm for at least 12 hours a day. Some of the most expensive
+30	53.97	0.86	0.0	None	[(634, 55, 109, 944), (729, 55, 146, 1041)]	shoes I tested,
+31	54.83	0.34	0.0	None	[(682, 54, 355, 731)]	hokas
+32	55.17	2.23	0.0	None	[(1271, 55, 380, 1077)]	on clouds, brooks, new balance,
+33	57.40	1.93	0.0	None	[(1223, 55, 212, 839), (1319, 55, 185, 895)]	were already breaking down by day two.
+34	59.33	1.64	0.0	None	[(1271, 55, 77, 1002)]	Second, the narrow toe box.
+35	60.97	0.86	6.519999980926514	0.4099999964237213	[(1223, 55, 229, 821), (1319, 54, 325, 749)]	When you're traveling,
+36	61.83	1.74	0.0	None	[(1223, 55, 115, 930), (1319, 55, 303, 780)]	your feet expand half a size from
+37	63.57	1.10	0.0	None	[(1204, 74, 103, 942), (1319, 54, 410, 669)]	the swelling alone.
+38	64.67	2.03	0.0	None	[(467, 94, 141, 905), (582, 74, 350, 730)]	With a narrow triangle shaped toe box,
+39	66.70	1.67	0.2199999988079071	0.28999999165534973	[(1210, 68, 132, 914), (1319, 54, 456, 625)]	you'll be limping the whole travel day.
+40	68.37	1.46	0.0	None	[(653, 55, 132, 917), (749, 54, 359, 720)]	You need a wide toe box and
+41	69.83	1.50	0.0	None	[(1205, 73, 162, 889), (1305, 69, 156, 920)]	breathable stretch material so
+42	71.33	1.87	0.0	None	[(1210, 68, 138, 913), (1319, 54, 266, 810)]	that the shoe can expand with your feet.
+43	73.20	4.60	0.0	None	[(1271, 54, 425, 649)]	This is where the expensive shoes fail. Third, a non -slip grip for wet surfaces.
+44	77.80	1.63	0.0	None	[(1223, 55, 366, 677), (1319, 55, 225, 855)]	Lisbon cobblestones are wet, so
+45	79.43	1.97	0.0	None	[(1223, 55, 95, 951), (1319, 55, 249, 832)]	you need a shoe that can keep you on your feet and
+46	81.40	1.83	0.0	None	[(1223, 55, 89, 963), (1319, 55, 254, 826)]	not cause any slips or falls. For
+47	83.23	1.44	1.059999942779541	0.10999999940395355	[(1223, 55, 152, 909), (1302, 72, 274, 815)]	women that are 60 plus,
+48	84.67	5.50	0.0	None	[(1271, 53, 392, 991)]	slipping on vacation is not an option. Finally, after testing all five travel -specific shoes,
+49	90.17	4.30	1.1399999856948853	0.3400000035762787	[(988, 72, 218, 1078)]	only one passed every test. Comfort wear. This is where things got interesting.
+50	94.47	2.00	0.0	None	[(597, 68, 73, 990), (706, 54, 310, 796)]	These are designed for people who need to be comfortable
+51	96.47	2.26	0.0	None	[(1204, 74, 146, 908), (1319, 54, 54, 674)]	on their feet for hours on cobblestones.
+52	98.73	1.77	0.0	None	[(1223, 55, 79, 995), (1319, 54, 459, 648)]	They have a special sole that's firm enough
+53	100.50	2.60	0.0	None	[(1221, 59, 0, 1077), (1300, 74, 6, 1077)]	to protect you from cobblestones and a non -slip grip to
+54	103.10	1.53	0.0	None	[(1223, 55, 185, 860), (1319, 55, 103, 975)]	protect you from wet surfaces,
+55	104.63	1.00	0.0	None	[(601, 73, 258, 797), (716, 54, 362, 714)]	but flexible enough that
+56	105.63	1.10	0.0	None	[(601, 73, 82, 964), (716, 54, 384, 949)]	you don't feel clunky.
+57	106.73	0.04	0.0	None	[(1223, 55, 231, 815), (1319, 55, 334, 750)]	
+58	106.77	1.66	0.0	None	[(1223, 55, 231, 814), (1319, 54, 333, 750)]	The material breathes so your feet don't
+59	108.43	1.90	0.0	None	[(1223, 55, 87, 1041), (1319, 55, 164, 909)]	overheat when you're walking around all day.
+60	110.33	1.17	0.0	None	[(1214, 64, 176, 867), (1319, 54, 211, 793)]	And here's the smart part. They
+61	111.50	4.13	1.2200000286102295	0.11999999731779099	[(1205, 68, 51, 1004), (1314, 55, 362, 714)]	look nice enough for restaurants, but are comfortable enough for eight hours of exploring.
+62	115.63	2.37	0.9200000166893005	0.41999998688697815	[(1047, 55, 99, 952), (1143, 55, 274, 801)]	After testing, everyone said the same thing.
+63	118.00	1.03	0.15000000596046448	0.3499999940395355	[(1209, 69, 145, 907), (1319, 54, 371, 709)]	They could walk further,
+64	119.03	1.04	7.860000133514404	0.5199999809265137	[(1223, 55, 164, 882), (1300, 73, 114, 950)]	longer, without their
+65	120.07	0.80	0.23000000417232513	0.4699999988079071	[(1223, 55, 174, 892), (1300, 74, 77, 1010)]	feet hurting.
+66	120.87	0.60	0.0	None	[(1223, 55, 82, 963), (1319, 55, 98, 985)]	That means seeing
+67	121.47	0.66	0.0	None	[(1223, 55, 82, 964), (1319, 55, 98, 985)]	more of the
+68	122.13	0.57	0.0	None	[(1223, 55, 82, 963), (1319, 55, 98, 985)]	places you've
+69	122.70	2.73	0.0	None	[(1271, 54, 312, 772)]	dreamed about visiting. Right now, you can get them for 40
+70	125.43	1.97	0.0	None	[]	% off with free shipping.
+71	127.40	1.43	0.0	None	[(1205, 73, 160, 888), (1319, 54, 431, 648)]	Try them for 30 days.
+72	128.83	1.94	0.0	None	[(1223, 55, 108, 942), (1319, 55, 157, 913)]	Perfect timing if you're planning a trip to Europe.
+73	130.77	2.26	1.4500000476837158	0.41999998688697815	[(582, 55, 114, 969)]	If they don't make travel more comfortable, send them back.
+74	133.03	1.84	0.0	None	[(1271, 55, 125, 960)]	But honestly, based on our test,
+75	134.87	1.83	0.0	None	[(1205, 73, 168, 882), (1319, 54, 293, 786)]	you'll probably pack them for every trip.
+76	136.70	4.06	0.0	None	[(401, 80, 238, 853), (494, 97, 331, 743), (636, 53, 169, 882), (883, 31, 214, 857)]	

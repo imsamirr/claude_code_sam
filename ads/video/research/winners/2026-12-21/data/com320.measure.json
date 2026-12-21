@@ -1,0 +1,24 @@
+{
+ "name": "com320",
+ "dur": 233.78,
+ "shots": 135,
+ "median": 1.6,
+ "share_lt1": 0.28,
+ "face_share_time": 0.23,
+ "bigface_share_time": 0.09,
+ "words": 677,
+ "wpm": 181,
+ "words_per_shot_med": 5,
+ "first_word": 0.0,
+ "lufs": -14.1,
+ "speech_db": -19.7,
+ "gap_db": -22.6,
+ "n_gaps": 13,
+ "cap_y_med": 1406,
+ "cap_y_p10_p90": [
+  567,
+  1461
+ ],
+ "cap_line_h_med": 59,
+ "frames_with_text_band": 0.99
+}

@@ -1,5 +1,11 @@
 # dr-video-editing changelog
 
+## 2026-12-21 — winners study + StefanBrain Video Director
+- Study of our six running winners (active, >14 days, launched since 2026-10-21: COM284, COM320, COM336, COM423, COM376, COM454_HO3) and four new brief references (Nurse Babes, Oobend, ComfoFeet, Koprez): `ads/video/research/winners/WINNERS_STUDY_2026-12-21.md`.
+- house_style.md → Precedence and format recipes: numbers per style with ad ids and metrics; new recipes (expert keyed all ad, voice-over b-roll, survey hook, illustrated explainer).
+- editing_library.md and performance_learnings.md: 2026-12-21 entries.
+- New references/stefanbrain_director.md (workflow, steering and review loop, limits, Video Minutes costs, proposed test); pointer in SKILL.md.
+
 ## 2026-11-29 — skill created
 - Process from the user's 13-point setup message: board workflow (To Do → In Review → Ready to Launch → Drive), review platform, daily 10 PM ET routine, Skechers logo rule, Spanish translations, Kie animation defaults, StefanBrain at every step, feedback ledger.
 - Seeded the feedback ledger with every note since 2026-11-14 (sciatica v1/v2, COM458, COM459, COM429, COM369).

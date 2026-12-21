@@ -1,0 +1,70 @@
+i	start	len	face_pct	face_y	bands	words
+1	0.00	2.23	2.259999990463257	0.6399999856948853	[(235, 47, 149, 442), (289, 47, 295, 1008), (1562, 43, 252, 660)]	We asked 500 plus -size women who've
+2	2.23	2.70	2.2899999618530273	0.6499999761581421	[(235, 47, 4, 442), (289, 47, 295, 1008)]	been to Disney one simple question.
+3	4.93	1.30	7.670000076293945	0.09000000357627869	[(1273, 53, 173, 881), (1369, 53, 298, 778)]	What shoes did they wear to
+4	6.23	1.14	0.05000000074505806	0.6499999761581421	[(1321, 53, 136, 938)]	Magic Kingdom,
+5	7.37	0.60	0.0	None	[(1321, 53, 413, 671)]	Epcot,
+6	7.97	1.06	0.09000000357627869	0.5799999833106995	[(1273, 53, 270, 785), (1369, 53, 351, 728)]	and Animal Kingdom?
+7	9.03	2.20	0.1899999976158142	0.44999998807907104	[(1273, 53, 231, 825), (1369, 53, 334, 749)]	And the answers were almost identical every
+8	11.23	3.44	4.190000057220459	0.3499999940395355	[(1273, 53, 122, 962), (1369, 53, 230, 871)]	single time. Most people start with Skechers.
+9	14.67	1.46	1.659999966621399	0.18000000715255737	[(1273, 53, 360, 693), (1369, 53, 271, 804)]	They're affordable, lightweight,
+10	16.13	3.47	0.0	None	[(1321, 53, 221, 859)]	and that memory foam feels amazing when you first put them on.
+11	19.60	1.20	0.3499999940395355	0.3799999952316284	[(1273, 53, 209, 848), (1369, 53, 351, 728)]	But that's the problem nobody
+12	20.80	1.87	0.0	None	[(1226, 52, 197, 861), (1326, 48, 215, 837), (1421, 48, 397, 685)]	thinks about before Disney.
+13	22.67	0.53	0.0	None	[(1273, 53, 223, 833), (1386, 36, 440, 647)]	Memory foam
+14	23.20	0.67	0.0	None	[(1273, 53, 223, 833)]	goes flat
+15	23.87	1.80	0.0	None	[(1017, 53, 265, 792), (1113, 52, 378, 700)]	under your weight during the day. And
+16	25.67	2.26	0.14000000059604645	0.5699999928474426	[(1273, 53, 120, 935), (1376, 46, 364, 1041)]	by the end of the day, you're standing on flat
+17	27.93	2.07	0.0	None	[(1405, 53, 141, 917), (1502, 52, 232, 849)]	rubber with zero support,
+18	30.00	3.17	0.0	None	[(1273, 53, 131, 931), (1369, 53, 391, 686)]	which is actually one of the worst things for your arch.
+19	33.17	3.60	5.760000228881836	0.3400000035762787	[(1325, 49, 256, 821)]	Next, they tried the Hokus, around $165 because
+20	36.77	1.66	0.0	None	[(1273, 53, 253, 804), (1369, 53, 169, 910)]	the massive cushion looks
+21	38.43	0.87	0.0	None	[(1322, 52, 154, 927)]	impressive.
+22	39.30	3.97	0.0	None	[(1273, 53, 159, 898), (1375, 47, 310, 773)]	Those thick soles change the way your foot naturally rolls with every step,
+23	43.27	1.53	19.459999084472656	0.8199999928474426	[(1273, 53, 165, 891), (1369, 53, 174, 905)]	and a different rolling pattern puts
+24	44.80	7.10	1.440000057220459	0.10000000149011612	[(1321, 53, 205, 1003)]	more pressure on the plantar fascia, not less. On top of that, Hokus are heavy, almost twice the weight of a normal shoe. By
+25	51.90	2.57	2.3299999237060547	0.36000001430511475	[(1273, 53, 170, 888), (1369, 53, 151, 930)]	lunch, you're not just fighting tired feet.
+26	54.47	2.96	1.0299999713897705	0.550000011920929	[(1225, 53, 166, 903), (1321, 53, 275, 781), (1417, 52, 378, 700)]	Your legs carry that extra weight with every step.
+27	57.43	6.20	1.590000033378601	0.1899999976158142	[(1273, 53, 135, 923)]	Everyone said their knees hurt more than their feet by the end of the day. Then you've got Nike Air Max, $130,
+28	63.63	5.07	1.5	0.20000000298023224	[(1273, 53, 360, 829), (1369, 53, 248, 838)]	probably the obvious choice. They look good, they're comfortable, and you can wear them basically anywhere.
+29	68.70	0.77	0.0	None	[(1273, 53, 157, 903), (1370, 52, 199, 878)]	But they're still athletic
+30	69.47	1.06	0.9700000286102295	0.15000000596046448	[(1273, 53, 157, 903), (1368, 54, 199, 878)]	shoes.
+31	70.53	0.90	0.20000000298023224	0.44999998807907104	[(1273, 53, 144, 911), (1369, 53, 221, 793)]	And after hours of
+32	71.43	1.07	0.0	None	[(1273, 53, 143, 911), (1369, 53, 284, 793)]	walking at Disney and
+33	72.50	1.07	0.9200000166893005	0.28999999165534973	[(1273, 53, 215, 840), (1369, 53, 218, 869)]	waiting in line,
+34	73.57	1.73	0.0	None	[(1074, 53, 152, 901)]	that narrower fit can become a
+35	75.30	2.07	0.0	None	[(1274, 52, 239, 817), (1369, 53, 194, 882)]	problem as your feet start swelling.
+36	77.37	2.06	13.6899995803833	0.46000000834465027	[(1225, 53, 298, 758), (1321, 53, 203, 854), (1416, 54, 228, 848)]	What felt perfectly fine that morning can
+37	79.43	6.10	6.070000171661377	0.36000001430511475	[(1321, 53, 202, 880)]	feel a whole lot tighter by lunch. Next, on clouds. Expensive at $180.
+38	85.53	1.37	0.0	None	[(1328, 46, 238, 849)]	Lightweight, good looking,
+39	86.90	2.73	1.4199999570846558	0.2800000011920929	[(1232, 46, 381, 676), (1321, 53, 134, 920), (1417, 52, 189, 892)]	and honestly really comfortable for everyday wear.
+40	89.63	3.74	0.05999999865889549	0.6899999976158142	[(1273, 53, 61, 1065), (1369, 53, 222, 1049)]	But Disney is 10 to 12 hours of walking and standing before
+41	93.37	2.26	0.8299999833106995	0.44999998807907104	[(1226, 52, 153, 903), (1321, 53, 210, 848), (1417, 53, 302, 780)]	you even make it to the fireworks.
+42	95.63	3.90	7.039999961853027	0.25	[(1273, 53, 140, 917), (1369, 53, 314, 764)]	And that's where people start realizing how narrow the toe box is.
+43	99.53	1.94	0.20000000298023224	0.07000000029802322	[(1273, 53, 232, 824), (1369, 53, 168, 914)]	For a woman over 200 pounds,
+44	101.47	3.70	2.0799999237060547	0.36000001430511475	[(1273, 53, 173, 895), (1369, 53, 363, 718)]	you need a wide fit shoe. So what actually works?
+45	105.17	2.50	1.3600000143051147	0.6600000262260437	[(886, 53, 329, 722), (982, 53, 318, 764)]	After looking through hundreds of reviews on Reddit,
+46	107.67	1.23	0.28999999165534973	0.5	[(1273, 53, 188, 867), (1369, 53, 343, 737)]	and talking to plus size who
+47	108.90	2.07	0.1899999976158142	0.4399999976158142	[(1273, 53, 121, 932), (1369, 53, 435, 647)]	spend entire days on their feet, the
+48	110.97	5.20	6.03000020980835	0.3499999940395355	[(1055, 53, 162, 958)]	same answer kept coming up. Comfort wear. Not the fanciest, not the most expensive,
+49	116.17	1.53	6.53000020980835	0.27000001072883606	[(1274, 52, 147, 911), (1376, 46, 326, 756)]	but it solves the problems that
+50	117.70	2.47	1.2699999809265137	0.30000001192092896	[(1273, 53, 213, 857), (1368, 54, 164, 915)]	actually matter when you're a plus size woman spending
+51	120.17	2.13	0.07999999821186066	0.6399999856948853	[(1273, 53, 254, 831), (1369, 53, 0, 847)]	an entire day at Disney.
+52	122.30	1.47	0.0	None	[(1273, 53, 211, 843), (1369, 53, 432, 644)]	The toe box is wide so
+53	123.77	3.00	0.0	None	[(1273, 53, 246, 806), (1369, 53, 120, 957)]	your toes aren't being crushed together as your feet swell.
+54	126.77	1.63	0.0	None	[(1273, 53, 134, 920), (1369, 53, 287, 790)]	The cushioning is supportive without
+55	128.40	2.60	0.36000001430511475	0.6000000238418579	[(1273, 53, 162, 890), (1369, 53, 230, 849)]	making the shoe feel huge and bulky.
+56	131.00	1.07	0.0	None	[(1273, 53, 155, 897), (1376, 46, 410, 670)]	And the stretch upper actually
+57	132.07	7.60	6.050000190734863	0.36000001430511475	[(1273, 53, 297, 756), (1369, 53, 295, 817)]	gives your feet more room as the day goes on. That's the difference. Most athletic shoes are designed around running and workouts. Comfort
+58	139.67	1.66	2.450000047683716	0.14000000059604645	[(1113, 53, 158, 909), (1208, 53, 245, 836)]	wear is designed for plus
+59	141.33	1.00	1.6399999856948853	0.699999988079071	[(1160, 53, 168, 1055)]	size women who
+60	142.33	1.44	1.559999942779541	0.699999988079071	[(1113, 53, 131, 937), (1209, 52, 240, 890)]	have to stay on their feet for
+61	143.77	1.00	1.5700000524520874	0.699999988079071	[(1161, 53, 99, 1076)]	hours.
+62	144.77	3.13	1.6200000047683716	0.6899999976158142	[(1113, 53, 190, 877), (1208, 53, 231, 844)]	And at Disney, you're walking and standing all day.
+63	147.90	1.57	1.5499999523162842	0.6899999976158142	[(1118, 47, 234, 762), (1208, 53, 51, 920)]	Right now, comfort wear is 40
+64	149.47	2.00	1.5299999713897705	0.6899999976158142	[]	% off with free shipping.
+65	151.47	1.93	1.6299999952316284	0.699999988079071	[(1113, 53, 193, 860), (1208, 53, 154, 925)]	And you get 30 days to try them.
+66	153.40	2.27	1.590000033378601	0.699999988079071	[(1113, 53, 155, 901)]	More than enough time to see how they feel through
+67	155.67	2.36	1.6100000143051147	0.699999988079071	[(1113, 53, 171, 884), (1208, 53, 353, 731)]	a real full day on your feet.
+68	158.03	1.17	1.7200000286102295	0.699999988079071	[(1113, 53, 129, 930), (1214, 47, 397, 684)]	If you're going to Disney,
+69	159.20	2.97	1.6200000047683716	0.6899999976158142	[(1113, 52, 159, 899), (1208, 53, 332, 746)]	these might be the most important thing you pack.

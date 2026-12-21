@@ -1,0 +1,24 @@
+{
+ "name": "com336",
+ "dur": 140.76,
+ "shots": 76,
+ "median": 1.755,
+ "share_lt1": 0.16,
+ "face_share_time": 0.15,
+ "bigface_share_time": 0.03,
+ "words": 483,
+ "wpm": 212,
+ "words_per_shot_med": 6.0,
+ "first_word": 0.0,
+ "lufs": -14.5,
+ "speech_db": -20.2,
+ "gap_db": -20.9,
+ "n_gaps": 4,
+ "cap_y_med": 1250,
+ "cap_y_p10_p90": [
+  645,
+  1346
+ ],
+ "cap_line_h_med": 55,
+ "frames_with_text_band": 0.99
+}

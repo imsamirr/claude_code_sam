@@ -1,0 +1,24 @@
+{
+ "name": "ref_nursebabes",
+ "dur": 117.71,
+ "shots": 4,
+ "median": 17.04,
+ "share_lt1": 0.0,
+ "face_share_time": 0.96,
+ "bigface_share_time": 0.71,
+ "words": 501,
+ "wpm": 257,
+ "words_per_shot_med": 71.5,
+ "first_word": 0.0,
+ "lufs": -14.5,
+ "speech_db": -20.7,
+ "gap_db": -28.1,
+ "n_gaps": 4,
+ "cap_y_med": 582,
+ "cap_y_p10_p90": [
+  551,
+  613
+ ],
+ "cap_line_h_med": 46,
+ "frames_with_text_band": 0.25
+}

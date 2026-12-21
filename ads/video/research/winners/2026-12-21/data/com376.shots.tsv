@@ -1,0 +1,86 @@
+i	start	len	face_pct	face_y	bands	words
+1	0.00	0.83	0.0	None	[(1033, 55, 61, 996), (1097, 55, 142, 920)]	Hocus and Brooks are
+2	0.83	2.14	0.0	None	[(1033, 55, 61, 996), (1097, 55, 56, 1026)]	the worst shoes you can wear for Disney.
+3	2.97	0.03	3.740000009536743	0.2800000011920929	[(1247, 72, 116, 942), (1346, 56, 401, 708)]	
+4	3.00	3.63	3.9100000858306885	0.2800000011920929	[(1064, 64, 41, 712), (1293, 67, 180, 898)]	I know that'll upset people. It's not the brand, it's the design.
+5	6.63	3.04	0.0	None	[(1263, 56, 164, 935), (1346, 56, 371, 704)]	These shoes are built to move a runner forward for 40 minutes,
+6	9.67	0.73	2.4600000381469727	0.3499999940395355	[(1263, 56, 161, 918), (1330, 72, 162, 917)]	not for someone waiting
+7	10.40	2.43	2.619999885559082	0.4699999988079071	[(1263, 56, 266, 787), (1346, 56, 340, 736)]	in line at Disney. When you're exploring Epcot,
+8	12.83	1.00	0.05999999865889549	0.6600000262260437	[(1288, 73, 194, 860)]	Magic Kingdom,
+9	13.83	2.27	0.75	0.9399999976158142	[(1262, 57, 198, 837), (1346, 55, 350, 729)]	or Animal Kingdom, you're not just walking.
+10	16.10	0.90	0.0	None	[(1262, 58, 158, 941), (1346, 56, 225, 854)]	You're navigating uneven
+11	17.00	0.87	0.0	None	[(1262, 58, 158, 891), (1346, 56, 225, 854)]	ground,
+12	17.87	1.26	0.0	None	[(1293, 67, 126, 954)]	cobblestone streets,
+13	19.13	0.04	0.27000001072883606	0.6200000047683716	[(494, 72, 131, 926), (593, 56, 423, 660)]	
+14	19.17	1.53	0.3100000023841858	0.6499999761581421	[(494, 72, 131, 926), (593, 56, 423, 660)]	standing in line for hours,
+15	20.70	0.87	0.0	None	[(535, 72, 153, 928)]	and doing it all for
+16	21.57	2.66	0.0	None	[(1247, 72, 101, 1076), (1346, 56, 374, 707)]	eight, nine, sometimes 10 hours straight.
+17	24.23	3.24	0.0	None	[(1247, 72, 105, 954), (1330, 72, 229, 933)]	Three things people overlook until they're already inside the park.
+18	27.47	0.10	0.0	None	[]	
+19	27.57	0.03	0.0	None	[]	
+20	27.60	0.03	0.0	None	[]	
+21	27.63	0.57	0.0	None	[(878, 64, 187, 891), (965, 62, 81, 879)]	Number one,
+22	28.20	3.00	0.0	None	[(384, 64, 187, 891), (470, 64, 81, 999), (1252, 67, 227, 824), (1344, 58, 394, 681)]	that soft foam feeling doesn't tell you the whole story.
+23	31.20	0.97	0.0	None	[(930, 58, 256, 818)]	The soft foam is made
+24	32.17	0.83	0.0	None	[(890, 57, 167, 887), (975, 39, 322, 730)]	to spring you
+25	33.00	0.73	0.0	None	[(932, 56, 281, 796)]	during a run,
+26	33.73	0.87	0.0	None	[(1304, 56, 167, 937)]	but Disney means
+27	34.60	1.50	0.28999999165534973	0.44999998807907104	[(1262, 57, 219, 810), (1330, 72, 220, 776)]	walking to an attraction,
+28	36.10	3.13	0.28999999165534973	0.5299999713897705	[(1247, 72, 41, 985), (1344, 58, 228, 883)]	standing in line for an hour, then walking to the next attraction and
+29	39.23	1.00	0.18000000715255737	0.6100000143051147	[(1293, 68, 116, 1064)]	standing again,
+30	40.23	1.64	0.9100000262260437	0.28999999165534973	[(1259, 60, 188, 927), (1334, 68, 139, 942)]	because the line doesn't get shorter when
+31	41.87	2.23	0.0	None	[(1252, 67, 96, 960), (1345, 57, 399, 677)]	your feet start aching from the foam turning flat.
+32	44.10	0.10	0.0	None	[]	
+33	44.20	0.60	0.0	None	[(878, 64, 93, 997)]	Number two,
+34	44.80	0.57	0.0	None	[(416, 64, 93, 999), (502, 63, 423, 647), (1305, 55, 402, 682)]	hocus,
+35	45.37	0.50	0.0	None	[(416, 64, 93, 989), (502, 63, 431, 647), (1305, 55, 398, 686)]	brooks,
+36	45.87	0.86	0.0	None	[(416, 64, 84, 989), (502, 63, 424, 647), (1305, 55, 227, 852)]	and on clouds were
+37	46.73	1.70	0.0	None	[(416, 64, 93, 989), (502, 63, 432, 647), (1247, 72, 158, 898), (1346, 56, 284, 795)]	not built for cobblestone and
+38	48.43	1.07	0.0	None	[(416, 64, 93, 995), (502, 63, 432, 647), (1304, 56, 152, 948)]	slippery roads.
+39	49.50	1.20	0.0	None	[(1250, 69, 165, 915), (1345, 57, 372, 703)]	At Disney, you're walking
+40	50.70	1.40	0.0	None	[(1263, 56, 199, 852), (1346, 55, 425, 658)]	across textured paths,
+41	52.10	1.23	0.9100000262260437	0.4300000071525574	[(1305, 55, 234, 845)]	uneven paving,
+42	53.33	2.54	1.0499999523162842	0.20999999344348907	[(1263, 56, 160, 873), (1344, 58, 250, 852)]	and cobblestone -style surfaces for hours.
+43	55.87	1.90	0.029999999329447746	0.1599999964237213	[(1263, 56, 204, 845), (1346, 56, 400, 681)]	You wanna feel steady with every step, not
+44	57.77	1.90	0.029999999329447746	0.3700000047683716	[(445, 55, 164, 893)]	like you're wobbling over every bump.
+45	59.67	1.80	0.0	None	[(1262, 57, 146, 953), (1334, 68, 294, 950)]	Then an afternoon shower hits,
+46	61.47	1.90	0.0	None	[(1263, 56, 196, 859), (1346, 56, 363, 743)]	and those same surfaces get wet.
+47	63.37	0.03	0.0	None	[(1247, 72, 139, 914), (1344, 58, 190, 893)]	
+48	63.40	2.43	0.0	None	[(1247, 72, 139, 914), (1345, 57, 190, 893)]	That's where a slip -resistant outsole matters.
+49	65.83	2.70	0.0	None	[(1251, 68, 108, 976), (1344, 58, 269, 831)]	You wanna shoe with grip, not just a thick layer of cushioning.
+50	68.53	0.64	0.0	None	[(918, 68, 88, 963)]	Number three,
+51	69.17	2.53	0.0	None	[(354, 86, 88, 1034), (1252, 67, 240, 814), (1346, 56, 391, 693)]	the toe box is narrow and it doesn't stretch.
+52	71.70	3.33	1.2999999523162842	0.27000001072883606	[(363, 69, 88, 1024), (1262, 57, 106, 924), (1330, 72, 107, 809)]	If it squeezes your toes together before you've even left the hotel,
+53	75.03	1.64	0.0	None	[(363, 69, 60, 1023), (1252, 67, 299, 751), (1345, 57, 220, 975)]	that isn't a promising start.
+54	76.67	1.96	4.059999942779541	0.49000000953674316	[(1261, 58, 240, 861), (1330, 72, 133, 947)]	After hours of walking in the heat,
+55	78.63	2.47	0.0	None	[(542, 56, 106, 975), (624, 56, 440, 659)]	a tight fit can become the only thing you can think about.
+56	81.10	1.37	0.0	None	[(541, 57, 238, 861), (625, 56, 373, 731)]	Your toes feel trapped,
+57	82.47	1.73	0.0	None	[(1262, 57, 152, 921), (1346, 56, 142, 933)]	you're loosening your laces at lunch, and
+58	84.20	1.77	0.0	None	[(1247, 72, 128, 973), (1346, 56, 147, 973)]	you've still got another park to go. That's
+59	85.97	2.83	0.0	None	[(1247, 72, 106, 957), (1345, 57, 226, 853)]	why comfort wear built the opposite of a running shoe,
+60	88.80	2.60	0.0	None	[(1252, 67, 105, 928), (1346, 56, 263, 786)]	made for people whose feet have to get through real life,
+61	91.40	0.77	0.07999999821186066	0.44999998807907104	[(1305, 55, 398, 686)]	nurses,
+62	92.17	1.00	6.170000076293945	0.44999998807907104	[(1305, 55, 110, 948)]	healthcare workers,
+63	93.17	1.13	5.820000171661377	0.3100000023841858	[(1263, 56, 147, 907), (1346, 56, 376, 702)]	and travelers who wanna actually
+64	94.30	2.40	11.859999656677246	0.3499999940395355	[(1247, 73, 151, 950)]	enjoy the trip they've been saving for.
+65	96.70	2.37	0.0	None	[(1263, 56, 257, 826), (1346, 56, 314, 766)]	A roomy toe box lets your toes spread out
+66	99.07	1.60	0.0	None	[(1252, 68, 157, 897), (1346, 56, 148, 934)]	instead of getting squeezed together.
+67	100.67	1.80	0.0	None	[(427, 72, 173, 878), (526, 56, 325, 869)]	A flexible, stretch -knit upper gives
+68	102.47	1.63	0.0	None	[(442, 57, 83, 996), (527, 55, 228, 822)]	your feet room as they swell.
+69	104.10	1.07	0.0	None	[(442, 57, 272, 782), (526, 56, 311, 765)]	Comfortable cushioning and
+70	105.17	1.26	0.0	None	[(427, 72, 184, 867), (527, 55, 377, 705)]	built -in arch support work
+71	106.43	1.20	0.0	None	[(443, 56, 224, 874), (525, 57, 334, 776)]	together underfoot with
+72	107.63	2.57	1.8200000524520874	0.25	[(1247, 72, 111, 944), (1346, 56, 384, 695)]	a slip -resistant outsole for added traction.
+73	110.20	1.60	1.6699999570846558	0.4699999988079071	[(1263, 56, 149, 910), (1346, 56, 96, 979)]	Because you don't wanna be the person cutting
+74	111.80	0.97	0.14000000059604645	0.33000001311302185	[(1293, 67, 99, 982)]	the day short or
+75	112.77	1.70	0.23000000417232513	0.3100000023841858	[(1252, 67, 73, 957), (1345, 56, 159, 731)]	sitting on a bench watching everyone
+76	114.47	1.30	0.05999999865889549	0.550000011920929	[(418, 55, 237, 818), (501, 55, 308, 771)]	else experience what
+77	115.77	1.40	0.7900000214576721	0.6200000047683716	[(406, 67, 82, 997), (501, 55, 133, 745)]	you flew there to see.
+78	117.17	1.56	0.03999999910593033	0.5199999809265137	[(417, 56, 98, 954), (501, 56, 420, 662)]	You wanna be in the photo on
+79	118.73	1.07	0.0	None	[(458, 57, 204, 875)]	the next ride,
+80	119.80	1.57	0.0	None	[(406, 67, 184, 849), (499, 57, 226, 853)]	there when the fireworks start.
+81	121.37	1.56	0.0	None	[(1288, 72, 189, 869)]	Right now, comfort wear is 40
+82	122.93	2.10	0.0	None	[]	% off with free shipping, and you
+83	125.03	1.40	0.0	None	[(909, 77, 181, 894)]	get 30 days to try them.
+84	126.43	2.40	0.0	None	[(1247, 72, 102, 952), (1345, 57, 355, 744)]	Put them through your long walking days before your trip.
+85	128.83	5.66	0.0	None	[(401, 80, 329, 853), (494, 97, 331, 748), (636, 53, 169, 882), (883, 31, 215, 857)]	If they're not right for you, send them back. Tap below and grab your pair before you pack.

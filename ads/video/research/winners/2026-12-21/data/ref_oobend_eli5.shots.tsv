@@ -1,0 +1,52 @@
+i	start	len	face_pct	face_y	bands	words
+1	0.00	3.90	0.10000000149011612	0.3400000035762787	[(364, 43, 210, 871), (427, 44, 93, 977), (1207, 61, 199, 887), (1297, 48, 434, 939)]	Everyone in America switched to foam shoes in the 1970s.
+2	3.90	3.40	0.9599999785423279	0.4399999976158142	[(364, 43, 217, 868), (427, 44, 102, 977), (1257, 49, 365, 714)]	The Japanese didn't. Explained like you're five.
+3	7.30	0.90	0.0	None	[]	Step one.
+4	8.20	4.20	0.12999999523162842	0.25	[(1219, 49, 223, 818), (1297, 48, 359, 896)]	In the 1970s, American shoes changed almost overnight.
+5	12.40	1.40	0.0	None	[(1256, 50, 188, 1079)]	Foam soles arrived.
+6	13.80	4.80	0.0	None	[(883, 129, 2, 931), (1092, 54, 109, 1065), (1259, 47, 156, 854)]	They were cheap, and within 20 years, they were under nearly every foot in the country.
+7	18.60	2.50	0.0	None	[(1259, 47, 288, 806)]	In Kyoto, the craftsmen, the maiko,
+8	21.10	3.40	0.0	None	[(1259, 49, 188, 951)]	and the shrine keepers who wear tabi every day didn't take them.
+9	24.50	1.00	0.0	None	[]	Step two.
+10	25.50	3.90	1.3200000524520874	0.3799999952316284	[(1259, 47, 231, 731)]	Japan has the longest living people on earth. They care about what they eat.
+11	29.40	7.90	0.0	None	[(1208, 60, 219, 860), (1297, 48, 428, 650)]	They care about how things are made. So the shoemakers in Kyoto don't reject new things because they're new. They ask a different question.
+12	37.30	3.60	0.0	None	[(358, 34, 99, 943), (393, 81, 115, 1000), (1245, 61, 93, 787)]	Does this make the shoe better, or does it just make it cheaper?
+13	40.90	1.50	0.0	None	[(1073, 32, 125, 819), (1246, 60, 163, 916)]	Real rubber passed.
+14	42.40	4.30	0.0	None	[(1246, 60, 271, 1044)]	Flat, passed. Thin, passed. Foam didn't.
+15	46.70	2.70	0.20999999344348907	0.36000001430511475	[(1221, 47, 64, 811), (1297, 48, 174, 706)]	So while everyone else's shoes moved to foam,
+16	49.40	1.40	0.0	None	[(973, 47, 117, 991), (1259, 47, 250, 760)]	theirs stayed the old way.
+17	50.80	2.70	0.0	None	[(867, 43, 170, 858), (1259, 47, 46, 797)]	Thin, flat, cut and sewn by hand.
+18	53.50	2.90	0.0	None	[(1246, 60, 143, 981)]	Made to be worn for years rather than replaced. But
+19	56.40	3.30	0.0	None	[(1246, 62, 162, 914)]	foam isn't the only thing wrong with the shoes in your closet. That
+20	59.70	3.40	0.0	None	[(847, 49, 180, 1043), (1246, 60, 125, 987)]	part matters more than people think, and we'll come back to it.
+21	63.10	7.70	0.0	None	[(1257, 49, 63, 1013)]	Step three. First, why foam was the wrong call? Foam is made so you feel nothing. That's why they make mattresses out of it.
+22	70.80	11.30	0.0	None	[(1246, 60, 166, 911)]	Your feet have to feel the floor to keep you upright. Every step, they tell your body where the ground is. Foam is thick and soft, so that message never gets through. Your body is guessing.
+23	82.10	2.50	0.0	None	[(1255, 52, 272, 808)]	That guessing is what bad balance is.
+24	84.60	18.70	0.0	None	[(1069, 67, 103, 1058), (1259, 47, 307, 770)]	Your feet are full of tiny muscles. Their only job is to keep you balanced. When the foot can't feel the floor, they have nothing to do. And a muscle that does nothing gets weaker. Foam itself gets worse too. It packs down the more you walk on it, so the shoe that felt soft in the store is flat and worn a few months later.
+25	103.30	3.00	0.0	None	[(1344, 47, 121, 877)]	Poor balance is more dangerous than most people think.
+26	106.30	3.70	0.8600000143051147	0.3799999952316284	[(730, 82, 65, 1034), (1245, 61, 338, 1057)]	Researchers tested people in their 50s, 60s, and 70s.
+27	110.00	26.40	0.0	None	[(778, 57, 322, 815), (1259, 47, 303, 1055)]	Could they stand on one leg for 10 seconds? The ones who couldn't were nearly twice as likely to die in the next seven years. Nearly double. And every year in foam, those muscles get a little weaker. Here's the good news. The research is clear. When people switch to a flatter, wider, more flexible shoe, those tiny foot muscles get stronger. You can measure it. And balance improves. Age only goes one way. Muscles can grow back.
+28	136.40	1.10	0.0	None	[(1259, 49, 54, 827)]	You don't need a gym.
+29	137.50	1.60	0.0	None	[(1211, 70, 212, 1032), (1297, 48, 462, 907)]	You don't add anything to your day.
+30	139.10	2.30	0.0	None	[(1246, 60, 178, 899)]	You just change what's on your feet.
+31	141.40	5.50	0.0	None	[(1246, 60, 76, 863)]	Thin, real rubber is the flat, flexible part. It bends with your foot, and it doesn't pack down.
+32	146.90	9.10	0.0	None	[(1306, 47, 355, 703), (1379, 51, 319, 760)]	With a soft cushioned insole on top, your foot feels the floor and stays comfortable at the same time. The wider part is next. Step four.
+33	156.00	3.30	0.0	None	[(1208, 60, 258, 796), (1297, 48, 423, 671)]	Now, back to the other thing wrong with the shoes in your closet.
+34	159.30	12.70	0.0	None	[(1259, 47, 225, 854)]	Look at any running shoe. It comes to a point at the front. Your toes get pushed together, so you're standing on a narrow base. And after years of that, the toes stay pushed out of shape. The tabi was shaped like a foot.
+35	172.00	4.40	0.0	None	[(1259, 47, 313, 802)]	Wide at the front, so the toes spread out and you stand on a wide base. That's
+36	176.40	1.60	0.0	None	[(1259, 49, 193, 869)]	what keeps you steady.
+37	178.00	1.30	0.0	None	[(1331, 60, 266, 813)]	Ours keeps the tabi shape.
+38	179.30	3.50	0.0	None	[(1255, 51, 280, 799)]	Wide at the front, so all five toes get the room. A
+39	182.80	3.40	0.0	None	[(1245, 61, 103, 1056)]	wide front only works if the top doesn't squeeze. So
+40	186.20	3.30	0.0	None	[(1249, 57, 131, 945)]	the top is a Japan knit that stretches like a sock.
+41	189.50	4.40	0.0	None	[(935, 51, 339, 741)]	When your feet swell by evening, it stretches with them instead of squeezing.
+42	193.90	1.60	0.0	None	[(1330, 61, 248, 828)]	Thin enough to feel the floor.
+43	195.50	2.30	0.0	None	[(1259, 47, 261, 815)]	Soft enough to wear all day.
+44	197.80	1.10	0.0	None	[(1341, 50, 339, 860)]	One pair.
+45	198.90	1.10	0.0	None	[]	Step five.
+46	200.00	2.20	0.0	None	[(939, 47, 379, 717)]	Oben is a small shoe brand in Kyoto.
+47	202.20	2.50	0.0	None	[(1255, 51, 69, 699)]	The shoe is called the Kyoto Step.
+48	204.70	12.20	0.0	None	[(1255, 51, 253, 827)]	It's made for older feet, not the barefoot shoes made for athletes. Real rubber sole, so it won't pack down in a few months the way foam does. Japan knit top, so it goes in the washing machine and comes out like new. Right
+49	216.90	3.30	0.0	None	[(551, 66, 547, 951), (1245, 61, 259, 1031)]	now, it's 50 % off for a limited time.
+50	220.20	1.00	0.0	None	[(1255, 51, 329, 751)]	Nine colors.
+51	221.20	4.17	0.0	None	[(1259, 47, 165, 914)]	That's the current batch. The next one costs more to make, so it's going up.

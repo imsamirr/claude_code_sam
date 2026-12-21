@@ -1,0 +1,24 @@
+{
+ "name": "ref_oobend_eli5",
+ "dur": 225.37,
+ "shots": 51,
+ "median": 3.3,
+ "share_lt1": 0.02,
+ "face_share_time": 0.05,
+ "bigface_share_time": 0.0,
+ "words": 703,
+ "wpm": 190,
+ "words_per_shot_med": 9,
+ "first_word": 0.0,
+ "lufs": -14.3,
+ "speech_db": -21.3,
+ "gap_db": -49.3,
+ "n_gaps": 63,
+ "cap_y_med": 1277,
+ "cap_y_p10_p90": [
+  771,
+  1321
+ ],
+ "cap_line_h_med": 49,
+ "frames_with_text_band": 0.94
+}

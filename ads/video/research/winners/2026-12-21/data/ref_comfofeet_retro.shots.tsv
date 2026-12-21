@@ -1,0 +1,83 @@
+i	start	len	face_pct	face_y	bands	words
+1	0.00	3.70	0.5299999713897705	0.33000001311302185	[(935, 45, 143, 1030)]	We challenged five men to walk up the stairs without gripping the railing.
+2	3.70	2.83	1.2200000286102295	0.44999998807907104	[]	All five failed to walk steady without touching one.
+3	6.53	1.37	1.340000033378601	0.5600000023841858	[]	Here's what finally worked.
+4	7.90	0.10	0.0	None	[]	
+5	8.00	1.47	0.0	None	[(921, 73, 206, 661)]	They tested Hoka Bondi,
+6	9.47	1.43	0.0	None	[(921, 73, 4, 864)]	New Balance 990,
+7	10.90	1.13	0.0	None	[(921, 73, 88, 532)]	and Brooks Adrenaline.
+8	12.03	1.20	0.0	None	[(921, 73, 111, 952)]	Hundreds of dollars on the
+9	13.23	1.87	0.0	None	[(921, 73, 160, 917)]	most cushioned shoes on the shelf.
+10	15.10	3.73	0.0	None	[]	Every pair made them feel less steady, not more. The real problem?
+11	18.83	3.07	0.0	None	[]	Those shoes are built for young runners who want a soft landing.
+12	21.90	2.60	0.0	None	[(921, 73, 324, 749)]	Not for a man who needs to feel the ground under him. The
+13	24.50	0.93	0.0	None	[(921, 73, 231, 688)]	thicker the foam,
+14	25.43	1.74	0.0	None	[(921, 73, 286, 789)]	the further you are from the floor.
+15	27.17	2.03	0.0	None	[(921, 73, 489, 838)]	Hoka lifts you high on soft foam. So
+16	29.20	1.77	1.5399999618530273	0.1599999964237213	[(921, 73, 275, 606)]	every step tilts a little.
+17	30.97	3.56	0.0	None	[(921, 73, 456, 780)]	New Balance mid soles go flat and start to roll to one side.
+18	34.53	2.17	0.029999999329447746	0.029999999329447746	[(921, 73, 214, 864)]	Brooks stacks the heel higher than the toes.
+19	36.70	1.30	0.0	None	[(921, 73, 249, 677)]	So your weight sits behind you
+20	38.00	1.50	0.0	None	[(921, 73, 228, 652)]	before you even move.
+21	39.50	0.70	0.0	None	[(921, 73, 297, 538)]	So you start scanning
+22	40.20	0.90	0.0	None	[(921, 73, 134, 632)]	the ground.
+23	41.10	0.93	0.0	None	[(921, 73, 203, 872)]	Wet leaves,
+24	42.03	0.87	0.0	None	[]	loose gravel.
+25	42.90	1.97	1.159999966621399	0.38999998569488525	[(921, 73, 311, 1032)]	That one step down at the front door. You
+26	44.87	2.16	1.7300000190734863	0.3700000047683716	[(921, 73, 18, 1079), (1638, 31, 42, 879)]	take your wife's arm, you take the railing.
+27	47.03	2.80	0.0	None	[(921, 73, 158, 921)]	Your world gets smaller one street at a time.
+28	49.83	1.80	0.0	None	[(921, 73, 98, 981)]	We were tired of marketing promises.
+29	51.63	3.74	1.2100000381469727	0.6000000238418579	[(921, 73, 264, 805)]	So we built a shoe around a flat, wide base and ran a test.
+30	55.37	3.36	0.7300000190734863	0.4000000059604645	[(921, 73, 305, 1076)]	Five men, all over 60, all done trusting their footing, wore
+31	58.73	1.97	0.0	None	[(921, 73, 599, 857)]	comfo feet through a full day.
+32	60.70	0.77	1.2100000381469727	0.11999999731779099	[(4, 53, 52, 1071), (67, 55, 52, 1071), (138, 69, 52, 1071), (209, 30, 53, 1045), (307, 85, 154, 1079), (809, 30, 26, 1016), (840, 33, 13, 1026), (921, 74, 0, 1066)]	Stairs,
+33	61.47	0.96	0.0	None	[(921, 73, 144, 932)]	wet pavement,
+34	62.43	0.77	0.0	None	[(921, 73, 144, 684)]	grass,
+35	63.20	0.70	0.0	None	[]	gravel.
+36	63.90	2.00	0.0	None	[(921, 73, 77, 998)]	They had already spent hundreds before us.
+37	65.90	1.13	0.0	None	[(921, 73, 240, 678)]	So believe us, they were
+38	67.03	1.30	3.5	0.20999999344348907	[(1039, 110, 87, 963)]	deeply skeptical.
+39	68.33	2.70	0.0	None	[(921, 73, 304, 906)]	Hour 1. One of them said the shoe felt planted,
+40	71.03	1.77	0.0	None	[(921, 73, 114, 906)]	but so did his hokas at first.
+41	72.80	2.40	0.0	None	[(921, 73, 238, 632)]	Hour 4. Still flat, still firm,
+42	75.20	1.67	0.0	None	[(921, 73, 576, 815)]	no wobble on the gravel.
+43	76.87	1.80	0.0	None	[(921, 73, 282, 576)]	By Hour 8, all five finished
+44	78.67	1.36	1.1200000047683716	0.2800000011920929	[(921, 73, 229, 513)]	the day without one hand on
+45	80.03	0.70	1.25	0.1599999964237213	[]	a railing.
+46	80.73	2.40	1.0	0.3100000023841858	[]	A month later, all five confirmed the insole
+47	83.13	3.00	0.0	None	[(921, 73, 270, 557)]	had not caved in and the tread had not gone smooth.
+48	86.13	2.17	1.0299999713897705	0.27000001072883606	[(921, 73, 155, 924)]	They are still wearing them every day. Here
+49	88.30	1.90	0.0	None	[(921, 73, 26, 1075)]	is what made comfo feet different.
+50	90.20	3.60	0.0	None	[(921, 73, 294, 586)]	A zero -drop sole, so your heel and toes sit on the same level and
+51	93.80	0.53	3.4700000286102295	0.18000000715255737	[(921, 73, 7, 856)]	your weight
+52	94.33	1.64	0.0	None	[(921, 73, 535, 823)]	stays over the middle of your foot.
+53	95.97	2.13	0.0	None	[(921, 73, 201, 806)]	A firm insole that does not sink, so
+54	98.10	2.37	0.0	None	[(921, 73, 191, 571)]	you feel the floor instead of floating above it.
+55	100.47	2.83	0.0	None	[(921, 73, 206, 780)]	A 30 % wider toe box that never tapers,
+56	103.30	1.33	0.0	None	[(921, 73, 294, 586)]	so your toes spread out and
+57	104.63	1.94	0.0	None	[(921, 73, 295, 582)]	give you a wider base at the front.
+58	106.57	1.93	0.0	None	[(921, 73, 175, 970)]	A grip outsole built for wet tile
+59	108.50	1.30	0.0	None	[]	and loose sidewalk.
+60	109.80	1.20	0.0	None	[(921, 73, 148, 1044)]	And hands -free entry,
+61	111.00	1.53	0.0	None	[(921, 73, 153, 1020)]	you step in and go.
+62	112.53	0.47	0.0	None	[(921, 73, 219, 1045)]	No bending
+63	113.00	1.13	0.0	None	[(921, 73, 130, 547)]	down at the door.
+64	114.13	3.04	0.0	None	[(921, 73, 175, 482)]	One of them said he wore cushioned trainers for two years and
+65	117.17	2.93	0.0	None	[(921, 73, 271, 420)]	felt like he was walking on a mattress the whole time.
+66	120.10	1.57	0.0	None	[]	Four months into comfo feet,
+67	121.67	2.63	3.4800000190734863	0.3100000023841858	[(921, 73, 114, 541)]	he said he can feel exactly where his foot lands.
+68	124.30	2.00	3.740000009536743	0.30000001192092896	[(356, 41, 10, 717), (921, 73, 3, 1079)]	They did not know shoes like this existed for
+69	126.30	0.97	1.7400000095367432	0.27000001072883606	[(921, 73, 278, 973)]	men their age.
+70	127.27	1.36	1.559999942779541	0.4000000059604645	[(904, 90, 140, 1028), (1009, 48, 97, 1058), (1463, 70, 58, 1071)]	All five asked to keep
+71	128.63	1.24	2.2100000381469727	0.30000001192092896	[(921, 73, 67, 1078)]	their test pairs.
+72	129.87	2.50	0.7699999809265137	0.4099999964237213	[(921, 73, 177, 1076)]	Four of them ordered a second pair the same week.
+73	132.37	2.60	1.600000023841858	0.3199999928474426	[(921, 74, 221, 1076)]	Over 30 ,000 men now call comfo feet their
+74	134.97	2.50	0.0	None	[(921, 73, 259, 822)]	go -to for steady all -day walking.
+75	137.47	2.90	0.0	None	[(921, 73, 77, 1025)]	Ready to walk without planning every step around the ground?
+76	140.37	1.43	0.0	None	[(921, 73, 255, 1030), (1483, 84, 340, 953), (1807, 30, 316, 1031)]	Try comfo feet for 30
+77	141.80	3.23	0.0	None	[(921, 73, 203, 1069)]	days and compare them to whatever is in your closet right now. Right
+78	145.03	2.34	2.940000057220459	0.20999999344348907	[(920, 74, 20, 1079)]	now, you get up to 60 % off plus
+79	147.37	2.20	0.0	None	[(763, 36, 1, 456), (920, 74, 0, 890)]	free shipping while stock lasts.
+80	149.57	1.96	0.0	None	[(921, 73, 49, 841)]	Click below before this offer ends.
+81	151.53	9.27	0.0	None	[(288, 83, 231, 841)]	
+82	160.80	0.16	0	None	[]	

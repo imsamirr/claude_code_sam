@@ -53,6 +53,7 @@ You are the creative strategist **and** the editor. The user (Samir) gives brief
 - **Remake or re-edit of a finished ad ("remake this exact video"):** same script, same voice, same shots in the same order; only the edit layer changes. Rules in the ledger (2026-12-07, DISNEY4); tools in `ads/video/projects/disney4/edit`.
 - **Presenter swap ("same script and video, change the avatar/doctor", a woman, a baby format):** `references/presenter_swap.md`. It is the method the user called "much better" on COM552/COM553: redraw captions and overlays at 1080, big sharp shoes, STS voice, Kling lip-sync per span.
 - **Cartoon / Pixar-style / animation:** `references/animation_kie.md` (Kie.ai, best quality per credit).
+- **StefanBrain Video Director (agentic editing):** `references/stefanbrain_director.md`. Use it for generated drama and cartoon stories and their hook variants when the task or the user names it (it is not in the Revana → Kie → VidLab order); it does not beat our engine for live-action ads cut from our own footage (1.4-1.7 s literal b-roll, Skechers patch, 83 px captions, native 1080p), so those stay here.
 - **Daily board check (10 PM ET routine):** `references/board_workflow.md` → "Daily routine".
 
 ## Keep improving

@@ -1,0 +1,136 @@
+i	start	len	face_pct	face_y	bands	words
+1	0.00	1.37	1.0199999809265137	0.7099999785423279	[(405, 65, 128, 931), (516, 50, 409, 675)]	If you're traveling to Disney,
+2	1.37	1.50	1.0700000524520874	0.7200000286102295	[(464, 54, 136, 940)]	you need to see this.
+3	2.87	0.83	0.0	None	[(1373, 65, 85, 1005)]	When you're exploring
+4	3.70	0.60	0.0	None	[]	Epcot,
+5	4.30	0.93	0.0	None	[(1372, 66, 231, 849)]	Magic Kingdom,
+6	5.23	2.10	0.23000000417232513	0.8899999856948853	[(1371, 67, 79, 995)]	or Animal Kingdom, you're not just walking.
+7	7.33	1.34	0.0	None	[(1373, 65, 73, 1017)]	You're on cobblestones,
+8	8.67	1.40	2.930000066757202	0.44999998807907104	[(1371, 67, 156, 936)]	climbing staircases,
+9	10.07	1.26	0.10999999940395355	0.47999998927116394	[(1371, 67, 87, 870)]	standing in lines,
+10	11.33	2.84	0.4000000059604645	0.7799999713897705	[(443, 53, 241, 835), (542, 50, 239, 838)]	and navigating uneven ground for eight, nine,
+11	14.17	1.93	0.14000000059604645	0.49000000953674316	[(1325, 65, 124, 931), (1434, 52, 382, 697)]	sometimes 10 hours straight.
+12	16.10	4.27	5.360000133514404	0.23000000417232513	[(1338, 52, 157, 922), (1436, 50, 412, 828)]	So we tested the seven most popular shoes people actually pack.
+13	20.37	3.63	0.0	None	[(1376, 62, 289, 803)]	First up, Nike Air Max, around $130.
+14	24.00	1.70	0.0	None	[(1324, 66, 68, 987), (1419, 67, 169, 817)]	Seems like the obvious choice, right?
+15	25.70	2.70	0.0	None	[(1388, 50, 146, 935)]	Comfortable at home, look decent enough for dinner out. Problem
+16	28.40	1.93	0.0	None	[(1372, 66, 159, 925)]	is, Nike built these for
+17	30.33	0.77	0.1899999976158142	0.1899999976158142	[(1388, 50, 251, 831)]	running tracks and
+18	31.10	1.00	0.9300000071525574	0.14000000059604645	[(1388, 50, 240, 839)]	gym floors,
+19	32.10	0.07	0.0	None	[(1331, 59, 42, 1055), (1434, 52, 25, 1034)]	
+20	32.17	0.83	0.0	None	[(1331, 59, 8, 1039), (1435, 51, 354, 1008)]	not cobblestone
+21	33.00	0.83	0.0	None	[(1331, 59, 42, 1000), (1435, 51, 282, 727)]	streets at Disney.
+22	33.83	0.24	0.0	None	[(1331, 59, 42, 1063), (1435, 51, 354, 727)]	
+23	34.07	1.30	5.320000171661377	0.7099999785423279	[(613, 54, 104, 975)]	The toe box is narrow,
+24	35.37	1.83	0.25	0.3400000035762787	[(1372, 66, 64, 1013)]	fine for a 45 -minute run,
+25	37.20	0.93	0.05999999865889549	0.7099999785423279	[(530, 65, 96, 971), (637, 54, 310, 766)]	brutal for a
+26	38.13	0.87	0.05999999865889549	0.800000011920929	[(530, 65, 96, 971), (637, 54, 310, 766)]	full day of sightseeing.
+27	39.00	1.53	0.2199999988079071	0.4399999976158142	[(593, 50, 352, 729)]	By hour five,
+28	40.53	2.60	1.5	0.27000001072883606	[(1325, 65, 54, 990), (1436, 50, 436, 642)]	both of our testers were looking for somewhere to sit.
+29	43.13	3.04	0.0	None	[(1324, 66, 120, 931), (1436, 50, 443, 632)]	Their feet didn't feel tired, they felt beaten up.
+30	46.17	2.93	0.0	None	[(1373, 65, 238, 841)]	Next, OnCloud, $180.
+31	49.10	1.43	0.0	None	[(1373, 65, 259, 821)]	Lightweight, good -looking,
+32	50.53	1.97	0.0	None	[(1329, 61, 34, 1045), (1436, 50, 388, 704)]	but pay attention to the toe box,
+33	52.50	2.47	0.0	None	[(588, 65, 88, 994)]	triangle -shaped, not made for your feet.
+34	54.97	3.10	0.11999999731779099	0.47999998927116394	[(1325, 65, 105, 974), (1436, 50, 439, 640)]	What felt comfortable walking through the hotel lobby in the morning can
+35	58.07	2.70	2.809999942779541	0.38999998569488525	[(1379, 59, 184, 883)]	get real tight by the time it's lunch,
+36	60.77	2.93	2.140000104904175	0.3700000047683716	[(1388, 50, 157, 921)]	and you've still got another park to go. Next, we tried
+37	63.70	0.83	0.0	None	[(1373, 65, 126, 939)]	Hoka's, the big
+38	64.53	0.70	0.0	None	[(1373, 65, 127, 939)]	ones,
+39	65.23	2.24	0.0	None	[(1376, 62, 289, 789)]	around $165.
+40	67.47	1.50	0.0	None	[(1373, 65, 148, 934)]	For the first two hours, honestly,
+41	68.97	0.83	0.0	None	[(1379, 59, 254, 824)]	they felt
+42	69.80	0.67	0.0	None	[(1379, 59, 254, 824)]	great.
+43	70.47	1.10	0.0	None	[(1373, 65, 243, 841)]	But here's how Hoka's
+44	71.57	0.66	0.0	None	[(1373, 65, 248, 831)]	fool you,
+45	72.23	1.27	8.050000190734863	0.10000000149011612	[(1372, 66, 130, 946)]	going straight down,
+46	73.50	1.77	0.0	None	[(1388, 50, 272, 803)]	like when you're running on a flat road.
+47	75.27	0.06	0.0	None	[(1373, 65, 42, 887)]	
+48	75.33	0.17	0.0	None	[(1373, 65, 205, 873)]	On
+49	75.50	0.17	0.0	None	[(1373, 65, 193, 887)]	cobblestones,
+50	75.67	0.53	0.0	None	[(1373, 65, 205, 873)]	
+51	76.20	0.17	0.0	None	[(1373, 65, 178, 873)]	
+52	76.37	0.23	0.0	None	[(1373, 65, 205, 873)]	
+53	76.60	3.40	0.0	None	[(1325, 65, 100, 954), (1436, 36, 457, 622)]	your foot rolls side to side with every single step,
+54	80.00	1.33	0.0	None	[(1373, 65, 195, 882)]	and all that foam gives
+55	81.33	1.80	0.0	None	[(1331, 59, 48, 1005), (1436, 50, 388, 691)]	you almost nothing for that.
+56	83.13	3.30	0.0	None	[(1326, 64, 169, 884), (1436, 50, 309, 770)]	You're actually less stable than you'd be in a flatter shoe. On
+57	86.43	0.87	0.0	None	[(1373, 65, 257, 822)]	top of that,
+58	87.30	3.43	0.0	None	[(1372, 66, 52, 1027)]	Hoka's are heavy, almost twice the weight of a normal shoe.
+59	90.73	2.77	0.5199999809265137	0.23999999463558197	[(1323, 82, 68, 982), (1427, 59, 353, 726)]	By hour seven, you're not just fighting tired feet.
+60	93.50	2.43	0.0	None	[(1340, 65, 95, 956), (1427, 59, 190, 889)]	Your legs are carrying that extra weight with
+61	95.93	1.40	0.0	None	[(1379, 59, 35, 1032)]	every step you take.
+62	97.33	0.17	0.0	None	[(1379, 59, 46, 1032)]	
+63	97.50	1.80	0.3700000047683716	0.2199999988079071	[(1324, 66, 107, 950), (1436, 50, 426, 657)]	Our testers said their knees hurt
+64	99.30	3.93	2.009999990463257	0.15000000596046448	[(1373, 65, 116, 979)]	more than their feet by the end of the day. Then you've got Brooke's Ghost,
+65	103.23	1.54	0.0	None	[(1376, 62, 430, 649)]	$140.
+66	104.77	0.63	0.0	None	[(1373, 65, 328, 747)]	Cushioned,
+67	105.40	1.80	0.0	None	[(1324, 66, 113, 943), (1436, 50, 378, 697)]	built for running and walking.
+68	107.20	1.03	0.0	None	[(1324, 66, 74, 969), (1436, 50, 397, 670)]	Sounds like a sensible choice,
+69	108.23	0.54	36.5099983215332	0.27000001072883606	[(1323, 67, 74, 969), (1436, 50, 409, 670)]	
+70	108.77	1.23	0.0	None	[(1373, 65, 93, 989)]	but here's the mistake.
+71	110.00	1.87	0.0	None	[(1388, 50, 139, 951)]	Just because a shoe feels comfortable
+72	111.87	0.66	0.0	None	[(1325, 65, 178, 878), (1436, 50, 378, 697)]	walking doesn't
+73	112.53	3.27	0.10000000149011612	0.4300000071525574	[(1323, 67, 76, 965), (1436, 50, 449, 634)]	mean it'll feel comfortable standing in line for an hour. Disney
+74	115.80	2.17	0.5099999904632568	0.6399999856948853	[(1323, 67, 89, 1002), (1436, 50, 449, 634)]	means standing in line for an hour,
+75	117.97	1.73	2.6700000762939453	0.25	[(1331, 59, 135, 920), (1434, 52, 341, 736)]	walking to the next attraction,
+76	119.70	1.40	0.3700000047683716	0.6299999952316284	[(1379, 59, 8, 921)]	and standing again.
+77	121.10	2.87	0.0	None	[(1325, 65, 86, 1005), (1427, 59, 378, 717)]	You need to judge that comfort standing still, too,
+78	123.97	2.03	0.2800000011920929	0.7900000214576721	[(487, 64, 46, 1014), (598, 49, 196, 881)]	because the line doesn't get shorter when
+79	126.00	1.60	0.0	None	[(1337, 53, 119, 972), (1436, 50, 392, 687)]	your feet start aching.
+80	127.60	2.27	0.0	None	[(1388, 50, 355, 724)]	Next, Sketchers, $90.
+81	129.87	0.96	0.0	None	[(1373, 65, 175, 903)]	They're affordable,
+82	130.83	0.77	0.0	None	[(1372, 66, 9, 772)]	lightweight,
+83	131.60	3.57	0.0	None	[(1387, 51, 263, 813)]	and that memory foam feels amazing when you first put them on.
+84	135.17	3.20	0.5899999737739563	0.11999999731779099	[(1326, 64, 115, 1015), (1421, 65, 269, 1017)]	But that's the problem nobody thinks about before Disney.
+85	138.37	0.53	0.0	None	[(1388, 50, 162, 933)]	Memory foam
+86	138.90	0.53	0.0	None	[(1388, 50, 162, 920)]	goes flat
+87	139.43	1.80	0.0	None	[(554, 65, 66, 977), (661, 54, 246, 835)]	under your weight during the day,
+88	141.23	1.37	0.10000000149011612	0.6499999761581421	[(554, 65, 167, 894), (665, 50, 388, 692)]	and by the end of the day, you're
+89	142.60	1.73	0.0	None	[(1403, 51, 154, 935), (1500, 50, 325, 756)]	standing on flat rubber with
+90	144.33	1.34	0.0	None	[(1387, 51, 181, 897)]	zero support,
+91	145.67	3.03	0.0	None	[(1373, 65, 61, 1018)]	which is actually one of the worst things for your arch.
+92	148.70	5.70	5.179999828338623	0.20000000298023224	[(1324, 66, 107, 949), (1436, 50, 159, 966)]	Then we tested Comfortwear, $60, and this is where the tests stopped being a competition.
+93	154.40	2.50	0.0	None	[(433, 64, 100, 956), (529, 64, 65, 1017)]	Comfortwear doesn't make shoes for athletes.
+94	156.90	1.93	0.0	None	[(487, 58, 104, 976)]	They make shoes for people whose feet have
+95	158.83	1.90	1.2599999904632568	0.10999999940395355	[(1506, 50, 242, 841)]	to survive real life.
+96	160.73	0.74	1.2899999618530273	0.27000001072883606	[(1388, 50, 390, 675)]	Nurses,
+97	161.47	1.10	5.980000019073486	0.3199999928474426	[(1379, 59, 141, 925)]	healthcare workers,
+98	162.57	1.46	10.920000076293945	0.36000001430511475	[(1331, 59, 55, 1038)]	and travelers who want to
+99	164.03	1.67	0.4300000071525574	0.699999988079071	[(1371, 72, 100, 994)]	actually enjoy the trip they've
+100	165.70	1.17	0.0	None	[(1373, 65, 65, 1014)]	been saving for.
+101	166.87	1.33	0.0	None	[(875, 74, 163, 962), (1371, 67, 72, 1003)]	The sole is firm enough to
+102	168.20	0.03	0.0	None	[(388, 58, 0, 1079), (475, 44, 15, 1074), (1339, 57, 10, 1069), (1427, 59, 14, 1079)]	
+103	168.23	1.77	0.0	None	[(1340, 50, 17, 1064), (1435, 51, 7, 1075)]	protect you from cobblestones,
+104	170.00	2.87	0.0	None	[(1329, 61, 32, 1021), (1436, 50, 397, 679)]	but flexible enough that you're not clomping around like
+105	172.87	1.60	0.0	None	[(1337, 53, 152, 905), (1419, 67, 293, 789)]	you're wearing hiking boots.
+106	174.47	0.03	0.0	None	[(566, 67, 149, 928)]	
+107	174.50	1.37	0.0	None	[(566, 67, 138, 941)]	The toe box is wide.
+108	175.87	4.06	0.0	None	[(1371, 67, 141, 938)]	Your toes can actually spread out and do their job instead of getting crushed together
+109	179.93	1.77	0.03999999910593033	0.46000000834465027	[(1384, 54, 310, 854)]	after mile three,
+110	181.70	2.97	14.550000190734863	0.28999999165534973	[(1373, 65, 147, 930)]	and the arch support doesn't quit at 2 p .m.
+111	184.67	1.73	0.0	None	[(1373, 65, 89, 992)]	It's still there at hour nine when
+112	186.40	2.57	0.0	None	[(1248, 65, 99, 980), (1340, 68, 111, 968)]	you're walking back from dinner along the river.
+113	188.97	0.10	0.0	None	[(1325, 65, 178, 883), (1436, 50, 398, 677)]	
+114	189.07	1.63	0.10999999940395355	0.3400000035762787	[(1325, 65, 166, 913), (1436, 50, 92, 874)]	After a full day of testing,
+115	190.70	3.23	0.0	None	[(1376, 62, 45, 1008)]	22 ,000 steps through an old city center,
+116	193.93	2.34	1.2000000476837158	0.3499999940395355	[(379, 65, 82, 1010), (489, 50, 315, 761)]	our testers all said the same thing.
+117	196.27	2.46	19.5	0.25	[(1372, 66, 121, 957)]	Their feet didn't hurt, not hurt less,
+118	198.73	1.07	1.2100000381469727	0.1599999964237213	[(1373, 65, 325, 755)]	didn't hurt.
+119	199.80	1.70	0.0	None	[(1329, 61, 80, 975), (1436, 50, 324, 767)]	That means you're not the person cutting
+120	201.50	4.60	1.2799999713897705	0.10999999940395355	[(1340, 50, 189, 894), (1436, 50, 367, 712)]	the day short because your feet gave out. You're not sitting on a bench watching other
+121	206.10	1.20	0.0	None	[(364, 50, 193, 886)]	people see what
+122	207.30	1.70	0.05999999865889549	0.44999998807907104	[(355, 59, 134, 943)]	you flew there to see.
+123	209.00	1.23	0.0	None	[(1372, 66, 191, 873)]	You're still going.
+124	210.23	1.64	0.0	None	[(1373, 65, 214, 852)]	Right now, Comfortwear is 40
+125	211.87	2.10	0.0	None	[]	% off with free shipping,
+126	213.97	2.00	1.590000033378601	0.30000001192092896	[(1062, 50, 140, 939)]	and you get 30 days to try them,
+127	215.97	0.86	0.0	None	[(1373, 65, 58, 1008)]	more than enough time
+128	216.83	0.77	0.0	None	[(1331, 59, 80, 973), (1436, 50, 383, 699)]	to put them
+129	217.60	0.53	0.0	None	[(1331, 59, 80, 973), (1436, 50, 367, 699)]	through a
+130	218.13	0.90	0.18000000715255737	0.6100000143051147	[(1331, 59, 68, 973), (1435, 51, 333, 712)]	real trip.
+131	219.03	2.30	0.0	None	[(1373, 65, 37, 1059)]	If they don't hold up better than anything else you've
+132	221.33	1.90	0.0	None	[(1379, 59, 218, 861)]	ever packed, send them back.
+133	223.23	2.10	0.0	None	[(1325, 65, 43, 1013), (1436, 50, 340, 734)]	But based on everything we tested,
+134	225.33	2.27	0.0	None	[(488, 50, 188, 866), (582, 52, 258, 808)]	you'll never pack anything else. Thanks.
+135	227.60	6.18	0.0	None	[(401, 80, 264, 853), (494, 97, 331, 748), (636, 53, 169, 882), (883, 31, 215, 857)]	

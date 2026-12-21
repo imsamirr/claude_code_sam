@@ -1,0 +1,24 @@
+{
+ "name": "com454",
+ "dur": 87.65,
+ "shots": 29,
+ "median": 1.87,
+ "share_lt1": 0.1,
+ "face_share_time": 0.54,
+ "bigface_share_time": 0.19,
+ "words": 256,
+ "wpm": 192,
+ "words_per_shot_med": 6,
+ "first_word": 0.0,
+ "lufs": -14.2,
+ "speech_db": -17.9,
+ "gap_db": null,
+ "n_gaps": 0,
+ "cap_y_med": 1372,
+ "cap_y_p10_p90": [
+  601,
+  1464
+ ],
+ "cap_line_h_med": 55,
+ "frames_with_text_band": 0.97
+}
