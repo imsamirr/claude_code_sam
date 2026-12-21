@@ -59,7 +59,7 @@ import unicodedata
 from datetime import date
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageColor, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parents[2]
 VIDEO_DIR = Path(__file__).resolve().parent
@@ -458,7 +458,11 @@ def render_caption(cap, out_png):
     e.g. 0.27 for a narrow column left of the subject, Hug Sleep Pod), lower / upper (force case),
     bg / fg (box colours, e.g. yellow box "#FFE14D" + black text, hoop), *words in asterisks* drawn in
     `accent` (default yellow #FFD84D: two-tone highlight, VIVAIA), condensed = tall all-caps look (Glowco),
-    italic (true or a shear factor, default 0.2; no-box styles only: IG italic serif, Mellow Sleep)."""
+    italic (true or a shear factor, default 0.2; no-box styles only: IG italic serif, Mellow Sleep).
+    No-box colour options (2026-12-21): fill (text colour, default white; Archies mint "#7FE8D0" matched to
+    the pair, Nurse Babes red serif "#D7192B"), stroke_color + stroke (outline colour/width in px for
+    classic/outline; white stroke on red serif), halo_color (colour of the soft shadow + halo for
+    shadow/serif/classic, default black; white + dark fill = Peak's dark text with a white glow)."""
     style = cap.get("style", "box")
     if style == "banner":
         return render_banner(cap, out_png)
@@ -491,6 +495,7 @@ def render_caption(cap, out_png):
     colors = {"box": (cap.get("bg", "white"), cap.get("fg", "black")), "dark": ("black", "white"),
               "glass": ((0, 0, 0, 150), "white"), "brand": (cap.get("color", BRAND_PURPLE), "white")}
     accent = cap.get("accent", "#FFD84D")   # colour for *highlighted* words
+    fill = cap.get("fill", "white")          # text colour of the no-box styles
     hl = False
     for i, line in enumerate(lines):
         lw = ts.width(line)
@@ -503,13 +508,13 @@ def render_caption(cap, out_png):
                                 radius=r, fill=bg)
             hl = ts.draw_line(canvas, x, y, line, fg, accent=cap.get("box_accent"), on=hl)
         elif style in ("shadow", "serif"):
-            hl = ts.draw_line(canvas, x, y, line, "white", accent=accent, on=hl)
+            hl = ts.draw_line(canvas, x, y, line, fill, accent=accent, on=hl)
         elif style == "classic":
-            hl = ts.draw_line(canvas, x, y, line, "white", stroke=max(2, size // 24), stroke_fill=(0, 0, 0, 230),
-                              accent=accent, on=hl)
+            hl = ts.draw_line(canvas, x, y, line, fill, stroke=int(cap.get("stroke", max(2, size // 24))),
+                              stroke_fill=cap.get("stroke_color", (0, 0, 0, 230)), accent=accent, on=hl)
         else:  # outline
-            hl = ts.draw_line(canvas, x, y, line, "white", stroke=max(3, size // 12), stroke_fill="black",
-                              accent=accent, on=hl)
+            hl = ts.draw_line(canvas, x, y, line, fill, stroke=int(cap.get("stroke", max(3, size // 12))),
+                              stroke_fill=cap.get("stroke_color", "black"), accent=accent, on=hl)
     if cap.get("italic") and style not in colors:
         # slanted text for the IG italic-serif list look (Mellow Sleep m1490671869695656): our serif has
         # no italic cut, so shear the drawn text (default 0.2 = about 11 degrees); box styles stay upright
@@ -519,11 +524,12 @@ def render_caption(cap, out_png):
     if style in ("shadow", "serif", "classic"):
         # soft drop shadow from the text's own alpha, like TikTok/IG's text shadow
         a = canvas.split()[3]
-        sh = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+        hc = ImageColor.getrgb(cap.get("halo_color", "black"))[:3]
+        sh = Image.new("RGBA", canvas.size, hc + (0,))
         sh.putalpha(a.point(lambda v: int(v * float(cap.get("shadow", 0.75)))))
         sh = sh.filter(ImageFilter.GaussianBlur(max(2, size * 0.09)))
         # plus a tight dark halo so plain text stays readable on bright floors, walls and sky
-        halo = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+        halo = Image.new("RGBA", canvas.size, hc + (0,))
         halo.putalpha(a.filter(ImageFilter.MaxFilter(3)).point(lambda v: int(v * float(cap.get("halo", 0.55)))))
         halo = halo.filter(ImageFilter.GaussianBlur(max(1, size * 0.035)))
         base = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
