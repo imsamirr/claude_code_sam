@@ -17,6 +17,7 @@ Atria advertiser ids, main Meta page. Use scope=advertiser; no re-resolving need
 | Nurse Babes | m430308136825733 | |
 | QomfortCo | m292298163958756 | clogs/sandals/socks; scope widened 2026-12-17: every new launch except pure sale ads (founder/transparency, styling UGC, objection-first stories, offer framing) |
 | Cuurt | m748341365031310 | wide-toe-box court shoes (page also shows as "Wemuuv"); added 2026-12-17. Include its partner ads ("<creator> with Cuurt"). Watch: industry-insider exposé, persona mechanism (big guys), "Why CUURT?" checklist static, per-sport landing pages |
+| Stepprs | m216540858213050 | massage/arch insoles (not shoes), about 390 active ads; added 2026-12-21. Watch: nurse/12-hour-shift testimonial statics, "Walk on Clouds – or it's FREE" guarantee, podiatrist-recommended, "insoles go flat in weeks" (same story as our foam-collapse mechanism), gift angle |
 
 Publisher pages:
 - "Pain Relief Journal" m806592715881039 (Orthora)

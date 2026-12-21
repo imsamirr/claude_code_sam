@@ -14,6 +14,7 @@ a short Slack DM to Samir only (U04PZNV9FV0). Keep it cheap: text only, no video
 | ComfoFeet | m358314890708719 |
 | Orthora Footwear | m825781737288711 |
 | OrthoFit Store | m109264244009092 (re-added 2026-12-21 at Samir's request; skip any ads that aren't footwear and say so) |
+| Stepprs | m216540858213050 (added 2026-12-21; sells insoles, not shoes, so compare against our mechanism and claims; about 60 launches in 14 days, mostly offer recuts — one line each) |
 
 **Every brand gets its own section in every message.** (Rule added 2026-12-21: Samir was only seeing
 HIKE and Oobend.) The advertiser ids were re-verified on 2026-12-21. They're correct, so never tell
@@ -26,7 +27,7 @@ Samir to "check the ids".
    ad ids (`app.tryatria.com/ad/<id>`) from messages from the last 14 days that start with "Competitor
    launch scan". Don't study those ads again. If one climbed sharply, list it under "↑ still climbing"
    in one line.
-2. **Pull.** One `inspo_ad_search` per brand (Atria MCP, load with ToolSearch), so 7 searches a day.
+2. **Pull.** One `inspo_ad_search` per brand (Atria MCP, load with ToolSearch), so 8 searches a day.
    **Don't filter on impression_trend or an absolute rank.** Atria tags most new ads "stable" even
    while they climb. Big pools (Cuurt 3,000+ ads, Qomfort 4,000+, HIKE 1,600+) also never put a new ad
    in an absolute top 25. Those two filters are why Cuurt, Qomfort, ComfoFeet, Orthora and OrthoFit
@@ -90,7 +91,7 @@ runs long, shorten the study lines, but never drop a brand's section.
 • *<concept name you give it>* (<n> variants, launched <date>, rank <x> of <pool>, ↑<rank climb over 7d>): <angle> · <structure> · <stage>. Hook: "<first line>". Unique: <what's new>. <https://app.tryatria.com/ad/<id>|Atria>
 • <offer-only or recut entries: one line, no study>
 …
-(one section per brand, in this order: HIKE, Oobend, Cuurt, QomfortCo, ComfoFeet, Orthora, OrthoFit)
+(one section per brand, in this order: HIKE, Oobend, Cuurt, QomfortCo, Stepprs, ComfoFeet, Orthora, OrthoFit)
 *↑ still climbing:* <already-reported ads that climbed sharply>
 *Quiet:* <only brands with 0 launches in the window>
 *Our move:* • … • …
@@ -99,7 +100,7 @@ _Atria credits this scan: <n>_
 
 Rules:
 - Never create, pause or edit ads.
-- Credits only for the 7 searches, ≤ 8 transcript reads, tagging and ≤ 3 transcriptions above. Count
-  every Atria call; each costs about 1 credit (roughly 12–20 a day).
+- Credits only for the 8 searches, ≤ 8 transcript reads, tagging and ≤ 3 transcriptions above. Count
+  every Atria call; each costs about 1 credit (roughly 13–21 a day).
 - Don't save ads to boards.
 - Never invent ad content: quote only what the transcript or copy says.
