@@ -47,3 +47,5 @@ Kie: lip-sync 224 credits (dH1 32, dH2 64, dH3 56, d7 16, d8 32, d10 24), 2 stil
 | mini-VSL / reference | format gate (REF_breakdown.md top): removed every element the reference does not use (H1 headline, H2/H3 lower third, 60% OFF sticker, DEC 31 badge, flash accent, all full-screen cards); 78-84 shots per hook, median 1.53-1.57 s (v1 1.93 s; reference 1.27 s, COM284 1.67 s), b-roll 91 % of the body; reference-match gate in qa/side_by_side.md |
 Presenter: Kie volcengine video-to-video lip-sync answered "server busy" for about two hours, so all six segments were made with Kie kling/ai-avatar-pro from a real frame of her own take (each passed the jump scan, max frame diff 4.2-7.0). The hospital shoe is now a generated video (veo3_lite, steady parts only) instead of a still.
 Spend v2: Kie about 1,700 credits (voice clone takes ~260, lip-sync ~880 incl. ~190 discarded when the voice was re-paced, veo3_lite clips ~150, stills ~32, plus failed tests), Revana $0 ($0.05 balance), VidLab $0, Atria 4 credits (Atria bar), ElevenLabs 0.
+
+User decision 2026-12-21 (chat): "Keep December 31st" for the sale end date in P1 and P9; no change to the v2 masters.

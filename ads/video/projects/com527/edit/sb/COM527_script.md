@@ -25,3 +25,6 @@ P10: Tap below to try them with our 30-day money-back guarantee.
 | P1 | ... and so does your HSA/FSA money. | ... and so does your expiring FSA money. | Same HSA fact. |
 | P7 | ... stiff clogs and flat sneakers like Skech*rs gave out by noon. | ... stiff clogs and flat slip-on sneakers gave out by noon. | No negative naming of a competitor brand. |
 | P1, P9 (kept) | "Our holiday sale ends December 31st" / "But everything ends on December 31st." | kept (strategist's angle) | USER DECISION: the live site shows "HOLIDAY SALE: 60% OFF" with no end date (only a rolling free-shipping countdown). If the sale runs past Dec 31, StefanBrain's option B: P1 "Our holiday sale is live now, and your expiring FSA money ends December 31st." and P9 "But those FSA funds expire on December 31st." |
+
+## User decision 2026-12-21
+"Keep December 31st": P1 "Our holiday sale ends December 31st" and P9 "But everything ends on December 31st" stay as recorded (StefanBrain's FSA-only option B not used).
