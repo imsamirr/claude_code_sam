@@ -48,6 +48,7 @@ def respell_text(t):
     return t
 STRIP = lambda t: re.sub(r"^[¿¡\"“(]+|[.,:;!?\"”)…]+$", "", t)
 def title(t):
+    if re.match(r"[0-9]", t): return t            # 0nCl0ud stays as the original writes it
     return re.sub(r"[A-Za-zÁÉÍÓÚÑáéíóúñü]", lambda m: m.group(0).upper(), t, count=1)
 def fits_title(ws):
     lines = wrap2([title(STRIP(x["w"])) for x in ws])

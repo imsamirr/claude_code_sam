@@ -52,3 +52,10 @@ Voice by ear (Latin American accent, real-person feel). Basic-mode lip-sync chec
 - Text the length of the English (StefanBrain run 4): VID1 hook "DE PIE TODO EL DÍA EN CUERPO / GRANDE, DOLOR A LAS 5"; both stickers "60% MENOS · REEMBOLSO 30 DÍAS / GARANTIZADO", red where the original is red. The stickers now carry the original's content only (60% + 30-day guarantee; no holiday or free-shipping words, which the VO still says).
 - Rule written into spanish-ads SKILL.md step 6 + check 2 and house_style Precedence 2; feedback `.claude/skills/spanish-ads/feedback/2026-12-21_DECWK2-ES_text-exactly-like-original.md`.
 - Full-size comparisons: `qa/fb1_cmp_*.jpg` (v1 vs original), `qa/fb1_v2_vid1.jpg`, `qa/fb1_v2_vid2.jpg` (v2 vs original).
+
+## v3 (dispatcher relaying the user's decision, 2026-12-21: Spanish versions copy the original's brand spellings, "Copy the original")
+- Brand names now written exactly as each original writes them (read at full size, `qa/brand_spellings.png`): VID1 pills and captions
+  "N*w B*lance", "Br00ks Gh0st", "0nCl0ud" (one word), "H0ka B0ndi"; VID2 captions "H0ka", "H0kas", "0nCl0ud". SRTs the same.
+  Title case leaves words starting with a digit alone (first VID2 render capitalised "0NCl0ud"; fixed and re-rendered).
+- Masters and SRTs replaced in place on Drive (same links as above). Review rows #DECWK2-VID1-ES-v3 and #DECWK2-VID2-ES-v3; v2 rows
+  marked superseded. Check sheet: `qa/v3_spellings.jpg` (original | v3). Only Skechers is ever blurred; none in these ads.

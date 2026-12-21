@@ -128,6 +128,7 @@ def clean(img, f):
         img[Y0:Y1] = img[Y0:Y1] * (1 - mm) + o.astype(np.float32) * mm
 # ---------------- lip-sync ----------------
 JOBS = json.load(open(f"{B}/lip_jobs.json")); LIP = {}
+GLITCH = {"D00593": (271,), "D01825": (106, 192), "D02636": (56,)}
 def lip_mask(j):
     """full-frame shot: where the lip clip really differs from the original (mouth, jaw), grown and feathered"""
     cp = f"{B}/lip/{j['id']}_mask.png"
@@ -155,7 +156,10 @@ def lip_frame(f):
                                     mask=None if j["crop"] else lip_mask(j))
             L = LIP[j["id"]]
             while L["next"] <= f:
-                ok, fr = L["cap"].read(); L["cur"] = fr if ok else L.get("cur"); L["next"] += 1
+                ok, fr = L["cap"].read(); k = L["next"] - j["f0"]
+                # single-frame jumps in the lip clip that the original does not have (jumpscan.py vs the original): hold the frame before
+                if not ok or k in GLITCH.get(j["id"], ()): fr = L.get("cur")
+                L["cur"] = fr; L["next"] += 1
             return L
     return None
 def paste_lip(img, f):
