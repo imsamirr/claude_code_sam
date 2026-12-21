@@ -1,0 +1,4 @@
+[
+ {"id": "M_plate3", "kind": "image", "model": "nano-banana-pro", "res": "2K", "refs": ["stills/M_office3.png"],
+  "prompt": "The same clinic room photographed from the same spot after the doctor got up and left: the room is EMPTY, there is no person in the image at all. Keep the window with daylight, the beige exam chair, the wall-mounted diagnostic equipment, the counter, the white walls, same camera position and lens. Photoreal, no people, no text."}
+]

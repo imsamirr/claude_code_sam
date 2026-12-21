@@ -1,0 +1,4 @@
+[
+ {"id": "M_plate", "kind": "image", "model": "nano-banana-pro", "res": "2K", "refs": ["stills/M_office2.png"],
+  "prompt": "Remove the man completely. Show the empty podiatry clinic room that was behind him: the same window, the same beige exam chair, the same wall-mounted diagnostic equipment, the same counter, white walls and daylight, same camera position and lens. Fill in naturally where he was. Photoreal, no people, no text."}
+]
