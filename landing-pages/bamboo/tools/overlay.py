@@ -34,32 +34,44 @@ def check(d, cx, cy, r):
     d.line([(cx - r * .45, cy + r * .02), (cx - r * .1, cy + r * .38), (cx + r * .5, cy - r * .35)], fill=(255, 255, 255), width=w, joint='curve')
 
 def folded(im):
+    """Heading on top, the stack a little smaller in the middle, the four callouts in one column below, all big
+    enough to read on a phone (the gallery is ~360px wide there: 88px type here is ~15px on screen)."""
     W = im.width
-    shift = 170                                  # lift the stack to make room for the callouts
-    body = im.crop((0, shift, W, W)); fill = ImageOps.flip(im.crop((0, W - shift, W, W)))
-    out = Image.new('RGBA', im.size); out.paste(body, (0, 0)); out.paste(fill, (0, W - shift))
+    out = im.copy()
+    top, bot = 430, 1700                          # the stack and its shadow
+    body = im.crop((0, top, W, bot))
+    k = 0.86
+    body = body.resize((int(W * k), int((bot - top) * k)), Image.LANCZOS)
+    feather = Image.new('L', body.size, 0)
+    ImageDraw.Draw(feather).rectangle([60, 40, body.width - 60, body.height - 40], fill=255)
+    feather = feather.filter(ImageFilter.GaussianBlur(30))
+    bgfill = Image.new('RGBA', im.size, im.getpixel((8, 8)))       # plain backdrop the stack sits on
+    out = Image.alpha_composite(bgfill, Image.new('RGBA', im.size, (0, 0, 0, 0)))
+    out.paste(body, ((W - body.width) // 2, 290), feather)
     d = ImageDraw.Draw(out)
     c = COPY['folded']
-    hf = F('Fraunces-Regular.ttf', 132)
+    hf = F('Fraunces-Regular.ttf', 150)
     l, t, r, b = d.textbbox((0, 0), c['heading'], font=hf)
-    d.text(((W - (r - l)) // 2 - l, 120 - t), c['heading'], font=hf, fill=INK)
-    cf = F('Outfit-Medium.ttf', 66)
-    cols, rows = [130, 1080], [1590, 1790]
+    d.text(((W - (r - l)) // 2 - l, 110 - t), c['heading'], font=hf, fill=INK)
+    cf = F('Outfit-Medium.ttf', 88)
+    widths = [d.textbbox((0, 0), txt, font=cf)[2] - d.textbbox((0, 0), txt, font=cf)[0] for txt in c['callouts']]
+    x = (W - (max(widths) + 108)) // 2
+    y0, step = 1430, 132
     for i, txt in enumerate(c['callouts']):
-        x, y = cols[i % 2], rows[i // 2]
+        y = y0 + i * step
         l, t, r, b = d.textbbox((0, 0), txt, font=cf)
-        check(d, x + 32, y + (b - t) // 2, 32)
-        d.text((x + 88 - l, y - t), txt, font=cf, fill=INK)
+        check(d, x + 38, y + (b - t) // 2, 38)
+        d.text((x + 108 - l, y - t), txt, font=cf, fill=INK)
     return out
 
 def chips(im, kind):
     out = im.convert('RGBA'); c = COPY[kind]
-    cf = F('Outfit-Medium.ttf', 68); tf = F('Fraunces-Regular.ttf', 104)
-    y = 120
+    cf = F('Outfit-Medium.ttf', 92); tf = F('Fraunces-Regular.ttf', 128)
+    y = 110
     for txt in c['callouts']:
-        y += chip(out, (110, y), txt, cf, dot=True) + 26
+        y += chip(out, (100, y), txt, cf, pad=(48, 28), dot=True) + 28
     l, t, r, b = ImageDraw.Draw(out).textbbox((0, 0), c['label'], font=tf)
-    chip(out, (110, out.height - 110 - (b - t) - 2 * 30), c['label'], tf, pad=(52, 30), radius=28)
+    chip(out, (100, out.height - 100 - (b - t) - 2 * 36), c['label'], tf, pad=(60, 36), radius=32)
     return out
 
 if __name__ == '__main__':

@@ -85,3 +85,19 @@ The owner found round 3 "dull, colorless, and low quality" and picked the Burnt 
   - the orange light on the bouclé is neutralised; shadows next to the fabric follow the new colour's depth.
 - Same media ids as before (`fileUpdate`), so gallery order and variant links are unchanged.
 - The other four image types (close-up, folded, fitted, pillowcase) are still round 3.
+
+## Round 5 (2026-12-21): all five photos of a colour show one colour; cleaner pillows; bigger text
+
+Owner feedback on round 4: the mains are "way better", but the pale pillows looked AI or fake, the text has to be
+readable for everyone, and the colours must be consistent across all Solid images.
+- **One shade per colour:** `tools/colors_main.json` (lit sheet L, a, b measured from the approved round-4 mains).
+  `main1097.py` and the new `tools/gallery4.py` (close-up, folded, fitted, pillowcase) both pin the lit fabric
+  to it, so the five photos of a colour match (measured within 0.5 ΔE on the mains).
+- **Pillows:** the base is a compressed JPEG, and stretching its orange shading into pale colours showed the blocks as
+  a crinkly foil. The fabric lightness is now smoothed edge-preserving first, and the curve's gain is capped at 1.25.
+- **Other four photos:** same recolour as the main (own-photo quantiles and colour bands); round 3's matte and grain
+  are gone. Same teal studio bases (`gen/*.jpg`).
+- **Text:** `overlay.py` type is bigger (chips 92px, labels 128px on 2048 = ~16px and ~22px on a phone). The folded
+  photo is now heading, stack, then the four callouts in one column.
+- **Theme (draft 189924475098):** the two gallery badges (`.pills`) now show on a colour's first photo only
+  (`.stage.is-alt` in bamboo.js/css), because they covered the callouts at the top-left of the other photos.

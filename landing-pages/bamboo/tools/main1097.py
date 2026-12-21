@@ -21,10 +21,8 @@ from colors import SRC          # colour -> (own photo, box of lit sheet surface
 BASE = 'base/Image_1097.jpg'
 BASE_BOX = (0.12, 0.58, 0.98, 0.98)   # the rumpled flat sheet, x0 y0 x1 y1
 Q = np.linspace(1, 99, 99)
-# colours whose sampled shade (colors_final.json, shared with the other image types) reads off on this photo,
-# re-measured from the colour's best-lit own photo: (L, a, b, extra lightness on the fabric)
-MAIN_FIX = {'Caramel': (60.4, 19.8, 29.9, 7.0),    # Caramel2: tan, not amber
-            'Eggplant': (30.0, 31.5, 3.5, 0.0)}    # Eggplant1/2: wine-plum, not magenta
+# canonical lit shade of every colour: tools/colors_main.json (measured from the approved 2026-12-21 mains);
+# all five gallery images of a colour are pinned to it
 REF_LIT = 47.0                         # lit-sheet lightness of the Burnt Orange base (colors_final.json)
 
 def fabric_mask(rgb, lab):
@@ -73,25 +71,55 @@ def lmap(L, qb, qt):
     y = np.where(x > xb[-1], xt[-1] + (x - xb[-1]) * np.clip(hi_s, 0.3, 1.5), y)
     return 100 * expit(y)
 
-def render(rgb, lab, mask, qb, tgt, lit_target):
+def selfguided(L, r, eps):
+    """Edge-preserving smoothing of a single channel (guided filter with itself as guide)."""
+    m = ndi.uniform_filter(L, 2 * r + 1); v = ndi.uniform_filter(L * L, 2 * r + 1) - m * m
+    a = v / (v + eps); b = m - a * m
+    return ndi.uniform_filter(a, 2 * r + 1) * L + ndi.uniform_filter(b, 2 * r + 1)
+
+GAIN_MAX = 1.25        # the base photo is a compressed JPEG: stretching its shading further shows the blocks
+
+def gain_limited(qb, qt):
+    """The quantile curve with its slope capped (and floored), re-anchored at the base's median lightness."""
+    g = np.linspace(0, 100, 1001); f = lmap(g, qb, qt)
+    d = np.clip(np.gradient(f, g), 0.25, GAIN_MAX)
+    F = np.concatenate([[0], np.cumsum((d[1:] + d[:-1]) / 2 * np.diff(g))])
+    i = np.searchsorted(g, qb[49]); F = F - F[i] + f[i]
+    return g, F
+
+def render(rgb, lab, mask, qb, tgt, lit_target, room=True):
     qt, mid, A, B = tgt
-    L = lab[..., 0]
-    Ln = lmap(L, qb, qt) + (lit_target[3] if len(lit_target) == 4 and isinstance(lit_target, tuple) else 0)
-    an = np.interp(Ln, mid, A); bn = np.interp(Ln, mid, B)
-    # keep the colour's sampled shade exact on the lit sheet (colors_final.json), the LUT supplies the rest
+    L0 = lab[..., 0]
+    Ls = selfguided(L0, 3, 6.0)                                       # JPEG blocks and speckle out, folds kept
+    L = Ls + 0.3 * (L0 - Ls)
+    g, F = gain_limited(qb, qt)
+    Ln0 = np.interp(L, g, F)
     Lt, at, bt = lit_target[:3]
-    lit = (Ln > np.percentile(Ln[mask > .5], 50)) & (Ln < np.percentile(Ln[mask > .5], 90))
-    da = at - np.median(an[lit & (mask > .5)]); db = bt - np.median(bn[lit & (mask > .5)])
-    an, bn = an + da, bn + db
-    Ln = np.where(Ln > 90, 90 + (Ln - 90) * 0.55, Ln)                 # soft shoulder: pale pillows keep shading
+    m5 = mask > .5
+    lit = m5 & (Ln0 > np.percentile(Ln0[m5], 50)) & (Ln0 < np.percentile(Ln0[m5], 90))
+    shoulder = lambda x: np.where(x > 90, 90 + (x - 90) * 0.55, x)   # pale pillows keep their shading
+    off = 0.0
+    for _ in range(4):                                                # pin the lit shade after the shoulder
+        off += Lt - np.median(shoulder(Ln0 + off)[lit])
+    Ln = Ln0 + off
+    an = np.interp(Ln, mid, A); bn = np.interp(Ln, mid, B)
+    an, bn = an + (at - np.median(an[lit])), bn + (bt - np.median(bn[lit]))
+    Ln = shoulder(Ln)
     out = color.lab2rgb(np.dstack([np.clip(Ln, 0, 100), an, bn]))
     # the room around the fabric: take out the orange light the sheets threw on it (bouclé, mattress side, and
     # the pillow edges where the mask is soft), and let the shadow under the pillows follow the new colour's depth
+    if not room:                                                      # other gallery photos: room untouched
+        mm = mask[..., None]
+        return np.clip(rgb * (1 - mm) + out * mm, 0, 1)
     H, W = mask.shape
     lb = lab.copy()
     near = ndi.gaussian_filter(ndi.binary_dilation(mask > .5, iterations=int(0.04 * W)).astype(float), 8)
     C = np.hypot(lb[..., 1], lb[..., 2])
-    k = np.clip(near * np.clip((C - 3) / 6, 0, 1) + (mask > 0.02), 0, 1)
+    far = ndi.gaussian_filter(ndi.binary_dilation(mask > .5, iterations=int(0.09 * W)).astype(float), 12)
+    Lb0 = lb[..., 0]; hp = Lb0 - ndi.gaussian_filter(Lb0, 1.5)
+    knobbly = np.clip((np.sqrt(ndi.gaussian_filter(hp ** 2, 5)) - 1.3) / 0.6, 0, 1)   # bouclé, not wood
+    reach = np.maximum(near, far * knobbly)
+    k = np.clip(reach * np.clip((C - 3) / 6, 0, 1) + (mask > 0.02), 0, 1)
     lb[..., 1] -= k * (lb[..., 1] - 1.0); lb[..., 2] -= k * (lb[..., 2] - 4.0)
     # shadows next to the fabric (the gap between the back pillows) take the bounce of the new colour: lighter
     # sheets light them up, darker sheets deepen them; lit surfaces are left as they are (no glow)
@@ -107,7 +135,7 @@ if __name__ == '__main__':
     ap.add_argument('--only', default=''); ap.add_argument('--size', type=int, default=2048)
     a = ap.parse_args()
     S = a.scratch
-    cols = json.load(open(os.path.join(S, 'colors_final.json')))
+    cols = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'colors_main.json')))   # canonical shades
     only = [x.strip() for x in a.only.split(',') if x.strip()]
     rgb = np.asarray(Image.open(os.path.join(S, BASE)).convert('RGB')).astype(float) / 255
     lab = color.rgb2lab(rgb)
@@ -121,7 +149,6 @@ if __name__ == '__main__':
         if only and c not in only: continue
         f, b = SRC[c]
         tgt = target_stats(os.path.join(S, 'ours', f + '.jpg'), b)
-        if c in MAIN_FIX: t = MAIN_FIX[c]
         out = render(rgb, lab, mask, qb, tgt, t)
         im = Image.fromarray((out * 255).round().astype(np.uint8))
         if a.size != im.size[0]:
