@@ -49,3 +49,5 @@ Presenter: Kie volcengine video-to-video lip-sync answered "server busy" for abo
 Spend v2: Kie about 1,700 credits (voice clone takes ~260, lip-sync ~880 incl. ~190 discarded when the voice was re-paced, veo3_lite clips ~150, stills ~32, plus failed tests), Revana $0 ($0.05 balance), VidLab $0, Atria 4 credits (Atria bar), ElevenLabs 0.
 
 User decision 2026-12-21 (chat): "Keep December 31st" for the sale end date in P1 and P9; no change to the v2 masters.
+
+User decision 2026-12-21 (chat): "Podiatrist framing OK": the actor (Debra Finerman) may be presented as ComfortWear's podiatrist; no change to the v2 masters. No open questions remain.
