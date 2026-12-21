@@ -13,7 +13,7 @@ Started fresh on 2026-12-03 at the user's request ("I want you to make a whole n
 
 **Who does what.** You watch the reference, plan and direct every scene, build, and check. Every word the audience hears or reads (lyrics, voiceover, captions, end card) comes from the brief's script or from StefanBrain (repo `CLAUDE.md`); when the user says the script stands, sing or speak it as written and report claims flags instead of applying them. Work autonomously; the user reviews. Read the Notion task, the Brief page and the Brief page's comments (`notion-get-comments`) before anything else: instructions are left there.
 
-**Usage budget (all video skills):** read `.claude/skills/dr-video-editing/references/usage_budget.md`. The reference study is never shortened (user rule 2026-12-07: it shows the quality we are aiming for in editing, animation and scene selection); in-progress checks of our own cut use scripts and small contact sheets; the final master pass stays complete.
+**Usage budget (all video skills):** read `.claude/skills/dr-video-editing/references/usage_budget.md`. The reference study is never shortened (user rule 2026-12-07: it shows the quality we are aiming for in editing, animation and scene selection); in-progress checks of our own cut use scripts and small contact sheets; the final master pass stays complete. Before delivery, run the reference-match gate in that file (side-by-side sheet of the reference or original against our cut, beat by beat, plus the Atria top spender of the same style); every "no" is fixed or listed (user, 2026-12-21: "Those are what video editing we need to follow along with the reference video attached").
 
 ## The build, gate by gate
 

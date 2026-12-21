@@ -2,6 +2,21 @@
 
 Sources: our $20k+ spenders (ads/video/research/breakdowns/wearortho_W01-W26.md, scene_pacing_top_ads.md), COM376 (the caption system), user notes (feedback_ledger.md).
 
+## Precedence and format recipes (user, 2026-12-21, after notes on COM514 and COM527: "These should be prevented ... Those are what video editing we need to follow along with the reference video attached (if its cartoon, drama, yapper, mini-vsl, etc.)")
+When two sources disagree, the higher one wins:
+1. The user's note on this task.
+2. Ledger floors that only make things bigger or safer: caption ≥ 83 px, hook text ≥ 78 px, 4:5 safe area, only Skechers blurred, correct names, digits, claims, 1080p master.
+3. The reference's format, shot types and density (the Format gate in SKILL.md step 1).
+4. The brief's Visual column.
+5. Every other rule in this file. A house element (accent, sticker, site capture, top caption, typed title, mark) goes in only if the reference uses that kind of element.
+
+Recipes (a starting point; the reference's own numbers win):
+- **Mini-VSL:** presenter on camera at the open and at the turns (price, value, CTA), voice over fast literal b-roll for at least 80 % of the body, one shot per VO noun, no cards, badges or site captures, captions low and small (the floor) and never over the subject, marks only if the reference has them.
+- **Yapper / talking head:** one presenter, one take, jump cuts on breaths, punch-ins every 3-5 s, captions as the reference sets them, b-roll only where the reference cuts away.
+- **UGC testimonial:** the creator's own phone footage first, b-roll second; no studio graphics.
+- **Scorecard / rating:** presenter plus a big sharp rival shoe per item (see Story rules), the score caption from its first word, hook text on its own shot.
+- **Drama:** drama-ads skill. **Cartoon:** cartoon-ads skill (a cartoon-style drama takes its story from drama-ads).
+
 ## Format
 - 1080×1920, 30 fps, 9:16. Long-form story ads: 90 s – 6 min (our winners: median ~140 s; recent briefs 4–6 min).
 - Three hook versions (H1–H3) share one body. Each hook = its own VO take; the body is one or two continuous takes.
@@ -16,14 +31,14 @@ Sources: our $20k+ spenders (ads/video/research/breakdowns/wearortho_W01-W26.md,
 ## Section accents (from our editor's COM451, 2026-12-06)
 One accent per section change, nowhere else; never two in a row:
 - Into the product reveal: a warm light flash of about 8 frames (engine `flash` on the first reveal shot), after a typed-on white caps title over a dim shot ("THE SAME ANSWER KEPT COMING UP"). That title is the one section title an ad may carry.
-- Into a new feature or the guarantee: 3–4 frames of zoom or whip blur across the cut.
-- Offer: freeze and blur the last shot (`blur`), scale the "60% OFF" sticker in from oversize over ~8 frames, then add the "FREE SHIPPING" ribbon; no caption while the sticker is up. Then the end card.
+- Into a new feature or the guarantee: 3–4 frames of zoom or whip blur across the cut, only if the reference uses accents (Precedence 5); never on a shot that shows a rival's logo.
+- Offer (only if the reference shows an offer sticker or card; otherwise the presenter or the end card carries the offer): freeze and blur the last shot (`blur`), scale the "60% OFF" sticker in from oversize over ~8 frames, then add the "FREE SHIPPING" ribbon; no caption while the sticker is up. Then the end card.
 - Hold longer (3 s+) on emotional beats: the confession, "you deserve to be heard", the payoff.
 
 ## Captions (COM376 system, `text376.py`)
 - Highlighted words are a solid colour with clear contrast on their box: no glow, blur or overlay behind text, even when the reference has one; check them at phone size (user on COM389, 2026-12-07: "The overlay is making it hard to see the words").
 - Default for new live-action ads (our editor's COM451, which the user called great editing, 2026-12-06): white lowercase bold sans, at least 83 px at 1080 wide (size floor below; COM451 ran about 74 px, the ledger floor wins), black outline plus soft shadow, no box, 2–5 words, at most two lines, centred at ~72 % of the height (y ≈ 1385). If the project's `text376.py` has no outlined caption, add one (DejaVu Sans Bold, 6 px black stroke) and check it against `ads/video/research/editors/COM451_HO1/full_cap.jpg`. The task's reference video still decides when it shows a different system; the COM376 boxes (black bold in white rounded boxes, 83 px, y ≈ 1320) stay for iterations of ads built with them.
-- When the subject is low in frame (shoes, feet, the floor), the caption moves to the upper third (~27 %, `cap_y` ≈ 520) for that shot. Moving the text is preferred to reframing the picture.
+- When the subject is low in frame (shoes, feet, the floor), reframe the shot so the subject sits above the caption band (`fy`/`z`); the caption stays low. A caption goes to the upper third only when the reference puts it there. At the floor size with white boxes, at most 2 short lines. The side-by-side sheet (usage_budget.md) marks every shot where a caption box overlaps the subject; each one is fixed before delivery (user on COM527, 2026-12-21: "Make sure the captions are not hiding the main scenes of the b-roll"; v1 put large boxed captions at the top over most b-roll).
 - One style from the first caption to the offer. The only coloured word is the brand name on the reveal (blue). Prices and rival names go in the caption itself ("$160 Hoka's").
 - 4:5 safe area (user on COM483, 2026-12-06: "within the safety zone of 4:5 within 9:16"; same note on COM469): every caption, hook text, label, sticker and end-card line sits between y = 285 and y = 1635 at 1080×1920. Check one frame per text element before delivery.
 - Captions follow the VO word timings exactly; no captions over the hook card or the end card.
@@ -65,7 +80,7 @@ One accent per section change, nowhere else; never two in a row:
 ## Story rules that win (see performance_learnings.md)
 - Show OUR shoe early when possible (winners reveal by 0:15–0:36; late reveals at 1:30–2:30 leak). In story VSLs where the brief places the reveal late, never show our shoe before the reveal line.
 - Real people over AI drama. Expert on camera (podiatrist, nurse) helps.
-- Literal B-roll: every shot shows the noun in its own VO words (grocery store → a grocery store, not back pain). A named competitor type shows that shoe's recognisable design; a named place shows the place (the Colosseum line shows the Colosseum).
+- Literal B-roll: every shot shows the noun in its own VO words (grocery store → a grocery store, not back pain; "flat feet" → flat feet, not a foot being traced; "popular running shoes" → Hokas, sharp). The side-by-side sheet has a "literal to the VO noun?" column for every shot (user on COM527, 2026-12-21: "0:23, put flat feet scene here instead", "1:17 when popular running shoes are mentioned, put b-roll scene of Hokas"). A named competitor type shows that shoe's recognisable design; a named place shows the place (the Colosseum line shows the Colosseum).
 - Mark the footage instead of cutting to a card: red arrows on the part being named, a red X over a desaturated shot of the bad option, a green tick on ours, red "???" over a thinking face on the question line, an anatomy or pressure overlay tracked onto the walking shoe for the mechanism (COM451, 12 such marks in 154 s).
 - The reveal is an action, not a packshot: a hand pulls the shoe out of our bag or box on the brand's name.
 - If a shot needs explaining, replace it: anatomy reads as ONE foot from the side, comparisons show both shoes side by side, walking shows real steps.
@@ -84,6 +99,7 @@ One accent per section change, nowhere else; never two in a row:
 - The hard edge: a fact presented as real must be real. No invented stats/studies/percentages, no fake reviews or named "customers" presented as real, no "cures/treats" claims. Dramatized or fictional characters are fine when it's clearly a story. Meta rejects asserting the viewer's personal attributes ("you're overweight"), so frame it as "if you're plus-size…" or a character's story.
 
 ## Shots, repeats and reveal (strategist reviews of COM500, COM562, COM569, 2026-12-17)
+- A brief Visual line that contradicts the reference's style or a precedence-2 rule (a badge or sale card in a mini-VSL, a blurred rival logo, look-alike spellings) is flagged to the dispatcher, not built (COM527: the brief's "FSA / HSA ELIGIBLE" badge and a blurred generic running shoe came back as notes 3 and 6).
 - The brief's per-cut "Search" / per-part "Visual" lines are a shot list: tick each one on the contact sheet before delivery. A shot that is literal to the VO but contradicts the brief's scene is a miss (slim smiling shoppers in a pain beat, airport seats for a mall bench, a Hoka wall over "On Clouds"); named actions and props must be on screen ("$200" tag, "hands pressing" the arch, "wet floor"). (COM500: "Clips that do not match the script"; COM562: "Part 4: hands pressing ... instead of a woman walking in a park".)
 - A clip appears once per ad (hook + body). A burst-split punch-in of the same take played back to back counts as a repeat (COM569: "the phone clip plays twice in a row"). Shots shared by all three hooks (body openers, a wide, an animation) are varied per hook when the first ~20 s would otherwise look the same across the set (COM500: "The mall atrium and the 3D foot animation repeat the same way in all 3 videos").
 - Once the presenter holds one ComfortWear colourway, every product shot after the reveal shows that colourway (COM569: "the shoe with teal details does not look like the black/purple one Dr. Rodriguez holds"; COM562 H3: "pink and grey does not clearly read as a Comfortwear shoe"). Search Drive thumbnails by colour for it.
@@ -93,7 +109,7 @@ One accent per section change, nowhere else; never two in a row:
 - An iteration of one of our own engine-built ads is rebuilt on its own engine, not covered over its master: restore the sources from its asset_sources.csv / EDL, demucs the parent master for the unchanged voice, align the takes and re-mouth the parent's own avatar clips for new lines (COM572 retro; COM563 did the same for Spanish). Check the parent's caption size against today's floor before reusing any of its pixels (COM483's 62 px could not be reused).
 
 ## Offer, claims, compliance
-- A line that names the sale shows the home page's sale hero, captured live that day with the countdown bar out of frame; the product page is for a line that names the price (user on COM389, 2026-12-07).
+- Site captures only where the reference shows a site or offer card at that beat (Precedence 3); otherwise the sale line gets literal b-roll (user on COM527, 2026-12-21: "Remove the Holiday Sale background image at 0:05 and put b-roll scene instead", "0:12, can you remove this HSA/FSA background image and put a b-roll scene instead"). Where a capture is used: a line that names the sale shows the home page's sale hero, captured live that day with the countdown bar out of frame; the product page is for a line that names the price (user on COM389, 2026-12-07).
 - One offer per ad. Guarantee = 30 days everywhere (never 45). Free shipping where the brief says so.
 - Current sitewide offer (user, 2026-11-30): "HOLIDAY SALE 60% OFF + FREE SHIPPING" / "Get 60% OFF Sitewide + Free Shipping". No "Black Friday", no end date. Write "500,000+".
 - No treatment or cure claims ("zero pain", "plantar fasciitis doesn't get better"), no invented rankings ("#1 recommended"), no invented stats, no invented reviews. "Doctor-recommended" / "podiatrist-recommended" are approved claims.
@@ -113,7 +129,8 @@ One accent per section change, nowhere else; never two in a row:
 ## Voice (user on COM483, 2026-12-06: "The doctor sounds too much like AI … make him sound more real")
 - Before choosing a voice, measure the reference's or original's narrator: median pitch, pitch range, pace. Pick the closest match and an expressive setting. A deep announcer voice (COM483 v1: 95 Hz against the original doctor's 144 Hz) reads as AI. Voice cloning is not available on our key.
 - A new voice changes every word time: rebuild the shot timings and re-sync any lip-synced clips before rendering.
-- The delivery says the voice was chosen by measurement and not heard.
+- **Voice gate** (user on COM527, 2026-12-21: "the voiceover sounds way too robotic. Make her sound more human"; same note on COM483): the target is the reference's narrator, or the on-camera actor's own voice when we have her real takes. Plain text, no stage tags ("[speaking slowly and calmly]"), punctuation for pauses, no strings of ellipses. Make at least 3 takes per hook and per body half and pick by numbers, recorded in the project README: pitch range at least 80 % of the target's, words per minute within ±10 % of the target (hooks ≤ 180 wpm), pause lengths that vary (standard deviation > 0.15 s), Whisper medium word check. A take that fails is regenerated, not delivered.
+- The delivery gives those numbers and says the voice was not heard by ear.
 
 ## Lip-sync on Kie (editor retros COM500, COM555, COM569, 2026-12-17)
 - Kie `volcengine/video-to-video-lip-sync` (~7-8 credits/s, re-mouths a real take) answered "server busy" to every job for hours on 2026-12-17 (COM500 ~1.5 h, COM555 10+ rounds of retries; 5 of COM555's 8 presenter spans shipped as closed-mouth push-in stills). When it is busy, fall back to `kling/ai-avatar-pro` from a clean still (it ran all 12 of COM569's spans back to back with no "server busy"), at about 20 credits/s: price the spans first (seconds x ~20) and stay within the card's budget.

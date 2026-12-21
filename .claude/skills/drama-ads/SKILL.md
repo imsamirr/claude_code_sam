@@ -11,7 +11,7 @@ Started 2026-12-07 at the user's request ("I want you to also study how to make 
 
 **Who does what.** You study the reference, plan the story beats, cast, sets and shots, build, and check. Every spoken word, caption, time card and offer line is written by StefanBrain (repo `CLAUDE.md`): give it the persona, the beat map below as facts about the format, the reference transcript, the offer, the approved claims and the length; do not hand it sample lines. Read the Notion task, the Brief page and its comments first.
 
-**Usage budget (all video skills):** read `.claude/skills/dr-video-editing/references/usage_budget.md`. The reference study is never shortened (user rule 2026-12-07: it shows the quality we are aiming for in editing, animation and scene selection); in-progress checks of our own cut use scripts and small contact sheets; the final master pass stays complete.
+**Usage budget (all video skills):** read `.claude/skills/dr-video-editing/references/usage_budget.md`. The reference study is never shortened (user rule 2026-12-07: it shows the quality we are aiming for in editing, animation and scene selection); in-progress checks of our own cut use scripts and small contact sheets; the final master pass stays complete. Before delivery, run the reference-match gate in that file (side-by-side sheet of the reference or original against our cut, beat by beat, plus the Atria top spender of the same style); every "no" is fixed or listed (user, 2026-12-21: "Those are what video editing we need to follow along with the reference video attached").
 
 ## The shape (read `references/beat_map.md` before planning)
 
