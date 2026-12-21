@@ -1,0 +1,406 @@
+{
+ "week": "2026-W52-refs6",
+ "notes": "User 2026-12-21: user-sent inspiration set 6 (viral shift collage, bedroom question, strike-through nos, quote checklist, search/solution). Copy by StefanBrain.",
+ "concepts": [
+  {
+   "id": "R52B_F1",
+   "group": "net_new",
+   "persona": "nurse",
+   "persona_sb": "Persona 1: Hospital Nurse on 12-Hour Shifts",
+   "angle": "shift",
+   "colorway": "black_purple",
+   "benchmark": "r52b_ref_viral_shift_rating",
+   "format_ref": true,
+   "funnel": "tof",
+   "format": "viral_shift_rating",
+   "based_on": "User-sent inspiration r52b_ref_viral_shift_rating (2026-12-21) + winning angle 'shift'",
+   "reference_blocks": [
+    "block 1: small tag over the photos (max 10 characters; must be true, so no 'VIRAL' or press words)",
+    "block 2: 2-line news-style uppercase headline under a 3-photo collage of one woman on shift (max 80 characters); a story hook, no invented results, numbers or tests"
+   ],
+   "dr_brief": "Format is a UGC collage of one nurse: in scrubs at the start of a shift, a selfie mid-shift, her old insoles and foot cream after. Story hook about her shift routine; tried insoles and running shoes (survey: insoles #1 old fix). No invented test results, counts of shifts or 'viral' claims.",
+   "on_image_text": [
+    [
+     "SHIFT LOG"
+    ],
+    [
+     "SCRUBS, 12-HR FLOORS, AND THE",
+     "OLD INSOLES NURSES LEAVE BEHIND"
+    ]
+   ],
+   "headline": "SCRUBS, 12-HR FLOORS, AND THE OLD INSOLES NURSES LEAVE BEHIND",
+   "primary_text": "Clocking in at 7 a.m. in fresh scrubs is one thing. By hour 8 on hard hospital floors, old gel insoles and pricey running shoes start feeling like they're working against you, and the foot cream comes out the second you get home. In our survey, 19% of the 18,031 buyers who answered the job question work in nursing or healthcare, and insoles were the #1 thing they tried before. Comfort Wear Ortho Stretch Cushion Shoe pairs firm arch support, a cushioned heel, and a cushioned rocker sole with a stretch-knit upper and roomy toe box. Podiatrist-recommended. Holiday Sale: 60% off sitewide ($59.95), free gifts, free shipping, and a 30-day money-back guarantee. Code LEAKED10 takes an extra 10% off.",
+   "fb_headline": "Built for 12-Hour Scrub Shifts",
+   "fb_description": "Firm Arch + Cushioned Heel",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_6490a3806a944628bdb548059268be31",
+   "prompt": "Recreate the reference ad's layout closely: a real-looking social-media news post image. Top ~70%: a collage of three real, slightly imperfect phone photos side by side with thin white gutters, all of the same a woman nurse in her 40s in navy scrubs, wearing Comfort Wear Ortho Stretch Cushion Shoes in the black and purple colorway: panel 1: her smiling in a hospital corridor at the start of her shift, full figure visible down to her feet in our shoes; panel 2: a tired-but-smiling mirror selfie in a staff break room holding a phone, wearing the shoes; panel 3: a close-up of a locker shelf with a pair of worn generic gel insoles and a plain unbranded foot cream tube (no readable labels). Natural indoor light, grain, real skin and fabric texture, not glossy. Bottom ~30%: a solid black band. At its top left, overlapping the photos slightly, a small white rectangle tag with black bold uppercase text \"SHIFT LOG\". Under it, centred, a heavy white uppercase sans headline in two lines \"SCRUBS, 12-HR FLOORS, AND THE\" / \"OLD INSOLES NURSES LEAVE BEHIND\", both lines the same size, weight and white color (no colored words). Every Comfort Wear shoe is EXACTLY the knit shoe from the product reference in the named colorway: slim sock-knit upper, bungee no-tie laces with a toggle, cushioned rocker sole, true proportions, sharp and large. Every line of a headline is the same size, weight and color. Very large readable text for women over 60; at least 7% margin from every edge; nothing touches or is cut off at any edge; the right edge is plain background. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge, logo, star rating, price or callout, and never the reference's own words, brand, product, prices or claims. Text is black, deep navy or white only (color only as a fill behind white text). Clean sans like Poppins, never condensed."
+  },
+  {
+   "id": "R52B_F2",
+   "group": "net_new",
+   "persona": "concrete_worker",
+   "persona_sb": "Persona 3: Cashier, Retail & Warehouse Worker on Concrete",
+   "angle": "foam_flat",
+   "colorway": "black_white",
+   "benchmark": "r52b_ref_viral_shift_rating",
+   "format_ref": true,
+   "funnel": "tof",
+   "format": "viral_shift_rating",
+   "based_on": "User-sent inspiration r52b_ref_viral_shift_rating (2026-12-21) + winning angle 'foam_flat'",
+   "reference_blocks": [
+    "block 1: small tag over the photos (max 10 characters; must be true, so no 'VIRAL' or press words)",
+    "block 2: 2-line news-style uppercase headline under a 3-photo collage of one woman on shift (max 80 characters); a story hook, no invented results, numbers or tests"
+   ],
+   "dr_brief": "Woman in a warehouse/retail vest on concrete floors all day; gel insoles, foot spray and a massage ball in her locker; cushioned sneakers that go flat. Same collage format; no invented results.",
+   "on_image_text": [
+    [
+     "LOCKER POV"
+    ],
+    [
+     "CONCRETE FLOORS, FLAT FOAM, AND",
+     "WHAT'S WAITING IN HER LOCKER"
+    ]
+   ],
+   "headline": "CONCRETE FLOORS, FLAT FOAM, AND WHAT'S WAITING IN HER LOCKER",
+   "primary_text": "If your work vest goes on over concrete floors all day, your locker probably tells the story: spare gel insoles, foot spray, and a massage ball waiting for break time while your cushioned sneakers feel flatter every month. Soft foam feels nice out of the box, then packs down under long retail, cashier, and warehouse shifts. Comfort Wear Ortho Stretch Cushion Shoe starts with firm arch support, a cushioned heel, a cushioned rocker sole, and a roomy stretch-knit toe box. Podiatrist-recommended. Holiday Sale: 60% off sitewide ($59.95), free gifts, free shipping, and a 30-day money-back guarantee. Use code LEAKED10 at checkout for an extra 10% off.",
+   "fb_headline": "Concrete Floors Flatten Soft Foam",
+   "fb_description": "60% Off + 30-Day Guarantee",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_6490a3806a944628bdb548059268be31",
+   "prompt": "Recreate the reference ad's layout closely: a real-looking social-media news post image. Top ~70%: a collage of three real, slightly imperfect phone photos side by side with thin white gutters, all of the same a woman retail/warehouse worker in her 50s in a hi-vis safety vest over a t-shirt, wearing Comfort Wear Ortho Stretch Cushion Shoes in the black and white colorway: panel 1: her standing on a polished concrete warehouse floor between shelving at the start of a shift, full figure visible down to her feet in our shoes; panel 2: a phone selfie in the aisle giving a thumbs up, wearing the shoes; panel 3: a close-up of an open metal locker shelf with generic gel insoles, a plain unbranded foot spray can and a massage ball (no readable labels). Natural indoor light, grain, real skin and fabric texture, not glossy. Bottom ~30%: a solid black band. At its top left, overlapping the photos slightly, a small white rectangle tag with black bold uppercase text \"LOCKER POV\". Under it, centred, a heavy white uppercase sans headline in two lines \"CONCRETE FLOORS, FLAT FOAM, AND\" / \"WHAT'S WAITING IN HER LOCKER\", both lines the same size, weight and white color (no colored words). Every Comfort Wear shoe is EXACTLY the knit shoe from the product reference in the named colorway: slim sock-knit upper, bungee no-tie laces with a toggle, cushioned rocker sole, true proportions, sharp and large. Every line of a headline is the same size, weight and color. Very large readable text for women over 60; at least 7% margin from every edge; nothing touches or is cut off at any edge; the right edge is plain background. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge, logo, star rating, price or callout, and never the reference's own words, brand, product, prices or claims. Text is black, deep navy or white only (color only as a fill behind white text). Clean sans like Poppins, never condensed."
+  },
+  {
+   "id": "R52B_G1",
+   "group": "net_new",
+   "persona": "active_retiree",
+   "persona_sb": "Persona 9: Active Retiree 65+",
+   "angle": "doctor",
+   "colorway": "navy_blue",
+   "benchmark": "r52b_ref_bedroom_question",
+   "format_ref": true,
+   "funnel": "tof",
+   "format": "bedroom_question",
+   "based_on": "User-sent inspiration r52b_ref_bedroom_question (2026-12-21) + winning angle 'doctor'",
+   "reference_blocks": [
+    "block 1: question headline (max 40 characters) that does NOT ask about her medical condition",
+    "block 2: sub question (max 50 characters)",
+    "block 3: 3 short explainer lines (max 90 characters total)",
+    "block 4: CTA pill (max 24 characters)"
+   ],
+   "dr_brief": "Her favourite shoes sit in the closet because laces and stiff shoes are a struggle in the morning; she thinks it's her age. Slip-on bungee toggle laces, doctor-recommended. Arthritis is 11% of buyers but the image may not ask about her condition.",
+   "on_image_text": [
+    [
+     "Blaming age for morning walks?"
+    ],
+    [
+     "What if it's stiff shoes and laces?"
+    ],
+    [
+     "Bungee laces slip straight on.",
+     "Stretch-knit upper, roomy toe box.",
+     "Doctor-recommended."
+    ],
+    [
+     "See the Slip-On Shoe"
+    ]
+   ],
+   "headline": "Blaming age for morning walks?",
+   "primary_text": "When walking shoes sit in the closet because stiff backs and laces feel like a morning chore, it's easy to blame age. Often it's just the shoes. In our survey, 47% of the 7,465 buyers who answered the age question are 65+ (and 11% of buyers surveyed noted arthritis). The doctor-recommended Comfort Wear Ortho Stretch Cushion Shoe slips on with bungee no-tie toggle laces and pairs a roomy stretch-knit toe box with firm arch support and a cushioned rocker sole. Holiday Sale: 60% off sitewide ($59.95), free gifts, free shipping, and a 30-day money-back guarantee. Code LEAKED10 takes an extra 10% off. HSA/FSA eligible (many FSA plans expire Dec 31).",
+   "fb_headline": "Skip Bending Over for Stiff Laces",
+   "fb_description": "47% of Age Respondents 65+",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_6490a3806a944628bdb548059268be31",
+   "prompt": "Recreate the reference ad's layout closely: a real photo of a bright, airy bedroom with a cream knit throw on the bed, a woman about 68 with short grey hair in a navy knit dress sitting on the edge of the bed, leaning down and easily slipping on a Comfort Wear Ortho Stretch Cushion Shoe in the navy blue colorway (the other shoe of the pair already on her other foot); on the rug in front: a pair of stiff brown lace-up oxfords and a pair of black loafers (generic, unbranded). Soft window daylight, real skin texture, not glossy. The woman and shoes sit on the right two-thirds; the shoe on her foot is large and sharp. Left column on the calm wall area (from 7% margin, about 45% of the width): a heavy black sans headline \"Blaming age for morning walks?\"; below it a bold black sub-question \"What if it's stiff shoes and laces?\"; below it three lines of regular black text \"Bungee laces slip straight on.\" / \"Stretch-knit upper, roomy toe box.\" / \"Doctor-recommended.\"; below that a deep navy rounded pill with white bold text \"See the Slip-On Shoe\". Every Comfort Wear shoe is EXACTLY the knit shoe from the product reference in the named colorway: slim sock-knit upper, bungee no-tie laces with a toggle, cushioned rocker sole, true proportions, sharp and large. Every line of a headline is the same size, weight and color. Very large readable text for women over 60; at least 7% margin from every edge; nothing touches or is cut off at any edge; the right edge is plain background. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge, logo, star rating, price or callout, and never the reference's own words, brand, product, prices or claims. Text is black, deep navy or white only (color only as a fill behind white text). Clean sans like Poppins, never condensed."
+  },
+  {
+   "id": "R52B_G2",
+   "group": "net_new",
+   "persona": "traveler",
+   "persona_sb": "Persona 8: European / Bucket-List Traveler",
+   "angle": "europe",
+   "colorway": "grey_pink",
+   "benchmark": "r52b_ref_bedroom_question",
+   "format_ref": true,
+   "funnel": "offer",
+   "format": "bedroom_question",
+   "based_on": "User-sent inspiration r52b_ref_bedroom_question (2026-12-21) + winning angle 'europe'",
+   "reference_blocks": [
+    "block 1: question headline (max 40 characters) that does NOT ask about her medical condition",
+    "block 2: sub question (max 50 characters)",
+    "block 3: 3 short explainer lines (max 90 characters total)",
+    "block 4: CTA pill (max 24 characters)"
+   ],
+   "dr_brief": "Packing for Europe, trying on shoes on the bed, worried her 'comfy' sneakers flatten by day 3 on cobblestones. Offer allowed in CTA/primary.",
+   "on_image_text": [
+    [
+     "Packing sneakers for Europe?"
+    ],
+    [
+     "Will they hold up on day 3 cobblestones?"
+    ],
+    [
+     "Rocker sole + firm arch support.",
+     "Roomy stretch-knit toe box.",
+     "Holiday Sale: $59.95."
+    ],
+    [
+     "Shop 60% Off Sale"
+    ]
+   ],
+   "headline": "Packing sneakers for Europe?",
+   "primary_text": "You're sitting on the edge of the bed trying on your \"comfy\" sneakers before a Europe trip, wondering if the foam will flatten by day three on cobblestones. Too many trips end up with sore afternoons back in the hotel room. Comfort Wear Ortho Stretch Cushion Shoe is built with a cushioned rocker sole, firm arch support, a cushioned heel, and a stretch-knit upper with a roomy toe box. Holiday Sale: 60% off sitewide ($59.95), free gifts, free shipping, and a 30-day money-back guarantee. Use code LEAKED10 for an extra 10% off. HSA/FSA eligible (many FSA plans expire Dec 31).",
+   "fb_headline": "Built for Cobblestone Walking Days",
+   "fb_description": "Holiday Sale: $59.95",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_6490a3806a944628bdb548059268be31",
+   "prompt": "Recreate the reference ad's layout closely: a real photo of a bright, airy bedroom, an open carry-on suitcase on the bed with folded clothes and a small Europe guidebook (no readable title), a woman about 60 with shoulder-length blonde-grey hair in jeans sitting on the edge of the bed, slipping on a Comfort Wear Ortho Stretch Cushion Shoe in the grey and pink colorway (the other shoe already on); on the rug: a pair of plain generic white canvas sneakers (unbranded, NOT sock-knit). Soft window daylight, real skin texture, not glossy. The woman and shoes sit on the right two-thirds; the shoe on her foot is large and sharp. Left column on the calm wall area (from 7% margin, about 45% of the width): a heavy black sans headline \"Packing sneakers for Europe?\"; below it a bold black sub-question \"Will they hold up on day 3 cobblestones?\"; below it three lines of regular black text \"Rocker sole + firm arch support.\" / \"Roomy stretch-knit toe box.\" / \"Holiday Sale: $59.95.\"; below that a deep pink rounded pill with white bold text \"Shop 60% Off Sale\". Every Comfort Wear shoe is EXACTLY the knit shoe from the product reference in the named colorway: slim sock-knit upper, bungee no-tie laces with a toggle, cushioned rocker sole, true proportions, sharp and large. Every line of a headline is the same size, weight and color. Very large readable text for women over 60; at least 7% margin from every edge; nothing touches or is cut off at any edge; the right edge is plain background. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge, logo, star rating, price or callout, and never the reference's own words, brand, product, prices or claims. Text is black, deep navy or white only (color only as a fill behind white text). Clean sans like Poppins, never condensed."
+  },
+  {
+   "id": "R52B_H1",
+   "group": "net_new",
+   "persona": "active_retiree",
+   "persona_sb": "Persona 9/10: retiree or working senior who wants easy-on comfort",
+   "angle": "doctor",
+   "colorway": "purple",
+   "benchmark": "r52b_ref_strikethrough_nos",
+   "format_ref": true,
+   "funnel": "tof",
+   "format": "strikethrough_nos",
+   "based_on": "User-sent inspiration r52b_ref_strikethrough_nos (2026-12-21) + winning angle 'doctor'",
+   "reference_blocks": [
+    "block 1: 3 short 'No X.' lines shown struck through (max 16 characters each); each must be a true statement about the shoe or about what she leaves behind",
+    "block 2: 2-line statement 'Made for people who ...' style with the last words bold (max 75 characters)",
+    "block 3: button text (max 16 characters)"
+   ],
+   "dr_brief": "What she leaves behind: tying laces, insoles that move around, stiff backs on shoes (don't claim 'no shoehorn'; the knit collar is soft). Doctor-recommended. Statement about people who want to walk more.",
+   "on_image_text": [
+    [
+     "No tying laces.",
+     "No shoe inserts.",
+     "No stiff backs."
+    ],
+    [
+     "Doctor-recommended shoes made for",
+     "people who want to walk more."
+    ],
+    [
+     "See Comfort Wear"
+    ]
+   ],
+   "headline": "No tying laces. No shoe inserts. No stiff backs.",
+   "primary_text": "Leave behind bending down to tie stiff laces, extra insoles that slide around, and rigid shoe backs that rub at your heel. The Comfort Wear Ortho Stretch Cushion Shoe features a soft stretch-knit upper, bungee no-tie toggle laces, firm arch support, a cushioned heel, and a cushioned rocker sole. Doctor-recommended, and 47% of the 7,465 buyers who answered our age question are 65 or older. Holiday Sale: 60% off sitewide ($59.95), free gifts, free shipping, and a 30-day money-back guarantee. Use code LEAKED10 for an extra 10% off. HSA/FSA eligible (many FSA plans expire Dec 31).",
+   "fb_headline": "No Laces. No Stiff Shoe Backs.",
+   "fb_description": "Doctor-Recommended Slip-Ons",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_6490a3806a944628bdb548059268be31",
+   "prompt": "Recreate the reference ad's layout closely: a flat warm beige background, minimal and calm. Top left: three lines of heavy dark navy uppercase-style sans text \"No tying laces.\" / \"No shoe inserts.\" / \"No stiff backs.\", each line crossed out by a single straight horizontal dark navy strike-through line through its middle, all three lines the same size. Below, in regular dark navy sans text on two lines: \"Doctor-recommended shoes made for\" / \"people who want to walk more.\", with the second line in bold. Below that a dark navy rounded pill button with white text \"See Comfort Wear\". Right side: one Comfort Wear Ortho Stretch Cushion Shoe in the purple colorway, a three-quarter side view standing on the floor of the frame with a soft shadow, about 45% of the image width, sharp product photo. Every Comfort Wear shoe is EXACTLY the knit shoe from the product reference in the named colorway: slim sock-knit upper, bungee no-tie laces with a toggle, cushioned rocker sole, true proportions, sharp and large. Every line of a headline is the same size, weight and color. Very large readable text for women over 60; at least 7% margin from every edge; nothing touches or is cut off at any edge; the right edge is plain background. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge, logo, star rating, price or callout, and never the reference's own words, brand, product, prices or claims. Text is black, deep navy or white only (color only as a fill behind white text). Clean sans like Poppins, never condensed."
+  },
+  {
+   "id": "R52B_H2",
+   "group": "net_new",
+   "persona": "nurse",
+   "persona_sb": "Persona 1/2: Nurse or CNA",
+   "angle": "shift",
+   "colorway": "all_black",
+   "benchmark": "r52b_ref_strikethrough_nos",
+   "format_ref": true,
+   "funnel": "offer",
+   "format": "strikethrough_nos",
+   "based_on": "User-sent inspiration r52b_ref_strikethrough_nos (2026-12-21) + winning angle 'shift'",
+   "reference_blocks": [
+    "block 1: 3 short 'No X.' lines shown struck through (max 16 characters each); each must be a true statement about the shoe or about what she leaves behind",
+    "block 2: 2-line statement 'Made for people who ...' style with the last words bold (max 75 characters)",
+    "block 3: button text (max 16 characters)"
+   ],
+   "dr_brief": "What a nurse leaves behind: retying laces mid-shift, pricey running shoes, gel insoles. Built for 12-hour shifts (never 'no pain'). Offer allowed in primary/button.",
+   "on_image_text": [
+    [
+     "No lace retying.",
+     "No $150+ shoes.",
+     "No gel insoles."
+    ],
+    [
+     "Made for nurses and CNAs who work",
+     "12-hour shifts on hard floors."
+    ],
+    [
+     "Shop 60% Off"
+    ]
+   ],
+   "headline": "No lace retying. No $150+ shoes. No gel insoles.",
+   "primary_text": "No stopping mid-shift to retie loose laces. No paying $150+ for running shoes plus extra for gel insoles just to get through the week. Comfort Wear Ortho Stretch Cushion Shoe pairs bungee no-tie toggle laces with firm arch support, a cushioned heel, a cushioned rocker sole, and a roomy stretch-knit toe box. In our survey, 19% of the 18,031 buyers who answered the job question work in nursing or healthcare. Podiatrist-recommended. Holiday Sale: 60% off sitewide ($59.95), free gifts, free shipping, and a 30-day money-back guarantee. Enter code LEAKED10 for an extra 10% off.",
+   "fb_headline": "Skip Retying Laces Mid-Shift",
+   "fb_description": "60% Off + Free Gifts ($59.95)",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_6490a3806a944628bdb548059268be31",
+   "prompt": "Recreate the reference ad's layout closely: a flat warm beige background, minimal and calm. Top left: three lines of heavy dark navy uppercase-style sans text \"No lace retying.\" / \"No $150+ shoes.\" / \"No gel insoles.\", each line crossed out by a single straight horizontal dark navy strike-through line through its middle, all three lines the same size. Below, in regular dark navy sans text on two lines: \"Made for nurses and CNAs who work\" / \"12-hour shifts on hard floors.\", with the second line in bold. Below that a dark navy rounded pill button with white text \"Shop 60% Off\". Right side: one Comfort Wear Ortho Stretch Cushion Shoe in the all black colorway, a three-quarter side view standing on the floor of the frame with a soft shadow, about 45% of the image width, sharp product photo. Every Comfort Wear shoe is EXACTLY the knit shoe from the product reference in the named colorway: slim sock-knit upper, bungee no-tie laces with a toggle, cushioned rocker sole, true proportions, sharp and large. Every line of a headline is the same size, weight and color. Very large readable text for women over 60; at least 7% margin from every edge; nothing touches or is cut off at any edge; the right edge is plain background. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge, logo, star rating, price or callout, and never the reference's own words, brand, product, prices or claims. Text is black, deep navy or white only (color only as a fill behind white text). Clean sans like Poppins, never condensed."
+  },
+  {
+   "id": "R52B_I1",
+   "group": "net_new",
+   "persona": "gift_giver",
+   "persona_sb": "Daughter buying for her mom (Persona 9 gift-giver)",
+   "angle": "reviews",
+   "colorway": "light_grey",
+   "benchmark": "r52b_ref_quote_checklist",
+   "format_ref": true,
+   "funnel": "offer",
+   "format": "quote_checklist",
+   "based_on": "User-sent inspiration r52b_ref_quote_checklist (2026-12-21) + winning angle 'reviews'",
+   "reference_blocks": [
+    "block 1: big quote headline (max 40 characters). It MUST be a real customer quote from the list below (you may trim it, not reword it)",
+    "block 2: 4 check-mark features (max 20 characters each)",
+    "block 3: CTA pill (max 18 characters)"
+   ],
+   "dr_brief": "Quote headline must be a REAL customer quote; candidates (anonymous survey answers): 'I wanted a shoe that I'd easy to get on and off. These shoes provide that plus great comfort when I walk daily across rocks.' / 'That they feel as you have gloves on your feett' / 'My doctor recommended comfort ware shoes' / 'I have a pair and it is so comfortable'. Do not fix their spelling into new meaning; trimming is fine. No 'steadier' or stability claims.",
+   "on_image_text": [
+    [
+     "\"I have a pair and it is so comfortable\""
+    ],
+    [
+     "No-Tie Toggle Laces",
+     "Firm Arch Support",
+     "Cushioned Heel",
+     "Roomy Toe Box"
+    ],
+    [
+     "60% Off - $59.95"
+    ]
+   ],
+   "headline": "\"I have a pair and it is so comfortable\"",
+   "primary_text": "Looking for a gift your mom will actually wear every day? As one buyer wrote in our survey, \"I have a pair and it is so comfortable.\" Comfort Wear Ortho Stretch Cushion Shoe slips right on with bungee no-tie toggle laces, and pairs a stretch-knit upper and roomy toe box with firm arch support, a cushioned heel, and a cushioned rocker sole. Doctor-recommended, with 47% of the 7,465 buyers who answered our age question aged 65+. Holiday Sale: 60% off sitewide ($59.95), free gifts, free shipping, and a 30-day money-back guarantee. Use code LEAKED10 for an extra 10% off.",
+   "fb_headline": "A Gift Mom Will Actually Wear Daily",
+   "fb_description": "Easy Slip-On Toggle Laces",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_6490a3806a944628bdb548059268be31",
+   "prompt": "Recreate the reference ad's layout closely: a flat soft pastel blue studio background. Top centre: a big heavy black uppercase-style quote headline \"'I have a pair and it is so comfortable'\" in two or three centred lines, all the same size, weight and black color, with curly quote marks. Centre: a woman in her 60s, cropped from the knees down, legs crossed at the ankle in mid-step, in cream wide-leg trousers, wearing a pair of Comfort Wear Ortho Stretch Cushion Shoes in the light grey colorway, both shoes clearly visible, large and sharp (about 55% of the image width), soft shadow, real photo. Below: a 2x2 grid of feature rows, each a small solid black circle with a white check mark and black bold uppercase text: \"No-Tie Toggle Laces\", \"Firm Arch Support\", \"Cushioned Heel\", \"Roomy Toe Box\". Bottom centre: a white rounded pill with black bold uppercase text \"60% Off - $59.95\". Every Comfort Wear shoe is EXACTLY the knit shoe from the product reference in the named colorway: slim sock-knit upper, bungee no-tie laces with a toggle, cushioned rocker sole, true proportions, sharp and large. Every line of a headline is the same size, weight and color. Very large readable text for women over 60; at least 7% margin from every edge; nothing touches or is cut off at any edge; the right edge is plain background. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge, logo, star rating, price or callout, and never the reference's own words, brand, product, prices or claims. Text is black, deep navy or white only (color only as a fill behind white text). Clean sans like Poppins, never condensed."
+  },
+  {
+   "id": "R52B_I2",
+   "group": "net_new",
+   "persona": "nurse",
+   "persona_sb": "Persona 1: Nurse",
+   "angle": "reviews",
+   "colorway": "black_white",
+   "benchmark": "r52b_ref_quote_checklist",
+   "format_ref": true,
+   "funnel": "tof",
+   "format": "quote_checklist",
+   "based_on": "User-sent inspiration r52b_ref_quote_checklist (2026-12-21) + winning angle 'reviews'",
+   "reference_blocks": [
+    "block 1: big quote headline (max 40 characters). It MUST be a real customer quote from the list below (you may trim it, not reword it)",
+    "block 2: 4 check-mark features (max 20 characters each)",
+    "block 3: CTA pill (max 18 characters)"
+   ],
+   "dr_brief": "Real quote candidates: 'Recommended by a coworker.' / 'I love these shoes because they are so comfortable' / 'Comfort and wide enough so no more blisters' (avoid wide/blister promises unless clearly her words; 'wide' must not become our claim). Choose one that works as a quote headline.",
+   "on_image_text": [
+    [
+     "\"Recommended by a coworker.\""
+    ],
+    [
+     "Firm Arch Support",
+     "Cushioned Heel",
+     "Stretch-Knit Upper",
+     "Roomy Toe Box"
+    ],
+    [
+     "Shop Comfort Wear"
+    ]
+   ],
+   "headline": "\"Recommended by a coworker.\"",
+   "primary_text": "As one buyer wrote in our post-purchase survey: \"Recommended by a coworker.\" In that same survey, 19% of the 18,031 respondents to the job question work in nursing or healthcare. Comfort Wear Ortho Stretch Cushion Shoe pairs a stretch-knit upper and roomy toe box with firm arch support, a cushioned heel, a cushioned rocker sole, and bungee no-tie toggle laces. Podiatrist-recommended. Holiday Sale: 60% off sitewide ($59.95), free gifts, free shipping, and a 30-day money-back guarantee. Code LEAKED10 takes an extra 10% off.",
+   "fb_headline": "The Pair Nurses Share on Shift",
+   "fb_description": "500,000+ Customers",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_6490a3806a944628bdb548059268be31",
+   "prompt": "Recreate the reference ad's layout closely: a flat soft pastel lavender-grey studio background. Top centre: a big heavy black uppercase-style quote headline \"'Recommended by a coworker.'\" in two or three centred lines, all the same size, weight and black color, with curly quote marks. Centre: a nurse, cropped from the knees down, legs crossed at the ankle in mid-step, in navy scrub trousers, wearing a pair of Comfort Wear Ortho Stretch Cushion Shoes in the black and white colorway, both shoes clearly visible, large and sharp (about 55% of the image width), soft shadow, real photo. Below: a 2x2 grid of feature rows, each a small solid black circle with a white check mark and black bold uppercase text: \"Firm Arch Support\", \"Cushioned Heel\", \"Stretch-Knit Upper\", \"Roomy Toe Box\". Bottom centre: a white rounded pill with black bold uppercase text \"Shop Comfort Wear\". Every Comfort Wear shoe is EXACTLY the knit shoe from the product reference in the named colorway: slim sock-knit upper, bungee no-tie laces with a toggle, cushioned rocker sole, true proportions, sharp and large. Every line of a headline is the same size, weight and color. Very large readable text for women over 60; at least 7% margin from every edge; nothing touches or is cut off at any edge; the right edge is plain background. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge, logo, star rating, price or callout, and never the reference's own words, brand, product, prices or claims. Text is black, deep navy or white only (color only as a fill behind white text). Clean sans like Poppins, never condensed."
+  },
+  {
+   "id": "R52B_J1",
+   "group": "net_new",
+   "persona": "nurse",
+   "persona_sb": "Persona 1: Nurse on 12-hour shifts",
+   "angle": "shift",
+   "colorway": "black_purple",
+   "benchmark": "r52b_ref_search_solution",
+   "format_ref": true,
+   "funnel": "tof",
+   "format": "search_solution",
+   "based_on": "User-sent inspiration r52b_ref_search_solution (2026-12-21) + winning angle 'shift'",
+   "reference_blocks": [
+    "block 1: label 'the search:' style (max 12 characters)",
+    "block 2: typed search-bar question she'd really type (max 55 characters); not about knees/joints/cure",
+    "block 3: label 'the solution:' style (max 14 characters)",
+    "block 4: 3 short benefits separated by bars (max 22 characters each)"
+   ],
+   "dr_brief": "Search she really types: best shoes for 12-hour nursing shifts on hard floors. Solution benefits: firm arch support, cushioned rocker sole, roomy toe box, podiatrist-recommended.",
+   "on_image_text": [
+    [
+     "the search:"
+    ],
+    [
+     "best shoes for 12-hour nursing shifts on hard floors"
+    ],
+    [
+     "the solution:"
+    ],
+    [
+     "Firm Arch Support",
+     "Cushioned Rocker Sole",
+     "Podiatrist-Recommended"
+    ]
+   ],
+   "headline": "best shoes for 12-hour nursing shifts on hard floors",
+   "primary_text": "Looking for shoes built for 12-hour nursing shifts on hard hospital floors? In our survey, 19% of the 18,031 buyers who answered the job question work in nursing or healthcare. The Comfort Wear Ortho Stretch Cushion Shoe combines firm arch support, a cushioned rocker sole, a cushioned heel, and a stretch-knit upper with a roomy toe box, plus slip-on bungee toggle laces. Podiatrist-recommended. Holiday Sale: 60% off sitewide ($59.95), free gifts, free shipping, and a 30-day money-back guarantee. Use code LEAKED10 at checkout for an extra 10% off.",
+   "fb_headline": "What Shift Nurses Search For",
+   "fb_description": "Firm Arch + Rocker Sole",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_6490a3806a944628bdb548059268be31",
+   "prompt": "Recreate the reference ad's layout closely: a flat warm cream background. Top centre: heavy black lowercase sans label \"the search:\". Under it a white rounded search bar with a thin black outline and a small magnifying-glass icon at the left, containing black regular text \"best shoes for 12-hour nursing shifts on hard floors\" (fits on one line inside the bar, bar about 86% of the width). Below: heavy black lowercase sans label \"the solution:\". Under it one centred line of black medium sans text with thin black vertical bars between the items: \"Firm Arch Support\" | \"Cushioned Rocker Sole\" | \"Podiatrist-Recommended\" (it may wrap to two centred lines; keep the same size). Bottom half: a pair of Comfort Wear Ortho Stretch Cushion Shoes in the black and purple colorway, one standing upright in three-quarter view and one lying on its side against it showing the cushioned rocker sole, together about 70% of the image width, sharp product photo with a soft shadow. Every Comfort Wear shoe is EXACTLY the knit shoe from the product reference in the named colorway: slim sock-knit upper, bungee no-tie laces with a toggle, cushioned rocker sole, true proportions, sharp and large. Every line of a headline is the same size, weight and color. Very large readable text for women over 60; at least 7% margin from every edge; nothing touches or is cut off at any edge; the right edge is plain background. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge, logo, star rating, price or callout, and never the reference's own words, brand, product, prices or claims. Text is black, deep navy or white only (color only as a fill behind white text). Clean sans like Poppins, never condensed."
+  },
+  {
+   "id": "R52B_J2",
+   "group": "net_new",
+   "persona": "traveler",
+   "persona_sb": "Persona 7: Disney vacationer",
+   "angle": "disney_survey",
+   "colorway": "black_mint",
+   "benchmark": "r52b_ref_search_solution",
+   "format_ref": true,
+   "funnel": "offer",
+   "format": "search_solution",
+   "based_on": "User-sent inspiration r52b_ref_search_solution (2026-12-21) + winning angle 'disney_survey'",
+   "reference_blocks": [
+    "block 1: label 'the search:' style (max 12 characters)",
+    "block 2: typed search-bar question she'd really type (max 55 characters); not about knees/joints/cure",
+    "block 3: label 'the solution:' style (max 14 characters)",
+    "block 4: 3 short benefits separated by bars (max 22 characters each)"
+   ],
+   "dr_brief": "Search she really types before a Disney trip: shoes for 20,000 steps a day at theme parks. Solution: cushioned rocker sole, slip-on toggle laces, roomy stretch-knit toe box. Offer allowed in primary.",
+   "on_image_text": [
+    [
+     "the search:"
+    ],
+    [
+     "shoes for 20,000 steps a day at theme parks"
+    ],
+    [
+     "the solution:"
+    ],
+    [
+     "Cushioned Rocker Sole",
+     "Slip-On Toggle Laces",
+     "Roomy Knit Toe Box"
+    ]
+   ],
+   "headline": "shoes for 20,000 steps a day at theme parks",
+   "primary_text": "Planning a big Disney or theme park trip and looking for shoes made for 20,000 steps a day on hard concrete? Comfort Wear Ortho Stretch Cushion Shoe pairs a cushioned rocker sole and cushioned heel with firm arch support, slip-on bungee toggle laces, and a roomy stretch-knit toe box. Right now during our Holiday Sale, get 60% off sitewide ($59.95), plus free gifts, free shipping, and a 30-day money-back guarantee. Enter code LEAKED10 at checkout for an extra 10% off.",
+   "fb_headline": "Ready for 20,000 Park Steps a Day",
+   "fb_description": "Holiday Sale 60% Off ($59.95)",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_6490a3806a944628bdb548059268be31",
+   "prompt": "Recreate the reference ad's layout closely: a flat warm cream background. Top centre: heavy black lowercase sans label \"the search:\". Under it a white rounded search bar with a thin black outline and a small magnifying-glass icon at the left, containing black regular text \"shoes for 20,000 steps a day at theme parks\" (fits on one line inside the bar, bar about 86% of the width). Below: heavy black lowercase sans label \"the solution:\". Under it one centred line of black medium sans text with thin black vertical bars between the items: \"Cushioned Rocker Sole\" | \"Slip-On Toggle Laces\" | \"Roomy Knit Toe Box\" (it may wrap to two centred lines; keep the same size). Bottom half: a pair of Comfort Wear Ortho Stretch Cushion Shoes in the black and mint colorway, one standing upright in three-quarter view and one lying on its side against it showing the cushioned rocker sole, together about 70% of the image width, sharp product photo with a soft shadow. Every Comfort Wear shoe is EXACTLY the knit shoe from the product reference in the named colorway: slim sock-knit upper, bungee no-tie laces with a toggle, cushioned rocker sole, true proportions, sharp and large. Every line of a headline is the same size, weight and color. Very large readable text for women over 60; at least 7% margin from every edge; nothing touches or is cut off at any edge; the right edge is plain background. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge, logo, star rating, price or callout, and never the reference's own words, brand, product, prices or claims. Text is black, deep navy or white only (color only as a fill behind white text). Clean sans like Poppins, never condensed."
+  }
+ ]
+}
