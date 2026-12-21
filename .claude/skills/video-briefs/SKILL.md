@@ -524,6 +524,9 @@ Director format.
   - Another built its H1–H3 finals with the captions step dropped. Ask for clean_pop captions on every new
     final.
 - Raise the per-video minutes limit (5 → 8) on videos that already had fix passes, so they don't stall.
+- VD sometimes saves fix passes only as workspace files (outputs/…mp4) without making a new version.
+  `director_download_clips_ordered` can't serve those, so ask the Director to deliver each file as a
+  final version, with no re-render.
 - **Hook continuity (Samir, 2026-12-21, on COM604: "not smooth at all. The transitions do not make any
   sense").**
   - What caused it: the first bullet above only said to splice a hook clip in front of a named line.
