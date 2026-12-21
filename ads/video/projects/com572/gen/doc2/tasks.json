@@ -1,0 +1,58 @@
+{
+ "N_H1": {
+  "task": "f1a0d26bc15605e014d0d257fa3de189",
+  "key": "K_green",
+  "dur": 11.49,
+  "prompt": "Male podiatrist in a blue scrub cap and light-blue clinic jacket talking to camera, speaking with urgent authority straight to camera, a firm stop gesture with his raised hand on the word stop; natural blinking and head movement; static camera, plain flat green screen background stays perfectly uniform and unchanged.",
+  "url": "https://tempfile.aiquickdraw.com/k/f1a0d26bc15605e014d0d257fa3de189_1_1797864676_2238.mp4",
+  "credits": 227.15
+ },
+ "N_H2": {
+  "task": "98c05584e81e9200c6051f8d9535abc5",
+  "key": "K_green",
+  "dur": 14.5,
+  "prompt": "Male podiatrist in a blue scrub cap and light-blue clinic jacket talking to camera, speaking with urgent authority straight to camera, counting off the shoes with small hand gestures; natural blinking and head movement; static camera, plain flat green screen background stays perfectly uniform and unchanged.",
+  "url": "https://tempfile.aiquickdraw.com/k/98c05584e81e9200c6051f8d9535abc5_1_1797864682_3625.mp4",
+  "credits": 287.76
+ },
+ "N_H3": {
+  "task": "b35db1cb24a0c2b2f3443ef663f6c1a5",
+  "key": "K_green",
+  "dur": 15.48,
+  "prompt": "Male podiatrist in a blue scrub cap and light-blue clinic jacket talking to camera, speaking with urgent authority straight to camera, a firm stop gesture with his raised hand when he says podiatrist; natural blinking and head movement; static camera, plain flat green screen background stays perfectly uniform and unchanged.",
+  "url": "https://tempfile.aiquickdraw.com/k/b35db1cb24a0c2b2f3443ef663f6c1a5_1_1797864682_1871.mp4",
+  "credits": 307.64
+ },
+ "N_P4": {
+  "task": "8b6bba6b72f26e5e895713c54d69a445",
+  "key": "K_doc",
+  "dur": 3.48,
+  "prompt": "Male podiatrist in a blue scrub cap and light-blue clinic jacket talking to camera, matter-of-fact, slight nod; natural blinking and head movement; static camera, clinic background unchanged.",
+  "url": "https://tempfile.aiquickdraw.com/k/8b6bba6b72f26e5e895713c54d69a445_1_1797864478_5681.mp4",
+  "credits": 70.29
+ },
+ "N_P5": {
+  "task": "18677b4a4a698d269c764222f4fcbf1a",
+  "key": "K_doc",
+  "dur": 3.32,
+  "prompt": "Male podiatrist in a blue scrub cap and light-blue clinic jacket talking to camera, matter-of-fact, slight raised eyebrows; natural blinking and head movement; static camera, clinic background unchanged.",
+  "url": "https://tempfile.aiquickdraw.com/k/18677b4a4a698d269c764222f4fcbf1a_1_1797864475_7193.mp4",
+  "credits": 67.06
+ },
+ "N_P9": {
+  "task": "ffbcea8093ce96173d8ff14b85be4156",
+  "key": "K_shoe",
+  "dur": 6.02,
+  "prompt": "Male podiatrist in a blue scrub cap and light-blue clinic jacket talking to camera, upbeat and friendly, holding the shoe steady in both hands; natural blinking and head movement; static camera, clinic background unchanged.",
+  "url": "https://tempfile.aiquickdraw.com/k/ffbcea8093ce96173d8ff14b85be4156_1_1797864586_1767.mp4",
+  "credits": 121.6
+ },
+ "N_P10": {
+  "task": "a3c3e65ff7ef91a4014526162c547030",
+  "key": "K_shoe",
+  "dur": 3.74,
+  "prompt": "Male podiatrist in a blue scrub cap and light-blue clinic jacket talking to camera, friendly call to action, holding the shoe steady in both hands, nodding once; natural blinking and head movement; static camera, clinic background unchanged.",
+  "url": "https://tempfile.aiquickdraw.com/k/a3c3e65ff7ef91a4014526162c547030_1_1797864488_5546.mp4",
+  "credits": 70.5
+ }
+}

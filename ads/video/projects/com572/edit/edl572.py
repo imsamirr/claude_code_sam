@@ -36,22 +36,20 @@ HEATHER = A + "new/2026/Heather/B roll/"
 CUTS = {k: None for k in ("New Balance", "On Clouds", "Brooks")}
 def trio(names):                                              # H2: the three shoes lined up above the doctor as he names them (brief)
     import text483 as T4
-    xs = {"New Balance": 230, "On Clouds": 540, "Brooks": 850}
-    return [{"img": T4.shoe_cut(n, 330), "x": xs[n], "y": 740, "t0": 0.0 if i < len(names) - 1 else 0.05, "sc": 1.0} for i, n in enumerate(names)]
+    xs = {"New Balance": 195, "On Clouds": 540, "Brooks": 885}
+    return [{"img": T4.shoe_cut(n, 290), "x": xs[n], "y": 700, "t0": 0.0 if i < len(names) - 1 else 0.05, "sc": 1.0} for i, n in enumerate(names)]
 
-LABEL = {"H1": ("THEME PARK MISTAKE", "3 POPULAR SNEAKERS", "TO LEAVE AT HOME"),        # StefanBrain, sb/r1_answer.md
+LABEL = {"H1": ("plus-sized women", "STOP packing", "Brooks for Disney"),   # COM483's hook text, brands swapped by StefanBrain (sb/r4_answer.md)
          "H2": ("DOCTOR WARNING", "OVERRATED PAIRS", "FAILING AT PARKS"),               # sb/r3_answer.md (fits 78 px)
          "H3": ("THEME PARK ALERT", "POPULAR SNEAKERS", "QUIT AFTER NOON")}
 LOGO = {}                        # no Skechers anywhere in COM572 (logo seeds only if one turns up in QA)
 
 SHOTS = {
- "H1": [(0, TT + "tired/plussizeparkhoppers_7243945406613228842.mp4", 43.8, {"keep": True}),           # two plus-size women walking toward camera, wide plaza (hook text sits over the palms)
-        ("Brooks,", BR, 3.0, {"keep": True}),                                                   # BROOKS box
-        ("New Balance,", TN + "holleygabrielle_7213758646914927915.mp4", 18.3, {"keep": True}),   # NB Fresh Foam on her feet (no face under the hook text)
-        ("or On Clouds", S("7492152354947583278"), 7.0, {"keep": True, "dt": 0.1}),              # On Cloud out of the box
-        ("STOP.", TT + "park/disneyforfoodies_7354121301021314346.mp4", 5.0, {}),                 # packed park street
-        ("those are the", PSP, 0.05, {}),                                                        # sore red shin, sitting
-        ("ruin dream vacations", RAIL, 5.0, {})],
+ "H1": [(0, TT + "park/plussizeparkhoppers_7634338191922728206.mp4", 44.0, {"keep": True, "crop": (0.08, 0.0, 0.84, 0.84)}),   # = COM483's running hook (its H2), shot for shot;
+        ("New Balance or", TO + "christinemillana4_7585391779633974541.mp4", 36.7, {"keep": True}),   # brands swapped (user 2026-12-21: "1 hook should be the EXACT same as the reference")
+        ("STOP.", CROWD, 2.0, {}),
+        ("those are the", TB + "alastair.running_7651573330285317389.mp4", 8.65, {}),                # Brooks in hand (COM483: Hoka in hand)
+        ("ruin dream vacations", PSP, 33.7, {})],
  "H2": [(0, TT + "park/disneyforfoodies_7354121301021314346.mp4", 5.0, {"keep": True}),      # packed park street under open sky
         ("to my plus-sized", TT + "tired/plussizeparkhoppers_7243945406613228842.mp4", 43.8, {"keep": True}),
         ("New Balance,", TN + "xannnne13_7416339152041528592.mp4", 17.0, {"keep": True, "stickers": ["New Balance"]}),
@@ -99,7 +97,7 @@ SHOTS = {
         ("They're a massive", TB + "thisiowamom_7376474708532858158.mp4", 0.3, {}),                # feet in Brooks Ghost
         ("but they're engineered", TB + "katstickler_7486614993840934187.mp4", 13.1, {}),          # runner up a sunny street
         ("not standing stationary", TT + "park/disneyforfoodies_7417554300882144542.mp4", 36.4, {}),
-        ("They're built with", TB + "thefashionjogger_7423487753364458784.mp4", 13.3, {}),        # Brooks Glycerin on her foot, side view (heel)
+        ("They're built with", TB + "thefashionjogger_7423487753364458784.mp4", 13.3, {"keep_text": True}),   # only shoe printing here, no creator caption        # Brooks Glycerin on her foot, side view (heel)
         ("When you're standing", S("7511803351269395754"), 8.0, {}),                               # long queue between rock walls
         ("that steep angle", BR, 13.5, {}),                                                         # standing in Brooks
         ("and your knees.", A + "misc/Seniors/Senior massaging knees.mov", 0.0, {"keep": True}),
@@ -114,7 +112,7 @@ SHOTS = {
  "P5": [(0, D("N_P5"), 0, {"doc": "N_P5", "super": ("New Balance", "($120)")}),
         ("They feel soft", NBD, 1.5, {}),
         ("when you slip", TN + "mishagrimes1_7244487670829813018.mp4", 24.5, {}),                 # pulling NB on, living room
-        ("But soft foam", TN + "holleygabrielle_7213758646914927915.mp4", 7.0, {"keep": True, "super": ("SOFT FOAM COMPRESSES FLAT",)}),
+        ("But soft foam", TN + "holleygabrielle_7213758646914927915.mp4", 6.9, {"keep": True, "speed": 0.65, "allow_cuts": True, "super": ("SOFT FOAM COMPRESSES FLAT",)}),   # 6.5-8.4 s: after the creator's caption
         ("when it comes", Y + "generated_video (6).mp4", 0.1, {}),
         ("Under continuous body", TN + "mishagrimes1_7244487670829813018.mp4", 47.3, {}),
         ("completely flat within", INS + "BROKEN INSOLES_1.mov", 1.0, {}),
@@ -125,7 +123,7 @@ SHOTS = {
         ("Zero structural arch", S("7601578512855715094", " (1)"), 0.2, {}),
         ("and your heels", G("sk3"), 0.3, {})],
  "P6": [(0, D("D_P6"), 0, {"doc": "D_P6"}),
-        ("ComfortWear isn't designed", OT + "Broll on tiptoe while wearing CW shoes.mov", 0.7, {"super": ("ENGINEERED FOR 20,000+ STEPS",)}),
+        ("ComfortWear isn't designed", OT + "Broll on tiptoe while wearing CW shoes.mov", 0.7, {}),                       # user 2026-12-21: remove the ENGINEERED FOR 20,000+ STEPS overlay
         ("or sprinting tracks.", L7 + "OSCS_Montage 06.MOV", 9.8, {}),
         ("It's engineered from", L7 + "OSCS_Montage 04.MOV", 0.2, {}),
         ("for women who", N2 + "OSCS_Walking 14.MOV", 0.3, {}),
@@ -167,7 +165,7 @@ SHOTS = {
          ("and all-day comfort", L3 + "Larissa_Mom_Thighten shoes 01.MOV", 4.0, {}),
          ("send them back", PUR + "IMG_0936.MOV", 4.2, {})],
  "P10x": [(0, D("N_P10"), 0, {"doc": "N_P10"}),
-         ("claim your 60%", L7 + "OSCS_Montage 12.MOV", 1.66, {"speed": 0.9, "end": True, "keep": True, "dt": 1.0})],
+         ("discount.", "gen/endcard/CW_Endcard_2.mp4", 0.0, {"end": True, "keep": True, "dt": 0.55})],   # user 2026-12-21: our Holiday Sale end card, whole and untouched
 }
 # end card: the brief's own words (visual column of the last two rows)
 END_CARD = (("CHRISTMAS SALE:", "60% OFF SITEWIDE + FREE SHIPPING"), ("30-DAY MONEY-BACK GUARANTEE", "HSA/FSA ELIGIBLE"))   # StefanBrain, sb/r2_answer.md
@@ -195,7 +193,6 @@ def build_shots(hook):
                 if kk in ex: fx[kk] = ex[kk]
             s = {"sec": sec, "w": w, "sb": f"{sec}_{k + 1:02d}", "src": src, "ss": ss, "fx": fx}
             if "dt" in ex: s["dt"] = ex["dt"]
-            if src.startswith((TB, TN, TO, BR, NBD)): s["keep_text"] = True          # rival shoes keep their own printing (no inpaint patch on a logo)
             if ex.get("keep") or ex.get("doc"): s["keep"] = True
             if ex.get("doc"): s["doc"] = ex["doc"]
             if ex.get("doc") in ("D_P6", "N_P9", "N_P10"): s["cap_y"] = 1520
@@ -204,7 +201,9 @@ def build_shots(hook):
             if ex.get("logo"): s["logo_blur"] = LOGO.get(ex["logo"], {}); s["logo_ocr"] = True; s["logo_id"] = ex["logo"]
             if sec == hook: s.update(pip="N_" + hook, label=LABEL[hook], cap_y=1520)
             if ex.get("stickers"): s["stickers"] = trio(ex["stickers"])
-            if ex.get("end"): s.update(hook=END_CARD, hook_y=560, nocap=True, stickers=[{"img": "ARROW", "x": 540, "y": 900, "t0": 0.4, "sc": 1.0}])
+            if ex.get("keep_text"): s["keep_text"] = True
+            if ex.get("allow_cuts"): s["allow_cuts"] = True
+            if ex.get("end"): s.update(nocap=True)                                   # the end card carries its own offer; nothing drawn over it
             out.append(s)
     return out
 

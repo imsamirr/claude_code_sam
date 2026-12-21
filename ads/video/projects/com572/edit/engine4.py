@@ -18,6 +18,7 @@ CODE = P.name.upper()                                             # project dir 
 # COM572 timeline: the hook take, then COM483's own voice (demucs stem of its H1 master) for the unchanged sections,
 # and new ElevenLabs takes (same voice, StefanBrain's words) for the changed ones. (take, gap after it)
 BODY_TAKES = [("mA", 0.55), ("P4", 0.60), ("P5", 0.70), ("mB", 0.35), ("P7b", 0.70), ("P8", 0.70), ("P9", 0.50), ("mC", 0.35), ("P10x", 0.0)]
+END_HOLD = 10.45                   # 0.45 s after "discount." + CW_Endcard_2 (9.94 s) untouched (user 2026-12-21)
 BODY_SECS = ["P1", "P2", "P3", "P4", "P5", "P6", "P7a", "P7b", "P8", "P9", "P10a", "P10x"]
 TAKE_T = {}
 DOC = json.load(open(P / "gen" / "doc" / "doctor_lines.json"))
@@ -32,8 +33,8 @@ def timeline_audio(hook):
         for sec, ws in j["sections"].items(): off[sec] = t + ws[0]["s"]; words[sec] = [{**w, "s": w["s"] + t, "e": w["e"] + t} for w in ws]
         TAKE_T[take] = t
         parts += [a, np.zeros(int(g * SR))]; t += len(a) / SR + g
-    parts.append(np.zeros(int(4.0 * SR)))
-    return np.concatenate(parts), words, off, t + 3.0          # end card holds ~3 s after the last word
+    parts.append(np.zeros(int(12.0 * SR)))
+    return np.concatenate(parts), words, off, t + END_HOLD     # the end card plays whole after the last word
 
 def wi(words, sec, w):
     if isinstance(w, int): return w
@@ -111,6 +112,13 @@ def clean_inpoint(s, src):
     if ok: na = min(ok)[1]; CLEAN_LOG.append((s["src"], ss, na)); return na
     best = max(segs, key=lambda x: x[1] - x[0]); CLEAN_LOG.append((s["src"], ss, f"NO CLEAN TAKE (longest {best[1]-best[0]:.2f}s, need {need:.2f}s)")); return best[0]
 
+_SW = {}
+def _src_w(src):
+    if src not in _SW:
+        try: _SW[src] = int(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=width,height", "-of", "csv=p=0", src], capture_output=True, text=True).stdout.split(",")[0])
+        except Exception: _SW[src] = 0
+    return _SW[src]
+
 def base_clip(s):
     fx = s.get("fx", {}); src = resolve(s["src"])
     s["ss"] = clean_inpoint(s, src)
@@ -122,8 +130,10 @@ def base_clip(s):
     ch += [f"setpts=PTS/{fx.get('speed', 1.0)}", f"fps={FPS}"]
     if fx.get("crop"): x, y, w, h = fx["crop"]; ch.append(f"crop=iw*{w}:ih*{h}:iw*{x}:ih*{y}")
     z = fx.get("z", 1.0)
-    ch += [f"scale=w='if(gt(a,{W}/{H}),-2,{int(W*z)})':h='if(gt(a,{W}/{H}),{int(H*z)},-2)'",
+    sw = _src_w(src)
+    ch += [f"scale=w='if(gt(a,{W}/{H}),-2,{int(W*z)})':h='if(gt(a,{W}/{H}),{int(H*z)},-2)':flags=lanczos",
            f"crop={W}:{H}:(iw-{W})*{fx.get('fx',0.5)}:(ih-{H})*{fx.get('fy',0.5)}"]
+    if sw and sw < 1000 and not src.endswith("CW_Endcard_2.mp4"): ch.append("unsharp=5:5:0.6:5:5:0.0")   # low-res source (user 2026-12-21: improve the quality)
     if fx.get("bw"): ch.append("hue=s=0")
     if fx.get("blur"): ch.append(f"gblur=sigma={fx['blur']}")
     ch += ["tpad=stop_mode=clone:stop_duration=30", "format=yuv420p"]
@@ -142,7 +152,7 @@ def frames(path, n):
     p.stdout.close(); p.wait()
 
 _TS = None
-SCENE = re.compile(r"^(h.?.?ka|ka|hok|on|cloud|oncloud|nike|asics|brooks|noble.*|\W+|\d{1,2})$", re.I)
+SCENE = re.compile(r"^(h.?.?ka|ka|hok|on|cloud|oncloud|nike|asics|brooks|brook|rooks|.?brooks.?|n|nb|new ?balance|balance|ghost.*|glycerin.*|adrenaline.*|dna ?loft|loft|nitrogen.*|fresh ?foam.*|let.?s run there|run & walk|run ?& ?walk|neutral|women.?s|\d{1,2}|noble.*|\W+)$", re.I)
 def overlay_like(b, allb):
     """burned-in captions sit still on screen while the footage moves: same box (or same centred line) in another sampled frame.
     single-frame hits only count when centred multi-word lines (fast karaoke captions)"""
@@ -398,8 +408,8 @@ def render(hook, only=None, preview=False, out=None):
     f0, f1 = sel[0]["f0"], sel[-1]["f0"] + sel[-1]["n"]
     out = Path(out) if out else P / "out" / f"{CODE}_{hook}{'_preview' if preview or only else ''}.mp4"
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                            "-ss", f"{f0 / FPS:.3f}", "-t", f"{(f1 - f0) / FPS:.3f}", "-i", str(wav), "-c:v", "libx264", "-preset", "veryfast" if preview else "medium",
-                            "-crf", "21" if preview else "17", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)], stdin=subprocess.PIPE)
+                            "-ss", f"{f0 / FPS:.3f}", "-t", f"{(f1 - f0) / FPS:.3f}", "-i", str(wav), "-c:v", "libx264", "-preset", "veryfast" if preview else "slow",
+                            "-crf", "21" if preview else "16", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)], stdin=subprocess.PIPE)
     prev = None
     for s in sel:
         for k, fr in enumerate(frames(bases[s["i"]], s["n"])):

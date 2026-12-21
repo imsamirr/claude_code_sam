@@ -1,0 +1,34 @@
+{
+ "_uploads": {
+  "gen/ref/brooks_ghost18.png|403033|1797864111": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/cut2/1797864111_brooks_ghost18.png",
+  "gen/ref/brooks_adrenaline.png|327962|1797864111": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/cut2/1797864111_brooks_adrenaline.png",
+  "gen/ref/clean_nb_00.png|213777|1797864111": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/cut2/1797864111_clean_nb_00.png"
+ },
+ "C_brooks": {
+  "task": "7c3c3f9627fa9be0f1b8f3097dd99e2c",
+  "kind": "image",
+  "prompt": "Product cut-out photo: ONE single running shoe, exactly the shoe in the reference images (a Brooks Ghost road-running shoe: light grey engineered mesh upper, black Brooks chevron with the BROOKS wordmark on the side, thick white and light-blue DNA LOFT midsole), with its real brand logo reproduced exactly, sharp and readable: the BROOKS wordmark and chevron on the side. Exact side profile, toe pointing left, the WHOLE shoe visible from toe tip to heel and from the bottom of the outsole to the top of the collar and laces, nothing cropped, centred, filling about 78% of the frame width. The background is a perfectly flat, uniform, evenly lit pure chroma-key green (#00B140) with no shadow, no floor, no gradient, no reflection. Soft even studio light, crisp detail. No other text, no watermark, no hands, no box.",
+  "state": "success",
+  "t": 1797864115.0404582,
+  "url": "https://tempfile.aiquickdraw.com/384d0c2f/a8600e962554597096a1c2dadd2f730c.png",
+  "credits": 18.0
+ },
+ "C_nb": {
+  "task": "fa2ceae10be50dae6074d2f89603076e",
+  "kind": "image",
+  "prompt": "Product cut-out photo: ONE single running shoe, exactly the shoe in the reference image (a New Balance sneaker: black suede and mesh upper, large silver New Balance N logo on the side, grey midsole, black outsole), with its real brand logo reproduced exactly, sharp and readable: the large New Balance N on the side. Exact side profile, toe pointing left, the WHOLE shoe visible from toe tip to heel and from the bottom of the outsole to the top of the collar and laces, nothing cropped, centred, filling about 78% of the frame width. The background is a perfectly flat, uniform, evenly lit pure chroma-key green (#00B140) with no shadow, no floor, no gradient, no reflection. Soft even studio light, crisp detail. No other text, no watermark, no hands, no box.",
+  "state": "success",
+  "t": 1797864117.9344463,
+  "url": "https://tempfile.aiquickdraw.com/94862367/01c68c40912bd0f480b2863e5cc9463c.png",
+  "credits": 18.0
+ },
+ "_spend": [
+  {
+   "jobs": "gen/cut2/jobs.json",
+   "before": 100247.96,
+   "after": 100211.96,
+   "used": 36.0,
+   "at": "2026-12-21 14:43:11"
+  }
+ ]
+}

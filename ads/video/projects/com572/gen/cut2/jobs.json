@@ -1,0 +1,25 @@
+[
+ {
+  "id": "C_brooks",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "4:3",
+  "refs": [
+   "gen/ref/brooks_ghost18.png",
+   "gen/ref/brooks_adrenaline.png"
+  ],
+  "prompt": "Product cut-out photo: ONE single running shoe, exactly the shoe in the reference images (a Brooks Ghost road-running shoe: light grey engineered mesh upper, black Brooks chevron with the BROOKS wordmark on the side, thick white and light-blue DNA LOFT midsole), with its real brand logo reproduced exactly, sharp and readable: the BROOKS wordmark and chevron on the side. Exact side profile, toe pointing left, the WHOLE shoe visible from toe tip to heel and from the bottom of the outsole to the top of the collar and laces, nothing cropped, centred, filling about 78% of the frame width. The background is a perfectly flat, uniform, evenly lit pure chroma-key green (#00B140) with no shadow, no floor, no gradient, no reflection. Soft even studio light, crisp detail. No other text, no watermark, no hands, no box."
+ },
+ {
+  "id": "C_nb",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "4:3",
+  "refs": [
+   "gen/ref/clean_nb_00.png"
+  ],
+  "prompt": "Product cut-out photo: ONE single running shoe, exactly the shoe in the reference image (a New Balance sneaker: black suede and mesh upper, large silver New Balance N logo on the side, grey midsole, black outsole), with its real brand logo reproduced exactly, sharp and readable: the large New Balance N on the side. Exact side profile, toe pointing left, the WHOLE shoe visible from toe tip to heel and from the bottom of the outsole to the top of the collar and laces, nothing cropped, centred, filling about 78% of the frame width. The background is a perfectly flat, uniform, evenly lit pure chroma-key green (#00B140) with no shadow, no floor, no gradient, no reflection. Soft even studio light, crisp detail. No other text, no watermark, no hands, no box."
+ }
+]
