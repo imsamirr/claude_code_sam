@@ -37,6 +37,16 @@ Lost it or never had it: Kyro390v1_H5 33.2 % (from 34 %, now 1.22), COM454 HSA/F
 | COM336 | 55 % | The same cobblestone opener and words as COM423 with no presenter: the hook rate is almost the same, the result is not (0.92 vs 2.56). The presenter matters after the hook, not for it. |
 | COM472 (ours) | 47 % | Plus-size woman out of breath on a sidewalk, clinician keyed bottom-right, two-line boxed label (black + red) naming the audience. |
 
+## Week ending 2026-12-20 (deep dive numbers; LF35VC and DECWK2 VID1/VID2 hooks watched at 2 fps on 2026-12-21)
+45 %+: Kyro369v2 62.3 % (1.24), DECWK1 61.2 % (0), LF35VC reader drama 60.6 % (2.26), COM436 59.6 % (1.21), COM233 59.5 % (0), COM483 58.7 % (2.88), COM463 senior song 58.0 % (0 purchases on $109), COM284_HO1 55.8 % (1.36), COM423 55.5 % (1.21), COM51 55.4 % (0), COM520 54.3 % (0), COM320 54.0 % (1.03), DECWK2_VID1 54.0 % (1.66), DECWK2_VID4 53.0 % (0.99), COM494 52.3 % (1.37), COM336 51.9 % (1.04), 807_Aubrey 51.0 % (1.73), COM511_H3 47.2 % (0), COM465 45.9 % (1.39), DECWK2_VID2 45.4 % (1.06), COM472 45.0 % (1.51). Five of 21 at 1.6+, five at 0: the reach-not-buyer rule (performance_learnings 10) holds a fourth week. COM472, COM494 and COM483 hooks are being studied by a separate session for the user this week; its notes land here.
+Lost it or low: Kyro390v1_H5 33.2 %, COM534 flip cards 35.6 % (1.60), JULYWK3 40.8 % (1.79), COM55 Senior 41.2 % (0.97), COM225 Spanish 41.5 % (1.06; up from 39.8 %, yet ROAS fell: the loss was after the click).
+
+| Ad | Hook | First 3 s on screen (watched) |
+|---|---|---|
+| LF35VC (not ours) | 61 % | One photoreal still for the whole ad: a nurse in scrubs walking off a TV-pitch stage past laughing investors, top ~40 % of the frame; white sentence-case story text below, already scrolling; no voice, music only. The hook is the picture's situation plus the first sentence. Claims hold: format evidence only. |
+| DECWK2_VID1 (not ours) | 54 % | Three plus-size women in race bibs at a park, white box hook text two lines with the body word in red; a second view at 1.8 s (plus-size group at Disney); a real female podiatrist to camera at 3.4 s. Rules 1, 2 and 5 below in one opener. |
+| DECWK2_VID2 (sister cut) | 45 % | The same hook-text style naming a heavier woman, over b-roll with a UGC voice and no presenter. Same week, same audience, ~$330 each: the cut with the expert and the scores hooked 9 points higher and sold at 1.66 vs 1.06. |
+
 ## What the 45 %+ hooks have in common
 1. **The scene does the work.** A wide, real-looking shot of the exact persona in the exact place (plus-size women at Disney, a crowd at the park gate, a European street, the cruise ship, a nurse in a hospital hallway). You know who it's for in the first frame. Never a product shot, a graphic or a talking head on a busy background.
 2. **Hook text is small or absent.** When there is text it is 2–3 short lines in a compact box (≈ 6–9 % of the frame height), placed in the top third or just above the subject, never over a face or the action. COM336 and both drama ads have none. Nothing like the big mid-frame card I used.

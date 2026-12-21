@@ -102,6 +102,11 @@ Start from the user's notes, not from the old cut. Make a remark table (`edit/re
 ## Weekly update
 Every Monday after the ad-account deep dive the dispatcher updates this skill too (`.claude/skills/dr-video-editing/references/weekly_update.md`): cartoon and song ads competitors are scaling, how ours performed, and the week's notes. Account numbers live in `.claude/skills/dr-video-editing/references/performance_learnings.md`; iteration plans in `iteration_playbook.md` beside it.
 
+### Week ending 2026-12-20 (deep dive; written 2026-12-21)
+- Ours live: H3_COM463 senior travel AI song $109, 0 purchases (hook 58 %, hold 25.5 %; ad set paused); H2_COM465 neighbor cartoon story 1.39 on $129. COM463 is the third song (after COM473 0.72 and COM475 1.04) that holds attention and does not sell; the deep dive marks last week's song bet "lost (small)". Before building another song, tell the user this record and get a go (iteration_playbook bet 10). A spoken cartoon story (COM465) is the better-placed format.
+- Competitors: two more brands scale 60+ "losing my home" in AI songs (HIKE, four launches Dec 14–18) and an authority VO (Stepprs); deep dive concept 1 (widow's kitchen table) is planned from them but none was watched this week. Watched: Cuurt Denmark (Pixar 3D) and Oobend neighbor (stylised), winners.md 2026-12-21.
+- Notes: none on cartoon ads 2026-12-14 to 12-21 beyond COM507/COM508 (already in production.md and checks). No rule changes. The cut-out and end-card rules that changed this week in dr-video-editing house_style.md apply to any cartoon ad with product cut-outs or a ComfortWear end card.
+
 ### Week ending 2026-12-13 (deep dive; written 2026-12-14)
 - Ours live: COM473 1960s nurse song 0.72 on $129 (hook 60.4 %, hold 22 %), COM475 retro cartoon stairs 1.04 on $230 (hook 56.1 %, hold 27.9 %). Both stop and hold 45+ women better than the account (38 % / 17 %) and have not sold yet; the deep dive calls them too small to kill. Its bet 10 is one song for 60+ whose verse 2 is the foam failure (iteration_playbook).
 - Approved this week: COM471 v3, all three hooks (review platform, 2026-12-10). In review, no notes yet: COM507 (claymation), COM508 (3D, first build).

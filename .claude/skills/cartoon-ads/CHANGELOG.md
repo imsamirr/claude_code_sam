@@ -1,5 +1,10 @@
 # cartoon-ads changelog
 
+## 2026-12-21, weekly update
+- references/winners.md: Cuurt "Henrik" Denmark story (Pixar 3D) and Oobend neighbor (stylised) watched; mechanism drawn as a simple 3D graphic inside the story, two-shot contrast cold open. Ideas only.
+- SKILL.md weekly notes: COM463 song 0 purchases on $109 (third song that holds and does not sell; ask the user before another song), COM465 cartoon story 1.39 on $129.
+- No rule changes: no cartoon notes this week beyond COM507/COM508, already handled.
+
 ## 2026-12-19, routing note
 - Cartoon-style dramas (user ruling on Smooche, 2026-12-19) take story, beats and edit from drama-ads; render and animation from here. Description and a pointer near the top of SKILL.md.
 

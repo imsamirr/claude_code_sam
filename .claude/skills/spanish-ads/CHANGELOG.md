@@ -1,5 +1,8 @@
 # spanish-ads changelog
 
+## 2026-12-21, weekly update
+- SKILL.md "Week ending 2026-12-20": COM225 Spanish 1.06 on $4,245 (post-click leak; "45 días" entangled at 1:15–1:26, whole-sentence redub), COM483 and 807_Aubrey worth Spanish (Aubrey needs the user's OK as a retell), COM578's parent COM55 faded to 0.97 (flag before launch). No rule changes.
+
 ## 2026-12-20, nightly merge
 - COM563 round 1 (Mica, strategist) and retro archived. Step 3 now has a brand-words line (Comfortwear one word, Hoka spelled "Hóhkas" for eleven_v3, prices in words, Whisper medium per take); step 4 says a strategist's new script or length target wins over the original timing. Hooks name only products the body tests, and the offer and guarantee are said once at the end: these were already dr-video-editing rules. StefanBrain removed the curved/rocker-sole line again (open item for the user, unchanged).
 - Drama-ads: the user's answers to the 2026-12-19 study were already applied by the study session (drama-ads CHANGELOG); file archived only.

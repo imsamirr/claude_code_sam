@@ -1,5 +1,14 @@
 # dr-video-editing changelog
 
+## 2026-12-21 — weekly update (deep dive week ending 2026-12-20)
+- house_style.md → End card: every ComfortWear long-form ad ends on CW_Endcard_2, whole and untouched (user on COM572, 2026-12-21; widens the COM514 note, which the old line said not to do). The "last shot: offer card" line now covers short-form only. Clash with drama-ads' no-end-card ruling (2026-12-19) flagged for the user.
+- house_style.md → Shots: every product cut-out is the whole shoe at the reference's size, with a cut-out sheet before render listed in the delivery (COM552, COM562, COM572: four ads in a week after a narrower rule). SKILL.md pointer for both.
+- performance_learnings.md: Latest week replaced; "keep the expert on screen" evidence (DECWK2 VID1 vs VID2); new durable pattern 11 (the teardown / foam-fails block is where viewers stay, three weeks).
+- editing_library.md: 2026-12-21 weekly study (LF35VC, DECWK2 VID1/VID2, COM225, Aubrey timecodes; HIKE ×2, Oobend, OrthoFit, Cuurt), seven techniques.
+- iteration_playbook.md: rewritten for the 2026-12-21 deep dive (8 ideas, bets 8–10, section 7 concepts in priority order); COM472, COM423, JULYWK3 and COM320 Spanish dropped.
+- hook_learnings.md: week ending 2026-12-20 (21 ads at 45 %+, five at 0; LF35VC and DECWK2 hooks watched).
+- Sheets list and Atria spend: `ads/video/research/weekly/2026-12-20/README.md`.
+
 ## 2026-12-21 — winners study + StefanBrain Video Director
 - Study of our six running winners (active, >14 days, launched since 2026-10-21: COM284, COM320, COM336, COM423, COM376, COM454_HO3) and four new brief references (Nurse Babes, Oobend, ComfoFeet, Koprez): `ads/video/research/winners/WINNERS_STUDY_2026-12-21.md`.
 - house_style.md → Precedence and format recipes: numbers per style with ad ids and metrics; new recipes (expert keyed all ad, voice-over b-roll, survey hook, illustrated explainer).

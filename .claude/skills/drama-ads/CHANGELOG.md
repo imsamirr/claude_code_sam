@@ -1,5 +1,9 @@
 # drama-ads changelog
 
+## 2026-12-21, weekly update
+- references/examples.md: LF35VC (reader-format founder story, 2.26, claims hold) and HIKE knee testimonial added; Quia's newest dramas and Orthora's 3D nurse story listed under "Not yet watched" (found, not watched).
+- SKILL.md weekly notes. No rule changes. Flagged: the new CW_Endcard_2 rule in dr-video-editing vs this skill's no-end-card ruling; dramas keep no end card until the user decides.
+
 ## 2026-12-19, user answers to the study's open questions (feedback/2026-12-19_study_user-answers.md)
 - Transitions: same as the reference ads. Default at every jump in time / new place is one 0.4–0.6 s dip-to-black or dissolve style; hard cut with carry-over only for continuous action; flashes and light leaks still out.
 - No end cards: the offer is said at the end by a character holding the product, understated and in-scene. checks 11 and beat_map row 7 updated.
