@@ -25,7 +25,7 @@ def guided(I, p, r, eps):
     mA = np.dstack([box(A[...,i], r) for i in range(3)]); mb = box(b, r)
     return np.clip((mA*I).sum(-1) + mb, 0, 1)
 
-def fabric_mask(lab, kind):
+def fabric_mask(lab, kind, close=2):
     if kind == 'full':
         return np.ones(lab.shape[:2])
     from scipy import ndimage as ndi
@@ -43,9 +43,9 @@ def fabric_mask(lab, kind):
     rows = np.arange(h)[:,None] > ys.min() + 0.25*(h-ys.min()); colz = np.arange(w)[None,:] > 0.04*w
     soft = (((b < -4) & (a < 3) & (C > 6)) | ((L < 32) & (a < 4) & (b < 2))) & (L < 70) & rows & colz
     cand = big | dark | soft
-    lbl, n = ndi.label(ndi.binary_closing(cand, iterations=2))
+    lbl, n = ndi.label(ndi.binary_closing(cand, iterations=close))
     keep = np.unique(lbl[big]); keep = keep[keep > 0]
-    m = ndi.binary_fill_holes(np.isin(lbl, keep))
+    m = ndi.binary_fill_holes(ndi.binary_closing(np.isin(lbl, keep), iterations=close))
     near = ndi.binary_dilation(m, iterations=int(0.012*w))      # teal fringe right next to the fabric
     m = m | (near & (b < -2) & (a < 3) & (L < 75))
     return m.astype(float)
@@ -72,7 +72,7 @@ if __name__ == '__main__':
     ap.add_argument('--size', type=int, default=2048); ap.add_argument('--only', default='')
     ap.add_argument('--prefix', default='main'); ap.add_argument('--work', type=int, default=0)
     ap.add_argument('--maskfile', default='')
-    ap.add_argument('--dev', type=float, default=0.08); ap.add_argument('--contrast', type=float, default=1.0)
+    ap.add_argument('--close', type=int, default=2); ap.add_argument('--dev', type=float, default=0.08); ap.add_argument('--contrast', type=float, default=1.0)
     a = ap.parse_args()
     ref = [float(x) for x in a.ref.split(',')]
     cols = json.load(open(a.colors))
@@ -80,11 +80,13 @@ if __name__ == '__main__':
     if a.work: im = im.resize((a.work, a.work), Image.LANCZOS)
     rgb = np.asarray(im).astype(float)/255
     lab = color.rgb2lab(rgb)
-    mask = fabric_mask(lab, a.mask)
+    mask = fabric_mask(lab, a.mask, a.close)
     if a.mask != 'full':
         r = max(4, int(0.006*rgb.shape[1]))
         mask = guided(rgb, mask, r, 2e-3)
         mask = np.clip((mask-0.15)/0.7, 0, 1)
+        from scipy import ndimage as ndi
+        mask = ndi.grey_dilation(mask, size=3)          # take in the 1px teal fringe at edges
     if a.maskfile:
         mask = np.asarray(Image.open(a.maskfile).convert('L').resize(im.size)).astype(float)/255
     os.makedirs(a.outdir, exist_ok=True)
