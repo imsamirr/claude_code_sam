@@ -1,0 +1,8 @@
+# media and big intermediates stay out of git
+src/
+ho3/reference/
+ho3/out/
+ho3/build/*
+!ho3/build/*.json
+ho3/build/clean_band_*.npy
+qa/

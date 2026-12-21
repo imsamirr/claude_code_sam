@@ -1,0 +1,69 @@
+User (2026-12-21), verbatim: "Can you translate this one to spanish now as well? Make sure to keep everything the same but modify to latin-speaking spanish, and make sure the textchanges but keep the editing the exact same"
+
+Ad: COM450_HO3, ComfortWear (WearOrtho), 3:36, a female podiatrist character (AI presenter, office, scrubs) talks to camera and narrates over b-roll; she is lip-synced to the Spanish, so each Spanish line is spoken in the same time slot as the English line it replaces (picture timing is fixed).
+Audience: Latin American / US Latina nurses and healthcare workers with heel pain; native everyday Latin American Spanish, not Spain usage, not word for word. Persona: hospital nurse on 12-hour shifts.
+Product: Ortho Stretch Cushion Shoe by ComfortWear. Current offer: HOLIDAY SALE 60% OFF + FREE SHIPPING, 30-day money-back guarantee, no end date. HSA/FSA eligible is approved.
+Claims (CLAUDE.md): approved = 30-day money-back guarantee, 500,000+, HSA/FSA eligible, doctor-recommended, podiatrist-recommended. Never: orthopedic approved, cure/treatment claims, named real doctors or invented doctor counts, extra-wide or fits-everyone promises, instant relief, shipping speed. Unconfirmed, do not state: B-width last, EU tooling, no half sizes. A rocker or curved sole is an open item with the user (not confirmed). Please flag any English line that conflicts and say what you did.
+
+TIMING: max_words = room in seconds x 3.1 (a natural Latin American read at ~185 wpm); please stay at or under it. Numbers as digits (12, 15, 10,000, 60%, 30, 20). Brand names spelled correctly: Hoka, Brooks, Skechers, ComfortWear, Ortho Stretch.
+Captions on screen are the spoken words, so they are built from your lines.
+
+Lines (id | time | room s | max_words | English):
+S01 | 0.0-6.1 | 6.1 | 18 | Most nurses with plantar fasciitis make the exact same shoe mistake and it's actually keeping their heel inflamed.
+S02 | 6.2-10.9 | 4.6 | 14 | When your feet hurt, you naturally buy the softest, squishiest running shoe you can find.
+S03 | 11.0-12.9 | 2.0 | 6 | The Hokas, Brooks, Sketchers.
+S04 | 13.2-19.5 | 6.3 | 19 | But after treating two nurses with the exact same condition, I proved why the big brand shoes are doing you more harm than good.
+S05 | 19.7-21.3 | 1.8 | 5 | I'm Dr. Sarah, a podiatrist.
+S06 | 21.6-28.5 | 6.7 | 20 | After years of treating nurses and healthcare workers for chronic foot pain, I thought I understood why some patients recovered faster than others.
+S07 | 28.5-32.8 | 4.5 | 13 | So when these two women had entirely different outcomes, I went back through everything.
+S08 | 33.1-39.3 | 6.2 | 19 | Their exercise, their working hours, their foot shape, their nighttime routine, the way they walk, nothing explained it.
+S09 | 39.4-47.3 | 8.0 | 24 | Until I stopped looking at the 15 minutes they spent treating their feet at home and started looking at the other 10 ,000 steps of their 12 hour shifts.
+S10 | 47.5-49.2 | 1.6 | 5 | That's when I found the real problem.
+S11 | 49.3-50.9 | 1.7 | 5 | I call it the shift breakdown.
+S12 | 51.2-60.7 | 9.6 | 29 | One nurse would stretch, ice, put on compression socks and then go straight to work and spend 12 straight hours on hard hospital floors in a shoe that went flat under her weight.
+S13 | 60.9-61.6 | 0.6 | 1 | Think about that.
+S14 | 61.7-66.9 | 5.3 | 16 | That's like icing a sprained ankle for 20 minutes and then going straight into a half marathon on concrete.
+S15 | 67.1-68.1 | 0.9 | 2 | You'd never do that.
+S16 | 68.2-71.0 | 2.8 | 8 | But nurses do that to their feet every single shift.
+S17 | 71.2-73.8 | 2.7 | 8 | That's when I discovered the real root cause of the problem.
+S18 | 74.0-79.6 | 5.7 | 17 | Your shoe either supports that continuous pressure or your plantar fascia takes every ounce of the impact.
+S19 | 79.8-82.6 | 2.8 | 8 | When your heel hurts, your first instinct is to cushion it.
+S20 | 82.7-83.7 | 0.9 | 2 | You wanna bubble wrap it.
+S21 | 83.8-87.7 | 4.0 | 12 | So you buy popular running shoes like Hoka's with thick, squishy foam.
+S22 | 87.9-90.8 | 3.1 | 9 | And at first, when you step into them, they feel incredible.
+S23 | 91.2-93.5 | 2.4 | 7 | Soft, bouncy, like walking on clouds.
+S24 | 93.8-95.0 | 1.4 | 4 | But that's the cushion trap.
+S25 | 95.4-96.9 | 1.6 | 5 | Soft doesn't mean supported.
+S26 | 97.2-101.9 | 4.8 | 14 | Under repeated body weight across hours of standing, that soft foam compresses flat.
+S27 | 102.1-108.1 | 6.0 | 18 | Your arch collapses, your heel walks on the hard floor and your plantar fascia takes the full load with every step.
+S28 | 108.3-110.5 | 2.4 | 7 | That's when your plantar fasciitis starts getting worse.
+S29 | 110.8-114.0 | 3.0 | 9 | That's why I started recommending the Comfortwear Orthostretch shoe.
+S30 | 114.0-116.1 | 2.5 | 7 | It's built around a very different idea.
+S31 | 116.6-119.2 | 2.8 | 8 | Full foot load distribution that lasts the whole shift.
+S32 | 119.5-125.3 | 6.0 | 18 | The wide toe box creates a wider base so more of your foot can help carry the load instead of jamming together.
+S33 | 125.6-129.2 | 3.6 | 11 | Second, inside is a podiatrist recommended arch support insole.
+S34 | 129.4-137.9 | 8.7 | 27 | Unlike squishy foam that flattens before lunch, this support holds its shape and pushes back against your arch, taking that strain off your heel and plantar fascia.
+S35 | 138.3-145.5 | 7.2 | 22 | Third, the rocker midsole gently rolls your momentum forward with every step so pressure never repeatedly builds up on that tender heel.
+S36 | 145.7-150.9 | 5.3 | 16 | There are no laces to tie, just a quick pull tab and the slip resistant tread grips slick hospital floors.
+S37 | 151.2-152.6 | 1.5 | 4 | Your body weight doesn't disappear.
+S38 | 152.8-156.1 | 3.2 | 9 | It's properly distributed from your first hour to your 12th.
+S39 | 156.1-158.5 | 2.5 | 7 | And that was the only difference between my two patients.
+S40 | 158.8-162.0 | 3.2 | 9 | The nurse who recovered wasn't doing extra stretches in the staff room.
+S41 | 162.1-163.7 | 1.7 | 5 | She didn't find some secret brace.
+S42 | 164.0-168.6 | 4.7 | 14 | She simply changed what was happening under her feet during the other 10 ,000 steps of her day.
+S43 | 168.9-173.1 | 4.3 | 13 | Six weeks later, she told me she wasn't dreading that long walk to her car after work.
+S44 | 173.3-177.5 | 4.4 | 13 | She was running errands again, standing through her shifts and barely thinking about her heels.
+S45 | 177.8-185.4 | 7.7 | 23 | If you feel like you've already tried supportive shoes, remember squishy cushioning and all day anatomical support are two very different things.
+S46 | 185.7-190.9 | 5.2 | 16 | Right now for the holiday sale, Comfortwear is offering 60 % off site -wide with free shipping.
+S47 | 191.0-194.1 | 3.2 | 10 | Every pair comes with a full 30 day money back guarantee.
+S48 | 194.4-200.3 | 5.7 | 17 | Wear them for a full 12 hour shift on concrete floors, walk in them, stand in them and judge them at the end of your day.
+S49 | 200.3-205.5 | 5.3 | 16 | If your feet aren't feeling supported and comfortable, send them back for a full refund within 30 days.
+S50 | 205.8-207.9 | 9.5 | 29 | Tap below to claim your 60 % discount.
+
+Graphics (the user wants the Spanish version to look EXACTLY like the original, so each graphic line should be about the same length as the English line it replaces; give lines and any red words):
+G1 lower third (white name over a small blue label, 0:20-0:22): "Dr. Adams, DPM" / "PODIATRIST PHYSICIAN"
+G2 offer sticker over a blurred freeze (3:08-3:11): "60% OFF" with a small diagonal ribbon "FREE SHIPPING"
+G3 end card (3:25-3:36), a Christmas design: headline "CHRISTMAS" (script) / "SALE" (big red); red ticket "60% OFF" / "HSA/FSA Eligible" (with a check mark); red ribbon repeating "SALE SALE SALE"; round green seal "MONEY BACK / 30 DAYS / GUARANTEE"; badge "FREE SHIPPING / FOR ALL ORDERS"
+G4 small anatomy label inside an animation (1:46): "Plantar Fascia"
+
+Please return every line id with its Spanish (and word count), every graphic with its Spanish, and notes on meaning shifts and claim or offer changes.
