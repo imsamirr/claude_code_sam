@@ -101,3 +101,11 @@ readable for everyone, and the colours must be consistent across all Solid image
   photo is now heading, stack, then the four callouts in one column.
 - **Theme (draft 189924475098):** the two gallery badges (`.pills`) now show on a colour's first photo only
   (`.stage.is-alt` in bamboo.js/css), because they covered the callouts at the top-left of the other photos.
+
+### Desktop gallery crop fix (2026-12-21, theme commit e54441d)
+On desktop (≥990px) the gallery was a flex row with `.stage { flex: 1 }`. A colour with 7+ photos made the thumb
+column 640px tall, the stage stretched to that height (510×640), and `object-fit: cover` cut the left and right of
+every photo, including the callout text. Now `.gallery` is a grid (76px thumbs + photo), the photo sets the row
+height (square), the thumb column matches it and scrolls (`height: 0; min-height: 100%`), and `.stage img` uses
+`object-fit: contain` so a gallery photo is never cropped. Checked in Chromium at 1024, 1280, 1440 and 1920 with 9
+thumbs (stage stays square) and on the theme preview at desktop and mobile.
