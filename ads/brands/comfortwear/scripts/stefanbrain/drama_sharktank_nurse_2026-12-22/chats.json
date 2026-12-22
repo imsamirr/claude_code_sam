@@ -15,7 +15,13 @@
   "script_upload": "upload_287391f63f0c435cb182682233e788a1",
   "started": "2026-12-22",
   "minutes_limit": 5,
-  "script_upload_v3": "upload_2bb7eeb32395490996e53a4982b8f008"
+  "script_upload_v3": "upload_2bb7eeb32395490996e53a4982b8f008",
+  "v3_final_item": "final-v4",
+  "v3_created": "2026-12-22T20:50:49Z",
+  "v3_file": "COM624_Laughed_Off_the_Pitch_Stage_V3.mp4",
+  "v3_sha256": "b89200f78af1c913272baaea39a8537c82f6eb56b3f29574c9c4814ce2f3a50b",
+  "v3_duration_s": 313.2,
+  "video_minutes_used": 3.34
  },
  "drive_folder": "https://drive.google.com/drive/folders/1rs69aLwstz_Darahm19GV_R20gz9UOW2",
  "board_card": "https://app.notion.com/p/43e23caff444814594b0c898db96eb3c",
