@@ -56,7 +56,16 @@ Scripts in `scripts/` (run Python with `-I`):
   under ComfortWear Hub → Creative Tracker → Scripts 2026. Fetch with `include_discussions: true`: the
   **reference ad is in a page comment** (an `app.tryatria.com/ad/<id>` link). The page title is the ad
   code (COM4xx); the **Concept** property is Samir's idea. Check the body is blank before writing.
-- No reference? Build on the proven skeleton the concept names (e.g. "We asked 500…" → COM284).
+- **A reference video attached to the comment that can't be opened (Samir, 2026-12-22): don't write the brief.**
+  Samir's words: "if you cannot open those videos, do not write the brief." Videos attached to a Notion comment
+  show only as `video-attached-count`, and the API can't download them.
+  - Skip that task and leave its page blank. Never brief it from a stand-in reference.
+  - Ask Samir for an Atria or Ad Library link instead.
+  - What caused the mistake: the line below ("No reference? Build on the proven skeleton…") was read as
+    covering attached videos too, so I started finding stand-ins for COM583/585/586/602/630/631.
+- No reference? Build on the proven skeleton the concept names (e.g. "We asked 500…" → COM284). This applies
+  only when Samir gave **no** reference at all. When a task has no comment at all (e.g. COM629), ask
+  Samir before using a skeleton.
 - Same reference as an earlier task? Say so, reuse that transcript, and ask whether he wants a new take.
 
 ## 2. Get the reference transcript (cheapest first)
