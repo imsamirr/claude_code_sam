@@ -35,7 +35,7 @@ Write to the file path you are given. Use JSON: a list of exactly 3 objects, one
 
 ## Script rules
 
-1. **Length:** 600–720 words. Count them. Paragraphs of 1–3 short sentences, at most 35 words each, with a blank line between paragraphs. Write for the ear and the eye: no emojis, no bullet symbols, no hashtags, numbers as people say them ("twelve-hour shift", "$165").
+1. **Length:** 600–720 words. Count them. Paragraphs of 1–3 short sentences, at most 35 words each, with a blank line between paragraphs. Write for the ear and the eye: no emojis, no bullet symbols, no hashtags. Write **prices, discounts and the guarantee in numerals with symbols** ("$165", "$59.95", "60% off", "2 free gifts when you buy 2 pairs", "30-day money-back guarantee", "within 30 days", "500,000+", "December 31st"; user rule 2026-12-22), every other number as people say it ("twelve-hour shift").
 2. **The hook is everything.** The first 2–3 paragraphs are on screen when the video starts and must stop the scroll. Use a specific scene, number, confession or contradiction, and open a loop that the story only closes near the end. Write the opening last, with the most care.
 3. **Keep the source ad's DNA** (from source_transcripts.md for your angle). Keep:
    - the enemy shoes with their prices and their specific failure modes, in the winner's wording

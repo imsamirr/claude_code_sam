@@ -206,7 +206,7 @@ python ads/scroll_video.py --brand <brand> --spec <variations.json> --music <bed
 ## Writing
 
 Use the writer spec in `ads/brands/comfortwear/output/scroll_videos/scripts/WRITER_SPEC.md`. It's the long-form rules adapted for the ear:
-- no symbols, and numbers written as they're spoken
+- **prices, discounts and the guarantee in numerals with symbols** ("$165", "$59.95", "60% off", "2 free gifts when you buy 2 pairs", "30-day money-back guarantee", "within 30 days", "500,000+", "December 31st"; user rule 2026-12-22), every other number as people say it ("twelve-hour shift"); no other symbols (no &, #, emojis, bullets)
 - 600–720 words
 - the hook is on screen at second 0
 - the source ad's DNA is kept

@@ -1,5 +1,8 @@
 # longform-ads skill changelog
 
+## 2026-12-22: prices and discounts in numerals
+User: "when mentioned price or discount, rather than writing out the full price number or discount amount, put 60%, 30-days, etc." Scroll-video scripts (`scroll_videos.md`, `SKILL.md` §2.3 brief line, both brands' `WRITER_SPEC.md`) now write prices, discounts, the guarantee, the customer count and offer dates as numerals with $ and %; other numbers stay spoken. ElevenLabs reads the numerals aloud correctly. Older scripts are converted mechanically with `ads/brands/comfortwear/output/scroll_videos/scripts/numerals.py`.
+
 ## 2026-12-20 (later): no short cuts
 User: "Let's skip the short-cuts." `SKILL.md` §2.3 and playbook §9: the 4–7k short cut is no longer briefed or built beside a concept. Each concept is a main 8–12k cut, plus a 15–20k long cut only for a real lay or witness story. `copy_length.py` keeps the `short` cell for measuring only.
 

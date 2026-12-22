@@ -47,7 +47,7 @@ Narrators can blame the appliance outright and tell their own health results pla
 The offer is evergreen: no deadline or countdown words.
 
 ## Script rules
-1. **Length:** 620–720 words. Count them. Use paragraphs of 1–3 short sentences, at most 35 words each, with a blank line between paragraphs. Write for the ear and the eye: no emojis, symbols or hashtags. Write numbers as people say them ("ninety-nine ninety-five", "forty-two thousand times a second", "two thousand fifteen" or "in 2015" is fine).
+1. **Length:** 620–720 words. Count them. Use paragraphs of 1–3 short sentences, at most 35 words each, with a blank line between paragraphs. Write for the ear and the eye: no emojis or hashtags. Write prices, discounts and the guarantee in numerals with symbols ("$99.95", "60% off", "30-day money-back guarantee", "within 30 days"; user rule 2026-12-22); write every other number as people say it ("forty-two thousand times a second"; "in 2015" is fine).
 2. **The hook is everything.** The first 2–3 paragraphs are on screen at second 0 and must stop the scroll: a specific scene, number, confession or contradiction. Open a loop that the story only closes near the end. Write the opening last.
    - For `"audio": "music"` videos, the text must hold the reader with no voice. Use shorter paragraphs, more one-line punches and more cliffhanger lines.
 3. **Structure:**
