@@ -1,0 +1,37 @@
+Most of the Dec 19 rules (the `SPOKEN:` vs `SHOWS:`/`SAYS:` layouts, anti-AI punctuation/vocabulary, 8-word and "I/My" hook caps, no template starters, reveal/continuity logic, and single-offer/guarantee rules) are still the same. Here is only what is new or updated across the four areas:
+
+### 1. Hooks
+Mostly unchanged from Dec 19, with three tightened rules:
+- **One-to-one structural modeling:** Cold hooks are built from the sentence structure and human tension of a single proven winning opening (one model per hook, never blending patterns or summarizing into tropes), with 100% of source proof/claims stripped out.
+- **One dominant idea + blind mechanism:** Line 1 commits to one open loop with no stacked claims or premature mechanism name-drops. If the brand name is stripped from line 1, it still has to earn the next 3 seconds on its own.
+- **Strict batch trigger:** A full script or edit request gets one opening hook only, not an unrequested set of alternates. Ask explicitly when you want a hook batch.
+
+### 2. Short-Form Video Scripts (up to ~5 minutes)
+Core monologue and drama rules from Dec 19 still hold. What is new or newly specified for your formats:
+- **Account-first & format-winner grounding:** Outside 1:1 swipes, I now pull your own top-spend winners (when connected/supplied) plus proven full-length ads in that exact format before outlining or drafting, so beat pacing and spoken rhythm match real winners rather than generic templates.
+- **Podcasts & Interviews:** Formatted as `Time | Shot | Dialogue`. Real clips need cleared audio with enough of the original question to preserve meaning. For **staged podcast-style ads**, speakers must be identified in their actual roles (e.g., host + brand presenter/expert) with an opening on-screen label such as **"Staged product demonstration"** - never framed as an independent third-party endorsement or candid customer reaction. Same rule for street/customer interviews: no scripted lines passed off as random passersby, and no splicing different customers into one composite story.
+- **Comparisons (Us vs. Them / Test Experiments):** Must test against a **strong, realistic alternative under identical conditions** (no straw-man cheap knockoff), built around one continuous, repeatable visual check on camera. Keep negative competitor names and logos out per ComfortWear rules.
+- **Doctor Explainers & 1-5 Minute VSLs:** Authority Yapper rules from Dec 19 still apply (real castable credential, no mocking the buyer, no diagnosing, trade terms translated into plain sensory language in the next breath, product after truth + cause unless physically demoed from second 1). For **1-3 minute VSLs**, cut throat-clearing and go straight to failed fix -> why it fails -> one inspectable mechanism -> fair test -> next step. For **3-5 minute VSLs**, use the extra runtime for real objection/resistance handling and bring the visual test back after the explanation (never pad by withholding the hook's answer).
+- **Casual Yappers (4 distinct arcs):** Instead of one Car Debrief arc, batches now rotate across four arcs: (1) Car Debrief (awkward moment), (2) Contrarian Verdict (myth-bust), (3) Self-Discovery Rabbit Hole, and (4) Reluctant Convert.
+- **UGC Testimonial vs. Casual Yapper boundary:** UGC Testimonials open on the speaker's *lived result* (good current state or one specific bad-state detail) with the product visible early, and scripted creator reads cannot be presented as unscripted real-customer reviews unless using verified customer quotes. If the story is *discovering a hidden cause* before trying the shoe, write it as a Casual Yapper instead. (Single-speaker continuous `SPOKEN:` beat layout still applies to UGC Testimonials.)
+- **Fresh outline & cast per deliverable:** An outline approval never carries over to another ad in the same chat. Each new script resets with fresh characters and settings unless you ask to carry them over or ask for finished scripts in one pass.
+- **Plain-English first mention + director read note:** Any unfamiliar term, acronym, or mechanism detail must be explained in plain words the first time a cold viewer hears it, and finished scripts are delivered as first-pass copy that still needs a human director/fact read before production.
+
+### 3. Iterations of Your Own Winning Ads
+Beyond Dec 19's 1:1 beat-for-beat iteration rules, the big updates here are:
+- **Horizontal format remakes over 5-second hook swaps:** When CPMs climb or winners fatigue, swapping a 5-second hook onto an unchanged body is only the fast first test (it rarely reads as meaningfully new to Meta's delivery system). Priority winner iteration is **horizontal format/avatar remakes** - carrying the same winning big idea into a new format (e.g., winning Drama -> Doctor Explainer, Casual Yapper, Podcast, or Comparison) with a **genuinely new ~20-30s opening/lead** built for that format.
+- **Freeze the working control first:** Before editing or iterating a winner, explicitly name what stays **frozen** (winning offer, pricing, proof, turn, or body) and test around it with minimal deliberate diffs so nothing silently degrades what already converts.
+- **Bundle fixes into ONE stacked V2:** Fold all review/critique fixes into a single stacked V2 challenger against the control rather than splitting each fix into separate micro-variants.
+- **Isolate mechanism-reveal timing:** If testing *when* the mechanism enters (early vs. teased-late vs. omitted), hold hook and offer constant so the read stays clean.
+- **Graveyard revival (secondary lane):** After horizontal remakes of live winners are in production, shut-off past winners can be revived by re-cutting to start at a different moment, trimming runtime + stacking a new 20-30s lead, or stitching a new 5-7s front.
+
+### 4. What to Send in a Brief (and What to Stop Sending)
+Your core brief checklist and "stop sending" rules from Dec 19 stay the same. Add these for the upcoming 17-brief batch:
+- **Important - Project files are not mounted in this chat yet:** Right now no ComfortWear files (`avatar_personas.md`, `brand.json`, `ad_account_digest.md`, `video_transcripts.md`, etc.) are mounted in this project workspace. Until those are uploaded/mounted, either attach them or include in each brief:
+  - the target persona's specific pain/objection focus for that slot;
+  - the exact single offer + 30-day full money-back guarantee wording + slot-approved proof points;
+  - for iterations of your own winners, the full winning control script/transcript and **what is frozen vs. what is being tested**.
+- **Specify the iteration move:** Tell me whether an iteration is a **horizontal format remake** (new format + new 20-30s lead), a **1:1 beat-for-beat swipe**, a **stacked V2** from feedback, or a **front-splice/graveyard cut**.
+- **Specify real vs. staged for podcasts, interviews, and UGC:** Flag whether real cleared customer/expert recordings exist or if we are writing a **staged demonstration / scripted creator read**, so role disclosures and honesty boundaries are built in from beat 1.
+- **Keep `"deliver finished copy in one pass"` in automated batch briefs** (plus your exact JSON schema) so I don't pause for outline approval on each of the 17 slots.
+- **Stop sending unconfirmed shoe specs as usable copy facts:** Keep `B-width last`, `EU tooling`, and `no half sizes` out unless you confirm them in the brief.

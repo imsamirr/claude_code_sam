@@ -348,6 +348,49 @@ into briefs**. Check drafts against them instead (section 4).
 - `swipes_research_brief` / `swipes_get_ad` pull competitor ads before briefing.
 - `research_shortform` is for organic TikTok/IG only.
 
+## 3f. StefanBrain's update of 2026-12-22 (checked before the COM583–635 batch)
+
+Samir (2026-12-22): "Please make sure you have the latest version of stefanbrain before you write this."
+Before a big batch, ask StefanBrain in a new chat what has changed since the last update, and save its answer
+in `research/stefanbrain_skills_update_<date>_raw.md`. The Dec 22 answer is in
+`research/stefanbrain_skills_update_2026-12-22_raw.md`. Dec 19 rules (3e) still hold. **What's new:**
+- **Hooks:**
+  - Each hook is modeled on one proven opening's sentence structure and tension, never a blend.
+  - Line 1 commits to one open loop, with no stacked claims and no early mechanism name.
+  - A script request gets **one** hook unless the brief asks for a batch, so **always ask for 3 hooks**.
+- **Iterations of our winners: name the move in every brief.**
+  - A **horizontal format remake**: the same big idea in a new format, with a new 20–30s opening built for it.
+    Example: COM494 turned into a podcast.
+  - A **1:1 beat-for-beat swipe**.
+  - A **stacked V2** with all the fixes in one version.
+  - A **front-splice or graveyard re-cut**.
+  - Also say what stays **frozen** (offer, proof, body) and what's being tested.
+- **Formats:**
+  - A 1–3 min VSL goes failed fix → why it fails → one mechanism → fair test → next step.
+  - A 3–5 min VSL spends the extra time on objections and brings the visual test back.
+  - Casual yappers rotate four arcs: car debrief, contrarian verdict, self-discovery rabbit hole, reluctant convert.
+  - A UGC testimonial opens on her lived result. A hidden-cause discovery is written as a casual yapper.
+  - Comparisons test against a strong, realistic alternative under identical conditions, with one repeatable
+    on-camera check.
+- **Brief inputs:**
+  - Project files aren't mounted in its workspace, so keep attaching the rules file.
+  - Attach the full control transcript for iterations.
+  - Say whether a podcast, interview or UGC piece is **staged** or uses real recordings.
+  - Keep "deliver finished copy in one pass" in batch briefs.
+  - Never send unconfirmed specs (B-width last, EU tooling, no half sizes).
+
+**Where Samir's rules beat these defaults. Say these in the brief:**
+- **Layout:**
+  - Podcasts use our Speaker | Script | Visual table, not its `Time | Shot | Dialogue`.
+  - No timestamp column.
+- **No "Staged product demonstration" label in the script.** StefanBrain now adds one to staged podcasts and
+  interviews, and Samir's internal team handles compliance (his lawyer directive). Ask for it as a plain note
+  after the script if StefanBrain insists, and leave it out of the brief.
+- **Competitors may be named** with logos blurred. StefanBrain says to "keep negative competitor names out
+  per ComfortWear rules", which is wrong for us.
+- **Guarantee wording:** exactly "30-day money-back guarantee". StefanBrain still writes "30-day full
+  money-back guarantee".
+
 ## 4. Review checklist (StefanBrain reliably slips on these)
 
 Send substantive fixes back in the same chat ("keep everything else as is, return the full revised
