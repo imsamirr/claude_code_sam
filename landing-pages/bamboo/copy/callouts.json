@@ -1,7 +1,69 @@
 {
-  "_source": "StefanBrain, copy/01-stefanbrain-pdp-images-fabric.md slot 2 (verbatim)",
-  "folded":  {"heading": "Built for hot sleepers", "callouts": ["Cool-touch 400TC sateen", "Draws moisture off skin", "Pre-washed, soft night one", "Deep pockets up to 17.7\""]},
-  "closeup": {"label": "400TC sateen weave", "callouts": ["Viscose made from bamboo", "Long flat threads feel cool"]},
-  "fitted":  {"label": "Deep-pocket fitted sheet", "callouts": ["17.7\" wall (15.7\" Twin)", "Snug elastic stays tucked"]},
-  "pillow":  {"label": "Cool-touch pillowcase", "callouts": ["Silky, pre-washed sateen", "Cool & smooth against skin"]}
+ "_source": "StefanBrain: copy/01-stefanbrain-pdp-images-fabric.md slot 2; round 6 entries (closeup callout 1, fitted2, pet, included) copy/02-stefanbrain-round6.md (verbatim)",
+ "folded": {
+  "heading": "Built for hot sleepers",
+  "callouts": [
+   "Cool-touch 400TC sateen",
+   "Draws moisture off skin",
+   "Pre-washed, soft night one",
+   "Deep pockets up to 17.7\""
+  ]
+ },
+ "closeup": {
+  "label": "400TC sateen weave",
+  "callouts": [
+   "Silky plant-based fibers",
+   "Long flat threads feel cool"
+  ]
+ },
+ "fitted": {
+  "label": "Deep-pocket fitted sheet",
+  "callouts": [
+   "17.7\" wall (15.7\" Twin)",
+   "Snug elastic stays tucked"
+  ]
+ },
+ "pillow": {
+  "label": "Cool-touch pillowcase",
+  "callouts": [
+   "Silky, pre-washed sateen",
+   "Cool & smooth against skin"
+  ]
+ },
+ "fitted2": {
+  "callouts": [
+   [
+    "17.7\" Deep Pockets",
+    "15.7\" deep on Twin & Twin XL"
+   ],
+   [
+    "Snug Elastic Edge",
+    "Stays tucked on tall beds"
+   ],
+   [
+    "Cool-Touch 400TC",
+    "Pre-washed sateen softness"
+   ]
+  ]
+ },
+ "pet": {
+  "heading": "Pet-friendly 400TC sateen",
+  "callouts": [
+   "Less texture to catch fur",
+   "Wipes or shakes off easily",
+   "Cool & smooth to the touch"
+  ]
+ },
+ "included": {
+  "heading": "Inside every set",
+  "labels": [
+   "2 Pillowcases*",
+   "1 Flat Sheet",
+   "1 Fitted Sheet"
+  ],
+  "notes": [
+   "*Twin & Twin XL include 1 pillowcase.",
+   "Fitted walls: 17.7\" deep (15.7\" Twin/Twin XL)."
+  ]
+ }
 }

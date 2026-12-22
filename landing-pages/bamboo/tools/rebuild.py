@@ -19,8 +19,11 @@ SCENES = {
     'folded':  ('gen/folded.jpg', (40.5, -13.0, -19.9), 'teal', 8, 0.08, 1.0, (0.5, 0.505, 0.92)),
     'fitted':  ('gen/fitted.jpg', (39.5, -11.8, -17.9), 'teal', 2, 0.08, 1.0, (0.55, 0.52, 0.84)),
     'pillow':  ('gen/pillow.jpg', (38.5, -10.6, -21.5), 'teal', 2, 0.08, 1.0, (0.55, 0.52, 0.84)),
+    'fitted2': ('gen/fitted2.jpg', None, 'teal', 2, 0.08, 1.0, (0.5, 0.5, 1.0)),     # round 6: underside corner, text on the left
+    'pet':     ('gen/pet.jpg', None, 'teal', 2, 0.08, 1.0, (0.5, 0.5, 1.0)),         # round 6: dog on the bed
 }
-FILE = {'main': '1-main', 'closeup': '2-closeup', 'folded': '3-folded', 'fitted': '4-fitted', 'pillow': '5-pillowcase'}
+FILE = {'main': '1-main', 'closeup': '2-closeup', 'folded': '3-folded', 'fitted': '4-fitted', 'pillow': '5-pillowcase',
+        'fitted2': '4-fitted', 'pet': '6-pet', 'included': '3-folded'}
 
 LIFT = {'Merlot': 2.5, 'Burgundy': 1.5}     # deep reds turn tomato or rust when lifted more
 
