@@ -56,3 +56,10 @@ ElevenLabs: STS of 4×20 s tests + 107 s. StefanBrain: 0 asks (no new words).
 - Resolution: 1080x1920, Lanczos + unsharp on the 720p picture, doctor from 1072x1920 clips (downscaled for the corner), text drawn at 1080.
 - Reference-match: qa/sbs_vid*_*.jpg and qa/side_by_side.md.
 - Only Skechers blurred: no Skechers in either ad; no blur added; the original's text misspellings of rival names corrected.
+
+## v2 (user 2026-12-22: "the AI doctor avatar will get cut off from the aspect ratio of Meta. Can you also make the text size a bit bigger. Please look at the editing of our winning ads and apply that editing style")
+- Winners measured (COM423 and COM483 frames with the 4:5 box; winners data face_y 0.62-0.65): the keyed expert is big, face centre at 60-66 % of the height, head and shoulders inside 4:5, captions on the chest.
+- Doctor: VID1 scale 0.52, chin y 1290 (face centre ~61 %), bottom-right; VID2 scale 0.55, chin y 1330 (~63 %), bottom-left. Head and shoulders inside y 285-1635 on every frame (qa/v*_master_v2.jpg, 4:5 box drawn). The cut-out's bottom edge fades out below 1635. Full-frame turns moved down (VID1 +250, VID2 +90) so the bigger hook and sticker never touch the face.
+- Text: captions 83 px (was 58/60), outline 4 px, the block always ending by y 1620; hook 78 px (VID1 now 2 lines, VID2 3), sticker 78 px re-split into two lines, pills 76 px in place (they cross Sarah's neck, not her face). Every new box covers the old burned-in one.
+- Same lip-sync clips, words, cuts and audio: no new credits.
+- Masters: VID1 https://drive.google.com/file/d/14A5EaN31FFmCRPoODYEAsGDFs8T6zJuO/view , VID2 https://drive.google.com/file/d/1MwjrHy3UX1PeBRycjv-Xo341nrIeW5Et/view (same folder; v1 files kept). Rows #DECWK2-VID1-DOC-v2 and #DECWK2-VID2-DOC-v2; v1 rows superseded.
