@@ -1,0 +1,5 @@
+date: 2026-12-22
+task: DECWK2-VID1-DOC / DECWK2-VID2-DOC (add a green-screen AI doctor to two finished winners; no user notes yet)
+- Green still: nano-banana-pro twice failed to replace a clinic wall with green behind an existing person (kept the wall equipment). Matting the keyframe itself (isnet head/hair + u2net_human_seg body, edge colours pushed outward) onto #00B140 kept the character pixel-identical and keyed cleanly after Kling (gen/greenify.py in decwk2_doc).
+- Corner cut-outs: a still whose body runs off one side of its frame shows a hard vertical edge in the corner. Check which edge the matte touches and put the doctor in the corner where that edge sits off-screen (Sarah K0: right edge from y 1204, so bottom-right). Caught on a full-size frame, not on the thumbnail sheet.
+- Burned-in captions: OCR events + character alignment to the transcript (italic OCR runs words together), then cleanband + redraw at 1080, lets a keyed presenter sit UNDER the captions without copying 720p text. Words the original never captioned (number cards) are dropped, not attached. Cleanband takes about 70 min per ad on 4 cores: start it as soon as OCR lands.

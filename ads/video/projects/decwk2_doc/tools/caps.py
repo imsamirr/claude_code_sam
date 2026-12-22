@@ -48,6 +48,7 @@ for j in range(len(W)):                         # "o'clock" rides with its "five
     if wev[j] is None and SPOKEN[j] == "" and j and wev[j - 1] is not None: wev[j] = wev[j - 1]    # original (number cards, a few skipped words)
 for j in range(1, len(W)):                      # "N*w B*lance": the misspelt "New" shares too few letters with "new" to match alone
     if SPOKEN[j] == "balance" and SPOKEN[j - 1] == "new" and wev[j] is not None: wev[j - 1] = wev[j]
+    if SPOKEN[j].startswith("cloud") and SPOKEN[j - 1] == "on" and wev[j] is None: wev[j] = wev[j - 1]     # "OnCl Oud"
 last = -1
 for j in range(len(W)):                         # keep the reading order
     if wev[j] is None: continue
@@ -88,9 +89,9 @@ for i, e in enumerate(ev):
     if not ws: continue
     toks = fmt(ws); f0, f1 = e["first"] - 1, e["last"] + 1
     if k == "vid2":
-        tc = lambda t: t[:1].upper() + t[1:]
+        tc = lambda t: "-".join(p[:1].upper() + p[1:] for p in t.split("-"))
         disp = [tc(t) for t, _ in toks]; lines = [" ".join(disp)]
-        if len(e["lines"]) >= 2:                 # the original's line break, by its share of letters
+        if len(e["lines"]) >= 2 and len(" ".join(disp)) > 22:                 # the original's line break, by its share of letters
             share = len(norm(e["lines"][0])) / max(1, len(norm(" ".join(e["lines"])))); acc, cut = 0, len(disp)
             tot = sum(len(norm(x)) for x in disp)
             for q, x in enumerate(disp):

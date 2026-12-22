@@ -1,0 +1,2222 @@
+[
+{
+"f0": -1,
+"f1": 24,
+"words": [
+{
+"w": "Heavier",
+"s": 0.0
+},
+{
+"w": "Women",
+"s": 0.38
+}
+],
+"lines": [
+"Heavier Women"
+]
+},
+{
+"f0": 25,
+"f1": 94,
+"words": [
+{
+"w": "If",
+"s": 0.88
+},
+{
+"w": "You're",
+"s": 0.98
+},
+{
+"w": "Unhappy",
+"s": 1.22
+},
+{
+"w": "With",
+"s": 1.62
+},
+{
+"w": "The",
+"s": 1.9
+},
+{
+"w": "Comfort",
+"s": 2.04
+},
+{
+"w": "Of",
+"s": 2.26
+},
+{
+"w": "Your",
+"s": 2.48
+},
+{
+"w": "Hokas",
+"s": 2.64
+}
+],
+"lines": [
+"If You're Unhappy With The",
+"Comfort Of Your Hokas"
+]
+},
+{
+"f0": 95,
+"f1": 140,
+"words": [
+{
+"w": "Or",
+"s": 3.08
+},
+{
+"w": "On",
+"s": 3.3
+},
+{
+"w": "Clouds",
+"s": 3.56
+},
+{
+"w": "You're",
+"s": 4.06
+},
+{
+"w": "Not",
+"s": 4.2
+},
+{
+"w": "Alone",
+"s": 4.36
+}
+],
+"lines": [
+"Or On Clouds You're Not",
+"Alone"
+]
+},
+{
+"f0": 141,
+"f1": 186,
+"words": [
+{
+"w": "It's",
+"s": 4.8
+},
+{
+"w": "More",
+"s": 4.98
+},
+{
+"w": "Common",
+"s": 5.16
+},
+{
+"w": "Than",
+"s": 5.5
+},
+{
+"w": "You",
+"s": 5.66
+},
+{
+"w": "Think",
+"s": 5.82
+}
+],
+"lines": [
+"It's More Common Than",
+"You Think"
+]
+},
+{
+"f0": 187,
+"f1": 248,
+"words": [
+{
+"w": "And",
+"s": 6.24
+},
+{
+"w": "It's",
+"s": 6.42
+},
+{
+"w": "Not",
+"s": 6.6
+},
+{
+"w": "Actually",
+"s": 6.8
+},
+{
+"w": "Because",
+"s": 7.28
+},
+{
+"w": "Of",
+"s": 7.6
+},
+{
+"w": "Your",
+"s": 7.78
+},
+{
+"w": "Weight",
+"s": 7.9
+}
+],
+"lines": [
+"And It's Not Actually",
+"Because Of Your Weight"
+]
+},
+{
+"f0": 249,
+"f1": 310,
+"words": [
+{
+"w": "Everyone",
+"s": 8.36
+},
+{
+"w": "Says",
+"s": 8.72
+},
+{
+"w": "To",
+"s": 9.02
+},
+{
+"w": "Buy",
+"s": 9.24
+},
+{
+"w": "The",
+"s": 9.4
+},
+{
+"w": "Comfiest",
+"s": 9.6
+}
+],
+"lines": [
+"Everyone Says To Buy The",
+"Comfiest"
+]
+},
+{
+"f0": 311,
+"f1": 362,
+"words": [
+{
+"w": "Most",
+"s": 10.4
+},
+{
+"w": "Cushioned",
+"s": 10.5
+},
+{
+"w": "Big",
+"s": 11.16
+},
+{
+"w": "Name",
+"s": 11.4
+},
+{
+"w": "Sneaker",
+"s": 11.6
+}
+],
+"lines": [
+"Most Cushioned Big Name",
+"Sneaker"
+]
+},
+{
+"f0": 363,
+"f1": 406,
+"words": [
+{
+"w": "So",
+"s": 12.22
+},
+{
+"w": "You",
+"s": 12.34
+},
+{
+"w": "Did",
+"s": 12.5
+},
+{
+"w": "But",
+"s": 12.98
+},
+{
+"w": "Guess",
+"s": 13.08
+},
+{
+"w": "What",
+"s": 13.22
+}
+],
+"lines": [
+"So You Did But Guess What"
+]
+},
+{
+"f0": 407,
+"f1": 466,
+"words": [
+{
+"w": "That",
+"s": 13.66
+},
+{
+"w": "Cushion",
+"s": 13.8
+},
+{
+"w": "Is",
+"s": 14.16
+},
+{
+"w": "The",
+"s": 14.44
+},
+{
+"w": "Exact",
+"s": 14.62
+},
+{
+"w": "Reason",
+"s": 15.06
+}
+],
+"lines": [
+"That Cushion Is The Exact",
+"Reason"
+]
+},
+{
+"f0": 467,
+"f1": 502,
+"words": [
+{
+"w": "For",
+"s": 15.42
+},
+{
+"w": "The",
+"s": 15.7
+},
+{
+"w": "Foot",
+"s": 15.82
+},
+{
+"w": "Pain",
+"s": 16.02
+},
+{
+"w": "You're",
+"s": 16.2
+},
+{
+"w": "Feeling",
+"s": 16.4
+}
+],
+"lines": [
+"For The Foot Pain You're",
+"Feeling"
+]
+},
+{
+"f0": 503,
+"f1": 574,
+"words": [
+{
+"w": "And",
+"s": 16.8
+},
+{
+"w": "Heavier",
+"s": 16.94
+},
+{
+"w": "Women",
+"s": 17.36
+},
+{
+"w": "Are",
+"s": 17.64
+},
+{
+"w": "The",
+"s": 17.9
+},
+{
+"w": "Only",
+"s": 18.02
+},
+{
+"w": "Ones",
+"s": 18.26
+},
+{
+"w": "Who",
+"s": 18.5
+},
+{
+"w": "Notice",
+"s": 18.6
+}
+],
+"lines": [
+"And Heavier Women Are The",
+"Only Ones Who Notice"
+]
+},
+{
+"f0": 575,
+"f1": 618,
+"words": [
+{
+"w": "Big",
+"s": 19.18
+},
+{
+"w": "Brands",
+"s": 19.4
+},
+{
+"w": "Make",
+"s": 19.72
+},
+{
+"w": "Good",
+"s": 19.98
+},
+{
+"w": "Shoes",
+"s": 20.16
+}
+],
+"lines": [
+"Big Brands Make Good Shoes"
+]
+},
+{
+"f0": 619,
+"f1": 690,
+"words": [
+{
+"w": "But",
+"s": 20.64
+},
+{
+"w": "They're",
+"s": 20.82
+},
+{
+"w": "Good",
+"s": 21.06
+},
+{
+"w": "Shoes",
+"s": 21.24
+},
+{
+"w": "For",
+"s": 21.56
+},
+{
+"w": "A",
+"s": 21.84
+},
+{
+"w": "Different",
+"s": 22.14
+},
+{
+"w": "Person",
+"s": 22.46
+}
+],
+"lines": [
+"But They're Good Shoes For A",
+"Different Person"
+]
+},
+{
+"f0": 691,
+"f1": 746,
+"words": [
+{
+"w": "Those",
+"s": 23.1
+},
+{
+"w": "Sneakers",
+"s": 23.22
+},
+{
+"w": "Were",
+"s": 23.6
+},
+{
+"w": "Made",
+"s": 23.86
+},
+{
+"w": "For",
+"s": 24.02
+},
+{
+"w": "A",
+"s": 24.2
+},
+{
+"w": "Lighter",
+"s": 24.32
+},
+{
+"w": "Body",
+"s": 24.52
+}
+],
+"lines": [
+"Those Sneakers Were Made",
+"For A Lighter Body"
+]
+},
+{
+"f0": 747,
+"f1": 776,
+"words": [
+{
+"w": "Running",
+"s": 24.82
+},
+{
+"w": "For",
+"s": 25.04
+},
+{
+"w": "An",
+"s": 25.3
+},
+{
+"w": "Hour",
+"s": 25.42
+}
+],
+"lines": [
+"Running For An Hour"
+]
+},
+{
+"f0": 777,
+"f1": 793,
+"words": [
+{
+"w": "Under",
+"s": 25.72
+},
+{
+"w": "A",
+"s": 26.1
+},
+{
+"w": "Heavier",
+"s": 26.3
+},
+{
+"w": "Body",
+"s": 26.6
+}
+],
+"lines": [
+"Under A Heavier Body"
+]
+},
+{
+"f0": 821,
+"f1": 834,
+"words": [
+{
+"w": "Standing",
+"s": 26.92
+},
+{
+"w": "All",
+"s": 27.28
+},
+{
+"w": "Day",
+"s": 27.5
+}
+],
+"lines": [
+"Standing All Day"
+]
+},
+{
+"f0": 835,
+"f1": 892,
+"words": [
+{
+"w": "The",
+"s": 27.92
+},
+{
+"w": "Features",
+"s": 27.98
+},
+{
+"w": "And",
+"s": 28.38
+},
+{
+"w": "Build",
+"s": 28.68
+},
+{
+"w": "Of",
+"s": 28.9
+},
+{
+"w": "Those",
+"s": 29.08
+},
+{
+"w": "Sneakers",
+"s": 29.22
+}
+],
+"lines": [
+"The Features And Build Of",
+"Those Sneakers"
+]
+},
+{
+"f0": 893,
+"f1": 924,
+"words": [
+{
+"w": "Don't",
+"s": 29.5
+},
+{
+"w": "Translate",
+"s": 30.16
+}
+],
+"lines": [
+"Don't Translate"
+]
+},
+{
+"f0": 925,
+"f1": 980,
+"words": [
+{
+"w": "Sneakers",
+"s": 31.04
+},
+{
+"w": "Like",
+"s": 31.28
+},
+{
+"w": "Hoka",
+"s": 31.56
+},
+{
+"w": "And",
+"s": 31.88
+},
+{
+"w": "On",
+"s": 32.14
+},
+{
+"w": "Cloud",
+"s": 32.36
+}
+],
+"lines": [
+"Sneakers Like Hoka And On Cloud"
+]
+},
+{
+"f0": 981,
+"f1": 1018,
+"words": [
+{
+"w": "Are",
+"s": 32.56
+},
+{
+"w": "Built",
+"s": 32.8
+},
+{
+"w": "With",
+"s": 32.96
+},
+{
+"w": "Foam",
+"s": 33.22
+},
+{
+"w": "Arches",
+"s": 33.5
+}
+],
+"lines": [
+"Are Built With Foam Arches"
+]
+},
+{
+"f0": 1019,
+"f1": 1027,
+"words": [
+{
+"w": "To",
+"s": 33.92
+},
+{
+"w": "Provide",
+"s": 34.16
+}
+],
+"lines": [
+"To Provide"
+]
+},
+{
+"f0": 1041,
+"f1": 1088,
+"words": [
+{
+"w": "Support",
+"s": 34.46
+},
+{
+"w": "Without",
+"s": 34.94
+},
+{
+"w": "Making",
+"s": 35.26
+},
+{
+"w": "The",
+"s": 35.48
+},
+{
+"w": "Shoes",
+"s": 35.68
+},
+{
+"w": "Heavy",
+"s": 35.84
+}
+],
+"lines": [
+"Support Without Making The",
+"Shoes Heavy"
+]
+},
+{
+"f0": 1089,
+"f1": 1126,
+"words": [
+{
+"w": "That's",
+"s": 36.36
+},
+{
+"w": "Great",
+"s": 36.58
+},
+{
+"w": "If",
+"s": 36.72
+},
+{
+"w": "You're",
+"s": 36.92
+},
+{
+"w": "A",
+"s": 37.1
+},
+{
+"w": "Runner",
+"s": 37.16
+}
+],
+"lines": [
+"That's Great If You're A",
+"Runner"
+]
+},
+{
+"f0": 1127,
+"f1": 1156,
+"words": [
+{
+"w": "Or",
+"s": 37.4
+},
+{
+"w": "Need",
+"s": 37.68
+},
+{
+"w": "A",
+"s": 37.9
+},
+{
+"w": "Light",
+"s": 38.02
+},
+{
+"w": "Shoe",
+"s": 38.16
+}
+],
+"lines": [
+"Or Need A Light Shoe"
+]
+},
+{
+"f0": 1157,
+"f1": 1184,
+"words": [
+{
+"w": "You",
+"s": 38.74
+},
+{
+"w": "Don't",
+"s": 38.98
+}
+],
+"lines": [
+"You Don't"
+]
+},
+{
+"f0": 1185,
+"f1": 1230,
+"words": [
+{
+"w": "Foam",
+"s": 39.7
+},
+{
+"w": "Packs",
+"s": 39.9
+},
+{
+"w": "Down",
+"s": 40.16
+},
+{
+"w": "Fast",
+"s": 40.42
+}
+],
+"lines": [
+"Foam Packs Down Fast"
+]
+},
+{
+"f0": 1231,
+"f1": 1258,
+"words": [
+{
+"w": "The",
+"s": 40.84
+},
+{
+"w": "More",
+"s": 41.18
+},
+{
+"w": "Weight",
+"s": 41.34
+},
+{
+"w": "It's",
+"s": 41.54
+},
+{
+"w": "Under",
+"s": 41.72
+}
+],
+"lines": [
+"The More Weight It's Under"
+]
+},
+{
+"f0": 1259,
+"f1": 1330,
+"words": [
+{
+"w": "Which",
+"s": 42.06
+},
+{
+"w": "Leaves",
+"s": 42.16
+},
+{
+"w": "You",
+"s": 42.46
+},
+{
+"w": "With",
+"s": 42.68
+},
+{
+"w": "Little",
+"s": 42.9
+},
+{
+"w": "To",
+"s": 43.22
+},
+{
+"w": "No",
+"s": 43.46
+},
+{
+"w": "Arch",
+"s": 43.64
+},
+{
+"w": "Support",
+"s": 43.88
+}
+],
+"lines": [
+"Which Leaves You With Little",
+"To No Arch Support"
+]
+},
+{
+"f0": 1331,
+"f1": 1394,
+"words": [
+{
+"w": "And",
+"s": 44.42
+},
+{
+"w": "Feet",
+"s": 44.66
+},
+{
+"w": "In",
+"s": 44.96
+},
+{
+"w": "Pain",
+"s": 45.12
+},
+{
+"w": "By",
+"s": 45.3
+},
+{
+"w": "The",
+"s": 45.5
+},
+{
+"w": "End",
+"s": 45.62
+},
+{
+"w": "Of",
+"s": 45.78
+},
+{
+"w": "Every",
+"s": 45.9
+},
+{
+"w": "Day",
+"s": 46.1
+}
+],
+"lines": [
+"And Feet In Pain By The End",
+"Of Every Day"
+]
+},
+{
+"f0": 1395,
+"f1": 1440,
+"words": [
+{
+"w": "And",
+"s": 46.58
+},
+{
+"w": "With",
+"s": 46.72
+},
+{
+"w": "No",
+"s": 46.84
+},
+{
+"w": "Arch",
+"s": 47.04
+},
+{
+"w": "Holding",
+"s": 47.3
+},
+{
+"w": "You",
+"s": 47.56
+},
+{
+"w": "Up",
+"s": 47.76
+}
+],
+"lines": [
+"And With No Arch Holding",
+"You Up"
+]
+},
+{
+"f0": 1441,
+"f1": 1470,
+"words": [
+{
+"w": "The",
+"s": 48.1
+},
+{
+"w": "Band",
+"s": 48.2
+},
+{
+"w": "Of",
+"s": 48.46
+},
+{
+"w": "Tissue",
+"s": 48.68
+}
+],
+"lines": [
+"The Band Of Tissue"
+]
+},
+{
+"f0": 1471,
+"f1": 1534,
+"words": [
+{
+"w": "Under",
+"s": 48.94
+},
+{
+"w": "Your",
+"s": 49.22
+},
+{
+"w": "Foot",
+"s": 49.42
+},
+{
+"w": "Gets",
+"s": 49.6
+},
+{
+"w": "Pulled",
+"s": 49.78
+},
+{
+"w": "Tight",
+"s": 50.12
+},
+{
+"w": "All",
+"s": 50.42
+},
+{
+"w": "Day",
+"s": 50.68
+},
+{
+"w": "Long",
+"s": 50.88
+}
+],
+"lines": [
+"Under Your Foot Gets Pulled",
+"Tight All Day Long"
+]
+},
+{
+"f0": 1535,
+"f1": 1552,
+"words": [
+{
+"w": "That",
+"s": 51.24
+},
+{
+"w": "Strain",
+"s": 51.38
+}
+],
+"lines": [
+"That Strain"
+]
+},
+{
+"f0": 1553,
+"f1": 1596,
+"words": [
+{
+"w": "Is",
+"s": 51.7
+},
+{
+"w": "One",
+"s": 51.94
+},
+{
+"w": "Of",
+"s": 52.08
+},
+{
+"w": "The",
+"s": 52.2
+},
+{
+"w": "Most",
+"s": 52.26
+},
+{
+"w": "Common",
+"s": 52.44
+},
+{
+"w": "Roads",
+"s": 52.8
+}
+],
+"lines": [
+"Is One Of The Most Common",
+"Roads"
+]
+},
+{
+"f0": 1597,
+"f1": 1630,
+"words": [
+{
+"w": "To",
+"s": 53.14
+},
+{
+"w": "Plantar",
+"s": 53.4
+},
+{
+"w": "Fasciitis",
+"s": 53.8
+}
+],
+"lines": [
+"To Plantar Fasciitis"
+]
+},
+{
+"f0": 1631,
+"f1": 1666,
+"words": [
+{
+"w": "The",
+"s": 54.26
+},
+{
+"w": "Stabbing",
+"s": 54.5
+},
+{
+"w": "Heel",
+"s": 54.98
+},
+{
+"w": "Pain",
+"s": 55.28
+}
+],
+"lines": [
+"The Stabbing Heel Pain"
+]
+},
+{
+"f0": 1667,
+"f1": 1714,
+"words": [
+{
+"w": "With",
+"s": 55.5
+},
+{
+"w": "Your",
+"s": 55.72
+},
+{
+"w": "First",
+"s": 55.9
+},
+{
+"w": "Steps",
+"s": 56.16
+},
+{
+"w": "In",
+"s": 56.46
+},
+{
+"w": "The",
+"s": 56.64
+},
+{
+"w": "Morning",
+"s": 56.74
+}
+],
+"lines": [
+"With Your First Steps In The",
+"Morning"
+]
+},
+{
+"f0": 1715,
+"f1": 1782,
+"words": [
+{
+"w": "After",
+"s": 57.2
+},
+{
+"w": "Research",
+"s": 57.44
+},
+{
+"w": "It",
+"s": 58.04
+},
+{
+"w": "Became",
+"s": 58.08
+},
+{
+"w": "Apparent",
+"s": 58.32
+},
+{
+"w": "That",
+"s": 58.7
+},
+{
+"w": "Something",
+"s": 58.92
+}
+],
+"lines": [
+"After Research It Became",
+"Apparent That Something"
+]
+},
+{
+"f0": 1783,
+"f1": 1822,
+"words": [
+{
+"w": "Needed",
+"s": 59.28
+},
+{
+"w": "To",
+"s": 59.66
+},
+{
+"w": "Be",
+"s": 59.86
+},
+{
+"w": "Done",
+"s": 59.98
+},
+{
+"w": "To",
+"s": 60.12
+},
+{
+"w": "Fix",
+"s": 60.26
+},
+{
+"w": "This",
+"s": 60.42
+}
+],
+"lines": [
+"Needed To Be Done To Fix",
+"This"
+]
+},
+{
+"f0": 1823,
+"f1": 1882,
+"words": [
+{
+"w": "That's",
+"s": 60.82
+},
+{
+"w": "Why",
+"s": 61.0
+},
+{
+"w": "ComfortWear",
+"s": 61.16
+},
+{
+"w": "Built",
+"s": 61.68
+},
+{
+"w": "The",
+"s": 62.0
+}
+],
+"lines": [
+"That's Why ComfortWear",
+"Built The"
+]
+},
+{
+"f0": 1883,
+"f1": 1912,
+"words": [
+{
+"w": "OrthoStretch",
+"s": 62.2
+},
+{
+"w": "Cushion",
+"s": 63.0
+},
+{
+"w": "Shoe",
+"s": 63.26
+}
+],
+"lines": [
+"OrthoStretch Cushion Shoe"
+]
+},
+{
+"f0": 1913,
+"f1": 1968,
+"words": [
+{
+"w": "Specifically",
+"s": 63.86
+},
+{
+"w": "Designed",
+"s": 64.24
+},
+{
+"w": "For",
+"s": 64.68
+},
+{
+"w": "Heavier",
+"s": 64.92
+},
+{
+"w": "Women",
+"s": 65.2
+}
+],
+"lines": [
+"Specifically Designed For",
+"Heavier Women"
+]
+},
+{
+"f0": 1969,
+"f1": 2004,
+"words": [
+{
+"w": "On",
+"s": 65.48
+},
+{
+"w": "Their",
+"s": 65.84
+},
+{
+"w": "Feet",
+"s": 66.0
+},
+{
+"w": "All",
+"s": 66.18
+},
+{
+"w": "Day",
+"s": 66.54
+}
+],
+"lines": [
+"On Their Feet All Day"
+]
+},
+{
+"f0": 2005,
+"f1": 2036,
+"words": [
+{
+"w": "Instead",
+"s": 66.88
+},
+{
+"w": "Of",
+"s": 67.14
+},
+{
+"w": "Light",
+"s": 67.3
+},
+{
+"w": "Foam",
+"s": 67.46
+}
+],
+"lines": [
+"Instead Of Light Foam"
+]
+},
+{
+"f0": 2037,
+"f1": 2098,
+"words": [
+{
+"w": "ComfortWear",
+"s": 68.0
+},
+{
+"w": "Built",
+"s": 68.46
+},
+{
+"w": "A",
+"s": 68.7
+},
+{
+"w": "Structural",
+"s": 68.88
+},
+{
+"w": "Arch",
+"s": 69.36
+}
+],
+"lines": [
+"ComfortWear Built A",
+"Structural Arch"
+]
+},
+{
+"f0": 2099,
+"f1": 2136,
+"words": [
+{
+"w": "That",
+"s": 69.82
+},
+{
+"w": "Keeps",
+"s": 70.12
+},
+{
+"w": "Its",
+"s": 70.38
+},
+{
+"w": "Shape",
+"s": 70.6
+},
+{
+"w": "Under",
+"s": 70.8
+}
+],
+"lines": [
+"That Keeps Its Shape Under"
+]
+},
+{
+"f0": 2137,
+"f1": 2168,
+"words": [
+{
+"w": "Any",
+"s": 71.08
+},
+{
+"w": "Amount",
+"s": 71.48
+},
+{
+"w": "Of",
+"s": 71.8
+},
+{
+"w": "Weight",
+"s": 71.98
+}
+],
+"lines": [
+"Any Amount Of Weight"
+]
+},
+{
+"f0": 2169,
+"f1": 2208,
+"words": [
+{
+"w": "So",
+"s": 72.28
+},
+{
+"w": "You're",
+"s": 72.5
+},
+{
+"w": "Supported",
+"s": 72.78
+},
+{
+"w": "After",
+"s": 73.14
+}
+],
+"lines": [
+"So You're Supported After"
+]
+},
+{
+"f0": 2209,
+"f1": 2240,
+"words": [
+{
+"w": "Any",
+"s": 73.44
+},
+{
+"w": "Amount",
+"s": 73.84
+},
+{
+"w": "Of",
+"s": 74.18
+},
+{
+"w": "Wear",
+"s": 74.4
+}
+],
+"lines": [
+"Any Amount Of Wear"
+]
+},
+{
+"f0": 2241,
+"f1": 2276,
+"words": [
+{
+"w": "Instead",
+"s": 74.76
+},
+{
+"w": "Of",
+"s": 74.92
+},
+{
+"w": "Throwing",
+"s": 75.04
+},
+{
+"w": "More",
+"s": 75.28
+},
+{
+"w": "Foam",
+"s": 75.48
+},
+{
+"w": "At",
+"s": 75.76
+}
+],
+"lines": [
+"Instead Of Throwing More",
+"Foam At"
+]
+},
+{
+"f0": 2277,
+"f1": 2308,
+"words": [
+{
+"w": "The",
+"s": 75.92
+},
+{
+"w": "Underlying",
+"s": 76.02
+},
+{
+"w": "Issue",
+"s": 76.4
+}
+],
+"lines": [
+"The Underlying Issue"
+]
+},
+{
+"f0": 2309,
+"f1": 2352,
+"words": [
+{
+"w": "ComfortWear",
+"s": 77.08
+},
+{
+"w": "Designed",
+"s": 77.44
+},
+{
+"w": "A",
+"s": 77.74
+},
+{
+"w": "Solution",
+"s": 77.92
+}
+],
+"lines": [
+"ComfortWear Designed A",
+"Solution"
+]
+},
+{
+"f0": 2353,
+"f1": 2384,
+"words": [
+{
+"w": "That",
+"s": 78.22
+},
+{
+"w": "Doesn't",
+"s": 78.6
+},
+{
+"w": "Pack",
+"s": 79.0
+},
+{
+"w": "Down",
+"s": 79.18
+}
+],
+"lines": [
+"That Doesn't Pack Down"
+]
+},
+{
+"f0": 2385,
+"f1": 2410,
+"words": [
+{
+"w": "That's",
+"s": 79.46
+},
+{
+"w": "Why",
+"s": 79.86
+},
+{
+"w": "Over",
+"s": 79.98
+}
+],
+"lines": [
+"That's Why Over"
+]
+},
+{
+"f0": 2411,
+"f1": 2496,
+"words": [
+{
+"w": "500,000",
+"s": 80.3
+},
+{
+"w": "People",
+"s": 81.64
+},
+{
+"w": "Have",
+"s": 81.94
+},
+{
+"w": "Switched",
+"s": 82.18
+},
+{
+"w": "To",
+"s": 82.4
+},
+{
+"w": "ComfortWear",
+"s": 82.66
+}
+],
+"lines": [
+"500,000 People Have",
+"Switched To ComfortWear"
+]
+},
+{
+"f0": 2497,
+"f1": 2536,
+"words": [
+{
+"w": "And",
+"s": 83.12
+},
+{
+"w": "Not",
+"s": 83.58
+},
+{
+"w": "Looked",
+"s": 83.88
+},
+{
+"w": "Back",
+"s": 84.1
+}
+],
+"lines": [
+"And Not Looked Back"
+]
+},
+{
+"f0": 2537,
+"f1": 2612,
+"words": [
+{
+"w": "Real",
+"s": 84.78
+},
+{
+"w": "Support",
+"s": 84.88
+},
+{
+"w": "In",
+"s": 85.32
+},
+{
+"w": "A",
+"s": 85.56
+},
+{
+"w": "Sneaker",
+"s": 85.68
+},
+{
+"w": "Built",
+"s": 85.98
+},
+{
+"w": "For",
+"s": 86.16
+},
+{
+"w": "You",
+"s": 86.44
+}
+],
+"lines": [
+"Real Support In A Sneaker",
+"Built For You"
+]
+},
+{
+"f0": 2613,
+"f1": 2666,
+"words": [
+{
+"w": "Now's",
+"s": 87.2
+},
+{
+"w": "Your",
+"s": 87.48
+},
+{
+"w": "Chance",
+"s": 87.66
+},
+{
+"w": "To",
+"s": 87.94
+},
+{
+"w": "Switch",
+"s": 88.18
+},
+{
+"w": "As",
+"s": 88.36
+},
+{
+"w": "Well",
+"s": 88.52
+}
+],
+"lines": [
+"Now's Your Chance To Switch",
+"As Well"
+]
+},
+{
+"f0": 2667,
+"f1": 2692,
+"words": [
+{
+"w": "For",
+"s": 88.96
+},
+{
+"w": "A",
+"s": 89.04
+},
+{
+"w": "Limited",
+"s": 89.16
+},
+{
+"w": "Time",
+"s": 89.3
+}
+],
+"lines": [
+"For A Limited Time"
+]
+},
+{
+"f0": 2693,
+"f1": 2728,
+"words": [
+{
+"w": "ComfortWear",
+"s": 89.92
+},
+{
+"w": "Is",
+"s": 90.22
+},
+{
+"w": "Offering",
+"s": 90.36
+},
+{
+"w": "A",
+"s": 90.7
+}
+],
+"lines": [
+"ComfortWear Is Offering A"
+]
+},
+{
+"f0": 2729,
+"f1": 2774,
+"words": [
+{
+"w": "30-Day",
+"s": 90.96
+},
+{
+"w": "Money-Back",
+"s": 91.4
+},
+{
+"w": "Guarantee",
+"s": 91.96
+}
+],
+"lines": [
+"30-Day Money-Back",
+"Guarantee"
+]
+},
+{
+"f0": 2775,
+"f1": 2810,
+"words": [
+{
+"w": "On",
+"s": 92.4
+},
+{
+"w": "All",
+"s": 92.7
+},
+{
+"w": "Purchases",
+"s": 93.04
+}
+],
+"lines": [
+"On All Purchases"
+]
+},
+{
+"f0": 2811,
+"f1": 2842,
+"words": [
+{
+"w": "So",
+"s": 93.92
+},
+{
+"w": "If",
+"s": 93.96
+},
+{
+"w": "You",
+"s": 94.16
+},
+{
+"w": "Don't",
+"s": 94.26
+},
+{
+"w": "Love",
+"s": 94.44
+},
+{
+"w": "It",
+"s": 94.6
+}
+],
+"lines": [
+"So If You Don't Love It"
+]
+},
+{
+"f0": 2843,
+"f1": 2894,
+"words": [
+{
+"w": "You",
+"s": 94.82
+},
+{
+"w": "Can",
+"s": 94.92
+},
+{
+"w": "Send",
+"s": 95.04
+},
+{
+"w": "It",
+"s": 95.16
+},
+{
+"w": "Back",
+"s": 95.28
+},
+{
+"w": "No",
+"s": 95.68
+},
+{
+"w": "Questions",
+"s": 95.78
+},
+{
+"w": "Asked",
+"s": 96.02
+}
+],
+"lines": [
+"You Can Send It Back No",
+"Questions Asked"
+]
+},
+{
+"f0": 2895,
+"f1": 2920,
+"words": [
+{
+"w": "Plus",
+"s": 96.56
+},
+{
+"w": "Right",
+"s": 96.74
+},
+{
+"w": "Now",
+"s": 96.98
+}
+],
+"lines": [
+"Plus Right Now"
+]
+},
+{
+"f0": 2921,
+"f1": 2978,
+"words": [
+{
+"w": "They're",
+"s": 97.38
+},
+{
+"w": "Giving",
+"s": 97.5
+},
+{
+"w": "You",
+"s": 97.62
+},
+{
+"w": "A",
+"s": 97.84
+},
+{
+"w": "60%",
+"s": 98.02
+},
+{
+"w": "Discount",
+"s": 98.76
+}
+],
+"lines": [
+"They're Giving You A 60%",
+"Discount"
+]
+},
+{
+"f0": 2979,
+"f1": 3040,
+"words": [
+{
+"w": "When",
+"s": 99.18
+},
+{
+"w": "You",
+"s": 99.44
+},
+{
+"w": "Take",
+"s": 99.6
+},
+{
+"w": "Advantage",
+"s": 99.78
+},
+{
+"w": "Of",
+"s": 100.08
+},
+{
+"w": "The",
+"s": 100.3
+},
+{
+"w": "30-Day",
+"s": 100.42
+},
+{
+"w": "Guarantee",
+"s": 100.8
+}
+],
+"lines": [
+"When You Take Advantage Of",
+"The 30-Day Guarantee"
+]
+},
+{
+"f0": 3041,
+"f1": 3062,
+"words": [
+{
+"w": "Feel",
+"s": 101.48
+},
+{
+"w": "The",
+"s": 101.62
+},
+{
+"w": "Difference",
+"s": 101.78
+}
+],
+"lines": [
+"Feel The Difference"
+]
+},
+{
+"f0": 3063,
+"f1": 3140,
+"words": [
+{
+"w": "Over",
+"s": 102.02
+},
+{
+"w": "Half",
+"s": 102.32
+},
+{
+"w": "A",
+"s": 102.62
+},
+{
+"w": "Million",
+"s": 102.8
+},
+{
+"w": "People",
+"s": 103.02
+},
+{
+"w": "Have",
+"s": 103.4
+},
+{
+"w": "Felt",
+"s": 103.64
+},
+{
+"w": "In",
+"s": 103.82
+},
+{
+"w": "30",
+"s": 104.02
+},
+{
+"w": "Days",
+"s": 104.32
+}
+],
+"lines": [
+"Over Half A Million People",
+"Have Felt In 30 Days"
+]
+},
+{
+"f0": 3141,
+"f1": 3194,
+"words": [
+{
+"w": "Or",
+"s": 104.7
+},
+{
+"w": "Get",
+"s": 104.88
+},
+{
+"w": "100%",
+"s": 105.08
+},
+{
+"w": "Of",
+"s": 105.74
+},
+{
+"w": "Your",
+"s": 105.88
+},
+{
+"w": "Money",
+"s": 106.0
+},
+{
+"w": "Back",
+"s": 106.16
+}
+],
+"lines": [
+"Or Get 100% Of Your Money",
+"Back"
+]
+},
+{
+"f0": 3195,
+"f1": 3221,
+"words": [
+{
+"w": "Order",
+"s": 106.58
+},
+{
+"w": "Yours",
+"s": 106.66
+},
+{
+"w": "Today",
+"s": 106.98
+}
+],
+"lines": [
+"Order Yours Today"
+]
+}
+]

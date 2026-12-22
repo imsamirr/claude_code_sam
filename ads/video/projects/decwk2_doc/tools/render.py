@@ -1,5 +1,5 @@
 """DECWK2 doctor-avatar render: the original ad frame for frame (same shots, same words), with a green-screen AI doctor keyed in
-the bottom-left corner for the whole ad, larger or full frame at the turns (plan.py), lip-synced to the voice (lip.py).
+a bottom corner for the whole ad (VID1 right: Sarah's still runs off its right edge, so that edge sits off-screen; VID2 left), larger or full frame at the turns (plan.py), lip-synced to the voice (lip.py).
 Layers, bottom to top: original picture with its burned-in captions cleaned out (cleanband.py) and enlarged to 1080x1920
 (Lanczos + light unsharp, dr-video-editing step 8) -> doctor (corner/big: keyed cut-out; full: keyed over the clinic plate) ->
 hook banner, scorecard pills, offer sticker and captions redrawn at 1080 in the original's design (so text is never under the
@@ -14,7 +14,7 @@ W, H, OW, OH, FPS = 720, 1280, 1080, 1920, 30
 LF = "vid1/fonts"; FD = "../../fonts"
 P = {"vid1": dict(code="DECWK2-VID1-DOC", cap="karaoke", cap_y=1480, cap_size=58, band=(880, 1090),
                   still="gen/stills/S2_green_1080.jpg", plate="gen/stills/S_plate.png", head=372, chin=1056, fcx=564,
-                  geo={"corner": (0.40, 175, 1650), "big": (0.56, 200, 1560), "full": (1.0, None, 140)}),
+                  geo={"corner": (0.40, 905, 1650), "big": (0.56, 880, 1560), "full": (1.0, None, 140)}),
      "vid2": dict(code="DECWK2-VID2-DOC", cap="title", cap_y=1508, cap_size=60, band=(865, 1125),
                   still="gen/stills/M3_green_1080.jpg", plate="gen/stills/M_plate3.png", head=456, chin=948, fcx=528,
                   geo={"corner": (0.50, 200, 1418), "big": (0.64, 255, 1418), "full": (1.0, None, 60)})}[k]
@@ -51,7 +51,9 @@ def cap_layer(ci, act):
         for j, t in enumerate(toks):
             d.text((x, y), t, font=F_KAR, fill=YEL if j == act else (255, 255, 255), stroke_width=3, stroke_fill=BLACK); x += textw(F_KAR, t) + sp
     else:
-        lines = c.get("lines") or wrap2(toks); lh = int(P["cap_size"] * 1.0); y = 160 - lh * len(lines) / 2
+        lines = c.get("lines") or wrap2(toks)
+        if any(textw(F_TIT, ln) > 960 for ln in lines): lines = wrap2(toks)
+        lh = int(P["cap_size"] * 1.0); y = 160 - lh * len(lines) / 2
         for ln in lines:
             d.text(((OW - textw(F_TIT, ln)) / 2, y), ln, font=F_TIT, fill=(255, 255, 255), stroke_width=3, stroke_fill=BLACK); y += lh
     L = shadowed(L); CACHE[key] = (np.asarray(L, np.float32), P["cap_y"] - 160); return CACHE[key]
