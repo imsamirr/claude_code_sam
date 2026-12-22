@@ -1,0 +1,222 @@
+{
+ "chat": "chat_5c3915d093874780bc23ff70e40e174d",
+ "project": "proj_59a994cdb82b45a4b43afb8ba51c357a",
+ "runs": {
+  "plan": "run_a7f8b35dc9b347568d8064e2dd5750ab",
+  "rule_fixes": "run_03a05d06c3b44eefb568ec400130011b",
+  "footage_swap_G1_G2_G3": "run_268e4a89af1c46eaa93487edd71df555",
+  "stage_shots_S1_S7": "run_72e383bcd04d4a7fa1f4723cff52eb42"
+ },
+ "source_script": "LF35VC - Laughed Off the Pitch Stage (Shark Tank Set - Walking Off), user upload 2026-12-22",
+ "stage_assets": "assets/pitch_stage_S1..S7: clean plates (per-pixel median of 80 frames) of the brand's own AI pitch-set images in LF35VA/VB/VC/VE and LF51V/LF52V/LF53V (Drive folder 'Shark Tank'), each with a 4 s slow push-in. No real TV-show footage used.",
+ "videos": {
+  "V52P_01_origin_montage": {
+   "title": "Origin Montage",
+   "persona": "ER/hospital nurse on 12-hour shifts, 50-65+",
+   "headline": "Laughed Off TV - Worn by 500,000+",
+   "primary_text": "An ER nurse walked onto a famous TV investor show with a shoe built for 12-hour shifts. The wealthy investors laughed and sent her home without a penny. One even told her nurses should just sit down more. She knew better. Running shoes are made for 30 minutes on a track, not 12 hours on hard hospital concrete. By lunch, soft foam crushes flat, heels take the hit, arches burn, and lower backs ache. So she put her own savings in to build the Comfort Wear Ortho Stretch Cushion Shoe: a roomy wide toe box, firm arch support, a cushioned heel, slip-resistant grip, and elastic no-tie laces. Today, over 500,000 customers wear them through their longest days. They are doctor-recommended, podiatrist-recommended, and HSA/FSA eligible. Right now during our Christmas Sale, get 60% off plus 2 free gifts when you buy 2 pairs. Ends December 31. Every pair comes with a full 30-day money-back guarantee. Wear them on your toughest shifts, and if your feet do not feel supported, send them back for a full refund within 30 days.",
+   "shots": [
+    {
+     "src": "S1",
+     "in": 0,
+     "out": 2.0
+    },
+    {
+     "src": "S3",
+     "in": 0,
+     "out": 2.0
+    },
+    {
+     "src": "P8",
+     "in": 0,
+     "out": 1.5
+    },
+    {
+     "src": "H4",
+     "in": 0,
+     "out": 4.5
+    },
+    {
+     "src": "F1",
+     "in": 1.5,
+     "out": 5.0
+    }
+   ],
+   "captions": [
+    "Laughed off the *TV pitch stage* for a nurse shoe",
+    "Sent home without a penny by TV investors",
+    "Regular sneakers *crush flat* by lunch",
+    "So she built *firm arch support* + *wide toe box*",
+    "*500,000+* wear them on 12-hour shifts",
+    "Doctor-Recommended"
+   ],
+   "qa": {
+    "shoe_seconds": 7.43,
+    "content_seconds": 12.27,
+    "shoe_share": 0.606,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "timeline + 1-fps sheet, 2026-12-22"
+   }
+  },
+  "V52P_02_comment_reply_demo": {
+   "title": "Comment Reply Demo",
+   "persona": "Skeptical 12-hour-shift nurse who already spent on running sneakers and orthotics",
+   "headline": "Why TV Investors Were Wrong About Shoes",
+   "primary_text": "Why did wealthy TV investors laugh and tell a nurse to just wear regular sneakers? Because they have never worked a 12-hour shift on concrete. If you have already tried Hokas, Brooks, OnClouds, or Skech*rs, you know how it goes. Running shoes feel soft in the store, then go flat by lunch on hard floors. Even stiff custom orthotics can feel like standing on a brick. That is why one ER nurse walked off the TV pitch stage and built the Comfort Wear Ortho Stretch Cushion Shoe with her own savings. It has a wide toe box so toes can spread out, firm arch support, and cushioning built to hold its shape under your weight all day. Over 500,000 customers wear them now. Doctor-recommended, podiatrist-recommended, and HSA/FSA eligible. Claim 60% off during our Christmas Sale, plus 2 free gifts when you buy 2 pairs, before December 31. Every order is backed by our full 30-day money-back guarantee for a full refund within 30 days.",
+   "shots": [
+    {
+     "src": "P4",
+     "in": 3.5,
+     "out": 5.3
+    },
+    {
+     "src": "S6",
+     "in": 0,
+     "out": 1.5
+    },
+    {
+     "src": "S2",
+     "in": 0,
+     "out": 1.5
+    },
+    {
+     "src": "P7",
+     "in": 0,
+     "out": 1.7
+    },
+    {
+     "src": "F3",
+     "in": 0,
+     "out": 4.0
+    },
+    {
+     "src": "G2",
+     "in": 0,
+     "out": 3.5
+    }
+   ],
+   "captions": [
+    "Why did TV investors tell nurses to just wear regular sneakers?",
+    "She pitched a real nurse shoe on TV",
+    "They laughed & said *regular sneakers* were fine",
+    "Even though flat foam *crushes* on concrete",
+    "Built for concrete: *wide toe box*, *arch support* & *cushioned heel*",
+    "arrow",
+    "*Podiatrist-recommended* & *500,000+* customers"
+   ],
+   "qa": {
+    "shoe_seconds": 6.93,
+    "content_seconds": 12.5,
+    "shoe_share": 0.555,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "timeline + 1-fps sheet, 2026-12-22"
+   }
+  },
+  "V52P_03_split_screen_editorial": {
+   "title": "Split Screen Editorial",
+   "persona": "Teacher, retail/restaurant worker or traveler, 50-65+",
+   "headline": "Built for Concrete, Not Running Tracks",
+   "primary_text": "Running shoes feel soft for five minutes in the store. Under body weight on hard floors, that squishy foam crushes flat before noon. When a nurse pitched a real all-day shoe on a famous TV investor show, the panel laughed and turned her away. So she built the Comfort Wear Ortho Stretch Cushion Shoe herself. With a roomy wide toe box, firm arch support, a stretch-knit upper, elastic no-tie laces, and slip-resistant grip, it is made for nurses, teachers, retail and restaurant workers, and travelers on their feet for hours. Over 500,000 customers rely on them. They are doctor-recommended, podiatrist-recommended, and HSA/FSA eligible. During our Christmas Sale (ending December 31), take 60% off plus get 2 free gifts when you buy 2 pairs. Try them risk-free with our full 30-day money-back guarantee for a full refund within 30 days.",
+   "shots": [
+    {
+     "src": "X2",
+     "in": 2.0,
+     "out": 4.5
+    },
+    {
+     "src": "S4",
+     "in": 0,
+     "out": 2.0
+    },
+    {
+     "src": "X1",
+     "in": 5.0,
+     "out": 7.0
+    },
+    {
+     "src": "G1",
+     "in": 0,
+     "out": 4.5
+    },
+    {
+     "src": "G3",
+     "in": 0,
+     "out": 2.6
+    }
+   ],
+   "captions": [
+    "Worn sneakers in the trash. Flat foam under every step.",
+    "So a nurse pitched an *all-day shoe* on a TV stage",
+    "They laughed, forgetting *track foam* fails on concrete",
+    "She built *wide toe box* + *stretch-knit upper* that lasts",
+    "*Doctor-recommended* for 12-hour days & long trips"
+   ],
+   "qa": {
+    "shoe_seconds": 6.53,
+    "content_seconds": 12.37,
+    "shoe_share": 0.528,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "timeline + 1-fps sheet, 2026-12-22"
+   }
+  },
+  "V52P_04_ig_question_pov": {
+   "title": "IG Question POV",
+   "persona": "Older or plus-size nurse/caregiver 55-65+ with swelling, bunions, heel and knee pain",
+   "headline": "The Nurse Shoe Investors Said No To",
+   "primary_text": "By hour eight on hard floors, narrow sneakers squeeze swollen feet and bunions while your heels feel like stepping on hot coals. When an ER nurse pitched a shoe built specifically for long shifts on a famous TV investor show, the panel laughed and sent her away with nothing. She used her own savings to bring the Comfort Wear Ortho Stretch Cushion Shoe to life anyway. Designed with a forgiving stretch-knit upper, a roomy wide toe box, elastic no-tie laces, firm arch support, a cushioned heel, and slip-resistant grip, it is built for real 12-hour days. Over 500,000 customers wear them, and they are doctor-recommended, podiatrist-recommended, and HSA/FSA eligible. Get 60% off during our Christmas Sale, plus 2 free gifts when you buy 2 pairs, before December 31. Every pair is covered by our full 30-day money-back guarantee: wear them on your longest shifts, or return them for a full refund within 30 days.",
+   "shots": [
+    {
+     "src": "P5",
+     "in": 1.5,
+     "out": 3.3
+    },
+    {
+     "src": "P1",
+     "in": 0,
+     "out": 1.8
+    },
+    {
+     "src": "S5",
+     "in": 0,
+     "out": 1.7
+    },
+    {
+     "src": "S7",
+     "in": 0,
+     "out": 1.8
+    },
+    {
+     "src": "H5",
+     "in": 1.5,
+     "out": 6.3
+    },
+    {
+     "src": "F5",
+     "in": 0,
+     "out": 3.5
+    }
+   ],
+   "captions": [
+    "Worth trying the shoe TV investors laughed off?",
+    "Watch what changed after 12 hours",
+    "Stop wasting money every few months on stiff shoes",
+    "Investors said no, so she backed it herself",
+    "Put her savings in & shipped the first boxes",
+    "Nurses switched to wide toe box + no-tie comfort",
+    "HSA/FSA eligible",
+    "*30-day money-back guarantee*"
+   ],
+   "qa": {
+    "shoe_seconds": 7.73,
+    "content_seconds": 13.9,
+    "shoe_share": 0.556,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "timeline + 1-fps sheet, 2026-12-22"
+   }
+  }
+ }
+}

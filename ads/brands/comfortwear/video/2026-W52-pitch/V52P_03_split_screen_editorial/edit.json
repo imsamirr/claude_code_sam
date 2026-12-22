@@ -1,0 +1,140 @@
+{
+  "id": "V52P_03_split_screen_editorial",
+  "version": 1,
+  "created": "2026-12-22",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style: captions only, real shots, music only, no voiceover, 10-16 s + 3 s end card; 9:16 with content inside 4:5; show-the-shoe rule; pitch-set stills are the brand's own AI-made images (no real TV show footage).",
+  "based_on": "TOFV1_RP1 | LF35VC - Laughed Off the Pitch Stage (Shark Tank Set - Walking Off), WearOrtho, $208 spend, ROAS 2.12. User request 2026-12-22: 4 unique short-form iterations of the TV-pitch story.",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+  "copy_source": "stefanbrain",
+  "stefanbrain_chat": "chat_5c3915d093874780bc23ff70e40e174d",
+  "angle": "Editorial: track foam fails on concrete; the all-day shoe TV investors laughed at",
+  "format": "Split-screen opener + glass/serif editorial captions",
+  "caption_style": "Frosted glass captions, serif accents",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/cuurt_lofi_89bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "X2": "drive:1CpXebPLRq0WOaN0bxKMGggsueSozvEYi",
+    "P2": "drive:10wZS-eM5-KOxfXIE9hdayHRCIlOOcKkK",
+    "S4": "ads/brands/comfortwear/video/assets/pitch_stage_S4_pushin_4s.mp4",
+    "X1": "drive:1_dfrpSvf8SajJbrD1LGgls6rck_QxRfE",
+    "G1": "drive:16LNvm_sG7jC1FhEYrXBeiDJiR2gT2L0v",
+    "G3": "drive:1fbre30ZQS49CSVP-8udXOkLBwJNClv-b"
+  },
+  "clips": [
+    {
+      "src": "X2",
+      "in": 2.0,
+      "out": 4.5,
+      "gain": 0,
+      "split": {
+        "layout": "stack",
+        "panels": [
+          {
+            "src": "P2",
+            "in": 2.0,
+            "band_y": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "src": "S4",
+      "in": 0,
+      "out": 2.0,
+      "gain": 0
+    },
+    {
+      "src": "X1",
+      "in": 5.0,
+      "out": 7.0,
+      "gain": 0
+    },
+    {
+      "src": "G1",
+      "in": 0,
+      "out": 4.5,
+      "gain": 0
+    },
+    {
+      "src": "G3",
+      "in": 0,
+      "out": 2.6,
+      "gain": 0
+    }
+  ],
+  "captions": [
+    {
+      "text": "Worn sneakers in the trash. Flat foam under every step.",
+      "style": "glass",
+      "weight": "SemiBold",
+      "size": 50,
+      "width": 0.84,
+      "y": 0.47,
+      "fade": 0,
+      "font": "serif",
+      "avoid_faces": false,
+      "clip": 0
+    },
+    {
+      "text": "So a nurse pitched an *all-day shoe* on a TV stage",
+      "style": "glass",
+      "weight": "SemiBold",
+      "size": 46,
+      "width": 0.84,
+      "y": 0.66,
+      "fade": 0,
+      "clip": 1
+    },
+    {
+      "text": "They laughed, forgetting *track foam* fails on concrete",
+      "style": "glass",
+      "weight": "SemiBold",
+      "size": 46,
+      "width": 0.84,
+      "y": 0.24,
+      "fade": 0,
+      "clip": 2
+    },
+    {
+      "text": "She built *wide toe box* + *stretch-knit upper* that lasts",
+      "style": "glass",
+      "weight": "SemiBold",
+      "size": 52,
+      "width": 0.84,
+      "y": 0.24,
+      "fade": 0,
+      "font": "serif",
+      "clip": 3
+    },
+    {
+      "text": "*Doctor-recommended* for 12-hour days & long trips",
+      "style": "glass",
+      "weight": "SemiBold",
+      "size": 46,
+      "width": 0.84,
+      "y": 0.24,
+      "fade": 0,
+      "clip": 4
+    }
+  ],
+  "persona": "Teacher, retail/restaurant worker or traveler, 50-65+",
+  "primary_text": "Running shoes feel soft for five minutes in the store. Under body weight on hard floors, that squishy foam crushes flat before noon. When a nurse pitched a real all-day shoe on a famous TV investor show, the panel laughed and turned her away. So she built the Comfort Wear Ortho Stretch Cushion Shoe herself. With a roomy wide toe box, firm arch support, a stretch-knit upper, elastic no-tie laces, and slip-resistant grip, it is made for nurses, teachers, retail and restaurant workers, and travelers on their feet for hours. Over 500,000 customers rely on them. They are doctor-recommended, podiatrist-recommended, and HSA/FSA eligible. During our Christmas Sale (ending December 31), take 60% off plus get 2 free gifts when you buy 2 pairs. Try them risk-free with our full 30-day money-back guarantee for a full refund within 30 days.",
+  "headline": "Built for Concrete, Not Running Tracks",
+  "stefanbrain_title": "Split Screen Editorial",
+  "qa": {
+    "shoe_seconds": 6.53,
+    "content_seconds": 12.37,
+    "shoe_share": 0.528,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "timeline + 1-fps sheet, 2026-12-22"
+  }
+}

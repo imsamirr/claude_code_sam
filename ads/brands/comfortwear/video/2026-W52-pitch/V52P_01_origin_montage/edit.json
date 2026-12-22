@@ -1,0 +1,142 @@
+{
+  "id": "V52P_01_origin_montage",
+  "version": 1,
+  "created": "2026-12-22",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style: captions only, real shots, music only, no voiceover, 10-16 s + 3 s end card; 9:16 with content inside 4:5; show-the-shoe rule; pitch-set stills are the brand's own AI-made images (no real TV show footage).",
+  "based_on": "TOFV1_RP1 | LF35VC - Laughed Off the Pitch Stage (Shark Tank Set - Walking Off), WearOrtho, $208 spend, ROAS 2.12. User request 2026-12-22: 4 unique short-form iterations of the TV-pitch story.",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+  "copy_source": "stefanbrain",
+  "stefanbrain_chat": "chat_5c3915d093874780bc23ff70e40e174d",
+  "angle": "Founder origin: laughed off a TV pitch stage, built the shoe anyway, 500,000+ wear it",
+  "format": "Stage push-in montage (box captions)",
+  "caption_style": "White box captions + brand pill + Doctor-Recommended badge",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/confident_strut_95bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "S1": "ads/brands/comfortwear/video/assets/pitch_stage_S1_pushin_4s.mp4",
+    "S3": "ads/brands/comfortwear/video/assets/pitch_stage_S3_pushin_4s.mp4",
+    "P8": "drive:18xDNVJqHFanz7EMpkAzHJU4p5LBD8iPm",
+    "H4": "drive:1Uu0ri5jlmxson9D55cltecOGc5SMaO9R",
+    "F1": "drive:10Znk1XQbW2JmP4HWUGOQfyqRVWCYguYX"
+  },
+  "clips": [
+    {
+      "src": "S1",
+      "in": 0,
+      "out": 2.0,
+      "gain": 0,
+      "shift_y": 0.1
+    },
+    {
+      "src": "S3",
+      "in": 0,
+      "out": 2.0,
+      "gain": 0,
+      "shift_y": 0.14
+    },
+    {
+      "src": "P8",
+      "in": 0,
+      "out": 1.5,
+      "gain": 0
+    },
+    {
+      "src": "H4",
+      "in": 0,
+      "out": 4.5,
+      "gain": 0
+    },
+    {
+      "src": "F1",
+      "in": 1.5,
+      "out": 5.0,
+      "gain": 0,
+      "zoom": 1.45,
+      "focus_y": 1.0
+    }
+  ],
+  "captions": [
+    {
+      "clip": 0,
+      "text": "Laughed off the *TV pitch stage* for a nurse shoe",
+      "style": "box",
+      "weight": "SemiBold",
+      "size": 46,
+      "width": 0.84,
+      "y": 0.62,
+      "fade": 0
+    },
+    {
+      "clip": 1,
+      "text": "Sent home without a penny by TV investors",
+      "style": "box",
+      "weight": "SemiBold",
+      "size": 46,
+      "width": 0.84,
+      "y": 0.62,
+      "fade": 0
+    },
+    {
+      "clip": 2,
+      "text": "Regular sneakers *crush flat* by lunch",
+      "style": "box",
+      "weight": "SemiBold",
+      "size": 46,
+      "width": 0.84,
+      "y": 0.24,
+      "fade": 0
+    },
+    {
+      "clip": 3,
+      "text": "So she built *firm arch support* + *wide toe box*",
+      "style": "brand",
+      "weight": "Bold",
+      "size": 46,
+      "width": 0.84,
+      "y": 0.24,
+      "fade": 0
+    },
+    {
+      "clip": 4,
+      "text": "*500,000+* wear them on 12-hour shifts",
+      "style": "box",
+      "weight": "SemiBold",
+      "size": 46,
+      "width": 0.84,
+      "y": 0.24,
+      "fade": 0
+    },
+    {
+      "clip": 4,
+      "text": "Doctor-Recommended",
+      "style": "badge",
+      "color": "#7A2FE0",
+      "diameter": 240,
+      "size": 36,
+      "x": 0.2,
+      "y": 0.42,
+      "rotate": -8,
+      "avoid_faces": false
+    }
+  ],
+  "persona": "ER/hospital nurse on 12-hour shifts, 50-65+",
+  "primary_text": "An ER nurse walked onto a famous TV investor show with a shoe built for 12-hour shifts. The wealthy investors laughed and sent her home without a penny. One even told her nurses should just sit down more. She knew better. Running shoes are made for 30 minutes on a track, not 12 hours on hard hospital concrete. By lunch, soft foam crushes flat, heels take the hit, arches burn, and lower backs ache. So she put her own savings in to build the Comfort Wear Ortho Stretch Cushion Shoe: a roomy wide toe box, firm arch support, a cushioned heel, slip-resistant grip, and elastic no-tie laces. Today, over 500,000 customers wear them through their longest days. They are doctor-recommended, podiatrist-recommended, and HSA/FSA eligible. Right now during our Christmas Sale, get 60% off plus 2 free gifts when you buy 2 pairs. Ends December 31. Every pair comes with a full 30-day money-back guarantee. Wear them on your toughest shifts, and if your feet do not feel supported, send them back for a full refund within 30 days.",
+  "headline": "Laughed Off TV - Worn by 500,000+",
+  "stefanbrain_title": "Origin Montage",
+  "qa": {
+    "shoe_seconds": 7.43,
+    "content_seconds": 12.27,
+    "shoe_share": 0.606,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "timeline + 1-fps sheet, 2026-12-22"
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "id": "V52P_02_comment_reply_demo",
+  "version": 1,
+  "created": "2026-12-22",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style: captions only, real shots, music only, no voiceover, 10-16 s + 3 s end card; 9:16 with content inside 4:5; show-the-shoe rule; pitch-set stills are the brand's own AI-made images (no real TV show footage).",
+  "based_on": "TOFV1_RP1 | LF35VC - Laughed Off the Pitch Stage (Shark Tank Set - Walking Off), WearOrtho, $208 spend, ROAS 2.12. User request 2026-12-22: 4 unique short-form iterations of the TV-pitch story.",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+  "copy_source": "stefanbrain",
+  "stefanbrain_chat": "chat_5c3915d093874780bc23ff70e40e174d",
+  "angle": "Comment-reply: why TV investors were wrong about regular sneakers; concrete-built features demo",
+  "format": "TikTok reply bubble + bold shadow captions",
+  "caption_style": "reply_bubble + shadow 74 px + red arrow graphic",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/park_whimsical_100bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "P4": "drive:13UqbMGYmrXs_yqBFgCY-YKNI3NXfigQF",
+    "S6": "ads/brands/comfortwear/video/assets/pitch_stage_S6_pushin_4s.mp4",
+    "S2": "ads/brands/comfortwear/video/assets/pitch_stage_S2_pushin_4s.mp4",
+    "P7": "drive:1ujoEDa6sBlfh-go4hoXKW7FmUO7XOCGW",
+    "F3": "drive:13tHjhOzDxR0jQe3rDlU2MxKsb1qAthzq",
+    "G2": "drive:1FKlODEZA5BuxzPD4ydFv42qeLz5hnSQm"
+  },
+  "clips": [
+    {
+      "src": "P4",
+      "in": 3.5,
+      "out": 5.3,
+      "gain": 0
+    },
+    {
+      "src": "S6",
+      "in": 0,
+      "out": 1.5,
+      "gain": 0
+    },
+    {
+      "src": "S2",
+      "in": 0,
+      "out": 1.5,
+      "gain": 0,
+      "shift_y": 0.08
+    },
+    {
+      "src": "P7",
+      "in": 0,
+      "out": 1.7,
+      "gain": 0,
+      "shift_y": 0.14,
+      "blur": [
+        {
+          "box": [
+            0.5,
+            0.69,
+            0.78,
+            0.81
+          ],
+          "t": [
+            0,
+            0.4
+          ],
+          "strength": 30
+        },
+        {
+          "box": [
+            0.5,
+            0.57,
+            0.78,
+            0.75
+          ],
+          "t": [
+            0.3,
+            1.7
+          ],
+          "strength": 30
+        }
+      ]
+    },
+    {
+      "src": "F3",
+      "in": 0,
+      "out": 4.0,
+      "gain": 0
+    },
+    {
+      "src": "G2",
+      "in": 0,
+      "out": 3.5,
+      "gain": 0
+    }
+  ],
+  "captions": [
+    {
+      "clip": 0,
+      "text": "Why did TV investors tell nurses to just wear regular sneakers?",
+      "name": "karen_rn",
+      "style": "reply_bubble",
+      "size": 40,
+      "width": 0.72,
+      "y": 0.2,
+      "fade": 0,
+      "avoid_faces": false
+    },
+    {
+      "clip": 1,
+      "text": "She pitched a real nurse shoe on TV",
+      "style": "shadow",
+      "weight": "ExtraBold",
+      "size": 74,
+      "width": 0.9,
+      "y": 0.64,
+      "fade": 0
+    },
+    {
+      "clip": 2,
+      "text": "They laughed & said *regular sneakers* were fine",
+      "style": "shadow",
+      "weight": "ExtraBold",
+      "size": 74,
+      "width": 0.9,
+      "y": 0.64,
+      "fade": 0
+    },
+    {
+      "clip": 3,
+      "text": "Even though flat foam *crushes* on concrete",
+      "style": "shadow",
+      "weight": "ExtraBold",
+      "size": 74,
+      "width": 0.9,
+      "y": 0.62,
+      "fade": 0
+    },
+    {
+      "clip": 4,
+      "text": "Built for concrete: *wide toe box*, *arch support* & *cushioned heel*",
+      "style": "shadow",
+      "weight": "ExtraBold",
+      "size": 74,
+      "width": 0.9,
+      "y": 0.22,
+      "fade": 0
+    },
+    {
+      "clip": 4,
+      "style": "arrow",
+      "direction": "down",
+      "color": "#E0242C",
+      "x": 0.5,
+      "y": 0.48,
+      "length": 180,
+      "thickness": 34,
+      "delay": 0.4,
+      "avoid_faces": false
+    },
+    {
+      "clip": 5,
+      "text": "*Podiatrist-recommended* & *500,000+* customers",
+      "style": "shadow",
+      "weight": "ExtraBold",
+      "size": 74,
+      "width": 0.9,
+      "y": 0.22,
+      "fade": 0
+    }
+  ],
+  "persona": "Skeptical 12-hour-shift nurse who already spent on running sneakers and orthotics",
+  "primary_text": "Why did wealthy TV investors laugh and tell a nurse to just wear regular sneakers? Because they have never worked a 12-hour shift on concrete. If you have already tried Hokas, Brooks, OnClouds, or Skech*rs, you know how it goes. Running shoes feel soft in the store, then go flat by lunch on hard floors. Even stiff custom orthotics can feel like standing on a brick. That is why one ER nurse walked off the TV pitch stage and built the Comfort Wear Ortho Stretch Cushion Shoe with her own savings. It has a wide toe box so toes can spread out, firm arch support, and cushioning built to hold its shape under your weight all day. Over 500,000 customers wear them now. Doctor-recommended, podiatrist-recommended, and HSA/FSA eligible. Claim 60% off during our Christmas Sale, plus 2 free gifts when you buy 2 pairs, before December 31. Every order is backed by our full 30-day money-back guarantee for a full refund within 30 days.",
+  "headline": "Why TV Investors Were Wrong About Shoes",
+  "stefanbrain_title": "Comment Reply Demo",
+  "qa": {
+    "shoe_seconds": 6.93,
+    "content_seconds": 12.5,
+    "shoe_share": 0.555,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "timeline + 1-fps sheet, 2026-12-22"
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "id": "V52P_04_ig_question_pov",
+  "version": 1,
+  "created": "2026-12-22",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style: captions only, real shots, music only, no voiceover, 10-16 s + 3 s end card; 9:16 with content inside 4:5; show-the-shoe rule; pitch-set stills are the brand's own AI-made images (no real TV show footage).",
+  "based_on": "TOFV1_RP1 | LF35VC - Laughed Off the Pitch Stage (Shark Tank Set - Walking Off), WearOrtho, $208 spend, ROAS 2.12. User request 2026-12-22: 4 unique short-form iterations of the TV-pitch story.",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+  "copy_source": "stefanbrain",
+  "stefanbrain_chat": "chat_5c3915d093874780bc23ff70e40e174d",
+  "angle": "IG question: is the shoe TV investors laughed off worth it? Swelling/bunion nurse switches",
+  "format": "IG 'Ask me a question' sticker + banner captions",
+  "caption_style": "ig_question sticker + purple banners + dark pill",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/soft_acoustic_80bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "P5": "drive:11l0V3tBTpLz_yGDbrHOenx7I37SvHCCw",
+    "P1": "drive:1M2piTshpYvFAO0577Rbmtv7z63dTEBUs",
+    "S5": "ads/brands/comfortwear/video/assets/pitch_stage_S5_pushin_4s.mp4",
+    "S7": "ads/brands/comfortwear/video/assets/pitch_stage_S7_pushin_4s.mp4",
+    "H5": "drive:1gqFxhmhYknr2_qZzmLBgJJSdP7-_3DVW",
+    "F5": "drive:14V3XCbcAtu0Vt3QWElM_Bh45iRhw_2OJ"
+  },
+  "clips": [
+    {
+      "src": "P5",
+      "in": 1.5,
+      "out": 3.3,
+      "gain": 0,
+      "shift_y": 0.25
+    },
+    {
+      "src": "P1",
+      "in": 0,
+      "out": 1.8,
+      "gain": 0,
+      "shift_y": 0.06
+    },
+    {
+      "src": "S5",
+      "in": 0,
+      "out": 1.7,
+      "gain": 0
+    },
+    {
+      "src": "S7",
+      "in": 0,
+      "out": 1.8,
+      "gain": 0
+    },
+    {
+      "src": "H5",
+      "in": 1.5,
+      "out": 6.3,
+      "gain": 0
+    },
+    {
+      "src": "F5",
+      "in": 0,
+      "out": 3.5,
+      "gain": 0,
+      "shift_y": 0.17
+    }
+  ],
+  "captions": [
+    {
+      "clip": 0,
+      "text": "Worth trying the shoe TV investors laughed off?",
+      "style": "ig_question",
+      "size": 42,
+      "width": 0.66,
+      "y": 0.42,
+      "fade": 0,
+      "avoid_faces": false
+    },
+    {
+      "clip": 0,
+      "style": "banner",
+      "y": 0.66,
+      "width": 0.9,
+      "color": "#7A2FE0",
+      "fade": 0,
+      "avoid_faces": false,
+      "lines": [
+        {
+          "text": "Watch what changed after 12 hours",
+          "size": 52,
+          "weight": "ExtraBold"
+        }
+      ]
+    },
+    {
+      "clip": 1,
+      "style": "banner",
+      "y": 0.66,
+      "width": 0.9,
+      "color": "#7A2FE0",
+      "fade": 0,
+      "avoid_faces": false,
+      "lines": [
+        {
+          "text": "Stop wasting money every few months on stiff shoes",
+          "size": 52,
+          "weight": "ExtraBold"
+        }
+      ]
+    },
+    {
+      "clip": 2,
+      "style": "banner",
+      "y": 0.66,
+      "width": 0.9,
+      "color": "#7A2FE0",
+      "fade": 0,
+      "avoid_faces": false,
+      "lines": [
+        {
+          "text": "Investors said no, so she backed it herself",
+          "size": 52,
+          "weight": "ExtraBold"
+        }
+      ]
+    },
+    {
+      "clip": 3,
+      "style": "banner",
+      "y": 0.68,
+      "width": 0.9,
+      "color": "#7A2FE0",
+      "fade": 0,
+      "avoid_faces": false,
+      "lines": [
+        {
+          "text": "Put her savings in & shipped the first boxes",
+          "size": 52,
+          "weight": "ExtraBold"
+        }
+      ]
+    },
+    {
+      "clip": 4,
+      "style": "banner",
+      "y": 0.2,
+      "width": 0.9,
+      "color": "#7A2FE0",
+      "fade": 0,
+      "avoid_faces": false,
+      "lines": [
+        {
+          "text": "Nurses switched to wide toe box + no-tie comfort",
+          "size": 52,
+          "weight": "ExtraBold"
+        }
+      ]
+    },
+    {
+      "clip": 5,
+      "style": "banner",
+      "y": 0.46,
+      "width": 0.9,
+      "color": "#7A2FE0",
+      "fade": 0,
+      "avoid_faces": false,
+      "lines": [
+        {
+          "text": "HSA/FSA eligible",
+          "size": 60,
+          "weight": "ExtraBold"
+        }
+      ]
+    },
+    {
+      "clip": 5,
+      "text": "*30-day money-back guarantee*",
+      "style": "dark",
+      "weight": "Bold",
+      "size": 42,
+      "width": 0.8,
+      "radius": 6,
+      "y": 0.55,
+      "fade": 0,
+      "avoid_faces": false
+    }
+  ],
+  "persona": "Older or plus-size nurse/caregiver 55-65+ with swelling, bunions, heel and knee pain",
+  "primary_text": "By hour eight on hard floors, narrow sneakers squeeze swollen feet and bunions while your heels feel like stepping on hot coals. When an ER nurse pitched a shoe built specifically for long shifts on a famous TV investor show, the panel laughed and sent her away with nothing. She used her own savings to bring the Comfort Wear Ortho Stretch Cushion Shoe to life anyway. Designed with a forgiving stretch-knit upper, a roomy wide toe box, elastic no-tie laces, firm arch support, a cushioned heel, and slip-resistant grip, it is built for real 12-hour days. Over 500,000 customers wear them, and they are doctor-recommended, podiatrist-recommended, and HSA/FSA eligible. Get 60% off during our Christmas Sale, plus 2 free gifts when you buy 2 pairs, before December 31. Every pair is covered by our full 30-day money-back guarantee: wear them on your longest shifts, or return them for a full refund within 30 days.",
+  "headline": "The Nurse Shoe Investors Said No To",
+  "stefanbrain_title": "IG Question POV",
+  "qa": {
+    "shoe_seconds": 7.73,
+    "content_seconds": 13.9,
+    "shoe_share": 0.556,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "timeline + 1-fps sheet, 2026-12-22"
+  }
+}
