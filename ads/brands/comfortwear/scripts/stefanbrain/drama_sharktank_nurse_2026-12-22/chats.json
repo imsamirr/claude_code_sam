@@ -1,1 +1,19 @@
-{"chat":"chat_d013c135c52841198b80cf7c948e7074","app_url":"https://stefanbrain.com/chat/d013c135-c528-4119-8b80-cf7c948e7074","run_r1":"run_d213c7e0441a42a69bb608280dddbabf","uploads":["upload_7e9280f04c7c479c9d66c8cf107fcccf","upload_82ad654e54ba4dbca4b2cef1769ffd3d"]}
+{
+ "chat": "chat_d013c135c52841198b80cf7c948e7074",
+ "app_url": "https://stefanbrain.com/chat/d013c135-c528-4119-8b80-cf7c948e7074",
+ "run_r1": "run_d213c7e0441a42a69bb608280dddbabf",
+ "uploads": [
+  "upload_7e9280f04c7c479c9d66c8cf107fcccf",
+  "upload_82ad654e54ba4dbca4b2cef1769ffd3d"
+ ],
+ "code": "COM624",
+ "tracker_page": "43e23caff44481949d94d5fee539d4da",
+ "run_r2": "run_34d646efc21046f68ece702ab454c212",
+ "video_director": {
+  "chat": "0157e5d5-cb77-4387-aad3-54e4a3c5bd4b",
+  "url": "https://stefanbrain.com/video-harness/0157e5d5-cb77-4387-aad3-54e4a3c5bd4b",
+  "script_upload": "upload_287391f63f0c435cb182682233e788a1",
+  "started": "2026-12-22",
+  "minutes_limit": 5
+ }
+}
