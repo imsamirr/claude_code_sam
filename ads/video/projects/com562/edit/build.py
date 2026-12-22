@@ -44,7 +44,7 @@ SWITCH = {"sk": (2.80, 7.90), "hoka": (7.93, 13.54), "nb": (13.57, 18.84), "broo
 SCORE = {"sk": "2/10", "hoka": "3/10", "nb": "3/10", "brooks": "4/10", "vionic": "4/10", "ortho": "3/10", "cw": "10/10"}
 # rival cut-outs: only Skechers keeps a blur (user, 2026-12-14); others real logos, sharp (stock/clean)
 # v2: Hoka, NB, Brooks and ComfortWear re-cut as single complete shoes on green (Kie nano-banana-pro, gen/cut2) after Mica's notes
-CLEAN = {"hoka": ("stock/clean/hoka2.png", 10.5, 1.08), "nb": ("stock/clean/nb2.png", 15.0, 1.06), "brooks": ("stock/clean/brooks2.png", 21.0, 1.06), "cw": ("stock/clean/cw2.png", 37.0, 1.02),
+CLEAN = {"sk": (None, 4.3, 1.0), "hoka": ("stock/clean/hoka2.png", 10.5, 1.08), "nb": ("stock/clean/nb2.png", 15.0, 1.06), "brooks": ("stock/clean/brooks2.png", 21.0, 1.06), "cw": ("stock/clean/cw2.png", 37.0, 1.02),
          "vionic": ("stock/clean/vionic.png", 26.0, 1.00), "ortho": ("stock/clean/orthofeet.png", 33.0, 1.00)}
 SK_BADGE = (282, 1128, 374, 1164)   # Skechers "S SLIP-INS" heel badge (logo) on COM55's own Skechers cut-out
 
@@ -135,17 +135,38 @@ def read_frames(src, ss, n, vf=None):
 class _Ref:
     """COM55 frames on demand, decoded in 2 s blocks (the whole ad would not fit in memory)"""
     B = 60
-    def __init__(self): self.c = {}; self.n = 2274
+    def __init__(self, src=None, n=2274): self.c = {}; self.n = n; self.src = src or REF
     def __len__(self): return self.n
     def __getitem__(self, k):
         k = max(0, min(self.n - 1, int(k))); b = k // self.B
         if b not in self.c:
             if len(self.c) > 3: self.c.pop(next(iter(self.c)))
-            raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{b * self.B / FPS:.4f}", "-i", REF, "-frames:v", str(self.B), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
+            raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{b * self.B / FPS:.4f}", "-i", self.src, "-frames:v", str(self.B), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
             self.c[b] = np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3)
         blk = self.c[b]; return blk[min(len(blk) - 1, k - b * self.B)]
 _REF = _Ref()
+# v3 (user: "the quality gets shaky"): COM55's avatar is 24 fps with every 5th frame repeated; reference/COM55_smooth.mp4 drops the
+# repeats and motion-interpolates back to 30 fps (ffmpeg decimate=cycle=5 + minterpolate mci, 0-41 s, timing within 1 frame)
+_SMOOTH = _Ref("reference/COM55_smooth.mp4", 1230)
 def ref_frames(): return _REF
+
+def caption_mask(fr, y0=1322, y1=1470):
+    band = fr[y0:y1, 40:1040]; white = band.min(2) > 200; dark = band.max(2) < 60
+    text = white & (cv2.dilate(dark.astype(np.uint8), np.ones((7, 7), np.uint8)) > 0)
+    ys, xs = np.where(text)
+    m = np.zeros(white.shape, np.uint8)
+    if len(ys) < 40: return m
+    a, b, c, d = max(0, ys.min() - 8), ys.max() + 9, max(0, xs.min() - 8), xs.max() + 9
+    m[a:b, c:d] = (white[a:b, c:d] | (dark[a:b, c:d] & (cv2.dilate(white.astype(np.uint8), np.ones((9, 9), np.uint8))[a:b, c:d] > 0))) * 255
+    return m
+
+def clean_caption_smooth(fr, k, y0=1322, y1=1470):
+    """v3: the smoothed COM55 blends two burned captions at a caption change (grey ghost text); take the text mask from the
+    original frames around this one and from the frame itself, then inpaint"""
+    m = caption_mask(fr) | caption_mask(_REF[k - 1]) | caption_mask(_REF[k]) | caption_mask(_REF[k + 1])
+    if not m.any(): return fr
+    m = cv2.dilate(m, np.ones((13, 13), np.uint8)); out = fr.copy(); band = fr[y0:y1, 40:1040]
+    out[y0:y1, 40:1040] = cv2.inpaint(np.ascontiguousarray(band), m, 5, cv2.INPAINT_TELEA); return out
 
 def clean_caption_band(fr, y0=1300, y1=1470):
     """paint out COM55's burned caption (white text with a dark edge) before the new caption goes on"""
@@ -176,19 +197,37 @@ def _old_mask(t):
 _PC = {}
 def patch_prep(rival):
     if rival in _PC: return _PC[rival]
-    img, t, sc = CLEAN[rival]; old = _old_mask(t); ys, xs = np.where(old > 0)
+    img, t, sc = CLEAN[rival]; old = _old_mask(t)
+    # v3: add every pixel that differs from her clean scrubs (catches blue/teal parts of the old cut-out the colour rule skips)
+    fr_t = ref_frames()[int(round(t * FPS))]; oy, ox = np.where(old > 0); bx0, bx1, by0, by1 = ox.min() - 12, ox.max() + 12, oy.min() - 12, oy.max() + 6
+    _PLATE["p"] = np.median(np.stack([ref_frames()[k] for k in range(1209, 1300, 6)]), 0).astype(np.float32)
+    dx, dy = _align(fr_t, oy.min()); pl = cv2.warpAffine(plate(), np.float32([[1, 0, dx], [0, 1, dy]]), (W, H), borderMode=cv2.BORDER_REPLICATE)
+    ft = fr_t.astype(np.int32); skin = (ft[..., 0] > ft[..., 1] + 25) & (ft[..., 0] > ft[..., 2] + 25)       # never her arms or hands
+    d = ((np.abs(fr_t.astype(np.float32) - pl).max(2) > 45) & ~skin).astype(np.uint8) * 255
+    keep = np.zeros_like(d); keep[max(0, by0):by1, max(0, bx0):bx1] = 1; keep[1300:] = 0
+    d = cv2.morphologyEx(d * keep, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
+    n_, lab, st, _ = cv2.connectedComponentsWithStats(d)
+    for k in range(1, n_):
+        if st[k, 4] > 15 and ((lab == k) & (cv2.dilate(old, np.ones((15, 15), np.uint8)) > 0)).any(): old = old | ((lab == k) * 255).astype(np.uint8)
+    ys, xs = np.where(old > 0)
     x0, x1, y0, y1 = xs.min(), xs.max(), ys.min(), ys.max()
-    w = int(min(760, max(700, (x1 - x0) * sc)))                       # 65-70 % of the frame width (presenter_swap quality bar)
-    im = Image.open(img).convert("RGBA"); c = np.asarray(im.resize((w, int(im.height * w / im.width)), Image.LANCZOS))
-    cx, cy = (x0 + x1) // 2, (y0 + y1) // 2
-    px, py = cx - c.shape[1] // 2, cy - c.shape[0] // 2 + 10
+    if img is None:   # v3: COM55's own cut-out (Skechers), lifted once from a sharp frame, so the lip-sync cannot bend it
+        fr0 = ref_frames()[int(round(t * FPS))].copy(); bx0, by0, bx1, by1 = SK_BADGE
+        fr0[by0:by1, bx0:bx1] = cv2.GaussianBlur(fr0[by0:by1, bx0:bx1], (0, 0), 7)   # its logo stays blurred
+        a = cv2.GaussianBlur(cv2.erode(old, np.ones((3, 3), np.uint8)), (3, 3), 0)
+        c = np.dstack([fr0, a])[y0:y1 + 1, x0:x1 + 1].copy(); px, py = x0, y0
+    else:
+        w = int(min(760, max(700, (x1 - x0) * sc)))                   # 65-70 % of the frame width (presenter_swap quality bar)
+        im = Image.open(img).convert("RGBA"); c = np.asarray(im.resize((w, int(im.height * w / im.width)), Image.LANCZOS))
+        cx, cy = (x0 + x1) // 2, (y0 + y1) // 2
+        px, py = cx - c.shape[1] // 2, cy - c.shape[0] // 2 + 10
     cov = np.zeros((H, W), np.float32); yy0, xx0 = max(py, 0), max(px, 0)
     cov[yy0:py + c.shape[0], xx0:px + c.shape[1]] = c[yy0 - py:, xx0 - px:, 3] / 255.0
-    oldd = cv2.dilate(old, np.ones((35, 35), np.uint8))
-    hole = (oldd > 0).astype(np.float32)                              # fill the whole old cut-out: punch-ins move it out from under the new one
+    oldd = cv2.dilate(old, np.ones((25, 25), np.uint8))
+    hole = ((oldd > 0) & (cv2.erode((cov > 0.5).astype(np.uint8), np.ones((7, 7), np.uint8)) == 0)).astype(np.float32)   # v3: only the edge the new cut-out leaves
     ring = (cv2.dilate((oldd > 0).astype(np.uint8), np.ones((41, 41), np.uint8)) > 0) & (oldd == 0)
     ring[:, :x0 + 60] = False; ring[:, x1 - 60:] = False   # her scrubs around the old cut-out
-    _PC[rival] = (cv2.GaussianBlur(hole, (0, 0), 6)[..., None], c, px, py, np.where(ring), (x0, y0, x1, y1))
+    _PC[rival] = (cv2.GaussianBlur(hole, (0, 0), 2.5)[..., None], c, px, py, np.where(ring), (x0, y0, x1, y1))
     return _PC[rival]
 
 _PLATE = {}
@@ -198,6 +237,19 @@ def plate():
         _PLATE["p"] = np.median(np.stack([ref_frames()[k] for k in range(1209, 1300, 6)]), 0).astype(np.float32)
     return _PLATE["p"]
 
+_PS = {}
+def plate_for(fr, y0, key):
+    """v3 (user: "blurred footage on the doctor's body", "shaky"): the sharpest-matching single frame of her alone, aligned and
+    grade-matched ONCE per source clip, so the patch neither softens her scrubs nor jitters"""
+    if key in _PS: return _PS[key]
+    best = None
+    for k in range(1209, 1300, 3):
+        cand = ref_frames()[k].astype(np.float32); _PLATE["p"] = cand; dx, dy = _align(fr, y0)
+        sh = cv2.warpAffine(cand, np.float32([[1, 0, dx], [0, 1, dy]]), (W, H), borderMode=cv2.BORDER_REPLICATE)
+        err = np.abs(sh[max(0, y0 - 260):y0 - 20, 140:940] - fr[max(0, y0 - 260):y0 - 20, 140:940]).mean()
+        if best is None or err < best[0]: best = (err, sh)
+    _PS[key] = best[1]; return best[1]
+
 def _align(fr, y0):
     """shift of the plate onto this frame, from the band above the cut-out (neck, collar, shoulders)"""
     a = cv2.cvtColor(plate().astype(np.uint8), cv2.COLOR_RGB2GRAY)[max(0, y0 - 260):y0 - 20, 140:940].astype(np.float32)
@@ -205,15 +257,16 @@ def _align(fr, y0):
     (dx, dy), resp = cv2.phaseCorrelate(a, b)
     return (dx, dy) if resp > 0.05 and abs(dx) < 40 and abs(dy) < 40 else (0.0, 0.0)
 
-def patch_rival(fr, rival, n):
-    if rival == "sk":                                                 # COM55's own Skechers cut-out: blur only its logo badge
-        x0, y0, x1, y1 = SK_BADGE; roi = fr[y0:y1, x0:x1]; fr[y0:y1, x0:x1] = cv2.GaussianBlur(roi, (0, 0), 7); return fr, None
+def patch_rival(fr, rival, n, key=None):
     if rival not in CLEAN: return fr, None
     hole, c, px, py, ring, (x0, y0, x1, y1) = patch_prep(rival)
-    dx, dy = _align(fr, y0)
-    pl = cv2.warpAffine(plate(), np.float32([[1, 0, dx], [0, 1, dy]]), (W, H), borderMode=cv2.BORDER_REPLICATE)
-    pl = pl + (fr[ring].astype(np.float32).mean(0) - pl[ring].mean(0))   # match this frame's (or this lip-sync clip's) grade
-    fr = np.clip(fr * (1 - hole) + pl * hole, 0, 255).astype(np.uint8)
+    if hole.max() > 0:
+        k2 = (rival, key)
+        if k2 not in _PS:
+            pl = plate_for(fr, y0, (rival, key, "p")).copy()
+            _PS[k2] = pl + (fr[ring].astype(np.float32).mean(0) - pl[ring].mean(0))
+        fr = np.clip(fr * (1 - hole) + _PS[k2] * hole, 0, 255).astype(np.uint8)
+    blend(fr, c, px, py)                                              # v3: drawn before the punch-in, so it scales with the frame
     return fr, (c, px, py)
 
 def score_pos(rival):
@@ -395,10 +448,10 @@ def render(hook, preview=False, still=None):
     enc = None
     if still is None:
         enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                                "-vf", sc, "-c:v", "libx264", "-crf", "24" if preview else "17", "-preset", "veryfast" if preview else "medium", "-pix_fmt", "yuv420p", base + "_v.mp4"], stdin=subprocess.PIPE)
+                                "-vf", sc, "-c:v", "libx264", "-crf", "24" if preview else "16", "-preset", "veryfast" if preview else "slow", "-pix_fmt", "yuv420p", base + "_v.mp4"], stdin=subprocess.PIPE)
     ref = ref_frames(); cache = {}
     def lip(k, n):
-        if k not in cache: cache.clear(); cache[k] = read_frames(f"gen/lip/{k}.mp4", 0, n + 2, f"fps={FPS}")
+        if k not in cache: cache.clear(); cache[k] = read_frames(f"gen/lip/{k}_30.mp4", 0, n + 2, "null")
         return cache[k]
     def broll(sh, n):
         key = (sh["src"], sh["ss"])
@@ -428,29 +481,28 @@ def render(hook, preview=False, still=None):
             else:
                 rv = sg["rival"]
                 if sg["kind"] == "o":
-                    w0, w1 = SWITCH[rv]; st = min(max(sg["a"] + lt, w0), w1)
-                    fr = ref[int(round(st * FPS))].copy()
+                    w0, w1 = SWITCH[rv]; st = min(max(sg["a"] + lt, w0 + 0.1), w1 - 0.1)   # keep clear of the interpolated cut-out swaps
+                    ks = int(round(st * FPS)); fr = clean_caption_smooth(_SMOOTH[ks].copy(), ks)
                 else:
                     fr = lip(sg["key"], int(sg["dur"] * FPS))[min(int(lt * FPS), int((sg["dur"] - GAP) * FPS))].copy()
                 fr = clean_caption_band(fr)
                 src_t = st if sg["kind"] == "o" else 99
-                fr, ov = patch_rival(fr, rv, n) if not (rv == "cw" and src_t >= 39.07) else (fr, None)
-                # punch-in on her second sentence of each rival (cuts the static frame; one take)
-                z = 1.12 if sg["kind"] == "v" or (sg["kind"] == "o" and sg["a"] == 37.98) else 1.0   # punch-in on each re-mouthed span hides the take change
+                fr, ov = patch_rival(fr, rv, n, sg.get("key") if sg["kind"] == "v" else f"o{sg['a']}") if not (rv == "cw" and src_t >= 39.07) else (fr, None)
+                # v3: the punch-in sits on COM55's own (sharp) takes, never on the softer lip-sync spans; the scale change still hides each take change
+                z = 1.08 if (sg["kind"] == "o" and sg["a"] != 36.23) else 1.0
                 fr = zoom(fr, z, 0.30)
-                if ov is not None:                                    # the new cut-out sits at a fixed place on her chest, punch-in or not
-                    c, px, py = ov; blend(fr, c, px, py)
+                if ov is not None:
+                    c, px, py = ov
                     if rv == "ortho" and src_t >= 32.10:              # v2 (script part 3): "$200" on screen with the Orthofeet
                         tag = layers.setdefault("p200", box_layer(["$200"], 96, fg=(255, 255, 255), bg=(214, 32, 39), padx=30, pady=10, rad=24))
                         blend(fr, tag, min(W - tag.shape[1] - 30, px + c.shape[1] - tag.shape[1] + 40), max(300, py - tag.shape[0] + 30))
-                elif rv == "sk" and z != 1.0: pass
                 # score label once the score is spoken, until the rival changes
                 sw = [w for w in sg["words"] if re.match(r"^(Two|Three|Four|10)$", w[0])]
                 spoken = any(s2["rival"] == rv and (s2["t0"] < sg["t0"] or (s2 is sg and lt >= (sw[0][1] if sw else 99))) and
                              any(re.match(r"^(Two|Three|Four|10)$", w[0]) for w in s2["words"]) for s2 in T)
                 if spoken and rv and not (rv == "cw" and sg["a"] == 37.98 and sg["a"] + lt >= 39.07):
                     if rv not in layers: layers[rv] = text_layer([SCORE[rv]], 120, fnt=BLACK, stroke=7)
-                    lab = layers[rv]; blend(fr, lab, (W - lab.shape[1]) // 2, min(1235, score_pos(rv) - 22))
+                    lab = layers[rv]; sy = int(score_pos(rv) * z - (H * z - H) * 0.30); blend(fr, lab, (W - lab.shape[1]) // 2, min(1250, sy - 22))
                 capy = 1528
                 if rv == "cw" and sg["a"] == 36.23 and lt < 8 / FPS:  # warm flash into the reveal (one accent)
                     a = 1 - lt / (8 / FPS); fr = np.clip(fr.astype(np.float32) + a * 120 * np.array([1, 0.92, 0.75]), 0, 255).astype(np.uint8)
