@@ -1,0 +1,23 @@
+{
+ "_uploads": {
+  "gen/cut3/ref_nb_com55.jpg|34944|1797908248": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/cut3/1797908248_ref_nb_com55.jpg"
+ },
+ "nb3": {
+  "task": "151b32c570571ffd52eb351f304a87a6",
+  "kind": "image",
+  "prompt": "Product photo. Show exactly the shoe that is in front of the woman's chest in this image: the same New Balance walking sneaker, the same grey and white colours and materials, with a full light grey and white sole (midsole and outsole clearly visible, complete from heel to toe), and the New Balance N logo printed sharp and readable on the side - as ONE single shoe in a clean side profile, toe pointing to the right, every edge, lace and sole intact (nothing cut off, nothing transparent), crisp and sharp, soft studio lighting, on a perfectly flat pure green background (#00B140) with nothing else in the frame. No person, no clothing. The shoe fills about 80 percent of the image width.",
+  "state": "success",
+  "t": 1797908250.6027353,
+  "url": "https://tempfile.aiquickdraw.com/bc9e6a7f/e48923e0ea5611859d5516326b540567.png",
+  "credits": 18.0
+ },
+ "_spend": [
+  {
+   "jobs": "gen/cut3/jobs.json",
+   "before": 90693.95,
+   "after": 90675.95,
+   "used": 18.0,
+   "at": "2026-12-22 02:58:31"
+  }
+ ]
+}

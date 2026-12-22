@@ -16,6 +16,7 @@ from lines import DOC, MALE
 W, H, FPS = 1080, 1920, 30
 FONTS = P.parent.parent / "fonts"
 CAPF = str(FONTS / "TikTokSans-600.ttf")            # COM55's caption face (measured: "Under $60" 264 px wide = 52 px)
+CAPSZ = 64   # v1.3: a bit bigger than COM55's 52 px (user, 2026-12-22: "Can you make the text captions bit bigger")
 BOXF = str(FONTS / "Inter-800.ttf"); BLACK = str(FONTS / "Montserrat-900.ttf"); COND = str(FONTS / "Anton-400.ttf")
 REF = "reference/COM55_notion.mp4"
 MUS = "build/demucs/htdemucs/com55/no_vocals.wav"
@@ -91,7 +92,7 @@ def caption_list(V):
             txt = " ".join(x[0] for x in ph)
             if txt in SCORE: caps.append([t0 + ph[0][1], t0 + ph[-1][2], SCORE[txt]]); continue
             n = len(ph); k2 = 1 if n <= 5 else int(np.ceil(n / 4.5))
-            f52 = font(CAPF, 52); wd = lambda ws: f52.getbbox(" ".join(x[0] for x in ws).rstrip(",:"))[2]
+            f52 = font(CAPF, CAPSZ); wd = lambda ws: f52.getbbox(" ".join(x[0] for x in ws).rstrip(",:"))[2]
             while True:                                               # 3-5 words, and every chunk fits COM55's caption slot on one line
                 sizes = [n // k2 + (1 if j < n % k2 else 0) for j in range(k2)]; chunks = []; a = 0
                 for sz in sizes: chunks.append(ph[a:a + sz]); a += sz
@@ -112,7 +113,7 @@ def blend(fr, layer, x, y, alpha=1.0):
     l = layer[y0 - y:y1 - y, x0 - x:x1 - x]; a = l[..., 3:4].astype(np.float32) / 255.0 * alpha
     fr[y0:y1, x0:x1] = (fr[y0:y1, x0:x1].astype(np.float32) * (1 - a) + l[..., :3] * a).astype(np.uint8)
 
-def caption_layer(text, size=52, maxw=99999):   # v1.2: COM55's own size and look (spanish-ads, user on DECWK2-ES 2026-12-21); one line, chunks fit SLOT
+def caption_layer(text, size=CAPSZ, maxw=99999):   # v1.2: COM55's own size and look (spanish-ads, user on DECWK2-ES 2026-12-21); one line, chunks fit SLOT
     """COM55's caption: white, no box, soft dark shadow, centred, wraps to two lines when long"""
     f = font(CAPF, size); words = text.split(); lines = [text]
     wd = lambda s: f.getbbox(s)[2] - f.getbbox(s)[0]
@@ -221,7 +222,7 @@ def clean_band(fr, fi):
     c = _CB["c"][i]; fr[m["Y0"]:m["Y0"] + c.shape[0], m["X0"]:m["X0"] + c.shape[1]] = c; return fr
 
 # ---------------------------------------------------------------- rival cut-outs (COM562 v2 method: clean plate of her scrubs + sharp cut-out)
-CLEAN = {"hoka": ("stock/clean/hoka2.png", 10.5, 1.08), "nb": ("stock/clean/nb2.png", 15.0, 1.06), "brooks": ("stock/clean/brooks2.png", 21.0, 1.06),
+CLEAN = {"hoka": ("stock/clean/hoka2.png", 10.5, 1.08), "nb": ("stock/clean/nb32.png", 15.0, 1.06), "brooks": ("stock/clean/brooks2.png", 21.0, 1.06),
          "cw": ("stock/clean/cw2.png", 37.0, 1.02), "vionic": ("stock/clean/vionic2.png", 26.0, 1.00), "ortho": ("stock/clean/orthofeet2.png", 33.0, 1.00)}
 SK_BADGE = (282, 1128, 374, 1164)
 
@@ -318,7 +319,7 @@ CAPINK = {}
 MAXSLOW = 1.4
 # caption height per b-roll shot (COM55 source in-point): the subject fills the caption band on these four, so the caption moves off it
 CAPY = {}   # v1.2: every caption at COM55's y 1385 (v1.1 moved four off the subject)
-SLOT = 720   # widest English caption in COM55 at 52 px ("and the only shoe on this list")
+SLOT = 890   # one line at 64 px; was 720 at 52 (COM55's widest English caption) # widest English caption in COM55 at 52 px ("and the only shoe on this list")
 def src_time(sh, lt):
     """a shot slower than 1.4x would read as slow motion: it plays at 1/1.25 speed and bounces (ping-pong) inside its own frames"""
     if sh["factor"] <= MAXSLOW: return sh["src0"] + lt / sh["factor"]
@@ -334,11 +335,7 @@ def body_frame(n, T, shots, caps, V, lines, cache):
         src_t = sg["src"][0] + i / FPS / (SP[sg["key"]].get("factor") or 1.0)
         if sg["key"] != "CW" or src_t < 39.07:
             fr, ov = patch_rival(fr, sg["cut"])
-            if sg["key"] == "O":                                       # brief rule 8: "$200" on screen with the Orthofeet
-                dw = [w for w in WD["O"] if w[0].startswith("Doscientos")][0]
-                if t >= sg["t0"] + SP["O"]["doc_at"] + dw[1] - 0.05:
-                    tag = layers("p200", lambda: box_layer(["$200"], 96, fg=(255, 255, 255), bg=(214, 32, 39), padx=30, pady=10, rad=24))
-                    c, px, py = ov; blend(fr, tag, min(W - tag.shape[1] - 30, px + c.shape[1] - tag.shape[1] + 40), max(300, py - tag.shape[0] + 30))
+            # v1.3: no "$200" tag (user, 2026-12-22: "why is $200 appearing on a red tag?"; COM55 has none)
     elif sh.get("end"):
         fr = endcard(REFF[int(round((72.63 + t - sh["t0"]) * FPS))], t - sh["t0"])
     else:

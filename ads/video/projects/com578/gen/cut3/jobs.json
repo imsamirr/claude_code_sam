@@ -1,0 +1,13 @@
+[
+ {
+  "id": "nb3",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "4:3",
+  "refs": [
+   "gen/cut3/ref_nb_com55.jpg"
+  ],
+  "prompt": "Product photo. Show exactly the shoe that is in front of the woman's chest in this image: the same New Balance walking sneaker, the same grey and white colours and materials, with a full light grey and white sole (midsole and outsole clearly visible, complete from heel to toe), and the New Balance N logo printed sharp and readable on the side - as ONE single shoe in a clean side profile, toe pointing to the right, every edge, lace and sole intact (nothing cut off, nothing transparent), crisp and sharp, soft studio lighting, on a perfectly flat pure green background (#00B140) with nothing else in the frame. No person, no clothing. The shoe fills about 80 percent of the image width."
+ }
+]

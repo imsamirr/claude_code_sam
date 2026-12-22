@@ -52,3 +52,10 @@ Media is not in git.
 - Revana: $0 (balance $0.05, empty). VidLab: $0.
 - ElevenLabs: ~5,500 characters (voice tests 20 clips, 31 takes, 15 retakes).
 - StefanBrain: 1 turn (end-card labels).
+
+## Revision 1 (v1.3, 2026-12-22): user notes on v1.2 (timestamps in opener B; body shared)
+1. "0:44, why is $200 appearing on a red tag?" → tag removed (COM55 has none); caption "Doscientos dólares" as COM55.
+2. "1:16, there's a weird glitch happening around the text here" → reviews screen: the homography fill from other frames tore the review text; now filled from the same frame only (`edit/revfill2.py`), frames 1884-1961 (the v1.2 range also missed the last frame before the cut). Checked with a 5 fps strip through the shot and OCR on B.
+3. "0:25 new balance looks like its missing a sole?" → the black-soled cut-out vanished on her navy scrubs; new grey/white New Balance with a full white sole like COM55's (`gen/cut3`, Kie nano-banana-pro, 18 credits; keyed to `stock/clean/nb32.png`).
+4. "Can you make the text captions bit bigger" → 64 px (was COM55's 52), same face, edge, shadow and position; one line, chunks ≤ 890 px.
+Rules: `.claude/skills/spanish-ads/SKILL.md` (lines 21, 56, 61, 78, 88, 95) and `feedback/2026-12-22_COM578_v12-notes.md`. Kie total now 450 credits.

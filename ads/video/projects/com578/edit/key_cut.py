@@ -1,7 +1,8 @@
 """Green (#00B140) Kie cut-outs -> tight RGBA PNGs with spill removed and specks dropped. python edit/key_cut.py"""
 import numpy as np, cv2
 from PIL import Image
-for k in ("hoka", "nb", "brooks", "cw", "vionic", "orthofeet"):
+import sys
+for k in (sys.argv[1:] or ("hoka", "nb", "brooks", "cw", "vionic", "orthofeet")):
     a = np.asarray(Image.open(f"stock/clean/g_{k}.png").convert("RGB")).astype(np.int32); r, g, b = a[..., 0], a[..., 1], a[..., 2]
     green = (g > 90) & (g > r + 40) & (g > b + 30)
     m = (~green).astype(np.uint8) * 255

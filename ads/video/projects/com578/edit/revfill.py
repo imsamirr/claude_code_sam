@@ -4,7 +4,7 @@ frames, aligned with a homography fitted on features outside the caption, accept
 Imported by capfill.py; python edit/revfill.py t ... writes a test sheet."""
 import sys, subprocess, numpy as np, cv2
 REF = "reference/COM55_notion.mp4"; FPS = 30
-A, B = int(round(62.77 * FPS)) + 1, int(round(65.40 * FPS)) - 1
+A, B = int(round(62.77 * FPS)) + 1, int(round(65.40 * FPS))   # B exclusive: frame 1961 is the last reviews frame (cut at 1962)
 Y0, Y1 = 1250, 1530
 
 def frames():
