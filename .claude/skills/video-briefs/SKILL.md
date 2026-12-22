@@ -443,6 +443,16 @@ brief"); put small ones in the editor notes. Check for:
 - **Reason to be said / read-aloud (section 3d):** a speaker knowing what they wouldn't, an unprompted
   explanation, a friend's tip that turns into a feature list, the same point twice, a timeline that doesn't
   add up, a payoff that implies healing instead of a moment in the shoes.
+- **Old briefs come back (Samir, 2026-12-22, COM476: "revise this brief so that it matches close to the
+  reference, but we will still focus on nurse demographic").** COM476 was written on 2026-11-30, before the
+  intro-card rules of 2026-12-03, and had the three classic drifts: the reference's body self-test (pull your
+  big toe back) became our thumb-in-foam demo, the reference's reframe was dropped, and the two-feature
+  product paragraph became the stock five-feature list. Rules: (1) a reference's self-test stays that
+  self-test, never swapped for our thumb press; (2) when the reference names two things the product
+  delivers, we name two; (3) when Samir sends back any brief dated before 2026-12-03, rebuild it from a
+  fresh teardown card in the task's existing StefanBrain chat, 1:1 in beats and length, and tell him which
+  other unproduced briefs from before that date still carry the stock block, so he can decide whether to
+  redo them before they're shot.
 - **Drift from the reference:** extra beats, feature dumps, lecture-mode explanations, longer than the
   reference, the survey/open loop set up in the hook but never paid off.
 - **Hands-free wording** ("slide right in without bending down", "step in", "tongue tab") → "no laces to
