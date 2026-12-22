@@ -6,3 +6,4 @@ ho3/build/*
 !ho3/build/*.json
 ho3/build/clean_band_*.npy
 qa/
+build_models/
