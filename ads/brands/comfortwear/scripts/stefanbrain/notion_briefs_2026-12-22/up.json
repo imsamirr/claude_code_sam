@@ -1,1 +1,0 @@
-{"error":{"message":"One upload request accepts at most 10 files.","type":"invalid_request_error","code":"too_many_files"}}
