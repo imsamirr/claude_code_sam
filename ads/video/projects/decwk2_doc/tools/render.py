@@ -12,12 +12,16 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 k = sys.argv[1]; PREV = len(sys.argv) > 3; T0, T1 = (float(sys.argv[2]), float(sys.argv[3])) if PREV else (0, 1e9)
 W, H, OW, OH, FPS = 720, 1280, 1080, 1920, 30
 LF = "vid1/fonts"; FD = "../../fonts"
-P = {"vid1": dict(code="DECWK2-VID1-DOC", cap="karaoke", cap_y=1480, cap_size=58, band=(880, 1090),
+P = {"vid1": dict(code="DECWK2-VID1-DOC", cap="karaoke", cap_y=1490, cap_size=83, band=(880, 1090),
                   still="gen/stills/S2_green_1080.jpg", plate="gen/stills/S_plate.png", head=372, chin=1056, fcx=564,
-                  geo={"corner": (0.40, 905, 1650), "big": (0.56, 880, 1560), "full": (1.0, None, 140)}),
-     "vid2": dict(code="DECWK2-VID2-DOC", cap="title", cap_y=1508, cap_size=60, band=(865, 1125),
+                  geo={"corner": (0.52, 860, 1290), "big": (0.60, 840, 1290), "full": (1.0, None, 250)}),
+     "vid2": dict(code="DECWK2-VID2-DOC", cap="title", cap_y=1500, cap_size=83, band=(865, 1125),
                   still="gen/stills/M3_green_1080.jpg", plate="gen/stills/M_plate3.png", head=456, chin=948, fcx=528,
-                  geo={"corner": (0.50, 200, 1418), "big": (0.64, 255, 1418), "full": (1.0, None, 60)})}[k]
+                  geo={"corner": (0.55, 230, 1330), "big": (0.62, 260, 1330), "full": (1.0, None, 90)})}[k]
+# Geometry (user 2026-12-22, "the AI doctor avatar will get cut off from the aspect ratio of Meta"; winners COM423/COM483):
+# (scale, face-centre x, chin y). Face centre at 61-63 % of the height like COM423 (0.62) and COM483 (0.65), face about 2-3 %
+# of the frame, head and shoulders inside Meta's 4:5 crop (y 285-1635); captions on the chest below the chin; the cut-out's
+# bottom edge, when it ends above the frame, fades out below y 1635 (outside 4:5, under the Reels UI).
 RED, BLACK, YEL = (226, 0, 26), (17, 17, 17), (255, 229, 0)
 def cond(size, w=750):
     f = ImageFont.truetype(f"{LF}/InterTight.ttf", size)
@@ -47,15 +51,24 @@ def cap_layer(ci, act):
     c = CH[ci]; L = Image.new("RGBA", (OW, 320), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
     toks = [w["w"] for w in c["words"]]
     if P["cap"] == "karaoke":
-        sp = textw(F_KAR, " "); tw = sum(textw(F_KAR, t) for t in toks) + sp * (len(toks) - 1); x = (OW - tw) / 2; y = 160 - P["cap_size"] * 0.62
+        F = F_KAR; sp = textw(F, " "); tw = sum(textw(F, t) for t in toks) + sp * (len(toks) - 1)
+        if tw > 1000: F = ImageFont.truetype(f"{LF}/Poppins-BoldItalic.ttf", int(P["cap_size"] * 1000 / tw)); sp = textw(F, " "); tw = sum(textw(F, t) for t in toks) + sp * (len(toks) - 1)
+        x = (OW - tw) / 2; y = 160 - F.size * 0.62
         for j, t in enumerate(toks):
-            d.text((x, y), t, font=F_KAR, fill=YEL if j == act else (255, 255, 255), stroke_width=3, stroke_fill=BLACK); x += textw(F_KAR, t) + sp
+            d.text((x, y), t, font=F, fill=YEL if j == act else (255, 255, 255), stroke_width=4, stroke_fill=BLACK); x += textw(F, t) + sp
     else:
         lines = c.get("lines") or wrap2(toks)
-        if any(textw(F_TIT, ln) > 960 for ln in lines): lines = wrap2(toks)
+        if any(textw(F_TIT, ln) > 980 for ln in lines):
+            lines, cur = [], []
+            for t in toks:
+                if cur and textw(F_TIT, " ".join(cur + [t])) > 980: lines.append(" ".join(cur)); cur = []
+                cur.append(t)
+            lines.append(" ".join(cur))
         lh = int(P["cap_size"] * 1.0); y = 160 - lh * len(lines) / 2
+        lift = max(0, P["cap_y"] + lh * len(lines) / 2 - 1620)          # the block ends inside Meta's 4:5 (y <= 1635)
+        y -= lift
         for ln in lines:
-            d.text(((OW - textw(F_TIT, ln)) / 2, y), ln, font=F_TIT, fill=(255, 255, 255), stroke_width=3, stroke_fill=BLACK); y += lh
+            d.text(((OW - textw(F_TIT, ln)) / 2, y), ln, font=F_TIT, fill=(255, 255, 255), stroke_width=4, stroke_fill=BLACK); y += lh
     L = shadowed(L); CACHE[key] = (np.asarray(L, np.float32), P["cap_y"] - 160); return CACHE[key]
 # ---------- hook banner, pills, sticker: the original's design, its English words, at 1080 ----------
 def parts(s, red):
@@ -86,28 +99,45 @@ def like_orig(eng, sp, fit_text, fit_ink_w, padx=20, radius=12, font_w=750):
         for t, col in parts_:
             for ch_ in t: d.text((x, ty), ch_, font=f, fill=col); x += f.getlength(ch_) + (0 if ch_ == " " else TRK * f.size)
     return np.asarray(L, np.float32), top
+def stack(lines, size, cover, padx=24, gap=0, font_w=750):
+    """bigger graphic text (user 2026-12-22: "make the text size a bit bigger"): one white rounded box per line at `size` px (shrunk
+    only if a line passes 1000 px), stacked from the top of the original's box `cover` (x0,y0,x1,y1 at 720); a row that overlaps the
+    original box is at least as wide as it and the stack at least as tall, so no burned-in English shows around the new boxes"""
+    TRK = -0.035
+    tw_ = lambda f_, t: sum(f_.getlength(ch) + (0 if ch == " " else TRK * f_.size) for ch in t) - TRK * f_.size
+    while max(tw_(cond(size, font_w), "".join(t for t, _ in ln)) for ln in lines) + 2 * padx > 1056: size -= 1
+    f = cond(size, font_w); cap = f.getbbox("H"); ch = cap[3] - cap[1]
+    X0, Y0, X1, Y1 = [v * S for v in cover]; bh = int(ch * 1.95); tot = bh * len(lines)
+    if tot < Y1 - Y0: bh = int((Y1 - Y0 + len(lines) - 1) // len(lines)); tot = bh * len(lines)
+    top = int(Y0); L = Image.new("RGBA", (OW, tot + 4), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    for i, ln in enumerate(lines):
+        tw = tw_(f, "".join(t for t, _ in ln)); bw = tw + 2 * padx; y0 = i * bh
+        bx0, bx1 = (OW - bw) / 2, (OW + bw) / 2
+        if top + y0 < Y1 and top + y0 + bh > Y0: bx0, bx1 = min(bx0, X0 - 2), max(bx1, X1 + 2)
+        d.rounded_rectangle([bx0, y0, bx1, y0 + bh - gap], radius=14, fill=(255, 255, 255, 255))
+        x = (OW - tw) / 2; ty = y0 + (bh - gap) / 2 - ch / 2 - cap[1]
+        for t, col in ln:
+            for c_ in t: d.text((x, ty), c_, font=f, fill=col); x += f.getlength(c_) + (0 if c_ == " " else TRK * f.size)
+    print("graphic", "/".join("".join(t for t, _ in ln) for ln in lines), "size", size)
+    return np.asarray(L, np.float32), top
 GFX = []
 if k == "vid1":
     hb = GB["hook"][0]
-    GFX.append((hb["f0"], hb["f1"], *like_orig([[43, 204, 677, 261], [134, 261, 589, 318]],
-        [parts("STANDING ALL DAY IN A BIGGER", ["BIGGER"]), parts("BODY, ACHING BY 5PM", ["BODY,"])], "STANDING ALL DAY IN A BIGGER", 597)))
+    GFX.append((hb["f0"], hb["f1"], *stack([[("STANDING ALL DAY IN A", BLACK)], [("BIGGER BODY,", RED), (" ACHING BY 5PM", BLACK)]], 78, [43, 204, 677, 318])))
     st = GB["sticker"][0]
-    GFX.append((st["f0"], st["f1"], *like_orig([[48, 184, 672, 249], [221, 249, 492, 300]],
-        [parts("60% OFF · 30-DAY MONEY-BACK", ["60% OFF"]), parts("GUARANTEE", [])], "60% OFF · 30-DAY MONEY-BACK", 586)))
+    GFX.append((st["f0"], st["f1"], *stack([[("60% OFF", RED), (" · 30-DAY", BLACK)], [("MONEY-BACK GUARANTEE", BLACK)]], 78, [48, 184, 672, 300])))
     PILLS = [("#5 · ", "New Balance · ", "3.8/10"), ("#4 · ", "Brooks Ghost · ", "4.6/10"), ("#3 · ", "On Cloud · ", "5.9/10"),
              ("#2 · ", "Hoka Bondi · ", "6.7/10"), ("#1 · ", "ComfortWear · ", "9.1/10")]
     pills = [p for p in GB["pill"] if p["mid_boxes"][0][0] > 50]
-    for p, (a, b, c) in zip(pills, PILLS):
+    for p, (a_, b_, c_) in zip(pills, PILLS):
         mbs = p["mid_boxes"]; mb = [min(x[0] for x in mbs), min(x[1] for x in mbs), max(x[2] for x in mbs), max(x[3] for x in mbs)]
-        GFX.append((p["f0"], p["f1"], *like_orig([[mb[0] - 2, mb[1] - 2, mb[2] + 2, mb[3] + 3]], [[(a, RED), (b, BLACK), (c, RED)]], "#5 · N*w B*lance · 3.8/10", 482, radius=14)))
+        L, top = stack([[(a_, RED), (b_, BLACK), (c_, RED)]], 76, [mb[0] - 2, mb[1] - 2, mb[2] + 2, mb[3] + 3])
+        GFX.append((p["f0"], p["f1"], L, int(top - max(0, (L.shape[0] - (mb[3] - mb[1] + 5) * S)) // 2)))   # centred on the old pill
 else:
     hb = GB["hook"][0]
-    GFX.append((hb["f0"], hb["f1"], *like_orig([[90, 195, 665, 241], [84, 241, 665, 288], [103, 288, 637, 334]],
-        [parts("A HEAVIER WOMAN ON HER", ["HEAVIER WOMAN ON HER"]), parts("FEET ALL DAY, IN SNEAKERS", ["FEET ALL DAY,"]), parts("MADE FOR SOMEONE ELSE", [])],
-        "FEET ALL DAY, IN SNEAKERS", 559)))
+    GFX.append((hb["f0"], hb["f1"], *stack([[("A ", BLACK), ("HEAVIER WOMAN ON HER", RED)], [("FEET ALL DAY,", RED), (" IN SNEAKERS", BLACK)], [("MADE FOR SOMEONE ELSE", BLACK)]], 78, [84, 195, 665, 334])))
     for st in GB["sticker"]:
-        GFX.append((st["f0"], st["f1"], *like_orig([[39, 198, 674, 259], [234, 259, 486, 298]],
-            [parts("60% OFF · 30-DAY MONEY-BACK", ["30-DAY MONEY-BACK"]), parts("GUARANTEE", [])], "60% OFF · 30-DAY MONEY-BACK", 586)))
+        GFX.append((st["f0"], st["f1"], *stack([[("60% OFF · ", BLACK), ("30-DAY", RED)], [("MONEY-BACK", RED), (" GUARANTEE", BLACK)]], 78, [39, 198, 674, 298])))
 def comp(img, a, y):
     h = a.shape[0]; y0, y1 = max(0, y), min(OH, y + h); a = a[y0 - y:y1 - y]
     al = a[..., 3:4] / 255.0; img[y0:y1] = (img[y0:y1] * (1 - al) + a[..., :3] * al).astype(np.uint8)
@@ -155,8 +185,10 @@ def place(img, fr, st):
     if st == "full":
         rgb, a = key(fr); img[:] = plate
         dy = cy; src = slice(0, OH - dy); img[dy:] = (img[dy:] * (1 - a[src]) + rgb[src] * a[src]).astype(np.uint8); return
-    f_ = max(f_, (OH - cy) / (OH - P["chin"]))                       # the cut-out's bottom edge always below the frame
     sm = cv2.resize(fr, (int(OW * f_), int(OH * f_)), interpolation=cv2.INTER_AREA); rgb, a = key(sm)
+    yb = int(cy - P["chin"] * f_) + sm.shape[0]                       # the cut-out's bottom edge on the frame
+    if yb < OH:                                                       # ends above the frame bottom: fade its last 120 px (all below 1635)
+        n = min(120, sm.shape[0]); a[-n:] *= np.linspace(1, 0, n, dtype=np.float32)[:, None, None]
     x0 = int(cx - P["fcx"] * f_); y0 = int(cy - P["chin"] * f_)
     h, w = sm.shape[:2]; X0, Y0, X1, Y1 = max(0, x0), max(0, y0), min(OW, x0 + w), min(OH, y0 + h)
     a = a[Y0 - y0:Y1 - y0, X0 - x0:X1 - x0]; rgb = rgb[Y0 - y0:Y1 - y0, X0 - x0:X1 - x0]
