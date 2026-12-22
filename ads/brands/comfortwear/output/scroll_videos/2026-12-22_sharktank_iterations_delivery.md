@@ -24,3 +24,4 @@ Music: the bed from the live LF35VC video (`scripts/2026-12-22_sharktank_iter_mu
 
 - Brief: `longform/stefanbrain/briefs/2026-12-22_sharktank_es.md`; copy: `scripts/2026-12-22_sharktank_es.json`; spec: `scripts/2026-12-22_sharktank_es_spec.json`.
 - `scroll_video.py`: Latina voices Gabriela, Ximena, Liza, LauraD (library IDs, TTS-tested) and a spec field `el_language` (ElevenLabs language_code).
+| LF35VH | Same Spanish script + ElevenLabs "Liza" (Samir's pick), 2,250 credits over a one-time raised cap (Samir: "go over the cap today", 6,474/7,000), 5:03 | https://drive.google.com/file/d/1e8vv0i8HFB9evuB3Hpzc6elyR5Bsdq_2/view | same card |
