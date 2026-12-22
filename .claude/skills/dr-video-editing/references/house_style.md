@@ -152,7 +152,8 @@ One accent per section change, nowhere else; never two in a row:
 - Submit every lip-sync job in the first 10-15 minutes, before sourcing, and keep a still fallback for each span from the start.
 - The Kie balance is shared with other editors (COM555 saw 899 fall to 28 in three hours): count your spend from each job's `creditsConsumed` in `_log.json`, not from the balance difference.
 
-- On 2026-12-18 volcengine passed after one retry (COM498 `gen/lip/retry.sh`, COM572): try a busy-retry loop before falling back to kling.
+- On 2026-12-18 volcengine passed after one retry (COM498 `gen/lip/retry.sh`, COM572): try a busy-retry loop before falling back to kling. This applies to re-mouthing a real person's take only.
+- **Never volcengine lip-sync (lite) for an on-camera AI presenter** (user on COM572 v1, 2026-12-21: "The AI avatar doctor looks really fake, not smooth"): its output is 25 fps at ~2.2 Mbps against 30 fps, 6-7 Mbps neighbours, so the avatar stutters and goes soft; AI presenters are generated with `kling/ai-avatar-pro` from their keyframes. Any volcengine clip used on a real take is resampled to 30 fps on read (`fps=30`, COM578). ffprobe every lip-sync clip before cutting: 30 fps and a bitrate near its neighbours, or it does not go in.
 - Run Whisper medium on every TTS take before any lip-sync and compare numbers and prices word by word: eleven_v3 read "$165" as "ciento cinco" and Whisper small missed it (COM563).
 - A waiter loop that `pgrep -f`s a string contained in its own command line never exits (COM572, COM563): run the chain directly or wait on a PID.
 
