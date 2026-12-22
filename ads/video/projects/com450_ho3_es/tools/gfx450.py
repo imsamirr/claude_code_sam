@@ -180,11 +180,18 @@ class EndCard:
             r_ = cv2.matchTemplate(strip, t2, cv2.TM_CCOEFF_NORMED); _, v_, _, l_ = cv2.minMaxLoc(r_)
             if v_ > mv: mv, sc_, ml = v_, sc, l_
         return mv, sc_, ml[0] * 2, ml[1] * 2 + sy0
+    def extend_back(self):
+        """the first frames of the slide-in have too few features: carry each track back 1 frame at its first velocity"""
+        for name, T in self.intro.items():
+            ks = sorted(T)
+            if len(ks) < 2: continue
+            a, b = np.float32(T[ks[0]]), np.float32(T[ks[1]])
+            for n in range(1, 2): T[ks[0] - n] = (a + (a - b) * n).tolist()
     def track_intro(self, cap):
         """the seal and the stamp slide in sideways (6176-6195) while the card fades in from white: per frame, SIFT features of the
         settled element matched in the frame (RANSAC, similarity) give the shift; kept when >= 40 inliers"""
         cp = "ho3/build/endcard_intro.json"
-        if os.path.exists(cp): self.intro = {k: {int(f): v for f, v in d.items()} for k, d in json.load(open(cp)).items()}; return
+        if os.path.exists(cp): self.intro = {k: {int(f): v for f, v in d.items()} for k, d in json.load(open(cp)).items()}; self.extend_back(); return
         sift = cv2.SIFT_create(); bf = cv2.BFMatcher(); ref = self.ref_gray.astype(np.uint8); self.intro = {"seal": {}, "stamp": {}}
         K = {}
         for name, (x0, y0, x1, y1) in self.boxes:
@@ -199,7 +206,7 @@ class EndCard:
                 if len(ms) < 10: continue
                 A, inl = cv2.estimateAffinePartial2D(np.float32([kr[q.queryIdx].pt for q in ms]), np.float32([kf[q.trainIdx].pt for q in ms]), method=cv2.RANSAC, ransacReprojThreshold=4)
                 if A is not None and int(inl.sum()) >= 40: self.intro[name][i] = A.tolist()
-        json.dump(self.intro, open(cp, "w"))
+        json.dump(self.intro, open(cp, "w")); self.extend_back()
     # ---- ribbon ----
     def ribbon_mask(self, f8):
         red = (f8[..., 2] > 150) & (f8[..., 1] < 80) & (f8[..., 0] < 80)
@@ -231,7 +238,11 @@ class EndCard:
         # scroll offset of the English words against the reference frame (1-D correlation along the ribbon)
         p = self.profile(white); r = self.ref_profile
         cc = np.correlate(p - p.mean(), r - r.mean(), "full"); off = int(np.argmax(cc)) - (len(r) - 1)
-        out = inpaint(frame.astype(np.float32), cv2.dilate(white.astype(np.uint8), np.ones((5, 5), np.uint8)), 4)
+        # the English letters' white fill AND their dark drop shadow: every non-red pixel inside the ribbon (eroded, so its edges stay)
+        f8r = frame.astype(np.int16); redpix = (f8r[..., 2] > 120) & (f8r[..., 2] - f8r[..., 1] > 60)
+        inner = cv2.erode(rb.astype(np.uint8), np.ones((9, 9), np.uint8)).astype(bool)
+        lm = (white | (inner & ~redpix)).astype(np.uint8)
+        out = inpaint(frame.astype(np.float32), cv2.dilate(lm, np.ones((5, 5), np.uint8)), 4)
         # Spanish words along the line, same spacing rhythm, phase follows the English words
         W, H = frame.shape[1], frame.shape[0]; fw = self.word_font; word = "OFERTA"; gap = tw(fw, "  ")
         per = tw(fw, word) + gap; L = Image.new("RGBA", (W + 800, 260), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
