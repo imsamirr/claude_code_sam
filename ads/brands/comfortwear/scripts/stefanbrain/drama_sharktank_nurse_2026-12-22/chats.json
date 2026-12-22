@@ -14,10 +14,12 @@
   "url": "https://stefanbrain.com/video-harness/0157e5d5-cb77-4387-aad3-54e4a3c5bd4b",
   "script_upload": "upload_287391f63f0c435cb182682233e788a1",
   "started": "2026-12-22",
-  "minutes_limit": 5
+  "minutes_limit": 5,
+  "script_upload_v3": "upload_2bb7eeb32395490996e53a4982b8f008"
  },
  "drive_folder": "https://drive.google.com/drive/folders/1rs69aLwstz_Darahm19GV_R20gz9UOW2",
  "board_card": "https://app.notion.com/p/43e23caff444814594b0c898db96eb3c",
  "board_task": "COM624_Laughed Off the Pitch Stage_Ortho_ER nurse founder_Christmas Sale_LFAds_Iteration_Nurse_Claude_Samir",
- "board_stage": "In Progress"
+ "board_stage": "In Progress",
+ "run_r3_conversational": "run_b54115cdd8184deda994c7350072fca0"
 }
