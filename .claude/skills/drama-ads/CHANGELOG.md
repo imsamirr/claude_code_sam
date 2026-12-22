@@ -39,3 +39,9 @@ Study `ads/video/research/drama/DRAMA_ADS_STUDY_2026-12-19.md` (all seven watche
 ## 2026-12-07, weekly update
 - references/examples.md: Orthora's young-nurse drama (photoreal, spoken dialogue, 6:26) watched from 1 fps sheets: the first footwear ad in this format; Oobend's twins story as a narrated contrast; Nurse Babes skit not watched (Atria 429). Search advice now starts from Orthora's advertiser scope.
 - No rule changes: none of our drama ads ran in the week and no drama notes came in.
+
+## 2026-12-22: model and quality study (user: "what model is best? Check StefanBrain and then Kie")
+- SKILL.md Production: new "Native-dialogue route" (one clip per line from a keyframe; Veo 3.1 Lite on Kie as default, Seedance 2.6 Flash for shots over 8 s; voice consistency still to be tested; clip gate tools).
+- beat_map.md Variants: "The product is the inciting object" (ad 8), "One set and a bystander who asks" (ad 9).
+- examples.md: ads 8 and 9 added; m1672887394425637 removed from "Not yet watched".
+- Study: `ads/video/research/drama/DRAMA_MODELS_STUDY_2026-12-22.md`.
