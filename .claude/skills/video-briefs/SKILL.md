@@ -595,6 +595,25 @@ Director format.
   - Before delivering, review every hook final with frames on both sides of the splice. A jump in
     place, time or action means it goes back to Video Director.
 
+**Samir's review of COM624 V2 (2026-12-22): four rules the VD section was missing**
+- **Voice delivery.** Samir: "The voiceover towards the end of the COM624 sounds robotic." The checklist under
+  "Reviewing the final" covered words, captions, colorways and cuts, but never the voice. Listen to the whole
+  final, above all the long direct-to-camera close, and send any flat or robotic read back to the Director for
+  a warm, natural re-voice before delivering. Say "natural conversational delivery" in the director_start
+  prompt.
+- **Prices as numerals.** Samir: "make sure the prices are in numeric on the text rather than words. Like $160
+  instead of hundred sixty." StefanBrain spells prices out ("hundred-sixty-five-dollar") and the captions copy
+  the script. Ask StefanBrain for numerals in every script ($165, 60%), and tell the Director that captions
+  show prices as numerals.
+- **Dialogue that sounds like people talking.** Samir: "make the dialogue sound like a proper conversation, not
+  a technical one." Section 4's drama rules checked the story, not the lines. The mechanism scene (slicing the
+  shoe, the build) came out as a spec sheet. Before accepting a drama script, read the dialogue aloud: every
+  line must be something that character would say to the person in front of her, with reactions. Send
+  spec-sheet lines back to StefanBrain.
+- **White captions.** Samir: "Instead of yellow color for the text, can we do white?" The clean_pop style
+  highlights words in yellow. Ask the Director for plain white captions, no yellow highlight, in every
+  director_start prompt and every re-render.
+
 **Minutes**
 - A 5–6 minute drama has used about 2 Video Minutes, and a fix pass about 1.3–1.6.
 - `account_status` doesn't show the Video Minutes balance, so give estimates and say they're estimates.
