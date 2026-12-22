@@ -1,0 +1,64 @@
+# COM626 song-structure reference (competitor): ReliveX, StefanBrain Swipes ad da10f539-b189-4ea0-89e1-482d757c4eb5
+# (Meta Ad Library id 1112822098133978), 3:49 (228.8s), live, started 2026-10-10, 73 days running, 5 ads share the creative.
+# Swipes labels: format "Song Ad". Swipes read: "Story ad: a man's back arthritis resists pills and shots until a pharmacist blames a
+# switched-off spinal muscle that two pads wake; 90-day refund." Headline: "The muscle arthritis switches off, and how ReliveX reaches it".
+# Transcript and beat tags exactly as stored in Swipes (timestamps in seconds). Not watched or heard by us.
+
+[0.2] (Hook) The hallway photos watched him pass, a quicker man behind the glass.
+[7.3] (Hook) He used to dance, he used to roam, now he knew every chair at home.
+[14.8] (Story) He did the physio, worked at it hard, he wore the brace, he played his part.
+[21.9] (Problem) He took the pills the doctor said, his back just wouldn't do its His wife took down the lead.
+[32.0] (Story) The dog was at the door.
+[33.8] (Story) She looked at him.
+[34.7] (Story) He shook his head.
+[35.5] (Story) She took the dog.
+[36.5] (Story) He took the chair.
+[37.3] (Problem) The belt, the tape, the creams, the pills, the brace with all the metal stays.
+[40.9] (Problem) He tried them once.
+[41.8] (Problem) He tried them twice.
+[42.8] (Problem) The back, the back, the back still hurt.
+[45.0] (Story) His brother stopped by.
+[46.5] (Problem) Same age, same back.
+[48.5] (Problem) It's the years.
+[49.3] (Problem) It's the joints.
+[50.3] (Problem) It's what they do.
+[52.0] (Problem) We're not the men we were, John.
+[54.9] (Problem) There's nothing more that can be done.
+[57.2] (Problem) And For 2 years he tried the rest.
+[62.6] (Problem) The heat wrap strapped across his back.
+[66.1] (Problem) The shot the doctor put in his spine.
+[68.8] (Problem) A few weeks quieter than the same old pain.
+[74.4] (Story) And then one day he went for his pills.
+[77.5] (Story) The pharmacist saw him wince at the counter.
+[81.3] (Story) She stopped him, sat him down, looked at his back.
+[84.9] (Story) She pressed one spot beside his spine.
+[88.8] (Reveal) She looked up.
+[89.5] (Reveal) It's not the bone, John.
+[92.6] (Reveal) It's the muscle that's gone quiet.
+[96.5] (Reveal) Deep along his spine, a muscle wrapped around each worn-out bone.
+[99.8] (Reveal) It held those joints from ever grinding.
+[101.8] (Reveal) Every hour he'd ever known, not just age, not just arthritis, not the bones alone.
+[106.4] (Reveal) The muscle, after years of pain, it had switched off.
+[109.3] (Reveal) And with nothing holding steady, those joints took every step he took, every pound of him raw.
+[118.2] (Problem) No brace could reach it, no pill could wake it, no shot could switch it back on.
+[124.2] (Problem) For 2 years he treated the joints while the one muscle holding them stayed off.
+[144.3] (Reveal) The morning he sat in the same chair He lifted his shirt, pressed 2 pads on, one each side of his spine, right on the muscle.
+[154.7] (Reveal) So small, so light.
+[157.5] (Reveal) He tried much bigger things.
+[161.7] (Reveal) 15 quiet minutes lying down, a gentle squeeze deep in his back.
+[169.0] (Reveal) The signal his brain had stopped sending, the pads just sent instead.
+[176.5] (Proof) A few days and he took the stairs.
+[179.0] (Proof) The first one, then the second, then the third.
+[181.3] (Proof) He never touched the rail.
+[182.8] (Proof) That weekend he took down the lead.
+[185.2] (Proof) The dog nearly pulled him over.
+[187.4] (Proof) 2 weeks in, he was back kneeling in the garden.
+[190.7] (Proof) 3 weeks in, he walked the grandson to the park.
+[194.6] (Proof) Neither of them stopped once.
+[197.9] (Story) That evening, she looked at him from the doorway.
+[201.3] (Story) There you are, she said.
+[203.8] (Story) It had been 2 years since she'd said that.
+[207.8] (Reveal) He just needed to wake the muscle.
+[211.3] (Reveal) That held his spine all along.
+[214.6] (Offer) 2 small pads, 15 minutes, one each side of the spine, 90 days.
+[221.1] (Offer) If it doesn't help, send it back.
