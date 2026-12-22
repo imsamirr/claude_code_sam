@@ -1,0 +1,586 @@
+{
+ "week": "2026-W52-refs8",
+ "notes": "User 2026-12-21: user-sent inspiration set 8, HSA/FSA angle (bad/good news, nurse motion, type lineup, FSA seated, dark court, whiteboard, don't waste FSA). Copy by StefanBrain.",
+ "concepts": [
+  {
+   "id": "R52D_P1",
+   "group": "net_new",
+   "persona": "active_retiree",
+   "persona_sb": "Persona 9: Active Retiree 65+ with an FSA",
+   "angle": "doctor",
+   "colorway": "purple",
+   "benchmark": "r52d_ref_bad_good_news",
+   "format_ref": true,
+   "funnel": "offer",
+   "format": "bad_good_news",
+   "based_on": "User-sent inspiration r52d_ref_bad_good_news (2026-12-21) + angle 'doctor'",
+   "reference_blocks": [
+    "block 1: 'BAD NEWS' style label (max 10 characters)",
+    "block 2: the bad-news line (max 45 characters; must stay true: say MANY FSA plans, never HSA)",
+    "block 3: 'GOOD NEWS' style label",
+    "block 4: 2 good-news lines (max 80 characters total)"
+   ],
+   "dr_brief": "Bad news = many FSA plans don't let unspent dollars roll over / many FSA plans expire Dec 31 (never say HSA expires). Good news = the Ortho Stretch Cushion Shoe is HSA/FSA eligible, and the Holiday Sale is 60% off ($59.95).",
+   "on_image_text": [
+    [
+     "BAD NEWS"
+    ],
+    [
+     "Many FSA dollars don't roll over."
+    ],
+    [
+     "GOOD NEWS"
+    ],
+    [
+     "Ortho Stretch Cushion Shoe: HSA/FSA eligible.",
+     "Holiday Sale: 60% off ($59.95)."
+    ]
+   ],
+   "headline": "BAD NEWS / GOOD NEWS",
+   "primary_text": "Many FSA plans don't let unspent dollars roll over after Dec 31. Before that balance disappears, put it toward something you'll actually wear every morning. The doctor-recommended Comfort Wear Ortho Stretch Cushion Shoe is HSA/FSA eligible (up to 30% savings if eligible). Built with a cushioned heel, firm arch support, a roomy toe box, and a stretch-knit upper with no-tie toggle laces. During our Holiday Sale, it's 60% off sitewide at $59.95 with free gifts, free shipping, and a full 30-day money-back guarantee. Use code LEAKED10 at checkout for an extra 10% off.",
+   "fb_headline": "Doctor-Recommended + HSA/FSA",
+   "fb_description": "60% Off + 30-Day Guarantee",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_a8f6285a5cf846df8fdda6f98f1f1854",
+   "prompt": "Recreate the reference ad's layout closely: a soft sky gradient background (pale blue at the top fading to warm cream at the bottom). Top ~45%, centred: heavy deep-navy uppercase label \"BAD NEWS\"; under it a regular deep-navy line \"Many FSA dollars don't roll over.\"; then heavy deep-navy uppercase label \"GOOD NEWS\" the same size as the first label; under it two regular deep-navy lines \"Ortho Stretch Cushion Shoe: HSA/FSA eligible.\" / \"Holiday Sale: 60% off ($59.95).\". Bottom ~50%: four Comfort Wear Ortho Stretch Cushion Shoes in the purple colorway floating at playful angles (three-quarter and side views, each about 28% of the width, not overlapping text), with two plain kraft-brown shipping boxes with no printing floating between them, soft shadows, clean product photography. Every Comfort Wear shoe is EXACTLY the knit shoe from the product reference in the named colorway: slim sock-knit upper, bungee no-tie laces with a toggle, cushioned rocker sole, true proportions, sharp and large. Every line of a headline is the same size, weight and color. Very large readable text for women over 60 (the smallest disclaimer still clearly readable); at least 7% margin from every edge; nothing touches or is cut off at any edge; the right edge is plain background. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge, logo, star rating, price or callout, no brand names on boxes, and never the reference's own words, brand, product, prices or claims. Text is black, deep navy or white only (color only as a fill behind white text). Clean sans like Poppins, never condensed."
+  },
+  {
+   "id": "R52D_P2",
+   "group": "net_new",
+   "persona": "plus_size",
+   "persona_sb": "Plus-size woman on her feet all day with an FSA",
+   "angle": "foam_flat",
+   "colorway": "black_mint",
+   "benchmark": "r52d_ref_bad_good_news",
+   "format_ref": true,
+   "funnel": "offer",
+   "format": "bad_good_news",
+   "based_on": "User-sent inspiration r52d_ref_bad_good_news (2026-12-21) + angle 'foam_flat'",
+   "reference_blocks": [
+    "block 1: 'BAD NEWS' style label (max 10 characters)",
+    "block 2: the bad-news line (max 45 characters; must stay true: say MANY FSA plans, never HSA)",
+    "block 3: 'GOOD NEWS' style label",
+    "block 4: 2 good-news lines (max 80 characters total)"
+   ],
+   "dr_brief": "Same facts as P1; different pain: soft foam sneakers that go flat. HSA/FSA eligible; up to 30% savings if eligible.",
+   "on_image_text": [
+    [
+     "BAD NEWS"
+    ],
+    [
+     "Many FSA plans expire Dec 31."
+    ],
+    [
+     "GOOD NEWS"
+    ],
+    [
+     "Skip soft foam. HSA/FSA eligible.",
+     "Up to 30% savings if eligible ($59.95)."
+    ]
+   ],
+   "headline": "BAD NEWS / GOOD NEWS",
+   "primary_text": "Soft foam sneakers feel plush in the aisle, then squash flat halfway through an eight-hour day on hard floors. When your shoes collapse under you, every step hits harder. If you have an FSA, many plans expire Dec 31. Comfort Wear Ortho Stretch Cushion Shoes are HSA/FSA eligible (up to 30% savings if eligible) and built with firm arch support, a cushioned rocker sole, a cushioned heel, and a roomy toe box. Grab them during the Holiday Sale: 60% off sitewide ($59.95) plus free gifts, free shipping, and a full 30-day money-back guarantee. Use code LEAKED10 for an extra 10% off.",
+   "fb_headline": "Skip Soft Foam. Use FSA Dollars.",
+   "fb_description": "HSA/FSA Eligible - $59.95",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_a8f6285a5cf846df8fdda6f98f1f1854",
+   "prompt": "Recreate the reference ad's layout closely: a soft sky gradient background (pale blue at the top fading to warm cream at the bottom). Top ~45%, centred: heavy deep-navy uppercase label \"BAD NEWS\"; under it a regular deep-navy line \"Many FSA plans expire Dec 31.\"; then heavy deep-navy uppercase label \"GOOD NEWS\" the same size as the first label; under it two regular deep-navy lines \"Skip soft foam. HSA/FSA eligible.\" / \"Up to 30% savings if eligible ($59.95).\". Bottom ~50%: four Comfort Wear Ortho Stretch Cushion Shoes in the black and mint colorway floating at playful angles (three-quarter and side views, each about 28% of the width, not overlapping text), with two plain kraft-brown shipping boxes with no printing floating between them, soft shadows, clean product photography. Every Comfort Wear shoe is EXACTLY the knit shoe from the product reference in the named colorway: slim sock-knit upper, bungee no-tie laces with a toggle, cushioned rocker sole, true proportions, sharp and large. Every line of a headline is the same size, weight and color. Very large readable text for women over 60 (the smallest disclaimer still clearly readable); at least 7% margin from every edge; nothing touches or is cut off at any edge; the right edge is plain background. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge, logo, star rating, price or callout, no brand names on boxes, and never the reference's own words, brand, product, prices or claims. Text is black, deep navy or white only (color only as a fill behind white text). Clean sans like Poppins, never condensed."
+  },
+  {
+   "id": "R52D_Q1",
+   "group": "net_new",
+   "persona": "nurse",
+   "persona_sb": "Persona 1: Hospital Nurse on 12-Hour Shifts",
+   "angle": "shift",
+   "colorway": "black_purple",
+   "benchmark": "r52d_ref_nurse_motion_hsa",
+   "format_ref": true,
+   "funnel": "offer",
+   "format": "motion_hsa",
+   "based_on": "User-sent inspiration r52d_ref_nurse_motion_hsa (2026-12-21) + angle 'shift'",
+   "reference_blocks": [
+    "block 1: huge line (max 18 characters)",
+    "block 2: uppercase subline (max 45 characters)",
+    "block 3: small italic line (max 45 characters)",
+    "block 4: tiny disclaimer (e.g. eligibility may vary)"
+   ],
+   "dr_brief": "Nurse moving fast down a corridor. HSA/FSA eligible; 'up to 30% savings if eligible' (never 'average'); built for 12-hour shifts; disclaimer: eligibility may vary.",
+   "on_image_text": [
+    [
+     "HSA/FSA ELIGIBLE"
+    ],
+    [
+     "BUILT FOR 12-HR SHIFTS · 60% OFF ($59.95)"
+    ],
+    [
+     "Up to 30% savings if eligible"
+    ],
+    [
+     "Eligibility may vary by plan."
+    ]
+   ],
+   "headline": "HSA/FSA ELIGIBLE",
+   "primary_text": "19% of the 18,031 surveyed Comfort Wear customers who shared their job work in nursing and healthcare. Built for long 12-hour shifts on hospital corridors, the Comfort Wear Ortho Stretch Cushion Shoe pairs a slip-resistant grip and firm arch support with a cushioned rocker sole, stretch-knit upper, and no-tie toggle laces for fast mornings. It's HSA/FSA eligible for up to 30% savings if eligible. Right now, our Holiday Sale is 60% off sitewide ($59.95) with free gifts, free shipping, and a full 30-day money-back guarantee. Use code LEAKED10 for an extra 10% off.",
+   "fb_headline": "Built for 12-Hour Hospital Shifts",
+   "fb_description": "HSA/FSA Eligible · 60% Off",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_a8f6285a5cf846df8fdda6f98f1f1854",
+   "prompt": "Recreate the reference ad's layout closely: a real photo of a woman nurse in her 30s in navy scrubs with a stethoscope, running mid-stride down a bright hospital corridor toward the camera, slight motion blur in the background, her shoes are Comfort Wear Ortho Stretch Cushion Shoes in the black and purple colorway, large and sharp in the lower middle of the frame; a light polished floor so the shoes stand out. Bottom ~28%: the photo fades into a dark navy gradient; on it, centred: a huge heavy white uppercase line \"HSA/FSA ELIGIBLE\"; under it a white bold uppercase line \"BUILT FOR 12-HR SHIFTS · 60% OFF ($59.95)\"; under it a white italic line \"Up to 30% savings if eligible\"; under it a small white line \"Eligibility may vary by plan.\". Every Comfort Wear shoe is EXACTLY the knit shoe from the product reference in the named colorway: slim sock-knit upper, bungee no-tie laces with a toggle, cushioned rocker sole, true proportions, sharp and large. Every line of a headline is the same size, weight and color. Very large readable text for women over 60 (the smallest disclaimer still clearly readable); at least 7% margin from every edge; nothing touches or is cut off at any edge; the right edge is plain background. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge, logo, star rating, price or callout, no brand names on boxes, and never the reference's own words, brand, product, prices or claims. Text is black, deep navy or white only (color only as a fill behind white text). Clean sans like Poppins, never condensed."
+  },
+  {
+   "id": "R52D_Q2",
+   "group": "net_new",
+   "persona": "traveler",
+   "persona_sb": "Persona 8: Traveler rushing through an airport",
+   "angle": "europe",
+   "colorway": "grey_pink",
+   "benchmark": "r52d_ref_nurse_motion_hsa",
+   "format_ref": true,
+   "funnel": "offer",
+   "format": "motion_hsa",
+   "based_on": "User-sent inspiration r52d_ref_nurse_motion_hsa (2026-12-21) + angle 'europe'",
+   "reference_blocks": [
+    "block 1: huge line (max 18 characters)",
+    "block 2: uppercase subline (max 45 characters)",
+    "block 3: small italic line (max 45 characters)",
+    "block 4: tiny disclaimer (e.g. eligibility may vary)"
+   ],
+   "dr_brief": "Same HSA/FSA facts, airport/travel scene: use FSA dollars on walking shoes for the trip.",
+   "on_image_text": [
+    [
+     "AIRPORT TO EUROPE"
+    ],
+    [
+     "HSA/FSA ELIGIBLE · HOLIDAY SALE 60% OFF"
+    ],
+    [
+     "Up to 30% savings if eligible · $59.95"
+    ],
+    [
+     "Eligibility may vary by plan."
+    ]
+   ],
+   "headline": "AIRPORT TO EUROPE",
+   "primary_text": "Airport terminals, cobblestone streets, and full sightseeing days leave zero room for stiff shoes or fussy laces. The Comfort Wear Ortho Stretch Cushion Shoe slips on with bungee toggle laces and gives toes space with a stretch-knit upper, roomy toe box, firm arch support, cushioned heel, and cushioned rocker sole. Put FSA dollars to work before many plans expire Dec 31 (HSA/FSA eligible, up to 30% savings if eligible). Holiday Sale: 60% off sitewide ($59.95) with free gifts, free shipping, and a full 30-day money-back guarantee. Code LEAKED10 takes an extra 10% off.",
+   "fb_headline": "Use FSA Dollars on Travel Shoes",
+   "fb_description": "60% Off ($59.95) + Free Gifts",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_a8f6285a5cf846df8fdda6f98f1f1854",
+   "prompt": "Recreate the reference ad's layout closely: a real photo of a woman about 60 in travel clothes pulling a carry-on, striding mid-step through a bright airport terminal with big windows, slight motion blur in the background, her shoes are Comfort Wear Ortho Stretch Cushion Shoes in the grey and pink colorway, large and sharp in the lower middle of the frame; a light polished floor so the shoes stand out. Bottom ~28%: the photo fades into a dark navy gradient; on it, centred: a huge heavy white uppercase line \"AIRPORT TO EUROPE\"; under it a white bold uppercase line \"HSA/FSA ELIGIBLE · HOLIDAY SALE 60% OFF\"; under it a white italic line \"Up to 30% savings if eligible · $59.95\"; under it a small white line \"Eligibility may vary by plan.\". Every Comfort Wear shoe is EXACTLY the knit shoe from the product reference in the named colorway: slim sock-knit upper, bungee no-tie laces with a toggle, cushioned rocker sole, true proportions, sharp and large. Every line of a headline is the same size, weight and color. Very large readable text for women over 60 (the smallest disclaimer still clearly readable); at least 7% margin from every edge; nothing touches or is cut off at any edge; the right edge is plain background. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge, logo, star rating, price or callout, no brand names on boxes, and never the reference's own words, brand, product, prices or claims. Text is black, deep navy or white only (color only as a fill behind white text). Clean sans like Poppins, never condensed."
+  },
+  {
+   "id": "R52D_R1",
+   "group": "net_new",
+   "persona": "nurse",
+   "persona_sb": "Persona 1/2: Nurses by shift",
+   "angle": "shift",
+   "benchmark": "r52d_ref_shift_type_lineup",
+   "format_ref": true,
+   "funnel": "offer",
+   "format": "type_lineup",
+   "based_on": "User-sent inspiration r52d_ref_shift_type_lineup (2026-12-21) + angle 'shift'",
+   "reference_blocks": [
+    "block 1: headline (max 28 characters)",
+    "block 2: small line under it (max 20 characters)",
+    "block 3: for each shoe in the lineup: colour name + a 2-3 word persona label",
+    "block 4: tiny disclaimer"
+   ],
+   "dr_brief": "Lineup of 3 nurse colourways in this order: All Black, Black/White, Black/Purple. Label each with a shift type (e.g. night shift, ER, day shift). HSA/FSA eligible.",
+   "reference_image": "reference/lineup_nurse3.png",
+   "lineup_colorways": [
+    "all_black",
+    "black_white",
+    "black_purple"
+   ],
+   "on_image_text": [
+    [
+     "WHICH SHIFT IS YOURS?"
+    ],
+    [
+     "HSA/FSA + 60% OFF"
+    ],
+    [
+     "All Black: Night Shift Nurse",
+     "Black/White: ER Floor Nurse",
+     "Black/Purple: 12-Hr Day Shift"
+    ],
+    [
+     "HSA/FSA eligibility may vary."
+    ]
+   ],
+   "headline": "WHICH SHIFT IS YOURS?",
+   "primary_text": "Over 500,000 customers wear Comfort Wear, and 19% of our 18,031 job-surveyed buyers work in nursing and healthcare. Whether your dress code calls for All Black on nights, Black/White in the ER, or Black/Purple on a 12-hour day shift, the Ortho Stretch Cushion Shoe is built with a slip-resistant grip, firm arch support, a cushioned rocker sole, a roomy toe box, and no-tie toggle laces. It's HSA/FSA eligible (up to 30% savings if eligible). Holiday Sale: 60% off sitewide ($59.95) with free gifts, free shipping, and a full 30-day money-back guarantee. Enter code LEAKED10 for an extra 10% off.",
+   "fb_headline": "3 Nurse Colorways. 60% Off ($59.95).",
+   "fb_description": "HSA/FSA Eligible · Free Gifts",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_a8f6285a5cf846df8fdda6f98f1f1854",
+   "prompt": "Recreate the reference ad's layout closely: a flat warm off-white background. Top centre: a heavy black headline \"WHICH SHIFT IS YOURS?\"; under it a regular black line \"HSA/FSA + 60% OFF\". Middle: 3 Comfort Wear Ortho Stretch Cushion Shoes standing in one evenly spaced row, each in three-quarter front view, each about 26% of the width, exactly the 3 colorways shown left to right in the product reference image, in the same order. Under each shoe, centred: shoe 1: the All Black shoe, under it bold black text \"All Black\" and below that regular grey-black text \"Night Shift Nurse\"; shoe 2: the Black/White shoe, under it bold black text \"Black/White\" and below that regular grey-black text \"ER Floor Nurse\"; shoe 3: the Black/Purple shoe, under it bold black text \"Black/Purple\" and below that regular grey-black text \"12-Hr Day Shift\". Bottom centre: a small black line \"HSA/FSA eligibility may vary.\". Every Comfort Wear shoe is EXACTLY the knit shoe from the product reference in the named colorway: slim sock-knit upper, bungee no-tie laces with a toggle, cushioned rocker sole, true proportions, sharp and large. Every line of a headline is the same size, weight and color. Very large readable text for women over 60 (the smallest disclaimer still clearly readable); at least 7% margin from every edge; nothing touches or is cut off at any edge; the right edge is plain background. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge, logo, star rating, price or callout, no brand names on boxes, and never the reference's own words, brand, product, prices or claims. Text is black, deep navy or white only (color only as a fill behind white text). Clean sans like Poppins, never condensed."
+  },
+  {
+   "id": "R52D_R2",
+   "group": "net_new",
+   "persona": "active_retiree",
+   "persona_sb": "Women 60+ by walking style",
+   "angle": "doctor",
+   "benchmark": "r52d_ref_shift_type_lineup",
+   "format_ref": true,
+   "funnel": "offer",
+   "format": "type_lineup",
+   "based_on": "User-sent inspiration r52d_ref_shift_type_lineup (2026-12-21) + angle 'doctor'",
+   "reference_blocks": [
+    "block 1: headline (max 28 characters)",
+    "block 2: small line under it (max 20 characters)",
+    "block 3: for each shoe in the lineup: colour name + a 2-3 word persona label",
+    "block 4: tiny disclaimer"
+   ],
+   "dr_brief": "Lineup of 4 colourways in this order: Navy Blue, Grey/Pink, Purple, Black/Mint. Label each with a walker type (e.g. morning walker, grandkid chaser, traveler, park day). HSA/FSA eligible.",
+   "reference_image": "reference/lineup_retiree4.png",
+   "lineup_colorways": [
+    "navy_blue",
+    "grey_pink",
+    "purple",
+    "black_mint"
+   ],
+   "on_image_text": [
+    [
+     "PICK YOUR WALKING STYLE"
+    ],
+    [
+     "HSA/FSA · $59.95"
+    ],
+    [
+     "Navy Blue: Morning Mile Walker",
+     "Grey/Pink: Grandkid Chaser",
+     "Purple: Weekend Traveler",
+     "Black/Mint: Park Loop Regular"
+    ],
+    [
+     "HSA/FSA eligibility may vary."
+    ]
+   ],
+   "headline": "PICK YOUR WALKING STYLE",
+   "primary_text": "47% of the 7,465 Comfort Wear customers who shared their age are 65+. Whether your day means a morning mile, grandkid duty, weekend travel, or a loop around the park, the doctor-recommended Comfort Wear Ortho Stretch Cushion Shoe comes in four everyday colorways with a cushioned heel, firm arch support, a roomy toe box, and bungee toggle laces you never have to tie. Use HSA/FSA funds for up to 30% savings if eligible (many FSA plans expire Dec 31). Shop the Holiday Sale for 60% off sitewide ($59.95), free gifts, free shipping, and a full 30-day money-back guarantee. Use code LEAKED10 for an extra 10% off.",
+   "fb_headline": "4 Walking Colorways · HSA/FSA Eligible",
+   "fb_description": "Doctor-Recommended · $59.95",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_a8f6285a5cf846df8fdda6f98f1f1854",
+   "prompt": "Recreate the reference ad's layout closely: a flat warm off-white background. Top centre: a heavy black headline \"PICK YOUR WALKING STYLE\"; under it a regular black line \"HSA/FSA · $59.95\". Middle: 4 Comfort Wear Ortho Stretch Cushion Shoes standing in one evenly spaced row, each in three-quarter front view, each about 20% of the width, exactly the 4 colorways shown left to right in the product reference image, in the same order. Under each shoe, centred: shoe 1: the Navy Blue shoe, under it bold black text \"Navy Blue\" and below that regular grey-black text \"Morning Mile Walker\"; shoe 2: the Grey/Pink shoe, under it bold black text \"Grey/Pink\" and below that regular grey-black text \"Grandkid Chaser\"; shoe 3: the Purple shoe, under it bold black text \"Purple\" and below that regular grey-black text \"Weekend Traveler\"; shoe 4: the Black/Mint shoe, under it bold black text \"Black/Mint\" and below that regular grey-black text \"Park Loop Regular\". Bottom centre: a small black line \"HSA/FSA eligibility may vary.\". Every Comfort Wear shoe is EXACTLY the knit shoe from the product reference in the named colorway: slim sock-knit upper, bungee no-tie laces with a toggle, cushioned rocker sole, true proportions, sharp and large. Every line of a headline is the same size, weight and color. Very large readable text for women over 60 (the smallest disclaimer still clearly readable); at least 7% margin from every edge; nothing touches or is cut off at any edge; the right edge is plain background. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge, logo, star rating, price or callout, no brand names on boxes, and never the reference's own words, brand, product, prices or claims. Text is black, deep navy or white only (color only as a fill behind white text). Clean sans like Poppins, never condensed."
+  },
+  {
+   "id": "R52D_S1",
+   "group": "net_new",
+   "persona": "concrete_worker",
+   "persona_sb": "Persona 3: works on her feet all day",
+   "angle": "foam_flat",
+   "colorway": "light_grey",
+   "benchmark": "r52d_ref_fsa_dec31_seated",
+   "format_ref": true,
+   "funnel": "offer",
+   "format": "fsa_seated",
+   "based_on": "User-sent inspiration r52d_ref_fsa_dec31_seated (2026-12-21) + angle 'foam_flat'",
+   "reference_blocks": [
+    "block 1: big 3-4 line headline (max 40 characters)",
+    "block 2: small line under it (max 30 characters; no urgency/scarcity words like 'running out')",
+    "block 3: small savings badge (max 30 characters)"
+   ],
+   "dr_brief": "Use FSA dollars before many plans expire Dec 31; HSA/FSA eligible; badge: up to 30% savings if eligible. No urgency words.",
+   "on_image_text": [
+    [
+     "60% OFF ($59.95)",
+     "DITCH FLAT",
+     "WORK FOAM"
+    ],
+    [
+     "Many FSA plans expire Dec 31"
+    ],
+    [
+     "Up to 30% savings if eligible"
+    ]
+   ],
+   "headline": "60% OFF ($59.95) DITCH FLAT WORK FOAM",
+   "primary_text": "Standing on concrete or tile all day turns soft foam sneakers flat before your shift is even done. Comfort Wear Ortho Stretch Cushion Shoes are built differently: firm arch support, a cushioned rocker sole, a cushioned heel, and a roomy toe box inside a breathable stretch-knit upper with no-tie toggle laces. Many FSA plans expire Dec 31, and these shoes are HSA/FSA eligible for up to 30% savings if eligible. During our Holiday Sale, they're 60% off sitewide ($59.95) with free gifts, free shipping, and a full 30-day money-back guarantee. Use code LEAKED10 for an extra 10% off.",
+   "fb_headline": "All-Day Support · HSA/FSA Eligible",
+   "fb_description": "Holiday Sale: 60% Off ($59.95)",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_a8f6285a5cf846df8fdda6f98f1f1854",
+   "prompt": "Recreate the reference ad's layout closely: a real studio photo, a flat deep warm red studio background and floor. Right half: a woman in her 50s with a dark ponytail in a grey work t-shirt and dark jeans sitting on the floor with knees up and chin resting on her hand, wearing Comfort Wear Ortho Stretch Cushion Shoes in the light grey colorway, both shoes large and sharp at the bottom right, natural skin and fabric texture. Left half from the top (7% margin): a big white sans headline in lines \"60% OFF ($59.95)\" / \"DITCH FLAT\" / \"WORK FOAM\", every line the same size and weight; under it a regular white line \"Many FSA plans expire Dec 31\". Lower left: a small hand-drawn white curved arrow pointing toward the shoes and next to it bold white text \"Up to 30% savings if eligible\" on two lines. Every Comfort Wear shoe is EXACTLY the knit shoe from the product reference in the named colorway: slim sock-knit upper, bungee no-tie laces with a toggle, cushioned rocker sole, true proportions, sharp and large. Every line of a headline is the same size, weight and color. Very large readable text for women over 60 (the smallest disclaimer still clearly readable); at least 7% margin from every edge; nothing touches or is cut off at any edge; the right edge is plain background. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge, logo, star rating, price or callout, no brand names on boxes, and never the reference's own words, brand, product, prices or claims. Text is black, deep navy or white only (color only as a fill behind white text). Clean sans like Poppins, never condensed."
+  },
+  {
+   "id": "R52D_S2",
+   "group": "net_new",
+   "persona": "gift_giver",
+   "persona_sb": "Woman buying for herself and her mom with FSA dollars",
+   "angle": "doctor",
+   "colorway": "navy_blue",
+   "benchmark": "r52d_ref_fsa_dec31_seated",
+   "format_ref": true,
+   "funnel": "offer",
+   "format": "fsa_seated",
+   "based_on": "User-sent inspiration r52d_ref_fsa_dec31_seated (2026-12-21) + angle 'doctor'",
+   "reference_blocks": [
+    "block 1: big 3-4 line headline (max 40 characters)",
+    "block 2: small line under it (max 30 characters; no urgency/scarcity words like 'running out')",
+    "block 3: small savings badge (max 30 characters)"
+   ],
+   "dr_brief": "Same FSA facts; doctor-recommended.",
+   "on_image_text": [
+    [
+     "DOCTOR-RECOMMENDED",
+     "FOR MOM & YOU",
+     "$59.95"
+    ],
+    [
+     "Many FSA plans expire Dec 31"
+    ],
+    [
+     "Up to 30% savings if eligible"
+    ]
+   ],
+   "headline": "DOCTOR-RECOMMENDED FOR MOM & YOU $59.95",
+   "primary_text": "Still have unspent FSA dollars sitting in your account before Dec 31? Many FSA plans don't roll over, which makes the Holiday Sale an easy time to pick up a pair for yourself and a pair for Mom. The doctor-recommended Comfort Wear Ortho Stretch Cushion Shoe is HSA/FSA eligible (up to 30% savings if eligible) and features a cushioned heel, firm arch support, a roomy toe box, and bungee no-tie toggle laces. Get 60% off sitewide ($59.95) with free gifts, free shipping, and a full 30-day money-back guarantee. Use code LEAKED10 at checkout for an extra 10% off.",
+   "fb_headline": "One for You, One for Mom · 60% Off",
+   "fb_description": "HSA/FSA + 30-Day Guarantee",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_a8f6285a5cf846df8fdda6f98f1f1854",
+   "prompt": "Recreate the reference ad's layout closely: a real studio photo, a flat warm sand-beige studio background and floor. Right half: a woman in her 60s with short silver hair in a cream sweater and navy trousers sitting on the floor with knees up and chin resting on her hand, wearing Comfort Wear Ortho Stretch Cushion Shoes in the navy blue colorway, both shoes large and sharp at the bottom right, natural skin and fabric texture. Left half from the top (7% margin): a big deep navy sans headline in lines \"DOCTOR-RECOMMENDED\" / \"FOR MOM & YOU\" / \"$59.95\", every line the same size and weight; under it a regular deep navy line \"Many FSA plans expire Dec 31\". Lower left: a small hand-drawn deep navy curved arrow pointing toward the shoes and next to it bold deep navy text \"Up to 30% savings if eligible\" on two lines. Every Comfort Wear shoe is EXACTLY the knit shoe from the product reference in the named colorway: slim sock-knit upper, bungee no-tie laces with a toggle, cushioned rocker sole, true proportions, sharp and large. Every line of a headline is the same size, weight and color. Very large readable text for women over 60 (the smallest disclaimer still clearly readable); at least 7% margin from every edge; nothing touches or is cut off at any edge; the right edge is plain background. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge, logo, star rating, price or callout, no brand names on boxes, and never the reference's own words, brand, product, prices or claims. Text is black, deep navy or white only (color only as a fill behind white text). Clean sans like Poppins, never condensed."
+  },
+  {
+   "id": "R52D_T1",
+   "group": "net_new",
+   "persona": "active_retiree",
+   "persona_sb": "Persona 10: pickleball / tennis-playing retiree",
+   "angle": "doctor",
+   "colorway": "light_grey",
+   "benchmark": "r52d_ref_hsa_dark_court",
+   "format_ref": true,
+   "funnel": "tof",
+   "format": "hsa_dark_scene",
+   "based_on": "User-sent inspiration r52d_ref_hsa_dark_court (2026-12-21) + angle 'doctor'",
+   "reference_blocks": [
+    "block 1: huge line (max 18 characters)",
+    "block 2: tiny asterisk line (max 30 characters)",
+    "block 3: 3 short lines (max 30 characters each)",
+    "block 4: button (max 14 characters)"
+   ],
+   "dr_brief": "Sporty woman 60+ resting on a dark court. HSA/FSA eligible; 3 short lines about what the shoe does (firm arch support, cushioned rocker sole, roomy toe box). Button soft CTA.",
+   "on_image_text": [
+    [
+     "COURT-DAY SUPPORT"
+    ],
+    [
+     "*HSA/FSA eligible. Plans vary."
+    ],
+    [
+     "Firm arch support",
+     "Cushioned rocker sole",
+     "Roomy toe box"
+    ],
+    [
+     "Learn More"
+    ]
+   ],
+   "headline": "COURT-DAY SUPPORT",
+   "primary_text": "Long mornings on the pickleball or tennis court call for a walking shoe that supports your stride between games without pinching. The doctor-recommended Comfort Wear Ortho Stretch Cushion Shoe combines firm arch support, a cushioned rocker sole, a cushioned heel, and a roomy toe box inside a breathable stretch-knit upper with slip-resistant grip and no-tie toggle laces. It's HSA/FSA eligible (up to 30% savings if eligible), and many FSA plans expire Dec 31. Right now, our Holiday Sale is 60% off sitewide ($59.95) with free gifts, free shipping, and a full 30-day money-back guarantee. Use code LEAKED10 for an extra 10% off.",
+   "fb_headline": "Court-Side Comfort · HSA/FSA Eligible",
+   "fb_description": "30-Day Money-Back Guarantee",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_a8f6285a5cf846df8fdda6f98f1f1854",
+   "prompt": "Recreate the reference ad's layout closely: a real photo of a blue pickleball court seen from above at an angle with a net across the top, a fit woman about 65 in a white sporty skirt and top sitting on the court drinking from a water bottle, a paddle and balls beside her, wearing Comfort Wear Ortho Stretch Cushion Shoes in the light grey colorway (light shoes clearly visible against the court). The upper-left and left-middle area is calm and darker for text. Left side, middle of the frame: a huge heavy white headline \"COURT-DAY SUPPORT\" on one or two lines; under it a small white line \"*HSA/FSA eligible. Plans vary.\"; under it three white lines \"Firm arch support\" / \"Cushioned rocker sole\" / \"Roomy toe box\"; under them a white rounded pill button with deep-navy text \"Learn More\". Every Comfort Wear shoe is EXACTLY the knit shoe from the product reference in the named colorway: slim sock-knit upper, bungee no-tie laces with a toggle, cushioned rocker sole, true proportions, sharp and large. Every line of a headline is the same size, weight and color. Very large readable text for women over 60 (the smallest disclaimer still clearly readable); at least 7% margin from every edge; nothing touches or is cut off at any edge; the right edge is plain background. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge, logo, star rating, price or callout, no brand names on boxes, and never the reference's own words, brand, product, prices or claims. Text is black, deep navy or white only (color only as a fill behind white text). Clean sans like Poppins, never condensed."
+  },
+  {
+   "id": "R52D_T2",
+   "group": "net_new",
+   "persona": "nurse",
+   "persona_sb": "Persona 1: Night-shift nurse",
+   "angle": "shift",
+   "colorway": "black_white",
+   "benchmark": "r52d_ref_hsa_dark_court",
+   "format_ref": true,
+   "funnel": "tof",
+   "format": "hsa_dark_scene",
+   "based_on": "User-sent inspiration r52d_ref_hsa_dark_court (2026-12-21) + angle 'shift'",
+   "reference_blocks": [
+    "block 1: huge line (max 18 characters)",
+    "block 2: tiny asterisk line (max 30 characters)",
+    "block 3: 3 short lines (max 30 characters each)",
+    "block 4: button (max 14 characters)"
+   ],
+   "dr_brief": "Night-shift nurse resting in a dark corridor. HSA/FSA eligible; 3 short lines; soft CTA.",
+   "on_image_text": [
+    [
+     "NIGHT-SHIFT READY"
+    ],
+    [
+     "*HSA/FSA eligible. Plans vary."
+    ],
+    [
+     "Slip-resistant grip",
+     "Firm arch support",
+     "No-tie toggle laces"
+    ],
+    [
+     "See Details"
+    ]
+   ],
+   "headline": "NIGHT-SHIFT READY",
+   "primary_text": "At 3 AM on a 12-hour night shift, the last thing a nurse wants to think about is loose laces or hard hospital floors. Built with a slip-resistant grip, firm arch support, a cushioned heel, a cushioned rocker sole, and a roomy toe box, the Comfort Wear Ortho Stretch Cushion Shoe slips on fast with bungee toggle laces. It's HSA/FSA eligible for up to 30% savings if eligible (and many FSA plans expire Dec 31). Shop the Holiday Sale for 60% off sitewide ($59.95), free gifts, free shipping, and a full 30-day money-back guarantee. Use code LEAKED10 for an extra 10% off.",
+   "fb_headline": "Built for Night-Shift Nurses",
+   "fb_description": "HSA/FSA Eligible · Free Ship",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_a8f6285a5cf846df8fdda6f98f1f1854",
+   "prompt": "Recreate the reference ad's layout closely: a real photo of a quiet hospital corridor at night with warm pools of light on a pale polished floor, a woman nurse in navy scrubs sitting on a bench taking a short break with a coffee cup, wearing Comfort Wear Ortho Stretch Cushion Shoes in the black and white colorway, her shoes on the pale lit floor so they stand out clearly. The upper-left and left-middle area is calm and darker for text. Left side, middle of the frame: a huge heavy white headline \"NIGHT-SHIFT READY\" on one or two lines; under it a small white line \"*HSA/FSA eligible. Plans vary.\"; under it three white lines \"Slip-resistant grip\" / \"Firm arch support\" / \"No-tie toggle laces\"; under them a white rounded pill button with deep-navy text \"See Details\". Every Comfort Wear shoe is EXACTLY the knit shoe from the product reference in the named colorway: slim sock-knit upper, bungee no-tie laces with a toggle, cushioned rocker sole, true proportions, sharp and large. Every line of a headline is the same size, weight and color. Very large readable text for women over 60 (the smallest disclaimer still clearly readable); at least 7% margin from every edge; nothing touches or is cut off at any edge; the right edge is plain background. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge, logo, star rating, price or callout, no brand names on boxes, and never the reference's own words, brand, product, prices or claims. Text is black, deep navy or white only (color only as a fill behind white text). Clean sans like Poppins, never condensed."
+  },
+  {
+   "id": "R52D_U1",
+   "group": "net_new",
+   "persona": "nurse",
+   "persona_sb": "Persona 1: Nurse",
+   "angle": "shift",
+   "colorway": "black_purple",
+   "benchmark": "r52d_ref_whiteboard_hsa",
+   "format_ref": true,
+   "funnel": "offer",
+   "format": "whiteboard_hsa",
+   "based_on": "User-sent inspiration r52d_ref_whiteboard_hsa (2026-12-21) + angle 'shift'",
+   "reference_blocks": [
+    "block 1: whiteboard marker lines, 4-6 short lines (max 90 characters total) written by hand"
+   ],
+   "dr_brief": "Hand-written whiteboard: use HSA/FSA on Comfort Wear; Holiday Sale 60% off ($59.95); up to 30% savings if eligible with HSA/FSA. Do not stack percentages into one number.",
+   "on_image_text": [
+    [
+     "Nurse Pick:",
+     "Comfort Wear",
+     "60% off ($59.95)",
+     "HSA/FSA eligible",
+     "Up to 30% savings if eligible"
+    ]
+   ],
+   "headline": "Nurse Pick: Comfort Wear 60% off ($59.95) HSA/FSA eligible Up to 30% savings if eligible",
+   "primary_text": "Quick reminder for nurses before the year wraps up: many FSA plans expire Dec 31, and you can use HSA/FSA funds on the Comfort Wear Ortho Stretch Cushion Shoe. 19% of 18,031 surveyed Comfort Wear customers who shared their occupation work in nursing and healthcare. The shoe is built with a slip-resistant grip, firm arch support, a cushioned rocker sole, a roomy toe box, and no-tie toggle laces. HSA/FSA eligible for up to 30% savings if eligible. Holiday Sale: 60% off sitewide ($59.95) with free gifts, free shipping, and a full 30-day money-back guarantee. Use code LEAKED10 for an extra 10% off.",
+   "fb_headline": "Nurses: Use HSA/FSA on Comfort Wear",
+   "fb_description": "60% Off ($59.95) + Free Ship",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_a8f6285a5cf846df8fdda6f98f1f1854",
+   "prompt": "Recreate the reference ad's layout closely: a real phone photo of a white dry-erase whiteboard on a wall in a small shop, filling the frame. Written by hand in thick black and deep-navy marker (no other colors), large and neat, centred lines: \"Nurse Pick:\" / \"Comfort Wear\" / \"60% off ($59.95)\" / \"HSA/FSA eligible\" / \"Up to 30% savings if eligible\"; one line underlined by hand. Bottom ~28%: on a light wooden shelf in front of the board, a pair of Comfort Wear Ortho Stretch Cushion Shoes in the black and purple colorway side by side in three-quarter view, large and sharp. Natural indoor light, slight glare on the board, real texture. Every Comfort Wear shoe is EXACTLY the knit shoe from the product reference in the named colorway: slim sock-knit upper, bungee no-tie laces with a toggle, cushioned rocker sole, true proportions, sharp and large. Every line of a headline is the same size, weight and color. Very large readable text for women over 60 (the smallest disclaimer still clearly readable); at least 7% margin from every edge; nothing touches or is cut off at any edge; the right edge is plain background. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge, logo, star rating, price or callout, no brand names on boxes, and never the reference's own words, brand, product, prices or claims. Text is black, deep navy or white only (color only as a fill behind white text). Clean sans like Poppins, never condensed."
+  },
+  {
+   "id": "R52D_U2",
+   "group": "net_new",
+   "persona": "traveler",
+   "persona_sb": "Persona 7: Disney vacationer",
+   "angle": "disney_survey",
+   "colorway": "purple",
+   "benchmark": "r52d_ref_whiteboard_hsa",
+   "format_ref": true,
+   "funnel": "offer",
+   "format": "whiteboard_hsa",
+   "based_on": "User-sent inspiration r52d_ref_whiteboard_hsa (2026-12-21) + angle 'disney_survey'",
+   "reference_blocks": [
+    "block 1: whiteboard marker lines, 4-6 short lines (max 90 characters total) written by hand"
+   ],
+   "dr_brief": "Same whiteboard facts, aimed at park-trip walkers.",
+   "on_image_text": [
+    [
+     "Park Trip:",
+     "Comfort Wear",
+     "60% off ($59.95)",
+     "HSA/FSA eligible",
+     "Up to 30% savings if eligible"
+    ]
+   ],
+   "headline": "Park Trip: Comfort Wear 60% off ($59.95) HSA/FSA eligible Up to 30% savings if eligible",
+   "primary_text": "Planning a theme-park trip means miles of pavement from rope drop to fireworks. Over 500,000 customers have tried the Comfort Wear Ortho Stretch Cushion Shoe. Its stretch-knit upper, roomy toe box, firm arch support, cushioned heel, and cushioned rocker sole keep every step cushioned without tight laces getting in the way. Put unspent FSA dollars to use before many plans expire Dec 31 (HSA/FSA eligible for up to 30% savings if eligible). Holiday Sale: 60% off sitewide ($59.95), free gifts, free shipping, and a full 30-day money-back guarantee. Code LEAKED10 takes an extra 10% off.",
+   "fb_headline": "Park-Day Walking Shoes · 60% Off",
+   "fb_description": "HSA/FSA Eligible · $59.95",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_a8f6285a5cf846df8fdda6f98f1f1854",
+   "prompt": "Recreate the reference ad's layout closely: a real phone photo of a white dry-erase whiteboard on a wall in a small shop, filling the frame. Written by hand in thick black and deep-navy marker (no other colors), large and neat, centred lines: \"Park Trip:\" / \"Comfort Wear\" / \"60% off ($59.95)\" / \"HSA/FSA eligible\" / \"Up to 30% savings if eligible\"; one line underlined by hand. Bottom ~28%: on a light wooden shelf in front of the board, a pair of Comfort Wear Ortho Stretch Cushion Shoes in the purple colorway side by side in three-quarter view, large and sharp. Natural indoor light, slight glare on the board, real texture. Every Comfort Wear shoe is EXACTLY the knit shoe from the product reference in the named colorway: slim sock-knit upper, bungee no-tie laces with a toggle, cushioned rocker sole, true proportions, sharp and large. Every line of a headline is the same size, weight and color. Very large readable text for women over 60 (the smallest disclaimer still clearly readable); at least 7% margin from every edge; nothing touches or is cut off at any edge; the right edge is plain background. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge, logo, star rating, price or callout, no brand names on boxes, and never the reference's own words, brand, product, prices or claims. Text is black, deep navy or white only (color only as a fill behind white text). Clean sans like Poppins, never condensed."
+  },
+  {
+   "id": "R52D_V1",
+   "group": "net_new",
+   "persona": "active_retiree",
+   "persona_sb": "Persona 9: Active Retiree 65+",
+   "angle": "doctor",
+   "colorway": "grey_pink",
+   "benchmark": "r52d_ref_dont_waste_fsa",
+   "format_ref": true,
+   "funnel": "offer",
+   "format": "dont_waste_fsa",
+   "based_on": "User-sent inspiration r52d_ref_dont_waste_fsa (2026-12-21) + angle 'doctor'",
+   "reference_blocks": [
+    "block 1: huge 2-line headline (max 32 characters)",
+    "block 2: bold 2-line fact (max 40 characters; 'many FSA plans expire Dec 31' style, never HSA)",
+    "block 3: black bar text (max 45 characters)",
+    "block 4: tiny disclaimer"
+   ],
+   "dr_brief": "Don't waste FSA dollars; many FSA plans expire Dec 31; Comfort Wear Ortho Stretch is HSA/FSA eligible; doctor-recommended.",
+   "on_image_text": [
+    [
+     "DON'T WASTE YOUR",
+     "FSA DOLLARS"
+    ],
+    [
+     "Many FSA plans",
+     "expire Dec 31"
+    ],
+    [
+     "Doctor-Recommended · HSA/FSA · 60% Off"
+    ],
+    [
+     "HSA/FSA eligibility may vary by plan."
+    ]
+   ],
+   "headline": "DON'T WASTE YOUR FSA DOLLARS",
+   "primary_text": "47% of 7,465 customers who answered our age survey are 65+. If you have an FSA plan, keep in mind many FSA plans expire Dec 31. Put remaining FSA funds toward the doctor-recommended Comfort Wear Ortho Stretch Cushion Shoe, built with a cushioned heel, firm arch support, a roomy toe box, and no-tie bungee toggle laces. It's HSA/FSA eligible (up to 30% savings if eligible). During the Holiday Sale, get 60% off sitewide ($59.95), free gifts, free shipping, and a full 30-day money-back guarantee. Use code LEAKED10 for an extra 10% off.",
+   "fb_headline": "Don't Leave FSA Dollars Behind",
+   "fb_description": "Doctor-Recommended · 60% Off",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_a8f6285a5cf846df8fdda6f98f1f1854",
+   "prompt": "Recreate the reference ad's layout closely: a soft pastel gradient background (pale green, lemon, pink and lavender blending). Top centre: a huge heavy black uppercase headline in two lines \"DON'T WASTE YOUR\" / \"FSA DOLLARS\". Centre: one Comfort Wear Ortho Stretch Cushion Shoe in the grey and pink colorway in three-quarter side view, about 55% of the width, soft shadow, sharp product photo. Below it: a bold black uppercase fact in two centred lines \"Many FSA plans\" / \"expire Dec 31\"; under it a solid black bar with white bold uppercase text \"Doctor-Recommended · HSA/FSA · 60% Off\"; bottom centre a small black line \"HSA/FSA eligibility may vary by plan.\". Every Comfort Wear shoe is EXACTLY the knit shoe from the product reference in the named colorway: slim sock-knit upper, bungee no-tie laces with a toggle, cushioned rocker sole, true proportions, sharp and large. Every line of a headline is the same size, weight and color. Very large readable text for women over 60 (the smallest disclaimer still clearly readable); at least 7% margin from every edge; nothing touches or is cut off at any edge; the right edge is plain background. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge, logo, star rating, price or callout, no brand names on boxes, and never the reference's own words, brand, product, prices or claims. Text is black, deep navy or white only (color only as a fill behind white text). Clean sans like Poppins, never condensed."
+  },
+  {
+   "id": "R52D_V2",
+   "group": "net_new",
+   "persona": "nurse",
+   "persona_sb": "Persona 1: Nurse",
+   "angle": "shift",
+   "colorway": "black_white",
+   "benchmark": "r52d_ref_dont_waste_fsa",
+   "format_ref": true,
+   "funnel": "offer",
+   "format": "dont_waste_fsa",
+   "based_on": "User-sent inspiration r52d_ref_dont_waste_fsa (2026-12-21) + angle 'shift'",
+   "reference_blocks": [
+    "block 1: huge 2-line headline (max 32 characters)",
+    "block 2: bold 2-line fact (max 40 characters; 'many FSA plans expire Dec 31' style, never HSA)",
+    "block 3: black bar text (max 45 characters)",
+    "block 4: tiny disclaimer"
+   ],
+   "dr_brief": "Same FSA facts aimed at nurses: shoes built for 12-hour shifts.",
+   "on_image_text": [
+    [
+     "USE YOUR FSA FOR",
+     "EVERY SHIFT"
+    ],
+    [
+     "Many FSA plans",
+     "expire on Dec 31"
+    ],
+    [
+     "Built for 12-Hr Shifts · HSA/FSA · $59.95"
+    ],
+    [
+     "HSA/FSA eligibility may vary by plan."
+    ]
+   ],
+   "headline": "USE YOUR FSA FOR EVERY SHIFT",
+   "primary_text": "Between 12-hour hospital shifts, it's easy to forget about unused FSA money until December arrives. Many FSA plans expire Dec 31. The Comfort Wear Ortho Stretch Cushion Shoe is HSA/FSA eligible (up to 30% savings if eligible) and built for long hospital floors with a slip-resistant grip, firm arch support, a cushioned rocker sole, a roomy toe box, and no-tie toggle laces. Shop the Holiday Sale: 60% off sitewide ($59.95), free gifts, free shipping, and a full 30-day money-back guarantee. Use code LEAKED10 at checkout for an extra 10% off.",
+   "fb_headline": "Nurses: Spend FSA Before Dec 31",
+   "fb_description": "Built for Shifts · 60% Off",
+   "copy_source": "stefanbrain",
+   "stefanbrain_chat": "chat_a8f6285a5cf846df8fdda6f98f1f1854",
+   "prompt": "Recreate the reference ad's layout closely: a soft pastel gradient background (pale green, lemon, pink and lavender blending). Top centre: a huge heavy black uppercase headline in two lines \"USE YOUR FSA FOR\" / \"EVERY SHIFT\". Centre: one Comfort Wear Ortho Stretch Cushion Shoe in the black and white colorway in three-quarter side view, about 55% of the width, soft shadow, sharp product photo. Below it: a bold black uppercase fact in two centred lines \"Many FSA plans\" / \"expire on Dec 31\"; under it a solid black bar with white bold uppercase text \"Built for 12-Hr Shifts · HSA/FSA · $59.95\"; bottom centre a small black line \"HSA/FSA eligibility may vary by plan.\". Every Comfort Wear shoe is EXACTLY the knit shoe from the product reference in the named colorway: slim sock-knit upper, bungee no-tie laces with a toggle, cushioned rocker sole, true proportions, sharp and large. Every line of a headline is the same size, weight and color. Very large readable text for women over 60 (the smallest disclaimer still clearly readable); at least 7% margin from every edge; nothing touches or is cut off at any edge; the right edge is plain background. Spell every quoted word exactly and render each quoted text once. ONLY the quoted texts appear as words: no other headline, tagline, badge, logo, star rating, price or callout, no brand names on boxes, and never the reference's own words, brand, product, prices or claims. Text is black, deep navy or white only (color only as a fill behind white text). Clean sans like Poppins, never condensed."
+  }
+ ]
+}

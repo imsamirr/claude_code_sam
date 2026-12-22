@@ -2863,6 +2863,74 @@
     "r52b_ref_search_solution": {
       "file": "reference/benchmarks/r52b_ref_search_solution.jpg",
       "use_for": "USER-SENT inspiration 2026-12-21 (set 6): cream background, 'the search:' label over a search bar with a typed question, 'the solution:' label over 3 benefits separated by bars, shoe pair (one showing its sole) below. Layout only; never their words, product or claims."
+    },
+    "r52c_ref_minimal_hero": {
+      "file": "reference/benchmarks/r52c_ref_minimal_hero.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 7): light grey studio, tiny brand wordmark, huge 3-word black headline, spaced-letter subline, product flat-lay large below. Layout only; never their words, product, prices or claims."
+    },
+    "r52c_ref_icon_callouts_dark": {
+      "file": "reference/benchmarks/r52c_ref_icon_callouts_dark.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 7): deep green field, 2-line headline (small line + huge word), product centre, 4 line-icon callouts with arrows, white trust bar at bottom. Layout only; never their words, product, prices or claims."
+    },
+    "r52c_ref_review_card_lifestyle": {
+      "file": "reference/benchmarks/r52c_ref_review_card_lifestyle.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 7): moody bedside lifestyle photo of the product, small wordmark, translucent review card bottom-left with stars line, serif title, short quote, attribution. Layout only; never their words, product, prices or claims."
+    },
+    "r52c_ref_price_anchor_boot": {
+      "file": "reference/benchmarks/r52c_ref_price_anchor_boot.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 7): solid warm brown field, 2-line uppercase headline, product side view huge centre, big crossed-out price > new price, one small features line. Layout only; never their words, product, prices or claims."
+    },
+    "r52c_ref_warehouse_hands": {
+      "file": "reference/benchmarks/r52c_ref_warehouse_hands.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 7): warehouse shelves behind, gloved hands holding the product over a case of more units, two white text boxes at top, red price tag sticker left. Layout only; never their words, product, prices or claims."
+    },
+    "r52d_ref_bad_good_news": {
+      "file": "reference/benchmarks/r52d_ref_bad_good_news.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 8): pale sky gradient, BAD NEWS / line / GOOD NEWS / 2 lines, product items and boxes floating below. Layout only; never their words, product, prices or claims."
+    },
+    "r52d_ref_nurse_motion_hsa": {
+      "file": "reference/benchmarks/r52d_ref_nurse_motion_hsa.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 8): nurse running mid-stride down a hospital corridor (motion blur), huge white HSA/FSA ELIGIBLE at bottom, caps subline, italic small line, tiny disclaimer. Layout only; never their words, product, prices or claims."
+    },
+    "r52d_ref_shift_type_lineup": {
+      "file": "reference/benchmarks/r52d_ref_shift_type_lineup.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 8): off-white, headline + small line, 4 shoes top-down in a row with emoji above, colour name + persona label under each, tiny disclaimer. Layout only; never their words, product, prices or claims."
+    },
+    "r52d_ref_fsa_dec31_seated": {
+      "file": "reference/benchmarks/r52d_ref_fsa_dec31_seated.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 8): solid deep red field, woman seated on the floor with knees up wearing the product, big 4-line headline left, small savings badge with hand-drawn arrow. Layout only; never their words, product, prices or claims."
+    },
+    "r52d_ref_hsa_dark_court": {
+      "file": "reference/benchmarks/r52d_ref_hsa_dark_court.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 8): dark navy sports-court photo, athlete seated drinking, huge white HSA/FSA Eligible, small asterisk line, 3 short lines, white pill button, product overlapping. Layout only; never their words, product, prices or claims."
+    },
+    "r52d_ref_whiteboard_hsa": {
+      "file": "reference/benchmarks/r52d_ref_whiteboard_hsa.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 8): real whiteboard photo with marker lettering in several lines, product standing on the tray below. Layout only; never their words, product, prices or claims."
+    },
+    "r52d_ref_dont_waste_fsa": {
+      "file": "reference/benchmarks/r52d_ref_dont_waste_fsa.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 8): pastel gradient, huge black 2-line headline, product centre, bold 2-line fact, black bar with white text, tiny disclaimer. Layout only; never their words, product, prices or claims."
+    },
+    "r52e_ref_timeline_shock_icons": {
+      "file": "reference/benchmarks/r52e_ref_timeline_shock_icons.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 9): dark living-room photo of a foot close-up, 3-line heavy headline with one line on an orange fill bar, 4 round icon rows with bold label + small line, orange pill at bottom. Layout only; never their words, product, prices or claims."
+    },
+    "r52e_ref_built_for_long_shifts_icons": {
+      "file": "reference/benchmarks/r52e_ref_built_for_long_shifts_icons.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 9): light grey studio, 2-line heavy headline (one word in an accent), 4 products in a staggered row, 4 dark circle icons with labels. Layout only; never their words, product, prices or claims."
+    },
+    "r52e_ref_how_it_works_callouts": {
+      "file": "reference/benchmarks/r52e_ref_how_it_works_callouts.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 9): light grey, leg standing on a concrete block, headline + small line, 3 callouts with accent labels and small lines pointing at parts, round inset photo. Layout only; never their words, product, prices or claims."
+    },
+    "r52e_ref_notice_sign": {
+      "file": "reference/benchmarks/r52e_ref_notice_sign.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 9): plain white paper notice taped to a grey wall: huge NOTICE underlined, bold 2-line statement, smaller line, bold website. Layout only; never their words, product, prices or claims."
+    },
+    "r52e_ref_hour_timeline_insoles": {
+      "file": "reference/benchmarks/r52e_ref_hour_timeline_insoles.jpg",
+      "use_for": "USER-SENT inspiration 2026-12-21 (set 9): warehouse floor, foot close-up stepping, 4-line heavy headline with last line on orange fill bar, 3 icon rows HOUR x + small line, orange pill. Layout only; never their words, product, prices or claims."
     }
   },
   "benchmarks_note": "User 2026-10-13: 'the quality is not good, use these statics as references; you should know the benchmark'. Every concept sets 'benchmark' to the closest key; generate.py attaches that image as a style/quality reference.",
