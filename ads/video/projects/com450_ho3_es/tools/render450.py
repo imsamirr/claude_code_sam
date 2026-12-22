@@ -71,6 +71,7 @@ for a, b in ((586, 682), (5650, 5731), (6170, N + 9)): shown[a:b + 1] = False
 SH = json.load(open(f"{B}/shots.json"))
 def shot_of(f): return next((s for s in SH if s["f0"] <= f <= s["f1"]), None)
 def place(f):
+    if 3150 <= f <= 3246: return 1310          # foot-animation shot: OCR unions the callout label with the caption; the caption sits at y 1310
     act = [e for e in EV if e["f0"] - 3 <= f <= e["f1"] + 3]
     if act: return min(act, key=lambda e: abs((e["f0"] + e["f1"]) / 2 - f))["cy"]
     s = shot_of(f); cand = [e for e in EV if s and s["f0"] <= e["f1"] and e["f0"] <= s["f1"]] or EV

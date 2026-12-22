@@ -2,7 +2,7 @@
     python qa_english.py <k> -> <k>/build/qa_english.json"""
 import sys, json, re, subprocess, numpy as np
 from rapidocr_onnxruntime import RapidOCR
-k = sys.argv[1]; W, H = 720, 1280; ocr = RapidOCR(); CODE = {"vid1": "DECWK2-VID1-ES", "vid2": "DECWK2-VID2-ES"}[k]
+k = sys.argv[1]; W, H = 720, 1280; ocr = RapidOCR(); CODE = {"vid1": "DECWK2-VID1-ES", "vid2": "DECWK2-VID2-ES", "ho3": "COM450-HO3-ES"}[k]
 w = lambda t: set(re.sub(r"[^a-záéíóúñü ]", " ", t.lower()).split())
 EN = w(" ".join(x["w"] for x in json.load(open(f"{k}/build/words.json")))) | w("standing all day in a bigger body aching by heavier woman on her feet in sneakers made for someone else off money back guarantee")
 ES = w(open(f"{k}/out/{CODE}.srt").read() + " oferta de fiestas descuento envío gratis garantía días de pie todo el día en un cuerpo grande con dolor a las mujer de mayor peso tenis para alguien más devolución")

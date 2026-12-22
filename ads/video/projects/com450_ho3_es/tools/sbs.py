@@ -1,7 +1,7 @@
 """Reference-match gate (usage_budget): the original (top row) and our Spanish master (bottom row) at 1 frame per 2 s, one sheet per
 ~40 s section -> qa/sbs_<k>_<n>.jpg   python sbs.py <k>"""
 import sys, subprocess, numpy as np, cv2
-k = sys.argv[1]; CODE = {"vid1": "DECWK2-VID1-ES", "vid2": "DECWK2-VID2-ES"}[k]; TW, TH = 216, 384
+k = sys.argv[1]; CODE = {"vid1": "DECWK2-VID1-ES", "vid2": "DECWK2-VID2-ES", "ho3": "COM450-HO3-ES"}[k]; TW, TH = 216, 384
 def grab(p):
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", p, "-vf", f"fps=1/2,scale={TW}:{TH}", "-f", "rawvideo", "-pix_fmt", "bgr24", "-"], capture_output=True).stdout
     return np.frombuffer(raw, np.uint8).reshape(-1, TH, TW, 3)

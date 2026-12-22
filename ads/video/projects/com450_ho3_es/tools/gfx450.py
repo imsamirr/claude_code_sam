@@ -395,7 +395,7 @@ class FootLabels:
     template matching against a settled frame; the English letters (brighter than the box) are inpainted from the box and the
     Spanish is drawn in the same light sans at the matched scale, revealed as far as the English is (typing / decode effect)."""
     SPEC = [dict(f0=3150, f1=3220, ref=3180, box=(586, 766, 914, 854), sp="Fascia Plantar", typed=3171, start="hold"),
-            dict(f0=3206, f1=3246, ref=3222, box=(56, 886, 368, 990), sp="Soporte de Arco", area=(0, 650, 720, 1350), typed=3206, start="extrapolate")]
+            dict(f0=3206, f1=3246, ref=3222, box=(56, 886, 368, 990), sp="Soporte de Arco", area=(0, 650, 720, 1350), typed=3224, start="extrapolate", show=(3209, 3222))]
     FONT = "../../fonts/Inter-600.ttf"
     def __init__(self, cap):
         self.L = []
@@ -474,7 +474,7 @@ class FootLabels:
             sub = out[y:y + h, x:x + w].copy(); gi = cv2.cvtColor(sub, cv2.COLOR_BGR2GRAY).astype(int)
             e = max(3, int(8 * sc)); inner = np.zeros_like(gi, bool); inner[e:-e, e:-e] = True
             med = np.median(gi[inner]); m = (inner & (gi > med + 35)).astype(np.uint8)
-            if m.sum() < 5: continue
+            if m.sum() < 5 or ("show" in L and i < L["show"][0]): continue
             cols = np.flatnonzero(m.sum(0) > 0); tx0, ty0, tx1, ty1 = [v_ * sc for v_ in L["tb"]]
             frac = np.clip((cols.max() - tx0) / max(tx1 - tx0, 1), 0, 1)
             sub = cv2.inpaint(sub, cv2.dilate(m, np.ones((5, 5), np.uint8)), 3, cv2.INPAINT_TELEA)
@@ -482,10 +482,13 @@ class FootLabels:
             size = 60; f = ImageFont.truetype(self.FONT, size); maxw = (tx1 - tx0) * 1.0
             while tw(f, L["sp"]) > maxw and size > 6: size -= 1; f = ImageFont.truetype(self.FONT, size)
             k = len(L["sp"]) if (frac > 0.92 or i >= L["typed"]) else int(round(frac * len(L["sp"])))
+            if "show" in L:      # Arch Support: empty box until 3209, then the text decodes in by 3222 (read off the original)
+                a_, b_ = L["show"]; k = 0 if i < a_ else min(len(L["sp"]), int(round(len(L["sp"]) * (i - a_ + 1) / (b_ - a_))))
             t = L["sp"][:k]
             if t:
                 im = Image.fromarray(cv2.cvtColor(sub, cv2.COLOR_BGR2RGB)); d = ImageDraw.Draw(im)
-                cx = (tx0 + tx1) / 2; x_ = cx - tw(f, L["sp"]) / 2 - f.getbbox(L["sp"])[0]; top = f.getbbox("P")[1]
+                cx = (tx0 + tx1) / 2; x_ = cx - tw(f, L["sp"]) / 2 - f.getbbox(L["sp"])[0]
+                bb = f.getbbox("Sop"); top = bb[1] - (h / 2 - (bb[3] - bb[1]) / 2 - ty0)   # cap block centred in the box, as the English sits
                 c = tuple(int(q) for q in L["col"][::-1])
                 d.text((x_, ty0 - top), t, font=f, fill=c); sub = cv2.cvtColor(np.array(im), cv2.COLOR_RGB2BGR)
             out = out.copy(); out[y:y + h, x:x + w] = sub
