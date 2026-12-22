@@ -1,5 +1,7 @@
 # Review platform ("WearOrtho Edit Review")
 
+> Brand: this is the page ComfortWear's cuts are reviewed on. Another brand uses the review artifact named in its profile (`ads/brands/<brand>/video/brand.md`); if the user points it at this page, its rows are told apart by the task code prefix in the AD-ID.
+
 https://claude.ai/artifact/SDqfxCRYqNgyitms2iK6ss (private to the owner; page source ads/video/review/review.html). The user watches each cut, pauses, and pins a note to the timecode. Notes are stored in the artifact database; read and write them with the ArtifactData tool (url above).
 
 ## Data model

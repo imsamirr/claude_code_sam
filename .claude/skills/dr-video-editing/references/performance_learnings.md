@@ -1,5 +1,7 @@
 # What's working (WearOrtho account + competitors)
 
+> Brand: ComfortWear (WearOrtho account). Everything in this file is that brand's evidence and history. Another brand's numbers live in its profile (`ads/brands/<brand>/video/brand.md`, evidence section); use the craft and the numbers here as a starting point until it has winners, and never the offers, claims, rivals or presenters named here.
+
 Refresh every week from the Monday "WearOrtho weekly creative deep dive" Slack DM to Samir (U04PZNV9FV0, DM channel D04Q2766RPW): read the newest message starting "WearOrtho weekly creative deep dive" and its thread (slack_read_thread). Replace the "Latest week" block; move durable patterns into "Durable patterns" with evidence.
 
 ## Latest week (deep dive, week ending 2026-12-20, CAD; full report https://claude.ai/artifact/8U7caycvMbBwnUhJeEkD2d)

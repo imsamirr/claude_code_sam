@@ -1,5 +1,7 @@
 # Iteration playbook (editing plans for the deep dive's iteration ideas)
 
+> Brand: ComfortWear (WearOrtho account). Everything in this file is that brand's evidence and history. Another brand's numbers live in its profile (`ads/brands/<brand>/video/brand.md`, evidence section); use the craft and the numbers here as a starting point until it has winners, and never the offers, claims, rivals or presenters named here.
+
 Rewritten every Monday by `weekly_update.md` step 4 from sections 5 and 10 of the deep dive. Read it when a card arrives whose name or brief matches an entry: the plan says what stays, what changes and where the parent's files are.
 
 Format per entry: idea (deep dive date) · parent concept · lever (A retell / B recut / C swap) and the one variable · what stays frame for frame · what is built new · skill · footage or generation needed · risk from recent notes.

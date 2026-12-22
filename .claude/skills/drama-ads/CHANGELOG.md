@@ -1,5 +1,8 @@
 # drama-ads changelog
 
+## 2026-12-22 — works for any brand (user: "apply this skill for future brands and products we work on")
+- SKILL.md: "Brand" section under the title; frontmatter for any brand; ComfortWear facts tagged in place (the shoe, the 30-day guarantee, the CLAUDE.md claims list, persona wounds, rival shoes, weekly notes). checks.md 12 reads the guarantee from the brand profile. No rule removed. Map: `ads/video/research/skills/MULTIBRAND_MAP_2026-12-22.md`.
+
 ## 2026-12-21, weekly update
 - references/examples.md: LF35VC (reader-format founder story, 2.26, claims hold) and HIKE knee testimonial added; Quia's newest dramas and Orthora's 3D nurse story listed under "Not yet watched" (found, not watched).
 - SKILL.md weekly notes. No rule changes. Flagged: the new CW_Endcard_2 rule in dr-video-editing vs this skill's no-end-card ruling; dramas keep no end card until the user decides.

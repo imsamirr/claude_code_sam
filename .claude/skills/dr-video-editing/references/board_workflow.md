@@ -1,6 +1,7 @@
 # Board workflow, delivery and the daily routine
 
 ## Where things live
+Per brand: the board, briefs collection, strategist, review page and Drive folder are in the brand's profile (`ads/brands/<brand>/video/brand.md`). The values below are ComfortWear's and stay the default for COM tasks. A brand whose profile has no board (`ASK USER` or `none`) has no board routine: its tasks come from the user or the dispatcher. Its Drive uploads pass the profile's folder as `BRAND_FULL_VIDEO_FOLDER=<id>` to `drive_deliver.py` and `drive_folder.py`; unset, both use ComfortWear's folder.
 - **Board:** Notion "👟 ComfortWear Creative Board", data source `collection://fc6096bb-6bca-4768-8e0d-b62435082e48` (view: https://app.notion.com/p/5478343f69a4490993d70aa51e3a1389?v=3f223caff44481d2bbec000c9213c2cb).
   - Columns (Stage): Backlog, Waiting for UGC, To Do, In Progress, In Review, Ready to Launch, Done, Under Revision.
   - Properties: Task (title, e.g. `COM369_I owe every patient an apology_Ortho_…`), V-Editor (select; mine = "Claude"), Strategist, Assignee, Frame Link (url), Revision Round (number), Brief (relation to Scripts 2026), Due Date, Media Buyer Approved.
@@ -14,7 +15,7 @@ SELECT url, "Task", "Stage", "Revision Round", "Frame Link", "date:Due Date:star
 FROM "collection://fc6096bb-6bca-4768-8e0d-b62435082e48"
 WHERE "V-Editor" = 'Claude' AND "Stage" IN ('To Do', 'Under Revision', 'Ready to Launch', 'In Review')
 ```
-(If SQL is rate-limited, use view mode on the Board view and filter rows yourself.) The user may also just write "Claude" in the task title or Assignee; check `"Task" LIKE '%Claude%'` as well.
+(If SQL is rate-limited, use view mode on the Board view and filter rows yourself. Another brand: the same query on the data source in its profile.) The user may also just write "Claude" in the task title or Assignee; check `"Task" LIKE '%Claude%'` as well.
 
 ## Stage handling
 | Stage | What I do |
@@ -51,18 +52,19 @@ Scheduled task "Daily video edit board check (Claude)" fires into the dispatcher
    - **Watch competitor winners:** 3–5 ads the report flags as rising or top-5 for the focus brands (inspo_ad_get → mp4 → same sheets). Note their editing, not just their angle: shot length, transitions, caption style, how they show the product, how they handle a demo or the expert.
    - Write a dated entry in references/editing_library.md (what's new, with Atria links, and "how we'd build it" in engine terms). Promote anything that is clearly better than our house style into house_style.md, citing the evidence.
    - Budget: ~25 Atria calls per week (each costs a credit); transcripts first (free).
-3. Queries the board (SQL above) and the review platform's open notes.
+3. Queries the board (SQL above) and the review platform's open notes, once for each brand whose profile names a board (`ls ads/brands/*/video/brand.md`; on 2026-12-22 that is ComfortWear only, so the run is unchanged).
 4. Checks its child editors: `list_sessions` with `children: true` (titles "<CODE> – editor"). Never start a second editor for a card that already has a working/blocked child; a child that is idle and done is reused with `send_message` for that card's revisions.
 5. For each card that needs work (To Do, Under Revision, open notes on an In Review ad, Ready to Launch), starts ONE child editor with `create_session`:
-   - `title`: "<CODE> – editor", `tags`: ["comfortwear-editor"], `source_url`: "https://github.com/imsamirr/claude_code_sam", `source_revision`: "claude/sleepy-goodall-a21k60" `model`: "claude-fable-5-2", `effort`: "medium" (user, 2026-12-22: "Can we use Fable for editing until I switch back." Replaces Opus 5.5 of 2026-12-12 until the user switches back; earlier, 2026-12-12: "We will transition all video editing to Opus moving forward"; see usage_budget.md), environment inherited.
+   - `title`: "<CODE> – editor", `tags`: ["<brand slug>-editor"] (ComfortWear: ["comfortwear-editor"]), `source_url`: "https://github.com/imsamirr/claude_code_sam", `source_revision`: "claude/sleepy-goodall-a21k60" `model`: "claude-fable-5-2", `effort`: "medium" (user, 2026-12-22: "Can we use Fable for editing until I switch back." Replaces Opus 5.5 of 2026-12-12 until the user switches back; earlier, 2026-12-12: "We will transition all video editing to Opus moving forward"; see usage_budget.md), environment inherited.
    - `prompt`: the child template below, filled in.
    Start at most 3 new editors per night (credit budget: Kie, Atria, ElevenLabs are shared), oldest due date first; Ready to Launch uploads and revisions before new edits.
 6. Reports in the thread: children started/reused (with links), what each is doing, anything blocked.
 Child sessions report back with `send_message` to the dispatcher; read those reports on the next run and when they arrive.
 
 ### Child editor prompt template
-Dispatcher: never write "blur competitor logos" in a brief; only Skechers logos are blurred (user, 2026-12-14). Copy that rule as is.
-"You are a ComfortWear video editor. Dispatcher session: <this dispatcher thread's own session id, from get_session> (send it your final summary with mcp__claude-code-remote__send_message; keep it to links, what changed, decisions for the user, credits, blockers).
+Dispatcher: never write "blur competitor logos" in a brief; only Skechers logos are blurred (user, 2026-12-14). Copy that rule as is. It is ComfortWear's logo rule: in another brand's brief copy the competitor-logo rule from that brand's profile instead, and if the profile says ASK USER, ask the user before the brief goes out.
+Fill `<Brand>` and the profile path from the card's board (ComfortWear: "You are a ComfortWear video editor. Brand: ComfortWear, profile: ads/brands/comfortwear/video/brand.md ..."). A brand with no profile gets an onboarding session first (`brand_onboarding.md`), not an editor.
+"You are a <Brand> video editor. Brand: <Brand>, profile: ads/brands/<brand>/video/brand.md (read it first: every brand fact comes from it and never from another brand's; a field marked ASK USER comes back to the dispatcher). Dispatcher session: <this dispatcher thread's own session id, from get_session> (send it your final summary with mcp__claude-code-remote__send_message; keep it to links, what changed, decisions for the user, credits, blockers).
 The user's exact words for this task: \"<quote every relevant user message in full>\" (these are verified; do not read the dispatcher transcript for them).
 Task: <CODE> — <Notion task URL> — stage <Stage> — <what to do: full edit / fix these open review notes: ... / Ready to Launch upload>.
 First: `git fetch origin claude/sleepy-goodall-a21k60 && git checkout claude/sleepy-goodall-a21k60`, then follow the skill for this kind of ad: cartoon / animation / song ad = .claude/skills/cartoon-ads/SKILL.md; Spanish version of an existing ad = .claude/skills/spanish-ads/SKILL.md; drama ad (photoreal film with characters speaking on screen) = .claude/skills/drama-ads/SKILL.md; anything else = .claude/skills/dr-video-editing/SKILL.md (with every reference and every file in that skill's feedback/). Every task type also reads .claude/skills/dr-video-editing/references/usage_budget.md: the reference study is always done in full; work-in-progress checks use scripts and small sheets. Name the reference's style first (cartoon / drama / yapper / mini-VSL / UGC / scorecard), use only the elements the reference uses, pull our top-spend ads of that style from Atria, and pass the reference-match gate (side-by-side sheet) before delivery. Any brief line that conflicts with the reference or the floors goes to the dispatcher before footage. Work fully autonomously; never wait for approval. Push to claude/sleepy-goodall-a21k60 with `git pull --rebase` before each push. When the user or the strategist corrects you: fix it, find the instruction that caused it, write the new rule into the skill file and log it in feedback/, all in the same answer, and say all three in your report. Finish with: the review link, new board stage, decisions, credits used, blockers."

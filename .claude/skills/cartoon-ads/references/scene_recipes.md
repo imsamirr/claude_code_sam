@@ -1,5 +1,7 @@
 # Scene recipes from winning cartoon footwear ads (study 2026-12-03)
 
+> Brand: ComfortWear. These are footwear patterns with ComfortWear's product and offer props (HSA/FSA card, 30-day badge). For another product keep the pattern (reveal, proof, first use, pain beat, offer) and take the product facts, offer and guarantee from that brand's profile (`ads/brands/<brand>/video/brand.md`).
+
 Six ads, 802 shots read shot by shot: HIKE m1444337187285929, m2590349628147652, m2300534650487715; Orthora m1794541261839977; Healthy Feet m5400400963519929; Stepprs m1875111390333728 (app.tryatria.com/ad/<id>). Full shot lists, evidence and prompts: `ads/video/research/animation/CARTOON_SCENE_STUDY_2026-12-03.md`, sheets in `study_2026-12-03/`. The task's reference and the user's own rules override these.
 
 **Where the user's rule differs from the winners, the user's rule stands:** no winner shows a competitor's logo, bunions inside the rival shoe, a top view of the rival, an HSA/FSA card or a guarantee certificate; the user asked for each of these (references/user_review_2026-12-03_loom.md), so we make them.

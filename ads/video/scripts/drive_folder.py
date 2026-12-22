@@ -4,7 +4,8 @@
 Masters go up at In Review into "<CODE> - <concept> (in review)" with drive_deliver.py; when every hook is approved the
 folder is renamed to "<CODE> - <concept>", so approval needs no re-render and no second upload."""
 import os, sys, requests
-PARENT = os.environ.get("CW_FULL_VIDEO_FOLDER", "1xLpFrc2HlXBFSF7LQpJmrpio-jtw8eCL")
+# Another brand: BRAND_FULL_VIDEO_FOLDER=<its Drive parent folder id> (ads/brands/<brand>/video/brand.md, section 8). Unset = ComfortWear, as before.
+PARENT = os.environ.get("BRAND_FULL_VIDEO_FOLDER") or os.environ.get("CW_FULL_VIDEO_FOLDER", "1xLpFrc2HlXBFSF7LQpJmrpio-jtw8eCL")
 def token():
     r = requests.post("https://oauth2.googleapis.com/token", data={"client_id": os.environ["GDRIVE_CLIENT_ID"], "client_secret": os.environ["GDRIVE_CLIENT_SECRET"],
                       "refresh_token": os.environ["GDRIVE_REFRESH_TOKEN"], "grant_type": "refresh_token"}, timeout=60)

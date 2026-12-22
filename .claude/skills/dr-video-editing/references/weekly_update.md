@@ -4,6 +4,8 @@ User, 2026-12-06: "I also want you to update your skills after the MOnday schedu
 
 Who: the dispatcher thread, fired by the scheduled task "Weekly video-skill update after the deep dive" (Mondays 11:17 AM America/New_York). The deep dive itself ("WearOrtho weekly creative deep dive") fires Mondays 7:43 AM Toronto time and posts to the Slack DM with Samir (D04Q2766RPW): one first message starting "WearOrtho weekly creative deep dive – week ending <date>" and its thread.
 
+Brands: this routine is ComfortWear's (the WearOrtho deep dive). For every other brand whose profile (`ads/brands/<brand>/video/brand.md`) names a weekly deep dive or an Atria account with video spend, run steps 1 to 4 for that brand as well: its numbers and what was watched go into that profile's evidence section and a dated file under `ads/video/research/weekly/<brand>/<week ending date>/`, not into `performance_learnings.md`, `editing_library.md`, `hook_learnings.md` or `iteration_playbook.md`, which hold ComfortWear's evidence. A craft rule changes for all brands only on a user note or on evidence from the brand concerned; the report says which brand each number is from. On 2026-12-22 only ComfortWear qualifies, so the routine is unchanged.
+
 If there is no deep-dive message dated today, say so in the report, do steps 3 and 5 only, and let the nightly run retry step 1 and 2.
 
 ## 1. Read the whole deep dive

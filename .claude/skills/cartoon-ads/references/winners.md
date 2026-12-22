@@ -1,5 +1,7 @@
 # What winning cartoon ads do (evidence only)
 
+> Brand: ComfortWear (WearOrtho account). Everything in this file is that brand's evidence and history. Another brand's numbers live in its profile (`ads/brands/<brand>/video/brand.md`, evidence section); use the craft and the numbers here as a starting point until it has winners, and never the offers, claims, rivals or presenters named here.
+
 Each line names the ads behind it. Full notes, tables and contact sheets: `ads/video/research/animation/CARTOON_EDITING_STUDY_2026-12-02.md` and `study_2026-12-02/` (9 ads: HIKE Footwear m1444337187285929, m2590349628147652, m40414798204772019, m1137746288771004, m2624998257923571; Harvest Fusion m1118226224476559; Thesis m1438989161649291; Rife m1765590161199333; Traya m3758427984311081; links are app.tryatria.com/ad/<id>). [M] measured, [J] judged from the sheets. The task's own reference video overrides anything here.
 
 ## The first five seconds

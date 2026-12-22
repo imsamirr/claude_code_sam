@@ -4,6 +4,7 @@
 
 API key is a network secret on this environment (the proxy injects it); send `Authorization: Bearer stefan_sk_dummy`.
 Helper: `ads/video/scripts/sb.py`
+- Brand: run every request in the brand's StefanBrain project, `SB_PROJECT=<proj id from the brand's profile> python ads/video/scripts/sb.py ...` (repo `CLAUDE.md` lists ComfortWear's and DentalPULSE's). It is required for any brand other than ComfortWear: without it StefanBrain does not work from that brand's files.
 - `python ads/video/scripts/sb.py ask new "<title>" <message.txt> <out_prefix>`: new chat; polls until done (5–15 min), writes `<out_prefix>_answer.md` + `_result.json` and prints the chat id and output files.
 - `python ads/video/scripts/sb.py ask <chat_id> "<title>" <message.txt> <out_prefix>`: follow-up in the same chat (QA, fixes).
 - `python ads/video/scripts/sb.py read <chat_id>:outputs/<file> <local_file>`: download a file it wrote (pages through `structured_content.hasMore/nextFrom`).

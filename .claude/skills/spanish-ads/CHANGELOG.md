@@ -1,5 +1,8 @@
 # spanish-ads changelog
 
+## 2026-12-22 — works for any brand (user: "apply this skill for future brands and products we work on")
+- SKILL.md: "Brand" section under the title; frontmatter for any brand; ComfortWear facts tagged in place (Skechers blur, Comfortwear / Hoka pronunciations, claims list source, weekly notes). The Latin American voice rule stays the default; a brand profile may name another audience. No rule removed. Map: `ads/video/research/skills/MULTIBRAND_MAP_2026-12-22.md`.
+
 ## 2026-12-21, weekly update
 - SKILL.md "Week ending 2026-12-20": COM225 Spanish 1.06 on $4,245 (post-click leak; "45 días" entangled at 1:15–1:26, whole-sentence redub), COM483 and 807_Aubrey worth Spanish (Aubrey needs the user's OK as a retell), COM578's parent COM55 faded to 0.97 (flag before launch). No rule changes.
 

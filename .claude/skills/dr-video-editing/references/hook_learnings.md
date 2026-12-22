@@ -1,5 +1,7 @@
 # Hook learnings: our own ads with 45 %+ hook rate
 
+> Brand: ComfortWear (WearOrtho account). Everything in this file is that brand's evidence and history. Another brand's numbers live in its profile (`ads/brands/<brand>/video/brand.md`, evidence section); use the craft and the numbers here as a starting point until it has winners, and never the offers, claims, rivals or presenters named here.
+
 User rule (2026-11-30): "go through Atria and understand which hooks have performed well for us historically (45%+). How is the messaging presented in the hook, and what style of scene is used. Please learn this as it is very important."
 Source: Atria analytics, WearOrtho account (id a829d015648d481fb70eb471556cdb77), 2026-08-31 → 2026-11-29, top 50 ads by spend with `thumbstop_ratio`; first 9 s of 12 ads watched at 2 fps + transcribed (ads/video/research/hooks45/: clips, frame strips, transcripts_first9s.tsv, full COM296/COM338 transcripts). Refresh in the weekly self-study (re-run the list, add new 45 %+ ads here).
 

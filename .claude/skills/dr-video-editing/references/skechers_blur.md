@@ -1,5 +1,7 @@
 # Skechers logo patching
 
+> Brand: ComfortWear. This is ComfortWear's competitor-logo rule. Another brand follows the rule in its own profile (`ads/brands/<brand>/video/brand.md`); the engine method below (boxes, tracking, sheets, checks) works for any logo a profile says to hide.
+
 User rule (2026-11-29): "Everytime the brand skechers is mentioned, you will need to blur their logo (ONLY their logo, so like a small blurry part that covers their logos). Do NOT hide their shoes."
 
 User rule (2026-12-14, COM511 recut): "you do not need to blur other brands. ONLY skechers". Hoka, Brooks, Vionic, Orthofeet, Crocs, Clove and all other brands stay readable; if a source has a burned-in blur on another brand, cover it with a clean cut-out. Script pages that say "logos on competitor cut-outs blurred" mean Skechers only.

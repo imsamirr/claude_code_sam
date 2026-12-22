@@ -1,5 +1,8 @@
 # cartoon-ads changelog
 
+## 2026-12-22 — works for any brand (user: "apply this skill for future brands and products we work on")
+- SKILL.md: "Brand" section under the title; frontmatter for any brand; ComfortWear facts tagged in place (shoe features and mechanism, product photo path, rival models, HSA/FSA card and 30-day badge, weekly notes). Brand notes on top of scene_recipes.md and winners.md; checks.md 10 tagged. No rule removed. Map: `ads/video/research/skills/MULTIBRAND_MAP_2026-12-22.md`.
+
 ## 2026-12-21, weekly update
 - references/winners.md: Cuurt "Henrik" Denmark story (Pixar 3D) and Oobend neighbor (stylised) watched; mechanism drawn as a simple 3D graphic inside the story, two-shot contrast cold open. Ideas only.
 - SKILL.md weekly notes: COM463 song 0 purchases on $109 (third song that holds and does not sell; ask the user before another song), COM465 cartoon story 1.39 on $129.

@@ -3,7 +3,8 @@
     python ads/video/scripts/drive_deliver.py "COM458 - Hokas and On Cloud are the worst shoes for NYC" out/COM458_H1_final.mp4 ... out/COM458_H1.srt
 Env: GDRIVE_CLIENT_ID, GDRIVE_CLIENT_SECRET, GDRIVE_REFRESH_TOKEN. Folder name = "<CODE> - <concept from the Notion task title>"."""
 import os, sys, time, requests
-PARENT = os.environ.get("CW_FULL_VIDEO_FOLDER", "1xLpFrc2HlXBFSF7LQpJmrpio-jtw8eCL")
+# Another brand: BRAND_FULL_VIDEO_FOLDER=<its Drive parent folder id> (ads/brands/<brand>/video/brand.md, section 8). Unset = ComfortWear, as before.
+PARENT = os.environ.get("BRAND_FULL_VIDEO_FOLDER") or os.environ.get("CW_FULL_VIDEO_FOLDER", "1xLpFrc2HlXBFSF7LQpJmrpio-jtw8eCL")
 def token():
     r = requests.post("https://oauth2.googleapis.com/token", data={"client_id": os.environ["GDRIVE_CLIENT_ID"], "client_secret": os.environ["GDRIVE_CLIENT_SECRET"],
                       "refresh_token": os.environ["GDRIVE_REFRESH_TOKEN"], "grant_type": "refresh_token"}, timeout=60)

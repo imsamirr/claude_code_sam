@@ -1,5 +1,7 @@
 # Cartoon / Pixar-style / animation tasks (Kie.ai)
 
+> Brand: ComfortWear (WearOrtho account). Everything in this file is that brand's evidence and history. Another brand's numbers live in its profile (`ads/brands/<brand>/video/brand.md`, evidence section); use the craft and the numbers here as a starting point until it has winners, and never the offers, claims, rivals or presenters named here.
+
 User rule (2026-11-29): "use Kie.Ai to generate these scenes. Use the best quality but most cost efficient model."
 Prices from kie.ai on 2026-11-29 (1 credit ≈ $0.005; Kie marks them beta, so re-check kie.ai/pricing before a big batch).
 

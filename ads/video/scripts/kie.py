@@ -16,7 +16,8 @@ API = "https://api.kie.ai/api/v1"
 def balance():
     return requests.get(f"{API}/chat/credit", headers=H, timeout=30).json()["data"]
 
-def upload(path, up="comfortwear/anim"):
+BRAND = os.environ.get("VIDEO_BRAND", "comfortwear")   # another brand: VIDEO_BRAND=<slug>; only names the temp upload path
+def upload(path, up=BRAND + "/anim"):
     for a in range(4):
         try:
             r = requests.post("https://kieai.redpandaai.co/api/file-stream-upload", headers=H,
@@ -74,7 +75,7 @@ def run_jobs(jf, outdir, only=None, force=False):
         if key not in url_cache:
             import shutil, tempfile
             tmp = os.path.join(tempfile.mkdtemp(), f"{int(os.path.getmtime(x))}_{os.path.basename(x)}"); shutil.copy(x, tmp)
-            url_cache[key] = upload(tmp, "comfortwear/" + os.path.basename(os.path.abspath(outdir))); save()
+            url_cache[key] = upload(tmp, BRAND + "/" + os.path.basename(os.path.abspath(outdir))); save()
         return url_cache[key]
     b0 = balance(); print("balance", b0, flush=True)
     pending = []
@@ -128,7 +129,7 @@ def run_jobs(jf, outdir, only=None, force=False):
 if __name__ == "__main__":
     c = sys.argv[1]
     if c == "balance": print(balance())
-    elif c == "upload": print(upload(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "comfortwear/anim"))
+    elif c == "upload": print(upload(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else BRAND + "/anim"))
     elif c == "jobs":
         a = sys.argv[2:]; only = None; force = "--force" in a
         if "--only" in a: only = set(a[a.index("--only") + 1].split(","))

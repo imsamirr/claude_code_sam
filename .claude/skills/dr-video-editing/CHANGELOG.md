@@ -1,5 +1,13 @@
 # dr-video-editing changelog
 
+## 2026-12-22 — the skills work for any brand (user: "apply this skill for future brands and products we work on")
+- Brand layer: `ads/brands/<brand>/video/brand.md` (ComfortWear, DentalPULSE, `_template`). Craft stays here.
+- SKILL.md: new "Brand" section before Shared brain; frontmatter triggers for any brand (ComfortWear, WearOrtho, COMxxx kept); ComfortWear facts tagged in place (Skechers, CW_Endcard_2, 30 days, Drive folder, account numbers). No rule removed.
+- New `references/brand_onboarding.md` (questions, pulls, first-week study, hard-coded spots).
+- house_style.md: "Brand scope" paragraph and "(ComfortWear)" tags. board_workflow.md: per-brand line, brand in the child editor template, nightly step 3 loops over profiles with a board. weekly_update.md: "Brands" paragraph. Brand notes on top of the evidence files, skechers_blur.md, review_platform.md, stefanbrain_director.md, pipeline.md; `SB_PROJECT` in stefanbrain.md.
+- Scripts: `BRAND_FULL_VIDEO_FOLDER` (drive_deliver.py, drive_folder.py), `VIDEO_BRAND` (kie.py); defaults unchanged.
+- Map of every brand-specific line: `ads/video/research/skills/MULTIBRAND_MAP_2026-12-22.md`.
+
 ## 2026-12-21 — high soft metrics study (COM483_H2, COM494_H3, COM472_h1)
 - `ads/video/research/winners/HIGH_SOFT_METRICS_2026-12-21.md`: hook 45-59 %, hold 31-38 %; what the first 3 s do and what holds.
 - SKILL.md step 6: soft-metrics gate (persona in motion in frame 1, expert keyed from frame 1, first cut 2.0-2.8 s on the failure, hook text off by 3 s, hook ≤ 175 wpm and body ≤ 190, presenter back at each turn, brand after the teardown); step 4 wpm aligned.

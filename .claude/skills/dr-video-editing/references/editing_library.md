@@ -1,5 +1,7 @@
 # Editing library (what we learned by watching ads frame by frame)
 
+> Brand: ComfortWear (WearOrtho account). Everything in this file is that brand's evidence and history. Another brand's numbers live in its profile (`ads/brands/<brand>/video/brand.md`, evidence section); use the craft and the numbers here as a starting point until it has winners, and never the offers, claims, rivals or presenters named here.
+
 Newest first. Each entry: date · ad (Atria/source link) · what's new in the editing · how we'd build it (engine/skill terms) · status (idea / tested in COMxxx / adopted into house_style).
 
 ## 2026-12-21 weekly study (week ending 2026-12-20)

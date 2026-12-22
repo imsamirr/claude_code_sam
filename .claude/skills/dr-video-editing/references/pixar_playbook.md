@@ -1,5 +1,7 @@
 # Pixar DR playbook (StefanBrain, 2026-11-30; chat chat_0b97a8bf87b34eb29f950bee11375065)
 
+> Brand: ComfortWear (WearOrtho account). Everything in this file is that brand's evidence and history. Another brand's numbers live in its profile (`ads/brands/<brand>/video/brand.md`, evidence section); use the craft and the numbers here as a starting point until it has winners, and never the offers, claims, rivals or presenters named here.
+
 Editor's notes before production (apply them):
 - Shot 30 "Real walkers are logging 15,000 steps without the evening ache" is an unverified claim: replace it with a real review quote (library '5 star reviews' screen recording or Trustpilot).
 - Shot 29 "5-star graphic rating block": only with our real rating and review count.
