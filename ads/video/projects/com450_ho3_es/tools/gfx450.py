@@ -126,6 +126,13 @@ class EndCard:
             P[[0, 1], 1] -= mg * 0.6; P[[2, 3], 1] += mg * 0.6
             cv2.fillConvexPoly(m5, P.astype(np.int32), 1)
         blackv = np.median(ref_bgr[box_mask(F.shape, x0, y0, x1, y1).astype(bool) & (ref_bgr.max(2) < 60)], 0)
+        # whole black bars that carry a word (closed so the white letters inside them go too); the truck, pin and dashes stay
+        blk = ((f8.max(2) < 90) & box_mask(F.shape, x0, y0, x1, y1).astype(bool)).astype(np.uint8)
+        blk = cv2.morphologyEx(blk, cv2.MORPH_CLOSE, np.ones((23, 23), np.uint8))
+        n_, lab_, st_, _ = cv2.connectedComponentsWithStats(blk)
+        near = cv2.dilate(m5, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (17, 17)))
+        m5 = ((blk > 0) & (near > 0)).astype(np.uint8) | m5           # the bar around each word only (truck, pin, dashes stay)
+        m5 = cv2.dilate(m5, np.ones((3, 3), np.uint8))
         C[m5 > 0] = blackv
         for word, (pts, mg) in boxes5.items():
             P = np.array(pts, np.float32); wbox = np.linalg.norm(P[1] - P[0]); hbox = np.linalg.norm(P[3] - P[0]); ang = -np.degrees(np.arctan2(P[1][1] - P[0][1], P[1][0] - P[0][0]))
@@ -157,7 +164,42 @@ class EndCard:
             tm = rmask > 0; ring = (cv2.dilate(tm.astype(np.uint8), np.ones((15, 15), np.uint8)) > 0) & ~tm
             self.contrast[name] = float(np.abs(F[tm].mean(0) - F[ring].mean(0)).sum()) if tm.any() else 1.0
             self.layers_by_box.append((name, box, L, rmask))
+        yy, xx = np.mgrid[:H, :W]; disc = (np.hypot(xx - 187, yy - 1753) < 146).astype(np.float32)
+        st_m = np.zeros((H, W), np.float32)
+        for nm, m in self.regions:
+            if nm == "stamp": st_m = cv2.dilate(m, np.ones((5, 5), np.uint8)).astype(np.float32)
+        self.elem_mask = {"seal": cv2.GaussianBlur(disc, (0, 0), 1.5), "stamp": cv2.GaussianBlur(st_m, (0, 0), 1.0)}
         self.ribbon_init(ref_bgr)
+    def match(self, g_now, name, box):
+        x0, y0, x1, y1 = box; H, W = g_now.shape
+        tpl = self.ref_gray[y0:y1, x0:x1][::2, ::2]; sy0, sy1 = max(0, y0 - 140), min(H, y1 + 140)
+        strip = g_now[sy0:sy1, :][::2, ::2]; mv, sc_, ml = -1, 1.0, (0, 0)
+        for sc in np.arange(0.8, 1.32, 0.02):
+            t2 = cv2.resize(tpl, None, fx=sc, fy=sc)
+            if t2.shape[0] >= strip.shape[0] or t2.shape[1] >= strip.shape[1]: continue
+            r_ = cv2.matchTemplate(strip, t2, cv2.TM_CCOEFF_NORMED); _, v_, _, l_ = cv2.minMaxLoc(r_)
+            if v_ > mv: mv, sc_, ml = v_, sc, l_
+        return mv, sc_, ml[0] * 2, ml[1] * 2 + sy0
+    def track_intro(self, cap):
+        """the seal and the stamp slide in sideways (6176-6195) while the card fades in from white: per frame, SIFT features of the
+        settled element matched in the frame (RANSAC, similarity) give the shift; kept when >= 40 inliers"""
+        cp = "ho3/build/endcard_intro.json"
+        if os.path.exists(cp): self.intro = {k: {int(f): v for f, v in d.items()} for k, d in json.load(open(cp)).items()}; return
+        sift = cv2.SIFT_create(); bf = cv2.BFMatcher(); ref = self.ref_gray.astype(np.uint8); self.intro = {"seal": {}, "stamp": {}}
+        K = {}
+        for name, (x0, y0, x1, y1) in self.boxes:
+            if name in self.intro:
+                m = np.zeros_like(ref); m[y0:y1, x0:x1] = 255; K[name] = sift.detectAndCompute(ref, m)
+        cap.set(cv2.CAP_PROP_POS_FRAMES, 6170)
+        for i in range(6170, 6470):
+            g = cv2.cvtColor(cap.read()[1], cv2.COLOR_BGR2GRAY); mm = np.zeros_like(g); mm[1250:] = 255; kf, df = sift.detectAndCompute(g, mm)
+            for name, (kr, dr) in K.items():
+                if df is None or len(kf) < 8: continue
+                ms = [a_ for a_, b_ in bf.knnMatch(dr, df, k=2) if a_.distance < 0.75 * b_.distance]
+                if len(ms) < 10: continue
+                A, inl = cv2.estimateAffinePartial2D(np.float32([kr[q.queryIdx].pt for q in ms]), np.float32([kf[q.trainIdx].pt for q in ms]), method=cv2.RANSAC, ransacReprojThreshold=4)
+                if A is not None and int(inl.sum()) >= 40: self.intro[name][i] = A.tolist()
+        json.dump(self.intro, open(cp, "w"))
     # ---- ribbon ----
     def ribbon_mask(self, f8):
         red = (f8[..., 2] > 150) & (f8[..., 1] < 80) & (f8[..., 0] < 80)
@@ -210,8 +252,14 @@ class EndCard:
         if not ok or np.abs(Wm - np.eye(2, 3, dtype=np.float32))[:, :2].max() > 0.08: Wm = np.eye(2, 3, dtype=np.float32)
         self.prev_w, self.prev_i = Wm, i; Wf = up(Wm)
         wp = lambda a: cv2.warpAffine(a, Wf, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
-        if i >= 6215:
+        if i >= 6251:
             out = F + wp(self.delta)
+            for name in ("seal", "stamp"):                       # these two are swapped whole on their tracked place, as in the intro
+                A = getattr(self, "intro", {}).get(name, {}).get(i)
+                if A is None: continue
+                Mb = np.float32(A); mk = cv2.warpAffine(self.elem_mask[name], Mb, (W, H), flags=cv2.INTER_LINEAR)[..., None]
+                Sw = cv2.warpAffine(self.S, Mb, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+                out = out * (1 - mk) + Sw * mk
         else:
             # fade-in: each element is aligned on its own (the seal and the stamp pop in at their own scale), its English removed in
             # THIS frame with a wider mask (the text is blurred while it animates), and the Spanish laid over at the element's opacity
@@ -219,13 +267,17 @@ class EndCard:
             for name, (x0, y0, x1, y1), layer, tmask in self.layers_by_box:
                 if not tmask.any(): continue
                 if name in ("seal", "stamp"):
-                    # these slide in from the side: translation found by template matching the settled element in a wide strip
-                    tpl = self.ref_gray[y0:y1, x0:x1]; sy0, sy1 = max(0, y0 - 60), min(H, y1 + 60)
-                    strip = g_now[sy0:sy1, :]
-                    r_ = cv2.matchTemplate(strip, tpl, cv2.TM_CCOEFF_NORMED); _, mv, _, ml = cv2.minMaxLoc(r_)
-                    dx, dy = (ml[0] - x0, ml[1] + sy0 - y0) if mv > 0.35 else (0, 0)
-                    if mv <= 0.35: out = inpaint(out, cv2.dilate((tmask > 0).astype(np.uint8), np.ones((19, 19), np.uint8)), 7); continue
-                    Mb = np.float32([[1, 0, dx], [0, 1, dy]])
+                    A = getattr(self, "intro", {}).get(name, {}).get(i)
+                    if A is None: continue                                            # not on screen yet
+                    Mb = np.float32(A)
+                    mk = cv2.warpAffine(self.elem_mask[name], Mb, (W, H), flags=cv2.INTER_LINEAR)[..., None]
+                    Sw = cv2.warpAffine(self.S, Mb, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+                    Rw = cv2.warpAffine(self.Fref, Mb, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+                    dark = (mk[..., 0] > 0.9) & (Rw.max(2) < 110)
+                    fade = float(np.clip((255 - np.median(F[dark])) / max(1.0, 255 - np.median(Rw[dark])), 0, 1)) if dark.any() else 1.0
+                    Sw = Sw * fade + 255.0 * (1 - fade)                               # the card fades in from white
+                    out = out * (1 - mk) + Sw * mk
+                    continue
                 else:
                     # the headline, SALE and ticket fade in with a slight zoom: affine ECC on the element's box, sanity-checked
                     X0, Y0, X1, Y1 = max(0, x0 - 40), max(0, y0 - 40), min(W, x1 + 40), min(H, y1 + 40)
@@ -499,7 +551,8 @@ OWH = (1080, 1920)
 def load(src="ho3/reference/ORIGINAL_EN.mp4"):
     c = cv2.VideoCapture(src)
     def fr(i): c.set(cv2.CAP_PROP_POS_FRAMES, i); return c.read()[1]
-    return EndCard(fr(EndCard.REF)), Sticker(c), LowerThird(c), FootLabels(c)
+    ec = EndCard(fr(EndCard.REF)); ec.track_intro(c)
+    return ec, Sticker(c), LowerThird(c), FootLabels(c)
 
 if __name__ == "__main__" and sys.argv[1:] == ["test"]:
     ec, st, lt, fl = load(); c = cv2.VideoCapture("ho3/reference/ORIGINAL_EN.mp4"); rows = []
