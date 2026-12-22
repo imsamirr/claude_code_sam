@@ -175,7 +175,10 @@ def tts_kie(text, gender, dest, wait=240, voice=None):
 EL_VOICES = {"female": "21m00Tcm4TlvDq8ikWAM", "male": "nPczCjzI2devNBz1zQrb"}  # ElevenLabs "Rachel" / "Brian" (Rachel id fixed 2026-11-12)
 # named US voices tested with this account (2026-11-12); specs can pick one with "el_voice": "<name>"
 EL_VOICE_NAMES = {"Rachel": "21m00Tcm4TlvDq8ikWAM", "Matilda": "XrExE9yKIg1WjnnlVkGX", "Aria": "9BWtsMINqrJLrRacOk9x",
-                  "Jessica": "cgSgspJ2msm6clMCkdW9", "Laura": "FGY2WhTYpPnrIDTdsKH5", "Brian": "nPczCjzI2devNBz1zQrb"}
+                  "Jessica": "cgSgspJ2msm6clMCkdW9", "Laura": "FGY2WhTYpPnrIDTdsKH5", "Brian": "nPczCjzI2devNBz1zQrb",
+                  # Mexican / Latin American Spanish women (voice library, TTS tested 2026-12-22); use with "el_language": "es"
+                  "Gabriela": "hHjbwzYZW17oh0p05AKv", "Ximena": "22dcXdsgE2CBQsk9cnTY", "Liza": "kl7d390GatBPfqhRTyAl",
+                  "LauraD": "0TMU0XAYky7JI2rdHId5"}
 
 
 def normalize_spec(s, no_voice=False):
@@ -229,13 +232,13 @@ def eleven_key():
     return os.getenv("ElevenLabKey") or os.getenv("ELEVENLABS_API_KEY")
 
 
-def tts_eleven(text, gender, dest, voice_id=None):
+def tts_eleven(text, gender, dest, voice_id=None, language=None):
     """ElevenLabs direct API (key in env ElevenLabKey or ELEVENLABS_API_KEY)."""
     vid = voice_id or EL_VOICES[gender]
     for attempt in range(5):
         r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{vid}?output_format=mp3_44100_128", timeout=300,
                           headers={"xi-api-key": eleven_key(), "Content-Type": "application/json"},
-                          json={"text": text, "model_id": EL_MODEL,
+                          json={"text": text, "model_id": EL_MODEL, **({"language_code": language} if language else {}),
                                 "voice_settings": {"stability": 0.45, "similarity_boost": 0.75, "style": 0.15}})
         if r.status_code not in (429, 500, 502, 503):
             break
@@ -402,7 +405,7 @@ def build(spec, out_root, only=None, music=None):
             text = "\n\n".join(paras[i] for i in groups[gi])
             if TTS == "elevenlabs" or (TTS == "kie" and eleven_key()):
                 try:
-                    tts_eleven(text, gender, p, spec.get("el_voice_id"))
+                    tts_eleven(text, gender, p, spec.get("el_voice_id"), spec.get("el_language"))
                     return "elevenlabs-direct"
                 except Exception as e:
                     print(f"  {vid} section {gi}: elevenlabs failed ({e}); falling back", flush=True)

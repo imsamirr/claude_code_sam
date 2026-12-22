@@ -14,3 +14,13 @@ Music: the bed from the live LF35VC video (`scripts/2026-12-22_sharktank_iter_mu
 - Copy: LF35VD/E = the 2026-12-04 StefanBrain script with numerals only; LF51V–53V = StefanBrain chat_fa12206de4a54619b42bcc941ed5a28e (brief `longform/stefanbrain/briefs/2026-12-22_sharktank_3_stories.md`).
 - Open: the original script says "a roomy wide toe box" (never-say list; also in the live LF35VC). Kept because the ask was "exact same story".
 - Voice numerals not verified by transcription (OpenAI out of credit); listen to the price section of LF35VD.
+
+## Spanish (added 2026-12-22)
+
+| ID | What | Video | Notion |
+|---|---|---|---|
+| LF35VF | LF35VC in US Latino Spanish (StefanBrain chat_6d4008dd9e3b4cf08978c9fad3774df6), music-only, same background, about 6:00 | https://drive.google.com/file/d/1DUYQaPOqfI2ap4XjQv7OBYmeCcFdokrC/view | https://app.notion.com/p/43e23caff44481cf97bce894adb99c26 |
+| LF35VG | Same Spanish script + ElevenLabs "Gabriela" (Mexican Spanish woman), language_code es, 2,250 credits, 6:10 | https://drive.google.com/file/d/109kGf11OIEQauhwMmfgValtm2FInohpt/view | same card |
+
+- Brief: `longform/stefanbrain/briefs/2026-12-22_sharktank_es.md`; copy: `scripts/2026-12-22_sharktank_es.json`; spec: `scripts/2026-12-22_sharktank_es_spec.json`.
+- `scroll_video.py`: Latina voices Gabriela, Ximena, Liza, LauraD (library IDs, TTS-tested) and a spec field `el_language` (ElevenLabs language_code).
