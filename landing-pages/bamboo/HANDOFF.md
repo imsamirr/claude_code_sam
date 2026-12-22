@@ -109,3 +109,30 @@ every photo, including the callout text. Now `.gallery` is a grid (76px thumbs +
 height (square), the thumb column matches it and scrolls (`height: 0; min-height: 100%`), and `.stage img` uses
 `object-fit: contain` so a gallery photo is never cropped. Checked in Chromium at 1024, 1280, 1440 and 1920 with 9
 thumbs (stage stays square) and on the theme preview at desktop and mobile.
+
+## Round 6 (2026-12-22): plainer fabric words, pet image, What's Included, fitted, guarantee stat, new sections
+
+Copy: StefanBrain, `copy/02-stefanbrain-round6.md` (verbatim; persona The Overheated Waker, pet image The
+Pet-Sharing Overheated Waker). Draft theme 189924475098 commit 096ce58 (not published).
+
+- **"Viscose"** out of the marketing slots: badge "400TC Sateen", close-up callout "Silky plant-based fibers",
+  materials eyebrow/body, How col 2, Fabric & feel first paragraph, FAQ qa-4/qa-6, footer tagline. The legal name
+  "viscose/rayon made from bamboo" stays in the "What Bamboo Sateen Is" accordion (FTC bamboo rule).
+- **Gallery, per colour (25):** 1 main, 2 close-up (new callout), 3 What's Included (new layout, replaces "Built for
+  hot sleepers"), 4 fitted underside with icon callouts (new StefanBrain base), 5 pillowcase, **6 pet-friendly (new)**,
+  then supplier photos. Images replaced in place with `fileUpdate`; pet images added and reordered after the
+  pillowcase. The old all-colours supplier "What's Included?" image (MediaImage 47629375602906) was unlinked from the
+  product, file kept in Files.
+  - New bases: `images/bases/base-fitted-underside-reef-teal.jpg`, `base-pet-reef-teal.jpg` (StefanBrain
+    create_images runs f9c4600e…, 7f5d99be…). Scenes `fitted2`, `pet` in `tools/rebuild.py`; the pet scene uses
+    `pet_mask` + `unmix_edges` in `tools/gallery4.py` so fur edges don't halo on light colours.
+  - Layouts `fitted2`, `pet`, `included` in `tools/overlay.py`; text in `copy/callouts.json`.
+- **Buy box:** claim box under Add to Cart: seal (100 / NIGHT / MONEY BACK GUARANTEE) + "Less than 1% of customers
+  claim our Money Back Guarantee" (settings claim_text, seal_*). The 1% figure is the owner's: confirm it is real
+  before publishing.
+- **Sections:** "Sleep on Them for 100 Nights" replaced by **Naturally Soft & Smooth** (bamboo-split, now has an
+  optional button; photo Image_1272 supplier Dusk). Woven section photo is supplier Image332 (model on navy sheets).
+  Comparison column 1 photo = Burgundy close-up `bsc-cmp-bamboo-burgundy.jpg`.
+- **"01/02/03"** in How: not in the draft theme (no counters or numbers in markup, CSS or images); likely an old
+  cached view.
+- Preview: `images/preview-round6.jpg`.
