@@ -129,6 +129,7 @@ def clean(img, f):
         img[Y0:Y1] = img[Y0:Y1] * (1 - mm) + o.astype(np.float32) * mm
 # ---------------- lip-sync ----------------
 JOBS = json.load(open(f"{B}/lip_jobs.json")); LIP = {}
+FACE = json.load(open(f"{B}/lip/faceboxes.json"))
 GLITCH = {"D00593": (271,), "D01825": (106, 192), "D02636": (56,)}
 def lip_mask(j):
     """full-frame shot: where the lip clip really differs from the original (mouth, jaw), grown and feathered"""
@@ -154,7 +155,7 @@ def lip_frame(f):
         if j["f0"] <= f <= j["f1"]:
             if j["id"] not in LIP:
                 LIP[j["id"]] = dict(cap=cv2.VideoCapture(f"{B}/lip/{j['id']}_lip30.mp4"), next=j["f0"], j=j,
-                                    mask=None if j["crop"] else lip_mask(j))
+                                    mask=None)
             L = LIP[j["id"]]
             while L["next"] <= f:
                 ok, fr = L["cap"].read(); k = L["next"] - j["f0"]
@@ -172,7 +173,15 @@ def paste_lip(img, f):
         yy, xx = np.mgrid[0:s, 0:s]; m = np.clip((r - 6 - np.hypot(xx - s / 2, yy - s / 2)) / 3, 0, 1)[..., None]
         img[y0:y0 + s, x0:x0 + s] = img[y0:y0 + s, x0:x0 + s] * (1 - m) + fr * m
     else:
-        m = L["mask"][..., None]; img[:] = img * (1 - m) + fr * m
+        # face only: feathered ellipse around this frame's face box (faceboxes.py), so nothing else of the lip clip is used
+        b = FACE.get(j["id"], {}).get(str(f))
+        if b is None: return
+        x0, y0, x1, y1 = b; w, h = x1 - x0, y1 - y0; cx, cy = (x0 + x1) / 2, y0 + h * 0.58
+        X0, Y0, X1, Y1 = max(0, int(cx - w)), max(0, int(cy - h * 1.2)), min(W, int(cx + w)), min(H, int(cy + h * 1.2))
+        m = np.zeros((Y1 - Y0, X1 - X0), np.float32)
+        cv2.ellipse(m, (int(cx - X0), int(cy - Y0)), (int(w * 0.62), int(h * 0.78)), 0, 0, 360, 1.0, -1)
+        m = cv2.GaussianBlur(m, (0, 0), max(3, w * 0.05))[..., None]
+        img[Y0:Y1, X0:X1] = img[Y0:Y1, X0:X1] * (1 - m) + fr[Y0:Y1, X0:X1] * m
 # ---------------- main loop ----------------
 ec, st, lt, fl = gfx450.load()
 fa, fb = int(T0 * FPS), min(N, int(T1 * FPS) + 1)
