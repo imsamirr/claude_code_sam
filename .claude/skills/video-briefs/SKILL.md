@@ -624,6 +624,29 @@ Director format.
   highlights words in yellow. Ask the Director for plain white captions, no yellow highlight, in every
   director_start prompt and every re-render.
 
+**Samir's review of COM524 V2 (2026-12-23): four more rules for Video Director ads**
+- **Voice quality, not just delivery.** Samir: "the voiceover sounds like she's talking on the phone." The
+  COM624 rule above only covers flat or robotic reads, so a thin, narrow-band, phone-like narration passed
+  review. Listen to the narrator with headphones: it must sound close-mic'd and in the room, full and warm,
+  no telephone filter or compression. Say "studio-quality, close-mic, in the room, never phone-like" in the
+  director_start prompt and send any thin read back for a re-voice.
+- **The presented pair is White Blue.** Samir: "change the shoe colors to our White Blue shoes when her
+  sister is presenting the shoes." Section 5b said "one real colorway per character" and left the pick to me
+  (I chose Grey Pink). Unless Samir names a colorway, the pair a character presents or demos on camera is
+  White Blue; a second character's pair can be any other real colorway.
+- **Product macros show the part the line names, with no artifacts.** Samir: "there's a weird hole in the
+  shoe… if she's talking about room up front, make sure she's showing the toe-box area." The review checklist
+  only checked that the shoe is a real colorway. For every product close-up, check two things: the frame
+  shows the part of the shoe the line is about (toe box for "room up front", outsole for "tread", heel tab
+  for "pull the heel tab"), and the shoe has no AI defects (holes, missing panels, merged laces). Spell the
+  shot-to-feature mapping out in the production brief and send a wrong or defective shot back.
+- **Relationships in the dialogue and the read.** Samir: "Make it sound like a natural conversation between
+  sisters, not strangers." The COM624 rule catches spec-sheet lines but not strangers' manners between
+  people who know each other. Before production, ask StefanBrain to write every two-person exchange in the
+  voice of that relationship (sisters tease, interrupt, use shorthand); in the Director prompt describe the
+  relationship for each pair of voices and ask for a familiar, overlapping read; on review, listen to the
+  exchange and ask whether these two sound like they've met before.
+
 **Minutes**
 - A 5–6 minute drama has used about 2 Video Minutes, and a fix pass about 1.3–1.6.
 - `account_status` doesn't show the Video Minutes balance, so give estimates and say they're estimates.
