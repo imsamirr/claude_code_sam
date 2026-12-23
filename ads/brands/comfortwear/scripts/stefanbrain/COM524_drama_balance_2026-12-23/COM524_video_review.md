@@ -17,3 +17,13 @@
 - Fix 1 (voice): announcer now reads "HSA-FSA eligible", no "slash". New designed voice voice-announcer-v2; everything else untouched.
 - Fix 2 (captions): the close shows "with free shipping through December 31" and "30-day money-back guarantee" as numerals. Earlier captions unchanged ("19 people laughing", "We've got the bigger kitchen").
 - End card unchanged: "60% off with 30-day money-back guarantee, HSA/FSA eligible", Shop Now, comfortorthowear.com. Delivered to Samir as COM524_Drama_Woman_Balance_Issue_V2.mp4.
+
+# COM524 V3 (Director item final-v4) review (2026-12-23 23:35 UTC)
+
+Samir's four notes on V2, all fixed:
+- Voice: Carol re-voiced with voice-carol-studio-v1. Energy above 4 kHz relative to the full band rose from about 20 dB down (V2) to 12 dB down (V3) on two samples (0:14 and 2:35): the narrow, phone-like band is gone.
+- White Blue: Pat's pair is White Blue in the reveal, tread, arch, toe-box and heel-tab shots and on the end card next to Carol's Black Purple pair. No Grey Pink frame left in the cut.
+- Toe box: "Room up front for your toes" now shows Pat's hand spread over the toe box of a clean shoe; no hole. Tread line shows the outsole, arch line shows her hand under the arch, heel-tab line shows the tab pulled.
+- Sisters: rows 12 to 20 are StefanBrain's sisterly lines ("Hold on, let me see the shoes you had on when you fell", "These? Pat, come on", "You're done wobbling on squishy foam, OK?"), captioned.
+- File: 202.4 s (3:22), 720x1280, 126,187,672 bytes, sha256 6c2dd765…37b15 (matches the Director's checksum).
+- Note: the close's caption reads "December 31st" this time (V2 had "December 31"); still a numeral, left as is.

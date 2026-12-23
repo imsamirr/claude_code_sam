@@ -26,13 +26,21 @@
    "v2_file": "COM524_Drama_Woman_Balance_Issue_V2.mp4",
    "delivered": "2026-12-23",
    "fix2_sent": "2026-12-23T19:05Z",
-   "fix2": "Samir's notes: Carol re-voiced studio quality (was phone-like); Pat's pair White Blue incl. end card; toe-box close-up re-rendered without hole, product shots mapped to features; rows 12-20 replaced with StefanBrain sisters pass, familiar read"
+   "fix2": "Samir's notes: Carol re-voiced studio quality (was phone-like); Pat's pair White Blue incl. end card; toe-box close-up re-rendered without hole, product shots mapped to features; rows 12-20 replaced with StefanBrain sisters pass, familiar read",
+   "v3_final_item": "final-v4",
+   "v3_created": "2026-12-23T23:17:11Z",
+   "v3_sha256": "6c2dd7652298f4ded812c1ecf8770be55999282958d6f662d414dd8287a37b15",
+   "v3_bytes": 126187672,
+   "v3_duration_s": 202.42,
+   "v3_file": "COM524_Drama_Woman_Balance_Issue_V3.mp4",
+   "v3_delivered": "2026-12-23"
   },
   "drive_folder": "https://drive.google.com/drive/folders/1EiTBBOGMGcwJTnPuOSO1uqMSTdT6_GJn",
   "board_card": "https://app.notion.com/p/43f23caff44481d2b6c6f17930bfb7e5",
   "board_task": "COM524_Drama woman balance issue_Ortho_Senior balance fall_Christmas Sale_UGC_Net New_Senior +65_Claude_Samir",
   "board_stage": "In Review",
   "tracker_status": "Ready to Review",
-  "run_sisters_pass": "run_70f65e915a944394ac6e12e554eb1ec9"
+  "run_sisters_pass": "run_70f65e915a944394ac6e12e554eb1ec9",
+  "board_revision_round": 2
  }
 }
