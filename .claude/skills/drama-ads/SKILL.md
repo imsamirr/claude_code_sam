@@ -4,7 +4,7 @@ description: Make and revise drama ads for any brand (ComfortWear / WearOrtho, D
 ---
 
 
-**Review cuts go to Frame.io (user, 2026-12-23):** every delivery uploads each hook to the card's Frame.io project and notes are read from Frame.io comments, as `.claude/skills/dr-video-editing/references/frameio.md` says. Wherever this skill says "review platform" or "review link" for a new cut, that now means Frame.io; a Drive link is never the review link.
+**Review cuts go to Frame.io (user, 2026-12-23):** every delivered hook goes up to the card's Frame.io project and notes are read from Frame.io comments, as `.claude/skills/dr-video-editing/references/frameio.md` says. Child editor sessions have no Frame.io connector: an editor delivers the masters to Drive and reports them to the dispatcher, and the dispatcher session uploads to Frame.io, sets Frame Link and passes the Frame.io notes on. Wherever this skill says "review platform" or "review link" for a new cut, that now means Frame.io; a Drive link is never the review link.
 
 # Drama ads (any brand; built on ComfortWear)
 
