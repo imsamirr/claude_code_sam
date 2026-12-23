@@ -176,4 +176,6 @@ Copy: StefanBrain, `copy/04-stefanbrain-round8.md` (verbatim; persona The Overhe
   Miracle's silver, 99.7% and OEKO-TEX claims were not used.
 - Photo: supplier `Image333.jpg` (model on Oatmeal sheets).
 - The Woven section (`materials`) has its photo on the left again so it alternates with the new section.
+- Mobile: the photo sits directly under the heading, rows below it (owner request); desktop keeps the photo
+  beside the text (CSS grid areas, `.feat__txt` is `display: contents`).
 - Draft theme commit after this round; not published.
