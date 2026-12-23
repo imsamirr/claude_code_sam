@@ -1,5 +1,8 @@
 # dr-video-editing changelog
 
+## 2026-12-23 — nightly consolidation
+- Ledger: COM562 v2 note (shaky, blurred body). house_style.md: new "Mixing lip-sync clips with original footage" rule; the volcengine line now says interpolate, not `fps=30` (it repeated frames). presenter_swap.md step 4 points to it. Last consolidated 2026-12-23. One feedback file archived.
+
 ## 2026-12-22 — the skills work for any brand (user: "apply this skill for future brands and products we work on")
 - Brand layer: `ads/brands/<brand>/video/brand.md` (ComfortWear, DentalPULSE, `_template`). Craft stays here.
 - SKILL.md: new "Brand" section before Shared brain; frontmatter triggers for any brand (ComfortWear, WearOrtho, COMxxx kept); ComfortWear facts tagged in place (Skechers, CW_Endcard_2, 30 days, Drive folder, account numbers). No rule removed.
