@@ -29,7 +29,7 @@ temperature drop; humid-climate hot sleepers are the most disappointed; nearly a
 - **FTC:** where copy says what the fabric is made of, it must say "viscose made from bamboo" (or "rayon made from
   bamboo"). Never "100% bamboo", "pure bamboo", "natural fibre", or "made from bamboo" alone. The owner wants
   "viscose" kept out of marketing slots where possible (use "plant-based fibers" / "silky plant-derived fiber"), so
-  the legal name lives in the "What Bamboo Sateen Is" accordion and the Materials section.
+  the legal name lives in the "What Bamboo Sateen Is" accordion and row 2 of the feature-list section.
 - **Never:** breathable, antimicrobial, hypoallergenic, eco/sustainable, cure/medical, temperature-regulating
   promises, Q-max or any lab/temperature number (we have no tests). "Test" wording stays general.
 - **Facts:** 100% viscose made from bamboo, 400TC sateen, pre-washed. Sizes Twin, Twin XL, Full, Queen, King (no
@@ -50,15 +50,16 @@ temperature drop; humid-climate hot sleepers are the most disappointed; nearly a
   (pet image).
 - Brief with facts, slots and character limits, the user's words and claims rules; no tone, framework or sample lines.
 - Saved answers (verbatim): `landing-pages/bamboo/copy/01-stefanbrain-pdp-images-fabric.md`,
-  `02-stefanbrain-round6.md`, `03-stefanbrain-round7.md`; on-image text in `copy/callouts.json`.
+  `02-stefanbrain-round6.md`, `03-stefanbrain-round7.md`, `04-stefanbrain-round8.md`; on-image text in `copy/callouts.json`.
 
 ## 4. Shopify (store NaturalAway)
 
 - Draft theme **"Bamboo Sheets Co. (draft)"** `gid://shopify/OnlineStoreTheme/189924475098`. Never touch the live
   theme 189564485850. Never publish without the user's explicit yes.
-- Template `templates/product.bamboo.json`, order: buybox, soft (Materials split), materials (Woven, navy model),
+- Template `templates/product.bamboo.json`, order: buybox, features (Miracle-style icon rows + photo), materials (Woven, navy model),
   how (3 cooling cards), compare, reviews, faq, sizes. Sections `sections/bamboo-*.liquid`, CSS `assets/bamboo.css`.
-  `bamboo-split` settings: image, flip, bleed (full-width Fleece layout), eyebrow, heading, text, button_label/url.
+  `bamboo-features`: heading, image, flip + row blocks (icon, title, text). `bamboo-split` settings: image, flip,
+  bleed (full-width Fleece layout), eyebrow, heading, text, button_label/url.
 - Product `gid://shopify/Product/15482247217370` (`the-bamboo-sheet-set`, draft). Preview path:
   `/products/naturalaway-dust-mite-catcher?view=bamboo` (gallery shows the placeholder product's photos there).
 - Media per colour (25 solids): 1 main, 2 close-up, 3 What's Included, 4 fitted, 5 pillowcase, 6 pet, then supplier
@@ -83,5 +84,6 @@ temperature drop; humid-climate hot sleepers are the most disappointed; nearly a
 - Ecoy (structure for gallery callouts and "How bamboo keeps you cool"): https://ecoy.com.au/products/sateen-bamboo-sheet-sets
 - Cozy Earth (gallery style, premium tier): https://cozyearth.com/products/bamboo-sheet-set
 - Cosy House Collection (copy/sections, lawsuit): https://www.cosyhousecollection.com/products/100-percent-bamboo-bed-sheets
-- The Fleece Company (MATERIALS split layout): https://thefleececompany.com/products/the-muslin-blanket
+- The Fleece Company (MATERIALS split layout, tried in round 7, replaced): https://thefleececompany.com/products/the-muslin-blanket
+- Miracle (feature list with icons + photo, used in round 8): https://www.miraclebrand.co/products/miracle-sheet-set
 - Pages the proxy blocks can be viewed with `mcp__StefanBrain__agentcore_browser` or read with `web_extract`.

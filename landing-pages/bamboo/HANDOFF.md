@@ -159,3 +159,21 @@ Copy: StefanBrain, `copy/03-stefanbrain-round7.md` (verbatim; persona The Overhe
 - **Skill:** `.claude/skills/bamboo-sateen/SKILL.md` points future threads at the research, claims rules,
   StefanBrain ids, Shopify ids and the image pipeline. New threads only load it once this branch is merged to the
   default branch (or a session starts from this branch).
+
+## Round 8 (2026-12-23): Miracle-style feature list replaces the Materials section
+
+Copy: StefanBrain, `copy/04-stefanbrain-round8.md` (verbatim; persona The Overheated Waker).
+
+- Owner: "Can you add this section instead? Remove Materials section", with a screenshot of Miracle's "Your Best
+  Night's Sleep, By Design" block (https://www.miraclebrand.co/products/miracle-sheet-set).
+- The round-7 Materials split (template key `soft`) is removed from the template. Its photo file
+  `bsc-materials-bamboo.jpg` stays in Files; the `bleed` option stays in `bamboo-split` for later use.
+- New section `sections/bamboo-features.liquid` (template key `features`, right after the buy box): serif heading,
+  rows as blocks (icon select: snowflake, weave, mattress, shield, drop, moon, leaf; title; text), photo picker,
+  "Photo on the left" checkbox. CSS `.feat` at the end of `assets/bamboo.css`. Light warm background (#FBFAF7).
+- Heading "Cooler, Softer Sleep From Night One"; rows: Cool Comfort for Hot Sleepers / Silky From Your Very First
+  Night (carries "100% viscose made from bamboo") / Deep Pockets That Stay Tucked / 100-Night Full-Refund Trial.
+  Miracle's silver, 99.7% and OEKO-TEX claims were not used.
+- Photo: supplier `Image333.jpg` (model on Oatmeal sheets).
+- The Woven section (`materials`) has its photo on the left again so it alternates with the new section.
+- Draft theme commit after this round; not published.
