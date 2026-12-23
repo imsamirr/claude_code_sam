@@ -179,3 +179,36 @@ Copy: StefanBrain, `copy/04-stefanbrain-round8.md` (verbatim; persona The Overhe
 - Mobile: the photo sits directly under the heading, rows below it (owner request); desktop keeps the photo
   beside the text (CSS grid areas, `.feat__txt` is `display: contents`).
 - Draft theme commit after this round; not published.
+
+## Round 9 (2026-12-23): looping cooling videos, cooling-in-bed section, dermatologist card
+
+Copy: StefanBrain, `copy/05-stefanbrain-round9.md` (verbatim; persona The Overheated Waker).
+
+- Owner's asks: (1) the cooling 3-grid like Ecoy's animated cards; (2) a section that shows the cooling while
+  someone sleeps on the sheets (reference: woman on navy sheets with a blue light wave); (3) a dermatologist
+  section for Dr. Sarah Adams, MD (reference: Miracle's "Why Dermatologists Love These Sheets" card).
+- (1) The existing "How Our Sheets Keep You Cool" cards were upgraded rather than duplicated: each card now has a
+  square looping video and a small pill tag (no numbers, per round 6). `sections/bamboo-how.liquid` gained the
+  block settings `video` (Files name or https link), `poster`, `tag`; the image is the fallback.
+- (2) New `sections/bamboo-video-split.liquid` (template key `sleep`, right after `features`): looping video,
+  eyebrow, heading, richtext, check-line blocks, a small note under the video, "Video on the right" option.
+  The note reads "Blue glow is illustrative only, not a measured temperature drop." (StefanBrain).
+- (3) New `sections/bamboo-expert.liquid` (template key `expert`, after `compare`): photo, eyebrow, heading,
+  quote, name, credential, disclosure. **Hidden on the storefront until the quote is filled in** (shows a
+  reminder only in the theme editor). Heading "What Dr. Sarah Adams, MD Had to Say". Waiting on the owner for her
+  exact quote, photo, credential line, written consent, and whether she was paid or given product.
+- Shared snippet `snippets/bamboo-loop-video.liquid` (muted, loop, playsinline, poster); `assets/bamboo.js` plays a
+  video only while it is on screen and keeps them still for reduced-motion users.
+- Videos: AI-generated with StefanBrain's video tool (Seedance 2.5, 720p, 5 s each, 0.084 video minutes each;
+  5 used = 0.42). They are illustrations, not footage of a test. Compressed to ~0.15-0.27 MB each and kept in
+  `videos/` with posters; Shopify Files: `bsc-cool-card1-web.mp4`, `-card2-`, `-card3-`, `bsc-cool-sleep-web.mp4`
+  and the `-poster.jpg` images. The full-size originals (`bsc-cool-card1.mp4` etc., 6-10 MB) are in Files too and
+  can be deleted.
+- Card 1: cool shimmer over teal sateen; card 2: water droplet soaking into teal sateen; card 3: sage sheet floating
+  down onto a bed; sleep: woman on navy sateen with a pale blue glow (text-to-video; not a real person).
+- The Woven section (`materials`) moved to photo-right so the page keeps alternating.
+- Order: buybox, features, sleep, materials, how, compare, expert, reviews, faq, sizes.
+- Video tool notes: `first_frame` from a raw GitHub or Shopify CDN image is rejected; `image_mode: reference` and
+  pure text work. The video host (cloudfront) is blocked here: pull outputs into Shopify with `fileCreate`
+  `contentType: FILE` (VIDEO type rejects the signed URL), then download from cdn.shopify.com.
+- Draft theme commit after this round; not published.

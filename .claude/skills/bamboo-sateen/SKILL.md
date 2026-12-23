@@ -56,8 +56,10 @@ temperature drop; humid-climate hot sleepers are the most disappointed; nearly a
 
 - Draft theme **"Bamboo Sheets Co. (draft)"** `gid://shopify/OnlineStoreTheme/189924475098`. Never touch the live
   theme 189564485850. Never publish without the user's explicit yes.
-- Template `templates/product.bamboo.json`, order: buybox, features (Miracle-style icon rows + photo), materials (Woven, navy model),
-  how (3 cooling cards), compare, reviews, faq, sizes. Sections `sections/bamboo-*.liquid`, CSS `assets/bamboo.css`.
+- Template `templates/product.bamboo.json`, order: buybox, features (Miracle-style icon rows + photo), sleep (looping
+  cooling video + text, `bamboo-video-split`), materials (Woven, navy model),
+  how (3 cooling cards with looping videos + tags), compare, expert (dermatologist quote card, `bamboo-expert`, hidden
+  until a quote is set), reviews, faq, sizes. Videos via `snippets/bamboo-loop-video.liquid`. Sections `sections/bamboo-*.liquid`, CSS `assets/bamboo.css`.
   `bamboo-features`: heading, image, flip + row blocks (icon, title, text). `bamboo-split` settings: image, flip,
   bleed (full-width Fleece layout), eyebrow, heading, text, button_label/url.
 - Product `gid://shopify/Product/15482247217370` (`the-bamboo-sheet-set`, draft). Preview path:
@@ -86,4 +88,6 @@ temperature drop; humid-climate hot sleepers are the most disappointed; nearly a
 - Cosy House Collection (copy/sections, lawsuit): https://www.cosyhousecollection.com/products/100-percent-bamboo-bed-sheets
 - The Fleece Company (MATERIALS split layout, tried in round 7, replaced): https://thefleececompany.com/products/the-muslin-blanket
 - Miracle (feature list with icons + photo, used in round 8): https://www.miraclebrand.co/products/miracle-sheet-set
+- Round 9 (videos, derm card): see `landing-pages/bamboo/HANDOFF.md`. Expert quotes come only from the owner, verbatim,
+  with consent; never write or paraphrase them. Video tool: `image_mode: reference` works, `first_frame` does not.
 - Pages the proxy blocks can be viewed with `mcp__StefanBrain__agentcore_browser` or read with `web_extract`.
