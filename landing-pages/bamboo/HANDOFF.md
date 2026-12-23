@@ -212,3 +212,29 @@ Copy: StefanBrain, `copy/05-stefanbrain-round9.md` (verbatim; persona The Overhe
   pure text work. The video host (cloudfront) is blocked here: pull outputs into Shopify with `fileCreate`
   `contentType: FILE` (VIDEO type rejects the signed URL), then download from cdn.shopify.com.
 - Draft theme commit after this round; not published.
+
+## Listicle page (2026-12-23): "7 Reasons Hot Sleepers Are Switching to Bamboo Sateen"
+
+Copy: StefanBrain, `copy/06-stefanbrain-listicle.md` (verbatim; persona The Overheated Waker).
+
+- Owner: "create a new page now that's the exact same format and listicle as this muslin blanket brand?
+  https://thefleececompany.com/pages/ltc-muslin-7r But for our Bamboo sheet". Same format (bars, bold headline +
+  TL;DR, check-mark comparison table, 7 numbered reasons with photo left, review + offer card after reasons 3 and 7,
+  black footer with disclaimer); our own wording.
+- Draft theme: `layout/bamboo-lp.liquid` (no header, cart drawer or site footer), template
+  `templates/page.bamboo-listicle.json`, sections `bamboo-lp-bars` (top line, optional real countdown, red link bar),
+  `bamboo-lp-hero` (headline, TL;DR, table: 3 columns + row blocks with checkboxes), `bamboo-lp-list` (blocks:
+  reason with photo or looping video, review card, offer card; any order), `bamboo-lp-footer` (brand, menu,
+  disclaimer). CSS `.lp-*` at the end of `assets/bamboo.css`; countdown JS in `assets/bamboo.js`.
+- Shopify page `gid://shopify/Page/169510928602`, handle `bamboo-sheets-7-reasons`, **unpublished**, template
+  suffix `bamboo-listicle`, meta description set. Preview before the theme is live:
+  `/pages/track-order?view=bamboo-listicle` on the draft theme.
+- CTAs link to `/products/the-bamboo-sheet-set` (the product is still a draft, so the link 404s until it's active).
+- Left out on purpose, until real: review cards (hidden until a real quote is entered), review count, units sold,
+  "Sell Out Risk"/stock lines, % off. The countdown shows only if a real sale end time is entered in the editor.
+- Photos: Image332 (r1), card-2 droplet video (r2), Image333 (r3), Image334 (offer 1), sage fitted (r4), burgundy
+  main (r5), sleeping video (r6), matcha What's Included (r7), Image_732 (offer 2). Supplier Image338/339/756/771
+  are not used: they have "Breathable" printed on them.
+- Prices checked Dec 23: Cozy Earth bamboo sheet set page shows $270 (reason 5 says "on its site today"; recheck
+  before ads run); Quince showed $100, so it's not named.
+- Draft theme commit; not published.

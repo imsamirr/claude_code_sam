@@ -88,6 +88,8 @@ temperature drop; humid-climate hot sleepers are the most disappointed; nearly a
 - Cosy House Collection (copy/sections, lawsuit): https://www.cosyhousecollection.com/products/100-percent-bamboo-bed-sheets
 - The Fleece Company (MATERIALS split layout, tried in round 7, replaced): https://thefleececompany.com/products/the-muslin-blanket
 - Miracle (feature list with icons + photo, used in round 8): https://www.miraclebrand.co/products/miracle-sheet-set
+- Listicle page (Fleece "7 reasons" format): `templates/page.bamboo-listicle.json`, layout `bamboo-lp`, sections
+  `bamboo-lp-*`, page handle `bamboo-sheets-7-reasons` (unpublished); copy `landing-pages/bamboo/copy/06-*`.
 - Round 9 (videos, derm card): see `landing-pages/bamboo/HANDOFF.md`. Expert quotes come only from the owner, verbatim,
   with consent; never write or paraphrase them. Video tool: `image_mode: reference` works, `first_frame` does not.
 - Pages the proxy blocks can be viewed with `mcp__StefanBrain__agentcore_browser` or read with `web_extract`.
