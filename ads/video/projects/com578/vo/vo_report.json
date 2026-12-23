@@ -1,127 +1,127 @@
 {
  "HB": {
-  "take": "HB_578",
-  "tempo": 1.207,
-  "dur": 4.26
+  "take": "HB_591",
+  "tempo": 1.084,
+  "dur": 4.34
  },
  "HC": {
-  "take": "HC_578",
-  "tempo": 1.22,
-  "dur": 5.56
+  "take": "HC_590",
+  "tempo": 1.1,
+  "dur": 6.12
  },
  "S": {
-  "take": "S_578",
-  "tempo": 1.08,
-  "dur": 4.46
+  "take": "S_591",
+  "tempo": 1.0,
+  "dur": 4.12
  },
  "H": {
-  "take": "H_578",
-  "tempo": 1.22,
-  "dur": 5.48
+  "take": "H_590",
+  "tempo": 1.1,
+  "dur": 5.69
  },
  "N": {
-  "take": "N_578",
-  "tempo": 1.22,
-  "dur": 6.08
+  "take": "N_592",
+  "tempo": 1.1,
+  "dur": 5.9
  },
  "B": {
-  "take": "B_578",
-  "tempo": 1.141,
-  "dur": 5.13
+  "take": "B_590",
+  "tempo": 1.1,
+  "dur": 5.03
  },
  "V": {
-  "take": "V_578",
-  "tempo": 1.22,
-  "dur": 4.75
- },
- "C1": {
-  "take": "C1_578",
-  "tempo": 1.22,
-  "dur": 3.26
- },
- "P7b": {
-  "take": "P7b_578",
-  "tempo": 1.217,
-  "dur": 5.42
- },
- "P7c": {
-  "take": "P7c_578",
-  "tempo": 1.08,
-  "dur": 6.78
- },
- "P7d": {
-  "take": "P7d_578",
-  "tempo": 1.22,
-  "dur": 3.06
- },
- "P7e": {
-  "take": "P7e_578",
-  "tempo": 1.22,
-  "dur": 1.39
- },
- "P7f": {
-  "take": "P7f_578",
-  "tempo": 1.08,
-  "dur": 4.86
- },
- "P8a": {
-  "take": "P8a_578",
-  "tempo": 1.178,
-  "dur": 2.46
- },
- "P8b": {
-  "take": "P8b_578",
-  "tempo": 1.215,
-  "dur": 6.48
- },
- "P8c": {
-  "take": "P8c_578",
-  "tempo": 1.08,
-  "dur": 4.56
- },
- "P8d": {
-  "take": "P8d_578",
-  "tempo": 1.22,
-  "dur": 1.63
+  "take": "V_590",
+  "tempo": 1.1,
+  "dur": 4.95
  },
  "O": {
-  "take": "O_579",
-  "tempo": 1.096,
-  "dur": 5.86
+  "take": "O_590",
+  "tempo": 1.013,
+  "dur": 5.65
+ },
+ "C1": {
+  "take": "C1_590",
+  "tempo": 1.1,
+  "dur": 3.07
  },
  "P7a": {
-  "take": "P7a_580",
-  "tempo": 1.08,
-  "dur": 3.3
+  "take": "P7a_591",
+  "tempo": 1.0,
+  "dur": 3.39
+ },
+ "P7b": {
+  "take": "P7b_590",
+  "tempo": 1.1,
+  "dur": 5.47
+ },
+ "P7c": {
+  "take": "P7c_590",
+  "tempo": 1.065,
+  "dur": 6.71
+ },
+ "P7d": {
+  "take": "P7d_591",
+  "tempo": 1.1,
+  "dur": 3.05
+ },
+ "P7e": {
+  "take": "P7e_591",
+  "tempo": 1.1,
+  "dur": 1.59
+ },
+ "P7f": {
+  "take": "P7f_592",
+  "tempo": 1.0,
+  "dur": 4.68
+ },
+ "P8a": {
+  "take": "P8a_590",
+  "tempo": 1.007,
+  "dur": 2.51
+ },
+ "P8b": {
+  "take": "P8b_593",
+  "tempo": 1.1,
+  "dur": 7.18
+ },
+ "P8c": {
+  "take": "P8c_591",
+  "tempo": 1.02,
+  "dur": 4.83
+ },
+ "P8d": {
+  "take": "P8d_592",
+  "tempo": 1.1,
+  "dur": 1.68
  },
  "mS": {
-  "take": "mS_Brian_578",
+  "take": "mS_Brian_593",
   "tempo": 1.0,
-  "dur": 1.6
+  "dur": 1.31
  },
  "mH": {
-  "take": "mH_Brian_581",
+  "take": "mH_Brian_593",
   "tempo": 1.0,
-  "dur": 1.05
+  "dur": 1.19
  },
  "mN": {
-  "take": "mN_Brian_578",
+  "take": "mN_Brian_592",
   "tempo": 1.0,
-  "dur": 0.69
+  "dur": 0.82
  },
  "mB": {
-  "take": "mB_Brian_578",
+  "take": "mB_Brian_591",
   "tempo": 1.0,
-  "dur": 0.71
+  "dur": 0.68
  },
  "mV": {
-  "take": "mV_Brian_578",
+  "take": "mV_Brian_590",
   "tempo": 1.0,
-  "dur": 1.03
+  "dur": 0.66
  },
  "mO": {
-  "take": "mO_Brian_579",
+  "take": "mO_Brian_590",
   "tempo": 1.0,
-  "dur": 1.1
+  "dur": 1.35
  }
 }

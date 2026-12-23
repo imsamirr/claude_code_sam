@@ -1,0 +1,208 @@
+{
+ "COM55_doctor": {
+  "f0_med": 192.6,
+  "f0_p10": 146.8,
+  "range_st": 14.2,
+  "centroid": 1557
+ },
+ "doc_Laura_mx": {
+  "f0_med": 204.1,
+  "f0_p10": 155.6,
+  "range_st": 10.5,
+  "centroid": 1693,
+  "dur": 11.44,
+  "wpm": 173,
+  "word_match": 1.0,
+  "hyp": "Dos de diez, sin soporte de arco, te va a doler el talón en una semana.  Tres de diez, la amortiguación es tan alta que altera tu equilibrio y sobrecarga directo  tus rodillas."
+ },
+ "doc_Laura_deep": {
+  "f0_med": 216.2,
+  "f0_p10": 134.8,
+  "range_st": 17.0,
+  "centroid": 1574,
+  "dur": 11.33,
+  "wpm": 175,
+  "word_match": 0.879,
+  "hyp": "2 de 10, sin soporte de arco.  Te va a doler el talón en una semana.  3 de 10, la amortiguación es tan alta que altera tu equilibrio  y sobrecarga directo tus rodillas."
+ },
+ "doc_Jessica_mx": {
+  "f0_med": 187.1,
+  "f0_p10": 112.6,
+  "range_st": 13.2,
+  "centroid": 1497,
+  "dur": 11.68,
+  "wpm": 170,
+  "word_match": 0.879,
+  "hyp": "2 de 10, sin soporte de arco.  Te va a doler el talón en una semana.  3 de 10, la amortiguación es tan alta que altera tu equilibrio  y sobrecarga directo tus rodillas."
+ },
+ "doc_Jessica_deep": {
+  "f0_med": 177.7,
+  "f0_p10": 110.0,
+  "range_st": 13.7,
+  "centroid": 1520,
+  "dur": 12.83,
+  "wpm": 154,
+  "word_match": 0.879,
+  "hyp": "2 de 10, sin soporte de arco.  Te va a doler el talón en una semana.  3 de 10, la amortiguación es tan alta que altera tu equilibrio  y sobrecarga directo tus rodillas."
+ },
+ "doc_Serena_mx": {
+  "f0_med": 182.3,
+  "f0_p10": 110.0,
+  "range_st": 14.2,
+  "centroid": 1787,
+  "dur": 12.08,
+  "wpm": 164,
+  "word_match": 0.879,
+  "hyp": "2 de 10. Sin soporte de arco. Te va a doler el talón en una semana.  3 de 10. La amortiguación es tan alta que altera tu equilibrio y sobrecarga directo  tus rodillas."
+ },
+ "doc_Serena_deep": {
+  "f0_med": 164.8,
+  "f0_p10": 110.0,
+  "range_st": 11.0,
+  "centroid": 1861,
+  "dur": 11.57,
+  "wpm": 171,
+  "word_match": 0.879,
+  "hyp": "2 de 10. Sin soporte de arco. Te va a doler el talón en una semana.  3 de 10. La amortiguación es tan alta que altera tu equilibrio y sobrecarga directo  tus rodillas."
+ },
+ "doc_Rachel_mx": {
+  "f0_med": 186.1,
+  "f0_p10": 110.0,
+  "range_st": 15.5,
+  "centroid": 1824,
+  "dur": 11.6,
+  "wpm": 171,
+  "word_match": 0.879,
+  "hyp": "2 de 10, sin soporte de arco.  Te va a doler el talón en una semana.  3 de 10, la amortiguación es tan alta que altera tu equilibrio  y sobrecarga directo tus rodillas."
+ },
+ "doc_Rachel_deep": {
+  "f0_med": 185.0,
+  "f0_p10": 110.0,
+  "range_st": 14.7,
+  "centroid": 1840,
+  "dur": 11.97,
+  "wpm": 165,
+  "word_match": 0.879,
+  "hyp": "2 de 10. Sin soporte de arco. Te va a doler el talón en una semana.  3 de 10. La amortiguación es tan alta que altera tu equilibrio y sobrecarga directo tus rodillas."
+ },
+ "doc_Charlotte_mx": {
+  "f0_med": 168.7,
+  "f0_p10": 136.2,
+  "range_st": 10.9,
+  "centroid": 1551,
+  "dur": 12.08,
+  "wpm": 164,
+  "word_match": 1.0,
+  "hyp": "Dos de diez. Sin soporte de arco. Te va a doler el talón en una semana.  Tres de diez. La amortiguación es tan alta que altera tu equilibrio y sobrecarga directo  tus rodillas."
+ },
+ "doc_Charlotte_deep": {
+  "f0_med": 185.0,
+  "f0_p10": 135.4,
+  "range_st": 10.6,
+  "centroid": 1692,
+  "dur": 11.26,
+  "wpm": 176,
+  "word_match": 0.862,
+  "hyp": "Deeper 10, sin soporte de arco. Te va a doler el talón en una semana.  3 de 10. La amortiguación es tan alta que altera tu equilibrio y sobrecarga directo tus  rodillas."
+ },
+ "doc_Lily_mx": {
+  "f0_med": 225.1,
+  "f0_p10": 145.1,
+  "range_st": 15.2,
+  "centroid": 1499,
+  "dur": 13.81,
+  "wpm": 143,
+  "word_match": 1.0,
+  "hyp": "Dos de diez. Sin soporte de arco. Te va a doler el talón en una semana.  Tres de diez. La amortiguación es tan alta que altera tu equilibrio y sobrecarga directo  tus rodillas."
+ },
+ "doc_Lily_deep": {
+  "f0_med": 198.3,
+  "f0_p10": 146.0,
+  "range_st": 16.0,
+  "centroid": 1583,
+  "dur": 13.54,
+  "wpm": 146,
+  "word_match": 0.879,
+  "hyp": "2 de 10. Sin soporte de arco. Te va a doler el talón en una semana.  3 de 10. La amortiguación es tan alta que altera tu equilibrio y sobrecarga directo  tus rodillas."
+ },
+ "doc_River_mx": {
+  "f0_med": 176.6,
+  "f0_p10": 132.7,
+  "range_st": 14.7,
+  "centroid": 1701,
+  "dur": 13.36,
+  "wpm": 148,
+  "word_match": 1.0,
+  "hyp": "Dos de diez. Sin soporte de arco. Te va a doler el talón en una semana.  Tres de diez. La amortiguación es tan alta que altera tu equilibrio y sobrecarga directo  tus rodillas."
+ },
+ "doc_River_deep": {
+  "f0_med": 170.6,
+  "f0_p10": 110.5,
+  "range_st": 14.0,
+  "centroid": 1529,
+  "dur": 13.1,
+  "wpm": 151,
+  "word_match": 0.879,
+  "hyp": "2 de 10. Sin soporte de arco. Te va a doler el talón en una semana.  3 de 10. La amortiguación es tan alta que altera tu equilibrio y sobrecarga directo  tus rodillas."
+ },
+ "doc_Glinda_mx": {
+  "f0_med": 192.6,
+  "f0_p10": 132.3,
+  "range_st": 14.7,
+  "centroid": 1881,
+  "dur": 10.96,
+  "wpm": 181,
+  "word_match": 0.879,
+  "hyp": "2 de 10, sin soporte de arco.  Te va a doler el talón en una semana.  3 de 10, la amortiguación es tan alta que altera tu equilibrio  y sobrecarga directo tus rodillas."
+ },
+ "doc_Glinda_deep": {
+  "f0_med": 168.7,
+  "f0_p10": 110.0,
+  "range_st": 14.0,
+  "centroid": 1840,
+  "dur": 12.85,
+  "wpm": 154,
+  "word_match": 0.879,
+  "hyp": "2 de 10. Sin soporte de arco. Te va a doler el talón en una semana.  3 de 10. La amortiguación es tan alta que altera tu equilibrio y sobrecarga directo  tus rodillas."
+ },
+ "doc_Grace_mx": {
+  "f0_med": 152.9,
+  "f0_p10": 115.2,
+  "range_st": 11.3,
+  "centroid": 1559,
+  "dur": 10.94,
+  "wpm": 181,
+  "word_match": 0.879,
+  "hyp": "2 de 10, sin soporte de arco, te va a doler el talón en una semana.  3 de 10, la amortiguación es tan alta que altera tu equilibrio y sobrecarga directo tus rodillas."
+ },
+ "doc_Grace_deep": {
+  "f0_med": 156.5,
+  "f0_p10": 113.1,
+  "range_st": 11.8,
+  "centroid": 1605,
+  "dur": 11.9,
+  "wpm": 166,
+  "word_match": 1.0,
+  "hyp": "Dos de diez, sin soporte de arco, te va a doler el talón en una semana.  Tres de diez, la amortiguación es tan alta que altera tu equilibrio y sobrecarga directo  tus rodillas."
+ },
+ "doc_Dorothy_mx": {
+  "f0_med": 176.6,
+  "f0_p10": 130.1,
+  "range_st": 14.1,
+  "centroid": 1534,
+  "dur": 12.16,
+  "wpm": 163,
+  "word_match": 1.0,
+  "hyp": "Dos de diez, sin soporte de arco, te va a doler el talón en una semana.  Tres de diez, la amortiguación es tan alta que altera tu equilibrio y sobrecarga directo  tus rodillas."
+ },
+ "doc_Dorothy_deep": {
+  "f0_med": 159.2,
+  "f0_p10": 128.6,
+  "range_st": 10.2,
+  "centroid": 1528,
+  "dur": 12.78,
+  "wpm": 155,
+  "word_match": 0.892,
+  "hyp": "De 10. Sin soporte de arco. Te va a doler el talón en una semana.  3 de 10. La amortiguación es tan alta que altera tu equilibrio y sobrecarga directo tus  rodillas."
+ }
+}

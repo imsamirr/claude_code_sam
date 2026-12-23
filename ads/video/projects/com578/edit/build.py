@@ -222,7 +222,7 @@ def clean_band(fr, fi):
     c = _CB["c"][i]; fr[m["Y0"]:m["Y0"] + c.shape[0], m["X0"]:m["X0"] + c.shape[1]] = c; return fr
 
 # ---------------------------------------------------------------- rival cut-outs (COM562 v2 method: clean plate of her scrubs + sharp cut-out)
-CLEAN = {"hoka": ("stock/clean/hoka2.png", 10.5, 1.08), "nb": ("stock/clean/nb32.png", 15.0, 1.06), "brooks": ("stock/clean/brooks2.png", 21.0, 1.06),
+CLEAN = {"sk": (None, 4.3, 1.0), "hoka": ("stock/clean/hoka2.png", 10.5, 1.08), "nb": ("stock/clean/nb32.png", 15.0, 1.06), "brooks": ("stock/clean/brooks2.png", 21.0, 1.06),
          "cw": ("stock/clean/cw2.png", 37.0, 1.02), "vionic": ("stock/clean/vionic2.png", 26.0, 1.00), "ortho": ("stock/clean/orthofeet2.png", 33.0, 1.00)}
 SK_BADGE = (282, 1128, 374, 1164)
 
@@ -235,22 +235,15 @@ def _old_mask(t):
     ff = m.copy(); mm = np.zeros((m.shape[0] + 2, m.shape[1] + 2), np.uint8); cv2.floodFill(ff, mm, (0, 0), 255); m = m | cv2.bitwise_not(ff)
     full = np.zeros((H, W), np.uint8); full[700:1320, 40:1060] = m; return full
 
-_PC = {}
-def patch_prep(rv):
-    if rv in _PC: return _PC[rv]
-    img, t, sc = CLEAN[rv]; old = _old_mask(t); ys, xs = np.where(old > 0)
-    x0, x1, y0, y1 = xs.min(), xs.max(), ys.min(), ys.max()
-    w = int(min(760, max(700, (x1 - x0) * sc)))
-    im = Image.open(img).convert("RGBA"); c = np.asarray(im.resize((w, int(im.height * w / im.width)), Image.LANCZOS))
-    cx, cy = (x0 + x1) // 2, (y0 + y1) // 2; px, py = cx - c.shape[1] // 2, cy - c.shape[0] // 2 + 10
-    oldd = cv2.dilate(old, np.ones((35, 35), np.uint8)); hole = (oldd > 0).astype(np.float32)
-    ring = (cv2.dilate((oldd > 0).astype(np.uint8), np.ones((41, 41), np.uint8)) > 0) & (oldd == 0); ring[:, :x0 + 60] = False; ring[:, x1 - 60:] = False
-    _PC[rv] = (cv2.GaussianBlur(hole, (0, 0), 6)[..., None], c, px, py, np.where(ring), (x0, y0, x1, y1)); return _PC[rv]
-
-_PL = {}
-def plate():
-    if "p" not in _PL: _PL["p"] = np.median(np.stack([REFF[k] for k in range(1209, 1300, 6)]), 0).astype(np.float32)
-    return _PL["p"]
+# Revision 2 (Mica, 2026-12-22: "podiatrist looks glitchy at the chest zone ... fix when this happens at any time of the ad"): COM562 v3's
+# patch. v1-v1.3 filled a 35 px-grown hole with a soft 16-frame median plate re-aligned on EVERY frame (soft and jittery on her chest).
+# Now: one sharp frame of her alone, aligned and grade-matched ONCE per clip, used only on the thin edge the new cut-out leaves; the
+# cut-out (Skechers included: a static lift of COM55's own, logo blurred) is a static layer on top, so the lip-sync cannot bend it.
+_PC = {}; _PLATE = {}; _PS = {}
+def _median_plate(): return np.median(np.stack([REFF[k] for k in range(1209, 1300, 6)]), 0).astype(np.float32)
+def plate(): 
+    if "p" not in _PLATE: _PLATE["p"] = _median_plate()
+    return _PLATE["p"]
 
 def _align(fr, y0):
     a = cv2.cvtColor(plate().astype(np.uint8), cv2.COLOR_RGB2GRAY)[max(0, y0 - 260):y0 - 20, 140:940].astype(np.float32)
@@ -258,14 +251,54 @@ def _align(fr, y0):
     (dx, dy), resp = cv2.phaseCorrelate(a, b)
     return (dx, dy) if resp > 0.05 and abs(dx) < 40 and abs(dy) < 40 else (0.0, 0.0)
 
-def patch_rival(fr, rv):
-    if rv == "sk":
-        x0, y0, x1, y1 = SK_BADGE; fr[y0:y1, x0:x1] = cv2.GaussianBlur(fr[y0:y1, x0:x1], (0, 0), 7); return fr, None
+def patch_prep(rv):
+    if rv in _PC: return _PC[rv]
+    img, t, sc = CLEAN[rv]; old = _old_mask(t)
+    fr_t = REFF[int(round(t * FPS))]; oy, ox = np.where(old > 0); bx0, bx1, by0, by1 = ox.min() - 12, ox.max() + 12, oy.min() - 12, oy.max() + 6
+    _PLATE["p"] = _median_plate()                                     # the mask also takes every pixel that differs from her clean scrubs (not skin)
+    dx, dy = _align(fr_t, oy.min()); pl = cv2.warpAffine(plate(), np.float32([[1, 0, dx], [0, 1, dy]]), (W, H), borderMode=cv2.BORDER_REPLICATE)
+    ft = fr_t.astype(np.int32); skin = (ft[..., 0] > ft[..., 1] + 25) & (ft[..., 0] > ft[..., 2] + 25)
+    d = ((np.abs(fr_t.astype(np.float32) - pl).max(2) > 45) & ~skin).astype(np.uint8) * 255
+    keep = np.zeros_like(d); keep[max(0, by0):by1, max(0, bx0):bx1] = 1; keep[1300:] = 0
+    d = cv2.morphologyEx(d * keep, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
+    n_, lab, st, _ = cv2.connectedComponentsWithStats(d)
+    for k in range(1, n_):
+        if img is not None and st[k, 4] > 15 and ((lab == k) & (cv2.dilate(old, np.ones((15, 15), np.uint8)) > 0)).any(): old = old | ((lab == k) * 255).astype(np.uint8)   # not for the Skechers lift: it pulled a strip of her collar into the cut-out
+    ys, xs = np.where(old > 0); x0, x1, y0, y1 = xs.min(), xs.max(), ys.min(), ys.max()
+    if img is None:                                                   # Skechers: COM55's own cut-out lifted once from a sharp frame, its logo blurred
+        fr0 = fr_t.copy(); bx0, by0, bx1, by1 = SK_BADGE
+        fr0[by0:by1, bx0:bx1] = cv2.GaussianBlur(fr0[by0:by1, bx0:bx1], (0, 0), 7)
+        a = cv2.GaussianBlur(cv2.erode(old, np.ones((3, 3), np.uint8)), (3, 3), 0)
+        c = np.dstack([fr0, a])[y0:y1 + 1, x0:x1 + 1].copy(); px, py = x0, y0
+    else:
+        w = int(min(760, max(700, (x1 - x0) * sc)))
+        im = Image.open(img).convert("RGBA"); c = np.asarray(im.resize((w, int(im.height * w / im.width)), Image.LANCZOS))
+        cx, cy = (x0 + x1) // 2, (y0 + y1) // 2; px, py = cx - c.shape[1] // 2, cy - c.shape[0] // 2 + 10
+    cov = np.zeros((H, W), np.float32); yy0, xx0 = max(py, 0), max(px, 0)
+    cov[yy0:py + c.shape[0], xx0:px + c.shape[1]] = c[yy0 - py:, xx0 - px:, 3] / 255.0
+    oldd = cv2.dilate(old, np.ones((25, 25), np.uint8))
+    hole = ((oldd > 0) & (cv2.erode((cov > 0.5).astype(np.uint8), np.ones((7, 7), np.uint8)) == 0)).astype(np.float32)   # only the edge the new cut-out leaves
+    ring = (cv2.dilate((oldd > 0).astype(np.uint8), np.ones((41, 41), np.uint8)) > 0) & (oldd == 0); ring[:, :x0 + 60] = False; ring[:, x1 - 60:] = False
+    _PC[rv] = (cv2.GaussianBlur(hole, (0, 0), 2.5)[..., None], c, px, py, np.where(ring), (x0, y0, x1, y1)); return _PC[rv]
+
+def plate_for(fr, y0, key):
+    """the sharpest-matching single frame of her alone, aligned once per clip"""
+    if key in _PS: return _PS[key]
+    best = None
+    for k in range(1209, 1300, 3):
+        cand = REFF[k].astype(np.float32); _PLATE["p"] = cand; dx, dy = _align(fr, y0)
+        sh = cv2.warpAffine(cand, np.float32([[1, 0, dx], [0, 1, dy]]), (W, H), borderMode=cv2.BORDER_REPLICATE)
+        err = np.abs(sh[max(0, y0 - 260):y0 - 20, 140:940] - fr[max(0, y0 - 260):y0 - 20, 140:940]).mean()
+        if best is None or err < best[0]: best = (err, sh)
+    _PS[key] = best[1]; return best[1]
+
+def patch_rival(fr, rv, key=None):
     hole, c, px, py, ring, (x0, y0, x1, y1) = patch_prep(rv)
-    dx, dy = _align(fr, y0)
-    pl = cv2.warpAffine(plate(), np.float32([[1, 0, dx], [0, 1, dy]]), (W, H), borderMode=cv2.BORDER_REPLICATE)
-    pl = pl + (fr[ring].astype(np.float32).mean(0) - pl[ring].mean(0))
-    fr = np.clip(fr * (1 - hole) + pl * hole, 0, 255).astype(np.uint8)
+    if hole.max() > 0:
+        k2 = (rv, key)
+        if k2 not in _PS:
+            pl = plate_for(fr, y0, (rv, key, "p")).copy(); _PS[k2] = pl + (fr[ring].astype(np.float32).mean(0) - pl[ring].mean(0))
+        fr = np.clip(fr * (1 - hole) + _PS[k2] * hole, 0, 255).astype(np.uint8)
     blend(fr, c, px, py); return fr, (c, px, py)
 
 # ---------------------------------------------------------------- end card (COM55's card, English painted out, Spanish on top)
@@ -330,11 +363,11 @@ def body_frame(n, T, shots, caps, V, lines, cache):
     sh = next((s for s in shots if s["t0"] <= t < s["t1"]), None)
     if sh is None:
         sg = next((s for s in T if s["t0"] <= t < s["t0"] + s["dur"]), T[-1]); i = int((t - sg["t0"]) * FPS)
-        if cache.get("k") != sg["key"]: cache.clear(); cache["k"] = sg["key"]; cache["f"] = read_all(f"gen/lip/{sg['key']}.mp4", "fps=30")
-        fr = cache["f"][min(i, len(cache["f"]) - 1)].copy(); fr = clean_caption_band(fr)
+        if cache.get("k") != sg["key"]: cache.clear(); cache["k"] = sg["key"]; cache["f"] = read_all(f"gen/lip/{sg['key']}_30.mp4")   # revision 2: motion-interpolated to 30 fps (edit/smooth.py), captions already painted out
+        fr = cache["f"][min(i, len(cache["f"]) - 1)].copy()
         src_t = sg["src"][0] + i / FPS / (SP[sg["key"]].get("factor") or 1.0)
         if sg["key"] != "CW" or src_t < 39.07:
-            fr, ov = patch_rival(fr, sg["cut"])
+            fr, ov = patch_rival(fr, sg["cut"], sg["key"])
             # v1.3: no "$200" tag (user, 2026-12-22: "why is $200 appearing on a red tag?"; COM55 has none)
     elif sh.get("end"):
         fr = endcard(REFF[int(round((72.63 + t - sh["t0"]) * FPS))], t - sh["t0"])
@@ -357,7 +390,7 @@ def body_frame(n, T, shots, caps, V, lines, cache):
 def encoder(path, preview):
     sc = f"scale={W // 2}:{H // 2}" if preview else f"scale={W}:{H}"
     return subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-vf", sc,
-                             "-c:v", "libx264", "-crf", "24" if preview else "16", "-preset", "veryfast" if preview else "medium", "-pix_fmt", "yuv420p", path], stdin=subprocess.PIPE)
+                             "-c:v", "libx264", "-crf", "24" if preview else "16", "-preset", "veryfast" if preview else "slow", "-pix_fmt", "yuv420p", path], stdin=subprocess.PIPE)
 
 def render_body(preview=False, still=None):
     T, V, shots, total, lines = timeline(); caps = caption_list(V); cache = {}
@@ -382,21 +415,20 @@ def super_layer(lines):
 def opener_len(h): return OPEN_N / FPS if HOOK[h][1] is None else SP[HOOK[h][1]]["L"] + (OPEN_N - WHIP0) / FPS
 
 def opener_frame(h, n, cache):
+    """revision 2: every opener frame comes from the de-juddered COM55 (build/open_30.mp4); hooks B/C from build/hook_<K>_30.mp4
+    (the lip-synced face pasted on its own background at 25 fps 1:1, then motion-interpolated; edit/smooth.py)"""
     sup = layers("sup" + h, lambda: super_layer(HOOK[h][0])); key = HOOK[h][1]
-    if key is None: fr = REFF[n].copy(); idx = n
+    if "o" not in cache: cache["o"] = read_all("build/open_30.mp4")
+    SW = 73   # from here the whip: COM55's own frames (interpolating the whip smeared the English title past the Spanish box)
+    def of(i): return (cache["o"][i] if i < SW else REFF[i]).copy()
+    if key is None: idx = n; fr = of(idx)
     else:
         nl = int(round(SP[key]["L"] * FPS))
         if n < nl:
-            p = n % 150; idx = p if p < 75 else 149 - p; fr = REFF[idx].copy()
-            if cache.get("k") != key:
-                cache["k"] = key; cache["f"] = read_all(f"gen/lip/{key}.mp4", "fps=30,scale=1200:1200")
-            lf = cache["f"][min(n, len(cache["f"]) - 1)]; x, y, w, hh = SP[key]["crop"]
-            small = cv2.resize(lf, (w, hh), interpolation=cv2.INTER_AREA).astype(np.float32)
-            m = layers("fm", lambda: cv2.GaussianBlur(np.pad(np.ones((hh - 40, w - 40), np.float32), 20), (0, 0), 8)[..., None])
-            m2 = m.copy(); m2[:, :20] = 1; m2[-20:] = 1                  # the crop touches the frame's left and bottom edges
-            fr[y:y + hh, x:x + w] = (fr[y:y + hh, x:x + w] * (1 - m2) + small * m2).astype(np.uint8)
+            if cache.get("k") != key: cache["k"] = key; cache["f"] = read_all(f"build/hook_{key}_30.mp4")
+            fr = cache["f"][min(n, len(cache["f"]) - 1)].copy(); idx = 0
         else:
-            idx = WHIP0 + (n - nl); fr = REFF[idx].copy()
+            idx = WHIP0 + (n - nl); fr = of(idx)
     if idx < 77: blend(fr, sup, 112, 393)   # COM55 frames 0-76 carry the English title (75-76 inside the whip)
     return fr
 

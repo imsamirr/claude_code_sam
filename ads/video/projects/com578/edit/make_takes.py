@@ -1,10 +1,11 @@
-"""ElevenLabs eleven_v3 takes: doctor = Laura + Mexican tag, one take per line with previous/next text; male names = George and Brian.
+"""ElevenLabs eleven_v3 takes: doctor = Charlotte + Mexican tag since revision 2 (Mica: "a little deeper ... sounds too young"; edit/voicetest2.py; v1-v1.3 used Laura), one take per line with previous/next text; male names = George and Brian.
 Every take transcribed with Whisper medium. python edit/make_takes.py [seed] -> gen/vo/<key>_<seed>.mp3 + gen/vo/check.json"""
 import os, sys, json, re, difflib, requests
 from faster_whisper import WhisperModel
 sys.path.insert(0, os.path.dirname(__file__)); from lines import DOC, MALE, ORDER, say
 seed = int(sys.argv[1]) if len(sys.argv) > 1 else 578; os.makedirs("gen/vo", exist_ok=True)
-LAURA = "FGY2WhTYpPnrIDTdsKH5"; MV = {"George": "JBFqnCBsd6RMkjVDRZzb", "Brian": "nPczCjzI2devNBz1zQrb"}
+LAURA = "XB0fDUnXU5powFXDhCwa"   # Charlotte (name kept for the old call sites)
+MV = {"Brian": "nPczCjzI2devNBz1zQrb"}
 TAG = "[warm, natural Mexican Spanish accent] "
 def tts(vid, text, out, prev=None, nxt=None):
     if os.path.exists(out): return

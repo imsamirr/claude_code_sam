@@ -25,6 +25,8 @@ MALE = {"mS": "Skechers GoWalk.", "mH": "Hoka Bondi.", "mN": "New Balance.", "mB
 SAY = {"P8a": "Más de quinientas mil mujeres ya se cambiaron.",
        "P8b": "Ahora mismo tienen sesenta por ciento de descuento, envío gratis y son elegibles para hache ese a y efe ese a.",
        "P8c": "Tienes treinta días para probarlos y recibir tu dinero de vuelta si no son para ti.",
-       "mH": "Hóhka Bondi."}
+       "mH": "Hóhka Bondi.",
+       # revision 2 (Charlotte): she sounded the silent h of "hinchen" (Whisper: "jinchen"); spelling for the voice only, caption unchanged
+       "P7f": "Y el material transpira para que tus pies no se inchen ni te duelan por la tarde."}
 ORDER = ["HB", "HC", "S", "H", "N", "B", "V", "O", "C1", "P7a", "P7b", "P7c", "P7d", "P7e", "P7f", "P8a", "P8b", "P8c", "P8d"]
 def say(k): return SAY.get(k, DOC.get(k) or MALE.get(k))

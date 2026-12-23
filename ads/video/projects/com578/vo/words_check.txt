@@ -1,25 +1,25 @@
 HB	1.000	Si tienes más de 60 años, estos son los tenis que jamás deberías usar.
 HC	0.938	Si tienes facitis plantar, estos tenis populares están empeorando tu dolor de talón. Vamos a calificarlos.
-S	1.000	2 de 10. Sin soporte de arco. Te va a doler el talón en una semana.
-H	0.875	3D10. La amortiguación es tan alta que altera tu equilibrio y sobrecarga directo tus rodillas.
-N	1.000	3 de 10, demasiado pesados para caminar a diario. Desgastan tus caderas y rodillas más rápido de lo debido.
+S	1.000	2 de 10. Sin soporte de arco, te va a doler el talón en una semana.
+H	1.000	3 de 10. La amortiguación es tan alta que altera tu equilibrio y sobrecarga directo tus rodillas.
+N	1.000	3 de 10. Demasiado pesados para caminar a diario. Desgastan tus caderas y rodillas más rápido de lo debido.
 B	0.941	4 de 10. El arco se aplasta con tu peso. La facitis plantar no mejora con estos.
-V	1.000	Cuatro de diez. La punta es demasiado estrecha. Si tienes juanetes o artritis, los empeora.
+V	1.000	4 de 10. La punta es demasiado estrecha. Si tienes juanetes o artritis, los empeora.
 O	1.000	3 de 10, 200 dólares, y el arco sigue en la posición incorrecta para la mayoría de los pies.
-C1	1.000	ComfortWear 10 de 10. ¿Por qué 10 de 10?
-P7a	1.000	Tiene todo lo que necesitan los pies que han cambiado con la edad.
+C1	1.000	Comfortwear 10 de 10. ¿Por qué 10 de 10?
+P7a	1.000	tiene todo lo que necesitan los pies que han cambiado con la edad.
 P7b	1.000	Soporte de arco firme, no de espuma, que aguanta todo el día en vez de aplastarse al mediodía.
 P7c	1.000	Punta ancha para que tus dedos se acomoden de forma natural. Clave para el equilibrio y para quien lidia con juanetes o artritis.
 P7d	1.000	Ligeros, para que tus piernas no se cansen al caminar.
 P7e	1.000	Suela antideslizante.
-P7f	0.941	y el material transpira para que tus pies no se hinchen ni te duelen por la tarde.
-P8a	0.800	Más de 500 .000 mujeres ya se cambiaron.
-P8b	0.903	Ahora mismo tienen 60 % de descuento, envío gratis y son elegibles para HSA y FSA.
+P7f	1.000	Y el material transpira para que tus pies no se hinchen ni te duelan por la tarde.
+P8a	0.800	Más de 500 ,000 mujeres ya se cambiaron.
+P8b	0.774	Ahora mismo tienen 60 % de descuento en biogratis y son elegibles para HSA y FSA.
 P8c	1.000	Tienes 30 días para probarlos y recibir tu dinero de vuelta si no son para ti.
 P8d	1.000	El enlace está aquí abajo.
-mS	0.400	Skechers Go Walk
-mH	0.000	Hocabondi.
+mS	0.400	Skechers go walk
+mH	0.000	Hocabondi
 mN	1.000	New Balance.
 mB	0.000	BRUX
 mV	1.000	Vionic
-mO	0.000	OrthoFeed.
+mO	1.000	Orthofeet

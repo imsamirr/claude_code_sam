@@ -1,12 +1,15 @@
 """Picked takes -> vo/<key>.wav (48 kHz mono): silence trimmed, inner pauses capped, tempo, levelled to COM55's doctor.
 python edit/make_vo.py  -> vo/vo_report.json"""
 import json, subprocess, numpy as np, soundfile as sf, librosa, os
-PICK = {k: f"{k}_578" for k in ["HB","HC","S","H","N","B","V","C1","P7b","P7c","P7d","P7e","P7f","P8a","P8b","P8c","P8d"]}
-PICK.update(O="O_579", P7a="P7a_580", mS="mS_Brian_578", mH="mH_Brian_581", mN="mN_Brian_578", mB="mB_Brian_578", mV="mV_Brian_578", mO="mO_Brian_579")
+# revision 2 (Charlotte; picked in edit/score_takes.py by exact words, then pitch within 1.5 st of her body median 170 Hz)
+PICK = dict(HB="HB_591", HC="HC_590", S="S_591", H="H_590", N="N_592", B="B_590", V="V_590", O="O_590", C1="C1_590", P7a="P7a_591", P7b="P7b_590",
+            P7c="P7c_590", P7d="P7d_591", P7e="P7e_591", P7f="P7f_592", P8a="P8a_590", P8b="P8b_593", P8c="P8c_591", P8d="P8d_592",
+            mS="mS_Brian_593", mH="mH_Brian_593", mN="mN_Brian_592", mB="mB_Brian_591", mV="mV_Brian_590", mO="mO_Brian_590")
 import sys; sys.path.insert(0, "edit"); from lines import say
-RAW = {"HB":5.20,"HC":6.84,"S":4.93,"H":6.73,"N":7.52,"B":5.97,"V":5.86,"C1":4.05,"P7b":6.74,"P7c":7.37,"P7d":3.80,"P7e":1.69,"P7f":5.27,"P8a":2.90,"P8b":7.85,"P8c":4.93,"P8d":1.99,"O":6.41,"P7a":3.55}   # untimed durations (1.10 x the first pass)
-TEMPO = {k: round(min(1.22, max(1.08, RAW[k] / (60 * len(say(k).split()) / 195))), 3) for k in RAW}   # toward 195 wpm, natural range only
-TEMPO.update({k: 1.0 for k in PICK if k.startswith("m")})
+SC = json.load(open("gen/vo/scores.json")); RAW = {k: SC[f"gen/vo/{t}.mp3"]["dur"] for k, t in PICK.items() if not k.startswith("m")}
+TMIN, TMAX = 1.0, 1.10   # revision 2: a calmer read (less hurried = less young) that keeps the user's 92-95 s
+TEMPO = {k: round(min(TMAX, max(TMIN, RAW[k] / (60 * len(say(k).split()) / 195))), 3) for k in RAW}   # toward 195 wpm, natural range only
+TEMPO.update({k: 1.0 for k in PICK if k.startswith("m")}); TEMPO["HC"] = min(TEMPO["HC"], 1.10)
 SR = 48000; os.makedirs("vo", exist_ok=True)
 ref, sr0 = sf.read("build/demucs/htdemucs/com55/vocals.wav"); ref = ref.mean(1) if ref.ndim > 1 else ref
 rms_doc = np.sqrt((ref[int(3.8*sr0):int(43*sr0)] ** 2).mean()); rms_male = np.sqrt((ref[int(2.56*sr0):int(3.5*sr0)] ** 2).mean())

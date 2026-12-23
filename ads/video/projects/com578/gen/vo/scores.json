@@ -1,0 +1,802 @@
+{
+ "gen/vo/B_590.mp3": {
+  "key": "B",
+  "match": 0.941,
+  "f0": 164.8,
+  "dur": 6.82,
+  "hyp": "4 de 10. El arco se aplasta con tu peso. La facitis plantar no mejora con estos.",
+  "st": -0.7
+ },
+ "gen/vo/B_591.mp3": {
+  "key": "B",
+  "match": 0.941,
+  "f0": 169.6,
+  "dur": 6.0,
+  "hyp": "4 de 10. El arco se aplasta con tu peso. La fastidis plantar no mejora con estos.",
+  "st": -0.2
+ },
+ "gen/vo/B_592.mp3": {
+  "key": "B",
+  "match": 0.941,
+  "f0": 164.3,
+  "dur": 6.74,
+  "hyp": "4 de 10. El arco se aplasta con tu peso. La fastidis plantar no mejora con estos.",
+  "st": -0.8
+ },
+ "gen/vo/B_593.mp3": {
+  "key": "B",
+  "match": 0.941,
+  "f0": 168.7,
+  "dur": 6.69,
+  "hyp": "4 de 10. El arco se aplasta con tu peso. La fastidis plantar no mejora con estos.",
+  "st": -0.3
+ },
+ "gen/vo/C1_590.mp3": {
+  "key": "C1",
+  "match": 1.0,
+  "f0": 169.6,
+  "dur": 4.77,
+  "hyp": "ComfortWear 10 de 10 ¿Por qué 10 de 10?",
+  "st": -0.2
+ },
+ "gen/vo/C1_591.mp3": {
+  "key": "C1",
+  "match": 0.889,
+  "f0": 188.2,
+  "dur": 4.14,
+  "hyp": "Comfortware 10 de 10. ¿Por qué 10 de 10?",
+  "st": 1.6
+ },
+ "gen/vo/C1_592.mp3": {
+  "key": "C1",
+  "match": 1.0,
+  "f0": 176.6,
+  "dur": 4.62,
+  "hyp": "Comfortwear, 10 de 10. ¿Por qué 10 de 10?",
+  "st": 0.5
+ },
+ "gen/vo/C1_593.mp3": {
+  "key": "C1",
+  "match": 1.0,
+  "f0": 191.0,
+  "dur": 4.7,
+  "hyp": "Comfortwear. 10 de 10.  ¿Por qué 10 de 10?",
+  "st": 1.9
+ },
+ "gen/vo/HB_590.mp3": {
+  "key": "HB",
+  "match": 1.0,
+  "f0": 179.2,
+  "dur": 5.34,
+  "hyp": "Si tienes más de 60 años, estos son los tenis que jamás deberías usar.",
+  "st": 0.8
+ },
+ "gen/vo/HB_591.mp3": {
+  "key": "HB",
+  "match": 1.0,
+  "f0": 164.8,
+  "dur": 4.67,
+  "hyp": "Si tienes más de 60 años, estos son los tenis que jamás deberías usar.",
+  "st": -0.7
+ },
+ "gen/vo/HB_592.mp3": {
+  "key": "HB",
+  "match": 1.0,
+  "f0": 179.2,
+  "dur": 4.78,
+  "hyp": "Si tienes más de 60 años, estos son los tenis que jamás deberías usar.",
+  "st": 0.8
+ },
+ "gen/vo/HB_593.mp3": {
+  "key": "HB",
+  "match": 1.0,
+  "f0": 164.8,
+  "dur": 4.93,
+  "hyp": "Si tienes más de 60 años, estos son los tenis que jamás deberías usar.",
+  "st": -0.7
+ },
+ "gen/vo/HC_590.mp3": {
+  "key": "HC",
+  "match": 0.938,
+  "f0": 163.9,
+  "dur": 7.34,
+  "hyp": "Si tienes facitis plantar, estos tenis populares están empeorando tu dolor de talón.  Vamos a calificarlos.",
+  "st": -0.8
+ },
+ "gen/vo/HC_591.mp3": {
+  "key": "HC",
+  "match": 0.938,
+  "f0": 183.9,
+  "dur": 6.88,
+  "hyp": "Si tienes facitis plantar, estos tenis populares están empeorando tu dolor de talón.  Vamos a calificarlos.",
+  "st": 1.2
+ },
+ "gen/vo/HC_592.mp3": {
+  "key": "HC",
+  "match": 0.938,
+  "f0": 200.6,
+  "dur": 7.18,
+  "hyp": "Si tienes fastitis plantar, estos tenis populares están empeorando tu dolor de talón.  Vamos a calificarlos.",
+  "st": 2.7
+ },
+ "gen/vo/HC_593.mp3": {
+  "key": "HC",
+  "match": 0.938,
+  "f0": 182.9,
+  "dur": 7.01,
+  "hyp": "Si tienes facitis plantar, estos tenis populares están empeorando tu dolor de talón.  Vamos a calificarlos.",
+  "st": 1.1
+ },
+ "gen/vo/H_590.mp3": {
+  "key": "H",
+  "match": 1.0,
+  "f0": 171.6,
+  "dur": 6.8,
+  "hyp": "3 de 10. La amortiguación es tan alta que altera tu equilibrio y sobrecarga directo  tus rodillas.",
+  "st": 0.0
+ },
+ "gen/vo/H_591.mp3": {
+  "key": "H",
+  "match": 1.0,
+  "f0": 181.8,
+  "dur": 6.56,
+  "hyp": "3 de 10. La amortiguación es tan alta que altera tu equilibrio y sobrecarga directo tus rodillas.",
+  "st": 1.0
+ },
+ "gen/vo/H_592.mp3": {
+  "key": "H",
+  "match": 1.0,
+  "f0": 172.1,
+  "dur": 6.78,
+  "hyp": "3 de 10. La amortiguación es tan alta que altera tu equilibrio y sobrecarga directo tus rodillas.",
+  "st": 0.1
+ },
+ "gen/vo/H_593.mp3": {
+  "key": "H",
+  "match": 1.0,
+  "f0": 187.1,
+  "dur": 6.56,
+  "hyp": "3 de 10. La amortiguación es tan alta que altera tu equilibrio y sobrecarga directo tus rodillas.",
+  "st": 1.5
+ },
+ "gen/vo/N_590.mp3": {
+  "key": "N",
+  "match": 1.0,
+  "f0": 153.8,
+  "dur": 7.57,
+  "hyp": "3 de 10. Demasiado pesados para caminar a diario. Desgastan tus caderas y rodillas más rápido de lo  debido.",
+  "st": -1.9
+ },
+ "gen/vo/N_591.mp3": {
+  "key": "N",
+  "match": 1.0,
+  "f0": 180.8,
+  "dur": 7.09,
+  "hyp": "3 de 10. Demasiado pesados para caminar a diario. Desgastan tus caderas y rodillas más rápido de lo debido.",
+  "st": 0.9
+ },
+ "gen/vo/N_592.mp3": {
+  "key": "N",
+  "match": 1.0,
+  "f0": 167.7,
+  "dur": 7.42,
+  "hyp": "3 de 10. Demasiado pesados para caminar a diario. Desgastan tus caderas y rodillas más rápido de lo  debido.",
+  "st": -0.4
+ },
+ "gen/vo/N_593.mp3": {
+  "key": "N",
+  "match": 1.0,
+  "f0": 165.3,
+  "dur": 7.7,
+  "hyp": "3 de 10, demasiado pesados para caminar a diario, desgastan tus caderas y rodillas más rápido  de lo debido.",
+  "st": -0.6
+ },
+ "gen/vo/O_590.mp3": {
+  "key": "O",
+  "match": 1.0,
+  "f0": 164.8,
+  "dur": 5.92,
+  "hyp": "3 de 10, 200 dólares, y el arco sigue en la posición incorrecta para la mayoría de los pies.",
+  "st": -0.7
+ },
+ "gen/vo/O_591.mp3": {
+  "key": "O",
+  "match": 1.0,
+  "f0": 179.7,
+  "dur": 6.88,
+  "hyp": "3 de 10, 200 dólares, y el arco sigue en la posición incorrecta para la mayoría de los pies.",
+  "st": 0.8
+ },
+ "gen/vo/O_592.mp3": {
+  "key": "O",
+  "match": 1.0,
+  "f0": 197.1,
+  "dur": 5.94,
+  "hyp": "3 de 10, 200 dólares, y el arco sigue en la posición incorrecta para la mayoría de los pies.",
+  "st": 2.4
+ },
+ "gen/vo/O_593.mp3": {
+  "key": "O",
+  "match": 1.0,
+  "f0": 162.0,
+  "dur": 6.32,
+  "hyp": "3 de 10, 200 dólares, y el arco sigue en la posición incorrecta para la mayoría de los pies.",
+  "st": -1.0
+ },
+ "gen/vo/P7a_590.mp3": {
+  "key": "P7a",
+  "match": 1.0,
+  "f0": 154.7,
+  "dur": 3.42,
+  "hyp": "tiene todo lo que necesitan los pies que han cambiado con la edad.",
+  "st": -1.8
+ },
+ "gen/vo/P7a_591.mp3": {
+  "key": "P7a",
+  "match": 1.0,
+  "f0": 158.3,
+  "dur": 3.34,
+  "hyp": "tiene todo lo que necesitan los pies que han cambiado con la edad.",
+  "st": -1.4
+ },
+ "gen/vo/P7a_592.mp3": {
+  "key": "P7a",
+  "match": 1.0,
+  "f0": 150.3,
+  "dur": 3.42,
+  "hyp": "tiene todo lo que necesitan los pies que han cambiado con la edad.",
+  "st": -2.3
+ },
+ "gen/vo/P7a_593.mp3": {
+  "key": "P7a",
+  "match": 1.0,
+  "f0": 156.9,
+  "dur": 3.22,
+  "hyp": "Tiene todo lo que necesitan los pies que han cambiado con la edad.",
+  "st": -1.6
+ },
+ "gen/vo/P7b_590.mp3": {
+  "key": "P7b",
+  "match": 1.0,
+  "f0": 166.7,
+  "dur": 6.58,
+  "hyp": "Soporte de arco firme, no de espuma, que aguanta todo el día en vez de aplastarse al mediodía.",
+  "st": -0.5
+ },
+ "gen/vo/P7b_591.mp3": {
+  "key": "P7b",
+  "match": 1.0,
+  "f0": 171.6,
+  "dur": 6.19,
+  "hyp": "Soporte de arco firme, no de espuma. Que aguanta todo el día en vez de aplastarse al mediodía.",
+  "st": 0.0
+ },
+ "gen/vo/P7b_592.mp3": {
+  "key": "P7b",
+  "match": 1.0,
+  "f0": 159.2,
+  "dur": 6.22,
+  "hyp": "Soporte de arco firme, no de espuma. Que aguanta todo el día en vez de aplastarse al mediodía.",
+  "st": -1.3
+ },
+ "gen/vo/P7b_593.mp3": {
+  "key": "P7b",
+  "match": 1.0,
+  "f0": 171.6,
+  "dur": 6.21,
+  "hyp": "Soporte de arco firme, no de espuma, que aguanta todo el día en vez de aplastarse al mediodía.",
+  "st": 0.0
+ },
+ "gen/vo/P7c_590.mp3": {
+  "key": "P7c",
+  "match": 1.0,
+  "f0": 160.6,
+  "dur": 7.54,
+  "hyp": "Punta ancha para que tus dedos se acomoden de forma natural.  Clave para el equilibrio y para quien lidia con juanetes o artritis.",
+  "st": -1.1
+ },
+ "gen/vo/P7c_591.mp3": {
+  "key": "P7c",
+  "match": 0.913,
+  "f0": 161.5,
+  "dur": 7.84,
+  "hyp": "Punta ancha para que tus dedos se acomoden de forma natural.  Clave para el equilibrio y para quien lidia con Juanete su artritis.",
+  "st": -1.1
+ },
+ "gen/vo/P7c_592.mp3": {
+  "key": "P7c",
+  "match": 1.0,
+  "f0": 160.1,
+  "dur": 8.03,
+  "hyp": "Punta ancha para que tus dedos se acomoden de forma natural.  Clave para el equilibrio y para quien lidia con juanetes o artritis.",
+  "st": -1.2
+ },
+ "gen/vo/P7c_593.mp3": {
+  "key": "P7c",
+  "match": 1.0,
+  "f0": 157.8,
+  "dur": 8.22,
+  "hyp": "Punta ancha para que tus dedos se acomoden de forma natural.  Clave para el equilibrio y para quien lidia con juanetes o artritis.",
+  "st": -1.5
+ },
+ "gen/vo/P7d_590.mp3": {
+  "key": "P7d",
+  "match": 1.0,
+  "f0": 158.3,
+  "dur": 3.52,
+  "hyp": "Ligeros, para que tus piernas no se cansen al caminar.",
+  "st": -1.4
+ },
+ "gen/vo/P7d_591.mp3": {
+  "key": "P7d",
+  "match": 1.0,
+  "f0": 173.6,
+  "dur": 3.41,
+  "hyp": "Ligeros, para que tus piernas no se cansen al caminar.",
+  "st": 0.2
+ },
+ "gen/vo/P7d_592.mp3": {
+  "key": "P7d",
+  "match": 1.0,
+  "f0": 171.6,
+  "dur": 3.36,
+  "hyp": "Ligeros, para que tus piernas no se cansen al caminar.",
+  "st": 0.0
+ },
+ "gen/vo/P7d_593.mp3": {
+  "key": "P7d",
+  "match": 1.0,
+  "f0": 176.1,
+  "dur": 3.41,
+  "hyp": "Ligeros, para que tus piernas no se cansen al caminar.",
+  "st": 0.4
+ },
+ "gen/vo/P7e_590.mp3": {
+  "key": "P7e",
+  "match": 1.0,
+  "f0": 182.9,
+  "dur": 1.55,
+  "hyp": "Suela antideslizante",
+  "st": 1.1
+ },
+ "gen/vo/P7e_591.mp3": {
+  "key": "P7e",
+  "match": 1.0,
+  "f0": 177.7,
+  "dur": 1.71,
+  "hyp": "Suela antideslizante.",
+  "st": 0.6
+ },
+ "gen/vo/P7e_592.mp3": {
+  "key": "P7e",
+  "match": 1.0,
+  "f0": 181.3,
+  "dur": 1.71,
+  "hyp": "Suela antideslizante.",
+  "st": 1.0
+ },
+ "gen/vo/P7e_593.mp3": {
+  "key": "P7e",
+  "match": 1.0,
+  "f0": 207.7,
+  "dur": 1.73,
+  "hyp": "Suela anti-deslizante.",
+  "st": 3.3
+ },
+ "gen/vo/P7f_590.mp3": {
+  "key": "P7f",
+  "match": 0.882,
+  "f0": 169.6,
+  "dur": 4.5,
+  "hyp": "Y el material transpira para que tus pies no se jinchen ni te duelen por la tarde.",
+  "st": -0.2
+ },
+ "gen/vo/P7f_591.mp3": {
+  "key": "P7f",
+  "match": 0.882,
+  "f0": 171.1,
+  "dur": 4.53,
+  "hyp": "Y el material transpira para que tus pies no se ginchen ni te duelen por la tarde.",
+  "st": -0.1
+ },
+ "gen/vo/P7f_592.mp3": {
+  "key": "P7f",
+  "match": 0.941,
+  "f0": 159.2,
+  "dur": 4.67,
+  "hyp": "Y el material transpira para que tus pies no se hinchen ni te duelen por la tarde.",
+  "st": -1.3
+ },
+ "gen/vo/P7f_593.mp3": {
+  "key": "P7f",
+  "match": 0.941,
+  "f0": 185.0,
+  "dur": 4.45,
+  "hyp": "Y el material transpira para que tus pies no se hinchen ni te duelen por la tarde.",
+  "st": 1.3
+ },
+ "gen/vo/P8a_590.mp3": {
+  "key": "P8a",
+  "match": 1.0,
+  "f0": 176.1,
+  "dur": 2.48,
+  "hyp": "Más de 500.000 mujeres ya se cambiaron.",
+  "st": 0.4
+ },
+ "gen/vo/P8a_591.mp3": {
+  "key": "P8a",
+  "match": 1.0,
+  "f0": 176.6,
+  "dur": 2.94,
+  "hyp": "Más de 500.000 mujeres ya se cambiaron.",
+  "st": 0.5
+ },
+ "gen/vo/P8a_592.mp3": {
+  "key": "P8a",
+  "match": 1.0,
+  "f0": 181.8,
+  "dur": 2.66,
+  "hyp": "Más de 500.000 mujeres ya se cambiaron.",
+  "st": 1.0
+ },
+ "gen/vo/P8a_593.mp3": {
+  "key": "P8a",
+  "match": 1.0,
+  "f0": 174.6,
+  "dur": 2.75,
+  "hyp": "Más de 500.000 mujeres ya se cambiaron.",
+  "st": 0.3
+ },
+ "gen/vo/P8b_590.mp3": {
+  "key": "P8b",
+  "match": 0.93,
+  "f0": 178.7,
+  "dur": 7.81,
+  "hyp": "Ahora mismo tienen 60% de descuento en bio gratis y son elegibles para HSA y FSA.",
+  "st": 0.7
+ },
+ "gen/vo/P8b_591.mp3": {
+  "key": "P8b",
+  "match": 1.0,
+  "f0": 206.5,
+  "dur": 7.87,
+  "hyp": "Ahora mismo tienen 60% de descuento, envío gratis y son elegibles para HSA y FSA.",
+  "st": 3.2
+ },
+ "gen/vo/P8b_592.mp3": {
+  "key": "P8b",
+  "match": 1.0,
+  "f0": 208.9,
+  "dur": 7.78,
+  "hyp": "Ahora mismo tienen 60% de descuento, envío gratis y son elegibles para HSA y FSA.",
+  "st": 3.4
+ },
+ "gen/vo/P8b_593.mp3": {
+  "key": "P8b",
+  "match": 0.905,
+  "f0": 186.1,
+  "dur": 7.87,
+  "hyp": "Ahora mismo tienen 60% de descuento en biogratis y son elegibles para HSA y FSA.",
+  "st": 1.4
+ },
+ "gen/vo/P8c_590.mp3": {
+  "key": "P8c",
+  "match": 1.0,
+  "f0": 186.6,
+  "dur": 4.59,
+  "hyp": "Tienes 30 días para probarlos y recibir tu dinero de vuelta si no son para ti.",
+  "st": 1.5
+ },
+ "gen/vo/P8c_591.mp3": {
+  "key": "P8c",
+  "match": 1.0,
+  "f0": 176.6,
+  "dur": 5.02,
+  "hyp": "Tienes 30 días para probarlos y recibir tu dinero de vuelta si no son para ti.",
+  "st": 0.5
+ },
+ "gen/vo/P8c_592.mp3": {
+  "key": "P8c",
+  "match": 1.0,
+  "f0": 177.2,
+  "dur": 4.62,
+  "hyp": "Tienes 30 días para probarlos y recibir tu dinero de vuelta si no son para ti.",
+  "st": 0.6
+ },
+ "gen/vo/P8c_593.mp3": {
+  "key": "P8c",
+  "match": 1.0,
+  "f0": 176.6,
+  "dur": 4.91,
+  "hyp": "Tienes 30 días para probarlos y recibir tu dinero de vuelta si no son para ti.",
+  "st": 0.5
+ },
+ "gen/vo/P8d_590.mp3": {
+  "key": "P8d",
+  "match": 1.0,
+  "f0": 154.2,
+  "dur": 1.84,
+  "hyp": "El enlace está aquí abajo.",
+  "st": -1.9
+ },
+ "gen/vo/P8d_591.mp3": {
+  "key": "P8d",
+  "match": 1.0,
+  "f0": 166.7,
+  "dur": 1.7,
+  "hyp": "El enlace está aquí abajo.",
+  "st": -0.5
+ },
+ "gen/vo/P8d_592.mp3": {
+  "key": "P8d",
+  "match": 1.0,
+  "f0": 175.6,
+  "dur": 1.86,
+  "hyp": "El enlace está aquí abajo.",
+  "st": 0.4
+ },
+ "gen/vo/P8d_593.mp3": {
+  "key": "P8d",
+  "match": 1.0,
+  "f0": 161.1,
+  "dur": 1.78,
+  "hyp": "El enlace está aquí abajo.",
+  "st": -1.1
+ },
+ "gen/vo/S_590.mp3": {
+  "key": "S",
+  "match": 1.0,
+  "f0": 165.8,
+  "dur": 5.02,
+  "hyp": "2 de 10. Sin soporte de arco. Te va a doler el talón en una semana.",
+  "st": -0.6
+ },
+ "gen/vo/S_591.mp3": {
+  "key": "S",
+  "match": 1.0,
+  "f0": 172.6,
+  "dur": 4.69,
+  "hyp": "2 de 10. Sin soporte de arco. Te va a doler el talón en una semana.",
+  "st": 0.1
+ },
+ "gen/vo/S_592.mp3": {
+  "key": "S",
+  "match": 1.0,
+  "f0": 168.7,
+  "dur": 4.8,
+  "hyp": "2 de 10. Sin soporte de arco. Te va a doler el talón en una semana.",
+  "st": -0.3
+ },
+ "gen/vo/S_593.mp3": {
+  "key": "S",
+  "match": 0.938,
+  "f0": 176.6,
+  "dur": 4.58,
+  "hyp": "2 de 10. Sin soporte de arco. Te va a doler del talón en una semana.",
+  "st": 0.5
+ },
+ "gen/vo/V_590.mp3": {
+  "key": "V",
+  "match": 1.0,
+  "f0": 160.1,
+  "dur": 5.81,
+  "hyp": "4 de 10. La punta es demasiado estrecha. Si tienes juanetes o artritis, los empeora.",
+  "st": -1.2
+ },
+ "gen/vo/V_591.mp3": {
+  "key": "V",
+  "match": 1.0,
+  "f0": 167.7,
+  "dur": 6.85,
+  "hyp": "4 de 10. La punta es demasiado estrecha. Si tienes juanetes o artritis, los empeora.",
+  "st": -0.4
+ },
+ "gen/vo/V_592.mp3": {
+  "key": "V",
+  "match": 1.0,
+  "f0": 168.2,
+  "dur": 6.46,
+  "hyp": "4 de 10. La punta es demasiado estrecha. Si tienes juanetes o artritis, los empeora.",
+  "st": -0.3
+ },
+ "gen/vo/V_593.mp3": {
+  "key": "V",
+  "match": 1.0,
+  "f0": 159.2,
+  "dur": 6.37,
+  "hyp": "4 de 10. La punta es demasiado estrecha. Si tienes juanetes o artritis, los empeora.",
+  "st": -1.3
+ },
+ "gen/vo/mB_Brian_590.mp3": {
+  "key": "mB",
+  "match": 0.0,
+  "f0": 0,
+  "dur": 0.64,
+  "hyp": "BRUX",
+  "st": null
+ },
+ "gen/vo/mB_Brian_591.mp3": {
+  "key": "mB",
+  "match": 1.0,
+  "f0": 80.9,
+  "dur": 0.66,
+  "hyp": "Brooks",
+  "st": null
+ },
+ "gen/vo/mB_Brian_592.mp3": {
+  "key": "mB",
+  "match": 1.0,
+  "f0": 0,
+  "dur": 0.61,
+  "hyp": "Brooks",
+  "st": null
+ },
+ "gen/vo/mB_Brian_593.mp3": {
+  "key": "mB",
+  "match": 0.0,
+  "f0": 0,
+  "dur": 0.56,
+  "hyp": "BRUX",
+  "st": null
+ },
+ "gen/vo/mH_Brian_590.mp3": {
+  "key": "mH",
+  "match": 0.0,
+  "f0": 106.1,
+  "dur": 1.12,
+  "hyp": "Jokabondi",
+  "st": null
+ },
+ "gen/vo/mH_Brian_591.mp3": {
+  "key": "mH",
+  "match": 0.0,
+  "f0": 92.4,
+  "dur": 1.17,
+  "hyp": "Hocabondi",
+  "st": null
+ },
+ "gen/vo/mH_Brian_592.mp3": {
+  "key": "mH",
+  "match": 0.0,
+  "f0": 77.7,
+  "dur": 1.12,
+  "hyp": "Jokabondi",
+  "st": null
+ },
+ "gen/vo/mH_Brian_593.mp3": {
+  "key": "mH",
+  "match": 0.0,
+  "f0": 97.0,
+  "dur": 1.17,
+  "hyp": "Hocabondi",
+  "st": null
+ },
+ "gen/vo/mN_Brian_590.mp3": {
+  "key": "mN",
+  "match": 0.0,
+  "f0": 87.2,
+  "dur": 0.58,
+  "hyp": "NUBALANZ",
+  "st": null
+ },
+ "gen/vo/mN_Brian_591.mp3": {
+  "key": "mN",
+  "match": 0.0,
+  "f0": 85.7,
+  "dur": 0.64,
+  "hyp": "NUBALANCE",
+  "st": null
+ },
+ "gen/vo/mN_Brian_592.mp3": {
+  "key": "mN",
+  "match": 1.0,
+  "f0": 85.2,
+  "dur": 0.83,
+  "hyp": "New Balance.",
+  "st": null
+ },
+ "gen/vo/mN_Brian_593.mp3": {
+  "key": "mN",
+  "match": 0.5,
+  "f0": 96.2,
+  "dur": 0.64,
+  "hyp": "¡NU BALANCE!",
+  "st": null
+ },
+ "gen/vo/mO_Brian_590.mp3": {
+  "key": "mO",
+  "match": 1.0,
+  "f0": 80.4,
+  "dur": 1.31,
+  "hyp": "Orthofeet",
+  "st": null
+ },
+ "gen/vo/mO_Brian_591.mp3": {
+  "key": "mO",
+  "match": 0.0,
+  "f0": 97.3,
+  "dur": 0.77,
+  "hyp": "OrthoFeed",
+  "st": null
+ },
+ "gen/vo/mO_Brian_592.mp3": {
+  "key": "mO",
+  "match": 0.0,
+  "f0": 76.8,
+  "dur": 0.96,
+  "hyp": "OrthoFeed.",
+  "st": null
+ },
+ "gen/vo/mO_Brian_593.mp3": {
+  "key": "mO",
+  "match": 0.0,
+  "f0": 101.3,
+  "dur": 0.8,
+  "hyp": "OrthoFeed",
+  "st": null
+ },
+ "gen/vo/mS_Brian_590.mp3": {
+  "key": "mS",
+  "match": 0.4,
+  "f0": 92.1,
+  "dur": 1.82,
+  "hyp": "Skechers go walk",
+  "st": null
+ },
+ "gen/vo/mS_Brian_591.mp3": {
+  "key": "mS",
+  "match": 0.4,
+  "f0": 115.5,
+  "dur": 1.76,
+  "hyp": "Skechers Go Walk",
+  "st": null
+ },
+ "gen/vo/mS_Brian_592.mp3": {
+  "key": "mS",
+  "match": 0.4,
+  "f0": 103.4,
+  "dur": 1.76,
+  "hyp": "Skechers go walk",
+  "st": null
+ },
+ "gen/vo/mS_Brian_593.mp3": {
+  "key": "mS",
+  "match": 0.4,
+  "f0": 89.7,
+  "dur": 1.28,
+  "hyp": "Skechers go walk",
+  "st": null
+ },
+ "gen/vo/mV_Brian_590.mp3": {
+  "key": "mV",
+  "match": 1.0,
+  "f0": 81.8,
+  "dur": 0.64,
+  "hyp": "Vionic.",
+  "st": null
+ },
+ "gen/vo/mV_Brian_591.mp3": {
+  "key": "mV",
+  "match": 1.0,
+  "f0": 124.7,
+  "dur": 0.83,
+  "hyp": "Vionic",
+  "st": null
+ },
+ "gen/vo/mV_Brian_592.mp3": {
+  "key": "mV",
+  "match": 1.0,
+  "f0": 101.9,
+  "dur": 1.02,
+  "hyp": "Vionic",
+  "st": null
+ },
+ "gen/vo/mV_Brian_593.mp3": {
+  "key": "mV",
+  "match": 0.0,
+  "f0": 103.1,
+  "dur": 0.8,
+  "hyp": "Bionic",
+  "st": null
+ }
+}
