@@ -1,15 +1,23 @@
-{"COM524": {
- "tracker_page": "43123caff4448037b0b9d3c148b16b97",
- "brief_chat": "chat_824041b488854ace8246f88fa923ed7b",
- "brief_app_url": "https://stefanbrain.com/chat/824041b4-8885-4ace-8246-f88fa923ed7b",
- "run_production_script": "run_e3bb908a9e1844e7b71acb37ca58c92b",
- "video_director": {
-  "chat": "379cc598-c1a7-5b57-b459-dda7063a462f",
-  "url": "https://stefanbrain.com/video-harness/379cc598-c1a7-5b57-b459-dda7063a462f",
-  "input_id": "af96e680-6883-5fb4-8cd8-fb9f6d19456b",
-  "script_upload": "upload_bed6eb674f9e4688879f5bd080703b1c",
-  "started": "2026-12-23T17:18Z",
-  "settings": "drama-ad, wan_4, 720p, 9:16, realism, 180 s target, minutes_limit 3",
-  "balance_before_video_minutes": 4.164
+{
+ "COM524": {
+  "tracker_page": "43123caff4448037b0b9d3c148b16b97",
+  "brief_chat": "chat_824041b488854ace8246f88fa923ed7b",
+  "brief_app_url": "https://stefanbrain.com/chat/824041b4-8885-4ace-8246-f88fa923ed7b",
+  "run_production_script": "run_e3bb908a9e1844e7b71acb37ca58c92b",
+  "video_director": {
+   "chat": "379cc598-c1a7-5b57-b459-dda7063a462f",
+   "url": "https://stefanbrain.com/video-harness/379cc598-c1a7-5b57-b459-dda7063a462f",
+   "input_id": "af96e680-6883-5fb4-8cd8-fb9f6d19456b",
+   "script_upload": "upload_bed6eb674f9e4688879f5bd080703b1c",
+   "started": "2026-12-23T17:18Z",
+   "settings": "drama-ad, wan_4, 720p, 9:16, realism, 180 s target, minutes_limit 3",
+   "balance_before_video_minutes": 4.164,
+   "v1_final_item": "final",
+   "v1_sha256": "b93eaba517ee200ffac49c506fe60a2f4e0a450ca0d96463def444c5af9c7970",
+   "v1_bytes": 128040447,
+   "v1_duration_s": 202.25,
+   "fix1_sent": "2026-12-23T18:22Z",
+   "fix1": "announcer re-voice (no 'slash'), numerals in close captions"
+  }
  }
-}}
+}
