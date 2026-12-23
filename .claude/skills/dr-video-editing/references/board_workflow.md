@@ -58,7 +58,8 @@ Scheduled task "Daily video edit board check (Claude)" fires into the dispatcher
    - `title`: "<CODE> – editor", `tags`: ["<brand slug>-editor"] (ComfortWear: ["comfortwear-editor"]), `source_url`: "https://github.com/imsamirr/claude_code_sam", `source_revision`: "claude/sleepy-goodall-a21k60" `model`: "claude-fable-5-2", `effort`: "medium" (user, 2026-12-22: "Can we use Fable for editing until I switch back." Replaces Opus 5.5 of 2026-12-12 until the user switches back; earlier, 2026-12-12: "We will transition all video editing to Opus moving forward"; see usage_budget.md), environment inherited.
    - `prompt`: the child template below, filled in.
    Start at most 3 new editors per night (credit budget: Kie, Atria, ElevenLabs are shared), oldest due date first; Ready to Launch uploads and revisions before new edits.
-6. Reports in the thread: children started/reused (with links), what each is doing, anything blocked.
+5b. Cleans the review page: for every card in Done, deletes its videos from the page's storage as `review_platform.md` → "Clean up when a card is Done" says (user, 2026-12-23: "Can you make it a rule that once the task is moved to \"Done\" you can delete it from your space").
+6. Reports in the thread: children started/reused (with links), what each is doing, review-page space freed and left, anything blocked.
 Child sessions report back with `send_message` to the dispatcher; read those reports on the next run and when they arrive.
 
 ### Child editor prompt template
