@@ -1,0 +1,7 @@
+# media and build output stay out of git (masters are in Drive)
+*.mp4
+*.wav
+*.mp3
+*.png
+*.jpg
+build/
