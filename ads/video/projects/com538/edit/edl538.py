@@ -29,10 +29,10 @@ PZ = dict(z=1.18, fy=0.22)                      # in-format punch-in on the pres
 HOOKS = {
  "H1": [("H1|Honestly,", "DOC:hH1", 0, {}), ("H1|Every plus-size", "DOC:hH1", 0, PZ), ("H1|and now", "DOC:hH1", 0, {}), ("H1|How is", "DOC:hH1", 0, PZ)],
  "H2": [("H2|So you're", "DOC:hH2", 0, {}), ("H2|are wearing", "DOC:hH2", 0, PZ),
-        ("H2|Hokas,", L + "hoka.mp4", 3.0, dict(burst=1, even=1, z=1.15, fy=1.0)), ("H2|Brooks,", ALA, 8.9, dict(burst=1, even=1, z=1.15, fy=1.0)), ("H2|or On", T + "christinemillana4_7585391779633974541.mp4", 11.8, dict(z=1.22, fy=1.0, burst=1, even=1))],
+        ("H2|Hokas,", L + "hoka.mp4", 3.0, dict(burst=1, z=1.15, fy=1.0)), ("H2|Brooks,", ALA, 8.9, dict(burst=1, z=1.15, fy=1.0)), ("H2|or On", T + "christinemillana4_7585391779633974541.mp4", 11.8, dict(z=1.22, fy=1.0, burst=1))],
  "H3": [("H3|If you're", "DOC:hH3a", 0, {}), ("H3|and planning", T + "disneyforfoodies_7354121301021314346.mp4", 52.2, {}), ("H3|with your", T + "disneyforfoodies_7354121301021314346.mp4", 6.4, {}),
-        ("H3|Dr. Paul will", "DOC:hH3b", 0, {}), ("H3|running shoes", L + "hoka.mp4", 2.0, dict(nosplit=1, even=1, burst=1, z=1.15, fy=1.0)), ("H3|Nike,", L + "nike.mp4", 5.0, dict(z=1.45, fy=1.0, burst=1, even=1)),
-        ("H3|Brooks are", T + "thefashionjogger_7423487753364458784.mp4", 14.0, dict(burst=1, even=1)), ("H3|are not", "DOC:hH3c", 0, {})],
+        ("H3|Dr. Paul will", "DOC:hH3b", 0, {}), ("H3|running shoes", L + "hoka.mp4", 2.0, dict(nosplit=1, burst=1, z=1.15, fy=1.0)), ("H3|Nike,", L + "nike.mp4", 5.0, dict(z=1.45, fy=1.0, burst=1)),
+        ("H3|Brooks are", T + "thefashionjogger_7423487753364458784.mp4", 14.0, dict(burst=1)), ("H3|not the", "DOC:hH3c", 0, {})],
 }
 BODY = [
  ("P1|Look,", "DOC:dP1a", 0, {}),
@@ -47,7 +47,7 @@ BODY = [
  ("P2|standing in", T + "brewsandqueues_7523651987225857310.mp4", 50.1, {}),
  ("P2|all that", "DOC:hP2", 0, PZ),
  ("P3|That's exactly", "DOC:dP3a", 0, {}),
- ("P3|When soft", MAY, 34.2, {}),
+ ("P3|When soft", MAY, 34.2, dict(z=1.25, fy=1.0)),
  ("P3|your arch", L + "BROKEN_INSOLES_5.mov", 0.2, {}),
  ("P3|The sole", T + "juicyjuicingj_7334841983632182574.mp4", 22.3, dict(z=1.18, fy=1.0)),
  ("P3|your ankles", MAY, 41.6, dict(z=1.2, fy=1.0)),
@@ -76,7 +76,7 @@ BODY = [
  ("P7|and a stretch-knit", L + "OSCS_Walking_07.MOV", 0.5, {}),
  ("P8|A shoe", "DOC:hP8", 0, {}),
  ("P8|Honestly,", "DOC:hP8", 0, PZ),
- ("P8|By lunch,", PP + "7391997795810463006.mp4", 41.1, dict(z=1.15, nosplit=1)),
+ ("P8|By lunch,", PP + "7391997795810463006.mp4", 41.65, dict(z=1.15, nosplit=1, spd=0.78)),
  ("P9|I get", "DOC:dP9a", 0, {}),
  ("P9|But the", L + "OSCS_Walking_05.MOV", 4.2, {}),
  ("P9|is finally", L + "B-Roll_-_Walking_on_Concrete.MOV", 0.5, {}),
@@ -85,9 +85,8 @@ BODY = [
  ("P9|That's why ComfortWear", "DOC:dP9c", 0, {}), ("P9|with a full", "DOC:dP9c", 0, PZ),
  ("P9|You can wear", L + "B-Roll_-_Outside_5.MOV", 0.6, {}),
  ("P9|and if you", L + "Broll_opening_comfortwear_shoebox.MOV", 8.5, {}),
- ("P10|And they're", "DOC:hP10", 0, {}),
- ("P11|Exactly.", "DOC:dP11", 0, {}), ("P11|You get", "DOC:dP11", 0, PZ), ("P11|and they're", "DOC:dP11", 0, {}),
- ("P11|eligible.", "END", 0, dict(dt=0.85)),
+ # the end card starts on the host's sale question; Dr. Paul's offer answer plays over it (its own audio is COM514's CTA voice, so it is muted)
+ ("P10|And they're", "END", 0, dict(dt=-0.05)),
 ]
 AUTOSPLIT = 2.6
 HEADLINE = {}; LOWER3 = {}
@@ -95,3 +94,14 @@ STICKER = dict(bg="", bg_ss=0, head="", big="", ribbon="")
 END_CARD = dict(video="gen/endcard/CW_Endcard_2.mp4", dur=9.93)
 MUSIC_DB = -20
 SITE_CROP = {}; SITE_PAINT = {}
+
+# kling drew a sliver of a second person at the frame edge in these clips: crop that edge away (z 1.16 removes ~150 source px)
+EDGE = {"hP6": 1.0, "hP8": 1.0, "hH3a": 1.0, "hP10": 1.0, "dP11": 0.0}
+def _edge(rows):
+    out = []
+    for a, src, ss, o in rows:
+        seg = src[4:] if src.startswith("DOC:") else None
+        if seg in EDGE: o = dict(o, fx=EDGE[seg], z=1.32 if o.get("z") else 1.16, fy=o.get("fy", 0.22))
+        out.append((a, src, ss, o))
+    return out
+BODY = _edge(BODY); HOOKS = {k: _edge(v) for k, v in HOOKS.items()}

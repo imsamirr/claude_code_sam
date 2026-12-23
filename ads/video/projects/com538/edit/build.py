@@ -19,7 +19,7 @@ FONTS = P.parent.parent / "fonts"
 FONT = str(FONTS / "TikTokSans-800.ttf"); HEAVY = str(FONTS / "Montserrat-900.ttf")
 norm = lambda s: re.sub(r"[^a-z0-9$%]", "", s.lower())
 TAKES = ["body"]
-GAP_HOOK, GAP_BODY, END_HOLD = 0.24, 0.42, 4.6
+GAP_HOOK, GAP_BODY, END_HOLD = 0.24, 0.42, 0.5
 
 # ---------------------------------------------------------------- timeline
 def timeline(hook):
@@ -343,7 +343,7 @@ def captions(hook, words, shots):
     caps = [c for sec in secs for c in chunks(words, sec)]
     for i, c in enumerate(caps):
         nxt = caps[i + 1]["s"] if i + 1 < len(caps) else c["e"] + 0.3
-        c["t0"] = max(0.0, c["s"] - 0.04); c["t1"] = nxt - 0.04 if nxt - c["e"] < 0.7 else c["e"] + 0.3
+        c["t0"] = max(0.0, c["s"] - 0.06); c["t1"] = nxt - 0.06 if nxt - c["e"] < 0.7 else c["e"] + 0.3      # same 0.06 s lead as the shots: caption and picture change on the same frame
     return caps
 
 def main():
@@ -454,8 +454,7 @@ def main():
     enc.stdin.close(); enc.wait(); dec.wait()
     with open(P / "out" / f"COM538_{hook}.srt", "w") as fh:
         n = 0
-        for c in caps:
-            if c["s"] >= end_t - 0.05: continue
+        for c in caps:                                   # the SRT keeps the lines spoken over the end card (nothing is drawn on the card itself)
             n += 1; fh.write(f"{n}\n{srt_time(c['t0'])} --> {srt_time(c['t1'])}\n{c['text']}\n\n")
     json.dump([dict(t=round(s["t"], 2), d=round(s["n"] / FPS, 2), src=s["src"], anchor=s["anchor"]) for s in shots], open(P / "build" / f"{hook}_shots.json", "w"), indent=0)
     print("wrote", out, f"{total:.1f}s")
