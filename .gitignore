@@ -98,3 +98,9 @@ ads/video/projects/*/reference/sheets/
 
 # nested output folders (e.g. out/v1/) also hold masters
 ads/video/projects/*/out/**/*.mp4
+
+# COM538: generated keyframes and review stills stay out of git (media)
+ads/video/projects/com538/gen/**/*.jpg
+ads/video/projects/com538/gen/**/*.png
+ads/video/projects/com538/gen/**/*.mp4
+ads/video/projects/com538/gen/**/*.wav

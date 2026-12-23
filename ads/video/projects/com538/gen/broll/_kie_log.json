@@ -1,0 +1,21 @@
+{
+ "pool": {
+  "task": "95198fe764c5155a080534c862767d56",
+  "kind": "video",
+  "prompt": "Casual handheld vertical phone video, first-person view looking down along a plus-size woman's bare legs and bare feet resting up on a white pool lounger at a sunny resort hotel pool. A pair of white chunky running shoes and white socks lie dropped on the pool deck beside the lounger. Blue pool water, palm trees and empty loungers in the background. She slowly flexes her tired toes and ankles. Bright midday sun, natural phone footage, slight hand shake, no people's faces, no text, no captions, no logos.",
+  "state": "success",
+  "t": 1797996947.643857,
+  "url": "https://tempfile.aiquickdraw.com/v/9bde5bd592555f80686308db461e376d_0_1797997057.mp4",
+  "credits": 35.0
+ },
+ "_uploads": {},
+ "_spend": [
+  {
+   "jobs": "gen/broll.json",
+   "before": 84903.38,
+   "after": 84651.94,
+   "used": 251.44,
+   "at": "2026-12-23 03:37:47"
+  }
+ ]
+}
