@@ -136,3 +136,26 @@ Pet-Sharing Overheated Waker). Draft theme 189924475098 commit 096ce58 (not publ
 - **"01/02/03"** in How: not in the draft theme (no counters or numbers in markup, CSS or images); likely an old
   cached view.
 - Preview: `images/preview-round6.jpg`.
+
+## Round 7 (2026-12-23): Fleece-style Materials section, cooling cards, bamboo-sateen skill
+
+Copy: StefanBrain, `copy/03-stefanbrain-round7.md` (verbatim; persona The Overheated Waker).
+
+- **Materials section** (template key `soft`, replaces "Naturally Soft & Smooth"): modelled on The Fleece Company's
+  MATERIALS block. Full-width split, photo to the left screen edge (square, no rounded corners), white background,
+  eyebrow "MATERIALS", heading "400TC Bamboo Sateen, Cool From Night One", one paragraph that names the fiber as
+  "100% viscose made from bamboo" (FTC) with a plain translation. Button removed, as StefanBrain recommended (the
+  sticky bar handles add to cart).
+  - `bamboo-split` gained a `bleed` checkbox ("Full-width (image to the screen edge)"); CSS `.split--bleed` at the
+    end of `assets/bamboo.css`.
+  - Photo: StefanBrain create_images run 27ccc837… (session `pdp-image-bases`): sage sateen sheet beside fresh
+    bamboo stalks. Shop file `bsc-materials-bamboo.jpg` (MediaImage 47732303364314), repo
+    `images/bases/bsc-materials-bamboo.jpg`. The second candidate (MediaImage 47732303397082, `content_*.jpg`) is
+    unused: a clean-up candidate.
+  - The Woven section (`materials`) now has its image on the right so the two splits alternate.
+- **How section** kept (3 cards, same photos), rewritten around how the sheets cool, using Ecoy's "How bamboo keeps
+  you cool" as the structure: eyebrow "WHY IT SLEEPS COOL", heading "How Our Sheets Keep You Cool", cards "Cools
+  Warm Skin Right Away" / "Keeps Dampness Off Your Skin" / "Light Feel Without the Bulk". No numbers or lab claims.
+- **Skill:** `.claude/skills/bamboo-sateen/SKILL.md` points future threads at the research, claims rules,
+  StefanBrain ids, Shopify ids and the image pipeline. New threads only load it once this branch is merged to the
+  default branch (or a session starts from this branch).
