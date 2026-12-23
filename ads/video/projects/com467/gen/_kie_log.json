@@ -1,0 +1,1201 @@
+{
+ "cs_nar": {
+  "task": "350c5c18caed6e6fff891b26323f76a0",
+  "kind": "image",
+  "prompt": "3D animated family-film character model sheet on a plain light-grey background, polished stylized CG with soft warm lighting, original character design (not from any existing film). One character shown four times at the same scale: full body from the front, full body three-quarter view, full body from the side walking, and one head-and-shoulders close-up. No text, no letters, no labels, no logos. The character: a kind, slightly plump woman of 62 with fair lightly tanned skin, a chin-length wavy ash-blonde-and-grey bob, round tortoiseshell glasses and soft laugh lines, wearing a dusty-teal zip-up fleece jacket over a cream t-shirt and charcoal jogger pants, and on her feet plain worn-out pale-grey thick soft-foam walking sneakers with white laces and no logo. Expression: gentle and a little tired.",
+  "state": "success",
+  "t": 1797995408.2710493,
+  "url": "https://tempfile.aiquickdraw.com/352c2abb/6e15e0fb9cf014ad6113e0094a7dc37a.png",
+  "credits": 18.0
+ },
+ "_uploads": {
+  "../../../brands/comfortwear/reference/shoe_red_burgundy.png|1048727|1797892449": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797892449_shoe_red_burgundy.png",
+  "../../../brands/comfortwear/reference/shoe_navy_blue.png|1023528|1797892449": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797892449_shoe_navy_blue.png",
+  "gen/cs_brenda.png|5760480|1797995452": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995452_cs_brenda.png",
+  "gen/cs_nar.png|6638242|1797995450": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995450_cs_nar.png",
+  "gen/prop_rivals.png|6650101|1797995454": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995454_prop_rivals.png",
+  "../../../brands/comfortwear/reference/shoe_grey_pink.png|937917|1797892449": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797892449_shoe_grey_pink.png",
+  "gen/cs_brenda_past.png|6434880|1797995464": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995464_cs_brenda_past.png",
+  "gen/cs_pod.png|6042459|1797995453": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995453_cs_pod.png",
+  "gen/cs_nar2.png|5336501|1797995532": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995532_cs_nar2.png",
+  "gen/K_h1_porch.png|1553113|1797995953": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995953_K_h1_porch.png",
+  "gen/K_h1_stride.png|1549215|1797995954": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995954_K_h1_stride.png",
+  "gen/K_h1_steady.png|1406985|1797995955": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995955_K_h1_steady.png",
+  "gen/K_h2_heel.png|1622540|1797995956": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995956_K_h2_heel.png",
+  "gen/K_h2_pass.png|1515532|1797996046": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797996046_K_h2_pass.png",
+  "gen/K_h2_wonder.png|1428908|1797995957": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995957_K_h2_wonder.png",
+  "gen/K_h3_miles.png|1583411|1797995959": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995959_K_h3_miles.png",
+  "gen/K_h3_watch.png|1405926|1797995960": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995960_K_h3_watch.png",
+  "gen/K_h3_feet.png|5120513|1797996028": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797996028_K_h3_feet.png",
+  "gen/K_h3_rivals.png|6144988|1797995961": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995961_K_h3_rivals.png",
+  "gen/K_b01_brenda.png|1583397|1797995963": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995963_K_b01_brenda.png",
+  "gen/K_b02_walk.png|1452626|1797996029": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797996029_K_b02_walk.png",
+  "gen/K_b03_limp.png|1534936|1797996015": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797996015_K_b03_limp.png",
+  "gen/K_b04_pass.png|1539573|1797995965": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995965_K_b04_pass.png",
+  "gen/K_b05_think.png|1525444|1797995966": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995966_K_b05_think.png",
+  "gen/K_b06_ots.png|1345456|1797995967": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995967_K_b06_ots.png",
+  "gen/K_b07_navy.png|5433192|1797996031": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797996031_K_b07_navy.png",
+  "gen/K_b08_notice.png|1462162|1797996032": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797996032_K_b08_notice.png",
+  "gen/K_b09_pink.png|5534282|1797995969": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995969_K_b09_pink.png",
+  "gen/K_b11_caught.png|1611543|1797995970": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995970_K_b11_caught.png",
+  "gen/K_b12_over.png|1514727|1797995971": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995971_K_b12_over.png",
+  "gen/K_b13_talk.png|1456973|1797995972": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995972_K_b13_talk.png",
+  "gen/K_b13_knees.png|1548560|1797995974": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995974_K_b13_knees.png",
+  "gen/K_b14_shake.png|1549701|1797995975": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995975_K_b14_shake.png",
+  "gen/K_b15_heel.png|1484968|1797995976": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995976_K_b15_heel.png",
+  "gen/K_b16_bunion.png|1577600|1797996057": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797996057_K_b16_bunion.png",
+  "gen/K_b17_mile.png|1682918|1797995977": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995977_K_b17_mile.png",
+  "gen/K_b18_doc.png|1626661|1797995978": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995978_K_b18_doc.png",
+  "gen/K_b21_pod.png|1630483|1797995982": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995982_K_b21_pod.png",
+  "gen/K_b22_look.png|1423731|1797995983": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995983_K_b22_look.png",
+  "gen/K_b23_foam.png|1325309|1797995984": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995984_K_b23_foam.png",
+  "gen/K_b24_model.png|1193622|1797995985": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995985_K_b24_model.png",
+  "gen/K_h1_shuffle.png|1438547|1797996355": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797996355_K_h1_shuffle.png",
+  "gen/K_b26_reveal.png|6213690|1797995987": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995987_K_b26_reveal.png",
+  "gen/K_b10_real.png|1505948|1797996356": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797996356_K_b10_real.png",
+  "gen/K_b27_hand.png|1387862|1797995988": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995988_K_b27_hand.png",
+  "gen/K_b28_insole.png|6528312|1797995989": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995989_K_b28_insole.png",
+  "gen/K_b19_three.png|6447497|1797996367": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797996367_K_b19_three.png",
+  "gen/K_b29_heel.png|4988295|1797996115": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797996115_K_b29_heel.png",
+  "gen/K_b20_worse.png|1385864|1797996367": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797996367_K_b20_worse.png",
+  "gen/K_b30_toes.png|7237500|1797995991": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995991_K_b30_toes.png",
+  "gen/K_b25_narrow.png|1274003|1797996369": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797996369_K_b25_narrow.png",
+  "gen/K_b31_home.png|1519653|1797995992": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995992_K_b31_home.png",
+  "gen/K_b31_order.png|1385127|1797996370": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797996370_K_b31_order.png",
+  "gen/K_b32_puton.png|1454756|1797996185": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797996185_K_b32_puton.png",
+  "gen/K_b32_walk.png|1540796|1797995993": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995993_K_b32_walk.png",
+  "gen/K_b33_front.png|6819341|1797995995": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995995_K_b33_front.png",
+  "gen/K_b34_pov.png|7845621|1797996036": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797996036_K_b34_pov.png",
+  "gen/K_b35_drive.png|1486991|1797995996": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995996_K_b35_drive.png",
+  "gen/K_b36_meet.png|1544201|1797995997": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995997_K_b36_meet.png",
+  "gen/K_b37_two.png|1513659|1797995998": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995998_K_b37_two.png",
+  "gen/K_b38_ware.png|1555822|1797995999": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797995999_K_b38_ware.png",
+  "gen/K_b38_tag.png|5795981|1797996117": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797996117_K_b38_tag.png",
+  "gen/K_b38_ship.png|1493172|1797996001": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797996001_K_b38_ship.png",
+  "gen/K_b39_box.png|7280378|1797996002": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797996002_K_b39_box.png",
+  "gen/K_b40_park.png|1707980|1797996003": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797996003_K_b40_park.png",
+  "gen/K_b41_refund.png|1598171|1797996004": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797996004_K_b41_refund.png",
+  "gen/K_b42_tap.png|1705564|1797996005": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797996005_K_b42_tap.png",
+  "gen/K_b31_home.png|1430335|1797996961": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797996961_K_b31_home.png",
+  "gen/K_b34_pov.png|6125946|1797997134": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797997134_K_b34_pov.png"
+ },
+ "cs_nar2": {
+  "task": "1dabc29af0e19d06ed4dca49ca52f1d2",
+  "kind": "image",
+  "prompt": "3D animated family-film character model sheet on a plain light-grey background, polished stylized CG with soft warm lighting, original character design (not from any existing film). One character shown four times at the same scale: full body from the front, full body three-quarter view, full body from the side walking, and one head-and-shoulders close-up. No text, no letters, no labels, no logos. The character: a kind, slightly plump woman of 62 with fair lightly tanned skin, a chin-length wavy ash-blonde-and-grey bob, round tortoiseshell glasses and soft laugh lines, wearing a dusty-teal zip-up fleece jacket over a cream t-shirt and charcoal jogger pants, and on her feet the exact shoes from the product reference photo (burgundy-red knit with black bungee laces): stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side panel, elastic bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole. The shoes are identical to the photo in every view. Expression: happy and relieved.",
+  "state": "success",
+  "t": 1797995411.3552132,
+  "url": "https://tempfile.aiquickdraw.com/p/1dabc29af0e19d06ed4dca49ca52f1d2_1_1797995413_7159.png",
+  "credits": 18.0
+ },
+ "cs_brenda": {
+  "task": "a16f7fdff4c84ac7de6c0a256e35bf9d",
+  "kind": "image",
+  "prompt": "3D animated family-film character model sheet on a plain light-grey background, polished stylized CG with soft warm lighting, original character design (not from any existing film). One character shown four times at the same scale: full body from the front, full body three-quarter view, full body from the side walking, and one head-and-shoulders close-up. No text, no letters, no labels, no logos. The character: a tall, fit, upright woman of 68 with fair lightly tanned skin, a short silver pixie haircut, bright blue eyes, a wide confident smile and small pearl stud earrings, wearing a coral-pink quarter-zip athletic top, navy capri leggings and a slim black fitness watch, and on her feet the exact shoes from the product reference photo (navy knit with bright-blue squares and bright-blue collar lining, black laces): stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side panel, elastic bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole. The shoes are identical to the photo in every view. Expression: cheerful, energetic, standing very straight.",
+  "state": "success",
+  "t": 1797995414.3746257,
+  "url": "https://tempfile.aiquickdraw.com/c4b82df3/61aae0cc35a9fb580b32a2c66f2134c8.png",
+  "credits": 18.0
+ },
+ "cs_brenda_past": {
+  "task": "7343eb99f6c9815be537f611466df3a7",
+  "kind": "image",
+  "prompt": "3D animated family-film character model sheet on a plain light-grey background, polished stylized CG with soft warm lighting, original character design (not from any existing film). One character shown four times at the same scale: full body from the front, full body three-quarter view, full body from the side walking, and one head-and-shoulders close-up. No text, no letters, no labels, no logos. The character: the same tall woman four years younger at 64: fair lightly tanned skin, shoulder-length silver-grey hair, bright blue eyes, small pearl stud earrings, wearing a lilac knit cardigan over a white blouse, beige straight trousers, and on her feet bulky white thick soft-foam walking sneakers with no logo. Expression: worn down and wincing slightly, shoulders a little stooped.",
+  "state": "success",
+  "t": 1797995416.2626016,
+  "url": "https://tempfile.aiquickdraw.com/c1283d2d/210aaa431525f8ece6ecc21faa42ac80.png",
+  "credits": 18.0
+ },
+ "cs_pod": {
+  "task": "671b9041f07c19bd0acb6981a1a412e5",
+  "kind": "image",
+  "prompt": "3D animated family-film character model sheet on a plain light-grey background, polished stylized CG with soft warm lighting, original character design (not from any existing film). One character shown four times at the same scale: full body from the front, full body three-quarter view, full body from the side walking, and one head-and-shoulders close-up. No text, no letters, no labels, no logos. The character: a friendly woman podiatrist of 45 with warm brown skin, dark hair in a neat low bun, a calm reassuring smile, wearing a white doctor's coat over a teal blouse, dark trousers and flat black shoes, a stethoscope around her neck. No name badge text.",
+  "state": "success",
+  "t": 1797995418.1303024,
+  "url": "https://tempfile.aiquickdraw.com/202d0390/8cf47665426de583ec0dad6dc69d45ac.png",
+  "credits": 18.0
+ },
+ "prop_rivals": {
+  "task": "039769213c61c04a8ca3ba2d348e0bd8",
+  "kind": "image",
+  "prompt": "3D animated family-film prop sheet, vertical 9:16, plain light-grey background, polished stylized CG. Three different sneakers, each seen from the side, one above the other, same size. TOP: a Hoka Bondi running shoe (white mesh upper with light-blue accents, traditional laces, a very thick oversized rockered white foam midsole, the word HOKA in blue capital letters on the side). MIDDLE: a Skechers GO WALK slip-on walking shoe (grey knit upper, low white foam sole with round pods, a large letter S logo on the side). BOTTOM: a Nike Air Max 270 sneaker (black mesh upper, white Nike swoosh on the side, a big clear visible Air bubble unit in the heel of the sole). The only lettering is HOKA on the top shoe and the S on the middle shoe; no other text.",
+  "state": "success",
+  "t": 1797995420.0258343,
+  "url": "https://tempfile.aiquickdraw.com/804e3b08/5133d1a0129faa20fdd8235f67743c14.png",
+  "credits": 18.0
+ },
+ "_spend": [
+  {
+   "jobs": "gen/jobs_sheet.json",
+   "before": 87784.25,
+   "after": 87676.25,
+   "used": 108.0,
+   "at": "2026-12-23 03:12:12"
+  },
+  {
+   "jobs": "gen/jobs_kf.json",
+   "before": 87676.25,
+   "after": 86872.36,
+   "used": 803.89,
+   "at": "2026-12-23 03:23:05"
+  },
+  {
+   "jobs": "gen/jobs_vid_a.json",
+   "before": 86872.36,
+   "after": 85029.96,
+   "used": 1842.4,
+   "at": "2026-12-23 03:31:58"
+  },
+  {
+   "jobs": "gen/jobs_vid.json",
+   "before": 84651.94,
+   "after": 84508.94,
+   "used": 143.0,
+   "at": "2026-12-23 03:40:11"
+  }
+ ],
+ "K_h1_shuffle": {
+  "task": "d5ef34ae22cd1e4fecd84a3bee6cdb53",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide shot from a slightly high angle on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Four elderly retired women in their late seventies fill the middle of the frame, large, close to the camera, standing close together on the sidewalk, hunched forward, each leaning on a wooden cane, in cardigans, plaid skirts and slacks, comfortable flat shoes, grey and white hair, shuffling slowly toward the camera with small tired steps. Whole bodies and feet visible; the group takes up most of the width of the frame. Nobody else in the picture.",
+  "state": "success",
+  "t": 1797996315.5573359,
+  "url": "https://tempfile.aiquickdraw.com/a2/d5ef34ae22cd1e4fecd84a3bee6cdb53_1797996345223.png",
+  "credits": 8.0
+ },
+ "K_h1_porch": {
+  "task": "a1537c94e62538650ea448b206ef03e9",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium low-angle shot at the front of Brenda's blue-grey house with white trim and a red front door, window boxes full of pink hydrangeas, a neat lawn, morning golden light. Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) steps off her front porch, chest up, shoulders back, looking ahead with a determined smile, a water bottle in one hand, mid-stride. Seen from the knees up, her face in the upper third.",
+  "state": "success",
+  "t": 1797995824.7082283,
+  "url": "https://tempfile.aiquickdraw.com/a2/a1537c94e62538650ea448b206ef03e9_1797995862877.png",
+  "credits": 8.0
+ },
+ "K_h1_stride": {
+  "task": "583f5e8d420d298023d9ab4b97cac48c",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide side-on tracking shot on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) power-walks along the sidewalk from left to right past a house, long confident strides, arms swinging, whole body and both shoes visible, mid-frame.",
+  "state": "success",
+  "t": 1797995826.5971215,
+  "url": "https://tempfile.aiquickdraw.com/a2/583f5e8d420d298023d9ab4b97cac48c_1797995871621.png",
+  "credits": 8.0
+ },
+ "K_h1_steady": {
+  "task": "1f745f4d5a766a26e9930c954f1a0a3b",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide front shot on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) walks straight toward the camera down the middle of the sidewalk, upright and balanced, smiling, whole body and both shoes visible, her shoes clearly in view in the middle of the frame.",
+  "state": "success",
+  "t": 1797995828.476905,
+  "url": "https://tempfile.aiquickdraw.com/a2/1f745f4d5a766a26e9930c954f1a0a3b_1797995873005.png",
+  "credits": 8.0
+ },
+ "K_h2_heel": {
+  "task": "fbe100a66014d6670d6548cf04500e47",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot on the porch of the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, worn pale-grey soft-foam sneakers with no logo) sits on the wooden porch bench with one sneaker off and resting beside her, her sock foot up on her other knee, pressing both thumbs into her heel with a pained wince. Her face and her foot both clearly in frame.",
+  "state": "success",
+  "t": 1797995833.0828147,
+  "url": "https://tempfile.aiquickdraw.com/a2/fbe100a66014d6670d6548cf04500e47_1797995878168.png",
+  "credits": 8.0
+ },
+ "K_h2_pass": {
+  "task": "551c330362cf06659376eea224cc3562",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Over-the-shoulder shot from the porch of the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. In the foreground, from behind and out of focus, the narrator's shoulder and ash-blonde-grey bob (teal fleece) on the porch bench. Beyond the porch rail, sharp, Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) power-walks along the sidewalk past the house, whole body visible, waving one hand cheerfully.",
+  "state": "success",
+  "t": 1797995834.9922745,
+  "url": "https://tempfile.aiquickdraw.com/p/551c330362cf06659376eea224cc3562_1_1797995839_9054.png",
+  "credits": 8.0
+ },
+ "K_h2_wonder": {
+  "task": "4168746bc5bbc8e7e07b6fd70e98fc56",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium close-up on the porch of the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, worn pale-grey soft-foam sneakers with no logo) leans on the white porch rail holding a coffee mug, looking off to the side down the street with a curious, puzzled expression, one eyebrow raised. Waist up.",
+  "state": "success",
+  "t": 1797995836.8806925,
+  "url": "https://tempfile.aiquickdraw.com/a2/4168746bc5bbc8e7e07b6fd70e98fc56_1797995883267.png",
+  "credits": 8.0
+ },
+ "K_h3_miles": {
+  "task": "51fe0fba2870d745719dcd85e5f6058b",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot at sunrise on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Low sun behind the trees, long shadows. Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) power-walks along a long straight sidewalk that stretches far into the distance, seen three-quarter from the front, whole body and shoes visible.",
+  "state": "success",
+  "t": 1797995838.7374554,
+  "url": "https://tempfile.aiquickdraw.com/a2/51fe0fba2870d745719dcd85e5f6058b_1797995904788.png",
+  "credits": 8.0
+ },
+ "K_h3_watch": {
+  "task": "2ad6152d317f425a09bce28c2dd9f57a",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) walking briskly, glances down at the fitness watch on her raised wrist with a pleased, easy smile, not tired at all. Waist up.",
+  "state": "success",
+  "t": 1797995840.518451,
+  "url": "https://tempfile.aiquickdraw.com/a2/2ad6152d317f425a09bce28c2dd9f57a_1797995892199.png",
+  "credits": 8.0
+ },
+ "K_h3_feet": {
+  "task": "8a9cd0a1a51c997ab0b16447f76741a6",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Low close shot at sidewalk level on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Only a woman's lower legs in navy capri leggings and her two feet, walking left to right on the sidewalk; the legs run out of the top edge of the frame. On her feet the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole), large and sharp in the middle of the frame, side view, one heel just landing.",
+  "state": "success",
+  "t": 1797995842.3996532,
+  "url": "https://tempfile.aiquickdraw.com/p/8a9cd0a1a51c997ab0b16447f76741a6_1_1797995843_1165.png",
+  "credits": 12.0
+ },
+ "K_h3_rivals": {
+  "task": "674aab618296b6f19cf743bdaadd1034",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. The only lettering anywhere is the word HOKA on the white running shoes, spelled exactly, sharp and legible; no other text, no captions, no watermarks. Low close shot at sidewalk level on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Two women's lower legs walking side by side toward the right, legs running out of the top edge of the frame. The nearer woman wears Hoka Bondi running shoes exactly like the top shoe of the prop sheet (white mesh, light-blue accents, very thick white foam midsole, the word HOKA in blue on the side). The farther woman wears black Nike Air Max 270 sneakers exactly like the bottom shoe of the prop sheet (black mesh, white swoosh, a clear Air bubble in the heel). Both pairs sharp, mid-frame.",
+  "state": "success",
+  "t": 1797995845.9828234,
+  "url": "https://tempfile.aiquickdraw.com/2707c001/72e937b369e7177800a1d8deff103c26.png",
+  "credits": 12.0
+ },
+ "K_b01_brenda": {
+  "task": "71e12204eefa672de56a91b14943750e",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot at the front of Brenda's blue-grey house with white trim and a red front door, window boxes full of pink hydrangeas, a neat lawn, morning golden light. Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) stands at a window box watering the pink hydrangeas with a silver watering can, smiling warmly, seen from the knees up on the LEFT half of the frame; open sky and the house wall on the right half beside her head.",
+  "state": "success",
+  "t": 1797995847.9011803,
+  "url": "https://tempfile.aiquickdraw.com/a2/71e12204eefa672de56a91b14943750e_1797995901488.png",
+  "credits": 8.0
+ },
+ "K_b02_walk": {
+  "task": "c9201e29cc1c3258a65e8bded9959aab",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide tracking shot from the front on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) walks briskly along the sidewalk toward the camera, fresh and energetic, whole body and shoes visible; far behind her two women neighbours chat by a mailbox.",
+  "state": "success",
+  "t": 1797995849.8064854,
+  "url": "https://tempfile.aiquickdraw.com/p/c9201e29cc1c3258a65e8bded9959aab_1_1797995852_4094.png",
+  "credits": 8.0
+ },
+ "K_b03_limp": {
+  "task": "2058d77341d9f1061d44fcc76a7d03e7",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, worn pale-grey soft-foam sneakers with no logo) walks slowly along the sidewalk toward the camera with a careful limp, putting her weight on the toes of her right foot to spare the heel, one hand out for balance, wincing. Whole body and her worn grey sneakers visible.",
+  "state": "success",
+  "t": 1797995851.7125177,
+  "url": "https://tempfile.aiquickdraw.com/p/2058d77341d9f1061d44fcc76a7d03e7_1_1797995855_5011.png",
+  "credits": 8.0
+ },
+ "K_b04_pass": {
+  "task": "25b846f276bb8f3e8d624e646cea4e9b",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. On the sidewalk, the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, worn pale-grey soft-foam sneakers with no logo) stands on the left, stopped mid-limp, turning her head to watch. Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) strides past her on the right, moving away up the sidewalk with an easy, springy walk, glancing back with a friendly smile. Both whole bodies visible.",
+  "state": "success",
+  "t": 1797995853.6318345,
+  "url": "https://tempfile.aiquickdraw.com/a2/25b846f276bb8f3e8d624e646cea4e9b_1797995899548.png",
+  "credits": 8.0
+ },
+ "K_b05_think": {
+  "task": "e498e9e0b1eea5837d7afbcd2a7d6a40",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium close-up on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, worn pale-grey soft-foam sneakers with no logo) stands on the sidewalk looking off up the street, puzzled and a little envious, brow furrowed, one hand on her hip. Chest up, face in the upper third.",
+  "state": "success",
+  "t": 1797995855.5617115,
+  "url": "https://tempfile.aiquickdraw.com/a2/e498e9e0b1eea5837d7afbcd2a7d6a40_1797995891343.png",
+  "credits": 8.0
+ },
+ "K_b06_ots": {
+  "task": "5e0cf3c4ea26596f968f8d5314b9db6b",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Over-the-shoulder shot at dawn from the porch of the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. Soft blue-pink dawn light, street lamps still glowing. In the foreground, from behind and out of focus, the narrator's shoulder and ash-blonde-grey bob (teal fleece), a coffee mug in her hand. Across the street, sharp, Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) comes down the path of her blue-grey house with the red door and turns onto the sidewalk, whole body visible.",
+  "state": "success",
+  "t": 1797995857.4747283,
+  "url": "https://tempfile.aiquickdraw.com/a2/5e0cf3c4ea26596f968f8d5314b9db6b_1797995908506.png",
+  "credits": 8.0
+ },
+ "K_b07_navy": {
+  "task": "cfd0469ce50bc86498ef710f738ef948",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Low close shot at sidewalk level on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Only a woman's lower legs in navy capri leggings and her two feet walking toward the right; the legs run out of the top edge of the frame. On her feet the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole), large and sharp in the middle of the frame, three-quarter front view.",
+  "state": "success",
+  "t": 1797995859.3747036,
+  "url": "https://tempfile.aiquickdraw.com/p/cfd0469ce50bc86498ef710f738ef948_1_1797995860_4699.png",
+  "credits": 12.0
+ },
+ "K_b08_notice": {
+  "task": "151131d303dc560d29481069c11c501a",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot on the porch of the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, worn pale-grey soft-foam sneakers with no logo) sits on the porch bench and leans forward, peering over her glasses toward the street with sudden interest, coffee mug lowered. Waist up.",
+  "state": "success",
+  "t": 1797995861.257659,
+  "url": "https://tempfile.aiquickdraw.com/a2/151131d303dc560d29481069c11c501a_1797996019607.png",
+  "credits": 8.0
+ },
+ "K_b09_pink": {
+  "task": "0c6711f9ff6eab8fe075c0750641de72",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Low-angle medium-wide shot on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch) walks briskly past the camera, whole body visible, and on her feet this time the light-grey knit shoes from the grey-pink product reference photo (light-grey knit, pink squares on the side, pink collar lining, grey bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole, light-grey outsole), large and sharp in the lower-middle of the frame. Her shoes are light grey with pink, NOT navy.",
+  "state": "success",
+  "t": 1797995864.3411243,
+  "url": "https://tempfile.aiquickdraw.com/a2/0c6711f9ff6eab8fe075c0750641de72_1797995908703.png",
+  "credits": 12.0
+ },
+ "K_b10_real": {
+  "task": "d5fed58df38aa12dd027dc9bb1c95f30",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium close-up, camera on the porch beside her at the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, worn pale-grey soft-foam sneakers with no logo) stands at her white porch rail, large in the frame from the chest up, face in the upper third, eyebrows raised, a slow knowing look, one finger lifted as if the penny just dropped. Nobody else in the picture.",
+  "state": "success",
+  "t": 1797996317.4528096,
+  "url": "https://tempfile.aiquickdraw.com/a2/d5fed58df38aa12dd027dc9bb1c95f30_1797996346371.png",
+  "credits": 8.0
+ },
+ "K_b11_caught": {
+  "task": "852512f5d16a6852a5257ca7f2133196",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) has stopped on the sidewalk and turned toward the camera, one hand on her hip, the other pointing down at her own navy shoes, with an amused, knowing grin. Knees up.",
+  "state": "success",
+  "t": 1797995868.0913258,
+  "url": "https://tempfile.aiquickdraw.com/a2/852512f5d16a6852a5257ca7f2133196_1797995909929.png",
+  "credits": 8.0
+ },
+ "K_b12_over": {
+  "task": "8ca61799856cf83c35ba00c4263d9b1a",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot at the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. On the sidewalk at the right, Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) waits with her hands on her hips, laughing warmly. the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, worn pale-grey soft-foam sneakers with no logo) walks slowly down the concrete path from her porch toward her, a little stiff, smiling shyly. Both whole bodies visible.",
+  "state": "success",
+  "t": 1797995869.8025885,
+  "url": "https://tempfile.aiquickdraw.com/a2/8ca61799856cf83c35ba00c4263d9b1a_1797995913326.png",
+  "credits": 8.0
+ },
+ "K_b13_talk": {
+  "task": "4eb678a890a2b288504f6da8ac1856e3",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium two-shot from the front on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Walking side by side toward the camera on the sidewalk: Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) on the LEFT, turned toward her friend and gesturing with an open hand, smiling; the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, worn pale-grey soft-foam sneakers with no logo) on the RIGHT, listening closely. Both seen from the knees up.",
+  "state": "success",
+  "t": 1797995871.7085433,
+  "url": "https://tempfile.aiquickdraw.com/a2/4eb678a890a2b288504f6da8ac1856e3_1797995920823.png",
+  "credits": 8.0
+ },
+ "K_b13_knees": {
+  "task": "34d4ce502d6d2e065bc7e5b9b7653ffa",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide shot on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) has paused on the sidewalk and lifts one knee high, patting it with her hand, laughing, perfectly balanced on one leg, whole body and shoes visible; beside her at the right edge the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, worn pale-grey soft-foam sneakers with no logo) watches, amused.",
+  "state": "success",
+  "t": 1797995873.6107361,
+  "url": "https://tempfile.aiquickdraw.com/a2/34d4ce502d6d2e065bc7e5b9b7653ffa_1797995927417.png",
+  "credits": 8.0
+ },
+ "K_b14_shake": {
+  "task": "7046490ff131175e36477153b769685e",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium close-up on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) walking, seen from the chest up, shaking her head with a gentle, serious expression, eyes lowered as she remembers.",
+  "state": "success",
+  "t": 1797995875.5118048,
+  "url": "https://tempfile.aiquickdraw.com/a2/7046490ff131175e36477153b769685e_1797995927859.png",
+  "credits": 8.0
+ },
+ "K_b15_heel": {
+  "task": "fa8c728e9a60163a739e02ae7665e76b",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot. FLASHBACK look, soft faded peach-tinted light: a tree-lined park path with wooden benches and lawns, a few women strolling far in the background. Brenda four years younger (past-Brenda sheet: shoulder-length silver-grey hair, bright blue eyes, pearl stud earrings, lilac knit cardigan over a white blouse, beige trousers, bulky white soft-foam sneakers with no logo) has stopped in the middle of the path, standing on one leg and holding the other foot up behind her, one hand reaching back to grip her heel, face tight with pain. Whole body visible.",
+  "state": "success",
+  "t": 1797995878.6677425,
+  "url": "https://tempfile.aiquickdraw.com/a2/fa8c728e9a60163a739e02ae7665e76b_1797995924767.png",
+  "credits": 8.0
+ },
+ "K_b16_bunion": {
+  "task": "fb8549954f9fd3f88be2628b482cc689",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot. FLASHBACK look, soft faded peach-tinted light: a tree-lined park path with wooden benches and lawns, a few women strolling far in the background. Brenda four years younger (past-Brenda sheet: shoulder-length silver-grey hair, bright blue eyes, pearl stud earrings, lilac knit cardigan over a white blouse, beige trousers, bulky white soft-foam sneakers with no logo) sits on a wooden park bench with one white sneaker off and set on the bench beside her, her bare foot resting on her other knee; the joint at the base of her big toe is swollen into a red, sore bump, and she touches it carefully with her fingertips, wincing. Her face and the foot both clearly visible.",
+  "state": "success",
+  "t": 1797995880.422785,
+  "url": "https://tempfile.aiquickdraw.com/p/fb8549954f9fd3f88be2628b482cc689_1_1797995895_6264.png",
+  "credits": 8.0
+ },
+ "K_b17_mile": {
+  "task": "a1a855ea22156340b890b77a02ae3b46",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot. FLASHBACK look, soft faded peach-tinted light: a tree-lined park path with wooden benches and lawns, a few women strolling far in the background. Brenda four years younger (past-Brenda sheet: shoulder-length silver-grey hair, bright blue eyes, pearl stud earrings, lilac knit cardigan over a white blouse, beige trousers, bulky white soft-foam sneakers with no logo) has given up mid-walk beside a bench: bent forward with both hands on her knees, shifting from foot to foot, exhausted and in pain; a woman jogger passes far behind. Whole body visible.",
+  "state": "success",
+  "t": 1797995882.3318114,
+  "url": "https://tempfile.aiquickdraw.com/a2/a1a855ea22156340b890b77a02ae3b46_1797995928238.png",
+  "credits": 8.0
+ },
+ "K_b18_doc": {
+  "task": "727abad822e4657dffdce5e8f0f530d4",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium two-shot. FLASHBACK look, soft faded peach-tinted light: a plain family doctor's office with a desk, a computer, a wall cabinet and two chairs. A woman doctor of about 60 with short grey hair and a white coat sits at the desk, shrugging with open palms and a polite smile. Facing her on a chair, Brenda four years younger (past-Brenda sheet: shoulder-length silver-grey hair, bright blue eyes, pearl stud earrings, lilac knit cardigan over a white blouse, beige trousers, bulky white soft-foam sneakers with no logo) slumps, discouraged. Both seen from the knees up.",
+  "state": "success",
+  "t": 1797995884.2163048,
+  "url": "https://tempfile.aiquickdraw.com/fe1694f5/9c7cdd84355c1f889913af96f68405dc.png",
+  "credits": 8.0
+ },
+ "K_b19_three": {
+  "task": "1fd2b75d2560afee2ec8611e21c9f848",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. The only lettering anywhere is the word HOKA on the white running shoe, spelled exactly, sharp and legible; no other text, no captions, no watermarks. Close shot. FLASHBACK look, soft faded peach-tinted light: the entry hallway of a cosy home with a wooden shoe bench, coat hooks and a few opened shoe boxes with tissue paper on the floor. Nobody else in the picture. On top of the wooden shoe bench, exactly three single sneakers stand side by side in ONE row from left to right, side view, exactly like the three shoes of the prop sheet, large in the middle of the frame, nothing else on the bench and no other shoes anywhere: on the left a Hoka Bondi (white mesh, light-blue accents, very thick white foam midsole, the word HOKA in blue on the side), in the middle a grey knit slip-on walking shoe with a low white pod sole and NO logo and NO letter anywhere on it, on the right a black Nike Air Max 270 (white swoosh, clear Air bubble in the heel). A woman's hand in a lilac cardigan sleeve, with the forearm in frame, is setting the Nike down.",
+  "state": "success",
+  "t": 1797996319.29415,
+  "url": "https://tempfile.aiquickdraw.com/5971a765/b26790500175511996d0184578270241.png",
+  "credits": 12.0
+ },
+ "K_b20_worse": {
+  "task": "d7173e71b49e2c145ffd5adba5ffdfe9",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. The only lettering anywhere is the word HOKA on the white running shoes, spelled exactly, sharp and legible; no other text, no captions, no watermarks. Medium shot. FLASHBACK look, soft faded peach-tinted light: the entry hallway of a cosy home with a wooden shoe bench, coat hooks and a few opened shoe boxes with tissue paper on the floor. She is alone; nobody else in the picture. Brenda four years younger (past-Brenda sheet: shoulder-length silver-grey hair, bright blue eyes, pearl stud earrings, lilac knit cardigan over a white blouse, beige trousers, bulky white soft-foam sneakers with no logo) sits slumped on the wooden shoe bench in her socks, the Hoka Bondi running shoes (white mesh, light-blue accents, very thick white foam midsole) kicked off on the floor in front of her, rubbing the sole of one foot with both hands, eyes shut in pain. Whole body visible.",
+  "state": "success",
+  "t": 1797996321.0604239,
+  "url": "https://tempfile.aiquickdraw.com/a2/d7173e71b49e2c145ffd5adba5ffdfe9_1797996358492.png",
+  "credits": 8.0
+ },
+ "K_b21_pod": {
+  "task": "daafd2a678b48c49ba0e70ed62c8f741",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide establishing shot. FLASHBACK look, soft faded peach-tinted light: a warm podiatry exam room with a beige reclining exam chair, a rolling stool, shelves, framed anatomical drawings of feet on the wall, a white plastic foot-skeleton model on the counter. Brenda four years younger (past-Brenda sheet: shoulder-length silver-grey hair, bright blue eyes, pearl stud earrings, lilac knit cardigan over a white blouse, beige trousers, bulky white soft-foam sneakers with no logo) sits on the reclining exam chair with her legs up, in her socks. the podiatrist (podiatrist sheet: a friendly woman of 45 with warm brown skin and dark hair in a low bun, white doctor's coat over a teal blouse, a stethoscope) walks in from the right with a warm smile and a tablet under her arm. Both whole bodies visible.",
+  "state": "success",
+  "t": 1797995891.670349,
+  "url": "https://tempfile.aiquickdraw.com/6ac222ad/a55df8d37e3a6d2866aae646aafbf9ab.png",
+  "credits": 8.0
+ },
+ "K_b22_look": {
+  "task": "90ad52bae7dfc7e7efee79436b896175",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot. FLASHBACK look, soft faded peach-tinted light: a warm podiatry exam room with a beige reclining exam chair, a rolling stool, shelves, framed anatomical drawings of feet on the wall, a white plastic foot-skeleton model on the counter. the podiatrist (podiatrist sheet: a friendly woman of 45 with warm brown skin and dark hair in a low bun, white doctor's coat over a teal blouse, a stethoscope) sits on the rolling stool at the foot of the exam chair, holding Brenda's bare foot gently in both hands and studying it, then looking up with a calm, certain nod. Brenda (past-Brenda sheet, lilac cardigan) is visible on the chair behind, watching anxiously. The podiatrist's face and the foot both in frame.",
+  "state": "success",
+  "t": 1797995893.573225,
+  "url": "https://tempfile.aiquickdraw.com/a2/90ad52bae7dfc7e7efee79436b896175_1797995965170.png",
+  "credits": 8.0
+ },
+ "K_b23_foam": {
+  "task": "df3c4b17042513c5586902e256a48ff9",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close shot. FLASHBACK look, soft faded peach-tinted light: a warm podiatry exam room with a beige reclining exam chair, a rolling stool, shelves, framed anatomical drawings of feet on the wall, a white plastic foot-skeleton model on the counter. the podiatrist (podiatrist sheet: a friendly woman of 45 with warm brown skin and dark hair in a low bun, white doctor's coat over a teal blouse, a stethoscope), seen from the chest up at the left, holds up one bulky white soft-foam sneaker with no logo, side-on in the middle of the frame, and presses her thumb deep into its thick white foam midsole, which caves in under her thumb. Her forearms are in frame.",
+  "state": "success",
+  "t": 1797995895.4066117,
+  "url": "https://tempfile.aiquickdraw.com/a2/df3c4b17042513c5586902e256a48ff9_1797995942340.png",
+  "credits": 8.0
+ },
+ "K_b24_model": {
+  "task": "06f6a1560d1f337e65f028782a4dd279",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close shot of the counter. FLASHBACK look, soft faded peach-tinted light: a warm podiatry exam room with a beige reclining exam chair, a rolling stool, shelves, framed anatomical drawings of feet on the wall, a white plastic foot-skeleton model on the counter. A white plastic foot-skeleton model stands on the counter, side view, large in the middle of the frame, its arch clearly raised. The podiatrist's two hands in white coat sleeves, forearms in frame: one hand rests on top of the model's arch, the other points at the heel bone.",
+  "state": "success",
+  "t": 1797995897.285501,
+  "url": "https://tempfile.aiquickdraw.com/a2/06f6a1560d1f337e65f028782a4dd279_1797995932354.png",
+  "credits": 8.0
+ },
+ "K_b25_narrow": {
+  "task": "c9a0f14143d214ddeecdefc1d7f1ad4f",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close shot of the exam-room counter top, soft faded peach-tinted light, nobody visible except two hands. One bulky white soft-foam sneaker with a narrow, pointed front and no logo lies on the plain counter, seen from above at a steep angle, toe pointing up, large in the middle of the frame. The podiatrist's two hands, forearms in white coat sleeves in frame, pinch the narrow front of the shoe from both sides. Plain counter surface around it, no room, no people.",
+  "state": "success",
+  "t": 1797996322.9686012,
+  "url": "https://tempfile.aiquickdraw.com/a2/c9a0f14143d214ddeecdefc1d7f1ad4f_1797996357153.png",
+  "credits": 8.0
+ },
+ "K_b26_reveal": {
+  "task": "9836143268407de145c717277fa49020",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Over-the-shoulder medium shot. FLASHBACK look, soft faded peach-tinted light: a warm podiatry exam room with a beige reclining exam chair, a rolling stool, shelves, framed anatomical drawings of feet on the wall, a white plastic foot-skeleton model on the counter. In the foreground at the left edge, from behind and out of focus, Brenda's shoulder-length silver hair and lilac cardigan shoulder. Facing her, sharp, the podiatrist (podiatrist sheet: a friendly woman of 45 with warm brown skin and dark hair in a low bun, white doctor's coat over a teal blouse, a stethoscope) sits on the stool, smiling, and holds up in one hand a single shoe: exactly the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole), side view, large and sharp in the middle of the frame at chest height.",
+  "state": "success",
+  "t": 1797995901.1093912,
+  "url": "https://tempfile.aiquickdraw.com/35e0f497/68bc886bce31c82fff43225a2f3914c4.png",
+  "credits": 12.0
+ },
+ "K_b27_hand": {
+  "task": "651c36d326fc2163f7587e385598c131",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium two-shot. FLASHBACK look, soft faded peach-tinted light: a warm podiatry exam room with a beige reclining exam chair, a rolling stool, shelves, framed anatomical drawings of feet on the wall, a white plastic foot-skeleton model on the counter. the podiatrist (podiatrist sheet: a friendly woman of 45 with warm brown skin and dark hair in a low bun, white doctor's coat over a teal blouse, a stethoscope) on the stool at the right hands a single shoe, exactly the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole), to Brenda four years younger (past-Brenda sheet: shoulder-length silver-grey hair, bright blue eyes, pearl stud earrings, lilac knit cardigan over a white blouse, beige trousers, bulky white soft-foam sneakers with no logo), who sits up on the exam chair at the left and takes it in both hands, looking at it with cautious hope. Both seen from the knees up.",
+  "state": "success",
+  "t": 1797995902.9918883,
+  "url": "https://tempfile.aiquickdraw.com/a2/651c36d326fc2163f7587e385598c131_1797995944448.png",
+  "credits": 8.0
+ },
+ "K_b28_insole": {
+  "task": "de48069b200e9d4dccd165a5227aa9d3",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close shot over the exam-room counter. FLASHBACK look, soft faded peach-tinted light: a warm podiatry exam room with a beige reclining exam chair, a rolling stool, shelves, framed anatomical drawings of feet on the wall, a white plastic foot-skeleton model on the counter. The podiatrist's two hands, forearms in white coat sleeves in frame, hold one shoe, exactly the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole), tilted toward the camera so we look down into its opening; with the other hand she has lifted the shoe's thick contoured insole half out: a grey moulded insole with a clearly raised arch and a deep heel cup, large in the middle of the frame.",
+  "state": "success",
+  "t": 1797995904.878881,
+  "url": "https://tempfile.aiquickdraw.com/20bc23e6/fddca3f7c1cf179d9b1b0ca6c446d212.png",
+  "credits": 12.0
+ },
+ "K_b29_heel": {
+  "task": "f97dbd9f810fed6733cfef0a35b18af9",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Low close side shot at sidewalk level on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Only a woman's lower legs in navy capri leggings walking toward the right, the legs running out of the top edge of the frame. On her feet the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole); the leading foot is just landing on its heel on the concrete, the thick white heel of the sole large and sharp in the middle of the frame.",
+  "state": "success",
+  "t": 1797995906.7433517,
+  "url": "https://tempfile.aiquickdraw.com/p/f97dbd9f810fed6733cfef0a35b18af9_1_1797995941_4425.png",
+  "credits": 12.0
+ },
+ "K_b30_toes": {
+  "task": "a2c5fb9189e9aa8570c0b3739f00c481",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Top-down close shot on a pale concrete sidewalk in morning light. Seen from directly above, a woman's two feet in navy capri leggings stand side by side wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole), toes pointing to the top of the frame, the wide rounded knit fronts large in the middle of the frame, laces and toggles visible.",
+  "state": "success",
+  "t": 1797995908.6290634,
+  "url": "https://tempfile.aiquickdraw.com/d23ca9f6/9763bc724e83fe074337f04b4dcdb738.png",
+  "credits": 12.0
+ },
+ "K_b31_home": {
+  "task": "a68403c767912c69b1c18cb1f8760275",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot at the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. The porch and its bench are empty; nobody else in the picture. Seen three-quarter from behind, the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, worn pale-grey soft-foam sneakers with no logo) hurries up the concrete path toward her porch steps as fast as her sore heel allows, one arm swinging. Whole body visible.",
+  "state": "success",
+  "t": 1797996900.5860167,
+  "url": "https://tempfile.aiquickdraw.com/a2/a68403c767912c69b1c18cb1f8760275_1797996959108.png",
+  "credits": 8.0
+ },
+ "K_b31_order": {
+  "task": "fa6366107441559d7378d115ca96bd24",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Over-the-shoulder shot in the narrator's cosy living room in afternoon light: a beige sofa, an armchair, a patterned rug on a wooden floor, a big window with leafy plants. She is alone in the room; nobody else in the picture. From behind her shoulder, the narrator (ash-blonde-grey bob, teal fleece) sits on the sofa holding a tablet with both hands, forearms in frame. The tablet screen, sharp in the middle of the frame, shows only a large photo of one burgundy shoe, exactly the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole), on a white background, with a plain green button shape under it and no words.",
+  "state": "success",
+  "t": 1797996324.8885458,
+  "url": "https://tempfile.aiquickdraw.com/a2/fa6366107441559d7378d115ca96bd24_1797996361556.png",
+  "credits": 8.0
+ },
+ "K_b32_puton": {
+  "task": "121cf76a477328b4cfedc8431e500764",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide shot on the porch of the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, wearing the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) sits on the porch bench pulling the second burgundy shoe onto her foot by its heel tab, the other already on, an open shoe box beside her. Whole body visible, the shoes mid-frame.",
+  "state": "success",
+  "t": 1797995916.4995165,
+  "url": "https://tempfile.aiquickdraw.com/a2/121cf76a477328b4cfedc8431e500764_1797996182166.png",
+  "credits": 8.0
+ },
+ "K_b32_walk": {
+  "task": "d39717d5093761ebb84e2ede0add8260",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot from the front on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, wearing the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) walks along the sidewalk toward the camera with an even, comfortable step and a surprised, relieved little smile, looking down at her own feet. Whole body and burgundy shoes visible.",
+  "state": "success",
+  "t": 1797995918.410913,
+  "url": "https://tempfile.aiquickdraw.com/a2/d39717d5093761ebb84e2ede0add8260_1797995949845.png",
+  "credits": 8.0
+ },
+ "K_b33_front": {
+  "task": "e2fa47603dc34e42acde1971e120da75",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot on the porch steps of the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, wearing the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) sits on the top porch step with one leg stretched out, leaning forward and pressing her thumb against the side of the roomy knit front of her burgundy shoe at the big-toe joint, smiling, relaxed. Her face and the shoe both in frame, the shoe in the middle of the frame.",
+  "state": "success",
+  "t": 1797995920.303625,
+  "url": "https://tempfile.aiquickdraw.com/957e66b0/bdfbe34c858609b09e66682074db96b1.png",
+  "credits": 12.0
+ },
+ "K_b34_pov": {
+  "task": "9d79ee46bb74141836a8a66eb10d99fc",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Nobody else in the picture, only the feet and bare concrete. First-person view looking straight down from above at her own feet on a pale concrete sidewalk in morning light, the sidewalk filling the whole frame, no horizon, no background: two feet in charcoal jogger cuffs wearing the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole), toes pointing to the top of the frame, mid-step, one foot ahead of the other, the wide rounded knit fronts large in the middle of the frame.",
+  "state": "success",
+  "t": 1797997098.8861618,
+  "url": "https://tempfile.aiquickdraw.com/a2/9d79ee46bb74141836a8a66eb10d99fc_1797997123849.png",
+  "credits": 12.0
+ },
+ "K_b35_drive": {
+  "task": "54bae1f6189fd7dc9d84ac2e430497c3",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot from the front at the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, wearing the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) strides up her concrete driveway toward the camera with a spring in her step, arms swinging, beaming, the house and porch behind her. Whole body and burgundy shoes visible.",
+  "state": "success",
+  "t": 1797995924.111895,
+  "url": "https://tempfile.aiquickdraw.com/a2/54bae1f6189fd7dc9d84ac2e430497c3_1797995950754.png",
+  "credits": 8.0
+ },
+ "K_b36_meet": {
+  "task": "b48085703a227c21ac4a9323a25d8704",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot at the front of Brenda's blue-grey house with white trim and a red front door, window boxes full of pink hydrangeas, a neat lawn, morning golden light. On the sidewalk in front of the house, Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) on the LEFT finishes a hamstring stretch and straightens up as the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, wearing the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) arrives on the RIGHT, waving good morning. Both whole bodies and both pairs of shoes visible: navy on Brenda, burgundy on the narrator.",
+  "state": "success",
+  "t": 1797995926.0042639,
+  "url": "https://tempfile.aiquickdraw.com/a2/b48085703a227c21ac4a9323a25d8704_1797995952148.png",
+  "credits": 8.0
+ },
+ "K_b37_two": {
+  "task": "0116164e37d4e42977213ad7444d08dd",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot from the front on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Walking briskly side by side toward the camera: Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) on the LEFT and the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, wearing the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) on the RIGHT, both laughing, arms swinging in step. Whole bodies and both pairs of shoes visible: navy on Brenda, burgundy on the narrator.",
+  "state": "success",
+  "t": 1797995927.877713,
+  "url": "https://tempfile.aiquickdraw.com/a2/0116164e37d4e42977213ad7444d08dd_1797995954010.png",
+  "credits": 8.0
+ },
+ "K_b38_ware": {
+  "task": "c9a42937252fbdfaf1d12a3f23868e7a",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot down a bright, tidy shoe warehouse aisle with tall shelves of plain cardboard shoe boxes, decorated with green pine garlands, red bows and warm string lights. A cheerful woman warehouse worker of about 40 in a red apron and a ponytail pushes a trolley stacked with plain cardboard shoe boxes down the aisle toward the camera. Whole body visible.",
+  "state": "success",
+  "t": 1797995929.7524397,
+  "url": "https://tempfile.aiquickdraw.com/a2/c9a42937252fbdfaf1d12a3f23868e7a_1797995947202.png",
+  "credits": 8.0
+ },
+ "K_b38_tag": {
+  "task": "3a3fb0fa3328143c7683826b3d7be704",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. The only lettering anywhere is the sale tag, which reads \"60% OFF\" in large white letters, spelled exactly, sharp and legible; no other text, no captions, no watermarks. Close shot of a wooden packing table in a bright, tidy shoe warehouse aisle with tall shelves of plain cardboard shoe boxes, decorated with green pine garlands, red bows and warm string lights. Two shoes stand side by side on the table, side view, large in the middle of the frame: one exactly the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole) and one exactly the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole). Between them stands a big red gift-tag-shaped sale tag with a gold string. Pine sprigs and a red ribbon lie on the table. A woman's hand in a red apron sleeve, forearm in frame, steadies the tag.",
+  "state": "success",
+  "t": 1797995931.6525824,
+  "url": "https://tempfile.aiquickdraw.com/p/3a3fb0fa3328143c7683826b3d7be704_1_1797995952_5418.png",
+  "credits": 12.0
+ },
+ "K_b38_ship": {
+  "task": "36666fb891ac66af5098e2d4b8d76a28",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide shot at the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. A green holiday wreath with a red bow hangs on the front door. A smiling woman courier of about 30 in a forest-green uniform and cap climbs the porch steps carrying a plain cardboard parcel in both arms. Whole body visible.",
+  "state": "success",
+  "t": 1797995933.5772607,
+  "url": "https://tempfile.aiquickdraw.com/a2/36666fb891ac66af5098e2d4b8d76a28_1797995953702.png",
+  "credits": 8.0
+ },
+ "K_b39_box": {
+  "task": "9ff68eba51ca0d61682fe8d956eef0f4",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. The only lettering anywhere is the gold seal, which reads \"30-DAY MONEY-BACK GUARANTEE\", spelled exactly, sharp and legible; no other text, no captions, no watermarks. Medium shot on the porch of the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. A green holiday wreath on the door behind. the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, wearing the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) sits on the porch bench with an open shoe box on her lap, tilted toward the camera: inside, one burgundy knit shoe, and on the inside of the raised lid a large round gold certificate seal with a ribbon. She smiles down at it. The box is in the middle of the frame.",
+  "state": "success",
+  "t": 1797995935.4688196,
+  "url": "https://tempfile.aiquickdraw.com/3b349053/8288643532f8293a26fec8887565a0db.png",
+  "credits": 12.0
+ },
+ "K_b40_park": {
+  "task": "1b7d1e56ba228dbaa4c8432c090d7168",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot from behind in a sunny tree-lined park in crisp morning light, a winding path, benches, a pond. Walking away from the camera side by side along the path: Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) on the LEFT and the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, wearing the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) on the RIGHT. Whole bodies visible from behind, navy shoes on Brenda, burgundy on the narrator.",
+  "state": "success",
+  "t": 1797995937.7753503,
+  "url": "https://tempfile.aiquickdraw.com/a2/1b7d1e56ba228dbaa4c8432c090d7168_1797995983119.png",
+  "credits": 8.0
+ },
+ "K_b41_refund": {
+  "task": "478f50f4b9952a403c5b310dcf2be6a0",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium two-shot at the front door of the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. A green holiday wreath on the door. the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, wearing the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) stands in her doorway on the left handing a closed plain shoe box to a smiling woman courier of about 30 in a forest-green uniform and cap on the right, who takes it with one hand and gives a thumbs-up with the other. Both seen from the knees up.",
+  "state": "success",
+  "t": 1797995939.808233,
+  "url": "https://tempfile.aiquickdraw.com/a2/478f50f4b9952a403c5b310dcf2be6a0_1797995969999.png",
+  "credits": 8.0
+ },
+ "K_b42_tap": {
+  "task": "0cccc37f365fcf0e23ebc10a06e92470",
+  "kind": "image",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide front shot on the porch steps of the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. A green holiday wreath on the door behind. Sitting side by side on the top porch step, facing the camera: Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) on the LEFT and the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, wearing the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) on the RIGHT, both smiling at the camera; the narrator points straight down with her index finger. Whole bodies and both pairs of shoes visible in the middle of the frame: navy on Brenda, burgundy on the narrator.",
+  "state": "success",
+  "t": 1797995941.7307074,
+  "url": "https://tempfile.aiquickdraw.com/222e57b7/3b5b223741edfdb9024fdee7cf7f6f56.png",
+  "credits": 8.0
+ },
+ "V_h1_porch": {
+  "task": "958195f69ea388cc2bf61be594905cce",
+  "kind": "video",
+  "prompt": "She strides forward off the porch with a brisk, purposeful walk, arms pumping, chin up; the camera eases back with her. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996298.6665292,
+  "url": "https://tempfile.aiquickdraw.com/v/958195f69ea388cc2bf61be594905cce_0_1797996368.mp4",
+  "credits": 30.0
+ },
+ "V_h1_stride": {
+  "task": "a5131e6f38e67a7683c75546608d3d4c",
+  "kind": "video",
+  "prompt": "She power-walks briskly along the sidewalk with long even strides, arms swinging; the camera tracks beside her. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996301.5920937,
+  "url": "https://tempfile.aiquickdraw.com/v/a5131e6f38e67a7683c75546608d3d4c_0_1797996364.mp4",
+  "credits": 30.0
+ },
+ "V_h1_steady": {
+  "task": "66919c6c1313f0450888327123b44aff",
+  "kind": "video",
+  "prompt": "She walks steadily toward the camera with even, balanced steps and a relaxed smile. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996304.4505122,
+  "url": "https://tempfile.aiquickdraw.com/v/66919c6c1313f0450888327123b44aff_0_1797996372.mp4",
+  "credits": 30.0
+ },
+ "V_h2_heel": {
+  "task": "9025b7f0953cbdaae0a40482e1521001",
+  "kind": "video",
+  "prompt": "She rubs her sore heel with her thumbs, winces, lets out a breath and shakes her head. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996307.6205537,
+  "url": "https://tempfile.aiquickdraw.com/v/9025b7f0953cbdaae0a40482e1521001_0_1797996365.mp4",
+  "credits": 30.0
+ },
+ "V_h2_pass": {
+  "task": "4dc2a4a49edeb4b28be05999287b7294",
+  "kind": "video",
+  "prompt": "Brenda power-walks briskly across the frame along the sidewalk, waving and smiling; the narrator's head turns to follow her. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996311.7071085,
+  "url": "https://tempfile.aiquickdraw.com/v/4dc2a4a49edeb4b28be05999287b7294_0_1797996371.mp4",
+  "credits": 30.0
+ },
+ "V_h2_wonder": {
+  "task": "f44d23380803432ed1eca1740585d205",
+  "kind": "video",
+  "prompt": "She watches something move away down the street, tilts her head, frowns thoughtfully and lifts her mug slightly. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996314.9443035,
+  "url": "https://tempfile.aiquickdraw.com/v/f44d23380803432ed1eca1740585d205_0_1797996381.mp4",
+  "credits": 30.0
+ },
+ "V_h3_miles": {
+  "task": "5e24f7d2e5e4bca786fc3a10c24dde3a",
+  "kind": "video",
+  "prompt": "She power-walks along the long sidewalk at a fast steady pace, arms pumping; sunlight flickers through the trees. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996317.9370801,
+  "url": "https://tempfile.aiquickdraw.com/v/5e24f7d2e5e4bca786fc3a10c24dde3a_0_1797996376.mp4",
+  "credits": 30.0
+ },
+ "V_h3_watch": {
+  "task": "4e33c4773e89bde23a867980b5bb643e",
+  "kind": "video",
+  "prompt": "Still walking, she checks her watch, smiles, lowers her arm and keeps going at the same easy pace. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996320.9203215,
+  "url": "https://tempfile.aiquickdraw.com/v/4e33c4773e89bde23a867980b5bb643e_0_1797996374.mp4",
+  "credits": 30.0
+ },
+ "V_h3_feet": {
+  "task": "2b21cab2bbf052770f27df78728a6aaa",
+  "kind": "video",
+  "prompt": "The two feet walk forward with real steps, heel landing then rolling to the toe; the camera tracks beside them at ground level. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996324.5282917,
+  "url": "https://tempfile.aiquickdraw.com/v/2b21cab2bbf052770f27df78728a6aaa_0_1797996387.mp4",
+  "credits": 30.0
+ },
+ "V_h3_rivals": {
+  "task": "cdae20e730eb98f5f44ab333640db05f",
+  "kind": "video",
+  "prompt": "The two pairs of feet walk along the sidewalk with real steps; the camera tracks beside them at ground level. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996328.1838877,
+  "url": "https://tempfile.aiquickdraw.com/v/cdae20e730eb98f5f44ab333640db05f_0_1797996395.mp4",
+  "credits": 30.0
+ },
+ "V_b01_brenda": {
+  "task": "76d33a98018487b00168086cdb334aef",
+  "kind": "video",
+  "prompt": "She tips the watering can and waters the flowers, glances up and smiles. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996331.577634,
+  "url": "https://tempfile.aiquickdraw.com/v/76d33a98018487b00168086cdb334aef_0_1797996410.mp4",
+  "credits": 30.0
+ },
+ "V_b02_walk": {
+  "task": "07114d5e8437d82d6c6a126a3bf0b4d1",
+  "kind": "video",
+  "prompt": "She walks briskly toward the camera with a light, steady stride, arms swinging; the camera moves back ahead of her; the neighbours behind chat. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996334.4576743,
+  "url": "https://tempfile.aiquickdraw.com/v/07114d5e8437d82d6c6a126a3bf0b4d1_0_1797996393.mp4",
+  "credits": 30.0
+ },
+ "V_b03_limp": {
+  "task": "3567a5c7aae7c060c5c6c54a6f000619",
+  "kind": "video",
+  "prompt": "She limps forward slowly, stepping gingerly on the toes of her right foot to keep weight off the heel, winces and pauses for a breath. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996338.0301223,
+  "url": "https://tempfile.aiquickdraw.com/v/3567a5c7aae7c060c5c6c54a6f000619_0_1797996409.mp4",
+  "credits": 30.0
+ },
+ "V_b04_pass": {
+  "task": "37592ebca5498d05a772fdedd4f9eff0",
+  "kind": "video",
+  "prompt": "Brenda strides briskly past and away up the sidewalk with an easy springy walk; the narrator stays where she is and turns her head to watch her go. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996340.9972653,
+  "url": "https://tempfile.aiquickdraw.com/v/37592ebca5498d05a772fdedd4f9eff0_0_1797996401.mp4",
+  "credits": 30.0
+ },
+ "V_b05_think": {
+  "task": "15c9ec025ea6f7c8e1284af4f64a7e9e",
+  "kind": "video",
+  "prompt": "She watches up the street, shakes her head slowly in disbelief and frowns. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996343.8235688,
+  "url": "https://tempfile.aiquickdraw.com/v/15c9ec025ea6f7c8e1284af4f64a7e9e_0_1797996412.mp4",
+  "credits": 30.0
+ },
+ "V_b06_ots": {
+  "task": "3a206343ef4720bf652aec395b36b1ba",
+  "kind": "video",
+  "prompt": "Across the street Brenda walks down her path and sets off briskly along the sidewalk; the narrator in the foreground lifts her mug. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996346.7897615,
+  "url": "https://tempfile.aiquickdraw.com/v/3a206343ef4720bf652aec395b36b1ba_0_1797996405.mp4",
+  "credits": 30.0
+ },
+ "V_b07_navy": {
+  "task": "6facbf363e2a493be3e0b5c9f5532d9d",
+  "kind": "video",
+  "prompt": "The feet walk forward with real, even steps on the sidewalk; the camera glides beside them at ground level. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996352.1329384,
+  "url": "https://tempfile.aiquickdraw.com/v/6facbf363e2a493be3e0b5c9f5532d9d_0_1797996420.mp4",
+  "credits": 30.0
+ },
+ "V_b08_notice": {
+  "task": "b06904ea1e07fe89171ec582c140a090",
+  "kind": "video",
+  "prompt": "She leans forward, lowers her glasses a little with one finger and peers toward the street. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996355.173422,
+  "url": "https://tempfile.aiquickdraw.com/v/b06904ea1e07fe89171ec582c140a090_0_1797996421.mp4",
+  "credits": 30.0
+ },
+ "V_b09_pink": {
+  "task": "e6ae38a745e5d60b80fa7127d7ec344e",
+  "kind": "video",
+  "prompt": "She walks briskly past with even steps, her light-grey and pink shoes landing heel then toe. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996358.8185654,
+  "url": "https://tempfile.aiquickdraw.com/v/e6ae38a745e5d60b80fa7127d7ec344e_0_1797996420.mp4",
+  "credits": 30.0
+ },
+ "V_b11_caught": {
+  "task": "ddf17c0ec778bdd76124a984057fc6c0",
+  "kind": "video",
+  "prompt": "She turns toward the camera, grins, points down at her shoes and beckons with a wave of her hand. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996361.8403592,
+  "url": "https://tempfile.aiquickdraw.com/v/ddf17c0ec778bdd76124a984057fc6c0_0_1797996497.mp4",
+  "credits": 30.0
+ },
+ "V_b12_over": {
+  "task": "01348e0eb5f63124c139223618563dfd",
+  "kind": "video",
+  "prompt": "The narrator walks slowly and a little stiffly down the path toward Brenda, who laughs and waves her over. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996364.8776379,
+  "url": "https://tempfile.aiquickdraw.com/v/01348e0eb5f63124c139223618563dfd_0_1797996421.mp4",
+  "credits": 30.0
+ },
+ "V_b13_talk": {
+  "task": "c053ed7ee7e76c8b05931ba636bd172d",
+  "kind": "video",
+  "prompt": "They walk side by side toward the camera at an easy pace; Brenda gestures with her open hand as she chats and the narrator listens and nods; the camera moves back ahead of them. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996367.9241846,
+  "url": "https://tempfile.aiquickdraw.com/v/c053ed7ee7e76c8b05931ba636bd172d_0_1797996484.mp4",
+  "credits": 30.0
+ },
+ "V_b13_knees": {
+  "task": "887d9ae640f1ddaf0d479e07845dad0b",
+  "kind": "video",
+  "prompt": "Brenda lifts her knee, pats it twice, sets her foot down and shrugs with a laugh; the narrator chuckles. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996370.9600375,
+  "url": "https://tempfile.aiquickdraw.com/v/887d9ae640f1ddaf0d479e07845dad0b_0_1797996438.mp4",
+  "credits": 30.0
+ },
+ "V_b14_shake": {
+  "task": "1da732246a8cff594967abe7ec645462",
+  "kind": "video",
+  "prompt": "She walks slowly, shakes her head gently and looks down, remembering. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996374.0490801,
+  "url": "https://tempfile.aiquickdraw.com/v/1da732246a8cff594967abe7ec645462_0_1797996444.mp4",
+  "credits": 30.0
+ },
+ "V_b15_heel": {
+  "task": "751caf1e8705ab32f686678ad4260f30",
+  "kind": "video",
+  "prompt": "She hobbles one step, stops, lifts her foot behind her and squeezes her heel with her hand, grimacing. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996377.4445696,
+  "url": "https://tempfile.aiquickdraw.com/v/751caf1e8705ab32f686678ad4260f30_0_1797996445.mp4",
+  "credits": 30.0
+ },
+ "V_b16_bunion": {
+  "task": "fae173f370648638fbd171ab3aed5e8f",
+  "kind": "video",
+  "prompt": "She touches the red bump at the base of her big toe with her fingertips, flinches and sighs. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996380.4123287,
+  "url": "https://tempfile.aiquickdraw.com/v/fae173f370648638fbd171ab3aed5e8f_0_1797996438.mp4",
+  "credits": 30.0
+ },
+ "V_b17_mile": {
+  "task": "e25b83a7e2419c1200c1f1bb7b6e0907",
+  "kind": "video",
+  "prompt": "She shifts her weight painfully from one foot to the other, then lowers herself onto the bench and lifts both feet off the ground. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996383.449123,
+  "url": "https://tempfile.aiquickdraw.com/v/e25b83a7e2419c1200c1f1bb7b6e0907_0_1797996451.mp4",
+  "credits": 30.0
+ },
+ "V_b18_doc": {
+  "task": "a749e099ed412fc2566b7295b84c13c6",
+  "kind": "video",
+  "prompt": "The doctor shrugs with open palms and turns back to her computer; Brenda's shoulders sink and she looks down at her feet. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996386.5773385,
+  "url": "https://tempfile.aiquickdraw.com/v/a749e099ed412fc2566b7295b84c13c6_0_1797996503.mp4",
+  "credits": 30.0
+ },
+ "V_b21_pod": {
+  "task": "3edc6a3b7b9483b80c9d02dd25debdd1",
+  "kind": "video",
+  "prompt": "The podiatrist walks up to the exam chair with a warm smile and sits down on the rolling stool at Brenda's feet. Nothing else changes. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996974.4094803,
+  "url": "https://tempfile.aiquickdraw.com/k/3edc6a3b7b9483b80c9d02dd25debdd1_1_1797997099_2521.mp4",
+  "credits": 101.0
+ },
+ "V_b22_look": {
+  "task": "3a7554987d649b276358ea9f3d4a22f8",
+  "kind": "video",
+  "prompt": "The podiatrist turns the foot gently in her hands, studies it, then looks up and nods knowingly. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996392.8494127,
+  "url": "https://tempfile.aiquickdraw.com/v/3a7554987d649b276358ea9f3d4a22f8_0_1797996489.mp4",
+  "credits": 30.0
+ },
+ "V_b23_foam": {
+  "task": "6032950d3a0de7508244659dfd560827",
+  "kind": "video",
+  "prompt": "She squeezes the thick foam midsole hard between thumb and fingers and it squashes flat like a sponge; she holds it squashed and looks up. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996396.11857,
+  "url": "https://tempfile.aiquickdraw.com/v/6032950d3a0de7508244659dfd560827_0_1797996454.mp4",
+  "credits": 30.0
+ },
+ "V_b24_model": {
+  "task": "94823dc560e995b7792e90772ba32337",
+  "kind": "video",
+  "prompt": "Her hand presses down on the top of the model and the arch sinks flat onto the counter; then her other finger taps the heel bone twice. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996399.0570407,
+  "url": "https://tempfile.aiquickdraw.com/v/94823dc560e995b7792e90772ba32337_0_1797996456.mp4",
+  "credits": 30.0
+ },
+ "V_h1_shuffle": {
+  "task": "448998072a1d92e37517015ddecc0611",
+  "kind": "video",
+  "prompt": "The four elderly women shuffle forward very slowly with tiny steps, leaning on their canes, one rubs her lower back; leaves drift. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996402.016882,
+  "url": "https://tempfile.aiquickdraw.com/v/448998072a1d92e37517015ddecc0611_0_1797996472.mp4",
+  "credits": 30.0
+ },
+ "V_b26_reveal": {
+  "task": "983824f079baa69ba2a996f36cb92ffb",
+  "kind": "video",
+  "prompt": "The podiatrist slowly turns the navy shoe in her hand to show its side and gives a small confident nod. The shoe keeps its exact shape, colours and details. Nothing else changes. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797997083.5107224,
+  "url": "https://tempfile.aiquickdraw.com/k/983824f079baa69ba2a996f36cb92ffb_1_1797997207_4760.mp4",
+  "credits": 101.0
+ },
+ "V_b10_real": {
+  "task": "1ddb8750d5b57b687a85bbb299c59a78",
+  "kind": "video",
+  "prompt": "Her eyebrows go up, she nods slowly and taps her finger in the air as she works it out. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996405.0365632,
+  "url": "https://tempfile.aiquickdraw.com/v/1ddb8750d5b57b687a85bbb299c59a78_0_1797996524.mp4",
+  "credits": 30.0
+ },
+ "V_b27_hand": {
+  "task": "0da735bc71378b350204fa7db380a01a",
+  "kind": "video",
+  "prompt": "The podiatrist places the navy shoe into Brenda's hands; Brenda turns it over and presses the knit front with her thumb, then looks up hopefully. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996405.5697894,
+  "url": "https://tempfile.aiquickdraw.com/v/0da735bc71378b350204fa7db380a01a_0_1797996464.mp4",
+  "credits": 30.0
+ },
+ "V_b19_three": {
+  "task": "00d6d45f8f76b165619f8ab7040f93bf",
+  "kind": "video",
+  "prompt": "The woman's hand sets the black sneaker down at the end of the row and pulls away; the three shoes stay still. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996409.4872766,
+  "url": "https://tempfile.aiquickdraw.com/v/00d6d45f8f76b165619f8ab7040f93bf_0_1797996521.mp4",
+  "credits": 30.0
+ },
+ "V_b28_insole": {
+  "task": "00b29ee26c5e5ee68b3393f8b3f8086c",
+  "kind": "video",
+  "prompt": "Her thumb presses down on the raised arch of the insole and it springs straight back, holding its shape; she presses once more and it holds. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996409.5246038,
+  "url": "https://tempfile.aiquickdraw.com/v/00b29ee26c5e5ee68b3393f8b3f8086c_0_1797996517.mp4",
+  "credits": 30.0
+ },
+ "V_b29_heel": {
+  "task": "2b5e037b2730e73c6bacf7e2ed78cb4d",
+  "kind": "video",
+  "prompt": "The feet walk with real steps; each heel lands on the concrete and the thick white heel cushions it softly, then the foot rolls forward. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996412.874172,
+  "url": "https://tempfile.aiquickdraw.com/v/2b5e037b2730e73c6bacf7e2ed78cb4d_0_1797996473.mp4",
+  "credits": 30.0
+ },
+ "V_b20_worse": {
+  "task": "0617e4e7c0c5f6cb0af39633f383d65e",
+  "kind": "video",
+  "prompt": "She kneads the sole of her foot with both hands, winces and lets her head drop back. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996413.8895612,
+  "url": "https://tempfile.aiquickdraw.com/v/0617e4e7c0c5f6cb0af39633f383d65e_0_1797996476.mp4",
+  "credits": 30.0
+ },
+ "V_b30_toes": {
+  "task": "ee6f1a318fb85d987b678e63f7a7f7d0",
+  "kind": "video",
+  "prompt": "Under the soft knit, the fronts of both shoes move gently as the feet inside settle and relax; then one foot lifts slightly and sets down flat. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996416.417658,
+  "url": "https://tempfile.aiquickdraw.com/v/ee6f1a318fb85d987b678e63f7a7f7d0_0_1797996478.mp4",
+  "credits": 30.0
+ },
+ "V_b25_narrow": {
+  "task": "0993f8345dabc2ec65fbcf864bcbd45f",
+  "kind": "video",
+  "prompt": "Her hands squeeze the narrow front of the shoe together from both sides twice, showing how tight it is. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996416.759595,
+  "url": "https://tempfile.aiquickdraw.com/v/0993f8345dabc2ec65fbcf864bcbd45f_0_1797996473.mp4",
+  "credits": 30.0
+ },
+ "V_b31_home": {
+  "task": "d4c795a60b88db5d23dededc948f92e6",
+  "kind": "video",
+  "prompt": "She hurries up the path and climbs the porch steps toward her front door, a little stiff but eager. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996963.9243016,
+  "url": "https://tempfile.aiquickdraw.com/v/d4c795a60b88db5d23dededc948f92e6_0_1797997026.mp4",
+  "credits": 30.0
+ },
+ "V_b31_order": {
+  "task": "659c05d56051a07cb52620bcbaed7e16",
+  "kind": "video",
+  "prompt": "Her finger taps the green button on the tablet and a small green tick mark appears; she nods. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996419.7171419,
+  "url": "https://tempfile.aiquickdraw.com/v/659c05d56051a07cb52620bcbaed7e16_0_1797996478.mp4",
+  "credits": 30.0
+ },
+ "V_b32_puton": {
+  "task": "a07d1063cfda7ddfdec68befe2bbbdf5",
+  "kind": "video",
+  "prompt": "She pulls the burgundy shoe on by the heel tab, sets her foot down, wiggles it and stands up from the bench. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996422.0928233,
+  "url": "https://tempfile.aiquickdraw.com/v/a07d1063cfda7ddfdec68befe2bbbdf5_0_1797996481.mp4",
+  "credits": 30.0
+ },
+ "V_b32_walk": {
+  "task": "7e0d30220dd341d4f23cc00603974aac",
+  "kind": "video",
+  "prompt": "She walks toward the camera with even, comfortable steps, glances down at her feet and smiles with relief. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996424.927294,
+  "url": "https://tempfile.aiquickdraw.com/v/7e0d30220dd341d4f23cc00603974aac_0_1797996486.mp4",
+  "credits": 30.0
+ },
+ "V_b33_front": {
+  "task": "8aa8ca90dc63f3d5379e1fe8d2f2293a",
+  "kind": "video",
+  "prompt": "She presses the side of the soft knit front with her thumb, lets go, rocks her foot and smiles. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996429.6958666,
+  "url": "https://tempfile.aiquickdraw.com/v/8aa8ca90dc63f3d5379e1fe8d2f2293a_0_1797996493.mp4",
+  "credits": 30.0
+ },
+ "V_b34_pov": {
+  "task": "0b436280d294e717d86a3975fe04c249",
+  "kind": "video",
+  "prompt": "Seen from above, the feet take slow steps forward one after the other on the sidewalk, each landing flat and relaxed. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797997139.2068079,
+  "url": "https://tempfile.aiquickdraw.com/v/0b436280d294e717d86a3975fe04c249_0_1797997199.mp4",
+  "credits": 30.0
+ },
+ "V_b35_drive": {
+  "task": "8fac491b5f578b3d96740d2f12226b1f",
+  "kind": "video",
+  "prompt": "She strides up the driveway toward the camera with a light springy step, swings her arms and grins. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996436.1907732,
+  "url": "https://tempfile.aiquickdraw.com/v/8fac491b5f578b3d96740d2f12226b1f_0_1797996493.mp4",
+  "credits": 30.0
+ },
+ "V_b36_meet": {
+  "task": "250ff121432eb37076c21cce889a1278",
+  "kind": "video",
+  "prompt": "The narrator walks up and waves; Brenda straightens, greets her with a quick friendly pat on the arm, and the two set off walking side by side. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996440.274722,
+  "url": "https://tempfile.aiquickdraw.com/v/250ff121432eb37076c21cce889a1278_0_1797996580.mp4",
+  "credits": 30.0
+ },
+ "V_b37_two": {
+  "task": "b1201916b62c11b62912fe27e8445c02",
+  "kind": "video",
+  "prompt": "They power-walk side by side toward the camera in step, laughing, arms swinging; the camera moves back ahead of them. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996443.4167383,
+  "url": "https://tempfile.aiquickdraw.com/v/b1201916b62c11b62912fe27e8445c02_0_1797996496.mp4",
+  "credits": 30.0
+ },
+ "V_b38_ware": {
+  "task": "7b9be57ff7ae75a9a30db7c5ee8306e5",
+  "kind": "video",
+  "prompt": "She pushes the trolley of boxes down the aisle toward the camera, smiling; the string lights twinkle. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996446.3304381,
+  "url": "https://tempfile.aiquickdraw.com/v/7b9be57ff7ae75a9a30db7c5ee8306e5_0_1797996507.mp4",
+  "credits": 30.0
+ },
+ "V_b38_tag": {
+  "task": "b8eedd098052e746fba32ef2fc8a33be",
+  "kind": "video",
+  "prompt": "The woman's hand straightens the red sale tag and gives it a little tap; the string lights behind twinkle; the shoes stay still. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996450.4027648,
+  "url": "https://tempfile.aiquickdraw.com/v/b8eedd098052e746fba32ef2fc8a33be_0_1797996521.mp4",
+  "credits": 30.0
+ },
+ "V_b38_ship": {
+  "task": "a4fccd2371c352c350d743fb81ed1c37",
+  "kind": "video",
+  "prompt": "The courier climbs the porch steps with the parcel and sets it down gently by the front door. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996453.2964623,
+  "url": "https://tempfile.aiquickdraw.com/v/a4fccd2371c352c350d743fb81ed1c37_0_1797996511.mp4",
+  "credits": 30.0
+ },
+ "V_b39_box": {
+  "task": "3f0d6cb7e3b42f316f564de06d43191b",
+  "kind": "video",
+  "prompt": "She tilts the open box toward the camera and runs her fingers over the gold seal on the lid, smiling. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996456.2899644,
+  "url": "https://tempfile.aiquickdraw.com/v/3f0d6cb7e3b42f316f564de06d43191b_0_1797996626.mp4",
+  "credits": 30.0
+ },
+ "V_b40_park": {
+  "task": "40065fd0c48d1ef3eb470966168f793e",
+  "kind": "video",
+  "prompt": "They walk away along the park path side by side at a brisk easy pace, chatting; leaves drift down. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996459.1234238,
+  "url": "https://tempfile.aiquickdraw.com/v/40065fd0c48d1ef3eb470966168f793e_0_1797996526.mp4",
+  "credits": 30.0
+ },
+ "V_b41_refund": {
+  "task": "68bb8e5484a3026b536d3b634af69292",
+  "kind": "video",
+  "prompt": "The narrator hands the closed box to the courier, who takes it, gives a thumbs-up and nods; the narrator smiles, at ease. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996462.1162915,
+  "url": "https://tempfile.aiquickdraw.com/v/68bb8e5484a3026b536d3b634af69292_0_1797996547.mp4",
+  "credits": 30.0
+ },
+ "V_b42_tap": {
+  "task": "1c8229dcdb3cc50f55ffc888d1d11f01",
+  "kind": "video",
+  "prompt": "The narrator points straight down twice with her finger, smiling at the camera; Brenda nods and gives a thumbs-up. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "state": "success",
+  "t": 1797996465.2198472,
+  "url": "https://tempfile.aiquickdraw.com/v/1c8229dcdb3cc50f55ffc888d1d11f01_0_1797996578.mp4",
+  "credits": 30.0
+ }
+}

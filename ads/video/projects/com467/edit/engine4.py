@@ -311,7 +311,7 @@ def arrow():
         d.polygon(pts, fill=(232, 20, 30, 255), outline=(255, 255, 255, 255), width=6); _ARROW = np.asarray(im, np.float32)
     return _ARROW
 
-CAP_Y = 1400          # reference (Resilia): caption pill centred at about 70 % of the frame height
+CAP_Y = 1500          # reference (Resilia): caption pill centred at about 70 % of the frame height
 CUTS = []
 def set_cuts(hook):
     """cut times of this hook's shot list: captions are chunked so that a cut falls inside a caption, not on its edge (study rule 10)."""
