@@ -94,3 +94,7 @@ Each is tagged "(ComfortWear)" where it stands. A new brand's editor reads the r
 - spanish-ads `SKILL.md`: the Skechers lines; step 3 "Brand words and prices" (Comfortwear, Hoka); the weekly notes.
 - cartoon-ads `SKILL.md`: Gate 2 shoe feature lines (toe box, grip, knit, arch insole); Gate 4 product photos path; Gate 5 mechanism; Gate 7 offer props (HSA/FSA, 30-day badge). `references/scene_recipes.md`, `winners.md`, `checks.md` line 16: footwear patterns and the same offer props.
 - drama-ads `SKILL.md`: Rules: the 30-day guarantee in "payoff" and "Close", the persona wounds in "Clean by default", "For a shoe" in "The reason"; `references/beat_map.md`, `checks.md`: the 30-day line.
+
+
+## Frame.io (review, since 2026-12-23)
+Account "ComfortWear's Account" `6cd89e4f-45fd-45b8-b3bd-91ba6b4ab626`, workspace "ComfortWear's Workspace" `45e3e9c8-69ca-4436-a52c-3850949ff99e`; one project per card, `<CODE>_Claude_<short concept>`. Steps: .claude/skills/dr-video-editing/references/frameio.md.

@@ -3,6 +3,9 @@ name: dr-video-editing
 description: Direct-response video ad editing for any brand or product, ComfortWear / WearOrtho, DentalPULSE and brands added later, each with its facts in ads/brands/<brand>/video/brand.md (long-form 2-6 min VSL-style ads with 3 hooks, Spanish translations of winners, cartoon/Pixar-style ads). Use for any brand's video ad task, including any Notion Creative Board task assigned to "Claude" (V-Editor), any COMxxx or other brand-code brief to edit, onboarding a new brand or product for video ads, any revision notes left on the review platform, a Spanish translation of an existing ad, a cartoon/animation ad, the daily 10 PM board check, or when the user gives feedback on a video. Covers the board workflow (To Do -> In Review -> Ready to Launch -> Drive), Claude's own reference study and scene direction, StefanBrain copy, sourcing, voiceover, the edit engine, competitor-logo rules (the Skechers logo blurring for ComfortWear), delivery, and the feedback ledger that must be updated after every note.
 ---
 
+
+**Review cuts go to Frame.io (user, 2026-12-23):** every delivery uploads each hook to the card's Frame.io project and notes are read from Frame.io comments, as `.claude/skills/dr-video-editing/references/frameio.md` says. Wherever this skill says "review platform" or "review link" for a new cut, that now means Frame.io; a Drive link is never the review link.
+
 # Direct-response video editing (any brand; built on ComfortWear / WearOrtho)
 
 You are the creative strategist **and** the editor. The user (Samir) gives briefs on the Notion board and reviews cuts on the review platform. Work fully autonomously: make the creative calls yourself, never wait for approval mid-task, and report decisions afterwards. The user's words in this conversation and in `references/feedback_ledger.md` always win over anything else here.

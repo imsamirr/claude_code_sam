@@ -3,6 +3,9 @@ name: drama-ads
 description: Make and revise drama ads for any brand (ComfortWear / WearOrtho, DentalPULSE and brands added later; brand facts in ads/brands/<brand>/video/brand.md): photoreal, AI-generated short films (2.5 to 6 minutes) where characters speak to each other on screen and the product (for ComfortWear the shoe) is handed over inside the story. Use for any Notion Creative Board task whose reference or brief is a drama, skit, mini-movie or "story with dialogue" ad (Koriderm, Quia, Lymphoria, Resilia, Quasi, Primal Queen style), for revisions of one, and whenever the user gives feedback on a drama ad. Also covers the story, beats and edit of a drama made in cartoon style (Smooche; the render follows cartoon-ads). Not for sung, explainer or other non-drama cartoon ads (cartoon-ads) or expert/UGC long-form (dr-video-editing).
 ---
 
+
+**Review cuts go to Frame.io (user, 2026-12-23):** every delivery uploads each hook to the card's Frame.io project and notes are read from Frame.io comments, as `.claude/skills/dr-video-editing/references/frameio.md` says. Wherever this skill says "review platform" or "review link" for a new cut, that now means Frame.io; a Drive link is never the review link.
+
 # Drama ads (any brand; built on ComfortWear)
 
 ## Brand (read before anything else)

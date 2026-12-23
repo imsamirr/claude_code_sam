@@ -3,6 +3,9 @@ name: spanish-ads
 description: Make the Spanish version of an existing video ad for any brand (ComfortWear / WearOrtho, DentalPULSE and brands added later; brand facts in ads/brands/<brand>/video/brand.md). Use for any Notion Creative Board task that asks for a Spanish translation or Spanish version of an ad (COMxxx Spanish, "translate to Spanish"), for revisions of one, and whenever the user gives feedback on a Spanish version. The ad stays exactly the same; only the voiceover and the on-screen text change. This skill replaces dr-video-editing's Spanish notes.
 ---
 
+
+**Review cuts go to Frame.io (user, 2026-12-23):** every delivery uploads each hook to the card's Frame.io project and notes are read from Frame.io comments, as `.claude/skills/dr-video-editing/references/frameio.md` says. Wherever this skill says "review platform" or "review link" for a new cut, that now means Frame.io; a Drive link is never the review link.
+
 # Spanish versions of an ad (any brand; built on ComfortWear)
 
 ## Brand (read before anything else)

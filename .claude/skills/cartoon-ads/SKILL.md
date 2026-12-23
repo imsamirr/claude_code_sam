@@ -3,6 +3,9 @@ name: cartoon-ads
 description: Make and revise cartoon / Pixar-style / animation / AI-song video ads for any brand (ComfortWear / WearOrtho, DentalPULSE and brands added later; brand facts in ads/brands/<brand>/video/brand.md). Use for any Notion Creative Board task whose reference video or brief is a cartoon, 3D animation, retro cartoon or sung story ad, for revisions of one, and whenever the user gives feedback on a cartoon ad. This skill replaces the cartoon parts of dr-video-editing; do not follow that skill's animation rules, budgets or house style for cartoon work. A drama told in cartoon style (characters, a wound, a friend who hands over the product, the same people react; e.g. Smooche) takes its story, beats and edit from drama-ads; only the render and animation craft come from here.
 ---
 
+
+**Review cuts go to Frame.io (user, 2026-12-23):** every delivery uploads each hook to the card's Frame.io project and notes are read from Frame.io comments, as `.claude/skills/dr-video-editing/references/frameio.md` says. Wherever this skill says "review platform" or "review link" for a new cut, that now means Frame.io; a Drive link is never the review link.
+
 # Cartoon ads (any brand; built on ComfortWear)
 
 ## Brand (read before anything else)
