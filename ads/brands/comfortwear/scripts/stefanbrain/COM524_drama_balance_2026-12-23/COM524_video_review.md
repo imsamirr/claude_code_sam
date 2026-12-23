@@ -10,3 +10,10 @@
 - Fall: slipper slides on wet tile, cut to Carol already on the floor. Safe, brief.
 - End card: "60% off with 30-day money-back guarantee, HSA/FSA eligible", Shop Now, comfortorthowear.com over both pairs on the tile; captions keep running over it for the last line.
 - Fix pass sent 18:22 UTC for V2: re-voice the announcer line without "slash", numerals in the close's captions, no clip re-renders.
+
+# COM524 V2 (Director item final-v3) review (2026-12-23 18:40 UTC)
+
+- File: 202.13 s (3:22), 720x1280, 85,035,314 bytes, sha256 1b27bbbc…09b2 (matches the Director's checksum). Smaller than V1 because the captions were baked on the clean base at a lower bitrate; picture unchanged.
+- Fix 1 (voice): announcer now reads "HSA-FSA eligible", no "slash". New designed voice voice-announcer-v2; everything else untouched.
+- Fix 2 (captions): the close shows "with free shipping through December 31" and "30-day money-back guarantee" as numerals. Earlier captions unchanged ("19 people laughing", "We've got the bigger kitchen").
+- End card unchanged: "60% off with 30-day money-back guarantee, HSA/FSA eligible", Shop Now, comfortorthowear.com. Delivered to Samir as COM524_Drama_Woman_Balance_Issue_V2.mp4.

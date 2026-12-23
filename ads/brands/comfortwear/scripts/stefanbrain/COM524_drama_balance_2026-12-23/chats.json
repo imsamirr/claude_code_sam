@@ -17,7 +17,14 @@
    "v1_bytes": 128040447,
    "v1_duration_s": 202.25,
    "fix1_sent": "2026-12-23T18:22Z",
-   "fix1": "announcer re-voice (no 'slash'), numerals in close captions"
+   "fix1": "announcer re-voice (no 'slash'), numerals in close captions",
+   "v2_final_item": "final-v3",
+   "v2_created": "2026-12-23T18:29:39Z",
+   "v2_sha256": "1b27bbbca939049235ebfd21c86446fba2103a91418ba0c1b2edd1ead85709b2",
+   "v2_bytes": 85035314,
+   "v2_duration_s": 202.13,
+   "v2_file": "COM524_Drama_Woman_Balance_Issue_V2.mp4",
+   "delivered": "2026-12-23"
   }
  }
 }
