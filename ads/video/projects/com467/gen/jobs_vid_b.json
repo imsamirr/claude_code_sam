@@ -1,0 +1,56 @@
+[
+ {
+  "id": "V_h1_shuffle",
+  "kind": "video",
+  "first": "@K_h1_shuffle",
+  "prompt": "The four elderly women shuffle forward very slowly with tiny steps, leaning on their canes, one rubs her lower back; leaves drift. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b10_real",
+  "kind": "video",
+  "first": "@K_b10_real",
+  "prompt": "Her eyebrows go up, she nods slowly and taps her finger in the air as she works it out. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b19_three",
+  "kind": "video",
+  "first": "@K_b19_three",
+  "prompt": "The woman's hand sets the black sneaker down at the end of the row and pulls away; the three shoes stay still. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b20_worse",
+  "kind": "video",
+  "first": "@K_b20_worse",
+  "prompt": "She kneads the sole of her foot with both hands, winces and lets her head drop back. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b25_narrow",
+  "kind": "video",
+  "first": "@K_b25_narrow",
+  "prompt": "Her hands squeeze the narrow front of the shoe together from both sides twice, showing how tight it is. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b31_order",
+  "kind": "video",
+  "first": "@K_b31_order",
+  "prompt": "Her finger taps the green button on the tablet and a small green tick mark appears; she nods. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ }
+]

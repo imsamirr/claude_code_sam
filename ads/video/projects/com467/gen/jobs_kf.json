@@ -1,0 +1,626 @@
+[
+ {
+  "id": "K_h1_shuffle",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide shot from a slightly high angle on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Four elderly retired women in their late seventies fill the middle of the frame, large, close to the camera, standing close together on the sidewalk, hunched forward, each leaning on a wooden cane, in cardigans, plaid skirts and slacks, comfortable flat shoes, grey and white hair, shuffling slowly toward the camera with small tired steps. Whole bodies and feet visible; the group takes up most of the width of the frame. Nobody else in the picture.",
+  "refs": []
+ },
+ {
+  "id": "K_h1_porch",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium low-angle shot at the front of Brenda's blue-grey house with white trim and a red front door, window boxes full of pink hydrangeas, a neat lawn, morning golden light. Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) steps off her front porch, chest up, shoulders back, looking ahead with a determined smile, a water bottle in one hand, mid-stride. Seen from the knees up, her face in the upper third.",
+  "refs": [
+   "gen/cs_brenda.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_h1_stride",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide side-on tracking shot on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) power-walks along the sidewalk from left to right past a house, long confident strides, arms swinging, whole body and both shoes visible, mid-frame.",
+  "refs": [
+   "gen/cs_brenda.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_h1_steady",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide front shot on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) walks straight toward the camera down the middle of the sidewalk, upright and balanced, smiling, whole body and both shoes visible, her shoes clearly in view in the middle of the frame.",
+  "refs": [
+   "gen/cs_brenda.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_h2_heel",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot on the porch of the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, worn pale-grey soft-foam sneakers with no logo) sits on the wooden porch bench with one sneaker off and resting beside her, her sock foot up on her other knee, pressing both thumbs into her heel with a pained wince. Her face and her foot both clearly in frame.",
+  "refs": [
+   "gen/cs_nar.png"
+  ]
+ },
+ {
+  "id": "K_h2_pass",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Over-the-shoulder shot from the porch of the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. In the foreground, from behind and out of focus, the narrator's shoulder and ash-blonde-grey bob (teal fleece) on the porch bench. Beyond the porch rail, sharp, Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) power-walks along the sidewalk past the house, whole body visible, waving one hand cheerfully.",
+  "refs": [
+   "gen/cs_nar.png",
+   "gen/cs_brenda.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_h2_wonder",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium close-up on the porch of the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, worn pale-grey soft-foam sneakers with no logo) leans on the white porch rail holding a coffee mug, looking off to the side down the street with a curious, puzzled expression, one eyebrow raised. Waist up.",
+  "refs": [
+   "gen/cs_nar.png"
+  ]
+ },
+ {
+  "id": "K_h3_miles",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot at sunrise on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Low sun behind the trees, long shadows. Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) power-walks along a long straight sidewalk that stretches far into the distance, seen three-quarter from the front, whole body and shoes visible.",
+  "refs": [
+   "gen/cs_brenda.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_h3_watch",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) walking briskly, glances down at the fitness watch on her raised wrist with a pleased, easy smile, not tired at all. Waist up.",
+  "refs": [
+   "gen/cs_brenda.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_h3_feet",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Low close shot at sidewalk level on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Only a woman's lower legs in navy capri leggings and her two feet, walking left to right on the sidewalk; the legs run out of the top edge of the frame. On her feet the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole), large and sharp in the middle of the frame, side view, one heel just landing.",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png",
+   "gen/cs_brenda.png"
+  ]
+ },
+ {
+  "id": "K_h3_rivals",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. The only lettering anywhere is the word HOKA on the white running shoes, spelled exactly, sharp and legible; no other text, no captions, no watermarks. Low close shot at sidewalk level on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Two women's lower legs walking side by side toward the right, legs running out of the top edge of the frame. The nearer woman wears Hoka Bondi running shoes exactly like the top shoe of the prop sheet (white mesh, light-blue accents, very thick white foam midsole, the word HOKA in blue on the side). The farther woman wears black Nike Air Max 270 sneakers exactly like the bottom shoe of the prop sheet (black mesh, white swoosh, a clear Air bubble in the heel). Both pairs sharp, mid-frame.",
+  "refs": [
+   "gen/prop_rivals.png"
+  ]
+ },
+ {
+  "id": "K_b01_brenda",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot at the front of Brenda's blue-grey house with white trim and a red front door, window boxes full of pink hydrangeas, a neat lawn, morning golden light. Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) stands at a window box watering the pink hydrangeas with a silver watering can, smiling warmly, seen from the knees up on the LEFT half of the frame; open sky and the house wall on the right half beside her head.",
+  "refs": [
+   "gen/cs_brenda.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_b02_walk",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide tracking shot from the front on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) walks briskly along the sidewalk toward the camera, fresh and energetic, whole body and shoes visible; far behind her two women neighbours chat by a mailbox.",
+  "refs": [
+   "gen/cs_brenda.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_b03_limp",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, worn pale-grey soft-foam sneakers with no logo) walks slowly along the sidewalk toward the camera with a careful limp, putting her weight on the toes of her right foot to spare the heel, one hand out for balance, wincing. Whole body and her worn grey sneakers visible.",
+  "refs": [
+   "gen/cs_nar.png"
+  ]
+ },
+ {
+  "id": "K_b04_pass",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. On the sidewalk, the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, worn pale-grey soft-foam sneakers with no logo) stands on the left, stopped mid-limp, turning her head to watch. Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) strides past her on the right, moving away up the sidewalk with an easy, springy walk, glancing back with a friendly smile. Both whole bodies visible.",
+  "refs": [
+   "gen/cs_nar.png",
+   "gen/cs_brenda.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_b05_think",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium close-up on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, worn pale-grey soft-foam sneakers with no logo) stands on the sidewalk looking off up the street, puzzled and a little envious, brow furrowed, one hand on her hip. Chest up, face in the upper third.",
+  "refs": [
+   "gen/cs_nar.png"
+  ]
+ },
+ {
+  "id": "K_b06_ots",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Over-the-shoulder shot at dawn from the porch of the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. Soft blue-pink dawn light, street lamps still glowing. In the foreground, from behind and out of focus, the narrator's shoulder and ash-blonde-grey bob (teal fleece), a coffee mug in her hand. Across the street, sharp, Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) comes down the path of her blue-grey house with the red door and turns onto the sidewalk, whole body visible.",
+  "refs": [
+   "gen/cs_nar.png",
+   "gen/cs_brenda.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_b07_navy",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Low close shot at sidewalk level on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Only a woman's lower legs in navy capri leggings and her two feet walking toward the right; the legs run out of the top edge of the frame. On her feet the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole), large and sharp in the middle of the frame, three-quarter front view.",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png",
+   "gen/cs_brenda.png"
+  ]
+ },
+ {
+  "id": "K_b08_notice",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot on the porch of the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, worn pale-grey soft-foam sneakers with no logo) sits on the porch bench and leans forward, peering over her glasses toward the street with sudden interest, coffee mug lowered. Waist up.",
+  "refs": [
+   "gen/cs_nar.png"
+  ]
+ },
+ {
+  "id": "K_b09_pink",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Low-angle medium-wide shot on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch) walks briskly past the camera, whole body visible, and on her feet this time the light-grey knit shoes from the grey-pink product reference photo (light-grey knit, pink squares on the side, pink collar lining, grey bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole, light-grey outsole), large and sharp in the lower-middle of the frame. Her shoes are light grey with pink, NOT navy.",
+  "refs": [
+   "gen/cs_brenda.png",
+   "../../../brands/comfortwear/reference/shoe_grey_pink.png"
+  ]
+ },
+ {
+  "id": "K_b10_real",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium close-up, camera on the porch beside her at the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, worn pale-grey soft-foam sneakers with no logo) stands at her white porch rail, large in the frame from the chest up, face in the upper third, eyebrows raised, a slow knowing look, one finger lifted as if the penny just dropped. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_nar.png"
+  ]
+ },
+ {
+  "id": "K_b11_caught",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) has stopped on the sidewalk and turned toward the camera, one hand on her hip, the other pointing down at her own navy shoes, with an amused, knowing grin. Knees up.",
+  "refs": [
+   "gen/cs_brenda.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_b12_over",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot at the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. On the sidewalk at the right, Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) waits with her hands on her hips, laughing warmly. the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, worn pale-grey soft-foam sneakers with no logo) walks slowly down the concrete path from her porch toward her, a little stiff, smiling shyly. Both whole bodies visible.",
+  "refs": [
+   "gen/cs_nar.png",
+   "gen/cs_brenda.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_b13_talk",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium two-shot from the front on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Walking side by side toward the camera on the sidewalk: Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) on the LEFT, turned toward her friend and gesturing with an open hand, smiling; the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, worn pale-grey soft-foam sneakers with no logo) on the RIGHT, listening closely. Both seen from the knees up.",
+  "refs": [
+   "gen/cs_nar.png",
+   "gen/cs_brenda.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_b13_knees",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide shot on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) has paused on the sidewalk and lifts one knee high, patting it with her hand, laughing, perfectly balanced on one leg, whole body and shoes visible; beside her at the right edge the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, worn pale-grey soft-foam sneakers with no logo) watches, amused.",
+  "refs": [
+   "gen/cs_brenda.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png",
+   "gen/cs_nar.png"
+  ]
+ },
+ {
+  "id": "K_b14_shake",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium close-up on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) walking, seen from the chest up, shaking her head with a gentle, serious expression, eyes lowered as she remembers.",
+  "refs": [
+   "gen/cs_brenda.png"
+  ]
+ },
+ {
+  "id": "K_b15_heel",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot. FLASHBACK look, soft faded peach-tinted light: a tree-lined park path with wooden benches and lawns, a few women strolling far in the background. Brenda four years younger (past-Brenda sheet: shoulder-length silver-grey hair, bright blue eyes, pearl stud earrings, lilac knit cardigan over a white blouse, beige trousers, bulky white soft-foam sneakers with no logo) has stopped in the middle of the path, standing on one leg and holding the other foot up behind her, one hand reaching back to grip her heel, face tight with pain. Whole body visible.",
+  "refs": [
+   "gen/cs_brenda_past.png"
+  ]
+ },
+ {
+  "id": "K_b16_bunion",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot. FLASHBACK look, soft faded peach-tinted light: a tree-lined park path with wooden benches and lawns, a few women strolling far in the background. Brenda four years younger (past-Brenda sheet: shoulder-length silver-grey hair, bright blue eyes, pearl stud earrings, lilac knit cardigan over a white blouse, beige trousers, bulky white soft-foam sneakers with no logo) sits on a wooden park bench with one white sneaker off and set on the bench beside her, her bare foot resting on her other knee; the joint at the base of her big toe is swollen into a red, sore bump, and she touches it carefully with her fingertips, wincing. Her face and the foot both clearly visible.",
+  "refs": [
+   "gen/cs_brenda_past.png"
+  ]
+ },
+ {
+  "id": "K_b17_mile",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot. FLASHBACK look, soft faded peach-tinted light: a tree-lined park path with wooden benches and lawns, a few women strolling far in the background. Brenda four years younger (past-Brenda sheet: shoulder-length silver-grey hair, bright blue eyes, pearl stud earrings, lilac knit cardigan over a white blouse, beige trousers, bulky white soft-foam sneakers with no logo) has given up mid-walk beside a bench: bent forward with both hands on her knees, shifting from foot to foot, exhausted and in pain; a woman jogger passes far behind. Whole body visible.",
+  "refs": [
+   "gen/cs_brenda_past.png"
+  ]
+ },
+ {
+  "id": "K_b18_doc",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium two-shot. FLASHBACK look, soft faded peach-tinted light: a plain family doctor's office with a desk, a computer, a wall cabinet and two chairs. A woman doctor of about 60 with short grey hair and a white coat sits at the desk, shrugging with open palms and a polite smile. Facing her on a chair, Brenda four years younger (past-Brenda sheet: shoulder-length silver-grey hair, bright blue eyes, pearl stud earrings, lilac knit cardigan over a white blouse, beige trousers, bulky white soft-foam sneakers with no logo) slumps, discouraged. Both seen from the knees up.",
+  "refs": [
+   "gen/cs_brenda_past.png"
+  ]
+ },
+ {
+  "id": "K_b19_three",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. The only lettering anywhere is the word HOKA on the white running shoe, spelled exactly, sharp and legible; no other text, no captions, no watermarks. Close shot. FLASHBACK look, soft faded peach-tinted light: the entry hallway of a cosy home with a wooden shoe bench, coat hooks and a few opened shoe boxes with tissue paper on the floor. Nobody else in the picture. On top of the wooden shoe bench, exactly three single sneakers stand side by side in ONE row from left to right, side view, exactly like the three shoes of the prop sheet, large in the middle of the frame, nothing else on the bench and no other shoes anywhere: on the left a Hoka Bondi (white mesh, light-blue accents, very thick white foam midsole, the word HOKA in blue on the side), in the middle a grey knit slip-on walking shoe with a low white pod sole and NO logo and NO letter anywhere on it, on the right a black Nike Air Max 270 (white swoosh, clear Air bubble in the heel). A woman's hand in a lilac cardigan sleeve, with the forearm in frame, is setting the Nike down.",
+  "refs": [
+   "gen/prop_rivals.png"
+  ]
+ },
+ {
+  "id": "K_b20_worse",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. The only lettering anywhere is the word HOKA on the white running shoes, spelled exactly, sharp and legible; no other text, no captions, no watermarks. Medium shot. FLASHBACK look, soft faded peach-tinted light: the entry hallway of a cosy home with a wooden shoe bench, coat hooks and a few opened shoe boxes with tissue paper on the floor. She is alone; nobody else in the picture. Brenda four years younger (past-Brenda sheet: shoulder-length silver-grey hair, bright blue eyes, pearl stud earrings, lilac knit cardigan over a white blouse, beige trousers, bulky white soft-foam sneakers with no logo) sits slumped on the wooden shoe bench in her socks, the Hoka Bondi running shoes (white mesh, light-blue accents, very thick white foam midsole) kicked off on the floor in front of her, rubbing the sole of one foot with both hands, eyes shut in pain. Whole body visible.",
+  "refs": [
+   "gen/cs_brenda_past.png",
+   "gen/prop_rivals.png"
+  ]
+ },
+ {
+  "id": "K_b21_pod",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide establishing shot. FLASHBACK look, soft faded peach-tinted light: a warm podiatry exam room with a beige reclining exam chair, a rolling stool, shelves, framed anatomical drawings of feet on the wall, a white plastic foot-skeleton model on the counter. Brenda four years younger (past-Brenda sheet: shoulder-length silver-grey hair, bright blue eyes, pearl stud earrings, lilac knit cardigan over a white blouse, beige trousers, bulky white soft-foam sneakers with no logo) sits on the reclining exam chair with her legs up, in her socks. the podiatrist (podiatrist sheet: a friendly woman of 45 with warm brown skin and dark hair in a low bun, white doctor's coat over a teal blouse, a stethoscope) walks in from the right with a warm smile and a tablet under her arm. Both whole bodies visible.",
+  "refs": [
+   "gen/cs_brenda_past.png",
+   "gen/cs_pod.png"
+  ]
+ },
+ {
+  "id": "K_b22_look",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot. FLASHBACK look, soft faded peach-tinted light: a warm podiatry exam room with a beige reclining exam chair, a rolling stool, shelves, framed anatomical drawings of feet on the wall, a white plastic foot-skeleton model on the counter. the podiatrist (podiatrist sheet: a friendly woman of 45 with warm brown skin and dark hair in a low bun, white doctor's coat over a teal blouse, a stethoscope) sits on the rolling stool at the foot of the exam chair, holding Brenda's bare foot gently in both hands and studying it, then looking up with a calm, certain nod. Brenda (past-Brenda sheet, lilac cardigan) is visible on the chair behind, watching anxiously. The podiatrist's face and the foot both in frame.",
+  "refs": [
+   "gen/cs_pod.png",
+   "gen/cs_brenda_past.png"
+  ]
+ },
+ {
+  "id": "K_b23_foam",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close shot. FLASHBACK look, soft faded peach-tinted light: a warm podiatry exam room with a beige reclining exam chair, a rolling stool, shelves, framed anatomical drawings of feet on the wall, a white plastic foot-skeleton model on the counter. the podiatrist (podiatrist sheet: a friendly woman of 45 with warm brown skin and dark hair in a low bun, white doctor's coat over a teal blouse, a stethoscope), seen from the chest up at the left, holds up one bulky white soft-foam sneaker with no logo, side-on in the middle of the frame, and presses her thumb deep into its thick white foam midsole, which caves in under her thumb. Her forearms are in frame.",
+  "refs": [
+   "gen/cs_pod.png"
+  ]
+ },
+ {
+  "id": "K_b24_model",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close shot of the counter. FLASHBACK look, soft faded peach-tinted light: a warm podiatry exam room with a beige reclining exam chair, a rolling stool, shelves, framed anatomical drawings of feet on the wall, a white plastic foot-skeleton model on the counter. A white plastic foot-skeleton model stands on the counter, side view, large in the middle of the frame, its arch clearly raised. The podiatrist's two hands in white coat sleeves, forearms in frame: one hand rests on top of the model's arch, the other points at the heel bone.",
+  "refs": [
+   "gen/cs_pod.png"
+  ]
+ },
+ {
+  "id": "K_b25_narrow",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close shot of the exam-room counter top, soft faded peach-tinted light, nobody visible except two hands. One bulky white soft-foam sneaker with a narrow, pointed front and no logo lies on the plain counter, seen from above at a steep angle, toe pointing up, large in the middle of the frame. The podiatrist's two hands, forearms in white coat sleeves in frame, pinch the narrow front of the shoe from both sides. Plain counter surface around it, no room, no people.",
+  "refs": [
+   "gen/cs_pod.png"
+  ]
+ },
+ {
+  "id": "K_b26_reveal",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Over-the-shoulder medium shot. FLASHBACK look, soft faded peach-tinted light: a warm podiatry exam room with a beige reclining exam chair, a rolling stool, shelves, framed anatomical drawings of feet on the wall, a white plastic foot-skeleton model on the counter. In the foreground at the left edge, from behind and out of focus, Brenda's shoulder-length silver hair and lilac cardigan shoulder. Facing her, sharp, the podiatrist (podiatrist sheet: a friendly woman of 45 with warm brown skin and dark hair in a low bun, white doctor's coat over a teal blouse, a stethoscope) sits on the stool, smiling, and holds up in one hand a single shoe: exactly the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole), side view, large and sharp in the middle of the frame at chest height.",
+  "refs": [
+   "gen/cs_pod.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_b27_hand",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium two-shot. FLASHBACK look, soft faded peach-tinted light: a warm podiatry exam room with a beige reclining exam chair, a rolling stool, shelves, framed anatomical drawings of feet on the wall, a white plastic foot-skeleton model on the counter. the podiatrist (podiatrist sheet: a friendly woman of 45 with warm brown skin and dark hair in a low bun, white doctor's coat over a teal blouse, a stethoscope) on the stool at the right hands a single shoe, exactly the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole), to Brenda four years younger (past-Brenda sheet: shoulder-length silver-grey hair, bright blue eyes, pearl stud earrings, lilac knit cardigan over a white blouse, beige trousers, bulky white soft-foam sneakers with no logo), who sits up on the exam chair at the left and takes it in both hands, looking at it with cautious hope. Both seen from the knees up.",
+  "refs": [
+   "gen/cs_pod.png",
+   "gen/cs_brenda_past.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_b28_insole",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close shot over the exam-room counter. FLASHBACK look, soft faded peach-tinted light: a warm podiatry exam room with a beige reclining exam chair, a rolling stool, shelves, framed anatomical drawings of feet on the wall, a white plastic foot-skeleton model on the counter. The podiatrist's two hands, forearms in white coat sleeves in frame, hold one shoe, exactly the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole), tilted toward the camera so we look down into its opening; with the other hand she has lifted the shoe's thick contoured insole half out: a grey moulded insole with a clearly raised arch and a deep heel cup, large in the middle of the frame.",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png",
+   "gen/cs_pod.png"
+  ]
+ },
+ {
+  "id": "K_b29_heel",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Low close side shot at sidewalk level on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Only a woman's lower legs in navy capri leggings walking toward the right, the legs running out of the top edge of the frame. On her feet the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole); the leading foot is just landing on its heel on the concrete, the thick white heel of the sole large and sharp in the middle of the frame.",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png",
+   "gen/cs_brenda.png"
+  ]
+ },
+ {
+  "id": "K_b30_toes",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Top-down close shot on a pale concrete sidewalk in morning light. Seen from directly above, a woman's two feet in navy capri leggings stand side by side wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole), toes pointing to the top of the frame, the wide rounded knit fronts large in the middle of the frame, laces and toggles visible.",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_b31_home",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot at the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. The porch and its bench are empty; nobody else in the picture. Seen three-quarter from behind, the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, worn pale-grey soft-foam sneakers with no logo) hurries up the concrete path toward her porch steps as fast as her sore heel allows, one arm swinging. Whole body visible.",
+  "refs": [
+   "gen/cs_nar.png"
+  ]
+ },
+ {
+  "id": "K_b31_order",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Over-the-shoulder shot in the narrator's cosy living room in afternoon light: a beige sofa, an armchair, a patterned rug on a wooden floor, a big window with leafy plants. She is alone in the room; nobody else in the picture. From behind her shoulder, the narrator (ash-blonde-grey bob, teal fleece) sits on the sofa holding a tablet with both hands, forearms in frame. The tablet screen, sharp in the middle of the frame, shows only a large photo of one burgundy shoe, exactly the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole), on a white background, with a plain green button shape under it and no words.",
+  "refs": [
+   "gen/cs_nar.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_b32_puton",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide shot on the porch of the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, wearing the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) sits on the porch bench pulling the second burgundy shoe onto her foot by its heel tab, the other already on, an open shoe box beside her. Whole body visible, the shoes mid-frame.",
+  "refs": [
+   "gen/cs_nar2.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_b32_walk",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot from the front on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, wearing the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) walks along the sidewalk toward the camera with an even, comfortable step and a surprised, relieved little smile, looking down at her own feet. Whole body and burgundy shoes visible.",
+  "refs": [
+   "gen/cs_nar2.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_b33_front",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot on the porch steps of the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, wearing the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) sits on the top porch step with one leg stretched out, leaning forward and pressing her thumb against the side of the roomy knit front of her burgundy shoe at the big-toe joint, smiling, relaxed. Her face and the shoe both in frame, the shoe in the middle of the frame.",
+  "refs": [
+   "gen/cs_nar2.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_b34_pov",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Nobody else in the picture, only the feet and bare concrete. First-person view looking straight down from above at her own feet on a pale concrete sidewalk in morning light, the sidewalk filling the whole frame, no horizon, no background: two feet in charcoal jogger cuffs wearing the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole), toes pointing to the top of the frame, mid-step, one foot ahead of the other, the wide rounded knit fronts large in the middle of the frame.",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_b35_drive",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot from the front at the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, wearing the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) strides up her concrete driveway toward the camera with a spring in her step, arms swinging, beaming, the house and porch behind her. Whole body and burgundy shoes visible.",
+  "refs": [
+   "gen/cs_nar2.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_b36_meet",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot at the front of Brenda's blue-grey house with white trim and a red front door, window boxes full of pink hydrangeas, a neat lawn, morning golden light. On the sidewalk in front of the house, Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) on the LEFT finishes a hamstring stretch and straightens up as the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, wearing the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) arrives on the RIGHT, waving good morning. Both whole bodies and both pairs of shoes visible: navy on Brenda, burgundy on the narrator.",
+  "refs": [
+   "gen/cs_nar2.png",
+   "gen/cs_brenda.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_b37_two",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot from the front on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Walking briskly side by side toward the camera: Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) on the LEFT and the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, wearing the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) on the RIGHT, both laughing, arms swinging in step. Whole bodies and both pairs of shoes visible: navy on Brenda, burgundy on the narrator.",
+  "refs": [
+   "gen/cs_nar2.png",
+   "gen/cs_brenda.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_b38_ware",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot down a bright, tidy shoe warehouse aisle with tall shelves of plain cardboard shoe boxes, decorated with green pine garlands, red bows and warm string lights. A cheerful woman warehouse worker of about 40 in a red apron and a ponytail pushes a trolley stacked with plain cardboard shoe boxes down the aisle toward the camera. Whole body visible.",
+  "refs": []
+ },
+ {
+  "id": "K_b38_tag",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. The only lettering anywhere is the sale tag, which reads \"60% OFF\" in large white letters, spelled exactly, sharp and legible; no other text, no captions, no watermarks. Close shot of a wooden packing table in a bright, tidy shoe warehouse aisle with tall shelves of plain cardboard shoe boxes, decorated with green pine garlands, red bows and warm string lights. Two shoes stand side by side on the table, side view, large in the middle of the frame: one exactly the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole) and one exactly the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole). Between them stands a big red gift-tag-shaped sale tag with a gold string. Pine sprigs and a red ribbon lie on the table. A woman's hand in a red apron sleeve, forearm in frame, steadies the tag.",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_b38_ship",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide shot at the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. A green holiday wreath with a red bow hangs on the front door. A smiling woman courier of about 30 in a forest-green uniform and cap climbs the porch steps carrying a plain cardboard parcel in both arms. Whole body visible.",
+  "refs": []
+ },
+ {
+  "id": "K_b39_box",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. The only lettering anywhere is the gold seal, which reads \"30-DAY MONEY-BACK GUARANTEE\", spelled exactly, sharp and legible; no other text, no captions, no watermarks. Medium shot on the porch of the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. A green holiday wreath on the door behind. the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, wearing the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) sits on the porch bench with an open shoe box on her lap, tilted toward the camera: inside, one burgundy knit shoe, and on the inside of the raised lid a large round gold certificate seal with a ribbon. She smiles down at it. The box is in the middle of the frame.",
+  "refs": [
+   "gen/cs_nar2.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_b40_park",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot from behind in a sunny tree-lined park in crisp morning light, a winding path, benches, a pond. Walking away from the camera side by side along the path: Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) on the LEFT and the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, wearing the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) on the RIGHT. Whole bodies visible from behind, navy shoes on Brenda, burgundy on the narrator.",
+  "refs": [
+   "gen/cs_nar2.png",
+   "gen/cs_brenda.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_b41_refund",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium two-shot at the front door of the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. A green holiday wreath on the door. the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, wearing the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) stands in her doorway on the left handing a closed plain shoe box to a smiling woman courier of about 30 in a forest-green uniform and cap on the right, who takes it with one hand and gives a thumbs-up with the other. Both seen from the knees up.",
+  "refs": [
+   "gen/cs_nar2.png"
+  ]
+ },
+ {
+  "id": "K_b42_tap",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide front shot on the porch steps of the front of the narrator's pale-yellow craftsman house in morning light: a white-railed porch with a wooden porch bench and a hanging fern, three porch steps, a short concrete driveway and path down to the sidewalk, a green lawn. A green holiday wreath on the door behind. Sitting side by side on the top porch step, facing the camera: Brenda (Brenda sheet: a tall, fit, upright woman of 68 with a short silver pixie haircut, bright blue eyes and pearl stud earrings, coral-pink quarter-zip athletic top, navy capri leggings, a slim black fitness watch, wearing the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) on the LEFT and the narrator (narrator sheet: a plump woman of 62 with a chin-length wavy ash-blonde-grey bob and round tortoiseshell glasses, dusty-teal zip fleece jacket over a cream t-shirt, charcoal jogger pants, wearing the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole)) on the RIGHT, both smiling at the camera; the narrator points straight down with her index finger. Whole bodies and both pairs of shoes visible in the middle of the frame: navy on Brenda, burgundy on the narrator.",
+  "refs": [
+   "gen/cs_nar2.png",
+   "gen/cs_brenda.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ }
+]

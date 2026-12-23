@@ -1,0 +1,60 @@
+[
+ {
+  "id": "cs_nar",
+  "refs": [],
+  "prompt": "3D animated family-film character model sheet on a plain light-grey background, polished stylized CG with soft warm lighting, original character design (not from any existing film). One character shown four times at the same scale: full body from the front, full body three-quarter view, full body from the side walking, and one head-and-shoulders close-up. No text, no letters, no labels, no logos. The character: a kind, slightly plump woman of 62 with fair lightly tanned skin, a chin-length wavy ash-blonde-and-grey bob, round tortoiseshell glasses and soft laugh lines, wearing a dusty-teal zip-up fleece jacket over a cream t-shirt and charcoal jogger pants, and on her feet plain worn-out pale-grey thick soft-foam walking sneakers with white laces and no logo. Expression: gentle and a little tired.",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "16:9"
+ },
+ {
+  "id": "cs_nar2",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ],
+  "prompt": "3D animated family-film character model sheet on a plain light-grey background, polished stylized CG with soft warm lighting, original character design (not from any existing film). One character shown four times at the same scale: full body from the front, full body three-quarter view, full body from the side walking, and one head-and-shoulders close-up. No text, no letters, no labels, no logos. The character: a kind, slightly plump woman of 62 with fair lightly tanned skin, a chin-length wavy ash-blonde-and-grey bob, round tortoiseshell glasses and soft laugh lines, wearing a dusty-teal zip-up fleece jacket over a cream t-shirt and charcoal jogger pants, and on her feet the exact shoes from the product reference photo (burgundy-red knit with black bungee laces): stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side panel, elastic bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole. The shoes are identical to the photo in every view. Expression: happy and relieved.",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "16:9"
+ },
+ {
+  "id": "cs_brenda",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ],
+  "prompt": "3D animated family-film character model sheet on a plain light-grey background, polished stylized CG with soft warm lighting, original character design (not from any existing film). One character shown four times at the same scale: full body from the front, full body three-quarter view, full body from the side walking, and one head-and-shoulders close-up. No text, no letters, no labels, no logos. The character: a tall, fit, upright woman of 68 with fair lightly tanned skin, a short silver pixie haircut, bright blue eyes, a wide confident smile and small pearl stud earrings, wearing a coral-pink quarter-zip athletic top, navy capri leggings and a slim black fitness watch, and on her feet the exact shoes from the product reference photo (navy knit with bright-blue squares and bright-blue collar lining, black laces): stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side panel, elastic bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole. The shoes are identical to the photo in every view. Expression: cheerful, energetic, standing very straight.",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "16:9"
+ },
+ {
+  "id": "cs_brenda_past",
+  "refs": [],
+  "prompt": "3D animated family-film character model sheet on a plain light-grey background, polished stylized CG with soft warm lighting, original character design (not from any existing film). One character shown four times at the same scale: full body from the front, full body three-quarter view, full body from the side walking, and one head-and-shoulders close-up. No text, no letters, no labels, no logos. The character: the same tall woman four years younger at 64: fair lightly tanned skin, shoulder-length silver-grey hair, bright blue eyes, small pearl stud earrings, wearing a lilac knit cardigan over a white blouse, beige straight trousers, and on her feet bulky white thick soft-foam walking sneakers with no logo. Expression: worn down and wincing slightly, shoulders a little stooped.",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "16:9"
+ },
+ {
+  "id": "cs_pod",
+  "refs": [],
+  "prompt": "3D animated family-film character model sheet on a plain light-grey background, polished stylized CG with soft warm lighting, original character design (not from any existing film). One character shown four times at the same scale: full body from the front, full body three-quarter view, full body from the side walking, and one head-and-shoulders close-up. No text, no letters, no labels, no logos. The character: a friendly woman podiatrist of 45 with warm brown skin, dark hair in a neat low bun, a calm reassuring smile, wearing a white doctor's coat over a teal blouse, dark trousers and flat black shoes, a stethoscope around her neck. No name badge text.",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "16:9"
+ },
+ {
+  "id": "prop_rivals",
+  "aspect": "9:16",
+  "refs": [],
+  "prompt": "3D animated family-film prop sheet, vertical 9:16, plain light-grey background, polished stylized CG. Three different sneakers, each seen from the side, one above the other, same size. TOP: a Hoka Bondi running shoe (white mesh upper with light-blue accents, traditional laces, a very thick oversized rockered white foam midsole, the word HOKA in blue capital letters on the side). MIDDLE: a Skechers GO WALK slip-on walking shoe (grey knit upper, low white foam sole with round pods, a large letter S logo on the side). BOTTOM: a Nike Air Max 270 sneaker (black mesh upper, white Nike swoosh on the side, a big clear visible Air bubble unit in the heel of the sole). The only lettering is HOKA on the top shoe and the S on the middle shoe; no other text.",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K"
+ }
+]
