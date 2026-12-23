@@ -13,3 +13,11 @@ Ironic-regret listicle: the "regrets" are benefits. All video, English. Link = h
 | m1427365870469590 | The Fleece Company, "My only regret is waiting", $150 weighted blanket enemy | 60 s | active, Dec 18 | Enemy-product version |
 
 Not the format but came up: Vessi "my one regret after trying these" (m1149979391201133), Hannah Specter knee-pain story, "you won't regret it" captions.
+
+## Viasox and KittySpout (asked 2026-12-23, 7 more credits)
+
+- **KittySpout "Three Reasons Not To Buy The Wireless 2.0"** (99 s, active since Dec 7, 3 cuts): m1633828798013311, m1746563717183391, m4573691792879152. Copy: "We'd rather you didn't buy our fountain if all you want is something cheap... Over 1,000,000 cat parents have already switched." The reverse-psychology sibling of the format.
+- KittySpout "Most cat fountains fail for the same three reasons" (72 s and 163 s, Dec 16-17, ranks 79-126 of 1,911): m1216660527460218, m1193899449814695. Three enemy faults, then "designed to solve all three".
+- KittySpout "Are we going to regret running our biggest sale ever?" (offer ad, many cuts; the 68 s cut m1053385724284117 has run since Aug 15, rank 35).
+- The "3 regrets after buying this cat fountain" ad (m1578895617445741) is Dr. Megan Reilly / PureStream, a KittySpout competitor, not KittySpout.
+- **Viasox:** no "3 reasons I regret buying" ad found across 3 searches of its 15,059 ads. Closest: "I was skeptical at first, so I bought one pair and now I regret it" testimonial hook (66 s, active since Nov 26, rank 76 of 1,355): m1488305896758203. Also the 3-quote "Too good to be true, but it was true" ad (69 s, rank 102): m4834719283430675.
