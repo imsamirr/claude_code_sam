@@ -1,0 +1,1 @@
+[{"id": "PIP", "model": "volcengine/video-to-video-lip-sync", "ext": "mp4", "input": {"mode": "lite", "video_url": "file:gen/lip/src_PIP.mp4", "audio_url": "file:gen/lip/a_PIP.wav", "align_audio": true, "align_audio_reverse": true}}]

@@ -1,0 +1,40 @@
+{
+ "_uploads": {
+  "gen/keys/K_doc.png|1859638|1798083526": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1798083526_K_doc.png",
+  "gen/keys/K_green.png|7522624|1798083581": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys/1798083581_K_green.png"
+ },
+ "K_green": {
+  "task": "e552d66ab3f78f66a4a55066f6a2e88b",
+  "kind": "image",
+  "prompt": "Studio green-screen photograph, vertical 9:16. The exact same man as in the reference image (same face, same salt-and-pepper short hair and beard, same open white lab coat over a blue button-up shirt, navy trousers), seated on a black stool in the same pose, hands resting on his thighs, same framing from the top of his head to his knees, looking into the camera with his mouth closed and a relaxed friendly expression. He is photographed in front of a seamless solid chroma-key green backdrop: every pixel that is not the man or the stool is the same flat pure green colour (#00B140), from edge to edge and top to bottom, with no room, no wall, no posters, no shelves, no plants, no furniture, no floor line, no shadows and no gradient. Soft even studio light on the man, crisp clean edges around hair, beard and coat, no green spill on him. Remove every caption, name title, label and text overlay that is in the reference image: no text, no logos, no graphics anywhere.",
+  "state": "success",
+  "t": 1798083528.9818347,
+  "url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798083577367-koalps0544i.png",
+  "credits": 18.0
+ },
+ "_spend": [
+  {
+   "jobs": "gen/keys.json",
+   "before": 76174.06,
+   "after": 76156.06,
+   "used": 18.0,
+   "at": "2026-12-24 03:39:41"
+  },
+  {
+   "jobs": "gen/keys2.json",
+   "before": 76156.06,
+   "after": 76138.06,
+   "used": 18.0,
+   "at": "2026-12-24 03:40:41"
+  }
+ ],
+ "K_green2": {
+  "task": "7c60c2c5447fdf6949f2c789747cc63e",
+  "kind": "image",
+  "prompt": "Edit this photo: keep the seated man and his black stool exactly as they are (same face, hair, beard, white lab coat, blue shirt, navy trousers, same pose, same size and position in the frame, mouth closed). Delete the whole room behind and around him: the anatomy poster, the shelves, the plants, the exam table, the walls, the floor and the green glow. Replace all of it with one flat, uniform, solid chroma-key green (#00B140) that fills the frame from edge to edge, with no gradient, no shadow, no objects and no texture. Crisp clean edge around his hair, beard, coat and hands; no green tint on him. No text.",
+  "state": "success",
+  "t": 1798083597.3082974,
+  "url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798083638205-mc69sr2esx.png",
+  "credits": 18.0
+ }
+}

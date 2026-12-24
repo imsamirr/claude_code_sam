@@ -1,0 +1,19 @@
+{
+ "_up": {
+  "gen/keys/K_final.png|4091403|1798083707": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com581/K_final.png",
+  "gen/lip/a_H2.wav|604364|1798084674": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com581/a_H2.wav",
+  "gen/lip/a_H3.wav|435244|1798084674": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com581/a_H3.wav"
+ },
+ "H2": {
+  "task": "42f53ef34cf7cd4cbc2cc00ccdae8108",
+  "model": "kling/ai-avatar-pro",
+  "url": "https://tempfile.aiquickdraw.com/k/42f53ef34cf7cd4cbc2cc00ccdae8108_1_1798085046_1100.mp4",
+  "credits": 127.15
+ },
+ "H3": {
+  "task": "c9bcf4409c67af06cf2067d02e438592",
+  "model": "kling/ai-avatar-pro",
+  "url": "https://tempfile.aiquickdraw.com/k/c9bcf4409c67af06cf2067d02e438592_1_1798084965_4673.mp4",
+  "credits": 91.57
+ }
+}

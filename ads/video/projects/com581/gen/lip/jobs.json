@@ -1,0 +1,82 @@
+[
+ {
+  "id": "D1",
+  "model": "volcengine/video-to-video-lip-sync",
+  "ext": "mp4",
+  "input": {
+   "mode": "lite",
+   "video_url": "file:gen/lip/src_D1.mp4",
+   "audio_url": "file:gen/lip/a_D1.wav",
+   "align_audio": true,
+   "align_audio_reverse": true
+  }
+ },
+ {
+  "id": "D2",
+  "model": "volcengine/video-to-video-lip-sync",
+  "ext": "mp4",
+  "input": {
+   "mode": "lite",
+   "video_url": "file:gen/lip/src_D2.mp4",
+   "audio_url": "file:gen/lip/a_D2.wav",
+   "align_audio": true,
+   "align_audio_reverse": true
+  }
+ },
+ {
+  "id": "D3",
+  "model": "volcengine/video-to-video-lip-sync",
+  "ext": "mp4",
+  "input": {
+   "mode": "lite",
+   "video_url": "file:gen/lip/src_D3.mp4",
+   "audio_url": "file:gen/lip/a_D3.wav",
+   "align_audio": true,
+   "align_audio_reverse": true
+  }
+ },
+ {
+  "id": "D4",
+  "model": "volcengine/video-to-video-lip-sync",
+  "ext": "mp4",
+  "input": {
+   "mode": "lite",
+   "video_url": "file:gen/lip/src_D4.mp4",
+   "audio_url": "file:gen/lip/a_D4.wav",
+   "align_audio": true,
+   "align_audio_reverse": true
+  }
+ },
+ {
+  "id": "PIP",
+  "model": "volcengine/video-to-video-lip-sync",
+  "ext": "mp4",
+  "input": {
+   "mode": "lite",
+   "video_url": "file:gen/lip/src_PIP.mp4",
+   "audio_url": "file:gen/lip/a_PIP.wav",
+   "align_audio": true,
+   "align_audio_reverse": true
+  }
+ },
+ {
+  "id": "H2",
+  "model": "kling/ai-avatar-pro",
+  "ext": "mp4",
+  "input": {
+   "image_url": "file:gen/keys/K_final.png",
+   "audio_url": "file:gen/lip/a_H2.wav",
+   "prompt": "Male podiatrist with salt-and-pepper hair and beard in an open white lab coat over a blue button-up shirt, seated on a stool, speaking straight to camera, direct and conversational, small natural hand gesture; natural blinking and slight head movement; static camera, plain flat green screen background stays perfectly uniform and unchanged."
+  }
+ },
+ {
+  "id": "H3",
+  "model": "kling/ai-avatar-pro",
+  "ext": "mp4",
+  "input": {
+   "image_url": "file:gen/keys/K_final.png",
+   "audio_url": "file:gen/lip/a_H3.wav",
+   "prompt": "Male podiatrist with salt-and-pepper hair and beard in an open white lab coat over a blue button-up shirt, seated on a stool, speaking straight to camera with a warning tone, shaking his head slightly; natural blinking and slight head movement; static camera, plain flat green screen background stays perfectly uniform and unchanged."
+  }
+ }
+]

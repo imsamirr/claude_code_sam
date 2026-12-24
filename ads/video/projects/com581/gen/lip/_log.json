@@ -1,0 +1,44 @@
+{
+ "_up": {
+  "gen/lip/src_D1.mp4|3654971|1798084311": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com581/src_D1.mp4",
+  "gen/lip/a_D1.wav|307244|1798084311": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com581/a_D1.wav",
+  "gen/lip/src_D2.mp4|9526566|1798084507": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com581/src_D2.mp4",
+  "gen/lip/a_D2.wav|611244|1798084507": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com581/a_D2.wav",
+  "gen/lip/src_D3.mp4|3146478|1798084572": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com581/src_D3.mp4",
+  "gen/lip/a_D3.wav|208044|1798084572": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com581/a_D3.wav",
+  "gen/lip/src_D4.mp4|4226310|1798084655": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com581/src_D4.mp4",
+  "gen/lip/a_D4.wav|297644|1798084655": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com581/a_D4.wav",
+  "gen/lip/src_PIP.mp4|6532118|1798084674": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com581/src_PIP.mp4",
+  "gen/lip/a_PIP.wav|310444|1798084674": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/com581/a_PIP.wav"
+ },
+ "D1": {
+  "task": "73af161ed03c80a8450b344b06815087",
+  "model": "volcengine/video-to-video-lip-sync",
+  "url": "https://tempfile.aiquickdraw.com/volcengine-video-to-video-lip-sync/1798084797425-e0k7oi9nql.mp4",
+  "credits": 24.0
+ },
+ "D2": {
+  "task": "013e8d86d8cc142394bb93f83235d144",
+  "model": "volcengine/video-to-video-lip-sync",
+  "url": "https://tempfile.aiquickdraw.com/volcengine-video-to-video-lip-sync/1798084898346-1darbbnc9c.mp4",
+  "credits": 48.0
+ },
+ "D3": {
+  "task": "3350b71eeff4d2d1f3985175443d2025",
+  "model": "volcengine/video-to-video-lip-sync",
+  "url": "https://tempfile.aiquickdraw.com/volcengine-video-to-video-lip-sync/1798084962456-3flgfbj05nf.mp4",
+  "credits": 16.0
+ },
+ "D4": {
+  "task": "a36870ad4dde18b5858bb49384935497",
+  "model": "volcengine/video-to-video-lip-sync",
+  "url": "https://tempfile.aiquickdraw.com/volcengine-video-to-video-lip-sync/1798085030670-umtaumxsxwm.mp4",
+  "credits": 24.0
+ },
+ "PIP": {
+  "task": "6b98a424951786b471d2c308c97c4464",
+  "model": "volcengine/video-to-video-lip-sync",
+  "url": "https://tempfile.aiquickdraw.com/volcengine-video-to-video-lip-sync/1798085095164-z6o6rwrs4go.mp4",
+  "credits": 24.0
+ }
+}

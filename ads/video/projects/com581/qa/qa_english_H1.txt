@@ -1,0 +1,12 @@
+out/COM581_COM494 H3 Spanish_Ortho_Disney_Ever green_AI+ExistingFootage_Iteration_Disney_Claude_Mica_H1.mp4 frames 6987 flagged 11
+  (505, 16.83, 'ikt shoe organization', ['shoe'])
+  (510, 17.0, 'ikea shoe organization', ['shoe'])
+  (520, 17.33, 'ikea shoe organization', ['shoe'])
+  (525, 17.5, 'ikea shoe organization', ['shoe'])
+  (535, 17.83, 'ikea shoe ordanizution', ['shoe'])
+  (540, 18.0, 'shoe organization', ['shoe'])
+  (545, 18.17, 'ikea shoe organization', ['shoe'])
+  (550, 18.33, 'ikea shoe organization', ['shoe'])
+  (555, 18.5, 'ikea shoe organization', ['shoe'])
+  (565, 18.83, 'ikea shoe organizations', ['shoe'])
+  (6670, 222.33, 'Wear', ['wear'])

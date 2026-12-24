@@ -1,0 +1,208 @@
+{
+ "ORIG_DrBrown": {
+  "f0_med": 168.6,
+  "f0_p10": 119.2,
+  "range_st": 15.1,
+  "centroid": 1364
+ },
+ "Eric_mx": {
+  "f0_med": 155.5,
+  "f0_p10": 116.0,
+  "range_st": 12.5,
+  "centroid": 1367,
+  "dur": 15.07,
+  "wpm": 159,
+  "word_match": 0.975,
+  "hyp": "No vas a salir a trotar. Vas a estar atrapada en filas de dos horas sobre concreto por 12  horas seguidas. Probamos los tenis más populares que la gente empaca para ver cuáles aguantan  de verdad. ¡Gracias por los zapatos!"
+ },
+ "Eric_la": {
+  "f0_med": 156.4,
+  "f0_p10": 117.8,
+  "range_st": 14.4,
+  "centroid": 1302,
+  "dur": 15.74,
+  "wpm": 152,
+  "word_match": 1.0,
+  "hyp": "No vas a salir a trotar, vas a estar atrapada en filas de dos horas sobre concreto por doce  horas seguidas.  Probamos los tenis más populares que la gente empaca para ver cuáles aguantan de  verdad.  Gracias por los zapatos."
+ },
+ "Brian_mx": {
+  "f0_med": 94.6,
+  "f0_p10": 74.2,
+  "range_st": 14.4,
+  "centroid": 1538,
+  "dur": 15.14,
+  "wpm": 159,
+  "word_match": 0.975,
+  "hyp": "No vas a salir a trotar.  Vas a estar atrapada en filas de dos horas sobre concreto por  12 horas seguidas.  Probamos los tenis más populares que la gente empaca  para ver cuáles aguantan de verdad.  Gracias por los zapatos."
+ },
+ "Brian_la": {
+  "f0_med": 103.8,
+  "f0_p10": 73.8,
+  "range_st": 13.3,
+  "centroid": 1644,
+  "dur": 14.56,
+  "wpm": 165,
+  "word_match": 0.975,
+  "hyp": "No vas a salir a trotar.  Vas a estar atrapada en filas de dos horas sobre concreto por  12 horas seguidas.  Probamos los tenis más populares que la gente empaca  para ver cuáles aguantan de verdad.  Gracias por los zapatos."
+ },
+ "George_mx": {
+  "f0_med": 136.1,
+  "f0_p10": 98.5,
+  "range_st": 12.8,
+  "centroid": 1295,
+  "dur": 16.34,
+  "wpm": 147,
+  "word_match": 1.0,
+  "hyp": "No vas a salir a trotar, vas a estar atrapada en filas de dos horas sobre concreto por doce  horas seguidas.  Probamos los tenis más populares que la gente empaca para ver cuáles aguantan de  verdad.  Gracias por los zapatos."
+ },
+ "George_la": {
+  "f0_med": 136.1,
+  "f0_p10": 100.5,
+  "range_st": 12.9,
+  "centroid": 1337,
+  "dur": 15.36,
+  "wpm": 156,
+  "word_match": 1.0,
+  "hyp": "No vas a salir a trotar, vas a estar atrapada en filas de dos horas sobre concreto por doce  horas seguidas.  Probamos los tenis más populares que la gente empaca para ver cuáles aguantan de  verdad.  Gracias por los zapatos."
+ },
+ "Chris_mx": {
+  "f0_med": 118.5,
+  "f0_p10": 78.6,
+  "range_st": 12.3,
+  "centroid": 1284,
+  "dur": 13.44,
+  "wpm": 179,
+  "word_match": 0.975,
+  "hyp": "No vas a salir a trotar, vas a estar atrapada en filas de dos horas sobre concreto por 12  horas seguidas.  Probamos los tenis más populares que la gente empaca para ver cuáles aguantan de  verdad.  Gracias por los zapatos."
+ },
+ "Chris_la": {
+  "f0_med": 116.5,
+  "f0_p10": 89.4,
+  "range_st": 10.3,
+  "centroid": 1230,
+  "dur": 14.08,
+  "wpm": 170,
+  "word_match": 0.975,
+  "hyp": "No vas a salir a trotar, vas a estar atrapada en filas de dos horas sobre concreto por 12  horas seguidas.  Probamos los tenis más populares que la gente empaca para ver cuáles aguantan de  verdad.  Gracias por los zapatos."
+ },
+ "Roger_mx": {
+  "f0_med": 115.1,
+  "f0_p10": 87.4,
+  "range_st": 16.4,
+  "centroid": 1374,
+  "dur": 14.56,
+  "wpm": 165,
+  "word_match": 1.0,
+  "hyp": "No vas a salir a trotar, vas a estar atrapada en filas de dos horas sobre concreto por doce  horas seguidas.  Probamos los tenis más populares que la gente empaca para ver cuáles aguantan de verdad.  Gracias por los zapatos."
+ },
+ "Roger_la": {
+  "f0_med": 119.9,
+  "f0_p10": 87.3,
+  "range_st": 15.0,
+  "centroid": 1352,
+  "dur": 14.99,
+  "wpm": 160,
+  "word_match": 1.0,
+  "hyp": "No vas a salir a trotar, vas a estar atrapada en filas de dos horas sobre concreto por doce  horas seguidas.  Probamos los tenis más populares que la gente empaca para ver cuáles aguantan de verdad.  Gracias por los zapatos."
+ },
+ "Will_mx": {
+  "f0_med": 119.2,
+  "f0_p10": 101.4,
+  "range_st": 12.1,
+  "centroid": 1522,
+  "dur": 14.85,
+  "wpm": 162,
+  "word_match": 0.975,
+  "hyp": "No vas a salir a trotar.  Vas a estar atrapada en filas de dos horas sobre concreto por  12 horas seguidas.  Probamos los tenis más populares que la gente empaca  para ver cuáles aguantan de verdad.  Gracias por los zapatos."
+ },
+ "Will_la": {
+  "f0_med": 128.5,
+  "f0_p10": 100.7,
+  "range_st": 11.7,
+  "centroid": 1593,
+  "dur": 14.64,
+  "wpm": 164,
+  "word_match": 0.975,
+  "hyp": "No vas a salir a trotar.  Vas a estar atrapada en filas de dos horas sobre concreto por 12 horas seguidas.  Probamos los tenis más populares que la gente empaca para ver cuáles aguantan de  verdad.  Gracias por los zapatos."
+ },
+ "Daniel_mx": {
+  "f0_med": 139.3,
+  "f0_p10": 100.4,
+  "range_st": 14.9,
+  "centroid": 1531,
+  "dur": 14.91,
+  "wpm": 161,
+  "word_match": 1.0,
+  "hyp": "no vas a salir a trotar. Vas a estar atrapada en filas de dos horas sobre concreto por doce  horas seguidas. Probamos los tenis más populares que la gente empaca para ver cuáles  aguantan de verdad. Gracias por los zapatos."
+ },
+ "Daniel_la": {
+  "f0_med": 138.5,
+  "f0_p10": 100.8,
+  "range_st": 12.3,
+  "centroid": 1537,
+  "dur": 14.8,
+  "wpm": 162,
+  "word_match": 1.0,
+  "hyp": "no vas a salir a trotar, vas a estar atrapada en filas de dos horas sobre concreto por doce  horas seguidas. Probamos los tenis más populares que la gente empaca para ver cuáles  aguantan de verdad. ¡Gracias por los zapatos!"
+ },
+ "Bill_mx": {
+  "f0_med": 143.0,
+  "f0_p10": 108.6,
+  "range_st": 13.4,
+  "centroid": 1421,
+  "dur": 16.08,
+  "wpm": 149,
+  "word_match": 1.0,
+  "hyp": "No vas a salir a trotar, vas a estar atrapada en filas de dos horas sobre concreto por  doce horas seguidas.  Probamos los tenis más populares que la gente empaca para ver cuáles aguantan de  verdad.  Gracias por los zapatos."
+ },
+ "Bill_la": {
+  "f0_med": 146.8,
+  "f0_p10": 107.6,
+  "range_st": 17.7,
+  "centroid": 1425,
+  "dur": 15.6,
+  "wpm": 154,
+  "word_match": 1.0,
+  "hyp": "No vas a salir a trotar, vas a estar atrapada en filas de dos horas sobre concreto por doce  horas seguidas.  Probamos los tenis más populares que la gente empaca para ver cuáles aguantan de verdad.  Gracias por los zapatos."
+ },
+ "Liam_mx": {
+  "f0_med": 105.0,
+  "f0_p10": 77.9,
+  "range_st": 17.8,
+  "centroid": 1221,
+  "dur": 14.5,
+  "wpm": 166,
+  "word_match": 0.975,
+  "hyp": "No vas a salir a trotar, vas a estar atrapada en filas de dos horas sobre concreto por 12  horas seguidas.  Probamos los tenis más populares que la gente empaca para ver cuáles aguantan de  verdad.  Gracias por los zapatos."
+ },
+ "Liam_la": {
+  "f0_med": 113.2,
+  "f0_p10": 65.0,
+  "range_st": 19.0,
+  "centroid": 1180,
+  "dur": 12.7,
+  "wpm": 189,
+  "word_match": 0.975,
+  "hyp": "No vas a salir a trotar.  Vas a estar atrapada en filas de dos horas sobre concreto por  12 horas seguidas.  Probamos los tenis más populares que la gente empaca  para ver cuáles aguantan de verdad.  Gracias por los zapatos."
+ },
+ "Callum_mx": {
+  "f0_med": 112.8,
+  "f0_p10": 67.3,
+  "range_st": 19.1,
+  "centroid": 1455,
+  "dur": 15.74,
+  "wpm": 152,
+  "word_match": 1.0,
+  "hyp": "No vas a salir a trotar. Vas a estar atrapada en filas de dos horas sobre concreto por doce  horas seguidas. Probamos los tenis más populares que la gente empaca para ver cuáles  aguantan de verdad. Gracias por los zapatos."
+ },
+ "Callum_la": {
+  "f0_med": 115.1,
+  "f0_p10": 82.4,
+  "range_st": 14.9,
+  "centroid": 1311,
+  "dur": 14.35,
+  "wpm": 167,
+  "word_match": 1.0,
+  "hyp": "No vas a salir a trotar, vas a estar atrapada en filas de dos horas sobre concreto por doce  horas seguidas.  Probamos los tenis más populares que la gente empaca para ver cuáles aguantan de  verdad.  Gracias por los zapatos."
+ }
+}

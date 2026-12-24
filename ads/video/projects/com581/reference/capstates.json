@@ -1,0 +1,2763 @@
+[
+{
+"k": 0,
+"f0": 0,
+"f1": 81,
+"text": "The biggest mistake you can make at Disney this Christmas",
+"miss": true
+},
+{
+"k": 1,
+"f0": 81,
+"f1": 136,
+"text": "is packing running shoes.",
+"miss": true
+},
+{
+"k": 2,
+"f0": 136,
+"f1": 153,
+"text": "You're not going",
+"tb": [
+204,
+1367,
+872,
+1458
+],
+"box": [
+188,
+1344,
+893,
+1461
+],
+"lines": [
+"You're not going"
+]
+},
+{
+"k": 3,
+"f0": 153,
+"f1": 186,
+"text": "for a jog",
+"tb": [
+368,
+1367,
+703,
+1458
+],
+"box": [
+352,
+1344,
+729,
+1461
+],
+"lines": [
+"for a jog"
+]
+},
+{
+"k": 4,
+"f0": 186,
+"f1": 238,
+"text": "You're trapped in two-hour lines",
+"tb": [
+203,
+1329,
+879,
+1492
+],
+"box": [
+178,
+1294,
+903,
+1507
+],
+"lines": [
+"You're trapped",
+"lines",
+"in two-hour"
+]
+},
+{
+"k": 5,
+"f0": 238,
+"f1": 280,
+"text": "shuffling across concrete",
+"tb": [
+226,
+1320,
+853,
+1488
+],
+"box": [
+201,
+1295,
+886,
+1572
+],
+"lines": [
+"shuffling",
+"across concrete"
+]
+},
+{
+"k": 6,
+"f0": 280,
+"f1": 337,
+"text": "for twelve hours straight",
+"tb": [
+263,
+231,
+824,
+397
+],
+"box": [
+263,
+231,
+824,
+397
+],
+"lines": [
+"for twelve",
+"straight",
+"hours"
+]
+},
+{
+"k": 7,
+"f0": 337,
+"f1": 376,
+"text": "We tested the most popular",
+"tb": [
+262,
+1331,
+821,
+1397
+],
+"box": [
+202,
+1236,
+1000,
+1507
+],
+"lines": [
+"We tested the"
+]
+},
+{
+"k": 8,
+"f0": 376,
+"f1": 412,
+"text": "shoes people pack",
+"tb": [
+169,
+1376,
+912,
+1454
+],
+"box": [
+145,
+1206,
+1035,
+1461
+],
+"lines": [
+"people pack",
+"shoes"
+]
+},
+{
+"k": 9,
+"f0": 412,
+"f1": 488,
+"text": "to see which ones actually survive",
+"tb": [
+176,
+1332,
+903,
+1495
+],
+"box": [
+157,
+1298,
+924,
+1510
+],
+"lines": [
+"to see which ones",
+"actually",
+"survive"
+]
+},
+{
+"k": 10,
+"f0": 488,
+"f1": 517,
+"text": "First up",
+"tb": [
+388,
+1381,
+695,
+1467
+],
+"box": [
+248,
+1340,
+833,
+1485
+],
+"lines": [
+"First up"
+]
+},
+{
+"k": 11,
+"f0": 517,
+"f1": 540,
+"text": "Nike Air Max",
+"tb": [
+289,
+1376,
+796,
+1450
+],
+"box": [
+248,
+1338,
+833,
+1475
+],
+"lines": [
+"Nike Air Max"
+]
+},
+{
+"k": 12,
+"f0": 540,
+"f1": 584,
+"text": "around $130",
+"tb": [
+294,
+1377,
+781,
+1450
+],
+"box": [
+248,
+1338,
+829,
+1475
+],
+"lines": [
+"around $130"
+]
+},
+{
+"k": 13,
+"f0": 584,
+"f1": 622,
+"text": "Seems like an obvious choice",
+"tb": [
+244,
+1336,
+836,
+1497
+],
+"box": [
+36,
+1296,
+1025,
+1528
+],
+"lines": [
+"Seems like an",
+"obvious choice"
+]
+},
+{
+"k": 14,
+"f0": 622,
+"f1": 673,
+"text": "but Nike built these for",
+"tb": [
+77,
+1377,
+1006,
+1450
+],
+"box": [
+77,
+1377,
+1006,
+1450
+],
+"lines": [
+"but Nike built these for"
+]
+},
+{
+"k": 15,
+"f0": 673,
+"f1": 718,
+"text": "running tracks and gym floors",
+"tb": [
+238,
+1335,
+845,
+1508
+],
+"box": [
+118,
+1307,
+959,
+1516
+],
+"lines": [
+"running tracks",
+"and gym floors"
+]
+},
+{
+"k": 16,
+"f0": 718,
+"f1": 784,
+"text": "not theme park concrete",
+"tb": [
+261,
+1334,
+823,
+1502
+],
+"box": [
+261,
+1334,
+823,
+1502
+],
+"lines": [
+"not theme",
+"park concrete"
+]
+},
+{
+"k": 17,
+"f0": 784,
+"f1": 825,
+"text": "The toe box is narrow",
+"tb": [
+108,
+606,
+972,
+678
+],
+"box": [
+74,
+424,
+1011,
+701
+],
+"lines": [
+"The toe box is narrow"
+]
+},
+{
+"k": 18,
+"f0": 825,
+"f1": 879,
+"text": "Fine for a 45-minute workout",
+"tb": [
+157,
+1332,
+925,
+1495
+],
+"box": [
+28,
+1303,
+1053,
+1512
+],
+"lines": [
+"Fine for a",
+"45-minute workout"
+]
+},
+{
+"k": 19,
+"f0": 879,
+"f1": 931,
+"text": "brutal for holiday crowds",
+"tb": [
+233,
+1333,
+847,
+1501
+],
+"box": [
+215,
+1297,
+866,
+1508
+],
+"lines": [
+"brutal for",
+"holiday crowds"
+]
+},
+{
+"k": 20,
+"f0": 931,
+"f1": 962,
+"text": "By hour five",
+"tb": [
+299,
+1369,
+785,
+1455
+],
+"box": [
+277,
+1344,
+804,
+1461
+],
+"lines": [
+"By hour five"
+]
+},
+{
+"k": 21,
+"f0": 962,
+"f1": 997,
+"text": "both testers were hunting",
+"tb": [
+265,
+1332,
+808,
+1500
+],
+"box": [
+247,
+1298,
+834,
+1507
+],
+"lines": [
+"both testers",
+"were hunting"
+]
+},
+{
+"k": 22,
+"f0": 997,
+"f1": 1038,
+"text": "for an open bench",
+"tb": [
+167,
+1373,
+906,
+1452
+],
+"box": [
+152,
+1333,
+934,
+1466
+],
+"lines": [
+"for an open bench"
+]
+},
+{
+"k": 23,
+"f0": 1038,
+"f1": 1084,
+"text": "Their feet didn't feel tired",
+"tb": [
+236,
+1329,
+846,
+1490
+],
+"box": [
+211,
+1298,
+870,
+1507
+],
+"lines": [
+"Their feet",
+"didn't feel tired"
+]
+},
+{
+"k": 24,
+"f0": 1084,
+"f1": 1134,
+"text": "they felt beaten up",
+"tb": [
+152,
+1369,
+927,
+1460
+],
+"box": [
+136,
+1344,
+945,
+1461
+],
+"lines": [
+"they felt beaten up"
+]
+},
+{
+"k": 25,
+"f0": 1134,
+"f1": 1233,
+"text": "Next, On Cloud, $180",
+"tb": [
+129,
+1377,
+949,
+1454
+],
+"box": [
+108,
+1334,
+973,
+1479
+],
+"lines": [
+"Next, On Cloud, $180"
+]
+},
+{
+"k": 26,
+"f0": 1233,
+"f1": 1265,
+"text": "Lightweight and stylish",
+"tb": [
+296,
+1335,
+786,
+1509
+],
+"box": [
+236,
+1308,
+841,
+1517
+],
+"lines": [
+"Lightweight",
+"and stylish"
+]
+},
+{
+"k": 27,
+"f0": 1265,
+"f1": 1301,
+"text": "in the hotel lobby",
+"tb": [
+184,
+1372,
+889,
+1460
+],
+"box": [
+66,
+1298,
+1017,
+1519
+],
+"lines": [
+"in the hotel lobby"
+]
+},
+{
+"k": 28,
+"f0": 1301,
+"f1": 1351,
+"text": "but look at that toe box",
+"tb": [
+296,
+1340,
+784,
+1498
+],
+"box": [
+14,
+1296,
+1047,
+1525
+],
+"lines": [
+"but look at",
+"that toe box"
+]
+},
+{
+"k": 29,
+"f0": 1351,
+"f1": 1376,
+"text": "It has a sharp",
+"tb": [
+266,
+589,
+808,
+680
+],
+"box": [
+266,
+589,
+808,
+680
+],
+"lines": [
+"It has a sharp"
+]
+},
+{
+"k": 30,
+"f0": 1376,
+"f1": 1422,
+"text": "triangular taper",
+"tb": [
+222,
+594,
+860,
+677
+],
+"box": [
+222,
+594,
+860,
+677
+],
+"lines": [
+"triangular taper"
+]
+},
+{
+"k": 31,
+"f0": 1422,
+"f1": 1469,
+"text": "During long holiday park days",
+"tb": [
+181,
+1322,
+895,
+1505
+],
+"box": [
+166,
+1298,
+915,
+1507
+],
+"lines": [
+"During long",
+"holiday park days"
+]
+},
+{
+"k": 32,
+"f0": 1469,
+"f1": 1505,
+"text": "your feet swell",
+"tb": [
+237,
+1492,
+837,
+1587
+],
+"box": [
+224,
+1472,
+858,
+1589
+],
+"lines": [
+"your feet swell"
+]
+},
+{
+"k": 33,
+"f0": 1505,
+"f1": 1529,
+"text": "By lunch",
+"tb": [
+363,
+1376,
+718,
+1456
+],
+"box": [
+54,
+1290,
+1007,
+1519
+],
+"lines": [
+"By lunch"
+]
+},
+{
+"k": 34,
+"f0": 1529,
+"f1": 1586,
+"text": "after two long standby lines",
+"tb": [
+257,
+1323,
+821,
+1500
+],
+"box": [
+52,
+1288,
+1009,
+1521
+],
+"lines": [
+"after two long",
+"standby lines"
+]
+},
+{
+"k": 35,
+"f0": 1586,
+"f1": 1632,
+"text": "they get painfully tight",
+"tb": [
+72,
+1379,
+1003,
+1464
+],
+"box": [
+58,
+1340,
+1023,
+1481
+],
+"lines": [
+"they get painfully tight"
+]
+},
+{
+"k": 36,
+"f0": 1632,
+"f1": 1664,
+"text": "and you've still got another",
+"tb": [
+240,
+1334,
+841,
+1510
+],
+"box": [
+122,
+1306,
+965,
+1515
+],
+"lines": [
+"and you've still",
+"got another"
+]
+},
+{
+"k": 37,
+"f0": 1664,
+"f1": 1683,
+"text": "park to go",
+"tb": [
+334,
+1385,
+749,
+1465
+],
+"box": [
+122,
+1344,
+958,
+1480
+],
+"lines": [
+"park to go"
+]
+},
+{
+"k": 38,
+"f0": 1683,
+"f1": 1717,
+"text": "before fireworks",
+"tb": [
+214,
+1371,
+871,
+1443
+],
+"box": [
+189,
+1344,
+892,
+1461
+],
+"lines": [
+"before fireworks"
+]
+},
+{
+"k": 39,
+"f0": 1717,
+"f1": 1766,
+"text": "Then we tried Hokas",
+"tb": [
+130,
+1384,
+950,
+1452
+],
+"box": [
+102,
+1337,
+977,
+1479
+],
+"lines": [
+"Then we tried Hokas"
+]
+},
+{
+"k": 40,
+"f0": 1766,
+"f1": 1828,
+"text": "around $165",
+"tb": [
+297,
+1380,
+779,
+1453
+],
+"box": [
+106,
+1336,
+975,
+1483
+],
+"lines": [
+"around $165"
+]
+},
+{
+"k": 41,
+"f0": 1828,
+"f1": 1876,
+"text": "For the first two hours",
+"tb": [
+96,
+1384,
+986,
+1450
+],
+"box": [
+74,
+1338,
+1007,
+1483
+],
+"lines": [
+"For the first two hours"
+]
+},
+{
+"k": 42,
+"f0": 1876,
+"f1": 1909,
+"text": "they feel great",
+"tb": [
+244,
+1383,
+837,
+1460
+],
+"box": [
+216,
+1338,
+865,
+1483
+],
+"lines": [
+"they feel great"
+]
+},
+{
+"k": 43,
+"f0": 1909,
+"f1": 1950,
+"text": "But that thick foam",
+"tb": [
+151,
+1381,
+930,
+1451
+],
+"box": [
+128,
+1344,
+953,
+1469
+],
+"lines": [
+"But that thick foam"
+]
+},
+{
+"k": 44,
+"f0": 1950,
+"f1": 1996,
+"text": "is built to absorb impact",
+"tb": [
+250,
+1333,
+833,
+1505
+],
+"box": [
+12,
+1296,
+1046,
+1523
+],
+"lines": [
+"is built to",
+"absorb impact"
+]
+},
+{
+"k": 45,
+"f0": 1996,
+"f1": 2044,
+"text": "going straight forward",
+"tb": [
+88,
+1371,
+993,
+1463
+],
+"box": [
+6,
+1336,
+1069,
+1481
+],
+"lines": [
+"going straight forward"
+]
+},
+{
+"k": 46,
+"f0": 2044,
+"f1": 2116,
+"text": "On cobblestones and crowded walkways",
+"tb": [
+118,
+1331,
+960,
+1500
+],
+"box": [
+92,
+1296,
+987,
+1508
+],
+"lines": [
+"On cobblestones and",
+"crowded walkways"
+]
+},
+{
+"k": 47,
+"f0": 2116,
+"f1": 2150,
+"text": "your foot rolls side",
+"tb": [
+162,
+1367,
+913,
+1458
+],
+"box": [
+60,
+1284,
+1011,
+1523
+],
+"lines": [
+"your foot rolls side"
+]
+},
+{
+"k": 48,
+"f0": 2150,
+"f1": 2173,
+"text": "to side",
+"tb": [
+401,
+1382,
+673,
+1450
+],
+"box": [
+66,
+1313,
+1013,
+1483
+],
+"lines": [
+"to side"
+]
+},
+{
+"k": 49,
+"f0": 2173,
+"f1": 2216,
+"text": "and tall foam gives you",
+"tb": [
+72,
+1370,
+1007,
+1462
+],
+"box": [
+51,
+1271,
+1024,
+1524
+],
+"lines": [
+"and tall foam gives you"
+]
+},
+{
+"k": 50,
+"f0": 2216,
+"f1": 2280,
+"text": "zero lateral stability",
+"tb": [
+141,
+1370,
+932,
+1461
+],
+"box": [
+108,
+1268,
+953,
+1525
+],
+"lines": [
+"zero lateral stability"
+]
+},
+{
+"k": 51,
+"f0": 2280,
+"f1": 2325,
+"text": "Plus, they're heavy",
+"tb": [
+163,
+1370,
+919,
+1460
+],
+"box": [
+143,
+1344,
+938,
+1461
+],
+"lines": [
+"Plus, they're heavy"
+]
+},
+{
+"k": 52,
+"f0": 2325,
+"f1": 2356,
+"text": "By hour seven",
+"tb": [
+254,
+1375,
+831,
+1463
+],
+"box": [
+28,
+1288,
+1021,
+1519
+],
+"lines": [
+"By hour seven"
+]
+},
+{
+"k": 53,
+"f0": 2356,
+"f1": 2389,
+"text": "carrying that extra weight",
+"tb": [
+277,
+1330,
+805,
+1500
+],
+"box": [
+28,
+1288,
+1022,
+1519
+],
+"lines": [
+"carrying that",
+"extra weight"
+]
+},
+{
+"k": 54,
+"f0": 2389,
+"f1": 2438,
+"text": "over 20,000 steps",
+"tb": [
+192,
+1390,
+891,
+1459
+],
+"box": [
+192,
+1390,
+891,
+1459
+],
+"lines": [
+"20,000",
+" steps",
+"over"
+]
+},
+{
+"k": 55,
+"f0": 2438,
+"f1": 2477,
+"text": "left our testers' knees",
+"tb": [
+103,
+1375,
+974,
+1444
+],
+"box": [
+85,
+1344,
+996,
+1461
+],
+"lines": [
+"left our testers' knees"
+]
+},
+{
+"k": 56,
+"f0": 2477,
+"f1": 2536,
+"text": "hurting more than their feet",
+"tb": [
+248,
+1324,
+832,
+1490
+],
+"box": [
+228,
+1298,
+853,
+1507
+],
+"lines": [
+"hurting more",
+"than their feet"
+]
+},
+{
+"k": 57,
+"f0": 2536,
+"f1": 2634,
+"text": "Next, Brooks Ghost, $140",
+"tb": [
+284,
+1338,
+794,
+1502
+],
+"box": [
+188,
+1305,
+897,
+1514
+],
+"lines": [
+"Next, Brooks",
+"Ghost, $140"
+]
+},
+{
+"k": 58,
+"f0": 2634,
+"f1": 2685,
+"text": "Cushioned and well-made",
+"tb": [
+243,
+1339,
+836,
+1497
+],
+"box": [
+74,
+1290,
+983,
+1533
+],
+"lines": [
+"Cushioned",
+"and well-made"
+]
+},
+{
+"k": 59,
+"f0": 2685,
+"f1": 2736,
+"text": "but here's the mistake",
+"tb": [
+94,
+1380,
+985,
+1449
+],
+"box": [
+60,
+1342,
+1025,
+1475
+],
+"lines": [
+"but here's the mistake"
+]
+},
+{
+"k": 60,
+"f0": 2736,
+"f1": 2763,
+"text": "Just because a shoe feels",
+"tb": [
+277,
+1343,
+804,
+1503
+],
+"box": [
+106,
+1273,
+1049,
+1533
+],
+"lines": [
+"Just because",
+"a shoe feels"
+]
+},
+{
+"k": 61,
+"f0": 2763,
+"f1": 2781,
+"text": "good walking",
+"tb": [
+260,
+1380,
+816,
+1472
+],
+"box": [
+260,
+1380,
+816,
+1472
+],
+"lines": [
+"good walking"
+]
+},
+{
+"k": 62,
+"f0": 2781,
+"f1": 2816,
+"text": "doesn't mean it holds up",
+"tb": [
+272,
+1340,
+810,
+1509
+],
+"box": [
+66,
+1298,
+997,
+1521
+],
+"lines": [
+"doesn't mean",
+"it holds up"
+]
+},
+{
+"k": 63,
+"f0": 2816,
+"f1": 2855,
+"text": "standing in line",
+"tb": [
+226,
+1376,
+853,
+1461
+],
+"box": [
+54,
+1294,
+1007,
+1525
+],
+"lines": [
+"standing in line"
+]
+},
+{
+"k": 64,
+"f0": 2855,
+"f1": 2896,
+"text": "Holiday Disney means standing",
+"tb": [
+212,
+1321,
+863,
+1504
+],
+"box": [
+195,
+1294,
+929,
+1539
+],
+"lines": [
+"Holiday Disney",
+"means standing"
+]
+},
+{
+"k": 65,
+"f0": 2896,
+"f1": 2926,
+"text": "on hard concrete",
+"tb": [
+197,
+1373,
+886,
+1446
+],
+"box": [
+175,
+1333,
+941,
+1528
+],
+"lines": [
+"on hard concrete"
+]
+},
+{
+"k": 66,
+"f0": 2926,
+"f1": 2982,
+"text": "for 90 minutes straight",
+"tb": [
+75,
+1368,
+1000,
+1453
+],
+"box": [
+58,
+1340,
+1023,
+1461
+],
+"lines": [
+"for 90 minutes straight"
+]
+},
+{
+"k": 67,
+"f0": 2982,
+"f1": 3024,
+"text": "In a standstill queue",
+"tb": [
+130,
+1372,
+947,
+1451
+],
+"box": [
+112,
+1341,
+969,
+1476
+],
+"lines": [
+"In a standstill queue"
+]
+},
+{
+"k": 68,
+"f0": 3024,
+"f1": 3078,
+"text": "that soft foam compresses under",
+"tb": [
+172,
+1331,
+908,
+1497
+],
+"box": [
+148,
+1290,
+933,
+1518
+],
+"lines": [
+"that soft foam",
+"compresses under"
+]
+},
+{
+"k": 69,
+"f0": 3078,
+"f1": 3098,
+"text": "your weight",
+"tb": [
+290,
+1371,
+787,
+1458
+],
+"box": [
+276,
+1344,
+805,
+1461
+],
+"lines": [
+"your weight"
+]
+},
+{
+"k": 70,
+"f0": 3098,
+"f1": 3149,
+"text": "and your arches start burning",
+"tb": [
+217,
+1341,
+863,
+1513
+],
+"box": [
+61,
+1288,
+977,
+1539
+],
+"lines": [
+"and your arches",
+"start burning"
+]
+},
+{
+"k": 71,
+"f0": 3149,
+"f1": 3189,
+"text": "Then Skechers",
+"tb": [
+250,
+1385,
+833,
+1448
+],
+"box": [
+226,
+1332,
+855,
+1485
+],
+"lines": [
+"Then Skechers"
+]
+},
+{
+"k": 72,
+"f0": 3189,
+"f1": 3225,
+"text": "around $90",
+"tb": [
+308,
+1378,
+770,
+1451
+],
+"box": [
+290,
+1330,
+791,
+1485
+],
+"lines": [
+"around $90"
+]
+},
+{
+"k": 73,
+"f0": 3225,
+"f1": 3275,
+"text": "Affordable, lightweight",
+"tb": [
+74,
+1387,
+1007,
+1460
+],
+"box": [
+55,
+1344,
+1026,
+1481
+],
+"lines": [
+"Affordable, lightweight"
+]
+},
+{
+"k": 74,
+"f0": 3275,
+"f1": 3311,
+"text": "and the memory foam feels",
+"tb": [
+201,
+1326,
+874,
+1492
+],
+"box": [
+184,
+1298,
+898,
+1507
+],
+"lines": [
+"and the memory",
+"foam feels"
+]
+},
+{
+"k": 75,
+"f0": 3311,
+"f1": 3353,
+"text": "amazing at first",
+"tb": [
+222,
+1375,
+858,
+1451
+],
+"box": [
+203,
+1344,
+878,
+1461
+],
+"lines": [
+"amazing at first"
+]
+},
+{
+"k": 76,
+"f0": 3353,
+"f1": 3405,
+"text": "But memory foam packs flat",
+"tb": [
+226,
+1333,
+853,
+1499
+],
+"box": [
+226,
+1333,
+853,
+1499
+],
+"lines": [
+"But memory",
+"foam packs flat"
+]
+},
+{
+"k": 77,
+"f0": 3405,
+"f1": 3469,
+"text": "under your body weight within hours",
+"tb": [
+140,
+567,
+947,
+737
+],
+"box": [
+46,
+525,
+1015,
+761
+],
+"lines": [
+"under your body",
+"weight within hours"
+]
+},
+{
+"k": 78,
+"f0": 3469,
+"f1": 3507,
+"text": "By early afternoon",
+"tb": [
+170,
+617,
+913,
+698
+],
+"box": [
+136,
+526,
+933,
+766
+],
+"lines": [
+"By early afternoon"
+]
+},
+{
+"k": 79,
+"f0": 3507,
+"f1": 3546,
+"text": "you're standing on hard",
+"tb": [
+216,
+1323,
+856,
+1492
+],
+"box": [
+206,
+1292,
+874,
+1507
+],
+"lines": [
+"you're standing",
+"on hard"
+]
+},
+{
+"k": 80,
+"f0": 3546,
+"f1": 3566,
+"text": "flat rubber",
+"tb": [
+321,
+1373,
+756,
+1446
+],
+"box": [
+304,
+1344,
+777,
+1461
+],
+"lines": [
+"flat rubber"
+]
+},
+{
+"k": 81,
+"f0": 3566,
+"f1": 3637,
+"text": "with zero arch support",
+"tb": [
+83,
+1383,
+999,
+1466
+],
+"box": [
+65,
+1345,
+1016,
+1481
+],
+"lines": [
+"with zero arch support"
+]
+},
+{
+"k": 82,
+"f0": 3637,
+"f1": 3664,
+"text": "That's the worst thing you",
+"tb": [
+218,
+1341,
+858,
+1508
+],
+"box": [
+40,
+1306,
+1041,
+1515
+],
+"lines": [
+"That's the",
+"worst thing you"
+]
+},
+{
+"k": 83,
+"f0": 3664,
+"f1": 3720,
+"text": "can do to your plantar fascia",
+"tb": [
+249,
+1339,
+828,
+1508
+],
+"box": [
+40,
+1308,
+1041,
+1517
+],
+"lines": [
+"can do to your",
+"plantar fascia"
+]
+},
+{
+"k": 84,
+"f0": 3720,
+"f1": 3763,
+"text": "Then we tested Comfortwear",
+"tb": [
+233,
+1330,
+846,
+1490
+],
+"box": [
+209,
+1298,
+872,
+1507
+],
+"lines": [
+"Then we tested",
+"Comfortwear"
+]
+},
+{
+"k": 85,
+"f0": 3763,
+"f1": 3813,
+"text": "under $60",
+"tb": [
+334,
+1373,
+747,
+1446
+],
+"box": [
+312,
+1344,
+769,
+1461
+],
+"lines": [
+"under $60"
+]
+},
+{
+"k": 86,
+"f0": 3813,
+"f1": 3864,
+"text": "And the test stopped being",
+"tb": [
+242,
+1331,
+831,
+1504
+],
+"box": [
+227,
+1298,
+854,
+1507
+],
+"lines": [
+"And the test",
+"stopped being"
+]
+},
+{
+"k": 87,
+"f0": 3864,
+"f1": 3897,
+"text": "a competition",
+"tb": [
+257,
+1375,
+821,
+1452
+],
+"box": [
+238,
+1344,
+843,
+1461
+],
+"lines": [
+"a competition"
+]
+},
+{
+"k": 88,
+"f0": 3897,
+"f1": 3960,
+"text": "Comfortwear isn't made for athletes",
+"tb": [
+185,
+439,
+899,
+600
+],
+"box": [
+185,
+439,
+899,
+600
+],
+"lines": [
+"Comfortwear isn't",
+"made for athletes"
+]
+},
+{
+"k": 89,
+"f0": 3960,
+"f1": 3989,
+"text": "It's built for nurses",
+"tb": [
+169,
+1379,
+915,
+1449
+],
+"box": [
+122,
+1344,
+963,
+1471
+],
+"lines": [
+"It's built for nurses"
+]
+},
+{
+"k": 90,
+"f0": 3989,
+"f1": 4031,
+"text": "and travelers whose feet",
+"tb": [
+280,
+1338,
+799,
+1495
+],
+"box": [
+18,
+1298,
+1039,
+1521
+],
+"lines": [
+"and travelers",
+"whose feet"
+]
+},
+{
+"k": 91,
+"f0": 4031,
+"f1": 4095,
+"text": "have to survive real life",
+"tb": [
+80,
+491,
+997,
+557
+],
+"box": [
+60,
+450,
+1021,
+585
+],
+"lines": [
+"have to survive real life"
+]
+},
+{
+"k": 92,
+"f0": 4095,
+"f1": 4168,
+"text": "The sole protects against hard concrete",
+"tb": [
+100,
+1330,
+981,
+1502
+],
+"box": [
+37,
+1288,
+1039,
+1524
+],
+"lines": [
+"The sole protects",
+"against hard concrete"
+]
+},
+{
+"k": 93,
+"f0": 4168,
+"f1": 4216,
+"text": "without feeling stiff",
+"tb": [
+142,
+1375,
+936,
+1459
+],
+"box": [
+142,
+1375,
+936,
+1459
+],
+"lines": [
+"without feeling",
+" stiff"
+]
+},
+{
+"k": 94,
+"f0": 4216,
+"f1": 4254,
+"text": "The toe box is wide",
+"tb": [
+154,
+571,
+926,
+643
+],
+"box": [
+118,
+536,
+963,
+667
+],
+"lines": [
+"The toe box is wide"
+]
+},
+{
+"k": 95,
+"f0": 4254,
+"f1": 4312,
+"text": "so your toes spread naturally",
+"tb": [
+209,
+1343,
+865,
+1509
+],
+"box": [
+54,
+1290,
+1006,
+1529
+],
+"lines": [
+"so your toes",
+"spread naturally"
+]
+},
+{
+"k": 96,
+"f0": 4312,
+"f1": 4353,
+"text": "as your feet swell",
+"tb": [
+188,
+1373,
+890,
+1454
+],
+"box": [
+106,
+1288,
+975,
+1518
+],
+"lines": [
+"as your feet swell"
+]
+},
+{
+"k": 97,
+"f0": 4353,
+"f1": 4400,
+"text": "And the structural arch support",
+"tb": [
+178,
+1341,
+904,
+1506
+],
+"box": [
+78,
+1305,
+1005,
+1514
+],
+"lines": [
+"And the structural",
+"arch support"
+]
+},
+{
+"k": 98,
+"f0": 4400,
+"f1": 4468,
+"text": "doesn't collapse at 2:00 PM",
+"tb": [
+217,
+1333,
+862,
+1495
+],
+"box": [
+109,
+1305,
+969,
+1514
+],
+"lines": [
+"doesn't collapse",
+"at 2:00 PM"
+]
+},
+{
+"k": 99,
+"f0": 4468,
+"f1": 4503,
+"text": "It's still holding you up",
+"tb": [
+83,
+1373,
+993,
+1462
+],
+"box": [
+50,
+1339,
+1025,
+1475
+],
+"lines": [
+"It's still holding you up"
+]
+},
+{
+"k": 100,
+"f0": 4503,
+"f1": 4547,
+"text": "at hour ten",
+"tb": [
+319,
+1302,
+763,
+1368
+],
+"box": [
+72,
+1212,
+981,
+1441
+],
+"lines": [
+"at hour ten"
+]
+},
+{
+"k": 101,
+"f0": 4547,
+"f1": 4587,
+"text": "After 22,000 steps",
+"tb": [
+176,
+1382,
+903,
+1462
+],
+"box": [
+158,
+1336,
+923,
+1487
+],
+"lines": [
+"After 22,000 steps"
+]
+},
+{
+"k": 102,
+"f0": 4587,
+"f1": 4626,
+"text": "through holiday crowds",
+"tb": [
+234,
+1329,
+847,
+1500
+],
+"box": [
+215,
+1298,
+925,
+1535
+],
+"lines": [
+"through",
+"holiday crowds"
+]
+},
+{
+"k": 103,
+"f0": 4626,
+"f1": 4661,
+"text": "our testers all said",
+"tb": [
+175,
+441,
+902,
+508
+],
+"box": [
+48,
+350,
+1011,
+585
+],
+"lines": [
+"our testers all said"
+]
+},
+{
+"k": 104,
+"f0": 4661,
+"f1": 4693,
+"text": "the same thing",
+"tb": [
+229,
+429,
+845,
+523
+],
+"box": [
+48,
+350,
+1011,
+585
+],
+"lines": [
+"the same thing"
+]
+},
+{
+"k": 105,
+"f0": 4693,
+"f1": 4739,
+"text": "their feet didn't hurt",
+"tb": [
+132,
+1380,
+948,
+1446
+],
+"box": [
+90,
+1344,
+995,
+1471
+],
+"lines": [
+"their feet didn't hurt"
+]
+},
+{
+"k": 106,
+"f0": 4739,
+"f1": 4774,
+"text": "Not hurt less",
+"tb": [
+284,
+1383,
+797,
+1449
+],
+"box": [
+90,
+1344,
+994,
+1471
+],
+"lines": [
+"Not hurt less"
+]
+},
+{
+"k": 107,
+"f0": 4774,
+"f1": 4811,
+"text": "didn't hurt at all",
+"tb": [
+221,
+1379,
+861,
+1445
+],
+"box": [
+221,
+1379,
+861,
+1445
+],
+"lines": [
+"didn't hurt at all"
+]
+},
+{
+"k": 108,
+"f0": 4811,
+"f1": 4843,
+"text": "That means you're not cutting",
+"tb": [
+171,
+1331,
+900,
+1505
+],
+"box": [
+159,
+1298,
+922,
+1507
+],
+"lines": [
+"That means",
+"you're not cutting"
+]
+},
+{
+"k": 109,
+"f0": 4843,
+"f1": 4864,
+"text": "the day short",
+"tb": [
+270,
+1375,
+810,
+1451
+],
+"box": [
+250,
+1344,
+831,
+1461
+],
+"lines": [
+"the day short"
+]
+},
+{
+"k": 110,
+"f0": 4864,
+"f1": 4905,
+"text": "or sitting on a bench",
+"tb": [
+123,
+360,
+953,
+436
+],
+"box": [
+54,
+270,
+1007,
+528
+],
+"lines": [
+"or sitting on a bench"
+]
+},
+{
+"k": 111,
+"f0": 4905,
+"f1": 4951,
+"text": "while everyone else rides",
+"tb": [
+229,
+1325,
+849,
+1493
+],
+"box": [
+213,
+1298,
+868,
+1507
+],
+"lines": [
+"while everyone",
+"else rides"
+]
+},
+{
+"k": 112,
+"f0": 4951,
+"f1": 4973,
+"text": "You're right there",
+"tb": [
+189,
+1372,
+897,
+1454
+],
+"box": [
+166,
+1344,
+914,
+1461
+],
+"lines": [
+"You're right there"
+]
+},
+{
+"k": 113,
+"f0": 4973,
+"f1": 5001,
+"text": "with your family",
+"tb": [
+210,
+1369,
+870,
+1457
+],
+"box": [
+192,
+1344,
+888,
+1461
+],
+"lines": [
+"with your family"
+]
+},
+{
+"k": 114,
+"f0": 5001,
+"f1": 5028,
+"text": "all the way through",
+"tb": [
+145,
+1369,
+933,
+1454
+],
+"box": [
+127,
+1344,
+954,
+1461
+],
+"lines": [
+"all the way through"
+]
+},
+{
+"k": 115,
+"f0": 5028,
+"f1": 5058,
+"text": "the fireworks",
+"tb": [
+271,
+1371,
+807,
+1443
+],
+"box": [
+252,
+1344,
+829,
+1461
+],
+"lines": [
+"the fireworks"
+]
+},
+{
+"k": 116,
+"f0": 5058,
+"f1": 5079,
+"text": "Right now",
+"tb": [
+331,
+1370,
+754,
+1465
+],
+"box": [
+310,
+1344,
+771,
+1465
+],
+"lines": [
+"Right now"
+]
+},
+{
+"k": 117,
+"f0": 5079,
+"f1": 5115,
+"text": "for their Christmas Sale",
+"tb": [
+248,
+1329,
+838,
+1489
+],
+"box": [
+221,
+1231,
+862,
+1507
+],
+"lines": [
+"for their",
+"Christmas Sale"
+]
+},
+{
+"k": 118,
+"f0": 5115,
+"f1": 5172,
+"text": "Comfortwear is up to 60%",
+"tb": [
+283,
+1344,
+803,
+1513
+],
+"box": [
+194,
+1309,
+887,
+1518
+],
+"lines": [
+"Comfortwear",
+"is up to 60%"
+]
+},
+{
+"k": 119,
+"f0": 5172,
+"f1": 5219,
+"text": "off with free shipping",
+"tb": [
+534,
+527,
+1079,
+927
+],
+"box": [
+95,
+527,
+1079,
+927
+],
+"lines": [
+"FREE SHIPPING",
+"OFF"
+]
+},
+{
+"k": 120,
+"f0": 5219,
+"f1": 5283,
+"text": "under $60 a pair",
+"tb": [
+209,
+1370,
+872,
+1455
+],
+"box": [
+190,
+1344,
+891,
+1461
+],
+"lines": [
+"under $60 a pair"
+]
+},
+{
+"k": 121,
+"f0": 5283,
+"f1": 5361,
+"text": "They're HSA and FSA eligible",
+"tb": [
+215,
+1215,
+862,
+1383
+],
+"box": [
+194,
+1186,
+887,
+1395
+],
+"lines": [
+"They're HSA",
+"and FSA eligible"
+]
+},
+{
+"k": 122,
+"f0": 5361,
+"f1": 5451,
+"text": "with a full 30-day wear-test guarantee",
+"tb": [
+137,
+1003,
+945,
+1177
+],
+"box": [
+137,
+1003,
+945,
+1177
+],
+"lines": [
+"with a full 30-day",
+" guarantee",
+"Wear-test"
+]
+},
+{
+"k": 123,
+"f0": 5451,
+"f1": 5475,
+"text": "Wear them on your longest",
+"tb": [
+256,
+1338,
+826,
+1508
+],
+"box": [
+32,
+1306,
+1041,
+1515
+],
+"lines": [
+"Wear them on",
+"your longest"
+]
+},
+{
+"k": 124,
+"f0": 5475,
+"f1": 5523,
+"text": "days before your trip",
+"tb": [
+124,
+1386,
+956,
+1467
+],
+"box": [
+32,
+1290,
+1043,
+1535
+],
+"lines": [
+"days before your trip"
+]
+},
+{
+"k": 125,
+"f0": 5523,
+"f1": 5552,
+"text": "If your feet don't feel",
+"tb": [
+121,
+1382,
+963,
+1463
+],
+"box": [
+5,
+1340,
+1075,
+1486
+],
+"lines": [
+"If your feet don't feel"
+]
+},
+{
+"k": 126,
+"f0": 5552,
+"f1": 5583,
+"text": "completely different",
+"tb": [
+131,
+1383,
+951,
+1464
+],
+"box": [
+6,
+1344,
+1075,
+1481
+],
+"lines": [
+"completely different"
+]
+},
+{
+"k": 127,
+"f0": 5583,
+"f1": 5615,
+"text": "send them back",
+"tb": [
+214,
+1385,
+862,
+1455
+],
+"box": [
+118,
+1338,
+957,
+1487
+],
+"lines": [
+"send them back"
+]
+},
+{
+"k": 128,
+"f0": 5615,
+"f1": 5654,
+"text": "Tap below to order before",
+"tb": [
+280,
+481,
+799,
+643
+],
+"box": [
+148,
+434,
+1080,
+678
+],
+"lines": [
+"Tap below to",
+"order before"
+]
+},
+{
+"k": 129,
+"f0": 5654,
+"f1": 5697,
+"text": "the sale ends",
+"tb": [
+274,
+528,
+806,
+594
+],
+"box": [
+148,
+430,
+998,
+679
+],
+"lines": [
+"the sale ends"
+]
+}
+]
