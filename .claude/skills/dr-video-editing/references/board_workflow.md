@@ -6,7 +6,7 @@ Per brand: the board, briefs collection, strategist, review page and Drive folde
   - Columns (Stage): Backlog, Waiting for UGC, To Do, In Progress, In Review, Ready to Launch, Done, Under Revision.
   - Properties: Task (title, e.g. `COM369_I owe every patient an apology_Ortho_…`), V-Editor (select; mine = "Claude"), Strategist, Assignee, Frame Link (url), Revision Round (number), Brief (relation to Scripts 2026), Due Date, Media Buyer Approved.
 - **Briefs:** "Creative Strategy Tracker" `collection://34b23caf-f444-8135-a7cf-000bf1574806` (the task's Brief relation, or search the ad code).
-- **Review platform:** https://claude.ai/artifact/SDqfxCRYqNgyitms2iK6ss (references/review_platform.md).
+- **Review:** Frame.io since 2026-12-23 (references/frameio.md): every cut is uploaded there and notes are read there. Old review platform, kept for its existing rows and notes only: https://claude.ai/artifact/SDqfxCRYqNgyitms2iK6ss (references/review_platform.md).
 - **Final delivery Drive folder:** "ComfortWear - Full Video" https://drive.google.com/drive/folders/1xLpFrc2HlXBFSF7LQpJmrpio-jtw8eCL, one subfolder per concept named `<CODE> - <concept>` (e.g. "COM458 - Hokas and On Cloud are the worst shoes for NYC").
 
 ## Find my tasks (SQL via notion-query-data-sources)
@@ -20,8 +20,8 @@ WHERE "V-Editor" = 'Claude' AND "Stage" IN ('To Do', 'Under Revision', 'Ready to
 ## Stage handling
 | Stage | What I do |
 |---|---|
-| **To Do** (V-Editor = Claude) | Move to **In Progress**. Run the full pipeline (SKILL.md). When the 3 hooks are mastered: upload review copies, set Frame Link = review platform link with `#<CODE>-H1-v1`, move to **In Review**, comment on the task with the review link, hook list, decisions and open questions (claims, licences). |
-| **In Review** | Read the review platform notes for its ads (and the task's Notion comments). New open notes from the user → treat as a revision (below). No notes → nothing to do. |
+| **To Do** (V-Editor = Claude) | Move to **In Progress**. Run the full pipeline (SKILL.md). When the 3 hooks are mastered: deliver the masters and SRTs to the card's "(in review)" Drive folder and report the folder id and file names to the dispatcher, which uploads them to Frame.io and sets Frame Link (`frameio.md`; user, 2026-12-23; the old review platform gets no new cuts); move to **In Review**, comment on the task with hook list, decisions and open questions (claims, licences). |
+| **In Review** | Read the notes for its ads: Frame.io comments (the dispatcher reads them and passes them on, `frameio.md`), the task's Notion comments, and any note still open on the old review platform. New open notes from the user → treat as a revision (below). No notes → nothing to do. |
 | **Under Revision** (or open notes) | Move to **In Progress**, Revision Round +1. Fix every open note, reply on each note in the platform ("Fixed in v2: …"), set the note status to "fixed", upload v(n+1) and mark v(n) "superseded", update Frame Link, move back to **In Review**, comment a summary. Apply "When the user corrects you" (SKILL.md, Shared brain) to each note in the same answer: fix, the instruction that caused it, the rule written into the skill. |
 | **Ready to Launch** | Upload the full masters (H1–H3 `_final.mp4`) + SRTs with `scripts/drive_deliver.py "<CODE> - <concept>" …`, verify the sizes match, comment the Drive folder link on the task ("Full versions are uploaded: …"). Mark the ads "approved" on the review platform. Don't move the card further (Done is the media buyer's). Free local disk afterwards (masters are in Drive). |
 | Backlog / Waiting for UGC / Done | Ignore. |
