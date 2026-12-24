@@ -1,0 +1,3 @@
+research/ComfortWear_brief_rules.md ['upload_99458ef0c63449b4b2d757b6a0bf1a8a']
+scripts/stefanbrain/COM588_amish_rewrite_2026-12-24/COM588_brief_dec21.md ['upload_2a79c719d970413db906e3f1e1bbe925']
+scripts/stefanbrain/notion_briefs_2026-12-21/refs/COM588_ref.txt ['upload_25130ba837d945d58318434417d72f31']

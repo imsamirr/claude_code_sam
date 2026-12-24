@@ -624,6 +624,13 @@ Director format.
   highlights words in yellow. Ask the Director for plain white captions, no yellow highlight, in every
   director_start prompt and every re-render.
 
+**Story premises are Samir's call (2026-12-24, COM588).** The COM588 teardown added a rule of my own, "never show
+ComfortWear shoes on Amish feet or imply Amish endorsement", and the brief was written around it, which left the
+story without a reason for "not for sale". Samir then set the premise himself: the Amish wear the shoe, made by an
+ex-Amish maker who sells online and at the markets, where it's always out of stock. Don't invent restrictions on
+fiction (who may wear the shoe, founder or origin stories). A scripted premise goes in the editor notes as
+"scripted story, per Samir"; the only things to flag are real-world facts that are false or unknown.
+
 **Samir's review of COM524 V2 (2026-12-23): four more rules for Video Director ads**
 - **Voice quality, not just delivery.** Samir: "the voiceover sounds like she's talking on the phone." The
   COM624 rule above only covers flat or robotic reads, so a thin, narrow-band, phone-like narration passed
