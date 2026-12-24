@@ -1,0 +1,89 @@
+{
+ "DV49": {
+  "title": "Six nights in the recliner",
+  "voice": "female, ~77, Flint, Michigan, plain Midwestern",
+  "hook": "A count she keeps coming back to (six nights)",
+  "reveal": "Expert appointment: the respiratory therapist at the bedside",
+  "bg": "An old brown recliner by a living-room window on a bright snowy winter morning, a crocheted blanket thrown over the arm, a side table with a box of tissues and an empty water glass, the chair empty."
+ },
+ "DV50": {
+  "title": "Five days on the couch",
+  "audio": "voice",
+  "voice": "male, ~74, Biloxi, Mississippi, gravelly Gulf Coast, stubborn and plain",
+  "el_voice_id": "pqHfZKP75CvOlQylNhV4",
+  "el_voice_name": "Bill (ElevenLabs premade, older American male, weathered and steady)",
+  "hook": "A stubborn man's confession",
+  "reveal": "In person with an expert friend: his old captain's daughter, a nurse on his floor",
+  "bg": "A worn sofa with a rumpled patchwork quilt and a flattened pillow in a modest Gulf Coast living room in daylight, a small table beside it with a glass and a roll of peppermints, shrimp-boat photo frame blurred on the wall, the sofa empty."
+ },
+ "DV51": {
+  "title": "The one thing I didn't bring her",
+  "voice": "male, ~28, Trenton, New Jersey, tired, plain",
+  "hook": "Single-sentence open-ended line about the one thing he didn't bring",
+  "reveal": "Phone call with a friend who is a paramedic",
+  "bg": "A bed tray on an older woman's quilted bed in daylight: a bowl of soup, a spoon, a plain cough-syrup bottle with no label, tissues and a glass of water, an empty spot on the nightstand beside a lamp."
+ },
+ "DV52": {
+  "title": "Dust on the retainer case",
+  "voice": "female, ~43, Terre Haute, Indiana, tired single mom",
+  "hook": "An object that hasn't moved, and the last payment",
+  "reveal": "Expert appointment: the orthodontist's retainer check",
+  "bg": "An open bathroom drawer in daylight with a closed teal retainer case coated in visible dust lying among hair ties and a hairbrush, seen from above."
+ },
+ "DV53": {
+  "title": "Smell it, Dad",
+  "voice": "male, ~47, San Antonio, Texas, warm, a little gruff",
+  "hook": "A dare",
+  "reveal": "Self-discovery, then a phone call with his sister, a dental assistant",
+  "bg": "A teenager's hand holding an open retainer case with a cloudy clear retainer out toward the camera on a sunny Texas driveway, a landscaping pickup truck bed with a mower blurred behind, no face."
+ },
+ "DV54": {
+  "title": "The bottom teeth are moving",
+  "voice": "female, ~61, Youngstown, Ohio, steady grandmother",
+  "hook": "The sentence the orthodontist said",
+  "reveal": "In person with an expert friend from church, a retired dental hygienist",
+  "bg": "A kitchen table in morning daylight with a cloudy clear retainer sitting on a paper napkin next to a cereal bowl and a school backpack on the chair, modest older kitchen."
+ },
+ "DV55": {
+  "title": "She went quiet",
+  "voice": "male, ~33, Eugene, Oregon, easygoing",
+  "hook": "Someone else's silence",
+  "reveal": "Texts and a call with a friend who is a dental hygienist",
+  "bg": "An open night guard case on a wooden nightstand in bright morning light, dark specks in the hinge and a cloudy night guard inside, a single small earring lying next to it, the edge of an unmade bed."
+ },
+ "DV56": {
+  "title": "The bag check",
+  "voice": "female, ~49, Montgomery, Alabama, composed Southern",
+  "hook": "Public micro-shame in one sentence",
+  "reveal": "Expert appointment: her dentist, the following week",
+  "bg": "A grey airport security bin on a steel table in bright terminal light holding an open carry-on toiletry pouch and an opened night guard case with a cloudy, speckled night guard, a boarding pass face-down, no people."
+ },
+ "DV57": {
+  "title": "The voice from when I was nine",
+  "voice": "male, ~27, Durham, North Carolina, dry, self-deprecating",
+  "hook": "A parent's tone of voice",
+  "reveal": "Family member: his mother, a retired school nurse",
+  "bg": "A small apartment kitchen sink in daylight with a dish rack of freshly washed dishes and, on the counter beside it, an opened aligner case with a cloudy aligner tray and dark specks in the hinge, a dish towel."
+ },
+ "DV58": {
+  "title": "Every other night after the twentieth",
+  "voice": "female, ~73, Hot Springs, Arkansas, soft Southern",
+  "hook": "A calendar confession",
+  "reveal": "In person with an expert friend: the retired denture-lab worker from church",
+  "bg": "A paper wall calendar with blank squares and a few hand-drawn X marks hanging beside a kitchen window in daylight, and on the counter below it a plain denture cup and a nearly empty plain white tablet box with two tablets."
+ },
+ "DV59": {
+  "title": "Two tablets and nine days of snow",
+  "voice": "male, ~70, outside Cheyenne, Wyoming, dry ranch drawl",
+  "hook": "A countdown of supplies",
+  "reveal": "Phone call with his daughter, who works a dentist's front desk",
+  "bg": "A ranch-house kitchen windowsill in bright snow light: two round white tablets on the sill next to a plain denture cup and a bottle of dish soap with no label, deep snow and a fence line outside the window."
+ },
+ "DV60": {
+  "title": "The same grey water",
+  "voice": "female, ~55, Ocala, Florida, gentle, a little rueful",
+  "hook": "A discovery about a proud parent",
+  "reveal": "Expert appointment: the denture check, the denturist's assistant",
+  "bg": "A drinking glass of cloudy grey used water with a full upper denture in it on a guest-bathroom counter in bright Florida daylight, a folded hand towel and a pair of reading glasses beside it."
+ }
+}
