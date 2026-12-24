@@ -151,3 +151,26 @@ Changes since 11-11: COM374 plus-size dropped below the bar (1.18); COM204 shoe 
 - **COM55 (senior, doctor expert) grew from $7.0k to $11.8k** at 1.39: the doctor-expert slot (LF29) is earning its place.
 - **Long-form statics:** only LF03 shows spend in the top-50 window ($1.6k · 1.05, 20 purchases, images A/C/D). No LF15–LF24 ad names appear yet, so witness vs self cannot be compared this week, and LF34's long cut uses LF15 (the witness model on the biggest angle) rather than a data-picked body.
 - No new transcriptions were needed (all qualifying videos were cached).
+
+## Refresh 2026-12-24 (`atria_pull.py longform --transcribe`, window 2026-09-25 to 2026-12-23, prospecting baseline ROAS 1.36; 11 of 54 families qualify at ≥ $3k and ≥ 1.29)
+
+| Rank | Family | Spend · ROAS · CPA | Angle |
+|---|---|---|---|
+| 1 | COM225 Kyro390 Spanish (HI16) | $27.7k · 1.50 · $65 | Nurse scoreboard (Spanish) |
+| 2 | COM284_HO1 (KW1; + $3.1k · 1.70 on a second id) | $20.3k · 1.91 · $54 | Plus-size Disney |
+| 3 | Aubrey "Don't waste money" UGC HOOK 03 | $25.6k · 1.44 · $70 | Nurse: wasted money on running shoes |
+| 4 | COM320_HO1 (avatar) | $22.9k · 1.58 · $64 | Disney 7-shoe test |
+| 5 | NH3 GeneralOverweightParkDay Hook2 | $19.2k · 1.50 · $68 | Plus-size park day |
+| 6 | Kyro390v1_H5 (Nurse Page) | $13.7k · 1.72 · $59 | Nurse testimonial |
+| 7 | COM336 | $16.9k · 1.38 · $72 | — |
+| 8 | NurseNotRunners Hook1 | $13.2k · 1.59 · $62 | Nurse: not runners |
+| 9 | COM408_HO1 (HSA/FSA page) | $4.3k · 1.62 · $106 | HSA/FSA |
+| 10 | Task158 listicle static | $4.5k · 1.42 · $67 | General foot pain listicle |
+
+**Read:**
+- **Kyro369v2 (travel test) is still the biggest spender but fell under the bar:** $65.4k · 1.27 · CPA $76 (bar 1.29). It was 1.34 on 12-03 and 1.40 on 11-11. One travel-test iteration stays in the 12-24 batch (LF51) because it is the largest family by spend; if it is under the bar again next week, move that slot to the Disney test (COM320, now $22.9k · 1.58).
+- **COM55 (senior, doctor expert) is exactly at the bar:** $22.5k · 1.29 · CPA $71 (spend nearly doubled since 12-03; ROAS down from 1.39). LF55 iterates it.
+- **Nurse is now the top angle by score:** four qualifying families, $80k together. The batch carries two nurse iterations (LF52, LF56).
+- **Plus-size park:** COM284 + NH3 = $42.6k; COM374 is under the bar ($10.5k · 1.18).
+- **Teacher is out:** TeacherTested Hook2 $2.6k · 0.68; Teacher Hook1 $0.5k · 0.72; COM51 $1.5k · 1.36 (too small). No teacher iteration this week.
+- **Long-form statics with spend:** LF03 (images C/A/D) $1.35k · 1.05; LF35VC Shark Tank scroll video $1.1k · 1.91 (14 purchases). No LF41–LF50 names in the window yet.

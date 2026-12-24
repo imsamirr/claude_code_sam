@@ -418,3 +418,37 @@ Each angle avoids the five used angles: the nurses' 12-hour shift with running s
 
 ### Searched with no usable result
 - "Holding the spot" / bench at a theme park in those words; borrowed shoes on a trip; a podiatrist saying "it's your age"; a skipped cruise excursion blamed on feet; substitute teachers aged 60+; nurses' feet on the parking-garage walk. Each concept has adjacent quotes above, but the exact scene is not sourced from Reddit and should not be presented as a quoted customer moment.
+
+## 2026-12-24
+
+Source: StefanBrain `reddit_search` / `reddit_thread`, posts dated 2026-11-24 to 2026-12-23. Full context and ad references are in `2026-12-24.md`. Verify a quote again before it is used verbatim in copy.
+
+### New moments and phrases
+- **Pain that "takes up your attention" (nurse, first SNF shift).** "I've found good shoes that are more comfortable to have the pain in than others. But I'm sitting here wondering if there's nurses out there who have a pain of 0/10 and the foot pain doesn't take up your attention." ([r/nursing](https://www.reddit.com/r/nursing/comments/1y9hp1s/do_any_nurses_feet_not_hurt/), 80 comments)
+  - **Phrases:** "miserable by hour 8/12"; "IF the shift isn't crazy (aka 12k steps or less)"; "a really nasty shift (over 18k steps)"; "rehomed them to my sisters"; "The cushy-soled shoes have my feet, ankles, and shins in pain at the end of a shift."
+  - **Moment:** she grades shifts in steps and knows the hour the pain starts.
+- **From 8-hour shifts to 12s.** "I came from 8hr shifts… my feet hurt so bad!!" ([r/nursing](https://www.reddit.com/r/nursing/comments/1ygg3jp/australian_vs_usa_nursing/))
+- **CNA.** "every shift ends with my ankles feeling like they are full of legos and broken glass. I have tried compression socks, high tops, and flat feet insoles." ([r/cna](https://www.reddit.com/r/cna/comments/1y4wlpa/a_question_for_hypermobile_flatfoot_cnas/))
+- **Holiday retail with a shoe dress code.** "Ppl used to tell me retail was an easy job… But my body just freezes up once I'm done. Most shifts I hit 15K+ steps… My feet and calves feel cooked everyday… those 5 AM starts are already haunting me. We can't even wear flashy trainers or shoes with big logos." ([r/retailhell](https://www.reddit.com/r/retailhell/comments/1yau1cx/15k_steps_per_day_any_black_friday_tips/))
+  - **Moment:** the store decides what she may wear on her feet. Fits the January returns rush.
+- **Disney at Christmas, fifth trip.** "Always get new shoes, and have tried several different brands of gym shoes. Makes no difference. By end of day one my feet are sore, and continues each day." ([r/WaltDisneyWorld](https://www.reddit.com/r/WaltDisneyWorld/comments/1yhrw3e/any_relief_for_feet_insoles/))
+  - Replies: "the walking at Disney isn't a problem. It's the standing…once I stop moving is when it sucks, especially by day 4." / "The shoe was fine. The footbed was not."
+  - **Moment:** the queue, not the miles. This is the first sourced "day 4" quote; the 12-21 note had none.
+  - Same week, 412 comments: "I just got a pair of on clouds, but now I'm reading reviews how they give you blisters so I might return them." ([r/WaltDisneyWorld](https://www.reddit.com/r/WaltDisneyWorld/comments/1ymr3ie/whats_the_best_disney_walking_shoe_that_you_can/))
+- **Pickleball at 67, the fourth pair.** "I ordered 3 pairs so far. Unfortunately, NONE of them fit my wide forefoot comfortably. I have a 4th pair on the way, but I am not holding my breath." ([r/Pickleball](https://www.reddit.com/r/Pickleball/comments/1yfvk5o/still_looking_for_shoes/))
+  - **Caution:** no wide-fit promise. The usable moment is the pile of returns.
+- **The gift to herself.** "This Christmas, I want to gift myself shoes… May everyone of us be free from this pain soon." ([r/PlantarFasciitis](https://www.reddit.com/r/PlantarFasciitis/comments/1yot671/i_want_to_gift_myself_a_good_shoe_for_pf_this/))
+- **Plus-size shortlist.** "I am a fat woman with wide feet… I'm trying to decide between the Hoka Bondi 9, Hoka Clifton 11, Brooks Ghost 18, and Brooks Ghost Max 4." ([r/PlusSize](https://www.reddit.com/r/PlusSize/comments/1yi0gj5/trying_to_decide_on_the_best_shoes_for_me/)) / "I can fit in a normal size shoe but it's definitely a squeeze." ([r/PlusSize](https://www.reddit.com/r/PlusSize/comments/1ybw86z/shoes_wide_online/))
+- **Salon floors.** "I always find my shoes to be dead after a few months of walking on hard salon floors + walking at night even if it seems like the rubber tread is still ok." ([r/walking](https://www.reddit.com/r/walking/comments/1yrkjnm/did_anyone_go_for_tpu_for_daily_walking_once_eva/))
+  - **Moment:** a hairstylist persona; the shoe looks fine and is finished.
+- **Christmas shopping as a 7-hour walk.** "around a 6hr or 7hr walk with not many breaks only 1 which didnt last more than 5 mins" ([r/walking](https://www.reddit.com/r/walking/comments/1ys372o/is_it_normal_to_walk_for_7_hours/))
+- **Pregnant teacher.** "I'm approaching third trimester in a week and I feel like my feet are already hurting way more than normal." ([r/Teachers](https://www.reddit.com/r/Teachers/comments/1yc7wac/teachers_who_worked_though_pregancy_what_week_did/), 55 comments)
+- **Menopause.** "My legs and feet seem to ache all the time right now." ([r/Menopause](https://www.reddit.com/r/Menopause/comments/1ycs2wi/aches_on_hrt/)). Medical context; no claim.
+
+### What they distrust (this week)
+- **Other people's recommendations.** "don't take anyone's recommendation about which shoes are good. Feet have the most anatomical variation…" (r/nursing thread above). A story where a colleague's favourite failed her is believable; "every nurse loves these" is not.
+- **Cushion.** Two nurses in one thread say soft soles hurt them. Don't lean on "cloud" language.
+- **"No amount of shoe options will make up for something your body isn't conditioned for."** (top reply, r/WaltDisneyWorld). The trip story should not claim the shoe alone fixed the trip.
+
+### Searched with no usable result
+- GLP-1 weight loss and shoe size; new-year walking goals; post-holiday returns from the worker's feet; teachers back after winter break (feet); r/AskOldPeople; r/WDW (the active sub is r/WaltDisneyWorld). r/travel and r/Serverlife gave nothing new (Serverlife's only hit was 11-30, about a first night food-running, cut off before any foot detail).
