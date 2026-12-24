@@ -1,135 +1,114 @@
 {
  "hH1": {
-  "task": "258b69da589c88c12c8ae430573583ff",
+  "task": "f6a89a2c8e8ca91566fce77d843be3ad",
   "key": "K_host",
-  "prompt": "A woman podcast host in a mustard cardigan sits at a podcast table and speaks into the microphone to her guest who is off camera to the left, asking a skeptical, doubtful question, eyebrows raised, small open-hand gestures; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged.",
-  "url": "https://tempfile.aiquickdraw.com/k/258b69da589c88c12c8ae430573583ff_1_1797996576_1387.mp4",
-  "credits": 251.89
- },
- "dP1a": {
-  "task": "ae2c6115b1e4ddcd0993bf675084de5b",
-  "key": "K_doc",
-  "prompt": "A male podiatrist in a white doctor's coat sits at a podcast table and speaks into the microphone to the host who is off camera to the right, answering calmly with a small understanding nod, friendly; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged.",
-  "url": "https://tempfile.aiquickdraw.com/k/ae2c6115b1e4ddcd0993bf675084de5b_1_1797996790_2310.mp4",
-  "credits": 40.4
- },
- "dP1b": {
-  "task": "655fd992040d9f761f1de752856c655f",
-  "key": "K_doc",
-  "prompt": "A male podiatrist in a white doctor's coat sits at a podcast table and speaks into the microphone to the host who is off camera to the right, making one clear point, raising one finger slightly on the last word; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged.",
-  "url": "https://tempfile.aiquickdraw.com/k/655fd992040d9f761f1de752856c655f_1_1797997018_5011.mp4",
-  "credits": 58.58
- },
- "hP2": {
-  "task": "4a182e764cf0539ace54030902319d9f",
-  "key": "K_host",
-  "prompt": "A woman podcast host in a mustard cardigan sits at a podcast table and speaks into the microphone to her guest who is off camera to the left, asking a follow-up question, surprised, small open-hand gestures; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged.",
-  "url": "https://tempfile.aiquickdraw.com/k/4a182e764cf0539ace54030902319d9f_1_1797997354_4800.mp4",
-  "credits": 145.44
- },
- "dP7a": {
-  "task": "59a220423f752a569b492eed8eed60f1",
-  "key": "K_shoe",
-  "prompt": "A male podiatrist in a white doctor's coat sits at a podcast table holding a sneaker and speaks to the host who is off camera to the right, recommending warmly, holding the shoe steady in one hand above the table and glancing down at it once; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged.",
-  "url": "https://tempfile.aiquickdraw.com/k/59a220423f752a569b492eed8eed60f1_1_1797997633_4562.mp4",
-  "credits": 140.59
- },
- "dP3a": {
-  "task": "44d017bde5ae8976ed03196052fe3291",
-  "key": "K_doc",
-  "prompt": "A male podiatrist in a white doctor's coat sits at a podcast table and speaks into the microphone to the host who is off camera to the right, confirming with a firm nod; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged.",
-  "url": "https://tempfile.aiquickdraw.com/k/44d017bde5ae8976ed03196052fe3291_1_1797997557_9967.mp4",
-  "credits": 40.39
- },
- "dP3c": {
-  "task": "761dc0cccdd662bdcc2b6f92871964ae",
-  "key": "K_doc",
-  "prompt": "A male podiatrist in a white doctor's coat sits at a podcast table and speaks into the microphone to the host who is off camera to the right, explaining seriously, a small open-hand gesture; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged.",
-  "url": "https://tempfile.aiquickdraw.com/k/761dc0cccdd662bdcc2b6f92871964ae_1_1797997782_7717.mp4",
-  "credits": 85.64
- },
- "hH3c": {
-  "task": "42c19eb4dcb11a48ca542c691ecc2706",
-  "key": "K_host",
-  "prompt": "A woman podcast host in a mustard cardigan sits at a podcast table and speaks into the microphone to her guest who is off camera to the left, finishing her introduction with a firm, serious look, small hand gesture; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged.",
-  "url": "https://tempfile.aiquickdraw.com/k/42c19eb4dcb11a48ca542c691ecc2706_1_1797997879_3019.mp4",
-  "credits": 66.77
- },
- "hP4": {
-  "task": "31de18d262d3074a864da2f9a1e4bbc8",
-  "key": "K_host",
-  "prompt": "A woman podcast host in a mustard cardigan sits at a podcast table and speaks into the microphone to her guest who is off camera to the left, asking a direct, curious question, small hand gesture; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged.",
-  "url": "https://tempfile.aiquickdraw.com/k/31de18d262d3074a864da2f9a1e4bbc8_1_1797997985_7175.mp4",
-  "credits": 97.76
+  "prompt": "A woman podcast host in a mustard cardigan and studio headphones sits alone at a podcast table and speaks into the microphone to someone off camera to the left, asking a skeptical, doubtful question, eyebrows raised, small open-hand gestures; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged; nobody else ever enters the frame.",
+  "url": "https://tempfile.aiquickdraw.com/k/f6a89a2c8e8ca91566fce77d843be3ad_1_1798083843_4060.mp4",
+  "credits": 267.24
  },
  "hH3b": {
-  "task": "a89f852aa702b2cabdbe87a80300dc95",
+  "task": "75c28fc9448c982e3ec096fbf18484fc",
   "key": "K_host",
-  "prompt": "A woman podcast host in a mustard cardigan sits at a podcast table and speaks into the microphone to her guest who is off camera to the left, introducing her guest, a small gesture toward him; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged.",
-  "url": "https://tempfile.aiquickdraw.com/k/a89f852aa702b2cabdbe87a80300dc95_1_1797998168_6030.mp4",
-  "credits": 42.01
- },
- "dP5a": {
-  "task": "a38b6bdf7c53a25ca13aefdcfddeae88",
-  "key": "K_doc",
-  "prompt": "A male podiatrist in a white doctor's coat sits at a podcast table and speaks into the microphone to the host who is off camera to the right, explaining with confidence, holding up two fingers briefly; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged.",
-  "url": "https://tempfile.aiquickdraw.com/k/a38b6bdf7c53a25ca13aefdcfddeae88_1_1797998372_3901.mp4",
-  "credits": 81.6
+  "prompt": "A woman podcast host in a mustard cardigan and studio headphones sits alone at a podcast table and speaks into the microphone to someone off camera to the left, introducing her guest and listing three things calmly, hands low on the table, then a firm, serious look; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged; nobody else ever enters the frame.",
+  "url": "https://tempfile.aiquickdraw.com/k/75c28fc9448c982e3ec096fbf18484fc_1_1798083733_5408.mp4",
+  "credits": 151.09
  },
  "hH3a": {
-  "task": "5935977abae7b1c6c84b0d2ace5940e6",
+  "task": "94ae5c04b8f7c724af5d5098b65235d3",
   "key": "K_host",
-  "prompt": "A woman podcast host in a mustard cardigan sits at a podcast table and speaks into the microphone to her guest who is off camera to the left, introducing the topic warmly and seriously to the audience, small hand gestures; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged.",
-  "url": "https://tempfile.aiquickdraw.com/k/5935977abae7b1c6c84b0d2ace5940e6_1_1797998463_4339.mp4",
-  "credits": 47.87
+  "prompt": "A woman podcast host in a mustard cardigan and studio headphones sits alone at a podcast table and speaks into the microphone to someone off camera to the left, introducing the topic warmly and seriously, small hand gestures; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged; nobody else ever enters the frame.",
+  "url": "https://tempfile.aiquickdraw.com/k/94ae5c04b8f7c724af5d5098b65235d3_1_1798083941_4172.mp4",
+  "credits": 45.85
  },
- "hP6": {
-  "task": "e1f50216b6920281e8d61f016a2fec4a",
-  "key": "K_host",
-  "prompt": "A woman podcast host in a mustard cardigan sits at a podcast table and speaks into the microphone to her guest who is off camera to the left, nodding, then asking a friendly question; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged.",
-  "url": "https://tempfile.aiquickdraw.com/k/e1f50216b6920281e8d61f016a2fec4a_1_1797998635_1046.mp4",
-  "credits": 88.88
- },
- "hH2": {
-  "task": "295924ee447f320df311a6affea18004",
-  "key": "K_host",
-  "prompt": "A woman podcast host in a mustard cardigan sits at a podcast table and speaks into the microphone to her guest who is off camera to the left, asking a surprised, doubtful question, leaning in a little, small open-hand gestures; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged.",
-  "url": "https://tempfile.aiquickdraw.com/k/295924ee447f320df311a6affea18004_1_1797998837_8487.mp4",
-  "credits": 148.67
- },
- "hP8": {
-  "task": "96d05143c1bb03b4eed069961e0ed327",
-  "key": "K_host",
-  "prompt": "A woman podcast host in a mustard cardigan sits at a podcast table and speaks into the microphone to her guest who is off camera to the left, doubtful and amused, a small laugh in her expression, shaking her head a little; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged.",
-  "url": "https://tempfile.aiquickdraw.com/k/96d05143c1bb03b4eed069961e0ed327_1_1797999021_2527.mp4",
-  "credits": 196.74
- },
- "dP11": {
-  "task": "538dc89b31b88624dedf9cab47555d26",
+ "dP1a": {
+  "task": "e350e87093a9f51232034050c61430a2",
   "key": "K_doc",
-  "prompt": "A male podiatrist in a white doctor's coat sits at a podcast table and speaks into the microphone to the host who is off camera to the right, answering with a smile and a nod, upbeat; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged.",
-  "url": "https://tempfile.aiquickdraw.com/k/538dc89b31b88624dedf9cab47555d26_1_1797999204_4470.mp4",
-  "credits": 116.09
- },
- "dP9a": {
-  "task": "d610627dd239d0e4c5f8a86767a34eab",
-  "key": "K_doc",
-  "prompt": "A male podiatrist in a white doctor's coat sits at a podcast table and speaks into the microphone to the host who is off camera to the right, smiling and nodding, relaxed; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged.",
-  "url": "https://tempfile.aiquickdraw.com/k/d610627dd239d0e4c5f8a86767a34eab_1_1797999211_3462.mp4",
+  "prompt": "A male podiatrist in a white doctor's coat and studio headphones sits alone at a podcast table and speaks into the microphone to someone off camera to the right, answering calmly with a small understanding nod, friendly; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged; nobody else ever enters the frame.",
+  "url": "https://tempfile.aiquickdraw.com/k/e350e87093a9f51232034050c61430a2_1_1798084061_7274.mp4",
   "credits": 40.4
  },
- "hP10": {
-  "task": "8212408e8874b2cb0a9f034000f66fb1",
+ "hH2": {
+  "task": "67f9967316f4220122895a0cce34a0b2",
   "key": "K_host",
-  "prompt": "A woman podcast host in a mustard cardigan sits at a podcast table and speaks into the microphone to her guest who is off camera to the left, asking a quick friendly question with a smile; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged.",
-  "url": "https://tempfile.aiquickdraw.com/k/8212408e8874b2cb0a9f034000f66fb1_1_1797999378_5641.mp4",
-  "credits": 58.58
+  "prompt": "A woman podcast host in a mustard cardigan and studio headphones sits alone at a podcast table and speaks into the microphone to someone off camera to the left, asking a surprised, doubtful question, leaning in a little, small open-hand gestures; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged; nobody else ever enters the frame.",
+  "url": "https://tempfile.aiquickdraw.com/k/67f9967316f4220122895a0cce34a0b2_1_1798084249_2652.mp4",
+  "credits": 163.01
+ },
+ "dP1b": {
+  "task": "25e854469f8876399de1e6b1a0c86d0b",
+  "key": "K_doc",
+  "prompt": "A male podiatrist in a white doctor's coat and studio headphones sits alone at a podcast table and speaks into the microphone to someone off camera to the right, making one clear point, raising one finger slightly on the last word; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged; nobody else ever enters the frame.",
+  "url": "https://tempfile.aiquickdraw.com/k/25e854469f8876399de1e6b1a0c86d0b_1_1798084242_7597.mp4",
+  "credits": 64.23
+ },
+ "hP2": {
+  "task": "cdd043eabb88762e2372195c29bb831c",
+  "key": "K_host",
+  "prompt": "A woman podcast host in a mustard cardigan and studio headphones sits alone at a podcast table and speaks into the microphone to someone off camera to the left, asking a follow-up question, surprised, small open-hand gestures; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged; nobody else ever enters the frame.",
+  "url": "https://tempfile.aiquickdraw.com/k/cdd043eabb88762e2372195c29bb831c_1_1798084503_2643.mp4",
+  "credits": 142.61
  },
  "dP9c": {
-  "task": "170bbf9de4e40059d591a24c5bedeb70",
+  "task": "8a21a8639c9612fb8803cbbed8fcfa8c",
   "key": "K_doc",
-  "prompt": "A male podiatrist in a white doctor's coat sits at a podcast table and speaks into the microphone to the host who is off camera to the right, reassuring and confident, small open-hand gesture; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged.",
-  "url": "https://tempfile.aiquickdraw.com/k/170bbf9de4e40059d591a24c5bedeb70_1_1797999504_3500.mp4",
-  "credits": 117.56
+  "prompt": "A male podiatrist in a white doctor's coat and studio headphones sits alone at a podcast table and speaks into the microphone to someone off camera to the right, reassuring and confident, small open-hand gesture; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged; nobody else ever enters the frame.",
+  "url": "https://tempfile.aiquickdraw.com/k/8a21a8639c9612fb8803cbbed8fcfa8c_1_1798084472_5767.mp4",
+  "credits": 96.55
+ },
+ "dP9a": {
+  "task": "e1d8bfab94a0d6d82d6140b008f6d134",
+  "key": "K_doc",
+  "prompt": "A male podiatrist in a white doctor's coat and studio headphones sits alone at a podcast table and speaks into the microphone to someone off camera to the right, smiling and nodding, relaxed; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged; nobody else ever enters the frame.",
+  "url": "https://tempfile.aiquickdraw.com/k/e1d8bfab94a0d6d82d6140b008f6d134_1_1798084688_4962.mp4",
+  "credits": 40.39
+ },
+ "dP3a": {
+  "task": "1ba97c16243e7b8a88c429b9f8279267",
+  "key": "K_doc",
+  "prompt": "A male podiatrist in a white doctor's coat and studio headphones sits alone at a podcast table and speaks into the microphone to someone off camera to the right, confirming with a firm nod; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged; nobody else ever enters the frame.",
+  "url": "https://tempfile.aiquickdraw.com/k/1ba97c16243e7b8a88c429b9f8279267_1_1798084725_7567.mp4",
+  "credits": 40.4
+ },
+ "hP8": {
+  "task": "8f09e03fb3de67e453002d5178dd5bc0",
+  "key": "K_host",
+  "prompt": "A woman podcast host in a mustard cardigan and studio headphones sits alone at a podcast table and speaks into the microphone to someone off camera to the left, doubtful and amused, shaking her head a little; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged; nobody else ever enters the frame.",
+  "url": "https://tempfile.aiquickdraw.com/k/8f09e03fb3de67e453002d5178dd5bc0_1_1798085016_3357.mp4",
+  "credits": 141.8
+ },
+ "dP3c": {
+  "task": "0e0e7fca4fa8356e86c918c035ad697f",
+  "key": "K_doc",
+  "prompt": "A male podiatrist in a white doctor's coat and studio headphones sits alone at a podcast table and speaks into the microphone to someone off camera to the right, explaining seriously, a small open-hand gesture; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged; nobody else ever enters the frame.",
+  "url": "https://tempfile.aiquickdraw.com/k/0e0e7fca4fa8356e86c918c035ad697f_1_1798084927_2126.mp4",
+  "credits": 40.39
+ },
+ "hP4": {
+  "task": "c23066f316f9fbee15fde084d76ec917",
+  "key": "K_host",
+  "prompt": "A woman podcast host in a mustard cardigan and studio headphones sits alone at a podcast table and speaks into the microphone to someone off camera to the left, asking a direct, curious question, small hand gesture; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged; nobody else ever enters the frame.",
+  "url": "https://tempfile.aiquickdraw.com/k/c23066f316f9fbee15fde084d76ec917_1_1798085276_9530.mp4",
+  "credits": 111.5
+ },
+ "dP7a": {
+  "task": "5b562b01f0cb35fe183e7130e5ccbf93",
+  "key": "K_shoe2",
+  "prompt": "A male podiatrist in a white doctor's coat and studio headphones sits alone at a podcast table, holding a sneaker in both hands, and speaks to someone off camera to the right, recommending warmly, holding the shoe steady in both hands in front of his chest and glancing down at it once; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged; nobody else ever enters the frame.",
+  "url": "https://tempfile.aiquickdraw.com/k/5b562b01f0cb35fe183e7130e5ccbf93_1_1798085257_5103.mp4",
+  "credits": 102.61
+ },
+ "hP6": {
+  "task": "91843486458141c1c7b705f9185d37c5",
+  "key": "K_host",
+  "prompt": "A woman podcast host in a mustard cardigan and studio headphones sits alone at a podcast table and speaks into the microphone to someone off camera to the left, nodding, then asking a friendly question; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged; nobody else ever enters the frame.",
+  "url": "https://tempfile.aiquickdraw.com/k/91843486458141c1c7b705f9185d37c5_1_1798085455_2000.mp4",
+  "credits": 80.8
+ },
+ "dP5a": {
+  "task": "83e8ba534de00973afb8699b0c3a1d7e",
+  "key": "K_doc",
+  "prompt": "A male podiatrist in a white doctor's coat and studio headphones sits alone at a podcast table and speaks into the microphone to someone off camera to the right, explaining with confidence, holding up two fingers briefly; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged; nobody else ever enters the frame.",
+  "url": "https://tempfile.aiquickdraw.com/k/83e8ba534de00973afb8699b0c3a1d7e_1_1798085484_8260.mp4",
+  "credits": 69.89
  }
 }

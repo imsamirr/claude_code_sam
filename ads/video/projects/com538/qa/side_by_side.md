@@ -35,3 +35,13 @@ Median within +-25 % of the reference: yes (+4 %). Music: reference none, ours n
 
 ## Generated-asset gate
 19 kling/ai-avatar-pro clips: 1072x1920, 30 fps, 6.4-7.4 Mbps, jump scan clean (max frame difference 2.5-6.5, no frame over 4x the median and 8), no scene cuts. Pool clip (veo3_lite 1080x1920, 24 fps): no scene cut, jump scan clean, interpolated to 30 fps. Sources under 1080 wide: brewsandqueues (576), christinemillana4 OK (1080), stylewitheugenia not used; the 576 clip gets Lanczos + unsharp in the render.
+
+# v2 (2026-12-24)
+Sheets re-made by `edit/sbs.py` on COM538_H1_v2; hook sheets `build/v2_hooks_final.jpg`, body `build/v2_body.jpg` (viewed).
+| | median shot | under 1 s | b-roll share of body | first cut | cuts in first 10 s | longest presenter hold |
+|---|---|---|---|---|---|---|
+| Reference | 1.83 s | 10 % | 55 % | 10.6 s | | |
+| H1 v2 | 1.70 s | 2 % | 61 % | 3.60 s | 3 | 7.2 s |
+| H2 v2 | 1.67 s | 2 % | 61 % | 1.50 s | 3 | 7.2 s |
+| H3 v2 | 1.67 s | 2 % | 61 % | 1.92 s | 4 | 7.6 s |
+Median within +-25 % of the reference: yes (-7 to -9 %). Presenters held static (no punch-ins); both singles come from one studio master. Hook reads (voice gate): H1 163, H2 155, H3 196 wpm (H3 allowed against the reference's 222). Text gate (OCR 2 fps, all three masters): brand words on shoes and bags, a Main Street marquee sign; nothing else. Loudness -15.3 LUFS x3, 1080x1920, 30 fps. Jump scan clean on 16 lip-sync clips; two clips had generated subtitles, patched (see README).

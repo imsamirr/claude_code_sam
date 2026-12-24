@@ -19,7 +19,9 @@ for h in ("H1", "H2", "H3"):
                 if float(c) > 0.6 and len(t.strip()) > 1: txt.append((t, int(box[0][1])))
             d = ImageDraw.Draw(im); d.rectangle((60, 1470 - 70, 1020, 1470 + 70), outline=(255, 255, 0), width=6); d.rectangle((0, 285, 1079, 1635), outline=(0, 255, 255), width=3)
             ims.append(im.resize((216, 384)))
-        rows.append((f"{h} {s['anchor'][:22]} {s['src'].split('/')[-1][:22]} {n/30:.1f}s", ims, txt))
+        rv = s["o"].get("rival")                              # logo check (house_style.md, Rival model gate): the brand word must be readable on the output frame
+        if rv and not any(rv[:3] in t.upper().replace("0", "O") for t, _ in txt): print("RIVAL LOGO NOT READ:", s["anchor"], s["src"], rv, flush=True)
+        rows.append((f"{h} {s['anchor'][:22]} {s['src'].split('/')[-1][:22]} {n/30:.1f}s", ims, [t for t in txt if not rv]))
 out = open("build/shotcheck.txt", "w")
 for i in range(0, len(rows), 16):
     sh = Image.new("RGB", (4 * 660, 4 * 410), (20, 20, 20)); d = ImageDraw.Draw(sh)

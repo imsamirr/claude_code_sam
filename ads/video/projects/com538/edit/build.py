@@ -206,8 +206,20 @@ def chunks(words, sec):
     res = []
     for c in out:
         txt = " ".join(ws[k]["w"] for k in c); txt = re.sub(r"[.,:]$", "", txt) if not txt.endswith("?") else txt
+        for x, y in getattr(EDL, "CAPTION_FIX", {}).items(): txt = txt.replace(x, y)          # on-screen wording the user asked for (the voice is unchanged)
         res.append(dict(sec=sec, text=txt, s=ws[c[0]]["s"], e=ws[c[-1]]["e"]))
     return res
+
+def cutout(png, width):
+    """whole-shoe cut-out from a chroma-green product image: key the green, despill, crop to the shoe, soft shadow; RGBA float32 at `width` px"""
+    a = np.asarray(Image.open(P / png).convert("RGB"), np.float32); r, g, b = a[..., 0], a[..., 1], a[..., 2]
+    k = np.clip((g - np.maximum(r, b) - 18) / 50, 0, 1); alpha = 1 - k; g2 = np.minimum(g, np.maximum(r, b) + 6)
+    rgba = np.dstack([r, g2, b, alpha * 255]).astype(np.uint8); im = Image.fromarray(rgba, "RGBA")
+    al = Image.fromarray((alpha * 255).astype(np.uint8)).filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(1.2)); im.putalpha(al)
+    im = im.crop(al.point(lambda v: 255 if v > 40 else 0).getbbox()); im = im.resize((width, round(width * im.height / im.width)), Image.LANCZOS)
+    pad = 40; out = Image.new("RGBA", (im.width + 2 * pad, im.height + 2 * pad), (0, 0, 0, 0)); sh = Image.new("RGBA", out.size, (0, 0, 0, 0))
+    sh.paste((0, 0, 0, 150), (pad, pad + 14), im.split()[3]); out = Image.alpha_composite(out, sh.filter(ImageFilter.GaussianBlur(14))); out.alpha_composite(im, (pad, pad))
+    return np.asarray(out, np.float32)
 
 def boxes(lines, f, fg=(0, 0, 0), bg=(255, 255, 255, 255), padx=24, pady=10, rad=20, colors=None):
     """stacked rounded white boxes (the reference's caption look) with a soft shadow; colors = {word: rgb}"""
@@ -391,6 +403,10 @@ def main():
     def img(key, fn):
         if key not in cache: cache[key] = fn()
         return cache[key]
+    ovl = []                                               # product cut-outs over a presenter shot (EDL.OVERLAYS), each from its word to the next
+    for a0, a1, png in getattr(EDL, "OVERLAYS", {}).get(hook, []):
+        s0, i0 = find(words, a0); t_end = (lambda q: words[q[0]][q[1]]["s"] - 0.06)(find(words, a1)) if a1 else words[s0][-1]["e"] + 0.25
+        ovl.append((words[s0][i0]["s"] - 0.06, t_end, cutout(png, EDL.OVERLAY_BOX["w"])))
     for fi in range(nframes):
         raw = dec.stdout.read(W * H * 3)
         if len(raw) < W * H * 3: break
@@ -422,6 +438,11 @@ def main():
         if mk and lt >= mk.get("at", 0) and s["src"] not in ("END", "STICK"):
             im = img(("mk", mk["kind"], mk["r"]), lambda: mark_img(mk["kind"], mk["r"])); k = min(1.0, (lt - mk.get("at", 0)) / 0.12)
             blend(fr, im, mk["x"] - im.shape[1] // 2, mk["y"] - im.shape[0] // 2, alpha=k)
+        for o0, o1, oim in ovl:
+            if o0 <= t < o1:
+                k = min(1.0, (t - o0) / 0.13); sc = 1.12 - 0.12 * k
+                im2 = oim if k >= 1 else np.asarray(Image.fromarray(oim.astype(np.uint8), "RGBA").resize((int(oim.shape[1] * sc), int(oim.shape[0] * sc)), Image.LANCZOS), np.float32)
+                blend(fr, im2, EDL.OVERLAY_BOX["cx"] - im2.shape[1] // 2, EDL.OVERLAY_BOX["cy"] - im2.shape[0] // 2, alpha=min(1.0, k * 1.6))
         if s["src"] == "END": pass                         # the user's end card, nothing drawn over it
         elif s["src"] == "STICK":
             def pop(im_, cy, t0):

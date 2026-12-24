@@ -66,7 +66,7 @@ Timecodes are source SMPTE at 30 fps (HH:MM:SS:FF). H2 has no comments. Body not
 - quote: "Why is there a zoom in here? "
 - on screen: H1 v1 1:32.1: the host mid-question ("Is there a particular brand you recommend?"), punched in about 1.3x from her previous framing.
 - changed: v2: no zoom, punch-in or reframing on any presenter shot in any hook; each presenter take is held as shot, like the reference.
-- cause (file:line, or "no rule existed"): .claude/skills/dr-video-editing/references/house_style.md:65 "The picture changes by 3 s whatever the text does: no hook shot over 3 s" read as a licence for jump-zooms on the presenters, against .claude/skills/dr-video-editing/references/house_style.md:13 (a house element goes in only if the reference uses it: the reference has no zooms). A second zoom layer came from cropping a kling edge artefact.
+- cause (file:line, or "no rule existed"): .claude/skills/dr-video-editing/references/house_style.md:68 "The picture changes by 3 s whatever the text does: no hook shot over 3 s" read as a licence for jump-zooms on the presenters, against .claude/skills/dr-video-editing/references/house_style.md:13 (a house element goes in only if the reference uses it: the reference has no zooms). A second zoom layer came from cropping a kling edge artefact.
 - rule written (file:line): .claude/skills/dr-video-editing/references/house_style.md:23 (Podcast clip recipe, point 2: presenters held static; the 3 s rule is met by a cut, never by a zoom).
 
 ## 8. COM538_H1_v1.mp4 (file 072925b2-0c9b-4d14-b518-fe058c68ae1b) · 00:01:44:15 (1:44.5)
@@ -85,4 +85,8 @@ Timecodes are source SMPTE at 30 fps (HH:MM:SS:FF). H2 has no comments. Body not
 - on screen: H3 v1 0:08.1: a full-screen b-roll shot of a cream Hoka held in a hand, under "running shoes like Hokas"; Nike and Brooks followed as 0.8 s and 1.0 s b-roll shots.
 - changed: v2 (H3): the host stays on camera from "Dr. Paul will tell you why" to the end of the hook and each brand appears as a whole-shoe cut-out with its real logo (Hoka, Nike, Brooks; made on chroma green from real product frames, keyed), below her face and above the caption, one per name.
 - cause (file:line, or "no rule existed"): .claude/skills/dr-video-editing/references/house_style.md:110 (v1 numbering) had this rule for "when a presenter names a rival shoe on camera"; the editor followed the reference's b-roll bursts instead and did not apply it to a hook list.
-- rule written (file:line): .claude/skills/dr-video-editing/references/house_style.md:23 (Podcast clip recipe, point 4). H2, which has no note, keeps its b-roll bursts for now: reported to the dispatcher as a decision for the user.
+- rule written (file:line): .claude/skills/dr-video-editing/references/house_style.md:23 (Podcast clip recipe, point 4). H2 names Hokas, Brooks and On Clouds the same way, so it gets the same cut-outs over the host (no b-roll bursts) under this rule.
+
+## Found by the editor while building v2 (not user notes)
+- Two of 16 kling lip-sync clips (hH3a, hH3b) had fake subtitles drawn in from 1.2 s. Covered with a plate from each clip's first second; rule added to references/house_style.md:23 (end of the Podcast clip recipe) and "no captions, no subtitles, no on-screen text" added to the prompt in com538/gen/avatar.py.
+- H1 was first cut as one 13.5 s host shot and H2 held the host for 5 s, against point 2 of the new recipe (the 3 s rule is met by a cut). Both now cut to park b-roll inside the hook; H1 also shows the Hoka cut-out on "Hokas".

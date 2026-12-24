@@ -1,0 +1,131 @@
+{
+ "_uploads": {
+  "gen/keys/K_doc_1080.jpg|529715|1797996084": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys2/1797996084_K_doc_1080.jpg",
+  "gen/keys/K_host_1080.jpg|544599|1797996084": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys2/1797996084_K_host_1080.jpg",
+  "gen/keys2/S_wide.png|7506052|1798082120": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys2/1798082120_S_wide.png",
+  "gen/cut/src_hoka.png|2199435|1798082961": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys2/1798082961_src_hoka.png",
+  "gen/cut/src_nike.png|1122168|1798082962": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys2/1798082962_src_nike.png",
+  "gen/cut/src_brooks.png|1572892|1798082962": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys2/1798082962_src_brooks.png",
+  "gen/keys2/K_doc_1080.jpg|476734|1798082308": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys2/1798082308_K_doc_1080.jpg",
+  "../../../brands/comfortwear/reference/shoe_navy_blue.png|1023528|1797892449": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys2/1797892449_shoe_navy_blue.png",
+  "gen/cut/src_on.png|2297671|1798083814": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/keys2/1798083814_src_on.png"
+ },
+ "S_wide": {
+  "task": "a014b1a5321cbab0739eedf517cbeaeb",
+  "kind": "image",
+  "prompt": "Wide two-shot photo of a real, professional video podcast studio, filmed on a mirrorless camera. The same two people as in the reference images sit facing each other across one round dark-walnut podcast table: on the left the male podiatrist from the first image (early 50s, short grey-brown hair, trimmed grey beard, open white doctor's coat over a light blue button-up shirt), on the right the woman host from the second image (plus-size, early 40s, shoulder-length wavy chestnut hair, mustard-yellow cardigan over a cream top, small gold necklace). Each has a black Shure SM7B-style broadcast microphone on a black boom arm in front of them and both wear black over-ear studio headphones. The room is one continuous set: the whole back wall is covered in charcoal acoustic foam panels with vertical warm-oak wood slats, a soft warm-orange LED strip glows behind the slats, a round softbox key light stands at each side, a small fiddle-leaf plant in the back left corner and a low walnut shelf with a few books and an anatomical foot-skeleton model in the back right corner, dark grey carpet. A mixing console and two mugs sit on the table. Cinematic but natural lighting, shallow depth of field, realistic skin. No text, no letters, no logos, no signs anywhere.",
+  "state": "success",
+  "t": 1798082084.186093,
+  "url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798082118126-nk17m678va.png",
+  "credits": 18.0
+ },
+ "_spend": [
+  {
+   "jobs": "gen/keys_v2.json",
+   "before": 77135.39,
+   "after": 77117.39,
+   "used": 18.0,
+   "at": "2026-12-24 03:15:21"
+  },
+  {
+   "jobs": "gen/keys_v2b.json",
+   "before": 77117.39,
+   "after": 76879.39,
+   "used": 238.0,
+   "at": "2026-12-24 03:18:28"
+  },
+  {
+   "jobs": "gen/keys_v2c.json",
+   "before": 76718.39,
+   "after": 76628.39,
+   "used": 90.0,
+   "at": "2026-12-24 03:33:12"
+  },
+  {
+   "jobs": "gen/keys_v2d.json",
+   "before": 76628.39,
+   "after": 76610.39,
+   "used": 18.0,
+   "at": "2026-12-24 03:34:07"
+  },
+  {
+   "jobs": "gen/keys_v2e.json",
+   "before": 76092.21,
+   "after": 76033.81,
+   "used": 58.4,
+   "at": "2026-12-24 03:44:29"
+  }
+ ],
+ "K_doc": {
+  "task": "5f147f2e107ee96242a5dfef42e6e5c5",
+  "kind": "image",
+  "prompt": "A second camera angle of exactly the same podcast studio and the same moment as the reference image: a vertical 9:16 medium single shot of the man on the left (the podiatrist: early 50s, short grey-brown hair, trimmed grey beard, black over-ear studio headphones, open white doctor's coat over a light blue shirt). The camera stands near the woman's side of the table and looks at him: he is seen from the front, turned slightly toward camera right, looking at the host who is off camera to the right, mid-sentence with his mouth slightly open, both hands resting on the round dark-walnut table at the bottom of the frame. His black broadcast microphone on its black boom arm comes in from the lower left and sits below his chin, clear of his mouth. Behind him is the same wall as in the reference: charcoal acoustic foam panels, vertical warm-oak wood slats with the warm-orange LED glow, the fiddle-leaf plant at the left edge. He is alone in the frame: no other person, no second microphone, no part of anyone else. Framed from the waist up, his eyes about one third from the top, clear space above his head. Same lighting and colour as the reference, natural camera look, realistic skin, slight background blur. No text, no letters, no logos.",
+  "state": "success",
+  "t": 1798082142.8437507,
+  "url": "https://tempfile.aiquickdraw.com/p/5f147f2e107ee96242a5dfef42e6e5c5_1_1798082145_1024.png",
+  "credits": 18.0
+ },
+ "K_host": {
+  "task": "8985469b54f36725849e179cf93c030e",
+  "kind": "image",
+  "prompt": "A second camera angle of exactly the same podcast studio and the same moment as the reference image: a vertical 9:16 medium single shot of the woman on the right (the host: plus-size, early 40s, shoulder-length wavy chestnut hair, black over-ear studio headphones, mustard-yellow cardigan over a cream top, small gold necklace). The camera stands near the man's side of the table and looks at her: she is seen from the front, turned slightly toward camera left, looking at her guest who is off camera to the left, mid-question with a curious, slightly skeptical expression and her mouth slightly open, both hands lifted a little above the round dark-walnut table in an open questioning gesture at the bottom of the frame. Her black broadcast microphone on its black boom arm comes in from the lower right and sits below her chin, clear of her mouth. Behind her is the same wall as in the reference: charcoal acoustic foam panels, vertical warm-oak wood slats with the warm-orange LED glow, and at the right edge the low walnut shelf with books and the anatomical foot-skeleton model. She is alone in the frame: no other person, no second microphone, no part of anyone else. Framed from the waist up, her eyes about one third from the top, clear space above her head. Same lighting and colour as the reference, natural camera look, realistic skin, slight background blur. No text, no letters, no logos.",
+  "state": "success",
+  "t": 1798082144.7161026,
+  "url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798082178405-krksqnh8hhh.png",
+  "credits": 18.0
+ },
+ "cut_hoka": {
+  "task": "d935f7ebe5d1642551424ca25cd2e501",
+  "kind": "image",
+  "prompt": "Edit this photo: keep the Hoka running shoe exactly as it is (same model, same colours, same logo and lettering, same laces, every detail unchanged) and show it alone, whole, from toe to heel and from the sole to the collar, as a clean side-view product shot with the toe pointing left, centred, filling about 80 percent of the frame width. Remove the hands, the box and everything else. Replace the entire background with one flat, perfectly uniform chroma-key green (#00B140), no shadow, no gradient, no reflection. No text added.",
+  "state": "success",
+  "t": 1798082964.821369,
+  "url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798082999533-12ho48nk8cle.png",
+  "credits": 18.0
+ },
+ "cut_nike": {
+  "task": "e32b8748305b4614d463a5158d62ac81",
+  "kind": "image",
+  "prompt": "Edit this photo: keep the Nike running shoe exactly as it is (same model, same colours, same logo and lettering, same laces, every detail unchanged) and show it alone, whole, from toe to heel and from the sole to the collar, as a clean side-view product shot with the toe pointing left, centred, filling about 80 percent of the frame width. Remove the hands, the box and everything else. Replace the entire background with one flat, perfectly uniform chroma-key green (#00B140), no shadow, no gradient, no reflection. No text added.",
+  "state": "success",
+  "t": 1798082967.740554,
+  "url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798083187201-q7lh7mvusc.png",
+  "credits": 18.0
+ },
+ "cut_brooks": {
+  "task": "c2c54c1349f7b7d9cd7d275601f62426",
+  "kind": "image",
+  "prompt": "Edit this photo: keep the Brooks running shoe exactly as it is (same model, same colours, same logo and lettering, same laces, every detail unchanged) and show it alone, whole, from toe to heel and from the sole to the collar, as a clean side-view product shot with the toe pointing left, centred, filling about 80 percent of the frame width. Remove the hands, the box and everything else. Replace the entire background with one flat, perfectly uniform chroma-key green (#00B140), no shadow, no gradient, no reflection. No text added.",
+  "state": "success",
+  "t": 1798082970.7124128,
+  "url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798083020577-383jxxrt7m5.png",
+  "credits": 18.0
+ },
+ "K_shoe": {
+  "task": "fb08bd20686bdbc99401eba6b1c97915",
+  "kind": "image",
+  "prompt": "Edit the first image only. Keep the man, his face, hair, beard, headphones, white coat, blue shirt, the microphone, the table, the studio background, the lighting and the framing exactly the same. Change only his hands: his right hand now holds up the sneaker from the second image at chest height, above the table and to the right of the microphone, side-on to the camera with the toe pointing to camera left, the whole shoe visible from toe to heel and from the sole to the collar, nothing covering it, about one third of the frame wide. His left hand rests on the table. The sneaker must match the second image exactly: navy stretch-knit sock upper with a grid of small bright blue squares on the side panel, bungee laces with a round toggle, pull tab at the heel, thick white wavy midsole and dark lug outsole. He is alone in the frame. Photorealistic, same camera look. No text, no letters, no added logos.",
+  "state": "success",
+  "t": 1798082975.0245807,
+  "url": "https://tempfile.aiquickdraw.com/p/fb08bd20686bdbc99401eba6b1c97915_1_1798082979_3815.png",
+  "credits": 18.0
+ },
+ "K_shoe2": {
+  "task": "688a302cdddf52c07a94eb9c7d128ac4",
+  "kind": "image",
+  "prompt": "Edit the first image only. Keep the man, his face, hair, beard, headphones, white coat, blue shirt, the table, the studio background, the lighting and the framing exactly the same. Two changes: (1) he holds the sneaker from the second image with both hands in front of the middle of his chest, side-on to the camera with the toe pointing to camera left; the whole shoe is clearly visible from toe to heel and from the sole to the collar, with empty space between the shoe and both frame edges, and nothing in front of it: no microphone, no cable, no arm crossing it; his fingers only touch the sole from below. (2) The microphone on its boom arm is lowered so that it sits below the shoe, near the table, well clear of the shoe and of his face. The sneaker must match the second image exactly: navy stretch-knit sock upper with a grid of small bright blue squares on the side panel, bungee laces with a round toggle, pull tab at the heel, thick white wavy midsole and dark lug outsole; about 40 percent of the frame width. He is alone in the frame. Photorealistic, same camera look. No text, no letters, no added logos.",
+  "state": "success",
+  "t": 1798083210.8362696,
+  "url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798083239264-2eyqd3589rr.png",
+  "credits": 18.0
+ },
+ "cut_on": {
+  "task": "4cca29c014186bc7f2548cb8f0aa0fe2",
+  "kind": "image",
+  "prompt": "Edit this photo: keep the On running shoe exactly as it is (same model, same colours, same On logo, same laces, same hollow cloud pods in the sole, every detail unchanged) and show it alone, whole, from toe to heel and from the sole to the collar, as a clean side-view product shot with the toe pointing left, centred, filling about 80 percent of the frame width. Remove the hand, the boxes, the caption text and everything else. Replace the entire background with one flat, perfectly uniform chroma-key green (#00B140), no shadow, no gradient, no reflection. No text added.",
+  "state": "success",
+  "t": 1798083816.634336,
+  "url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798083866616-x452hnifzf8.png",
+  "credits": 18.0
+ }
+}

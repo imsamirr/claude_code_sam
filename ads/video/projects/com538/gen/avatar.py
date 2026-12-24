@@ -7,9 +7,9 @@ def save():
     cur = json.load(open(LOG)) if os.path.exists(LOG) else {}
     cur.update({k: v for k, v in log.items() if k in MINE}); json.dump(cur, open(LOG + ".tmp%d" % os.getpid(), "w"), indent=1); os.replace(LOG + ".tmp%d" % os.getpid(), LOG)
 MINE = set()
-WHO = {"K_doc": "A male podiatrist in a white doctor's coat sits at a podcast table and speaks into the microphone to the host who is off camera to the right",
-       "K_shoe": "A male podiatrist in a white doctor's coat sits at a podcast table holding a sneaker and speaks to the host who is off camera to the right",
-       "K_host": "A woman podcast host in a mustard cardigan sits at a podcast table and speaks into the microphone to her guest who is off camera to the left"}
+WHO = {"K_doc": "A male podiatrist in a white doctor's coat and studio headphones sits alone at a podcast table and speaks into the microphone to someone off camera to the right",
+       "K_shoe2": "A male podiatrist in a white doctor's coat and studio headphones sits alone at a podcast table, holding a sneaker in both hands, and speaks to someone off camera to the right",
+       "K_host": "A woman podcast host in a mustard cardigan and studio headphones sits alone at a podcast table and speaks into the microphone to someone off camera to the left"}
 up = {}
 for seg in sys.argv[1:]:
     out = f"gen/doc/{seg}.mp4"
@@ -18,8 +18,8 @@ for seg in sys.argv[1:]:
     if os.path.exists(lock) and open(lock).read() != str(os.getpid()): continue
     open(lock, "w").write(str(os.getpid())); log = json.load(open(LOG)) if os.path.exists(LOG) else {}
     MINE.add(seg); d = E.DOC[seg]; key = d["key"]
-    if key not in up: up[key] = kie.upload(f"gen/keys/{key}_1080.jpg", "comfortwear/com538")
-    prompt = f"{WHO[key]}, {d['act']}; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged."
+    if key not in up: up[key] = kie.upload(f"gen/keys2/{key}_1080.jpg", "comfortwear/com538")
+    prompt = f"{WHO[key]}, {d['act']}; natural blinking, natural head movement, lips clearly forming the words; static locked-off camera, the studio background, the microphone and the lighting stay unchanged; nobody else ever enters the frame; no captions, no subtitles, no on-screen text."
     for attempt in range(4):
         e = log.get(seg, {})
         if not e.get("task"):

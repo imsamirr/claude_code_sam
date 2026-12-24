@@ -105,3 +105,8 @@ ads/video/projects/com538/gen/**/*.png
 ads/video/projects/com538/gen/**/*.mp4
 ads/video/projects/com538/gen/**/*.wav
 ads/video/projects/com538/qa/*.jpg
+ads/video/projects/com538/edit/vo3_v1/*.wav
+ads/video/projects/com538/edit/vo4/**/*.mp3
+ads/video/projects/com538/edit/vo4/**/*.wav
+ads/video/projects/com538/out/v2/*.mp4
+ads/video/projects/com538/qa/v1notes/*.jpg

@@ -1,13 +1,18 @@
-   6.0s x1   alastair.running_7651573330285317389.mp4 BROOKS
-  40.5s x1   BROKEN_INSOLES_5.mov                     HOKA
+   5.0s x3   DOC:hH2                                  HOKA
+   6.5s x1   DOC:hH2                                  BROOKS
   41.5s x1   juicyjuicingj_7334841983632182574.mp4    HOKA
-  57.0s x1   DOC:hP4                                  atDisney?
-  62.0s x6   Broll_close_up_of_CW_shoes_insole.MOV    ComfortWear
-  64.0s x1   Broll_close_up_of_CW_shoes_insole.MOV    Comfort@Wear
-  80.0s x1   SLIP-RESISTANT_1.MOV                     siip-resistant grip
-  93.0s x2   Broll_packing_ortho_stretch_in_carryon.m Comfort
-  94.0s x1   Broll_packing_ortho_stretch_in_carryon.m AmtortWear
- 129.5s x2   Broll_opening_comfortwear_shoebox.MOV    Comfort@War
- 130.0s x1   Broll_opening_comfortwear_shoebox.MOV    Comfort@W.ar
- 131.0s x1   Broll_opening_comfortwear_shoebox.MOV    tomfortWe
- 131.5s x1   Broll_opening_comfortwear_shoebox.MOV    Comfort
+  60.5s x2   DOC:dP5a                                 at ashoe
+  61.5s x1   DOC:dP5a                                 omfortWear
+  62.0s x1   OSCS_Cushion_01.MOV                      OmfortWear
+  62.5s x2   OSCS_Cushion_01.MOV                      omfortWear
+  63.5s x1   OSCS_Cushion_01.MOV                      Wear
+  77.5s x1   SLIP-RESISTANT_1.MOV                     siip-resistant grip
+  91.0s x1   Broll_packing_ortho_stretch_in_carryon.m Comfortw
+  91.5s x1   Broll_packing_ortho_stretch_in_carryon.m amtortWear
+ 115.0s x1   alastair.running_7651573330285317389.mp4 BROOKS
+ 116.0s x1   alastair.running_7651573330285317389.mp4 SSIONAI
+ 125.5s x1   Broll_opening_comfortwear_shoebox.MOV    Comfort@Wiar
+ 126.0s x2   Broll_opening_comfortwear_shoebox.MOV    Comfort@W.ar
+ 127.0s x1   Broll_opening_comfortwear_shoebox.MOV    Comfort@Wed
+ 127.5s x1   Broll_opening_comfortwear_shoebox.MOV    comfort
+ 128.0s x1   Broll_opening_comfortwear_shoebox.MOV    Comfort

@@ -41,3 +41,27 @@ Kie 1,955 credits of the 3,000 cap: lip-sync 1,866 (92 s at about 20/s), keyfram
 
 ## Rebuild
 `python edit/libindex.py` -> `python edit/pull.py edit/pull1.txt` and `pull2.txt` -> TikToks from `edit/tt_urls.txt` (yt-dlp, `<creator>_<id>.mp4` into tiktok/) -> end card (last 9.93 s of Drive 1MBQgF6uCUn-DV2JLFn5eCj2TIz1M5s6E) -> `python edit/make_vo.py gen|pick|build` -> keyframes and `python edit/build.py docaudio` -> `python gen/avatar.py <segs>` -> `python edit/build.py render H1|H2|H3` -> `python edit/finish.py H1 H2 H3`. Checks: `edit/shotcheck.py`, `edit/ocr_master.py`, `edit/sbs.py`, `edit/jumpscan.py`.
+
+# v2 (2026-12-24, from the user's Frame.io notes)
+
+Notes, causes and rules: `.claude/skills/dr-video-editing/feedback/2026-12-24_COM538_frame-notes.md`.
+
+| Note | What changed |
+|---|---|
+| Studio not a proper podcast studio / different behind the doctor | One wide studio master (`gen/keys2/S_wide.png`), both singles derived from it; all 16 lip-sync spans regenerated on the new keyframes. |
+| Voiceover sounds like a robot | Whole voice redone: one ElevenLabs v3 dialogue generation per section (`edit/make_vo2.py`), no time-stretch, no pause cutting, `ads/video/scripts/voice_gate.py` must exit 0. Dr. Paul's voice changed (Eric -> Chris). |
+| Scene of Hokas | `lib/hoka.mp4` at "Thick running shoes", OCR reads HOKA. |
+| Insole going flat | `lib/BROKEN_INSOLES_1.mov` at "When soft foam squishes flat". |
+| Woman walking with overpronation | `lib/Broll_4.0` at "your ankles can feel wobbly". |
+| Arch support of the shoe; "arch support insole" | Insole in the shoe, foot on the insole, arch animation; caption reads "arch support insole". |
+| Why a zoom | No punch-ins on the presenters anywhere. |
+| Cushioned heel | Heel-cushion animation on the first frame of "a cushioned heel". |
+| H3: host + product images | Host stays on screen; Hoka, Nike, Brooks cut-outs pop in on the name. H2 treated the same (Hoka, Brooks, On). |
+
+Generator defects fixed in the edit: two host clips (hH3a, hH3b) came back with fake subtitles; covered with a plate from each clip's own first second (`edit/patch_text.py`, originals kept as `*_raw.mp4`).
+
+Not checked: nobody listened to the voice. No naturalness scorer could be installed here; the gate removes the known causes (stretching, cut pauses, flat pitch, even pauses) only.
+
+Spend v2 (Kie, cap 2,000): keyframes and cut-outs 162, lip-sync 1,598.8 (79.2 s), total about 1,761. ElevenLabs: voice only.
+
+Rebuild v2: `python edit/make_vo2.py build chris H2=brian H3=roger`, `python gen/avatar.py <spans>`, `python edit/build.py render H1|H2|H3`, `python edit/finish.py`.
