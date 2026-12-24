@@ -23,6 +23,13 @@ own story like an organic video, switch to the **`yapper-briefs`** skill. It use
 claim rules, scripts and Notion steps, but has its own teardown card, outline-first workflow and review checks.
 This skill covers everything else: mini-VSLs, podiatrist explainers, comparisons, song ads, skits and animation.
 
+**When StefanBrain can't run (Samir, 2026-12-24):** "Stefanbrain must be used exclusively for writing scripts
+unless I specify otherwise." When the plan allowance or API wallet is exhausted, the ask fails, or a run never
+finishes, the script waits. Don't offer to draft it yourself, not even "this once": report the block with the
+reset date and the top-up link (https://stefanbrain.com/settings/developers), save the prepared ask in the batch
+folder, mark the Notion page "rewrite pending", and resend when credit is back. Only Samir can lift the rule,
+for one named script, in his own words.
+
 Read first, every time:
 - `ads/brands/comfortwear/research/stefangeorgi_x_best_practices_2026-12-11.md`: Stefan Georgi's own
   workflow (outline first, stem hooks, the Double 80/20). Summarised in section 3d.
