@@ -1,0 +1,23 @@
+{
+ "DLF45_A": {
+  "copy": "DLF45 A",
+  "prompt": "A full upper denture on a saucer on a kitchen table in daylight, coated with a visible slimy grey-white film and yellowish plaque between the teeth, next to an old plastic pill cutter holding half of a round white fizzing tablet and white crumbs. Gross-out realism: shot extremely close with the harsh direct phone flash, wet glistening highlights, every disgusting detail sharp. It should make the viewer physically recoil, like an unedited photo someone posted to complain. Realistic, not cartoonish, no blood, no gore, no text, no logos, every box, bottle and package plain white or grey with no printing.",
+  "size": "3:4"
+ },
+ "DLF45_B": {
+  "copy": "DLF45 B",
+  "prompt": "A plain white tablet box with no printing torn open on a kitchen table with tablets cut in halves lined up in a row, a pill cutter, a small pile of coins and paper receipts with no readable text, reading glasses. Ordinary phone photo, slightly crooked, harsh flash or flat bright everyday light, grimy and unflattering, realistic, no text, no logos, no readable labels; every box and bottle plain white or grey.",
+  "size": "3:4"
+ },
+ "DLF45_C": {
+  "copy": "DLF45 C",
+  "prompt": "An old beige corded landline phone on a kitchen wall next to a paper calendar with handwritten marks not readable, a quilt square and sewing basket on the counter below, bright morning light. Ordinary phone photo, slightly crooked, harsh flash or flat bright everyday light, grimy and unflattering, realistic, no text, no logos, no readable labels; every box and bottle plain white or grey.",
+  "size": "3:4"
+ },
+ "DLF45_D": {
+  "copy": "DLF45 D",
+  "prompt": "The open DentalPULSE Pod (the white ribbed dome ultrasonic cleaner from the reference photo) on a kitchen counter, shot from above with the phone flash right after its first 5-minute cycle: the water in the stainless steel basin is murky yellow-brown and cloudy, with floating flecks, stringy whitish film and a scummy ring at the waterline. A full upper denture with pink gums sits in the murky water; an elderly woman's hand rests on the counter next to the Pod. Gross-out realism: shot extremely close with the harsh direct phone flash, wet glistening highlights, every disgusting detail sharp. It should make the viewer physically recoil, like an unedited photo someone posted to complain. Realistic, not cartoonish, no blood, no gore, no text, no logos, every box, bottle and package plain white or grey with no printing.",
+  "size": "3:4",
+  "ref": "pod_open"
+ }
+}

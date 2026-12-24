@@ -1,16 +1,16 @@
-# Prospecting winners for long-form copy (2026-06-06 to 2026-12-02)
+# Prospecting winners for long-form copy (2026-06-27 to 2026-12-23)
 
-Prospecting ROAS baseline: 1.65. Qualify: family spend >= $1000 and ROAS >= 1.57. Ranked by spend x ROAS/baseline. Retargeting excluded.
+Prospecting ROAS baseline: 1.63. Qualify: family spend >= $1000 and ROAS >= 1.55. Ranked by spend x ROAS/baseline. Retargeting excluded.
 
 
 ## Family 1: TOFv1_A36
 
-Spend $172,951 · ROAS 1.71 · CPA $92.98 · 1860 purchases · score 178,252 · 5 ad(s)
+Spend $193,856 · ROAS 1.7 · CPA $93.7 · 2069 purchases · score 202,369 · 5 ad(s)
 
-- TOFv1_A36 (120245724386230665): $98,573, ROAS 1.50, adset: None
-- VID_DEN32_COMPARISON_IT_02_LP_LISTICLE_V2 - Copy (120245213317530665): $45,999, ROAS 2.16, adset: None
+- TOFv1_A36 (120245724386230665): $111,490, ROAS 1.50, adset: None
+- VID_DEN32_COMPARISON_IT_02_LP_LISTICLE_V2 - Copy (120245213317530665): $54,093, ROAS 2.13, adset: None
 - VID_DEN99_COMPARISON_IT_01_LP_LISTICLE_V2 (120245442555470665): $20,360, ROAS 1.56, adset: None
-- VID_DEN32_COMPARISON_IT_02_LP_LISTICLE_V2 (120244833412480665): $6,469, ROAS 1.93, adset: None
+- VID_DEN32_COMPARISON_IT_02_LP_LISTICLE_V2 (120244833412480665): $6,362, ROAS 1.91, adset: None
 - VID_DEN32_COMPARISON_IT_02_LP_LISTICLE_V2 – Copy (120246683362800665): $1,550, ROAS 2.12, adset: None
 
 **Headline:** 6 of 7 pods leave live bacteria  
@@ -26,19 +26,19 @@ I tested Zima, Ploys, and Amazon ultrasonic cleaners over 90 days. Generic Amazo
 
 **Hook variants (first 300 chars):**
 
-- I tested Zima, Ploys, and Amazon ultrasonic cleaners over 90 days. Generic Amazon cleaners, 2 out of 10. They clean for a week, then the ultrasonic weakens and most stop working before the 90 days are up. No UV light. No support number. No recourse. Ploys, 3 out of 10. The UV light isn't medical gra…
 - I tested Zima, Ploys, and Amazon ultrasonic cleaners over 90 days. Generic Amazon cleaners, 2 out of 10. They clean for a week, then the ultrasonic weakens and most stop working before the 90 days are up. No UV light, no support number, no recourse. Ploys, 3 out of 10. The UV light isn't medical gra…
+- I tested Zima, Ploys, and Amazon ultrasonic cleaners over 90 days. Generic Amazon cleaners, 2 out of 10. They clean for a week, then the ultrasonic weakens and most stop working before the 90 days are up. No UV light. No support number. No recourse. Ploys, 3 out of 10. The UV light isn't medical gra…
 
 
-## Family 8: IMG_DEN64_COMPARISON_IT_NATIVEAD_51_12_LP_LISTICLE_V1_DUPLICATED
+## Family 6: IMG_DEN64_COMPARISON_IT_NATIVEAD_51_12_LP_LISTICLE_V1_DUPLICATED
 
-Spend $37,622 · ROAS 2.04 · CPA $75.7 · 497 purchases · score 46,396 · 7 ad(s)
+Spend $38,869 · ROAS 2.06 · CPA $75.18 · 517 purchases · score 49,322 · 7 ad(s)
 
-- IMG_DEN64_COMPARISON_IT_NATIVEAD_51_12_LP_LISTICLE_V1_DUPLICATED (120244523190350665): $10,664, ROAS 2.23, adset: None
-- IMG_DEN64_COMPARISON_IT_NATIVEAD_51_12_LP_LISTICLE_V1 (120243931409130665): $10,272, ROAS 1.81, adset: None
-- IMG_DEN64_COMPARISON_IT_NATIVEAD_51_3_LP_LISTICLE_V1 - Copy (120245577105820665): $5,920, ROAS 2.58, adset: None
+- IMG_DEN64_COMPARISON_IT_NATIVEAD_51_12_LP_LISTICLE_V1_DUPLICATED (120244523190350665): $12,490, ROAS 2.31, adset: None
+- IMG_DEN64_COMPARISON_IT_NATIVEAD_51_12_LP_LISTICLE_V1 (120243931409130665): $9,124, ROAS 1.78, adset: None
+- IMG_DEN64_COMPARISON_IT_NATIVEAD_51_3_LP_LISTICLE_V1 - Copy (120245577105820665): $6,573, ROAS 2.57, adset: None
 - IMG_DEN64_COMPARISON_IT_NATIVEAD_51_3_LP_LISTICLE_V1 (120243930386240665): $3,514, ROAS 2.20, adset: None
-- IMG_DEN64_COMPARISON_IT_NATIVEAD_7_LP_LISTICLE_V1 (120243930875970665): $3,094, ROAS 1.71, adset: None
+- IMG_DEN64_COMPARISON_IT_NATIVEAD_7_LP_LISTICLE_V1 (120243930875970665): $3,010, ROAS 1.47, adset: None
 - IMG_DEN64_COMPARISON_IT_NATIVEAD_51_2_LP_LISTICLE_V1 (120243930012840665): $2,591, ROAS 1.40, adset: None
 - IMG_DEN119_COMPARISON_IT_NATIVEAD_IMG6_LP_LISTICLE_V2 (120245656888590665): $1,566, ROAS 1.61, adset: None
 
@@ -257,34 +257,12 @@ Spend $37,622 · ROAS 2.04 · CPA $75.7 · 497 purchases · score 46,396 · 7 ad
 > P.S. I added it all up one night. Twelve years of tablets and brushes and two cleanings a year. More than I want to admit. Walt figured he had spent close to two hundred dollars a year feeding a machine that quit on him anyway. He is not bitter about the money, he said. He is bitter about the two years his wife spent turning her head. Same as Carol did. And never telling him why.
 
 
-## Family 6: Denture - 40% OFF _LP_PDP_V3
-
-Spend $22,275 · ROAS 3.12 · CPA $51.32 · 434 purchases · score 42,038 · 5 ad(s)
-
-- Denture - 40% OFF _LP_PDP_V3 (120244787726140665): $11,996, ROAS 3.28, adset: None
-- Denture - Get Free Travel Denture Cleaning Kit_LP_PDP_V3 (120244787686650665): $4,197, ROAS 3.02, adset: None
-- Denture - We're Almost Out of Stock - Gift PDP (120245684246140665): $2,642, ROAS 3.15, adset: None
-- Denture - Denture Cleaner of 2026_LP_PDP_V3 (120245105543920665): $2,502, ROAS 2.95, adset: None
-- Denture - Almost Sold Out - PDP - Copy (120240441408420665): $937, ROAS 1.93, adset: None
-
-**Headline:** 40% Off + Free Gifts  
-**Landing page:** https://dentalpulsepro.com/products/dentalpulse-pod-denture-bundle-gifts
-
-**Primary text:**
-
-> Clinical-grade cleaning for your Dentures, Guards, Retainers & more! 
-> 
-> Say goodbye to bacteria and bad smell coming from your dental appliance.
-> 
-> Shop now: https://dentalpulsepro.com/products/dentalpulse-pod-pro-dentures
-
-
 ## Family 2: _DEN_VID_DEN81_H3 REVISED_LP_LISTICLE_V1
 
-Spend $29,144 · ROAS 2.1 · CPA $74.73 · 390 purchases · score 36,994 · 2 ad(s)
+Spend $33,463 · ROAS 2.04 · CPA $77.1 · 434 purchases · score 41,944 · 2 ad(s)
 
-- _DEN_VID_DEN81_H3 REVISED_LP_LISTICLE_V1 (120245839512080665): $24,779, ROAS 2.09, adset: None
-- _DEN_VID_DEN81_H3 REVISED_LP_LISTICLE_V1 - Copy (120246072096480665): $4,365, ROAS 2.13, adset: None
+- _DEN_VID_DEN81_H3 REVISED_LP_LISTICLE_V1 (120245839512080665): $28,250, ROAS 2.02, adset: None
+- _DEN_VID_DEN81_H3 REVISED_LP_LISTICLE_V1 - Copy (120246072096480665): $5,213, ROAS 2.14, adset: None
 
 **Headline:** 6 of 7 pods can't remove bacteria  
 **Landing page:** https://dentalpulsepro.com/pages/we-tested-7-ultrasonic-dental-cleaners-over-90-days-heres-what-actually-works-bundle-pdp
@@ -298,18 +276,39 @@ Spend $29,144 · ROAS 2.1 · CPA $74.73 · 390 purchases · score 36,994 · 2 ad
 If you already own an ultrasonic denture cleaner, watch this. Most have a UV light that looks like it's working but kills almost nothing. I tested six to find out which ones are real and which ones are faking it. Most of them fail in one of two ways. Some are too weak to clean deep into the grooves. Others have a UV light that looks nice but doesn't really kill anything. I ranked all six and I'll show you the one that turned the water brown the first time I used it. Let's start at the bottom. Number seven, cheap Amazon cleaners. Two out of ten. These are the ones you find when you search for cheap. They work okay for about a week. Then they get weak. A lot of them quit in the first month. No real UV light. And if it breaks, nobody picks up the phone. Number six, Guru Nanda. Four out of ten. It's cheap and easy to find, but the tank is small. It's a tight squeeze for a full top and bottom set. The people say the cleaning is hit or miss. It's fine for a retainer, not for dentures. Number five, Dr. B. Five out of ten. It cleans fine at first, but it's really made for retainers, not dentures. So it's too small. And customer service is slow when something goes wrong with the machine. Number four, Smile Therapy. Six out of ten. It's built well and easy to use, but it has no UV light. So you only get half the job done and it needs cleaning tablets to work right. That's money you keep spending. Number three, Sonic Dental. Seven out of ten. This one is good. It cleans well and has UV. The problem comes after you buy it. They only last three months. People say customer service is slow. Refunds can take weeks. And they try to sign you up for tablets every month. Number two, Zima Dental Pod. Eight out of ten. You've probably seen this one online. It does clean well. But there are three problems. People say one wash isn't enough, so they run it twice. They sign you up for tablets you didn't ask for. And you only get 30 days to return it. Worse, you have to mail it all the way back to the UK and pay for it yourself. It also costs about three times more. Close, but not the winner. And then there's the number one, Dental Pulse. 9.5 out of 10. This is the one all my patients are using. It does everything right. It's strong enough to clean deep into every groove. It has a real UV light that kills bacteria, not just for show. The tank is steel, not plastic. It fits your full top and bottom set at the same time. Five minutes. One button. Just water. No tablets. No monthly fees. And a real person to call right here in the US. The coverage is the best on the list. You get 120 days to try it. And a full year warranty if anything breaks. Here's the part that sold me. Put your dentures in for the first time. Watch the water. It turns brown. That brown is all the gunk and bacteria coming off. If you don't see it the first time, send it back and get your money back. Everyone sees it. The link is below. There's a deal on right now. And you're covered if it doesn't work for you.
 
 
-## Family 12: IMG_DEN62_PROBSOL_ITERATION_02_LP_LISTICLE_V1_DUPLICATED
+## Family 7: Denture - 40% OFF _LP_PDP_V3
 
-Spend $25,139 · ROAS 2.16 · CPA $73.08 · 344 purchases · score 32,810 · 8 ad(s)
+Spend $21,977 · ROAS 3.09 · CPA $51.35 · 428 purchases · score 41,720 · 5 ad(s)
 
-- IMG_DEN62_PROBSOL_ITERATION_02_LP_LISTICLE_V1_DUPLICATED (120244523190340665): $4,556, ROAS 3.94, adset: None
-- Task-#22_1_Image_LP_LISTICLE_V1 (120240680300870665): $4,381, ROAS 1.35, adset: None
-- TOFv1_A30 (120245724335510665): $4,003, ROAS 1.63, adset: None
-- 2/26 We Tested 7 Cleaners Whiteboard Male Indian Doc - Story_LP_LISTICLE_V1 (120242165007980665): $3,830, ROAS 2.61, adset: None
+- Denture - 40% OFF _LP_PDP_V3 (120244787726140665): $11,781, ROAS 3.15, adset: None
+- Denture - Get Free Travel Denture Cleaning Kit_LP_PDP_V3 (120244787686650665): $4,176, ROAS 3.04, adset: None
+- Denture - We're Almost Out of Stock - Gift PDP (120245684246140665): $2,642, ROAS 3.15, adset: None
+- Denture - Denture Cleaner of 2026_LP_PDP_V3 (120245105543920665): $2,502, ROAS 2.95, adset: None
+- Denture - HALF PRICE TODAY ONLY - Gift PDP (120245684146790665): $875, ROAS 2.72, adset: None
+
+**Headline:** 40% Off + Free Gifts  
+**Landing page:** https://dentalpulsepro.com/products/dentalpulse-pod-denture-bundle-gifts
+
+**Primary text:**
+
+> Clinical-grade cleaning for your Dentures, Guards, Retainers & more! 
+> 
+> Say goodbye to bacteria and bad smell coming from your dental appliance.
+> 
+> Shop now: https://dentalpulsepro.com/products/dentalpulse-pod-pro-dentures
+
+
+## Family 11: IMG_DEN62_PROBSOL_ITERATION_02_LP_LISTICLE_V1_DUPLICATED
+
+Spend $19,876 · ROAS 2.23 · CPA $70.99 · 280 purchases · score 27,234 · 7 ad(s)
+
+- IMG_DEN62_PROBSOL_ITERATION_02_LP_LISTICLE_V1_DUPLICATED (120244523190340665): $6,434, ROAS 3.47, adset: None
+- TOFv1_A30 (120245724335510665): $4,735, ROAS 1.58, adset: None
 - TOFv1_B4 (120245801397650665): $3,345, ROAS 1.26, adset: None
-- IMG_DEN62_COMPARISON_ITERATION_02_LP_LISTICLE_V1 (120243926926610665): $2,671, ROAS 2.04, adset: None
-- IMG_DEN62_COMPARISON_ITERATION_01_LP_LISTICLE_V1 (120243926050490665): $1,221, ROAS 1.62, adset: None
-- IMG_DEN62_COMPARISON_ITERATION_00_LP_LISTICLE_V1 (120243926402900665): $1,132, ROAS 1.97, adset: None
+- 2/26 We Tested 7 Cleaners Whiteboard Male Indian Doc - Story_LP_LISTICLE_V1 (120242165007980665): $2,075, ROAS 2.56, adset: None
+- IMG_DEN62_COMPARISON_ITERATION_02_LP_LISTICLE_V1 (120243926926610665): $1,291, ROAS 1.21, adset: None
+- IMG_DEN62_COMPARISON_ITERATION_01_LP_LISTICLE_V1 (120243926050490665): $1,110, ROAS 1.52, adset: None
+- IMG_DEN62_COMPARISON_ITERATION_00_LP_LISTICLE_V1 (120243926402900665): $886, ROAS 1.88, adset: None
 
 **Headline:** Top 7 Ultrasonic Cleaners for Dentures  
 **Landing page:** https://dentalpulsepro.com/pages/we-tested-7-ultrasonic-dental-cleaners-over-90-days-heres-what-actually-works-bundle-pdp
@@ -328,10 +327,10 @@ Spend $25,139 · ROAS 2.16 · CPA $73.08 · 344 purchases · score 32,810 · 8 a
 
 ## Family 5: VID_DEN24_COMPARISON_IT_02_LP_LISTICLE_V1_DUPLICATED
 
-Spend $22,144 · ROAS 2.14 · CPA $72.13 · 307 purchases · score 28,605 · 2 ad(s)
+Spend $20,782 · ROAS 2.09 · CPA $73.96 · 281 purchases · score 26,681 · 2 ad(s)
 
-- VID_DEN24_COMPARISON_IT_02_LP_LISTICLE_V1_DUPLICATED (120244523190330665): $14,154, ROAS 2.38, adset: None
-- VID_DEN24_COMPARISON_IT_02_LP_LISTICLE_V1 (120244005019370665): $7,991, ROAS 1.71, adset: None
+- VID_DEN24_COMPARISON_IT_02_LP_LISTICLE_V1_DUPLICATED (120244523190330665): $14,894, ROAS 2.34, adset: None
+- VID_DEN24_COMPARISON_IT_02_LP_LISTICLE_V1 (120244005019370665): $5,888, ROAS 1.46, adset: None
 
 **Headline:** You've Been Lied To  
 **Landing page:** https://dentalpulsepro.com/pages/we-tested-7-ultrasonic-dental-cleaners-over-90-days-heres-what-actually-works-bundle-pdp
@@ -345,14 +344,14 @@ Spend $22,144 · ROAS 2.14 · CPA $72.13 · 307 purchases · score 28,605 · 2 a
 Here are six ultrasonic cleaners I would never recommend to my patients struggling with cleaning their dentures. So I bought and tested the seven most popular ultrasonic denture cleaners so you don't have to. And now I'm gonna rate them. Generic Amazon cleaners. Two out of ten. These are the ones that pop up when you search for a quick option. They clean okay at the start, but reviewers consistently say the cleaning gets weaker over time. There is also no UV light to kill bacteria after the wash. And when something goes wrong, there's basically no support. Iasonic. Four out of ten. It has been around for a while and it does work, but there is no UV light. So bacteria that gets loosened during cleaning is still just sitting on your dentures when you take them out. The basin is also quite small. Some people cannot fit their upper and lower dentures in at the same time and have to do two separate cycles. Zima Dental. Five out of ten. This is the one you have probably seen all over social media. It cleans, but reviewers regularly say one cycle is not enough and they have to run it twice to actually get their dentures clean. On top of that, they push you to buy their own branded cleaning pucks every month on a subscription. And their return window is only 30 days. Shorter than almost everyone else on this list. Smile Therapy. Five out of ten. Decent build, easy to use, but it does not have a UV light built in, which means you are only getting part of the clean. It also needs cleaning tablets to work properly, so you are looking at a recurring cost on top of what you already paid for the device. Ploys. Four out of ten. It has the ultrasonic and the UV light, and the cleaning itself is fine. But here is what concerns me. They only give you 90 days to return it, and there is no warranty on the device at all. None. So if something stops working after that window closes, you have no coverage and no recourse. For a product you are using every single night, that is a big ask. Sonic Pro Dental. Seven out of ten. Also solid. Ultrasonic plus UV light. Good cleaning results, trusted by dental practices. The downside is it is based in the UK, so if you need support or a replacement, it takes longer to sort out. And like Zima, they sell cleaning tablets on a subscription. And then there is Dental Pulse. Nine out of ten. This is the one that held up across every single thing I was looking at. Ultrasonic cleaning plus UV light. Five minutes, one button. Runs on plain water. No tablet subscription. No recurring costs. And the coverage is the best on this list. 120 days to try it, and a full 12 month warranty on the device if anything goes wrong. Link is right below if you want to check it out. There is a limited time offer on right now, and you are fully covered if it does not work for you.
 
 
-## Family 7: VID_DEN31_COMPARISON_04_LP_LISTICLE_V1
+## Family 8: _DEN_VID_DEN31_COMPARISON_03_LP_LISTICLE_V1
 
-Spend $26,153 · ROAS 1.7 · CPA $92.74 · 282 purchases · score 26,879 · 4 ad(s)
+Spend $20,412 · ROAS 1.55 · CPA $102.57 · 199 purchases · score 19,433 · 4 ad(s)
 
-- VID_DEN31_COMPARISON_04_LP_LISTICLE_V1 (120242904226100665): $11,529, ROAS 1.75, adset: None
 - _DEN_VID_DEN31_COMPARISON_03_LP_LISTICLE_V1 (120242903949500665): $11,456, ROAS 1.75, adset: None
-- VID_DEN31_COMPARISON_04_LP_LISTICLE_V1_DUPLICATED (120244523190320665): $1,906, ROAS 1.55, adset: None
-- POSTID_VID_DEN31_COMPARISON_04_LP_LISTICLE_V1 (120243666820040665): $1,262, ROAS 1.00, adset: None
+- VID_DEN31_COMPARISON_04_LP_LISTICLE_V1 (120242904226100665): $5,697, ROAS 1.38, adset: None
+- VID_DEN31_COMPARISON_04_LP_LISTICLE_V1_DUPLICATED (120244523190320665): $2,044, ROAS 1.41, adset: None
+- TOFv1_C31 | Denture | DEN132 (120245996596010665): $1,215, ROAS 0.69, adset: None
 
 **Headline:** 6 of 7 pods leave live bacteria  
 **Landing page:** https://dentalpulsepro.com/pages/we-tested-7-ultrasonic-dental-cleaners-over-90-days-heres-what-actually-works-bundle-pdp
@@ -363,19 +362,20 @@ Spend $26,153 · ROAS 1.7 · CPA $92.74 · 282 purchases · score 26,879 · 4 ad
 
 **Transcript (lead ad):**
 
-Zima dental pod costs three times as much. I tested seven different ultrasonic cleaners over 90 days. Here is what you actually get for the difference. Seven cleaners. Six of them fail on one of two things. Either the ultrasonic isn't strong enough to actually shake the bacteria, what's from the tiny grooves in your dentures, or they don't have the right kind of UV light, which means the light is just for show. It looks like it's working, but the bacteria don't even notice. The cheap Amazon ones scored two or three out of ten. Tiny tanks, no UV light at all, and most of them stopped working before the 90 days were up. The mid-range ones scored a four or a five. They look the part, but the cleaning is weak and the UV is mostly decorative. Zima dental pod is not bad. It scored a seven. Good cleaning, real UV. But three problems. It takes ten minutes instead of five, the tank is plastic and wears down over time, and if it breaks, you have to ship it back to the UK on your own dime. Most people give up before they get the routine to stick. Dental Pulse was the only one that got everything right and finished the whole job in five minutes. That's the difference between a seven and a 9.5. Strong enough to actually clean. Real UV that actually kills bacteria. Stainless steel tank. US phone number with a real person. 120 day money-back guarantee. If you don't see brown water in the bowl the first time you use it, send it back for a full refund. It will turn brown. That's the gunk and bacteria leaving the denture. Every single person sees it on the first use. Link is below.
+If you already own an ultrasonic denture cleaner, stay with me because most of the ones people are buying are missing something important. 7 cleaners. 6 of them fail on one of two things. Either the ultrasonic isn't strong enough to actually shake the bacteria, what's from the tiny grooves in your dentures, or they don't have the right kind of UV light, which means the light is just for show. It looks like it's working, but the bacteria don't even notice. The cheap Amazon ones scored 2 or 3 out of 10. Tiny tanks, no UV light at all, and most of them stopped working before the 90 days were up. The mid-range ones scored a 4 or a 5. They look the part, but the cleaning is weak, and the UV is mostly decorative. Zima Dental Pod is not bad, it scored a 7. Good cleaning, real UV. But 3 problems. It takes 10 minutes instead of 5, the tank is plastic and wears down over time, and if it breaks, you have to ship it back to the UK on your own dime. Most people give up before they get the routine to stick. Dental Pulse was the only one that got everything right and finished the whole job in 5 minutes. That's the difference between a 7 and a 9.5. Strong enough to actually clean. Real UV that actually kills bacteria. Stainless steel tank. US phone number with a real person. 120 day money back guarantee. If you don't see brown water in the bowl the first time you use it, send it back for a full refund. It will turn brown, that's the gunk and bacteria leaving the denture. Every single person sees it on the first use. Link is below.
 
 **Hook variants (first 300 chars):**
 
 - If you already own an ultrasonic denture cleaner, stay with me because most of the ones people are buying are missing something important. 7 cleaners. 6 of them fail on one of two things. Either the ultrasonic isn't strong enough to actually shake the bacteria, what's from the tiny grooves in your d…
+- If you already own an ultrasonic denture cleaner, stay with me, because most of the ones people are buying are missing something important. Seven cleaners, six of them fail on one of two things. Either the ultrasonic isn't strong enough to actually shake the bacteria that's from the tiny grooves in …
 - Zima dental pod costs three times as much. I tested seven different ultrasonic cleaners over 90 days. Here is what you actually get for the difference. Seven cleaners. Six of them fail on one of two things. Either the ultrasonic isn't strong enough to actually shake the bacteria, what's from the tin…
 
 
 ## Family 4: _DEN_VID_DEN81_H4 REVISED_LP_LISTICLE_V1
 
-Spend $14,392 · ROAS 1.67 · CPA $89.95 · 160 purchases · score 14,551 · 1 ad(s)
+Spend $17,038 · ROAS 1.73 · CPA $86.49 · 197 purchases · score 18,156 · 1 ad(s)
 
-- _DEN_VID_DEN81_H4 REVISED_LP_LISTICLE_V1 (120245839520760665): $14,392, ROAS 1.67, adset: None
+- _DEN_VID_DEN81_H4 REVISED_LP_LISTICLE_V1 (120245839520760665): $17,038, ROAS 1.73, adset: None
 
 **Headline:** 6 of 7 pods can't remove bacteria  
 **Landing page:** https://dentalpulsepro.com/pages/we-tested-7-ultrasonic-dental-cleaners-over-90-days-heres-what-actually-works-bundle-pdp
@@ -384,16 +384,14 @@ Spend $14,392 · ROAS 1.67 · CPA $89.95 · 160 purchases · score 14,551 · 1 a
 
 > A 90-day side-by-side lab test of seven leading ultrasonic dental cleaners revealed that most units available online fall short on deep decontamination. While many brands look identical on the outside, subsequent microscopic testing showed that six out of seven machines left live bacterial biofilm active on appliances overnight. Most consumer pods fail because they lack the specific mechanical frequency required to penetrate porous acrylic or use weak UV-C wavelengths that do not fully sanitize. This engineered unit was the only system tested that completely cleared subsurface buildup without damaging the appliance material. Read the full comparison breakdown to see the raw lab findings before choosing a device.
 
-**Transcript (lead ad):**
-
-If you bought expensive ultrasonic cleaners thinking they clean better than your brush, think again. We tested the seven most popular denture cleaners. Six of them failed to kill bacteria. Most of them fail in one of two ways. Some are too weak to clean deep into the grooves. Others have a UV light that looks nice, but... doesn't really kill anything. I ranked all six and I'll show you the one that turned the water brown the first time I used it. Let's start at the bottom. Number seven. Cheap Amazon cleaners. Two out of ten. These are the ones you find when you search for cheap. They work okay for about a week, then they get weak. A lot of them quit in the first month. No real UV light and if it breaks, it's gone. Nobody picks up the phone. Number six, Guru Nanda, four out of 10. It's cheap and easy to find, but the tank is small. It's a tight squeeze for a full top and bottom set. The people say the cleaning is hit or miss. It's fine for a retainer, not for dentures. Number five, Dr. B, five out of 10. It cleans fine at first, but it's really made for retainers, not dentures. so it's too small. And customer service is slow when something goes wrong with the machine. Number four, Smile Therapy, six out of 10. It's built well and easy to use, but it has no UV light. So you only get half the job done and it needs cleaning tablets to work right. That's money you keep spending. Number three, Sonic Dental, seven out of 10. This one is good. It cleans well and has UV. The problem comes after you buy it. They only last three months. People say customer service is slow. Refunds can take weeks. And they try to sign you up for tablets every month. Number two, Zima Dental Pod. Eight out of 10, you've probably seen this one online, does clean well. But there are three problems. People say one wash isn't enough, so they run it twice. They sign you up for tablets you didn't ask for, and you only get 30 days to return it. Worse, you have to mail it all the way back to the UK and pay for it yourself. It also costs about three times more. Close, but not the winner. And then there's the number one, Dental Pulse. 9.5 out of 10. This is the one all my patients are using. It does everything right. It's strong enough to clean deep into every groove. It has a real UV light that kills bacteria, not just for show. The tank is steel, not plastic. It fits your full top and bottom set at the same time. Five minutes, one button, just water, no tablets, no monthly fees, and a real person to call right here in the U.S. The coverage is the best on the list. 120 days to try it and a full year warranty if anything breaks. Here's the part that sold me. Put your dentures in for the first time, watch the water, it turns brown. That brown is all the gunk and bacteria coming off. If you don't see it the first time, send it back and get your money back. Everyone sees it. The link is below, there's a deal on right now. And you're covered if it doesn't work for you.
+_No cached transcript (video 1784550766234920). Re-run with --transcribe to pay for one._
 
 
-## Family 10: _DEN_VID_DEN81_H1 REVISED_LP_LISTICLE_V1
+## Family 9: _DEN_VID_DEN81_H1 REVISED_LP_LISTICLE_V1
 
-Spend $5,414 · ROAS 2.75 · CPA $59.49 · 91 purchases · score 9,014 · 1 ad(s)
+Spend $9,037 · ROAS 2.75 · CPA $59.45 · 152 purchases · score 15,256 · 1 ad(s)
 
-- _DEN_VID_DEN81_H1 REVISED_LP_LISTICLE_V1 (120245839453350665): $5,414, ROAS 2.75, adset: None
+- _DEN_VID_DEN81_H1 REVISED_LP_LISTICLE_V1 (120245839453350665): $9,037, ROAS 2.75, adset: None
 
 **Headline:** 6 of 7 pods can't remove bacteria  
 **Landing page:** https://dentalpulsepro.com/pages/we-tested-7-ultrasonic-dental-cleaners-over-90-days-heres-what-actually-works-bundle-pdp
@@ -407,38 +405,11 @@ Spend $5,414 · ROAS 2.75 · CPA $59.49 · 91 purchases · score 9,014 · 1 ad(s
 I bought the seven most popular denture cleaners. I tested them for 90 days, so you don't have to. Most of them fail in one of two ways. Some are too weak to clean deep into the grooves. Others have a UV light that looks nice, but doesn't really kill anything. I ranked all six, and I'll show you the one that turned the water brown the first time I used it. Let's start at the bottom. Number seven, cheap Amazon cleaners. 2 out of 10. These are the ones you find when you search for cheap. They work okay for about a week, then they get weak. A lot of them quit in the first month. No real UV light. And if it breaks, nobody picks up the phone. Number six, Guru Nanda. 4 out of 10. It's cheap and easy to find, but the tank is small. It's a tight squeeze for a full top and bottom set. The people say the It's fine for a retainer, not for dentures. Number five, Dr. B, five out of 10. It cleans fine at first, but it's really made for retainers, not dentures. so it's too small and customer service is slow when something goes wrong with the machine. Number four, smile therapy. Six out of ten. It's built well and easy to use but it has no UV light so you only get half the job done and it needs cleaning tablets to work right. That's money you keep spending. Number three, sonic dental. Seven out of ten. This one is good, They only last three months. People say customer service is slow. Refunds can take weeks. and they try to sign you up for tablets every month. Number two, Zima Dental Pod. Eight out of 10, you've probably seen this one online, does clean well, but there are three problems. People say one wash isn't enough, so they run it twice. They sign you up for tablets you didn't ask for, and you only get 30 days to return it. Worse, you have to mail it all the way back to the UK and pay for it yourself. It also costs about three times more. Close, but not the winner. And then there's the number one, Dental Pulse, 9.5 out of 10. This is the one all my patients are using. It does everything right. It's strong enough to clean deep into every groove. It has a real UV light that kills bacteria, not just for show. The tank is steel, not plastic. It fits your full top and bottom set at the same time. Five minutes, one button, just water, no tablets, no monthly fees, and a real person to call right here in the U.S. The coverage is the best on the list. and a full year warranty if anything breaks. Here's the part that sold me. Put your dentures in for the first time. Watch the water. It turns brown. That brown is all the gunk and bacteria coming off. If you don't see it the first time, send it back and get your money back. Everyone sees it. The link is below. There's a deal on right now. And you're covered if it doesn't work for you.
 
 
-## Family 11: VID_DEN53_COMPARISON_JESSE_01_LP_LISTICLE_V1
+## Family 20: VID_DEN105_COMPARISON_IT_02_LP_LISTICLE_V2 - Copy
 
-Spend $6,848 · ROAS 1.84 · CPA $87.79 · 78 purchases · score 7,629 · 2 ad(s)
+Spend $2,540 · ROAS 2.25 · CPA $65.13 · 39 purchases · score 3,518 · 1 ad(s)
 
-- VID_DEN53_COMPARISON_JESSE_01_LP_LISTICLE_V1 (120237476359000665): $4,675, ROAS 1.95, adset: None
-- VID_DEN53_COMPARISON_JESSE_01_LP_LISTICLE_V2 (120244127634210665): $2,173, ROAS 1.61, adset: None
-
-**Headline:** Top 7 Ultrasonic Cleaners For Dentures  
-**Landing page:** https://dentalpulsepro.com/pages/we-tested-7-ultrasonic-dental-cleaners-over-90-days-heres-what-actually-works-bundle-pdp
-
-**Primary text:**
-
-> We spent 3 months testing 7 of the most popular ultrasonic dental cleaners on the market.
-> Not just reading Amazon reviews. Not just looking at specs.
-> Actually using them. Every day. On real dentures, retainers, night guards, and aligners.
-> We wanted to know: Which ones actually work? Which ones are overpriced junk? And which one is worth your money?
-> Because let's be honest — you shouldn't have to guess when it comes to something you put in your mouth every single day.
-> After 90+ days of real-world testing, we found a clear winner.
-> One device outperformed the rest in cleaning power, ease of use, and durability.
-> 
-> See the full results ⬇️
-
-**Transcript (lead ad):**
-
-Thinking about getting one of these cleaning pods, here's what you should know. Coming in, bottom tier number seven, generic Amazon cleaners, four out of 10. Inconsistent cleaning, and honestly they failed after a month. Ploys Denture Dome, give it a five out of 10. The UV cleaning isn't medical grade, it's a bit of a smaller tank, and I found that the cleaning was inconsistent. Opro Ultrasonic, gave this a six out of 10. It's simple to use, but again, a limited capacity, and the cleaning was, tied at number four we had Smile Therapy and Sonic Dental Pods, both a seven out of 10. I would say they're good budget options for cleaning, nothing exceptional. Zima Dental Pod, I gave this one an eight out of 10. Honestly, it's very solid, it cleaned very well, but there was one that just edged it out. And coming in at number one is the Dental Pulse Pod. It was by far the most consistent with cleaning, it's the one I use at home, so that's my two cents. If you've tried any of these, let me know what you thought, and if you wanna try the Dental Pulse Pod, I've left a link down below, that's my favorite.
-
-
-## Family 21: VID_DEN105_COMPARISON_IT_02_LP_LISTICLE_V2 - Copy
-
-Spend $2,240 · ROAS 2.41 · CPA $60.54 · 37 purchases · score 3,258 · 1 ad(s)
-
-- VID_DEN105_COMPARISON_IT_02_LP_LISTICLE_V2 - Copy (120245577105800665): $2,240, ROAS 2.41, adset: None
+- VID_DEN105_COMPARISON_IT_02_LP_LISTICLE_V2 - Copy (120245577105800665): $2,540, ROAS 2.25, adset: None
 
 **Headline:** 6 of 7 pods leave live bacteria  
 **Landing page:** https://dentalpulsepro.com/pages/we-tested-7-ultrasonic-dental-cleaners-over-90-days-heres-what-actually-works-bundle-pod-gifts
@@ -447,12 +418,14 @@ Spend $2,240 · ROAS 2.41 · CPA $60.54 · 37 purchases · score 3,258 · 1 ad(s
 
 > A 90-day side-by-side lab test of seven leading ultrasonic dental cleaners revealed that most units available online fall short on deep decontamination. While many brands look identical on the outside, subsequent microscopic testing showed that six out of seven machines left live bacterial biofilm active on appliances overnight. Most consumer pods fail because they lack the specific mechanical frequency required to penetrate porous acrylic or use weak UV-C wavelengths that do not fully sanitize. This engineered unit was the only system tested that completely cleared subsurface buildup without damaging the appliance material. Read the full comparison breakdown to see the raw lab findings before choosing a device.
 
-_No cached transcript (video 1368007808865183). Re-run with --transcribe to pay for one._
+**Transcript (lead ad):**
+
+Here's the part nobody selling you a denture pod wants to explain, why the cheap ones keep dying on people. It's not bad luck. It's the build. If you've owned one of these before and it quit in a few months, you already know the feeling. $100, broken, and you're back to brushing. Let me show you exactly what fails, because once you see it, you can't unsee it. Almost every pot on the market is plastic. Plastic flexes a little every cycle, every day, for months. The ultrasonic vibration that's supposed to clean your dentures is also slowly working those seams loose. Add hot water and cleaning chemicals, and the plastic cloud warps and eventually cracks. That's why the reviews all read the same. in three months. Dental Pulse is built the other way around. The tank is stainless steel. Steel doesn't flex, doesn't cloud, doesn't absorb odor, and it takes the ultrasonic vibration year after year without breaking down. That steel is the difference between a pod you replace every few months and one you buy once. Same five minute, one button, plain water clean as everything else. Real ultrasonic plus real UV just in a body that survives. And it still does the job you bought it for. Drop the denture in, press the button, and That's what was hiding in the grooves a brush never reached. That's why it comes with a full 12-month warranty on the device, because it's built to make it. Plus, they're on a summer sale right now, so there's no better time to buy.
 
 
-## Family 24: _DEN_VID_DEN31_COMPARISON_02_LP_LISTICLE_V1
+## Family 25: _DEN_VID_DEN31_COMPARISON_02_LP_LISTICLE_V1
 
-Spend $1,674 · ROAS 1.88 · CPA $83.71 · 20 purchases · score 1,901 · 1 ad(s)
+Spend $1,674 · ROAS 1.88 · CPA $83.71 · 20 purchases · score 1,933 · 1 ad(s)
 
 - _DEN_VID_DEN31_COMPARISON_02_LP_LISTICLE_V1 (120242903857490665): $1,674, ROAS 1.88, adset: None
 

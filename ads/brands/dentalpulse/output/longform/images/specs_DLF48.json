@@ -1,0 +1,23 @@
+{
+ "DLF48_A": {
+  "copy": "DLF48 A",
+  "prompt": "A set of clear aligner trays on a car's center console in harsh daylight, cloudy with white film and yellowish gunk pooled in the tooth wells, a sticky ring from a cup next to them, crumbs. Gross-out realism: shot extremely close with the harsh direct phone flash, wet glistening highlights, every disgusting detail sharp. It should make the viewer physically recoil, like an unedited photo someone posted to complain. Realistic, not cartoonish, no blood, no gore, no text, no logos, every box, bottle and package plain white or grey with no printing.",
+  "size": "3:4"
+ },
+ "DLF48_B": {
+  "copy": "DLF48 B",
+  "prompt": "Inside a parked sedan on a hot sunny day: a large plastic cup of iced sweet tea with a straw in the cup holder, a plain aligner case open on the passenger seat on top of a clipboard, a tie thrown over the seat. Ordinary phone photo, slightly crooked, harsh flash or flat bright everyday light, grimy and unflattering, realistic, no text, no logos, no readable labels; every box and bottle plain white or grey.",
+  "size": "3:4"
+ },
+ "DLF48_C": {
+  "copy": "DLF48 C",
+  "prompt": "A dental exam room seen from the patient chair: the overhead dental light, a tray with a mirror and explorer on a paper liner, a computer screen angled away showing only a blurry grey x-ray image, bright clinical light. No people. Ordinary phone photo, slightly crooked, harsh flash or flat bright everyday light, grimy and unflattering, realistic, no text, no logos, no readable labels; every box and bottle plain white or grey.",
+  "size": "3:4"
+ },
+ "DLF48_D": {
+  "copy": "DLF48 D",
+  "prompt": "The open DentalPULSE Pod (the white ribbed dome ultrasonic cleaner from the reference photo) on a kitchen counter, shot from above with the phone flash right after its first 5-minute cycle: the water in the stainless steel basin is murky yellow-brown and cloudy, with floating flecks, stringy whitish film and a scummy ring at the waterline. A clear aligner tray sits in the murky water; a man's hand with a wristwatch rests on the counter next to the Pod. Gross-out realism: shot extremely close with the harsh direct phone flash, wet glistening highlights, every disgusting detail sharp. It should make the viewer physically recoil, like an unedited photo someone posted to complain. Realistic, not cartoonish, no blood, no gore, no text, no logos, every box, bottle and package plain white or grey with no printing.",
+  "size": "3:4",
+  "ref": "pod_open"
+ }
+}

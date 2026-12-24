@@ -289,3 +289,52 @@ Source: same sheet, re-read 2026-12-03 via CSV export. The sheet now has **219 r
 - **"Didn’t feel clean" / "Nothing looked clean or felt clean"** (rows 217, 220): the *feel* of clean, not only the look, from water-only and toothpaste users.
 - **"Time"** as the tablet frustration (row 216): one word, but it matches the Reddit soak-routine fatigue.
 - Tablets were the previous method in 3 of 6; yellow stains ticked by 5 of 6; all three night-guard rows are 60+.
+
+## 2026-12-24 additions
+
+Source: same sheet, re-read 2026-12-24 via CSV export (Drive MCP). The sheet now has **230 rows** (was 219). The previous pass ended at the 12/2/2026 8:27 response (sheet row 220). **New rows: 11 (sheet rows 221-231, 3 Dec to 23 Dec 2026).** Row refs are sheet rows (header = row 1). Used for angles and customer language only.
+
+### Counts (new rows only, n=11)
+- **Appliance:** Night guard **5** · Denture 3 · Retainer 2 (one written as "Invisaline retainers") · Aligner 1. Dentures are back (3 of 11 after 1 of the previous 21).
+- **Satisfaction:** 5★ 6 · 4★ 1 · 1★ 4.
+- **Age:** 60+ 10 · 50-60 1.
+- **Previous method:** brush only 4 ("My toothbrush", "Tooth brush", "Just cleaning by hand", "Soak and brush") · **Dawn dish soap 2** (new: "Just brushing and soaking in Dawn dish soap", "Shaking the retainers in a small container with water and Dawn dishwashing liquid") · tablets 1 ("Tablet cleanser") · another cleaning device 3 ("Different cleaning device", "I believe it was called simple something", and one repeat buyer: "Your Dental Pulse Pro").
+- **Why bought (ticked or typed):** Bacteria 8 · Yellow stains 7 · Smell 1 · Food debris 1 · typed in: "Nasty!", "Cloudy", "Daily cleaning capacity".
+- **What almost stopped them:** Price 7 of 11.
+- **Who noticed:** husband 1 ("My husband") · self only 4 ("No one but myself", "just me", "No one.  I wear it at night so only i see", "Nobody") · no one 6.
+
+### Verbatim quotes by angle (spelling as written)
+
+**"I wear it at night so only i see"**
+- "Appliance was staining, didn't feel clean. Stains remained even after i scrubed with toothbrush and baking soda" → "My appliance is clean". Who noticed: "No one.  I wear it at night so only i see" (row 231, Night guard, was "Tablet cleanser", 50-60, 5★, almost stopped by "Price")
+- "Did not do the job" → "Clean!". Why bought: "Bacteria, Smell, Nasty!". Who noticed: "No one but myself" (row 221, Retainer, was "My toothbrush", 60+, 5★)
+
+**Dawn dish soap users (new previous method)**
+- "I didn't feel like it cleaned enough." → "Much cleaner. I like that it feels very smooth. Very clean." (row 224, Night guard, was "Just brushing and soaking in Dawn dish soap.", 60+, 5★)
+- "Staining of the retainers" → "Retainers are much cleaner and the stains are reducing". Noticed by: "My husband". Almost stopped by: "Sonny options, I really researched the products available" (row 225, "Invisaline retainers", was "Shaking the retainers in a small container with water and Dawn dishwashing liquid", 60+, 5★)
+
+**Cloudy aligner at 60+ → "It looks clear again"**
+- "Didn’t look clean, it was cloudy" → "It looks clear again". Typed "Cloudy" as the reason for buying (row 227, Aligner, was "Just cleaning by hand", 60+, 5★, "Price")
+
+**"Once again it shines and feels clean"**
+- Old device: "It broke when I was traveling with it" → "Once again it shines and feels clean". Almost stopped by: "Price but it was worth it after I found out I had to run it twice to get the best clean." Who noticed: "just me" (row 230, Night guard, was "I believe it was called simple something", 60+, 4★)
+
+**The repeat buyer who packs one for work travel**
+- "This is my 2nd purchase. I bought this second one to pack with me while traveling for work." Old frustration: "Manually brushing off dental adhesives and food particles." → "My original purchase of the Dental Pulse Pod was very satisfactory. This is why I purchased a second unit." (row 226, Denture, 60+, 5★). Same row on a smaller travel pod bought earlier: "The travel pod wasn’t large enough to hold my lower denture!"
+
+**Flat or negative results (wording only)**
+- "Still have to soak and brush" (row 222, Denture, was "Soak and brush", 60+, 1★)
+- "Required two steps" (row 223, Denture, 60+, 1★)
+- Old device "stopped pulsating" → "No difference." (row 229, Night guard, 60+, 1★)
+- Row 228 (Night guard, 1★) has no usage language.
+
+### What's new vs earlier passes
+- **Dawn dish soap** as the home routine (rows 224, 225): two in one pass, never seen before in the sheet. One *shakes* her retainers "in a small container with water and Dawn dishwashing liquid". Matches Reddit, where a dentist told a poster to use "a toothbrush and dawn dish soap".
+- **"feels very smooth"** (row 224) and **"it shines"** (row 230): new feel/look words for night guards, alongside the earlier "didn't feel clean".
+- **"I wear it at night so only i see"** (row 231): third "only me" answer in four weeks (after rows 220, 221). The private-clean angle is now a pattern, not a one-off.
+- **"Nasty!"** typed into the reasons box (row 221), and **"Cloudy"** typed as the whole reason (row 227).
+- **Baking soda + toothbrush after tablets** (row 231): a three-method user whose stains "remained".
+- **Travel:** two rows mention it unprompted (226 packs a second pod "while traveling for work"; 230's old device "broke when I was traveling with it").
+- **"I really researched the products available"** (row 225): the careful comparer whose husband then noticed.
+- **Adhesive:** first denture row naming "dental adhesives and food particles" as the thing brushed off by hand (row 226).
+- All 11 are 50+; 10 of 11 are 60+, including the aligner and both retainer owners.

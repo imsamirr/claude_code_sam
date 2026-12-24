@@ -1,0 +1,23 @@
+{
+ "DLF44_A": {
+  "copy": "DLF44 A",
+  "prompt": "A metal-clasp upper partial denture on a paper towel, a cloudy slimy film on the pink acrylic and dark brown buildup packed around the metal clasps and between the teeth, wet. Gross-out realism: shot extremely close with the harsh direct phone flash, wet glistening highlights, every disgusting detail sharp. It should make the viewer physically recoil, like an unedited photo someone posted to complain. Realistic, not cartoonish, no blood, no gore, no text, no logos, every box, bottle and package plain white or grey with no printing.",
+  "size": "3:4"
+ },
+ "DLF44_B": {
+  "copy": "DLF44 B",
+  "prompt": "A drawer pulled open showing two small cheap generic white plastic ultrasonic cleaner pods lying dead on their sides with tangled cords, dried water stains inside, among odds and ends. Ordinary phone photo, slightly crooked, harsh flash or flat bright everyday light, grimy and unflattering, realistic, no text, no logos, no readable labels; every box and bottle plain white or grey.",
+  "size": "3:4"
+ },
+ "DLF44_C": {
+  "copy": "DLF44 C",
+  "prompt": "A jeweler's cluttered workbench in daylight: a real square stainless steel benchtop ultrasonic tank with a wire basket and a gold ring in it, loupe, pliers and polishing cloths around, and beside it a metal-clasp partial denture on a paper towel. Ordinary phone photo, slightly crooked, harsh flash or flat bright everyday light, grimy and unflattering, realistic, no text, no logos, no readable labels; every box and bottle plain white or grey.",
+  "size": "3:4"
+ },
+ "DLF44_D": {
+  "copy": "DLF44 D",
+  "prompt": "The open DentalPULSE Pod (the white ribbed dome ultrasonic cleaner from the reference photo) on a workbench-side counter, shot from above with the phone flash right after its first 5-minute cycle: the water in the stainless steel basin is murky yellow-brown and cloudy, with floating flecks, stringy whitish film and a scummy ring at the waterline. A metal-clasp partial denture sits in the murky water; an older man's hand with stained fingertips rests on the counter next to the Pod. Gross-out realism: shot extremely close with the harsh direct phone flash, wet glistening highlights, every disgusting detail sharp. It should make the viewer physically recoil, like an unedited photo someone posted to complain. Realistic, not cartoonish, no blood, no gore, no text, no logos, every box, bottle and package plain white or grey with no printing.",
+  "size": "3:4",
+  "ref": "pod_open"
+ }
+}
