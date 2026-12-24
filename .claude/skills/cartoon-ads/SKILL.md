@@ -4,7 +4,7 @@ description: Make and revise cartoon / Pixar-style / animation / AI-song video a
 ---
 
 
-**Review cuts go to Frame.io (user, 2026-12-23):** every delivered hook goes up to the card's Frame.io project and notes are read from Frame.io comments, as `.claude/skills/dr-video-editing/references/frameio.md` says. Child editor sessions have no Frame.io connector: an editor delivers the masters to Drive and reports them to the dispatcher, and the dispatcher session uploads to Frame.io, sets Frame Link and passes the Frame.io notes on. Wherever this skill says "review platform" or "review link" for a new cut, that now means Frame.io; a Drive link is never the review link.
+**Review cuts go to Frame.io (user, 2026-12-23):** every delivered hook goes up to the card's Frame.io project and notes are read from Frame.io comments, as `.claude/skills/dr-video-editing/references/frameio.md` says. Child editor sessions have no Frame.io connector: an editor delivers the masters to Drive and reports them to the dispatcher, and the dispatcher session uploads to Frame.io, sets Frame Link and passes the Frame.io notes on. Wherever this skill says "review platform" or "review link" for a new cut, that now means Frame.io; a Drive link is never the review link. Every Frame.io comment is feedback to learn from: it is logged verbatim, fixed, traced to the instruction that caused it and written into this skill as a rule (`frameio.md` → Learn from every Frame.io comment; user, 2026-12-24). Before a new build, read the ledger and the last 14 days of `*_frame-notes.md` files.
 
 # Cartoon ads (any brand; built on ComfortWear)
 
