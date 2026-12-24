@@ -3,7 +3,7 @@
   "brand": "The Foot Collective",
   "hook": "I wanted to have a chat about this little game changer, the TFC SoleMate, and how much it has certainly helped and changed my life.",
   "hook_type": "Bold Claim",
-  "running_days": 1087,
+  "running_days": 1088,
   "same_creative_ads": null,
   "duration_seconds": 30,
   "views": null,
@@ -12,16 +12,16 @@
   "swipes_ad_id": "912d6a7a-1f34-4116-a1c7-808767bc878f",
   "fit": "General",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 1087,
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 1088,
   "rank": 1
  },
  {
   "brand": "Bestofoot",
   "hook": "Once you try on these shoes, you'll want to toss all your other shoes in the trash!",
   "hook_type": "Bold Claim",
-  "running_days": 894,
+  "running_days": 895,
   "same_creative_ads": null,
   "duration_seconds": 29,
   "views": null,
@@ -30,16 +30,16 @@
   "swipes_ad_id": "8ef24c75-cf3d-46e3-9acb-75d52fa6bfee",
   "fit": "General",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 894,
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 895,
   "rank": 2
  },
  {
   "brand": "Stepprs",
   "hook": "I was working on my feet for 12 hours a day, and I was doing it in this.",
   "hook_type": "Story Lead",
-  "running_days": 512,
+  "running_days": 513,
   "same_creative_ads": 33,
   "duration_seconds": 28,
   "views": 5799579,
@@ -48,16 +48,34 @@
   "swipes_ad_id": "3e565c3a-bd01-48b8-97aa-560d95185822",
   "fit": "Nurse",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 842,
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 843,
   "rank": 3
+ },
+ {
+  "brand": "Foot First Podiatry Centers",
+  "hook": "This patient flew in from Europe for us to treat her long and crooked toes as well as her tailor's bunions on both her feet.",
+  "hook_type": "Story Lead",
+  "running_days": 816,
+  "same_creative_ads": null,
+  "duration_seconds": 34,
+  "views": null,
+  "rank_in_brand": 5,
+  "url": "https://stefanbrain.com/swipes/brands/c694ff68-249b-46cb-a399-c7f411bbf3f4?ad=8c6b717d-0e3f-4faf-89d7-fb3d4bcdaa2d",
+  "swipes_ad_id": "8c6b717d-0e3f-4faf-89d7-fb3d4bcdaa2d",
+  "fit": "Bunions",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 816,
+  "rank": 4
  },
  {
   "brand": "Stepprs",
   "hook": "Feet feel beat?",
   "hook_type": "Question",
-  "running_days": 512,
+  "running_days": 513,
   "same_creative_ads": 36,
   "duration_seconds": 34,
   "views": null,
@@ -66,16 +84,34 @@
   "swipes_ad_id": "37e983ab-5e2a-4058-aab5-076722cf10dd",
   "fit": "General",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 812,
-  "rank": 4
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 813,
+  "rank": 5
+ },
+ {
+  "brand": "MiaPalma Shop",
+  "hook": "The ultimate cozy slipper!",
+  "hook_type": "Visual or Sensory Lead",
+  "running_days": 797,
+  "same_creative_ads": null,
+  "duration_seconds": 20,
+  "views": null,
+  "rank_in_brand": 82,
+  "url": "https://stefanbrain.com/swipes/brands/ff231201-ddf3-407f-9ad8-b139bae1fe60?ad=a78f9c45-91b4-4a56-9d7f-fd4e37014ec0",
+  "swipes_ad_id": "a78f9c45-91b4-4a56-9d7f-fd4e37014ec0",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 797,
+  "rank": 6
  },
  {
   "brand": "Stepprs",
   "hook": "So you're telling me I just needed some of these Cloud insoles to take care of all of my foot pain?",
   "hook_type": "Question",
-  "running_days": 461,
+  "running_days": 462,
   "same_creative_ads": 36,
   "duration_seconds": 42,
   "views": 8100571,
@@ -84,16 +120,16 @@
   "swipes_ad_id": "8d2f214a-1312-480c-8fa1-6501e0d15884",
   "fit": "General",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 791,
-  "rank": 5
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 792,
+  "rank": 7
  },
  {
   "brand": "Cloud Slides",
   "hook": "This is why the Cloud Slides sold out in 3 days.",
   "hook_type": "Social Proof Lead",
-  "running_days": 759,
+  "running_days": 760,
   "same_creative_ads": null,
   "duration_seconds": 38,
   "views": null,
@@ -102,16 +138,16 @@
   "swipes_ad_id": "18142f1e-1cde-4a70-b0db-6c0e66052cad",
   "fit": "General",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 759,
-  "rank": 6
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 760,
+  "rank": 8
  },
  {
   "brand": "Stepprs",
   "hook": "Oh my, this is what you're stepping on every day you go to work, and that causes plantar fasciitis.",
   "hook_type": "Unlikely Culprit",
-  "running_days": 427,
+  "running_days": 428,
   "same_creative_ads": 39,
   "duration_seconds": 33,
   "views": 19589403,
@@ -120,16 +156,16 @@
   "swipes_ad_id": "4e860a60-71ab-4668-b821-dfc2e2c4c314",
   "fit": "Plantar fasciitis",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 757,
-  "rank": 7
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 758,
+  "rank": 9
  },
  {
   "brand": "Stepprs",
   "hook": "The viral insoles that relieve your foot pain instantly.",
   "hook_type": "Bold Claim",
-  "running_days": 512,
+  "running_days": 513,
   "same_creative_ads": 12,
   "duration_seconds": 34,
   "views": 7833145,
@@ -138,16 +174,16 @@
   "swipes_ad_id": "4b6a9e20-3de1-445d-a635-48e7414ef69e",
   "fit": "General",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 722,
-  "rank": 8
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 723,
+  "rank": 10
  },
  {
   "brand": "Stepprs",
   "hook": "Walk on Clouds—Or It's FREE.",
   "hook_type": "Bold Claim",
-  "running_days": 512,
+  "running_days": 513,
   "same_creative_ads": 11,
   "duration_seconds": 49,
   "views": 6832747,
@@ -156,16 +192,16 @@
   "swipes_ad_id": "2a10b51a-892d-48e9-a270-a76ba0816d55",
   "fit": "General",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 707,
-  "rank": 9
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 708,
+  "rank": 11
  },
  {
   "brand": "Owlkay Women",
   "hook": "It's a shame you've never worn such comfortable shoes in your life.",
   "hook_type": "Bold Claim",
-  "running_days": 662,
+  "running_days": 663,
   "same_creative_ads": 1,
   "duration_seconds": 27,
   "views": null,
@@ -174,16 +210,16 @@
   "swipes_ad_id": "3ab28e8f-e0af-4aa8-8fa9-0758ad377a1b",
   "fit": "General",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 677,
-  "rank": 10
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 678,
+  "rank": 12
  },
  {
   "brand": "Healthfeed (NanoSocks)",
   "hook": "This new open toe socks fixed my neuropathy.",
   "hook_type": "Bold Claim",
-  "running_days": 637,
+  "running_days": 638,
   "same_creative_ads": 1,
   "duration_seconds": 39,
   "views": null,
@@ -192,16 +228,16 @@
   "swipes_ad_id": "acd15d33-fc73-44b6-83b0-0ab47b7d85e6",
   "fit": "Neuropathy",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 652,
-  "rank": 11
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 653,
+  "rank": 13
  },
  {
   "brand": "The Cloudies US",
   "hook": "I never thought I could wear slides all day without aching feet until I tried these.",
   "hook_type": "Story Lead",
-  "running_days": 632,
+  "running_days": 633,
   "same_creative_ads": null,
   "duration_seconds": 48,
   "views": null,
@@ -210,16 +246,16 @@
   "swipes_ad_id": "adb4a48f-2303-4651-a51b-da33c20322b5",
   "fit": "General",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 632,
-  "rank": 12
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 633,
+  "rank": 14
  },
  {
   "brand": "The Xstance",
   "hook": "I've been dealing with heel pain from my work shoes for nearly a year now.",
   "hook_type": "Story Lead",
-  "running_days": 601,
+  "running_days": 602,
   "same_creative_ads": null,
   "duration_seconds": 382,
   "views": null,
@@ -228,16 +264,16 @@
   "swipes_ad_id": "9936b826-8238-4cc1-acb9-162a276468e4",
   "fit": "Plantar fasciitis",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 601,
-  "rank": 13
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 602,
+  "rank": 15
  },
  {
   "brand": "PowerStep",
   "hook": "Hey everybody, it's Dr. Nicole Freels here. I am super excited to share with you the hot slipper of the season.",
   "hook_type": "New Launch",
-  "running_days": 595,
+  "running_days": 596,
   "same_creative_ads": null,
   "duration_seconds": 95,
   "views": null,
@@ -246,16 +282,16 @@
   "swipes_ad_id": "5e244ba1-754b-4e65-8591-36cf8ce5aa1a",
   "fit": "General",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 595,
-  "rank": 14
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 596,
+  "rank": 16
  },
  {
   "brand": "ThermaFits",
   "hook": "Do you do 3 dog walks a day with soaking wet feet?",
   "hook_type": "Question",
-  "running_days": 414,
+  "running_days": 415,
   "same_creative_ads": 8,
   "duration_seconds": 58,
   "views": 1883399,
@@ -264,16 +300,16 @@
   "swipes_ad_id": "b1f4d945-92fc-44bf-9bcb-232ec36b2d9c",
   "fit": "General",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 564,
-  "rank": 15
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 565,
+  "rank": 17
  },
  {
   "brand": "Qomfort Co.",
   "hook": "$39.99 EACH TODAY ONLY",
   "hook_type": "Offer Lead",
-  "running_days": 455,
+  "running_days": 456,
   "same_creative_ads": 6,
   "duration_seconds": 23,
   "views": null,
@@ -282,10 +318,10 @@
   "swipes_ad_id": "c100b8dc-4258-4a6c-8c9b-5a9fc5626fe1",
   "fit": "General",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 545,
-  "rank": 16
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 546,
+  "rank": 18
  },
  {
   "brand": "OrthoFlexx",
@@ -303,13 +339,13 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 530,
-  "rank": 17
+  "rank": 19
  },
  {
   "brand": "ThermaFits",
   "hook": "Here's how I stop ruining trainers on my dog walks.",
   "hook_type": "How-To or Tip",
-  "running_days": 407,
+  "running_days": 408,
   "same_creative_ads": 8,
   "duration_seconds": 64,
   "views": 344513,
@@ -318,16 +354,16 @@
   "swipes_ad_id": "b572d4dc-4698-4ab4-9bf6-9a289a750562",
   "fit": "General",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 527,
-  "rank": 18
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 528,
+  "rank": 20
  },
  {
   "brand": "The Xstance",
   "hook": "Come to work with me with my new Xstance insoles.",
   "hook_type": "Story Lead",
-  "running_days": 495,
+  "running_days": 496,
   "same_creative_ads": 2,
   "duration_seconds": 59,
   "views": null,
@@ -336,10 +372,28 @@
   "swipes_ad_id": "670098b6-9ca3-4fec-93c4-ada8c02d5127",
   "fit": "Nurse",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 526,
+  "rank": 21
+ },
+ {
+  "brand": "ThermaFits",
+  "hook": "Had 3 people ask where I got these boots today.",
+  "hook_type": "Social Proof Lead",
+  "running_days": 420,
+  "same_creative_ads": 7,
+  "duration_seconds": 67,
+  "views": 288937,
+  "rank_in_brand": 11,
+  "url": "https://stefanbrain.com/swipes/brands/4d1c4699-b86e-457a-8753-6f0b9f3d2236?ad=c7f2c447-be14-4e79-9b30-1fd84bb4939b",
+  "swipes_ad_id": "c7f2c447-be14-4e79-9b30-1fd84bb4939b",
+  "fit": "General",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
   "score": 525,
-  "rank": 19
+  "rank": 22
  },
  {
   "brand": "KURU Footwear",
@@ -357,25 +411,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 524,
-  "rank": 20
- },
- {
-  "brand": "ThermaFits",
-  "hook": "Had 3 people ask where I got these boots today.",
-  "hook_type": "Social Proof Lead",
-  "running_days": 419,
-  "same_creative_ads": 7,
-  "duration_seconds": 67,
-  "views": 288937,
-  "rank_in_brand": 11,
-  "url": "https://stefanbrain.com/swipes/brands/4d1c4699-b86e-457a-8753-6f0b9f3d2236?ad=c7f2c447-be14-4e79-9b30-1fd84bb4939b",
-  "swipes_ad_id": "c7f2c447-be14-4e79-9b30-1fd84bb4939b",
-  "fit": "General",
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 524,
-  "rank": 21
+  "rank": 23
  },
  {
   "brand": "Stepprs",
@@ -393,7 +429,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 521,
-  "rank": 22
+  "rank": 24
  },
  {
   "brand": "Stepprs",
@@ -411,7 +447,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 512,
-  "rank": 23
+  "rank": 25
  },
  {
   "brand": "Qomfort Co.",
@@ -429,13 +465,67 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 508,
-  "rank": 24
+  "rank": 26
+ },
+ {
+  "brand": "ThermaFits",
+  "hook": "Are you dreading dog walks because of your bad footwear?",
+  "hook_type": "Question",
+  "running_days": 372,
+  "same_creative_ads": 8,
+  "duration_seconds": 50,
+  "views": 251913,
+  "rank_in_brand": 21,
+  "url": "https://stefanbrain.com/swipes/brands/4d1c4699-b86e-457a-8753-6f0b9f3d2236?ad=fb6ed55c-096a-4fe4-9fbd-34b7d256c802",
+  "swipes_ad_id": "fb6ed55c-096a-4fe4-9fbd-34b7d256c802",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 492,
+  "rank": 27
+ },
+ {
+  "brand": "Peak Footwear",
+  "hook": "Doctors couldn't fix my plantar fasciitis, but these shoes did.",
+  "hook_type": "Confession",
+  "running_days": 487,
+  "same_creative_ads": null,
+  "duration_seconds": 60,
+  "views": null,
+  "rank_in_brand": 141,
+  "url": "https://stefanbrain.com/swipes/brands/81c0b665-75cf-4f34-b987-8ab0c831e5e1?ad=06349d78-ddc4-410d-bde3-a4b0fc891e3a",
+  "swipes_ad_id": "06349d78-ddc4-410d-bde3-a4b0fc891e3a",
+  "fit": "Plantar fasciitis",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 487,
+  "rank": 28
+ },
+ {
+  "brand": "Qomfort Co.",
+  "hook": "Big footwear is going to be MAD about this...",
+  "hook_type": "Curiosity Gap",
+  "running_days": 392,
+  "same_creative_ads": 6,
+  "duration_seconds": 66,
+  "views": null,
+  "rank_in_brand": 31,
+  "url": "https://stefanbrain.com/swipes/brands/f9b32931-58ce-4b62-8558-77311dd8184b?ad=b8a7a597-6ec8-44de-b2e3-d2c665d4d32f",
+  "swipes_ad_id": "b8a7a597-6ec8-44de-b2e3-d2c665d4d32f",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 482,
+  "rank": 29
  },
  {
   "brand": "ThermaFits",
   "hook": "Are you dreading those early morning dog walks in freezing weather?",
   "hook_type": "Question",
-  "running_days": 390,
+  "running_days": 391,
   "same_creative_ads": 6,
   "duration_seconds": 58,
   "views": 419366,
@@ -444,16 +534,16 @@
   "swipes_ad_id": "93793bae-583d-4547-9e8b-e6d0be079c3a",
   "fit": "General",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 480,
-  "rank": 25
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 481,
+  "rank": 30
  },
  {
   "brand": "ThermaFits",
   "hook": "If you walk your dog in the freezing cold, this one is for you.",
   "hook_type": "Audience Callout",
-  "running_days": 342,
+  "running_days": 343,
   "same_creative_ads": 7,
   "duration_seconds": 53,
   "views": 1708423,
@@ -462,16 +552,16 @@
   "swipes_ad_id": "366d199c-1051-4e73-ba6d-8abb9ee92b5a",
   "fit": "General",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 477,
-  "rank": 26
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 478,
+  "rank": 31
  },
  {
   "brand": "Qomfort Co.",
   "hook": "POV: YOU JUST DISCOVERED WHY THIS AUSTRALIAN BRAND",
   "hook_type": "POV",
-  "running_days": 395,
+  "running_days": 396,
   "same_creative_ads": 5,
   "duration_seconds": 60,
   "views": null,
@@ -480,16 +570,16 @@
   "swipes_ad_id": "6428ba0c-c91f-4710-a683-d6ba713d2533",
   "fit": "General",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 470,
-  "rank": 27
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 471,
+  "rank": 32
  },
  {
   "brand": "ThermaFits",
   "hook": "Are wet, uncomfortable boots making dog walking horrible for you?",
   "hook_type": "Question",
-  "running_days": 390,
+  "running_days": 391,
   "same_creative_ads": 5,
   "duration_seconds": 58,
   "views": null,
@@ -498,16 +588,16 @@
   "swipes_ad_id": "069f2992-42e1-4d84-8f8d-b697565b1855",
   "fit": "General",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 465,
-  "rank": 28
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 466,
+  "rank": 33
  },
  {
   "brand": "NurseStrong",
   "hook": "Most generic compression socks are either way too tight or too loose.",
   "hook_type": "Problem Callout",
-  "running_days": 431,
+  "running_days": 432,
   "same_creative_ads": 2,
   "duration_seconds": 61,
   "views": null,
@@ -516,10 +606,10 @@
   "swipes_ad_id": "9c18d411-95de-476a-94fc-de6dfb9a3a59",
   "fit": "Nurse",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 461,
-  "rank": 29
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 462,
+  "rank": 34
  },
  {
   "brand": "Stepprs",
@@ -537,13 +627,13 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 461,
-  "rank": 30
+  "rank": 35
  },
  {
   "brand": "NurseStrong",
   "hook": "As a nurse, I've always been on the hunt for the best compression socks, and these by NurseStrong are definitely on top.",
   "hook_type": "Story Lead",
-  "running_days": 423,
+  "running_days": 424,
   "same_creative_ads": 2,
   "duration_seconds": 39,
   "views": null,
@@ -552,10 +642,10 @@
   "swipes_ad_id": "9dda419e-0418-4c86-b275-722b1fb7b14a",
   "fit": "Nurse",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 453,
-  "rank": 31
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 454,
+  "rank": 36
  },
  {
   "brand": "Cedrow",
@@ -573,14 +663,14 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 450,
-  "rank": 32
+  "rank": 37
  },
  {
   "brand": "OrthoFit Store",
   "hook": "I paid $60 for the comfiest shoes I've ever put on.",
   "hook_type": "Story Lead",
-  "running_days": 140,
-  "same_creative_ads": 53,
+  "running_days": 141,
+  "same_creative_ads": 54,
   "duration_seconds": 57,
   "views": 118442,
   "rank_in_brand": 257,
@@ -588,10 +678,10 @@
   "swipes_ad_id": "bac755a0-2998-4229-b8d7-347a54dfc741",
   "fit": "Nurse",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 440,
-  "rank": 33
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 441,
+  "rank": 38
  },
  {
   "brand": "ThermaFits",
@@ -609,7 +699,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 437,
-  "rank": 34
+  "rank": 39
  },
  {
   "brand": "ThermaFits",
@@ -627,7 +717,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 437,
-  "rank": 35
+  "rank": 40
  },
  {
   "brand": "ThermaFits",
@@ -645,7 +735,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 432,
-  "rank": 36
+  "rank": 41
  },
  {
   "brand": "ThermaFits",
@@ -663,7 +753,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 419,
-  "rank": 37
+  "rank": 42
  },
  {
   "brand": "The Modern (Onecompress)",
@@ -681,7 +771,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 410,
-  "rank": 38
+  "rank": 43
  },
  {
   "brand": "ThermaFits",
@@ -699,7 +789,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 407,
-  "rank": 39
+  "rank": 44
  },
  {
   "brand": "ThermaFits",
@@ -717,7 +807,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 406,
-  "rank": 40
+  "rank": 45
  },
  {
   "brand": "ThermaFits",
@@ -735,7 +825,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 404,
-  "rank": 41
+  "rank": 46
  },
  {
   "brand": "Stepprs",
@@ -753,7 +843,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 403,
-  "rank": 42
+  "rank": 47
  },
  {
   "brand": "Qomfort Co.",
@@ -771,13 +861,31 @@
   "last_seen": "2026-12-20",
   "live_check": "2026-12-20",
   "score": 394,
-  "rank": 43
+  "rank": 48
+ },
+ {
+  "brand": "Qomfort Co.",
+  "hook": "I'm NEVER buying Berks again!",
+  "hook_type": "Us vs Them",
+  "running_days": 287,
+  "same_creative_ads": 7,
+  "duration_seconds": 53,
+  "views": null,
+  "rank_in_brand": 15,
+  "url": "https://stefanbrain.com/swipes/brands/f9b32931-58ce-4b62-8558-77311dd8184b?ad=11cf6672-8560-4408-88f1-0f6b2d15a834",
+  "swipes_ad_id": "11cf6672-8560-4408-88f1-0f6b2d15a834",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 392,
+  "rank": 49
  },
  {
   "brand": "KURU Footwear",
   "hook": "Save $40 on BEST SELLERS",
   "hook_type": "Offer Lead",
-  "running_days": 357,
+  "running_days": 358,
   "same_creative_ads": 2,
   "duration_seconds": 8,
   "views": null,
@@ -786,16 +894,16 @@
   "swipes_ad_id": "4ec21756-de97-46d8-9b87-cf14225df5f3",
   "fit": "General",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 387,
-  "rank": 44
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 388,
+  "rank": 50
  },
  {
   "brand": "OrthoFit Store",
   "hook": "As the founder of OrthoFit, I'm going to be completely honest with you.",
   "hook_type": "Authority Lead",
-  "running_days": 78,
+  "running_days": 80,
   "same_creative_ads": 126,
   "duration_seconds": 92,
   "views": null,
@@ -804,16 +912,16 @@
   "swipes_ad_id": "1d3dfb9c-e77b-4b91-8891-48755fd8f411",
   "fit": "Swelling",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 378,
-  "rank": 45
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 380,
+  "rank": 51
  },
  {
   "brand": "OrthoFit Store",
   "hook": "Okay, so you love these sneakers, but the price makes you nervous. Will they ever go on sale?",
   "hook_type": "Objection Callout",
-  "running_days": 67,
+  "running_days": 69,
   "same_creative_ads": 45,
   "duration_seconds": 44,
   "views": null,
@@ -822,16 +930,52 @@
   "swipes_ad_id": "1d9c32f8-446d-4b62-af2e-b4fff882f353",
   "fit": "General",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 367,
-  "rank": 46
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 369,
+  "rank": 52
+ },
+ {
+  "brand": "OrthoFit Store",
+  "hook": "As the founder of OrthoFit, I'm gonna be completely honest with you.",
+  "hook_type": "Confession",
+  "running_days": 69,
+  "same_creative_ads": 39,
+  "duration_seconds": 92,
+  "views": null,
+  "rank_in_brand": 305,
+  "url": "https://stefanbrain.com/swipes/brands/9d3eca0f-7087-4712-83cf-eca8afb8123a?ad=80e06e25-f9f7-4c33-b8ec-00fe30372b43",
+  "swipes_ad_id": "80e06e25-f9f7-4c33-b8ec-00fe30372b43",
+  "fit": "60+/Travel",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 369,
+  "rank": 53
+ },
+ {
+  "brand": "Qomfort Co.",
+  "hook": "$170 > $40 EACH TODAY ONLY",
+  "hook_type": "Offer Lead",
+  "running_days": 294,
+  "same_creative_ads": 5,
+  "duration_seconds": 21,
+  "views": null,
+  "rank_in_brand": 30,
+  "url": "https://stefanbrain.com/swipes/brands/f9b32931-58ce-4b62-8558-77311dd8184b?ad=eb550aba-15d1-4f2c-8747-f434c7a4affb",
+  "swipes_ad_id": "eb550aba-15d1-4f2c-8747-f434c7a4affb",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 369,
+  "rank": 54
  },
  {
   "brand": "Oliver Cabell",
   "hook": "The Everyday Sneaker, Refined",
   "hook_type": "Brand or Emotional Statement",
-  "running_days": 245,
+  "running_days": 246,
   "same_creative_ads": 6,
   "duration_seconds": 15,
   "views": 650160,
@@ -840,16 +984,16 @@
   "swipes_ad_id": "a806bed7-4f61-42bd-9192-747b3ba90d3d",
   "fit": "General",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 365,
-  "rank": 47
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 366,
+  "rank": 55
  },
  {
   "brand": "Nurse Babes",
   "hook": "If you're looking for sneakers that you don't have to tie, just slip on, these are for you.",
   "hook_type": "Audience Callout",
-  "running_days": 168,
+  "running_days": 169,
   "same_creative_ads": 13,
   "duration_seconds": 16,
   "views": null,
@@ -858,10 +1002,10 @@
   "swipes_ad_id": "c6887613-c1a3-48e8-ba01-004950850494",
   "fit": "Nurse",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 363,
-  "rank": 48
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 364,
+  "rank": 56
  },
  {
   "brand": "OrthoFit Store",
@@ -879,7 +1023,7 @@
   "last_seen": "2026-12-17",
   "live_check": "2026-12-17",
   "score": 355,
-  "rank": 49
+  "rank": 57
  },
  {
   "brand": "Beemoda Shop",
@@ -897,13 +1041,13 @@
   "last_seen": "2026-12-20",
   "live_check": "2026-12-20",
   "score": 355,
-  "rank": 50
+  "rank": 58
  },
  {
   "brand": "ComfoFeet",
   "hook": "These orthopedic sneakers are selling like crazy in the US, and trust me, you'll feel the difference too.",
   "hook_type": "Social Proof Lead",
-  "running_days": 351,
+  "running_days": 352,
   "same_creative_ads": null,
   "duration_seconds": 36.199,
   "views": null,
@@ -912,10 +1056,10 @@
   "swipes_ad_id": "f4994f6b-10b1-4893-8841-891f2ffe4708",
   "fit": "General",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 351,
-  "rank": 51
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 352,
+  "rank": 59
  },
  {
   "brand": "OrthoFit Store",
@@ -933,7 +1077,7 @@
   "last_seen": "2026-12-17",
   "live_check": "2026-12-17",
   "score": 349,
-  "rank": 52
+  "rank": 60
  },
  {
   "brand": "Qomfort Co.",
@@ -951,13 +1095,13 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 347,
-  "rank": 53
+  "rank": 61
  },
  {
   "brand": "NurseStrong",
   "hook": "So that's exactly how my legs looked like when I was still wearing those so-called nursing compression socks.",
   "hook_type": "Story Lead",
-  "running_days": 316,
+  "running_days": 317,
   "same_creative_ads": 2,
   "duration_seconds": 58,
   "views": null,
@@ -966,10 +1110,10 @@
   "swipes_ad_id": "42471e82-f53f-40f2-984a-74600b9c3e0c",
   "fit": "Nurse",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 346,
-  "rank": 54
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 347,
+  "rank": 62
  },
  {
   "brand": "OrthoFit Store",
@@ -987,7 +1131,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 345,
-  "rank": 55
+  "rank": 63
  },
  {
   "brand": "HIKE Footwear (Your Health Journal page)",
@@ -1005,7 +1149,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 336,
-  "rank": 56
+  "rank": 64
  },
  {
   "brand": "Qomfort Co.",
@@ -1023,13 +1167,13 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 336,
-  "rank": 57
+  "rank": 65
  },
  {
   "brand": "Senior Health Insider (trybronoir)",
   "hook": "This is how your foot was born.",
   "hook_type": "Pattern Interrupt",
-  "running_days": 154,
+  "running_days": 155,
   "same_creative_ads": 10,
   "duration_seconds": 293,
   "views": 11828676,
@@ -1038,16 +1182,16 @@
   "swipes_ad_id": "05a8d692-a483-464b-8ec2-bbe08e85ef9e",
   "fit": "Bunions",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 334,
-  "rank": 58
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 335,
+  "rank": 66
  },
  {
   "brand": "NurseStrong",
   "hook": "NurseStrong versus compression socks from Amazon.",
   "hook_type": "Us vs Them",
-  "running_days": 303,
+  "running_days": 304,
   "same_creative_ads": 2,
   "duration_seconds": 63,
   "views": null,
@@ -1056,16 +1200,16 @@
   "swipes_ad_id": "42e086ad-87bc-4c17-bb62-05556740d9a9",
   "fit": "Nurse",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 333,
-  "rank": 59
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 334,
+  "rank": 67
  },
  {
   "brand": "Vessi",
   "hook": "3 weeks in Italy with only 1 pair of shoes.",
   "hook_type": "Story Lead",
-  "running_days": 175,
+  "running_days": 176,
   "same_creative_ads": 10,
   "duration_seconds": 58,
   "views": null,
@@ -1074,16 +1218,16 @@
   "swipes_ad_id": "9df699df-3408-4e7f-8993-a973a4b946d0",
   "fit": "60+/Travel",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 325,
-  "rank": 60
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 326,
+  "rank": 68
  },
  {
   "brand": "HIKE Footwear",
   "hook": "I once followed 2 women, both 74, with nearly identical health on paper.",
   "hook_type": "Story Lead",
-  "running_days": 141,
+  "running_days": 143,
   "same_creative_ads": 12,
   "duration_seconds": 363,
   "views": null,
@@ -1092,16 +1236,16 @@
   "swipes_ad_id": "394489ff-5f3d-45a6-a5c1-028ee4c31f5f",
   "fit": "60+/Travel",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 321,
-  "rank": 61
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 323,
+  "rank": 69
  },
  {
   "brand": "Qomfort Co.",
   "hook": "Before you say it, yes, we were inspired by their designs.",
   "hook_type": "Objection Callout",
-  "running_days": 242,
+  "running_days": 244,
   "same_creative_ads": 5,
   "duration_seconds": 70,
   "views": null,
@@ -1110,10 +1254,28 @@
   "swipes_ad_id": "88379100-04ef-487f-9164-bf1ffc6b9ffc",
   "fit": "General",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 317,
-  "rank": 62
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 319,
+  "rank": 70
+ },
+ {
+  "brand": "Q for Quinn",
+  "hook": "I'm a busy mom, so the last thing that I need to be worrying about is my socks",
+  "hook_type": "Audience Callout",
+  "running_days": 153,
+  "same_creative_ads": 11,
+  "duration_seconds": 38,
+  "views": null,
+  "rank_in_brand": 274,
+  "url": "https://stefanbrain.com/swipes/brands/de5c7694-7e08-4910-aa46-d2c8c0b5466e?ad=d8f5aea4-9cff-4af6-a264-6d1dbcf2113d",
+  "swipes_ad_id": "d8f5aea4-9cff-4af6-a264-6d1dbcf2113d",
+  "fit": "General",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 318,
+  "rank": 71
  },
  {
   "brand": "Qomfort Co.",
@@ -1131,25 +1293,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 317,
-  "rank": 63
- },
- {
-  "brand": "Q for Quinn",
-  "hook": "I'm a busy mom, so the last thing that I need to be worrying about is my socks",
-  "hook_type": "Audience Callout",
-  "running_days": 152,
-  "same_creative_ads": 11,
-  "duration_seconds": 38,
-  "views": null,
-  "rank_in_brand": 286,
-  "url": "https://stefanbrain.com/swipes/brands/de5c7694-7e08-4910-aa46-d2c8c0b5466e?ad=d8f5aea4-9cff-4af6-a264-6d1dbcf2113d",
-  "swipes_ad_id": "d8f5aea4-9cff-4af6-a264-6d1dbcf2113d",
-  "fit": "General",
-  "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 317,
-  "rank": 64
+  "rank": 72
  },
  {
   "brand": "ComfoFeet (Diabetic Relief Journal page)",
@@ -1167,7 +1311,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 316,
-  "rank": 65
+  "rank": 73
  },
  {
   "brand": "Movara",
@@ -1185,13 +1329,13 @@
   "last_seen": "2026-12-21",
   "live_check": "2026-12-21",
   "score": 315,
-  "rank": 66
+  "rank": 74
  },
  {
   "brand": "Sringe",
   "hook": "This is what happens to a Black woman's legs when she sprays pharmaceutical-grade magnesium on her swollen ankles every morning and night.",
   "hook_type": "Story Lead",
-  "running_days": 238,
+  "running_days": 239,
   "same_creative_ads": 5,
   "duration_seconds": 84,
   "views": null,
@@ -1200,10 +1344,10 @@
   "swipes_ad_id": "de8ce1a5-86bc-4f1e-bb98-34b74a9f4e21",
   "fit": "Swelling",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 313,
-  "rank": 67
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 314,
+  "rank": 75
  },
  {
   "brand": "OrthoFit Store",
@@ -1221,7 +1365,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 313,
-  "rank": 68
+  "rank": 76
  },
  {
   "brand": "KURU Footwear",
@@ -1239,7 +1383,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 311,
-  "rank": 69
+  "rank": 77
  },
  {
   "brand": "Inner Dose",
@@ -1257,13 +1401,13 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 311,
-  "rank": 70
+  "rank": 78
  },
  {
   "brand": "HIKE Footwear",
   "hook": "If you've been waiting for HF Cloud to go on sale, this is it.",
   "hook_type": "Offer Lead",
-  "running_days": 188,
+  "running_days": 189,
   "same_creative_ads": 8,
   "duration_seconds": 139,
   "views": null,
@@ -1272,10 +1416,28 @@
   "swipes_ad_id": "6e22b82e-4bfd-4c42-ae2e-a518d66421c2",
   "fit": "General",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 309,
+  "rank": 79
+ },
+ {
+  "brand": "Stepprs",
+  "hook": "my 14 hour shift really just felt like 2 🥺🙏",
+  "hook_type": "Relatable Moment",
+  "running_days": 173,
+  "same_creative_ads": 9,
+  "duration_seconds": 54,
+  "views": null,
+  "rank_in_brand": 2,
+  "url": "https://stefanbrain.com/swipes/brands/18f5e29c-105a-4621-9a39-e68985b68967?ad=28064693-9398-41be-9f12-bc309ef7a9ee",
+  "swipes_ad_id": "28064693-9398-41be-9f12-bc309ef7a9ee",
+  "fit": "Nurse",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
   "score": 308,
-  "rank": 71
+  "rank": 80
  },
  {
   "brand": "Voyabarefoot",
@@ -1293,31 +1455,13 @@
   "last_seen": "2026-12-18",
   "live_check": "2026-12-18",
   "score": 307,
-  "rank": 72
- },
- {
-  "brand": "Stepprs",
-  "hook": "my 14 hour shift really just felt like 2 🥺🙏",
-  "hook_type": "Relatable Moment",
-  "running_days": 171,
-  "same_creative_ads": 9,
-  "duration_seconds": 54,
-  "views": null,
-  "rank_in_brand": 3,
-  "url": "https://stefanbrain.com/swipes/brands/18f5e29c-105a-4621-9a39-e68985b68967?ad=28064693-9398-41be-9f12-bc309ef7a9ee",
-  "swipes_ad_id": "28064693-9398-41be-9f12-bc309ef7a9ee",
-  "fit": "Nurse",
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 306,
-  "rank": 73
+  "rank": 81
  },
  {
   "brand": "Tread Labs",
   "hook": "I've been wearing these sandals way more than I expected.",
   "hook_type": "Story Lead",
-  "running_days": 201,
+  "running_days": 202,
   "same_creative_ads": 7,
   "duration_seconds": 31,
   "views": null,
@@ -1326,10 +1470,10 @@
   "swipes_ad_id": "c5b58525-a5db-4883-814d-85b46dedfdc6",
   "fit": "Flat feet",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 306,
-  "rank": 74
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 307,
+  "rank": 82
  },
  {
   "brand": "HIKE Footwear (Your Health Journal page)",
@@ -1347,7 +1491,7 @@
   "last_seen": "2026-12-21",
   "live_check": "2026-12-21",
   "score": 305,
-  "rank": 75
+  "rank": 83
  },
  {
   "brand": "WearStand",
@@ -1365,7 +1509,7 @@
   "last_seen": "2026-12-17",
   "live_check": "2026-12-17",
   "score": 296,
-  "rank": 76
+  "rank": 84
  },
  {
   "brand": "Qomfort Co.",
@@ -1383,7 +1527,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 293,
-  "rank": 77
+  "rank": 85
  },
  {
   "brand": "KURU Footwear",
@@ -1401,7 +1545,25 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 288,
-  "rank": 78
+  "rank": 86
+ },
+ {
+  "brand": "Merry People",
+  "hook": "The perfect mum shoe",
+  "hook_type": "Bold Claim",
+  "running_days": 227,
+  "same_creative_ads": 4,
+  "duration_seconds": 132,
+  "views": null,
+  "rank_in_brand": 20,
+  "url": "https://stefanbrain.com/swipes/brands/569cba8b-d207-44d9-abc7-adc04e560f47?ad=c2433017-2176-4945-943d-06ff1d7d2ac6",
+  "swipes_ad_id": "c2433017-2176-4945-943d-06ff1d7d2ac6",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 287,
+  "rank": 87
  },
  {
   "brand": "Frido",
@@ -1419,7 +1581,7 @@
   "last_seen": "2026-12-17",
   "live_check": "2026-12-17",
   "score": 285,
-  "rank": 79
+  "rank": 88
  },
  {
   "brand": "OrthoFit Store",
@@ -1437,7 +1599,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 285,
-  "rank": 80
+  "rank": 89
  },
  {
   "brand": "Koprez",
@@ -1455,13 +1617,13 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 281,
-  "rank": 81
+  "rank": 90
  },
  {
   "brand": "OS1st",
   "hook": "I used to think foot pain meant I needed better shoes, but nobody told me my socks might actually be the problem.",
   "hook_type": "Unlikely Culprit",
-  "running_days": 175,
+  "running_days": 176,
   "same_creative_ads": 7,
   "duration_seconds": 49,
   "views": null,
@@ -1470,10 +1632,10 @@
   "swipes_ad_id": "9f29a55b-8c56-424f-8f8a-ffdbebececd9",
   "fit": "General",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 280,
-  "rank": 82
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 281,
+  "rank": 91
  },
  {
   "brand": "Oliver Cabell",
@@ -1491,7 +1653,25 @@
   "last_seen": "2026-12-18",
   "live_check": "2026-12-18",
   "score": 279,
-  "rank": 83
+  "rank": 92
+ },
+ {
+  "brand": "Stepprs",
+  "hook": "5 years of plantar fasciitis pain gone instantly",
+  "hook_type": "Bold Claim",
+  "running_days": 173,
+  "same_creative_ads": 7,
+  "duration_seconds": 56,
+  "views": null,
+  "rank_in_brand": 21,
+  "url": "https://stefanbrain.com/swipes/brands/18f5e29c-105a-4621-9a39-e68985b68967?ad=d012723c-0971-467d-9bc0-73798ca0e0b6",
+  "swipes_ad_id": "d012723c-0971-467d-9bc0-73798ca0e0b6",
+  "fit": "Plantar fasciitis",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 278,
+  "rank": 93
  },
  {
   "brand": "ComfoFeet",
@@ -1509,31 +1689,13 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 277,
-  "rank": 84
- },
- {
-  "brand": "Stepprs",
-  "hook": "5 years of plantar fasciitis pain gone instantly",
-  "hook_type": "Bold Claim",
-  "running_days": 171,
-  "same_creative_ads": 7,
-  "duration_seconds": 56,
-  "views": null,
-  "rank_in_brand": 21,
-  "url": "https://stefanbrain.com/swipes/brands/18f5e29c-105a-4621-9a39-e68985b68967?ad=d012723c-0971-467d-9bc0-73798ca0e0b6",
-  "swipes_ad_id": "d012723c-0971-467d-9bc0-73798ca0e0b6",
-  "fit": "Plantar fasciitis",
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 276,
-  "rank": 85
+  "rank": 94
  },
  {
   "brand": "KURU Footwear",
   "hook": "Sweet, get clean on me, you apocalypse!",
   "hook_type": "Humor / Pun",
-  "running_days": 170,
+  "running_days": 171,
   "same_creative_ads": 7,
   "duration_seconds": 74,
   "views": null,
@@ -1542,10 +1704,10 @@
   "swipes_ad_id": "68becb28-fcc5-45f7-8b49-c74eae07186b",
   "fit": "General",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 275,
-  "rank": 86
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 276,
+  "rank": 95
  },
  {
   "brand": "HIKE Footwear",
@@ -1563,13 +1725,13 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 274,
-  "rank": 87
+  "rank": 96
  },
  {
   "brand": "Vivian Lou",
   "hook": "Wear high heels 4x longer without pain.",
   "hook_type": "Bold Claim",
-  "running_days": 12,
+  "running_days": 13,
   "same_creative_ads": 17,
   "duration_seconds": 51,
   "views": null,
@@ -1578,10 +1740,10 @@
   "swipes_ad_id": "e282ec08-023d-4b6d-96e8-ffe22a4a32eb",
   "fit": "General",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 267,
-  "rank": 88
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 268,
+  "rank": 97
  },
  {
   "brand": "Orthofeet",
@@ -1599,7 +1761,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 267,
-  "rank": 89
+  "rank": 98
  },
  {
   "brand": "Konjoun Barefoot",
@@ -1617,13 +1779,31 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 266,
-  "rank": 90
+  "rank": 99
+ },
+ {
+  "brand": "Flux Footwear",
+  "hook": "NURSES: Soft shoes aren't the same as supportive shoes",
+  "hook_type": "Contrarian or Reframe",
+  "running_days": 10,
+  "same_creative_ads": 17,
+  "duration_seconds": 41,
+  "views": null,
+  "rank_in_brand": 635,
+  "url": "https://stefanbrain.com/swipes/brands/3e218ef9-0ee2-4597-a72e-d8538fcc22ef?ad=dff95ee5-e0d6-4d7f-989c-1abcf3b15aa0",
+  "swipes_ad_id": "dff95ee5-e0d6-4d7f-989c-1abcf3b15aa0",
+  "fit": "Nurse",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 265,
+  "rank": 100
  },
  {
   "brand": "HIKE Footwear (Your Health Journal page)",
   "hook": "I'm a podiatrist. Here are 4 shoes I would never recommend to my patients with neuropathy.",
   "hook_type": "Authority Lead",
-  "running_days": 187,
+  "running_days": 188,
   "same_creative_ads": 5,
   "duration_seconds": 164,
   "views": null,
@@ -1632,16 +1812,16 @@
   "swipes_ad_id": "1eb2314d-6dd0-4e41-a696-586b20e81609",
   "fit": "Neuropathy",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 262,
-  "rank": 91
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 263,
+  "rank": 101
  },
  {
   "brand": "OluKai",
   "hook": "Ah, these slippers from OluKai are my fall and winter wardrobe staple, and here is why.",
   "hook_type": "Bold Claim",
-  "running_days": 111,
+  "running_days": 112,
   "same_creative_ads": 10,
   "duration_seconds": 35,
   "views": null,
@@ -1650,10 +1830,10 @@
   "swipes_ad_id": "f054bc3f-6dd7-4f27-b3cc-da6fa423ae95",
   "fit": "General",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 261,
-  "rank": 92
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 262,
+  "rank": 102
  },
  {
   "brand": "ComfoFeet",
@@ -1671,7 +1851,25 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 256,
-  "rank": 93
+  "rank": 103
+ },
+ {
+  "brand": "Tread Labs",
+  "hook": "Let's go on a hike and out to dinner in one pair of shoes.",
+  "hook_type": "Story Lead",
+  "running_days": 253,
+  "same_creative_ads": null,
+  "duration_seconds": 27,
+  "views": null,
+  "rank_in_brand": 39,
+  "url": "https://stefanbrain.com/swipes/brands/a60e3093-fadd-49f0-bc31-5d8dd7753ef7?ad=208c1e18-34bb-47ec-93e0-5b9b9ec401b4",
+  "swipes_ad_id": "208c1e18-34bb-47ec-93e0-5b9b9ec401b4",
+  "fit": "General",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 253,
+  "rank": 104
  },
  {
   "brand": "Bright Legs",
@@ -1689,31 +1887,13 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 252,
-  "rank": 94
- },
- {
-  "brand": "Tread Labs",
-  "hook": "Let's go on a hike and out to dinner in one pair of shoes.",
-  "hook_type": "Story Lead",
-  "running_days": 252,
-  "same_creative_ads": null,
-  "duration_seconds": 27,
-  "views": null,
-  "rank_in_brand": 39,
-  "url": "https://stefanbrain.com/swipes/brands/a60e3093-fadd-49f0-bc31-5d8dd7753ef7?ad=208c1e18-34bb-47ec-93e0-5b9b9ec401b4",
-  "swipes_ad_id": "208c1e18-34bb-47ec-93e0-5b9b9ec401b4",
-  "fit": "General",
-  "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 252,
-  "rank": 95
+  "rank": 105
  },
  {
   "brand": "Cuurt",
   "hook": "I have tried a lot of shoes after having played tennis since basically the day I was born",
   "hook_type": "Story Lead",
-  "running_days": 145,
+  "running_days": 146,
   "same_creative_ads": 7,
   "duration_seconds": 33,
   "views": null,
@@ -1722,10 +1902,10 @@
   "swipes_ad_id": "8229cb4f-57b3-4c03-aeff-564033550556",
   "fit": "General",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 250,
-  "rank": 96
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 251,
+  "rank": 106
  },
  {
   "brand": "ComfoFeet (Healthcare Heroes page)",
@@ -1743,7 +1923,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 250,
-  "rank": 97
+  "rank": 107
  },
  {
   "brand": "ComfoFeet",
@@ -1761,13 +1941,13 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 250,
-  "rank": 98
+  "rank": 108
  },
  {
   "brand": "HIKE Footwear",
   "hook": "I started this company 5 years ago to help my mom walk without pain.",
   "hook_type": "Story Lead",
-  "running_days": 188,
+  "running_days": 189,
   "same_creative_ads": 4,
   "duration_seconds": 95,
   "views": null,
@@ -1776,10 +1956,10 @@
   "swipes_ad_id": "090c3f84-d656-4494-8760-e694df538c72",
   "fit": "60+/Travel",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 248,
-  "rank": 99
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 249,
+  "rank": 109
  },
  {
   "brand": "ComfoFeet (Diabetic Relief Journal page)",
@@ -1797,25 +1977,25 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 248,
-  "rank": 100
+  "rank": 110
  },
  {
   "brand": "Follow Your Legend",
   "hook": "I recently replaced all of my socks with these.",
   "hook_type": "Story Lead",
-  "running_days": 216,
+  "running_days": 217,
   "same_creative_ads": 2,
   "duration_seconds": 27,
   "views": null,
-  "rank_in_brand": 50,
+  "rank_in_brand": 44,
   "url": "https://stefanbrain.com/swipes/brands/2c037718-22b3-48d8-bcce-23d65780f3fd?ad=56d35d18-17bf-4944-8c9d-47fd640ff5b6",
   "swipes_ad_id": "56d35d18-17bf-4944-8c9d-47fd640ff5b6",
   "fit": "General",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 246,
-  "rank": 101
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 247,
+  "rank": 111
  },
  {
   "brand": "ComfoFeet",
@@ -1833,13 +2013,13 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 246,
-  "rank": 102
+  "rank": 112
  },
  {
   "brand": "NurseStrong",
   "hook": "Do nurses really need compression socks?",
   "hook_type": "Question",
-  "running_days": 197,
+  "running_days": 198,
   "same_creative_ads": 3,
   "duration_seconds": 112,
   "views": null,
@@ -1848,10 +2028,10 @@
   "swipes_ad_id": "6445e019-a27d-4c92-8c11-c8b2643bafe8",
   "fit": "Nurse",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 242,
-  "rank": 103
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 243,
+  "rank": 113
  },
  {
   "brand": "Mark & Finch Co",
@@ -1869,13 +2049,13 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 240,
-  "rank": 104
+  "rank": 114
  },
  {
   "brand": "Qomfort Co.",
   "hook": "Sorry to everyone who grabbed the Staple Slouch last week.",
   "hook_type": "Callback to You",
-  "running_days": 204,
+  "running_days": 206,
   "same_creative_ads": 2,
   "duration_seconds": 36,
   "views": null,
@@ -1884,16 +2064,16 @@
   "swipes_ad_id": "364cf9a1-6dbe-45d8-99fb-35ddcace090b",
   "fit": "General",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 234,
-  "rank": 105
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 236,
+  "rank": 115
  },
  {
   "brand": "Qomfort Co.",
   "hook": "These socks look weird for a reason.",
   "hook_type": "Curiosity Gap",
-  "running_days": 173,
+  "running_days": 175,
   "same_creative_ads": 4,
   "duration_seconds": 38,
   "views": null,
@@ -1902,16 +2082,16 @@
   "swipes_ad_id": "b8c2861e-336d-40ba-b397-bb23372bf5c5",
   "fit": "General",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 233,
-  "rank": 106
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 235,
+  "rank": 116
  },
  {
   "brand": "ONDO",
   "hook": "With year-round sun in California, you need a go-to sock for any fit you got.",
   "hook_type": "Location Callout",
-  "running_days": 143,
+  "running_days": 145,
   "same_creative_ads": 6,
   "duration_seconds": 26,
   "views": null,
@@ -1920,16 +2100,16 @@
   "swipes_ad_id": "b4eeb84e-da64-45fe-a30f-511dd5b6d60c",
   "fit": "General",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 233,
-  "rank": 107
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 235,
+  "rank": 117
  },
  {
   "brand": "ComfoFeet",
   "hook": "PUBLIC APOLOGY WE LIED. I'm sorry, but I lied to the thousands of people who bought ComfoFeet shoes from us.",
   "hook_type": "Confession",
-  "running_days": 232,
+  "running_days": 234,
   "same_creative_ads": null,
   "duration_seconds": 73.351,
   "views": null,
@@ -1938,16 +2118,16 @@
   "swipes_ad_id": "7d1cc2ea-efcb-48a1-92c9-92a91cfab8a2",
   "fit": "General",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 232,
-  "rank": 108
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 234,
+  "rank": 118
  },
  {
   "brand": "HIKE Footwear (Your Health Journal page)",
   "hook": "This is your last call if you've been thinking about upgrading your shoes because of feet pain.",
   "hook_type": "Urgency or Scarcity",
-  "running_days": 187,
+  "running_days": 188,
   "same_creative_ads": 3,
   "duration_seconds": 50,
   "views": null,
@@ -1956,10 +2136,10 @@
   "swipes_ad_id": "1233014f-136d-4315-a83d-ff7763bedac7",
   "fit": "General",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 232,
-  "rank": 109
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 233,
+  "rank": 119
  },
  {
   "brand": "ComfoFeet",
@@ -1977,7 +2157,25 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 230,
-  "rank": 110
+  "rank": 120
+ },
+ {
+  "brand": "Earthing Harmony",
+  "hook": "GOING OUT OF STOCK",
+  "hook_type": "Urgency or Scarcity",
+  "running_days": 153,
+  "same_creative_ads": 5,
+  "duration_seconds": 15,
+  "views": null,
+  "rank_in_brand": 28,
+  "url": "https://stefanbrain.com/swipes/brands/cd2d9835-752e-49c6-bfe4-36a3cbb71a8b?ad=bfdc586f-84c4-4bc5-9c37-cebc6927e0c8",
+  "swipes_ad_id": "bfdc586f-84c4-4bc5-9c37-cebc6927e0c8",
+  "fit": "General",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 228,
+  "rank": 121
  },
  {
   "brand": "Dr. Woof Apparel",
@@ -1995,31 +2193,13 @@
   "last_seen": "2026-12-17",
   "live_check": "2026-12-17",
   "score": 227,
-  "rank": 111
- },
- {
-  "brand": "Earthing Harmony",
-  "hook": "GOING OUT OF STOCK",
-  "hook_type": "Urgency or Scarcity",
-  "running_days": 152,
-  "same_creative_ads": 5,
-  "duration_seconds": 15,
-  "views": null,
-  "rank_in_brand": 28,
-  "url": "https://stefanbrain.com/swipes/brands/cd2d9835-752e-49c6-bfe4-36a3cbb71a8b?ad=bfdc586f-84c4-4bc5-9c37-cebc6927e0c8",
-  "swipes_ad_id": "bfdc586f-84c4-4bc5-9c37-cebc6927e0c8",
-  "fit": "General",
-  "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 227,
-  "rank": 112
+  "rank": 122
  },
  {
   "brand": "ThermaFits",
   "hook": "We handed 100 real dog walkers our waterproof ThermaBoots",
   "hook_type": "Challenge or Experiment",
-  "running_days": 104,
+  "running_days": 106,
   "same_creative_ads": 8,
   "duration_seconds": 63,
   "views": null,
@@ -2028,16 +2208,16 @@
   "swipes_ad_id": "7db1e755-e5d2-4183-b159-3425357e82b4",
   "fit": "General",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 224,
-  "rank": 113
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 226,
+  "rank": 123
  },
  {
   "brand": "Clove",
   "hook": "Did you buy Clove years ago? They're 100x better now.",
   "hook_type": "Question",
-  "running_days": 104,
+  "running_days": 105,
   "same_creative_ads": 8,
   "duration_seconds": 144,
   "views": null,
@@ -2046,10 +2226,46 @@
   "swipes_ad_id": "204d4c47-2a01-4f0d-bb51-cda4baa96157",
   "fit": "Nurse",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 224,
-  "rank": 114
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 225,
+  "rank": 124
+ },
+ {
+  "brand": "Orthora (Pain Relief Journal page)",
+  "hook": "After analyzing the top 5 shoes for plantar fasciitis— we found one that actually treats the source of the pain, not just the symptoms.",
+  "hook_type": "I Tested / Ranked Them",
+  "running_days": 43,
+  "same_creative_ads": 12,
+  "duration_seconds": 197,
+  "views": null,
+  "rank_in_brand": 5,
+  "url": "https://stefanbrain.com/swipes/brands/8d9a22af-4082-4acc-9b0f-65b1838ee1f3?ad=5bffce6a-a77e-4264-971b-03eda9b7e65b",
+  "swipes_ad_id": "5bffce6a-a77e-4264-971b-03eda9b7e65b",
+  "fit": "Plantar fasciitis",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 223,
+  "rank": 125
+ },
+ {
+  "brand": "KURU Footwear",
+  "hook": "Sweet potato apocalypse!",
+  "hook_type": "Pattern Interrupt",
+  "running_days": 160,
+  "same_creative_ads": 4,
+  "duration_seconds": 74,
+  "views": null,
+  "rank_in_brand": 12,
+  "url": "https://stefanbrain.com/swipes/brands/1c64771a-9bf6-4336-9bc5-dd3fcda64a5e?ad=efc09120-05f3-48d4-b588-8ab1fee92726",
+  "swipes_ad_id": "efc09120-05f3-48d4-b588-8ab1fee92726",
+  "fit": "General",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 220,
+  "rank": 126
  },
  {
   "brand": "KURU Footwear",
@@ -2067,25 +2283,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 219,
-  "rank": 115
- },
- {
-  "brand": "KURU Footwear",
-  "hook": "Sweet potato apocalypse!",
-  "hook_type": "Pattern Interrupt",
-  "running_days": 158,
-  "same_creative_ads": 4,
-  "duration_seconds": 74,
-  "views": null,
-  "rank_in_brand": 12,
-  "url": "https://stefanbrain.com/swipes/brands/1c64771a-9bf6-4336-9bc5-dd3fcda64a5e?ad=efc09120-05f3-48d4-b588-8ab1fee92726",
-  "swipes_ad_id": "efc09120-05f3-48d4-b588-8ab1fee92726",
-  "fit": "General",
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 218,
-  "rank": 116
+  "rank": 127
  },
  {
   "brand": "ComfoFeet",
@@ -2103,13 +2301,13 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 214,
-  "rank": 117
+  "rank": 128
  },
  {
   "brand": "ThermaFits",
   "hook": "This is the Yard Boot, probably the first one that keeps your socks dry.",
   "hook_type": "Product Name",
-  "running_days": 92,
+  "running_days": 94,
   "same_creative_ads": 8,
   "duration_seconds": 76,
   "views": null,
@@ -2118,16 +2316,16 @@
   "swipes_ad_id": "43280291-f1ab-4804-b583-4212344c3cd3",
   "fit": "General",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 212,
-  "rank": 118
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 214,
+  "rank": 129
  },
  {
   "brand": "NurseStrong",
   "hook": "Oh gosh, what are you doing? My compression socks, they're so itchy and they leave these marks on my skin.",
   "hook_type": "Story Lead",
-  "running_days": 208,
+  "running_days": 209,
   "same_creative_ads": null,
   "duration_seconds": 44,
   "views": null,
@@ -2136,10 +2334,46 @@
   "swipes_ad_id": "e9366d1d-8116-4a1c-9d64-2ee6b1345684",
   "fit": "Nurse",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 209,
+  "rank": 130
+ },
+ {
+  "brand": "Archies Footwear",
+  "hook": "Wait, you spent how much on flip-flops??",
+  "hook_type": "Question",
+  "running_days": 13,
+  "same_creative_ads": 13,
+  "duration_seconds": 39,
+  "views": null,
+  "rank_in_brand": 832,
+  "url": "https://stefanbrain.com/swipes/brands/b2ad2348-0686-43e1-86ad-4f4b74392afd?ad=defa5067-cf7b-4bac-ba86-bd0cf3d1ff38",
+  "swipes_ad_id": "defa5067-cf7b-4bac-ba86-bd0cf3d1ff38",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
   "score": 208,
-  "rank": 119
+  "rank": 131
+ },
+ {
+  "brand": "Born Primitive",
+  "hook": "Let me tell you why we are approaching 500,000 pairs sold of our best-selling product from Born Primitive, the Savage 1 training shoe.",
+  "hook_type": "Social Proof Lead",
+  "running_days": 133,
+  "same_creative_ads": 5,
+  "duration_seconds": 64,
+  "views": null,
+  "rank_in_brand": 47,
+  "url": "https://stefanbrain.com/swipes/brands/42a8f4b0-d048-467a-9bf0-f416bd3c49ef?ad=96b60745-40c3-463a-a376-959b6a7d7a22",
+  "swipes_ad_id": "96b60745-40c3-463a-a376-959b6a7d7a22",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 208,
+  "rank": 132
  },
  {
   "brand": "Oveliana",
@@ -2157,25 +2391,7 @@
   "last_seen": "2026-12-17",
   "live_check": "2026-12-17",
   "score": 207,
-  "rank": 120
- },
- {
-  "brand": "Orthora (Pain Relief Journal page)",
-  "hook": "After analyzing the top 5 shoes for plantar fasciitis— we found one that actually treats the source of the pain, not just the symptoms.",
-  "hook_type": "I Tested / Ranked Them",
-  "running_days": 41,
-  "same_creative_ads": 11,
-  "duration_seconds": 197,
-  "views": null,
-  "rank_in_brand": 5,
-  "url": "https://stefanbrain.com/swipes/brands/8d9a22af-4082-4acc-9b0f-65b1838ee1f3?ad=5bffce6a-a77e-4264-971b-03eda9b7e65b",
-  "swipes_ad_id": "5bffce6a-a77e-4264-971b-03eda9b7e65b",
-  "fit": "Plantar fasciitis",
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 206,
-  "rank": 121
+  "rank": 133
  },
  {
   "brand": "Clove",
@@ -2193,7 +2409,25 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 206,
-  "rank": 122
+  "rank": 134
+ },
+ {
+  "brand": "Vessi",
+  "hook": "I have room for one everyday pair of shoes when I travel, so I need them to handle pretty much anything.",
+  "hook_type": "Story Lead",
+  "running_days": 71,
+  "same_creative_ads": 9,
+  "duration_seconds": 34,
+  "views": null,
+  "rank_in_brand": 10,
+  "url": "https://stefanbrain.com/swipes/brands/b095042d-5ae1-4ada-8413-5cbe71ffbedf?ad=23800c13-b38b-4922-815b-4739ffeff190",
+  "swipes_ad_id": "23800c13-b38b-4922-815b-4739ffeff190",
+  "fit": "60+/Travel",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 206,
+  "rank": 135
  },
  {
   "brand": "Pavers Shoes",
@@ -2211,13 +2445,13 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 204,
-  "rank": 123
+  "rank": 136
  },
  {
   "brand": "ComfoFeet",
   "hook": "I need to publicly apologize to anyone who has bought Comfofeed before because I lied.",
   "hook_type": "Confession",
-  "running_days": 172,
+  "running_days": 174,
   "same_creative_ads": 2,
   "duration_seconds": 31,
   "views": null,
@@ -2226,10 +2460,10 @@
   "swipes_ad_id": "96bb523c-c9ef-4395-a192-28788d55e851",
   "fit": "General",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 202,
-  "rank": 124
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 204,
+  "rank": 137
  },
  {
   "brand": "HIKE Footwear",
@@ -2247,7 +2481,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 202,
-  "rank": 125
+  "rank": 138
  },
  {
   "brand": "Orthora (Pain Relief Journal page)",
@@ -2265,13 +2499,13 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 202,
-  "rank": 126
+  "rank": 139
  },
  {
   "brand": "Tread Labs",
   "hook": "Are your sandals actually supporting your feet?",
   "hook_type": "Question",
-  "running_days": 201,
+  "running_days": 202,
   "same_creative_ads": null,
   "duration_seconds": 35,
   "views": null,
@@ -2280,28 +2514,10 @@
   "swipes_ad_id": "d1b56544-03c7-41ba-81a6-0cfbc1f35e8b",
   "fit": "Flat feet",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 201,
-  "rank": 127
- },
- {
-  "brand": "Vessi",
-  "hook": "I have room for one everyday pair of shoes when I travel, so I need them to handle pretty much anything.",
-  "hook_type": "Story Lead",
-  "running_days": 64,
-  "same_creative_ads": 9,
-  "duration_seconds": 34,
-  "views": null,
-  "rank_in_brand": 10,
-  "url": "https://stefanbrain.com/swipes/brands/b095042d-5ae1-4ada-8413-5cbe71ffbedf?ad=23800c13-b38b-4922-815b-4739ffeff190",
-  "swipes_ad_id": "23800c13-b38b-4922-815b-4739ffeff190",
-  "fit": "60+/Travel",
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17",
-  "live_check": "2026-12-17",
-  "score": 199,
-  "rank": 128
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 202,
+  "rank": 140
  },
  {
   "brand": "Gravity Defyer",
@@ -2319,13 +2535,13 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 198,
-  "rank": 129
+  "rank": 141
  },
  {
   "brand": "Dr. Comfort",
   "hook": "Introducing SENTRY",
   "hook_type": "New Launch",
-  "running_days": 77,
+  "running_days": 78,
   "same_creative_ads": 8,
   "duration_seconds": 2.313,
   "views": null,
@@ -2334,16 +2550,16 @@
   "swipes_ad_id": "f7e956f0-8651-4948-b41d-80e4976ae1bb",
   "fit": "General",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 197,
-  "rank": 130
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 198,
+  "rank": 142
  },
  {
   "brand": "Stepprs (Foot Health Club page)",
   "hook": "Dr. Scholl's? 4 out of 10. Acousoli? 5 out of 10.",
   "hook_type": "I Tested / Ranked Them",
-  "running_days": 61,
+  "running_days": 63,
   "same_creative_ads": 9,
   "duration_seconds": 66,
   "views": null,
@@ -2352,10 +2568,10 @@
   "swipes_ad_id": "484cd604-972a-40c2-9f35-4d7ac331a16b",
   "fit": "Plantar fasciitis",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 196,
-  "rank": 131
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 198,
+  "rank": 143
  },
  {
   "brand": "KURU Footwear",
@@ -2373,7 +2589,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 194,
-  "rank": 132
+  "rank": 144
  },
  {
   "brand": "Mama Bear Oasis",
@@ -2391,13 +2607,13 @@
   "last_seen": "2026-12-20",
   "live_check": "2026-12-20",
   "score": 193,
-  "rank": 133
+  "rank": 145
  },
  {
   "brand": "Orthora (Pain Relief Journal page)",
   "hook": "Podiatrist rates shoes. On Cloud. 2 out of 10. No arch support.",
   "hook_type": "I Tested / Ranked Them",
-  "running_days": 41,
+  "running_days": 43,
   "same_creative_ads": 10,
   "duration_seconds": 74,
   "views": null,
@@ -2406,10 +2622,10 @@
   "swipes_ad_id": "c3ccbbf8-7c0e-4590-89d2-de2707c35029",
   "fit": "Flat feet",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 191,
-  "rank": 134
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 193,
+  "rank": 146
  },
  {
   "brand": "Ally Shoes",
@@ -2427,7 +2643,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 188,
-  "rank": 135
+  "rank": 147
  },
  {
   "brand": "Suri Alpaca Socks",
@@ -2445,7 +2661,7 @@
   "last_seen": "2026-12-17",
   "live_check": "2026-12-17",
   "score": 185,
-  "rank": 136
+  "rank": 148
  },
  {
   "brand": "HIKE Footwear",
@@ -2463,7 +2679,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 184,
-  "rank": 137
+  "rank": 149
  },
  {
   "brand": "HIKE Footwear (Your Health Journal page)",
@@ -2481,25 +2697,25 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 184,
-  "rank": 138
+  "rank": 150
  },
  {
   "brand": "Gravity Defyer",
   "hook": "Before you buy another pair of sneakers, watch this.",
   "hook_type": "Warning",
-  "running_days": 123,
+  "running_days": 124,
   "same_creative_ads": 4,
   "duration_seconds": 81.014,
   "views": null,
-  "rank_in_brand": 3,
+  "rank_in_brand": 2,
   "url": "https://stefanbrain.com/swipes/brands/3c78f536-5b05-41a1-8ffa-1ebefaa78a9e?ad=7dbefc1d-8bba-4e0b-b1f8-a20dfa0985ee",
   "swipes_ad_id": "7dbefc1d-8bba-4e0b-b1f8-a20dfa0985ee",
   "fit": "General",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 183,
-  "rank": 139
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 184,
+  "rank": 151
  },
  {
   "brand": "NurseStrong",
@@ -2517,7 +2733,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 183,
-  "rank": 140
+  "rank": 152
  },
  {
   "brand": "Oobend",
@@ -2535,13 +2751,13 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 182,
-  "rank": 141
+  "rank": 153
  },
  {
   "brand": "Tread Labs",
   "hook": "Why are most insoles not built like this?",
   "hook_type": "Question",
-  "running_days": 134,
+  "running_days": 135,
   "same_creative_ads": 3,
   "duration_seconds": 19,
   "views": null,
@@ -2550,10 +2766,10 @@
   "swipes_ad_id": "e11c744b-f0cc-4ff4-b929-1021ce3d9d1a",
   "fit": "General",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 179,
-  "rank": 142
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 180,
+  "rank": 154
  },
  {
   "brand": "OrthoFit Store",
@@ -2571,7 +2787,25 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 179,
-  "rank": 143
+  "rank": 155
+ },
+ {
+  "brand": "Lonowear Limited",
+  "hook": "I just want to say thank you, Lonowear Limited, for this beautiful Rose pair.",
+  "hook_type": "Thank You",
+  "running_days": 134,
+  "same_creative_ads": 3,
+  "duration_seconds": 43,
+  "views": null,
+  "rank_in_brand": 16,
+  "url": "https://stefanbrain.com/swipes/brands/1d3e1c18-6165-40ff-9db0-bc817280d3f3?ad=a7205fef-88cd-4948-a43b-1dba3ada47da",
+  "swipes_ad_id": "a7205fef-88cd-4948-a43b-1dba3ada47da",
+  "fit": "General",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 179,
+  "rank": 156
  },
  {
   "brand": "Stegmann Clogs",
@@ -2589,25 +2823,7 @@
   "last_seen": "2026-12-17",
   "live_check": "2026-12-17",
   "score": 178,
-  "rank": 144
- },
- {
-  "brand": "Lonowear Limited",
-  "hook": "I just want to say thank you, Lonowear Limited, for this beautiful Rose pair.",
-  "hook_type": "Thank You",
-  "running_days": 133,
-  "same_creative_ads": 3,
-  "duration_seconds": 43,
-  "views": null,
-  "rank_in_brand": 16,
-  "url": "https://stefanbrain.com/swipes/brands/1d3e1c18-6165-40ff-9db0-bc817280d3f3?ad=a7205fef-88cd-4948-a43b-1dba3ada47da",
-  "swipes_ad_id": "a7205fef-88cd-4948-a43b-1dba3ada47da",
-  "fit": "General",
-  "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 178,
-  "rank": 145
+  "rank": 157
  },
  {
   "brand": "Comrad Socks",
@@ -2625,7 +2841,7 @@
   "last_seen": "2026-12-17",
   "live_check": "2026-12-17",
   "score": 173,
-  "rank": 146
+  "rank": 158
  },
  {
   "brand": "HIKE Footwear (Your Health Journal page)",
@@ -2643,7 +2859,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 172,
-  "rank": 147
+  "rank": 159
  },
  {
   "brand": "OrthoFit Store",
@@ -2661,7 +2877,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 170,
-  "rank": 148
+  "rank": 160
  },
  {
   "brand": "OrthoFit Store",
@@ -2679,7 +2895,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 165,
-  "rank": 149
+  "rank": 161
  },
  {
   "brand": "OrthoFit Store",
@@ -2697,7 +2913,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 165,
-  "rank": 150
+  "rank": 162
  },
  {
   "brand": "OluKai",
@@ -2715,13 +2931,13 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 163,
-  "rank": 151
+  "rank": 163
  },
  {
   "brand": "HIKE Footwear (Fall Prevention Tips page)",
   "hook": "Mom's first fall was in the kitchen. Reaching for a glass.",
   "hook_type": "Story Lead",
-  "running_days": 56,
+  "running_days": 58,
   "same_creative_ads": 7,
   "duration_seconds": 507.157,
   "views": null,
@@ -2730,10 +2946,28 @@
   "swipes_ad_id": "2d46cbad-fd77-4ed5-af71-8aaf64e6b886",
   "fit": "60+/Travel",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 161,
-  "rank": 152
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 163,
+  "rank": 164
+ },
+ {
+  "brand": "KURU Footwear",
+  "hook": "55 years of us wearing the wrong shoes.",
+  "hook_type": "Contrarian or Reframe",
+  "running_days": 132,
+  "same_creative_ads": 2,
+  "duration_seconds": 39,
+  "views": null,
+  "rank_in_brand": 26,
+  "url": "https://stefanbrain.com/swipes/brands/1c64771a-9bf6-4336-9bc5-dd3fcda64a5e?ad=99fc3666-ff8b-4319-845d-43fbbe30e9c1",
+  "swipes_ad_id": "99fc3666-ff8b-4319-845d-43fbbe30e9c1",
+  "fit": "Plantar fasciitis",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 162,
+  "rank": 165
  },
  {
   "brand": "Sidekick",
@@ -2751,7 +2985,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 160,
-  "rank": 153
+  "rank": 166
  },
  {
   "brand": "Bisnftwrem/D",
@@ -2769,7 +3003,25 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 160,
-  "rank": 154
+  "rank": 167
+ },
+ {
+  "brand": "HIKE Footwear (Your Health Journal page)",
+  "hook": "I lived in Japan for two years for work",
+  "hook_type": "Story Lead",
+  "running_days": 40,
+  "same_creative_ads": 8,
+  "duration_seconds": 281,
+  "views": null,
+  "rank_in_brand": 20,
+  "url": "https://stefanbrain.com/swipes/brands/dbf663a3-dc5c-4b6d-a2fa-99ddca13422a?ad=be0ddca5-ec43-452d-8842-0799363441a1",
+  "swipes_ad_id": "be0ddca5-ec43-452d-8842-0799363441a1",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 160,
+  "rank": 168
  },
  {
   "brand": "KURU Footwear",
@@ -2787,7 +3039,25 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 159,
-  "rank": 155
+  "rank": 169
+ },
+ {
+  "brand": "Archies Footwear",
+  "hook": "Have you been seeing these around?",
+  "hook_type": "Question",
+  "running_days": 9,
+  "same_creative_ads": 10,
+  "duration_seconds": 22,
+  "views": null,
+  "rank_in_brand": 1357,
+  "url": "https://stefanbrain.com/swipes/brands/7f846cd7-71ab-48ff-96d4-c8a2d88cb5c1?ad=b5e3e21d-17e9-47ea-b2ad-4a87ae10bfe0",
+  "swipes_ad_id": "b5e3e21d-17e9-47ea-b2ad-4a87ae10bfe0",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 159,
+  "rank": 170
  },
  {
   "brand": "Clove",
@@ -2805,13 +3075,13 @@
   "last_seen": "2026-12-21",
   "live_check": "2026-12-21",
   "score": 156,
-  "rank": 156
+  "rank": 171
  },
  {
   "brand": "Oobend",
   "hook": "I finally found the perfect shoe for swollen feet and why people love them.",
   "hook_type": "Audience Callout",
-  "running_days": 110,
+  "running_days": 111,
   "same_creative_ads": 3,
   "duration_seconds": 102,
   "views": null,
@@ -2820,28 +3090,28 @@
   "swipes_ad_id": "f67fc4f8-443f-4a0c-9dd6-30060f369ed6",
   "fit": "Swelling",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 155,
-  "rank": 157
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 156,
+  "rank": 172
  },
  {
   "brand": "Avera",
   "hook": "Parisian women wear heels every day, well into their 60s.",
   "hook_type": "Bold Claim",
-  "running_days": 109,
+  "running_days": 110,
   "same_creative_ads": 3,
   "duration_seconds": 127,
   "views": null,
-  "rank_in_brand": 1477,
+  "rank_in_brand": 1481,
   "url": "https://stefanbrain.com/swipes/brands/ff8b579f-2f8a-42de-8588-758bc190305a?ad=c8e035fa-ceec-4755-8cd3-ad97ca4b13f5",
   "swipes_ad_id": "c8e035fa-ceec-4755-8cd3-ad97ca4b13f5",
   "fit": "Bunions",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 154,
-  "rank": 158
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 155,
+  "rank": 173
  },
  {
   "brand": "OrthoFit Store",
@@ -2859,13 +3129,13 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 153,
-  "rank": 159
+  "rank": 174
  },
  {
   "brand": "NurseStrong",
   "hook": "Nurses, don't just add one pair to your cart.",
   "hook_type": "Audience Callout",
-  "running_days": 151,
+  "running_days": 153,
   "same_creative_ads": null,
   "duration_seconds": 13,
   "views": null,
@@ -2874,10 +3144,46 @@
   "swipes_ad_id": "255fa48d-7d89-4e09-85e0-f183703da801",
   "fit": "Nurse",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 153,
+  "rank": 175
+ },
+ {
+  "brand": "Clove",
+  "hook": "Free Socks with Purchase of Shoes",
+  "hook_type": "Offer Lead",
+  "running_days": 121,
+  "same_creative_ads": 2,
+  "duration_seconds": 12,
+  "views": null,
+  "rank_in_brand": 36,
+  "url": "https://stefanbrain.com/swipes/brands/e558183a-5f48-47b8-afbe-c7c79155bada?ad=e8b31b17-6155-4593-9a44-237bda2ec6c8",
+  "swipes_ad_id": "e8b31b17-6155-4593-9a44-237bda2ec6c8",
+  "fit": "Nurse",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
   "score": 151,
-  "rank": 160
+  "rank": 176
+ },
+ {
+  "brand": "KURU Footwear",
+  "hook": "KURU / Your Shoes",
+  "hook_type": "Us vs Them",
+  "running_days": 151,
+  "same_creative_ads": null,
+  "duration_seconds": 6,
+  "views": null,
+  "rank_in_brand": 22,
+  "url": "https://stefanbrain.com/swipes/brands/1c64771a-9bf6-4336-9bc5-dd3fcda64a5e?ad=8a1d3f71-b371-46fd-be27-7d5489fb2384",
+  "swipes_ad_id": "8a1d3f71-b371-46fd-be27-7d5489fb2384",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 151,
+  "rank": 177
  },
  {
   "brand": "Vessi",
@@ -2895,13 +3201,13 @@
   "last_seen": "2026-12-20",
   "live_check": "2026-12-20",
   "score": 148,
-  "rank": 161
+  "rank": 178
  },
  {
   "brand": "Clove",
   "hook": "If you're a healthcare worker, you know how exhausting it is to be on your feet all day.",
   "hook_type": "Audience Callout",
-  "running_days": 147,
+  "running_days": 148,
   "same_creative_ads": null,
   "duration_seconds": 20.617,
   "views": null,
@@ -2910,10 +3216,28 @@
   "swipes_ad_id": "66eccb5d-66fb-4656-b4bd-bd2ea1d5dc1f",
   "fit": "Nurse",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 147,
-  "rank": 162
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 148,
+  "rank": 179
+ },
+ {
+  "brand": "HIKE Footwear (Fall Prevention Tips page)",
+  "hook": "Look at this woman walking. Her balance has been getting worse every month since she changed one part of her routine.",
+  "hook_type": "Problem Callout",
+  "running_days": 58,
+  "same_creative_ads": 6,
+  "duration_seconds": 525,
+  "views": null,
+  "rank_in_brand": 2,
+  "url": "https://stefanbrain.com/swipes/brands/dbf663a3-dc5c-4b6d-a2fa-99ddca13422a?ad=002399fb-ed1f-4316-a06b-8bb2eb2405fe",
+  "swipes_ad_id": "002399fb-ed1f-4316-a06b-8bb2eb2405fe",
+  "fit": "60+/Travel",
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 148,
+  "rank": 180
  },
  {
   "brand": "Clove",
@@ -2931,25 +3255,43 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 147,
-  "rank": 163
+  "rank": 181
  },
  {
-  "brand": "HIKE Footwear (Fall Prevention Tips page)",
-  "hook": "Look at this woman walking. Her balance has been getting worse every month since she changed one part of her routine.",
-  "hook_type": "Problem Callout",
-  "running_days": 56,
-  "same_creative_ads": 6,
-  "duration_seconds": 525,
+  "brand": "OrthoFit Store",
+  "hook": "No one would ever know that these are helping my back and my hips because they're that comfortable and they look like a stylish sneaker.",
+  "hook_type": "Bold Claim",
+  "running_days": 87,
+  "same_creative_ads": 4,
+  "duration_seconds": 25,
   "views": null,
-  "rank_in_brand": 2,
-  "url": "https://stefanbrain.com/swipes/brands/dbf663a3-dc5c-4b6d-a2fa-99ddca13422a?ad=002399fb-ed1f-4316-a06b-8bb2eb2405fe",
-  "swipes_ad_id": "002399fb-ed1f-4316-a06b-8bb2eb2405fe",
-  "fit": "60+/Travel",
-  "first_seen": "2026-12-21",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 146,
-  "rank": 164
+  "rank_in_brand": 48,
+  "url": "https://stefanbrain.com/swipes/brands/9d3eca0f-7087-4712-83cf-eca8afb8123a?ad=0901ffdd-797e-4d52-831e-a6e6bc2b9926",
+  "swipes_ad_id": "0901ffdd-797e-4d52-831e-a6e6bc2b9926",
+  "fit": "General",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 147,
+  "rank": 182
+ },
+ {
+  "brand": "OrthoFit Store",
+  "hook": "If your toes are jammed together by lunchtime, a bigger size isn't fixing that.",
+  "hook_type": "Problem Callout",
+  "running_days": 87,
+  "same_creative_ads": 4,
+  "duration_seconds": 37,
+  "views": null,
+  "rank_in_brand": 449,
+  "url": "https://stefanbrain.com/swipes/brands/9d3eca0f-7087-4712-83cf-eca8afb8123a?ad=92f12d69-3c8f-4ce6-b8e1-68617e2fbc5a",
+  "swipes_ad_id": "92f12d69-3c8f-4ce6-b8e1-68617e2fbc5a",
+  "fit": "Bunions",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 147,
+  "rank": 183
  },
  {
   "brand": "Neuropathy Corner",
@@ -2967,79 +3309,61 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 146,
-  "rank": 165
+  "rank": 184
  },
  {
-  "brand": "OrthoFit Store",
-  "hook": "No one would ever know that these are helping my back and my hips because they're that comfortable and they look like a stylish sneaker.",
-  "hook_type": "Bold Claim",
-  "running_days": 85,
-  "same_creative_ads": 4,
-  "duration_seconds": 25,
+  "brand": "Either/Or",
+  "hook": "Love these boots - the color, the fit, the way they look with every outfit. These are worth it.”",
+  "hook_type": "Social Proof Lead",
+  "running_days": 11,
+  "same_creative_ads": 9,
+  "duration_seconds": 14,
   "views": null,
-  "rank_in_brand": 48,
-  "url": "https://stefanbrain.com/swipes/brands/9d3eca0f-7087-4712-83cf-eca8afb8123a?ad=0901ffdd-797e-4d52-831e-a6e6bc2b9926",
-  "swipes_ad_id": "0901ffdd-797e-4d52-831e-a6e6bc2b9926",
+  "rank_in_brand": 49,
+  "url": "https://stefanbrain.com/swipes/brands/24b6b4c3-1d4f-42a8-9d05-d414b3585801?ad=31141de4-e04f-4cfc-a90b-e5007d5f0d74",
+  "swipes_ad_id": "31141de4-e04f-4cfc-a90b-e5007d5f0d74",
   "fit": "General",
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 145,
-  "rank": 166
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 146,
+  "rank": 185
  },
  {
   "brand": "Gravity Defyer",
   "hook": "Discover unparalleled comfort and support with GDEFY's HSA/FSA-eligible orthopedic shoes.",
   "hook_type": "Bold Claim",
-  "running_days": 144,
+  "running_days": 145,
   "same_creative_ads": null,
   "duration_seconds": 18,
   "views": null,
-  "rank_in_brand": 4,
+  "rank_in_brand": 3,
   "url": "https://stefanbrain.com/swipes/brands/3c78f536-5b05-41a1-8ffa-1ebefaa78a9e?ad=c838ba86-6fb9-41e7-8959-72d76c1d7b2e",
   "swipes_ad_id": "c838ba86-6fb9-41e7-8959-72d76c1d7b2e",
   "fit": "General",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 144,
-  "rank": 167
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 145,
+  "rank": 186
  },
  {
   "brand": "Gravity Defyer",
   "hook": "Don't tell me you can't see how this sole rocks forward.",
   "hook_type": "Demo Lead",
-  "running_days": 37,
+  "running_days": 39,
   "same_creative_ads": 7,
   "duration_seconds": 32,
   "views": null,
-  "rank_in_brand": 30,
+  "rank_in_brand": 29,
   "url": "https://stefanbrain.com/swipes/brands/3c78f536-5b05-41a1-8ffa-1ebefaa78a9e?ad=047d2f5a-9db3-49ef-9537-641bec62795b",
   "swipes_ad_id": "047d2f5a-9db3-49ef-9537-641bec62795b",
   "fit": "General",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 142,
-  "rank": 168
- },
- {
-  "brand": "OrthoFit Store",
-  "hook": "If your toes are jammed together by lunchtime, a bigger size isn't fixing that.",
-  "hook_type": "Problem Callout",
-  "running_days": 80,
-  "same_creative_ads": 4,
-  "duration_seconds": 37,
-  "views": null,
-  "rank_in_brand": null,
-  "url": "https://stefanbrain.com/swipes/brands/9d3eca0f-7087-4712-83cf-eca8afb8123a?ad=92f12d69-3c8f-4ce6-b8e1-68617e2fbc5a",
-  "swipes_ad_id": "92f12d69-3c8f-4ce6-b8e1-68617e2fbc5a",
-  "fit": "Bunions",
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17",
-  "live_check": "2026-12-17",
-  "score": 140,
-  "rank": 169
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 144,
+  "rank": 187
  },
  {
   "brand": "OrthoFit Store",
@@ -3057,7 +3381,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 140,
-  "rank": 170
+  "rank": 188
  },
  {
   "brand": "Gravity Defyer",
@@ -3075,7 +3399,25 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 140,
-  "rank": 171
+  "rank": 189
+ },
+ {
+  "brand": "The Tallure",
+  "hook": "Want to look taller without sacrificing comfort or style?",
+  "hook_type": "Question",
+  "running_days": 5,
+  "same_creative_ads": 9,
+  "duration_seconds": 24,
+  "views": null,
+  "rank_in_brand": 85,
+  "url": "https://stefanbrain.com/swipes/brands/cbbb8c5b-3ab6-4c11-b5d4-8f71064f4b7c?ad=9d655167-2cff-4a60-9059-af417b040c12",
+  "swipes_ad_id": "9d655167-2cff-4a60-9059-af417b040c12",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 140,
+  "rank": 190
  },
  {
   "brand": "Oobend",
@@ -3093,7 +3435,7 @@
   "last_seen": "2026-12-19",
   "live_check": "2026-12-19",
   "score": 132,
-  "rank": 172
+  "rank": 191
  },
  {
   "brand": "HIKE Footwear (Senior Times Daily page)",
@@ -3111,7 +3453,25 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 132,
-  "rank": 173
+  "rank": 192
+ },
+ {
+  "brand": "KURU Footwear",
+  "hook": "Good morning! We're back on that daily grind, you guys.",
+  "hook_type": "Story Lead",
+  "running_days": 86,
+  "same_creative_ads": 3,
+  "duration_seconds": 70,
+  "views": null,
+  "rank_in_brand": 28,
+  "url": "https://stefanbrain.com/swipes/brands/1c64771a-9bf6-4336-9bc5-dd3fcda64a5e?ad=e16c51c3-dc5b-4170-b9b8-0e4dd0d39ee4",
+  "swipes_ad_id": "e16c51c3-dc5b-4170-b9b8-0e4dd0d39ee4",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 131,
+  "rank": 193
  },
  {
   "brand": "Gravity Defyer",
@@ -3129,7 +3489,25 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 129,
-  "rank": 174
+  "rank": 194
+ },
+ {
+  "brand": "Clove",
+  "hook": "Slip-On Non-Slip Waterproof Easy to Clean Comfy All Day",
+  "hook_type": "Bold Claim",
+  "running_days": 98,
+  "same_creative_ads": 2,
+  "duration_seconds": 12,
+  "views": null,
+  "rank_in_brand": 17,
+  "url": "https://stefanbrain.com/swipes/brands/e558183a-5f48-47b8-afbe-c7c79155bada?ad=6385acfa-b2ca-448c-bc5f-fd33af04813a",
+  "swipes_ad_id": "6385acfa-b2ca-448c-bc5f-fd33af04813a",
+  "fit": "Nurse",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 128,
+  "rank": 195
  },
  {
   "brand": "Orthofeet",
@@ -3147,31 +3525,13 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 127,
-  "rank": 175
- },
- {
-  "brand": "Clove",
-  "hook": "Slip-On Non-Slip Waterproof Easy to Clean Comfy All Day",
-  "hook_type": "Bold Claim",
-  "running_days": 97,
-  "same_creative_ads": 2,
-  "duration_seconds": 12,
-  "views": null,
-  "rank_in_brand": 17,
-  "url": "https://stefanbrain.com/swipes/brands/e558183a-5f48-47b8-afbe-c7c79155bada?ad=6385acfa-b2ca-448c-bc5f-fd33af04813a",
-  "swipes_ad_id": "6385acfa-b2ca-448c-bc5f-fd33af04813a",
-  "fit": "Nurse",
-  "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 127,
-  "rank": 176
+  "rank": 196
  },
  {
   "brand": "Voyabarefoot",
   "hook": "Everyone who bought Voyabarefoot Neuro yesterday will regret it because we just dropped our biggest offer ever.",
   "hook_type": "Offer Lead",
-  "running_days": 96,
+  "running_days": 97,
   "same_creative_ads": 2,
   "duration_seconds": 46,
   "views": null,
@@ -3180,10 +3540,10 @@
   "swipes_ad_id": "ba629acb-edba-4b58-ab94-d86af91b6ddb",
   "fit": "Neuropathy",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 126,
-  "rank": 177
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 127,
+  "rank": 197
  },
  {
   "brand": "Vionic Shoes",
@@ -3201,13 +3561,13 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 126,
-  "rank": 178
+  "rank": 198
  },
  {
   "brand": "Outback Pain Relief",
   "hook": "Neuropathy ends today.",
   "hook_type": "Bold Claim",
-  "running_days": 64,
+  "running_days": 65,
   "same_creative_ads": 4,
   "duration_seconds": 65,
   "views": null,
@@ -3216,16 +3576,34 @@
   "swipes_ad_id": "96c8d7a9-4121-4261-89f7-5e11b5dfc107",
   "fit": "Neuropathy",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 124,
-  "rank": 179
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 125,
+  "rank": 199
+ },
+ {
+  "brand": "SoleBrace",
+  "hook": "This is so much better than this.",
+  "hook_type": "Us vs Them",
+  "running_days": 80,
+  "same_creative_ads": 3,
+  "duration_seconds": 93,
+  "views": null,
+  "rank_in_brand": 18,
+  "url": "https://stefanbrain.com/swipes/brands/520461f3-19dc-4995-8358-ff454bbf01b7?ad=1e10db5e-e148-4cc7-980e-600efd59533f",
+  "swipes_ad_id": "1e10db5e-e148-4cc7-980e-600efd59533f",
+  "fit": "Nurse",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 125,
+  "rank": 200
  },
  {
   "brand": "Velora",
   "hook": "This is fake. This is fake. This is fake. And so is this.",
   "hook_type": "Warning",
-  "running_days": 93,
+  "running_days": 94,
   "same_creative_ads": 2,
   "duration_seconds": 74,
   "views": null,
@@ -3234,16 +3612,16 @@
   "swipes_ad_id": "a1571774-c29d-4cf9-b0e6-266c08ef13c7",
   "fit": "Neuropathy",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 123,
-  "rank": 180
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 124,
+  "rank": 201
  },
  {
   "brand": "DeFlorance",
   "hook": "Here's the perfect shoes for long days on your feet.",
   "hook_type": "Bold Claim",
-  "running_days": 93,
+  "running_days": 94,
   "same_creative_ads": 2,
   "duration_seconds": 28,
   "views": null,
@@ -3252,16 +3630,16 @@
   "swipes_ad_id": "a345a94a-93a1-482b-bf2a-755440402f1b",
   "fit": "General",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 123,
-  "rank": 181
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 124,
+  "rank": 202
  },
  {
   "brand": "Kizik",
   "hook": "Boot up. No hands needed.",
   "hook_type": "Problem Callout",
-  "running_days": 62,
+  "running_days": 63,
   "same_creative_ads": 4,
   "duration_seconds": 42,
   "views": null,
@@ -3270,16 +3648,16 @@
   "swipes_ad_id": "e74abf39-7501-42e9-a7a4-a953f773daa5",
   "fit": "General",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 122,
-  "rank": 182
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 123,
+  "rank": 203
  },
  {
   "brand": "Cherokee Uniforms",
   "hook": "Get ready for a day in healthcare.",
   "hook_type": "Audience Callout",
-  "running_days": 62,
+  "running_days": 63,
   "same_creative_ads": 4,
   "duration_seconds": 24,
   "views": null,
@@ -3288,16 +3666,16 @@
   "swipes_ad_id": "420e4dbc-6931-4687-9229-e331c37933c1",
   "fit": "Nurse",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 122,
-  "rank": 183
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 123,
+  "rank": 204
  },
  {
   "brand": "ComfoFeet",
   "hook": "One last chance to grab a free pair of ComfoFeet before your size disappears.",
   "hook_type": "Urgency or Scarcity",
-  "running_days": 121,
+  "running_days": 123,
   "same_creative_ads": null,
   "duration_seconds": 47,
   "views": 175186,
@@ -3306,10 +3684,46 @@
   "swipes_ad_id": "953b4472-1913-46ef-85fa-f4b9e1bf654d",
   "fit": "General",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 121,
-  "rank": 184
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 123,
+  "rank": 205
+ },
+ {
+  "brand": "KURU Footwear",
+  "hook": "Flat shoes neglect your primary plantar pads, making your heels hurt.",
+  "hook_type": "Problem Callout",
+  "running_days": 48,
+  "same_creative_ads": 5,
+  "duration_seconds": 53,
+  "views": null,
+  "rank_in_brand": 24,
+  "url": "https://stefanbrain.com/swipes/brands/1c64771a-9bf6-4336-9bc5-dd3fcda64a5e?ad=c579747b-c2c2-40ad-8a41-8978c6f31db5",
+  "swipes_ad_id": "c579747b-c2c2-40ad-8a41-8978c6f31db5",
+  "fit": "Plantar fasciitis",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 123,
+  "rank": 206
+ },
+ {
+  "brand": "OrthoFit Store",
+  "hook": "I'm 60, heading out for my walk, and these are my new Orthofit Wide Toe Box Comfort Sneakers.",
+  "hook_type": "Audience Callout",
+  "running_days": 62,
+  "same_creative_ads": 4,
+  "duration_seconds": 27,
+  "views": null,
+  "rank_in_brand": 70,
+  "url": "https://stefanbrain.com/swipes/brands/9d3eca0f-7087-4712-83cf-eca8afb8123a?ad=f51b3b28-c4e4-4daa-bca3-45ded954acfd",
+  "swipes_ad_id": "f51b3b28-c4e4-4daa-bca3-45ded954acfd",
+  "fit": "60+/Travel",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 122,
+  "rank": 207
  },
  {
   "brand": "Clove",
@@ -3327,25 +3741,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 121,
-  "rank": 185
- },
- {
-  "brand": "OrthoFit Store",
-  "hook": "I'm 60, heading out for my walk, and these are my new Orthofit Wide Toe Box Comfort Sneakers.",
-  "hook_type": "Audience Callout",
-  "running_days": 60,
-  "same_creative_ads": 4,
-  "duration_seconds": 27,
-  "views": null,
-  "rank_in_brand": 70,
-  "url": "https://stefanbrain.com/swipes/brands/9d3eca0f-7087-4712-83cf-eca8afb8123a?ad=f51b3b28-c4e4-4daa-bca3-45ded954acfd",
-  "swipes_ad_id": "f51b3b28-c4e4-4daa-bca3-45ded954acfd",
-  "fit": "60+/Travel",
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 120,
-  "rank": 186
+  "rank": 208
  },
  {
   "brand": "WELLX",
@@ -3363,7 +3759,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 120,
-  "rank": 187
+  "rank": 209
  },
  {
   "brand": "Oobend",
@@ -3381,7 +3777,7 @@
   "last_seen": "2026-12-20",
   "live_check": "2026-12-20",
   "score": 118,
-  "rank": 188
+  "rank": 210
  },
  {
   "brand": "Oobend",
@@ -3399,7 +3795,43 @@
   "last_seen": "2026-12-20",
   "live_check": "2026-12-20",
   "score": 118,
-  "rank": 189
+  "rank": 211
+ },
+ {
+  "brand": "The Nerve Brand (The Neuropathy Guy page)",
+  "hook": "This mineral is being called the neuropathy killer.",
+  "hook_type": "Bold Claim",
+  "running_days": 13,
+  "same_creative_ads": 7,
+  "duration_seconds": 60,
+  "views": null,
+  "rank_in_brand": 22,
+  "url": "https://stefanbrain.com/swipes/brands/8c941d6f-faff-432e-ba30-6b263daad5dd?ad=eb4d96bc-ba95-44f5-9501-8346ea19acb9",
+  "swipes_ad_id": "eb4d96bc-ba95-44f5-9501-8346ea19acb9",
+  "fit": "Neuropathy",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 118,
+  "rank": 212
+ },
+ {
+  "brand": "Orthora (Dr. Rachel Moore, Podiatrist page)",
+  "hook": "Every person who spends all day on hard floors should know me.",
+  "hook_type": "Audience Callout",
+  "running_days": 43,
+  "same_creative_ads": 5,
+  "duration_seconds": 56,
+  "views": null,
+  "rank_in_brand": 1,
+  "url": "https://stefanbrain.com/swipes/brands/8d9a22af-4082-4acc-9b0f-65b1838ee1f3?ad=2c62c1db-8b9e-4a73-92ef-3b2782591483",
+  "swipes_ad_id": "2c62c1db-8b9e-4a73-92ef-3b2782591483",
+  "fit": "General",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 118,
+  "rank": 213
  },
  {
   "brand": "Kizik",
@@ -3417,25 +3849,25 @@
   "last_seen": "2026-12-18",
   "live_check": "2026-12-18",
   "score": 117,
-  "rank": 190
+  "rank": 214
  },
  {
-  "brand": "The Nerve Brand (The Neuropathy Guy page)",
-  "hook": "This mineral is being called the neuropathy killer.",
-  "hook_type": "Bold Claim",
-  "running_days": 12,
-  "same_creative_ads": 7,
-  "duration_seconds": 60,
+  "brand": "Norelie UK",
+  "hook": "There are several myths associated with plantar fasciitis.",
+  "hook_type": "Myth Bust",
+  "running_days": 117,
+  "same_creative_ads": null,
+  "duration_seconds": 334,
   "views": null,
-  "rank_in_brand": 22,
-  "url": "https://stefanbrain.com/swipes/brands/8c941d6f-faff-432e-ba30-6b263daad5dd?ad=eb4d96bc-ba95-44f5-9501-8346ea19acb9",
-  "swipes_ad_id": "eb4d96bc-ba95-44f5-9501-8346ea19acb9",
-  "fit": "Neuropathy",
+  "rank_in_brand": 1,
+  "url": "https://stefanbrain.com/swipes/brands/5aea5a79-2a57-4018-9474-fb8995a48daf?ad=cb07e19e-350a-4320-a987-662274783459",
+  "swipes_ad_id": "cb07e19e-350a-4320-a987-662274783459",
+  "fit": "Plantar fasciitis",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
   "score": 117,
-  "rank": 191
+  "rank": 215
  },
  {
   "brand": "Kizik",
@@ -3453,7 +3885,7 @@
   "last_seen": "2026-12-17",
   "live_check": "2026-12-17",
   "score": 116,
-  "rank": 192
+  "rank": 216
  },
  {
   "brand": "Orthora (Pain Relief Journal page)",
@@ -3471,49 +3903,13 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 116,
-  "rank": 193
- },
- {
-  "brand": "Orthora (Dr. Rachel Moore, Podiatrist page)",
-  "hook": "Every person who spends all day on hard floors should know me.",
-  "hook_type": "Audience Callout",
-  "running_days": 41,
-  "same_creative_ads": 5,
-  "duration_seconds": 56,
-  "views": null,
-  "rank_in_brand": 1,
-  "url": "https://stefanbrain.com/swipes/brands/8d9a22af-4082-4acc-9b0f-65b1838ee1f3?ad=2c62c1db-8b9e-4a73-92ef-3b2782591483",
-  "swipes_ad_id": "2c62c1db-8b9e-4a73-92ef-3b2782591483",
-  "fit": "General",
-  "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 116,
-  "rank": 194
- },
- {
-  "brand": "Norelie UK",
-  "hook": "There are several myths associated with plantar fasciitis.",
-  "hook_type": "Myth Bust",
-  "running_days": 116,
-  "same_creative_ads": null,
-  "duration_seconds": 334,
-  "views": null,
-  "rank_in_brand": 1,
-  "url": "https://stefanbrain.com/swipes/brands/5aea5a79-2a57-4018-9474-fb8995a48daf?ad=cb07e19e-350a-4320-a987-662274783459",
-  "swipes_ad_id": "cb07e19e-350a-4320-a987-662274783459",
-  "fit": "Plantar fasciitis",
-  "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 116,
-  "rank": 195
+  "rank": 217
  },
  {
   "brand": "Detoxiva",
   "hook": "I'm about to give you every reason not to buy our Ionic Foot Spa, because if you still want one after hearing all 5, then you're exactly who we made it for.",
   "hook_type": "Stop Doing X",
-  "running_days": 40,
+  "running_days": 41,
   "same_creative_ads": 5,
   "duration_seconds": 166,
   "views": null,
@@ -3522,10 +3918,28 @@
   "swipes_ad_id": "e7d04fe0-6045-4fd1-a368-35b69ed9490a",
   "fit": "Swelling",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 116,
+  "rank": 218
+ },
+ {
+  "brand": "FitVille",
+  "hook": "Wide foot.",
+  "hook_type": "Problem Callout",
+  "running_days": 70,
+  "same_creative_ads": 3,
+  "duration_seconds": 17,
+  "views": null,
+  "rank_in_brand": 3,
+  "url": "https://stefanbrain.com/swipes/brands/2193099c-d2b6-4d85-8832-e804b696dad5?ad=3231c4ca-22e8-4f9b-9352-fd4e9cf9b751",
+  "swipes_ad_id": "3231c4ca-22e8-4f9b-9352-fd4e9cf9b751",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
   "score": 115,
-  "rank": 196
+  "rank": 219
  },
  {
   "brand": "Gravity Defyer",
@@ -3543,7 +3957,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 114,
-  "rank": 197
+  "rank": 220
  },
  {
   "brand": "Gravity Defyer",
@@ -3561,13 +3975,13 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 114,
-  "rank": 198
+  "rank": 221
  },
  {
   "brand": "Clove",
   "hook": "We have a debate to settle.",
   "hook_type": "Curiosity Gap",
-  "running_days": 113,
+  "running_days": 114,
   "same_creative_ads": null,
   "duration_seconds": 44,
   "views": null,
@@ -3576,10 +3990,10 @@
   "swipes_ad_id": "36eec596-c2eb-4912-b3e7-45172cdea8c1",
   "fit": "Nurse",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 113,
-  "rank": 199
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 114,
+  "rank": 222
  },
  {
   "brand": "Orthora (Pain Relief Journal page)",
@@ -3597,7 +4011,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 112,
-  "rank": 200
+  "rank": 223
  },
  {
   "brand": "Stepprs (Foot Health Club page)",
@@ -3615,7 +4029,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 111,
-  "rank": 201
+  "rank": 224
  },
  {
   "brand": "Gravity Defyer",
@@ -3633,7 +4047,61 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 111,
-  "rank": 202
+  "rank": 225
+ },
+ {
+  "brand": "HIKE Footwear (Fall Prevention Tips page)",
+  "hook": "I put my mom in a nursing home. It turned out to be her shoes.",
+  "hook_type": "Story Lead",
+  "running_days": 36,
+  "same_creative_ads": 5,
+  "duration_seconds": 481,
+  "views": null,
+  "rank_in_brand": 6,
+  "url": "https://stefanbrain.com/swipes/brands/dbf663a3-dc5c-4b6d-a2fa-99ddca13422a?ad=474e31e2-4822-4ada-8ed7-75521eee2c79",
+  "swipes_ad_id": "474e31e2-4822-4ada-8ed7-75521eee2c79",
+  "fit": "60+/Travel",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 111,
+  "rank": 226
+ },
+ {
+  "brand": "HIKE Footwear (Fall Prevention Tips page)",
+  "hook": "I was sixteen when I made the promise to grandpa. No nursing homes.",
+  "hook_type": "Story Lead",
+  "running_days": 36,
+  "same_creative_ads": 5,
+  "duration_seconds": 644,
+  "views": null,
+  "rank_in_brand": 7,
+  "url": "https://stefanbrain.com/swipes/brands/dbf663a3-dc5c-4b6d-a2fa-99ddca13422a?ad=c0553853-fc89-4f38-a945-1ec04b71ca34",
+  "swipes_ad_id": "c0553853-fc89-4f38-a945-1ec04b71ca34",
+  "fit": "60+/Travel",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 111,
+  "rank": 227
+ },
+ {
+  "brand": "Orthofeet",
+  "hook": "3 jobs, 3 outfits, same shoes.",
+  "hook_type": "Audience Callout",
+  "running_days": 51,
+  "same_creative_ads": 4,
+  "duration_seconds": 30,
+  "views": null,
+  "rank_in_brand": 27,
+  "url": "https://stefanbrain.com/swipes/brands/fd792285-4fa0-4a46-84dc-d6d6ee278fdf?ad=9a3a52bc-1c9c-47f6-a23e-c82b63f11f69",
+  "swipes_ad_id": "9a3a52bc-1c9c-47f6-a23e-c82b63f11f69",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 111,
+  "rank": 228
  },
  {
   "brand": "Calla",
@@ -3651,7 +4119,43 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 110,
-  "rank": 203
+  "rank": 229
+ },
+ {
+  "brand": "Orthofeet",
+  "hook": "Meet the Autumn/Winter 2026 Collection",
+  "hook_type": "New Launch",
+  "running_days": 80,
+  "same_creative_ads": 2,
+  "duration_seconds": 6,
+  "views": null,
+  "rank_in_brand": 4,
+  "url": "https://stefanbrain.com/swipes/brands/fd792285-4fa0-4a46-84dc-d6d6ee278fdf?ad=5dfc4041-ebd9-4f3f-ab5b-97459abbaa64",
+  "swipes_ad_id": "5dfc4041-ebd9-4f3f-ab5b-97459abbaa64",
+  "fit": "General",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 110,
+  "rank": 230
+ },
+ {
+  "brand": "Orthofeet",
+  "hook": "Orthofeet.",
+  "hook_type": "Product Name",
+  "running_days": 80,
+  "same_creative_ads": 2,
+  "duration_seconds": 6,
+  "views": null,
+  "rank_in_brand": 2,
+  "url": "https://stefanbrain.com/swipes/brands/fd792285-4fa0-4a46-84dc-d6d6ee278fdf?ad=e97d7d5e-4378-465f-8bd4-6689347f0538",
+  "swipes_ad_id": "e97d7d5e-4378-465f-8bd4-6689347f0538",
+  "fit": "General",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 110,
+  "rank": 231
  },
  {
   "brand": "Stoke Shoes",
@@ -3669,61 +4173,25 @@
   "last_seen": "2026-12-17",
   "live_check": "2026-12-17",
   "score": 109,
-  "rank": 204
+  "rank": 232
  },
  {
-  "brand": "HIKE Footwear (Fall Prevention Tips page)",
-  "hook": "I put my mom in a nursing home. It turned out to be her shoes.",
+  "brand": "DeFlorance",
+  "hook": "A stranger in a parking lot walked up to me to compliment my shoes.",
   "hook_type": "Story Lead",
-  "running_days": 34,
-  "same_creative_ads": 5,
-  "duration_seconds": 481,
+  "running_days": 94,
+  "same_creative_ads": 1,
+  "duration_seconds": 58,
   "views": null,
-  "rank_in_brand": 6,
-  "url": "https://stefanbrain.com/swipes/brands/dbf663a3-dc5c-4b6d-a2fa-99ddca13422a?ad=474e31e2-4822-4ada-8ed7-75521eee2c79",
-  "swipes_ad_id": "474e31e2-4822-4ada-8ed7-75521eee2c79",
-  "fit": "60+/Travel",
-  "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 109,
-  "rank": 205
- },
- {
-  "brand": "Orthofeet",
-  "hook": "Meet the Autumn/Winter 2026 Collection",
-  "hook_type": "New Launch",
-  "running_days": 79,
-  "same_creative_ads": 2,
-  "duration_seconds": 6,
-  "views": null,
-  "rank_in_brand": 4,
-  "url": "https://stefanbrain.com/swipes/brands/fd792285-4fa0-4a46-84dc-d6d6ee278fdf?ad=5dfc4041-ebd9-4f3f-ab5b-97459abbaa64",
-  "swipes_ad_id": "5dfc4041-ebd9-4f3f-ab5b-97459abbaa64",
+  "rank_in_brand": 5,
+  "url": "https://stefanbrain.com/swipes/brands/f03ed4ef-958a-4917-a85b-41ebea897e58?ad=631e3ae4-3d13-4c6f-bf31-a4f5ad2c85e2",
+  "swipes_ad_id": "631e3ae4-3d13-4c6f-bf31-a4f5ad2c85e2",
   "fit": "General",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
   "score": 109,
-  "rank": 206
- },
- {
-  "brand": "Orthofeet",
-  "hook": "Orthofeet.",
-  "hook_type": "Product Name",
-  "running_days": 79,
-  "same_creative_ads": 2,
-  "duration_seconds": 6,
-  "views": null,
-  "rank_in_brand": 2,
-  "url": "https://stefanbrain.com/swipes/brands/fd792285-4fa0-4a46-84dc-d6d6ee278fdf?ad=e97d7d5e-4378-465f-8bd4-6689347f0538",
-  "swipes_ad_id": "e97d7d5e-4378-465f-8bd4-6689347f0538",
-  "fit": "General",
-  "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 109,
-  "rank": 207
+  "rank": 233
  },
  {
   "brand": "Dr. Woof Apparel (AU)",
@@ -3741,7 +4209,7 @@
   "last_seen": "2026-12-17",
   "live_check": "2026-12-17",
   "score": 108,
-  "rank": 208
+  "rank": 234
  },
  {
   "brand": "DeFlorance",
@@ -3759,7 +4227,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 107,
-  "rank": 209
+  "rank": 235
  },
  {
   "brand": "Gravity Defyer",
@@ -3777,7 +4245,7 @@
   "last_seen": "2026-12-17",
   "live_check": "2026-12-17",
   "score": 106,
-  "rank": 210
+  "rank": 236
  },
  {
   "brand": "Clove",
@@ -3795,7 +4263,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 105,
-  "rank": 211
+  "rank": 237
  },
  {
   "brand": "Kizik",
@@ -3813,7 +4281,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 104,
-  "rank": 212
+  "rank": 238
  },
  {
   "brand": "Nurse Babes",
@@ -3831,7 +4299,25 @@
   "last_seen": "2026-12-21",
   "live_check": "2026-12-21",
   "score": 103,
-  "rank": 213
+  "rank": 239
+ },
+ {
+  "brand": "OrthoFit Store",
+  "hook": "Your feet will never slide out from under you again in our American Men's Winter Boots.",
+  "hook_type": "Bold Claim",
+  "running_days": 13,
+  "same_creative_ads": 6,
+  "duration_seconds": 131,
+  "views": null,
+  "rank_in_brand": 1607,
+  "url": "https://stefanbrain.com/swipes/brands/9d3eca0f-7087-4712-83cf-eca8afb8123a?ad=15d53ef7-abd5-4a9a-80c4-cae1f9867ca2",
+  "swipes_ad_id": "15d53ef7-abd5-4a9a-80c4-cae1f9867ca2",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 103,
+  "rank": 240
  },
  {
   "brand": "Peak Footwear",
@@ -3849,25 +4335,7 @@
   "last_seen": "2026-12-17",
   "live_check": "2026-12-17",
   "score": 102,
-  "rank": 214
- },
- {
-  "brand": "DeFlorance",
-  "hook": "A stranger in a parking lot walked up to me to compliment my shoes.",
-  "hook_type": "Story Lead",
-  "running_days": 87,
-  "same_creative_ads": 1,
-  "duration_seconds": 58,
-  "views": null,
-  "rank_in_brand": 8,
-  "url": "https://stefanbrain.com/swipes/brands/f03ed4ef-958a-4917-a85b-41ebea897e58?ad=631e3ae4-3d13-4c6f-bf31-a4f5ad2c85e2",
-  "swipes_ad_id": "631e3ae4-3d13-4c6f-bf31-a4f5ad2c85e2",
-  "fit": "General",
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17",
-  "live_check": "2026-12-17",
-  "score": 102,
-  "rank": 215
+  "rank": 241
  },
  {
   "brand": "DeFlorance",
@@ -3885,7 +4353,25 @@
   "last_seen": "2026-12-17",
   "live_check": "2026-12-17",
   "score": 102,
-  "rank": 216
+  "rank": 242
+ },
+ {
+  "brand": "HIKE Footwear (Your Health Journal page)",
+  "hook": "Why the hell don't they tell us this in America?",
+  "hook_type": "Shocking Statement",
+  "running_days": 11,
+  "same_creative_ads": 6,
+  "duration_seconds": 468,
+  "views": null,
+  "rank_in_brand": 403,
+  "url": "https://stefanbrain.com/swipes/brands/dbf663a3-dc5c-4b6d-a2fa-99ddca13422a?ad=be46ca2b-f4c1-481f-a27d-dbf32e9a73f5",
+  "swipes_ad_id": "be46ca2b-f4c1-481f-a27d-dbf32e9a73f5",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 101,
+  "rank": 243
  },
  {
   "brand": "Endure Heat",
@@ -3903,7 +4389,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 100,
-  "rank": 217
+  "rank": 244
  },
  {
   "brand": "Gravity Defyer",
@@ -3921,7 +4407,43 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 99,
-  "rank": 218
+  "rank": 245
+ },
+ {
+  "brand": "Charix Shoes",
+  "hook": "I've been looking for red loafers everywhere.",
+  "hook_type": "Story Lead",
+  "running_days": 9,
+  "same_creative_ads": 6,
+  "duration_seconds": 60,
+  "views": null,
+  "rank_in_brand": 141,
+  "url": "https://stefanbrain.com/swipes/brands/dacf9678-133a-4645-bc63-2fab88436c3b?ad=286adc9b-b13b-439b-a0a2-906d54c87016",
+  "swipes_ad_id": "286adc9b-b13b-439b-a0a2-906d54c87016",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 99,
+  "rank": 246
+ },
+ {
+  "brand": "Otishi",
+  "hook": "What's in my GYM bag MEET DAY EDITION",
+  "hook_type": "Question",
+  "running_days": 9,
+  "same_creative_ads": 6,
+  "duration_seconds": 92,
+  "views": null,
+  "rank_in_brand": 126,
+  "url": "https://stefanbrain.com/swipes/brands/486c07e6-6d25-4673-8e49-066af419e007?ad=afc92a09-97e7-4b74-9457-33d27a7a3204",
+  "swipes_ad_id": "afc92a09-97e7-4b74-9457-33d27a7a3204",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 99,
+  "rank": 247
  },
  {
   "brand": "OrthoFit Store",
@@ -3939,13 +4461,13 @@
   "last_seen": "2026-12-17",
   "live_check": "2026-12-17",
   "score": 98,
-  "rank": 219
+  "rank": 248
  },
  {
   "brand": "Clove",
   "hook": "HELP ME BUY SOME NEW NURSING SHOES‼️",
   "hook_type": "Direct Address or CTA First",
-  "running_days": 97,
+  "running_days": 98,
   "same_creative_ads": null,
   "duration_seconds": 13,
   "views": null,
@@ -3954,16 +4476,16 @@
   "swipes_ad_id": "04418903-f8c7-41a8-8352-92a6d7b0b086",
   "fit": "Nurse",
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 97,
-  "rank": 220
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 98,
+  "rank": 249
  },
  {
   "brand": "Comrad Socks",
   "hook": "These veins showed up at 13 weeks pregnant.",
   "hook_type": "Story Lead",
-  "running_days": 6,
+  "running_days": 7,
   "same_creative_ads": 6,
   "duration_seconds": 63,
   "views": null,
@@ -3972,10 +4494,10 @@
   "swipes_ad_id": "1ad5eac6-b592-49e5-9f9c-870b8302c7cd",
   "fit": "Swelling",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 96,
-  "rank": 221
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 97,
+  "rank": 250
  },
  {
   "brand": "Gravity Defyer",
@@ -3993,7 +4515,169 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 94,
-  "rank": 222
+  "rank": 251
+ },
+ {
+  "brand": "Tread Labs",
+  "hook": "I do fit custom orthotics on patients, and the problem with a custom orthotic is that they can be a little bit bulky, they're very expensive,",
+  "hook_type": "Authority Lead",
+  "running_days": 94,
+  "same_creative_ads": null,
+  "duration_seconds": 45,
+  "views": null,
+  "rank_in_brand": 14,
+  "url": "https://stefanbrain.com/swipes/brands/a60e3093-fadd-49f0-bc31-5d8dd7753ef7?ad=cac26b00-08f9-4a5c-afa7-af73bfbd6703",
+  "swipes_ad_id": "cac26b00-08f9-4a5c-afa7-af73bfbd6703",
+  "fit": "Flat feet",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 94,
+  "rank": 252
+ },
+ {
+  "brand": "DeFlorance",
+  "hook": "I spent $400 on orthotics and got outperformed by a shoe my daughter found on Instagram.",
+  "hook_type": "Confession",
+  "running_days": 94,
+  "same_creative_ads": null,
+  "duration_seconds": 55,
+  "views": null,
+  "rank_in_brand": 10,
+  "url": "https://stefanbrain.com/swipes/brands/f03ed4ef-958a-4917-a85b-41ebea897e58?ad=8f65ff23-9c37-4ae4-9939-985dc93fd8de",
+  "swipes_ad_id": "8f65ff23-9c37-4ae4-9939-985dc93fd8de",
+  "fit": "General",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 94,
+  "rank": 253
+ },
+ {
+  "brand": "DeFlorance",
+  "hook": "I hate these orthopedic shoes. They eliminated my foot pain completely.",
+  "hook_type": "Bold Claim",
+  "running_days": 94,
+  "same_creative_ads": null,
+  "duration_seconds": 37,
+  "views": null,
+  "rank_in_brand": 6,
+  "url": "https://stefanbrain.com/swipes/brands/f03ed4ef-958a-4917-a85b-41ebea897e58?ad=a324941d-f75c-48cf-b690-15ef85e6781d",
+  "swipes_ad_id": "a324941d-f75c-48cf-b690-15ef85e6781d",
+  "fit": "General",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 94,
+  "rank": 254
+ },
+ {
+  "brand": "DeFlorance",
+  "hook": "I've worn beige shoes for 8 years. Nobody compliments beige shoes.",
+  "hook_type": "Story Lead",
+  "running_days": 94,
+  "same_creative_ads": null,
+  "duration_seconds": 51,
+  "views": null,
+  "rank_in_brand": 4,
+  "url": "https://stefanbrain.com/swipes/brands/f03ed4ef-958a-4917-a85b-41ebea897e58?ad=7c68c7e6-7600-4b32-a57d-3e36db2331fb",
+  "swipes_ad_id": "7c68c7e6-7600-4b32-a57d-3e36db2331fb",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 94,
+  "rank": 255
+ },
+ {
+  "brand": "DeFlorance",
+  "hook": "Tired of sore feet after a long day at work?",
+  "hook_type": "Problem Callout",
+  "running_days": 94,
+  "same_creative_ads": null,
+  "duration_seconds": 15,
+  "views": null,
+  "rank_in_brand": 7,
+  "url": "https://stefanbrain.com/swipes/brands/f03ed4ef-958a-4917-a85b-41ebea897e58?ad=3be8d81c-4d11-435f-ac9f-f9ebaf6a465b",
+  "swipes_ad_id": "3be8d81c-4d11-435f-ac9f-f9ebaf6a465b",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 94,
+  "rank": 256
+ },
+ {
+  "brand": "DeFlorance",
+  "hook": "AS THE FOUNDER OF DEFLORANCE...",
+  "hook_type": "Authority Lead",
+  "running_days": 94,
+  "same_creative_ads": null,
+  "duration_seconds": 112,
+  "views": null,
+  "rank_in_brand": 8,
+  "url": "https://stefanbrain.com/swipes/brands/f03ed4ef-958a-4917-a85b-41ebea897e58?ad=3ff33fdd-44e4-4ebe-9508-0acc47bb1cb8",
+  "swipes_ad_id": "3ff33fdd-44e4-4ebe-9508-0acc47bb1cb8",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 94,
+  "rank": 257
+ },
+ {
+  "brand": "DeFlorance",
+  "hook": "$200 shoes. Zero arch support.",
+  "hook_type": "Confession",
+  "running_days": 94,
+  "same_creative_ads": null,
+  "duration_seconds": 52,
+  "views": null,
+  "rank_in_brand": 11,
+  "url": "https://stefanbrain.com/swipes/brands/f03ed4ef-958a-4917-a85b-41ebea897e58?ad=cfb28596-8f3a-4f8a-b3d3-79776d4c4451",
+  "swipes_ad_id": "cfb28596-8f3a-4f8a-b3d3-79776d4c4451",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 94,
+  "rank": 258
+ },
+ {
+  "brand": "DeFlorance",
+  "hook": "Cheap foam?",
+  "hook_type": "Question",
+  "running_days": 94,
+  "same_creative_ads": null,
+  "duration_seconds": 73,
+  "views": null,
+  "rank_in_brand": 12,
+  "url": "https://stefanbrain.com/swipes/brands/f03ed4ef-958a-4917-a85b-41ebea897e58?ad=e3e85fd0-459c-4820-a4f6-d04c1e6eaab9",
+  "swipes_ad_id": "e3e85fd0-459c-4820-a4f6-d04c1e6eaab9",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 94,
+  "rank": 259
+ },
+ {
+  "brand": "DeFlorance",
+  "hook": "I wore these shoes on a Saturday morning and something happened that I didn't expect at all.",
+  "hook_type": "Story Lead",
+  "running_days": 94,
+  "same_creative_ads": null,
+  "duration_seconds": 55,
+  "views": null,
+  "rank_in_brand": 13,
+  "url": "https://stefanbrain.com/swipes/brands/f03ed4ef-958a-4917-a85b-41ebea897e58?ad=40fbb361-4390-4996-8e99-92b1f2e2e718",
+  "swipes_ad_id": "40fbb361-4390-4996-8e99-92b1f2e2e718",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 94,
+  "rank": 260
  },
  {
   "brand": "DeFlorance",
@@ -4011,25 +4695,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 93,
-  "rank": 223
- },
- {
-  "brand": "Tread Labs",
-  "hook": "I do fit custom orthotics on patients, and the problem with a custom orthotic is that they can be a little bit bulky, they're very expensive,",
-  "hook_type": "Authority Lead",
-  "running_days": 93,
-  "same_creative_ads": null,
-  "duration_seconds": 45,
-  "views": null,
-  "rank_in_brand": 14,
-  "url": "https://stefanbrain.com/swipes/brands/a60e3093-fadd-49f0-bc31-5d8dd7753ef7?ad=cac26b00-08f9-4a5c-afa7-af73bfbd6703",
-  "swipes_ad_id": "cac26b00-08f9-4a5c-afa7-af73bfbd6703",
-  "fit": "Flat feet",
-  "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 93,
-  "rank": 224
+  "rank": 261
  },
  {
   "brand": "DeFlorance",
@@ -4047,7 +4713,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 93,
-  "rank": 225
+  "rank": 262
  },
  {
   "brand": "DeFlorance",
@@ -4065,7 +4731,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 93,
-  "rank": 226
+  "rank": 263
  },
  {
   "brand": "DeFlorance",
@@ -4083,7 +4749,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 93,
-  "rank": 227
+  "rank": 264
  },
  {
   "brand": "DeFlorance",
@@ -4101,7 +4767,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 93,
-  "rank": 228
+  "rank": 265
  },
  {
   "brand": "DeFlorance",
@@ -4119,43 +4785,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 93,
-  "rank": 229
- },
- {
-  "brand": "DeFlorance",
-  "hook": "I spent $400 on orthotics and got outperformed by a shoe my daughter found on Instagram.",
-  "hook_type": "Confession",
-  "running_days": 93,
-  "same_creative_ads": null,
-  "duration_seconds": 55,
-  "views": null,
-  "rank_in_brand": 10,
-  "url": "https://stefanbrain.com/swipes/brands/f03ed4ef-958a-4917-a85b-41ebea897e58?ad=8f65ff23-9c37-4ae4-9939-985dc93fd8de",
-  "swipes_ad_id": "8f65ff23-9c37-4ae4-9939-985dc93fd8de",
-  "fit": "General",
-  "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 93,
-  "rank": 230
- },
- {
-  "brand": "DeFlorance",
-  "hook": "I hate these orthopedic shoes. They eliminated my foot pain completely.",
-  "hook_type": "Bold Claim",
-  "running_days": 93,
-  "same_creative_ads": null,
-  "duration_seconds": 37,
-  "views": null,
-  "rank_in_brand": 6,
-  "url": "https://stefanbrain.com/swipes/brands/f03ed4ef-958a-4917-a85b-41ebea897e58?ad=a324941d-f75c-48cf-b690-15ef85e6781d",
-  "swipes_ad_id": "a324941d-f75c-48cf-b690-15ef85e6781d",
-  "fit": "General",
-  "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 93,
-  "rank": 231
+  "rank": 266
  },
  {
   "brand": "DeFlorance",
@@ -4173,7 +4803,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 93,
-  "rank": 232
+  "rank": 267
  },
  {
   "brand": "Kizik",
@@ -4191,7 +4821,7 @@
   "last_seen": "2026-12-21",
   "live_check": "2026-12-21",
   "score": 92,
-  "rank": 233
+  "rank": 268
  },
  {
   "brand": "beek",
@@ -4209,7 +4839,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 92,
-  "rank": 234
+  "rank": 269
  },
  {
   "brand": "DeFlorance",
@@ -4227,7 +4857,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 92,
-  "rank": 235
+  "rank": 270
  },
  {
   "brand": "DeFlorance",
@@ -4245,7 +4875,25 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 92,
-  "rank": 236
+  "rank": 271
+ },
+ {
+  "brand": "Xpand Lacing System",
+  "hook": "Say goodbye to tying those pesky shoelaces.",
+  "hook_type": "Problem Callout",
+  "running_days": 2,
+  "same_creative_ads": 6,
+  "duration_seconds": 13,
+  "views": null,
+  "rank_in_brand": 99,
+  "url": "https://stefanbrain.com/swipes/brands/7d110f9c-1089-4392-9ca5-674eb8fa96b9?ad=e9423568-dc3e-457c-b1c5-cff45300485d",
+  "swipes_ad_id": "e9423568-dc3e-457c-b1c5-cff45300485d",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 92,
+  "rank": 272
  },
  {
   "brand": "Gravity Defyer",
@@ -4263,7 +4911,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 90,
-  "rank": 237
+  "rank": 273
  },
  {
   "brand": "Gravity Defyer",
@@ -4281,13 +4929,13 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 90,
-  "rank": 238
+  "rank": 274
  },
  {
   "brand": "MARO Natural Clothing",
   "hook": "So these are a size medium in the MARO Natural Clothing Gripper Toe Socks.",
   "hook_type": "Demo Lead",
-  "running_days": 44,
+  "running_days": 45,
   "same_creative_ads": 3,
   "duration_seconds": 50,
   "views": null,
@@ -4296,10 +4944,10 @@
   "swipes_ad_id": "48d6a350-79da-433f-9fa7-961661463541",
   "fit": "General",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 89,
-  "rank": 239
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 90,
+  "rank": 275
  },
  {
   "brand": "Sidekick",
@@ -4317,7 +4965,7 @@
   "last_seen": "2026-12-18",
   "live_check": "2026-12-18",
   "score": 88,
-  "rank": 240
+  "rank": 276
  },
  {
   "brand": "Chiclify",
@@ -4335,7 +4983,7 @@
   "last_seen": "2026-12-20",
   "live_check": "2026-12-20",
   "score": 88,
-  "rank": 241
+  "rank": 277
  },
  {
   "brand": "Clove",
@@ -4353,7 +5001,7 @@
   "last_seen": "2026-12-21",
   "live_check": "2026-12-21",
   "score": 88,
-  "rank": 242
+  "rank": 278
  },
  {
   "brand": "Mama Bear Oasis",
@@ -4371,7 +5019,7 @@
   "last_seen": "2026-12-21",
   "live_check": "2026-12-21",
   "score": 88,
-  "rank": 243
+  "rank": 279
  },
  {
   "brand": "Orthofeet",
@@ -4389,7 +5037,61 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 88,
-  "rank": 244
+  "rank": 280
+ },
+ {
+  "brand": "Lune (Living Well With Neuropathy page)",
+  "hook": "Neuropathy does 3 things to your balance that put you at serious risk of falling.",
+  "hook_type": "List Lead",
+  "running_days": 58,
+  "same_creative_ads": 2,
+  "duration_seconds": 101,
+  "views": null,
+  "rank_in_brand": 9,
+  "url": "https://stefanbrain.com/swipes/brands/c3708276-d2f4-4064-a458-80bda4f2cdd0?ad=fdd5a4ac-5710-4c45-80cb-65b0ba09f116",
+  "swipes_ad_id": "fdd5a4ac-5710-4c45-80cb-65b0ba09f116",
+  "fit": "Neuropathy",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 88,
+  "rank": 281
+ },
+ {
+  "brand": "Orthofeet",
+  "hook": "Up and atom, guys. This one's gonna get a little bit vulnerable.",
+  "hook_type": "Story Lead",
+  "running_days": 13,
+  "same_creative_ads": 5,
+  "duration_seconds": 70,
+  "views": null,
+  "rank_in_brand": 108,
+  "url": "https://stefanbrain.com/swipes/brands/fd792285-4fa0-4a46-84dc-d6d6ee278fdf?ad=996d1d3f-d048-4fa8-925c-49ef10c02269",
+  "swipes_ad_id": "996d1d3f-d048-4fa8-925c-49ef10c02269",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 88,
+  "rank": 282
+ },
+ {
+  "brand": "Team VKTRY",
+  "hook": "So this is the Team VKTRY insole.",
+  "hook_type": "Product Name",
+  "running_days": 13,
+  "same_creative_ads": 5,
+  "duration_seconds": 53,
+  "views": null,
+  "rank_in_brand": 5,
+  "url": "https://stefanbrain.com/swipes/brands/00a80f8c-4b48-43c7-a74b-c9311dd750f9?ad=290e9883-976e-465f-9ab1-eccbd7e31001",
+  "swipes_ad_id": "290e9883-976e-465f-9ab1-eccbd7e31001",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 88,
+  "rank": 283
  },
  {
   "brand": "ComfoFeet",
@@ -4407,7 +5109,7 @@
   "last_seen": "2026-12-17",
   "live_check": "2026-12-17",
   "score": 87,
-  "rank": 245
+  "rank": 284
  },
  {
   "brand": "HIKE Footwear",
@@ -4425,25 +5127,61 @@
   "last_seen": "2026-12-20",
   "live_check": "2026-12-20",
   "score": 87,
-  "rank": 246
+  "rank": 285
  },
  {
-  "brand": "Lune (Living Well With Neuropathy page)",
-  "hook": "Neuropathy does 3 things to your balance that put you at serious risk of falling.",
-  "hook_type": "List Lead",
-  "running_days": 57,
-  "same_creative_ads": 2,
-  "duration_seconds": 101,
+  "brand": "Nurse Babes",
+  "hook": "Healthcare workers, teachers, hairstylists, retail, or anybody else who's just on your feet for long hours at a time.",
+  "hook_type": "Audience Callout",
+  "running_days": 12,
+  "same_creative_ads": 5,
+  "duration_seconds": 37,
   "views": null,
-  "rank_in_brand": 9,
-  "url": "https://stefanbrain.com/swipes/brands/c3708276-d2f4-4064-a458-80bda4f2cdd0?ad=fdd5a4ac-5710-4c45-80cb-65b0ba09f116",
-  "swipes_ad_id": "fdd5a4ac-5710-4c45-80cb-65b0ba09f116",
-  "fit": "Neuropathy",
-  "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
+  "rank_in_brand": 115,
+  "url": "https://stefanbrain.com/swipes/brands/4c722cd0-478a-400c-9181-6916b965ec23?ad=e1d20044-fd7b-4c97-a49b-3074eddd30bc",
+  "swipes_ad_id": "e1d20044-fd7b-4c97-a49b-3074eddd30bc",
+  "fit": "Nurse",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
   "score": 87,
-  "rank": 247
+  "rank": 286
+ },
+ {
+  "brand": "Nurse Babes",
+  "hook": "“Too good to be true”",
+  "hook_type": "Objection Callout",
+  "running_days": 12,
+  "same_creative_ads": 5,
+  "duration_seconds": 62,
+  "views": null,
+  "rank_in_brand": 93,
+  "url": "https://stefanbrain.com/swipes/brands/4c722cd0-478a-400c-9181-6916b965ec23?ad=69d79ccd-277d-427e-8165-970288a19ccf",
+  "swipes_ad_id": "69d79ccd-277d-427e-8165-970288a19ccf",
+  "fit": "Nurse",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 87,
+  "rank": 287
+ },
+ {
+  "brand": "Outback Pain Relief",
+  "hook": "We're Spoiling Our Customers 😅 FREE 7-DAY PACK WITH EVERY ROLL-ON",
+  "hook_type": "Offer Lead",
+  "running_days": 42,
+  "same_creative_ads": 3,
+  "duration_seconds": 32,
+  "views": null,
+  "rank_in_brand": 12,
+  "url": "https://stefanbrain.com/swipes/brands/27da9b43-2b4a-4876-862f-56a8a9c54150?ad=68c2fdd0-b28e-41d1-973d-6b56869c1610",
+  "swipes_ad_id": "68c2fdd0-b28e-41d1-973d-6b56869c1610",
+  "fit": "Plantar fasciitis",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 87,
+  "rank": 288
  },
  {
   "brand": "Gravity Defyer",
@@ -4461,7 +5199,7 @@
   "last_seen": "2026-12-19",
   "live_check": "2026-12-19",
   "score": 86,
-  "rank": 248
+  "rank": 289
  },
  {
   "brand": "Gravity Defyer",
@@ -4479,7 +5217,7 @@
   "last_seen": "2026-12-19",
   "live_check": "2026-12-19",
   "score": 86,
-  "rank": 249
+  "rank": 290
  },
  {
   "brand": "Koprez",
@@ -4497,7 +5235,25 @@
   "last_seen": "2026-12-17",
   "live_check": "2026-12-17",
   "score": 84,
-  "rank": 250
+  "rank": 291
+ },
+ {
+  "brand": "Earth Shoes",
+  "hook": "One thing about being a parent is you are always on the go.",
+  "hook_type": "Audience Callout",
+  "running_days": 9,
+  "same_creative_ads": 5,
+  "duration_seconds": 41,
+  "views": null,
+  "rank_in_brand": 1,
+  "url": "https://stefanbrain.com/swipes/brands/59e01163-e2db-4d45-930a-a41859096c5a?ad=cc4af634-864f-4f4b-9088-f9e874eec857",
+  "swipes_ad_id": "cc4af634-864f-4f4b-9088-f9e874eec857",
+  "fit": "General",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 84,
+  "rank": 292
  },
  {
   "brand": "HIKE Footwear",
@@ -4515,25 +5271,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 83,
-  "rank": 251
- },
- {
-  "brand": "Earth Shoes",
-  "hook": "One thing about being a parent is you are always on the go.",
-  "hook_type": "Audience Callout",
-  "running_days": 8,
-  "same_creative_ads": 5,
-  "duration_seconds": 41,
-  "views": null,
-  "rank_in_brand": 2,
-  "url": "https://stefanbrain.com/swipes/brands/59e01163-e2db-4d45-930a-a41859096c5a?ad=cc4af634-864f-4f4b-9088-f9e874eec857",
-  "swipes_ad_id": "cc4af634-864f-4f4b-9088-f9e874eec857",
-  "fit": "General",
-  "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 83,
-  "rank": 252
+  "rank": 293
  },
  {
   "brand": "Gravity Defyer",
@@ -4551,7 +5289,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 81,
-  "rank": 253
+  "rank": 294
  },
  {
   "brand": "Dr. Comfort",
@@ -4569,7 +5307,25 @@
   "last_seen": "2026-12-19",
   "live_check": "2026-12-19",
   "score": 80,
-  "rank": 254
+  "rank": 295
+ },
+ {
+  "brand": "Orthofeet",
+  "hook": "Orthofeet. Trusted for relief.",
+  "hook_type": "Bold Claim",
+  "running_days": 80,
+  "same_creative_ads": null,
+  "duration_seconds": 6,
+  "views": null,
+  "rank_in_brand": 11,
+  "url": "https://stefanbrain.com/swipes/brands/fd792285-4fa0-4a46-84dc-d6d6ee278fdf?ad=82f614e5-6f08-4007-b4d3-c18906827f35",
+  "swipes_ad_id": "82f614e5-6f08-4007-b4d3-c18906827f35",
+  "fit": "General",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 80,
+  "rank": 296
  },
  {
   "brand": "Senior Health Insider (grounding.co)",
@@ -4587,7 +5343,7 @@
   "last_seen": "2026-12-21",
   "live_check": "2026-12-21",
   "score": 79,
-  "rank": 255
+  "rank": 297
  },
  {
   "brand": "KURU Footwear",
@@ -4605,31 +5361,31 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 79,
-  "rank": 256
+  "rank": 298
  },
  {
-  "brand": "Orthofeet",
-  "hook": "Orthofeet. Trusted for relief.",
-  "hook_type": "Bold Claim",
+  "brand": "ComfoFeet",
+  "hook": "Our buy one, get one free sale is ending.",
+  "hook_type": "Offer Lead",
   "running_days": 79,
   "same_creative_ads": null,
-  "duration_seconds": 6,
+  "duration_seconds": 87,
   "views": null,
-  "rank_in_brand": 11,
-  "url": "https://stefanbrain.com/swipes/brands/fd792285-4fa0-4a46-84dc-d6d6ee278fdf?ad=82f614e5-6f08-4007-b4d3-c18906827f35",
-  "swipes_ad_id": "82f614e5-6f08-4007-b4d3-c18906827f35",
+  "rank_in_brand": 64,
+  "url": "https://stefanbrain.com/swipes/brands/805be3e4-2b82-4667-b2d7-a58c37693a18?ad=5e62e638-64b6-41b3-9b79-60bfbf13a090",
+  "swipes_ad_id": "5e62e638-64b6-41b3-9b79-60bfbf13a090",
   "fit": "General",
-  "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
   "score": 79,
-  "rank": 257
+  "rank": 299
  },
  {
   "brand": "OrthoFit Store",
   "hook": "If you are like me and you suffer from bunions, check out this shoe with this nice wide toe box.",
   "hook_type": "Problem Callout",
-  "running_days": 60,
+  "running_days": 62,
   "same_creative_ads": 1,
   "duration_seconds": 30,
   "views": null,
@@ -4638,10 +5394,10 @@
   "swipes_ad_id": "4cd0b93f-8109-4241-9db4-149a586f8eeb",
   "fit": "Bunions",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 75,
-  "rank": 258
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 77,
+  "rank": 300
  },
  {
   "brand": "Kizik",
@@ -4659,7 +5415,61 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 75,
-  "rank": 259
+  "rank": 301
+ },
+ {
+  "brand": "The Foot Friend (MARO)",
+  "hook": "Okay, are you seeing this right here?",
+  "hook_type": "Pattern Interrupt",
+  "running_days": 45,
+  "same_creative_ads": 2,
+  "duration_seconds": 285,
+  "views": null,
+  "rank_in_brand": 2,
+  "url": "https://stefanbrain.com/swipes/brands/f13d812b-93aa-4356-b612-492a67b30ac4?ad=f95e5cfc-f4ab-45b6-b225-eb9659287092",
+  "swipes_ad_id": "f95e5cfc-f4ab-45b6-b225-eb9659287092",
+  "fit": "60+/Travel",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 75,
+  "rank": 302
+ },
+ {
+  "brand": "The Foot Friend (MARO)",
+  "hook": "Okay, are you seeing this right here? This was my foot every single night for the last 2 years.",
+  "hook_type": "Pattern Interrupt",
+  "running_days": 45,
+  "same_creative_ads": 2,
+  "duration_seconds": 285,
+  "views": null,
+  "rank_in_brand": 5,
+  "url": "https://stefanbrain.com/swipes/brands/f13d812b-93aa-4356-b612-492a67b30ac4?ad=585d37d0-756e-44d7-9f70-acd8602a0f59",
+  "swipes_ad_id": "585d37d0-756e-44d7-9f70-acd8602a0f59",
+  "fit": "Neuropathy",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 75,
+  "rank": 303
+ },
+ {
+  "brand": "Barevita Footwear",
+  "hook": "We're looking for women over 50 with arthritis who want to join our 4-week walking challenge.",
+  "hook_type": "Audience Callout",
+  "running_days": 44,
+  "same_creative_ads": 2,
+  "duration_seconds": 50,
+  "views": null,
+  "rank_in_brand": 17,
+  "url": "https://stefanbrain.com/swipes/brands/06ed8692-12e7-4363-8e81-866706d00a09?ad=bf7bb522-3adc-4610-ab4d-abb90d90dd6b",
+  "swipes_ad_id": "bf7bb522-3adc-4610-ab4d-abb90d90dd6b",
+  "fit": "60+/Travel",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 74,
+  "rank": 304
  },
  {
   "brand": "Kintoe Socks",
@@ -4677,7 +5487,7 @@
   "last_seen": "2026-12-21",
   "live_check": "2026-12-21",
   "score": 73,
-  "rank": 260
+  "rank": 305
  },
  {
   "brand": "Castle Flexx",
@@ -4695,25 +5505,7 @@
   "last_seen": "2026-12-21",
   "live_check": "2026-12-21",
   "score": 73,
-  "rank": 261
- },
- {
-  "brand": "The Foot Friend (MARO)",
-  "hook": "Okay, are you seeing this right here?",
-  "hook_type": "Pattern Interrupt",
-  "running_days": 43,
-  "same_creative_ads": 2,
-  "duration_seconds": 285,
-  "views": null,
-  "rank_in_brand": 2,
-  "url": "https://stefanbrain.com/swipes/brands/f13d812b-93aa-4356-b612-492a67b30ac4?ad=f95e5cfc-f4ab-45b6-b225-eb9659287092",
-  "swipes_ad_id": "f95e5cfc-f4ab-45b6-b225-eb9659287092",
-  "fit": "60+/Travel",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 73,
-  "rank": 262
+  "rank": 306
  },
  {
   "brand": "Allbirds",
@@ -4731,7 +5523,43 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 73,
-  "rank": 263
+  "rank": 307
+ },
+ {
+  "brand": "ComfoFeet",
+  "hook": "PLEASE DO NOT OPEN",
+  "hook_type": "Pattern Interrupt",
+  "running_days": 73,
+  "same_creative_ads": null,
+  "duration_seconds": 30,
+  "views": null,
+  "rank_in_brand": 69,
+  "url": "https://stefanbrain.com/swipes/brands/805be3e4-2b82-4667-b2d7-a58c37693a18?ad=f7223063-2989-40ac-ba36-191695f231cb",
+  "swipes_ad_id": "f7223063-2989-40ac-ba36-191695f231cb",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 73,
+  "rank": 308
+ },
+ {
+  "brand": "HIKE Footwear (Golden Years Solutions page)",
+  "hook": "Oh, there she is, there she is.",
+  "hook_type": "Story Lead",
+  "running_days": 43,
+  "same_creative_ads": 2,
+  "duration_seconds": 291,
+  "views": null,
+  "rank_in_brand": 1,
+  "url": "https://stefanbrain.com/swipes/brands/dbf663a3-dc5c-4b6d-a2fa-99ddca13422a?ad=5952057a-98f7-48f9-a106-d329c284e323",
+  "swipes_ad_id": "5952057a-98f7-48f9-a106-d329c284e323",
+  "fit": "60+/Travel",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 73,
+  "rank": 309
  },
  {
   "brand": "Orthora (Pain Relief Journal page)",
@@ -4749,7 +5577,43 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 72,
-  "rank": 264
+  "rank": 310
+ },
+ {
+  "brand": "Orthofeet",
+  "hook": "wait... my feet don't hurt?? 🤯",
+  "hook_type": "Result First",
+  "running_days": 42,
+  "same_creative_ads": 2,
+  "duration_seconds": 39,
+  "views": null,
+  "rank_in_brand": 12,
+  "url": "https://stefanbrain.com/swipes/brands/fd792285-4fa0-4a46-84dc-d6d6ee278fdf?ad=a4db9a73-f13f-4f69-9207-34a3cfa5dc9e",
+  "swipes_ad_id": "a4db9a73-f13f-4f69-9207-34a3cfa5dc9e",
+  "fit": "General",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 72,
+  "rank": 311
+ },
+ {
+  "brand": "ThermaFits",
+  "hook": "Horse owners, listen up!",
+  "hook_type": "Audience Callout",
+  "running_days": 12,
+  "same_creative_ads": 4,
+  "duration_seconds": 75,
+  "views": null,
+  "rank_in_brand": 2083,
+  "url": "https://stefanbrain.com/swipes/brands/4d1c4699-b86e-457a-8753-6f0b9f3d2236?ad=98c9f003-a7a7-471e-bf81-f81e49a6a30b",
+  "swipes_ad_id": "98c9f003-a7a7-471e-bf81-f81e49a6a30b",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 72,
+  "rank": 312
  },
  {
   "brand": "Gravity Defyer",
@@ -4767,7 +5631,7 @@
   "last_seen": "2026-12-19",
   "live_check": "2026-12-19",
   "score": 71,
-  "rank": 265
+  "rank": 313
  },
  {
   "brand": "Gravity Defyer",
@@ -4785,7 +5649,7 @@
   "last_seen": "2026-12-19",
   "live_check": "2026-12-19",
   "score": 71,
-  "rank": 266
+  "rank": 314
  },
  {
   "brand": "Orthora (Pain Relief Journal page)",
@@ -4803,43 +5667,79 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 71,
-  "rank": 267
+  "rank": 315
  },
  {
-  "brand": "Orthofeet",
-  "hook": "wait... my feet don't hurt?? 🤯",
-  "hook_type": "Result First",
-  "running_days": 40,
-  "same_creative_ads": 2,
+  "brand": "ThermaFits",
+  "hook": "Why I stopped buying muck boots, hunters, and Dublins as a horse owner.",
+  "hook_type": "Contrarian or Reframe",
+  "running_days": 11,
+  "same_creative_ads": 4,
+  "duration_seconds": 68,
+  "views": null,
+  "rank_in_brand": 177,
+  "url": "https://stefanbrain.com/swipes/brands/4d1c4699-b86e-457a-8753-6f0b9f3d2236?ad=019c79c7-4f62-49b0-b771-fd99e698afdd",
+  "swipes_ad_id": "019c79c7-4f62-49b0-b771-fd99e698afdd",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 71,
+  "rank": 316
+ },
+ {
+  "brand": "ThermaFits",
+  "hook": "CYBER MONDAY ENDS TONIGHT",
+  "hook_type": "Urgency or Scarcity",
+  "running_days": 10,
+  "same_creative_ads": 4,
+  "duration_seconds": 41,
+  "views": null,
+  "rank_in_brand": 345,
+  "url": "https://stefanbrain.com/swipes/brands/4d1c4699-b86e-457a-8753-6f0b9f3d2236?ad=a36506d3-f65f-482a-b6ba-42d2d4fabc69",
+  "swipes_ad_id": "a36506d3-f65f-482a-b6ba-42d2d4fabc69",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 70,
+  "rank": 317
+ },
+ {
+  "brand": "ThermaFits",
+  "hook": "You wanna know why we created this brand? Lies. The box says waterproof.",
+  "hook_type": "Curiosity Gap",
+  "running_days": 10,
+  "same_creative_ads": 4,
+  "duration_seconds": 52,
+  "views": null,
+  "rank_in_brand": 2169,
+  "url": "https://stefanbrain.com/swipes/brands/4d1c4699-b86e-457a-8753-6f0b9f3d2236?ad=e040379e-796c-45de-a87f-1df07b3e22d8",
+  "swipes_ad_id": "e040379e-796c-45de-a87f-1df07b3e22d8",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 70,
+  "rank": 318
+ },
+ {
+  "brand": "Qomfort Co.",
+  "hook": "Sorry to everyone who bought the Staple Slouch Socks and then had their family steal them, but we just put them on a massive sale.",
+  "hook_type": "Relatable Moment",
+  "running_days": 9,
+  "same_creative_ads": 4,
   "duration_seconds": 39,
   "views": null,
-  "rank_in_brand": 12,
-  "url": "https://stefanbrain.com/swipes/brands/fd792285-4fa0-4a46-84dc-d6d6ee278fdf?ad=a4db9a73-f13f-4f69-9207-34a3cfa5dc9e",
-  "swipes_ad_id": "a4db9a73-f13f-4f69-9207-34a3cfa5dc9e",
+  "rank_in_brand": 1128,
+  "url": "https://stefanbrain.com/swipes/brands/f9b32931-58ce-4b62-8558-77311dd8184b?ad=fe510080-da7d-4f15-a37f-dcbc06d70245",
+  "swipes_ad_id": "fe510080-da7d-4f15-a37f-dcbc06d70245",
   "fit": "General",
-  "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 70,
-  "rank": 268
- },
- {
-  "brand": "The Foot Friend (MARO)",
-  "hook": "Okay, are you seeing this right here? This was my foot every single night for the last 2 years.",
-  "hook_type": "Pattern Interrupt",
-  "running_days": 38,
-  "same_creative_ads": 2,
-  "duration_seconds": 285,
-  "views": null,
-  "rank_in_brand": 5,
-  "url": "https://stefanbrain.com/swipes/brands/f13d812b-93aa-4356-b612-492a67b30ac4?ad=585d37d0-756e-44d7-9f70-acd8602a0f59",
-  "swipes_ad_id": "585d37d0-756e-44d7-9f70-acd8602a0f59",
-  "fit": "Neuropathy",
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17",
-  "live_check": "2026-12-17",
-  "score": 68,
-  "rank": 269
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 69,
+  "rank": 319
  },
  {
   "brand": "HIKE Footwear (Your Health Journal page)",
@@ -4857,13 +5757,13 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 68,
-  "rank": 270
+  "rank": 320
  },
  {
   "brand": "Stride Soles",
   "hook": "You want a high-quality orthotic insole that's going to last for multiple pairs of running shoes that you probably go through in 3 to 6 months?",
   "hook_type": "Question",
-  "running_days": 37,
+  "running_days": 38,
   "same_creative_ads": 2,
   "duration_seconds": 32,
   "views": null,
@@ -4872,10 +5772,10 @@
   "swipes_ad_id": "85c7f314-a1dd-49b1-91b5-9b7dc75e1459",
   "fit": "General",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 67,
-  "rank": 271
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 68,
+  "rank": 321
  },
  {
   "brand": "Orthora (Pain Relief Journal page)",
@@ -4893,7 +5793,43 @@
   "last_seen": "2026-12-17",
   "live_check": "2026-12-17",
   "score": 66,
-  "rank": 272
+  "rank": 322
+ },
+ {
+  "brand": "HIKE Footwear",
+  "hook": "When I dropped the price, you didn't buy them.",
+  "hook_type": "Offer Lead",
+  "running_days": 35,
+  "same_creative_ads": 2,
+  "duration_seconds": 57,
+  "views": null,
+  "rank_in_brand": 15,
+  "url": "https://stefanbrain.com/swipes/brands/dbf663a3-dc5c-4b6d-a2fa-99ddca13422a?ad=5e325a8f-056a-4110-843f-e19570623c8f",
+  "swipes_ad_id": "5e325a8f-056a-4110-843f-e19570623c8f",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 65,
+  "rank": 323
+ },
+ {
+  "brand": "Kizik",
+  "hook": "👀 If your wife is the one getting everyone out the door in winter...you NEED to get her these ❄️",
+  "hook_type": "Audience Callout",
+  "running_days": 5,
+  "same_creative_ads": 4,
+  "duration_seconds": 28,
+  "views": null,
+  "rank_in_brand": 15,
+  "url": "https://stefanbrain.com/swipes/brands/da6a95ee-a566-4598-ab3b-aef859643985?ad=b3332afd-1896-400b-9e39-b42aacf4169a",
+  "swipes_ad_id": "b3332afd-1896-400b-9e39-b42aacf4169a",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 65,
+  "rank": 324
  },
  {
   "brand": "Stepprs",
@@ -4911,7 +5847,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 64,
-  "rank": 273
+  "rank": 325
  },
  {
   "brand": "ThermaFits",
@@ -4929,7 +5865,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 63,
-  "rank": 274
+  "rank": 326
  },
  {
   "brand": "Dr. Comfort",
@@ -4947,7 +5883,7 @@
   "last_seen": "2026-12-19",
   "live_check": "2026-12-19",
   "score": 61,
-  "rank": 275
+  "rank": 327
  },
  {
   "brand": "Clove",
@@ -4965,7 +5901,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 61,
-  "rank": 276
+  "rank": 328
  },
  {
   "brand": "Clove",
@@ -4983,7 +5919,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 61,
-  "rank": 277
+  "rank": 329
  },
  {
   "brand": "ThermaFits",
@@ -5001,7 +5937,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 61,
-  "rank": 278
+  "rank": 330
  },
  {
   "brand": "Stepprs",
@@ -5019,7 +5955,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 61,
-  "rank": 279
+  "rank": 331
  },
  {
   "brand": "ThermaFits",
@@ -5037,7 +5973,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 61,
-  "rank": 280
+  "rank": 332
  },
  {
   "brand": "ComfoFeet (Healthcare Heroes page)",
@@ -5055,7 +5991,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 60,
-  "rank": 281
+  "rank": 333
  },
  {
   "brand": "Kizik",
@@ -5073,7 +6009,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 60,
-  "rank": 282
+  "rank": 334
  },
  {
   "brand": "ThermaFits",
@@ -5091,7 +6027,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 60,
-  "rank": 283
+  "rank": 335
  },
  {
   "brand": "Clove",
@@ -5109,7 +6045,25 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 60,
-  "rank": 284
+  "rank": 336
+ },
+ {
+  "brand": "MARO Natural Clothing",
+  "hook": "They owe you an apology... (increase your foot splay)",
+  "hook_type": "Curiosity Gap",
+  "running_days": 45,
+  "same_creative_ads": 1,
+  "duration_seconds": 57,
+  "views": null,
+  "rank_in_brand": 3,
+  "url": "https://stefanbrain.com/swipes/brands/f13d812b-93aa-4356-b612-492a67b30ac4?ad=7d5e3831-7c7f-44dd-a7fa-b49aaaf350d0",
+  "swipes_ad_id": "7d5e3831-7c7f-44dd-a7fa-b49aaaf350d0",
+  "fit": "General",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 60,
+  "rank": 337
  },
  {
   "brand": "Archies Footwear",
@@ -5127,25 +6081,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 59,
-  "rank": 285
- },
- {
-  "brand": "MARO Natural Clothing",
-  "hook": "They owe you an apology... (increase your foot splay)",
-  "hook_type": "Curiosity Gap",
-  "running_days": 44,
-  "same_creative_ads": 1,
-  "duration_seconds": 57,
-  "views": null,
-  "rank_in_brand": 3,
-  "url": "https://stefanbrain.com/swipes/brands/f13d812b-93aa-4356-b612-492a67b30ac4?ad=7d5e3831-7c7f-44dd-a7fa-b49aaaf350d0",
-  "swipes_ad_id": "7d5e3831-7c7f-44dd-a7fa-b49aaaf350d0",
-  "fit": "General",
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 59,
-  "rank": 286
+  "rank": 338
  },
  {
   "brand": "Dr. Woof Apparel (AU)",
@@ -5163,7 +6099,7 @@
   "last_seen": "2026-12-20",
   "live_check": "2026-12-20",
   "score": 58,
-  "rank": 287
+  "rank": 339
  },
  {
   "brand": "Dr. Woof Apparel (AU)",
@@ -5181,7 +6117,7 @@
   "last_seen": "2026-12-20",
   "live_check": "2026-12-20",
   "score": 58,
-  "rank": 288
+  "rank": 340
  },
  {
   "brand": "OrthoFit Store",
@@ -5199,7 +6135,7 @@
   "last_seen": "2026-12-21",
   "live_check": "2026-12-21",
   "score": 58,
-  "rank": 289
+  "rank": 341
  },
  {
   "brand": "OrthoFit Store",
@@ -5217,7 +6153,7 @@
   "last_seen": "2026-12-21",
   "live_check": "2026-12-21",
   "score": 58,
-  "rank": 290
+  "rank": 342
  },
  {
   "brand": "Rooted Nutrients",
@@ -5235,7 +6171,7 @@
   "last_seen": "2026-12-21",
   "live_check": "2026-12-21",
   "score": 58,
-  "rank": 291
+  "rank": 343
  },
  {
   "brand": "Vessi",
@@ -5253,13 +6189,13 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 58,
-  "rank": 292
+  "rank": 344
  },
  {
   "brand": "Orthora (Pain Relief Journal page)",
   "hook": "We analyzed Hoka and Orthora to see which one actually keeps your feet pain-free after a grueling 12-hour shift.",
   "hook_type": "Us vs Them",
-  "running_days": 41,
+  "running_days": 43,
   "same_creative_ads": 1,
   "duration_seconds": 83,
   "views": null,
@@ -5268,16 +6204,34 @@
   "swipes_ad_id": "233ab8d1-85a0-40e6-ad04-d37ecd461fa6",
   "fit": "Nurse",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 56,
-  "rank": 293
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 58,
+  "rank": 345
+ },
+ {
+  "brand": "Vionic Shoes",
+  "hook": "I'm so glad that they came out with new colors.",
+  "hook_type": "New Launch",
+  "running_days": 13,
+  "same_creative_ads": 3,
+  "duration_seconds": 25,
+  "views": null,
+  "rank_in_brand": 36,
+  "url": "https://stefanbrain.com/swipes/brands/6c2e557b-fe95-4d7b-ad30-3e213bf47106?ad=320587cc-8e6a-4248-9f8a-df2c92ba4e85",
+  "swipes_ad_id": "320587cc-8e6a-4248-9f8a-df2c92ba4e85",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 58,
+  "rank": 346
  },
  {
   "brand": "HIKE Footwear (Fall Prevention Tips page)",
   "hook": "If you want to avoid assisted living, get rid of these shoes right now.",
   "hook_type": "Warning",
-  "running_days": 55,
+  "running_days": 57,
   "same_creative_ads": null,
   "duration_seconds": 604,
   "views": null,
@@ -5286,10 +6240,64 @@
   "swipes_ad_id": "0d56dfbf-7e1a-417e-b7a0-39653234981b",
   "fit": "60+/Travel",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 55,
-  "rank": 294
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 57,
+  "rank": 347
+ },
+ {
+  "brand": "Voyabarefoot",
+  "hook": "Senior women, this is what happens when you finally switch to Voyabarefoot.",
+  "hook_type": "Audience Callout",
+  "running_days": 9,
+  "same_creative_ads": 3,
+  "duration_seconds": 39,
+  "views": null,
+  "rank_in_brand": 273,
+  "url": "https://stefanbrain.com/swipes/brands/130ef70b-472f-417d-a871-3ba015c04541?ad=cca0b535-d148-4dce-a101-a1449501bd20",
+  "swipes_ad_id": "cca0b535-d148-4dce-a101-a1449501bd20",
+  "fit": "60+/Travel",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 54,
+  "rank": 348
+ },
+ {
+  "brand": "MARO Natural Clothing",
+  "hook": "Organic Cotton Grip Toe Socks for Pilates",
+  "hook_type": "Product Name",
+  "running_days": 8,
+  "same_creative_ads": 3,
+  "duration_seconds": 50,
+  "views": null,
+  "rank_in_brand": 91,
+  "url": "https://stefanbrain.com/swipes/brands/f13d812b-93aa-4356-b612-492a67b30ac4?ad=800f5844-e8fa-4e2f-988d-201b04968839",
+  "swipes_ad_id": "800f5844-e8fa-4e2f-988d-201b04968839",
+  "fit": "General",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 53,
+  "rank": 349
+ },
+ {
+  "brand": "Orthofeet",
+  "hook": "Nobody told me this BEFORE having a baby 😭",
+  "hook_type": "Curiosity Gap",
+  "running_days": 8,
+  "same_creative_ads": 3,
+  "duration_seconds": 53,
+  "views": null,
+  "rank_in_brand": 68,
+  "url": "https://stefanbrain.com/swipes/brands/fd792285-4fa0-4a46-84dc-d6d6ee278fdf?ad=7612f09d-0c6a-44a3-92a6-d54d2554b431",
+  "swipes_ad_id": "7612f09d-0c6a-44a3-92a6-d54d2554b431",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 53,
+  "rank": 350
  },
  {
   "brand": "ComfoFeet (Diabetic Relief Journal page)",
@@ -5307,7 +6315,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 52,
-  "rank": 295
+  "rank": 351
  },
  {
   "brand": "ComfoFeet (Diabetic Relief Journal page)",
@@ -5325,7 +6333,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 52,
-  "rank": 296
+  "rank": 352
  },
  {
   "brand": "ComfoFeet (Diabetic Relief Journal page)",
@@ -5343,25 +6351,25 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 52,
-  "rank": 297
+  "rank": 353
  },
  {
-  "brand": "MARO Natural Clothing",
-  "hook": "Organic Cotton Grip Toe Socks for Pilates",
+  "brand": "Vsock",
+  "hook": "Vsock Bamboo Open Toe Compression Socks.",
   "hook_type": "Product Name",
   "running_days": 7,
   "same_creative_ads": 3,
-  "duration_seconds": 50,
+  "duration_seconds": 79,
   "views": null,
-  "rank_in_brand": 91,
-  "url": "https://stefanbrain.com/swipes/brands/f13d812b-93aa-4356-b612-492a67b30ac4?ad=800f5844-e8fa-4e2f-988d-201b04968839",
-  "swipes_ad_id": "800f5844-e8fa-4e2f-988d-201b04968839",
-  "fit": "General",
-  "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
+  "rank_in_brand": 901,
+  "url": "https://stefanbrain.com/swipes/brands/8d803620-3dd1-4432-b2d3-5e2c6fae4f10?ad=982ebd00-9990-45de-898c-2eaef639650a",
+  "swipes_ad_id": "982ebd00-9990-45de-898c-2eaef639650a",
+  "fit": "Swelling",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
   "score": 52,
-  "rank": 298
+  "rank": 354
  },
  {
   "brand": "KURU Footwear",
@@ -5379,7 +6387,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 51,
-  "rank": 299
+  "rank": 355
  },
  {
   "brand": "Vionic Shoes",
@@ -5397,7 +6405,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 51,
-  "rank": 300
+  "rank": 356
  },
  {
   "brand": "Vionic Shoes",
@@ -5415,13 +6423,13 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 51,
-  "rank": 301
+  "rank": 357
  },
  {
   "brand": "Clove",
   "hook": "I'm an OB-GYN, and my messiest deliveries have cost me a lot of shoes.",
   "hook_type": "Authority Lead",
-  "running_days": 50,
+  "running_days": 51,
   "same_creative_ads": null,
   "duration_seconds": 25,
   "views": null,
@@ -5430,16 +6438,16 @@
   "swipes_ad_id": "53693fbc-f611-470e-978e-5cbe06d4f169",
   "fit": "Nurse",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 50,
-  "rank": 302
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 51,
+  "rank": 358
  },
  {
   "brand": "Hart & Kin (James Bennett page)",
   "hook": "If your feet still burn at night — even though your blood sugar is better than it's been in years, even though you take the nerve pill every single night, even though you've already tried the B-vitamin bottles and the creams and the copper socks — it's not because your case is unusually stubborn.",
   "hook_type": "Problem Callout",
-  "running_days": 5,
+  "running_days": 6,
   "same_creative_ads": 3,
   "duration_seconds": 57,
   "views": null,
@@ -5448,10 +6456,10 @@
   "swipes_ad_id": "fd6b83a2-82f7-4413-a9a5-e52140d1b42e",
   "fit": "Neuropathy",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 50,
-  "rank": 303
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 51,
+  "rank": 359
  },
  {
   "brand": "OrthoFit Store",
@@ -5469,7 +6477,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 47,
-  "rank": 304
+  "rank": 360
  },
  {
   "brand": "Konjoun Barefoot",
@@ -5487,7 +6495,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 46,
-  "rank": 305
+  "rank": 361
  },
  {
   "brand": "Kizik",
@@ -5505,7 +6513,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 46,
-  "rank": 306
+  "rank": 362
  },
  {
   "brand": "Kizik",
@@ -5523,7 +6531,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 46,
-  "rank": 307
+  "rank": 363
  },
  {
   "brand": "Senior Health Insider (grounding.co)",
@@ -5541,7 +6549,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 45,
-  "rank": 308
+  "rank": 364
  },
  {
   "brand": "HIKE Footwear (Your Health Journal page)",
@@ -5559,7 +6567,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 45,
-  "rank": 309
+  "rank": 365
  },
  {
   "brand": "ThermaFits",
@@ -5577,7 +6585,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 45,
-  "rank": 310
+  "rank": 366
  },
  {
   "brand": "HIKE Footwear (Your Health Journal page)",
@@ -5595,7 +6603,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 44,
-  "rank": 311
+  "rank": 367
  },
  {
   "brand": "Kizik",
@@ -5613,7 +6621,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 44,
-  "rank": 312
+  "rank": 368
  },
  {
   "brand": "MARO Natural Clothing (Natural Health Report page)",
@@ -5631,7 +6639,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 44,
-  "rank": 313
+  "rank": 369
  },
  {
   "brand": "Senior Health Insider (grounding.co)",
@@ -5649,7 +6657,7 @@
   "last_seen": "2026-12-19",
   "live_check": "2026-12-19",
   "score": 43,
-  "rank": 314
+  "rank": 370
  },
  {
   "brand": "Castle Flexx",
@@ -5667,7 +6675,7 @@
   "last_seen": "2026-12-20",
   "live_check": "2026-12-20",
   "score": 43,
-  "rank": 315
+  "rank": 371
  },
  {
   "brand": "Kintoe Socks",
@@ -5685,7 +6693,7 @@
   "last_seen": "2026-12-21",
   "live_check": "2026-12-21",
   "score": 43,
-  "rank": 316
+  "rank": 372
  },
  {
   "brand": "KURU Footwear",
@@ -5703,7 +6711,79 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 43,
-  "rank": 317
+  "rank": 373
+ },
+ {
+  "brand": "Birchbury",
+  "hook": "Dress sharp all day. WALK FREE ALL DAY.",
+  "hook_type": "Bold Claim",
+  "running_days": 13,
+  "same_creative_ads": 2,
+  "duration_seconds": 10,
+  "views": null,
+  "rank_in_brand": 33,
+  "url": "https://stefanbrain.com/swipes/brands/cc9ac953-58ee-461c-97f2-ce2b70588c6c?ad=bffa77bf-6066-487c-8764-7f2988aebbdb",
+  "swipes_ad_id": "bffa77bf-6066-487c-8764-7f2988aebbdb",
+  "fit": "General",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 43,
+  "rank": 374
+ },
+ {
+  "brand": "HIKE Footwear (Your Health Journal page)",
+  "hook": "My husband and I got home 2 weeks ago from a 7-day Western Caribbean cruise out of Galveston.",
+  "hook_type": "Story Lead",
+  "running_days": 43,
+  "same_creative_ads": null,
+  "duration_seconds": 733,
+  "views": null,
+  "rank_in_brand": 10,
+  "url": "https://stefanbrain.com/swipes/brands/dbf663a3-dc5c-4b6d-a2fa-99ddca13422a?ad=94ebb4b7-b3a4-49da-b2fa-e07afa47b345",
+  "swipes_ad_id": "94ebb4b7-b3a4-49da-b2fa-e07afa47b345",
+  "fit": "60+/Travel",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 43,
+  "rank": 375
+ },
+ {
+  "brand": "Cuurt",
+  "hook": "I'm a PT who treats pickleball players.",
+  "hook_type": "Authority Lead",
+  "running_days": 13,
+  "same_creative_ads": 2,
+  "duration_seconds": 61,
+  "views": null,
+  "rank_in_brand": 1502,
+  "url": "https://stefanbrain.com/swipes/brands/653107a2-6359-40d4-bc6a-3f615c566036?ad=5fede9e5-9ef6-4553-a50e-d3d0985b5670",
+  "swipes_ad_id": "5fede9e5-9ef6-4553-a50e-d3d0985b5670",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 43,
+  "rank": 376
+ },
+ {
+  "brand": "Orthofeet",
+  "hook": "kinda chic to trust one pair all fall",
+  "hook_type": "Aspirational",
+  "running_days": 13,
+  "same_creative_ads": 2,
+  "duration_seconds": 9,
+  "views": null,
+  "rank_in_brand": 70,
+  "url": "https://stefanbrain.com/swipes/brands/fd792285-4fa0-4a46-84dc-d6d6ee278fdf?ad=e642bf45-df95-4fcd-8e93-fb73d7544c8e",
+  "swipes_ad_id": "e642bf45-df95-4fcd-8e93-fb73d7544c8e",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 43,
+  "rank": 377
  },
  {
   "brand": "Senior Health Insider (grounding.co)",
@@ -5721,7 +6801,7 @@
   "last_seen": "2026-12-19",
   "live_check": "2026-12-19",
   "score": 42,
-  "rank": 318
+  "rank": 378
  },
  {
   "brand": "Senior Health Insider (grounding.co)",
@@ -5739,7 +6819,7 @@
   "last_seen": "2026-12-19",
   "live_check": "2026-12-19",
   "score": 42,
-  "rank": 319
+  "rank": 379
  },
  {
   "brand": "ThermaFits",
@@ -5757,25 +6837,7 @@
   "last_seen": "2026-12-19",
   "live_check": "2026-12-19",
   "score": 42,
-  "rank": 320
- },
- {
-  "brand": "Birchbury",
-  "hook": "Dress sharp all day. WALK FREE ALL DAY.",
-  "hook_type": "Bold Claim",
-  "running_days": 12,
-  "same_creative_ads": 2,
-  "duration_seconds": 10,
-  "views": null,
-  "rank_in_brand": 33,
-  "url": "https://stefanbrain.com/swipes/brands/cc9ac953-58ee-461c-97f2-ce2b70588c6c?ad=bffa77bf-6066-487c-8764-7f2988aebbdb",
-  "swipes_ad_id": "bffa77bf-6066-487c-8764-7f2988aebbdb",
-  "fit": "General",
-  "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23",
-  "live_check": "2026-12-23",
-  "score": 42,
-  "rank": 321
+  "rank": 380
  },
  {
   "brand": "Orthora (Dr. Rachel Moore, Podiatrist page)",
@@ -5793,25 +6855,25 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 42,
-  "rank": 322
+  "rank": 381
  },
  {
-  "brand": "HIKE Footwear (Your Health Journal page)",
-  "hook": "My husband and I got home 2 weeks ago from a 7-day Western Caribbean cruise out of Galveston.",
-  "hook_type": "Story Lead",
-  "running_days": 41,
-  "same_creative_ads": null,
-  "duration_seconds": 733,
+  "brand": "Calla",
+  "hook": "Bunion babes & wide width warriors. These slingbacks are for YOU.",
+  "hook_type": "Audience Callout",
+  "running_days": 12,
+  "same_creative_ads": 2,
+  "duration_seconds": 10,
   "views": null,
   "rank_in_brand": 10,
-  "url": "https://stefanbrain.com/swipes/brands/dbf663a3-dc5c-4b6d-a2fa-99ddca13422a?ad=94ebb4b7-b3a4-49da-b2fa-e07afa47b345",
-  "swipes_ad_id": "94ebb4b7-b3a4-49da-b2fa-e07afa47b345",
-  "fit": "60+/Travel",
-  "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 41,
-  "rank": 323
+  "url": "https://stefanbrain.com/swipes/brands/01b03cae-435b-4c85-ab76-640c72b380dd?ad=d865ea3c-3dbe-40d4-bfc9-48d0f5146d42",
+  "swipes_ad_id": "d865ea3c-3dbe-40d4-bfc9-48d0f5146d42",
+  "fit": "Bunions",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 42,
+  "rank": 382
  },
  {
   "brand": "HIKE Footwear (We Love Healthcare page)",
@@ -5829,7 +6891,61 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 39,
-  "rank": 324
+  "rank": 383
+ },
+ {
+  "brand": "Qomfort Co.",
+  "hook": "UGGS WITH SOCKS??? straight to jail 💀",
+  "hook_type": "Humor / Pun",
+  "running_days": 9,
+  "same_creative_ads": 2,
+  "duration_seconds": 59,
+  "views": null,
+  "rank_in_brand": 521,
+  "url": "https://stefanbrain.com/swipes/brands/f9b32931-58ce-4b62-8558-77311dd8184b?ad=9ed4c624-1980-415b-9cc7-3785379e0d84",
+  "swipes_ad_id": "9ed4c624-1980-415b-9cc7-3785379e0d84",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 39,
+  "rank": 384
+ },
+ {
+  "brand": "MARO Natural Clothing",
+  "hook": "Sound familiar? This helped me beat Morton’s Neuroma",
+  "hook_type": "Question",
+  "running_days": 8,
+  "same_creative_ads": 2,
+  "duration_seconds": 278,
+  "views": null,
+  "rank_in_brand": 72,
+  "url": "https://stefanbrain.com/swipes/brands/f13d812b-93aa-4356-b612-492a67b30ac4?ad=6580bd27-7403-4079-9866-e2d6f4be55b5",
+  "swipes_ad_id": "6580bd27-7403-4079-9866-e2d6f4be55b5",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 38,
+  "rank": 385
+ },
+ {
+  "brand": "Orthofeet",
+  "hook": "You know, when a hike has reviews like this, you're going to be in for a challenge.",
+  "hook_type": "Curiosity Gap",
+  "running_days": 8,
+  "same_creative_ads": 2,
+  "duration_seconds": 57,
+  "views": null,
+  "rank_in_brand": 89,
+  "url": "https://stefanbrain.com/swipes/brands/fd792285-4fa0-4a46-84dc-d6d6ee278fdf?ad=ee417d69-f4a0-4598-9d20-e544d52898be",
+  "swipes_ad_id": "ee417d69-f4a0-4598-9d20-e544d52898be",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 38,
+  "rank": 386
  },
  {
   "brand": "Dr. Woof Apparel",
@@ -5847,7 +6963,25 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 36,
-  "rank": 325
+  "rank": 387
+ },
+ {
+  "brand": "Kizik",
+  "hook": "My 65-year-old mom is always on the go, so I got her something that makes getting out the door a whole lot easier.",
+  "hook_type": "Story Lead",
+  "running_days": 6,
+  "same_creative_ads": 2,
+  "duration_seconds": 32,
+  "views": null,
+  "rank_in_brand": 24,
+  "url": "https://stefanbrain.com/swipes/brands/da6a95ee-a566-4598-ab3b-aef859643985?ad=1b0cd928-f0b3-4c66-a713-09bae0e47304",
+  "swipes_ad_id": "1b0cd928-f0b3-4c66-a713-09bae0e47304",
+  "fit": "60+/Travel",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 36,
+  "rank": 388
  },
  {
   "brand": "ComfoFeet (Healthcare Heroes page)",
@@ -5865,7 +6999,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 34,
-  "rank": 326
+  "rank": 389
  },
  {
   "brand": "ComfoFeet (Diabetic Relief Journal page)",
@@ -5883,7 +7017,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 34,
-  "rank": 327
+  "rank": 390
  },
  {
   "brand": "OrthoFit Store",
@@ -5901,7 +7035,43 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 33,
-  "rank": 328
+  "rank": 391
+ },
+ {
+  "brand": "MARO Natural Clothing",
+  "hook": "The one thing I give to my patients with foot pain is already on sale for Black Friday.",
+  "hook_type": "Offer Lead",
+  "running_days": 33,
+  "same_creative_ads": null,
+  "duration_seconds": 267,
+  "views": null,
+  "rank_in_brand": 10,
+  "url": "https://stefanbrain.com/swipes/brands/f13d812b-93aa-4356-b612-492a67b30ac4?ad=3708a465-4654-475b-841e-536f55c7108d",
+  "swipes_ad_id": "3708a465-4654-475b-841e-536f55c7108d",
+  "fit": "General",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 33,
+  "rank": 392
+ },
+ {
+  "brand": "MARO Natural Clothing",
+  "hook": "I've spent the last 5 years as a physical therapist and the last 2 years deep in the barefoot movement.",
+  "hook_type": "Authority Lead",
+  "running_days": 33,
+  "same_creative_ads": null,
+  "duration_seconds": 277,
+  "views": null,
+  "rank_in_brand": 15,
+  "url": "https://stefanbrain.com/swipes/brands/f13d812b-93aa-4356-b612-492a67b30ac4?ad=c1ad58e3-8a75-4654-af6e-7aa2b53afbf7",
+  "swipes_ad_id": "c1ad58e3-8a75-4654-af6e-7aa2b53afbf7",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 33,
+  "rank": 393
  },
  {
   "brand": "Velora",
@@ -5919,7 +7089,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 32,
-  "rank": 329
+  "rank": 394
  },
  {
   "brand": "Orthofeet",
@@ -5937,7 +7107,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 32,
-  "rank": 330
+  "rank": 395
  },
  {
   "brand": "Cuurt",
@@ -5955,25 +7125,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 31,
-  "rank": 331
- },
- {
-  "brand": "MARO Natural Clothing",
-  "hook": "The one thing I give to my patients with foot pain is already on sale for Black Friday.",
-  "hook_type": "Offer Lead",
-  "running_days": 31,
-  "same_creative_ads": null,
-  "duration_seconds": 267,
-  "views": null,
-  "rank_in_brand": 10,
-  "url": "https://stefanbrain.com/swipes/brands/f13d812b-93aa-4356-b612-492a67b30ac4?ad=3708a465-4654-475b-841e-536f55c7108d",
-  "swipes_ad_id": "3708a465-4654-475b-841e-536f55c7108d",
-  "fit": "General",
-  "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
-  "live_check": "2026-12-22",
-  "score": 31,
-  "rank": 332
+  "rank": 396
  },
  {
   "brand": "Viasox",
@@ -5991,7 +7143,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 31,
-  "rank": 333
+  "rank": 397
  },
  {
   "brand": "OrthoFit Store",
@@ -6009,7 +7161,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 18,
-  "rank": 334
+  "rank": 398
  },
  {
   "brand": "The Foot Friend (MARO)",
@@ -6027,7 +7179,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 18,
-  "rank": 335
+  "rank": 399
  },
  {
   "brand": "ComfoFeet",
@@ -6045,7 +7197,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 17,
-  "rank": 336
+  "rank": 400
  },
  {
   "brand": "ComfoFeet",
@@ -6063,7 +7215,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 17,
-  "rank": 337
+  "rank": 401
  },
  {
   "brand": "Kizik",
@@ -6081,7 +7233,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 16,
-  "rank": 338
+  "rank": 402
  },
  {
   "brand": "ThermaFits",
@@ -6099,7 +7251,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 15,
-  "rank": 339
+  "rank": 403
  },
  {
   "brand": "Earthing Harmony",
@@ -6117,7 +7269,7 @@
   "last_seen": "2026-12-20",
   "live_check": "2026-12-20",
   "score": 13,
-  "rank": 340
+  "rank": 404
  },
  {
   "brand": "Earthing Harmony",
@@ -6135,7 +7287,7 @@
   "last_seen": "2026-12-20",
   "live_check": "2026-12-20",
   "score": 13,
-  "rank": 341
+  "rank": 405
  },
  {
   "brand": "Comrad Socks",
@@ -6153,7 +7305,25 @@
   "last_seen": "2026-12-21",
   "live_check": "2026-12-21",
   "score": 13,
-  "rank": 342
+  "rank": 406
+ },
+ {
+  "brand": "Dr. Comfort",
+  "hook": "Introducing The Mudroom",
+  "hook_type": "New Launch",
+  "running_days": 13,
+  "same_creative_ads": null,
+  "duration_seconds": 6,
+  "views": null,
+  "rank_in_brand": 15,
+  "url": "https://stefanbrain.com/swipes/brands/c5eb16ed-7eb5-434e-8a00-7fa729442def?ad=7419f07a-2587-4902-800e-3357a4875aae",
+  "swipes_ad_id": "7419f07a-2587-4902-800e-3357a4875aae",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 13,
+  "rank": 407
  },
  {
   "brand": "Sidekick",
@@ -6171,7 +7341,7 @@
   "last_seen": "2026-12-18",
   "live_check": "2026-12-18",
   "score": 12,
-  "rank": 343
+  "rank": 408
  },
  {
   "brand": "Earthing Harmony",
@@ -6189,7 +7359,25 @@
   "last_seen": "2026-12-19",
   "live_check": "2026-12-19",
   "score": 12,
-  "rank": 344
+  "rank": 409
+ },
+ {
+  "brand": "The Foot Friend (MARO)",
+  "hook": "Y'all, we have a serious problem!",
+  "hook_type": "Problem Callout",
+  "running_days": 12,
+  "same_creative_ads": null,
+  "duration_seconds": 30,
+  "views": null,
+  "rank_in_brand": 13,
+  "url": "https://stefanbrain.com/swipes/brands/f13d812b-93aa-4356-b612-492a67b30ac4?ad=3189bc5a-3f49-4f38-9706-aa1d3bc4cfe8",
+  "swipes_ad_id": "3189bc5a-3f49-4f38-9706-aa1d3bc4cfe8",
+  "fit": "General",
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "live_check": "2026-12-24",
+  "score": 12,
+  "rank": 410
  },
  {
   "brand": "Ergonx",
@@ -6207,7 +7395,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 11,
-  "rank": 345
+  "rank": 411
  },
  {
   "brand": "FitVille",
@@ -6225,7 +7413,7 @@
   "last_seen": "2026-12-23",
   "live_check": "2026-12-23",
   "score": 8,
-  "rank": 346
+  "rank": 412
  },
  {
   "brand": "Vsock",
@@ -6243,7 +7431,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 3,
-  "rank": 347
+  "rank": 413
  },
  {
   "brand": "Barevita Footwear",
@@ -6261,7 +7449,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 2,
-  "rank": 348
+  "rank": 414
  },
  {
   "brand": "Barevita Footwear",
@@ -6279,7 +7467,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 2,
-  "rank": 349
+  "rank": 415
  },
  {
   "brand": "Hiwello Performance",
@@ -6297,7 +7485,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 2,
-  "rank": 350
+  "rank": 416
  },
  {
   "brand": "Plusock",
@@ -6315,7 +7503,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 1,
-  "rank": 351
+  "rank": 417
  },
  {
   "brand": "One Compress",
@@ -6333,7 +7521,7 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 1,
-  "rank": 352
+  "rank": 418
  },
  {
   "brand": "Superfeet Worldwide",
@@ -6351,6 +7539,6 @@
   "last_seen": "2026-12-22",
   "live_check": "2026-12-22",
   "score": 1,
-  "rank": 353
+  "rank": 419
  }
 ]
