@@ -1,0 +1,58 @@
+{
+ "_uploads": {
+  "gen/v4/ref_susan.jpg|97811|1798082471": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/v4/1798082471_ref_susan.jpg",
+  "gen/v4/ref_olivia.jpg|73353|1798082472": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/v4/1798082472_ref_olivia.jpg",
+  "gen/v4/k_light.png|6182994|1798082511": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/v4/1798082511_k_light.png",
+  "gen/v4/ref_sk.png|642877|1798082985": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/v4/1798082985_ref_sk.png"
+ },
+ "k_light": {
+  "task": "f1f14b011f5cfa4611bdde43c8bf2fdb",
+  "kind": "image",
+  "prompt": "Photorealistic vertical phone video frame, natural daylight in a bright living room with a soft out-of-focus background. A woman's hand (only the hand and forearm in frame, no face, short natural nails) lifts ONE shoe in the air by its heel pull tab, pinching the tab between just her thumb and index finger, the other fingers relaxed and open, so the shoe hangs lightly from two fingers in a clean side profile. The shoe is exactly the navy blue knit sneaker from the reference images: the same navy stretch-knit sock upper, the same grid of small light-blue squares on the side panel, the same bright blue inner collar lining, the same dark bungee laces with a round toggle, the same white wavy midsole and dark outsole. No text, no logos added, no captions. The shoe is sharp, complete from toe to heel, and sits in the upper-middle of the frame with empty space in the lower third.",
+  "state": "success",
+  "t": 1798082475.6978405,
+  "url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798082509394-7jbwzjqfbci.png",
+  "credits": 18.0
+ },
+ "_spend": [
+  {
+   "jobs": "gen/v4/jobs.json",
+   "before": 76879.39,
+   "after": 76849.39,
+   "used": 30.0,
+   "at": "2026-12-24 03:21:51"
+  },
+  {
+   "jobs": "gen/v4/jobs_vid.json",
+   "before": 76819.39,
+   "after": 76718.39,
+   "used": 101.0,
+   "at": "2026-12-24 03:24:03"
+  },
+  {
+   "jobs": "gen/v4/jobs_sk.json",
+   "before": 76646.39,
+   "after": 76628.39,
+   "used": 18.0,
+   "at": "2026-12-24 03:30:23"
+  }
+ ],
+ "v_light": {
+  "task": "411bff1f09e7d21407bb8b32d668bd5c",
+  "kind": "video",
+  "prompt": "Handheld phone video, static framing. The woman's hand holds the navy knit shoe by its heel pull tab with only her thumb and index finger and lifts it gently up and down a few centimetres, effortlessly, the shoe swaying very slightly like something that weighs almost nothing. The shoe keeps exactly its shape, colours, light-blue grid pattern, laces and white sole; nothing morphs. The background stays still and softly out of focus. No text, no other people, one continuous take, no cuts.",
+  "state": "success",
+  "t": 1798082548.920489,
+  "url": "https://tempfile.aiquickdraw.com/k/411bff1f09e7d21407bb8b32d668bd5c_1_1798082641_2784.mp4",
+  "credits": 101.0
+ },
+ "sk": {
+  "task": "ed6804785a7ae791d589d1ed01ef5c98",
+  "kind": "image",
+  "prompt": "Product photo edit. Show exactly the shoe in this image - the same black knit slip-on walking shoe with the same white foam midsole and the same shape - as ONE single shoe in a clean side profile, toe pointing to the right, complete from heel to toe with every edge and the sole intact (nothing cut off, nothing transparent), crisp and sharp, soft studio lighting, on a perfectly flat pure green background (#00B140) with nothing else in the frame. The two blurred smudges on the shoe (one on the side of the upper, one on the heel of the midsole) are removed: the side of the upper is plain black knit mesh and the heel of the midsole is plain white foam, with no logo, no letters, no text and no badge anywhere on the shoe. The shoe fills about 80 percent of the image width.",
+  "state": "success",
+  "t": 1798082987.8887818,
+  "url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798083015819-rxg2q8mj20l.png",
+  "credits": 18.0
+ }
+}

@@ -1,0 +1,4 @@
+[
+ {"id": "sk", "kind": "image", "model": "nano-banana-pro", "res": "2K", "aspect": "4:3", "refs": ["gen/v4/ref_sk.png"],
+  "prompt": "Product photo edit. Show exactly the shoe in this image - the same black knit slip-on walking shoe with the same white foam midsole and the same shape - as ONE single shoe in a clean side profile, toe pointing to the right, complete from heel to toe with every edge and the sole intact (nothing cut off, nothing transparent), crisp and sharp, soft studio lighting, on a perfectly flat pure green background (#00B140) with nothing else in the frame. The two blurred smudges on the shoe (one on the side of the upper, one on the heel of the midsole) are removed: the side of the upper is plain black knit mesh and the heel of the midsole is plain white foam, with no logo, no letters, no text and no badge anywhere on the shoe. The shoe fills about 80 percent of the image width."}
+]

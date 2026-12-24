@@ -1,0 +1,19 @@
+[
+ {
+  "id": "v_light",
+  "kind": "video",
+  "model": "kling-3.0/video",
+  "first": "gen/v4/k_light.png",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  },
+  "prompt": "Handheld phone video, static framing. The woman's hand holds the navy knit shoe by its heel pull tab with only her thumb and index finger and lifts it gently up and down a few centimetres, effortlessly, the shoe swaying very slightly like something that weighs almost nothing. The shoe keeps exactly its shape, colours, light-blue grid pattern, laces and white sole; nothing morphs. The background stays still and softly out of focus. No text, no other people, one continuous take, no cuts."
+ }
+]

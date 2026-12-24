@@ -1,0 +1,5 @@
+[
+ {"id": "k_light", "kind": "image", "model": "nano-banana-pro", "res": "2K", "aspect": "9:16",
+  "refs": ["gen/v4/ref_susan.jpg", "gen/v4/ref_olivia.jpg"],
+  "prompt": "Photorealistic vertical phone video frame, natural daylight in a bright living room with a soft out-of-focus background. A woman's hand (only the hand and forearm in frame, no face, short natural nails) lifts ONE shoe in the air by its heel pull tab, pinching the tab between just her thumb and index finger, the other fingers relaxed and open, so the shoe hangs lightly from two fingers in a clean side profile. The shoe is exactly the navy blue knit sneaker from the reference images: the same navy stretch-knit sock upper, the same grid of small light-blue squares on the side panel, the same bright blue inner collar lining, the same dark bungee laces with a round toggle, the same white wavy midsole and dark outsole. No text, no logos added, no captions. The shoe is sharp, complete from toe to heel, and sits in the upper-middle of the frame with empty space in the lower third."}
+]

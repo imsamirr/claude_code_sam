@@ -14,12 +14,18 @@ for k, take in PICK.items():
     a = pcm(f"gen/vo/{take}.mp3"); sr = 44100
     segs, _ = W.transcribe(pcm(f"gen/vo/{take}.mp3", 16000), word_timestamps=True)
     ws = [w for s in segs for w in s.words]
-    pieces = []; pad = 0.06
+    pieces = []; pad = 0.06; PREV_KEEP = 0.0
     for i, w in enumerate(ws):
         s = max(0, w.start - (pad if i == 0 else 0)); e = w.end
         nxt = ws[i+1].start if i + 1 < len(ws) else e + pad
         gap = nxt - e
         keep = min(gap, 0.22 if w.word.strip()[-1:] in ",." else 0.08)   # cap pauses
+        # v4 (Mica: the VO may be saying "jamming"): whisper's word start sits after a soft onset ("cr"), so cutting at it clipped
+        # "cramming" to "jamming". After a punctuation pause, 0.07 s of the pause is taken from just BEFORE the next word instead
+        # of just after this one: same total length (the lip-sync stays valid), the onset survives.
+        pre = 0.07 if (i > 0 and PREV_KEEP >= 0.2 and (s - ws[i-1].end) >= PREV_KEEP + 0.0) else 0.0
+        if pre: pieces[-1] = pieces[-1][:len(pieces[-1]) - int(pre*sr)]; s = s - pre
+        PREV_KEEP = keep
         pieces.append(a[int(s*sr): int((e + keep)*sr)])
     y = np.concatenate(pieces)
     nwords = len(L[k].split()); dur = len(y) / sr
