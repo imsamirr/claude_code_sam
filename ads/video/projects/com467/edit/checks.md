@@ -22,3 +22,15 @@ Masters: out/COM467_H{1,2,3}_final.mp4, 1080x1920, 30 fps, -15.1 LUFS each. Numb
 | 16 | Scene joins | each change of place is a 5-frame dissolve; the flashback opens on Brenda remembering and returns on her shoes on the pavement |
 | 17 | World changes | no bare hard cut at a place change; shortest shot 1.3 s (L08) |
 | 18 | Feet, cutaways | walking shots show foot contact; no cutaway through an upper; no x-ray |
+
+# v2 (2026-12-24, the user's six Frame.io notes; closed in .claude/skills/cartoon-ads/feedback/2026-12-24_COM467_frame-notes.md)
+
+Changed shots: b23_foam, b24_model, b25_narrow (the Hoka and its flat insole), b27_hand (white coat), b28_insole (hands match), b31_order (live page capture pinned on the tablet), h3_rivals (legs against sky). Voice: first body half and Hook 3 re-recorded for "Hokas". Sheets: build/scan_v2a.jpg, scan_v2b.jpg, scan_v2c.jpg (clips), build/v2_changed.jpg (1:26-2:22 of H1), build/v2_whole.jpg (whole H1), build/hook_H3_v2.jpg.
+
+| # | Check | Result |
+|---|---|---|
+| 1, 2 | Stills, freezes | 0 and 0 on H1 v2 (build/checks_v2_H1.json) |
+| 19 | Hands, wardrobe, limbs | every changed clip counted on its scan sheet: two hands in every frame of b24, b25, b28; white coat on in b21, b22, b23, b26, b27; h3_rivals legs against sky and road. Unchanged shots re-read on the v1 scan sheets for the same three faults: none found |
+| 20 | Brand words | build/brandword.json: body take 3 and Hook 3 take 2 heard as Hokas / Hoka's / Hocas by both transcribers; H1 v2 master: "Hokas" 1 of 1 in both passes, all other brand and medical words right |
+| 21 | Screens and demonstrations | tablet shows the live product page (captured 2026-12-24, Burgundy selected, countdown bar cropped); the foam line is shown on the Hoka's own insole |
+| - | Masters | 1080x1920, 30 fps, 194.8 / 192.7 / 194.7 s, -15.1 LUFS each |
