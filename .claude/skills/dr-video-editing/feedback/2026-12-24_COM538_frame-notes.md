@@ -20,7 +20,7 @@ Timecodes are source SMPTE at 30 fps (HH:MM:SS:FF). H2 has no comments. Body not
 - on screen: H1 v1 0:14.2: Dr. Paul on camera, "to be skeptical" (his first line; ElevenLabs "Eric", per-turn read, slowed 5 % and pause-capped).
 - changed: v2: the whole conversation re-voiced in ONE eleven_v3 text-to-dialogue generation per take (the host and Dr. Paul answer each other), four candidate doctor voices, "Chris" chosen on pitch range and pause spread; no time-stretch, no pause cutting; every presenter span lip-synced again. Both speakers redone, not only this line.
 - cause (file:line, or "no rule existed"): .claude/skills/dr-video-editing/references/house_style.md:153 (v1 numbering) "Voice gate ... Make at least 3 takes ... pick by numbers, recorded in the project README": a gate that was only numbers in a README; the v1 Dr. Paul takes missed its own pause-spread line on 4 of 6 turns and went to lip-sync anyway, and com538/edit/make_vo.py time-stretched 8 takes (atempo 0.88-0.95) and cut pauses to reach the wpm line. Third note of this kind (COM483, COM527, COM538): the rule failed.
-- rule written (file:line): .claude/skills/dr-video-editing/references/house_style.md:154 (Voice gate, enforced by a script: ads/video/scripts/voice_gate.py must exit 0 before lip-sync and render; atempo and pause cutting banned; multi-speaker ads in one dialogue generation) and SKILL.md:42. The v1 takes fail the new gate; the v2 takes pass. Limit stated in the rule: the script cannot hear.
+- rule written (file:line): .claude/skills/dr-video-editing/references/house_style.md:156 (Voice gate, enforced by a script: ads/video/scripts/voice_gate.py must exit 0 before lip-sync and render; atempo and pause cutting banned; multi-speaker ads in one dialogue generation) and SKILL.md:42. The v1 takes fail the new gate; the v2 takes pass. Limit stated in the rule: the script cannot hear.
 
 ## 3. COM538_H1_v1.mp4 (file 072925b2-0c9b-4d14-b518-fe058c68ae1b) · 00:00:15:21 (0:15.7)
 - author: ComfortWear Team (shared account), 2026-12-24 00:05 UTC
@@ -29,7 +29,7 @@ Timecodes are source SMPTE at 30 fps (HH:MM:SS:FF). H2 has no comments. Body not
 - on screen: H1 v1 0:15.7: a white chunky shoe lifted out of a box (creator @mayganhi), flower embroidery, no readable logo, under "Thick running shoes feel like pillows".
 - changed: v2: a Hoka held up with the HOKA logo filling the frame (creator @juicyjuicingj) for the whole line; the unbranded box shot is gone.
 - cause (file:line, or "no rule existed"): .claude/skills/dr-video-editing/references/house_style.md:99 (v1 numbering) Rival model gate: the rule existed ("the shoe's recognisable design ... and the Hoka logo"); the editor trusted a sourcing note that said "white Hoka Bondi" and never checked the logo on the output frame.
-- rule written (file:line): .claude/skills/dr-video-editing/references/house_style.md:100 (Rival model gate, "Logo check": the brand word must be found by OCR on every rival shot's output frame, com538/edit/shotcheck.py).
+- rule written (file:line): .claude/skills/dr-video-editing/references/house_style.md:102 (Rival model gate, "Logo check": the brand word must be found by OCR on every rival shot's output frame, com538/edit/shotcheck.py).
 
 ## 4. COM538_H1_v1.mp4 (file 072925b2-0c9b-4d14-b518-fe058c68ae1b) · 00:00:42:27 (0:42.9)
 - author: ComfortWear Team (shared account), 2026-12-24 00:08 UTC
@@ -38,7 +38,7 @@ Timecodes are source SMPTE at 30 fps (HH:MM:SS:FF). H2 has no comments. Body not
 - on screen: H1 v1 0:42.9: rear view of a heel in a white running shoe on a deck, under "When soft foam squishes flat".
 - changed: v2: hands flexing a flattened, worn insole (Drive, BROKEN INSOLES_1) for "When soft foam squishes flat", then a bare arch settling on a flat insole for "your arch drops right with it".
 - cause (file:line, or "no rule existed"): .claude/skills/dr-video-editing/references/house_style.md:98 (v1 numbering) Literal B-roll named places, brands and conditions only; a mechanism phrase had no example, so a shoe under load passed as "foam going flat".
-- rule written (file:line): .claude/skills/dr-video-editing/references/house_style.md:99 (Literal B-roll, "Mechanism and feature words are nouns too").
+- rule written (file:line): .claude/skills/dr-video-editing/references/house_style.md:101 (Literal B-roll, "Mechanism and feature words are nouns too").
 
 ## 5. COM538_H1_v1.mp4 (file 072925b2-0c9b-4d14-b518-fe058c68ae1b) · 00:00:48:22 (0:48.7)
 - author: ComfortWear Team (shared account), 2026-12-24 00:08 UTC
@@ -47,7 +47,7 @@ Timecodes are source SMPTE at 30 fps (HH:MM:SS:FF). H2 has no comments. Body not
 - on screen: H1 v1 0:48.7: front view of legs standing in white running shoes on a deck, under "your ankles can feel wobbly".
 - changed: v2: a woman walking away from the camera with overpronation, feet and ankles from behind (Drive, Brenda Romanowski "Fulton explainer overpronation", Broll 4.0).
 - cause (file:line, or "no rule existed"): same line as note 4; the library's overpronation folder was never searched (the editor searched the index for "ankle" style words only after the note).
-- rule written (file:line): .claude/skills/dr-video-editing/references/house_style.md:99 (same sentence; names the Drive clip so the next editor finds it).
+- rule written (file:line): .claude/skills/dr-video-editing/references/house_style.md:101 (same sentence; names the Drive clip so the next editor finds it).
 
 ## 6. COM538_H1_v1.mp4 (file 072925b2-0c9b-4d14-b518-fe058c68ae1b) · 00:01:09:28 (1:09.9)
 - author: ComfortWear Team (shared account), 2026-12-24 00:09 UTC
@@ -58,7 +58,7 @@ Timecodes are source SMPTE at 30 fps (HH:MM:SS:FF). H2 has no comments. Body not
 - on screen: H1 v1 1:09.9: close-up of the footbed logo "ComfortWear" inside a white shoe; caption "arch-support insole".
 - changed: v2: the insole's arch support itself: fingers pressing the insole inside our navy shoe, a foot settling on our insole from the side with the arch held, then the arch-support animation (foot skeleton in our shoe, Drive "scene revise 4"). Caption now reads "arch support insole"; the voice is unchanged.
 - cause (file:line, or "no rule existed"): .claude/skills/dr-video-editing/references/house_style.md:98 (v1 numbering) Literal B-roll, as note 4; the hyphen came from the brief's script text, which the caption track copies word for word.
-- rule written (file:line): .claude/skills/dr-video-editing/references/house_style.md:99 (same sentence) and ads/brands/comfortwear/video/brand.md:68 (On-screen product wording: "arch support insole", no hyphen; CAPTION_FIX in the EDL).
+- rule written (file:line): .claude/skills/dr-video-editing/references/house_style.md:101 (same sentence) and ads/brands/comfortwear/video/brand.md:68 (On-screen product wording: "arch support insole", no hyphen; CAPTION_FIX in the EDL).
 
 ## 7. COM538_H1_v1.mp4 (file 072925b2-0c9b-4d14-b518-fe058c68ae1b) · 00:01:32:03 (1:32.1)
 - author: ComfortWear Team (shared account), 2026-12-24 00:11 UTC
@@ -76,7 +76,7 @@ Timecodes are source SMPTE at 30 fps (HH:MM:SS:FF). H2 has no comments. Body not
 - on screen: H1 v1 1:44.5: an empty brick path with bare trees; the walker's legs enter only after the words "a cushioned heel" are nearly over.
 - changed: v2: the heel-cushion animation (heel bone landing on the glowing heel pad, Drive "Broll Anim 1 render revise 5"), framed on the heel, starting 0.2 s before the words.
 - cause (file:line, or "no rule existed"): no rule existed that a short feature shot must show its subject on the first frame; the shot check looked at three frames per shot but nobody read the first tile of this one.
-- rule written (file:line): .claude/skills/dr-video-editing/references/house_style.md:99 (same sentence: feature shots under 2 s have the feature in frame on their first frame; first tile checked).
+- rule written (file:line): .claude/skills/dr-video-editing/references/house_style.md:101 (same sentence: feature shots under 2 s have the feature in frame on their first frame; first tile checked).
 
 ## 9. COM538_H3_v1.mp4 (file eaede48e-2f99-4891-ba58-502b838b6a54) · 00:00:08:04 (0:08.1)
 - author: ComfortWear Team (shared account), 2026-12-24 00:14 (edited 00:14) UTC
