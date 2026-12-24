@@ -1,5 +1,11 @@
 # dr-video-editing changelog
 
+## 2026-12-24 — nightly consolidation
+- Archived: COM538 retro (here), COM467 retro (cartoon-ads), COM578 r2 note (spanish-ads; its rules were already in spanish-ads SKILL.md and the ledger).
+- house_style.md: one caption/shot lead; list bursts cut on their words; a silent end card starts under the last exchange; one-person avatar clips prompted "alone in the frame" with an edge-strip scan.
+- Ledger: two self-review lines, two open items (Frame.io notes on COM538 and COM467 waiting for their editors; Mica's logo-blur request on COM562 against the user's Skechers-only rule); Last consolidated 2026-12-24.
+- New inbox files, not archived: `feedback/2026-12-24_COM538_frame-notes.md`, `cartoon-ads/feedback/2026-12-24_COM467_frame-notes.md` (first Frame.io comments).
+
 ## 2026-12-23 — nightly consolidation
 - Ledger: COM562 v2 note (shaky, blurred body). house_style.md: new "Mixing lip-sync clips with original footage" rule; the volcengine line now says interpolate, not `fps=30` (it repeated frames). presenter_swap.md step 4 points to it. Last consolidated 2026-12-23. One feedback file archived.
 

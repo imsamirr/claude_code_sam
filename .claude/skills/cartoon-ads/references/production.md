@@ -22,6 +22,8 @@
 - Kling 3.0 pro (Kie and Revana) often cuts to a closer framing near 2.8 s of a 5 s clip even with multi_shots false (8 of 13 clips on COM508). Scan for it; use the two halves as two angles of one line, never across the jump, and never use the tighter half as an extra angle on a shot that is already a close-up of a shoe (COM508 round 1: "This scene looks really zoomed in").
 - An "only women" (or any cast-wide) line in the keyframe style text makes the image model add background figures of that kind to every shot, indoors too: add "nobody else in the picture" to every private or close shot (COM467: 8 keyframes and 2 clips re-rolled for strangers on a porch, in a living room and behind a first-person shoe shot).
 - eleven_v3 ignores the `speed` setting (COM467: 0.88 and 1.0 gave the same length). Count spoken words per hook before recording ("68-year-old" is four) and re-pace the picked take with `atempo`, never below 0.85; a hook that still reads over 175 wpm goes back to StefanBrain for a shorter line (`com467/edit/pick_vo.py`).
+- After editing a prompt, read the saved prompt back and confirm the edit is in it before starting a paid re-roll (COM467: one batch of six went out on the old prompts, 56 credits).
+- Full-body walking shots are framed with the feet at or above 70 % of the frame height (or the picture is shifted up in the edit), so a two-line caption clears the shoes (COM467 retro).
 - Skin tones: write "fair, lightly tanned" or "deep brown", never "olive" (rendered green on COM508).
 - Revana (first in the generator order) is one balance shared by every editor: check get_balance right before each batch and send the hooks first.
 

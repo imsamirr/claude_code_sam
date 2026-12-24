@@ -1,5 +1,9 @@
 # cartoon-ads changelog
 
+## 2026-12-24, nightly consolidation
+- references/production.md: read a prompt edit back before a paid re-roll; full-body walking shots keep the feet at or above 70 % of the height (COM467 retro, archived).
+- feedback/2026-12-24_COM467_frame-notes.md: the first Frame.io comments (6), open for the COM467 v2 editor.
+
 ## 2026-12-22 — works for any brand (user: "apply this skill for future brands and products we work on")
 - SKILL.md: "Brand" section under the title; frontmatter for any brand; ComfortWear facts tagged in place (shoe features and mechanism, product photo path, rival models, HSA/FSA card and 30-day badge, weekly notes). Brand notes on top of scene_recipes.md and winners.md; checks.md 10 tagged. No rule removed. Map: `ads/video/research/skills/MULTIBRAND_MAP_2026-12-22.md`.
 
