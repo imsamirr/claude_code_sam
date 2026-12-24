@@ -1,4 +1,5 @@
 # DLF41: "Fourteen thousand lunches" (Aspiration Pneumonia, net-new)
+**Notion:** https://app.notion.com/p/44023caff44481f4840ac4b9d5d5e1ee
 **Type:** net-new (no DLF ad has proven spend yet). **Copy source:** StefanBrain (https://stefanbrain.com/chat/374d024d0a2345aab5369a54172552c3, session dentalpulse-longform-2026-12-24-S1, REST Agent Runs lane). Copy pasted verbatim; `copy_source: stefanbrain`.
 **Persona:** Denture caregiver (wife; witness to 23 kitchens) · narrator=witness
 **Angle → hero mechanism:** The pneumonia germs ride on the biofilm living in the denture's pores, which the tablet glass never reaches; 42,000 Hz + UV-C does.

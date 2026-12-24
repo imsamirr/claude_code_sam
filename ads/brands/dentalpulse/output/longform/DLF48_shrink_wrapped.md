@@ -1,4 +1,5 @@
 # DLF48: "Shrink-wrapped" (Cavities, net-new)
+**Notion:** https://app.notion.com/p/44023caff444815ab938c5d69fd80a57
 **Type:** net-new (no DLF ad has proven spend yet). **Copy source:** StefanBrain (https://stefanbrain.com/chat/d605e3cf93ad4f78aa99392065a1e406, session dentalpulse-longform-2026-12-24-S5, REST Agent Runs lane). Copy pasted verbatim; `copy_source: stefanbrain`.
 **Persona:** Clear aligner wearer, man 40s · narrator=self
 **Angle → hero mechanism:** The film in the tray's scratches is pressed on the enamel up to 22 hours a day where saliva can't rinse; crystals and rinsing only do the surface.

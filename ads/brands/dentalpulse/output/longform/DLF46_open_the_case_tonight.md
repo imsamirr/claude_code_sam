@@ -1,4 +1,5 @@
 # DLF46: "Please open the case tonight" (Mold, net-new)
+**Notion:** https://app.notion.com/p/44023caff444819b8d3bd6740bc64504
 **Type:** net-new (no DLF ad has proven spend yet). **Copy source:** StefanBrain (https://stefanbrain.com/chat/a822606a068740269fd2782b685c6460, session dentalpulse-longform-2026-12-24-S4, REST Agent Runs lane). Copy pasted verbatim; `copy_source: stefanbrain`.
 **Persona:** Night guard wearer / spouse · narrator=witness
 **Angle → hero mechanism:** Mold grows in the wet film in the guard's scratches and the closed case; rinsing and toothpaste can't reach it; ultrasonic + UV-C does.

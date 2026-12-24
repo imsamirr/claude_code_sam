@@ -1,4 +1,5 @@
 # DLF44: "A buzz is not cleaning" (Cheap Pods / 6 of 7, net-new)
+**Notion:** https://app.notion.com/p/44023caff4448112b73beeeeaf4698fa
 **Type:** net-new (no DLF ad has proven spend yet). **Copy source:** StefanBrain (https://stefanbrain.com/chat/d515683e959241c297871c0ef5f01e67, session dentalpulse-longform-2026-12-24-S3, REST Agent Runs lane). Copy pasted verbatim; `copy_source: stefanbrain`.
 **Persona:** Switcher, partial denture wearer, man 60s · narrator=self
 **Angle → hero mechanism:** A weak buzz never reaches the film in the pores and around the clasps; 42,000 Hz plus UV-C does.

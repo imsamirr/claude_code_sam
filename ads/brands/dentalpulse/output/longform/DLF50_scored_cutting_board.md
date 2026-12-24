@@ -1,4 +1,5 @@
 # DLF50: "The scored cutting board" (Aligner Smell, net-new)
+**Notion:** https://app.notion.com/p/44023caff4448197804bcbbdcebe9f61
 **Type:** net-new (no DLF ad has proven spend yet). **Copy source:** StefanBrain (https://stefanbrain.com/chat/e9f6263571e34d6088f9be675306a189, session dentalpulse-longform-2026-12-24-s6, REST Agent Runs lane). Copy pasted verbatim; `copy_source: stefanbrain`.
 **Persona:** Clear aligner wearer, woman ~30 (partner is buyer and narrator) · narrator=witness
 **Angle → hero mechanism:** The smell is the film living in the tray's scratches, which toothpaste brushing deepens; ultrasonic + UV-C reaches the scratches.

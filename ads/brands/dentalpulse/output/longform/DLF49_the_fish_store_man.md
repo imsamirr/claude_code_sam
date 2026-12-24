@@ -1,4 +1,5 @@
 # DLF49: "What the fish-store man saw" (White Crust on a Teen's Retainer, net-new)
+**Notion:** https://app.notion.com/p/44023caff444813f8056e5e1ad63bb11
 **Type:** net-new (no DLF ad has proven spend yet). **Copy source:** StefanBrain (https://stefanbrain.com/chat/d605e3cf93ad4f78aa99392065a1e406, session dentalpulse-longform-2026-12-24-S5, REST Agent Runs lane). Copy pasted verbatim; `copy_source: stefanbrain`.
 **Persona:** Parent of a teen with a retainer · narrator=witness
 **Angle → hero mechanism:** The crust is mineral plus film anchored in the retainer's scratches; brushing adds scratches; ultrasonic reaches in.

@@ -1,4 +1,5 @@
 # DLF42: "Year four, the second half" (Denture Stomatitis, net-new)
+**Notion:** https://app.notion.com/p/44023caff4448130bd56e60fd677a2ed
 **Type:** net-new (no DLF ad has proven spend yet). **Copy source:** StefanBrain (https://stefanbrain.com/chat/cdcaaf0d92cc4651b8aa7662a2d4819e, session dentalpulse-longform-2026-12-24-S2, REST Agent Runs lane). Copy pasted verbatim; `copy_source: stefanbrain`.
 **Persona:** Denture wearer, man 60+ · narrator=self
 **Angle → hero mechanism:** Candida lives in the acrylic's pores and re-seeds the palate, so medicine and surface soaks never end it; ultrasonic + UV-C reaches the pores.

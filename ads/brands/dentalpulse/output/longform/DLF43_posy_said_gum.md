@@ -1,4 +1,5 @@
 # DLF43: "What Posy said at the sink" (Adhesive Residue, net-new)
+**Notion:** https://app.notion.com/p/44023caff4448146b629df461157fe2f
 **Type:** net-new (no DLF ad has proven spend yet). **Copy source:** StefanBrain (https://stefanbrain.com/chat/cdcaaf0d92cc4651b8aa7662a2d4819e, session dentalpulse-longform-2026-12-24-S2, REST Agent Runs lane). Copy pasted verbatim; `copy_source: stefanbrain`.
 **Persona:** Denture wearer, woman 60+ · narrator=self
 **Angle → hero mechanism:** Old adhesive packs into the scratches and ridges and holds the film there; scraping adds scratches; ultrasonic shakes it loose where a brush can't reach.

@@ -1,4 +1,5 @@
 # DLF45: "The drugstore called to check on me" (Tablet Cost on a Fixed Income, net-new)
+**Notion:** https://app.notion.com/p/44023caff44481739f21e0d83e9fb158
 **Type:** net-new (no DLF ad has proven spend yet). **Copy source:** StefanBrain (https://stefanbrain.com/chat/d515683e959241c297871c0ef5f01e67, session dentalpulse-longform-2026-12-24-S3, REST Agent Runs lane). Copy pasted verbatim; `copy_source: stefanbrain`.
 **Persona:** Denture wearer, woman 70+, fixed income · narrator=self
 **Angle → hero mechanism:** Tablets clean the surface while the film lives in the pores, so you pay forever for half a job; tap water + ultrasonic reaches the pores.

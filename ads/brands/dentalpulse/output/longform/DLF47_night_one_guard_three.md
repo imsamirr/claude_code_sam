@@ -1,4 +1,5 @@
 # DLF47: "Night 1 of guard number three" (Cleaned to Death / Replacement Cost, net-new)
+**Notion:** https://app.notion.com/p/44023caff444811cafacd5befc6b25f1
 **Type:** net-new (no DLF ad has proven spend yet). **Copy source:** StefanBrain (https://stefanbrain.com/chat/a822606a068740269fd2782b685c6460, session dentalpulse-longform-2026-12-24-S4, REST Agent Runs lane). Copy pasted verbatim; `copy_source: stefanbrain`.
 **Persona:** Night guard wearer, man 30–45 · narrator=self
 **Angle → hero mechanism:** Hot water and harsh cleaners craze the acrylic, making more cracks for the film to live in; tap water + ultrasonic cleans without attacking the plastic.
