@@ -47,8 +47,32 @@ Hook checklist (each of the 3 hooks per brief):
 
 ## 4. Body (keep what's working)
 
-Pain in their words, then what they tried (brushing scratches, tablets leave film), then one simple mechanism line, then the proof (dirty water after one 5-minute cycle), then the offer and the 120-day guarantee, then one CTA. Promise for night guards and retainers: "stops it turning yellow / clear again / no film / no smell". Never promise old yellow vanishes.
+Pain in their words, then what they tried (brushing scratches, tablets leave film), then one simple mechanism line, then the proof (dirty water after one 5-minute cycle), then the offer and the 120-day guarantee, then one CTA. The proof and the offer should fit the ad. They don't have to be the same in every script (see section 6). Promise for night guards and retainers: "stops it turning yellow / clear again / no film / no smell". Never promise old yellow vanishes.
 
 ## 5. Masterclass lessons
 
 Also apply `masterclass_lessons.md`, the lessons from Nathan Perdriau's copywriting masterclass the owner shared on 20 Nov. In short: the 9 beats (hook, problem, promise, mechanism, objection handling, proof, offer, risk reversal, CTA), with the promise before the mechanism. The hook must bridge into line 2. Agitate one real accommodation from the VOC files, not just the symptom. Use specifics, not adjectives. Anchor on the dirty-water demonstration or the 6-of-7 lab test. Frame the 120-day guarantee as a reason to buy.
+
+## 6. Change a belief, don't repeat a claim list (owner, 24 Dec 2026)
+
+The owner's words: "There are certain things you mention in every script, like the lab study (6 of 7 pods left bacteria, DentalPULSE was the best) and the bundle offer. These should not be mentioned in every brief. Be creative. We are trying to change the customer's belief about ultrasonic cleaners and cleaning dental appliances in general."
+
+- Each script's main job is to break **one** old belief and replace it with a new one. The claims are tools for that, not a checklist.
+- The 6-of-7 lab test belongs in "which cleaner works / are all pods the same" ads, not in every ad. The bundle belongs in gift and bundle ads. A single plain close (40% off, 120 days to try it) is enough everywhere else.
+- Across a batch, each script should use a different belief, proof or close.
+
+### Belief bank (customer beliefs from our research, in their words; not copy)
+
+| Old belief | Where it shows up |
+|---|---|
+| "If it looks clean, it is clean." | Survey: "Always seeing something, like a film, left on my appliance even after brushing." PT-E "I thought my dentures were clean" ad. |
+| "Brushing is how you clean it." / "20 seconds of manual labor does it." | Reddit r/IsItBullshit: "Don't go wasting money on something that can be done with 20 seconds of manual labor." "Dish/hand soap and water." |
+| "Soaking tablets clean and disinfect." | Tablets plus a brush are the main "before" routine (survey). Reddit: "I honestly just use a cup and a cleaning tablet." |
+| "Ultrasonic cleaners are a gimmick or placebo." | Reddit: "Unnecessary... none have shown any benefits." "There's the placebo effect at least." "Is the Zima dental thing a scam?" |
+| "It's just another gadget for the counter." | Reddit r/dentures: "last thing I need is another gadget on my counter." |
+| "They're all the same, so buy the cheap one." / "So many machines, which one?" | Survey objections: "every brand is the same", "difficult to choose". Amazon: cheap pods die in 1–6 months. |
+| "The buzzing means it's working." | Amazon: "Lots of buzzing and lights flashing, but this device did absolutely NOTHING." Reddit: "Seems like the vibrations should be more visible." |
+| "You still need tablets with it." | Reddit: "Do I need to include denture tablets?" Zima sells tablets alongside its pod ("makes me suspicious"). |
+| "Yellow just means old. Nothing stops it." | Survey: "My old night guard looked gross yellow and cloudy." Promise "stops it turning yellow", never "old yellow gone". |
+| "My dentist would tell me if it was a problem." | YouTube orthodontist explainers: "my dentist didn't tell me", "I've been doing it wrong". |
+| "Overnight in water is how my parents did it, so it's fine." | YouTube "myth vs. what your dentist says" threads on overnight soaking: family rituals and conflicting dentist advice. |
