@@ -5,7 +5,8 @@ FILE=$1; SIZE=$2; FID=$3; PID=$4; AD=$5; PS=$6; shift 6; N=$#
 FAILED=$(mktemp); DAY=${AD%%T*}
 put_part() {
   local n=$1 start=$2 len=$3 sig=$4
-  local url="https://frameio-uploads-production.s3-accelerate.amazonaws.com/parts/file_${FID}/part_${n}?x-amz-meta-asset_id=${FID}&x-amz-meta-is_realtime_upload=false&x-amz-meta-part_count=${N}&x-amz-meta-part_number=${n}&x-amz-meta-project_id=${PID}&x-amz-meta-resource_id=${FID}&x-amz-meta-resource_type=asset&x-amz-meta-total_parts=${N}&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ5BPIQ3GCS4CLYR2%2F${DAY}%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=${AD}&X-Amz-Expires=86400&X-Amz-SignedHeaders=content-type%3Bhost%3Bx-amz-acl&X-Amz-Signature=${sig}"
+  local path="parts/file_${FID}/part_${n}"; [ "$N" -eq 1 ] && path="uploads/${FID}/original.mp4"   # a file under about 20 MB comes as ONE part at a different path (seen 2026-12-24)
+  local url="https://frameio-uploads-production.s3-accelerate.amazonaws.com/${path}?x-amz-meta-asset_id=${FID}&x-amz-meta-is_realtime_upload=false&x-amz-meta-part_count=${N}&x-amz-meta-part_number=${n}&x-amz-meta-project_id=${PID}&x-amz-meta-resource_id=${FID}&x-amz-meta-resource_type=asset&x-amz-meta-total_parts=${N}&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZ5BPIQ3GCS4CLYR2%2F${DAY}%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=${AD}&X-Amz-Expires=86400&X-Amz-SignedHeaders=content-type%3Bhost%3Bx-amz-acl&X-Amz-Signature=${sig}"
   tail -c +$((start + 1)) "$FILE" | head -c "$len" | curl -fsS -L --retry 3 -X PUT "$url" -H 'x-amz-acl: private' -H 'Content-Type: video/mp4' --data-binary @- -o /dev/null || echo "$n" >>"$FAILED"
 }
 i=0
