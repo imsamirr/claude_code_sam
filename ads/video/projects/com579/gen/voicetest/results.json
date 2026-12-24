@@ -1,0 +1,150 @@
+{
+ "orig_all": {
+  "f0_med": 210.1,
+  "f0_p10": 152.0,
+  "range_st": 14.0,
+  "centroid": 1257
+ },
+ "orig_hook": {
+  "f0_med": 207.1,
+  "f0_p10": 150.3,
+  "range_st": 14.4,
+  "centroid": 1226
+ },
+ "orig_body": {
+  "f0_med": 202.9,
+  "f0_p10": 150.3,
+  "range_st": 13.5,
+  "centroid": 1218
+ },
+ "Laura": {
+  "f0_med": 196.0,
+  "f0_p10": 149.7,
+  "range_st": 13.7,
+  "centroid": 1761,
+  "dur": 7.46,
+  "wpm": 161,
+  "word_match": 1.0,
+  "hyp": "Si eres una mujer de talla grande, esto es para ti.  Probamos tenis reales en cuerpos reales, no en corredoras."
+ },
+ "Jessica": {
+  "f0_med": 194.9,
+  "f0_p10": 110.0,
+  "range_st": 16.3,
+  "centroid": 1561,
+  "dur": 7.71,
+  "wpm": 156,
+  "word_match": 1.0,
+  "hyp": "Si eres una mujer de talla grande, esto es para ti.  Probamos tenis reales en cuerpos reales, no en corredoras."
+ },
+ "Serena": {
+  "f0_med": 168.7,
+  "f0_p10": 124.7,
+  "range_st": 17.4,
+  "centroid": 1623,
+  "dur": 7.57,
+  "wpm": 159,
+  "word_match": 1.0,
+  "hyp": "Si eres una mujer de talla grande, esto es para ti.  Probamos tenis reales en cuerpos reales, no en  corredoras."
+ },
+ "Rachel": {
+  "f0_med": 183.9,
+  "f0_p10": 129.6,
+  "range_st": 15.2,
+  "centroid": 1666,
+  "dur": 7.23,
+  "wpm": 166,
+  "word_match": 1.0,
+  "hyp": "Si eres una mujer de talla grande, esto es para ti.  Probamos tenis reales en cuerpos reales, no en corredoras."
+ },
+ "Charlotte": {
+  "f0_med": 168.7,
+  "f0_p10": 134.6,
+  "range_st": 10.3,
+  "centroid": 1487,
+  "dur": 7.52,
+  "wpm": 160,
+  "word_match": 1.0,
+  "hyp": "Si eres una mujer de talla grande, esto es para ti.  Probamos tenis reales en cuerpos reales, no en corredoras."
+ },
+ "Lily": {
+  "f0_med": 218.7,
+  "f0_p10": 152.9,
+  "range_st": 16.4,
+  "centroid": 1570,
+  "dur": 9.28,
+  "wpm": 129,
+  "word_match": 1.0,
+  "hyp": "Si eres una mujer de talla grande, esto es para ti.  Probamos tenis reales en cuerpos reales, no en corredoras."
+ },
+ "River": {
+  "f0_med": 174.1,
+  "f0_p10": 131.2,
+  "range_st": 16.2,
+  "centroid": 1630,
+  "dur": 7.7,
+  "wpm": 156,
+  "word_match": 1.0,
+  "hyp": "Si eres una mujer de talla grande, esto es para ti.  Probamos tenis reales en cuerpos reales, no en corredoras."
+ },
+ "Glinda": {
+  "f0_med": 174.6,
+  "f0_p10": 111.3,
+  "range_st": 15.9,
+  "centroid": 1616,
+  "dur": 7.14,
+  "wpm": 168,
+  "word_match": 1.0,
+  "hyp": "Si eres una mujer de talla grande, esto es para ti.  Probamos tenis reales en cuerpos reales, no en  corredoras."
+ },
+ "Grace": {
+  "f0_med": 139.4,
+  "f0_p10": 113.7,
+  "range_st": 16.2,
+  "centroid": 1369,
+  "dur": 7.1,
+  "wpm": 169,
+  "word_match": 1.0,
+  "hyp": "Si eres una mujer de talla grande, esto es para ti.  Probamos tenis reales en cuerpos reales, no en corredoras."
+ },
+ "Dorothy": {
+  "f0_med": 177.2,
+  "f0_p10": 137.7,
+  "range_st": 16.2,
+  "centroid": 1493,
+  "dur": 7.79,
+  "wpm": 154,
+  "word_match": 1.0,
+  "hyp": "Si eres una mujer de talla grande, esto es para ti.  Probamos tenis reales en cuerpos reales, no en corredoras."
+ },
+ "Sarah": {
+  "f0_med": 211.3,
+  "f0_p10": 182.9,
+  "range_st": 10.0,
+  "centroid": 1298,
+  "dur": 7.23,
+  "wpm": 166,
+  "word_match": 0.95,
+  "hyp": "Si eres una mujer de tica grande, esto es para ti.  Probamos tenis reales en cuerpos reales, no en  corredoras."
+ },
+ "Matilda": {
+  "f0_med": 230.4,
+  "f0_p10": 154.2,
+  "range_st": 16.3,
+  "centroid": 1481,
+  "dur": 7.17,
+  "wpm": 167,
+  "word_match": 1.0,
+  "hyp": "Si eres una mujer de talla grande, esto es para ti.  Probamos tenis reales en cuerpos reales, no en corredoras."
+ },
+ "Alice": {
+  "f0_med": 211.3,
+  "f0_p10": 154.7,
+  "range_st": 12.3,
+  "centroid": 1468,
+  "dur": 7.55,
+  "wpm": 159,
+  "word_match": 1.0,
+  "hyp": "Si eres una mujer de talla grande, esto es para ti.  Probamos tenis reales en cuerpos reales, no en corredoras."
+ }
+}

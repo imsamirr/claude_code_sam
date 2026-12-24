@@ -1,0 +1,2852 @@
+{
+"n": 3905,
+"states": [
+{
+"key": "ifyoureabiggerwoman|thisonesforyou",
+"first": 0,
+"last": 64,
+"text": [
+"IF YOU'RE A BIGGER WOMAN",
+"THIS ONE'S FOR YOU"
+],
+"box": [
+[
+59,
+568,
+662,
+600
+],
+[
+144,
+607,
+580,
+641
+]
+],
+"mid": 30,
+"pill": [
+46,
+556,
+674,
+658
+],
+"id": 0,
+"t0": 0.0,
+"t1": 2.167,
+"lines": 2
+},
+{
+"key": "wetestrealshoes",
+"first": 65,
+"last": 103,
+"text": [
+"We test real shoes"
+],
+"box": [
+[
+125,
+939,
+598,
+983
+]
+],
+"mid": 84,
+"pill": [
+108,
+926,
+612,
+1005
+],
+"id": 1,
+"t0": 2.167,
+"t1": 3.467,
+"lines": 1
+},
+{
+"key": "onheavywomen",
+"first": 104,
+"last": 134,
+"text": [
+"on heavy women"
+],
+"box": [
+[
+138,
+938,
+584,
+991
+]
+],
+"mid": 117,
+"pill": [
+126,
+926,
+594,
+1005
+],
+"id": 2,
+"t0": 3.467,
+"t1": 4.5,
+"lines": 1
+},
+{
+"key": "notrunners",
+"first": 135,
+"last": 161,
+"text": [
+"not runners"
+],
+"box": [
+[
+209,
+942,
+513,
+984
+]
+],
+"mid": 147,
+"pill": [
+195,
+926,
+525,
+1005
+],
+"id": 3,
+"t0": 4.5,
+"t1": 5.4,
+"lines": 1
+},
+{
+"key": "wetested",
+"first": 162,
+"last": 178,
+"text": [
+"we tested"
+],
+"box": [
+[
+230,
+935,
+489,
+987
+]
+],
+"mid": 168,
+"pill": [
+218,
+926,
+502,
+1006
+],
+"id": 4,
+"t0": 5.4,
+"t1": 5.967,
+"lines": 1
+},
+{
+"key": "hokabondi",
+"first": 179,
+"last": 206,
+"text": [
+"Hoka Bondi"
+],
+"box": [
+[
+212,
+939,
+511,
+984
+]
+],
+"mid": 192,
+"pill": [
+197,
+925,
+522,
+1005
+],
+"id": 5,
+"t0": 5.967,
+"t1": 6.9,
+"lines": 1
+},
+{
+"key": "newbalance990",
+"first": 207,
+"last": 251,
+"text": [
+"New Balance 990"
+],
+"box": [
+[
+136,
+937,
+584,
+985
+]
+],
+"mid": 228,
+"pill": [
+122,
+926,
+598,
+1005
+],
+"id": 6,
+"t0": 6.9,
+"t1": 8.4,
+"lines": 1
+},
+{
+"key": "brooksadrenaline",
+"first": 252,
+"last": 282,
+"text": [
+"Brooks Adrenaline"
+],
+"box": [
+[
+122,
+937,
+598,
+986
+]
+],
+"mid": 267,
+"pill": [
+110,
+926,
+610,
+1005
+],
+"id": 7,
+"t0": 8.4,
+"t1": 9.433,
+"lines": 1
+},
+{
+"key": "sk*chersmemory|foam",
+"first": 283,
+"last": 322,
+"text": [
+"Sk*chers memory",
+"Foam"
+],
+"box": [
+[
+119,
+911,
+584,
+966
+],
+[
+285,
+963,
+434,
+1016
+]
+],
+"mid": 303,
+"pill": [
+106,
+901,
+611,
+1031
+],
+"id": 8,
+"t0": 9.433,
+"t1": 10.767,
+"lines": 2
+},
+{
+"key": "andorthofeet",
+"first": 323,
+"last": 346,
+"text": [
+"and Orthofeet"
+],
+"box": [
+[
+177,
+937,
+545,
+985
+]
+],
+"mid": 333,
+"pill": [
+165,
+926,
+555,
+1005
+],
+"id": 9,
+"t0": 10.767,
+"t1": 11.567,
+"lines": 1
+},
+{
+"key": "allfailedunderour|weight",
+"first": 347,
+"last": 392,
+"text": [
+"all failed under our",
+"weight"
+],
+"box": [
+[
+107,
+911,
+599,
+960
+],
+[
+269,
+966,
+455,
+1017
+]
+],
+"mid": 369,
+"pill": [
+93,
+901,
+626,
+1030
+],
+"id": 10,
+"t0": 11.567,
+"t1": 13.1,
+"lines": 2
+},
+{
+"key": "hokascushioning",
+"first": 393,
+"last": 420,
+"text": [
+"Hoka's cushioning"
+],
+"box": [
+[
+121,
+930,
+594,
+993
+]
+],
+"mid": 405,
+"pill": [
+110,
+926,
+609,
+1006
+],
+"id": 11,
+"t0": 13.1,
+"t1": 14.033,
+"lines": 1
+},
+{
+"key": "compressedwithin|weeks",
+"first": 421,
+"last": 462,
+"text": [
+"compressed within",
+"weeks"
+],
+"box": [
+[
+106,
+910,
+597,
+965
+],
+[
+275,
+964,
+445,
+1014
+]
+],
+"mid": 441,
+"pill": [
+94,
+900,
+624,
+1031
+],
+"id": 12,
+"t0": 14.033,
+"t1": 15.433,
+"lines": 2
+},
+{
+"key": "newbalancewere|toonarrow",
+"first": 463,
+"last": 504,
+"text": [
+"New Balance were",
+"too narrow"
+],
+"box": [
+[
+113,
+914,
+594,
+959
+],
+[
+215,
+970,
+504,
+1012
+]
+],
+"mid": 483,
+"pill": [
+99,
+901,
+621,
+1030
+],
+"id": 13,
+"t0": 15.433,
+"t1": 16.833,
+"lines": 2
+},
+{
+"key": "andsqueezedmy|toes",
+"first": 507,
+"last": 550,
+"text": [
+"and squeezed my",
+"toes"
+],
+"box": [
+[
+125,
+908,
+578,
+968
+],
+[
+299,
+967,
+421,
+1013
+]
+],
+"mid": 528,
+"pill": [
+114,
+900,
+605,
+1030
+],
+"id": 14,
+"t0": 16.9,
+"t1": 18.367,
+"lines": 2
+},
+{
+"key": "brookssolerippedoff|bymidday",
+"first": 551,
+"last": 608,
+"text": [
+"Brooks sole ripped off",
+"by midday"
+],
+"box": [
+[
+76,
+910,
+649,
+963
+],
+[
+231,
+963,
+504,
+1022
+]
+],
+"mid": 579,
+"pill": [
+63,
+901,
+657,
+1030
+],
+"id": 15,
+"t0": 18.367,
+"t1": 20.3,
+"lines": 2
+},
+{
+"key": "sk*chersandortho|feet",
+"first": 609,
+"last": 646,
+"text": [
+"Sk*chers and Ortho",
+"feet"
+],
+"box": [
+[
+97,
+912,
+608,
+960
+],
+[
+304,
+965,
+419,
+1013
+]
+],
+"mid": 627,
+"pill": [
+83,
+901,
+635,
+1030
+],
+"id": 16,
+"t0": 20.3,
+"t1": 21.567,
+"lines": 2
+},
+{
+"key": "memoryfoaminsoles",
+"first": 647,
+"last": 677,
+"text": [
+"memory foam insoles"
+],
+"box": [
+[
+81,
+935,
+640,
+990
+]
+],
+"mid": 660,
+"pill": [
+69,
+926,
+651,
+1005
+],
+"id": 17,
+"t0": 21.567,
+"t1": 22.6,
+"lines": 1
+},
+{
+"key": "flattenedoutinan|hour",
+"first": 678,
+"last": 723,
+"text": [
+"flattened out in an",
+"hour"
+],
+"box": [
+[
+111,
+912,
+594,
+960
+],
+[
+296,
+964,
+424,
+1014
+]
+],
+"mid": 699,
+"pill": [
+99,
+900,
+621,
+1030
+],
+"id": 18,
+"t0": 22.6,
+"t1": 24.133,
+"lines": 2
+},
+{
+"key": "theseshoesare|designed",
+"first": 724,
+"last": 757,
+"text": [
+"these shoes are",
+"designed"
+],
+"box": [
+[
+151,
+912,
+557,
+960
+],
+[
+243,
+966,
+479,
+1016
+]
+],
+"mid": 741,
+"pill": [
+136,
+901,
+584,
+1030
+],
+"id": 19,
+"t0": 24.133,
+"t1": 25.267,
+"lines": 2
+},
+{
+"key": "forlightweight|runners",
+"first": 758,
+"last": 792,
+"text": [
+"for lightweight",
+"runners"
+],
+"box": [
+[
+154,
+908,
+549,
+968
+],
+[
+260,
+976,
+461,
+1009
+]
+],
+"mid": 774,
+"pill": [
+145,
+901,
+575,
+1030
+],
+"id": 20,
+"t0": 25.267,
+"t1": 26.433,
+"lines": 2
+},
+{
+"key": "not250pounds|women",
+"first": 793,
+"last": 848,
+"text": [
+"not 250 pounds",
+"women"
+],
+"box": [
+[
+150,
+916,
+553,
+961
+],
+[
+265,
+975,
+456,
+1011
+]
+],
+"mid": 819,
+"pill": [
+137,
+900,
+580,
+1030
+],
+"id": 21,
+"t0": 26.433,
+"t1": 28.3,
+"lines": 2
+},
+{
+"key": "thefoamgoesflat|underheavierbodies",
+"first": 849,
+"last": 917,
+"text": [
+"the foam goes flat",
+"under heavier bodies"
+],
+"box": [
+[
+113,
+297,
+593,
+353
+],
+[
+91,
+354,
+629,
+398
+]
+],
+"mid": 882,
+"pill": [
+74,
+289,
+646,
+418
+],
+"id": 22,
+"t0": 28.3,
+"t1": 30.6,
+"lines": 2
+},
+{
+"key": "soyourheeltakes|everystep",
+"first": 918,
+"last": 968,
+"text": [
+"so your heel takes",
+"every step"
+],
+"box": [
+[
+112,
+909,
+590,
+965
+],
+[
+225,
+970,
+497,
+1020
+]
+],
+"mid": 942,
+"pill": [
+103,
+901,
+617,
+1030
+],
+"id": 23,
+"t0": 30.6,
+"t1": 32.3,
+"lines": 2
+},
+{
+"key": "onhardconcrete",
+"first": 969,
+"last": 999,
+"text": [
+"on hard concrete"
+],
+"box": [
+[
+138,
+937,
+581,
+987
+]
+],
+"mid": 984,
+"pill": [
+127,
+926,
+593,
+1005
+],
+"id": 24,
+"t0": 32.3,
+"t1": 33.333,
+"lines": 1
+},
+{
+"key": "andthenarrowtoe|boxes",
+"first": 1000,
+"last": 1041,
+"text": [
+"and the narrow toe",
+"boxes"
+],
+"box": [
+[
+103,
+911,
+604,
+961
+],
+[
+281,
+965,
+441,
+1013
+]
+],
+"mid": 1020,
+"pill": [
+90,
+901,
+630,
+1030
+],
+"id": 25,
+"t0": 33.333,
+"t1": 34.733,
+"lines": 2
+},
+{
+"key": "arenotmadefor|women",
+"first": 1042,
+"last": 1077,
+"text": [
+"are not made for",
+"women"
+],
+"box": [
+[
+135,
+912,
+570,
+960
+],
+[
+265,
+973,
+456,
+1011
+]
+],
+"mid": 1059,
+"pill": [
+123,
+901,
+597,
+1030
+],
+"id": 26,
+"t0": 34.733,
+"t1": 35.933,
+"lines": 2
+},
+{
+"key": "withwidefeetthat|swellup",
+"first": 1078,
+"last": 1117,
+"text": [
+"with wide feet that",
+"swell up"
+],
+"box": [
+[
+107,
+914,
+603,
+959
+],
+[
+246,
+960,
+473,
+1021
+]
+],
+"mid": 1098,
+"pill": [
+91,
+900,
+629,
+1030
+],
+"id": 27,
+"t0": 35.933,
+"t1": 37.267,
+"lines": 2
+},
+{
+"key": "sowemadeashoe|specifically",
+"first": 1118,
+"last": 1174,
+"text": [
+"so we made a shoe",
+"specifically"
+],
+"box": [
+[
+105,
+915,
+597,
+960
+],
+[
+213,
+966,
+503,
+1018
+]
+],
+"mid": 1146,
+"pill": [
+92,
+900,
+624,
+1031
+],
+"id": 28,
+"t0": 37.267,
+"t1": 39.167,
+"lines": 2
+},
+{
+"key": "forheavierwomen",
+"first": 1175,
+"last": 1202,
+"text": [
+"for heavier women"
+],
+"box": [
+[
+115,
+938,
+605,
+984
+]
+],
+"mid": 1188,
+"pill": [
+102,
+926,
+618,
+1006
+],
+"id": 29,
+"t0": 39.167,
+"t1": 40.1,
+"lines": 1
+},
+{
+"key": "andranatest",
+"first": 1203,
+"last": 1231,
+"text": [
+"and ran a test"
+],
+"box": [
+[
+179,
+937,
+542,
+985
+]
+],
+"mid": 1215,
+"pill": [
+166,
+926,
+554,
+1006
+],
+"id": 30,
+"t0": 40.1,
+"t1": 41.067,
+"lines": 1
+},
+{
+"key": "fivewomenover|250lbs",
+"first": 1232,
+"last": 1298,
+"text": [
+"five women over",
+"250lbs"
+],
+"box": [
+[
+145,
+914,
+576,
+963
+],
+[
+274,
+965,
+449,
+1011
+]
+],
+"mid": 1263,
+"pill": [
+131,
+901,
+589,
+1030
+],
+"id": 31,
+"t0": 41.067,
+"t1": 43.3,
+"lines": 2
+},
+{
+"key": "alldealingwithfoot|pain",
+"first": 1299,
+"last": 1336,
+"text": [
+"all dealing with foot",
+"pain"
+],
+"box": [
+[
+94,
+914,
+613,
+963
+],
+[
+296,
+964,
+423,
+1023
+]
+],
+"mid": 1317,
+"pill": [
+80,
+901,
+640,
+1030
+],
+"id": 32,
+"t0": 43.3,
+"t1": 44.567,
+"lines": 2
+},
+{
+"key": "worecomfortwear|orthostretch",
+"first": 1337,
+"last": 1388,
+"text": [
+"wore ComfortWear",
+"Ortho Stretch"
+],
+"box": [
+[
+113,
+913,
+607,
+960
+],
+[
+186,
+968,
+534,
+1010
+]
+],
+"mid": 1362,
+"pill": [
+99,
+900,
+621,
+1030
+],
+"id": 33,
+"t0": 44.567,
+"t1": 46.3,
+"lines": 2
+},
+{
+"key": "throughfullwork|days",
+"first": 1389,
+"last": 1419,
+"text": [
+"through full work",
+"days"
+],
+"box": [
+[
+125,
+911,
+581,
+965
+],
+[
+295,
+964,
+426,
+1022
+]
+],
+"mid": 1404,
+"pill": [
+112,
+900,
+608,
+1030
+],
+"id": 34,
+"t0": 46.3,
+"t1": 47.333,
+"lines": 2
+},
+{
+"key": "thesewomenhad|spenthundreds",
+"first": 1422,
+"last": 1472,
+"text": [
+"these women had",
+"spent hundreds"
+],
+"box": [
+[
+125,
+915,
+579,
+957
+],
+[
+155,
+963,
+563,
+1017
+]
+],
+"mid": 1446,
+"pill": [
+109,
+901,
+606,
+1030
+],
+"id": 35,
+"t0": 47.4,
+"t1": 49.1,
+"lines": 2
+},
+{
+"key": "tryingtofindashoe|thatworks",
+"first": 1473,
+"last": 1518,
+"text": [
+"trying to find a shoe",
+"that works"
+],
+"box": [
+[
+88,
+910,
+614,
+966
+],
+[
+220,
+967,
+500,
+1011
+]
+],
+"mid": 1494,
+"pill": [
+78,
+901,
+641,
+1030
+],
+"id": 36,
+"t0": 49.1,
+"t1": 50.633,
+"lines": 2
+},
+{
+"key": "andhoney",
+"first": 1519,
+"last": 1536,
+"text": [
+"and honey"
+],
+"box": [
+[
+222,
+935,
+494,
+993
+]
+],
+"mid": 1527,
+"pill": [
+211,
+926,
+509,
+1005
+],
+"id": 37,
+"t0": 50.633,
+"t1": 51.233,
+"lines": 1
+},
+{
+"key": "theyweredeeply|skeptical",
+"first": 1537,
+"last": 1582,
+"text": [
+"they were deeply",
+"skeptical"
+],
+"box": [
+[
+125,
+908,
+577,
+968
+],
+[
+242,
+965,
+481,
+1016
+]
+],
+"mid": 1560,
+"pill": [
+116,
+901,
+604,
+1030
+],
+"id": 38,
+"t0": 51.233,
+"t1": 52.767,
+"lines": 2
+},
+{
+"key": "hereswhat|happened",
+"first": 1583,
+"last": 1606,
+"text": [
+"here's what",
+"happened"
+],
+"box": [
+[
+199,
+911,
+507,
+958
+],
+[
+230,
+967,
+488,
+1017
+]
+],
+"mid": 1593,
+"pill": [
+187,
+901,
+533,
+1030
+],
+"id": 39,
+"t0": 52.767,
+"t1": 53.567,
+"lines": 2
+},
+{
+"key": "hour1",
+"first": 1608,
+"last": 1626,
+"text": [
+"hour 1"
+],
+"box": [
+[
+273,
+936,
+447,
+987
+]
+],
+"mid": 1617,
+"pill": [
+262,
+926,
+458,
+1005
+],
+"id": 40,
+"t0": 53.6,
+"t1": 54.233,
+"lines": 1
+},
+{
+"key": "thisfeelsstableand|supportive",
+"first": 1628,
+"last": 1678,
+"text": [
+"this feels stable and",
+"supportive"
+],
+"box": [
+[
+92,
+912,
+610,
+959
+],
+[
+218,
+965,
+501,
+1019
+]
+],
+"mid": 1653,
+"pill": [
+79,
+901,
+637,
+1030
+],
+"id": 41,
+"t0": 54.267,
+"t1": 55.967,
+"lines": 2
+},
+{
+"key": "brendasaid",
+"first": 1679,
+"last": 1695,
+"text": [
+"Brenda said"
+],
+"box": [
+[
+209,
+939,
+513,
+984
+]
+],
+"mid": 1686,
+"pill": [
+194,
+926,
+527,
+1005
+],
+"id": 42,
+"t0": 55.967,
+"t1": 56.533,
+"lines": 1
+},
+{
+"key": "butsodidmyhokas|atfirst",
+"first": 1698,
+"last": 1746,
+"text": [
+"but so did my hokas",
+"at first"
+],
+"box": [
+[
+91,
+339,
+613,
+389
+],
+[
+271,
+392,
+453,
+442
+]
+],
+"mid": 1722,
+"pill": [
+80,
+329,
+640,
+458
+],
+"id": 43,
+"t0": 56.6,
+"t1": 58.233,
+"lines": 2
+},
+{
+"key": "hour4",
+"first": 1748,
+"last": 1767,
+"text": [
+"hour 4"
+],
+"box": [
+[
+272,
+935,
+449,
+985
+]
+],
+"mid": 1758,
+"pill": [
+262,
+926,
+458,
+1005
+],
+"id": 44,
+"t0": 58.267,
+"t1": 58.933,
+"lines": 1
+},
+{
+"key": "stillfirm",
+"first": 1770,
+"last": 1791,
+"text": [
+"still firm"
+],
+"box": [
+[
+249,
+939,
+471,
+984
+]
+],
+"mid": 1779,
+"pill": [
+238,
+926,
+482,
+1005
+],
+"id": 45,
+"t0": 59.0,
+"t1": 59.733,
+"lines": 1
+},
+{
+"key": "feetarentaching",
+"first": 1792,
+"last": 1815,
+"text": [
+"feet aren't aching"
+],
+"box": [
+[
+126,
+930,
+589,
+993
+]
+],
+"mid": 1803,
+"pill": [
+118,
+926,
+602,
+1005
+],
+"id": 46,
+"t0": 59.733,
+"t1": 60.533,
+"lines": 1
+},
+{
+"key": "byhour8",
+"first": 1818,
+"last": 1839,
+"text": [
+"by hour 8"
+],
+"box": [
+[
+232,
+933,
+487,
+994
+]
+],
+"mid": 1827,
+"pill": [
+223,
+926,
+497,
+1005
+],
+"id": 47,
+"t0": 60.6,
+"t1": 61.333,
+"lines": 1
+},
+{
+"key": "allfivefinishedpain|free",
+"first": 1842,
+"last": 1894,
+"text": [
+"all five finished pain",
+"free"
+],
+"box": [
+[
+90,
+910,
+612,
+964
+],
+[
+302,
+961,
+418,
+1015
+]
+],
+"mid": 1866,
+"pill": [
+78,
+901,
+639,
+1030
+],
+"id": 48,
+"t0": 61.4,
+"t1": 63.167,
+"lines": 2
+},
+{
+"key": "comfortwearheld|firmtheentireday",
+"first": 1896,
+"last": 1971,
+"text": [
+"ComfortWear held",
+"firm the entire day"
+],
+"box": [
+[
+117,
+913,
+588,
+957
+],
+[
+117,
+961,
+601,
+1017
+]
+],
+"mid": 1932,
+"pill": [
+101,
+901,
+619,
+1030
+],
+"id": 49,
+"t0": 63.2,
+"t1": 65.733,
+"lines": 2
+},
+{
+"key": "amonthlater",
+"first": 1972,
+"last": 1997,
+"text": [
+"a month later"
+],
+"box": [
+[
+183,
+940,
+535,
+985
+]
+],
+"mid": 1983,
+"pill": [
+171,
+926,
+549,
+1005
+],
+"id": 50,
+"t0": 65.733,
+"t1": 66.6,
+"lines": 1
+},
+{
+"key": "allconfirmed",
+"first": 1998,
+"last": 2020,
+"text": [
+"all confirmed"
+],
+"box": [
+[
+190,
+937,
+529,
+987
+]
+],
+"mid": 2007,
+"pill": [
+177,
+926,
+543,
+1005
+],
+"id": 51,
+"t0": 66.6,
+"t1": 67.367,
+"lines": 1
+},
+{
+"key": "theshoeshadnt|collapsed",
+"first": 2021,
+"last": 2058,
+"text": [
+"the shoes hadn't",
+"collapsed"
+],
+"box": [
+[
+139,
+915,
+567,
+957
+],
+[
+238,
+967,
+485,
+1016
+]
+],
+"mid": 2040,
+"pill": [
+124,
+901,
+594,
+1030
+],
+"id": 52,
+"t0": 67.367,
+"t1": 68.633,
+"lines": 2
+},
+{
+"key": "undertheirweight",
+"first": 2059,
+"last": 2079,
+"text": [
+"under their weight"
+],
+"box": [
+[
+117,
+933,
+605,
+991
+]
+],
+"mid": 2070,
+"pill": [
+104,
+926,
+616,
+1005
+],
+"id": 53,
+"t0": 68.633,
+"t1": 69.333,
+"lines": 1
+},
+{
+"key": "theyrestillwearing|themeveryday",
+"first": 2080,
+"last": 2130,
+"text": [
+"they're still wearing",
+"them every day"
+],
+"box": [
+[
+93,
+905,
+611,
+969
+],
+[
+154,
+960,
+566,
+1023
+]
+],
+"mid": 2106,
+"pill": [
+80,
+901,
+638,
+1030
+],
+"id": 54,
+"t0": 69.333,
+"t1": 71.033,
+"lines": 2
+},
+{
+"key": "hereswhatmade|comfortwear",
+"first": 2133,
+"last": 2170,
+"text": [
+"here's what made",
+"ComfortWear"
+],
+"box": [
+[
+123,
+915,
+583,
+957
+],
+[
+187,
+966,
+534,
+1011
+]
+],
+"mid": 2151,
+"pill": [
+108,
+901,
+610,
+1031
+],
+"id": 55,
+"t0": 71.1,
+"t1": 72.367,
+"lines": 2
+},
+{
+"key": "different",
+"first": 2171,
+"last": 2181,
+"text": [
+"different"
+],
+"box": [
+[
+246,
+937,
+477,
+986
+]
+],
+"mid": 2175,
+"pill": [
+233,
+926,
+487,
+1005
+],
+"id": 56,
+"t0": 72.367,
+"t1": 72.733,
+"lines": 1
+},
+{
+"key": "podiatrist|recommended",
+"first": 2182,
+"last": 2220,
+"text": [
+"podiatrist",
+"recommended"
+],
+"box": [
+[
+229,
+911,
+483,
+963
+],
+[
+172,
+966,
+544,
+1013
+]
+],
+"mid": 2202,
+"pill": [
+161,
+901,
+559,
+1030
+],
+"id": 57,
+"t0": 72.733,
+"t1": 74.033,
+"lines": 2
+},
+{
+"key": "archsupportinsole",
+"first": 2221,
+"last": 2255,
+"text": [
+"Arch Support insole"
+],
+"box": [
+[
+105,
+937,
+615,
+990
+]
+],
+"mid": 2238,
+"pill": [
+93,
+926,
+628,
+1005
+],
+"id": 58,
+"t0": 74.033,
+"t1": 75.2,
+"lines": 1
+},
+{
+"key": "holdsitsshapeall|day",
+"first": 2256,
+"last": 2296,
+"text": [
+"holds its shape all",
+"day"
+],
+"box": [
+[
+120,
+912,
+586,
+964
+],
+[
+306,
+959,
+414,
+1024
+]
+],
+"mid": 2274,
+"pill": [
+106,
+901,
+613,
+1030
+],
+"id": 59,
+"t0": 75.2,
+"t1": 76.567,
+"lines": 2
+},
+{
+"key": "underheavypressure",
+"first": 2297,
+"last": 2325,
+"text": [
+"under heavy pressure"
+],
+"box": [
+[
+79,
+936,
+643,
+991
+]
+],
+"mid": 2310,
+"pill": [
+66,
+926,
+654,
+1005
+],
+"id": 60,
+"t0": 76.567,
+"t1": 77.533,
+"lines": 1
+},
+{
+"key": "keepingyourbody|properlyaligned",
+"first": 2326,
+"last": 2378,
+"text": [
+"keeping your body",
+"properly aligned"
+],
+"box": [
+[
+111,
+910,
+593,
+967
+],
+[
+145,
+966,
+571,
+1019
+]
+],
+"mid": 2352,
+"pill": [
+99,
+901,
+620,
+1030
+],
+"id": 61,
+"t0": 77.533,
+"t1": 79.3,
+"lines": 2
+},
+{
+"key": "cushionedrockersole",
+"first": 2379,
+"last": 2414,
+"text": [
+"cushioned rocker sole"
+],
+"box": [
+[
+78,
+939,
+643,
+984
+]
+],
+"mid": 2394,
+"pill": [
+64,
+926,
+655,
+1005
+],
+"id": 62,
+"t0": 79.3,
+"t1": 80.5,
+"lines": 1
+},
+{
+"key": "takesthepounding|fromtheconcrete",
+"first": 2415,
+"last": 2465,
+"text": [
+"takes the pounding",
+"from the concrete"
+],
+"box": [
+[
+99,
+906,
+602,
+967
+],
+[
+127,
+966,
+594,
+1011
+]
+],
+"mid": 2439,
+"pill": [
+89,
+901,
+629,
+1030
+],
+"id": 63,
+"t0": 80.5,
+"t1": 82.2,
+"lines": 2
+},
+{
+"key": "soyourkneesand|backdont",
+"first": 2466,
+"last": 2510,
+"text": [
+"so your knees and",
+"back don't"
+],
+"box": [
+[
+116,
+911,
+586,
+962
+],
+[
+226,
+967,
+498,
+1010
+]
+],
+"mid": 2487,
+"pill": [
+104,
+900,
+613,
+1030
+],
+"id": 64,
+"t0": 82.2,
+"t1": 83.7,
+"lines": 2
+},
+{
+"key": "widestretchknittoe|box",
+"first": 2511,
+"last": 2557,
+"text": [
+"wide stretch knit toe",
+"box"
+],
+"box": [
+[
+83,
+391,
+622,
+441
+],
+[
+309,
+443,
+414,
+493
+]
+],
+"mid": 2532,
+"pill": [
+70,
+372,
+649,
+510
+],
+"id": 65,
+"t0": 83.7,
+"t1": 85.267,
+"lines": 2
+},
+{
+"key": "givesyourtoesroom|tospread",
+"first": 2559,
+"last": 2606,
+"text": [
+"gives your toes room",
+"to spread"
+],
+"box": [
+[
+78,
+387,
+628,
+449
+],
+[
+235,
+447,
+482,
+497
+]
+],
+"mid": 2580,
+"pill": [
+67,
+380,
+653,
+510
+],
+"id": 66,
+"t0": 85.3,
+"t1": 86.9,
+"lines": 2
+},
+{
+"key": "asyourfeetswell",
+"first": 2607,
+"last": 2634,
+"text": [
+"as your feet swell"
+],
+"box": [
+[
+127,
+932,
+594,
+991
+]
+],
+"mid": 2619,
+"pill": [
+118,
+927,
+602,
+1005
+],
+"id": 67,
+"t0": 86.9,
+"t1": 87.833,
+"lines": 1
+},
+{
+"key": "creatingastablebase",
+"first": 2635,
+"last": 2679,
+"text": [
+"creating a stable base"
+],
+"box": [
+[
+75,
+937,
+647,
+991
+]
+],
+"mid": 2658,
+"pill": [
+62,
+927,
+658,
+1005
+],
+"id": 68,
+"t0": 87.833,
+"t1": 89.333,
+"lines": 1
+},
+{
+"key": "slipresistanttread",
+"first": 2681,
+"last": 2717,
+"text": [
+"slip resistant tread"
+],
+"box": [
+[
+114,
+938,
+606,
+991
+]
+],
+"mid": 2697,
+"pill": [
+103,
+926,
+617,
+1005
+],
+"id": 69,
+"t0": 89.367,
+"t1": 90.6,
+"lines": 1
+},
+{
+"key": "keepsyousteadyon|slickwetfloors",
+"first": 2718,
+"last": 2781,
+"text": [
+"keeps you steady on",
+"slick wet floors"
+],
+"box": [
+[
+89,
+912,
+616,
+965
+],
+[
+162,
+966,
+559,
+1011
+]
+],
+"mid": 2748,
+"pill": [
+75,
+901,
+643,
+1030
+],
+"id": 70,
+"t0": 90.6,
+"t1": 92.733,
+"lines": 2
+},
+{
+"key": "andalightweight|designmeans",
+"first": 2783,
+"last": 2827,
+"text": [
+"and a lightweight",
+"design means"
+],
+"box": [
+[
+123,
+913,
+580,
+964
+],
+[
+179,
+966,
+543,
+1021
+]
+],
+"mid": 2805,
+"pill": [
+111,
+901,
+607,
+1030
+],
+"id": 71,
+"t0": 92.767,
+"t1": 94.267,
+"lines": 2
+},
+{
+"key": "lessstrainwithevery|step",
+"first": 2829,
+"last": 2877,
+"text": [
+"less strain with every",
+"step"
+],
+"box": [
+[
+72,
+906,
+630,
+969
+],
+[
+298,
+962,
+422,
+1022
+]
+],
+"mid": 2853,
+"pill": [
+62,
+901,
+657,
+1030
+],
+"id": 72,
+"t0": 94.3,
+"t1": 95.933,
+"lines": 2
+},
+{
+"key": "iworehokas",
+"first": 2879,
+"last": 2902,
+"text": [
+"I wore hokas"
+],
+"box": [
+[
+191,
+940,
+532,
+984
+]
+],
+"mid": 2889,
+"pill": [
+176,
+926,
+543,
+1005
+],
+"id": 73,
+"t0": 95.967,
+"t1": 96.767,
+"lines": 1
+},
+{
+"key": "for2years",
+"first": 2903,
+"last": 2933,
+"text": [
+"for 2 years"
+],
+"box": [
+[
+217,
+935,
+502,
+992
+]
+],
+"mid": 2916,
+"pill": [
+208,
+926,
+512,
+1005
+],
+"id": 74,
+"t0": 96.767,
+"t1": 97.8,
+"lines": 1
+},
+{
+"key": "everypairflattened",
+"first": 2934,
+"last": 2965,
+"text": [
+"every pair flattened"
+],
+"box": [
+[
+104,
+937,
+615,
+990
+]
+],
+"mid": 2949,
+"pill": [
+91,
+926,
+629,
+1005
+],
+"id": 75,
+"t0": 97.8,
+"t1": 98.867,
+"lines": 1
+},
+{
+"key": "in3months",
+"first": 2967,
+"last": 2995,
+"text": [
+"in 3 months"
+],
+"box": [
+[
+204,
+938,
+516,
+986
+]
+],
+"mid": 2979,
+"pill": [
+193,
+926,
+528,
+1005
+],
+"id": 76,
+"t0": 98.9,
+"t1": 99.867,
+"lines": 1
+},
+{
+"key": "im4monthsinto|comfortwear",
+"first": 2996,
+"last": 3044,
+"text": [
+"I'm 4 months into",
+"ComfortWear"
+],
+"box": [
+[
+119,
+585,
+583,
+634
+],
+[
+186,
+641,
+534,
+685
+]
+],
+"mid": 3018,
+"pill": [
+107,
+574,
+610,
+705
+],
+"id": 77,
+"t0": 99.867,
+"t1": 101.5,
+"lines": 2
+},
+{
+"key": "andtheystillfeellike",
+"first": 3045,
+"last": 3077,
+"text": [
+"and they still feel like"
+],
+"box": [
+[
+81,
+611,
+640,
+664
+]
+],
+"mid": 3060,
+"pill": [
+55,
+593,
+652,
+682
+],
+"id": 78,
+"t0": 101.5,
+"t1": 102.6,
+"lines": 1
+},
+{
+"key": "day1",
+"first": 3078,
+"last": 3095,
+"text": [
+"day 1"
+],
+"box": [
+[
+282,
+607,
+436,
+670
+]
+],
+"mid": 3084,
+"pill": [
+275,
+601,
+445,
+679
+],
+"id": 79,
+"t0": 102.6,
+"t1": 103.2,
+"lines": 1
+},
+{
+"key": "didntknowshoes|likethisexisted",
+"first": 3096,
+"last": 3144,
+"text": [
+"didn't know shoes",
+"like this existed"
+],
+"box": [
+[
+118,
+913,
+587,
+957
+],
+[
+155,
+965,
+566,
+1011
+]
+],
+"mid": 3120,
+"pill": [
+104,
+901,
+614,
+1030
+],
+"id": 80,
+"t0": 103.2,
+"t1": 104.833,
+"lines": 2
+},
+{
+"key": "forwomenoursize",
+"first": 3145,
+"last": 3176,
+"text": [
+"for women our size"
+],
+"box": [
+[
+109,
+938,
+611,
+987
+]
+],
+"mid": 3159,
+"pill": [
+98,
+926,
+622,
+1005
+],
+"id": 81,
+"t0": 104.833,
+"t1": 105.9,
+"lines": 1
+},
+{
+"key": "allfiveaskedtokeep|theirtestpairs",
+"first": 3177,
+"last": 3245,
+"text": [
+"all five asked to keep",
+"their test pairs"
+],
+"box": [
+[
+76,
+907,
+626,
+967
+],
+[
+168,
+967,
+553,
+1014
+]
+],
+"mid": 3210,
+"pill": [
+65,
+901,
+653,
+1030
+],
+"id": 82,
+"t0": 105.9,
+"t1": 108.2,
+"lines": 2
+},
+{
+"key": "andorderedbackups",
+"first": 3246,
+"last": 3279,
+"text": [
+"and ordered backups"
+],
+"box": [
+[
+87,
+935,
+633,
+989
+]
+],
+"mid": 3261,
+"pill": [
+75,
+926,
+645,
+1005
+],
+"id": 83,
+"t0": 108.2,
+"t1": 109.333,
+"lines": 1
+},
+{
+"key": "over500000",
+"first": 3281,
+"last": 3322,
+"text": [
+"over 500,000"
+],
+"box": [
+[
+186,
+827,
+532,
+883
+]
+],
+"mid": 3300,
+"pill": [
+174,
+819,
+545,
+900
+],
+"id": 84,
+"t0": 109.367,
+"t1": 110.767,
+"lines": 1
+},
+{
+"key": "heavierwomen",
+"first": 3323,
+"last": 3347,
+"text": [
+"heavier women"
+],
+"box": [
+[
+161,
+831,
+560,
+877
+]
+],
+"mid": 3333,
+"pill": [
+147,
+819,
+573,
+899
+],
+"id": 85,
+"t0": 110.767,
+"t1": 111.6,
+"lines": 1
+},
+{
+"key": "havemadetheswitch",
+"first": 3348,
+"last": 3381,
+"text": [
+"have made the switch"
+],
+"box": [
+[
+78,
+831,
+642,
+876
+]
+],
+"mid": 3363,
+"pill": [
+52,
+819,
+657,
+898
+],
+"id": 86,
+"t0": 111.6,
+"t1": 112.733,
+"lines": 1
+},
+{
+"key": "trycomfortwear|shoes",
+"first": 3384,
+"last": 3418,
+"text": [
+"try ComfortWear",
+"shoes"
+],
+"box": [
+[
+134,
+913,
+575,
+965
+],
+[
+281,
+966,
+438,
+1014
+]
+],
+"mid": 3399,
+"pill": [
+121,
+901,
+599,
+1030
+],
+"id": 87,
+"t0": 112.8,
+"t1": 113.967,
+"lines": 2
+},
+{
+"key": "riskfree",
+"first": 3419,
+"last": 3437,
+"text": [
+"risk free"
+],
+"box": [
+[
+252,
+940,
+470,
+985
+]
+],
+"mid": 3426,
+"pill": [
+239,
+926,
+481,
+1005
+],
+"id": 88,
+"t0": 113.967,
+"t1": 114.6,
+"lines": 1
+},
+{
+"key": "for30days",
+"first": 3438,
+"last": 3462,
+"text": [
+"for 30 days"
+],
+"box": [
+[
+211,
+935,
+508,
+992
+]
+],
+"mid": 3450,
+"pill": [
+201,
+926,
+519,
+1005
+],
+"id": 89,
+"t0": 114.6,
+"t1": 115.433,
+"lines": 1
+},
+{
+"key": "withourmoneyback|guarantee",
+"first": 3465,
+"last": 3505,
+"text": [
+"with our money back",
+"guarantee"
+],
+"box": [
+[
+79,
+913,
+625,
+963
+],
+[
+227,
+967,
+496,
+1017
+]
+],
+"mid": 3483,
+"pill": [
+67,
+901,
+652,
+1030
+],
+"id": 90,
+"t0": 115.5,
+"t1": 116.867,
+"lines": 2
+},
+{
+"key": "rightnow",
+"first": 3506,
+"last": 3522,
+"text": [
+"right now"
+],
+"box": [
+[
+230,
+937,
+488,
+994
+]
+],
+"mid": 3513,
+"pill": [
+221,
+926,
+499,
+1005
+],
+"id": 91,
+"t0": 116.867,
+"t1": 117.433,
+"lines": 1
+},
+{
+"key": "youcan",
+"first": 3523,
+"last": 3537,
+"text": [
+"you can"
+],
+"box": [
+[
+257,
+939,
+463,
+993
+]
+],
+"mid": 3531,
+"pill": [
+245,
+926,
+474,
+1005
+],
+"id": 92,
+"t0": 117.433,
+"t1": 117.933,
+"lines": 1
+}
+]
+}

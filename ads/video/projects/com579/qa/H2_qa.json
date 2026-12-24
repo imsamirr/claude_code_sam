@@ -1,0 +1,70 @@
+{
+ "scan_master": {
+  "frames": 41,
+  "repeats": 2,
+  "repeat_pct": 5.0,
+  "median_diff": 4.93,
+  "jumps": [
+   1
+  ]
+ },
+ "scan_original": {
+  "frames": 39,
+  "repeats": 0,
+  "repeat_pct": 0.0,
+  "median_diff": 6.11,
+  "jumps": []
+ },
+ "voice_hyp": "Si pesas más de 200 libras, esos tenis de más de 150 dólares no aguantan tu peso.  Y lo comprobamos.  Probamos Hoka Bondi, New Balance 990, Brooks Adrenaline, Skechers Memory Foam y Ortofit.  Todos fallaron bajo nuestro peso.  La espuma de Hoka se aplastó en semanas.  Los New Balance eran muy angostos y me apretaban los dedos.  La suela de Brooks se despegó al mediodía y las plantillas de espuma de Skechers y  Ortofit se aplanaron en una hora.  Estos tenis están hechos para corredoras livianas, no para mujeres de 250 libras.  La espuma se aplasta cuando el cuerpo pesa más, así que tu talón aguanta cada paso  en concreto duro y la punta angosta no sirve para pies anchos que se hinchan.  Así que hicimos unos tenis especiales para mujeres con más peso y los pusimos a prueba.  Cinco mujeres de más de 250 libras, todas con dolor de pies, usaron ConForWare  durante días completos de trabajo.  Ya habían gastado cientos de dólares buscando unos que funcionaran y, créeme,  no confiaban para nada.  Esto fue lo que pasó.  Hora uno.  Se sienten estables y con buen soporte, pero mis hokas también al principio.  Hora cuatro.  Sigen firmes.  No duelen los pies.  Hora ocho.  Las cinco terminaron sin dolor.  ConForWare aguantó firme todo el día.  Un mes después, confirmaron que no se hundieron bajo su peso.  Los siguen usando todos los días.  Esto es lo que hace diferente a ConForWare.  Su plantilla, con soporte de arco recomendado por podólogos,  mantiene su forma todo el día bajo mucho peso y mantiene tu cuerpo alineado.  La suela curva acolchada absorbe el golpe del concreto  para que no lo sufran tus rodillas ni tu espalda.  La punta ancha de tela elástica le da espacio a tus dedos  cuando tus pies se hinchan, dándote una base estable.  La suela antideslizante te mantiene firme en pisos mojados  y su diseño liviano reduce el esfuerzo en cada paso.  Usé hokas por dos años y cada par se aplastaba en tres meses.  Llevo cuatro meses con ConForWare y se sienten como el primer día.  No sabía que existían tenis así para mujeres de nuestra talla.  Las cinco pidieron quedarse con su par y ordenaron otro de repuesto.  Más de 500.000 mujeres de talla grande ya hicieron el cambio.  Prueba ConForWare sin riesgo por 30 días con nuestra garantía de reembolso.  Ahora mismo tienen hasta 40% de descuento por menos de 60 dólares  y con envío gratis.  Haz clic abajo para pedir los tuyos.",
+ "voice_match": 0.971,
+ "voice_diffs": [
+  [
+   "",
+   "dólares"
+  ],
+  [
+   "orthofeet",
+   "ortofit"
+  ],
+  [
+   "orthofeet",
+   "ortofit"
+  ],
+  [
+   "comfortwear",
+   "conforware"
+  ],
+  [
+   "1",
+   "uno"
+  ],
+  [
+   "4 siguen",
+   "cuatro sigen"
+  ],
+  [
+   "8",
+   "ocho"
+  ],
+  [
+   "comfortwear",
+   "conforware"
+  ],
+  [
+   "comfortwear",
+   "conforware"
+  ],
+  [
+   "comfortwear",
+   "conforware"
+  ],
+  [
+   "comfortwear",
+   "conforware"
+  ],
+  [
+   "",
+   "dólares"
+  ]
+ ]
+}

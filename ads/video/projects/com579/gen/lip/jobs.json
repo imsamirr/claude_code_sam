@@ -1,0 +1,38 @@
+[
+ {
+  "id": "H1",
+  "model": "volcengine/video-to-video-lip-sync",
+  "ext": "mp4",
+  "input": {
+   "mode": "lite",
+   "video_url": "file:gen/lip/src_H1.mp4",
+   "audio_url": "file:gen/lip/a_H1.wav",
+   "align_audio": true,
+   "align_audio_reverse": true
+  }
+ },
+ {
+  "id": "H2",
+  "model": "volcengine/video-to-video-lip-sync",
+  "ext": "mp4",
+  "input": {
+   "mode": "lite",
+   "video_url": "file:gen/lip/src_H2.mp4",
+   "audio_url": "file:gen/lip/a_H2.wav",
+   "align_audio": true,
+   "align_audio_reverse": true
+  }
+ },
+ {
+  "id": "H3",
+  "model": "volcengine/video-to-video-lip-sync",
+  "ext": "mp4",
+  "input": {
+   "mode": "lite",
+   "video_url": "file:gen/lip/src_H3.mp4",
+   "audio_url": "file:gen/lip/a_H3.wav",
+   "align_audio": true,
+   "align_audio_reverse": true
+  }
+ }
+]

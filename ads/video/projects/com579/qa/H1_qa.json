@@ -1,0 +1,149 @@
+{
+ "scan_master": {
+  "frames": 185,
+  "repeats": 7,
+  "repeat_pct": 3.8,
+  "median_diff": 5.6,
+  "jumps": [
+   82,
+   124,
+   157
+  ]
+ },
+ "scan_original": {
+  "frames": 162,
+  "repeats": 1,
+  "repeat_pct": 0.6,
+  "median_diff": 6.93,
+  "jumps": [
+   65
+  ]
+ },
+ "voice_hyp": "Si eres una mujer de talla grande, esto es para ti.  Probamos tenis reales en cuerpos reales, no en corredoras.  Probamos Hoka Bondi, New Balance 990, Brooks Adrenaline,  Skechers Memory Foam y Ortofit.  Todos fallaron bajo nuestro peso.  La espuma de Hoka se aplastó en semanas.  Los New Balance eran muy angostos y me apretaban los dedos.  La suela de Brooks se despegó al mediodía.  Y las plantillas de espuma de Skechers y Ortofit se aplanaron en una hora.  Estos tenis están hechos para corredoras livianas,  no para mujeres de 250 libras.  La espuma se aplasta cuando el cuerpo pesa más.  Así que tu talón aguanta cada paso en concreto duro.  Y la punta angosta no sirve para pies anchos que se hinchan.  Así que hicimos unos tenis especiales para mujeres con más peso  y los pusimos a prueba.  Cinco mujeres de más de 250 libras,  todas con dolor de pies,  usaron Confort Wear durante días completos de trabajo.  Ya habían gastado cientos de dólares buscando unos que funcionaran.  Y créeme, no confiaban para nada.  Esto fue lo que pasó.  Hora uno.  Se sienten estables y con buen soporte.  Pero mis jocas también al principio.  Hora cuatro.  Sigen firmes, no duelen los pies.  Hora ocho.  Las cinco terminaron sin dolor.  Confort Wear aguantó firme todo el día.  Un mes después confirmaron que no se hundieron bajo su peso.  Los siguen usando todos los días.  Esto es lo que hace diferente a Confort Wear.  Su plantilla con soporte de arco recomendado por podólogos  mantiene su forma todo el día bajo mucho peso  y mantiene tu cuerpo alineado.  La suela curva acolchada absorbe el golpe del concreto  para que no lo sufran tus rodillas ni tu espalda.  La punta ancha de tela elástica  le da espacio a tus dedos cuando tus pies se hinchan,  dándote una base estable.  La suela antideslizante te mantiene firme en pisos mojados  y su diseño liviano reduce el esfuerzo en cada paso.  Usé jocas por dos años  y cada par se aplastaba en tres meses.  Llevo cuatro meses con Confort Wear  y se sienten como el primer día.  No sabía que existían tenis así para mujeres de nuestra talla.  Las cinco pidieron quedarse con su par  y ordenaron otro de repuesto.  Más de 500.000 mujeres de talla grande ya hicieron el cambio.  Prueba Confort Wear sin riesgo por 30 días  con nuestra garantía de reembolso.  Ahora mismo tienen hasta 40% de descuento  por menos de 60 dólares y con envío gratis.  Haz clic abajo para pedir los tuyos.",
+ "voice_match": 0.962,
+ "voice_diffs": [
+  [
+   "orthofeet",
+   "ortofit"
+  ],
+  [
+   "orthofeet",
+   "ortofit"
+  ],
+  [
+   "comfortwear",
+   "confort wear"
+  ],
+  [
+   "1",
+   "uno"
+  ],
+  [
+   "hokas",
+   "jocas"
+  ],
+  [
+   "4 siguen",
+   "cuatro sigen"
+  ],
+  [
+   "8",
+   "ocho"
+  ],
+  [
+   "comfortwear",
+   "confort wear"
+  ],
+  [
+   "comfortwear",
+   "confort wear"
+  ],
+  [
+   "hokas",
+   "jocas"
+  ],
+  [
+   "comfortwear",
+   "confort wear"
+  ],
+  [
+   "comfortwear",
+   "confort wear"
+  ],
+  [
+   "",
+   "dólares"
+  ]
+ ],
+ "ocr_frames": 832,
+ "english_hits": [
+  [
+   11.0,
+   "Foam"
+  ],
+  [
+   11.17,
+   "Foam"
+  ],
+  [
+   11.33,
+   "Foam"
+  ],
+  [
+   11.5,
+   "Foam"
+  ],
+  [
+   11.67,
+   "Foam"
+  ],
+  [
+   11.83,
+   "Foam"
+  ],
+  [
+   12.0,
+   "Foam"
+  ],
+  [
+   12.17,
+   "Foam"
+  ],
+  [
+   12.33,
+   "Foam"
+  ],
+  [
+   108.83,
+   "te's not Justabout the science -lit's how weuse it Thedasign and"
+  ],
+  [
+   109.0,
+   "i's not Just about the science -it's how we use ll The design and"
+  ],
+  [
+   109.17,
+   "how humans move.Our engineers studythemotion path from the"
+  ],
+  [
+   109.17,
+   "It's not Just about the science -lt's how weuse it The design ond"
+  ],
+  [
+   109.33,
+   "It's not just about the science-lt'show we use it The dasign and"
+  ],
+  [
+   109.5,
+   "It'snot just about the science -it's how we use it The dasign and"
+  ]
+ ],
+ "brands_seen": {
+  "brooks": 37,
+  "hoka": 63,
+  "balance": 47,
+  "sk*chers": 16,
+  "orthofeet": 13,
+  "comfortwear": 54
+ }
+}

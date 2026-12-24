@@ -1,0 +1,23 @@
+{
+ "_uploads": {
+  "gen/card/card_src.png|1383745|1798083369": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/card/1798083369_card_src.png"
+ },
+ "plate1": {
+  "task": "9c933bbf4ca41476c22885326886d703",
+  "kind": "image",
+  "prompt": "Edit this vertical ad end card. Remove ALL text and graphics: the words, the red discount ticket, the round guarantee seal, the shipping badge, the red sale ribbon, and every Christmas decoration (pine branches, ornaments, baubles, candy canes, ribbons). Keep the three knit sneakers (navy with teal, burgundy, black with purple) exactly as they are, same design, same position and same size in the lower half of the frame. Keep the same soft cream, lightly textured paper background and fill the cleared areas with it, with a soft natural shadow under the shoes. No text, no logos added, no new objects.",
+  "state": "success",
+  "t": 1798083371.955117,
+  "url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798083400304-6r37c1bejnl.png",
+  "credits": 18.0
+ },
+ "_spend": [
+  {
+   "jobs": "gen/card/jobs.json",
+   "before": 76343.15,
+   "after": 76174.06,
+   "used": 169.09,
+   "at": "2026-12-24 03:36:47"
+  }
+ ]
+}
