@@ -14,7 +14,7 @@
 
 **Dominant pain point:** aching knees by late afternoon
 
-**Persona:** Persona 9, daily walker / active mature woman (Denise, 58, bank teller who stands at a counter all day and walks a neighbourhood loop after supper)
+**Persona:** Persona 9, daily walker / active mature woman (Paula, 58, bank teller who stands at a counter all day and walks a neighbourhood loop after supper)
 
 **Story:** A 58-year-old bank teller with three knee sleeves texts a choir friend a photo of her shoe soles, learns her soft $165 shoes had gone flat on the inner edge, and climbs the choir loft stairs facing forward by April.
 
@@ -28,7 +28,7 @@
 
 **Live offer:** Christmas Sale, 60% off plus 2 free gifts when you buy 2 pairs, ends December 31 (New Year swap below from Jan 1; brand.json has no offer after Jan 15)
 
-**Length (copy_length.py, main cell 8-12k):** LF60_len.json:LF60: 10,413 chars, 2,037 words, 136 paras, 15 w/para, 40% short paras, 11.0 w/sent, grade 3.0, 9 min read, P.S. 0 brand@62% (story 6,441 / pitch 3,972)
+**Length (copy_length.py, main cell 8-12k):** LF60_len.json:LF60: 10,413 chars, 2,037 words, 136 paras, 15 w/para, 40% short paras, 11.0 w/sent, grade 3.0, 9 min read, P.S. 0 brand@62% (story 6,440 / pitch 3,973)
 
 **Writer's notes and scorecard (stopgap):** Angle: knees by afternoon, traced to the foam-collapse enemy: soft tall foam packs flat on the inner edge, so the shoe tilts, the arch rolls in, the shin turns and the knee takes a twist on every step (problem framing only, no treat/fix claim; the friend says she cannot speak to the knee, only the shoe). Reference modelled: phone-a-friend reveal with a free at-home check; second reference COM55 plain-words expert. Reveal device: the wear-pattern photo test (messenger = choir friend who is a physical therapist assistant) and her three-item checklist proved before the brand is named. Hero feature: firm, stable sole with arch support built in; features named: 3 (hero, light, cushioned heel), each tied with a 'so'. Stock phrases used: podiatrist-recommended (1), push-on-the-edge check (1). Core emotion: quiet shame and relief at 'it was not my age'. One pain point: aching knees by late afternoon. Hook type: odd request in quotes. Open loop: what the bottoms of her shoes showed (closed at the phone call; second loop, the choir loft, closed at the end with the even sole). Lead: story with a self-check. Awareness: problem-aware. One belief: the afternoon ache starts at the floor, where soft foam goes flat on one side, and a firm sole with the arch built in is the only way to stop standing on a tilt. narrator=self. Objections answered: #6 stability over squish, #2 flimsy knit, #8 price (plus #1 guarantee). Scorecard 18/20: hook 2, awareness 2, one belief 2, mechanism 2, proof 2, objections 2, enemy and price inversion 1 (two priced failures, inversion light), payoff 2, offer and close 2, line craft and compliance 1 (grade 3.0 at the low end, 11 words per sentence). Measured without the OFFER 700APS block: 10,411 chars, brand first named at 62%, scroll_script 700 words.
 
@@ -70,7 +70,7 @@ I did what she asked, and I felt ridiculous doing it.
 
 What those two pictures showed is the reason I am writing this.
 
-My name is Denise, and I am 58 years old.
+My name is Paula, and I am 58 years old.
 
 I have been a bank teller for twenty-two years.
 
@@ -102,7 +102,7 @@ And I quit my walk.
 
 For eleven years I walked the same loop after supper. It went down Maple Street, around the grade school and back past the water tower, and it took forty minutes.
 
-My neighbor Ruth walked it with me. She still goes, and now she waves at my front window on her way by.
+My neighbor Irene walked it with me. She still goes, and now she waves at my front window on her way by.
 
 The one that hurt most was church.
 
@@ -172,7 +172,7 @@ There was a deep crease in it, on the inner side only. The whole heel leaned in,
 
 Inside, there was a dent where my heel sits. It was not in the middle, because it had been pushed over to the inner side.
 
-"Denise," she said. "How old are these shoes?"
+"Paula," she said. "How old are these shoes?"
 
 "Five months."
 
@@ -284,7 +284,7 @@ But in March I parked by the door at the grocery store, and I did not even check
 
 The third sleeve is still in the glove box, and I have not opened it since February.
 
-In April, Ruth knocked on my window after supper, and I went. We did the whole loop, past the water tower and back.
+In April, Irene knocked on my window after supper, and I went. We did the whole loop, past the water tower and back.
 
 And on the second Sunday of April, I went up to the choir loft.
 
@@ -348,7 +348,7 @@ That was all my friend Marlene said. I was only halfway through complaining abou
 
 Then I flipped my shoes over on the kitchen table, and I saw what she was after.
 
-My name is Denise. I am fifty-eight, and I have been a bank teller for twenty-two years.
+My name is Paula. I am fifty-eight, and I have been a bank teller for twenty-two years.
 
 I stand at a counter all day. And by three thirty every afternoon, my knees ached.
 
@@ -406,7 +406,7 @@ By the second week, I got to closing time and realized I had not thought about m
 
 I am fifty-eight, and these are shoes, not medicine. After a long Friday, I still sit down.
 
-But in March I parked by the door. In April I walked the whole loop with my neighbor Ruth.
+But in March I parked by the door. In April I walked the whole loop with my neighbor Irene.
 
 And one Sunday I climbed all nineteen steps to the choir loft, facing forward.
 

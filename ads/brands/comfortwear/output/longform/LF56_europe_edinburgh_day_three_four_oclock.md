@@ -14,9 +14,9 @@
 
 **Dominant pain point:** feet finished by the afternoon of day three
 
-**Persona:** Persona 8, European / bucket-list traveler (Ruth, 67), told by a witness: her travel friend Carol, 66
+**Persona:** Persona 8, European / bucket-list traveler (Elaine, 67), told by a witness: her travel friend Nancy, 66
 
-**Story:** Carol, 66, has watched her planner friend Ruth quit at four o'clock on day three of 23 trips, so she hides a second pair of shoes in her own suitcase for Edinburgh, and Ruth finally reaches Calton Hill and the day-three dinner.
+**Story:** Nancy, 66, has watched her planner friend Elaine quit at four o'clock on day three of 23 trips, so she hides a second pair of shoes in her own suitcase for Edinburgh, and Elaine finally reaches Calton Hill and the day-three dinner.
 
 **Format:** witness story with an evidence device (the binder)
 
@@ -28,9 +28,9 @@
 
 **Live offer:** Christmas Sale, 60% off plus 2 free gifts when you buy 2 pairs, ends December 31 (New Year swap below from Jan 1; brand.json has no offer after Jan 15)
 
-**Length (copy_length.py, main cell 8-12k):** LF56_len.json:LF56: 9,244 chars, 1,753 words, 133 paras, 13 w/para, 47% short paras, 10.1 w/sent, grade 3.1, 8 min read, P.S. 0 brand@63% (story 5,812 / pitch 3,432)
+**Length (copy_length.py, main cell 8-12k):** LF56_len.json:LF56: 9,294 chars, 1,753 words, 133 paras, 13 w/para, 47% short paras, 10.1 w/sent, grade 3.3, 8 min read, P.S. 0 brand@63% (story 5,846 / pitch 3,448)
 
-**Writer's notes and scorecard (stopgap):** Angle: Europe travel, cobblestones versus running shoes; it traces to the foam-collapse enemy because the $165 max-cushion foam packs down a little more each 20,000-step day and does not recover overnight, so Ruth is fine on day one, aching on day two and finished by four o'clock on day three. Reference modelled: the counted-out skeleton (a quietly noticed pattern, one calm line, the trip as a ledger of 23 trips and 23 uneaten day-three dinners, the companion asks where she got them and is told to order two pairs). Reveal device: a messenger from the narrator's world (nurse daughter-in-law) plus the binder's day-three page as evidence. Hero feature: built-in arch support and cushioning that are the same on day three as day one. Features named: 3 (built-in arch support with nothing to pack down; firm steady sole on uneven stone; stretch-knit upper with a roomy toe area). Core emotion: not being the one on the bench while the others see what you flew there to see. One pain point: feet finished by the afternoon of day three (arches and heels). Hook type: a private nickname for a pattern (a time stamp). Open loop: what happens at four o'clock on day three in Edinburgh, and what was hidden in the suitcase. Lead: story, witness. Awareness: problem-aware. One belief: the reason a traveler is finished by day three is running-shoe foam that packs down a little more each day, and a shoe whose support is built in is the way to be the same on day three as on day one. narrator=witness. Objections answered: #1 trust (Ruth's Facebook-ad line, 30-day money-back guarantee, 500,000+), #6 stability over squish, #3 sizing (between sizes, size up), plus #2 flimsy knit. Stock phrases used: 2 (shoe gives as feet swell; podiatrist-recommended). Scorecard 18/20: hook 2, awareness match 2, one belief 2, mechanism 2, proof 2, objections 2, enemy and price inversion 2, payoff 2, offer and close 1, line craft and compliance 1 (grade 3.1 sits at the low edge of 3-6). Measured (main body through the disclaimer, without the OFFER SWAPS block): 9,242 characters; brand first named at 63%; pitch 3,430 characters; scroll_script 701 words. Claude stopgap, not StefanBrain copy.
+**Writer's notes and scorecard (stopgap):** Angle: Europe travel, cobblestones versus running shoes; it traces to the foam-collapse enemy because the $165 max-cushion foam packs down a little more each 20,000-step day and does not recover overnight, so Elaine is fine on day one, aching on day two and finished by four o'clock on day three. Reference modelled: the counted-out skeleton (a quietly noticed pattern, one calm line, the trip as a ledger of 23 trips and 23 uneaten day-three dinners, the companion asks where she got them and is told to order two pairs). Reveal device: a messenger from the narrator's world (nurse daughter-in-law) plus the binder's day-three page as evidence. Hero feature: built-in arch support and cushioning that are the same on day three as day one. Features named: 3 (built-in arch support with nothing to pack down; firm steady sole on uneven stone; stretch-knit upper with a roomy toe area). Core emotion: not being the one on the bench while the others see what you flew there to see. One pain point: feet finished by the afternoon of day three (arches and heels). Hook type: a private nickname for a pattern (a time stamp). Open loop: what happens at four o'clock on day three in Edinburgh, and what was hidden in the suitcase. Lead: story, witness. Awareness: problem-aware. One belief: the reason a traveler is finished by day three is running-shoe foam that packs down a little more each day, and a shoe whose support is built in is the way to be the same on day three as on day one. narrator=witness. Objections answered: #1 trust (Elaine's Facebook-ad line, 30-day money-back guarantee, 500,000+), #6 stability over squish, #3 sizing (between sizes, size up), plus #2 flimsy knit. Stock phrases used: 2 (shoe gives as feet swell; podiatrist-recommended). Scorecard 18/20: hook 2, awareness match 2, one belief 2, mechanism 2, proof 2, objections 2, enemy and price inversion 2, payoff 2, offer and close 1, line craft and compliance 1 (grade 3.1 sits at the low edge of 3-6). Measured (main body through the disclaimer, without the OFFER SWAPS block): 9,242 characters; brand first named at 63%; pitch 3,430 characters; scroll_script 701 words. Claude stopgap, not StefanBrain copy.
 
 ## Checklist (CREATIVE_LEARNINGS section C)
 
@@ -45,7 +45,7 @@
 
 ## Images (4)
 
-- **A** (hook: day three, four o'clock, Ruth on the bench with the bags): `images/LF56_A.jpg`
+- **A** (hook: day three, four o'clock, Elaine on the bench with the bags): `images/LF56_A.jpg`
 - **B** (failure: the day-three dinner that became room service): `images/LF56_B.jpg`
 - **C** (messenger: the nurse daughter-in-law hands over her own shoe): `images/LF56_C.jpg`
 - **D** (payoff: four o'clock on day three, on top of the hill): `images/LF56_D.jpg`
@@ -54,17 +54,17 @@
 
 ## PRIMARY TEXT
 
-I have a name for it that I have never said out loud to Ruth. Day three, four o'clock.
+I have a name for it that I have never said out loud to Elaine. Day three, four o'clock.
 
 Last May I hid something in my suitcase because of it, and I flew it all the way to Scotland.
 
-My name is Carol, and I'm 66.
+My name is Nancy, and I'm 66.
 
-Ruth is 67, and she has been my travel partner for nineteen years.
+Elaine is 67, and she has been my travel partner for nineteen years.
 
 It started the year after her husband died, one trip a year and sometimes two.
 
-Ruth is the planner.
+Elaine is the planner.
 
 For every trip she builds a white binder with colored tabs, one tab for every day.
 
@@ -74,13 +74,13 @@ I just show up and carry the snacks.
 
 And on every trip, the same thing happens.
 
-On day one, Ruth is out in front, walking faster than I do and reading every plaque out loud.
+On day one, Elaine is out in front, walking faster than I do and reading every plaque out loud.
 
 On day two, she goes quiet after lunch and starts noticing benches.
 
 Day three, right around four o'clock, she stops.
 
-She never says her feet hurt, because Ruth is not a complainer.
+She never says her feet hurt, because Elaine is not a complainer.
 
 But I have seen her under the table, rubbing her arches and then her heels.
 
@@ -96,7 +96,7 @@ In Santa Fe, she sat on a bench in the Plaza while I did all of Canyon Road.
 
 Then there is the dinner.
 
-Ruth always saves the best restaurant for the third night. It is right there on the day-three page.
+Elaine always saves the best restaurant for the third night. It is right there on the day-three page.
 
 And every time, around six, she picks up the hotel phone and cancels it.
 
@@ -110,7 +110,7 @@ Twenty-three third days.
 
 Twenty-three dinners booked on the day-three page.
 
-Ruth has never eaten one of them.
+Elaine has never eaten one of them.
 
 And after four o'clock on day three, she is not in a single picture.
 
@@ -120,9 +120,9 @@ That count bothered me more than usual, because of where we were going next.
 
 Edinburgh, Scotland, in the middle of May.
 
-Ruth's grandmother was born there, and Ruth has one photograph of her, a girl in a wool coat on top of Calton Hill with the whole city behind her.
+Elaine's grandmother was born there, and Elaine has one photograph of her, a girl in a wool coat on top of Calton Hill with the whole city behind her.
 
-Ruth wanted to stand in that same spot and hold up that photo.
+Elaine wanted to stand in that same spot and hold up that photo.
 
 When she showed me the binder in January, I turned straight to the day-three tab.
 
@@ -132,7 +132,7 @@ She had put the one thing she wanted most at four o'clock on day three.
 
 I didn't say a word.
 
-Ruth is not careless about her feet, either.
+Elaine is not careless about her feet, either.
 
 Before every trip she buys whatever the internet says to buy.
 
@@ -170,7 +170,7 @@ So she explained it the way she explains things to the new nurses.
 
 "By the afternoon of day three, there's nothing left under her arch. Her heel is taking every step."
 
-I thought about Ruth on every first day, out in front and perfectly fine.
+I thought about Elaine on every first day, out in front and perfectly fine.
 
 "And old stone streets make it worse," Dana said. "A tall soft sole tips on bumpy ground. Her foot rolls a little on every stone. All day long."
 
@@ -188,9 +188,9 @@ It was a plain gray knit sneaker that looked like nothing special.
 
 I typed the name into my phone before I could forget it.
 
-That night I ordered two pairs, one in my size and one in Ruth's.
+That night I ordered two pairs, one in my size and one in Elaine's.
 
-I did not tell Ruth.
+I did not tell Elaine.
 
 Mine arrived first, and I'll be honest, I was disappointed.
 
@@ -200,9 +200,9 @@ I wore them anyway, to the grocery store, around the block, and then around the 
 
 Somewhere in the second week, I noticed I had stopped thinking about my feet.
 
-So in May, I wrapped Ruth's pair in my raincoat and put them at the bottom of my suitcase.
+So in May, I wrapped Elaine's pair in my raincoat and put them at the bottom of my suitcase.
 
-Day one in Edinburgh, Ruth was out in front, like always.
+Day one in Edinburgh, Elaine was out in front, like always.
 
 We walked down the Royal Mile on old paving stones the size of bread loaves. She read every plaque.
 
@@ -218,11 +218,11 @@ Tomorrow was day three.
 
 I got the box out of my suitcase and set it down next to her.
 
-Ruth read the lid out loud. "Comfort Wear."
+Elaine read the lid out loud. "Comfort Wear."
 
 Then she looked at me over her glasses.
 
-"Carol. Where did these come from?"
+"Nancy. Where did these come from?"
 
 "I ordered them online," I said.
 
@@ -246,7 +246,7 @@ The sole is firm and steady, not tall and squishy, so her foot would stop tippin
 
 And the top is a stretch knit with a roomy toe area, so when her feet puff up after lunch, the shoe gives a little.
 
-"What did you pay?" she asked. Ruth always asks.
+"What did you pay?" she asked. Elaine always asks.
 
 "$59.95 a pair. They were $90."
 
@@ -256,7 +256,7 @@ She did the math in her head. Both pairs together cost less than her one pair of
 
 "There's a 30-day money-back guarantee," I said. "A full refund within 30 days. I checked before I ordered."
 
-"They have 500,000+ customers, Ruth. It's a real company."
+"They have 500,000+ customers, Elaine. It's a real company."
 
 "What size?"
 
@@ -266,7 +266,7 @@ She put them on to prove me wrong, and I know that look.
 
 Day three, we took the river path to Dean Village in the morning.
 
-Ruth said the shoes felt strange, flat and not soft.
+Elaine said the shoes felt strange, flat and not soft.
 
 After lunch I waited for her to go quiet.
 
@@ -274,9 +274,9 @@ She didn't.
 
 At 3:40 we started up the steps to Calton Hill. I kept checking my watch like a fool.
 
-3:52. Ruth was ahead of me.
+3:52. Elaine was ahead of me.
 
-4:00. Ruth was at the top, reading a plaque out loud.
+4:00. Elaine was at the top, reading a plaque out loud.
 
 She was tired, and I won't pretend she wasn't. We had been walking since nine that morning.
 
@@ -286,11 +286,11 @@ She found the spot, with the city spread out behind her and the water beyond tha
 
 She held up the little photo of her grandmother, and I took the picture.
 
-It is the first photo I have of Ruth after four o'clock on day three.
+It is the first photo I have of Elaine after four o'clock on day three.
 
 At 7:30 we sat down at the table by the window.
 
-Ruth opened the binder to the day-three page and put a check mark next to the dinner.
+Elaine opened the binder to the day-three page and put a check mark next to the dinner.
 
 Nineteen years, and that was the first check mark.
 
@@ -316,7 +316,7 @@ Every pair comes with the 30-day money-back guarantee. Wear them, and if they ar
 
 Tap Learn More to see them before December 31st.
 
-Ruth has already started the binder for our next trip, and the day-three page has an evening walk on it, after dinner.
+Elaine has already started the binder for our next trip, and the day-three page has an evening walk on it, after dinner.
 
 This story is a dramatization based on what our customers tell us. Names and details are changed.
 
@@ -336,17 +336,17 @@ Right now Comfort Wear is running their New Year Sale. It is 40% off, and it end
 Every one of them was on the third night.
 - [overheard quote, repeated pattern] "You go on. I'm just going to sit with the bags."
 
-Ruth has said that to me in Quebec City, in Charleston and in Santa Fe, always on the same day and at the same hour.
+Elaine has said that to me in Quebec City, in Charleston and in Santa Fe, always on the same day and at the same hour.
 
 ## Scroll video script (LF56V)
 
-I have a name for it that I have never said out loud to Ruth. Day three, four o'clock.
+I have a name for it that I have never said out loud to Elaine. Day three, four o'clock.
 
 Last May I hid something in my suitcase because of it, and I flew it all the way to Scotland.
 
-I'm Carol. I'm sixty-six. Ruth is sixty-seven, and we have travelled together for nineteen years.
+I'm Nancy. I'm sixty-six. Elaine is sixty-seven, and we have travelled together for nineteen years.
 
-Ruth is the planner. Every trip gets a white binder with a tab for each day, and a dinner booked months ahead.
+Elaine is the planner. Every trip gets a white binder with a tab for each day, and a dinner booked months ahead.
 
 Day one, she is out in front, reading plaques out loud. Day two, she goes quiet after lunch and starts noticing benches.
 
@@ -358,17 +358,17 @@ Quebec City. Charleston. Santa Fe.
 
 And every time, the nice dinner on the day-three page turns into club sandwiches from room service.
 
-Last winter I counted. Twenty-three trips. Twenty-three dinners booked for the third night. Ruth has never eaten one.
+Last winter I counted. Twenty-three trips. Twenty-three dinners booked for the third night. Elaine has never eaten one.
 
 Then she showed me the binder for Edinburgh.
 
-Her grandmother was born there. Ruth has one photo of her, standing on top of Calton Hill. She wanted to stand in that same spot.
+Her grandmother was born there. Elaine has one photo of her, standing on top of Calton Hill. She wanted to stand in that same spot.
 
 I turned to the day-three tab. Four o'clock, Calton Hill. Seven thirty, dinner.
 
 She had put the thing she wanted most at four o'clock on day three.
 
-Ruth had already bought the $165 max-cushion running shoes the internet said to buy.
+Elaine had already bought the $165 max-cushion running shoes the internet said to buy.
 
 In February I told my daughter-in-law about it. Dana is a hospital nurse. She works twelve-hour shifts.
 
@@ -386,17 +386,17 @@ And a tall soft sole tips on old stone streets. Her foot rolls a little on every
 
 Then she showed me what half her unit wears. "If they hold up through a twelve-hour hospital shift, they hold up through anything."
 
-I ordered two pairs that night. One for me. One in Ruth's size. I did not tell Ruth.
+I ordered two pairs that night. One for me. One in Elaine's size. I did not tell Elaine.
 
 Mine felt firm at first. Not soft at all. By the second week I had stopped thinking about my feet.
 
-In May I packed Ruth's pair at the bottom of my suitcase.
+In May I packed Elaine's pair at the bottom of my suitcase.
 
-Day one, the Royal Mile. Ruth out in front. Day two, Victoria Street. Quiet after lunch. A bench by three.
+Day one, the Royal Mile. Elaine out in front. Day two, Victoria Street. Quiet after lunch. A bench by three.
 
 That night I set the box on her hotel bed. She read the lid. "Comfort Wear."
 
-"Carol, I am old enough to know better than to buy shoes from a Facebook ad."
+"Nancy, I am old enough to know better than to buy shoes from a Facebook ad."
 
 "You didn't buy them," I said. "I did."
 
@@ -408,7 +408,7 @@ They were $59.95 a pair. Both pairs together cost less than her one pair of runn
 
 She put them on to prove me wrong.
 
-Day three, four o'clock, Ruth was on top of Calton Hill, ahead of me, holding up her grandmother's photo.
+Day three, four o'clock, Elaine was on top of Calton Hill, ahead of me, holding up her grandmother's photo.
 
 She was tired. But tired is not the same as finished.
 
