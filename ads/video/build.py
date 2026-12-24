@@ -578,7 +578,14 @@ def cut_clip(i, clip, src_path, meta, tmp):
     # shift_y: move the picture down (fraction of H, max 0.32) so faces near the top land inside the
     # 4:5 area, or to open a header band under a pinned banner/caption (offer-on-top layout);
     # the band it opens at the top is filled with a blurred copy
-    sy = min(0.32, float(clip.get("shift_y", 0)))
+    # a negative shift_y (min -0.2, 2026-12-24) moves the picture UP instead, so shoes at the bottom edge of
+    # a feet-down shot land inside the 4:5 area; the band it opens at the bottom gets the blurred fill
+    sy = max(-0.2, min(0.32, float(clip.get("shift_y", 0))))
+    if sy < 0:
+        sh = int(-sy * H) // 2 * 2
+        vchain = (f"[0:v]{','.join(vf)}[vs0];[vs0]split[vsa][vsb];"
+                  f"[vsa]scale={int(W * 1.3) // 2 * 2}:-2,crop={W}:{H},boxblur=30:3[vsbg];"
+                  f"[vsb]crop={W}:{H - sh}:0:{sh}[vsfg];[vsbg][vsfg]overlay=0:0[vb0]")
     if sy > 0:
         sh = int(sy * H) // 2 * 2
         vchain = (f"[0:v]{','.join(vf)}[vs0];[vs0]split[vsa][vsb];"

@@ -1,0 +1,132 @@
+{
+  "id": "V52_08_f36_slip_into_full_day",
+  "version": 1,
+  "created": "2026-12-24",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "One pair through her whole day on her feet: morning walk, weights, errands, still on at night",
+  "format": "F36 \"What I slip into for…\" routine walk-along (big title, then one subtitle per beat)",
+  "caption_style": "Bold Helvetica with shadow: 84 px title, 72 px beats",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/upbeat_pop_vlog_105bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 14.0
+  },
+  "sources": {
+    "c0": "drive:1XnUMAIs_jDFwRc_YzpNzN4Mbx0Z_bm72",
+    "c1": "drive:1lMcMwWf5mCHRS9hgInmvhR28GwHuR5BY",
+    "c2": "drive:1X3WDPPTbGV84XKvB2bjxAQahwQ8NKHsD",
+    "c3": "drive:1MyjRQqyVyiThIa-ne0pjcqCsXTStmKgp",
+    "c4": "drive:1XsgbhDSYWXS8k-DOGqfRBKUOhPa0UxRW"
+  },
+  "source_notes": {
+    "c0": "2025/Brenda Romanowski/ComfortWear /Extra B-roll/Product Clip (25.6 s take)",
+    "c1": "2025/Brenda Romanowski/ComfortWear /Extra B-roll/Shoe Closeup-Walking",
+    "c2": "2025/Brenda Romanowski/ComfortWear /Extra B-roll/Lifting weights",
+    "c3": "2025/Brenda Romanowski/ComfortWear /Extra B-roll/Lifestyle",
+    "c4": "2025/Brenda Romanowski/ComfortWear /Extra B-roll/Extra b-roll 1"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 12.4,
+      "out": 15.9
+    },
+    {
+      "src": "c1",
+      "in": 3.4,
+      "out": 6.5
+    },
+    {
+      "src": "c2",
+      "in": 6.4,
+      "out": 9.4
+    },
+    {
+      "src": "c3",
+      "in": 15.4,
+      "out": 18.4
+    },
+    {
+      "src": "c4",
+      "in": 21.4,
+      "out": 24.8
+    }
+  ],
+  "captions": [
+    {
+      "clip": 0,
+      "text": "What I slip into for a full day on my feet 👟",
+      "style": "shadow",
+      "font": "helvetica",
+      "weight": "Bold",
+      "size": 84,
+      "width": 0.9,
+      "y": 0.26,
+      "avoid_faces": true
+    },
+    {
+      "clip": 1,
+      "text": "7 am: the morning walk",
+      "style": "shadow",
+      "font": "helvetica",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.9,
+      "y": 0.3,
+      "avoid_faces": false
+    },
+    {
+      "clip": 2,
+      "text": "10 am: weights",
+      "style": "shadow",
+      "font": "helvetica",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.9,
+      "y": 0.7,
+      "avoid_faces": false
+    },
+    {
+      "clip": 3,
+      "text": "2 pm: errands",
+      "style": "shadow",
+      "font": "helvetica",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.9,
+      "y": 0.72,
+      "avoid_faces": false
+    },
+    {
+      "clip": 4,
+      "text": "9 pm: still haven't taken them off",
+      "style": "shadow",
+      "font": "helvetica",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.9,
+      "y": 0.24,
+      "avoid_faces": false
+    }
+  ],
+  "persona": "Persona 9: The Daily Mile Reclaimer (Brenda R., active, burgundy pair, walk-weights-errands day)",
+  "based_on": "RTGv1_H3 | Ortho-Stretch-Cushion-Shoe-#753_2.jpg (top, $1,334 spend, ROAS 2.03, 7d to 2026-12-23). Keeps its angle; new format/hook/story.",
+  "primary_text": "One pair, the whole day: the morning walk, the workout, the errands, and you still won't be in a hurry to take them off. The Ortho Stretch Cushion Shoe has arch support built into the sole, a cushioned heel, a stretch-knit upper and no-tie laces. Podiatrist-recommended. Take advantage of discounts: 40% off sitewide. Backed by our 30-day money-back guarantee. Tap Shop Now.",
+  "headline": "One Pair, Your Whole Day | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+  "copy_source": "stopgap_claude",
+  "copy_note": "NOT StefanBrain copy. StefanBrain's monthly allowance was exhausted on 2026-12-24 (inference_allowance_exceeded, resets 2027-01-18; request + one retry failed, chat_974712deb30d487d8bd1f5b80e738b90). Stopgap concept, captions, primary text and headline by Claude under the CLAUDE.md fallback rule; send to StefanBrain for a rewrite on the next run.",
+  "qa": {
+    "shoe_seconds": 10.0,
+    "content_seconds": 14.6,
+    "shoe_share": 0.68,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-24"
+  }
+}

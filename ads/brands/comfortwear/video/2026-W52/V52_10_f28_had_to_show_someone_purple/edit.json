@@ -1,0 +1,89 @@
+{
+  "id": "V52_10_f28_had_to_show_someone_purple",
+  "version": 1,
+  "created": "2026-12-24",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "Podiatrist-recommended (the static winner's proof) and it comes in purple: she holds the pair to the lens, shows the insole, then wears it",
+  "format": "F28 \"I had to show someone!\" close-up proof",
+  "caption_style": "Italic white serif with a soft shadow (Instagram label look)",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/soft_acoustic_80bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 14.0
+  },
+  "sources": {
+    "c0": "drive:1iKzUKTnMblqHSpAvOxzbjV7Tm0e_DPpL",
+    "c1": "drive:1FZe9RCqK01zFYJ5MrNoLjsYO734MmcLd",
+    "c2": "drive:1N2In-Myul8hCbyLkjuleHqZgP_Lv8Yxm"
+  },
+  "source_notes": {
+    "c0": "2025/Larissa content /Purple shoes /IMG_0938.MOV",
+    "c1": "2025/Larissa content /Purple shoes /IMG_0934.MOV",
+    "c2": "2025/Larissa content /Purple shoes /IMG_0912.MOV"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 5.6,
+      "out": 9.4
+    },
+    {
+      "src": "c1",
+      "in": 9.6,
+      "out": 12.6
+    },
+    {
+      "src": "c2",
+      "in": 3.4,
+      "out": 7.6,
+      "shift_y": -0.06
+    }
+  ],
+  "captions": [
+    {
+      "clips": [
+        0,
+        1
+      ],
+      "y": 0.72,
+      "text": "I had to show someone 😭 podiatrist-recommended shoes that actually come in purple 💜",
+      "style": "serif",
+      "italic": true,
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.9,
+      "avoid_faces": false
+    },
+    {
+      "clip": 2,
+      "y": 0.3,
+      "text": "I had to show someone 😭 podiatrist-recommended shoes that actually come in purple 💜",
+      "style": "serif",
+      "italic": true,
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.9,
+      "avoid_faces": false
+    }
+  ],
+  "persona": "Persona 6: The Weight-Bearing Walker (Larissa, curvy creator, purple pair)",
+  "based_on": "RTGv1_H3 | Ortho-Stretch-Cushion-Shoe-#753_2.jpg (top, $1,334 spend, ROAS 2.03, 7d to 2026-12-23). Keeps its angle; new format/hook/story.",
+  "primary_text": "Supportive shoes don't have to look like it. The Ortho Stretch Cushion Shoe is podiatrist-recommended, with arch support built into the sole, a cushioned heel and a stretch-knit upper, in colours you'll actually want to wear, purple included. HSA/FSA eligible. Take advantage of discounts: 40% off sitewide. Backed by our 30-day money-back guarantee. Tap Shop Now.",
+  "headline": "Podiatrist-Recommended, in Purple | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+  "copy_source": "stopgap_claude",
+  "copy_note": "NOT StefanBrain copy. StefanBrain's monthly allowance was exhausted on 2026-12-24 (inference_allowance_exceeded, resets 2027-01-18; request + one retry failed, chat_974712deb30d487d8bd1f5b80e738b90). Stopgap concept, captions, primary text and headline by Claude under the CLAUDE.md fallback rule; send to StefanBrain for a rewrite on the next run.",
+  "qa": {
+    "shoe_seconds": 10.1,
+    "content_seconds": 10.1,
+    "shoe_share": 1.0,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-24"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "V52_06_f33_hsa_fsa_question",
+  "version": 1,
+  "created": "2026-12-24",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "HSA/FSA eligible (approved claim) as the hook: the question every on-her-feet worker with an FSA card asks before year end",
+  "format": "F33 Instagram Story Q&A (\"Ask me a question\" sticker + her answers)",
+  "caption_style": "IG question sticker, then a black answer box and a translucent white answer box (Archies UK relaunch)",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/soft_acoustic_80bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:1o6MhrPMDwhE_Ideqrf3mVDNNzJrzX9v5"
+  },
+  "source_notes": {
+    "c0": "2026/Simone /Script 790/Body 6 Broll.MOV"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 3.8,
+      "out": 8.3,
+      "shift_y": 0.12
+    },
+    {
+      "src": "c0",
+      "in": 46.8,
+      "out": 50.8,
+      "shift_y": -0.1
+    },
+    {
+      "src": "c0",
+      "in": 51.0,
+      "out": 55.4,
+      "shift_y": -0.1
+    }
+  ],
+  "captions": [
+    {
+      "clip": 0,
+      "text": "Can I use my HSA/FSA card on these? 👀",
+      "style": "ig_question",
+      "size": 42,
+      "width": 0.66,
+      "y": 0.2,
+      "fade": 0,
+      "avoid_faces": false
+    },
+    {
+      "clip": 1,
+      "text": "Yes!! Comfort Wear is *HSA/FSA eligible* 🙌",
+      "style": "dark",
+      "radius": 6,
+      "weight": "SemiBold",
+      "size": 52,
+      "width": 0.8,
+      "y": 0.3,
+      "avoid_faces": false
+    },
+    {
+      "clip": 2,
+      "text": "Arch support and a cushioned heel for every shift, paid with my FSA card 💳",
+      "style": "box",
+      "bg": "#FFFFFFD9",
+      "weight": "SemiBold",
+      "size": 50,
+      "width": 0.8,
+      "y": 0.3,
+      "avoid_faces": false
+    }
+  ],
+  "persona": "Persona 10: The Unretired Worker (Simone, 55+, navy pair, on her feet at work)",
+  "based_on": "RTGv1_H3 | Ortho-Stretch-Cushion-Shoe-#753_2.jpg (top, $1,334 spend, ROAS 2.03, 7d to 2026-12-23). Keeps its angle; new format/hook/story.",
+  "primary_text": "Yes, you can use your HSA or FSA card. The Ortho Stretch Cushion Shoe is HSA/FSA eligible and podiatrist-recommended, with arch support built into the sole, a cushioned heel, a stretch-knit toe box and no-tie laces for long days on your feet. Take advantage of discounts: 40% off sitewide. Backed by our 30-day money-back guarantee. Tap Shop Now.",
+  "headline": "HSA/FSA Eligible Shoes | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+  "copy_source": "stopgap_claude",
+  "copy_note": "NOT StefanBrain copy. StefanBrain's monthly allowance was exhausted on 2026-12-24 (inference_allowance_exceeded, resets 2027-01-18; request + one retry failed, chat_974712deb30d487d8bd1f5b80e738b90). Stopgap concept, captions, primary text and headline by Claude under the CLAUDE.md fallback rule; send to StefanBrain for a rewrite on the next run.",
+  "qa": {
+    "shoe_seconds": 12.0,
+    "content_seconds": 12.0,
+    "shoe_share": 1.0,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-24"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "V52_04_f52_purple_pov_walk",
+  "version": 1,
+  "created": "2026-12-24",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "The shortest possible proof for the 12-hour-shift nurse: looking down at her own feet in the purple pair",
+  "format": "F52 \"How did I ever ___ without these\" POV-down walk, caption colour-matched to the pair",
+  "caption_style": "F52 (new, first use): heavy all-caps in the pair's own purple with a dark outline, narrow column (Archies)",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/confident_strut_95bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:1yB669r27-Ym4ojRd0M3hjEQsrIFdpZlO",
+    "c1": "drive:1FlACo7GZltbkc0CotM2xiIl7pXSxgyOp",
+    "c2": "drive:1_vRGAxgxFql5lvOrWs0UvONuAJyCTtHX"
+  },
+  "source_notes": {
+    "c0": "2025/Larissa content /Purple shoes /IMG_0911.MOV",
+    "c1": "2025/Larissa content /Purple shoes /IMG_0917.MOV",
+    "c2": "2025/Larissa content /Purple shoes /IMG_0921.MOV"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 0.3,
+      "out": 4.8
+    },
+    {
+      "src": "c1",
+      "in": 0.9,
+      "out": 4.6
+    },
+    {
+      "src": "c2",
+      "in": 2.0,
+      "out": 6.3,
+      "shift_y": 0.1
+    }
+  ],
+  "captions": [
+    {
+      "text": "HOW DID I EVER WORK A 12 WITHOUT THESE",
+      "style": "outline",
+      "font": "inter",
+      "weight": "Black",
+      "upper": true,
+      "size": 72,
+      "width": 0.4,
+      "fill": "#B9A3F0",
+      "stroke": 3,
+      "stroke_color": "#2B1F4D",
+      "x": 0.5,
+      "avoid_faces": false,
+      "clip": 0,
+      "y": 0.7
+    },
+    {
+      "text": "HOW DID I EVER WORK A 12 WITHOUT THESE",
+      "style": "outline",
+      "font": "inter",
+      "weight": "Black",
+      "upper": true,
+      "size": 72,
+      "width": 0.4,
+      "fill": "#B9A3F0",
+      "stroke": 3,
+      "stroke_color": "#2B1F4D",
+      "x": 0.5,
+      "avoid_faces": false,
+      "clip": 1,
+      "y": 0.3
+    },
+    {
+      "text": "HOW DID I EVER WORK A 12 WITHOUT THESE",
+      "style": "outline",
+      "font": "inter",
+      "weight": "Black",
+      "upper": true,
+      "size": 72,
+      "width": 0.36,
+      "fill": "#B9A3F0",
+      "stroke": 3,
+      "stroke_color": "#2B1F4D",
+      "x": 0.8,
+      "avoid_faces": false,
+      "clip": 2,
+      "y": 0.44
+    }
+  ],
+  "persona": "Persona 1: The Shift Survivor (Larissa, black scrubs, purple pair)",
+  "based_on": "RTGv1_B6 | 203_Iteration_UGC_OrthoStretch_H1 V1 - Copy (top, $1,115 spend, ROAS 2.59, 7d to 2026-12-23). Keeps its angle; new format/hook/story.",
+  "primary_text": "Twelve hours on a hard floor is a long time to think about your feet. The Ortho Stretch Cushion Shoe has arch support built into the sole, a cushioned heel, a stretch-knit toe box and a slip-resistant sole, and yes, it comes in purple. Podiatrist-recommended and HSA/FSA eligible. Take advantage of discounts: 40% off sitewide. Backed by our 30-day money-back guarantee. Tap Shop Now.",
+  "headline": "Made for 12-Hour Shifts | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+  "copy_source": "stopgap_claude",
+  "copy_note": "NOT StefanBrain copy. StefanBrain's monthly allowance was exhausted on 2026-12-24 (inference_allowance_exceeded, resets 2027-01-18; request + one retry failed, chat_974712deb30d487d8bd1f5b80e738b90). Stopgap concept, captions, primary text and headline by Claude under the CLAUDE.md fallback rule; send to StefanBrain for a rewrite on the next run.",
+  "qa": {
+    "shoe_seconds": 11.6,
+    "content_seconds": 11.6,
+    "shoe_share": 1.0,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-24"
+  }
+}

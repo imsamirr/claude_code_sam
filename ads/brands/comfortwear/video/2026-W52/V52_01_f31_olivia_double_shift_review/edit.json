@@ -1,0 +1,163 @@
+{
+  "id": "V52_01_f31_olivia_double_shift_review",
+  "version": 1,
+  "created": "2026-12-24",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "Caregiver on back-to-back shifts: 90 days in, the shoes that outlast a double (keeps the nurse winner's on-your-feet-all-shift angle and feature proof)",
+  "format": "F31 Cuurt creator review (6 shots, ~27 s) ⭐",
+  "caption_style": "F31: yellow condensed text, thin outline, one line per shot (Cuurt)",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/cuurt_lofi_89bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:11PhYOQhcE44aJs2INWRIopja20gtSmGu",
+    "c1": "drive:1Xkr31EiEiCYray1WNFjyTFKelDbub6py",
+    "c2": "drive:1KVPRQHGP9-eCUP6vHRpVDojRnoiiv0sj",
+    "c3": "drive:1ZJDhMZHRwnWNC5g5XpAdU7rFun_tZFf9",
+    "c4": "drive:1e2veJtB_biCweQg9JyaSSP3JQgLEz_NT",
+    "c5": "drive:1AlgqcorcAjE17xh5CjqbYOKtSZhdkNOI"
+  },
+  "source_notes": {
+    "c0": "2026/Olivia/951/B-roll/STANDING UP_3.mov",
+    "c1": "2026/Olivia/951/B-roll/LIGHTWEIGHT_2.mov",
+    "c2": "2026/Olivia/951/B-roll/LIGHTWEIGHT_4.mov",
+    "c3": "2026/Olivia/951/B-roll/WIDE TOE BOX_3.MOV",
+    "c4": "2026/Olivia/951/B-roll/CUSHION AND ARCH SUPPORT_3.mov",
+    "c5": "2026/Olivia/951/BROLL/WALKING IN HAPPY_3.mov"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 0.0,
+      "out": 4.3
+    },
+    {
+      "src": "c1",
+      "in": 0.3,
+      "out": 4.8
+    },
+    {
+      "src": "c2",
+      "in": 0.2,
+      "out": 4.7
+    },
+    {
+      "src": "c3",
+      "in": 2.0,
+      "out": 6.5
+    },
+    {
+      "src": "c4",
+      "in": 0.3,
+      "out": 4.8
+    },
+    {
+      "src": "c5",
+      "in": 0.0,
+      "out": 3.4,
+      "shift_y": 0.05
+    }
+  ],
+  "captions": [
+    {
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.94,
+      "x": 0.5,
+      "y": 0.16,
+      "fade": 0,
+      "font": "condensed",
+      "avoid_faces": false,
+      "text": "*POV: you found the shoes that outlast a double shift 🙌*",
+      "clip": 0
+    },
+    {
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.94,
+      "x": 0.5,
+      "y": 0.16,
+      "fade": 0,
+      "font": "condensed",
+      "avoid_faces": false,
+      "text": "*It's been 90 days of back-to-back shifts in these*",
+      "clip": 1
+    },
+    {
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.94,
+      "x": 0.5,
+      "y": 0.16,
+      "fade": 0,
+      "font": "condensed",
+      "avoid_faces": false,
+      "text": "*No more counting the hours until I can sit down 😮‍💨*",
+      "clip": 2
+    },
+    {
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.94,
+      "x": 0.5,
+      "y": 0.16,
+      "fade": 0,
+      "font": "condensed",
+      "avoid_faces": false,
+      "text": "*The toe box stretches and the laces never need tying*",
+      "clip": 3
+    },
+    {
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.94,
+      "x": 0.5,
+      "y": 0.16,
+      "fade": 0,
+      "font": "condensed",
+      "avoid_faces": false,
+      "text": "*✅ Arch support*\n*✅ Cushioned heel*\n*✅ Slip-resistant sole*",
+      "clip": 4
+    },
+    {
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.94,
+      "x": 0.5,
+      "y": 0.16,
+      "fade": 0,
+      "font": "condensed",
+      "avoid_faces": false,
+      "text": "*10/10 recommend if you're on your feet all day 👍*",
+      "clip": 5
+    }
+  ],
+  "persona": "Persona 2: The Double-Shift Caregiver (Olivia, grey scrubs, black/white pair; new F31 creator)",
+  "based_on": "RTGv1_B6 | 203_Iteration_UGC_OrthoStretch_H1 V1 - Copy (top, $1,115 spend, ROAS 2.59, 7d to 2026-12-23). Keeps its angle; new format/hook/story.",
+  "primary_text": "Back-to-back shifts on hard floors ask a lot of your feet. The Ortho Stretch Cushion Shoe is built for women who are on them all day: arch support built into the sole, a cushioned heel, a stretch-knit toe box with room to move, no-tie laces and a slip-resistant sole. Podiatrist-recommended and HSA/FSA eligible. Take advantage of discounts: 40% off sitewide. Backed by our 30-day money-back guarantee. Tap Shop Now.",
+  "headline": "Shoes for Back-to-Back Shifts | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+  "copy_source": "stopgap_claude",
+  "copy_note": "NOT StefanBrain copy. StefanBrain's monthly allowance was exhausted on 2026-12-24 (inference_allowance_exceeded, resets 2027-01-18; request + one retry failed, chat_974712deb30d487d8bd1f5b80e738b90). Stopgap concept, captions, primary text and headline by Claude under the CLAUDE.md fallback rule; send to StefanBrain for a rewrite on the next run.",
+  "qa": {
+    "shoe_seconds": 20.5,
+    "content_seconds": 24.0,
+    "shoe_share": 0.85,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-24"
+  }
+}

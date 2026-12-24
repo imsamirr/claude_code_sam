@@ -1,0 +1,49 @@
+{
+  "window": [
+    "2026-12-17",
+    "2026-12-23"
+  ],
+  "rules": {
+    "top_min_spend": 1000,
+    "top_min_roas": 1.6,
+    "new_min_spend": 200,
+    "new_min_roas": 1.6,
+    "days": 7
+  },
+  "winners": [
+    {
+      "tier": "top",
+      "account": "WearOrtho",
+      "platform_ad_id": "120238264065860335",
+      "ad_name": "RTGv1_B6 | 203_Iteration_UGC_OrthoStretch_H1 V1 - Copy",
+      "format": "VIDEO",
+      "status": "ACTIVE",
+      "spend_7d": 1115.12,
+      "roas_7d": 2.59,
+      "purchases_7d": 27.0,
+      "headline": "Orthopedic Shoes | 40% OFF",
+      "primary_text": "\"I'm a nurse with plantar fasciitis. I've worn popular shoes which always ended up hurting my feet after 3 12s in a row.\n\nI switched to ComfortWear 2 years ago, and they are by far the most comfortable. I have worn them up to 4 12s in a row at the ER with zero pain.\n\nI rotate between 2 pairs. I have one in the Black Purple and the White Blue color. They're also slip-resistant which is a necessity for us. Love them and so affordable if you're living on nurse wages.\" - Emily, RN.\n\nShop Now!",
+      "link": null,
+      "video_url": "https://cdn.tryatria.com/analytics/a829d015648d481fb70eb471556cdb77/cf2367f3fa12fbbff86c8ba3ef35b613.mp4",
+      "image_url": null,
+      "transcript": "I spent $60 on these shoes for my nursing job,  and I regret not buying them sooner.  I work 12-hour hospital shifts on concrete floors,  and these are hands-down the most comfortable work shoes  I've ever worn.  If you're in healthcare and struggle with foot pain  or plantar fasciitis from standing all day,  you need to try these.  They're designed by Nurses for Nurses  with arch support, superior heel cushioning,  and a wide toe box for those long shifts in surgery  or running between patient rooms.  No more cramped toes or aching heels by hour eight.  They're also easy to clean,  slip-resistant, and anti-sweat,  making them perfect for hospital floors.  Way cheaper than the $300 orthotics  my podiatrist wanted me to buy.  I've been using mine for six months  through countless shifts, and they still feel brand new.  No more limping to my car after a 12-hour shift.  My heels, knees, and lower back finally feel relief.  Honestly, it's like walking on clouds  during even the longest codes.  Three other nurses on my floor  ordered them after seeing mine.  They come with free US shipping, easy returns,  and a 45-day money-back guarantee  so you can test them through multiple shifts risk-free.  Right now, there's a 40% off sale,  but only for a limited time.  If you're tired of your feet destroying your shifts,  don't wait."
+    },
+    {
+      "tier": "top",
+      "account": "WearOrtho",
+      "platform_ad_id": "120232971055870335",
+      "ad_name": "RTGv1_H3 | Ortho-Stretch-Cushion-Shoe-#753_2.jpg",
+      "format": "IMAGE",
+      "status": "ACTIVE",
+      "spend_7d": 1334.45,
+      "roas_7d": 2.03,
+      "purchases_7d": 28.0,
+      "headline": "40% OFF TODAY + FREE Shipping!",
+      "primary_text": "We have the most comfortable & supportive shoes at 40% OFF + FREE shipping!\n\n👟 Fits Wide & Narrow Feet\n🦶 Relieves Plantar Fasciitis, Bunions, Neuropathy Pain\n👩‍⚕️ Podiatrist-Recommended Shoes\n⭐ 120,000 5-star reviews\n✅ Free shipping & returns\n\nGet yours now, tap 'Shop Now'!",
+      "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+      "video_url": null,
+      "image_url": "https://cdn.tryatria.com/analytics/a829d015648d481fb70eb471556cdb77/61a98c21b2970c7f08838b951dca0ec4.jpg",
+      "transcript": ""
+    }
+  ]
+}

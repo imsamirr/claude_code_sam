@@ -1,0 +1,74 @@
+{
+  "id": "V52_05_f54_nurse_trust_demo",
+  "version": 1,
+  "created": "2026-12-24",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "A nurse shows the pair in her own hands in one take (no-tie laces, cushioned heel, slip-resistant sole), then wears it",
+  "format": "F54 \"As a [job] I trust ___ / Let me show you why!!\" one-take hands-on demo",
+  "caption_style": "F54 (new, first use): white serif on a square-cornered black box, whole video (Clove creator)",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/cuurt_chiro_lofi_89bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:1eyZwGgcA4DpCKqNmiS1X3Jo45PpuiHD0",
+    "c1": "drive:1D5nrtJbt5FDuDoR6V78bN1Qd54Okg6vX"
+  },
+  "source_notes": {
+    "c0": "2026/Sara/DRIVING NURSE/DRIVING NURSE BROLL/DRIVING NURSE_BROLL_.product features demo 3.MOV",
+    "c1": "2026/Sara/DRIVING NURSE/DRIVING NURSE BROLL/DRIVING NURSE_BROLL_product use_dancing.MOV"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 36.5,
+      "out": 48.3,
+      "shift_y": 0.2
+    },
+    {
+      "src": "c1",
+      "in": 11.6,
+      "out": 15.0,
+      "zoom": 1.7,
+      "focus_y": 0.92
+    }
+  ],
+  "captions": [
+    {
+      "clips": [
+        0,
+        1
+      ],
+      "text": "As a nurse on 12-HOUR SHIFTS 🩺 I trust Comfort Wear\nLet me show you why!!",
+      "style": "dark",
+      "font": "serif",
+      "weight": "Medium",
+      "size": 66,
+      "radius": 0,
+      "width": 0.9,
+      "y": 0.2,
+      "avoid_faces": false
+    }
+  ],
+  "persona": "Persona 1: The Shift Survivor (Sara, royal-blue scrubs, black/purple pair)",
+  "based_on": "RTGv1_B6 | 203_Iteration_UGC_OrthoStretch_H1 V1 - Copy (top, $1,115 spend, ROAS 2.59, 7d to 2026-12-23). Keeps its angle; new format/hook/story.",
+  "primary_text": "Ask a nurse what she looks for in a shift shoe and she'll show you: laces you never tie, a cushioned heel, arch support built into the sole and a slip-resistant sole for hospital floors. That's the Ortho Stretch Cushion Shoe. Podiatrist-recommended and HSA/FSA eligible. Take advantage of discounts: 40% off sitewide. Backed by our 30-day money-back guarantee. Tap Shop Now.",
+  "headline": "The Shoe Nurses Trust | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+  "copy_source": "stopgap_claude",
+  "copy_note": "NOT StefanBrain copy. StefanBrain's monthly allowance was exhausted on 2026-12-24 (inference_allowance_exceeded, resets 2027-01-18; request + one retry failed, chat_974712deb30d487d8bd1f5b80e738b90). Stopgap concept, captions, primary text and headline by Claude under the CLAUDE.md fallback rule; send to StefanBrain for a rewrite on the next run.",
+  "qa": {
+    "shoe_seconds": 14.6,
+    "content_seconds": 14.6,
+    "shoe_share": 1.0,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-24"
+  }
+}

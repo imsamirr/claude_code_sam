@@ -1,0 +1,64 @@
+{
+  "id": "V52_03_f39_card_declines_old_runners",
+  "version": 1,
+  "created": "2026-12-24",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "\"So affordable if you're living on nurse wages\" (the winner's proof point) as the card-declines meme: the new black pair beside her worn-out running shoes",
+  "format": "F39 Mellow Sleep meme over one slow product push ⭐ (closest real version: no unused multi-pair display clip is left, so the push is on our black pair next to her worn-out running shoes)",
+  "caption_style": "Heavy meme stroke: white Black-weight text, black outline (F39), 72 px",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/upbeat_pop_vlog_105bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:1pySxOb21jzwO3JqV1Dp_wYpwWqwi6ShP"
+  },
+  "source_notes": {
+    "c0": "2025/Brenda Romanowski/ComfortWear /Extra B-roll/Extra B-roll 4"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 0.0,
+      "out": 8.4,
+      "speed": 0.7
+    }
+  ],
+  "captions": [
+    {
+      "clips": [
+        0,
+        0
+      ],
+      "text": "If ur card declines on Comfort Wear then we need to have a serious chat bc they're so affordable rn 😳",
+      "style": "outline",
+      "weight": "Black",
+      "size": 72,
+      "width": 0.92,
+      "y": 0.3,
+      "avoid_faces": false
+    }
+  ],
+  "persona": "Persona 1: The Shift Survivor (living on nurse wages; her worn-out running shoes next to the new pair)",
+  "based_on": "RTGv1_B6 | 203_Iteration_UGC_OrthoStretch_H1 V1 - Copy (top, $1,115 spend, ROAS 2.59, 7d to 2026-12-23). Keeps its angle; new format/hook/story.",
+  "primary_text": "Time to retire the worn-out running shoes. Comfort Wear gives you arch support built into the sole, a cushioned heel and a slip-resistant sole, at a price that works on a nurse's paycheck. Podiatrist-recommended and HSA/FSA eligible. Take advantage of discounts: 40% off sitewide. Backed by our 30-day money-back guarantee. Tap Shop Now.",
+  "headline": "Retire the Old Running Shoes | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+  "copy_source": "stopgap_claude",
+  "copy_note": "NOT StefanBrain copy. StefanBrain's monthly allowance was exhausted on 2026-12-24 (inference_allowance_exceeded, resets 2027-01-18; request + one retry failed, chat_974712deb30d487d8bd1f5b80e738b90). Stopgap concept, captions, primary text and headline by Claude under the CLAUDE.md fallback rule; send to StefanBrain for a rewrite on the next run.",
+  "qa": {
+    "shoe_seconds": 11.7,
+    "content_seconds": 11.7,
+    "shoe_share": 1.0,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-24",
+    "note": "F39 single product shot: our black pair is in frame the whole time (beside her old running shoes), not on her feet"
+  }
+}

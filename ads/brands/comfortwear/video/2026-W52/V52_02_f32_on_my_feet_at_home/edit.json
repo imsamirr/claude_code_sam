@@ -1,0 +1,62 @@
+{
+  "id": "V52_02_f32_on_my_feet_at_home",
+  "version": 1,
+  "created": "2026-12-24",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "On her feet at home from morning to night: slippers were never built for it; arch support and a cushioned heel she keeps on indoors",
+  "format": "F32 Archies \"text you read\" at home ⭐",
+  "caption_style": "Plain white text, soft shadow, one paragraph (F32), 72 px",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/archies_acoustic_81bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:1zq0-g7A80cVMDquAO3nVcG2G-zbjF58j"
+  },
+  "source_notes": {
+    "c0": "2025/Brenda Romanowski/ComfortWear /Extra B-roll/Extra B-roll 2"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 2.0,
+      "out": 11.6
+    }
+  ],
+  "captions": [
+    {
+      "clips": [
+        0,
+        0
+      ],
+      "text": "If you're on your feet from the first coffee to the last load of laundry, slippers aren't enough. These have *real arch support* and a cushioned heel, so I keep them on all day at home. 🏠",
+      "style": "shadow",
+      "weight": "SemiBold",
+      "size": 72,
+      "width": 0.96,
+      "y": 0.26,
+      "avoid_faces": false
+    }
+  ],
+  "persona": "Core avatar at home: woman 45+ who is on her feet around the house all day (Brenda R., jeans, burgundy pair)",
+  "based_on": "RTGv1_H3 | Ortho-Stretch-Cushion-Shoe-#753_2.jpg (top, $1,334 spend, ROAS 2.03, 7d to 2026-12-23). Keeps its angle; new format/hook/story.",
+  "primary_text": "A day at home is still a day on your feet: the kitchen, the stairs, the laundry, the dog. The Ortho Stretch Cushion Shoe gives you arch support built into the sole, a cushioned heel and a soft stretch-knit upper with no-tie laces, so it slips on as easily as a slipper and supports you like a real shoe. Podiatrist-recommended. Take advantage of discounts: 40% off sitewide. Backed by our 30-day money-back guarantee. Tap Shop Now.",
+  "headline": "All-Day Support at Home | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+  "copy_source": "stopgap_claude",
+  "copy_note": "NOT StefanBrain copy. StefanBrain's monthly allowance was exhausted on 2026-12-24 (inference_allowance_exceeded, resets 2027-01-18; request + one retry failed, chat_974712deb30d487d8bd1f5b80e738b90). Stopgap concept, captions, primary text and headline by Claude under the CLAUDE.md fallback rule; send to StefanBrain for a rewrite on the next run.",
+  "qa": {
+    "shoe_seconds": 9.3,
+    "content_seconds": 9.3,
+    "shoe_share": 1.0,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-24"
+  }
+}

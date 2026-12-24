@@ -1,0 +1,130 @@
+{
+  "id": "V52_07_f53_coworker_still_moving",
+  "version": 1,
+  "created": "2026-12-24",
+  "end_card": "auto",
+  "loudness": -14,
+  "avoid_faces": true,
+  "format_rules": "Organic-post style (user, Nov 13): first-person caption(s), 2-4 real shots, music only, no voiceover, 10-16 s + 3 s end card (F31 exception 25-28 s); 9:16 with content inside 4:5; show-the-shoe rule (user 2026-11-23).",
+  "angle": "The nurse still moving at hour 11 isn't tougher: it's her shoes. The product is the answer to the question, it never leads",
+  "format": "F53 \"First week on ___ and I learned the craziest thing\" coworker story",
+  "caption_style": "F53 (new, first use): bold white subtitles with a thin outline, key words yellow, plus one big all-caps proof label (Hollow)",
+  "music": {
+    "file": "ads/brands/comfortwear/video/music/park_whimsical_100bpm.mp3",
+    "gain": 0.5,
+    "duck": false,
+    "start": 0.0
+  },
+  "sources": {
+    "c0": "drive:1Bo6x70o86OPU4TpaPbD1fHsjWBFKZeti",
+    "c1": "drive:10orDw95zpAjzSZvbp5Hvr-q5YACIGkgQ",
+    "c2": "drive:12WQXMi7YJ9yu_o1pBJbYppjAeh7TMUBb",
+    "c3": "drive:1KowykXylSebjK-DBNFNURtvkgUYOhwwr",
+    "c4": "drive:1BRxxUQhpr1QJ3VBv_ouPWhMG9jOAk05f"
+  },
+  "source_notes": {
+    "c0": "2026/Sara/DRIVING NURSE/DRIVING NURSE BROLL/DRIVING NURSE_BROLL_limping and foot rubbing in scrubs",
+    "c1": "MISC B-ROLL/Nurses/Broll nurse running outside w/ CW shoes on.MOV",
+    "c2": "MISC B-ROLL/Nurses/Broll nurse slowly walking inside the house.MOV",
+    "c3": "MISC B-ROLL/Nurses/Broll nurse putting ON shoes w/ thumbs up.MOV",
+    "c4": "MISC B-ROLL/Nurses/Broll nurse stepping on a wet ground w/ CW shoes on"
+  },
+  "clips": [
+    {
+      "src": "c0",
+      "in": 2.0,
+      "out": 5.3
+    },
+    {
+      "src": "c1",
+      "in": 13.2,
+      "out": 16.4
+    },
+    {
+      "src": "c2",
+      "in": 0.5,
+      "out": 3.8,
+      "shift_y": -0.1
+    },
+    {
+      "src": "c3",
+      "in": 9.0,
+      "out": 12.3
+    },
+    {
+      "src": "c4",
+      "in": 0.6,
+      "out": 4.2
+    }
+  ],
+  "captions": [
+    {
+      "clip": 0,
+      "text": "First week on my unit and I learned the craziest thing",
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.9,
+      "y": 0.7,
+      "avoid_faces": false
+    },
+    {
+      "clip": 1,
+      "text": "One nurse was *still moving* at hour 11 like it was hour 1",
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.9,
+      "y": 0.22,
+      "avoid_faces": false
+    },
+    {
+      "clip": 2,
+      "text": "So I asked for her secret. She pointed at *her shoes*",
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.9,
+      "y": 0.3,
+      "avoid_faces": false
+    },
+    {
+      "clip": 3,
+      "text": "PODIATRIST-RECOMMENDED",
+      "style": "outline",
+      "font": "inter",
+      "weight": "Black",
+      "upper": true,
+      "size": 72,
+      "width": 0.92,
+      "y": 0.24,
+      "avoid_faces": true
+    },
+    {
+      "clip": 4,
+      "text": "Now I'm the one still moving at hour 11 😌",
+      "style": "classic",
+      "weight": "Bold",
+      "size": 72,
+      "width": 0.9,
+      "y": 0.3,
+      "avoid_faces": false
+    }
+  ],
+  "persona": "Persona 1: The Shift Survivor (new nurse on the unit; coworker in periwinkle scrubs wears the black/white pair)",
+  "based_on": "RTGv1_B6 | 203_Iteration_UGC_OrthoStretch_H1 V1 - Copy (top, $1,115 spend, ROAS 2.59, 7d to 2026-12-23). Keeps its angle; new format/hook/story.",
+  "primary_text": "Every unit has one: the nurse who's still moving at hour 11. Ask her what she's wearing. The Ortho Stretch Cushion Shoe has arch support built into the sole, a cushioned heel, a stretch-knit toe box and a slip-resistant sole for hospital floors. Podiatrist-recommended and HSA/FSA eligible. Take advantage of discounts: 40% off sitewide. Backed by our 30-day money-back guarantee. Tap Shop Now.",
+  "headline": "What Nurses Wear at Hour 11 | 40% OFF",
+  "cta": "SHOP_NOW",
+  "link": "https://comfortorthowear.com/products/comfortwear-ortho-stretch-cushion-shoes-of1",
+  "copy_source": "stopgap_claude",
+  "copy_note": "NOT StefanBrain copy. StefanBrain's monthly allowance was exhausted on 2026-12-24 (inference_allowance_exceeded, resets 2027-01-18; request + one retry failed, chat_974712deb30d487d8bd1f5b80e738b90). Stopgap concept, captions, primary text and headline by Claude under the CLAUDE.md fallback rule; send to StefanBrain for a rewrite on the next run.",
+  "qa": {
+    "shoe_seconds": 10.2,
+    "content_seconds": 15.3,
+    "shoe_share": 0.67,
+    "hero_3s": true,
+    "payoff_our_shoe": true,
+    "checked": "1-fps strip, 2026-12-24"
+  }
+}
