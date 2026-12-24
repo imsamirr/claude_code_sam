@@ -1,0 +1,242 @@
+{
+ "LF54_A": {
+  "role": "evidence (the hook object: the scorecard)",
+  "copy": "evidence (the hook object: the scorecard)",
+  "prompt": "A bright daytime phone snapshot taken by a friend from across a small round café table on a sunny Spanish plaza in March: four used card train tickets fanned out face down on the metal tabletop, their blank backs covered only in clusters of handwritten ballpoint tally marks, one ticket with no marks at all. The hand of a woman in her mid sixties, in a light cardigan sleeve, holds a pen over the tickets, with two coffee cups and a saucer at the edge of the slightly crooked frame and whitewashed walls and orange trees blurred behind. IMPORTANT: the tickets show tally marks only, no words, names, numbers or printing. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF54_B": {
+  "role": "witness at a low point (the failure moment)",
+  "copy": "witness at a low point (the failure moment)",
+  "prompt": "A bright early-afternoon phone snapshot taken from about thirty feet away on a gravel and stone path lined with tall clipped cypress hedges in spring: a woman of about 68 with short white hair, in a light jacket, slacks and thick-soled max-cushion running shoes, sits alone on a stone bench holding a folded sheet of paper in both hands while three women in their sixties walk away up the path with their backs to the camera. Ordinary flat daylight, slightly overexposed sky, a little tilted, no recognizable landmarks, buildings or signs in view. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF54_C": {
+  "role": "messenger moment (the mechanism prop)",
+  "copy": "messenger moment (the mechanism prop)",
+  "prompt": "A brightly lit phone snapshot taken by a friend across a restaurant table with a white tablecloth: a quiet woman of about 66 with gray hair and a plain cardigan holds one plain gray knit sneaker out over the bread basket toward the camera side of the table, tilted so the shaped arch inside the shoe can be seen, while another woman's hand reaches for it. Water glasses, a bread basket and four used card train tickets lying face down sit on the table; the framing is slightly off-center and the room is evenly lit. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF54_D": {
+  "role": "after (the payoff)",
+  "copy": "after (the payoff)",
+  "prompt": "A bright sunny May phone snapshot taken from the bottom of a steep flight of old worn stone steps between brick walls, looking up: a woman of about 68 with short white hair stands at the top with her hands on her hips, smiling down, in a short-sleeved blouse, capri pants and plain gray knit sneakers, while three friends in their sixties, also in plain knit sneakers and light spring clothes, climb the last steps toward her. Rough cobblestones in the foreground, ordinary midday light, slightly crooked framing, no signs or storefront lettering. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF55_A": {
+  "role": "setting, no person (the hook object: the shelf)",
+  "copy": "setting, no person (the hook object: the shelf)",
+  "prompt": "A bright phone snapshot taken from a desk chair looking slightly up at a plain white wall shelf above a hospital unit desk under even fluorescent ceiling light: eleven pairs of barely worn shoes lined up on it, thick-soled athletic shoes, a few closed-back clogs and running shoes in assorted colors, all clean and nearly new. The top edge of a computer monitor, a phone handset and a cup of pens sit at the bottom of the slightly crooked frame; there are no people, and the wall and any papers are blank. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF55_B": {
+  "role": "before (the failure moment)",
+  "copy": "before (the failure moment)",
+  "prompt": "A brightly lit phone snapshot taken from behind a hospital unit desk in a hallway with shiny pale tile: a nurse of about 26 in plain navy scrubs with her hair in a ponytail stands at the counter, one hand pressed flat on the countertop for support, her weight tipped onto the outside edges of her thick-soled running shoes, looking tired late in a shift. Even fluorescent light, the hallway empty behind her, framing a little off-center, her badge turned backward and blank. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF55_C": {
+  "role": "evidence (the mechanism prop)",
+  "copy": "evidence (the mechanism prop)",
+  "prompt": "A bright close phone snapshot under fluorescent light of the hands of a woman of about 63 in a cardigan holding a nearly new thick-soled athletic shoe tilted toward the camera, so the inside shows a flat, shiny dent the shape of a heel pressed into the foam footbed while the outside of the shoe looks spotless. Behind her hands, slightly out of the middle of the frame, are a small step stool and the white shelf with more nearly new pairs lined up on it. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF55_D": {
+  "role": "symbol (the payoff: the empty shelf)",
+  "copy": "symbol (the payoff: the empty shelf)",
+  "prompt": "A bright phone snapshot of the same plain white shelf above the hospital unit desk, now completely empty and clean under even fluorescent light, with a woman of about 63 with short gray hair, glasses and a cardigan reaching up from a step stool to wipe it with a yellow dust cloth, seen from the side. In the hallway behind her a nurse of about 26 in navy scrubs walks past mid-stride, flat on her feet, in plain dark knit sneakers; framing is slightly tilted and the walls are blank. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF56_A": {
+  "role": "hook: day three, four o'clock, Ruth on the bench with the bags",
+  "copy": "hook: day three, four o'clock, Ruth on the bench with the bags",
+  "prompt": "An ordinary phone snapshot, slightly tilted, of a woman of about 67 in a light rain jacket and slacks sitting on a stone bench beside two canvas day bags on a cobbled old-town street. Two other women in spring jackets walk on ahead up the street with their backs to the camera. Bright overcast May daylight, plain stone buildings, and thick white-soled sneakers on her feet. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF56_B": {
+  "role": "failure: the day-three dinner that became room service",
+  "copy": "failure: the day-three dinner that became room service",
+  "prompt": "A casual phone photo taken in a bright hotel room in daytime window light: a room service tray with two club sandwiches sits on a white bedspread next to an open white ring binder with colored tabs. At the edge of the frame a woman in her late sixties rests her sock feet on a folded blanket, her face out of frame. The framing is a little off-center and nothing is styled. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF56_C": {
+  "role": "messenger: the nurse daughter-in-law hands over her own shoe",
+  "copy": "messenger: the nurse daughter-in-law hands over her own shoe",
+  "prompt": "A snapshot in a bright family kitchen on a winter afternoon: a woman in her mid-thirties in plain navy scrubs stands by the back door holding out one plain gray knit sneaker to a woman of about 66 in a cardigan who is seated at the table. Daylight comes through the window over the sink and supper dishes are still on the table. The photo is slightly crooked, as if taken by a relative. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF56_D": {
+  "role": "payoff: four o'clock on day three, on top of the hill",
+  "copy": "payoff: four o'clock on day three, on top of the hill",
+  "prompt": "A bright late-afternoon phone photo in May of a woman of about 67 in a light jacket standing on a grassy hilltop, smiling and holding up a small old black-and-white photograph beside her face. Behind her are soft, distant city rooftops and a strip of water, with no monuments or recognizable landmarks in frame. She wears plain gray knit sneakers and the horizon is slightly tilted. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF57_A": {
+  "role": "hook: the grandma who sits, and the child looking back",
+  "copy": "hook: the grandma who sits, and the child looking back",
+  "prompt": "A sunny phone snapshot at an amusement park in spring: a plus-size woman of about 59 in a plain T-shirt and capri pants sits on a bench beside a parked stroller with a tote bag hanging from its handle. A few steps away a girl of about six in shorts and a sun hat has stopped and is looking back at her. Bright midday light, generic park paving and trees, slightly crooked framing, no rides' characters or castles in view. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF57_B": {
+  "role": "failure: leaning on the rail in the boat-ride line",
+  "copy": "failure: leaning on the rail in the boat-ride line",
+  "prompt": "A candid, slightly blurry phone photo in the shaded queue of a small boat ride on a bright afternoon: a plus-size woman of about 59 leans with both hands on a metal rail, tired, while a six-year-old girl tugs the hem of her shirt and looks up at her. Sunlit water and plain green railings are behind them. She wears gray soft slip-on shoes. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere. The girl is about six with light brown hair in a ponytail, the same child as in the other photos.",
+  "size": "3:4"
+ },
+ "LF57_C": {
+  "role": "messenger: the stroller-counter worker shows her shoe",
+  "copy": "messenger: the stroller-counter worker shows her shoe",
+  "prompt": "A brightly lit phone snapshot at a theme-park stroller rental counter with rows of plain strollers behind it: a plus-size woman of about 60 in a plain solid-color polo shirt has stepped out from behind the counter and is pinching the stretchy knit over the toes of her plain black knit sneaker. Another plus-size woman of about 59 stands across from her holding one gray slip-on shoe in her hand. The framing is off-center and ordinary. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere. Both women wear completely plain shirts with no emblem, badge, patch, name tag or embroidery of any kind.",
+  "size": "3:4"
+ },
+ "LF57_D": {
+  "role": "payoff: the long walk out, hand in hand",
+  "copy": "payoff: the long walk out, hand in hand",
+  "prompt": "A bright early-evening phone photo, still in full daylight, of a plus-size woman of about 59 walking mid-stride along a wide park walkway, holding the hand of a girl of about seven and carrying the child's small backpack on her other shoulder. The girl is looking up at her and the rest of the family is a few steps ahead with the stroller. The woman wears plain black knit sneakers and the shot is taken from slightly behind and to the side. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF58_A": {
+  "role": "hook: the four birthday boxes in the closet",
+  "copy": "hook: the four birthday boxes in the closet",
+  "prompt": "A bright daylit phone snapshot looking into an older woman's tidy bedroom closet, taken slightly crooked from the doorway. Four shoe boxes are stacked on the closet floor, each tied with a different colored birthday ribbon, and the top box is open showing one soft, thick-soled slip-on shoe on tissue paper. Cardigans hang above, and sun from a window falls across the carpet. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF58_B": {
+  "role": "failure: driving to the mailboxes",
+  "copy": "failure: driving to the mailboxes",
+  "prompt": "An ordinary phone photo on a bright, cold late-autumn morning on a quiet residential street in Ohio. A woman of about 74 in a quilted coat stands at a row of metal cluster mailboxes holding a few envelopes, with her small sedan parked right beside her, driver's door still open. She wears very thick-soled soft sneakers, and the framing is a little off-center, as if taken by her daughter from the sidewalk. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF58_C": {
+  "role": "mechanism prop: the fold on the podiatrist's counter",
+  "copy": "mechanism prop: the fold on the podiatrist's counter",
+  "prompt": "A brightly lit phone snapshot in a plain podiatry exam room, taken from a chair at a slight angle. Four pairs of soft women's shoes are lined up on a white counter by a small sink, and a woman's hands in a white coat hold one thick-soled shoe folded in half at the middle, heel in one hand and toe in the other. A woman of about 74 in a winter cardigan sits on the exam chair in the background, a little out of focus. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF58_D": {
+  "role": "payoff: the library walk in March",
+  "copy": "payoff: the library walk in March",
+  "prompt": "A bright early-spring Saturday phone photo on a small-town sidewalk with bare trees just starting to bud. A woman of about 74 in a light jacket walks toward the camera smiling, a canvas tote bag of books on her shoulder, wearing clean, plain knit sneakers in one solid color. A brick public building sits in the soft background, and the photo is slightly tilted as if snapped by her daughter walking a few steps ahead. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF59_A": {
+  "role": "hook: lunch standing at the break-room counter",
+  "copy": "hook: lunch standing at the break-room counter",
+  "prompt": "A bright phone snapshot under plain fluorescent light in a hospital staff break room, taken a little crooked from the doorway. A nurse in her mid-fifties in plain solid-color scrubs stands at the counter eating yogurt from a cup, one foot lifted slightly off the floor and resting on its toe, with an empty chair pushed in at the table right behind her. A microwave and a coffee maker sit on the counter. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF59_B": {
+  "role": "failure: charting on one foot at hour five",
+  "copy": "failure: charting on one foot at hour five",
+  "prompt": "An ordinary, brightly lit phone photo at a hospital nurses' station in late morning, shot from the side at a slight angle. A nurse in her mid-fifties in plain scrubs stands typing at a computer whose screen faces away from the camera, balanced on one leg with the other foot hooked behind her ankle, wearing thick-soled cushioned sneakers. A younger nurse of about 24 beside her glances down at her feet. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF59_C": {
+  "role": "mechanism prop: the tape ledger and the messenger's shoe",
+  "copy": "mechanism prop: the tape ledger and the messenger's shoe",
+  "prompt": "A bright phone snapshot in a hospital staff locker room with white overhead light. The inside of an open metal locker door is covered with short strips of white tape marked only with handwritten tally marks, with a pair of worn thick-soled running shoes and a pair of heavy clogs sitting on the locker floor. In the lower corner of the frame a second woman's foot in a plain black knit sneaker is stuck out toward the camera. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF59_D": {
+  "role": "payoff: sitting down at lunch, and standing back up",
+  "copy": "payoff: sitting down at lunch, and standing back up",
+  "prompt": "A bright, slightly off-center phone photo in the same hospital break room on a sunny early-spring day, light coming through a window. A nurse in her mid-fifties in plain scrubs sits in a chair at the table with a sandwich, laughing, both feet flat on the floor in clean plain black knit sneakers. A younger coworker in scrubs is partly in frame at the edge, pouring coffee. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF60_A": {
+  "role": "evidence",
+  "copy": "evidence",
+  "prompt": "A woman's hand holds a worn gray athletic shoe sole-up over a wooden kitchen table in bright daylight from a window, the inner edge of the heel tread visibly worn smooth while the outer edge still has tread. A phone lies face down on the table beside the second shoe, with a coffee mug at the edge of the frame. Ordinary phone snapshot, slightly crooked framing, a little overexposed. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF60_B": {
+  "role": "problem",
+  "copy": "problem",
+  "prompt": "A woman of about 58 in a cardigan and dark slacks stands in a bright grocery store parking lot on a cold clear winter day, both hands gripping a shopping cart she has just pulled from the cart return, leaning some weight on it. She wears tall thick-soled soft athletic shoes and a winter coat hangs open; bare trees and parked cars behind her. Casual phone photo taken from a few steps away, slightly off-center. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF60_C": {
+  "role": "symbol",
+  "copy": "symbol",
+  "prompt": "Close phone photo of an open car glove box in daylight with a rolled black knee sleeve sitting on top of a folded map and a tire gauge. Part of the passenger seat and a woman's hand reaching toward the glove box are in frame. Bright, flat daylight through the windshield, slightly tilted framing. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF60_D": {
+  "role": "after",
+  "copy": "after",
+  "prompt": "A woman of about 58 in a light spring blouse and slacks climbs a narrow wooden staircase inside a bright small-town church, facing forward with one hand on the rail and a plain music folder under her arm, photographed from below. She wears clean dark knit sneakers, and daylight comes through a tall plain window on the landing. Ordinary phone snapshot, slightly imperfect framing. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF61_A": {
+  "role": "evidence",
+  "copy": "evidence",
+  "prompt": "A bedroom closet floor in bright daylight, beige carpet, with shoes sorted into two loose piles: flat slip-ons and sandals on the left, lace-up athletic and walking shoes on the right, and one single pair of gray running shoes sitting alone on the carpet between them. A woman's hands in the sleeves of a soft sweater reach into the frame setting that pair down. Phone snapshot from above at a slight angle, hanging clothes cut off at the top. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF61_B": {
+  "role": "problem",
+  "copy": "problem",
+  "prompt": "Close phone photo of a gray running shoe on the edge of a white bathroom sink under bright plain overhead light, with a short ragged slit cut in the side of the toe area and a small pair of nail scissors lying next to it. A woman's hand steadies the shoe, and an ordinary soap dish and towel are partly in frame. Slightly crooked, unflattering, real. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF61_C": {
+  "role": "evidence",
+  "copy": "evidence",
+  "prompt": "A bright veterinary clinic front desk with a high counter in daytime, a single plain black knit sneaker sitting on the counter. An older woman of about 63 in a simple cardigan presses her thumb into the side of the shoe's toe area while a younger woman in plain solid-color scrubs stands beside her in one sock, a leashed beagle sitting on the floor near the door behind them. Casual phone snapshot, slightly off-center, even overhead light. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF61_D": {
+  "role": "after",
+  "copy": "after",
+  "prompt": "A sunny community center hall on a spring afternoon, a row of women in their sixties mid-step in a line dance on a light wood floor, daylight through big windows. The woman in the center, about 63, in jeans and a plain blouse, is laughing and wearing clean black knit sneakers. Ordinary phone snapshot from the side of the room, slightly tilted, a little motion blur in the feet. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF62_A": {
+  "role": "the hook: the box just opened, phone out to start the diary",
+  "copy": "the hook: the box just opened, phone out to start the diary",
+  "prompt": "An opened plain brown cardboard shipping box on a slightly cluttered kitchen table, a pair of black knit sneakers still half wrapped in white tissue paper inside it, and a woman's hand in her early sixties holding a phone above the box as if taking a picture, the phone seen from behind so its screen is not visible. Bright winter daylight from a kitchen window, slightly crooked framing, an ordinary phone snapshot. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere. The phone is held with its screen side toward the woman, shown only from the side edge as a plain dark slab; the back of the phone is not visible and there is no logo or emblem on it.",
+  "size": "3:4"
+ },
+ "LF62_B": {
+  "role": "failure: 2 p.m. in the old pair",
+  "copy": "failure: 2 p.m. in the old pair",
+  "prompt": "A woman of about 61 with short gray-blonde hair, wearing a plain solid-color work polo and dark apron, standing at a grocery store checkout lane under bright overhead store lights, one hand resting on the metal bag stand as she shifts her weight onto one foot, wearing puffy gray memory-foam walking shoes. Taken from a few steps away at a slight angle, like a coworker's quick phone snapshot; shelves in the background are blurred with no readable labels. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF62_C": {
+  "role": "messenger: Bev at break explaining soft versus firm",
+  "copy": "messenger: Bev at break explaining soft versus firm",
+  "prompt": "Two women grocery cashiers around sixty in matching plain solid-color polos sitting at a small table in a brightly lit store break room, one of them holding up a worn gray memory-foam shoe and pressing its squashed insole flat with her thumb while the other, wearing black knit sneakers, looks on with her arms crossed. Plain overhead room light, paper coffee cups on the table, casual off-center phone framing. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF62_D": {
+  "role": "payoff: day 30, the calendar circle and the shoes by the door",
+  "copy": "payoff: day 30, the calendar circle and the shoes by the door",
+  "prompt": "A woman of about 61 in a cardigan and jeans standing in a bright kitchen beside a wall calendar that shows only a hand-drawn circle around one square, smiling a little as she looks down at the black knit sneakers on her feet, her phone held loosely at her side with the screen turned away. Daylight from a window, ordinary slightly tilted phone snapshot, a second plain cardboard box on the counter behind her. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere. There is no calendar, poster or any printed or written words anywhere in the room.",
+  "size": "3:4"
+ },
+ "LF63_A": {
+  "role": "the hook: faking a text on the bench",
+  "copy": "the hook: faking a text on the bench",
+  "prompt": "A woman in her late sixties with gray hair, wearing a zip fleece and plain walking pants with puffy light-gray memory-foam sneakers, sitting alone on a bench in a bright, nearly empty indoor mall early in the morning, looking down at a phone held in both hands with its screen turned away from the camera. Store gates are pulled down behind her and two or three other walkers in winter layers pass in the soft-focus background; even overhead mall light, slightly crooked phone-snapshot framing, storefront signs blank. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF63_B": {
+  "role": "failure: the half tally mark at the security desk",
+  "copy": "failure: the half tally mark at the security desk",
+  "prompt": "A close view of an older woman's hand holding a pen over a clipboard on a mall security desk, the paper ruled into rows of boxes filled only with handwritten tally marks, her own row showing one mark and one short half mark while the row above is crowded with marks. Bright overhead light, shot slightly off-angle from over her shoulder in a fleece sleeve, no words or numbers written anywhere on the sheet. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF63_C": {
+  "role": "messenger: the thumb test on the bench",
+  "copy": "messenger: the thumb test on the bench",
+  "prompt": "Two women on a bench in a bright empty indoor mall in the morning: a small 81-year-old woman with white hair and a navy windbreaker holding out one plain black knit sneaker, and a woman in her late sixties in a zip fleece pressing her thumb down inside it, one of her own puffy gray shoes off and sitting on the bench beside her sock foot. Even overhead light, candid phone snapshot from a few steps away with the frame slightly tilted, shuttered storefronts with blank signs behind them. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ },
+ "LF63_D": {
+  "role": "payoff: walking beside Dot in March",
+  "copy": "payoff: walking beside Dot in March",
+  "prompt": "Two women seen walking side by side down a wide, bright indoor mall corridor in the morning, mid-stride and mid-conversation: one in her late sixties in a light spring jacket and one small 81-year-old with white hair in a navy windbreaker, both wearing plain black knit sneakers. Taken from slightly ahead and to the side like a friend's phone snapshot, polished floor reflecting the skylight, store gates still down and all signs blank. Any shoes have plain smooth knit side panels in one solid color with no stripes, swooshes, letters or logos. No readable text on clothing, signs, papers or bags; no brand logos anywhere.",
+  "size": "3:4"
+ }
+}

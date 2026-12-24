@@ -168,9 +168,9 @@ Changes since 11-11: COM374 plus-size dropped below the bar (1.18); COM204 shoe 
 | 10 | Task158 listicle static | $4.5k · 1.42 · $67 | General foot pain listicle |
 
 **Read:**
-- **Kyro369v2 (travel test) is still the biggest spender but fell under the bar:** $65.4k · 1.27 · CPA $76 (bar 1.29). It was 1.34 on 12-03 and 1.40 on 11-11. One travel-test iteration stays in the 12-24 batch (LF51) because it is the largest family by spend; if it is under the bar again next week, move that slot to the Disney test (COM320, now $22.9k · 1.58).
-- **COM55 (senior, doctor expert) is exactly at the bar:** $22.5k · 1.29 · CPA $71 (spend nearly doubled since 12-03; ROAS down from 1.39). LF55 iterates it.
-- **Nurse is now the top angle by score:** four qualifying families, $80k together. The batch carries two nurse iterations (LF52, LF56).
+- **Kyro369v2 (travel test) is still the biggest spender but fell under the bar:** $65.4k · 1.27 · CPA $76 (bar 1.29). It was 1.34 on 12-03 and 1.40 on 11-11. One travel-test iteration stays in the 12-24 batch (LF54) because it is the largest family by spend; if it is under the bar again next week, move that slot to the Disney test (COM320, now $22.9k · 1.58).
+- **COM55 (senior, doctor expert) is exactly at the bar:** $22.5k · 1.29 · CPA $71 (spend nearly doubled since 12-03; ROAS down from 1.39). LF58 iterates it.
+- **Nurse is now the top angle by score:** four qualifying families, $80k together. The batch carries two nurse iterations (LF55, LF59).
 - **Plus-size park:** COM284 + NH3 = $42.6k; COM374 is under the bar ($10.5k · 1.18).
 - **Teacher is out:** TeacherTested Hook2 $2.6k · 0.68; Teacher Hook1 $0.5k · 0.72; COM51 $1.5k · 1.36 (too small). No teacher iteration this week.
 - **Long-form statics with spend:** LF03 (images C/A/D) $1.35k · 1.05; LF35VC Shark Tank scroll video $1.1k · 1.91 (14 purchases). No LF41–LF50 names in the window yet.
