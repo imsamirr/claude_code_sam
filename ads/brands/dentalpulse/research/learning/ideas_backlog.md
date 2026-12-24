@@ -182,6 +182,8 @@ Hero mechanism (every row): biofilm in the appliance's tiny scratches and pores 
 
 Names used (for next week's no-reuse list): Doreen, Glenn, Lloyd, Leon, Rosalind, Jill, Thelma, Heather, Posy, Fern, Gus, Rita, Mavis, Roy, Shannon, Opal, Tracy, Barry, Andre, Vanessa, Dean, Darnell, Angela, Jenna, Eli, Ivan, Trent, Sasha, Irene, Howard, Ernie, Noah, Ada, Stacy, Amber, Raul, Mason, Gina, Cody, Kyle, Erin, Teresa, Zach, Judith, Rex, Margo, Lucille (plus any walk-ons StefanBrain named; see the DLF files and DV specs). Towns: Utica, Macon, Pensacola, Allentown, Paducah, Sioux Falls, Pueblo, Memphis, Lansing, Louisville, Flint, Biloxi, Trenton, Terre Haute, San Antonio, Youngstown, Eugene, Montgomery, Durham, Hot Springs, Cheyenne, Ocala.
 
+Status: **written and delivered 2026-12-24** (StefanBrain copy via its REST lane after send-backs; 40 images; 10 DLF + 4 DV Notion cards In Review; 12 videos on Drive, DV50 with voice). Open notes: `output/longform/stefanbrain/pending_sendbacks_2026-12-24.md`.
+
 ### Backlog carried forward (2026-12-24)
 - Outsider professional asks the one question (paramedic / home-health aide) for a denture caregiver.
 - Travel: lost or forgotten trays; flying home for the holidays; the Travel Pod ("I bought this second one to pack with me while traveling for work").
