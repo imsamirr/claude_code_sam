@@ -13,7 +13,9 @@ for tk in TARGET:
         gaps = [b["s"] - a["e"] for a, b in zip(w, w[1:]) if b["s"] - a["e"] > 0.12]
         y, sr = librosa.load(P / f"vo{i}/{tk}.wav", sr=16000, duration=45); f0, _, _ = librosa.pyin(y, fmin=90, fmax=450, sr=sr); f = f0[~np.isnan(f0)]
         c.append(dict(i=i, dur=j["dur"], wpm=n / j["dur"] * 60, f0=float(np.median(f)), rng=float(12 * np.log2(np.percentile(f, 95) / np.percentile(f, 5))), np_=len(gaps), sd=float(np.std(gaps)) if gaps else 0, un=j["unaligned"], n=n))
-    best = max(c, key=lambda x: (x["rng"] >= 0.8 * REF_RANGE, x["sd"] + x["rng"] / 20 - x["un"] / 50))
+    BW = json.load(open(P / "build" / "brandword.json")) if (P / "build" / "brandword.json").exists() else {}
+    c2 = [x for x in c if BW.get(f"{tk}{x['i']}", {"pass": True})["pass"]] or c          # v2 brand-word gate: a take two transcribers do not both hear right is not eligible
+    best = max(c2, key=lambda x: (x["rng"] >= 0.8 * REF_RANGE, x["sd"] + x["rng"] / 20 - x["un"] / 50))
     for x in c: rows.append(f"| {tk} | {x['i']} | {x['dur']:.1f} | {x['wpm']:.0f} | {x['f0']:.0f} | {x['rng']:.1f} | {x['np_']} | {x['sd']:.2f} | {x['un']} | {'PICK' if x is best else ''} |")
     tempo = max(0.85, min(1.0, TARGET[tk] / best["wpm"])); i = best["i"]
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(P / f"vo{i}/{tk}.wav"), "-af", f"atempo={tempo:.4f}", "-ar", "48000", "-ac", "1", str(P / f"vo/{tk}.wav")], check=True)

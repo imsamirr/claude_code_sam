@@ -12,15 +12,16 @@ MUSIC_DB, SUPER_MAX = -99.0, 3.2          # reference: voice only (gaps at -43 d
 SET = {x[1]: x[0] for x in _sc.S}; LINE = {x[1]: x[2] for x in _sc.S}
 CAP_LOW = {}
 EXTRA = {"h1_shuffle": {"zoom": (1.0, 1.08)}, "h1_steady": {"end": 6.3}, "h2_heel": {"end": 5.5}, "b01_brenda": {"end": 4.2}, "b06_ots": {"ss": 0.0, "end": 4.6}, "b08_notice": {"ss": 0.0, "end": 1.9, "z": 1.35, "fy": 0.42},
-         "b09_pink": {"end": 6.2}, "b16_bunion": {"end": 3.6}, "b18_doc": {"ss": 2.5}, "b23_foam": {"ss": 0.4, "end": 4.6}, "b28_insole": {"end": 5.8}, "b29_heel": {"ss": 3.5, "end": 6.7},
+         "b09_pink": {"end": 6.2}, "b16_bunion": {"end": 3.6}, "b18_doc": {"ss": 2.5}, "b28_insole": {"end": 5.8}, "b29_heel": {"ss": 3.5, "end": 6.7},
          "b32_puton": {"ss": 2.6}, "b38_tag": {"ss": 2.9}, "b38_ship": {"ss": 0.2, "end": 4.4}, "b21_pod": {"ss": 0.1, "end": 2.6}, "b26_reveal": {"ss": 0.1, "end": 2.95}}
+EXTRA.update({"b23_foam": {"ss": 2.3, "end": 7.6, "z": 1.0}, "b24_model": {"ss": 0.2, "z": 1.2, "fx": 0.0, "fy": 0.6}, "b25_narrow": {"ss": 0.2, "end": 6.0, "z": 1.0}, "b27_hand": {"ss": 0.1, "end": 1.9, "z": 1.0}, "b31_order": {"ss": 0.1, "z": 1.0}})          # v2 clips (Frame.io notes): windows from build/scan_v2*.jpg
 SHOE = ("h3_feet", "h3_rivals", "b07_navy", "b09_pink", "b29_heel", "b30_toes", "b38_tag", "b19_three", "b34_pov", "b33_front", "b32_puton")          # the caption never sits on the shoe: picture shifted up, caption in the low band
 for _c in SHOE: EXTRA.setdefault(_c, {}).update({"z": 1.18, "fy": 1.0, "cap_y": 1510})
 EXTRA["b30_toes"].update({"z": 1.32})
 for _c in ("b01_brenda", "h1_porch", "b05_think", "b10_real", "b14_shake", "h2_wonder", "b23_foam", "b26_reveal", "b11_caught", "b13_talk", "b22_look", "b18_doc", "b27_hand", "h3_watch", "b08_notice", "b06_ots", "h2_pass", "b31_order", "b28_insole", "b24_model", "b25_narrow"): EXTRA.setdefault(_c, {}).setdefault("z", 1.0)          # heads high in frame or waist-up framing: no shift (4:5 top edge is y 285)
 for _c in KIND:          # every other shot: picture up 96 px so feet and shoes clear the low caption band (side-by-side gate: caption over the subject must be no)
     if _c not in SHOE and "z" not in EXTRA.get(_c, {}): EXTRA.setdefault(_c, {}).update({"z": 1.1, "fy": 1.0})          # clean windows from the clip scan (edit/takes.md)
-SPLIT = {"b26_reveal": ("Stretch Cushion", 3.3, {})}          # Kling cut to a closer framing at ~3.0 s: the two halves are two angles of the line, never used across the jump
+SPLIT = {"b26_reveal": ("Stretch Cushion", 3.3, {}), "b27_hand": ("suggests to", 2.3, {"z": 1.0})}          # Kling cut to a closer framing at ~3.0 s: the two halves are two angles of the line, never used across the jump
 TAG = {"b01_brenda": {"x": 760, "y": 560, "t0": 0.35}}          # the hand-lettered name tag (reference: FRANK, 10.5-12.8 s)
 def _plan():
     H, PL, prev_set = {}, {}, None

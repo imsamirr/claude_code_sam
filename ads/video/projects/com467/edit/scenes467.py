@@ -259,10 +259,45 @@ S = [
   "the narrator points straight down with her index finger. Whole bodies and both pairs of shoes visible in the middle of the frame: navy on Brenda, burgundy on the narrator.",
   "The narrator points straight down twice with her finger, smiling at the camera; Brenda nods and gives a thumbs-up.", "v"),
 ]
+# ---------------- v2 (user's Frame.io notes on v1, 2026-12-24; feedback/2026-12-24_COM467_frame-notes.md) ----------------
+HANDS = "Exactly two hands in the whole picture, both hers, each with its forearm in a white coat sleeve coming in from the frame edge; warm brown skin. No third hand, no other arm. "
+HOKA1 = "a Hoka Bondi running shoe exactly like the top shoe of the prop sheet (white mesh, light-blue accents, very thick white foam midsole, the word HOKA in blue on the side)"
+V2 = {
+ # note 2: "The doctor should take out the insole from the Hoka shoes and show that its completely flat"
+ "b23_foam": ([CSP, PROP], "Medium close shot. " + PODR + "Nobody else in the picture. " + POD + ", wearing her white doctor's coat, seen from the waist up, holds " + HOKA1 + " in her left hand, side-on in the middle of the frame, "
+   "and with her right hand is pulling its insole half out of the shoe's opening: a thin, worn, pale-grey foam insole that is completely flat like a sheet of cardboard, with no arch shape at all. She looks at it with a knowing, concerned expression.",
+   "She pulls the thin flat insole all the way out of the Hoka shoe and holds it up side-on beside the shoe: it is completely flat. The shoe and her white coat stay exactly the same.", "v", "the word HOKA on the running shoe"),
+ # note 3: "Why is there 3 hands here?"  (and the same flat insole carries the next line)
+ "b24_model": ([PROP], "Close shot of the exam-room counter top, soft faded peach-tinted light. " + HANDS + "Her left hand holds the thin, worn, pale-grey foam insole side-on a little above the counter, large in the middle of the frame: it is completely flat from heel to toe, no raised arch. "
+   "Her right index finger points at the heel end of the insole. Behind it on the counter stands " + HOKA1 + ". No people, no faces, no skeleton model.",
+   "Her left hand lowers the flat insole onto the counter and it lies perfectly flat; her right index finger taps the heel end of the insole twice. Exactly two hands the whole time; the shoe stays still.", "v", "the word HOKA on the running shoe"),
+ "b25_narrow": ([PROP], "Close shot of the exam-room counter top, soft faded peach-tinted light. " + HANDS + "On the counter, seen from above at a three-quarter angle with its toe toward the camera, stands " + HOKA1 +
+   ", large in the middle of the frame; her two hands pinch the narrow, tapered front of the shoe between thumbs and fingers from both sides. No people, no faces.",
+   "Her two hands squeeze the narrow front of the shoe together from both sides twice, showing how tight it is. Exactly two hands the whole time; the shoe keeps its shape and logo.", "v", "the word HOKA on the running shoe"),
+ # v2 own check: the podiatrist's hands must match the new close-ups (warm brown skin, two hands)
+ "b28_insole": ([NB], "Close shot over the exam-room counter, soft faded peach-tinted light. " + HANDS + "Her hands hold one shoe, exactly " + NAVY + ", tilted toward the camera so we look down into its opening; "
+   "one hand has lifted the shoe's thick contoured insole half out: a grey moulded insole with a clearly raised arch and a deep heel cup, large in the middle of the frame. No people, no faces.",
+   "Her thumb presses down on the raised arch of the insole and it springs straight back, holding its shape; she presses once more and it holds. Exactly two hands the whole time.", "v", None),
+ # note 4: "Doctors lab coat dissapeared"
+ "b27_hand": ([CSP, CSBP, NB], "Medium two-shot. " + PODR + "Nobody else in the picture. " + POD + ", WEARING HER LONG WHITE DOCTOR'S COAT over the teal blouse exactly as on her sheet, sits on the stool at the right and hands a single shoe, exactly " + NAVY + ", to " + BREP +
+   ", who sits up on the exam chair at the left and takes it in both hands, looking at it with cautious hope. Both seen from the knees up.",
+   "The podiatrist in her white coat places the navy shoe into Brenda's hands; Brenda turns it over and looks up hopefully. The white coat stays on the whole time; nobody else appears.", "k", None),
+ # note 5: "put our website page here on her ipad" -> flat green screen, the live page capture is pinned on in the edit
+ "b31_order": ([CSN], "Over-the-shoulder shot in " + LIVING + "She is alone in the room; nobody else in the picture. From behind her right shoulder, the narrator (ash-blonde-grey bob, teal fleece) sits on the sofa holding a tablet upright in portrait with her left hand, "
+   "forearm in frame, the tablet large in the middle of the frame and facing the camera squarely. The whole tablet screen is one flat, pure, bright chroma-key green (#00FF00) rectangle with nothing on it, inside a thin black bezel. Her right hand rests on her knee, away from the screen.",
+   "She holds the tablet almost perfectly still, looking at it, and nods slightly. The screen stays flat pure green the whole time; her hands do not cover the screen. Locked-off camera, one continuous shot, no cut, no zoom.", "k", None),
+ # note 6 (H3): "The leg at the top right is sort of blending with trees"
+ "h3_rivals": ([PROP], "Low close shot at sidewalk level on a wide, open suburban street in early-morning golden light: pale concrete sidewalk, the empty road and far-away low houses behind, and plain open sky filling the top half of the frame. No trees, bushes or foliage anywhere near or behind the legs. "
+   "Two women's lower legs walking side by side toward the right, legs running out of the top edge of the frame, every leg cleanly outlined against the plain sky and road. "
+   "The nearer woman wears Hoka Bondi running shoes exactly like the top shoe of the prop sheet (white mesh, light-blue accents, very thick white foam midsole, the word HOKA in blue on the side). "
+   "The farther woman wears black Nike Air Max 270 sneakers exactly like the bottom shoe of the prop sheet (black mesh, white swoosh, a clear Air bubble in the heel). Both pairs sharp, mid-frame.",
+   "The two pairs of feet walk along the sidewalk with real steps; the camera tracks beside them at ground level. The background stays open sky and road, nothing overlaps the legs.", "v", "the word HOKA on the white running shoes"),
+}
+S = [((s[0], s[1], s[2], V2[s[1]][0], V2[s[1]][1], V2[s[1]][2], V2[s[1]][3]) + ((V2[s[1]][4],) if V2[s[1]][4] else ())) if s[1] in V2 else s for s in S]
 SID = [s[1] for s in S]; assert len(SID) == len(set(SID))
 REF = {"cs_nar": "gen/cs_nar.png", "cs_nar2": "gen/cs_nar2.png", "cs_brenda": "gen/cs_brenda.png", "cs_brenda_past": "gen/cs_brenda_past.png", "cs_pod": "gen/cs_pod.png", "prop_rivals": "gen/prop_rivals.png",
        "NB": "../../../brands/comfortwear/reference/shoe_navy_blue.png", "BU": "../../../brands/comfortwear/reference/shoe_red_burgundy.png", "GP": "../../../brands/comfortwear/reference/shoe_grey_pink.png"}
-RES2K = {"h3_feet", "b07_navy", "b09_pink", "b26_reveal", "b28_insole", "b29_heel", "b30_toes", "b33_front", "b34_pov", "b38_tag", "b39_box", "b19_three", "h3_rivals"}
+RES2K = {"b23_foam", "b24_model", "b25_narrow", "h3_feet", "b07_navy", "b09_pink", "b26_reveal", "b28_insole", "b29_heel", "b30_toes", "b33_front", "b34_pov", "b38_tag", "b39_box", "b19_three", "h3_rivals"}
 if __name__ == "__main__":
     P = Path(__file__).resolve().parent.parent; G = P / "gen"; kf, vid = [], []
     for s in S:

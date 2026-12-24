@@ -93,7 +93,7 @@
   "id": "V_h3_rivals",
   "kind": "video",
   "first": "@K_h3_rivals",
-  "prompt": "The two pairs of feet walk along the sidewalk with real steps; the camera tracks beside them at ground level. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "prompt": "The two pairs of feet walk along the sidewalk with real steps; the camera tracks beside them at ground level. The background stays open sky and road, nothing overlaps the legs. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
   "model": "veo3_lite",
   "duration": 8,
   "resolution": "720p"
@@ -317,7 +317,7 @@
   "id": "V_b23_foam",
   "kind": "video",
   "first": "@K_b23_foam",
-  "prompt": "She squeezes the thick foam midsole hard between thumb and fingers and it squashes flat like a sponge; she holds it squashed and looks up. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "prompt": "She pulls the thin flat insole all the way out of the Hoka shoe and holds it up side-on beside the shoe: it is completely flat. The shoe and her white coat stay exactly the same. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
   "model": "veo3_lite",
   "duration": 8,
   "resolution": "720p"
@@ -326,7 +326,7 @@
   "id": "V_b24_model",
   "kind": "video",
   "first": "@K_b24_model",
-  "prompt": "Her hand presses down on the top of the model and the arch sinks flat onto the counter; then her other finger taps the heel bone twice. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "prompt": "Her left hand lowers the flat insole onto the counter and it lies perfectly flat; her right index finger taps the heel end of the insole twice. Exactly two hands the whole time; the shoe stays still. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
   "model": "veo3_lite",
   "duration": 8,
   "resolution": "720p"
@@ -335,7 +335,7 @@
   "id": "V_b25_narrow",
   "kind": "video",
   "first": "@K_b25_narrow",
-  "prompt": "Her hands squeeze the narrow front of the shoe together from both sides twice, showing how tight it is. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "prompt": "Her two hands squeeze the narrow front of the shoe together from both sides twice, showing how tight it is. Exactly two hands the whole time; the shoe keeps its shape and logo. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
   "model": "veo3_lite",
   "duration": 8,
   "resolution": "720p"
@@ -361,16 +361,24 @@
   "id": "V_b27_hand",
   "kind": "video",
   "first": "@K_b27_hand",
-  "prompt": "The podiatrist places the navy shoe into Brenda's hands; Brenda turns it over and presses the knit front with her thumb, then looks up hopefully. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
-  "model": "veo3_lite",
-  "duration": 8,
-  "resolution": "720p"
+  "prompt": "The podiatrist in her white coat places the navy shoe into Brenda's hands; Brenda turns it over and looks up hopefully. The white coat stays on the whole time; nobody else appears. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "kling-3.0/video",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
  },
  {
   "id": "V_b28_insole",
   "kind": "video",
   "first": "@K_b28_insole",
-  "prompt": "Her thumb presses down on the raised arch of the insole and it springs straight back, holding its shape; she presses once more and it holds. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "prompt": "Her thumb presses down on the raised arch of the insole and it springs straight back, holding its shape; she presses once more and it holds. Exactly two hands the whole time. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
   "model": "veo3_lite",
   "duration": 8,
   "resolution": "720p"
@@ -406,10 +414,18 @@
   "id": "V_b31_order",
   "kind": "video",
   "first": "@K_b31_order",
-  "prompt": "Her finger taps the green button on the tablet and a small green tick mark appears; she nods. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
-  "model": "veo3_lite",
-  "duration": 8,
-  "resolution": "720p"
+  "prompt": "She holds the tablet almost perfectly still, looking at it, and nods slightly. The screen stays flat pure green the whole time; her hands do not cover the screen. Locked-off camera, one continuous shot, no cut, no zoom. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "kling-3.0/video",
+  "input": {
+   "image_urls": [
+    "@first"
+   ],
+   "mode": "pro",
+   "sound": false,
+   "duration": "5",
+   "aspect_ratio": "9:16",
+   "multi_shots": false
+  }
  },
  {
   "id": "V_b32_puton",

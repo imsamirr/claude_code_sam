@@ -12,8 +12,8 @@ ORDER = ["A", "B"]; GAP = 0.3; MAXGAP = 0.55; SR = 48000
 norm = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
 def say(t):
     return (t.replace("ComfortWear's", "Comfort Wear's").replace("ComfortWear", "Comfort Wear").replace("60%", "sixty percent").replace("30-day", "thirty-day").replace("15,000", "fifteen thousand")
-             .replace("68-year-old", "sixty-eight-year-old").replace("at 68.", "at sixty-eight.").replace("68 years old", "Sixty-eight years old").replace("7 AM", "seven A M").replace("45-minute", "forty-five-minute").replace("within 30 days", "within thirty days")
-             .replace("Hokas", "Hoh-kuhs").replace("Hoka ", "Hoh-kuh "))
+             .replace("68-year-old", "sixty-eight-year-old").replace("at 68.", "at sixty-eight.").replace("68 years old", "Sixty-eight years old").replace("7 AM", "seven A M").replace("45-minute", "forty-five-minute").replace("within 30 days", "within thirty days").replace("Hokas or Nikes", "Hoh-kahz or Nikes")
+             )          # v2: "Hokas" goes to the voice as written (user, 2026-12-24: "Can you pronounce it like \"Hokas\""); the v1 respelling "Hoh-kuhs" came back as "Hokus"
 def tts(text, out, voice):
     r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{voice}", headers={"xi-api-key": os.environ["ElevenLabKey"]},
                       json={"text": text, "model_id": os.environ.get("VO_MODEL", "eleven_v3"), "voice_settings": {"stability": float(os.environ.get("VO_STAB", "0.3")), "similarity_boost": 0.8, "speed": float(os.environ.get("VO_SPEED", "1.0"))}, "seed": int(os.environ.get("VO_SEED", "467"))}, timeout=600)

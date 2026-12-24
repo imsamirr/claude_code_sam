@@ -77,7 +77,14 @@
   "gen/K_b41_refund.png|1598171|1797996004": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797996004_K_b41_refund.png",
   "gen/K_b42_tap.png|1705564|1797996005": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797996005_K_b42_tap.png",
   "gen/K_b31_home.png|1430335|1797996961": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797996961_K_b31_home.png",
-  "gen/K_b34_pov.png|6125946|1797997134": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797997134_K_b34_pov.png"
+  "gen/K_b34_pov.png|6125946|1797997134": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1797997134_K_b34_pov.png",
+  "gen/K_h3_rivals.png|4440563|1798081889": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1798081889_K_h3_rivals.png",
+  "gen/K_b23_foam.png|6243716|1798081825": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1798081825_K_b23_foam.png",
+  "gen/K_b24_model.png|4485622|1798081837": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1798081837_K_b24_model.png",
+  "gen/K_b25_narrow.png|5926075|1798081847": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1798081847_K_b25_narrow.png",
+  "gen/K_b27_hand.png|1341939|1798081826": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1798081826_K_b27_hand.png",
+  "gen/K_b31_order.png|1362833|1798081827": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1798081827_K_b31_order.png",
+  "gen/K_b28_insole.png|5966209|1798082537": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1798082537_K_b28_insole.png"
  },
  "cs_nar2": {
   "task": "1dabc29af0e19d06ed4dca49ca52f1d2",
@@ -152,6 +159,41 @@
    "after": 84508.94,
    "used": 143.0,
    "at": "2026-12-23 03:40:11"
+  },
+  {
+   "jobs": "gen/jobs_kf.json",
+   "before": 77319.39,
+   "after": 77255.39,
+   "used": 64.0,
+   "at": "2026-12-24 03:11:30"
+  },
+  {
+   "jobs": "gen/jobs_vid.json",
+   "before": 77255.39,
+   "after": 77135.39,
+   "used": 120.0,
+   "at": "2026-12-24 03:14:38"
+  },
+  {
+   "jobs": "gen/jobs_vid.json",
+   "before": 77081.39,
+   "after": 76879.39,
+   "used": 202.0,
+   "at": "2026-12-24 03:18:00"
+  },
+  {
+   "jobs": "gen/jobs_kf.json",
+   "before": 76861.39,
+   "after": 76849.39,
+   "used": 12.0,
+   "at": "2026-12-24 03:22:17"
+  },
+  {
+   "jobs": "gen/jobs_vid.json",
+   "before": 76849.39,
+   "after": 76718.39,
+   "used": 131.0,
+   "at": "2026-12-24 03:23:38"
   }
  ],
  "K_h1_shuffle": {
@@ -245,12 +287,12 @@
   "credits": 12.0
  },
  "K_h3_rivals": {
-  "task": "674aab618296b6f19cf743bdaadd1034",
+  "task": "46892425233c8b918ea0a16a2ec342ef",
   "kind": "image",
-  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. The only lettering anywhere is the word HOKA on the white running shoes, spelled exactly, sharp and legible; no other text, no captions, no watermarks. Low close shot at sidewalk level on a quiet American suburban street in early-morning golden light: craftsman houses with front porches, trimmed green lawns, mailboxes, tall leafy trees, a clean pale concrete sidewalk running beside the road. Two women's lower legs walking side by side toward the right, legs running out of the top edge of the frame. The nearer woman wears Hoka Bondi running shoes exactly like the top shoe of the prop sheet (white mesh, light-blue accents, very thick white foam midsole, the word HOKA in blue on the side). The farther woman wears black Nike Air Max 270 sneakers exactly like the bottom shoe of the prop sheet (black mesh, white swoosh, a clear Air bubble in the heel). Both pairs sharp, mid-frame.",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. The only lettering anywhere is the word HOKA on the white running shoes, spelled exactly, sharp and legible; no other text, no captions, no watermarks. Low close shot at sidewalk level on a wide, open suburban street in early-morning golden light: pale concrete sidewalk, the empty road and far-away low houses behind, and plain open sky filling the top half of the frame. No trees, bushes or foliage anywhere near or behind the legs. Two women's lower legs walking side by side toward the right, legs running out of the top edge of the frame, every leg cleanly outlined against the plain sky and road. The nearer woman wears Hoka Bondi running shoes exactly like the top shoe of the prop sheet (white mesh, light-blue accents, very thick white foam midsole, the word HOKA in blue on the side). The farther woman wears black Nike Air Max 270 sneakers exactly like the bottom shoe of the prop sheet (black mesh, white swoosh, a clear Air bubble in the heel). Both pairs sharp, mid-frame.",
   "state": "success",
-  "t": 1797995845.9828234,
-  "url": "https://tempfile.aiquickdraw.com/2707c001/72e937b369e7177800a1d8deff103c26.png",
+  "t": 1798081783.642592,
+  "url": "https://tempfile.aiquickdraw.com/p/46892425233c8b918ea0a16a2ec342ef_1_1798081798_7814.png",
   "credits": 12.0
  },
  "K_b01_brenda": {
@@ -461,31 +503,31 @@
   "credits": 8.0
  },
  "K_b23_foam": {
-  "task": "df3c4b17042513c5586902e256a48ff9",
+  "task": "ba5c0e415bf64714b98d8efd55012e05",
   "kind": "image",
-  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close shot. FLASHBACK look, soft faded peach-tinted light: a warm podiatry exam room with a beige reclining exam chair, a rolling stool, shelves, framed anatomical drawings of feet on the wall, a white plastic foot-skeleton model on the counter. the podiatrist (podiatrist sheet: a friendly woman of 45 with warm brown skin and dark hair in a low bun, white doctor's coat over a teal blouse, a stethoscope), seen from the chest up at the left, holds up one bulky white soft-foam sneaker with no logo, side-on in the middle of the frame, and presses her thumb deep into its thick white foam midsole, which caves in under her thumb. Her forearms are in frame.",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. The only lettering anywhere is the word HOKA on the running shoe, spelled exactly, sharp and legible; no other text, no captions, no watermarks. Medium close shot. FLASHBACK look, soft faded peach-tinted light: a warm podiatry exam room with a beige reclining exam chair, a rolling stool, shelves, framed anatomical drawings of feet on the wall, a white plastic foot-skeleton model on the counter. Nobody else in the picture. the podiatrist (podiatrist sheet: a friendly woman of 45 with warm brown skin and dark hair in a low bun, white doctor's coat over a teal blouse, a stethoscope), wearing her white doctor's coat, seen from the waist up, holds a Hoka Bondi running shoe exactly like the top shoe of the prop sheet (white mesh, light-blue accents, very thick white foam midsole, the word HOKA in blue on the side) in her left hand, side-on in the middle of the frame, and with her right hand is pulling its insole half out of the shoe's opening: a thin, worn, pale-grey foam insole that is completely flat like a sheet of cardboard, with no arch shape at all. She looks at it with a knowing, concerned expression.",
   "state": "success",
-  "t": 1797995895.4066117,
-  "url": "https://tempfile.aiquickdraw.com/a2/df3c4b17042513c5586902e256a48ff9_1797995942340.png",
-  "credits": 8.0
+  "t": 1798081785.4767475,
+  "url": "https://tempfile.aiquickdraw.com/models/nano-banana-2/1798081816219-y1ac97cokj.png",
+  "credits": 12.0
  },
  "K_b24_model": {
-  "task": "06f6a1560d1f337e65f028782a4dd279",
+  "task": "2d672cc517b10790700225f2da8d483e",
   "kind": "image",
-  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close shot of the counter. FLASHBACK look, soft faded peach-tinted light: a warm podiatry exam room with a beige reclining exam chair, a rolling stool, shelves, framed anatomical drawings of feet on the wall, a white plastic foot-skeleton model on the counter. A white plastic foot-skeleton model stands on the counter, side view, large in the middle of the frame, its arch clearly raised. The podiatrist's two hands in white coat sleeves, forearms in frame: one hand rests on top of the model's arch, the other points at the heel bone.",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. The only lettering anywhere is the word HOKA on the running shoe, spelled exactly, sharp and legible; no other text, no captions, no watermarks. Close shot of the exam-room counter top, soft faded peach-tinted light. Exactly two hands in the whole picture, both hers, each with its forearm in a white coat sleeve coming in from the frame edge; warm brown skin. No third hand, no other arm. Her left hand holds the thin, worn, pale-grey foam insole side-on a little above the counter, large in the middle of the frame: it is completely flat from heel to toe, no raised arch. Her right index finger points at the heel end of the insole. Behind it on the counter stands a Hoka Bondi running shoe exactly like the top shoe of the prop sheet (white mesh, light-blue accents, very thick white foam midsole, the word HOKA in blue on the side). No people, no faces, no skeleton model.",
   "state": "success",
-  "t": 1797995897.285501,
-  "url": "https://tempfile.aiquickdraw.com/a2/06f6a1560d1f337e65f028782a4dd279_1797995932354.png",
-  "credits": 8.0
+  "t": 1798081787.3668158,
+  "url": "https://tempfile.aiquickdraw.com/a2/2d672cc517b10790700225f2da8d483e_1798081827915.png",
+  "credits": 12.0
  },
  "K_b25_narrow": {
-  "task": "c9a0f14143d214ddeecdefc1d7f1ad4f",
+  "task": "fdfab01ee06c299ba125d83add16ee4e",
   "kind": "image",
-  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close shot of the exam-room counter top, soft faded peach-tinted light, nobody visible except two hands. One bulky white soft-foam sneaker with a narrow, pointed front and no logo lies on the plain counter, seen from above at a steep angle, toe pointing up, large in the middle of the frame. The podiatrist's two hands, forearms in white coat sleeves in frame, pinch the narrow front of the shoe from both sides. Plain counter surface around it, no room, no people.",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. The only lettering anywhere is the word HOKA on the running shoe, spelled exactly, sharp and legible; no other text, no captions, no watermarks. Close shot of the exam-room counter top, soft faded peach-tinted light. Exactly two hands in the whole picture, both hers, each with its forearm in a white coat sleeve coming in from the frame edge; warm brown skin. No third hand, no other arm. On the counter, seen from above at a three-quarter angle with its toe toward the camera, stands a Hoka Bondi running shoe exactly like the top shoe of the prop sheet (white mesh, light-blue accents, very thick white foam midsole, the word HOKA in blue on the side), large in the middle of the frame; her two hands pinch the narrow, tapered front of the shoe between thumbs and fingers from both sides. No people, no faces.",
   "state": "success",
-  "t": 1797996322.9686012,
-  "url": "https://tempfile.aiquickdraw.com/a2/c9a0f14143d214ddeecdefc1d7f1ad4f_1797996357153.png",
-  "credits": 8.0
+  "t": 1798081789.2726707,
+  "url": "https://tempfile.aiquickdraw.com/models/nano-banana-2/1798081844154-t3fkgbj8t6.png",
+  "credits": 12.0
  },
  "K_b26_reveal": {
   "task": "9836143268407de145c717277fa49020",
@@ -497,21 +539,21 @@
   "credits": 12.0
  },
  "K_b27_hand": {
-  "task": "651c36d326fc2163f7587e385598c131",
+  "task": "4f91a0740a4c8729e17676381ead7462",
   "kind": "image",
-  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium two-shot. FLASHBACK look, soft faded peach-tinted light: a warm podiatry exam room with a beige reclining exam chair, a rolling stool, shelves, framed anatomical drawings of feet on the wall, a white plastic foot-skeleton model on the counter. the podiatrist (podiatrist sheet: a friendly woman of 45 with warm brown skin and dark hair in a low bun, white doctor's coat over a teal blouse, a stethoscope) on the stool at the right hands a single shoe, exactly the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole), to Brenda four years younger (past-Brenda sheet: shoulder-length silver-grey hair, bright blue eyes, pearl stud earrings, lilac knit cardigan over a white blouse, beige trousers, bulky white soft-foam sneakers with no logo), who sits up on the exam chair at the left and takes it in both hands, looking at it with cautious hope. Both seen from the knees up.",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium two-shot. FLASHBACK look, soft faded peach-tinted light: a warm podiatry exam room with a beige reclining exam chair, a rolling stool, shelves, framed anatomical drawings of feet on the wall, a white plastic foot-skeleton model on the counter. Nobody else in the picture. the podiatrist (podiatrist sheet: a friendly woman of 45 with warm brown skin and dark hair in a low bun, white doctor's coat over a teal blouse, a stethoscope), WEARING HER LONG WHITE DOCTOR'S COAT over the teal blouse exactly as on her sheet, sits on the stool at the right and hands a single shoe, exactly the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole), to Brenda four years younger (past-Brenda sheet: shoulder-length silver-grey hair, bright blue eyes, pearl stud earrings, lilac knit cardigan over a white blouse, beige trousers, bulky white soft-foam sneakers with no logo), who sits up on the exam chair at the left and takes it in both hands, looking at it with cautious hope. Both seen from the knees up.",
   "state": "success",
-  "t": 1797995902.9918883,
-  "url": "https://tempfile.aiquickdraw.com/a2/651c36d326fc2163f7587e385598c131_1797995944448.png",
+  "t": 1798081791.1416068,
+  "url": "https://tempfile.aiquickdraw.com/a2/4f91a0740a4c8729e17676381ead7462_1798081820017.png",
   "credits": 8.0
  },
  "K_b28_insole": {
-  "task": "de48069b200e9d4dccd165a5227aa9d3",
+  "task": "84158f2e6eea35a76037cf8464a5406a",
   "kind": "image",
-  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close shot over the exam-room counter. FLASHBACK look, soft faded peach-tinted light: a warm podiatry exam room with a beige reclining exam chair, a rolling stool, shelves, framed anatomical drawings of feet on the wall, a white plastic foot-skeleton model on the counter. The podiatrist's two hands, forearms in white coat sleeves in frame, hold one shoe, exactly the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole), tilted toward the camera so we look down into its opening; with the other hand she has lifted the shoe's thick contoured insole half out: a grey moulded insole with a clearly raised arch and a deep heel cup, large in the middle of the frame.",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close shot over the exam-room counter, soft faded peach-tinted light. Exactly two hands in the whole picture, both hers, each with its forearm in a white coat sleeve coming in from the frame edge; warm brown skin. No third hand, no other arm. Her hands hold one shoe, exactly the navy knit shoes from the navy product reference photo (navy knit, bright-blue squares on the side, bright-blue collar lining, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole), tilted toward the camera so we look down into its opening; one hand has lifted the shoe's thick contoured insole half out: a grey moulded insole with a clearly raised arch and a deep heel cup, large in the middle of the frame. No people, no faces.",
   "state": "success",
-  "t": 1797995904.878881,
-  "url": "https://tempfile.aiquickdraw.com/20bc23e6/fddca3f7c1cf179d9b1b0ca6c446d212.png",
+  "t": 1798082493.3051264,
+  "url": "https://tempfile.aiquickdraw.com/a2/84158f2e6eea35a76037cf8464a5406a_1798082531050.png",
   "credits": 12.0
  },
  "K_b29_heel": {
@@ -542,12 +584,12 @@
   "credits": 8.0
  },
  "K_b31_order": {
-  "task": "fa6366107441559d7378d115ca96bd24",
+  "task": "7d13016b71cc0d91f8ffe9cf8fe6e99c",
   "kind": "image",
-  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Over-the-shoulder shot in the narrator's cosy living room in afternoon light: a beige sofa, an armchair, a patterned rug on a wooden floor, a big window with leafy plants. She is alone in the room; nobody else in the picture. From behind her shoulder, the narrator (ash-blonde-grey bob, teal fleece) sits on the sofa holding a tablet with both hands, forearms in frame. The tablet screen, sharp in the middle of the frame, shows only a large photo of one burgundy shoe, exactly the burgundy knit shoes from the burgundy product reference photo (burgundy-red knit, black bungee laces; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole), on a white background, with a plain green button shape under it and no words.",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. Every person anywhere in the picture, background included, is a woman. No text, no letters, no signs with words, no logos, no captions, no watermarks. Over-the-shoulder shot in the narrator's cosy living room in afternoon light: a beige sofa, an armchair, a patterned rug on a wooden floor, a big window with leafy plants. She is alone in the room; nobody else in the picture. From behind her right shoulder, the narrator (ash-blonde-grey bob, teal fleece) sits on the sofa holding a tablet upright in portrait with her left hand, forearm in frame, the tablet large in the middle of the frame and facing the camera squarely. The whole tablet screen is one flat, pure, bright chroma-key green (#00FF00) rectangle with nothing on it, inside a thin black bezel. Her right hand rests on her knee, away from the screen.",
   "state": "success",
-  "t": 1797996324.8885458,
-  "url": "https://tempfile.aiquickdraw.com/a2/fa6366107441559d7378d115ca96bd24_1797996361556.png",
+  "t": 1798081793.064936,
+  "url": "https://tempfile.aiquickdraw.com/a2/7d13016b71cc0d91f8ffe9cf8fe6e99c_1798081821708.png",
   "credits": 8.0
  },
  "K_b32_puton": {
@@ -758,12 +800,12 @@
   "credits": 30.0
  },
  "V_h3_rivals": {
-  "task": "cdae20e730eb98f5f44ab333640db05f",
+  "task": "6fb5cd0feebfc025f574f6be635e4e22",
   "kind": "video",
-  "prompt": "The two pairs of feet walk along the sidewalk with real steps; the camera tracks beside them at ground level. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "prompt": "The two pairs of feet walk along the sidewalk with real steps; the camera tracks beside them at ground level. The background stays open sky and road, nothing overlaps the legs. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
   "state": "success",
-  "t": 1797996328.1838877,
-  "url": "https://tempfile.aiquickdraw.com/v/cdae20e730eb98f5f44ab333640db05f_0_1797996395.mp4",
+  "t": 1798081909.663779,
+  "url": "https://tempfile.aiquickdraw.com/v/6fb5cd0feebfc025f574f6be635e4e22_0_1798081973.mp4",
   "credits": 30.0
  },
  "V_b01_brenda": {
@@ -947,21 +989,21 @@
   "credits": 30.0
  },
  "V_b23_foam": {
-  "task": "6032950d3a0de7508244659dfd560827",
+  "task": "c19ad89cf511ac5a0e7d984a4b2b1eb4",
   "kind": "video",
-  "prompt": "She squeezes the thick foam midsole hard between thumb and fingers and it squashes flat like a sponge; she holds it squashed and looks up. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "prompt": "She pulls the thin flat insole all the way out of the Hoka shoe and holds it up side-on beside the shoe: it is completely flat. The shoe and her white coat stay exactly the same. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
   "state": "success",
-  "t": 1797996396.11857,
-  "url": "https://tempfile.aiquickdraw.com/v/6032950d3a0de7508244659dfd560827_0_1797996454.mp4",
+  "t": 1798081913.1776137,
+  "url": "https://tempfile.aiquickdraw.com/v/c19ad89cf511ac5a0e7d984a4b2b1eb4_0_1798081976.mp4",
   "credits": 30.0
  },
  "V_b24_model": {
-  "task": "94823dc560e995b7792e90772ba32337",
+  "task": "3a97bc68e2ae9acf4ca4855a1de26284",
   "kind": "video",
-  "prompt": "Her hand presses down on the top of the model and the arch sinks flat onto the counter; then her other finger taps the heel bone twice. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "prompt": "Her left hand lowers the flat insole onto the counter and it lies perfectly flat; her right index finger taps the heel end of the insole twice. Exactly two hands the whole time; the shoe stays still. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
   "state": "success",
-  "t": 1797996399.0570407,
-  "url": "https://tempfile.aiquickdraw.com/v/94823dc560e995b7792e90772ba32337_0_1797996456.mp4",
+  "t": 1798081917.3897905,
+  "url": "https://tempfile.aiquickdraw.com/v/3a97bc68e2ae9acf4ca4855a1de26284_0_1798081976.mp4",
   "credits": 30.0
  },
  "V_h1_shuffle": {
@@ -992,13 +1034,13 @@
   "credits": 30.0
  },
  "V_b27_hand": {
-  "task": "0da735bc71378b350204fa7db380a01a",
+  "task": "4f47268b57677e073420c2c589c51299",
   "kind": "video",
-  "prompt": "The podiatrist places the navy shoe into Brenda's hands; Brenda turns it over and presses the knit front with her thumb, then looks up hopefully. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "prompt": "The podiatrist in her white coat places the navy shoe into Brenda's hands; Brenda turns it over and looks up hopefully. The white coat stays on the whole time; nobody else appears. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
   "state": "success",
-  "t": 1797996405.5697894,
-  "url": "https://tempfile.aiquickdraw.com/v/0da735bc71378b350204fa7db380a01a_0_1797996464.mp4",
-  "credits": 30.0
+  "t": 1798082152.4814453,
+  "url": "https://tempfile.aiquickdraw.com/k/4f47268b57677e073420c2c589c51299_1_1798082266_7498.mp4",
+  "credits": 101.0
  },
  "V_b19_three": {
   "task": "00d6d45f8f76b165619f8ab7040f93bf",
@@ -1010,12 +1052,12 @@
   "credits": 30.0
  },
  "V_b28_insole": {
-  "task": "00b29ee26c5e5ee68b3393f8b3f8086c",
+  "task": "c59ae1f0c197e64631c41a4255bcd499",
   "kind": "video",
-  "prompt": "Her thumb presses down on the raised arch of the insole and it springs straight back, holding its shape; she presses once more and it holds. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "prompt": "Her thumb presses down on the raised arch of the insole and it springs straight back, holding its shape; she presses once more and it holds. Exactly two hands the whole time. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
   "state": "success",
-  "t": 1797996409.5246038,
-  "url": "https://tempfile.aiquickdraw.com/v/00b29ee26c5e5ee68b3393f8b3f8086c_0_1797996517.mp4",
+  "t": 1798082541.0562625,
+  "url": "https://tempfile.aiquickdraw.com/v/c59ae1f0c197e64631c41a4255bcd499_0_1798082611.mp4",
   "credits": 30.0
  },
  "V_b29_heel": {
@@ -1046,12 +1088,12 @@
   "credits": 30.0
  },
  "V_b25_narrow": {
-  "task": "0993f8345dabc2ec65fbcf864bcbd45f",
+  "task": "fd3e5dcb197071538c1b0a969bcdb628",
   "kind": "video",
-  "prompt": "Her hands squeeze the narrow front of the shoe together from both sides twice, showing how tight it is. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "prompt": "Her two hands squeeze the narrow front of the shoe together from both sides twice, showing how tight it is. Exactly two hands the whole time; the shoe keeps its shape and logo. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
   "state": "success",
-  "t": 1797996416.759595,
-  "url": "https://tempfile.aiquickdraw.com/v/0993f8345dabc2ec65fbcf864bcbd45f_0_1797996473.mp4",
+  "t": 1798081920.602852,
+  "url": "https://tempfile.aiquickdraw.com/v/fd3e5dcb197071538c1b0a969bcdb628_0_1798082049.mp4",
   "credits": 30.0
  },
  "V_b31_home": {
@@ -1064,13 +1106,13 @@
   "credits": 30.0
  },
  "V_b31_order": {
-  "task": "659c05d56051a07cb52620bcbaed7e16",
+  "task": "96877687778aab8b32834a4626f2979e",
   "kind": "video",
-  "prompt": "Her finger taps the green button on the tablet and a small green tick mark appears; she nods. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
+  "prompt": "She holds the tablet almost perfectly still, looking at it, and nods slightly. The screen stays flat pure green the whole time; her hands do not cover the screen. Locked-off camera, one continuous shot, no cut, no zoom. 3D animated film. Keep the characters, faces, outfits, shoes and set exactly as in the first frame; natural motion with feet touching the ground; nothing new appears; no on-screen text; no speech, no voices.",
   "state": "success",
-  "t": 1797996419.7171419,
-  "url": "https://tempfile.aiquickdraw.com/v/659c05d56051a07cb52620bcbaed7e16_0_1797996478.mp4",
-  "credits": 30.0
+  "t": 1798082154.879456,
+  "url": "https://tempfile.aiquickdraw.com/k/96877687778aab8b32834a4626f2979e_1_1798082276_8583.mp4",
+  "credits": 101.0
  },
  "V_b32_puton": {
   "task": "a07d1063cfda7ddfdec68befe2bbbdf5",
