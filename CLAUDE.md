@@ -21,8 +21,9 @@ it back to StefanBrain in the same chat with the reason.
   anything else), `followup`, `upload`.
 - The API key is a network secret on the "Sam's Default C-environment" cloud environment (locally:
   `STEFANBRAIN_API_KEY`). Never print or commit it.
-- If StefanBrain is unreachable (401/403 or a run past 50 min): retry once; only then write a stopgap, label it
-  "not StefanBrain copy" at the top of the deliverable, and send it to StefanBrain for a rewrite next time.
+- **User rule (2026-12-24): StefanBrain must be used exclusively for writing scripts unless the user specifies
+  otherwise.** If StefanBrain is unreachable (401/403, allowance used up, or a run past 50 min): retry once, then
+  stop and tell the user what's blocked. Don't write stopgap copy and don't paste anything into Notion.
 
 ## What StefanBrain knows (and what to read before briefing it)
 
