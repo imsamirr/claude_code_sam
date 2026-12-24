@@ -23,7 +23,7 @@ elif mode == "links":
     for a, p, sp in specs():
         for s in sp:
             n = dname(a, s)
-            m = re.search(re.escape(n) + r".*?(https://drive\.google\.com/\S+)", txt, re.S)
+            m = re.search(re.escape(s["id"]) + r"\.mp4\s+(https://drive\.google\.com/\S+)(?![\s\S]*" + re.escape(s["id"]) + r"\.mp4\s+https)", txt)
             if m: s["drive_link"] = m.group(1); s["drive_name"] = n; dl[s["id"]] = m.group(1)
             else: print("NO LINK", s["id"])
         p.write_text(json.dumps(sp, ensure_ascii=False, indent=1))
