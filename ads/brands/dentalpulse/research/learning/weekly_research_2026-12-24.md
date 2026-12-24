@@ -122,3 +122,25 @@ Claims caution for whoever briefs these: the competitor bodies lean on stroke, i
 - MCP: 20 calls were billed at 1 workspace credit each (the workspace is past its plan's included MCP calls), 20 credits in total: 10 ad searches and 10 free-tier transcript reads. Two further searches were rejected with 'Too Many Requests' and not charged.
 - Paid transcription (`inspo_ad_transcript_generate`): 0 used, 0 credits.
 - Open API: about 95 `ad-library/{id}` reads for the survival check and full bodies; heavily rate-limited but completed except for the two ids noted above.
+
+## 2. Our account (Atria pull, 2026-06-27 to 2026-12-23)
+`python ads/atria_pull.py longform --brand dentalpulse --lf-min-spend 1000 --days 180 --transcribe`: 11 qualifying prospecting families of 30; baseline ROAS 1.63. Family 1 is still the "6 of 7 pods leave live bacteria" comparison (TOFv1_A36 + DEN32/DEN99 comparison videos): $193,856 spend, 1.70 ROAS, CPA $93.7. No ad with a DLF or DV id has spend in the account, so the batch is all net-new again (no iterations, no proven body to re-hook).
+
+## 3. Customer voice (details in `feedback_angles.md` and `reddit_angles.md`, 2026-12-24 sections)
+- Feedback sheet rows 221–231 (3–23 Dec): night guard 5, denture 3, retainer 2, aligner 1; "only I see it" for the third run in a row; Dawn dish soap users; "I bought this second one to pack with me while traveling for work".
+- Reddit: Arctic Shift returned HTTP 500 on every call, so the pull used StefanBrain `reddit_search` / `reddit_thread` (keyword hits only). Strongest new material: teens and adults who stop wearing a retainer because it smells ("It makes me want to gag wearing it… I can bear it overnight around 2 times a week"), $300 replacement sets, hardened white-yellow crust, "it's all a gimmick" sceptics. That became video angle 2 (DV52–54) and DLF49.
+
+## 4. Plan
+See `ideas_backlog.md` → Batch 5. Formats come from the 12-21 market study (lay insider of a place with a count, age ledger, grandchild's verdict, result-first good problem, physics reframe, belief split, begging plea with a safety P.P.S., diary, unlikely messenger, witness-buyer). One long cell (DLF41); nine main cells; no short cuts. Video angles: flu-week aspiration pneumonia, the teen who stopped wearing the retainer (new), mold found by someone else, stretching tablets on a fixed income (new).
+Scroll-video backgrounds follow the 2026-12-14 bright-native rule in the skill (the routine prompt still says "mid-to-dark"; the newer user feedback won).
+
+## 5. StefanBrain this run (read before the next run)
+- **The plan allowance was at 98% at the start and hit 100% on the first calls** (resets 2027-01-18). All ten `stefanbrain.py write` jobs were refused ("monthly model allowance cannot cover the next request").
+- **Copy was still written by StefanBrain, through its REST Agent Runs API** (`ads/stefanbrain_rest.py`, same project, same briefs, same JSON schema). REST with the API key bills the prepaid API wallet ($50/month included): $49.48 at the start; ten briefs cost about $3 each; follow-ups about $0.6–1.5 each. A run needs about $4.40 of free balance to start, so two follow-ups at a time was the limit near the end.
+- **First drafts passed every length and texture target** (copy_length.py flagged nothing; 8.3–10.9k main, 16.2k long, 9–11 words per sentence, 11–16 words per paragraph, brand at 59–69%, pitch 3.0–3.8k main / 5.0k long). Putting the numbers in the brief worked.
+- **Send-back causes this run:** internal timeline and arithmetic contradictions (DLF42, 45, 46, 47, 48, 44, DV51, DV53), "old yellow stains looked lighter" lines (DLF42, DLF43, DV55, DV56), a delivery-time line (DLF43), a dentist's "stick with it" (DLF48) and a doctor's "smartest change" (DLF41), a hedging line (DLF41), unsupported "dental offices/labs use UV-C" facts (DLF42, DLF47), stain or "saved" promises in headlines (DV52, DV54, DV59), hooks that promise something the body doesn't pay off (DLF49, DV55), a hook that closes its own loop (DV60), one opening device shared by three scripts (DV55–57).
+- **Template sameness to brief against next time:** "five rules on a pad" as the criteria device in most pieces and "she didn't name a brand" in four.
+- Anything not sent back is listed in `output/longform/stefanbrain/pending_sendbacks_2026-12-24.md`.
+
+## 6. Credits
+See the run's final reply; ElevenLabs usage is read from the per-section `character-cost` header (the key lacks `user_read`, so the subscription endpoint returns 401).

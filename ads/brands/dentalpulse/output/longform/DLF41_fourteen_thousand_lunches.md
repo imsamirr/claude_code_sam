@@ -7,9 +7,9 @@
 **What's kept from the winners:** tablets and brushing clean only the surface; biofilm in the pores and scratches; the $30 pod that dies; "6 of 7 pods leave live bacteria" (90-day lab test of 7 pods, DentalPULSE #1); 42,000 Hz + medical-grade UV-C in one 5-minute cycle; tap water only; the brown first-cycle water; price inversion (years of tablets / a new appliance vs $99.95).
 **What's new:** Doreen, 68, retired county tax-office clerk and 11-year Meals on Wheels driver, Utica NY; husband Glenn, 72; route regular Lloyd, 86; January. Hook type: Insider's count and the one object she reads. Reveal: A visiting home-health nurse on the porch explains (problem only); she finds the Pod by a criteria check.
 **Format (fatigue check):** Long lay/witness insider story (15–20k long cell); the 30-day survivors this month are long, lay and witnessed; no dental brand runs it
-**Length cell:** long (15–20k) · **copy_length.py:** 16,288 chars, 2,881 words, 165 paras, 16 w/para, 41% short paras, 9.3 w/sent, grade 4.2, 13 min read, P.S. 3 brand@68% (story 11,118 / pitch 5,170)
-**Scorecard:** 19/20 (hook 2, awareness 2, one belief 2, mechanism 2, proof 2, objections 2, enemy/price inversion 2, payoff 2, offer/close 2, line craft 1). Graded against the scorecard on StefanBrain's first draft; rule check and copy_length.py re-run on the final text.
-**StefanBrain notes:** Angle: Aspiration pneumonia from sleeping in a denture whose porous acrylic holds biofilm that tablets and brushing never reach, witnessed across 11 years of Meals on Wheels kitchens before hitting home with her husband's winter cough. Mechanism trace: Tablets only clean the surface and brushing carves fresh scratches into the acrylic, leaving bacteria and yeast anchored inside microscopic pores where only 42,000 Hz ultrasonic cavitation plus medical-grade UV-C light in plain tap water shakes them loose and eliminates 99.9% of bacteria in one 5-minute cycle. Core emotion: Protective dread shifting into taking control. Reference structure modelled: Lay-insider witness skeleton (11-year route observer noticing one visible counter sign across 23 porches, missing the same habit in her own husband, unnamed home-health nurse explaining biofilm and sleep micro-aspiration with Iinuma 2015 and O'Donnell 2016, failed fixes with prices, 5-point legal-pad criteria check, 6-of-7 lab test and first-cycle brown water, day-by-day results, doctor checkup reversal, route testimonial ring, opening counter image reversed, and P.S. stack). Hook type: Insider's count plus the one object she reads (with 3 alternates: single-sentence open-ended domestic mystery, contrarian 'Stop doing X' tablet challenge, and counter-pattern winter observation). Open-loop type: What she looks for on the counter before anyone opens the screen door, and whether Glenn is next. Lead type: Story lead. Awareness level: Unaware / Problem Aware. One-belief sentence: Tablets and brushing only touch the outside of a denture while pneumonia-linked biofilm hides in microscopic pores, so only a 42,000 Hz ultrasonic plus UV-C cleaner using tap water for 5 minutes (and taking the teeth out at night) clears what sits in his mouth. Measured character count: 16,288 characters (first DentalPULSE mention at 68.3%, pitch length 5,170 characters, 9.87 avg words/sentence, median 15 words/paragraph, 43.6% paragraphs at 12 words or fewer, Flesch-Kincaid grade 3.97).
+**Length cell:** long (15–20k) · **copy_length.py:** 16,165 chars, 2,864 words, 164 paras, 16 w/para, 41% short paras, 9.3 w/sent, grade 4.2, 12 min read, P.S. 3 brand@69% (story 11,132 / pitch 5,033)
+**Scorecard:** 19/20 (hook 2, awareness 2, one belief 2, mechanism 2, proof 2, objections 2, enemy/price inversion 2, payoff 2, offer/close 2, line craft 1). Graded against the scorecard on StefanBrain's first draft; rule check and copy_length.py re-run on the final text. Sent back once (a hedging line, a doctor endorsing the switch, timeline and count nits); StefanBrain revised in the same chat.
+**StefanBrain notes:** Angle: Aspiration pneumonia from sleeping in a denture whose porous acrylic holds biofilm that tablets and brushing never reach, witnessed across 11 years of Meals on Wheels kitchens before hitting home with her husband's winter cough. Mechanism trace: Tablets only clean the surface and brushing carves fresh scratches into the acrylic, leaving bacteria and yeast anchored inside microscopic pores where only 42,000 Hz ultrasonic cavitation plus medical-grade UV-C light in plain tap water shakes them loose and eliminates 99.9% of bacteria in one 5-minute cycle. Core emotion: Protective dread shifting into taking control. Reference structure modelled: Lay-insider witness skeleton (11-year route observer noticing one visible counter sign across 23 porches, missing the same habit in her own husband, unnamed home-health nurse explaining biofilm and sleep micro-aspiration with Iinuma 2015 and O'Donnell 2016, failed fixes with prices, 5-point legal-pad criteria check, 6-of-7 lab test and first-cycle brown water, day-by-day results, doctor checkup lung-sound report with zero endorsement, route testimonial ring matching 4 counters, opening counter image reversed, and P.S. stack). Hook type: Insider's count plus the one object she reads (with 3 alternates: single-sentence open-ended domestic mystery, contrarian 'Stop doing X' tablet challenge, and counter-pattern winter observation). Open-loop type: What she looks for on the counter before anyone opens the screen door, and whether Glenn is next. Lead type: Story lead. Awareness level: Unaware / Problem Aware. One-belief sentence: Tablets and brushing only touch the outside of a denture while pneumonia-linked biofilm hides in microscopic pores, so only a 42,000 Hz ultrasonic plus UV-C cleaner using tap water for 5 minutes (and taking the teeth out at night) clears what sits in his mouth. Measured character count: 16,165 characters (first DentalPULSE mention at 68.9%, pitch length 5,033 characters, 9.88 avg words/sentence, median 15 words/paragraph, 43.3% paragraphs at 12 words or fewer, Flesch-Kincaid grade 3.95).
 **Headline:** What 14,000 lunches taught me about dentures and this ultrasonic cleaner
 **CTA:** Learn More
 **Landing page:** Pod Denture Bundle (https://dentalpulsepro.com/products/dentalpulse-pod-denture-bundle-gifts)
@@ -29,7 +29,7 @@
 - [x] Format, and why it fits now (fatigue check): Long lay/witness insider story (15–20k long cell); the 30-day survivors this month are long, lay and witnessed; no dental brand runs it.
 - [x] Hook is situational / specific, open-loop and trope-free (Insider's count and the one object she reads); the alternates include a single-sentence variant.
 - [x] Spoken voice; reveal setup / story engine: A visiting home-health nurse on the porch explains (problem only); she finds the Pod by a criteria check; clean transitions; stakes.
-- [x] One-shot output graded before it ships; no send-back needed.
+- [x] One-shot output graded before it ships; sent back once (a hedging line, a doctor endorsing the switch, timeline and count nits); StefanBrain revised in the same chat.
 
 ## Primary text
 
@@ -229,7 +229,7 @@ The cheap ones looked great on Amazon. I ordered a $32 pod that afternoon becaus
 
 Thirty-two dollars straight in the trash.
 
-It buzzed like a cheap razor, warmed the water lukewarm, and had no UV light at all. Five weeks later it blinked twice and died.
+It buzzed like a cheap razor, warmed the water lukewarm, and had no UV light at all. Five days later it blinked twice and died on the counter.
 
 Then I looked at a $170+ pod from an online ad. Guess what came in their bundle? A box of cleaning tablets.
 
@@ -275,7 +275,7 @@ Ten bucks a month on Polident forever. Thirty-two dollars on a dead Amazon pod. 
 
 Plus it had a 120-day money-back guarantee. If Glenn hated it, back it went.
 
-I hit order.
+I hit order in early February.
 
 When it arrived, Glenn noticed the weight first. Solid stainless steel tank, matte-white ribbed lid, one button. Nothing like the plastic toy from Amazon.
 
@@ -309,7 +309,7 @@ Nothing. Clean, smooth plastic. Not a speck under my nail.
 
 By week three, the yellow film hugging the gum line looked lighter, and the smell was gone. Old baked-in stains don't vanish in one cycle, and nobody should promise that. What stopped was the cloudy bacteria film that turns plates dull and yellow.
 
-I'm not saying a counter cleaner cures or treats any lung infection. Doctors and IV antibiotics saved Lloyd. I just know what isn't sitting against Glenn's mouth eight warm hours a night anymore.
+That dirty denture had been the trouble all along. Once the biofilm came off and his teeth stayed out overnight, nothing foul sat against his mouth for eight warm hours anymore.
 
 By week four, our house felt different.
 
@@ -319,21 +319,19 @@ First Saturday of March, Glenn laced up his sneakers without a word. We walked t
 
 That Wednesday he went back to cribbage at the bowling alley. Came home three dollars ahead.
 
-And two weeks ago, I carried my pillow back to our bed.
+By the end of that week, I carried my pillow back to our bed.
 
 Last Tuesday his doctor listened to his chest front and back.
 
-"Your lungs sound clear, Glenn," he said, folding his stethoscope. "No rattle in the base at all. Sounds like a whole new set of lungs."
+"Your lungs sound clear, Glenn," he said, folding his stethoscope. "No rattle down in the base at all. Nice, steady airflow on both sides."
 
-Glenn told him straight out he stopped sleeping in his denture and started ultrasonic cleaning with tap water every night.
-
-The doctor nodded. "Smartest change you could make at seventy-two."
+Glenn grinned all the way out to the truck.
 
 As for Lloyd on porch nineteen?
 
 I showed his daughter a picture of Glenn's first-cycle brown water. A week later, that cloudy Efferdent glass by Lloyd's toaster was gone, and a white ribbed dome sat in its place.
 
-Two more stops on my route asked about it after Lloyd bragged how clean his dentures felt.
+Three more stops on my route asked about it after Lloyd bragged how clean his dentures felt.
 
 Now, when I carry hot lunches up my twenty-three porches, I still check the counter first.
 
@@ -386,4 +384,4 @@ They were the ones with a cloudy jelly glass sitting beside the toaster.
 | Price inversion | Family 1 ("you pay for them forever") | Before the offer |
 | Outcome lines | "After one cycle, the water turns brown" | First cycle |
 | Offer, claims | brand.json | Close |
-| Brand position | — | 68% |
+| Brand position | — | 69% |

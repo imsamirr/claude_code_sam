@@ -18,7 +18,7 @@ for f in sorted(glob.glob(str(SB / f"{date}_S?.json"))):
              f"**Core emotion:** {p['emo']} · **Pain point:** {p['pain']} · **Hook type:** {p['hook']}",
              f"**Headline:** {c['headline']}", f"**CTA:** {c['cta']}",
              "**Offer (evergreen):** 40% off, $99.95, free travel bag + free dental case, 120-day money-back guarantee. No end date.",
-             f"**Length cell:** {p['cell']} · **copy_length.py:** {meas}", f"**Scorecard:** {scores[cid]['line']}",
+             f"**Length cell:** {p['cell']} · **Length check (copy length script):** {meas}", f"**Scorecard:** {scores[cid]['line']}",
              f"**Copy: StefanBrain** ([chat]({d['url']})), pasted verbatim.", "", "## Images"]
         for x in "ABCD":
             L += ["", f'<image source="file-upload://{ups[cid + "_" + x]}" />', ""]

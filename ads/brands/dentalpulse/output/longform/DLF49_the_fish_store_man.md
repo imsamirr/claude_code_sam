@@ -7,9 +7,9 @@
 **What's kept from the winners:** tablets and brushing clean only the surface; biofilm in the pores and scratches; the $30 pod that dies; "6 of 7 pods leave live bacteria" (90-day lab test of 7 pods, DentalPULSE #1); 42,000 Hz + medical-grade UV-C in one 5-minute cycle; tap water only; the brown first-cycle water; price inversion (years of tablets / a new appliance vs $99.95).
 **What's new:** Jenna, 39, vet-clinic receptionist, Lansing MI; son Eli, 14; Ivan, aquarium-shop owner; spring. Hook type: Unlikely messenger / mismatched expert. Reveal: Unlikely lay messenger (aquarium biofilm).
 **Format (fatigue check):** Lay-messenger story from outside dentistry
-**Length cell:** main (8–12k) · **copy_length.py:** 8,485 chars, 1,463 words, 96 paras, 16 w/para, 35% short paras, 9.6 w/sent, grade 4.9, 6 min read, P.S. 2 brand@60% (story 5,126 / pitch 3,359)
-**Scorecard:** 19/20 (hook 2, awareness 2, one belief 2, mechanism 2, proof 2, objections 2, enemy/price inversion 2, payoff 1, offer/close 2, line craft 2). Graded against the scorecard on StefanBrain's first draft; rule check and copy_length.py re-run on the final text.
-**StefanBrain notes:** Angle: Hard white-yellow crust on a teen's $300 retainer is mineral buildup plus biofilm anchored in brush scratches where tablets, vinegar, and cheap pods fail. Hero mechanism trace: Scrubbing carves micro-scratches where biofilm and minerals lock in, while 42,000 Hz ultrasonic cleaning plus medical-grade UV-C light in plain tap water loosens the crust over repeated 5-minute cycles without scratching the plastic. Core emotion: A parent's frustration and fear of wasting $5,900 of braces money to relief. Reference structure modeled: Unlikely lay messenger story (aquarium shop owner explains biofilm in gravel, filter sponges, and scratched plastic tanks) paired with 5-point criteria check, honest multi-cycle limit, and fish-shop callback. Hook type: Unlikely messenger / mismatched expert. Open-loop type: What the fish-store owner saw on the counter that made her throw out three bathroom products. Lead type: First-person native story confession. Awareness level: Problem Aware. One-belief sentence: Hard white-yellow crust on a retainer is biofilm and minerals anchored inside brush scratches, and only true 42,000 Hz ultrasonic plus medical-grade UV-C cleaning removes it over repeated 5-minute tap-water cycles without adding scratches. Measured character count: 8,480 characters.
+**Length cell:** main (8–12k) · **copy_length.py:** 8,591 chars, 1,483 words, 97 paras, 16 w/para, 35% short paras, 9.6 w/sent, grade 4.9, 6 min read, P.S. 2 brand@61% (story 5,232 / pitch 3,359)
+**Scorecard:** 19/20 (hook 2, awareness 2, one belief 2, mechanism 2, proof 2, objections 2, enemy/price inversion 2, payoff 1, offer/close 2, line craft 2). Graded against the scorecard on StefanBrain's first draft; rule check and copy_length.py re-run on the final text. Sent back once (a hook with no referent, an unpaid promise); StefanBrain revised in the same chat.
+**StefanBrain notes:** Angle: Hard white-yellow crust on a teen's $300 retainer is mineral buildup plus biofilm anchored in brush scratches where tablets, vinegar, and cheap pods fail. Hero mechanism trace: Scrubbing carves micro-scratches where biofilm and minerals lock in, while 42,000 Hz ultrasonic cleaning plus medical-grade UV-C light in plain tap water loosens the crust over repeated 5-minute cycles without scratching the plastic. Core emotion: A parent's frustration and fear of wasting $5,900 of braces money to relief. Reference structure modeled: Unlikely lay messenger story (aquarium shop owner explains biofilm in gravel, filter sponges, and scratched plastic tanks) paired with explicit payoff of throwing away the three under-sink fixes, 5-point criteria check, honest multi-cycle limit, and fish-shop callback. Hook type: Unlikely messenger / mismatched expert. Open-loop type: What the fish-store owner saw on the counter that made her throw out three bathroom products. Lead type: First-person native story confession. Awareness level: Problem Aware. One-belief sentence: Hard white-yellow crust on a retainer is biofilm and minerals anchored inside brush scratches, and only true 42,000 Hz ultrasonic plus medical-grade UV-C cleaning removes it over repeated 5-minute tap-water cycles without adding scratches. Measured character count: 8,591 characters.
 **Headline:** Why a $30 ultrasonic cleaner left 80% of his retainer crust
 **CTA:** Learn More
 **Landing page:** Pod Denture Bundle (https://dentalpulsepro.com/products/dentalpulse-pod-denture-bundle-gifts)
@@ -29,11 +29,11 @@
 - [x] Format, and why it fits now (fatigue check): Lay-messenger story from outside dentistry.
 - [x] Hook is situational / specific, open-loop and trope-free (Unlikely messenger / mismatched expert); the alternates include a single-sentence variant.
 - [x] Spoken voice; reveal setup / story engine: Unlikely lay messenger (aquarium biofilm); clean transitions; stakes.
-- [x] One-shot output graded before it ships; no send-back needed.
+- [x] One-shot output graded before it ships; sent back once (a hook with no referent, an unpaid promise); StefanBrain revised in the same chat.
 
 ## Primary text
 
-The guy who owns the fish store in Lansing solved a problem four dental cleanings couldn't.
+The guy who owns the fish store in Lansing solved a problem four retainer fixes couldn't.
 
 He sells neon tetras and filter sponges, and one glance at Eli's retainer case made me throw away three things under my sink.
 
@@ -138,6 +138,8 @@ Every failed fix under our sink suddenly made sense.
 The toothbrush ($4) carved micro-scratches into soft plastic. Polident and Efferdent ($36) only fizzed on the top surface.
 
 Vinegar ($4) tasted awful and left the film stuck. That $29.99 Amazon pod was just a weak jewelry buzzer with a toy blue LED.
+
+I walked to the bathroom and threw the scrub brush, the tablet boxes, and the vinegar bottle in the trash.
 
 Then I found a 90-day side-by-side lab test of seven leading ultrasonic cleaners. Six of seven pods left live bacterial biofilm behind overnight.
 
@@ -250,4 +252,4 @@ Then the retainer stopped fitting right.
 | Price inversion | Family 1 ("you pay for them forever") | Before the offer |
 | Outcome lines | "After one cycle, the water turns brown" | First cycle |
 | Offer, claims | brand.json | Close |
-| Brand position | — | 60% |
+| Brand position | — | 61% |

@@ -7,9 +7,9 @@
 **What's kept from the winners:** tablets and brushing clean only the surface; biofilm in the pores and scratches; the $30 pod that dies; "6 of 7 pods leave live bacteria" (90-day lab test of 7 pods, DentalPULSE #1); 42,000 Hz + medical-grade UV-C in one 5-minute cycle; tap water only; the brown first-cycle water; price inversion (years of tablets / a new appliance vs $99.95).
 **What's new:** Trent, 34, sous chef, Louisville KY; girlfriend Sasha, 31, second-grade teacher, tray 9 of 26; late autumn. Hook type: A witness's behaviour mystery. Reveal: Self-discovery through his kitchen's scored-board rule.
 **Format (fatigue check):** Witness-buyer long-form; the format with the longest footwear runs, first aligner version
-**Length cell:** main (8–12k) · **copy_length.py:** 10,844 chars, 1,893 words, 138 paras, 14 w/para, 42% short paras, 9.3 w/sent, grade 4.1, 8 min read, P.S. 2 brand@65% (story 7,090 / pitch 3,754)
-**Scorecard:** 19/20 (hook 2, awareness 2, one belief 2, mechanism 2, proof 2, objections 2, enemy/price inversion 2, payoff 2, offer/close 2, line craft 1). Graded against the scorecard on StefanBrain's first draft; rule check and copy_length.py re-run on the final text.
-**StefanBrain notes:** Angle: Clear aligner smell and creeping intimacy distance caused by biofilm living inside toothpaste scratches, discovered and solved by a protective partner. Hero mechanism trace: Brushing with toothpaste carves microscopic scratches (like knife cuts in a restaurant plastic cutting board) where bacteria build biofilm and smell while mouthwash and tablets only hit the surface, whereas 42,000 Hz ultrasonic implosions plus medical-grade UV-C in one 5-minute tap-water cycle reach inside every groove without carving new scratches. Core emotion: Tenderness and quiet protectiveness turning into relief and closeness restored. Reference structure modelled: Witness-buyer native long-form caption structure (partner's behavior mystery, failed fixes with prices, insider-world analogy, 5-point criteria check leading to DentalPULSE at ~65.4%, evidence device turned day-by-day results log, social-repair payoff reversing the opening habit). Hook type: Witness's behavior mystery. Open-loop type: Dual mystery loop (why she stopped kissing his mouth plus how a restaurant health-code inspection explains it, backed by planted physical losses and a black prep-notebook log). Lead type: First-person witness story lead. Awareness level: Problem Aware. One-belief sentence: The sour smell and cloudy film on clear aligners comes from bacteria living inside toothpaste scratches that only 42,000 Hz ultrasonic cleaning and UV-C in tap water can reach without ruining the plastic. Measured character count: 10,844 characters (first DentalPULSE mention at 65.4%, pitch 3,754 characters; 138 paragraphs, median 14 words/paragraph, 41.3% paragraphs <=12 words, avg 9.67 words/sentence, FK grade 3.29).
+**Length cell:** main (8–12k) · **copy_length.py:** 10,917 chars, 1,906 words, 139 paras, 13 w/para, 43% short paras, 9.3 w/sent, grade 4.1, 8 min read, P.S. 2 brand@65% (story 7,084 / pitch 3,833)
+**Scorecard:** 19/20 (hook 2, awareness 2, one belief 2, mechanism 2, proof 2, objections 2, enemy/price inversion 2, payoff 2, offer/close 2, line craft 1). Graded against the scorecard on StefanBrain's first draft; rule check and copy_length.py re-run on the final text. Sent back once ('fights yellow stains', monthly-spend numbers, an unpaid setup); StefanBrain revised in the same chat.
+**StefanBrain notes:** Angle: Clear aligner smell and creeping intimacy distance caused by biofilm living inside toothpaste scratches, discovered and solved by a protective partner. Hero mechanism trace: Brushing with toothpaste carves microscopic scratches (like knife cuts in a restaurant plastic cutting board) where bacteria build biofilm and smell while mouthwash and tablets only hit the surface, whereas 42,000 Hz ultrasonic implosions plus medical-grade UV-C in one 5-minute tap-water cycle reach inside every groove without carving new scratches. Core emotion: Tenderness and quiet protectiveness turning into relief and closeness restored. Reference structure modelled: Witness-buyer native long-form caption structure (partner's behavior mystery, failed fixes with reconciled monthly spend, insider-world analogy, 5-point criteria check leading to DentalPULSE at ~65.0%, evidence device turned day-by-day results log including parent-teacher conference payoff, social-repair payoff reversing the opening habit). Hook type: Witness's behavior mystery. Open-loop type: Dual mystery loop (why she stopped kissing his mouth plus how a restaurant health-code inspection explains it, backed by planted physical losses and a black prep-notebook log). Lead type: First-person witness story lead. Awareness level: Problem Aware. One-belief sentence: The sour smell and cloudy film on clear aligners comes from bacteria living inside toothpaste scratches that only 42,000 Hz ultrasonic cleaning and UV-C in tap water can reach without ruining the plastic. Measured character count: 10,917 characters (first DentalPULSE mention at 65.0%, pitch 3,817 characters; 139 paragraphs, median 14 words/paragraph, 41.7% paragraphs <=12 words, avg ~9.7 words/sentence, FK grade ~3.3).
 **Headline:** Why I bought my girlfriend a 5-minute ultrasonic cleaner
 **CTA:** Learn More
 **Landing page:** Pod Denture Bundle (https://dentalpulsepro.com/products/dentalpulse-pod-denture-bundle-gifts)
@@ -29,7 +29,7 @@
 - [x] Format, and why it fits now (fatigue check): Witness-buyer long-form; the format with the longest footwear runs, first aligner version.
 - [x] Hook is situational / specific, open-loop and trope-free (A witness's behaviour mystery); the alternates include a single-sentence variant.
 - [x] Spoken voice; reveal setup / story engine: Self-discovery through his kitchen's scored-board rule; clean transitions; stakes.
-- [x] One-shot output graded before it ships; no send-back needed.
+- [x] One-shot output graded before it ships; sent back once ('fights yellow stains', monthly-spend numbers, an unpaid setup); StefanBrain revised in the same chat.
 
 ## Primary text
 
@@ -133,7 +133,7 @@ Two bottles of mouthwash a month, eight dollars each.
 
 It tinted tray 9 faint blue, stung her gums, and wore off in twenty minutes.
 
-Fizzy cleaning tablets, Polident and Efferdent, about twenty bucks a box every month.
+Fizzy cleaning tablets, Polident and Efferdent, twenty bucks a box every month.
 
 They bubbled up and tasted like chemical mint, while the white film stayed right in the grooves.
 
@@ -233,7 +233,7 @@ Sasha had 17 trays left, tray 9 through 26, plus retainers for life after that.
 
 Full aligners cost thousands, and one replacement tray runs hundreds.
 
-She was burning twenty bucks a month on tablets and mouthwash on top of a dead $30 box.
+She was burning thirty-six bucks a month on tablets and mouthwash on top of a dead $30 box.
 
 $99.95 once. Tap water only. Zero refills forever. With a 120-day money-back guarantee.
 
@@ -271,6 +271,8 @@ At day 14, right when her old trays went sour, I checked tray 10 under the vanit
 
 Still clear, no white film, no yellow stains starting in the grooves. Zero smell.
 
+That week at parent-teacher conferences, she didn't cover her mouth once.
+
 By week four, on tray 11, she crouched beside a student's desk for twenty minutes during reading group.
 
 Halfway through she realized she wasn't holding her breath.
@@ -295,7 +297,7 @@ The DentalPULSE Pod pairs 42,000 Hz ultrasonic cleaning with medical-grade UV-C 
 
 Tap water only. No tablets, no chemicals, no subscription.
 
-It eliminates 99.9% of bacteria in one 5-minute cycle. It stops clear aligners turning yellow, fights yellow stains, and keeps trays clear again with no white film.
+It eliminates 99.9% of bacteria in one 5-minute cycle. It stops clear aligners turning yellow, clears out the smell, and keeps trays clear again with no white film.
 
 Clinical-grade cleaning at home. Dentist-recommended. Rated 4.8/5.
 

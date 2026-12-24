@@ -7,9 +7,9 @@
 **What's kept from the winners:** tablets and brushing clean only the surface; biofilm in the pores and scratches; the $30 pod that dies; "6 of 7 pods leave live bacteria" (90-day lab test of 7 pods, DentalPULSE #1); 42,000 Hz + medical-grade UV-C in one 5-minute cycle; tap water only; the brown first-cycle water; price inversion (years of tablets / a new appliance vs $99.95).
 **What's new:** Gus, 62, bench jeweler with 35 years on a real ultrasonic tank, Allentown PA; wife Rita. Hook type: One step past the trend (belief split). Reveal: Self-discovery through his trade + criteria check.
 **Format (fatigue check):** Tradesman-insider test story on our own winning family
-**Length cell:** main (8–12k) · **copy_length.py:** 8,561 chars, 1,514 words, 104 paras, 14 w/para, 39% short paras, 9.6 w/sent, grade 4.5, 7 min read, P.S. 2 brand@64% (story 5,507 / pitch 3,054)
-**Scorecard:** 20/20 (all ten items 2). Graded against the scorecard on StefanBrain's first draft; rule check and copy_length.py re-run on the final text.
-**StefanBrain notes:** Angle: You were right to buy an ultrasonic cleaner; cheap pods only rattle on the surface and die before 90 days, while real 42,000 Hz cavitation plus UV-C clears the biofilm around partial clasps. Hero mechanism trace: Biofilm hides in microscopic acrylic pores and around metal partial clasps where weak buzzing motors cannot cavitate or sanitize, whereas 42,000 Hz ultrasonic implosions plus medical-grade UV-C light clear 99.9% of bacteria in one 5-minute tap-water cycle. Core emotion: Craftsman fooled twice turning into smart buyer vindicated. Reference structure modelled: Belief-split knockoff vs real-build warning story validating the buyer's decision while disqualifying cheap pods via four bench standards, paired with the 6-of-7 90-day lab test comparison frame. Hook type: Belief split / one step past the trend. Open-loop type: Dual-layer loop on why two ultrasonic pods failed and which four bench standards only one machine passed. Lead type: First-person tradesman confession. Awareness level: Solution Aware (skeptical switcher). One-belief sentence: Switching to an ultrasonic cleaner was the right move, and only a real 42,000 Hz stainless-steel tank with medical-grade UV-C light clears the biofilm cheap pods leave behind. Measured character count: 8561.
+**Length cell:** main (8–12k) · **copy_length.py:** 8,559 chars, 1,514 words, 104 paras, 14 w/para, 39% short paras, 9.6 w/sent, grade 4.5, 7 min read, P.S. 2 brand@64% (story 5,507 / pitch 3,052)
+**Scorecard:** 20/20 (all ten items 2). Graded against the scorecard on StefanBrain's first draft; rule check and copy_length.py re-run on the final text. Sent back once (one arithmetic line); StefanBrain revised in the same chat.
+**StefanBrain notes:** Angle: You were right to buy an ultrasonic cleaner; cheap pods only rattle on the surface and die before 90 days, while real 42,000 Hz cavitation plus UV-C clears the biofilm around partial clasps. Hero mechanism trace: Biofilm hides in microscopic acrylic pores and around metal partial clasps where weak buzzing motors cannot cavitate or sanitize, whereas 42,000 Hz ultrasonic implosions plus medical-grade UV-C light clear 99.9% of bacteria in one 5-minute tap-water cycle. Core emotion: Craftsman fooled twice turning into smart buyer vindicated. Reference structure modelled: Belief-split knockoff vs real-build warning story validating the buyer's decision while disqualifying cheap pods via four bench standards, paired with the 6-of-7 90-day lab test comparison frame. Hook type: Belief split / one step past the trend. Open-loop type: Dual-layer loop on why two ultrasonic pods failed and which four bench standards only one machine passed. Lead type: First-person tradesman confession. Awareness level: Solution Aware (skeptical switcher). One-belief sentence: Switching to an ultrasonic cleaner was the right move, and only a real 42,000 Hz stainless-steel tank with medical-grade UV-C light clears the biofilm cheap pods leave behind. Measured character count: 8559.
 **Headline:** You Were Right To Buy An Ultrasonic Cleaner. You Just Bought The Wrong Kind.
 **CTA:** Learn More
 **Landing page:** Pod Denture Bundle (https://dentalpulsepro.com/products/dentalpulse-pod-denture-bundle-gifts)
@@ -29,7 +29,7 @@
 - [x] Format, and why it fits now (fatigue check): Tradesman-insider test story on our own winning family.
 - [x] Hook is situational / specific, open-loop and trope-free (One step past the trend (belief split)); the alternates include a single-sentence variant.
 - [x] Spoken voice; reveal setup / story engine: Self-discovery through his trade + criteria check; clean transitions; stakes.
-- [x] One-shot output graded before it ships; no send-back needed.
+- [x] One-shot output graded before it ships; sent back once (one arithmetic line); StefanBrain revised in the same chat.
 
 ## Primary text
 
@@ -185,7 +185,7 @@ Two cheap pods had already cost me $69 for nothing. Add $7 a month on tablets, a
 
 A new upper partial at the dentist runs $500 to over $2,000.
 
-Plus it came with a 120-day money-back guarantee. That was forty days longer than either cheap pod stayed alive.
+Plus it came with a 120-day money-back guarantee. That was longer than either cheap pod had even stayed alive.
 
 The box showed up on a Thursday afternoon.
 
