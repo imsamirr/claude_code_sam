@@ -23,7 +23,7 @@ def burst(text=None):
     td(d, (Wd - tl(top + ":", f1, 0)) / 2, 108, top + ":", f1, CREAM, 0, 7, RED)
     td(d, (Wd - tl(l1, f2, 0)) / 2, 178, l1, f2, RED, 0, 7, CREAM)
     f3 = FM(70); td(d, (Wd - tl(l2, f3, 0)) / 2, 288, l2, f3, RED, 0, 6, CREAM)
-    return np.asarray(_shadow(im), np.float32)
+    im = _shadow(im); return np.asarray(im.resize((int(im.size[0] * 0.94), int(im.size[1] * 0.94)), Image.LANCZOS), np.float32)
 def badge(lines=None):
     """Closing offer badge: a red ribbon-banner with the offer, the second line on a green tab under it."""
     lines = lines or TXT["badge_L11"]; a, _, b = lines[0].partition(" 60% OFF"); l1, l2 = a, ("60% OFF" + b).strip(); f1, f2, f3 = FM(60), FM(84), FM(44)
@@ -33,7 +33,7 @@ def badge(lines=None):
     td(d, (Wd - tl(l1, f1, 0)) / 2, 26, l1, f1, GOLD, 0); td(d, (Wd - tl(l2, f2, 0)) / 2, 104, l2, f2, CREAM, 0)
     w3 = int(tl(lines[1], f3, 0)) + 70; x3 = (Wd - w3) // 2
     d.rounded_rectangle((x3, 222, x3 + w3, 302), 26, fill=GREEN, outline=GOLD, width=6); td(d, x3 + 35, 236, lines[1], f3, CREAM, 0)
-    return np.asarray(_shadow(im), np.float32)
+    im = _shadow(im); k = 960 / im.size[0]; return np.asarray(im.resize((960, int(im.size[1] * k)), Image.LANCZOS), np.float32)
 def lower(text=None):
     """Closing lower third: cream bar with a red edge, dark lettering, two lines."""
     text = text or TXT["lower_third_L12"]; a, _, b = text.partition(" + "); f1, f2 = FM(56), FM(48, MONT6); l2 = "+ " + b

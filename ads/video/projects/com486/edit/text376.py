@@ -210,7 +210,15 @@ def cap467(text, size=83):
 
 def cap486(text, size=83):
     """COM486 captions: the one house cartoon style (cap467): white bold sentence case, dark outline, no box."""
-    return cap467(text, size)
+    text = text.replace("\u201c", "").replace("\u201d", "").replace('"', ""); f = FM(size); tr = -0.6
+    lines = [l.replace("- ", "-") if not l.endswith("-") else l for l in wrap(text.replace("podiatrist-recommended", "podiatrist- recommended"), f, tr, 960)]          # the one word wider than the frame breaks at its hyphen
+    lines = [l[:-1] if l.endswith(" ") else l for l in lines]; asc, desc = f.getmetrics(); lh = int(size * 1.12)
+    Wd = int(max(tl(l, f, tr) for l in lines)) + 70; Hd = lh * len(lines) + desc + 50
+    im = Image.new("RGBA", (Wd, Hd), (0, 0, 0, 0)); sh = Image.new("RGBA", (Wd, Hd), (0, 0, 0, 0)); ds = ImageDraw.Draw(sh)
+    for i, l in enumerate(lines): td(ds, (Wd - tl(l, f, tr)) / 2, 24 + i * lh, l, f, (0, 0, 0, 180), tr, 8, (0, 0, 0, 180))
+    im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(5))); d = ImageDraw.Draw(im)
+    for i, l in enumerate(lines): td(d, (Wd - tl(l, f, tr)) / 2, 20 + i * lh, l, f, (255, 255, 255), tr, 6, (20, 20, 24))
+    return np.asarray(im, np.float32)
 
 def nametag467(name="BRENDA", size=96):
     """Hand-lettered name tag with a curved arrow, as the reference's 'FRANK' (10.5-12.8 s): white slanted caps, underline, arrow curving to the left toward her head."""

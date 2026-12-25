@@ -1,5 +1,8 @@
 # cartoon-ads changelog
 
+## 2026-12-25, COM486 retro (editor)
+- references/production.md, Generation: lip-synced mascot method and cost (Kling AI Avatar standard on Kie, audio windows with a 0.45 s tail), the burned-in subtitle scan (`com486/edit/ocrscan.py`), the shared Kie balance (tally from job logs), mitten and boxed-shoe prompt notes, one product sheet per colour before motion. Evidence: feedback/archive/2026-12-25_COM486_retro.md.
+
 ## 2026-12-25, nightly consolidation
 - feedback/2026-12-24_COM467_frame-notes.md archived: all 6 entries closed by the v2 editor; rules already in SKILL.md (Gates 5 and 7, "Hands, wardrobe, limbs") and references/checks.md 19-21. Logged in dr-video-editing/references/feedback_ledger.md.
 

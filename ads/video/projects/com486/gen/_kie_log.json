@@ -44,7 +44,8 @@
   "gen/K_j04_free.png|1501343|1798170093": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1798170093_K_j04_free.png",
   "gen/K_l02_month.png|1666817|1798170098": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1798170098_K_l02_month.png",
   "gen/K_h01_toes.png|6634314|1798171264": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1798171264_K_h01_toes.png",
-  "gen/K_i03_laces.png|6023510|1798171174": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1798171174_K_i03_laces.png"
+  "gen/K_i03_laces.png|6023510|1798171174": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1798171174_K_i03_laces.png",
+  "gen/K_d02_pair.png|5708840|1798173169": "https://tempfile.redpandaai.co/kieai/12239740/comfortwear/gen/1798173169_K_d02_pair.png"
  },
  "cs_archie": {
   "task": "3a47858b49f10f87d0363d303af7aeca",
@@ -180,6 +181,20 @@
    "after": 68071.12,
    "used": 30.0,
    "at": "2026-12-25 04:05:43"
+  },
+  {
+   "jobs": "gen/jobs_kf.json",
+   "before": 67361.72,
+   "after": 67349.72,
+   "used": 12.0,
+   "at": "2026-12-25 04:32:49"
+  },
+  {
+   "jobs": "gen/jobs_vid.json",
+   "before": 67349.72,
+   "after": 67319.72,
+   "used": 30.0,
+   "at": "2026-12-25 04:34:28"
   }
  ],
  "K_h1_desk": {
@@ -381,12 +396,12 @@
   "credits": 12.0
  },
  "K_d02_pair": {
-  "task": "b62bcbcfb40d7fd23ef439b934d8bcbd",
+  "task": "c05dffa8d4cf24a38bdfb33cbb898fee",
   "kind": "image",
-  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close shot of the wooden packing table in a warm, tidy shoe warehouse dressed for the holidays: tall wooden shelves stacked with plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a long wooden packing table, hanging warm lamps, green pine garlands with red bows and warm string lights. Two kraft shoe boxes stand side by side on the table, both open, lids leaning behind: the left box, tied round with a red ribbon and bow, holds a pair of the Burgundy ComfortWear shoe from the burgundy product reference photo, copied exactly (burgundy-red knit, black bungee laces, white midsole; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole); the right box, plain, holds a pair of the Black Purple ComfortWear shoe from the black-purple product reference photo, copied exactly (black knit, purple squares on the side, purple collar lining; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole). Both pairs nestled in tissue, toes toward the camera, large in the middle of the frame. Archie's two cream knitted mitten hands (thumb, no separate fingers), each with its navy cable-knit sleeve and cream-striped cuff coming in from the bottom edge of the frame; exactly two mittens, no other hands, no face. One mitten rests on the edge of each box.",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close shot at table height in a warm, tidy shoe warehouse dressed for the holidays: tall wooden shelves stacked with plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a long wooden packing table, hanging warm lamps, green pine garlands with red bows and warm string lights. Two single shoes stand upright side by side on the wooden packing table, both in clean side view with toes to the left, the same size, sharp, large in the middle of the frame: on the left the Burgundy ComfortWear shoe from the burgundy product reference photo, copied exactly (burgundy-red knit, black bungee laces, white midsole; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) with a red satin ribbon tied in a bow around it and a blank kraft gift tag; on the right the Black Purple ComfortWear shoe from the black-purple product reference photo, copied exactly (black knit, purple squares on the side, purple collar lining; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole), plain. Each is one whole, undistorted shoe. Archie's two cream knitted mitten hands (thumb, no separate fingers), each with its navy cable-knit sleeve and cream-striped cuff coming in from the bottom edge of the frame; exactly two mittens, no other hands, no face. One mitten rests on the table beside each shoe, not covering them.",
   "state": "success",
-  "t": 1798169983.0381775,
-  "url": "https://tempfile.aiquickdraw.com/models/nano-banana-2/1798170012510-a996xp4n88.png",
+  "t": 1798173125.0530746,
+  "url": "https://tempfile.aiquickdraw.com/a2/c05dffa8d4cf24a38bdfb33cbb898fee_1798173161082.png",
   "credits": 12.0
  },
  "K_d03_colors": {
@@ -759,12 +774,12 @@
   "credits": 30.0
  },
  "V_d02_pair": {
-  "task": "09e65e0981c03a3184494b905ef0c70a",
+  "task": "66743a6e1aa36075abf344ef5927629f",
   "kind": "video",
-  "prompt": "One mitten pats the ribboned box, then the other mitten slides the plain box a little toward the camera; the shoes stay unchanged. Exactly two mittens the whole time. Stop-motion style animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices.",
+  "prompt": "Very little movement: one mitten gently touches the bow on the burgundy shoe, then the other mitten pats the table beside the black shoe. Both shoes stay perfectly still, whole and unchanged. Exactly two mittens the whole time. Stop-motion style animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices.",
   "state": "success",
-  "t": 1798170431.4621842,
-  "url": "https://tempfile.aiquickdraw.com/v/09e65e0981c03a3184494b905ef0c70a_0_1798170500.mp4",
+  "t": 1798173182.657598,
+  "url": "https://tempfile.aiquickdraw.com/v/66743a6e1aa36075abf344ef5927629f_0_1798173261.mp4",
   "credits": 30.0
  },
  "V_e01_board": {

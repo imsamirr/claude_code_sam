@@ -105,9 +105,9 @@ S = [
   ". Both shoes sharp, the same size, large in the middle of the frame. Big smile, mouth open mid-word." + NOBODY,
   "Archie speaks enthusiastically to the camera, lifting first one shoe a little, then the other; both shoes stay unchanged in his mittens.", "a"),
  ("WARE", "d02_pair", "L04 One pair as a gift for her and a second pair for yourself,", ["A", "BP", "BU"],
-  "Close shot of the wooden packing table in " + WARE + "Two kraft shoe boxes stand side by side on the table, both open, lids leaning behind: the left box, tied round with a red ribbon and bow, holds a pair of " + BU + "; the right box, plain, holds a pair of " + BP +
-  ". Both pairs nestled in tissue, toes toward the camera, large in the middle of the frame. " + MITT + "One mitten rests on the edge of each box.",
-  "One mitten pats the ribboned box, then the other mitten slides the plain box a little toward the camera; the shoes stay unchanged. Exactly two mittens the whole time.", "v"),
+  "Close shot at table height in " + WARE + "Two single shoes stand upright side by side on the wooden packing table, both in clean side view with toes to the left, the same size, sharp, large in the middle of the frame: on the left " + BU +
+  " with a red satin ribbon tied in a bow around it and a blank kraft gift tag; on the right " + BP + ", plain. Each is one whole, undistorted shoe. " + MITT + "One mitten rests on the table beside each shoe, not covering them.",
+  "Very little movement: one mitten gently touches the bow on the burgundy shoe, then the other mitten pats the table beside the black shoe. Both shoes stay perfectly still, whole and unchanged. Exactly two mittens the whole time.", "v"),
  ("WARE", "d03_colors", "L04 or two different colors so she's got one for walks and one for around the house.", ["A", "BP", "BU"],
   "Medium close shot from a slight side angle in " + WARE + ARCHIE + ", wearing his navy-blue ribbed knit BEANIE with the cream pom-pom on his head as always, stands at the end of the wooden packing table, seen from the waist up, turned three-quarters to the camera, "
   "holding one shoe in each mitten: " + BU + " raised high in one mitten beside his face, and " + BP + " in his other mitten at chest height. Exactly two shoes in the picture, one in each mitten, none on the table. His whole face is visible, nothing in front of his mouth; delighted face, mouth open mid-word." + NOBODY,

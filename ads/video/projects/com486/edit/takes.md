@@ -27,7 +27,7 @@ Every clip was scanned before it went into the cut: the 35 Veo clips on 12-frame
 | e01_board | accept (window) | 0.2–6.8 | |
 | e02_nurse | accept (window, crop) | 1.3–4.6 | the cart rolls by itself behind her: framed waist-up (z 1.3) so the cart is out of the picture |
 | f02_feet | accept (window) | 0.1–3.8 | ghost toe cap at 3.9 s |
-| f03_archie | RE-ROLL, then accept (window) | 2.3–6.3 | take 1: a tape-measure reel appeared on Archie's chest. Take 2 was refused by Veo ("might violate our policies", no charge); take 3: his mouth opens wide with red lips in the first 2 s, clean from 2.2 s |
+| f03_archie | RE-ROLL, then accept (window) | 4.4–6.35 (0.77x; the shot starts 0.75 s later and f02 runs longer) | take 1: a tape-measure reel appeared on Archie's chest. Take 2 was refused by Veo ("might violate our policies", no charge); take 3: his mouth opens with red, off-model lips on and off until 4.2 s (found on the master sheet); clean from 4.4 s |
 | g02_foam | accept (window) | 0.3–5.5 | a bare forearm shows at the frame edge after 5.7 s |
 | g03_firm | accept (window) | 0.2–4.4 | |
 | g04_tall | accept (window) | 0.3–4.6 | |
@@ -45,3 +45,15 @@ Every clip was scanned before it went into the cut: the 35 Veo clips on 12-frame
 | l02_month | accept (window) | 0.3–3.95 | torso twists at 4–5 s |
 
 Keyframe re-rolls before any motion was paid for: h1_read x2 (invented "ARCHIE & CO." box labels; a three-panel strip), h1_care and b01_hop (standing where he had been sitting; a floating piece of tape), h3_lean x2 (no monitor and logo boxes; grey studio), b05_three (the shoe on Archie's feet: replaced by the style-test keyframe), g02_foam (insole upright, not pressed), j03_heels (split picture), k02_live (a second puppet in the background), g04_tall (re-run by mistake, 8 credits).
+
+## After the master scan (two independent 3 fps scans of the Hook 1 master, 534 frames)
+| clip | found | fix |
+|---|---|---|
+| d02_pair | both pairs fused and warped inside the gift boxes | RE-ROLL from a new keyframe: two whole shoes standing side by side, the burgundy one with a ribbon and a blank tag; clean 0.3– |
+| d04_sixty | Archie's raised mitten had separate fingers | framed off the hand (z 1.42, right-anchored); no credits left for a re-sync |
+| c03_squeeze | the mom's round-toe flats became pointed pumps | shot dropped; its line is carried by a closer framing of c02 (same shoes, continuous take, 0.85x) |
+| f03_archie | red, off-model lips on Archie on and off until 4.2 s | window moved to 4.4–6.35 |
+| i04_pull | sock toe through the shoe at 2.6–3.4 s | first window 0.1–2.5 (the pull); then from 5.0 s framed on her upper body (z 1.7), because a third shoe stands on the floor in that part of the clip (found on the final shot sheet) |
+| i02_wet, l02_month, j01_walk, j02_travel, h06_kitchen | caption on the shoes | caption raised to y 1290 on those shots |
+| L07 caption | "podiatrist-recommended arch" ran edge to edge | the word breaks at its hyphen (text376.cap486) |
+Left in and listed in the delivery: the burgundy and black-purple shoes are not identical from close-up to close-up (collar height, lace layout, sole profile); the mom's sleeve is cable-knit in the lace close-up; she wears a scarf on the boardwalk; the teacher's belt shows in two of her five shots; blank stickers with tiny marks on some background boxes. No credits were left under the 3,000 cap to re-roll these.

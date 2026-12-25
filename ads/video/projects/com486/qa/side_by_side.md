@@ -1,0 +1,15 @@
+# COM486 reference-match gate (usage_budget.md): Metabolae m2815942988802741 against our Hook 1
+
+Sheets: `qa/sbs_<section>.jpg`, the reference (top row) and our H1 (bottom row) at one frame per 2 s. Our shots are our own; the rows compare finish, transitions and pacing, not content. Sheets were made from the master of the pass before the last fixes (two-pairs shot, classroom window, caption positions); those shots were re-checked on `build/shots_H1_*.jpg`.
+
+| Beat | Reference picture | Our picture | Finish and transition as good as the reference's? | Caption over the subject? |
+|---|---|---|---|---|
+| Hook, office | mascot in an office chair, shouts, push to his eyes | Archie at his desk reads the customer question on the monitor, then a close-up to camera | yes: knit and felt read in close-up, lip-synced, hard cut inside the office; our monitor question is small on screen (the caption carries the words) | no |
+| Cutaway story | developer at his screen, support inbox, three customers at a phone (3D humans) | the mom at 4:30: sits down, swollen feet in tight flats, kicks one off, rubs her heel (3D humans) | yes: same 3D family-film finish; we dissolve 5 frames into and out of the cutaway where the reference hard-cuts (user rule on scene changes) | no (caption moved to the top of the frame on the two feet close-ups) |
+| Offer burst | mascot at the packing table, yellow burst pops above his head, two push-ins | Archie in the aisle, gold burst pops on "holiday sale", one punch-in | yes; our burst is a little smaller than the reference's and carries three lines | no |
+| Product proof | mascot bins a rival bottle, holds the pack, talks | mitten close-ups: toe box, insole, knit; foam goes flat, insole holds; tread, laces, heel tab; the mom in six short places | mostly: the proof is more literal than the reference's; NO on product identity, the burgundy and black-purple shoes are not identical from close-up to close-up (listed for the user) | no (raised on the walking shots; top of frame on three close-ups) |
+| Customer cutaway | woman takes a softgel at breakfast | the mom walking with friends, at the airport, in the kitchen, striding alone | yes | no |
+| Close | mascot, pack in hand, points down; no end card | Archie with the ribboned box, offer badge, then the lower third; points down; no end card | yes; three graphics against the reference's one (the brief asks for the badge and the lower third) | no |
+
+Numbers (Hook 1): reference 61.7 s, 17 shots, median 2.5 s, 0 % soft transitions, about 165 wpm, 1 graphic. Ours 178.1 s, 55 shots, median 3.02 s (+21 %, inside ±25 %), 12 five-frame dissolves at place changes, 162 wpm over the whole ad, 3 graphics plus the monitor question. Archie is on screen to camera for about 68 s (38 %); the reference's mascot for about 40 of 62 s (65 %): ours gives more of the time to literal cutaways because the script is three times as long and mostly describes other people.
+Atria top spender of the same style: not pulled for this build (the reference itself is the style's benchmark on the card: impression rank 118 of 2,977, running 32 days). Listed as not done.

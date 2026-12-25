@@ -3,9 +3,9 @@
 import subprocess, sys
 from pathlib import Path
 from PIL import Image, ImageDraw
-P = Path(__file__).resolve().parent.parent; REF = P / "reference" / "REF.mp4"; OUR = Path(sys.argv[1]) if len(sys.argv) > 1 else P / "out" / "COM467_H1_final.mp4"
-SEC = [("1_hook", (0, 10.1), (0, 13.2)), ("2_neighbour", (10.1, 47.8), (13.2, 62.5)), ("3_secret_flashback", (47.8, 72.8), (62.5, 96.5)),
-       ("4_podiatrist_product", (72.8, 93.6), (96.5, 131.5)), ("5_result", (93.6, 116.2), (131.5, 166.5)), ("6_offer", (116.2, 138.1), (166.5, 195))]
+P = Path(__file__).resolve().parent.parent; REF = P / "reference" / "ref.mp4"; OUR = Path(sys.argv[1]) if len(sys.argv) > 1 else P / "out" / "COM486_H1_final.mp4"
+SEC = [("1_hook_office", (0, 5.1), (0, 9.5)), ("2_cutaway_story", (5.1, 21.6), (35.0, 53.6)), ("3_offer_burst", (21.6, 35.6), (9.5, 35.0)),
+       ("4_product_proof", (35.6, 49.5), (91.0, 135.4)), ("5_customer_cutaway", (49.5, 58.9), (135.4, 145.6)), ("6_close", (52.0, 61.5), (145.6, 178.0))]
 W, H = 216, 384
 def row(src, a, b):
     ts = [a + 0.6 + 2 * k for k in range(int((b - a - 0.6) // 2) + 1)]; ims = []

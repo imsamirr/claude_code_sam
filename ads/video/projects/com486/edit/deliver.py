@@ -1,5 +1,5 @@
-"""Finish a rendered COM369 cut: loudnorm to -15 LUFS, 540p review copy, SRT, per-shot asset/licence sheet.
-    python edit/deliver.py H1 [H2 H3]       (expects out/COM369_<h>.mp4 from engine4.py)"""
+"""Finish a rendered COM486 cut: loudnorm to -15 LUFS, 540p review copy, SRT, per-shot asset/licence sheet.
+    python edit/deliver.py H1 [H2 H3]       (expects out/COM486_<h>.mp4 from engine4.py)"""
 import csv, subprocess, sys
 from pathlib import Path
 import engine4 as E, edl4
@@ -17,7 +17,7 @@ def origin(src):
         stem = Path(src).stem; c, u = SRC.get(stem, ("?", "?"))
         note = " | real doctor: faceless use only" if "doc_olga" in src or "flamingo_foot" in src else ""
         return "TikTok UGC", "@" + c, u, "NEEDS CREATOR LICENCE before launch" + note
-    if src.startswith("gen/"): return "AI generated (keyframes Nano Banana 2 on Revana; motion Veo 3.1 Lite / Kling 3.0 on Revana or Kie; music Suno via Kie; voice ElevenLabs)", "", "", "owned"
+    if src.startswith("gen/"): return "AI generated (keyframes Nano Banana 2 / Pro on Kie; motion Veo 3.1 Lite on Kie; lip-sync Kling AI Avatar on Kie; music Suno via Kie; voice ElevenLabs)", "", "", "owned"
     if src.startswith("stock/"): return "Mixkit stock (free licence)", "", "https://mixkit.co/free-stock-video/" + Path(src).stem + "/", "Mixkit Stock Video Free License"
     return "ComfortWear Drive library", "", "", "owned"
 

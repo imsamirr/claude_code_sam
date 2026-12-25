@@ -35,7 +35,7 @@ def run(ids, model):
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{w['s']:.3f}", "-t", f"{d:.3f}", "-i", str(P / f"vo/{w['part']}.wav"), "-af", f"apad=whole_dur={d:.3f}", "-ar", "44100", "-ac", "1", str(wav)], check=True)
         jpg = G / f"K_{sid}.jpg"; subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(G / f"K_{sid}.png"), "-vf", "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920", "-q:v", "2", str(jpg)], check=True)
         prompt = ("A knitted wool plush puppet mascot in a stop-motion style film talks to the camera, his felt mouth opening and closing clearly with every word. " + act[sid] +
-                  " Natural blinking. The set, his outfit, his props and everything he holds stay exactly as in the image; nothing new appears.")
+                  " Natural blinking. The set, his outfit, his props and everything he holds stay exactly as in the image; nothing new appears. No subtitles, no captions, no text or letters anywhere on screen.")
         r = requests.post("https://api.kie.ai/api/v1/jobs/createTask", headers=H, json={"model": model, "input": {"image_url": up(jpg), "audio_url": up(wav), "prompt": prompt}}, timeout=60).json()
         print(sid, f"{d:.2f}s", model, r.get("code"), r.get("msg"), flush=True)
         if r.get("code") != 200: continue
