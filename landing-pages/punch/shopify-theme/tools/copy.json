@@ -1,121 +1,200 @@
 {
-  "header": {
-    "announcement": "TK announcement",
-    "nav_label": "TK shop link"
-  },
-  "hero": {
-    "heading": "TK hero heading",
-    "sub": "TK hero sub-line",
-    "button": "TK hero button"
-  },
-  "buybox": {
-    "offer_strip": "TK offer strip",
-    "rating_line": "",
-    "sub_line": "TK sub-line",
-    "chips": [
-      { "label": "TK label", "value": "TK value" },
-      { "label": "TK label", "value": "TK value" },
-      { "label": "TK label", "value": "TK value" }
-    ],
-    "offer_pill": "TK pill",
-    "atc": "TK add to cart",
-    "sold_out": "TK sold out",
-    "added": "TK added",
-    "error": "TK add to cart error",
-    "stock": "TK stock line",
-    "guarantee_line": "TK guarantee line",
-    "bullets": ["TK bullet", "TK bullet", "TK bullet"],
-    "accordions": [
-      { "title": "TK accordion", "icon": "box", "body": "TK accordion body" },
-      { "title": "TK accordion", "icon": "truck", "body": "TK accordion body" },
-      { "title": "TK accordion", "icon": "shield", "body": "TK accordion body" },
-      { "title": "TK accordion", "icon": "info", "body": "TK accordion body" }
-    ],
-    "description_heading": "TK description heading",
-    "pay_alt": "",
-    "sticky_button": "TK sticky"
-  },
-  "why": {
-    "heading": "TK why heading",
-    "blocks": [
-      { "icon": "✨", "title": "TK benefit", "body": "TK benefit body" },
-      { "icon": "✨", "title": "TK benefit", "body": "TK benefit body" },
-      { "icon": "✨", "title": "TK benefit", "body": "TK benefit body" },
-      { "icon": "✨", "title": "TK benefit", "body": "TK benefit body" }
-    ]
-  },
-  "how": {
-    "heading": "TK how heading",
-    "steps": [
-      { "title": "TK step", "line": "TK step line" },
-      { "title": "TK step", "line": "TK step line" },
-      { "title": "TK step", "line": "TK step line" }
-    ]
-  },
-  "reviews": {
-    "heading": "TK reviews heading",
-    "rating_line": "",
-    "empty": "TK reviews empty line",
-    "cards": []
-  },
-  "guarantee": {
-    "heading": "TK guarantee heading",
-    "body": "TK guarantee body"
-  },
-  "faq": {
-    "heading": "TK FAQ heading",
-    "items": [
-      { "q": "TK question", "a": "TK answer" },
-      { "q": "TK question", "a": "TK answer" },
-      { "q": "TK question", "a": "TK answer" },
-      { "q": "TK question", "a": "TK answer" },
-      { "q": "TK question", "a": "TK answer" },
-      { "q": "TK question", "a": "TK answer" }
-    ]
-  },
-  "designs": {
-    "heading_product": "TK designs heading",
-    "heading_home": "TK designs heading",
-    "add": "TK add",
-    "view_all": "TK view all"
-  },
-  "collection": {
-    "empty": "TK empty collection"
-  },
-  "cart": {
-    "title": "TK cart title",
-    "empty": "TK empty cart",
-    "remove_label": "TK remove",
-    "msg_before": "TK add <strong>[count]</strong> more",
-    "msg_between": "TK add <strong>[count]</strong> more",
-    "msg_after": "TK all unlocked",
-    "label_1": "TK label 1",
-    "label_2": "TK label 2",
-    "upsell_heading": "TK upsell heading",
-    "upsell_add": "TK add",
-    "total_label": "TK total",
-    "save_prefix": "TK save",
-    "checkout": "TK checkout [total]",
-    "guarantee_line": "TK guarantee line"
-  },
-  "footer": {
-    "blurb": "TK footer blurb",
-    "links_heading": "TK links heading",
-    "newsletter_heading": "TK newsletter heading",
-    "newsletter_line": "TK newsletter line",
-    "newsletter_placeholder": "TK email placeholder",
-    "newsletter_button": "TK join",
-    "newsletter_success": "TK newsletter success",
-    "newsletter_error": "TK newsletter error"
-  },
-  "images": {
-    "hero_desktop": "shopify://shop_images/punch-hero-desktop.jpg",
-    "hero_mobile": "shopify://shop_images/punch-hero-mobile.jpg",
-    "why": "shopify://shop_images/punch-why.jpg",
-    "how_1": "shopify://shop_images/punch-how-1.jpg",
-    "how_2": "shopify://shop_images/punch-how-2.jpg",
-    "how_3": "shopify://shop_images/punch-how-3.jpg",
-    "guarantee": "",
-    "pay_banner": ""
-  }
+ "header": {
+  "announcement": "Buy 2 Kits, Get a 3rd Free + Free Shipping (No Code)",
+  "nav_label": "Shop All Kits"
+ },
+ "hero": {
+  "heading": "Punch Your Own Wall Art. Zero Skill Needed.",
+  "sub": "Pre-printed wooden frames, 10 yarn colours, and QR video guides in every box. Finish in 4-7 calm hours.",
+  "button": "Shop All 20 Kits"
+ },
+ "buybox": {
+  "offer_strip": "Mix Any Designs: Buy 2 Kits, Get 1 Free",
+  "rating_line": "",
+  "sub_line": "Pre-printed on a wooden frame with yarn, tool & video guide. Made for total beginners.",
+  "chips": [
+   {
+    "label": "Skill level",
+    "value": "For Total Beginners"
+   },
+   {
+    "label": "Time",
+    "value": "Finish in 4-7 Hours"
+   },
+   {
+    "label": "Finished size",
+    "value": "11.8 x 11.8 in Square"
+   }
+  ],
+  "offer_pill": "Save $10",
+  "atc": "Add to Cart",
+  "sold_out": "Sold Out",
+  "added": "Added to Cart!",
+  "error": "Could not add this kit right now. Please refresh and try again.",
+  "stock": "In stock · Ships in 1-2 business days",
+  "guarantee_line": "30-Day Money-Back Guarantee",
+  "bullets": [
+   "Printed, numbered canvas pre-stretched on a frame",
+   "Includes 10 yarn colours (with extra) & QR video steps",
+   "Mess up a loop? Just pull it out and punch again"
+  ],
+  "accordions": [
+   {
+    "title": "What's Included in Every Kit",
+    "icon": "box",
+    "body": "Every Punch Artist Shop kit arrives in a gift-ready box with everything you need to make and hang an 11.8 x 11.8 in (30 x 30 cm) square piece:\n\n- Pre-printed, colour-coded and numbered canvas stretched on a wooden frame (no hoop needed)\n- 10 colours of yarn (enough to finish your design, plus extra)\n- Punch needle tool and yarn threader\n- Colour guide card\n- Printed instructions with a QR code linking to step-by-step video tutorials\n- Wall hanging kit (hooks, nails, and wall plugs)\n- Gift-ready box"
+   },
+   {
+    "title": "Shipping & Delivery",
+    "icon": "truck",
+    "body": "Orders ship within 1-2 business days, with estimated delivery in 8-14 days. Add 2 or more kits to your bag to unlock free shipping automatically at checkout (no code needed)."
+   },
+   {
+    "title": "30-Day Guarantee & Free Yarn Top-Ups",
+    "icon": "shield",
+    "body": "Try your kit at home for 30 days. If you are not completely happy with it, email us within 30 days for a full money-back refund. Redid a large section and running short on a yarn colour? Email us and we will send extra yarn free."
+   }
+  ],
+  "description_heading": "About This Design",
+  "pay_alt": "",
+  "sticky_button": "Add to Cart"
+ },
+ "why": {
+  "heading": "Your New Screen-Free Night In",
+  "blocks": [
+   {
+    "icon": "🌙",
+    "title": "Unplug Without the Stress",
+    "body": "Trade late-night phone scrolling for steady, rhythmic punching that quiets a busy brain in minutes."
+   },
+   {
+    "icon": "🧶",
+    "title": "Zero Guesswork Setup",
+    "body": "Open the box and start punching right away. The pattern is printed, numbered, and stretched tight."
+   },
+   {
+    "icon": "↩️",
+    "title": "Pull Out & Redo Any Loop",
+    "body": "Put a stitch in the wrong spot? Pull the yarn gently back out and redo it. Nothing gets ruined."
+   },
+   {
+    "icon": "🎁",
+    "title": "Ready to Hang or Gift",
+    "body": "Your 11.8 x 11.8 in piece comes framed with hooks, nails, and wall plugs in a gift-ready box."
+   }
+  ]
+ },
+ "how": {
+  "heading": "Three Easy Steps to Wall Art",
+  "steps": [
+   {
+    "title": "Thread the Needle",
+    "line": "Use the included threader to load your first yarn colour in under a minute."
+   },
+   {
+    "title": "Punch the Lines",
+    "line": "Follow the numbered, colour-coded print on your frame, or scan the QR video."
+   },
+   {
+    "title": "Hang Your Art",
+    "line": "Pop in the included wall hook, hang your 11.8 x 11.8 in square, and admire it."
+   }
+  ]
+ },
+ "reviews": {
+  "heading": "Maker Notes & Finished Pieces",
+  "rating_line": "",
+  "empty": "New kits just landed. Be the first to punch a design and share how yours turned out.",
+  "cards": []
+ },
+ "guarantee": {
+  "heading": "Our 30-Day Happiness Guarantee",
+  "body": "Take your time learning the rhythm. If you do not love your kit or how it feels to punch, email us within 30 days for a full money-back refund. And if you ever run low on a yarn colour, we will send more free."
+ },
+ "faq": {
+  "heading": "Questions? Here Are the Honest Answers",
+  "items": [
+   {
+    "q": "Can a total beginner do it?",
+    "a": "Yes. Every kit is built for someone picking up a punch needle for the first time. The canvas arrives pre-printed, colour-coded, and stretched on a frame, with printed steps and a QR code to step-by-step video tutorials."
+   },
+   {
+    "q": "How long does one kit take?",
+    "a": "Most beginners finish an 11.8 x 11.8 in (30 x 30 cm) piece in 4 to 7 hours. You can knock it out over a cosy weekend or spread it across a few relaxed evenings on the couch."
+   },
+   {
+    "q": "What if I make a mistake?",
+    "a": "No stress at all. Unlike painting, punch needle loops are completely forgiving. Just tug the yarn gently out of the canvas, smooth the spot with your fingers, and punch the section again."
+   },
+   {
+    "q": "What if I run out of yarn?",
+    "a": "Every kit packs 10 colours of yarn with extra included so you have plenty to finish. Still, if you redo a big section and run short on a colour, email us and we will mail you more yarn completely free."
+   },
+   {
+    "q": "Is it OK for kids?",
+    "a": "Yes, for ages 10 and up with adult help. The punch needle tool has a sharp tip, so younger makers should have a grown-up nearby when threading and getting started."
+   },
+   {
+    "q": "What is your return policy?",
+    "a": "You are covered by our 30-day money-back guarantee. If you are not thrilled with your kit for any reason, reach out within 30 days and we will issue a full refund."
+   },
+   {
+    "q": "When will my order arrive?",
+    "a": "Kits ship out within 1-2 business days, and delivery takes 8-14 days. Ordering 2 or more kits unlocks free shipping automatically, and buying 2 gets you a 3rd kit free with no code needed."
+   },
+   {
+    "q": "Where do you ship?",
+    "a": "We ship worldwide. Orders ship within 1-2 business days and arrive in 8-14 days. Free shipping applies automatically when your cart has 2 or more kits."
+   }
+  ]
+ },
+ "designs": {
+  "heading_product": "Pick Your Next Design",
+  "heading_home": "Pick Your Design",
+  "add": "+ Quick Add",
+  "view_all": "See All 20 Designs"
+ },
+ "collection": {
+  "empty": "No kits match that right now. Try clearing your filters to see all 20 designs."
+ },
+ "cart": {
+  "title": "Your Craft Bag",
+  "empty": "Your bag is empty. Pick a design you would love to punch and hang.",
+  "remove_label": "Remove",
+  "msg_before": "Add <strong>[count]</strong> more to unlock Free Shipping",
+  "msg_between": "Add <strong>[count]</strong> more to get your 3rd kit FREE",
+  "msg_after": "Unlocked: Free Shipping + your 3rd kit FREE!",
+  "label_1": "Free Shipping",
+  "label_2": "3rd Kit Free",
+  "upsell_heading": "More Designs to Mix & Match",
+  "upsell_add": "+ Add Kit",
+  "total_label": "Estimated Total",
+  "save_prefix": "You save",
+  "checkout": "Proceed to Checkout",
+  "guarantee_line": "30-Day Money-Back Full Refund Guarantee"
+ },
+ "footer": {
+  "blurb": "Beginner-friendly punch needle kits with everything in the box so anyone can unplug and make wall art.",
+  "links_heading": "Shop & Support",
+  "newsletter_heading": "Get Fresh Designs & Craft Drops",
+  "newsletter_line": "New wall art patterns, cosy weekend inspiration, and early access to new kit releases.",
+  "newsletter_placeholder": "Your email address",
+  "newsletter_button": "Sign Up",
+  "newsletter_success": "You are in! Watch your inbox for new kit releases and cosy weekend ideas.",
+  "newsletter_error": "That email does not look right. Please check for typos and try again."
+ },
+ "images": {
+  "hero_desktop": "shopify://shop_images/punch-hero-desktop.jpg",
+  "hero_mobile": "shopify://shop_images/punch-hero-mobile.jpg",
+  "why": "shopify://shop_images/punch-s-relax.jpg",
+  "how_1": "shopify://shop_images/punch-s-hands-thread.jpg",
+  "how_2": "shopify://shop_images/punch-s-hands-punch.jpg",
+  "how_3": "shopify://shop_images/punch-s-hands-hang.jpg",
+  "guarantee": "",
+  "pay_banner": ""
+ },
+ "seo": {
+  "title": "Punch Artist Shop | Beginner Punch Needle Wall Art Kits",
+  "description": "Relaxing, beginner-friendly punch needle wall art kits. Everything comes in the box, pre-framed and ready in 4-7 hours. Buy 2, get 1 free + free shipping."
+ }
 }

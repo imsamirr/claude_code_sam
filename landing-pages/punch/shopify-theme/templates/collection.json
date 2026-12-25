@@ -5,8 +5,8 @@
       "type": "punch-collection",
       "settings": {
         "show_description": true,
-        "add_label": "TK add",
-        "empty_text": "TK empty collection"
+        "add_label": "+ Quick Add",
+        "empty_text": "No kits match that right now. Try clearing your filters to see all 20 designs."
       }
     }
   },

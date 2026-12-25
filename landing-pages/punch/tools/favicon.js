@@ -1,0 +1,3 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:192,height:192}});
+await p.setContent(`<body style="margin:0;background:transparent"><svg width="192" height="192" viewBox="0 0 192 192"><rect width="192" height="192" rx="44" fill="#004542"/><path d="M52 132c0-34 20-34 20-58s-18-26-18-26" fill="none" stroke="#34D3CF" stroke-width="12" stroke-linecap="round"/><path d="M96 150V44h22c22 0 34 12 34 30s-12 30-34 30H96" fill="none" stroke="#FBF7ED" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/></svg></body>`);
+await p.screenshot({path:'shopify-theme/assets/punch-favicon.png',omitBackground:true});await b.close();})();

@@ -4,89 +4,81 @@
     "buybox": {
       "type": "punch-buybox",
       "settings": {
-        "offer_strip": "TK offer strip",
-        "sub_line": "TK sub-line",
-        "offer_pill": "TK pill",
-        "atc_label": "TK add to cart",
-        "sold_out_label": "TK sold out",
-        "added_label": "TK added",
-        "error_label": "TK add to cart error",
-        "stock_text": "TK stock line",
-        "guarantee_line": "TK guarantee line",
-        "description_heading": "TK description heading",
+        "offer_strip": "Mix Any Designs: Buy 2 Kits, Get 1 Free",
+        "sub_line": "Pre-printed on a wooden frame with yarn, tool & video guide. Made for total beginners.",
+        "offer_pill": "Save $10",
+        "atc_label": "Add to Cart",
+        "sold_out_label": "Sold Out",
+        "added_label": "Added to Cart!",
+        "error_label": "Could not add this kit right now. Please refresh and try again.",
+        "stock_text": "In stock · Ships in 1-2 business days",
+        "guarantee_line": "30-Day Money-Back Guarantee",
+        "description_heading": "About This Design",
         "sticky_show": true,
-        "sticky_label": "TK sticky"
+        "sticky_label": "Add to Cart"
       },
       "blocks": {
         "chip_1": {
           "type": "chip",
           "settings": {
-            "label": "TK label",
-            "value": "TK value"
+            "label": "Skill level",
+            "value": "For Total Beginners"
           }
         },
         "chip_2": {
           "type": "chip",
           "settings": {
-            "label": "TK label",
-            "value": "TK value"
+            "label": "Time",
+            "value": "Finish in 4-7 Hours"
           }
         },
         "chip_3": {
           "type": "chip",
           "settings": {
-            "label": "TK label",
-            "value": "TK value"
+            "label": "Finished size",
+            "value": "11.8 x 11.8 in Square"
           }
         },
         "bullet_4": {
           "type": "bullet",
           "settings": {
-            "text": "TK bullet"
+            "text": "Printed, numbered canvas pre-stretched on a frame"
           }
         },
         "bullet_5": {
           "type": "bullet",
           "settings": {
-            "text": "TK bullet"
+            "text": "Includes 10 yarn colours (with extra) & QR video steps"
           }
         },
         "bullet_6": {
           "type": "bullet",
           "settings": {
-            "text": "TK bullet"
+            "text": "Mess up a loop? Just pull it out and punch again"
           }
         },
         "accordion_7": {
           "type": "accordion",
           "settings": {
-            "title": "TK accordion",
+            "title": "What's Included in Every Kit",
             "icon": "box",
-            "content": "<p>TK accordion body</p>"
+            "content": "<p>Every Punch Artist Shop kit arrives in a gift-ready box with everything you need to make and hang an 11.8 x 11.8 in (30 x 30 cm) square piece:</p><ul><li>Pre-printed, colour-coded and numbered canvas stretched on a wooden frame (no hoop needed)</li><li>10 colours of yarn (enough to finish your design, plus extra)</li><li>Punch needle tool and yarn threader</li><li>Colour guide card</li><li>Printed instructions with a QR code linking to step-by-step video tutorials</li><li>Wall hanging kit (hooks, nails, and wall plugs)</li><li>Gift-ready box</li></ul>"
           }
         },
         "accordion_8": {
           "type": "accordion",
           "settings": {
-            "title": "TK accordion",
+            "title": "Shipping & Delivery",
             "icon": "truck",
-            "content": "<p>TK accordion body</p>"
+            "content": "<p>Orders ship within 1-2 business days, with estimated delivery in 8-14 days. Add 2 or more kits to your bag to unlock free shipping automatically at checkout (no code needed).</p>"
           }
         },
         "accordion_9": {
           "type": "accordion",
           "settings": {
-            "title": "TK accordion",
+            "title": "30-Day Guarantee & Free Yarn Top-Ups",
             "icon": "shield",
-            "content": "<p>TK accordion body</p>"
-          }
-        },
-        "accordion_10": {
-          "type": "accordion",
-          "settings": {
-            "title": "TK accordion",
-            "icon": "info",
-            "content": "<p>TK accordion body</p>"
+            "content": "<p>Try your kit at home for 30 days. If you are not completely happy with it, email us within 30 days for a full money-back refund. Redid a large section and running short on a yarn colour? Email us and we will send extra yarn free.</p>"
           }
         }
       },
@@ -99,48 +91,47 @@
         "bullet_6",
         "accordion_7",
         "accordion_8",
-        "accordion_9",
-        "accordion_10"
+        "accordion_9"
       ]
     },
     "why": {
       "type": "punch-why",
       "settings": {
-        "heading": "TK why heading",
-        "image": "shopify://shop_images/punch-why.jpg",
+        "heading": "Your New Screen-Free Night In",
+        "image": "shopify://shop_images/punch-s-relax.jpg",
         "bg": "white"
       },
       "blocks": {
         "benefit_1": {
           "type": "benefit",
           "settings": {
-            "icon": "✨",
-            "title": "TK benefit",
-            "text": "TK benefit body"
+            "icon": "🌙",
+            "title": "Unplug Without the Stress",
+            "text": "Trade late-night phone scrolling for steady, rhythmic punching that quiets a busy brain in minutes."
           }
         },
         "benefit_2": {
           "type": "benefit",
           "settings": {
-            "icon": "✨",
-            "title": "TK benefit",
-            "text": "TK benefit body"
+            "icon": "🧶",
+            "title": "Zero Guesswork Setup",
+            "text": "Open the box and start punching right away. The pattern is printed, numbered, and stretched tight."
           }
         },
         "benefit_3": {
           "type": "benefit",
           "settings": {
-            "icon": "✨",
-            "title": "TK benefit",
-            "text": "TK benefit body"
+            "icon": "↩️",
+            "title": "Pull Out & Redo Any Loop",
+            "text": "Put a stitch in the wrong spot? Pull the yarn gently back out and redo it. Nothing gets ruined."
           }
         },
         "benefit_4": {
           "type": "benefit",
           "settings": {
-            "icon": "✨",
-            "title": "TK benefit",
-            "text": "TK benefit body"
+            "icon": "🎁",
+            "title": "Ready to Hang or Gift",
+            "text": "Your 11.8 x 11.8 in piece comes framed with hooks, nails, and wall plugs in a gift-ready box."
           }
         }
       },
@@ -154,32 +145,32 @@
     "how": {
       "type": "punch-how",
       "settings": {
-        "heading": "TK how heading",
+        "heading": "Three Easy Steps to Wall Art",
         "bg": "aqua"
       },
       "blocks": {
         "step_1": {
           "type": "step",
           "settings": {
-            "image": "shopify://shop_images/punch-how-1.jpg",
-            "title": "TK step",
-            "text": "TK step line"
+            "image": "shopify://shop_images/punch-s-hands-thread.jpg",
+            "title": "Thread the Needle",
+            "text": "Use the included threader to load your first yarn colour in under a minute."
           }
         },
         "step_2": {
           "type": "step",
           "settings": {
-            "image": "shopify://shop_images/punch-how-2.jpg",
-            "title": "TK step",
-            "text": "TK step line"
+            "image": "shopify://shop_images/punch-s-hands-punch.jpg",
+            "title": "Punch the Lines",
+            "text": "Follow the numbered, colour-coded print on your frame, or scan the QR video."
           }
         },
         "step_3": {
           "type": "step",
           "settings": {
-            "image": "shopify://shop_images/punch-how-3.jpg",
-            "title": "TK step",
-            "text": "TK step line"
+            "image": "shopify://shop_images/punch-s-hands-hang.jpg",
+            "title": "Hang Your Art",
+            "text": "Pop in the included wall hook, hang your 11.8 x 11.8 in square, and admire it."
           }
         }
       },
@@ -192,23 +183,23 @@
     "reviews": {
       "type": "punch-reviews",
       "settings": {
-        "heading": "TK reviews heading",
-        "empty_text": "TK reviews empty line",
+        "heading": "Maker Notes & Finished Pieces",
+        "empty_text": "New kits just landed. Be the first to punch a design and share how yours turned out.",
         "bg": "cream"
       }
     },
     "guarantee": {
       "type": "punch-guarantee",
       "settings": {
-        "heading": "TK guarantee heading",
-        "text": "<p>TK guarantee body</p>",
+        "heading": "Our 30-Day Happiness Guarantee",
+        "text": "<p>Take your time learning the rhythm. If you do not love your kit or how it feels to punch, email us within 30 days for a full money-back refund. And if you ever run low on a yarn colour, we will send more free.</p>",
         "bg": "white"
       }
     },
     "faq": {
       "type": "punch-faq",
       "settings": {
-        "heading": "TK FAQ heading",
+        "heading": "Questions? Here Are the Honest Answers",
         "open_first": true,
         "bg": "aqua"
       },
@@ -216,43 +207,57 @@
         "qa_1": {
           "type": "qa",
           "settings": {
-            "question": "TK question",
-            "answer": "<p>TK answer</p>"
+            "question": "Can a total beginner do it?",
+            "answer": "<p>Yes. Every kit is built for someone picking up a punch needle for the first time. The canvas arrives pre-printed, colour-coded, and stretched on a frame, with printed steps and a QR code to step-by-step video tutorials.</p>"
           }
         },
         "qa_2": {
           "type": "qa",
           "settings": {
-            "question": "TK question",
-            "answer": "<p>TK answer</p>"
+            "question": "How long does one kit take?",
+            "answer": "<p>Most beginners finish an 11.8 x 11.8 in (30 x 30 cm) piece in 4 to 7 hours. You can knock it out over a cosy weekend or spread it across a few relaxed evenings on the couch.</p>"
           }
         },
         "qa_3": {
           "type": "qa",
           "settings": {
-            "question": "TK question",
-            "answer": "<p>TK answer</p>"
+            "question": "What if I make a mistake?",
+            "answer": "<p>No stress at all. Unlike painting, punch needle loops are completely forgiving. Just tug the yarn gently out of the canvas, smooth the spot with your fingers, and punch the section again.</p>"
           }
         },
         "qa_4": {
           "type": "qa",
           "settings": {
-            "question": "TK question",
-            "answer": "<p>TK answer</p>"
+            "question": "What if I run out of yarn?",
+            "answer": "<p>Every kit packs 10 colours of yarn with extra included so you have plenty to finish. Still, if you redo a big section and run short on a colour, email us and we will mail you more yarn completely free.</p>"
           }
         },
         "qa_5": {
           "type": "qa",
           "settings": {
-            "question": "TK question",
-            "answer": "<p>TK answer</p>"
+            "question": "Is it OK for kids?",
+            "answer": "<p>Yes, for ages 10 and up with adult help. The punch needle tool has a sharp tip, so younger makers should have a grown-up nearby when threading and getting started.</p>"
           }
         },
         "qa_6": {
           "type": "qa",
           "settings": {
-            "question": "TK question",
-            "answer": "<p>TK answer</p>"
+            "question": "What is your return policy?",
+            "answer": "<p>You are covered by our 30-day money-back guarantee. If you are not thrilled with your kit for any reason, reach out within 30 days and we will issue a full refund.</p>"
+          }
+        },
+        "qa_7": {
+          "type": "qa",
+          "settings": {
+            "question": "When will my order arrive?",
+            "answer": "<p>Kits ship out within 1-2 business days, and delivery takes 8-14 days. Ordering 2 or more kits unlocks free shipping automatically, and buying 2 gets you a 3rd kit free with no code needed.</p>"
+          }
+        },
+        "qa_8": {
+          "type": "qa",
+          "settings": {
+            "question": "Where do you ship?",
+            "answer": "<p>We ship worldwide. Orders ship within 1-2 business days and arrive in 8-14 days. Free shipping applies automatically when your cart has 2 or more kits.</p>"
           }
         }
       },
@@ -262,17 +267,19 @@
         "qa_3",
         "qa_4",
         "qa_5",
-        "qa_6"
+        "qa_6",
+        "qa_7",
+        "qa_8"
       ]
     },
     "designs": {
       "type": "punch-designs",
       "settings": {
-        "heading": "TK designs heading",
+        "heading": "Pick Your Next Design",
         "collection": "punch-needle-kits",
         "limit": 8,
-        "add_label": "TK add",
-        "button_label": "TK view all",
+        "add_label": "+ Quick Add",
+        "button_label": "See All 20 Designs",
         "bg": "cream"
       }
     }

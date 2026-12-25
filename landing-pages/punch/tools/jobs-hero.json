@@ -1,0 +1,30 @@
+[
+ {
+  "name": "hero-desktop",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/b2072f8cd30d66620385cda786c6a769d00a546a/landing-pages/punch/images/d-meadow-jug-1.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/b2072f8cd30d66620385cda786c6a769d00a546a/landing-pages/punch/images/d-great-wave-1.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/b2072f8cd30d66620385cda786c6a769d00a546a/landing-pages/punch/images/d-sleepy-fox-1.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/b2072f8cd30d66620385cda786c6a769d00a546a/landing-pages/punch/images/d-lemon-branch-1.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/b2072f8cd30d66620385cda786c6a769d00a546a/landing-pages/punch/images/d-starry-night-1.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/b2072f8cd30d66620385cda786c6a769d00a546a/landing-pages/punch/images/d-window-cat-1.jpg"
+  ],
+  "aspect_ratio": "21:9",
+  "resolution": "2K",
+  "prompt": "Candid warm lifestyle photo, film look. A bright cosy living room: on the cream wall hangs a neat gallery arrangement of the six square punch needle yarn artworks from the reference images (each a 30 cm square cream canvas with chunky looped yarn, reproduced faithfully, no outer frames). On the right a woman in her thirties sits on a sofa, seen from the side, relaxed, punching yarn into a square canvas on her lap with a punch needle tool; a low table with colourful yarn skeins in front of her. Wide composition with the artworks on the left two thirds. Soft daylight, plants, warm wood, cream and teal tones. No text, no logos."
+ },
+ {
+  "name": "hero-mobile",
+  "refs": [
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/b2072f8cd30d66620385cda786c6a769d00a546a/landing-pages/punch/images/d-meadow-jug-1.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/b2072f8cd30d66620385cda786c6a769d00a546a/landing-pages/punch/images/d-great-wave-1.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/b2072f8cd30d66620385cda786c6a769d00a546a/landing-pages/punch/images/d-sleepy-fox-1.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/b2072f8cd30d66620385cda786c6a769d00a546a/landing-pages/punch/images/d-lemon-branch-1.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/b2072f8cd30d66620385cda786c6a769d00a546a/landing-pages/punch/images/d-starry-night-1.jpg",
+   "https://raw.githubusercontent.com/imsamirr/claude_code_sam/b2072f8cd30d66620385cda786c6a769d00a546a/landing-pages/punch/images/d-window-cat-1.jpg"
+  ],
+  "aspect_ratio": "1:1",
+  "resolution": "2K",
+  "prompt": "Candid warm lifestyle photo, film look. A bright cosy living room: on the cream wall hangs a neat gallery arrangement of the six square punch needle yarn artworks from the reference images (each a 30 cm square cream canvas with chunky looped yarn, reproduced faithfully, no outer frames). Below the artworks a wooden sideboard with colourful yarn skeins, a punch needle tool and a half-finished canvas. No people. Soft daylight, plants, warm wood, cream and teal tones. No text, no logos."
+ }
+]
