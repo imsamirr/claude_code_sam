@@ -1,0 +1,80 @@
+{
+ "turns": {
+  "H1": {
+   "who": "doctor",
+   "f0": 111,
+   "range_st": 10.1,
+   "wpm": 209,
+   "npause": 2,
+   "pause_std": 0.1,
+   "fail": []
+  },
+  "H2": {
+   "who": "doctor",
+   "f0": 121,
+   "range_st": 10.8,
+   "wpm": 167,
+   "npause": 1,
+   "pause_std": 0.0,
+   "fail": []
+  },
+  "H3": {
+   "who": "doctor",
+   "f0": 100,
+   "range_st": 12.4,
+   "wpm": 157,
+   "npause": 3,
+   "pause_std": 0.182,
+   "fail": []
+  },
+  "P1": {
+   "who": "doctor",
+   "f0": 111,
+   "range_st": 7.8,
+   "wpm": 152,
+   "npause": 6,
+   "pause_std": 0.24,
+   "fail": []
+  },
+  "P2": {
+   "who": "doctor",
+   "f0": 117,
+   "range_st": 7.7,
+   "wpm": 151,
+   "npause": 5,
+   "pause_std": 0.159,
+   "fail": []
+  },
+  "P3": {
+   "who": "doctor",
+   "f0": 112,
+   "range_st": 16.9,
+   "wpm": 140,
+   "npause": 4,
+   "pause_std": 0.03,
+   "fail": [
+    "even pauses"
+   ]
+  },
+  "P4": {
+   "who": "doctor",
+   "f0": 119,
+   "range_st": 11.2,
+   "wpm": 166,
+   "npause": 11,
+   "pause_std": 0.243,
+   "fail": []
+  },
+  "P5": {
+   "who": "doctor",
+   "f0": 122,
+   "range_st": 8.8,
+   "wpm": 175,
+   "npause": 9,
+   "pause_std": 0.211,
+   "fail": []
+  }
+ },
+ "fails": [],
+ "passed": true
+}

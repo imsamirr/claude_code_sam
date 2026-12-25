@@ -1,0 +1,66 @@
+COM616, ComfortWear video ad script (Meta, 9:16 long-form, 3 hooks sharing one body, target about 1:35-1:45 total per video).
+
+The account owner's rule (Samir, 2026-12-24): "Stefanbrain must be used exclusively for writing scripts unless I specify otherwise". The strategist (Mica) put a script in the brief. It is source material: you write the script that gets recorded, and I will show Samir every line that differs as provided -> as used. Where a line of the brief already works and is compliant, say so and keep it; where it does not, write yours.
+
+WHAT THE AD IS
+- Iteration of our ad Kyro369v2 (travel comparison test, our biggest spender, about $63k lifetime; C$4,166 at 1.43 ROAS recently; hook rate about 62%; the brand first appears at 1:41 of 2:56 and viewers leak before it). The card's idea: get to Comfortwear by about 0:40.
+- Persona: Persona 2, The High-Step Vacationer (woman, late 40s to mid-50s, planning a European walking trip: cobblestones, stairs, museum lines, 8-10 hours a day, 20,000 steps). Awareness: solution aware.
+- Who speaks: one male podiatrist character (AI avatar, about 55, white lab coat, approachable, everyday). He is on screen in a corner for the whole ad and speaks every line to camera. He has no name, no clinic name. No invented patients, testers or clinic anecdotes.
+- Structure the strategist asked for: a 4-shoe ranking. Hoka (4th) -> Nike Air Max (3rd) -> Skechers Memory Foam (2nd) -> Comfortwear (1st). Competitor blocks short (about 11 s each) so Comfortwear enters at about 0:40. Then offer and CTA.
+- Timeline in the brief: 0:00-0:07 hook, 0:07-0:18 Hoka, 0:18-0:29 Nike, 0:29-0:40 Skechers, 0:40-1:20 Comfortwear, 1:20-1:40 offer and CTA.
+- Read speed: the brief asks 180-200 wpm. Our account's best-holding ads read the hook at 141-172 wpm and the body at 164-187 wpm, and the voice is never time-stretched, so the length has to come from the word count. At about 170 wpm in the hook and 185 in the body, 1:40 is roughly 300 spoken words in total per video.
+
+FACTS YOU CANNOT SEE
+- Product: Comfortwear Ortho Stretch Cushion Shoe. Stretch-knit upper, arch support insole (the insole holds the arch, heel cup), wide toe box, slip-resistant lug outsole. Whether the shoe has a rocker sole is unconfirmed: do not say it.
+- Brand is said and shown only as "Comfortwear".
+- Approved claims: 30-day money-back guarantee; 500,000+ (customers); HSA/FSA eligible; doctor-recommended; podiatrist-recommended. A doctor or podiatrist character is allowed.
+- Never: "orthopedic approved"; cure or treatment claims; pain-free or "pain gone" results; named real doctors or invented doctor counts; extra-wide or fits-everyone promises; instant relief; shipping speed; invented stats, studies, tests, testers or reviews. Unconfirmed, do not state: B-width last, EU tooling, no half sizes.
+- Offer in the brief (strategist: "Evergreen offer with 30-day guarantee: no holiday, Black Friday or Dec 31 mentions"): "up to 40% off, under $60 with free shipping, and you get 30 days to try them". Our product file has the price as $59.95 (was $90). One offer per ad. I cannot verify "up to 40%" beyond the brief; keep the offer to what the brief states or less.
+- Competitor prices in the brief: Hoka around $165, Nike Air Max around $130, Skechers Memory Foam about $70. Scores in the brief: 3/10, 4/10, 5/10, Comfortwear 10/10.
+- Step count: the brief says "20,000 steps" everywhere (the parent ad said 22,000; that is outdated).
+- On screen we spell rival names correctly (Hoka, Nike Air Max, Skechers Memory Foam) and write numbers as digits ("3/10", "$165", "30-day"). The brief's censored spellings (H0KAS, N!KE, SK*CHERS) are not used.
+- Meta policy: no line may assert a negative personal attribute of the viewer.
+
+WHAT I NEED BACK (words only; I direct the pictures)
+1. Hook 1, Hook 2, Hook 3: the spoken line for each (about 7 s each), and for each an on-screen super in two hits (first text, then the text that replaces it). Super limits: each hit at most 3 lines of about 17 characters per line, ALL CAPS, no one-word last line. The super is not the spoken words.
+2. The body, spoken by the podiatrist, in the five parts above, with the score for each shoe.
+3. For the body, the on-screen caption for each ranking as its block starts (rank, name, score), and the spoken-word captions will follow your VO verbatim in chunks of about 24 characters, so no separate caption list is needed unless you want specific supers.
+4. The closing on-screen offer rows for the last shot (3-4 short rows).
+5. A list: each brief line you changed, as provided -> as used, with the reason (claim, policy, length, or stronger copy).
+6. Any claim in the brief you could not keep, flagged.
+
+THE BRIEF'S SCRIPT (verbatim, source material)
+
+Hook 1
+VO: "I ranked the four most popular shoes women pack for Europe to see which one actually survives 20,000 steps a day."
+Super: 4 POPULAR TRAVEL SHOES RANKED FOR 20,000 STEPS -> ONLY ONE ACTUALLY SURVIVED
+
+Hook 2
+VO: "Women spend up to $165 on popular sneakers before a walking trip. After ranking all four, only one actually holds up all day."
+Super: SPENDING $165 ON TRAVEL SNEAKERS BEFORE YOUR TRIP? -> WATCH THIS RANKING FIRST
+
+Hook 3
+VO: "Sightseeing means eight to ten hours on stone, stairs, and museum lines. Here is how the four biggest travel shoes actually rank."
+Super: 8 TO 10 HOURS ON COBBLESTONES & MUSEUM LINES -> 4 FAMOUS TRAVEL SHOES RANKED
+
+Part 1: 4th place, Hoka (3/10)
+VO: "In fourth place: Hokas, three out of ten. They're around $165, and that thick foam is built for flat roads. On cobblestones, your foot rolls side to side, leaving your knees aching by hour seven."
+Supers: 4TH PLACE: H0KAS, 3/10 / AROUND $165 / THICK FOAM BUILT FOR FLAT ROADS / ON COBBLESTONES, YOUR FOOT ROLLS / KNEES ACHING BY HOUR 7
+
+Part 2: 3rd place, Nike Air Max (4/10)
+VO: "In third place: Nike Air Max, four out of ten. They're around $130, with a narrow toe box built for running tracks. Once your feet swell on cobblestones, your toes feel crushed by hour five."
+Supers: 3RD PLACE: N!KE AIR MAX, 4/10 / AROUND $130 / NARROW TOE BOX FOR TRACKS / ONCE FEET SWELL ON COBBLESTONES / TOES FEEL CRUSHED BY HOUR 5
+
+Part 3: 2nd place, Skechers Memory Foam (5/10)
+VO: "In second place: Skechers Memory Foam, five out of ten. They're about $70 and soft at first, but memory foam compresses under your weight all day, leaving you with almost zero arch support by afternoon."
+Supers: 2ND PLACE: SK*CHERS MEMORY FOAM, 5/10 / ABOUT $70, SOFT AT FIRST / FOAM COMPRESSES UNDER YOUR WEIGHT / ALMOST ZERO ARCH SUPPORT BY AFTERNOON
+
+Part 4: 1st place, Comfortwear (10/10)
+VO: "In first place: Comfortwear, ten out of ten. Comfortwear doesn't build shoes for athletes. They build them for people whose feet have to survive real life: nurses, healthcare workers, and women walking eight to ten hours on vacation. The sole is firm enough to protect you from cobblestones, flexible enough that you aren't clomping around, and slip-resistant on slick stone. The arch support doesn't pack flat at two in the afternoon. And the wide toe box with a stretch knit upper gives your toes room as your feet swell. After 20,000 steps through an old city center, the difference isn't that your feet hurt less. They don't hurt. You're still going at hour nine instead of sitting on a bench watching everyone else see what you flew there to see."
+Supers: 1ST PLACE: COMFORTWEAR, 10/10 / BUILT FOR REAL LIFE, NOT ATHLETES / FIRM FOR COBBLESTONES, SLIP-RESISTANT / ARCH SUPPORT HOLDS PAST 2 PM / WIDE TOE BOX + STRETCH KNIT UPPER / 20,000 STEPS: FEET DIDN'T HURT / STILL GOING AT HOUR 9 / NOT WATCHING FROM A BENCH
+
+Part 5: Offer & CTA
+VO: "Over 500,000 women have already switched. Right now, Comfortwear is up to 40% off, under $60 with free shipping, and you get 30 days to try them. Wear them on your longest walking days at home before your trip. If they don't hold up better than anything else you've ever packed, send them back. Tap below and grab your pair before you pack."
+Supers: 500,000+ WOMEN ALREADY SWITCHED / UP TO 40% OFF, UNDER $60 / FREE SHIPPING + 30 DAYS TO TRY / TEST THEM ON LONG WALKS AT HOME / TAP BELOW BEFORE YOU PACK
+
+Strategist's other notes: "No invented patients or clinic anecdotes." "Say and show only Comfortwear." "20,000 steps and 30-day guarantee everywhere."

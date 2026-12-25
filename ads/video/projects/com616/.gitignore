@@ -1,0 +1,11 @@
+*.wav
+*.mp3
+*.jpg
+*.png
+*.mp4
+*.mov
+*.MOV
+build/
+tiktok/
+stock/
+edit/vo3/cand_v1/

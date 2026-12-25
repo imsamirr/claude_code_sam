@@ -1,0 +1,20 @@
+{
+ "atempo": {
+  "H1": 1.0,
+  "H2": 1.0,
+  "H3": 1.0,
+  "bodyA": 1.0,
+  "bodyB": 1.0
+ },
+ "pauses_cut": false,
+ "picks": {
+  "H1": "0",
+  "H2": "2",
+  "H3": "1",
+  "bodyA": "0",
+  "bodyB": "3"
+ },
+ "voice": "Chris iP95p4xoKVk53GoZ742B",
+ "model": "eleven_v3",
+ "stability": 0.3
+}

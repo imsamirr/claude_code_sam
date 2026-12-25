@@ -1,0 +1,696 @@
+{
+ "H1_0": {
+  "dur": 5.521,
+  "miss": [
+   "20,000"
+  ],
+  "spoken_match": 0.895,
+  "m": {
+   "H1": {
+    "range_st": 10.1,
+    "wpm": 201,
+    "npause": 2,
+    "pause_std": 0.08,
+    "maxgap": 0.5
+   }
+  }
+ },
+ "H1_1": {
+  "dur": 5.279,
+  "miss": [
+   "20,000"
+  ],
+  "spoken_match": 0.895,
+  "m": {
+   "H1": {
+    "range_st": 8.5,
+    "wpm": 210,
+    "npause": 2,
+    "pause_std": 0.07,
+    "maxgap": 0.44
+   }
+  }
+ },
+ "H1_2": {
+  "dur": 5.331,
+  "miss": [
+   "20,000"
+  ],
+  "spoken_match": 0.895,
+  "m": {
+   "H1": {
+    "range_st": 6.2,
+    "wpm": 208,
+    "npause": 2,
+    "pause_std": 0.11,
+    "maxgap": 0.54
+   }
+  }
+ },
+ "H2_0": {
+  "dur": 7.293,
+  "miss": [
+   "$165"
+  ],
+  "spoken_match": 0.792,
+  "m": {
+   "H2": {
+    "range_st": 9.9,
+    "wpm": 165,
+    "npause": 2,
+    "pause_std": 0.2,
+    "maxgap": 0.78
+   }
+  }
+ },
+ "H2_1": {
+  "dur": 7.776,
+  "miss": [
+   "$165"
+  ],
+  "spoken_match": 0.792,
+  "m": {
+   "H2": {
+    "range_st": 10.3,
+    "wpm": 155,
+    "npause": 2,
+    "pause_std": 0.18,
+    "maxgap": 0.8
+   }
+  }
+ },
+ "H2_2": {
+  "dur": 7.285,
+  "miss": [
+   "$165"
+  ],
+  "spoken_match": 0.792,
+  "m": {
+   "H2": {
+    "range_st": 10.8,
+    "wpm": 165,
+    "npause": 2,
+    "pause_std": 0.16,
+    "maxgap": 0.7
+   }
+  }
+ },
+ "H3_0": {
+  "dur": 6.6,
+  "miss": [
+   "ten"
+  ],
+  "spoken_match": 0.947,
+  "m": {
+   "H3": {
+    "range_st": 9.8,
+    "wpm": 175,
+    "npause": 3,
+    "pause_std": 0.198,
+    "maxgap": 0.58
+   }
+  }
+ },
+ "H3_1": {
+  "dur": 7.538,
+  "miss": [
+   "ten"
+  ],
+  "spoken_match": 0.947,
+  "m": {
+   "H3": {
+    "range_st": 12.4,
+    "wpm": 153,
+    "npause": 3,
+    "pause_std": 0.264,
+    "maxgap": 0.8
+   }
+  }
+ },
+ "H3_2": {
+  "dur": 6.666,
+  "miss": [
+   "ten"
+  ],
+  "spoken_match": 0.947,
+  "m": {
+   "H3": {
+    "range_st": 9.7,
+    "wpm": 174,
+    "npause": 3,
+    "pause_std": 0.207,
+    "maxgap": 0.64
+   }
+  }
+ },
+ "body_0": {
+  "dur": 99.342,
+  "miss": [
+   "ten.",
+   "$165,",
+   "ten.",
+   "$130,",
+   "ten.",
+   "$70,",
+   "ten",
+   "ten.",
+   "12-hour",
+   "slip-resistant",
+   "arch-support",
+   "stretch-knit",
+   "no-tie",
+   "20,000",
+   "500,000",
+   "40%",
+   "$60"
+  ],
+  "spoken_match": 0.883,
+  "m": {
+   "P1": {
+    "range_st": 10.1,
+    "wpm": 137,
+    "npause": 6,
+    "pause_std": 0.245,
+    "maxgap": 0.86
+   },
+   "P2": {
+    "range_st": 6.3,
+    "wpm": 150,
+    "npause": 6,
+    "pause_std": 0.102,
+    "maxgap": 0.71
+   },
+   "P3": {
+    "range_st": 10.7,
+    "wpm": 143,
+    "npause": 6,
+    "pause_std": 0.07,
+    "maxgap": 0.5
+   },
+   "P4": {
+    "range_st": 12.7,
+    "wpm": 157,
+    "npause": 16,
+    "pause_std": 0.193,
+    "maxgap": 0.78
+   },
+   "P5": {
+    "range_st": 7.5,
+    "wpm": 188,
+    "npause": 10,
+    "pause_std": 0.138,
+    "maxgap": 0.72
+   }
+  }
+ },
+ "body_1": {
+  "dur": 101.206,
+  "miss": [
+   "three",
+   "ten.",
+   "$165,",
+   "four",
+   "ten.",
+   "$130,",
+   "five",
+   "ten.",
+   "$70,",
+   "ten",
+   "ten.",
+   "12-hour",
+   "slip-resistant",
+   "arch-support",
+   "stretch-knit",
+   "no-tie",
+   "20,000",
+   "500,000",
+   "40%",
+   "$60"
+  ],
+  "spoken_match": 0.871,
+  "m": {
+   "P1": {
+    "range_st": 12.6,
+    "wpm": 141,
+    "npause": 7,
+    "pause_std": 0.146,
+    "maxgap": 0.82
+   },
+   "P2": {
+    "range_st": 9.3,
+    "wpm": 146,
+    "npause": 6,
+    "pause_std": 0.225,
+    "maxgap": 0.8
+   },
+   "P3": {
+    "range_st": 10.3,
+    "wpm": 138,
+    "npause": 6,
+    "pause_std": 0.076,
+    "maxgap": 0.51
+   },
+   "P4": {
+    "range_st": 11.8,
+    "wpm": 156,
+    "npause": 20,
+    "pause_std": 0.222,
+    "maxgap": 0.98
+   },
+   "P5": {
+    "range_st": 7.5,
+    "wpm": 183,
+    "npause": 11,
+    "pause_std": 0.233,
+    "maxgap": 0.9
+   }
+  }
+ },
+ "body_2": {
+  "dur": 96.998,
+  "miss": [
+   "ten.",
+   "$165,",
+   "ten.",
+   "$130,",
+   "ten.",
+   "$70,",
+   "ten",
+   "ten.",
+   "12-hour",
+   "slip-resistant",
+   "arch-support",
+   "stretch-knit",
+   "no-tie",
+   "20,000",
+   "500,000",
+   "40%",
+   "$60"
+  ],
+  "spoken_match": 0.883,
+  "m": {
+   "P1": {
+    "range_st": 9.4,
+    "wpm": 138,
+    "npause": 6,
+    "pause_std": 0.143,
+    "maxgap": 0.87
+   },
+   "P2": {
+    "range_st": 9.3,
+    "wpm": 157,
+    "npause": 6,
+    "pause_std": 0.151,
+    "maxgap": 0.8
+   },
+   "P3": {
+    "range_st": 12.9,
+    "wpm": 149,
+    "npause": 6,
+    "pause_std": 0.161,
+    "maxgap": 0.66
+   },
+   "P4": {
+    "range_st": 12.1,
+    "wpm": 166,
+    "npause": 16,
+    "pause_std": 0.203,
+    "maxgap": 0.78
+   },
+   "P5": {
+    "range_st": 12.1,
+    "wpm": 180,
+    "npause": 10,
+    "pause_std": 0.192,
+    "maxgap": 0.96
+   }
+  }
+ },
+ "body_3": {
+  "dur": 102.864,
+  "miss": [
+   "20,000",
+   "500,000"
+  ],
+  "spoken_match": 0.992,
+  "m": {
+   "P1": {
+    "range_st": 12.1,
+    "wpm": 133,
+    "npause": 7,
+    "pause_std": 0.188,
+    "maxgap": 0.86
+   },
+   "P2": {
+    "range_st": 5.5,
+    "wpm": 148,
+    "npause": 6,
+    "pause_std": 0.155,
+    "maxgap": 0.82
+   },
+   "P3": {
+    "range_st": 10.3,
+    "wpm": 133,
+    "npause": 6,
+    "pause_std": 0.149,
+    "maxgap": 0.76
+   },
+   "P4": {
+    "range_st": 13.9,
+    "wpm": 154,
+    "npause": 13,
+    "pause_std": 0.255,
+    "maxgap": 1.02
+   },
+   "P5": {
+    "range_st": 10.5,
+    "wpm": 178,
+    "npause": 9,
+    "pause_std": 0.138,
+    "maxgap": 0.74
+   }
+  }
+ },
+ "body_4": {
+  "dur": 99.2,
+  "miss": [
+   "outsole",
+   "20,000",
+   "500,000"
+  ],
+  "spoken_match": 0.984,
+  "m": {
+   "P1": {
+    "range_st": 10.3,
+    "wpm": 137,
+    "npause": 6,
+    "pause_std": 0.169,
+    "maxgap": 0.84
+   },
+   "P2": {
+    "range_st": 5.6,
+    "wpm": 151,
+    "npause": 6,
+    "pause_std": 0.109,
+    "maxgap": 0.74
+   },
+   "P3": {
+    "range_st": 7.6,
+    "wpm": 144,
+    "npause": 6,
+    "pause_std": 0.108,
+    "maxgap": 0.68
+   },
+   "P4": {
+    "range_st": 16.0,
+    "wpm": 160,
+    "npause": 16,
+    "pause_std": 0.212,
+    "maxgap": 0.9
+   },
+   "P5": {
+    "range_st": 8.2,
+    "wpm": 175,
+    "npause": 9,
+    "pause_std": 0.186,
+    "maxgap": 0.9
+   }
+  }
+ },
+ "body_5": {
+  "dur": 102.006,
+  "miss": [
+   "20,000",
+   "500,000"
+  ],
+  "spoken_match": 0.992,
+  "m": {
+   "P1": {
+    "range_st": 8.3,
+    "wpm": 139,
+    "npause": 7,
+    "pause_std": 0.141,
+    "maxgap": 0.84
+   },
+   "P2": {
+    "range_st": 11.5,
+    "wpm": 155,
+    "npause": 6,
+    "pause_std": 0.185,
+    "maxgap": 0.78
+   },
+   "P3": {
+    "range_st": 12.0,
+    "wpm": 133,
+    "npause": 6,
+    "pause_std": 0.121,
+    "maxgap": 0.56
+   },
+   "P4": {
+    "range_st": 10.2,
+    "wpm": 156,
+    "npause": 16,
+    "pause_std": 0.195,
+    "maxgap": 0.86
+   },
+   "P5": {
+    "range_st": 7.7,
+    "wpm": 170,
+    "npause": 10,
+    "pause_std": 0.129,
+    "maxgap": 0.72
+   }
+  }
+ },
+ "bodyA_0": {
+  "dur": 37.063,
+  "miss": [],
+  "spoken_match": 1.0,
+  "m": {
+   "P1": {
+    "range_st": 7.8,
+    "wpm": 149,
+    "npause": 6,
+    "pause_std": 0.127,
+    "maxgap": 0.76
+   },
+   "P2": {
+    "range_st": 8.5,
+    "wpm": 154,
+    "npause": 6,
+    "pause_std": 0.238,
+    "maxgap": 0.84
+   },
+   "P3": {
+    "range_st": 12.1,
+    "wpm": 144,
+    "npause": 5,
+    "pause_std": 0.129,
+    "maxgap": 0.7
+   }
+  }
+ },
+ "bodyA_1": {
+  "dur": 38.08,
+  "miss": [],
+  "spoken_match": 1.0,
+  "m": {
+   "P1": {
+    "range_st": 28.1,
+    "wpm": 139,
+    "npause": 4,
+    "pause_std": 0.222,
+    "maxgap": 0.96
+   },
+   "P2": {
+    "range_st": 25.8,
+    "wpm": 150,
+    "npause": 6,
+    "pause_std": 0.201,
+    "maxgap": 0.9
+   },
+   "P3": {
+    "range_st": 26.2,
+    "wpm": 140,
+    "npause": 6,
+    "pause_std": 0.129,
+    "maxgap": 0.7
+   }
+  }
+ },
+ "bodyA_2": {
+  "dur": 39.299,
+  "miss": [],
+  "spoken_match": 1.0,
+  "m": {
+   "P1": {
+    "range_st": 7.3,
+    "wpm": 139,
+    "npause": 6,
+    "pause_std": 0.176,
+    "maxgap": 0.78
+   },
+   "P2": {
+    "range_st": 6.7,
+    "wpm": 151,
+    "npause": 6,
+    "pause_std": 0.143,
+    "maxgap": 0.74
+   },
+   "P3": {
+    "range_st": 11.3,
+    "wpm": 133,
+    "npause": 5,
+    "pause_std": 0.184,
+    "maxgap": 0.86
+   }
+  }
+ },
+ "bodyB_0": {
+  "dur": 58.497,
+  "miss": [
+   "outsole",
+   "20,000",
+   "500,000"
+  ],
+  "spoken_match": 0.982,
+  "m": {
+   "P4": {
+    "range_st": 11.3,
+    "wpm": 167,
+    "npause": 12,
+    "pause_std": 0.146,
+    "maxgap": 0.78
+   },
+   "P5": {
+    "range_st": 6.7,
+    "wpm": 182,
+    "npause": 8,
+    "pause_std": 0.168,
+    "maxgap": 0.86
+   }
+  }
+ },
+ "bodyB_1": {
+  "dur": 57.723,
+  "miss": [
+   "20,000",
+   "500,000"
+  ],
+  "spoken_match": 0.988,
+  "m": {
+   "P4": {
+    "range_st": 9.8,
+    "wpm": 172,
+    "npause": 14,
+    "pause_std": 0.178,
+    "maxgap": 0.74
+   },
+   "P5": {
+    "range_st": 6.9,
+    "wpm": 179,
+    "npause": 9,
+    "pause_std": 0.211,
+    "maxgap": 1.0
+   }
+  }
+ },
+ "bodyB_2": {
+  "dur": 58.992,
+  "miss": [
+   "20,000",
+   "500,000",
+   "pair."
+  ],
+  "spoken_match": 0.976,
+  "m": {
+   "P4": {
+    "range_st": 11.0,
+    "wpm": 165,
+    "npause": 14,
+    "pause_std": 0.195,
+    "maxgap": 0.78
+   },
+   "P5": {
+    "range_st": 8.9,
+    "wpm": 182,
+    "npause": 9,
+    "pause_std": 0.153,
+    "maxgap": 0.74
+   }
+  }
+ },
+ "bodyB_3": {
+  "dur": 59.795,
+  "miss": [
+   "20,000",
+   "500,000"
+  ],
+  "spoken_match": 0.982,
+  "m": {
+   "P4": {
+    "range_st": 11.2,
+    "wpm": 164,
+    "npause": 13,
+    "pause_std": 0.268,
+    "maxgap": 0.96
+   },
+   "P5": {
+    "range_st": 8.8,
+    "wpm": 177,
+    "npause": 9,
+    "pause_std": 0.241,
+    "maxgap": 0.98
+   }
+  }
+ },
+ "bodyB_4": {
+  "dur": 59.693,
+  "miss": [
+   "hold",
+   "20,000",
+   "500,000"
+  ],
+  "spoken_match": 0.982,
+  "m": {
+   "P4": {
+    "range_st": 14.0,
+    "wpm": 164,
+    "npause": 12,
+    "pause_std": 0.234,
+    "maxgap": 0.86
+   },
+   "P5": {
+    "range_st": 8.2,
+    "wpm": 179,
+    "npause": 9,
+    "pause_std": 0.243,
+    "maxgap": 0.92
+   }
+  }
+ },
+ "bodyB_5": {
+  "dur": 60.294,
+  "miss": [
+   "20,000",
+   "500,000"
+  ],
+  "spoken_match": 0.988,
+  "m": {
+   "P4": {
+    "range_st": 10.3,
+    "wpm": 161,
+    "npause": 13,
+    "pause_std": 0.209,
+    "maxgap": 0.9
+   },
+   "P5": {
+    "range_st": 10.6,
+    "wpm": 177,
+    "npause": 8,
+    "pause_std": 0.157,
+    "maxgap": 0.8
+   }
+  }
+ }
+}

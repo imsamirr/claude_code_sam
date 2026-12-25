@@ -1,0 +1,30 @@
+{
+ "_uploads": {},
+ "D1": {
+  "task": "408f88cf8bda727703ad27fd36a329a8",
+  "kind": "image",
+  "prompt": "Photoreal studio portrait for a green-screen composite. One man alone in the frame: a male podiatrist about 55 years old, balding with short grey hair at the sides, clean shaven, a round friendly face, chubby build, warm approachable half-smile, mouth closed. He wears a plain white lab coat over a light blue collared shirt, no tie, no name tag, no badge, no embroidery, no logo, no stethoscope. Everyday look, an ordinary neighbourhood doctor, not a model. Framed from the waist up, centred, facing the camera straight on, shoulders square, arms relaxed at his sides, both shoulders fully inside the frame with green visible on both sides of him and above his head. Soft even front lighting, sharp focus, natural skin texture. The background is a perfectly flat, evenly lit chroma key green screen (pure green #00B140), no shadows on it, no props, no text.",
+  "state": "success",
+  "t": 1798168439.7667515,
+  "url": "https://tempfile.aiquickdraw.com/models/nano-banana-pro/1798168481651-q2xa880txu.png",
+  "credits": 18.0
+ },
+ "D2": {
+  "task": "97657d2b12835108a03708ac6a699a92",
+  "kind": "image",
+  "prompt": "Photoreal studio portrait for a green-screen composite. One man alone in the frame: a male foot doctor in his mid fifties, mostly bald on top with a thin ring of grey-brown hair, light stubble-free face, full cheeks, heavyset and a little chubby, kind eyes, relaxed friendly expression with his mouth closed. He wears a plain white lab coat over a pale blue button-up shirt, no tie, no name tag, no badge, no embroidery, no logo, no stethoscope. An everyday, approachable family-clinic doctor, not a model, not glamorous. Framed from the waist up, centred, looking straight into the camera, shoulders square, hands resting together in front of his belt, both shoulders fully inside the frame with green visible on both sides of him and above his head. Soft even front lighting, sharp focus, natural skin texture. The background is a perfectly flat, evenly lit chroma key green screen (pure green #00B140), no shadows on it, no props, no text.",
+  "state": "success",
+  "t": 1798168441.6426184,
+  "url": "https://tempfile.aiquickdraw.com/p/97657d2b12835108a03708ac6a699a92_1_1798168443_9801.png",
+  "credits": 18.0
+ },
+ "_spend": [
+  {
+   "jobs": "gen/doc_stills.json",
+   "before": 71491.41,
+   "after": 71455.41,
+   "used": 36.0,
+   "at": "2026-12-25 03:16:36"
+  }
+ ]
+}

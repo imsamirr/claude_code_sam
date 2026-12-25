@@ -1,0 +1,38 @@
+{
+ "Brian": {
+  "f0": 97,
+  "range_st": 11.3,
+  "wpm": 151,
+  "npause": 8,
+  "pause_std": 0.243,
+  "words": 57,
+  "want": 61
+ },
+ "Chris": {
+  "f0": 121,
+  "range_st": 27.5,
+  "wpm": 170,
+  "npause": 7,
+  "pause_std": 0.176,
+  "words": 57,
+  "want": 61
+ },
+ "Eric": {
+  "f0": 164,
+  "range_st": 11.2,
+  "wpm": 154,
+  "npause": 8,
+  "pause_std": 0.206,
+  "words": 57,
+  "want": 61
+ },
+ "Roger": {
+  "f0": 111,
+  "range_st": 13.0,
+  "wpm": 136,
+  "npause": 6,
+  "pause_std": 0.223,
+  "words": 57,
+  "want": 61
+ }
+}
