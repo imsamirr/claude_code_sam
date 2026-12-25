@@ -1,0 +1,30 @@
+<section class="coll" aria-labelledby="coll-{{ section.id }}">
+  <div class="wrap">
+    <div class="head">
+      <h1 id="coll-{{ section.id }}">{{ collection.title }}</h1>
+      {%- if section.settings.show_description and collection.description != blank %}<div class="rte">{{ collection.description }}</div>{% endif -%}
+    </div>
+    {%- if collection.products.size > 0 -%}
+    <div class="grid">
+      {%- for card_item in collection.products limit: 50 -%}
+        {%- assign lazy = true -%}
+        {%- if forloop.index <= 4 -%}{%- assign lazy = false -%}{%- endif -%}
+        {%- render 'punch-card', card_product: card_item, add_label: section.settings.add_label, lazy: lazy -%}
+      {%- endfor -%}
+    </div>
+    {%- elsif section.settings.empty_text != blank -%}
+    <p class="rv-empty">{{ section.settings.empty_text }}</p>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Punch collection",
+  "settings": [
+    { "type": "checkbox", "id": "show_description", "label": "Show the collection description", "default": true },
+    { "type": "text", "id": "add_label", "label": "Quick add button", "default": "TK add", "info": "Empty hides the button." },
+    { "type": "text", "id": "empty_text", "label": "Message when the collection is empty" }
+  ]
+}
+{% endschema %}

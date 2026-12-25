@@ -1,0 +1,20 @@
+{%- comment -%}
+  Product card for the design grids.
+  Usage: {% render 'punch-card', card_product: product, add_label: 'Add', lazy: true %}
+{%- endcomment -%}
+{%- liquid
+  assign cv = card_product.selected_or_first_available_variant
+  assign img1 = card_product.featured_image
+  assign img2 = card_product.images[1]
+-%}
+<article class="card">
+  <a class="card__img" href="{{ card_product.url }}" tabindex="-1" aria-hidden="true">
+    {%- if img1 -%}<img src="{{ img1 | image_url: width: 600 }}" srcset="{{ img1 | image_url: width: 360 }} 360w, {{ img1 | image_url: width: 600 }} 600w, {{ img1 | image_url: width: 900 }} 900w" sizes="(max-width: 749px) 46vw, (max-width: 959px) 30vw, 290px" alt="" width="600" height="600"{% if lazy %} loading="lazy"{% endif %}>{%- endif -%}
+    {%- if img2 -%}<img class="alt" src="{{ img2 | image_url: width: 600 }}" srcset="{{ img2 | image_url: width: 360 }} 360w, {{ img2 | image_url: width: 600 }} 600w, {{ img2 | image_url: width: 900 }} 900w" sizes="(max-width: 749px) 46vw, (max-width: 959px) 30vw, 290px" alt="" width="600" height="600" loading="lazy">{%- endif -%}
+  </a>
+  <a class="card__t" href="{{ card_product.url }}">{{ card_product.title }}</a>
+  <div class="card__p"><b>{{ cv.price | money }}</b>{%- if cv.compare_at_price > cv.price -%}<s>{{ cv.compare_at_price | money }}</s>{%- endif -%}</div>
+  {%- if add_label != blank -%}
+  <button type="button" class="card__add" data-quick-add data-variant="{{ cv.id }}" aria-label="{{ add_label | escape }}: {{ card_product.title | escape }}"{% unless cv.available %} disabled{% endunless %}>{{ add_label }}</button>
+  {%- endif -%}
+</article>

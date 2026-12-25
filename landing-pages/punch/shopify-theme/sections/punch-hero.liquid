@@ -1,0 +1,37 @@
+{%- liquid
+  assign img_d = section.settings.image
+  assign img_m = section.settings.image_mobile | default: section.settings.image
+  assign col = section.settings.collection | default: collections['punch-needle-kits']
+-%}
+<section class="hero" aria-labelledby="hero-{{ section.id }}">
+  <div class="hero__media">
+    {%- if img_d -%}
+    <picture>
+      <source media="(min-width: 960px)" srcset="{{ img_d | image_url: width: 1600 }} 1600w, {{ img_d | image_url: width: 2400 }} 2400w" sizes="100vw">
+      <img src="{{ img_m | image_url: width: 900 }}" srcset="{{ img_m | image_url: width: 600 }} 600w, {{ img_m | image_url: width: 900 }} 900w, {{ img_m | image_url: width: 1400 }} 1400w" sizes="100vw" alt="{{ img_d.alt | escape }}" width="{{ img_m.width }}" height="{{ img_m.height }}" fetchpriority="high">
+    </picture>
+    {%- else -%}
+    <div class="hero__ph"></div>
+    {%- endif -%}
+  </div>
+  <div class="hero__box">
+    <h1 id="hero-{{ section.id }}">{{ section.settings.heading }}</h1>
+    {%- if section.settings.text != blank %}<p>{{ section.settings.text }}</p>{% endif -%}
+    {%- if section.settings.button_label != blank %}<a class="cta" href="{{ col.url | default: '/collections/punch-needle-kits' }}">{{ section.settings.button_label }}</a>{% endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Punch hero",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "TK hero heading" },
+    { "type": "textarea", "id": "text", "label": "Line under the heading" },
+    { "type": "text", "id": "button_label", "label": "Button", "default": "TK hero button" },
+    { "type": "collection", "id": "collection", "label": "Button goes to this collection", "info": "Empty uses the collection with the handle punch-needle-kits." },
+    { "type": "image_picker", "id": "image", "label": "Wide image (desktop)" },
+    { "type": "image_picker", "id": "image_mobile", "label": "Image (mobile)", "info": "Empty uses the wide image." }
+  ],
+  "presets": [ { "name": "Punch hero" } ]
+}
+{% endschema %}

@@ -1,0 +1,16 @@
+{
+  "layout": "punch",
+  "sections": {
+    "main": {
+      "type": "punch-collection",
+      "settings": {
+        "show_description": true,
+        "add_label": "TK add",
+        "empty_text": "TK empty collection"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

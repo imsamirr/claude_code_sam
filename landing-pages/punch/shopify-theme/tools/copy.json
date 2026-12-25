@@ -1,0 +1,121 @@
+{
+  "header": {
+    "announcement": "TK announcement",
+    "nav_label": "TK shop link"
+  },
+  "hero": {
+    "heading": "TK hero heading",
+    "sub": "TK hero sub-line",
+    "button": "TK hero button"
+  },
+  "buybox": {
+    "offer_strip": "TK offer strip",
+    "rating_line": "",
+    "sub_line": "TK sub-line",
+    "chips": [
+      { "label": "TK label", "value": "TK value" },
+      { "label": "TK label", "value": "TK value" },
+      { "label": "TK label", "value": "TK value" }
+    ],
+    "offer_pill": "TK pill",
+    "atc": "TK add to cart",
+    "sold_out": "TK sold out",
+    "added": "TK added",
+    "error": "TK add to cart error",
+    "stock": "TK stock line",
+    "guarantee_line": "TK guarantee line",
+    "bullets": ["TK bullet", "TK bullet", "TK bullet"],
+    "accordions": [
+      { "title": "TK accordion", "icon": "box", "body": "TK accordion body" },
+      { "title": "TK accordion", "icon": "truck", "body": "TK accordion body" },
+      { "title": "TK accordion", "icon": "shield", "body": "TK accordion body" },
+      { "title": "TK accordion", "icon": "info", "body": "TK accordion body" }
+    ],
+    "description_heading": "TK description heading",
+    "pay_alt": "",
+    "sticky_button": "TK sticky"
+  },
+  "why": {
+    "heading": "TK why heading",
+    "blocks": [
+      { "icon": "✨", "title": "TK benefit", "body": "TK benefit body" },
+      { "icon": "✨", "title": "TK benefit", "body": "TK benefit body" },
+      { "icon": "✨", "title": "TK benefit", "body": "TK benefit body" },
+      { "icon": "✨", "title": "TK benefit", "body": "TK benefit body" }
+    ]
+  },
+  "how": {
+    "heading": "TK how heading",
+    "steps": [
+      { "title": "TK step", "line": "TK step line" },
+      { "title": "TK step", "line": "TK step line" },
+      { "title": "TK step", "line": "TK step line" }
+    ]
+  },
+  "reviews": {
+    "heading": "TK reviews heading",
+    "rating_line": "",
+    "empty": "TK reviews empty line",
+    "cards": []
+  },
+  "guarantee": {
+    "heading": "TK guarantee heading",
+    "body": "TK guarantee body"
+  },
+  "faq": {
+    "heading": "TK FAQ heading",
+    "items": [
+      { "q": "TK question", "a": "TK answer" },
+      { "q": "TK question", "a": "TK answer" },
+      { "q": "TK question", "a": "TK answer" },
+      { "q": "TK question", "a": "TK answer" },
+      { "q": "TK question", "a": "TK answer" },
+      { "q": "TK question", "a": "TK answer" }
+    ]
+  },
+  "designs": {
+    "heading_product": "TK designs heading",
+    "heading_home": "TK designs heading",
+    "add": "TK add",
+    "view_all": "TK view all"
+  },
+  "collection": {
+    "empty": "TK empty collection"
+  },
+  "cart": {
+    "title": "TK cart title",
+    "empty": "TK empty cart",
+    "remove_label": "TK remove",
+    "msg_before": "TK add <strong>[count]</strong> more",
+    "msg_between": "TK add <strong>[count]</strong> more",
+    "msg_after": "TK all unlocked",
+    "label_1": "TK label 1",
+    "label_2": "TK label 2",
+    "upsell_heading": "TK upsell heading",
+    "upsell_add": "TK add",
+    "total_label": "TK total",
+    "save_prefix": "TK save",
+    "checkout": "TK checkout [total]",
+    "guarantee_line": "TK guarantee line"
+  },
+  "footer": {
+    "blurb": "TK footer blurb",
+    "links_heading": "TK links heading",
+    "newsletter_heading": "TK newsletter heading",
+    "newsletter_line": "TK newsletter line",
+    "newsletter_placeholder": "TK email placeholder",
+    "newsletter_button": "TK join",
+    "newsletter_success": "TK newsletter success",
+    "newsletter_error": "TK newsletter error"
+  },
+  "images": {
+    "hero_desktop": "shopify://shop_images/punch-hero-desktop.jpg",
+    "hero_mobile": "shopify://shop_images/punch-hero-mobile.jpg",
+    "why": "shopify://shop_images/punch-why.jpg",
+    "how_1": "shopify://shop_images/punch-how-1.jpg",
+    "how_2": "shopify://shop_images/punch-how-2.jpg",
+    "how_3": "shopify://shop_images/punch-how-3.jpg",
+    "guarantee": "",
+    "pay_banner": ""
+  }
+}

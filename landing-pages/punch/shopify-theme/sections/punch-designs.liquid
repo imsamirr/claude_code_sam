@@ -1,0 +1,43 @@
+{%- liquid
+  assign col = section.settings.collection | default: collections['punch-needle-kits']
+  assign limit = section.settings.limit
+  assign fetch = limit | plus: 1
+  assign shown = 0
+-%}
+{%- if col.products.size > 0 -%}
+<section class="sec bg-{{ section.settings.bg }}" id="designs" aria-labelledby="ds-{{ section.id }}">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="ds-{{ section.id }}">{{ section.settings.heading }}</h2>
+      {%- if section.settings.text != blank %}<p>{{ section.settings.text }}</p>{% endif -%}
+    </div>
+    <div class="grid">
+      {%- for card_item in col.products limit: fetch -%}
+        {%- if card_item.id != product.id and shown < limit -%}
+          {%- assign shown = shown | plus: 1 -%}
+          {%- render 'punch-card', card_product: card_item, add_label: section.settings.add_label, lazy: true -%}
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+    {%- if section.settings.button_label != blank -%}
+      <p class="more-row"><a class="cta alt" href="{{ col.url }}">{{ section.settings.button_label }}</a></p>
+    {%- endif -%}
+  </div>
+</section>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Punch designs grid",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "TK designs heading" },
+    { "type": "text", "id": "text", "label": "Line under the heading" },
+    { "type": "collection", "id": "collection", "label": "Collection", "info": "Empty uses the collection with the handle punch-needle-kits. On a product page that product is left out." },
+    { "type": "number", "id": "limit", "label": "Most products to show", "default": 8 },
+    { "type": "text", "id": "add_label", "label": "Quick add button", "default": "TK add", "info": "Empty hides the button." },
+    { "type": "text", "id": "button_label", "label": "Button to the collection", "info": "Empty hides the button." },
+    { "type": "select", "id": "bg", "label": "Background", "default": "cream", "options": [ { "value": "cream", "label": "Cream" }, { "value": "white", "label": "White" }, { "value": "aqua", "label": "Pale aqua" } ] }
+  ],
+  "presets": [ { "name": "Punch designs grid" } ]
+}
+{% endschema %}
