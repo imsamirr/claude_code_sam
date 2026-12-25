@@ -2,9 +2,9 @@
 
 - PASS · format: 1080x1920 30/1 fps, 106.26 s
 - PASS · loudness: -15.7 LUFS (target -15)
-- FAIL · text gate (OCR, 2 fps): 76.0s [P4|Across 20,000] (553,182) 'MAGRLPPAI'
+- PASS · text gate (OCR, 2 fps): no text that is not ours, a printed brand word, or place signage
 - PASS · one caption position, inside 4:5: caption text lines between y 1376 and 1619 on 311 OCR hits
-- FAIL · no overlay on a face: 0.0s hook over a face in [H3|Sightseeing means] at (308,433,406x542); 0.5s hook over a face in [H3|Sightseeing means] at (254,406,423x557); 1.0s hook over a face in [H3|Sightseeing means] at (97,145,573x682); 1.5s hook over a face in [H3|Sightseeing means] at (154,-7,548x708)
+- PASS · no overlay on a face: face detector under every hook, ranking, caption and end-row box: no hit
 - PASS · rival logo readable in P1: OCR on the section's shots: ['hoka']
 - PASS · rival logo readable in P2: OCR on the section's shots: ['airmax']
 - PASS · Skechers word not readable in P3: OCR brand words in P3: []
