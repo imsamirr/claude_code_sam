@@ -19,7 +19,7 @@ EXTRA = {"b01_hop": {"ss": 0.5}, "b03_arch": {"ss": 1.2, "end": 4.8}, "b04_knit"
          "b02_toebox": {"ss": 0.3}, "c02_swell": {"ss": 0.2}, "c04_kick": {"ss": 0.2, "end": 5.9}, "i03_laces": {"ss": 0.1, "end": 2.8}, "i04_pull": {"ss": 0.1, "end": 2.5}, "h01_toes": {"ss": 0.5},          # re-rolled clips (edit/takes.md)
          # Kling's lip-sync model burned a line of garbled subtitle text into two clips at about 78 % of the height: both are cropped above it (checked by OCR on the master)
          "h1_care": {"z": 1.36, "fy": 0.0}, "k02_live": {"z": 1.15, "fy": 0.6},
-         "f03_archie": {"ss": 4.4, "end": 6.35, "dt": 0.75}, "h1_read": {"zoom": (1.0, 1.14), "zc": (300, 1050)}, "h3_lean": {"z": 1.3, "fx": 0.0, "fy": 0.55}, "k01_gifts": {"z": 1.25, "fy": 1.0}}
+         "f03_archie": {"ss": 4.4, "end": 6.35, "dt": 0.75}, "h1_read": {"zoom": (1.0, 1.14), "zc": (300, 1050)}, "h3_lean": {"z": 1.22, "fx": 0.42, "fy": 0.55}, "k01_gifts": {"z": 1.25, "fy": 1.0}}
 # the caption never sits on the shoe or the thing the line names: reframe the picture or move the caption (preview sheets build/shots_H1_*.jpg)
 for _c, _e in {"b02_toebox": {"z": 1.2, "fy": 1.0}, "b03_arch": {"z": 1.2, "fy": 1.0}, "c02_swell": {"cap_y": 560}, "c04_kick": {"z": 1.2, "fy": 1.0}, "h01_toes": {"z": 1.15, "fy": 1.0, "cap_y": 1540},
                "h02_compare": {"cap_y": 560}, "h03_evening": {"z": 1.15, "fy": 1.0}, "i01_tread": {"z": 1.2, "fy": 1.0, "cap_y": 1550}, "i03_laces": {"cap_y": 560}, "i04_pull": {"cap_y": 1160},

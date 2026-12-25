@@ -54,3 +54,19 @@ Music: an instrumental bed made with Suno through Kie (`edit/music.py`), at -19 
 
 ## Rebuild
 `python edit/scenes486.py`; `python ../../scripts/kie.py jobs gen/jobs_sheet.json gen`, then `gen/jobs_kf.json`, `gen/jobs_vid.json`; `for i in 1 2 3: VO_DIR=vo$i VO_SEED=<486+11i> python edit/make_vo.py H1 H2 H3 A B`; `python edit/brandword.py`; `python edit/pick_vo.py`; `python edit/make_vo.py tl`; `python edit/sync486.py run <ids>`; `python edit/monitor_pin.py h1_read H1 h2_over H2 h3_lean H3`; `python edit/music.py`; `cd edit && python engine4.py H1 && python deliver.py H1`.
+
+## Delivery (v1, 2026-12-25)
+Drive folder "COM486 - COM461 script in claymation cartoon format (in review)", id `1YgD-ILWRhtPdbIkc_Km_eFPL5Nla6Lv0` (https://drive.google.com/drive/folders/1YgD-ILWRhtPdbIkc_Km_eFPL5Nla6Lv0): `COM486_H1_v1.mp4` (2:58), `COM486_H2_v1.mp4` (2:52), `COM486_H3_v1.mp4` (2:51) and the three `.srt` files. Frame.io upload and Frame Link: dispatcher (editors have no Frame.io connector).
+Checks: `edit/checks.md`. Reference match: `qa/side_by_side.md`. Takes: `edit/takes.md`.
+
+## Credits
+Kie, from this project's own job records (the Kie balance is shared with other editors and fell by 4,222 over the same hours): images 748 (character sheets 72, keyframes and re-rolls 676), Veo 3.1 Lite 1,290 (35 clips, 8 re-rolls), Kling AI Avatar lip-sync 943 (74.8 s in the cut, 18.6 s re-synced), Suno music about 12 (not in the logs). Total about 2,993 of the 3,000 cap. Style test before the full build: 127 of those.
+Revana: 0 (balance $0.05 on 2026-12-25, cannot pay for a job). VidLab: 0. ElevenLabs: about 30 takes of voice. StefanBrain: 1 turn. Atria: 2 call credits (reference ad and transcript).
+
+## Decisions for the user
+1. Shoe identity: the Burgundy and Black Purple shoes are not identical from close-up to close-up. Re-rolling the eight product close-ups from one product sheet needs about 400 more Kie credits.
+2. The brief's "real product footage" rows are animation, as the reference and the card's "claymation cartoon format" ask. Real clips can be cut in if wanted.
+3. Archie's voice is a man's (ElevenLabs "Chris"); the approved voices on file are women. His name is close to the competitor Archies; it is never spoken or shown.
+4. Two lines from COM461 the claims list does not cover: "originally designed for nurses and teachers" and "taking pressure off her knees and lower back".
+5. Hooks 2 and 3 are one short sentence each (3.7 s and 2.3 s) and read at 179 and 181 wpm on their own.
+6. No end card (the reference has none; the brief closes on Archie). CW_Endcard_2 can be added if "every ComfortWear ad" covers this one.
