@@ -1,0 +1,138 @@
+{
+ "h1_read": {
+  "task": "75b5fd4d2763b9f445e603b19a86db04",
+  "model": "kling/ai-avatar-standard",
+  "dur": 4.534,
+  "state": "success",
+  "url": "https://tempfile.aiquickdraw.com/k/75b5fd4d2763b9f445e603b19a86db04_1_1798169907_5084.mp4",
+  "credits": 45.79
+ },
+ "h1_care": {
+  "task": "9f3221e2c63334a07352f4f3585d2386",
+  "model": "kling/ai-avatar-standard",
+  "dur": 5.039,
+  "state": "success",
+  "url": "https://tempfile.aiquickdraw.com/k/9f3221e2c63334a07352f4f3585d2386_1_1798169913_3043.mp4",
+  "credits": 50.89
+ },
+ "h2_over": {
+  "task": "48132c165d592c4cdb9b66d910089af8",
+  "model": "kling/ai-avatar-standard",
+  "dur": 2.688,
+  "state": "success",
+  "url": "https://tempfile.aiquickdraw.com/k/48132c165d592c4cdb9b66d910089af8_1_1798171288_6791.mp4",
+  "credits": 27.14
+ },
+ "h2_point": {
+  "task": "2663aae7255e9700ae7b00641695f47f",
+  "model": "kling/ai-avatar-standard",
+  "dur": 2.196,
+  "state": "success",
+  "url": "https://tempfile.aiquickdraw.com/k/2663aae7255e9700ae7b00641695f47f_1_1798170721_8031.mp4",
+  "credits": 22.17
+ },
+ "h3_lean": {
+  "task": "39da9149752d5f304c25edddd8a50d71",
+  "model": "kling/ai-avatar-standard",
+  "dur": 3.068,
+  "state": "success",
+  "url": "https://tempfile.aiquickdraw.com/k/39da9149752d5f304c25edddd8a50d71_1_1798170724_5193.mp4",
+  "credits": 30.98
+ },
+ "b05_three": {
+  "task": "5b3b85380122b1c18a1fb397b370e0e0",
+  "model": "kling/ai-avatar-standard",
+  "dur": 2.799,
+  "state": "success",
+  "url": "https://tempfile.aiquickdraw.com/k/5b3b85380122b1c18a1fb397b370e0e0_1_1798170740_1873.mp4",
+  "credits": 28.26
+ },
+ "b06_sale": {
+  "task": "705b220eb16a1568dda7fa9a14b3fabb",
+  "model": "kling/ai-avatar-standard",
+  "dur": 6.059,
+  "state": "success",
+  "url": "https://tempfile.aiquickdraw.com/k/705b220eb16a1568dda7fa9a14b3fabb_1_1798170816_5165.mp4",
+  "credits": 61.19
+ },
+ "b09_grab": {
+  "task": "0dbaa6dbf01a249bafd10dfe427cf63c",
+  "model": "kling/ai-avatar-standard",
+  "dur": 2.651,
+  "state": "success",
+  "url": "https://tempfile.aiquickdraw.com/k/0dbaa6dbf01a249bafd10dfe427cf63c_1_1798170746_8516.mp4",
+  "credits": 26.77
+ },
+ "d01_two": {
+  "task": "15160250ed85edee0ff684240655b6a6",
+  "model": "kling/ai-avatar-standard",
+  "dur": 3.745,
+  "state": "success",
+  "url": "https://tempfile.aiquickdraw.com/k/15160250ed85edee0ff684240655b6a6_1_1798170754_9878.mp4",
+  "credits": 37.82
+ },
+ "d03_colors": {
+  "task": "467b8ccf8a0210435fa06e517c829ba6",
+  "model": "kling/ai-avatar-standard",
+  "dur": 5.501,
+  "state": "success",
+  "url": "https://tempfile.aiquickdraw.com/k/467b8ccf8a0210435fa06e517c829ba6_1_1798171373_6212.mp4",
+  "credits": 55.56
+ },
+ "d04_sixty": {
+  "task": "46df33c43a2eb9cc51cdb1a44b5455ff",
+  "model": "kling/ai-avatar-standard",
+  "dur": 3.095,
+  "state": "success",
+  "url": "https://tempfile.aiquickdraw.com/k/46df33c43a2eb9cc51cdb1a44b5455ff_1_1798170746_4622.mp4",
+  "credits": 31.25
+ },
+ "g01_why": {
+  "task": "e13791488de4e298c21064cdb5d4226e",
+  "model": "kling/ai-avatar-standard",
+  "dur": 2.561,
+  "state": "success",
+  "url": "https://tempfile.aiquickdraw.com/k/e13791488de4e298c21064cdb5d4226e_1_1798170760_4255.mp4",
+  "credits": 25.86
+ },
+ "k01_gifts": {
+  "task": "ab0bbc43b8589afc6e1a4380f17f0395",
+  "model": "kling/ai-avatar-standard",
+  "dur": 6.92,
+  "state": "success",
+  "url": "https://tempfile.aiquickdraw.com/k/ab0bbc43b8589afc6e1a4380f17f0395_1_1798170847_7158.mp4",
+  "credits": 69.89
+ },
+ "k02_live": {
+  "task": "0892409ecedde8294098f2cb01ecd7a0",
+  "model": "kling/ai-avatar-standard",
+  "dur": 10.447,
+  "state": "success",
+  "url": "https://tempfile.aiquickdraw.com/k/0892409ecedde8294098f2cb01ecd7a0_1_1798170893_3667.mp4",
+  "credits": 105.51
+ },
+ "l01_box": {
+  "task": "a7395f5c492502b4a92f517c80e446aa",
+  "model": "kling/ai-avatar-standard",
+  "dur": 3.591,
+  "state": "success",
+  "url": "https://tempfile.aiquickdraw.com/k/a7395f5c492502b4a92f517c80e446aa_1_1798170772_5362.mp4",
+  "credits": 36.26
+ },
+ "l03_refund": {
+  "task": "12e4c33c3a2971ae944f3ee59787d2c9",
+  "model": "kling/ai-avatar-standard",
+  "dur": 4.426,
+  "state": "success",
+  "url": "https://tempfile.aiquickdraw.com/k/12e4c33c3a2971ae944f3ee59787d2c9_1_1798170796_8100.mp4",
+  "credits": 44.7
+ },
+ "l04_tap": {
+  "task": "a7155466cb72e062db6eab34f8b07fc1",
+  "model": "kling/ai-avatar-standard",
+  "dur": 5.433,
+  "state": "success",
+  "url": "https://tempfile.aiquickdraw.com/k/a7155466cb72e062db6eab34f8b07fc1_1_1798170852_5349.mp4",
+  "credits": 54.87
+ }
+}

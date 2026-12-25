@@ -1,0 +1,74 @@
+{
+"dur": 2.898,
+"words": [
+{
+"sec": "H2",
+"w": "If",
+"s": 0.0,
+"e": 0.1
+},
+{
+"sec": "H2",
+"w": "your",
+"s": 0.1,
+"e": 0.2
+},
+{
+"sec": "H2",
+"w": "mom's",
+"s": 0.2,
+"e": 0.5
+},
+{
+"sec": "H2",
+"w": "feet",
+"s": 0.5,
+"e": 0.66
+},
+{
+"sec": "H2",
+"w": "look",
+"s": 0.66,
+"e": 0.84
+},
+{
+"sec": "H2",
+"w": "like",
+"s": 0.84,
+"e": 1.02
+},
+{
+"sec": "H2",
+"w": "balloons,",
+"s": 1.02,
+"e": 1.36
+},
+{
+"sec": "H2",
+"w": "she",
+"s": 1.91,
+"e": 1.99
+},
+{
+"sec": "H2",
+"w": "needs",
+"s": 1.99,
+"e": 2.15
+},
+{
+"sec": "H2",
+"w": "better",
+"s": 2.15,
+"e": 2.39
+},
+{
+"sec": "H2",
+"w": "shoes.",
+"s": 2.39,
+"e": 2.69
+}
+],
+"unaligned": 0,
+"gaps": [],
+"heard": "If your mom's feet look like balloons, she needs better shoes."
+}

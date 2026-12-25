@@ -1,0 +1,317 @@
+[
+ {
+  "id": "V_b01_hop",
+  "kind": "video",
+  "first": "@K_b01_hop",
+  "prompt": "Archie walks with a bouncy waddle away from the camera through the doorway into the warm warehouse, real steps with his boots on the floor; the chair behind him turns slowly; camera follows a little. Stop-motion style animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b02_toebox",
+  "kind": "video",
+  "first": "@K_b02_toebox",
+  "prompt": "Very little movement: the pointing mitten slowly moves a short way along the side of the wide rounded front of the shoe and back; the other mitten keeps holding the heel. The shoe stays perfectly still and unchanged. Only these two mittens exist: no third hand or arm ever enters the frame from any side. Stop-motion style animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b03_arch",
+  "kind": "video",
+  "first": "@K_b03_arch",
+  "prompt": "The mitten presses down hard on the raised arch of the insole; the arch does not flatten and springs straight back, holding its shape; it presses once more and it holds. Exactly two mittens the whole time. Stop-motion style animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b04_knit",
+  "kind": "video",
+  "first": "@K_b04_knit",
+  "prompt": "The mitten strokes gently along the soft knit upper from the collar toward the toe and pats it; the knit stays smooth and in shape, no stretching, no rippling. Exactly two mittens the whole time. Stop-motion style animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b07_shelf",
+  "kind": "video",
+  "first": "@K_b07_shelf",
+  "prompt": "Archie sweeps his mitten warmly along the row of stacked boxes toward the open box with the burgundy pair and pats the shelf beside it; string lights twinkle; nothing else changes. Stop-motion style animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_b08_gift",
+  "kind": "video",
+  "first": "@K_b08_gift",
+  "prompt": "The two mittens lift the red ribbon ends up over the box and cross them, starting a bow; the shoes stay still in the tissue. Exactly two mittens the whole time. Stop-motion style animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_c01_sit",
+  "kind": "video",
+  "first": "@K_c01_sit",
+  "prompt": "She lowers herself slowly and heavily into the armchair with effort, lets out a breath and winces down at her feet. 3D animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices. Natural motion with feet touching the ground.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_c02_swell",
+  "kind": "video",
+  "first": "@K_c02_swell",
+  "prompt": "Very little movement: both feet stay planted on the rug in the closed brown shoes; she only shifts her weight slightly and her hand rubs her knee; the light on the rug slowly moves. The shoes stay closed leather flats the whole time, exactly as in the first frame. 3D animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices. Natural motion with feet touching the ground.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_c03_squeeze",
+  "kind": "video",
+  "first": "@K_c03_squeeze",
+  "prompt": "The feet press and squirm inside the tight narrow shoes, the leather straining at the sides of the big-toe joints; one foot rolls outward in discomfort. No bare toes appear. 3D animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices. Natural motion with feet touching the ground.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_c04_kick",
+  "kind": "video",
+  "first": "@K_c04_kick",
+  "prompt": "She gently rubs the heel of her socked foot with both hands, slowly, eyes closing with a relieved sigh, shoulders dropping. The brown shoe on the rug and the brown shoe on her other foot stay exactly where they are and unchanged. Exactly two hands, always on her foot. 3D animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices. Natural motion with feet touching the ground.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_d02_pair",
+  "kind": "video",
+  "first": "@K_d02_pair",
+  "prompt": "One mitten pats the ribboned box, then the other mitten slides the plain box a little toward the camera; the shoes stay unchanged. Exactly two mittens the whole time. Stop-motion style animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_e01_board",
+  "kind": "video",
+  "first": "@K_e01_board",
+  "prompt": "She finishes drawing the sun on the whiteboard with big arm movements, turns toward the room and gestures to it with a smile; her feet stay on the floor. 3D animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices. Natural motion with feet touching the ground.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_e02_nurse",
+  "kind": "video",
+  "first": "@K_e02_nurse",
+  "prompt": "The nurse walks briskly toward the camera pushing the cart with real steps on the shiny floor, glancing at her watch. 3D animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices. Natural motion with feet touching the ground.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_e03_floor",
+  "kind": "video",
+  "first": "@K_e03_floor",
+  "prompt": "She walks across the hard floor between the desks with real steps, setting workbooks down on desks as she goes, never sitting; the camera slides low along the floor with her. 3D animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices. Natural motion with feet touching the ground.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_f01_tired",
+  "kind": "video",
+  "first": "@K_f01_tired",
+  "prompt": "She writes a wavy line on the board, pauses, presses her hand into the small of her back and shifts her weight from one hip to the other with a tired breath. 3D animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices. Natural motion with feet touching the ground.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_f02_feet",
+  "kind": "video",
+  "first": "@K_f02_feet",
+  "prompt": "Her feet shift uncomfortably: she rolls one foot onto its edge, lifts the other heel, sets it down and rocks back onto her heels; feet stay on the floor. 3D animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices. Natural motion with feet touching the ground.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_f03_archie",
+  "kind": "video",
+  "first": "@K_f03_archie",
+  "prompt": "The teacher walks slowly along the whiteboard. The knitted puppet in the corner nods his head slowly twice and otherwise stays exactly as in the first frame. 3D animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices. Natural motion with feet touching the ground.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_g02_foam",
+  "kind": "video",
+  "first": "@K_g02_foam",
+  "prompt": "The mitten presses down on the soft pale-yellow foam insole, lifts, and the foam stays squashed flat and thin with a dent that does not recover; the mitten presses again. Exactly two mittens the whole time. Stop-motion style animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_g03_firm",
+  "kind": "video",
+  "first": "@K_g03_firm",
+  "prompt": "The mitten presses down hard on the raised arch of the grey insole and lifts: the arch keeps its full shape every time, firm and unchanged. Exactly two mittens the whole time. Stop-motion style animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_g04_tall",
+  "kind": "video",
+  "first": "@K_g04_tall",
+  "prompt": "She stands upright and relaxed, points to the board, then steps easily sideways with real steps, light on her feet, smiling. 3D animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices. Natural motion with feet touching the ground.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_h01_toes",
+  "kind": "video",
+  "first": "@K_h01_toes",
+  "prompt": "Under the soft knit, the fronts of both shoes move gently as the feet inside settle and spread; both feet stay flat on the rug the whole time, only rocking a little. The shoes keep their shape. 3D animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices. Natural motion with feet touching the ground.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_h02_compare",
+  "kind": "video",
+  "first": "@K_h02_compare",
+  "prompt": "The hand taps the toe of the narrow brown shoe once, then slides it away out of the left side of the frame, leaving the wide burgundy shoe alone in the middle of the rug; the burgundy shoe stays still. Exactly one hand. 3D animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices. Natural motion with feet touching the ground.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_h03_evening",
+  "kind": "video",
+  "first": "@K_h03_evening",
+  "prompt": "She sips her tea and gently rocks her feet side to side on the footstool, shoes on, perfectly comfortable; the knit keeps its shape, no stretching or rippling; the window light glows. 3D animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices. Natural motion with feet touching the ground.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_h04_caf",
+  "kind": "video",
+  "first": "@K_h04_caf",
+  "prompt": "She walks along between the cafeteria tables with easy real steps, setting a tray down on a table as she passes, smiling. 3D animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices. Natural motion with feet touching the ground.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_h05_aisle",
+  "kind": "video",
+  "first": "@K_h05_aisle",
+  "prompt": "She pushes the cart toward the camera with easy, steady real steps, glancing at a shelf with a smile. 3D animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices. Natural motion with feet touching the ground.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_h06_kitchen",
+  "kind": "video",
+  "first": "@K_h06_kitchen",
+  "prompt": "She stirs the pot, tastes from the spoon with a pleased nod, and shifts easily from one foot to the other, comfortable; steam rises. 3D animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices. Natural motion with feet touching the ground.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_i01_tread",
+  "kind": "video",
+  "first": "@K_i01_tread",
+  "prompt": "The mittens tilt the shoe slowly so light rakes across the deep tread of the outsole, then one mitten runs its thumb across the lugs. The shoe stays unchanged. Exactly two mittens the whole time. Stop-motion style animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_i02_wet",
+  "kind": "video",
+  "first": "@K_i02_wet",
+  "prompt": "She walks steadily toward the camera through the shallow puddles with sure, even real steps, little splashes at her shoes, never slipping, smiling up at the clearing sky. 3D animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices. Natural motion with feet touching the ground.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_i03_laces",
+  "kind": "video",
+  "first": "@K_i03_laces",
+  "prompt": "The hand slides the round toggle down the bungee laces to snug them and lets go; the laces stay neat with no knot; the foot flexes once; the shoe, sock and collar stay exactly the same. Exactly one hand; no letters anywhere. 3D animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices. Natural motion with feet touching the ground.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_i04_pull",
+  "kind": "video",
+  "first": "@K_i04_pull",
+  "prompt": "Slowly and clearly: her socked foot slides down into the shoe she holds while her hand pulls up on the heel tab; then she sets that foot on the floor beside the other. Each shoe stays one solid shoe; nothing overlaps or passes through. Exactly two hands. 3D animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices. Natural motion with feet touching the ground.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_j01_walk",
+  "kind": "video",
+  "first": "@K_j01_walk",
+  "prompt": "The three friends walk briskly toward the camera with real steps, chatting and laughing, the mom setting the pace in the middle. 3D animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices. Natural motion with feet touching the ground.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_j02_travel",
+  "kind": "video",
+  "first": "@K_j02_travel",
+  "prompt": "She strides along the concourse pulling the red suitcase with quick real steps, looking up at the windows with an excited smile. 3D animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices. Natural motion with feet touching the ground.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_j03_heels",
+  "kind": "video",
+  "first": "@K_j03_heels",
+  "prompt": "She plates the food and rises lightly onto her toes and back down once, comfortable on the hard tile, smiling to herself. 3D animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices. Natural motion with feet touching the ground.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_j04_free",
+  "kind": "video",
+  "first": "@K_j04_free",
+  "prompt": "She strides toward the camera with a confident, upright walk and a wide smile, then lifts her face to the sun; the camera eases back with her. 3D animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices. Natural motion with feet touching the ground.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ },
+ {
+  "id": "V_l02_month",
+  "kind": "video",
+  "first": "@K_l02_month",
+  "prompt": "She walks steadily away along the long boardwalk with even real steps, looks back over her shoulder with a smile and keeps going; the water glitters. 3D animated film. Keep the character, outfit, props, shoes and set exactly as in the first frame; nothing new appears; no on-screen text; no speech, no voices. Natural motion with feet touching the ground.",
+  "model": "veo3_lite",
+  "duration": 8,
+  "resolution": "720p"
+ }
+]

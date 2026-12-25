@@ -1,0 +1,552 @@
+[
+ {
+  "id": "K_h1_read",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. ONE single vertical image filling the whole tall frame (not a strip, not panels, not a storyboard). Medium close shot, camera locked off, in a cosy small shoe-company office in warm late-afternoon light: a wooden desk with a desk lamp and a mug of pencils, wooden shelves with a few plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a window with half-open wooden blinds, a potted plant, and an open doorway at the back that looks into a warehouse with shelves of boxes. Archie (exactly as on his character sheet: a chubby knitted plush mascot about one metre tall with a round oatmeal-cream knitted head, pink felt cheeks, black bead eyes, thick dark-grey felt eyebrows, a navy-blue ribbed knit beanie with a cream pom-pom, a navy-blue cable-knit sweater with two cream stripes, a bright yellow fabric tape measure draped around his neck, charcoal knitted trousers, brown felt boots, cream knitted mitten hands with a thumb and no separate fingers) sits in a wooden swivel chair at the desk. A large desktop computer monitor stands on the desk; its whole screen is one flat, even, pure bright chroma-key green rectangle with nothing on it, completely unobstructed, nothing overlaps it. The monitor is big, filling the left half of the frame from the middle up, angled to face the camera. Archie sits in his chair to its right, seen chest-up, his body turned toward the camera and his face in three-quarter view toward the camera so both eyes and his whole mouth are clearly visible, his eyes glancing sideways at the screen, his left mitten pointing at the screen without touching or overlapping it, mouth open mid-word, eyebrows raised with interest. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_archie.png"
+  ]
+ },
+ {
+  "id": "K_h1_care",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close-up, slightly low angle, in a cosy small shoe-company office in warm late-afternoon light: a wooden desk with a desk lamp and a mug of pencils, wooden shelves with a few plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a window with half-open wooden blinds, a potted plant, and an open doorway at the back that looks into a warehouse with shelves of boxes. Archie (exactly as on his character sheet: a chubby knitted plush mascot about one metre tall with a round oatmeal-cream knitted head, pink felt cheeks, black bead eyes, thick dark-grey felt eyebrows, a navy-blue ribbed knit beanie with a cream pom-pom, a navy-blue cable-knit sweater with two cream stripes, a bright yellow fabric tape measure draped around his neck, charcoal knitted trousers, brown felt boots, cream knitted mitten hands with a thumb and no separate fingers) sits in his wooden swivel chair, framed tightly from the chest up so his head and shoulders fill most of the frame, turned to face the camera directly, head tilted, eyebrows drawn up in the middle with real sympathy, mouth open mid-word, one mitten resting on his chest. The curved wooden back of the chair shows behind his shoulders; the blurred desk lamp and shelves of kraft boxes behind him; no monitor in this shot. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_archie.png"
+  ]
+ },
+ {
+  "id": "K_h2_over",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. ONE single vertical image. The same office, desk, old cream desktop monitor with its flat pure chroma-key green screen and the same Archie as in the office reference picture, in a cosy small shoe-company office in warm late-afternoon light: a wooden desk with a desk lamp and a mug of pencils, wooden shelves with a few plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a window with half-open wooden blinds, a potted plant, and an open doorway at the back that looks into a warehouse with shelves of boxes. New camera angle: a close shot at desk height. The monitor fills the left half of the frame, its green screen facing the camera, flat, even and completely unobstructed. On the right half, Archie (exactly as on his character sheet: a chubby knitted plush mascot about one metre tall with a round oatmeal-cream knitted head, pink felt cheeks, black bead eyes, thick dark-grey felt eyebrows, a navy-blue ribbed knit beanie with a cream pom-pom, a navy-blue cable-knit sweater with two cream stripes, a bright yellow fabric tape measure draped around his neck, charcoal knitted trousers, brown felt boots, cream knitted mitten hands with a thumb and no separate fingers) sits in his chair, seen head and shoulders, large, facing the camera with wide eyes and high eyebrows, his cheeks puffed out, mouth open mid-word, one mitten raised beside his cheek. There is exactly ONE Archie in the picture: no second puppet, no back of another head in the foreground. No labels or logos on any box. Nobody else in the picture.",
+  "refs": [
+   "gen/K_h1_read.png",
+   "gen/cs_archie.png"
+  ]
+ },
+ {
+  "id": "K_h2_point",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot from the front in a cosy small shoe-company office in warm late-afternoon light: a wooden desk with a desk lamp and a mug of pencils, wooden shelves with a few plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a window with half-open wooden blinds, a potted plant, and an open doorway at the back that looks into a warehouse with shelves of boxes. Archie (exactly as on his character sheet: a chubby knitted plush mascot about one metre tall with a round oatmeal-cream knitted head, pink felt cheeks, black bead eyes, thick dark-grey felt eyebrows, a navy-blue ribbed knit beanie with a cream pom-pom, a navy-blue cable-knit sweater with two cream stripes, a bright yellow fabric tape measure draped around his neck, charcoal knitted trousers, brown felt boots, cream knitted mitten hands with a thumb and no separate fingers) has swivelled his chair to face the camera, seen from the knees up, leaning forward, one mitten raised and pointing at the camera, a firm friendly look, mouth open mid-word. The desk and the side of the monitor (screen not visible) at the left edge. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_archie.png"
+  ]
+ },
+ {
+  "id": "K_h3_lean",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. ONE single vertical image. The same office, the same wooden desk, the same old cream desktop monitor with its flat pure chroma-key green screen and the same Archie as in the office reference picture, in a cosy small shoe-company office in warm late-afternoon light: a wooden desk with a desk lamp and a mug of pencils, wooden shelves with a few plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a window with half-open wooden blinds, a potted plant, and an open doorway at the back that looks into a warehouse with shelves of boxes. New camera angle: the camera is closer and a little lower. Archie (exactly as on his character sheet: a chubby knitted plush mascot about one metre tall with a round oatmeal-cream knitted head, pink felt cheeks, black bead eyes, thick dark-grey felt eyebrows, a navy-blue ribbed knit beanie with a cream pom-pom, a navy-blue cable-knit sweater with two cream stripes, a bright yellow fabric tape measure draped around his neck, charcoal knitted trousers, brown felt boots, cream knitted mitten hands with a thumb and no separate fingers) has stood up from his chair and leans with both mittens on the desk top, far forward toward the camera, seen from the waist up, facing the camera with both eyes and his whole mouth visible, a curious bright face, one eyebrow up, mouth open mid-word. The monitor stands on the desk at the left of the frame beside him, its green screen facing the camera, flat, even and completely unobstructed; his mittens and body do not overlap the screen. No labels or logos on any box. Nobody else in the picture.",
+  "refs": [
+   "gen/K_h1_read.png",
+   "gen/cs_archie.png"
+  ]
+ },
+ {
+  "id": "K_b01_hop",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot from behind the desk in a cosy small shoe-company office in warm late-afternoon light: a wooden desk with a desk lamp and a mug of pencils, wooden shelves with a few plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a window with half-open wooden blinds, a potted plant, and an open doorway at the back that looks into a warehouse with shelves of boxes. Archie (exactly as on his character sheet: a chubby knitted plush mascot about one metre tall with a round oatmeal-cream knitted head, pink felt cheeks, black bead eyes, thick dark-grey felt eyebrows, a navy-blue ribbed knit beanie with a cream pom-pom, a navy-blue cable-knit sweater with two cream stripes, a bright yellow fabric tape measure draped around his neck, charcoal knitted trousers, brown felt boots, cream knitted mitten hands with a thumb and no separate fingers) seen whole, from behind and slightly to the side, has just hopped down from the wooden swivel chair and walks away from the camera toward the open doorway at the back, through which we see a warm, tidy shoe warehouse dressed for the holidays: tall wooden shelves stacked with plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a long wooden packing table, hanging warm lamps, green pine garlands with red bows and warm string lights. He is mid-step, one mitten raised in a little wave, the yellow tape measure resting around his neck. His whole body and both felt boots visible, feet on the wooden floor. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_archie.png"
+  ]
+ },
+ {
+  "id": "K_b02_toebox",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close top-down shot onto the wooden packing table in a warm, tidy shoe warehouse dressed for the holidays: tall wooden shelves stacked with plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a long wooden packing table, hanging warm lamps, green pine garlands with red bows and warm string lights. Archie's two cream knitted mitten hands (thumb, no separate fingers), each with its navy cable-knit sleeve and cream-striped cuff coming in from the bottom edge of the frame; exactly two mittens, no other hands, no face. One mitten holds the Black Purple ComfortWear shoe from the black-purple product reference photo, copied exactly (black knit, purple squares on the side, purple collar lining; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) steady on the table by its heel, seen from directly above with the toe pointing up the frame, the wide rounded knit front large in the middle of the frame; the other mitten points at the wide rounded front of the shoe from the side without covering it. Tissue paper and an open kraft box at the edge.",
+  "refs": [
+   "gen/cs_archie.png",
+   "../../../brands/comfortwear/reference/shoe_black_purple.png"
+  ]
+ },
+ {
+  "id": "K_b03_arch",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close shot over the wooden packing table in a warm, tidy shoe warehouse dressed for the holidays: tall wooden shelves stacked with plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a long wooden packing table, hanging warm lamps, green pine garlands with red bows and warm string lights. Archie's two cream knitted mitten hands (thumb, no separate fingers), each with its navy cable-knit sleeve and cream-striped cuff coming in from the bottom edge of the frame; exactly two mittens, no other hands, no face. One mitten holds the Black Purple ComfortWear shoe from the black-purple product reference photo, copied exactly (black knit, purple squares on the side, purple collar lining; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) tilted toward the camera so we look down into its opening; the other mitten has lifted the shoe's thick contoured insole half out: a grey moulded insole with a clearly raised arch and a deep heel cup, large in the middle of the frame, bigger than the shoe.",
+  "refs": [
+   "gen/cs_archie.png",
+   "../../../brands/comfortwear/reference/shoe_black_purple.png"
+  ]
+ },
+ {
+  "id": "K_b04_knit",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close side-on shot at table height in a warm, tidy shoe warehouse dressed for the holidays: tall wooden shelves stacked with plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a long wooden packing table, hanging warm lamps, green pine garlands with red bows and warm string lights. the Black Purple ComfortWear shoe from the black-purple product reference photo, copied exactly (black knit, purple squares on the side, purple collar lining; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) stands on the wooden packing table, side view, toe to the left, filling most of the width of the frame, sharp, every knit stitch visible. Archie's two cream knitted mitten hands (thumb, no separate fingers), each with its navy cable-knit sleeve and cream-striped cuff coming in from the bottom edge of the frame; exactly two mittens, no other hands, no face. One mitten rests on the table behind the heel; the other strokes along the soft knit upper near the collar.",
+  "refs": [
+   "gen/cs_archie.png",
+   "../../../brands/comfortwear/reference/shoe_black_purple.png"
+  ]
+ },
+ {
+  "id": "K_b05_three",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot in a warm, tidy shoe warehouse dressed for the holidays: tall wooden shelves stacked with plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a long wooden packing table, hanging warm lamps, green pine garlands with red bows and warm string lights. Archie (exactly as on his character sheet: a chubby knitted plush mascot about one metre tall with a round oatmeal-cream knitted head, pink felt cheeks, black bead eyes, thick dark-grey felt eyebrows, a navy-blue ribbed knit beanie with a cream pom-pom, a navy-blue cable-knit sweater with two cream stripes, a bright yellow fabric tape measure draped around his neck, charcoal knitted trousers, brown felt boots, cream knitted mitten hands with a thumb and no separate fingers) stands behind the wooden packing table, seen from the knees up, facing the camera, holding up the Black Purple ComfortWear shoe from the black-purple product reference photo, copied exactly (black knit, purple squares on the side, purple collar lining; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) in both mittens at chest height, side-on to the camera with its toe to the left, sharp and large, about half the width of the frame, in the middle of the frame. He looks into the camera with a proud smile, mouth open mid-word. An open kraft shoe box with tissue paper on the table. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_archie.png",
+   "../../../brands/comfortwear/reference/shoe_black_purple.png"
+  ]
+ },
+ {
+  "id": "K_b06_sale",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot, straight on, in a warm, tidy shoe warehouse dressed for the holidays: tall wooden shelves stacked with plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a long wooden packing table, hanging warm lamps, green pine garlands with red bows and warm string lights. Archie (exactly as on his character sheet: a chubby knitted plush mascot about one metre tall with a round oatmeal-cream knitted head, pink felt cheeks, black bead eyes, thick dark-grey felt eyebrows, a navy-blue ribbed knit beanie with a cream pom-pom, a navy-blue cable-knit sweater with two cream stripes, a bright yellow fabric tape measure draped around his neck, charcoal knitted trousers, brown felt boots, cream knitted mitten hands with a thumb and no separate fingers) stands in the middle of the warehouse aisle in front of tall shelves of kraft boxes, seen from the knees up, in the LOWER two-thirds of the frame with clear open space above his beanie (shelves and garlands, soft focus), both mittens thrown up and out with delight, a big open smile, mouth open mid-word, eyebrows high. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_archie.png"
+  ]
+ },
+ {
+  "id": "K_b07_shelf",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide side-on shot along an aisle of a warm, tidy shoe warehouse dressed for the holidays: tall wooden shelves stacked with plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a long wooden packing table, hanging warm lamps, green pine garlands with red bows and warm string lights. Archie (exactly as on his character sheet: a chubby knitted plush mascot about one metre tall with a round oatmeal-cream knitted head, pink felt cheeks, black bead eyes, thick dark-grey felt eyebrows, a navy-blue ribbed knit beanie with a cream pom-pom, a navy-blue cable-knit sweater with two cream stripes, a bright yellow fabric tape measure draped around his neck, charcoal knitted trousers, brown felt boots, cream knitted mitten hands with a thumb and no separate fingers) seen whole in profile on the right, mouth closed in a warm smile, reaching up with one mitten to a low wooden shelf of neatly stacked kraft shoe boxes; on the shelf at his eye level one box stands open showing a pair of the Burgundy ComfortWear shoe from the burgundy product reference photo, copied exactly (burgundy-red knit, black bungee laces, white midsole; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole). His boots on the concrete floor, whole body visible. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_archie.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_b08_gift",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close shot over the wooden packing table in a warm, tidy shoe warehouse dressed for the holidays: tall wooden shelves stacked with plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a long wooden packing table, hanging warm lamps, green pine garlands with red bows and warm string lights. A kraft shoe box stands open on the table with a pair of the Burgundy ComfortWear shoe from the burgundy product reference photo, copied exactly (burgundy-red knit, black bungee laces, white midsole; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) nestled in white tissue paper, toes toward the camera, large in the middle of the frame; a red satin ribbon lies under the box with both ends free and a blank kraft gift tag beside it. Archie's two cream knitted mitten hands (thumb, no separate fingers), each with its navy cable-knit sleeve and cream-striped cuff coming in from the bottom edge of the frame; exactly two mittens, no other hands, no face. The mittens hold the two ribbon ends at the sides of the box.",
+  "refs": [
+   "gen/cs_archie.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_b09_grab",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close-up in a warm, tidy shoe warehouse dressed for the holidays: tall wooden shelves stacked with plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a long wooden packing table, hanging warm lamps, green pine garlands with red bows and warm string lights. Archie (exactly as on his character sheet: a chubby knitted plush mascot about one metre tall with a round oatmeal-cream knitted head, pink felt cheeks, black bead eyes, thick dark-grey felt eyebrows, a navy-blue ribbed knit beanie with a cream pom-pom, a navy-blue cable-knit sweater with two cream stripes, a bright yellow fabric tape measure draped around his neck, charcoal knitted trousers, brown felt boots, cream knitted mitten hands with a thumb and no separate fingers) seen head and shoulders, facing the camera, leaning in with an eager, encouraging smile, mouth open mid-word, one mitten up beside his face giving a little 'come on' wave; warm string lights blurred behind. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_archie.png"
+  ]
+ },
+ {
+  "id": "K_c01_sit",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot in the mom's cosy living room in golden late-afternoon light: a floral armchair on a patterned rug over a wooden floor, a side table with a lamp and a framed photo, a window with lace curtains. the mom (mom sheet: a warm, heavy-set plus-size woman of 68 with fair lightly tanned skin, short curly silver-white hair, small gold stud earrings, a dusty-rose knit cardigan over a cream blouse, loose navy ankle-length trousers, stiff narrow dark-brown leather slip-on flats with no logo, her ankles and feet visibly puffy and swollen) seen whole, is lowering herself heavily into the floral armchair, one hand on the armrest, the other on her knee, a tired, strained face. Her whole body and both tight brown shoes visible on the rug. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_mom.png"
+  ]
+ },
+ {
+  "id": "K_c02_swell",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Low close shot at rug level in the mom's cosy living room in golden late-afternoon light: a floral armchair on a patterned rug over a wooden floor, a side table with a lamp and a framed photo, a window with lace curtains. The lower legs and feet of the mom (mom sheet: a warm, heavy-set plus-size woman of 68 with fair lightly tanned skin, short curly silver-white hair, small gold stud earrings, a dusty-rose knit cardigan over a cream blouse, loose navy ankle-length trousers, stiff narrow dark-brown leather slip-on flats with no logo, her ankles and feet visibly puffy and swollen) as she sits in the floral armchair, legs running out of the top edge of the frame against the plain front of the armchair: both feet in the stiff narrow dark-brown flats, the puffy swollen tops of her feet and ankles bulging over the tight edges of the shoes. Golden window light falls across the rug. Her hand rests on her knee at the top of the frame. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_mom.png"
+  ]
+ },
+ {
+  "id": "K_c03_squeeze",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Top-down close shot in the mom's cosy living room in golden late-afternoon light: a floral armchair on a patterned rug over a wooden floor, a side table with a lamp and a framed photo, a window with lace curtains. Seen from directly above, the two feet of the mom (mom sheet: a warm, heavy-set plus-size woman of 68 with fair lightly tanned skin, short curly silver-white hair, small gold stud earrings, a dusty-rose knit cardigan over a cream blouse, loose navy ankle-length trousers, stiff narrow dark-brown leather slip-on flats with no logo, her ankles and feet visibly puffy and swollen) side by side on the patterned rug in the stiff narrow pointed dark-brown flats, toes pointing up the frame; the narrow pointed fronts pinch her feet, the leather bulging outward at the big-toe joints on both sides, puffy skin pressing over the shoe edges. Navy trouser hems at the bottom of the frame. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_mom.png"
+  ]
+ },
+ {
+  "id": "K_c04_kick",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide shot in the mom's cosy living room in golden late-afternoon light: a floral armchair on a patterned rug over a wooden floor, a side table with a lamp and a framed photo, a window with lace curtains. the mom (mom sheet: a warm, heavy-set plus-size woman of 68 with fair lightly tanned skin, short curly silver-white hair, small gold stud earrings, a dusty-rose knit cardigan over a cream blouse, loose navy ankle-length trousers, stiff narrow dark-brown leather slip-on flats with no logo, her ankles and feet visibly puffy and swollen) sits in the floral armchair, seen whole, bending forward: she has just pushed one stiff brown flat off with her other foot, the empty shoe lying on its side on the rug, that foot now in a thin beige sock, lifted onto her other knee, both her hands reaching for its heel; the other foot still wears its brown shoe. Her face shows relief and soreness. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_mom.png"
+  ]
+ },
+ {
+  "id": "K_d01_two",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot in a warm, tidy shoe warehouse dressed for the holidays: tall wooden shelves stacked with plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a long wooden packing table, hanging warm lamps, green pine garlands with red bows and warm string lights. Archie (exactly as on his character sheet: a chubby knitted plush mascot about one metre tall with a round oatmeal-cream knitted head, pink felt cheeks, black bead eyes, thick dark-grey felt eyebrows, a navy-blue ribbed knit beanie with a cream pom-pom, a navy-blue cable-knit sweater with two cream stripes, a bright yellow fabric tape measure draped around his neck, charcoal knitted trousers, brown felt boots, cream knitted mitten hands with a thumb and no separate fingers) stands behind the wooden packing table, seen from the knees up, facing the camera, proudly holding up two shoes side by side at chest height, one in each mitten, both side-on with toes pointing outward: in his right mitten the Black Purple ComfortWear shoe from the black-purple product reference photo, copied exactly (black knit, purple squares on the side, purple collar lining; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole), in his left mitten the Burgundy ComfortWear shoe from the burgundy product reference photo, copied exactly (burgundy-red knit, black bungee laces, white midsole; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole). Both shoes sharp, the same size, large in the middle of the frame. Big smile, mouth open mid-word. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_archie.png",
+   "../../../brands/comfortwear/reference/shoe_black_purple.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_d02_pair",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close shot of the wooden packing table in a warm, tidy shoe warehouse dressed for the holidays: tall wooden shelves stacked with plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a long wooden packing table, hanging warm lamps, green pine garlands with red bows and warm string lights. Two kraft shoe boxes stand side by side on the table, both open, lids leaning behind: the left box, tied round with a red ribbon and bow, holds a pair of the Burgundy ComfortWear shoe from the burgundy product reference photo, copied exactly (burgundy-red knit, black bungee laces, white midsole; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole); the right box, plain, holds a pair of the Black Purple ComfortWear shoe from the black-purple product reference photo, copied exactly (black knit, purple squares on the side, purple collar lining; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole). Both pairs nestled in tissue, toes toward the camera, large in the middle of the frame. Archie's two cream knitted mitten hands (thumb, no separate fingers), each with its navy cable-knit sleeve and cream-striped cuff coming in from the bottom edge of the frame; exactly two mittens, no other hands, no face. One mitten rests on the edge of each box.",
+  "refs": [
+   "gen/cs_archie.png",
+   "../../../brands/comfortwear/reference/shoe_black_purple.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_d03_colors",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium close shot from a slight side angle in a warm, tidy shoe warehouse dressed for the holidays: tall wooden shelves stacked with plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a long wooden packing table, hanging warm lamps, green pine garlands with red bows and warm string lights. Archie (exactly as on his character sheet: a chubby knitted plush mascot about one metre tall with a round oatmeal-cream knitted head, pink felt cheeks, black bead eyes, thick dark-grey felt eyebrows, a navy-blue ribbed knit beanie with a cream pom-pom, a navy-blue cable-knit sweater with two cream stripes, a bright yellow fabric tape measure draped around his neck, charcoal knitted trousers, brown felt boots, cream knitted mitten hands with a thumb and no separate fingers), wearing his navy-blue ribbed knit BEANIE with the cream pom-pom on his head as always, stands at the end of the wooden packing table, seen from the waist up, turned three-quarters to the camera, holding one shoe in each mitten: the Burgundy ComfortWear shoe from the burgundy product reference photo, copied exactly (burgundy-red knit, black bungee laces, white midsole; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) raised high in one mitten beside his face, and the Black Purple ComfortWear shoe from the black-purple product reference photo, copied exactly (black knit, purple squares on the side, purple collar lining; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) in his other mitten at chest height. Exactly two shoes in the picture, one in each mitten, none on the table. His whole face is visible, nothing in front of his mouth; delighted face, mouth open mid-word. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_archie.png",
+   "../../../brands/comfortwear/reference/shoe_black_purple.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_d04_sixty",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close-up, straight on, in a warm, tidy shoe warehouse dressed for the holidays: tall wooden shelves stacked with plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a long wooden packing table, hanging warm lamps, green pine garlands with red bows and warm string lights. Archie (exactly as on his character sheet: a chubby knitted plush mascot about one metre tall with a round oatmeal-cream knitted head, pink felt cheeks, black bead eyes, thick dark-grey felt eyebrows, a navy-blue ribbed knit beanie with a cream pom-pom, a navy-blue cable-knit sweater with two cream stripes, a bright yellow fabric tape measure draped around his neck, charcoal knitted trousers, brown felt boots, cream knitted mitten hands with a thumb and no separate fingers) seen head and shoulders facing the camera, one mitten raised beside his face showing 'two' with his thumb and mitten apart, eyebrows high, a wide amazed smile, mouth open mid-word; pine garland and warm lights blurred behind. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_archie.png"
+  ]
+ },
+ {
+  "id": "K_e01_board",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot in a colourful elementary school classroom with nobody else in it: a clean whiteboard with a tray of markers, walls with plain coloured paper shapes (no writing), small empty desks and chairs, a shiny speckled grey linoleum floor, daylight from tall windows. the teacher (teacher sheet: a friendly plus-size woman of 45 with deep brown skin, shoulder-length dark curly hair under a yellow headband, a teal knee-length shirt dress with a thin brown belt, a mustard cardigan, a lanyard with a blank badge, plain flat white canvas sneakers with thin flat soles and no logo) stands at the whiteboard seen whole, turned three-quarters, one arm raised drawing a big sun with a marker, smiling toward the unseen class. Her whole body and both white canvas sneakers on the linoleum visible.",
+  "refs": [
+   "gen/cs_teacher.png"
+  ]
+ },
+ {
+  "id": "K_e02_nurse",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot down a bright hospital corridor with a shiny pale linoleum floor, handrails and closed doors: a woman nurse of 50 with fair skin and a grey-blonde ponytail, in plain teal scrubs and plain white clogs with no logo, walks briskly toward the camera pushing a small supply cart, tired but determined, seen whole, feet on the floor. Nobody else in the picture.",
+  "refs": []
+ },
+ {
+  "id": "K_e03_floor",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Low shot at floor level in a colourful elementary school classroom with nobody else in it: a clean whiteboard with a tray of markers, walls with plain coloured paper shapes (no writing), small empty desks and chairs, a shiny speckled grey linoleum floor, daylight from tall windows. In the foreground the hard shiny speckled linoleum floor fills the lower half of the frame; the teacher (teacher sheet: a friendly plus-size woman of 45 with deep brown skin, shoulder-length dark curly hair under a yellow headband, a teal knee-length shirt dress with a thin brown belt, a mustard cardigan, a lanyard with a blank badge, plain flat white canvas sneakers with thin flat soles and no logo) walks across it between the small empty desks, seen whole from a low angle, carrying a stack of workbooks, an empty small chair pushed in at the desk beside her. Her white canvas sneakers mid-step on the hard floor.",
+  "refs": [
+   "gen/cs_teacher.png"
+  ]
+ },
+ {
+  "id": "K_f01_tired",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot in a colourful elementary school classroom with nobody else in it: a clean whiteboard with a tray of markers, walls with plain coloured paper shapes (no writing), small empty desks and chairs, a shiny speckled grey linoleum floor, daylight from tall windows. the teacher (teacher sheet: a friendly plus-size woman of 45 with deep brown skin, shoulder-length dark curly hair under a yellow headband, a teal knee-length shirt dress with a thin brown belt, a mustard cardigan, a lanyard with a blank badge, plain flat white canvas sneakers with thin flat soles and no logo) stands beside the whiteboard seen from the knees up, facing the camera side-on, one hand holding a marker against the board, the other hand pressed to the small of her back, shoulders dropped, a brave tired smile.",
+  "refs": [
+   "gen/cs_teacher.png"
+  ]
+ },
+ {
+  "id": "K_f02_feet",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Low close shot at floor level in a colourful elementary school classroom with nobody else in it: a clean whiteboard with a tray of markers, walls with plain coloured paper shapes (no writing), small empty desks and chairs, a shiny speckled grey linoleum floor, daylight from tall windows. The lower legs and feet of the teacher (teacher sheet: a friendly plus-size woman of 45 with deep brown skin, shoulder-length dark curly hair under a yellow headband, a teal knee-length shirt dress with a thin brown belt, a mustard cardigan, a lanyard with a blank badge, plain flat white canvas sneakers with thin flat soles and no logo) standing at the foot of the whiteboard wall, legs running out of the top edge of the frame against the plain wall under the board: both feet in the flat white canvas sneakers on the hard speckled linoleum, one foot rolled onto its outer edge to take the weight off, the other heel lifted. The hem of her teal dress at the top edge.",
+  "refs": [
+   "gen/cs_teacher.png"
+  ]
+ },
+ {
+  "id": "K_f03_archie",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot from the back of a colourful elementary school classroom with nobody else in it: a clean whiteboard with a tray of markers, walls with plain coloured paper shapes (no writing), small empty desks and chairs, a shiny speckled grey linoleum floor, daylight from tall windows. the teacher (teacher sheet: a friendly plus-size woman of 45 with deep brown skin, shoulder-length dark curly hair under a yellow headband, a teal knee-length shirt dress with a thin brown belt, a mustard cardigan, a lanyard with a blank badge, plain flat white canvas sneakers with thin flat soles and no logo) walks slowly along the front of the room past the whiteboard toward the open classroom door on the right, seen whole, a little stiffly, one hand trailing along the board tray. In the near bottom-left corner of the frame, large and close to the camera, Archie (exactly as on his character sheet: a chubby knitted plush mascot about one metre tall with a round oatmeal-cream knitted head, pink felt cheeks, black bead eyes, thick dark-grey felt eyebrows, a navy-blue ribbed knit beanie with a cream pom-pom, a navy-blue cable-knit sweater with two cream stripes, a bright yellow fabric tape measure draped around his neck, charcoal knitted trousers, brown felt boots, cream knitted mitten hands with a thumb and no separate fingers) leans into the picture from the side, seen head and shoulders in three-quarter back view, watching her with soft understanding eyebrows, mouth closed.",
+  "refs": [
+   "gen/cs_teacher.png",
+   "gen/cs_archie.png"
+  ]
+ },
+ {
+  "id": "K_g01_why",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium close shot in a warm, tidy shoe warehouse dressed for the holidays: tall wooden shelves stacked with plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a long wooden packing table, hanging warm lamps, green pine garlands with red bows and warm string lights. Archie (exactly as on his character sheet: a chubby knitted plush mascot about one metre tall with a round oatmeal-cream knitted head, pink felt cheeks, black bead eyes, thick dark-grey felt eyebrows, a navy-blue ribbed knit beanie with a cream pom-pom, a navy-blue cable-knit sweater with two cream stripes, a bright yellow fabric tape measure draped around his neck, charcoal knitted trousers, brown felt boots, cream knitted mitten hands with a thumb and no separate fingers) stands behind the wooden packing table, seen from the waist up, facing the camera, one mitten resting on the Black Purple ComfortWear shoe from the black-purple product reference photo, copied exactly (black knit, purple squares on the side, purple collar lining; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) that stands on the table beside him, side-on, sharp; on the table in front of him lie two insoles side by side: a thin flat pale-yellow soft foam insole and a thick grey contoured insole with a raised arch. He looks into the camera with a knowing smile, mouth open mid-word. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_archie.png",
+   "../../../brands/comfortwear/reference/shoe_black_purple.png"
+  ]
+ },
+ {
+  "id": "K_g02_foam",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close shot of the wooden packing table in a warm, tidy shoe warehouse dressed for the holidays: tall wooden shelves stacked with plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a long wooden packing table, hanging warm lamps, green pine garlands with red bows and warm string lights. Large in the middle of the frame, ONE thin pale-yellow soft foam insole lies flat on the table top, seen from the side and slightly above. Archie's two cream knitted mitten hands (thumb, no separate fingers), each with its navy cable-knit sleeve and cream-striped cuff coming in from the bottom edge of the frame; exactly two mittens, no other hands, no face. One mitten presses straight down with its whole palm on the middle of the foam insole, which is squashed paper-thin and flat under the mitten; the other mitten rests on the table beside it. Behind the insole, smaller and soft, stands a generic chunky white running shoe with a very thick soft white foam sole and no logo. There is only one insole in the picture.",
+  "refs": [
+   "gen/cs_archie.png"
+  ]
+ },
+ {
+  "id": "K_g03_firm",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close shot of the wooden packing table in a warm, tidy shoe warehouse dressed for the holidays: tall wooden shelves stacked with plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a long wooden packing table, hanging warm lamps, green pine garlands with red bows and warm string lights. Large in the middle of the frame lies a thick grey moulded ComfortWear insole with a clearly raised arch and a deep heel cup, seen from the side and slightly above; behind it, smaller and soft, stands the Black Purple ComfortWear shoe from the black-purple product reference photo, copied exactly (black knit, purple squares on the side, purple collar lining; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole). Archie's two cream knitted mitten hands (thumb, no separate fingers), each with its navy cable-knit sleeve and cream-striped cuff coming in from the bottom edge of the frame; exactly two mittens, no other hands, no face. One mitten presses down on the raised arch of the grey insole, which keeps its full raised shape under the mitten; the other mitten steadies the insole's heel.",
+  "refs": [
+   "gen/cs_archie.png",
+   "../../../brands/comfortwear/reference/shoe_black_purple.png"
+  ]
+ },
+ {
+  "id": "K_g04_tall",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide shot in a colourful elementary school classroom with nobody else in it: a clean whiteboard with a tray of markers, walls with plain coloured paper shapes (no writing), small empty desks and chairs, a shiny speckled grey linoleum floor, daylight from tall windows. the teacher (teacher sheet: a friendly plus-size woman of 45 with deep brown skin, shoulder-length dark curly hair under a yellow headband, a teal knee-length shirt dress with a thin brown belt, a mustard cardigan, a lanyard with a blank badge, but now wearing the Black Purple ComfortWear shoe from the black-purple product reference photo, copied exactly (black knit, purple squares on the side, purple collar lining; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) on both feet) stands tall and easy at the whiteboard, seen whole, shoulders back, both hands free and relaxed (no hand on her back), smiling as she points up at a drawing of a sun on the board. Her knees straight, her whole body and both black-purple shoes sharp on the linoleum.",
+  "refs": [
+   "gen/cs_teacher.png",
+   "../../../brands/comfortwear/reference/shoe_black_purple.png"
+  ]
+ },
+ {
+  "id": "K_h01_toes",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Stylized 3D-cartoon rendering like the rest of the film (NOT a photograph). Nobody else in the picture, only two feet and the rug. First-person view: a woman looks straight down at her own two feet standing side by side on a patterned rug in the mom's living room. Her navy trouser hems are at the BOTTOM edge of the frame, and the shoes point away from her toward the TOP of the frame: we see the tops of both shoes, the laces and toggles in the middle and the wide rounded knit toe ends nearest the top of the frame. She wears the Burgundy ComfortWear shoe from the burgundy product reference photo, copied exactly (burgundy-red knit, black bungee laces, white midsole; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) on both feet. The wide rounded fronts are large in the middle of the frame.",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_h02_compare",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Top-down close shot of a patterned rug on a wooden floor in the mom's living room: two single shoes stand side by side seen from directly above, toes pointing up the frame, same size, same light: on the left one stiff narrow pointed dark-brown leather slip-on flat with no logo, on the right one the Burgundy ComfortWear shoe from the burgundy product reference photo, copied exactly (burgundy-red knit, black bungee laces, white midsole; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) with its wide rounded front, clearly much wider at the toes. A woman's hand with a dusty-rose cardigan sleeve, forearm coming in from the bottom edge, holds the brown flat by its heel. Exactly one hand. Nobody else in the picture.",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_h03_evening",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide shot in the mom's cosy living room in golden late-afternoon light: a floral armchair on a patterned rug over a wooden floor, a side table with a lamp and a framed photo, a window with lace curtains. the mom (mom sheet: a warm, heavy-set plus-size woman of 68 with fair lightly tanned skin, short curly silver-white hair, small gold stud earrings, a dusty-rose knit cardigan over a cream blouse, loose navy ankle-length trousers, wearing the Burgundy ComfortWear shoe from the burgundy product reference photo, copied exactly (burgundy-red knit, black bungee laces, white midsole; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) on both feet) sits back comfortably in the floral armchair in the golden late-afternoon light, seen whole, a cup of tea in her hands, legs stretched out with her feet resting on a low footstool so both burgundy shoes are sharp and large in the lower middle of the frame, still on her feet. Relaxed, content smile. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_mom2.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_h04_caf",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide shot in a bright school cafeteria with long empty tables, a serving counter with trays and a shiny floor: the teacher (teacher sheet: a friendly plus-size woman of 45 with deep brown skin, shoulder-length dark curly hair under a yellow headband, a teal knee-length shirt dress with a thin brown belt, a mustard cardigan, a lanyard with a blank badge, but now wearing the Black Purple ComfortWear shoe from the black-purple product reference photo, copied exactly (black knit, purple squares on the side, purple collar lining; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) on both feet) walks along between the tables seen whole, carrying a stack of lunch trays, cheerful. Both black-purple shoes sharp on the floor. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_teacher.png",
+   "../../../brands/comfortwear/reference/shoe_black_purple.png"
+  ]
+ },
+ {
+  "id": "K_h05_aisle",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide shot down a bright supermarket aisle with shelves of plain coloured boxes and jars without any writing and a shiny tile floor: the mom (mom sheet: a warm, heavy-set plus-size woman of 68 with fair lightly tanned skin, short curly silver-white hair, small gold stud earrings, a dusty-rose knit cardigan over a cream blouse, loose navy ankle-length trousers, wearing the Burgundy ComfortWear shoe from the burgundy product reference photo, copied exactly (burgundy-red knit, black bungee laces, white midsole; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) on both feet) pushes a shopping cart with a few vegetables toward the camera, seen whole, upright and cheerful. Both burgundy shoes sharp on the tile, in the lower middle of the frame. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_mom2.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_h06_kitchen",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide shot in the mom's bright kitchen with a hard cream tile floor, wooden cabinets, a stove with a steaming pot and a chopping board with vegetables, warm evening light. the mom (mom sheet: a warm, heavy-set plus-size woman of 68 with fair lightly tanned skin, short curly silver-white hair, small gold stud earrings, a dusty-rose knit cardigan over a cream blouse, loose navy ankle-length trousers, wearing the Burgundy ComfortWear shoe from the burgundy product reference photo, copied exactly (burgundy-red knit, black bungee laces, white midsole; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) on both feet) stands at the stove seen whole in three-quarter view, stirring the steaming pot with a wooden spoon, humming, relaxed, weight even on both feet. Both burgundy shoes sharp on the cream tile floor. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_mom2.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_i01_tread",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close shot in a warm, tidy shoe warehouse dressed for the holidays: tall wooden shelves stacked with plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a long wooden packing table, hanging warm lamps, green pine garlands with red bows and warm string lights. Archie's two cream knitted mitten hands (thumb, no separate fingers), each with its navy cable-knit sleeve and cream-striped cuff coming in from the bottom edge of the frame; exactly two mittens, no other hands, no face. The two mittens hold the Black Purple ComfortWear shoe from the black-purple product reference photo, copied exactly (black knit, purple squares on the side, purple collar lining; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) up to the camera with its sole facing us, filling the middle of the frame: the dark rubber lug outsole with its deep tread pattern sharp and clear, the white midsole edge around it.",
+  "refs": [
+   "gen/cs_archie.png",
+   "../../../brands/comfortwear/reference/shoe_black_purple.png"
+  ]
+ },
+ {
+  "id": "K_i02_wet",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide shot on a rain-wet city sidewalk after a shower, puddles reflecting a bright clearing sky, a plain wall behind: the mom (mom sheet: a warm, heavy-set plus-size woman of 68 with fair lightly tanned skin, short curly silver-white hair, small gold stud earrings, a dusty-rose knit cardigan over a cream blouse, loose navy ankle-length trousers, wearing the Burgundy ComfortWear shoe from the burgundy product reference photo, copied exactly (burgundy-red knit, black bungee laces, white midsole; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) on both feet) walks toward the camera seen whole, holding a closed umbrella, stepping confidently through a shallow puddle. Both burgundy shoes sharp, in the lower middle of the frame, small splashes at her soles. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_mom2.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_i03_laces",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Stylized 3D-cartoon rendering like the rest of the film (smooth simplified cartoon skin and cloth, NOT a photograph, not photoreal). Close side shot in the entry hallway of the mom's home, a wooden bench and a plain brown coir doormat with no letters and no pattern on a wooden floor: one the Burgundy ComfortWear shoe from the burgundy product reference photo, copied exactly (burgundy-red knit, black bungee laces, white midsole; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) on a woman's foot in a thin plain beige sock resting on the doormat, navy trouser hem above it, no logo anywhere on the shoe or sock, the stretch collar, heel pull tab and the bungee laces with their round toggle sharp and large in the middle of the frame. A woman's hand with a dusty-rose cardigan sleeve, forearm coming in from the top edge, pinches the round lace toggle. Exactly one hand. Nobody else in the picture.",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_i04_pull",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot in the entry hallway of the mom's home: the mom (mom sheet: a warm, heavy-set plus-size woman of 68 with fair lightly tanned skin, short curly silver-white hair, small gold stud earrings, a dusty-rose knit cardigan over a cream blouse, loose navy ankle-length trousers, wearing the Burgundy ComfortWear shoe from the burgundy product reference photo, copied exactly (burgundy-red knit, black bungee laces, white midsole; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) on both feet) sits on a wooden hallway bench seen whole, one burgundy shoe already on her left foot; she holds the other the Burgundy ComfortWear shoe from the burgundy product reference photo, copied exactly (burgundy-red knit, black bungee laces, white midsole; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) by its heel pull tab with one hand and is sliding her right foot, in a thin beige sock, into its collar, leaning forward only a little, smiling. A coat rack and a front door behind. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_mom2.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_j01_walk",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot on a leafy park path in fresh early-morning golden light, wide lawns, a pale gravel path, open sky. the mom (mom sheet: a warm, heavy-set plus-size woman of 68 with fair lightly tanned skin, short curly silver-white hair, small gold stud earrings, a dusty-rose knit cardigan over a cream blouse, loose navy ankle-length trousers, wearing the Burgundy ComfortWear shoe from the burgundy product reference photo, copied exactly (burgundy-red knit, black bungee laces, white midsole; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) on both feet) walks briskly toward the camera in the middle of the path, seen whole, laughing, arms swinging. Beside her walk two women friends of about her age: on her right a slim woman with a grey bob in a lilac windbreaker and grey leggings wearing navy knit shoes exactly like the navy product reference photo; on her left a tall woman with dark skin and short white hair in a yellow fleece and plain white sneakers. All three whole, feet on the gravel, shoes in the lower middle of the frame. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_mom2.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png",
+   "../../../brands/comfortwear/reference/shoe_navy_blue.png"
+  ]
+ },
+ {
+  "id": "K_j02_travel",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium-wide shot in a bright airport concourse with big windows, a plane outside, garlands and a decorated tree in the distance: the mom (mom sheet: a warm, heavy-set plus-size woman of 68 with fair lightly tanned skin, short curly silver-white hair, small gold stud earrings, a dusty-rose knit cardigan over a cream blouse, loose navy ankle-length trousers, wearing the Burgundy ComfortWear shoe from the burgundy product reference photo, copied exactly (burgundy-red knit, black bungee laces, white midsole; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) on both feet) strides along pulling a small red rolling suitcase, seen whole, a boarding pass in her other hand, excited. Both burgundy shoes sharp on the polished floor, in the lower middle of the frame. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_mom2.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_j03_heels",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. ONE single full-frame picture, not split, no inset, no second panel. Low-angle wide shot with the camera on the kitchen floor in the mom's bright kitchen with a hard cream tile floor, wooden cabinets, a stove with a steaming pot and a chopping board with vegetables, warm evening light. the mom (mom sheet: a warm, heavy-set plus-size woman of 68 with fair lightly tanned skin, short curly silver-white hair, small gold stud earrings, a dusty-rose knit cardigan over a cream blouse, loose navy ankle-length trousers, wearing the Burgundy ComfortWear shoe from the burgundy product reference photo, copied exactly (burgundy-red knit, black bungee laces, white midsole; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) on both feet) stands at the kitchen counter a few steps away, seen whole from head to shoes in one continuous view, in side view, plating food onto two dishes, relaxed and upright; her two burgundy shoes planted flat on the cream tile in the lower third of the frame, her face visible at the top. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_mom2.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_j04_free",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot from a low front angle on a leafy park path in fresh early-morning golden light, wide lawns, a pale gravel path, open sky. the mom (mom sheet: a warm, heavy-set plus-size woman of 68 with fair lightly tanned skin, short curly silver-white hair, small gold stud earrings, a dusty-rose knit cardigan over a cream blouse, loose navy ankle-length trousers, wearing the Burgundy ComfortWear shoe from the burgundy product reference photo, copied exactly (burgundy-red knit, black bungee laces, white midsole; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) on both feet) alone, striding toward the camera seen from the knees up, chin up, a wide free smile, arms swinging, morning sun behind her making a soft rim of light. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_mom2.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_k01_gifts",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot, straight on, in a warm, tidy shoe warehouse dressed for the holidays: tall wooden shelves stacked with plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a long wooden packing table, hanging warm lamps, green pine garlands with red bows and warm string lights. Behind the packing table stands a festive holiday display: a pyramid of kraft shoe boxes tied with red ribbons, a small decorated pine tree with warm lights, shipping cartons stacked at the sides. Archie (exactly as on his character sheet: a chubby knitted plush mascot about one metre tall with a round oatmeal-cream knitted head, pink felt cheeks, black bead eyes, thick dark-grey felt eyebrows, a navy-blue ribbed knit beanie with a cream pom-pom, a navy-blue cable-knit sweater with two cream stripes, a bright yellow fabric tape measure draped around his neck, charcoal knitted trousers, brown felt boots, cream knitted mitten hands with a thumb and no separate fingers) stands in front of the display behind the packing table, seen from the knees up, in the LOWER two-thirds of the frame with clear open space above his beanie, one mitten on a ribboned kraft box on the table, the other mitten open toward the camera, warm earnest face, mouth open mid-word. On the table beside the box stands one the Burgundy ComfortWear shoe from the burgundy product reference photo, copied exactly (burgundy-red knit, black bungee laces, white midsole; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole), side-on, sharp. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_archie.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_k02_live",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium close shot, straight on, in a warm, tidy shoe warehouse dressed for the holidays: tall wooden shelves stacked with plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a long wooden packing table, hanging warm lamps, green pine garlands with red bows and warm string lights. Behind the packing table stands a festive holiday display: a pyramid of kraft shoe boxes tied with red ribbons, a small decorated pine tree with warm lights, shipping cartons stacked at the sides. Archie (exactly as on his character sheet: a chubby knitted plush mascot about one metre tall with a round oatmeal-cream knitted head, pink felt cheeks, black bead eyes, thick dark-grey felt eyebrows, a navy-blue ribbed knit beanie with a cream pom-pom, a navy-blue cable-knit sweater with two cream stripes, a bright yellow fabric tape measure draped around his neck, charcoal knitted trousers, brown felt boots, cream knitted mitten hands with a thumb and no separate fingers) alone, seen from the waist up, in the LOWER two-thirds of the frame with clear open space above his beanie, both mittens raised and spread wide in celebration, a huge smile, mouth open mid-word, the lit pine tree and ribboned boxes soft behind him. He is the only character: no other puppets, dolls, toys or people anywhere in the picture, background included.",
+  "refs": [
+   "gen/cs_archie.png"
+  ]
+ },
+ {
+  "id": "K_l01_box",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot from a slight side angle in a warm, tidy shoe warehouse dressed for the holidays: tall wooden shelves stacked with plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a long wooden packing table, hanging warm lamps, green pine garlands with red bows and warm string lights. Behind the packing table stands a festive holiday display: a pyramid of kraft shoe boxes tied with red ribbons, a small decorated pine tree with warm lights, shipping cartons stacked at the sides. Archie (exactly as on his character sheet: a chubby knitted plush mascot about one metre tall with a round oatmeal-cream knitted head, pink felt cheeks, black bead eyes, thick dark-grey felt eyebrows, a navy-blue ribbed knit beanie with a cream pom-pom, a navy-blue cable-knit sweater with two cream stripes, a bright yellow fabric tape measure draped around his neck, charcoal knitted trousers, brown felt boots, cream knitted mitten hands with a thumb and no separate fingers) seen from the knees up in the upper two-thirds of the frame, hugging a kraft ComfortWear-sized shoe box tied with a wide red satin ribbon and bow against his chest with one arm, the other mitten raised reassuringly, a calm, trustworthy smile, mouth open mid-word. The box has no writing. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_archie.png"
+  ]
+ },
+ {
+  "id": "K_l02_month",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original 3D animated family film, vertical 9:16, polished stylized CG with film-quality lighting and shallow depth of field, warm saturated colours, characters exactly as on their character sheets. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Wide shot on a long lakeside boardwalk at golden hour, calm water and open sky: the mom (mom sheet: a warm, heavy-set plus-size woman of 68 with fair lightly tanned skin, short curly silver-white hair, small gold stud earrings, a dusty-rose knit cardigan over a cream blouse, loose navy ankle-length trousers, wearing the Burgundy ComfortWear shoe from the burgundy product reference photo, copied exactly (burgundy-red knit, black bungee laces, white midsole; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) on both feet) walks away along the boardwalk into the distance, seen whole in three-quarter back view, a light scarf fluttering, arms swinging, both burgundy shoes clear on the boards in the lower middle of the frame, the long path stretching far ahead of her. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_mom2.png",
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ]
+ },
+ {
+  "id": "K_l03_refund",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Close-up, straight on, in a warm, tidy shoe warehouse dressed for the holidays: tall wooden shelves stacked with plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a long wooden packing table, hanging warm lamps, green pine garlands with red bows and warm string lights. Behind the packing table stands a festive holiday display: a pyramid of kraft shoe boxes tied with red ribbons, a small decorated pine tree with warm lights, shipping cartons stacked at the sides. Archie (exactly as on his character sheet: a chubby knitted plush mascot about one metre tall with a round oatmeal-cream knitted head, pink felt cheeks, black bead eyes, thick dark-grey felt eyebrows, a navy-blue ribbed knit beanie with a cream pom-pom, a navy-blue cable-knit sweater with two cream stripes, a bright yellow fabric tape measure draped around his neck, charcoal knitted trousers, brown felt boots, cream knitted mitten hands with a thumb and no separate fingers) seen head and shoulders in the upper half of the frame, facing the camera, shoulders in an easy shrug, both mittens turned palm-up at chest height, an open honest face with raised eyebrows, mouth open mid-word. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_archie.png"
+  ]
+ },
+ {
+  "id": "K_l04_tap",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot, straight on, in a warm, tidy shoe warehouse dressed for the holidays: tall wooden shelves stacked with plain unlabelled kraft shoe boxes (no labels, no stickers, no writing on any box), a long wooden packing table, hanging warm lamps, green pine garlands with red bows and warm string lights. Behind the packing table stands a festive holiday display: a pyramid of kraft shoe boxes tied with red ribbons, a small decorated pine tree with warm lights, shipping cartons stacked at the sides. Archie (exactly as on his character sheet: a chubby knitted plush mascot about one metre tall with a round oatmeal-cream knitted head, pink felt cheeks, black bead eyes, thick dark-grey felt eyebrows, a navy-blue ribbed knit beanie with a cream pom-pom, a navy-blue cable-knit sweater with two cream stripes, a bright yellow fabric tape measure draped around his neck, charcoal knitted trousers, brown felt boots, cream knitted mitten hands with a thumb and no separate fingers) seen from the knees up in the upper two-thirds of the frame, holding up a kraft shoe box tied with a wide red satin ribbon and bow in one mitten at shoulder height, his other mitten pointing straight down toward the bottom edge of the frame, a big inviting smile, mouth open mid-word. The box has no writing. Nobody else in the picture.",
+  "refs": [
+   "gen/cs_archie.png"
+  ]
+ }
+]

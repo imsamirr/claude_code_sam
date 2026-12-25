@@ -1,0 +1,23 @@
+[
+ {
+  "id": "K_h1_desk",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "1K",
+  "refs": [
+   "gen/cs_archie.png"
+  ],
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot, camera locked off at desk height in a cosy small shoe-company office in warm late-afternoon light: a wooden desk with a desk lamp and a mug of pencils, wooden shelves with a few plain kraft shoe boxes, a window with half-open wooden blinds, a potted plant, and an open doorway at the back that looks into a warehouse with shelves of boxes. Archie (exactly as on his character sheet: a chubby knitted plush mascot about one metre tall with a round oatmeal-cream knitted head, pink felt cheeks, black bead eyes, thick dark-grey felt eyebrows, a navy-blue ribbed knit beanie with a cream pom-pom, a navy-blue cable-knit sweater with two cream stripes, a bright yellow fabric tape measure draped around his neck, charcoal knitted trousers, brown felt boots, cream knitted mitten hands with a thumb and no separate fingers) sits in a wooden swivel chair behind the desk, seen from the waist up, turned three-quarters toward the camera, looking into the camera with raised, caring eyebrows, his mouth open mid-word. His right mitten points sideways at a desktop computer monitor that stands on the desk beside him, angled so its whole screen faces the camera; the screen is one flat, even, pure bright chroma-key green rectangle with nothing on it, completely unobstructed, his mitten stops short of the screen and does not overlap it. His head is in the upper-middle of the frame, the monitor at his chest height on the right. Nobody else in the picture."
+ },
+ {
+  "id": "K_b02_pick",
+  "kind": "image",
+  "model": "nano-banana-2",
+  "res": "2K",
+  "refs": [
+   "gen/cs_archie.png",
+   "../../../brands/comfortwear/reference/shoe_black_purple.png"
+  ],
+  "prompt": "Still from an original stop-motion style animated film, vertical 9:16: hand-made knitted wool and felt puppet craft in real-scale, softly lit miniature-feeling sets with tactile textures, film-quality warm lighting and shallow depth of field. One full-frame picture, no split screen, no borders. No text, no letters, no signs with words, no logos, no captions, no watermarks. Medium shot in a warm, tidy shoe warehouse dressed for the holidays: tall wooden shelves stacked with plain kraft shoe boxes, a long wooden packing table, hanging warm lamps, green pine garlands with red bows and warm string lights. Archie (exactly as on his character sheet: a chubby knitted plush mascot about one metre tall with a round oatmeal-cream knitted head, pink felt cheeks, black bead eyes, thick dark-grey felt eyebrows, a navy-blue ribbed knit beanie with a cream pom-pom, a navy-blue cable-knit sweater with two cream stripes, a bright yellow fabric tape measure draped around his neck, charcoal knitted trousers, brown felt boots, cream knitted mitten hands with a thumb and no separate fingers) stands behind the wooden packing table, seen from the knees up, facing the camera, holding up the Black Purple ComfortWear shoe from the black-purple product reference photo, copied exactly (black knit, purple squares on the side, purple collar lining; stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, bungee laces with a round toggle, a thick curved midsole with a wavy side profile and a lug outsole) in both mittens at chest height, the shoe side-on to the camera with its toe to the left, sharp and large, about half the width of the frame, in the middle of the frame. He looks into the camera with a warm smile, mouth slightly open mid-word. An open kraft shoe box with tissue paper sits on the table. Nobody else in the picture."
+ }
+]

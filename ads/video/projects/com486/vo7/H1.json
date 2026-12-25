@@ -1,0 +1,151 @@
+{
+"dur": 7.339,
+"words": [
+{
+"sec": "H1",
+"w": "What",
+"s": 0.0,
+"e": 0.1
+},
+{
+"sec": "H1",
+"w": "shoes",
+"s": 0.1,
+"e": 0.4
+},
+{
+"sec": "H1",
+"w": "should",
+"s": 0.4,
+"e": 0.6
+},
+{
+"sec": "H1",
+"w": "I",
+"s": 0.6,
+"e": 0.68
+},
+{
+"sec": "H1",
+"w": "get",
+"s": 0.68,
+"e": 0.8
+},
+{
+"sec": "H1",
+"w": "my",
+"s": 0.8,
+"e": 0.96
+},
+{
+"sec": "H1",
+"w": "68-year-old",
+"s": 0.96,
+"e": 1.56
+},
+{
+"sec": "H1",
+"w": "mom",
+"s": 2.16,
+"e": 2.44
+},
+{
+"sec": "H1",
+"w": "who",
+"s": 2.44,
+"e": 2.74
+},
+{
+"sec": "H1",
+"w": "loves",
+"s": 2.74,
+"e": 3.02
+},
+{
+"sec": "H1",
+"w": "to",
+"s": 3.02,
+"e": 3.26
+},
+{
+"sec": "H1",
+"w": "travel?",
+"s": 3.26,
+"e": 3.62
+},
+{
+"sec": "H1",
+"w": "She's",
+"s": 4.17,
+"e": 4.39
+},
+{
+"sec": "H1",
+"w": "carrying",
+"s": 4.39,
+"e": 4.61
+},
+{
+"sec": "H1",
+"w": "extra",
+"s": 4.61,
+"e": 5.01
+},
+{
+"sec": "H1",
+"w": "weight",
+"s": 5.01,
+"e": 5.25
+},
+{
+"sec": "H1",
+"w": "and",
+"s": 5.25,
+"e": 5.53
+},
+{
+"sec": "H1",
+"w": "her",
+"s": 5.53,
+"e": 5.65
+},
+{
+"sec": "H1",
+"w": "feet",
+"s": 5.65,
+"e": 5.85
+},
+{
+"sec": "H1",
+"w": "swell",
+"s": 5.85,
+"e": 6.09
+},
+{
+"sec": "H1",
+"w": "every",
+"s": 6.09,
+"e": 6.45
+},
+{
+"sec": "H1",
+"w": "single",
+"s": 6.45,
+"e": 6.73
+},
+{
+"sec": "H1",
+"w": "afternoon.",
+"s": 6.73,
+"e": 7.09
+}
+],
+"unaligned": 1,
+"gaps": [
+[
+"68-year-old",
+0.6
+]
+],
+"heard": "What shoes should I get my 68 year old mom who loves to travel? She's carrying extra weight and her feet swell every single afternoon."
+}

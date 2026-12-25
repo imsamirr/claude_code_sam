@@ -1,0 +1,366 @@
+{
+ "h1_read": {
+  "part": "H1",
+  "s": 0.0,
+  "e": 4.534,
+  "model": "a",
+  "line": "What shoes should I get my 68-year-old mom who loves to travel?"
+ },
+ "h1_care": {
+  "part": "H1",
+  "s": 4.534,
+  "e": 9.573,
+  "model": "a",
+  "line": "She's carrying extra weight and her feet swell every single afternoon."
+ },
+ "h2_over": {
+  "part": "H2",
+  "s": 0.0,
+  "e": 2.238,
+  "model": "a",
+  "line": "If your mom's feet look like balloons,"
+ },
+ "h2_point": {
+  "part": "H2",
+  "s": 2.238,
+  "e": 3.984,
+  "model": "a",
+  "line": "she needs better shoes."
+ },
+ "h3_lean": {
+  "part": "H3",
+  "s": 0.0,
+  "e": 2.618,
+  "model": "a",
+  "line": "Shopping for a woman in her 70s?"
+ },
+ "b01_hop": {
+  "part": "A",
+  "s": 0.0,
+  "e": 2.656,
+  "model": "v",
+  "line": "I'd look for three non-negotiables:"
+ },
+ "b02_toebox": {
+  "part": "A",
+  "s": 2.656,
+  "e": 4.321,
+  "model": "v",
+  "line": "a wide toe box,"
+ },
+ "b03_arch": {
+  "part": "A",
+  "s": 4.321,
+  "e": 7.627,
+  "model": "v",
+  "line": "firm arch support that won't collapse under real weight,"
+ },
+ "b04_knit": {
+  "part": "A",
+  "s": 7.627,
+  "e": 9.2,
+  "model": "v",
+  "line": "and a soft stretch upper."
+ },
+ "b05_three": {
+  "part": "A",
+  "s": 9.2,
+  "e": 11.549,
+  "model": "a",
+  "line": "ComfortWear's got all three."
+ },
+ "b06_sale": {
+  "part": "A",
+  "s": 11.549,
+  "e": 17.158,
+  "model": "a",
+  "line": "And right now, ComfortWear's running their holiday sale, 60% off sitewide."
+ },
+ "b07_shelf": {
+  "part": "A",
+  "s": 17.158,
+  "e": 19.575,
+  "model": "v",
+  "line": "So if you've had your eye on a pair for yourself,"
+ },
+ "b08_gift": {
+  "part": "A",
+  "s": 19.575,
+  "e": 23.223,
+  "model": "v",
+  "line": "or you're buying a gift for someone whose feet hurt every day,"
+ },
+ "b09_grab": {
+  "part": "A",
+  "s": 23.223,
+  "e": 25.424,
+  "model": "a",
+  "line": "this is the time to grab them."
+ },
+ "c01_sit": {
+  "part": "A",
+  "s": 25.424,
+  "e": 30.52,
+  "model": "v",
+  "line": "When an older woman carries extra weight, standard shoes turn into a vice."
+ },
+ "c02_swell": {
+  "part": "A",
+  "s": 30.52,
+  "e": 35.4,
+  "model": "v",
+  "line": "By late afternoon, gravity and pressure cause her feet to swell."
+ },
+ "c03_squeeze": {
+  "part": "A",
+  "s": 35.4,
+  "e": 38.444,
+  "model": "v",
+  "line": "Tight shoes squeeze her toes and crush her arches."
+ },
+ "c04_kick": {
+  "part": "A",
+  "s": 38.444,
+  "e": 44.041,
+  "model": "v",
+  "line": "The first thing she does when she gets home is kick them off and rub her sore heels."
+ },
+ "d01_two": {
+  "part": "A",
+  "s": 44.041,
+  "e": 47.336,
+  "model": "a",
+  "line": "That's why so many people use this sale to grab two pairs."
+ },
+ "d02_pair": {
+  "part": "A",
+  "s": 47.336,
+  "e": 50.973,
+  "model": "v",
+  "line": "One pair as a gift for her and a second pair for yourself,"
+ },
+ "d03_colors": {
+  "part": "A",
+  "s": 50.973,
+  "e": 56.024,
+  "model": "a",
+  "line": "or two different colors so she's got one for walks and one for around the house."
+ },
+ "d04_sixty": {
+  "part": "A",
+  "s": 56.024,
+  "e": 58.669,
+  "model": "a",
+  "line": "That's two pairs at 60% off."
+ },
+ "e01_board": {
+  "part": "A",
+  "s": 58.669,
+  "e": 63.377,
+  "model": "v",
+  "line": "ComfortWear was originally designed for nurses and teachers,"
+ },
+ "e02_nurse": {
+  "part": "A",
+  "s": 63.377,
+  "e": 65.657,
+  "model": "v",
+  "line": "women who spend 8 to 10 hours on their feet"
+ },
+ "e03_floor": {
+  "part": "A",
+  "s": 65.657,
+  "e": 71.278,
+  "model": "v",
+  "line": "on hard linoleum and concrete floors with almost no chance to sit down."
+ },
+ "f01_tired": {
+  "part": "A",
+  "s": 71.278,
+  "e": 74.664,
+  "model": "v",
+  "line": "Take an elementary school teacher carrying a bit of extra weight."
+ },
+ "f02_feet": {
+  "part": "A",
+  "s": 74.664,
+  "e": 78.164,
+  "model": "v",
+  "line": "By two in the afternoon, her feet feel completely wrecked"
+ },
+ "f03_archie": {
+  "part": "A",
+  "s": 78.164,
+  "e": 81.466,
+  "model": "v",
+  "line": "from standing at the board and walking classroom halls."
+ },
+ "g01_why": {
+  "part": "B",
+  "s": 0.0,
+  "e": 2.111,
+  "model": "a",
+  "line": "That's why ComfortWear works so well."
+ },
+ "g02_foam": {
+  "part": "B",
+  "s": 2.111,
+  "e": 6.223,
+  "model": "v",
+  "line": "Instead of squishy running foam that goes flat under her weight before lunch,"
+ },
+ "g03_firm": {
+  "part": "B",
+  "s": 6.223,
+  "e": 10.334,
+  "model": "v",
+  "line": "the podiatrist-recommended arch support stays firm all day,"
+ },
+ "g04_tall": {
+  "part": "B",
+  "s": 10.334,
+  "e": 12.87,
+  "model": "v",
+  "line": "taking pressure off her knees and lower back."
+ },
+ "h01_toes": {
+  "part": "B",
+  "s": 12.87,
+  "e": 15.959,
+  "model": "v",
+  "line": "The wide toe box gives her toes room to spread out naturally"
+ },
+ "h02_compare": {
+  "part": "B",
+  "s": 15.959,
+  "e": 18.275,
+  "model": "v",
+  "line": "instead of being crammed together."
+ },
+ "h03_evening": {
+  "part": "B",
+  "s": 18.275,
+  "e": 22.616,
+  "model": "v",
+  "line": "And the flexible knit upper stretches as her feet swell in the afternoon,"
+ },
+ "h04_caf": {
+  "part": "B",
+  "s": 22.616,
+  "e": 24.536,
+  "model": "v",
+  "line": "whether she's on cafeteria duty,"
+ },
+ "h05_aisle": {
+  "part": "B",
+  "s": 24.536,
+  "e": 26.102,
+  "model": "v",
+  "line": "walking the grocery aisles,"
+ },
+ "h06_kitchen": {
+  "part": "B",
+  "s": 26.102,
+  "e": 28.408,
+  "model": "v",
+  "line": "or standing in the kitchen making dinner."
+ },
+ "i01_tread": {
+  "part": "B",
+  "s": 28.408,
+  "e": 31.1,
+  "model": "v",
+  "line": "Plus, the outsole has slip-resistant grip,"
+ },
+ "i02_wet": {
+  "part": "B",
+  "s": 31.1,
+  "e": 36.182,
+  "model": "v",
+  "line": "giving her steady traction on wet sidewalks, tile, or supermarket floors."
+ },
+ "i03_laces": {
+  "part": "B",
+  "s": 36.182,
+  "e": 39.459,
+  "model": "v",
+  "line": "And the flexible stretch collar and no-tie bungee laces"
+ },
+ "i04_pull": {
+  "part": "B",
+  "s": 39.459,
+  "e": 44.353,
+  "model": "v",
+  "line": "mean she can pull them on with the heel tab without fighting tight knots."
+ },
+ "j01_walk": {
+  "part": "B",
+  "s": 44.353,
+  "e": 46.94,
+  "model": "v",
+  "line": "For morning walks, grocery runs,"
+ },
+ "j02_travel": {
+  "part": "B",
+  "s": 46.94,
+  "e": 48.005,
+  "model": "v",
+  "line": "holiday travel,"
+ },
+ "j03_heels": {
+  "part": "B",
+  "s": 48.005,
+  "e": 51.021,
+  "model": "v",
+  "line": "or just standing in the kitchen without burning heels,"
+ },
+ "j04_free": {
+  "part": "B",
+  "s": 51.021,
+  "e": 54.516,
+  "model": "v",
+  "line": "ComfortWear gives her comfort and mobility back."
+ },
+ "k01_gifts": {
+  "part": "B",
+  "s": 54.516,
+  "e": 60.986,
+  "model": "a",
+  "line": "So whether you're treating yourself or picking out gifts for your mom, your sister, or your wife, don't wait."
+ },
+ "k02_live": {
+  "part": "B",
+  "s": 60.986,
+  "e": 70.983,
+  "model": "a",
+  "line": "ComfortWear's holiday sale is live right now, 60% off sitewide with free shipping, and they're HSA/FSA eligible."
+ },
+ "l01_box": {
+  "part": "B",
+  "s": 70.983,
+  "e": 74.124,
+  "model": "a",
+  "line": "Plus, you get a 30-day money-back guarantee."
+ },
+ "l02_month": {
+  "part": "B",
+  "s": 74.124,
+  "e": 77.755,
+  "model": "v",
+  "line": "Let her wear them every day for a full month on her longest walks."
+ },
+ "l03_refund": {
+  "part": "B",
+  "s": 77.755,
+  "e": 81.731,
+  "model": "a",
+  "line": "If she doesn't love how they feel, just send them back for a full refund."
+ },
+ "l04_tap": {
+  "part": "B",
+  "s": 81.731,
+  "e": 86.714,
+  "model": "a",
+  "line": "Tap the link below to pick your colors and sizes before the holiday sale ends."
+ }
+}

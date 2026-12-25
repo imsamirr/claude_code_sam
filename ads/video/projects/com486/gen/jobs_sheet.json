@@ -1,0 +1,40 @@
+[
+ {
+  "id": "cs_archie",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "16:9",
+  "refs": [],
+  "prompt": "3D animated family-film character model sheet on a plain light-grey background, polished stylized CG with soft warm lighting, original character design (not from any existing film, show, toy or brand). One character shown four times at the same scale: full body from the front, full body three-quarter view, full body from the side walking, and one head-and-shoulders close-up. No text, no letters, no labels, no logos. The character: ARCHIE, a hand-made knitted plush mascot in a stop-motion puppet look, about one metre tall, chubby and huggable, made entirely of wool yarn and felt with every knit stitch and fuzzy fibre visible: a big round head of oatmeal-cream knitted wool, soft pink felt cheeks, two glossy black bead eyes, thick friendly eyebrows of dark-grey felt, a wide soft mouth that opens to show a small pink felt tongue and a neat row of white felt teeth, small round knitted ears, a tuft of silver-grey yarn hair showing under a navy-blue ribbed knit beanie with a cream pom-pom on top; a navy-blue cable-knit sweater with two cream stripes across the chest, a bright yellow fabric tape measure draped around his neck like a scarf, charcoal-grey knitted trousers, round brown felt boots; cream knitted mitten hands with a separate thumb and no separate fingers. Warm, kind, grandfatherly shoe-fitter expression. In the close-up his mouth is open mid-word, smiling."
+ },
+ {
+  "id": "cs_mom",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "16:9",
+  "refs": [],
+  "prompt": "3D animated family-film character model sheet on a plain light-grey background, polished stylized CG with soft warm lighting, original character design (not from any existing film, show, toy or brand). One character shown four times at the same scale: full body from the front, full body three-quarter view, full body from the side walking, and one head-and-shoulders close-up. No text, no letters, no labels, no logos. The character: a warm, plus-size, heavy-set woman of 68 with fair lightly tanned skin, soft round face, short curly silver-white hair, small gold stud earrings, reading glasses on a beaded chain around her neck, a dusty-rose knit cardigan over a cream blouse, loose navy trousers that end at the ankle so her ankles and shoes show, and on her feet stiff, narrow, pointed dark-brown leather slip-on flats with no logo that look too tight for her visibly puffy, swollen ankles and feet. Tired but kind expression."
+ },
+ {
+  "id": "cs_mom2",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "16:9",
+  "refs": [
+   "../../../brands/comfortwear/reference/shoe_red_burgundy.png"
+  ],
+  "prompt": "3D animated family-film character model sheet on a plain light-grey background, polished stylized CG with soft warm lighting, original character design (not from any existing film, show, toy or brand). One character shown four times at the same scale: full body from the front, full body three-quarter view, full body from the side walking, and one head-and-shoulders close-up. No text, no letters, no labels, no logos. The character: a warm, plus-size, heavy-set woman of 68 with fair lightly tanned skin, soft round face, short curly silver-white hair, small gold stud earrings, reading glasses on a beaded chain around her neck, a dusty-rose knit cardigan over a cream blouse, loose navy trousers that end at the ankle so her ankles and shoes show, and on her feet the burgundy knit shoes from the reference photo, copied exactly: burgundy-red stretch-knit sock-style upper with a heel pull tab, a grid of small squares on the side, black bungee laces with a round toggle, a thick white curved midsole with a wavy side profile and a dark lug outsole. Happy, relaxed expression, upright posture."
+ },
+ {
+  "id": "cs_teacher",
+  "kind": "image",
+  "model": "nano-banana-pro",
+  "res": "2K",
+  "aspect": "16:9",
+  "refs": [],
+  "prompt": "3D animated family-film character model sheet on a plain light-grey background, polished stylized CG with soft warm lighting, original character design (not from any existing film, show, toy or brand). One character shown four times at the same scale: full body from the front, full body three-quarter view, full body from the side walking, and one head-and-shoulders close-up. No text, no letters, no labels, no logos. The character: a friendly plus-size woman of 45, an elementary school teacher, with deep brown skin, shoulder-length dark curly hair held back by a yellow headband, a teal knee-length shirt dress with a thin brown belt, a lanyard with a blank badge, a mustard cardigan, and plain flat white canvas sneakers with thin flat soles and no logo. Kind, energetic but tired expression."
+ }
+]

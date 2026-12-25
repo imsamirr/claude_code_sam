@@ -1,0 +1,70 @@
+{
+ "h1_read": {
+  "line": "H1 What shoes should I get my 68-year-old mom who loves to travel?",
+  "act": "Archie reads the question on the screen aloud, pointing at it, eyebrows lifting on the important words, small nods; camera locked off; the green screen stays flat and unobstructed."
+ },
+ "h1_care": {
+  "line": "H1 She's carrying extra weight and her feet swell every single afternoon.",
+  "act": "Archie speaks straight to the camera with a caring, concerned face, shakes his head gently, then gives one slow understanding nod."
+ },
+ "h2_over": {
+  "line": "H2 If your mom's feet look like balloons,",
+  "act": "Archie talks to the camera with wide eyes, puffing his cheeks out once like balloons; camera locked off; the green screen stays flat and unobstructed."
+ },
+ "h2_point": {
+  "line": "H2 she needs better shoes.",
+  "act": "Archie leans in and wags his raised mitten at the camera on each word, firm but friendly, then nods once."
+ },
+ "h3_lean": {
+  "line": "H3 Shopping for a woman in her 70s?",
+  "act": "Archie leans toward the camera and asks a question with one eyebrow raised, tilting his head, then glances at the screen and back; camera locked off; the green screen stays flat and unobstructed."
+ },
+ "b05_three": {
+  "line": "L01 ComfortWear's got all three.",
+  "act": "Archie speaks proudly to the camera, lifting the shoe a little on the last word and nodding; the shoe stays unchanged in his mittens."
+ },
+ "b06_sale": {
+  "line": "L02 And right now, ComfortWear's running their holiday sale, 60% off sitewide.",
+  "act": "Archie announces great news to the camera, bouncing on his boots, mittens up, beaming; camera locked off."
+ },
+ "b09_grab": {
+  "line": "L02 this is the time to grab them.",
+  "act": "Archie urges the camera on with an eager smile and a quick beckoning wave of his mitten, nodding."
+ },
+ "d01_two": {
+  "line": "L04 That's why so many people use this sale to grab two pairs.",
+  "act": "Archie speaks enthusiastically to the camera, lifting first one shoe a little, then the other; both shoes stay unchanged in his mittens."
+ },
+ "d03_colors": {
+  "line": "L04 or two different colors so she's got one for walks and one for around the house.",
+  "act": "Archie talks to the camera, raising the burgundy shoe on one beat and then the black-purple shoe on the next, like weighing two lovely choices; his mittens never cover his face; his beanie stays on; exactly two shoes, both unchanged."
+ },
+ "d04_sixty": {
+  "line": "L04 That's two pairs at 60% off.",
+  "act": "Archie says it to the camera with amazed delight, eyebrows jumping, a little shake of the head as if he can hardly believe it, then a big nod."
+ },
+ "g01_why": {
+  "line": "L07 That's why ComfortWear works so well.",
+  "act": "Archie explains to the camera with a knowing smile, patting the shoe beside him once and nodding."
+ },
+ "k01_gifts": {
+  "line": "L11 So whether you're treating yourself or picking out gifts for your mom, your sister, or your wife, don't wait.",
+  "act": "Archie speaks warmly and earnestly to the camera, counting off on his free mitten three times, then shakes his head firmly and points at the camera."
+ },
+ "k02_live": {
+  "line": "L11 ComfortWear's holiday sale is live right now, 60% off sitewide with free shipping, and they're HSA/FSA eligible.",
+  "act": "Archie announces the sale to the camera with big happy gestures, bouncing, then holds up one mitten as if adding one more good thing."
+ },
+ "l01_box": {
+  "line": "L12 Plus, you get a 30-day money-back guarantee.",
+  "act": "Archie speaks reassuringly to the camera, patting the ribboned box twice and nodding."
+ },
+ "l03_refund": {
+  "line": "L12 If she doesn't love how they feel, just send them back for a full refund.",
+  "act": "Archie says it to the camera with an easy, honest shrug and open mittens, as if nothing could be simpler, then nods."
+ },
+ "l04_tap": {
+  "line": "L12 Tap the link below to pick your colors and sizes before the holiday sale ends.",
+  "act": "Archie speaks brightly to the camera, lifting the ribboned box, and points down toward the bottom of the frame twice with his free mitten, nodding."
+ }
+}

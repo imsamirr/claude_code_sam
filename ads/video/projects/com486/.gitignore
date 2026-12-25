@@ -1,0 +1,8 @@
+*.wav
+*.mp3
+*.mp4
+*.png
+*.jpg
+song/
+build/
+out/
