@@ -1,0 +1,50 @@
+[
+ {
+  "name": "i-canvas",
+  "prompt": "One square cream pre-stretched canvas printed with a thin outline drawing of wildflowers in a jug with small numbers in each area (paint-by-number style, unstitched) on a flat warm cream (#FBF7ED) background, soft shadow, top-down product photo, centered, generous margin. No words, no letters, no logos.",
+  "aspect_ratio": "1:1",
+  "resolution": "1K"
+ },
+ {
+  "name": "i-yarn",
+  "prompt": "Exactly ten small skeins of wool yarn wound on white cards, in two neat rows of five, colours: red, coral, yellow, green, teal, sky blue, navy, lilac, cream, brown, on a flat warm cream (#FBF7ED) background, soft shadow, top-down product photo, centered, generous margin. No words, no letters, no logos.",
+  "aspect_ratio": "1:1",
+  "resolution": "1K"
+ },
+ {
+  "name": "i-tool",
+  "prompt": "One punch needle tool with a pale aqua plastic handle and a hollow metal needle, lying diagonally on a flat warm cream (#FBF7ED) background, soft shadow, top-down product photo, centered, generous margin. No words, no letters, no logos.",
+  "aspect_ratio": "1:1",
+  "resolution": "1K"
+ },
+ {
+  "name": "i-threader",
+  "prompt": "One thin wire needle threader with a long twisted wire loop and a small white tab handle, lying diagonally on a flat warm cream (#FBF7ED) background, soft shadow, top-down product photo, centered, generous margin. No words, no letters, no logos.",
+  "aspect_ratio": "1:1",
+  "resolution": "1K"
+ },
+ {
+  "name": "i-guide",
+  "prompt": "One small white colour guide card showing a 2 by 5 grid of ten coloured squares with tiny numbers 1 to 10 beside them and a small thumbnail of a flower artwork on a flat warm cream (#FBF7ED) background, soft shadow, top-down product photo, centered, generous margin. No words, no letters, no logos.",
+  "aspect_ratio": "1:1",
+  "resolution": "1K"
+ },
+ {
+  "name": "i-leaflet",
+  "prompt": "One folded white instruction leaflet whose cover shows a simple line drawing of a hand holding a punch needle and a small QR code square on a flat warm cream (#FBF7ED) background, soft shadow, top-down product photo, centered, generous margin. No words, no letters, no logos.",
+  "aspect_ratio": "1:1",
+  "resolution": "1K"
+ },
+ {
+  "name": "i-hang",
+  "prompt": "A wall hanging hardware set: two small brass triangle hanging hooks, two brass nails and two white plastic wall plugs, neatly arranged on a flat warm cream (#FBF7ED) background, soft shadow, top-down product photo, centered, generous margin. No words, no letters, no logos.",
+  "aspect_ratio": "1:1",
+  "resolution": "1K"
+ },
+ {
+  "name": "i-box",
+  "prompt": "One closed square white cardboard gift box with a deep teal (#004542) paper band around it and a small aqua ribbon bow, seen from a three-quarter top angle on a flat warm cream (#FBF7ED) background, soft shadow, top-down product photo, centered, generous margin. No words, no letters, no logos.",
+  "aspect_ratio": "1:1",
+  "resolution": "1K"
+ }
+]
