@@ -1,5 +1,10 @@
 # dr-video-editing changelog
 
+## 2026-12-25 — nightly consolidation
+- Ledger: COM538 v1 Frame.io notes (9, closed in v2), COM467 v1 Frame.io notes (6, closed in v2), Mica's 18 notes on COM562 v3 (fixed in v4); three self-review lines (COM538/COM467 v2, COM562 v4, COM579/COM581). Their rules were already in the skills from the editors' commits; nothing duplicated. Open items: the Frame.io item closed; three decisions for the user added (COM562 length, COM579 caption size, COM579/COM581 recorded from the brief's Spanish before the StefanBrain-only script rule). Last consolidated 2026-12-25.
+- house_style.md: shared body rendered once and joined to each opener without re-encoding (Format); a voice speed change is trimmed in source seconds (Voice). Both from the COM562 v4 retro.
+- Archived: COM538 frame notes, COM562 v3 review, COM562 v4 retro (here); COM467 frame notes (cartoon-ads); COM579 and COM581 retros (spanish-ads).
+
 ## 2026-12-24 — nightly consolidation
 - Archived: COM538 retro (here), COM467 retro (cartoon-ads), COM578 r2 note (spanish-ads; its rules were already in spanish-ads SKILL.md and the ledger).
 - house_style.md: one caption/shot lead; list bursts cut on their words; a silent end card starts under the last exchange; one-person avatar clips prompted "alone in the frame" with an edge-strip scan.

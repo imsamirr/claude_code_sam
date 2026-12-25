@@ -30,6 +30,7 @@ Recipes (a starting point; the reference's own numbers win). Numbers from our ru
 ## Format
 - 1080×1920, 30 fps, 9:16. Long-form story ads: 90 s – 6 min (our winners: median ~140 s; recent briefs 4–6 min).
 - Three hook versions (H1–H3) share one body. Each hook = its own VO take; the body is one or two continuous takes.
+- Render the shared body once and join each hook's opener to it without re-encoding (COM562 v4 retro, 2026-12-24: 30 minutes instead of 90 for three hooks); check the join frame and the audio at the join on each master.
 - Master: H.264 CRF 17–19, AAC 192k, two-pass loudnorm to −15 LUFS / −1.5 dBTP (deliver.py). Also a 540p preview and an SRT.
 
 ## Pacing (user: "slow down the transition of the scenes")

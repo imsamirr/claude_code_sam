@@ -1,5 +1,8 @@
 # cartoon-ads changelog
 
+## 2026-12-25, nightly consolidation
+- feedback/2026-12-24_COM467_frame-notes.md archived: all 6 entries closed by the v2 editor; rules already in SKILL.md (Gates 5 and 7, "Hands, wardrobe, limbs") and references/checks.md 19-21. Logged in dr-video-editing/references/feedback_ledger.md.
+
 ## 2026-12-24, nightly consolidation
 - references/production.md: read a prompt edit back before a paid re-roll; full-body walking shots keep the feet at or above 70 % of the height (COM467 retro, archived).
 - feedback/2026-12-24_COM467_frame-notes.md: the first Frame.io comments (6), open for the COM467 v2 editor.

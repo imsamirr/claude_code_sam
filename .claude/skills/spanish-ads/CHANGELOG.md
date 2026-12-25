@@ -1,5 +1,10 @@
 # spanish-ads changelog
 
+## 2026-12-25, nightly consolidation
+- SKILL.md Tools: methods from the COM579 and COM581 retros (label on label, caption by source caption state, whole-label fill, one stretch per shot, white rectangle before interpolation, clean-second loop under a burned offer overlay, top crop for new hooks, rembg green key, same-code project folder trap). Editor methods, no user note, no rule changed.
+- Not merged: anything about using the brief's Spanish as the script. The user's rule of 2026-12-24 stands (StefanBrain writes every script; a supplied script is source material).
+- Retros archived.
+
 ## 2026-12-22 — works for any brand (user: "apply this skill for future brands and products we work on")
 - SKILL.md: "Brand" section under the title; frontmatter for any brand; ComfortWear facts tagged in place (Skechers blur, Comfortwear / Hoka pronunciations, claims list source, weekly notes). The Latin American voice rule stays the default; a brand profile may name another audience. No rule removed. Map: `ads/video/research/skills/MULTIBRAND_MAP_2026-12-22.md`.
 
