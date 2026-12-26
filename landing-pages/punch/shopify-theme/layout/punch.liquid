@@ -12,6 +12,9 @@
     unless page_title contains punch_brand
       assign punch_title = page_title | append: ' | ' | append: punch_brand
     endunless
+    if request.page_type == 'index'
+      assign punch_title = punch_brand
+    endif
     assign punch_image = nil
     if request.page_type == 'product'
       assign punch_image = product.featured_image
@@ -22,13 +25,13 @@
     endif
   -%}
   <title>{{ punch_title | escape }}{% if current_page != 1 %} – {{ current_page }}{% endif %}</title>
-  {%- if page_description != blank %}<meta name="description" content="{{ page_description | escape }}">{% endif %}
+  {%- if page_description != blank and request.page_type != 'index' %}<meta name="description" content="{{ page_description | escape }}">{% endif %}
   <link rel="icon" type="image/png" href="{{ 'punch-favicon.png' | asset_url }}">
   <meta property="og:site_name" content="{{ punch_brand }}">
   <meta property="og:title" content="{{ punch_title | escape }}">
   <meta property="og:url" content="{{ canonical_url }}">
   <meta property="og:type" content="{% if request.page_type == 'product' %}product{% else %}website{% endif %}">
-  {%- if page_description != blank %}<meta property="og:description" content="{{ page_description | escape }}">{% endif %}
+  {%- if page_description != blank and request.page_type != 'index' %}<meta property="og:description" content="{{ page_description | escape }}">{% endif %}
   {%- if punch_image %}<meta property="og:image" content="https:{{ punch_image | image_url: width: 1200 }}">{% endif %}
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
