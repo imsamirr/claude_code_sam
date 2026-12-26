@@ -20,3 +20,4 @@ Helper: `ads/video/scripts/sb.py`
 ## Limits and attachments (learned 2026-11-30)
 - `ask_stefanbrain` messages max **32,000 characters**. Put long material (QA tables, transcripts, briefs) in a file: REST callers upload free with `POST /api/developers/v1/files` (multipart field name `files`), then pass the returned ids in `file_ids`. `scripts/sb.py ask <chat> "<title>" <msg> <prefix> file1 file2…` does this. (Calling the `stage_file` tool over REST is refused.)
 - StefanBrain can **watch video** from a public URL put in the message. For QA, upload the H1 preview with `scripts/kie.py upload <mp4>` (temp public URL) and include the link next to the shot table, so the review is of the real cut, not only the table.
+- A StefanBrain REST ask needs a wallet hold of about $4.38 (COM616, 2026-12-25: the wallet held $0.80 and the ask was refused); the MCP connector runs on the plan allowance instead. Use the connector when the wallet is low and report the wallet balance.

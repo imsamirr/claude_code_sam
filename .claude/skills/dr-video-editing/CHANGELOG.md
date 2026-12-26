@@ -1,5 +1,11 @@
 # dr-video-editing changelog
 
+## 2026-12-26 — nightly consolidation
+- Ledger: three self-review lines (COM486 v1, COM616 v1, COM613 V1; editor retros, no user or strategist notes). Last consolidated 2026-12-26.
+- house_style.md: Voice (measured wpm of the chosen voice goes to StefanBrain before the first ask; large-v3 on every candidate take; cut on the level trace), Lip-sync on Kie (fake subtitles on Kling avatar clips, third time: lower-third sheet of every clip, moving patch; ai-avatar-standard for keyed corner and mascot shots), Shots (clips read first to last second; re-cut of a parent with burned captions), Hook text (face landmarks, not the detector box).
+- skechers_blur.md: reused tracked boxes re-checked at the new shot length. stefanbrain.md: REST wallet hold, connector as the way round.
+- Archived: COM616 and COM613 retros. Nothing merged that touches the 2026-12-24 rule (StefanBrain writes every script).
+
 ## 2026-12-25 — nightly consolidation
 - Ledger: COM538 v1 Frame.io notes (9, closed in v2), COM467 v1 Frame.io notes (6, closed in v2), Mica's 18 notes on COM562 v3 (fixed in v4); three self-review lines (COM538/COM467 v2, COM562 v4, COM579/COM581). Their rules were already in the skills from the editors' commits; nothing duplicated. Open items: the Frame.io item closed; three decisions for the user added (COM562 length, COM579 caption size, COM579/COM581 recorded from the brief's Spanish before the StefanBrain-only script rule). Last consolidated 2026-12-25.
 - house_style.md: shared body rendered once and joined to each opener without re-encoding (Format); a voice speed change is trimmed in source seconds (Voice). Both from the COM562 v4 retro.

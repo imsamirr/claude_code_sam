@@ -1,5 +1,8 @@
 # cartoon-ads changelog
 
+## 2026-12-26, nightly consolidation
+- COM486 retro (archived by its editor on 2026-12-25) checked against references/production.md: five of seven items were there; added the two that were not (caption raised on walking shots whose shoes sit in the caption band; a checker's clean window checked on a face strip). Logged in dr-video-editing/references/feedback_ledger.md.
+
 ## 2026-12-25, COM486 retro (editor)
 - references/production.md, Generation: lip-synced mascot method and cost (Kling AI Avatar standard on Kie, audio windows with a 0.45 s tail), the burned-in subtitle scan (`com486/edit/ocrscan.py`), the shared Kie balance (tally from job logs), mitten and boxed-shoe prompt notes, one product sheet per colour before motion. Evidence: feedback/archive/2026-12-25_COM486_retro.md.
 

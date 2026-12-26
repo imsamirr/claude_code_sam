@@ -23,7 +23,7 @@
 - An "only women" (or any cast-wide) line in the keyframe style text makes the image model add background figures of that kind to every shot, indoors too: add "nobody else in the picture" to every private or close shot (COM467: 8 keyframes and 2 clips re-rolled for strangers on a porch, in a living room and behind a first-person shoe shot).
 - eleven_v3 ignores the `speed` setting (COM467: 0.88 and 1.0 gave the same length). Count spoken words per hook before recording ("68-year-old" is four) and re-pace the picked take with `atempo`, never below 0.85; a hook that still reads over 175 wpm goes back to StefanBrain for a shorter line (`com467/edit/pick_vo.py`).
 - After editing a prompt, read the saved prompt back and confirm the edit is in it before starting a paid re-roll (COM467: one batch of six went out on the old prompts, 56 credits).
-- Full-body walking shots are framed with the feet at or above 70 % of the frame height (or the picture is shifted up in the edit), so a two-line caption clears the shoes (COM467 retro).
+- Full-body walking shots are framed with the feet at or above 70 % of the frame height (or the picture is shifted up in the edit), so a two-line caption clears the shoes (COM467 retro). Where a kept shot still has the shoes in the caption band (COM486: captions sat on the shoes at y 1500 in two walking shots), raise the caption for that shot (y 1290).
 - Skin tones: write "fair, lightly tanned" or "deep brown", never "olive" (rendered green on COM508).
 - Revana (first in the generator order) is one balance shared by every editor: check get_balance right before each batch and send the hooks first.
 
@@ -31,6 +31,7 @@
 - The avatar model burned a line of garbled white subtitle glyphs into 2 of 20 clips at 72-84 % of the height, in the caption band; OCR does not see it. Write "No subtitles, no captions, no text on screen" in the prompt and run `com486/edit/ocrscan.py` (white-pixel count in that band, per frame) on every lip-sync clip before the cut; a hit is cropped out or re-synced.
 - The Kie balance is shared with the other editors: the balance before and after a batch can include their spend (COM486: 4,222 off the balance against 2,993 in this project's own job records). Report spend from the per-job `creditsConsumed` in the logs plus a hand count of overwritten re-rolls; use the balance only as an upper bound.
 - A pose that needs fingers ("showing two") gives a mitten-handed puppet fingers; a keyframe prompt with two shoes "in boxes" packs them on their sides and they fuse. Ask for mitten poses and for shoes standing upright in side view.
+- Check a checker's "clean window" on a face strip at full frame rate before trusting it: a 12-frame sheet missed an on-and-off mouth fault (COM486 retro).
 - A second character sheet does not stop the shoe drifting between close-ups (COM486 master scan: the burgundy shoe's collar, laces and sole differ in four shots). Put every product close-up of one colour on ONE sheet beside the product photo before paying for motion (Gate 5 says so; it was skipped under a credit cap and cost a "known limitation" in the delivery).
 
 ## Edit
